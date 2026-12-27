@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Papers](../papers/README.md) · [Experiments](../experiments/README.md) · [Source guide](../sources/README.md)
 
+## What changed after returning to the archive?
+
+[**Does Ada have to know which one it was?**](whose-past/README.md) is a supplement to the second edition. [The argument](whose-past/conditions.md) asks when it matters which past is used. [The criticism](whose-past/criticism.md) explains why two answers changing together cannot establish a shared connection. [The symbolic case](whose-past/symbolic.md) asks when evaluating an expression of her own could tell Ada anything about another one. [Earlier records](whose-past/records.md) and [the literature](whose-past/human-evidence.md) trace each comparison to its source. The supplement is separate from the PDF.
+
 ## Synthesis
 
 [**Sensing, observing and perceiving**](sensing-observing-perceiving/README.md) · [PDF reading copy](sensing-observing-perceiving.pdf)

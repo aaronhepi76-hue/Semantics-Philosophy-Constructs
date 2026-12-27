@@ -1,0 +1,9 @@
+trip,middle_views,positions_from_0,positions_from_1,old_place_at_first_destination,old_place_at_second_destination
+out,A,0 to 0 to 3,1 to 2 to 2,1,0
+return,AA,0 to 0 to 3 to 0 to 0,1 to 2 to 2 to 2 to 1,0,1
+return,AB,0 to 0 to 3 to 0 to 1,1 to 2 to 2 to 3 to 0,1,0
+out,B,0 to 3 to 2,1 to 0 to 3,0,1
+return,BA,0 to 3 to 2 to 2 to 1,1 to 0 to 3 to 0 to 0,1,0
+return,BB,0 to 3 to 2 to 3 to 0,1 to 0 to 3 to 0 to 1,0,1
+out,C,0 to 0 to 3,1 to 1 to 2,1,0
+out,C,0 to 1 to 2,1 to 0 to 3,0,1

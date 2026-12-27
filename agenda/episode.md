@@ -12,6 +12,7 @@ Use this as a blank research record. Begin with the claim about this episode. Wo
 - **Earlier powers** — What can the recipient already do, by any available route? Which operations, questions, meanings, labels, groupings and permissions are given?
 - **Separation** — Identify the examiner's outside facts and later interventions. Which, if any, also reach the learner? By what route?
 - **Rival** — Describe one other process that would produce the same apparent achievement. Choose a comparison on which the two accounts would differ.
+- **Predictions** — Which result would contradict each account under its assumptions? Could one result contradict several or all of them? Which assumption about the test could fail?
 - **Open result** — Specify what could remain undecided, what would count against the claim and which prior use should remain intact.
 
 ## Three separate entries for each claim
@@ -50,7 +51,9 @@ Use an order of events when a shared clock is absent. Giving the reader this tab
 
 ## After inspection
 
-**Smallest supported conclusion**
+**Which conjectures conflict with the record, under which assumptions?**
+
+**Which rival accounts escaped this test? What could have gone wrong in the observation itself?**
 
 **Earlier belief that needs changing and the record that changes it**
 

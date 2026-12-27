@@ -2,17 +2,22 @@
 
 **What does Ada have to be able to distinguish before she can observe that something has changed?**
 
-[Read the research report](reports/sensing-observing-perceiving/README.md) · [Download the PDF](reports/sensing-observing-perceiving.pdf) · [Find an experiment](experiments/README.md) · [Glossary](glossary/README.md)
+[New supplement](reports/whose-past/README.md) · [Research report](reports/sensing-observing-perceiving/README.md) · [Second edition PDF](reports/sensing-observing-perceiving.pdf) · [Find an experiment](experiments/README.md) · [Glossary](glossary/README.md)
 
 Something at the top of a circle gives a strength of 2. In one history the same thing previously gave 1, 2 and 2. In another it gave 3, 2 and 2. Relative to its own earlier average, the new 2 is an increase in one case and a decrease in the other.
 
-The question is how the earlier readings came to count as readings of **the thing now there**. In the [circle study](papers/what-got-stronger/README.md), an earlier observation of position affected which past entered a later comparison. Following an individual could supply the subject of a new observation. How a learner acquires or questions that way of following something remains open.
+The question is how the earlier readings came to count as readings of **the thing now there**. In the [circle study](papers/what-got-stronger/README.md), an earlier observation of position affected which past entered a later comparison. Following an individual could supply the subject of a new observation. Which part of that history was indispensable?
+
+**Now suppose the new strength is 4.** Either average is lower. The increase follows even if we cannot say which earlier history belongs to the thing now at the top. [Does Ada have to know which one it was?](reports/whose-past/README.md) asks where identification matters, and [what could refute our account](reports/whose-past/criticism.md) of how a recipient makes the comparison.
 
 ## Start with a question
 
 | I want to know | Start here |
 | --- | --- |
 | What are sensing, observing and perceiving? | [Three questions about one event](reports/sensing-observing-perceiving/01-roles.md) |
+| Do two observations use one connection formed earlier? | [A counterexample](reports/whose-past/criticism.md#what-if-both-answers-change-together) and [a proposed test](agenda/whose-past.md) |
+| What did the earlier studies actually record? | [Worked cases](reports/whose-past/records.md), [psychology and neuroscience](reports/whose-past/human-evidence.md) and the [source collection](sources/observation-archive/README.md) |
+| Can Ada find out about an external expression by evaluating her own? | [Three arrangements with the same two replies](reports/whose-past/symbolic.md) |
 | What difference does a second sense make? | [Sensitivity and the conditions for combining evidence](reports/sensing-observing-perceiving/02-sensing.md) |
 | Can what Ada once used affect what she senses before the next question? | [The new comparison](experiments/sampling/README.md) and [what changes in the theory](reports/sensing-observing-perceiving/07-semantics.md#what-changes-when-a-habit-affects-sensing) |
 | Was there another observation? What was it of? | [Occasions, reports and their subjects](reports/sensing-observing-perceiving/03-occasions.md) |
@@ -33,7 +38,7 @@ The question is how the earlier readings came to count as readings of **the thin
 
 ## What to test next
 
-Can Ada keep a sound reading while giving up **one mistaken use** of it? In a proposed shutter study, one early reply rules out none of the present alternatives. The very same later reply requires opposite conclusions depending on what the early reply was. The [calculation](experiments/receipt-logic/README.md) establishes the difference a recipient would have to preserve. The [learner experiment](agenda/receipt.md) is still a proposal.
+When two answers change together, did Ada use one earlier connection twice? She could have kept the displays and calculated each answer separately. The [proposed return trip](agenda/whose-past.md#why-a-return-trip-helps) asks what would contradict these accounts. The [shutter calculation](experiments/receipt-logic/README.md) and the [proposal about withdrawing one use of a reading](agenda/receipt.md) belong to a later enquiry.
 
 ## Check a result
 
@@ -44,6 +49,6 @@ python3 -ISB tools/check.py
 python3 -ISB tools/replay.py
 ```
 
-Each investigation distinguishes what the designer supplied, what the recipient prepared and used before the relevant outcome, and what a later interpreter inferred. There is no objective to maximise. The records can support, qualify or defeat a claim.
+Each investigation distinguishes what the designer supplied, what the recipient prepared and used before the relevant outcome, and what a later interpreter inferred. There is no objective to maximise. We use evidence to try to refute conjectures. Agreement with a prediction gives the conjecture no justification.
 
 *Research edition · 27 December 2026 · LLM-assisted. [Original paper and path changes](papers/what-got-stronger/README.md#where-the-first-edition-went) · [Separate Computational-Semantics reference project](https://github.com/aaronhepi76-hue/Computational-Semantics/tree/1fe1c1452b334591dbfba8f62c6268b98324b0fc)*

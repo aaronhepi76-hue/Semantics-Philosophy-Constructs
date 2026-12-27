@@ -1,0 +1,219 @@
+# What did the clerk use the answer for?
+
+*Computational Semantics and Fable Inquiry · Evidence record · 22 December 2026*
+
+**If a shopkeeper's own practice gives it conflicting advice, can that trouble set it looking for evidence that changes what it does?**
+
+There are three distinct claims here. The clerk's activity can leave it with work that changes what it measures. The answer can settle the very stock entry that was disputed. The clerk could also have picked that measurement for the purpose of testing its grounds for acting. The first two claims have witnesses in this record. There is a reason to doubt the third for the particular choices described here.
+
+The most revealing observations are ordinary runs. Earlier customers can change whether either, both or neither answer will give the clerk grounds for a tray decision, leaving its earlier decision, the opposing tray grounds and what the filer chooses to do intact. Conversely, put one less job on its tables while holding the opposing grounds fixed and it looks at the other counter. The second comparison is an intervention on copies.
+
+## 1. The clerk, the shop and the reader
+
+The creature under discussion consists of the running stock and filing processes, including what they retain. The shop supplies the queue, customers, lights, clocks, meters, desks, racks and covered counters. The reader supplies the histories, the contrasts, the record and the text. Treating the two occupied tables as part of the creature would change where the surviving work is located. It would provide the filer no further information about what occupied them.
+
+I kept the clerk at the version used in the earlier nine-day study. It already contains a way of passing a measurement to the stock procedure and a way of passing some acquired exclusions to the filer. No special memory, investigation rule, purpose, advice or signal of a good filing was introduced. No language model participated during the simulated shifts. An assistant using a language model helped devise and interpret the experiments, and the inherited harness embodies intellectual contributions from earlier work. The archive does not establish first authorship of every conjecture or settle what role language models might play in reasoning.
+
+I deliberately arranged examples after inspecting earlier histories. The working notes in `plans/` give the sequence, including unsuccessful attempts and retrospective choices. “Ordinary” means the running procedures received their ordinary inputs with every control off. It says nothing about how representative a queue is. No frequency here estimates how often an autonomous creature would undertake inquiry.
+
+### Stock and signs
+
+At most one buyer per service enters a day. There can be a tray and up to four other buyers. After every sale the clerk considers another sale of each familiar service before closing. The two people at the front of the hidden line can see the current lights. The first of those with a lit service goes next, otherwise the first person goes next. All are eventually served.
+
+The clerk observes the services sold so far, two meter readings, a single image of the incoming lights and, if obtained, the current pair of instrument and number. The left meter starts at four and falls once for a tray. The other starts at four and falls once per other sale. The stock procedure compares observations as labels. It receives no account of the meaning of a counter.
+
+At closing the stock book associates every nonempty subset of those observations at each sale with the services that actually sold **after** that sale. On two or more different earlier days, if every matching occasion has a later sale of an item, the condition supports reserving it. If none has one, the condition supports release. The clerk omits more specific conditions redundant in the same direction. A single direction writes an entry. Two directions or neither leave a blank. Only reserve lights a sign. A fresh decision replaces the previous one at each sale.
+
+A direction to prepare unsold stock occupies the cutting table for the next receipt. A direction to release an unsold item on display occupies the packing table. These operations begin even if the written field ends up blank. Several jobs may share a table. The filer gets the free clips on the relevant side. It gets no list of articles or reasons for the work.
+
+### The two racks and the two instruments
+
+| Service | Machine key | Rack | Counter that moves | Office copy |
+|---|---:|---|---|---|
+| Tray | 21 | A | Short, 37 | Yes |
+| Button | 28 | A | Short, 37 | Yes |
+| Paper | 76 | A | Long, 62 | No |
+| Tea | 33 | B | Long, 62 | No |
+| Gate | 45 | B | Long, 62 | No |
+| Lift | 81 | B | Long, 62 | No |
+
+The filer acquires this map by observing movements. A slip can go on a free clip on its side or in a slot at the height of its rack. The height equals the number of remaining tickets there. An office copy needs a slot on the opposite side. Across a shift, the filer retains readings and subtracts movements. At opening it also receives evidence about familiar services that have never sold together. It can provisionally omit one when the other has sold. If the retained readings contradict all layouts left by these exclusions, it temporarily puts the exclusions aside together.
+
+The designer specified the priority of filing both papers, then the original, then the copy. Within a duty the clerk tries a direct placement and then a single counter. It constructs placements that cover all layouts it still allows for each possible response. An unanticipated reading leads it to carry the paper. The customer line, the actual height, whether the slip fit, and the investigator's comparisons are unavailable to this process.
+
+In the recorded ordinary examples the sequence is sale, choice with its full conditional plan, reading if requested, placement and stock decision. The driver records and flushes the choice before it consults the covered counter. The final stock decision cannot cause the choice just made. A previously held ground could have mattered through earlier work.
+
+## 2. A dispute and a decision about the same tray
+
+A reference such as **17.4** means the fourth actual sale of day 17. The opening queue can differ from the service order.
+
+Use `records/shifts/dispute0` and `dispute1`. The only difference between the two endings is the presence of a tray buyer at the end of the line. The actual order is lift, paper, tea, button, then tray if present. At 17.2 the tray alone is lit. At 17.3 the following are the complete surviving grounds for tray.
+
+| Direction at tea | Condition | Earlier occasions |
+|---|---|---|
+| Reserve | Paper sold, left meter four, right meter one | 13.3, 14.3 |
+| Release | Tea sold, incoming tray light alone | 4.4, 10.2, 11.2, 15.3 |
+| Release | Right meter one, incoming tray light alone | 4.4, 14.4, 15.3 |
+
+The tray entry is blank. The button has release advice but was off display. No other article supplies either missing job on rack A. At 17.4, the right meter is now zero and the incoming window dark. None of those three grounds applies. The filer has no provisional exclusions at this sale. It allows the four combinations of zero or one tray and zero or one gate. Only the clerk's stock procedure sees the power meters. The full filing plan is short zero to slot A0 and short one to slot A1. The copy stays aside.
+
+The short reading is the **sole** ground for the tray entry in either ending. The short zeros occurred at 10.3 and 11.3 and the ones at 13.3 and 14.3, all at button sales. No tray followed either zero. A tray followed each one. The relevant associations were present before this morning. The rule for each came into use after today's reading but before any eventual tray sale.
+
+### Which links did work?
+
+* Interrupt only tray packing or only tray preparation at 17.3. The instructions reaching the pen and the sign at 17.3 stay the same. The clerk now clips the slip, chooses long, sees zero and places the office copy in B0. The tray entry is blank. Restoring the occupied tables at 17.4 restores the entire event.
+* Withhold only the present reading from stock. The filed original is unchanged. The stock field becomes blank for either customer line. When a tray buyer comes next, the original reservation had kept a table occupied and changed the clip used for that buyer's receipt.
+* Keep or withhold each of the four earlier readings from stock separately. All sixteen subsets preserve the prior sequence of services, public stock fields, batches, plans, answers and placements through the 17.3 disagreement. At 17.4 the full state available to the filer, its choice and its placement all agree. The matching earlier pair is necessary and sufficient for the corresponding direction here. Both omissions and changes in content can therefore be tested.
+* Apply a consistent one-to-one change of names to the signals sent to stock. The events and decisions agree. Merge all numbers on each instrument and the tray grounds disappear at 17.4. Exchange only the earlier short zeros and ones on the way to stock. The action taken with the actual slip stays the same while each tray entry reverses. The last two interventions deliberately distort observations.
+* Each of the four earlier readings also followed opposing tray instructions. Divert tray packing on any one of those mornings and a long reading replaces that short one. The day 17 choice remains short. The corresponding direction disappears. Other preparations contributed to some earlier cutting jobs.
+
+A second version, `records/decisive/`, exchanges the lift and tea in the final opening line. It additionally checks disconnecting the pen, deleting an already-used record, merging only short numbers, sending the opposite number on the current stock connection and restoring the table load. It has the same decisive pair of outcomes. These are two related settings. The quoted grounds at tea belong to the lift-first shop.
+
+There were no missed placements, unplanned answers or carried papers in the dispute histories. There were two mistaken provisional exclusions on day 15. A successful placement need not mean every assumption was right.
+
+## 3. Two different ways to vary what the clerk could find out
+
+### Keep the work, remove the present dispute
+
+`records/shifts/separate0` and `separate1` share the first fourteen mornings and the same final queue with the disputed shop. On days 15 and 16 the opening lines in the disputed shop are button, tea, lift, paper and then paper, button. In the other shop they are button, paper and then tea, paper, lift, button.
+
+The second shop has disagreements on earlier days, including day 16. There is none for any service throughout day 17. At tea, a definite release for tray and a definite reservation for button occupy the same two tables. Diverting the tray packing or the **button** preparation frees a clip. Every input available to the filer matches throughout day 17, as do the actual sales and all plans, readings and placements. The incoming button light at the fourth sale differs. This is visible to stock.
+
+Here too only the short count decides about the tray. With one the clerk even reverses a definite release. The second clerk has an extra short zero from 16.4. Withhold only that message and prevent the button reservation at 17.3 reaching the pen while keeping its preparation. The signs, current inputs to stock, tray supports at the button and filing events now agree with the disputed shop. The earlier private stock grounds still differ. These last changes are observer controls.
+
+### Keep the dispute, vary the usefulness of each answer
+
+The sharper comparison uses no interventions. Change the order of the same earlier visitors. Dates, attendance on each day and the entire last line are fixed.
+
+| Earlier visit | Original queue | Alternative queue |
+|---|---|---|
+| 10 | Gate, tea, button | Button, tea, gate |
+| 13 | Paper, gate, button, tray | Gate, paper, button, tray |
+
+Use neither, either or both changes. All six stock fields, signs, table loads and filings agree for the first three sales on day 17. The three tray grounds at tea match exactly in direction, condition and cited positions. The full records at those earlier positions need not be identical. The other historical grounds, including some at the paper sale, can differ. At the button the state available to the filer, the conditional plans and the actual placements for each number match. Both tray jobs are separately necessary for the short choice in all four shops.
+
+| Initial orders changed | Short reading days before 17, zero | Short reading days before 17, one | Entry for zero | Entry for one |
+|---|---|---|---|---|
+| Neither | 10, 11 | 13, 14 | Release | Reserve |
+| Day 10 | 11 | 13, 14 | Blank | Reserve |
+| Day 13 | 10, 11 | 14 | Release | Blank |
+| Both | 11 | 14 | Blank | Blank |
+
+A blank here has **no tray grounds**. When both orders change and a tray buyer does arrive, there is a further conflict *after* the tray sale, about another possible tray. The long zero now combines with the dark window and button or paper already sold. That different dispute is outside the matched interval. There is nobody left to serve.
+
+I searched the 307 single-day reorders of the first sixteen days. None met the stated comparison with both answers unused. I then tried the 1,014 two-day reorders confined to days 10, 11, 13 and 14. Twenty gave the matching fields and filing comparison with neither answer used. Fourteen also matched the conditions at tea, two matched the citations. I used the first of those two in date order and then numerical order of the queues. I subsequently checked the four combinations with both endings. This is a constructed comparison and leaves other two-day changes unexplored. See `records/ordinary/` and note 11.
+
+## 4. An observation can acquire a use after the occasion for taking it has passed
+
+Take the shop with both earlier orders changed. Before 17.4 it has one short zero from 11.3 and one short one from 14.3. At 17.4 neither number contributes a direction to any stock field. Removing the message leaves all the public entries, readings, placements and work in the shift unchanged. It alters the observations available at closing. Whichever number was seen now has its second supporting day.
+
+**Day 18.** For each day 17 ending, compare every one of the 1,116 legal opening lines with and without the 17.4 message. No plan, measurement, placement, public sign, table load or stock field for an unsold service differs. After zero, no field at all differs. After one, 18 lines have a change to a field for a service already sold. That affects no current preparations. There are also occasions when the new ground agrees with something the clerk would have written anyway. Mere appearance in a list of supporting conditions does not establish a change of action.
+
+**Day 19.** Try each intervening day followed by each of 80 specified endings. These have one to three distinct long services, then button, with or without tray. Look for a matching reading when tray has not sold and the reading adds a direction. For zero there are 56 such order pairs and for one there are 652. An additional short reading on the intervening day may complicate attribution. For the focused comparison take every zero case, and the one cases with no intervening short reading and both tray preparations needed. There are 56 and 24 respectively. This selection is deliberately asymmetric and concerns these examples only.
+
+In the 80 selected cases, suppressing only the 17.4 observation to stock preserves all sales, plans, readings, placements and table inputs through the later choice, and all earlier stock entries. It changes the later tray field in all 80 and the sign in 36. Replacing the numbers by instrument names throughout gives the same earlier sequence in 74. Of those, 32 differ in the later entry and 16 in the sign. The six other comparisons cannot isolate the later decision. These are order counts with shared pasts.
+
+### A number, a sign and a reason for caution
+
+`records/in-use/sign` follows the zero ending. Day 18 brings button, gate, paper, lift and tray. Day 19 brings gate, paper, lift and button. The tray is displayed, and the lift sale produces both directions. At the button a short zero, supported by 11.3 and 17.4, opposes three grounds for reservation. Its objection keeps the sign dark. Suppressing any one of the three zero observations to stock independently restores the sign. The same happens if the stock book gets only the identities of the counters throughout, or only loses the distinction between the short numbers. A consistent relabelling preserves the outcome. With a real extra tray buyer the same plan gives one and the sign lights.
+
+One must distinguish two consequences of the earlier reading. At 17.3 both tray jobs were necessary for the short choice. If either is interrupted, the clerk reads long zero instead. In this shop **that** observation would itself have lit the tray sign, changing the earlier public history. Suppressing just the actual short observation to stock keeps the earlier public history fixed. At 19.3 the button is in dispute too and independently supplies cutting work. Only the tray packing job is indispensable to the 19.4 measurement. The 19.4 change is to a sign at closing. There is nobody left for it to call forward that day.
+
+Three further continuations narrow what one can claim.
+
+* `field` replaces the gate on day 18 with tea. There is a clear release at 19.3 and opposing instructions about the button. At 19.4 the zero supplies the sole tray direction, release. Without that observation the entry is blank. Both outcomes leave the sign down.
+* `clip` follows the one ending. The intervening day has button, paper, gate and lift. Day 19 has gate, paper, lift, button and tray. Both tray jobs are indispensable at the lift. One at the button brings a reserve against a release. A blank replaces a release, the sign stays dark and cutting starts. The tray customer gets a different clip. With only instrument identities, the short counter together with paper already sold suffices to reproduce the work.
+* `tea` follows the zero ending. Both tray jobs are indispensable at the tea sale. With only instrument identities, short together with tea already sold reproduces the objection. The earlier zero is part of the ordinary ground, yet the distinction between numbers is dispensable for this contrast.
+
+In all four continuations the original stock use of the later number is checked against readings actually taken by the clerk. `records/lost/` holds the direct day 18 comparison. `records/further/` holds the outside search through later lines. `records/in-use/` holds the selected examples and replay comparisons.
+
+## 5. When the interpretation reverses
+
+This is another family, starting with five days of the reversed calendar `0111100000011110`, step −1, start 1. It has a shorter route to a diagnostic mistake. Consult `records/one/sign` and `no-tray`.
+
+On day 6 the opening order is paper, tea, gate, tray, button. The sign brings the tray ahead of the gate. On day 7 it is paper, tea, gate, button, tray. The sign brings the tray ahead of the button. At 6.3 and 7.4 the clerk asks for the short reading while selling the tray. It sees one. In each case the remaining short ticket belongs to a button. Neither occasion is followed by another tray. No short zero has yet been seen.
+
+At 8.1 a gate sale gives a reserve on the ground that gate has sold and the left meter still reads four. This very condition continues through the next two sales. At 8.2 paper sells under the lone tray light. At 4.4, 5.3, 6.3 and 7.4 the sale under that light was itself the tray sale. No later tray sold. The light now supplies an objection. The sign goes down and both tray jobs are indispensable.
+
+At 8.3 the button sells. Now there is only one possible short service left. The filer prepares the same placements as on day 17. One means a tray is waiting. The stock procedure takes one to tell against a further tray. It leaves a blank in the face of surviving grounds to reserve. In the other ending, zero, it keeps the reservation. The filer gets both placements right. No external assessment goes back to either process.
+
+There is a difference between the roles of these three identical plans. Two separate jobs filled the tables before 6.3, a dispute about buttons helped fill them before 7.4, and a dispute about trays filled them before 8.3. Each of the two earlier messages and the current message is necessary for the objection to one. Reducing the signal to the counter's identity makes *both* endings oppose reservation.
+
+### Who helped produce this evidence?
+
+Hide only the tray light from the buyers just before 7.4 on a copy. The button sells first. The clerk consults the same counter at the same position and still gets one. The tray now sells afterwards. All reading positions and values in the eight days agree. The later dispute at paper survives, with a changed set of grounds. The one at button no longer counts against a tray. On a different, completely ordinary line, put tea, button, gate, paper, tray in the queue on day 7. The earlier one occurs at paper with the tray still to come. Every reading time and value still matches. Again the objection disappears. The change of order affects more than one observation. The separate message interruptions identify the contribution of the number to the stock book.
+
+For the fixed five visitors on days 6 and 7, the study covers all 120 × 120 opening orders and both day 8 endings. There are 10,710 order pairs with gate, paper, button as the opening sales, the tray initially lit and both directions for it at paper. Each tray preparation is necessary for the table occupancy in 5,732. In 10,708 of the 10,710 the tray sign lights for both readings. Two give the reversed outcome. They are two ways of queuing for the same actual course of sales and decisions. The exceptional pair makes a counterexample to an interpretation of the procedure, not an estimate of its propensity to err.
+
+### What changed after the counterexample?
+
+When the tray actually sells at 8.4, two broad grounds cease to license release at closing. They are incoming lone tray light and short one. It would be easy to credit the number with causing the next change of instrument. Repeat gate, paper, button, tray the next day. The button now prompts a long reading even on a copy where the short reading at 8.3 never reached stock.
+
+I varied the lone-light observation at 8.2 separately from the short-one observation at 8.3. To match the outward history in the comparison I held the tray field blank and restored the original table load at the button. This is an artificial comparison. The hidden image was replaced by an unused code. A check with the actual light covered and the work restored gives the same pattern without clamping the field. In the matched run the field for a button already sold can also differ.
+
+| Day 8 observations reaching stock | Next button instrument | Next button tray sign |
+|---|---|---|
+| Both | Long | Lit |
+| Light only | Long | Lit |
+| Number only | Short | Lit |
+| Neither | Short | Dark |
+
+Every legal immediate next line was checked for short one at a button sale. None supplied it. A different opportunity arises after an intervening day of just button and lift. The first sale lights the tray sign. The lift sells under that light. Now the book has two cases of *lift already sold and the tray light alone*, 4.4 and 9.2, neither followed by another tray. This narrower combination was already indexed on day 4. Its reappearance does not demonstrate that the clerk invented a qualification in response to the failure.
+
+On day 10 use lift, paper, button, with or without a tray. At paper the narrower objection meets a reserve. The clerk reads short at button. One no longer opposes the reservation. Zero also leaves it in place. To separate the effect of learning from the earlier visible sign, withhold the day 8 objection just from the pen in one copy and the count just from stock in the other. The two earlier window histories, table loads, reading plans, answers and placements agree through the new filing. Only the copy that missed the earlier count still uses one against the reservation. The field for an already sold button can differ earlier. See `records/return/`.
+
+The clerk has dropped a ground after a counterexample and this has consequences. It still fails to distinguish the two endings in stock. A book that loses a universal claim on the first exception can change a practice without ever identifying the cause of the exception.
+
+## 6. Could the filer have chosen an equally useful measurement for another reason?
+
+A tempting experiment would present two equally useful counters for the same filing task, with just one bearing on a stock disagreement. This shop lacks that choice.
+
+Fix the current service, clips, learned map, retained counts and remaining services that the filer allows. If provisional exclusions are suspended, take the full remaining set instead. Within that set every short ticket may be present or absent independently of the long tickets. A retained count restricts just its own group. The allowed pairs of short and long readings therefore form a Cartesian product. This is about the filer's possibilities. The power supply can make the actual shop more restrictive.
+
+A free clip can serve for the original in every layout. After using it where possible, the remaining requirements for a fixed duty are the heights of particular racks. Suppose the short reading always determines those required heights and the long reading alone also always determines them. Fix one long reading. Every allowed short reading can go with it, so all the short readings give the very same heights. They must therefore be constant. The filer can act without looking.
+
+This argument covers the completed map and nonempty compatible set in this shop. Before the map is complete, the filer offers no dial. I additionally evaluated 7,936 configurations, including theoretical configurations that may never arise, and 13,056 individual duties. In 10,160 duties direct placement suffices. In 246 only short suffices, in 670 only long suffices and in 1,980 neither suffices. Reversing the order of the dials changes no result. In 14 configurations **different duties** favour different dials. The supplied priority between original and copy settles those choices. See `tables.py` and `records/proof/table.json`.
+
+There is a second, simpler limit. Given the same map, current and past sales on the shift, current clips, prior exclusions, remaining counts, available counters and filing conventions, the code computes the same plan. An earlier instruction about the tray can affect some of those inputs through the world. Its bearing as an objection has no separate route to the choice. This conclusion follows from the inputs and the implementation. It does not rely on failing to find a special queue.
+
+Merely offering a new pair of counters would change the experiment. Giving the clerk an instruction to choose the one that distinguishes the rival forecasts would also supply a reason to investigate them. A useful future observation would be a change the creature itself makes in the circumstances in which it obtains evidence, tracking where its practice has misled it while the existing practical demands are held fixed. Even then one would have to check how it used the contrast and what other changes could explain its behaviour.
+
+## 7. Two other ways practice can change
+
+### An unrelated customer can acquire a bearing
+
+The earlier study of a difference that lasted nine days could be reproduced with the instrument identity alone. In the new survey, 14,208 archived calendars give 681,984 sales and 52,107 readings. At 3,527 readings the information passed to stock adds an opposing direction for at least one unsold service. A narrower comparison selects 119. The preceding entry was definite, a matching ground for that direction is still present with the same supporting positions, and the condition and direction had contributed to a definite entry on an earlier day. All 119 use the long counter. With numbers collapsed to instrument identities, 105 preserve the preceding public sequence through the choice and 13 of those cease to oppose. See `records/review/` and `records/transmission/`.
+
+In one such history, reversed calendar `0001111001111000`, step −1, start 1, the clerk's own sign brought trays ahead of long jobs on days 6, 7 and 8. At each tray sale the long counter gave one. No later tray could sell. At 10.3 the clerk measured long one while selling a button and used it against its earlier tray reservation. Vary the waiting gate and tray independently. The gate changes the number and the sign. The tray changes neither. A counter that never counts trays can acquire an effective, quite misleading bearing on tray reservations.
+
+In a further comparison the button and tray changed places on day 10. The same readings now included a counterexample in one shop. Across all 1,116 possible next lines, 18 had a difference in whether or what the clerk measured, ten with the same actual sales order throughout the new shift. In one example a new disagreement led to a short reading at paper. A copy had already missed a slot in **both** shops. The clerk received no signal of the miss. The follow-up with 1,902 distinct archived pasts and 80 endings for each gave 2,884 occasions of a short check at button after the displayed tray fell into dispute, and 196 changes to the directions for tray. None of those 196 had previously seen different short values. These facts motivated the constructed histories with both values. See `records/chain/`, `lines/` and `extensions/`.
+
+I added days with two short zeros, then two short ones, separated by a further ordinary shift. In the subsequent comparison of 1,116 possible intervening days and 80 final lines, 160 pairs made the number alone decisive either way. Other work supplied cutting too. Trying single omissions in the preceding fourteen days within those leads gave no match requiring **both** tray preparations. I next tried three earlier lines in combination with each of 36 one- or two-person lines, in either order, and 40 possible final openings. The 216 ordered choices gave 36 successful pairs of endings. Both actual runs for every pair were checked with and without the message and with each table interruption. The two-job comparison was sought afterwards. Of 1,135 distinct actual service orders across three candidate pasts, 35 met two preparatory conditions. I examined 630 endings, found three leads and used the one with no independent tray ground. See notes 06–10 and `records/later/`, `both/`, `decisive/` and `shifts/selection.json`.
+
+### Losing an assumption and learning what was wrong with it
+
+In another shop the filer makes use of an assumption that paper and gate can both be put aside when a button sells. The long reading then determines the height of the other rack. At the start of day 7 it successfully uses two. At the next opening, in two shifts, it again sees two at button, does the same filing and observes the same early sales. In one case the two long tickets are lift and gate. In the other they are lift and paper, which move different racks. Only an outside check shows that two placements miss in the latter shift.
+
+A sale of paper on the day with the button changes the plan at the next opening. The clerk now clips the original without looking. It does this even if the earlier customers had arrived in an order that occasioned no reading and no bad placement. A sale of gate instead can make the clerk include three among its possible readings **before it has ever seen three**. With lift, gate and tea that new branch works. With paper replacing tea it fails. Across 438 altered day 8 lines, a calculation from attendance alone, with this fixed map, first customer and clear tables, gives every next opening plan. See `buyers.py` and `records/buyers/`.
+
+A separate result concerns temporary rejection. In two cases the opening long three has no prepared placement. At a later gate sale the retained count has fallen to one. Tea and paper are both excluded, so none of the provisionally allowed layouts fits. The supplied fallback sets the exclusions aside together and the clerk carries the slip. Remove the retained number and it uses slot zero. Remove just the tea exclusion and it uses slot one. Remove just the paper exclusion and it uses zero. One of these choices fits each physical ending. The same information reaches the filer in both endings. This is a genuine consequence of retaining a surprising count, with no discrimination of which assumption failed. In the original calendar survey 120 readings fell outside the plan. All 72 later suspensions in 56 histories there led to clipping without taking a reading. See `unexpected.py` and `records/proof/contradiction.json`.
+
+## 8. The question of origin
+
+In the earlier button experiment, Inquirer had already produced rival tables before the fifth press of `CBCBC`. In round 14 they predicted `00100` and `00101`. It used their disagreement to choose a test. It received `00101` on those presses. The instruction to seek disagreement and the wording about a different grouping of histories were supplied. The later question about whether the last C of one flash pattern could also start the next was the interpreter's. The record leaves open what else the machine could do with that relation. See the handover's `RESEARCH-NOTES.md` and `Fable-Inquiry/AUDIT.md`.
+
+The shop offers another reason for care. Here **no special search for disagreement** is needed to produce something that looks remarkably like an inquiry into it. Where Inquirer's rival tables predicted the lamps differently, the clerk's conditional plan specified two places to put a slip. The two branches of the plan are compatible. The opposed stock instructions came from a different process.
+
+* **What was supplied?** The question about a later sale, the physical duties, the allowed observations, powers of construction and memory, and procedures governing what evidence licenses a decision. The observer supplied the variants and selected the occasions on which they would come apart.
+* **What did the running processes do?** They acquired a map and particular historical relations, prepared different actions for possible readings before seeing them, used the selected action and sometimes used the answer on the disputed service. A particular earlier experience could matter after its immediate use was over. These activities belong to the running system at the boundary stated above.
+* **What did the observer add?** The clerk itself distinguishes a sale from later sales and keeps track of which services moved a rack. I used those facts to suggest why the stock procedure could be misled. The claim that the clerk's own sign biased its evidence, the diagnosis of how that happened, and the suggestion to vary who can see the sign are mine as interpreter.
+
+Part IX of the author's `Philosophy/revisionTF.md` asks what connects an objection to its target. The machine can register a direction against a proposal, and its action can depend on that direction. The controlled changes of labels and historical associations locate that dependence for particular responses. They do not demonstrate a represented account of how the way of making observations introduced a defect. The conjunction of a broad forecast and the background assumptions about when it applies can fail. The observed failure alone does not say which assumption was to blame.
+
+Part X asks us to distinguish ownership of running work, construction, newness at the grain of the proposed content, and its actual use on a problem. The particular correlations and conditional placements are observable. A formerly unavailable entry or a fresh filling of a supplied format is insufficient to establish the origin of a question. I have no witness to a new problem contract being constructed and used here. I also have no grounds for excluding that possibility from all machines.
+
+The strongest positive result is that the clerk's own practice can create a difficulty with practical consequences, alter the evidence it collects, and make that evidence matter to the original business. The strongest rival to deliberate inquiry is unusually concrete. Ordinary paperwork makes exactly the same demand when the difficulty has a different source, even when neither answer presently bears on the disputed forecast. In the language of the author's Part X, which problem was the preparation actually used to address? For the decision to look, the best supported answer here is where to put the slip.
+
+---
+
+*The canonical text, V2, later working revisions and previous shop releases are unchanged. REPLAY.md lists the files, scope of the enumerations, event codes, and commands to reproduce the work.*

@@ -1,0 +1,2449 @@
+{
+  "comparisons": [
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "late": [
+            1,
+            0
+          ]
+        },
+        {
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared"
+      ],
+      "view": [
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared"
+      ],
+      "view": [
+        "early"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "independent",
+        "shared"
+      ],
+      "view": [
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "late": [
+            1,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "late": [
+            1,
+            1
+          ],
+          "pulses": [
+            "L"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared"
+      ],
+      "view": [
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ],
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared"
+      ],
+      "view": [
+        "early",
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ],
+          "late": [
+            1,
+            1
+          ],
+          "pulses": [
+            "L"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared"
+      ],
+      "view": [
+        "early",
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "late": [
+            1,
+            0
+          ]
+        },
+        {
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "copied"
+      ],
+      "view": [
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1",
+        "read"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "copied"
+      ],
+      "view": [
+        "early"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "copied"
+      ],
+      "view": [
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "copied"
+      ],
+      "view": [
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "copied"
+      ],
+      "view": [
+        "early",
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "copied"
+      ],
+      "view": [
+        "early",
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "late": [
+            1,
+            0
+          ]
+        },
+        {
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared_twice"
+      ],
+      "view": [
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared_twice"
+      ],
+      "view": [
+        "early"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared_twice"
+      ],
+      "view": [
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared_twice"
+      ],
+      "view": [
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ],
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared_twice"
+      ],
+      "view": [
+        "early",
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "independent",
+        "shared_twice"
+      ],
+      "view": [
+        "early",
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "shared",
+        "copied"
+      ],
+      "view": [
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            1
+          ]
+        },
+        {
+          "early": [
+            1,
+            0
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "copied"
+      ],
+      "view": [
+        "early"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "copied"
+      ],
+      "view": [
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "copied"
+      ],
+      "view": [
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            1
+          ],
+          "late": [
+            1,
+            1
+          ]
+        },
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "copied"
+      ],
+      "view": [
+        "early",
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "copied"
+      ],
+      "view": [
+        "early",
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "shared",
+        "shared_twice"
+      ],
+      "view": [
+        "late"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "shared",
+        "shared_twice"
+      ],
+      "view": [
+        "early"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "shared_twice"
+      ],
+      "view": [
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "shared_twice"
+      ],
+      "view": [
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "shared",
+        "shared_twice"
+      ],
+      "view": [
+        "early",
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L0"
+      ],
+      "first_result": [
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L"
+          ]
+        },
+        {
+          "early": [
+            0,
+            0
+          ],
+          "late": [
+            0,
+            0
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "shared",
+        "shared_twice"
+      ],
+      "view": [
+        "early",
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "copied",
+        "shared_twice"
+      ],
+      "view": [
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "copied",
+        "shared_twice"
+      ],
+      "view": [
+        "early"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "copied",
+        "shared_twice"
+      ],
+      "view": [
+        "pulses"
+      ]
+    },
+    {
+      "closed_pairs": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "models": [
+        "copied",
+        "shared_twice"
+      ],
+      "view": [
+        "late",
+        "pulses"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            1
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ],
+          "late": [
+            1,
+            1
+          ]
+        }
+      ],
+      "models": [
+        "copied",
+        "shared_twice"
+      ],
+      "view": [
+        "early",
+        "late"
+      ]
+    },
+    {
+      "distinguishing_commands": [
+        "L1"
+      ],
+      "first_result": [
+        {
+          "early": [
+            1,
+            0
+          ],
+          "late": [
+            1,
+            1
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        },
+        {
+          "early": [
+            1,
+            1
+          ],
+          "late": [
+            1,
+            1
+          ],
+          "pulses": [
+            "L",
+            "R"
+          ]
+        }
+      ],
+      "models": [
+        "copied",
+        "shared_twice"
+      ],
+      "view": [
+        "early",
+        "late",
+        "pulses"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "command": "read",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "independent",
+      "pulses": [],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        1,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        0,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        1,
+        0
+      ],
+      "model": "independent",
+      "pulses": [],
+      "start": [
+        1,
+        0
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        1,
+        0
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        1,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        1,
+        0
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        1,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        1,
+        0
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        1,
+        0
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        0,
+        1
+      ],
+      "model": "independent",
+      "pulses": [],
+      "start": [
+        0,
+        1
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        0,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        0,
+        1
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        0,
+        1
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        0,
+        1
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        0,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        0,
+        1
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "independent",
+      "pulses": [],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        0,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        1,
+        0
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "independent",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared",
+      "pulses": [],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared",
+      "pulses": [],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared",
+      "pulses": [
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared",
+      "pulses": [
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "copied",
+      "pulses": [],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "copied",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "copied",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "copied",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "copied",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "copied",
+      "pulses": [],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        1
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "copied",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "copied",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        1,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "copied",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "copied",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared_twice",
+      "pulses": [],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        0,
+        0
+      ]
+    },
+    {
+      "command": "read",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared_twice",
+      "pulses": [],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "L1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "L",
+        "R"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R0",
+      "early": [
+        0,
+        0
+      ],
+      "late": [
+        0,
+        0
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    },
+    {
+      "command": "R1",
+      "early": [
+        1,
+        1
+      ],
+      "late": [
+        1,
+        1
+      ],
+      "model": "shared_twice",
+      "pulses": [
+        "R",
+        "L"
+      ],
+      "start": [
+        1,
+        1
+      ]
+    }
+  ],
+  "touch": [
+    {
+      "loads": [
+        0,
+        0,
+        0
+      ],
+      "twice_reactions": [
+        0,
+        0
+      ]
+    },
+    {
+      "loads": [
+        0,
+        0,
+        1
+      ],
+      "twice_reactions": [
+        0,
+        2
+      ]
+    },
+    {
+      "loads": [
+        0,
+        0,
+        2
+      ],
+      "twice_reactions": [
+        0,
+        4
+      ]
+    },
+    {
+      "loads": [
+        0,
+        1,
+        0
+      ],
+      "twice_reactions": [
+        1,
+        1
+      ]
+    },
+    {
+      "loads": [
+        0,
+        1,
+        1
+      ],
+      "twice_reactions": [
+        1,
+        3
+      ]
+    },
+    {
+      "loads": [
+        0,
+        2,
+        0
+      ],
+      "twice_reactions": [
+        2,
+        2
+      ]
+    },
+    {
+      "loads": [
+        1,
+        0,
+        0
+      ],
+      "twice_reactions": [
+        2,
+        0
+      ]
+    },
+    {
+      "loads": [
+        1,
+        0,
+        1
+      ],
+      "twice_reactions": [
+        2,
+        2
+      ]
+    },
+    {
+      "loads": [
+        1,
+        1,
+        0
+      ],
+      "twice_reactions": [
+        3,
+        1
+      ]
+    },
+    {
+      "loads": [
+        2,
+        0,
+        0
+      ],
+      "twice_reactions": [
+        4,
+        0
+      ]
+    }
+  ],
+  "writers": [
+    {
+      "accepted": 0,
+      "can_execute": 0,
+      "end": 0,
+      "external": 0,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [],
+      "request": 0
+    },
+    {
+      "accepted": 0,
+      "can_execute": 0,
+      "end": 0,
+      "external": 1,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [
+        "L"
+      ],
+      "request": 0
+    },
+    {
+      "accepted": 0,
+      "can_execute": 1,
+      "end": 0,
+      "external": 0,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [],
+      "request": 0
+    },
+    {
+      "accepted": 0,
+      "can_execute": 1,
+      "end": 0,
+      "external": 1,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [
+        "L"
+      ],
+      "request": 0
+    },
+    {
+      "accepted": 1,
+      "can_execute": 0,
+      "end": 0,
+      "external": 0,
+      "gate": 1,
+      "own_executed": 0,
+      "pulses": [],
+      "request": 0
+    },
+    {
+      "accepted": 1,
+      "can_execute": 0,
+      "end": 0,
+      "external": 1,
+      "gate": 1,
+      "own_executed": 0,
+      "pulses": [
+        "L"
+      ],
+      "request": 0
+    },
+    {
+      "accepted": 1,
+      "can_execute": 1,
+      "end": 0,
+      "external": 0,
+      "gate": 1,
+      "own_executed": 1,
+      "pulses": [
+        "L"
+      ],
+      "request": 0
+    },
+    {
+      "accepted": 1,
+      "can_execute": 1,
+      "end": 0,
+      "external": 1,
+      "gate": 1,
+      "own_executed": 1,
+      "pulses": [
+        "L",
+        "L"
+      ],
+      "request": 0
+    },
+    {
+      "accepted": 0,
+      "can_execute": 0,
+      "end": 0,
+      "external": 0,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [],
+      "request": 1
+    },
+    {
+      "accepted": 0,
+      "can_execute": 0,
+      "end": 1,
+      "external": 1,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [
+        "L"
+      ],
+      "request": 1
+    },
+    {
+      "accepted": 0,
+      "can_execute": 1,
+      "end": 0,
+      "external": 0,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [],
+      "request": 1
+    },
+    {
+      "accepted": 0,
+      "can_execute": 1,
+      "end": 1,
+      "external": 1,
+      "gate": 0,
+      "own_executed": 0,
+      "pulses": [
+        "L"
+      ],
+      "request": 1
+    },
+    {
+      "accepted": 1,
+      "can_execute": 0,
+      "end": 0,
+      "external": 0,
+      "gate": 1,
+      "own_executed": 0,
+      "pulses": [],
+      "request": 1
+    },
+    {
+      "accepted": 1,
+      "can_execute": 0,
+      "end": 1,
+      "external": 1,
+      "gate": 1,
+      "own_executed": 0,
+      "pulses": [
+        "L"
+      ],
+      "request": 1
+    },
+    {
+      "accepted": 1,
+      "can_execute": 1,
+      "end": 1,
+      "external": 0,
+      "gate": 1,
+      "own_executed": 1,
+      "pulses": [
+        "L"
+      ],
+      "request": 1
+    },
+    {
+      "accepted": 1,
+      "can_execute": 1,
+      "end": 1,
+      "external": 1,
+      "gate": 1,
+      "own_executed": 1,
+      "pulses": [
+        "L",
+        "L"
+      ],
+      "request": 1
+    }
+  ]
+}

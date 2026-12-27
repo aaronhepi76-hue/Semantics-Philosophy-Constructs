@@ -4,13 +4,15 @@
 
 [Read the PDF](../sensing-observing-perceiving.pdf) · [Begin chapter 1](01-roles.md) · [Evidence](../../experiments/README.md) · [Glossary](../../glossary/README.md) · [Home](../../README.md)
 
+**Read the subsequent correction.** [Does Ada have to know which one it was?](../whose-past/README.md) limits the claim about an individual's past. [A counterexample to our proposed test](../whose-past/criticism.md) explains why a pair of answers might change together. The supplement and the [source collection](../../sources/observation-archive/README.md) are separate from the second edition PDF.
+
 **What changed in the second edition?** An earlier use can change what Ada senses before she has a new question. She can also lose the means to distinguish which earlier occasion made the difference. [Follow the two copies](02-sensing.md#can-using-a-reading-change-what-reaches-ada-next), [compare their remaining records](03-occasions.md#which-reply-came-from-a-saved-sample) or [go directly to the argument about the three roles](07-semantics.md#what-changes-when-a-habit-affects-sensing).
 
 In the reading copy, start on pages 14 to 16 for the experiments, 19 and 20 for the new comparisons, 39 for the mechanism, 48 for the theory and 58 for the checks. [Reproduction and limits](../../experiments/sampling/README.md) · [First report edition](https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/tree/062e6532f33dba570dd992d7487266c02b802392/reports/sensing-observing-perceiving)
 
-**Can perception supply the individual about which an observation is made?** In one limited sense we can now answer yes. To ask whether this particular thing has become stronger, the recipient must compare its latest reading with the appropriate past. At the same place and with the same strength now, using one past makes the observation an increase, using another a decrease.
+**Can perception supply the individual about which an observation is made?** Following a particular thing can determine which past enters the comparison. In one pair of histories the present place and strength agree, yet one past gives an increase and the other gives a decrease. In other cases every possible past gives an increase. Then the answer can follow without identifying one particular past.
 
-In the circle study, an earlier observation of place changed which past the receiver used. Holding the intervening history fixed could prevent the later difference. That provides evidence for the contribution of following an individual. The designer supplied how to continue a history. Whether the recipient can discover that means or recognise when it fails remains a different question.
+In the circle study, an earlier observation of place changed which past the receiver used. Holding the intervening history fixed could prevent the later difference. This conflicts with a reading of the comparison as a response to the present display alone. The designer supplied a means of continuing a history. How it might be acquired is a further question. Examining a method one already uses belongs to a later stage.
 
 ## Three questions, in either direction
 
@@ -35,7 +37,7 @@ The formal test for a report in Computational Semantics can be met by a passive 
 | 7 · [Where Computational Semantics stands](07-semantics.md) | What is established, stipulated or missing? | The conditions for assessing a contribution leave work to do in explaining its acquisition. |
 | 8 · [A first learning and reasoning machine](08-prototype.md) | Can a receipt survive a mistaken use? | A reading that settles nothing further now may be necessary after a second arrives. |
 
-The [reading notes](reading-notes.md) give the two-copy test, a table of supported and open claims, and the scope of the review.
+The [reading notes](reading-notes.md) give the two-copy test, an inventory of the earlier claims and limits, and the scope of the review.
 
 ## What holds for any number of senses?
 
@@ -45,11 +47,15 @@ Fix the question, time, recipient and permitted histories. If two histories stil
 
 ## What is still missing for a prototype?
 
-We can begin with bounded contacts, retained effects and supplied ways of comparing and revisiting them. The hardest open claim concerns **one continuing learner**. Can a distinction formed in earlier activity become the very means by which it identifies a defect in a later reliance? Can it suspend the affected use while preserving another consequence of the same receipt? What made that defect a problem for it?
+We can begin with bounded contacts, retained effects and supplied ways of comparing and revisiting them. First specify what makes this a reading of **this thing on this occasion** for the recipient. Could a different organisation of the same readings account for every act we have examined? The [next comparison](../../agenda/whose-past.md) is designed to expose a difference between several proposals.
+
+Later we can ask whether one continuing learner can question a use of a reading and still preserve another consequence of the same receipt. Its ability to do that is no condition of beginning the enquiry into perception.
 
 Earlier studies show parts of this history in different workers. The proposed [three encounters](../../agenda/receipt.md) let us test one connection at a time. The [32 original histories and 32 matched controls](../../experiments/receipt-logic/README.md) check what follows from the assumptions. No learner has been shown solving that proposed study.
 
-## How to weigh the evidence
+## How to criticise the account
+
+A contrary observation puts the conjecture, the background assumptions and the arrangement of the test in difficulty together. The observation can also be challenged. Neither a successful prediction nor the failure of a rival justifies a conjecture. [Worked examples](../whose-past/criticism.md#three-different-targets-of-criticism)
 
 Each chapter distinguishes what the designer provided, what actually occurred before a further reply, and what an investigator subsequently inferred. New interpretations can make earlier work intelligible. They cannot endow an earlier worker with a later ability. This is a review of a project, including corrections and negative findings. The [source guide](../../sources/README.md) distinguishes what was repeated, reconstructed or read from earlier records.
 

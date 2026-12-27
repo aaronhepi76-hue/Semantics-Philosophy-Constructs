@@ -1,0 +1,134 @@
+# What must we keep? The exact argument
+
+## One message between weighings
+
+We have seen X, Y, X give 300, 500, 700. At tick 3 we weigh X. We must
+finish at tick 4 by weighing X or Y. No reset, delay or other action is
+available. A single message made from the fourth reading must determine
+the last action. That message and the fifth reading must then tell us
+which portion is heavier or whether they tie. There is no other memory
+of the fourth reading. We count distinct messages, with no allowance for
+errors and no charge for computing them.
+
+Take the [six proposed rules](../decision-check/README.md). At tick t,
+starting at zero, the display is
+
+    a + d t + b [Y is on the pan] + c [the rule fires].
+
+The four numbers are unrestricted rationals. The sign of b tells the
+order because the response to mass increases strictly. Positive means Y
+is heavier. The two loads stay fixed. There is no other measurement error.
+One rule applies throughout. O fires on odd ticks, C on changes of load
+after tick zero and W on ticks 0 and 1. OC, OW and CW require both named
+conditions at once. The strength c can be zero.
+
+Write **r** for the fourth reading minus 900 and **s** for the fifth
+minus 1100. If the rule fires with indicators f₀, f₁, f₂ on the first
+three ticks, the initial readings force
+
+    a = 300 − c f₀
+    d = 200 + c (f₀ − f₂)/2
+    b = c (f₀ + f₂ − 2 f₁)/2.
+
+Every rule permits every b. Substitution gives the complete table.
+
+| Rule | r | s if X last | s if Y last |
+|---|---:|---:|---:|
+| O | −b | 0 | b |
+| C | 3b | 4b | 3b |
+| W | −b | −2b | −b |
+| OC, OW, CW | 0 | 0 | b |
+
+## Choosing takes two messages
+
+At r = 0, a last X can give s = 0 for every b. A last Y gives s = b.
+At any nonzero r, a last Y can give s = r under both C and W, with
+opposite orders. A last X works by the table below. Thus every branch
+forces the final action. The distinction between zero and nonzero is
+necessary and sufficient.
+
+| For r ≠ 0 and X last | s | b |
+|---|---:|---:|
+| O | 0 | −r |
+| C | 4r/3 | r/3 |
+| W | 2r | −r |
+
+## Choosing and deciding take five
+
+First limit the fourth reading to **720, 780, 820, 900, 980, 1020, 1080**.
+The fifth remains unrestricted. Five of those fourth readings already
+have to be kept apart.
+
+* 900 alone calls for Y.
+* 780 and 820 must differ from 980 and 1020. At a fifth reading of 1100
+  the order is opposite on opposite sides of 900.
+* 980 and 1020 require opposite answers at 1260. Reflecting the departures
+  through zero, 820 and 780 require opposite answers at 940.
+
+Every scheme with just five messages **must** use the 980 message for
+1080. The 900 message would choose the wrong action. The two below 900
+fail at 1100. The 1020 message fails at 1340. By reflection 720 must
+share with 820. These mergers work because in each merged pair the
+only common possible fifth reading is 1100, with the same answer.
+
+Now allow **every rational fourth reading**. Reserve one message for
+r = 0. Otherwise send the sign of r and one of two colours. Colour the
+magnitude of r in alternating bands
+
+    …   [53⅓, 80)   [80, 120)   [120, 180)   [180, 270)   …
+
+Include the left endpoint only. Each boundary is 3/2 times the previous
+one. Multiplication by 3/2 always changes colour, including at boundaries.
+
+For the reserved message read the sign of s. Otherwise, if s = 0, take
+the opposite of the stored sign. If s ≠ 0, the two possible values of r
+are s/2 and 3s/4. Their magnitudes differ by a factor of 3/2, so the
+colour picks exactly one under the guarantee. The first gives the opposite
+sign to r and the second gives its own sign. This works below 900 as well
+as above. The five witnesses still prove minimality.
+
+If someone else remembers the action, four messages suffice at the
+interpretation step alone. The action Y identifies the zero branch.
+Four nonzero witnesses above still need separation. Five is the cost
+when one message has to do both jobs.
+
+## Detecting every conflict takes every distinction
+
+Now the fifth reading may violate the model. Report a conflict exactly
+when the recorded sequence cannot occur under any of the six rules.
+At r ≠ 0 the possible s form the set {0, 4r/3, 2r}. Its member of
+greatest magnitude is 2r, which recovers r uniquely. Different nonzero
+departures therefore admit different final readings. A shared message
+would have to accept and reject the same observation. Zero still requires
+a different action. Retaining r works by direct comparison with the table.
+
+The seven-reading problem takes seven messages. The unrestricted rational
+problem requires countably many. Any lossless way of keeping r will do.
+Even a perfect check can miss a fault outside the six rules that gives
+a legal record.
+
+## What is forced by the problem?
+
+Each of the seven listed readings belongs to a forced group at the
+five-message minimum. Adding other readings exposes a choice. Start the
+bands at 80 and readings **980 and 1000** share a message. Start them at
+90 and **1000 and 1020** share one. Both schemes work on all rationals.
+No correct scheme can merge 980 and 1020. The possibility of sharing a
+message in some optimal scheme is therefore **not transitive**. Within
+one fixed scheme, equality of messages is transitive as usual.
+
+The five messages need no fixed hardware interpretation. A finite row of
+ordinary cutoffs would leave some positive r and 3r/2 beyond its largest
+cutoff, where they would collide. The construction uses infinitely many
+bands and exact arithmetic. Five counts what passes between the two
+steps. It says little about the cost of producing the message.
+
+## Check
+
+Run `python3 -ISB check.py` here with Python 3.10 or later. The script
+derives the table from the firing conditions, tests all 877 partitions
+of the seven readings, and checks the two different band choices. It
+includes negative and zero departures, comparisons at and close to
+boundaries, 630 simulated trials and 2,765 pairings of fourth and fifth
+readings. It uses rational arithmetic throughout. The argument above
+covers the unbounded family.

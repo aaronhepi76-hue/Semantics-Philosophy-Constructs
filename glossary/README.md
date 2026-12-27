@@ -8,7 +8,7 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 **Sensing.** A variation has an effect through a particular sensitivity at a particular time. Passive means that a contact can respond without first asking a question. A receptor can transform, accumulate or compare what reaches it. An earlier action may have determined where it is pointed. Ask which differences still reach the next operation. [Lamp and background](../experiments/sensor-limits/README.md)
 
-**Observing.** Something is registered as being so, of something, on an occasion. In the formal test a particular report depends in a specified way on a particular source. Calling a report a **primitive judgement** for Ada makes a further claim about what it counts as for her. Whether that claim has been earned can remain open. Speech, action and a defence of the reading are unnecessary for the formal test. [What was the zero about?](../experiments/subjects/README.md)
+**Observing.** Something is registered as being so, of something, on an occasion. In the formal test a particular report depends in a specified way on a particular source. Calling a report a **primitive judgement** for Ada makes a further claim about what it counts as for her. We can ask which alternative accounts of her response have been excluded. Speech, action and a defence of the reading are unnecessary for the formal test. [What was the zero about?](../experiments/subjects/README.md)
 
 **Perceiving.** The contribution by which something is held together, distinguished from something else, continued or related for a recipient. A way of following an individual can determine which past a new observation is compared with. Perception might also organise relations across one display. The term remains a proposal about the work being done. [Following an individual](../reports/sensing-observing-perceiving/05-individuals.md)
 
@@ -45,7 +45,7 @@ See [occasions](../experiments/occasions/README.md), [late evidence](../experime
 | Individual | What can be distinguished from another and followed through the changes in question? |
 | Continuation | What carries a particular history into the present comparison? |
 | Identification in CS | Do all permitted histories fitting the evidence agree on the fact? This can concern any fact, including a relation. |
-| Re-identification | Is this appearance attributed to the same earlier individual? What, if anything, warrants the attribution? |
+| Re-identification | Is this appearance attributed to the same earlier individual? Which relation is used, and could the attribution be mistaken? |
 | End | Did a thing cease, did contact cease, did its usable history disappear, or was an end registered? |
 
 A pair of reports may enter one operation without being reports of the same event. Two readings can concern the same thing without ever entering one comparison. [Different senses of belonging together](../reports/sensing-observing-perceiving/04-together.md)
@@ -66,7 +66,11 @@ A pair of reports may enter one operation without being reports of the same even
 
 **Criticism.** A proposed defect in a particular target, grounds for the challenge and a connection showing how they bear. **Refutation.** A successful challenge under stated assumptions. A failed forecast may expose a conjunction of premises while leaving several individual premises open.
 
-**Justification.** Reasons offered in support of a claim or a reliance. The investigator's grounds for attributing an observation do not establish that the observer has offered those grounds.
+**Evidence.** We use observations and records to try to refute conjectures. State what each conjecture and its assumptions would exclude. A record itself can be mistaken. In a formal calculation, the expression *available evidence* also names the information admitted as a premise. [What would refute our account?](../reports/whose-past/criticism.md)
+
+**Justification.** The attempt to give a positive warrant for a claim. Agreement with a prediction gives no such warrant. A rule can permit a clerk to act on a receipt. That tells us how the clerk proceeds. It leaves the rule, our description and the receipt open to criticism.
+
+**Whose criticism?** We can criticise a conjecture about an observation without attributing that criticism to the observer. A recipient can register a change before it can question the means by which it did so.
 
 **Explanation.** An account of which dependencies answer a question and how the result would differ under relevant changes. A correct prediction alone leaves multiple accounts possible.
 

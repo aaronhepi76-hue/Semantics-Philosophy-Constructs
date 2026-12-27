@@ -1,0 +1,5 @@
+# A further check with Python's own channels
+
+This control was added after the storage comparison. Use the standard asyncio.Event and asyncio.Queue in one loop. Send identical notices in a burst without releasing control to either reader between posts. Between bursts let both run and acknowledge their work. Test every ordered grouping of at most four identical notices. I expect the event reader that clears the flag after waking to get one wake per nonempty burst and the queue reader to receive every copy. Compare also what remains if an examiner has only the two resulting lists in their separate orders, with no way to line entries up across them.
+
+The grouping, waiting and opportunities to receive are deliberate interventions. A hidden scheduler can matter even when no clock reading is delivered. No claim about all schedulers, queues, real-time guarantees or new abilities in Ada follows.

@@ -1,0 +1,86 @@
+# Before an observation
+## Evidence catalogue and instructions for checking the claims
+
+A low signal reaches a receiver. What has it observed? It may have an excellent reading of the voltage at a socket. Whether it can also tell that a lamp went dark depends on what else can make that voltage low, which other signals reach it, and what it can do with them.
+
+The account here is a proposal for designing and testing a machine. It makes no claim about the presence or absence of felt experience. It does not replace the author's semantics.
+
+### How to read the evidence
+
+- **Earlier record** means data already present in the project. **New calculation** means a reconstruction, comparison or pairing performed here. **Interpretation** means a proposal about what that construction shows. No historical creature acquired the benefit of our later inspection.
+- The two archive indexes list paths, sizes and SHA-256 digests. The groups below are short names from those indexes. There are 49 entries in `archive/snapshot/index.json` and 20 in `archive/more/index.json`. The historical articles, books, experiments and cited cases were chosen with knowledge of previous results. This is a directed investigation. No representativeness or priority claim is intended.
+- Original file **lines** and new sensory **frames** count from one. Array addresses and ticks start at zero. All numbers in the first investigation below are available in the included records. The historical programmes are never run by the experiments here.
+- The **outside record** contains the complete signal we generated and which circuit we attached. Each receiver gets one input at a time. The apparatus records both what happened and what arrived. The simulated receiver has no way to look up the apparatus record. Some later comparisons use contacts and the simplest possible reflex, separately identified below.
+
+## 1. Which distinction is at issue?
+
+A possible machine has several places at which a difference can disappear.
+
+| Question | Evidence that would bear on it | What that evidence leaves open |
+|---|---|---|
+| Did anything reach this part? | Hold the receiver fixed. Vary what crosses the boundary. | A signal may leave no distinguishable internal alternatives. |
+| Did the part register a difference? | Substitute the incident signal and inspect the state or a second branch. | Many things can change a state without being what it reports. |
+| Was it an observation of this feature? | Vary the feature with the reporting arrangement fixed. Change the arrangement with the feature held fixed. Identify the recipient that can distinguish the resulting alternatives. | Access can be partial, mistaken or unused. Specify the scope in which the route reports the feature. |
+| Did the reading survive? | Let the stimulus pass. Try to reconstruct it from what remains, including relative timing. | A later investigator or a new reader might be the first to reconstruct it. |
+| Was it used here? | Hold the task and other available paths fixed. Exchange, interrupt and restore the proposed carrier before the action. Try joint interruptions. | Other routes may compensate, and one intervention may disturb several routes. |
+| Was the judgement warranted? | Look for a second admissible history with the same available material and a different answer. Try an omitted mechanism. | Agreement within a false family can be unanimous. |
+
+These are separable questions. A stable low state can report a difference. A reflex can respond before a durable record exists. A mechanical side effect can influence a future action without reporting what produced it. An observation can contribute to many uses and a negative judgement may combine many observations with a conjecture about persistence.
+
+In the author's **Computational Semantics**, Part II distinguishes a measurement relation from the item measured. It is the relation that can stay fixed when its input changes. Part IV asks what directed a correspondence at a target. Part VII gives the identification test. Parts V, IX and X separate fidelity, criticism and origin. A file entry alone is insufficient to establish a reason or an explanation.
+
+### An access test
+
+Let H be the histories admitted by a particular account. Let S(h) include all the distinctions available to this recipient at this time, including inherited state and indirect paths. Let D(h) be the distinction this use needs. A function of S can return D throughout H exactly when
+
+    S(h) = S(k)  implies  D(h) = D(k)    for all h,k in H.
+
+If the implication fails, give the two histories. Otherwise assign each attainable input the common answer of its histories. For a single choice among several acceptable acts, the sets of acceptable acts for all histories sharing an input must have a common member. Pairwise agreement can be insufficient. This is a test for the existence of a possible decision, with no guarantee a particular worker can compute it. A sequence of acts can itself change the histories to be distinguished.
+
+Restricting S by discarding an input is defensible *for this use and this family* if no newly merged histories require different answers. Silence about a variable in the history may mean that it never varied. A separate test must ask why H excluded the variation. A line left out of a downstream decision may still be needed to test or revise the very restriction that licensed the omission.
+
+## 2. What earlier work already showed
+
+**Buttons.** Read the first example in `buttons/AUDIT.md` and lines 27–29 of `buttons/reserve_records/0000.jsonl.gz`. Two four-state devices agreed with thirteen earlier exchanges. On CBCBCCCCBBAA they forecast 001000000000 and 001010000000. Re-executing the two transition tables gives the sole disagreement at press five. The actual reply was the second forecast and that rival became the next leader. The search for a disagreement, reset and the bit per press were given. The chosen word and surviving transition table are operative material. “The last C can also start the next occurrence” is an interpretation. The older audit discloses how the illustration was selected. See `records/archive.json`, field `word`.
+
+**Timing and omissions.** The `timing/records/visibility_*` files contain 48 witnesses, 640 phase cases, 480 single omissions and 276 demonstrations. In the witness file, lines 16 and 17 have identical receiver views. One event occupies [1,307,300, 1,655,478). In the other history there is no event. The outside camera distinguishes them. Compare lines 4 and 16 for a camera change, 4 and 28 for a sampling change, and 1 and 10 for a false duration premise versus a physical catch. The new calculation reconstructs the views from geometry. See `marks` in the archive result.
+
+**A quiet encounter.** Compare lines 1 and 6 in `habit/records/desk/showcase.jsonl` against the archived circuit. The first three timings and routes agree. The second contact neither spikes nor writes. Preventing its consumption of circuit resources changes the third spike and the eventual form from Sol / excursion to Lin / guarantee. The event has a causal effect with no entry in that register. Whether a particular downstream part observed the second contact is a further question.
+
+**Attention.** In `attention/records/later.json` the physical reads in the delayed, changed condition are LL-RR without inspection and --L-- with inspection. In the emotion study under `semantics`, actor B copies differently in the changed and reread cases. The inspection procedure can change the subsequent exposure. The actor's label does not explain the change.
+
+**Shop and connections.** In `shop/focal/ordinary.json` BG and BL have the same public first four events, including the count at 62. The outside continuations are 45 and 81. Among 36 swaps the filing changes in the 16 where the carried value changes. Removal leads back to 62 and restoration restores the original act. Separately, 576 branches in `connections/trial.jsonl.gz` contrast lists [0,1,1] and [37,62,62] with actual pairs. The lists survive a reassignment. The pairs distinguish it. Cross the pairs, cut the reader, then reconnect. The filing follows the route. See `shop` and `connections`.
+
+**Scale and tank.** In the earlier Roles-experiments decision check, the exact display is a baseline plus linear drift, an increment for Y, and a term for one trigger. The six triggers are odd ticks, a change of load, the first two ticks, or one of the three pairwise conjunctions. Given 300, 500, 700 on X, Y, X, the fourth reading on X can be 980 or 1020. Both call for weighing X. A final 1260 gives opposite heavier portions. The differences of 80 and 40 are in base display units. The further example 1080, 1260 fits no admitted rule. The new calculation uses rational elimination. In `tank/agreement.json` two devices agree even on the four questions, the extra reading and the issue. The value of s9 required in the fourth device differs. An empty set of explanations, several disagreeing explanations and a unanimous false answer require different diagnoses.
+
+**Earlier work on mind and symbols.** These are readings of the reported experiments and selected code, without rerunning those earlier worlds. The `mind` snapshots preserve the qualifications.
+
+- In entry 24, “many” merges the fifth and sixth moments. Entry 41 corrects a reading of Pinker. Coarse words about time do not establish equally coarse sensing.
+- Entry 28 replaces the upright outline of a tilted block by its corners and admits within-step motion. The wall change is a separate intervention. Entry 31 still supplies considerable organisation, including things and edges.
+- Entry 34 builds comparisons of lengths from supplied operations. The particular overlap comparison can be acquired while contact beneath a shelf is still mistaken for support. The “above” distinction was available. Its binding to this contact was missing in the relevant use. An engineer chose the accessible stretches and comparisons. The report later describes repairs after underside examples.
+- Research notes 03, 05, 08, 16 and 18 under *Symbolic cognition across minds and machines* informed the separation of individual tracking, storage, numerical distinctions and dissociation tests. A selective deficit may come from the input, the operation, or their connection. It does not by itself count separate minds.
+
+**Earlier interventions.** The supplementary archive and `records/precedents.json` preserve small exact cases. Two rosters have two names each. The one lacking the final newline gave a line count of one. In Fable Explaining, forcing the third indication and changing the button history come apart. In Guards the same XNNN intervention precedes different returns and different choices, 10 and 7. In Futures a different return to the same six presses changes the later position from 36 to 37. In Pieces, changes in staffing or arriving card expose which distinctions governed a proposed test. In the restatement of *Where attention points*, two different wirings already share twelve records under the same instrument. The earlier study already showed how different sources can leave the same record.
+
+## 3. Before there is a ready-made observation
+
+**Plans 01–02. Receivers and loss.** The historical button records supply no waveform. We built forty new renderings by combining four circuits with ten placements of a contiguous pulse in four beats. A voltage at least five refreshes the receiver. A fast branch changes an internal output bit called `lever` in the code. A second branch reads every fourth beat. Nothing outside moves in this first trial. In `records/first.json` the last-beat reader distinguishes the old forecasts in four placements, a two-beat charge in seven, a register cleared at each read in ten, and a register that stays high in none. The persistent register is already high after the first flash.
+
+On all 256 eight-beat histories per receiver, the last-beat reader determines the fourth and eighth levels. The clearing and permanently set registers each determine whether anything happened at all. None of the four determines the number of onsets across all these histories. The two-beat charge determines none of the six requested features everywhere. These statements concern its two slow reads. The fast route differs. Erasure, disconnection and a planted charge separate incident voltage, physical response and a delayed report. The 256 action cases independently vary aperture, command, blockage, outside motion, lamp, stray light and reporter faults. Treating a command as a completed movement fails.
+
+**Plans 02 and 11. Two dark records.** Each shutter has its own light and contact. Suppose they face the same source, known alignment holds, both reports work and any relevant pulse lies wholly inside the interval and lasts at least d beats. Let G be the longest simultaneous closure. With no light reported, a pulse is excluded exactly if G < d. Otherwise put the pulse in a long enough gap. A circuit receiving both contacts live can maintain current and longest gap and a hit bit. It receives neither d nor an episode-ending message. A displaced contact, a shared failure or a false persistence assumption breaks the inference.
+
+For later pairing, let H_d(a) contain every start whose d consecutive beats are closed in schedule a. A pulse can hide from two observers exactly when their sets intersect. Two different sets need different reports if any partner is permitted. Pick a start in their difference and pair them with a watcher closed only on that window. This is a sharp requirement on distinctions under the stated conditions, independent of file format. At eight beats and d = 2 there are 65 different sets. If d might later be one, all 256 opening patterns matter. The device that sees both live can throw away the dates of the closures because it has already made the joint comparison. See `records/paired.json` for 87,380 ordered schedule pairs at lengths one to eight, 32,768 combinations of lamp and schedules at length five and fault controls.
+
+**Reuse of actual schedules.** We paired the 480 omission records within matching h and n, unordered and including self-pairs. We used the actual available looks up to stopping. This is an analytical pairing on a common hypothetical occasion. The earlier workers did not exchange observations.
+
+| Members separately | Joint result | Pairs |
+|---|---|---:|
+| One or both already exclude the mark | Excluded | 6,690 |
+| Neither excludes it, different holes | Excluded | 4,151 |
+| Both leave the same hole | Open | 279 |
+
+Lines 131 and 132 have width 625,002 and latest permitted start 4,821,149. The surviving starts are 625,002 through 1,250,001 and 1,250,003 through 1,875,002. They do not intersect. At width one the interval [1,2) escapes both. All 4,151 joint exclusions reopen on weakening the premise this far. The code compares the intersection with a direct scan of the combined schedule. See `pairings.json` and the detailed `pairings.jsonl.gz`.
+
+**Correction.** Plan 11 initially conflated 276 older demonstrations with the number of open cases in the larger grid. There are 279 open omissions. The 276 explicit demonstrations repeat the same 138 omissions under two modes. Within each mode 2,036 distinct matched pairs close each other's holes. These two sets are dependent. The original note, correction and `paired-examples.json` remain available.
+

@@ -4,6 +4,10 @@
 
 Use the study index for the public plans, procedures and results. Use this page to trace claims about earlier work and to see which kind of check is possible. Names such as Ada, clerk, reader and receiver refer to different constructions unless a study actually passes work from one to another.
 
+## Papers, records and research notes now available
+
+The [observation archive](observation-archive/README.md) supplies selected project papers, study records and research texts used in the [supplement](../reports/whose-past/README.md). Its [inventory](observation-archive/inventory.csv) is separate from the earlier edition register. Start with [the corrected account of the quiet contact](../reports/whose-past/records.md#a-contact-that-left-a-trace) or [the question of what can be read from a neural recording](../reports/whose-past/human-evidence.md#who-could-read-the-difference).
+
 ## What was checked
 
 - **Included here.** Fourteen small collections can be checked locally. They include reconstructions, counts of possible outside histories and trials of particular recipients. The [index](../experiments/README.md) marks the difference. A repeated calculation tests whether the saved rules still produce the reported result. It cannot show what someone intended, when a plan was written or who originated the comparison.
@@ -53,7 +57,7 @@ The [lamp reconstruction](../experiments/sensor-limits/README.md) checks differe
 
 The [nine proposed requirements](../reports/nine-preconditions.md) were reconsidered across *Fable-Joints-Sensing-Observing-Perceiving* (18 to 34 and 87 to 139), *Fable-Fixed-Priors-and-Comparison* (17 to 32, 57 to 106), *Fable-Preconditions-of-Perceiving* (11 to 85), *Fable-Formal-Proof-of-Preconditions* (11 to 72) and *Fable-Refined-SO-Preconditions* (9 to 41). The two main reports were reconstructed in *Checking-Ada*, Proofs sections 1 to 9. This check does not certify the original agents' implementations.
 
-- *Roles-experiments*, README 1 to 30. The same instruction to weigh X again follows several readings. The same later reading of 1260 can then support opposite conclusions or exclude the whole supplied family of rules. Retaining the instruction need not suffice for a later enquiry.
+- *Roles-experiments*, README 1 to 30. The same instruction to weigh X again follows several readings. Under the supplied rules the very same later reading of 1260 can imply opposite conclusions or conflict with the entire family. [Two cases](../reports/whose-past/records.md#can-an-instruction-preserve-too-little) Retaining the instruction need not suffice for a later enquiry.
 - *Fable-Chained-Middle-Bridge-E1-E3* and *Fable-Bridge-Review*, Review 19 to 115. One can settle whether lamps agree before settling their individual states. Removing the relation matters to one procedure and leaves another using individual answers unaffected. In B09 the specified wall fault did nothing in the published scene because the wall readings were present. Directly collapsing possibilities in the next operation lost the path. With a missing wall reading and a changed background the earlier fault can matter. Keep those interventions separate.
 - *Fable-Bridge-Review*, Review 118 to 160 and Criteria. Direction can be recovered from a previous visible step. A stop still hidden under a continuing cover cannot be recovered from the same past. The tracker already had the present cover report when it did the comparison. Its retained path is weaker evidence than an issued forecast before the final input.
 - *Fable Scaffolding Revised*, sections 8 to 10. [Nine questions for one episode](../agenda/episode.md) are a way to examine a claim. They differ from the nine proposed operations. The [slip comparison](../agenda/receipt.md#where-did-the-comparison-come-from) remains a proposal.

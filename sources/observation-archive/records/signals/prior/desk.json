@@ -1,0 +1,426 @@
+{
+  "copies": 64,
+  "pairs_with_count_only_swapped": 32,
+  "showcase": [
+    {
+      "before": {
+        "Lin": 4,
+        "Sol": 4
+      },
+      "contact": true,
+      "path": [
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": true,
+          "count": {
+            "Lin": 5,
+            "Sol": 4
+          },
+          "dt": 0.9047090027613696,
+          "open": "L",
+          "priority": {
+            "Lin": 3.995675335082865,
+            "Sol": 2.9127260986266235
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.30000000000000004,
+              "before": 1.0,
+              "jump": 0.7,
+              "pre": true,
+              "spike": true,
+              "voltage": 0.7
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.30000000000000004
+        },
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": false,
+          "count": {
+            "Lin": 6,
+            "Sol": 4
+          },
+          "dt": 0.7860890368888027,
+          "open": "L",
+          "priority": {
+            "Lin": 4.739928362850671,
+            "Sol": 3.692767711827325
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.20431911939297903,
+              "before": 0.6810637313099299,
+              "jump": 0.4767446119169509,
+              "pre": true,
+              "spike": false,
+              "voltage": 0.4767446119169509
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.20431911939297903
+        },
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": false,
+          "count": {
+            "Lin": 7,
+            "Sol": 4
+          },
+          "dt": 0.7883035608154507,
+          "open": "L",
+          "priority": {
+            "Lin": 4.14578210605585,
+            "Sol": 3.9687991470578465
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.19148137290292055,
+              "before": 0.6382712430097351,
+              "jump": 0.4467898701068146,
+              "pre": true,
+              "spike": false,
+              "voltage": 0.4594278794411807
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.19148137290292055
+        }
+      ],
+      "restore_supply": false
+    },
+    {
+      "before": {
+        "Lin": 4,
+        "Sol": 4
+      },
+      "contact": true,
+      "path": [
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": true,
+          "count": {
+            "Lin": 5,
+            "Sol": 4
+          },
+          "dt": 0.9047090027613696,
+          "open": "L",
+          "priority": {
+            "Lin": 3.995675335082865,
+            "Sol": 2.9127260986266235
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.30000000000000004,
+              "before": 1.0,
+              "jump": 0.7,
+              "pre": true,
+              "spike": true,
+              "voltage": 0.7
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.30000000000000004
+        },
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": false,
+          "count": {
+            "Lin": 6,
+            "Sol": 4
+          },
+          "dt": 0.7860890368888027,
+          "open": "L",
+          "priority": {
+            "Lin": 4.739928362850671,
+            "Sol": 3.692767711827325
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.20431911939297903,
+              "before": 0.6810637313099299,
+              "jump": 0.4767446119169509,
+              "pre": true,
+              "spike": false,
+              "voltage": 0.4767446119169509
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.6810637313099299
+        },
+        {
+          "after": {
+            "Lin": [
+              4.991878307820116,
+              3.060076117056269
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": true,
+          "count": {
+            "Lin": 7,
+            "Sol": 4
+          },
+          "dt": 0.7883035608154507,
+          "open": "L",
+          "priority": {
+            "Lin": 4.14578210605585,
+            "Sol": 3.9687991470578465
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.25650200117500943,
+              "before": 0.8550066705833648,
+              "jump": 0.5985046694083553,
+              "pre": true,
+              "spike": true,
+              "voltage": 0.6111426787427214
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.25650200117500943
+        }
+      ],
+      "restore_supply": true
+    },
+    {
+      "before": {
+        "Lin": 4,
+        "Sol": 4
+      },
+      "contact": false,
+      "path": [
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": true,
+          "count": {
+            "Lin": 5,
+            "Sol": 4
+          },
+          "dt": 0.9047090027613696,
+          "open": "L",
+          "priority": {
+            "Lin": 3.995675335082865,
+            "Sol": 2.9127260986266235
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.30000000000000004,
+              "before": 1.0,
+              "jump": 0.7,
+              "pre": true,
+              "spike": true,
+              "voltage": 0.7
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.30000000000000004
+        },
+        {
+          "after": {
+            "Lin": [
+              4.49195913753465,
+              2.19400405124361
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": false,
+          "count": {
+            "Lin": 5,
+            "Sol": 4
+          },
+          "dt": 0.7860890368888027,
+          "open": "-",
+          "priority": {},
+          "signals": {
+            "Lin": {
+              "after": 0.6810637313099299,
+              "before": 0.6810637313099299,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.6810637313099299
+        },
+        {
+          "after": {
+            "Lin": [
+              4.991878307820116,
+              3.060076117056269
+            ],
+            "Sol": [
+              1.552228000233299,
+              3.6865415005522664
+            ]
+          },
+          "changed": true,
+          "count": {
+            "Lin": 6,
+            "Sol": 4
+          },
+          "dt": 0.7883035608154507,
+          "open": "L",
+          "priority": {
+            "Lin": 4.14578210605585,
+            "Sol": 3.9687991470578465
+          },
+          "signals": {
+            "Lin": {
+              "after": 0.25650200117500943,
+              "before": 0.8550066705833648,
+              "jump": 0.5985046694083553,
+              "pre": true,
+              "spike": true,
+              "voltage": 0.5985046694083553
+            },
+            "Sol": {
+              "after": 1.0,
+              "before": 1.0,
+              "jump": 0.0,
+              "pre": false,
+              "spike": false,
+              "voltage": 0.0
+            }
+          },
+          "supply_after_intervention": 0.25650200117500943
+        }
+      ],
+      "restore_supply": false
+    }
+  ],
+  "source_files": 12,
+  "terms": [
+    [
+      "origin",
+      1.0
+    ],
+    [
+      "contrast",
+      1.0
+    ],
+    [
+      "associated",
+      1.0
+    ]
+  ]
+}

@@ -1,0 +1,90 @@
+# Where did the change begin?
+
+Two people can edit the same number from opposite sides of a desk. Whenever a person changes a copy, the other copy changes to match. Both now say zero. To whom should a confirmation be sent?
+
+Consider a world made entirely of code. A database holds the two numbers. It has no simulated space, distance, signal speed or clock. There is a left table and a right table. These names tell us which is which. We could have called them red and blue.
+
+## Which side reported first?
+
+I used two single-row tables in an in-memory SQLite database. Each has the same rule. After a write, update the other table if the numbers differ. That update calls the other table's rule before the first rule finishes. The other rule finds the numbers already equal. It makes no further change.
+
+Inside each rule I put one call to the listener. It can happen before the rule attempts to copy the number or when that attempt returns. In either case the local write has already happened. In the first instrument the two calls pass only a number. The listener has two input paths. It can register which path was used and in what order. The table names, the editor's command and the nesting of the calls do not go to the listener. It gets no indication of the moment at which the receiver was installed.
+
+Start with 9 in both cells and write 0. With the usual connections the observed calls were as follows. Every notice in the table carried 0.
+
+| Left reports | Right reports | Edit left | Edit right |
+|---|---|---|---|
+| Before copying | Before copying | L then R | R then L |
+| On return | On return | R then L | L then R |
+| Before copying | On return | L then R | L then R |
+| On return | Before copying | R then L | R then L |
+
+The first row resembles a pair of ears in one respect. The two individual histories are identical across origins. Keep the relation between the arrivals and the two origins become distinguishable. No clock is required. But the first notice can come from the **second** write. In the second row the nested call finishes before the outer one. The first notice now identifies the copy.
+
+The third row is worth stopping over. Start on the left. It reports first and updates the right. Now start instead on the right. It updates the left before reporting, so the left still reports first. Even with both paths intact, all the evidence at this listener is identical. No calibration of this order can tell the two occasions apart.
+
+**Why looking again cannot help here.** Both copies now hold zero. Every permitted later read gives the same value in the two cases. A write to a given side, of a given value, starts in the same contents and runs the same rules. It yields the same notices and ends in the same contents. This is true again after each permitted operation, even if the next operation depends on earlier answers. The checker compared continuations through both next reads and all four possible next writes of zero and one in the recorded cases. The argument extends to longer continuations. It excludes any other route to the past, such as a transaction log, an editor remembering the command, or access to the database engine's internal bookkeeping.
+
+## What a second reading can add
+
+Now let each rule read what the **other** cell holds at the instant it sends its notice. It passes that number too. This is a change in access. A separate comparison at the recipient checks whether the numbers agree.
+
+Keep the third row. Both times the left path delivers first.
+
+| Edit began at | First notice | Second notice |
+|---|---|---|
+| L | L has 0, R still has 9 | R has 0, L has 0 |
+| R | L has 0, R has 0 | R has 0, L has 0 |
+
+The right can change the left before it reports, but the left cannot change the right before it reports in this arrangement. That difference is visible for only part of the operation. By the end it is gone.
+
+Two useful controls came from varying the sites and the reports independently.
+
+* When both rules notify on return, both always see equal numbers. The order then does the work. Reading both numbers but losing the order fails.
+* With one of each, order alone fails. Preserving what each side saw of the other can suffice even if we lose the order. A procedure that keeps both order and these readings can distinguish either origin on each of the four stable arrangements.
+
+The first receiver compared reports with two known earlier exercises, first a write of 7 on L and then 9 on R. It discarded the particular values, retaining comparisons or order or both, depending on the chosen route. It sent a receipt only on a unique match. A different recipient simply sent to the first reporting port, treating port a as left. A control was told where to send it. These are separate inboxes. Swapping the two return paths, repeating a known exercise and moving the taps let us distinguish the three arrangements.
+
+If both sites use the same timing rule and stay that way, one known exercise identifies which order goes with L. This is true even if we do not know the wiring or whether both sites report early or late. If mixed arrangements are possible, a repeat of the same order after an L exercise could also be an R edit with an uninformative pair. With the other readings and order retained, one known change suffices in this family. Without any reference, reversing the two paths and exchanging the roles of the sites can leave the received pattern intact. These statements concern the evidence. The first receiver actually used two examples.
+
+## How soon can the answer be given?
+
+After checking those runs, I noticed that sometimes a single notice already held all we needed. I wrote another receiver and tested it on fresh installations. Suppose the numbers start equal and the command **changes** a number. Watch the first notice.
+
+* If the numbers differ, the reporting cell was edited first. The copy has yet to happen.
+* If they agree, the other cell was edited first. The reporting cell has already been changed by the copy. For an initiating cell to report this late it would have had to wait for the nested call to return. The nested call would already have reported.
+
+The reasoning relies on the order of calls, including a guarantee of delivery before each return. The test used a single commissioning change on the left. It allowed the timing of either notice to move between commissioning and the task. With the two paths still connected to the same sites, this rule continued to work throughout the changed assignments. Swapping the paths after commissioning reversed those answers.
+
+This time the program **sent the receipt inside the first callback**. It did so before a possible second call, before return of the command and before examination of the final table. A rule given just the port and a supplied indication of inequality sent to the same inbox. Reversing just that indication reversed the destination. This is evidence of use. It gives no reason to locate the comparison in the last receiver. We can trace exactly which part did it in each case.
+
+### The word “changes” matters
+
+Now permit assigning a value that was already there. The initial numbers are unknown to the recipient. Both sites report on return. The path to the left is a. Consider these two recorded cases.
+
+| What the examiner did | First notice | Later notice | Final contents | Receipt due |
+|---|---|---|---|---|
+| Both 0, wrote 0 on L | a, 0, 0 | none | 0, 0 | L |
+| Both 1, wrote 0 on R | a, 0, 0 | b, 0, 0 | 0, 0 | R |
+
+Even the commissioning notice agreed. The immediate receiver sent to R both times. The first assignment fired the local rule, but the guarded update found nothing to change. An alternative receiver got an explicit call on completion. It could retain whether a second notice had arrived. With one notice it chose the reporting site. With two it used the earlier comparison. This worked with stable wiring and full delivery for either kind of assignment.
+
+I then withheld the second delivery in the second row. Both receivers got exactly the same evidence as in the first row, even at completion. The later receiver now sent to L. Waiting for the end could help only because an intact path made the absence of another notice informative. Knowledge of the initial contents could be another way out. That information had deliberately been excluded.
+
+There is a separate limit to what a notice establishes. Rolling back after a write gave the same notices as committing it, with different final contents on an actual change. A receipt here is addressed to the writer. It makes no promise that the change was committed.
+
+## What I would carry over to Ada
+
+A digital equivalent of the second ear is a second place to register what happened. It may be useful because its relation to the first place rules out a rival account. There is no general need for a pair or an additional clock. The rule locating the notices in a sequence of calls can be as consequential as the values they carry.
+
+One proposed first judgement is simply **“the two cells differ at this point”**. Receiving two numbers, comparing them, attributing a change to an editor and addressing a receipt are separable in the code. The latter two operations depend on further assumptions. Starting with a message saying “send left” would remove all three earlier questions. Starting with the inequality would remove just the comparison. A particular research question can make either shortcut legitimate.
+
+The examples also place a limit on advice to keep a route back to the source. Looking again at a list can expose its current ending. Looking again at two identical copies after the transfer cannot supply a record of which was changed first. If that fact is to remain available, some consequence of the earlier difference must survive somewhere the recipient can reach.
+
+## How to check
+
+* The prior questions and predictions are in plans/07-direction.md and plans/08-first.md. The second proposal followed inspection of the first three files. The labels E and R in a setting are early and return for the left and right cells respectively. A cross exchanges which cell reaches ports a and b.
+* SQLite 3.53.1 ran the triggers in lab/tables.py. The first receivers are in lab/notices.py. The 192 trials in evidence/direction/calls.jsonl.gz cover four pairs of tap positions, two wirings, both choices of extra access, two targets, three assignments and committing or rolling back. Each trial includes both known exercises. The optional next commands ran on separate branches. The 48 rows in blind.jsonl.gz are groupings by available evidence, with assignments of 0. The 256 rows in shift.jsonl.gz replay combinations of recorded rehearsal and task signals. They are not live rewirings.
+* The new receiver in lab/now.py and first_contact.py uses fresh live operations. The 1,024 cases in instant.jsonl.gz cover eight commissioning arrangements, eight later arrangements, both targets, both initial values, both assigned values and whether to block a possible second delivery. Each recipient's action is recorded separately. Phases, target, wiring, initial value, withheld notices and final contents belong to the examiner. The receipts are actual insertions in local Python lists. Multiple receivers in one process are separated by their function arguments and program text. There is no security claim about what arbitrary code in that process could inspect.
+* The separate verifier verify_direction.py calculates the expected calls by their nesting and checks all four files. Use the commands in the README to recreate them. The SQLite [trigger syntax](https://www.sqlite.org/lang_createtrigger.html) and Python [interface for SQL functions](https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.create_function) specify the facilities used. The examples are deliberately specific to these rules. No conclusion about arbitrary distributed databases follows.
+* The question about direction was suggested by the earlier pair of microphones. The designer supplied tables, rules, starting conditions, trusted exercises, assignments and listeners. The programs received, compared and acted. Calling a signal an indication of where a change began is my interpretation of those contrasts. The study neither changed Ada nor demonstrated that an agent devised a question or acquired a concept.
