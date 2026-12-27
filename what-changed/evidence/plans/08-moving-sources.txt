@@ -1,0 +1,69 @@
+27 December 2026   U142   After testing travel time
+
+The first experiments could never have guaranteed that a particular
+outside source continued. Try to change what is available in between
+the two occasions. This is a second toy world. No claim that it was
+implemented by the earlier Ada. No acoustic inversion in this part.
+
+Six places in a circle called 0,1,2,3,4,5. At any one place the level
+is 0 to 3 inclusive. Quiet is 0. A view reports only the three sums
+for these pairs of adjacent places
+    first     0+1   2+3   4+5
+    second    5+0   1+2   3+4
+Two bounded views or six bounded readings or one combined reading can
+describe the same information. Supply both on each occasion. The
+apparatus has no indication of movement between the readings and no
+means of recognising the personal source of a level. It knows the
+layout and how the sums are formed.
+
+First check all 4^6 settings including silence. Which views together
+leave several settings possible? A zero fixes two adjacent values
+and then the sums give the rest. Two occupied places cannot cover
+all six pairs. Three alternating ones can. Keep all compatible
+readings, or indicate that the separation is open. Pass no outside
+count. No query, class name, answer, feedback or objective.
+
+Now the examiner gives two independent continuing emitters a history.
+In each step an emitter can stay or move one place either way. They
+cannot occupy the same place at one reading. Each continues to show
+up. Assume no additional prohibition on interchanging adjacent places
+between samples. Their levels can change independently. This is a
+new restriction on what may occur. Test specifically where its loss
+leaves the same readings open to a different account of who continued.
+
+Show positions 0 and 3 at both ends. The initial level at 0 is 1 and
+the initial level at 3 is 3. All other levels at occupied places are 2.
+Compare staying at those places with going one step clockwise at a
+time for three steps. The last levels should be below and above
+opposite earlier averages, despite identical endpoints. Try the
+case in which they move towards one another to places 1 and 2,
+then either stay there or swap, and then finish at 0 and 3.
+Here even complete joint input should leave who arrived where open.
+
+Give the receiver a means of passing forward a count, total and set
+of earlier places. At a fresh arrival compare its strength with the
+previous mean and note any return to an earlier place. Never select a
+predecessor by strength. Try two versions. One uses each possible
+local continuation. The other requires that every earlier contribution
+continue precisely once on each transition, keeping all possibilities.
+No preference among alternatives, no outside names or fixed number
+of tracks. Stop if the views fail to separate a frame. This last
+restriction is a deliberate limitation of the test. Try a transition
+from positions 0,2 to positions 1,3. The local version could allow
+2 at both new places while the other version could exclude one use.
+Check that this stronger assumption is indeed doing work.
+
+Independently enumerate every admissible motion path for the two
+external controls in three steps. Compare the resulting possibilities
+using one view alone, the other alone, both, and both with the middle
+readings absent, even allowing the examiner to announce the positions
+at the endpoints. In the clockwise example I expect the joint
+intermediate readings to force an exchange and either single view to
+allow a contrary history. Try exchanging and restoring the earlier
+effects just before the last step. Vary early strengths and later
+strengths independently. Test changes with both controls at every
+possible pair of start places, including those that admit ambiguous
+travel. A state of the receiver may be right about the underlying
+emitters under these conditions. This does not mean that it acquires
+the restriction from the views. Test opening up the possibility of an
+extra step or replacement, keeping all displayed levels unchanged.

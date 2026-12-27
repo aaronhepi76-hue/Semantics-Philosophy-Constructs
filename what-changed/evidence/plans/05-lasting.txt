@@ -1,0 +1,74 @@
+27 Dec 2026   U142   A further plan after the interval tests
+
+Observation from plan 04. A device looking at only three members at a
+time in the last 28 ticks could duplicate the results without carrying
+an earlier relation forward. I want a more stringent test. The new
+device is a further construction, not something I found already in
+the old Ada. A positive result will show a way of supplying a subject
+for several operations without transferring an emitter name.
+
+Keep the original acoustic input. A separated arrival is a place and
+a strength. For each such arrival consider every earlier one from 1 to
+14 ticks ago as a possible predecessor. Each pair can start a record
+of count, total strength and the places encountered. If a record already
+ending at the earlier arrival has a preceding gap within one tick of
+this gap, continue it instead. Carry every such continuation. No sorting
+by site or strength. No limit on the number of active sound sources
+passed in, and no fixed allotment of a register to each sound. Equal
+contents of records ending with the same interval at the same arrival
+need not be distinguished. Check the effect of using exact intervals
+instead and of starting afresh at each pair.
+
+On a continuation, before adding the new contribution, compare the
+new strength with the earlier average on that course. Also register
+whether this place has occurred earlier on that course. These uses
+are given, not discovered. Neither may decide which history to extend.
+A solitary pair does not yet trigger either registration. No answer
+is requested. Produce all applicable registrations, not a preferred
+one. Keep no accessible recording and no event older than fourteen
+ticks except for its effects in the records. Keep a separate old
+window device for comparison. Include tests when earlier intervals
+cannot uniquely supply a history.
+
+Proposed main illustration in emission times
+   Early            5 or 8, ordinarily on the right at strength 3
+   Later sequence   14,24,33,43,52,62
+   Other sequence   17,27,36,46,55,65
+The examiner alone knows this layout. All later levels are 2. Use the
+left side until the last emission on each course, then the right.
+Move the single early emission between 5 and 8. The complete ordered
+list of sides and levels is unchanged. All later clicks, including
+times, stay the same. I predict the effect of that 3 will pass from
+the event at 62 to the event at 65. The 2 there should be below the
+earlier mean and the right side should already have occurred on that
+course. On the other course expect equality and a first visit to that
+side. Check how many contributions actually enter each. Earlier events
+might produce extra regular triples. Do not force these predictions.
+A fixed interval detector should have no such long continuation.
+
+Compare the complete states of the 28-tick detector before the test
+arrivals. Vary early strength alone, site alone, both, and neither.
+Try both early emissions with independently variable strength and
+site, and neither. Look for the effect of an early difference on one
+event and its absence on the other. Trace intervening contributions
+by altering them individually through the ordinary input. Vary the
+first side and strength independently of the side or strength at the
+end. Check signed and short pulses. Shift both sequences in time.
+Vary the gaps in the admitted range. Include interruptions, reorder
+sites, and leave no further sound in a control.
+
+On copies just before the late reports, if there are distinguishable
+records, transpose only the earlier contributions between the two,
+leaving their temporal connections fixed. Compare transposing the
+whole contribution, the strength information alone and the previous
+places alone. Restore. Leave all recent readings and the timing of
+the late arrivals unchanged. Check whether any difference survives
+as far as another renewal. Compare with cutting all inherited effects
+while leaving the recent separate readings untouched.
+
+It is possible to construct an observer of this test from a collection
+of filters. Even a long-lived influence may fail to pick out a single
+thing. If there is a positive finding, attack it with a change of order,
+a broken course or competing continuations before drawing a conclusion.
+A regular course can itself be made by a succession of different
+emitters, and one emitter can participate in several courses.

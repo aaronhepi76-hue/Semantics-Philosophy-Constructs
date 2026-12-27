@@ -1,0 +1,661 @@
+WHAT GOT STRONGER?
+Working note and limits of the result                       27 Dec 2026
+
+Can a sequence of observations supply an individual about which further
+observations are possible? What could count as an experiment on that
+question?
+
+The short account is in What-changed.txt and the accompanying PDF. The
+evidence directory contains the experiments and checks.
+
+
+1   WHAT WOULD MAKE A DIFFERENCE TO THIS CLAIM?
+
+Consider three questions.
+
+    Did each indication concern the same new occurrence?
+    Did each comparison use the same past for that occurrence?
+    Were the occurrences effects of one continuing thing outside?
+
+There is a concrete reason for making all three distinctions. Two
+comparisons of one click can use different pasts. One past can enter
+comparisons at two new clicks. One of the outside emitters can stop and a
+different emitter can take its place without any change to what is
+received.
+
+I treated the word “supplies” as a question about the actual dependence
+of an observation. Holding the present input still, can changing which
+past is continued alter the new registration? Can changing an earlier
+appearance make that change in the ordinary course of the activity? If I
+hold the intervening history fixed, does the effect of that earlier
+alteration disappear? What survives alterations to the report itself?
+
+A further test concerns the direction of reference to the world. Vary the
+thing outside independently of the record of it. State in advance what is
+expected to change with it and what is expected to stay fixed. In the
+motion study the two external controls can be followed by the examiner.
+They never enter the two views as names. I used the same comparison
+between an outside history and the receiving activity throughout. Where
+two relevant outside histories had precisely the same effect it was
+important to keep both.
+
+These tests can establish particular contributions to the operation.
+Calling one of them a role of perception is an interpretation. A stronger
+claim about the origin of a concept or an explanation by Ada would
+require a history of its construction and use. We have no such history
+here.
+
+    See plans 01, 06, 08, 11 and 12. The earlier proposal is preserved
+    in prior/Proposal.txt. The earlier microphone study assumed that the
+    successive arrivals were already associated. The first test here
+    gives only two simultaneous mixtures to the new recipient.
+
+
+2   WHAT IS ACTUALLY AVAILABLE AT THE TWO MICROPHONES?
+
+One tick is one time step. The examiner makes each side emit from 0 to 4
+units in a tick. Zero is quiet. Equal gains, synchronised clocks, initial
+silence, paths of five and seven ticks, linear addition and the absence
+of echoes or clipping are stipulations. The apparatus delivers one pair
+of numbers on each tick. It supplies no source name, true location,
+indication of a new launch, count of emitters or grouping of the
+readings.
+
+Write L(t) and R(t) for the total strengths emitted at the two places.
+The short-pulse readings five ticks after t are
+
+    Left microphone      L(t) + R(t - 2)
+    Right microphone     R(t) + L(t - 2)
+
+Since everything earlier than the start was quiet, we can recover the two
+earlier contributions before they are needed for subtraction. Induction
+on t gives a unique pair of emitted TOTALS per tick in this model. I
+installed this operation. It is a contribution of the designer. No
+inference is made about how many emitters contributed to each total.
+
+For the longer pulse each unit contributes 2, then -1, then -1. If m is
+the short mixture and p the long mixture, then
+
+    p(t) = 2m(t) - m(t - 1) - m(t - 2).
+
+Add the two earlier short mixtures and divide by two. Initial silence
+again starts the calculation. The input range is 0 through 8 for short
+pulses and -16 through 16 for long pulses, allowing full tails. The
+device stops when its reconstruction demands a forbidden level. It has no
+test for every possible failure of its assumptions.
+
+Here is the simple alternative to separating the sounds. Sum each
+arriving level times the tick at which it arrived. With one short click
+on either side, subtracting the left total from the right gives twice the
+difference between left and right strengths, whatever their start times.
+The factor is the difference between the paths. For the longer pulse
+first accumulate the readings. An arrival at u now contributes in
+proportion to 2u + (u + 1), so the factor becomes six. A successful
+answer to “which side was stronger?” could have been produced with these
+totals alone.
+
+In A the first pair starts at 20 and the second at 22. The last pair
+starts at 30. Before the last pair, the short-pulse readings are
+
+    Time                  25       27       29
+    Left                   3        3        2
+    Right                  2        5        1
+
+Both weighted totals are 214. In B the rows exchange. The longer pulse
+with accumulation gives 650 twice in either case. The latest earlier
+strengths in A are 1 and 2. In B they are 2 and 1. At 35 the new 2s
+therefore yield opposite locations of the increase. Reversing 3 and 1
+instead produces a decrease. The averages in these four examples are all
+2.
+
+Make the two earlier times coincide and decompose each side's four units
+as 1 + 3, 2 + 2, 3 + 1 or simply 4. Each construction produces the same
+complete mixture at each microphone. We checked the nine combinations
+with two parts on each side and the case of one 4 on each. The general
+statement follows by addition. Where the weighted totals lost an
+available difference we could use a different operation. A difference
+never entering either mixture cannot be recovered by a different
+operation on just those mixtures.
+
+    Records in clicks.json, especially named, one_each and coincidence.
+    The earlier proposal gives explicit pairs that agree at one
+    microphone and disagree at the other.
+
+
+3   WHAT THE ENUMERATIONS SETTLE
+
+Allow either place 0, 1, 2 or 3 units at 18, 20 and 22. There are 4,096
+earlier histories. Group them by what is available before a new pair of
+2s at time 30. Ask which ones require the same reports about the change
+from the latest positive strength. A place with no earlier strength
+registers a first appearance.
+
+    What is retained                 Groups    Groups permitting
+                                              different reports
+    Left microphone only               784           631
+    Right microphone only              784           631
+    Both complete recordings         4,096             0
+    Two weighted totals                820           566
+    Count and sum at each place        256           192
+    Last strength at each place         16             0
+
+The grouping was identical for both pulse shapes. These are counts of
+different possibilities in this chosen finite family. They say nothing
+about the frequency of an event in nature. In particular the last pair
+suffices for the question I asked of it here.
+
+Why can the stored earlier strengths and a procedure examining the
+recording afresh give exactly the same results? The separator begins in
+the same state. Applying it again to the same earlier samples reproduces
+its earlier emissions in their original order. In either procedure the
+last positive emission on each side is therefore the same. The procedures
+must agree on the next comparison, including the case where no earlier
+level exists. Repeat the argument at every later tick.
+
+There were 16 continuations of each earlier pattern, including quiet.
+Under ordinary input the two procedures agreed on every comparison. On
+copies made before tick 35, the residual contributions used in removing
+delayed arrivals were all zero. Exchanging the last readings, exchanging
+the two complete earlier recordings, or clearing either no longer changed
+the present signal. The report moved with the particular means used. With
+both means gone, a further click registered as a first appearance in both
+procedures.
+
+    Records in openings.jsonl.gz, use.json and probes.jsonl.gz. The
+    earlier mixtures are available to both devices in the intervention
+    study. The earlier reports are retained separately by the examiner
+    throughout.
+
+
+4   DID ANY OF THIS WORK IN THE PREVIOUS ADA?
+
+The previous worker from Before-Ada-relies deals in 0, 1 and an
+unavailable contact. I left her procedure unchanged. I connected two of
+her contacts to thresholds on the two strengths and used the same earlier
+examples for her opening. On the first two jobs a third contact was
+covered. In the illustration the right one was covered on the last job.
+The examiner let the worker request her own eligible contacts, as before.
+
+    Separated levels at threshold 2
+                       First job     Second job    Last visible left
+    A                    1 1            0 1                1
+    B                    1 1            1 0                1
+
+In A the left 1 excludes the second job. The earlier remaining
+suggestions give 1 for the covered right contact. In B the second job
+still fits at the left but supplies a contrary 0 on the right. The worker
+leaves the result open. Muting that particular contribution on a copy
+restores 1. In both cases the earlier general permission to copy between
+the contacts had already lapsed. Thus a different permitted use of an
+earlier distinction was still effective.
+
+At the same instant in A the unseparated short readings were 3 and 5.
+Both pass the threshold, so the disagreement disappears if they are fed
+directly to the contacts. If every arrival at either microphone can start
+a visit, the far arrivals give two more visits. A visit, a separated
+appearance and an outside event need distinguishing.
+
+In the study on page 4 I also let two registrations of the ONE new click
+provide two rows for this worker. The first column meant below the
+earlier average, the second meant return to this side. In one case the
+pairs were 00 and 11. In the other they were 01 and 10. The earlier
+permission to copy between these contacts survived in the first case and
+disappeared in the second. Changing row order made no difference.
+Exchanging the two entries in just one column reversed the result. Giving
+four marks without their row association removed the distinction between
+cases.
+
+This last connection is particularly easy to overinterpret. I made a row
+correspond to a possible history. The worker used this correspondence but
+had no access to the sounds from which to make it. The earlier physical
+tests used no jobs, queries, feedback about correctness, training, reward
+or demand to give an answer.
+
+    Records in old_ada.json, probes with threshold 2 and covered 1, and
+    assignment.json under old_worker. The actual earlier worker is
+    preserved as prior/candidate.py. Its ordinary communication was also
+    replayed through its original line interface.
+
+
+5   HOW FAR CAN TIMING GO?
+
+The shorter construction retains an effect for one to fourteen ticks
+after the end of any pair separated by that interval. A new arrival can
+meet several effects. The earlier strengths and the direction between
+them enable the registration of a reversal. I provided all these
+operations.
+
+    In H     Left 3 at 9      Right 2 at 15
+    In J     Left 3 at 7      Right 2 at 17
+    Both     Left 1 at 20     Right 2 at 24
+    Both     Right 2 at 31    Left 2 at 33
+
+The triple 9,20,31 in H becomes 7,20,33 in J. The earlier fall followed
+by a rise is now registered at the left. The place comparison alone
+always puts the rise at the left. The same experimental difference can be
+recovered without the waiting effects. An observer of the last 28 ticks
+can simply examine the events one interval back and two intervals back
+for each permitted interval. Each pair that would have had an effect just
+now occurs once in this examination and conversely.
+
+The longer construction carries effects across successive changes of
+interval. At a new arrival and for each earlier arrival up to 14 ticks
+back, examine the histories ending there. Continue every one whose last
+gap differs from this new gap by at most one. In the absence of a
+qualifying history for this pair, let this pair begin one. A first pair
+sends nothing to the comparisons just yet. A continuation supplies both
+the average and the earlier places before adding its new contribution. It
+never uses strength or place to determine which interval qualifies.
+
+The receiver stores earlier interval, count, total and places visited. At
+a given ending, identical combinations of these can merge. Counting them
+would therefore be a poor way of counting individual things. The most
+recent 14 ticks retain separated arrivals. Earlier events survive only in
+their effects. The following full paths are from a different calculation
+by the examiner.
+
+    Early at 5       5  14  24  33  43  52  62
+                        17  27  36  46  55  65
+
+    Early at 8          14  24  33  43  52  62
+                     8  17  27  36  46  55  65
+
+The complete microphone histories from tick 18 onward coincide. The place
+receiver and the 28-tick receiver have identical states across cases just
+before 67. Exchanging the two relevant earlier records on a copy of the
+longer receiver at that point yields its exact state in the other
+ordinary case. Removing just the effect at one of the two earlier endings
+interrupts just that continuation at the next pair.
+
+The continued sequence was sensitive to the rule. On the example with
+both early clicks a requirement of exact intervals leaves neither of the
+long comparisons. Tolerating two ticks admits several. An extra left
+click at 20 leaves both comparisons and the effect of varying each early
+event unchanged. It shifts the number in order of every following event.
+An extra left click at 22 admits another comparison. Moving the click at
+24 to 22 loses the early influence on the first sequence.
+
+A different difficulty arises if the assumed travel times are false.
+Among the 625 settings of four delays from 4 through 8 in A, 597
+eventually demanded an impossible level. The other 28 make complete valid
+recordings for the original instrument with some distribution of
+strengths. Two even change the number of separated positive place
+readings. The alternatives include arrangements with both emitters nearer
+the same microphone. A legal reconstruction does not confirm the
+geometry.
+
+    Records in beat.json, lasting.json, challenge.json and
+    crosscheck.json. Complementary checks include changes of sites,
+    individual strengths, interval, origin, removal of one intervening
+    event, and silence.
+
+
+6   DID ANYTHING CORRESPOND TO “OF THIS ONE”?
+
+Both of the following pasts are effective at the single new arrival at
+81.
+
+    First       5   14   24   33   43   53   63   72
+    Second      8   17   27   36   46   55   63   72
+
+At the meeting the gaps from 53 to 63 and from 55 to 63 are 10 and 8. The
+gap from 63 to 72 is 9 and fits either. At 81 the next gap is 9 again.
+Time, location, length, current strength and the last interval now do no
+work in separating the two comparisons.
+
+The event at 5 is on the right and the one at 8 on the left. All the
+remaining past events are on the left at strength 2. Let one early event
+be 3 and the other 1. Exchanging these strengths leaves unchanged the two
+earlier totals as a collection, namely 15 and 17. It leaves unchanged the
+two histories of visits as a collection. It exchanges which total
+accompanies which past visits. On copies I could change precisely this
+association while holding even the entire history of inputs fixed. The
+state so produced was reachable on the other ordinary input history.
+
+I made two further receivers from the same rule. Each remembered the
+recent events and remaining intervals and counts. One carried totals, the
+other the sets of previous places. Each kept its alternative records as a
+collection without a shared ordering between the receivers. Because the
+decision to continue depends only on intervals, removing one property
+from every record has the same effect as omitting it throughout. To check
+this, start from silence. At each arrival the same pairs have a
+continuation, and adding the current strength does not depend on previous
+places. Adding the current place does not depend on previous strengths.
+Apply the argument at each new arrival. Repeated equal records are
+counted only once in each projected collection.
+
+The two receivers together reproduced the separate results. Just before
+tick 86 they were in exactly the same complete states in the two
+experiments. A fixed operation of those states and the same new reading
+must give the same result. This proves their insufficiency for the joint
+distinction. The construction carrying the association gives a witness to
+sufficiency. Keeping both lists in a common order might also suffice. The
+common order would itself carry the extra distinction.
+
+In the restricted example the missing information is only one distinction
+with two possible values. It need never be a personal name. Nor should we
+claim it is always just this much.
+
+    General argument
+
+Suppose there are k distinguishable earlier histories and k
+distinguishable present places. Assume every one-to-one assignment is
+possible. Keep the separate facts the same. Suppose any particular place
+may later be examined for which earlier history reached it, with no
+further access to the assignment.
+
+Two different assignments disagree at some place. A common later
+examination there would require different answers. They cannot therefore
+leave identical accessible conditions. There must be at least as many
+distinguishable conditions as assignments. For two, three and four, that
+means 2, 6 and 24. In general it is the product of the positive integers
+up to k.
+
+This is a requirement on what remains accessible, including any recording
+that can still be read. It requires neither a name for each thing nor a
+particular number of senses. It is conditional on those examinations
+being possible. If one comparison is all that ever matters, several
+assignments can give it the same value. If branching, merging or
+replacement are permitted, count the alternatives that actually require
+different consequences. The one-to-one assumption may then be wrong.
+
+    Records in assignment.json and assignment_variations.jsonl.gz. In
+    the main case the separate strength states last differ after tick
+    81, the separate place states after 26, and the combined states
+    after 90. The comparison occurs at 86. Giving the same prior pair
+    two continuations at the same time also works. Continuity under this
+    rule need not be exclusive.
+
+
+7   WHEN CAN THE OUTSIDE INDIVIDUAL BE FOLLOWED?
+
+For the six places of the circle, write x0 through x5 for the present
+levels. Each is from 0 through 3. The views give all six sums of
+neighbours on this circle. A zero sum fixes two neighbouring places and
+thus all the rest by successive subtraction. At most two occupied places
+can touch only four of the six pairs. So for these examples some sum must
+be zero. The actual receiver checks possible levels at 0 and obtains all
+the others successively. It permits the step only when a single
+arrangement fits. It is never told there are two.
+
+A fuller check on this calculation is useful. Two arrangements giving the
+same sums must differ by alternately adding and subtracting one and the
+same amount as we go around the circle. Conversely every such change
+within the allowed range preserves all the sums. Across all 4,096
+settings the number of different joint views is 3,367. Of these, 2,702
+allow just one setting, 602 allow two, 62 allow three and one allows
+four. A failure to separate a single look could sometimes be resolved
+with further observations. This particular receiver stops there.
+
+For motion, each control persists, is visible, moves by at most one place
+between readings and has a distinct place at every reading. Each positive
+place must have one predecessor and each previous occupant one
+continuation. We explicitly allow an exchange of two adjacent occupants
+between readings.
+
+The two examples on page 5 each permit just one predecessor for each
+occupied place. More generally, insisting that each earlier appearance be
+continued just once makes a difference. Let the earlier places be 0 and
+2, followed by 1 and 3. The one now at 1 could have come locally from
+either earlier place. Only the one at 2 could reach 3. Under the full
+constraint the one at 1 must therefore have come from 0. I supplied that
+constraint. A version allowing double use registered a further
+possibility.
+
+For the moving example which ends in an exchange, the two routes followed
+by the examiner are
+
+    Both views       0 1 2 3       3 4 5 0
+    First rival      0 0 5 0       3 4 3 3
+    Second rival     0 1 0 0       3 3 2 3
+
+The first rival preserves exactly the first view. The second preserves
+the second view. These are genuine alternatives with opposite
+consequences for which one arrived at the top. Keeping both intermediate
+views excludes both rivals. If movement by two places is allowed, each
+transition in the first row admits either assignment. All eight
+three-step combinations fit the very same joint pictures. Both final
+comparisons of strength become possible.
+
+Why can we rely on the comparison with the two outside histories in the
+restricted world? At the first view the positions and levels are uniquely
+determined. Assume the remaining records represent precisely the possible
+earlier histories in respect of their final positions, counts, totals and
+visited places. The next admissible change of places depends only on the
+last positions. Each legal matching of those positions to the new
+positions is a possible continuation under the assumptions, and every
+real continuation has one such matching. Extending the totals and sets
+separately in each matching therefore preserves the claim. Equal records
+can be merged since they have the same future uses. Induction gives the
+result. This argument assumes that the movement restriction is the whole
+constraint between occasions. A dependence on earlier velocity, for
+example, might invalidate it.
+
+As a separate check, the examiner enumerated 7,269 movements of two
+controls over three transitions, allowing every pair of initial places,
+with the earlier 1 and 3 in place order and all later levels 2. Grouping
+by the views left 6,441 histories, 648 of which admitted different final
+reports. The possible final reports in the receiver matched those of the
+external calculation. In 4,548 histories the local variant allowed extra
+reports. The proportions have no population interpretation.
+
+When the examiner knows which control in fact moved, a set of
+alternatives containing the truth is a strictly weaker claim than
+identifying that control. Nothing in the agreement of sets selects the
+actual reading on those 648 histories. I also replaced the two occupants
+just before the last look. There was then a first appearance for both new
+occupants. The same continuing comparisons still occurred.
+
+    Records in moving.json, motion.jsonl.gz and motion_levels.jsonl.gz.
+    The planned observation of two unique paths is conditional on the
+    stated assumptions. File 08a records a mistaken expectation about
+    changing the two earlier sets of places.
+
+
+8   THE DIRECTION FROM THE EARLIER OBSERVATION TO THE LATER ONE
+
+I am using the test for an observation from the project itself. On the
+stated scope there must be some change of the reported part that affects
+the report, a means of changing the reporting relation, and no reverse
+effect on the reported part under the admitted reverse changes. Specify
+the moment. These are claims about different operations, so it matters
+where we make each change.
+
+    The earlier relation
+
+On page 4 I allowed either association of places with totals. I allowed
+silence and each single new strength 1, 2 or 3 on either side. Of these
+seven cases just the 2 on the right exposes the association in the paired
+registration. A 1 is below both averages. A 3 is above both. Both
+histories have already visited the left. With no new arrival there is no
+new comparison. Neither list of answers on its own exposes the
+association anywhere in this scope.
+
+On each copy I replaced the live operation reporting the two comparisons,
+keeping the count and interval. Each earlier total could independently
+give any of three strength results with either of two place results.
+These are 36 assignments. I also inverted strength alone or
+previous-place indication alone. This gives 2 associations times 7 new
+conditions times 38 interventions, or 532 checks per pulse shape. The
+altered answers never changed the earlier association, the present input
+or the ensuing receiving state. They could change what reached the
+separate old worker. I made 27 further changes to strength reporting on
+the circle.
+
+This does not mean the receiver thought about its own organisation. It
+says that on this comparison an observer of its joint registration can
+tell which earlier association was operative. A rule which printed the
+two lists without their correspondence would lose just this.
+
+    The earlier place observation
+
+In the five-look study the third field of places is either 1 and 4 or 2
+and 5, all at level 2. Both are effects of ordinary inputs. Changing the
+two views changes the recovered places. Setting the output of separation
+to either of its two values during this step leaves the incoming views
+intact. The receiver continues as in the corresponding ordinary case.
+Thus the observation of position is upstream of the later comparisons
+even when those positions have since been vacated.
+
+After the fourth occasion I could independently give the device either
+reachable intervening history. Whichever views and separated places had
+occurred earlier, further reports followed the history that was active
+now. Just transposing the totals, with the earlier places preserved,
+produced the very state reached on exchanging only the initial strengths
+in an ordinary experiment. Restoring the history restored its further
+reports.
+
+I varied all nine pairs of initial strengths. Changing just the two
+reports of relative strength and return meant 36 assignments on copies at
+each of three occasions for each strength pair and each course. Of 1,944
+assignments, 1,890 changed the current report. None changed the later
+transitions. At the fifth occasion the earlier positions made a
+difference to the comparison of strength when the initial strengths
+differed. With equal starting strengths this test alone would have missed
+the difference in which places each one had visited.
+
+This is the reason for the qualification in the reading. Registration of
+position can help determine which thing is followed. The resulting
+organisation can determine which past a later observation concerns. The
+act of reporting a comparison need not itself renew a history. Giving
+that report a new route back into future activity would change the
+example.
+
+    Records in observation.json, report_edits.jsonl.gz, middle.json and
+    middle_edits.jsonl.gz. The reverse comparisons concern only the
+    operations, occasions and variations stated. These changes were
+    applied to copies while the step was being taken.
+
+
+9   THE INDIVIDUAL AND WHAT CAN BE OBSERVED OF IT
+
+Suppose histories h and k leave identical accessible states. Provide the
+same next reading and the same operation. A fixed rule must give the same
+next report and state. Repeat the argument for any shared continuation.
+Earlier differences can still be found if there is a separate recording,
+a new contact or some other means of access left out of the premise. An
+outside observer's private account is not such access for the receiver.
+
+A recording-only variant applies this point from the other direction. At
+each new look it enumerates possible earlier routes backwards through the
+recorded views, then produces the comparisons and drops the routes. It
+retained the means of reconstructing how a thing moved. It had no
+continuing store of separate histories between looks. On all the
+four-look histories of the motion study it reproduced the ordinary
+observations. So agreement of reports by itself could not have shown when
+the means of following an individual were applied.
+
+Another variant did none of the earlier comparisons with an average or
+with the previous places. It updated the count, total and visited places
+by the same motion rule. This produced precisely the original intervening
+state. It could then supply a test of opposite places introduced only
+after six looks. This does not eliminate the earlier separation of
+places. It eliminates those particular earlier comparisons.
+
+The two six-reading histories on page 9 have the same total, visited
+places and present position. In both cases the later strengths compared
+with each successive earlier mean give above, above, above, below, below.
+The actual earlier position and strength readings nevertheless differed.
+Full earlier recordings, or a separate set of the previously encountered
+strengths kept from the outset, distinguish the histories. A new
+operation of the original state alone cannot recover the missing
+distinction.
+
+There are thus two limits in opposite directions. Resolving an individual
+does not settle every observation of that individual. Settling a
+comparison need not resolve which previous individual it concerns. These
+are reasons to test claims about particular observations rather than
+assume a single threshold for perception.
+
+    Records in access.json and late_views.jsonl.gz. The comparison of
+    three means of receiving used 25,764 separate occasions. Opposite-
+    place observations were checked on every possible last step of each
+    of three given prefixes and all nine pairs of later levels.
+
+
+10   WHAT THE EXAMPLES LICENSE
+
+My proposal is that part of perception consists in providing a particular
+subject across more than one possible use. Its role can be tested by
+varying the association and following the change into further
+observations. A single instant can be enough for properties to be
+associated. A change through time demands some means of continuing a
+relevant difference. That means might be provided by the sense, kept in
+earlier activity or applied afresh. Contributors to the role need not
+coincide with a physical part of the machine.
+
+Two corrections matter.
+
+    First
+
+There is no rule here that demands exactly two senses. Grouping the six
+circle readings into one tuple, two triples or six numbers preserves
+their joint information if their positions and timing are preserved.
+Replacing them by a single sum destroys some of it. Duplicating an
+existing view cannot break a pair of histories that already agree on that
+view. For any number of senses the issue is which histories can affect
+the available inputs differently, under which changes, and what the
+recipient actually does with those differences.
+
+A consistent renaming of the six places in a purely formal system,
+transporting all operations and allowed changes with it, gives the same
+results step for step. Removing the specified neighbourhoods would be a
+different experiment. That observation says nothing about whether
+acquiring language, spatial concepts or mathematics requires physical
+simulation.
+
+    Second
+
+I provided the conditions under which a sequence or movement could
+continue. The particular positions, associations, counts and comparisons
+were formed during the runs, before my later questions about them. The
+causal interpretation, the criteria for following an outside thing and
+the names in the diagrams are mine. I did not give any receiver the
+problem of defending its rule or deciding whether another rule would be
+better. A changed comparison there and my criticism here are entirely
+different events.
+
+The strongest objection is that the device may be described as a set of
+special-purpose detectors. The results do not refute every account of
+that kind. They say exactly what such an account would have to reproduce.
+Matching the final words is insufficient. It must reproduce the selective
+effects of alterations before the new observation and the cases in which
+both lists agree but their association differs. No claim of an
+understanding of objecthood, phenomenal awareness, an acquired idea of
+identity, or a general theory of all perception follows.
+
+    A next question
+
+Take one earlier sequence followed by quiet. Compare three cases. The
+emitter ceased, it continued outside the range of sensitivity, or only
+the earlier stored effect lapsed. First arrange for the same available
+continuation. The argument at the start of section 9 shows why silence
+alone cannot settle which external cause occurred. Then change access
+independently of the source. Ask whether anything registers an ending
+while the earlier record is still usable. Merely deleting a record would
+build the very conclusion into our test.
+
+This last contrast is a proposal. No new receiver for detecting an end
+has been tested here.
+
+
+PROJECT REFERENCES
+
+The earlier research text Which click was stronger? appears in
+evidence/prior/Proposal.txt with the opening personal quotations and
+notebook pointers omitted. Its future tense belongs to the proposal. The
+present records start with plan 01. The prior assignment
+Before-Ada-relies is the source of the original contact worker. This is a
+new experiment, separate from the earlier review of that assignment.
+
+Computational Semantics. Repository revision checked for this
+investigation
+https://github.com/aaronhepi76-hue/Computational-Semantics/tree/1fe1c1452b334591dbfba8f62c6268b98324b0fc
+
+Computational-Semantics.md, the test for a downstream observation near
+line 193, “What is the representation about?” around lines 345 to 361,
+and the separation of an observation from its later retrieval near line
+1015. See also revisionTF.md, “Roles are derived”, and its distinction
+between adverse signal and criticism. These supply tests used in this
+inquiry. The allocation of a role to perception here is a further
+proposal.

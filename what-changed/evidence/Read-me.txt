@@ -1,0 +1,194 @@
+WHAT GOT STRONGER?                                      27 December 2026
+Evidence and replay
+
+Readings.txt is the quickest way to see actual records in ordinary text.
+It is a selection made by examples.py after the runs. For the reasoning,
+see Working-note.txt one directory above this file.
+
+TO REPRODUCE THE WORK
+
+Unpack the whole archive. Run the following from this evidence directory
+using Python 3.10 or later. I used 3.12.14 on Linux.
+
+    python3 -ISB verify.py
+
+The command uses the standard library. No downloads, account access,
+credentials or network connection are needed. Keep assertions enabled.
+A temporary directory is used for the two line-by-line checks. The
+comparison does not write over the results. It verifies file identities
+against the package list, reruns the procedures, compares the tables
+after unpacking, and checks the extracts in Readings.txt. A change in
+the gzip header alone can affect a file identity without changing
+the table. The identities in the summary files cover the actual rows.
+
+Most individual studies can be replayed, for example, with
+
+    python3 -ISB middle.py
+
+Ordinary use of a study compares the output with the saved records.
+The --create switch is only for initially populating absent result
+files. The creation operation refuses to overwrite a result. The
+checker runs without that switch. Crosscheck and separate_run print
+their small results. The checker compares them to the two JSON files
+of those names. The other studies produce both a summary and, where
+needed, compressed single-row records. Observations and analysis are
+always separate from the physical assignments known to the examiner.
+
+
+WHICH FILE DOES WHAT?
+
+The directory plans holds the proposals in the order of the work.
+These are sequential studies. Later questions were informed by earlier
+results. The plans are local records, without independent time stamps.
+08a is an explicit correction after the first test. The work is neither
+a blind enquiry nor a claim of independent replication by another author.
+
+01   clicks.py and use.py
+     Two bounded mixtures. Settling the ordinary examples, weighted
+     totals, coincident contributions, single microphone alternatives,
+     the two ways of referring to an earlier strength and the copies.
+     See clicks.json, use.json, openings.jsonl.gz and probes.jsonl.gz.
+
+02   old_ada.py
+     Unmodified binary contact worker, previous appearance as a usable
+     reading, raw mixtures, separate levels, matched and different times
+     of access, covered contacts and suppression of earlier suggestions.
+     See old_ada.json, especially examples and probes.
+
+03   outside.py
+     Independent control histories, exchanges and replacements giving
+     identical received data. See outside.json.
+
+04   beat.py
+     Equal intervals, changed times, reversals, a collision of two
+     continuations, and a second way of registering the same triples.
+     See beat.json and interval_levels.jsonl.gz.
+
+05   lasting.py
+     Long sequences with changing intervals. Leave, swap, remove or
+     restore individual earlier effects. Separate the effects of earlier
+     strengths and of places. See lasting.json, including core, one and
+     two, and lasting_variations.jsonl.gz.
+
+06   assignment.py
+     The two histories that arrive together. Separate strength and place
+     receivers, intervention on the pairing alone, and the earlier worker
+     exposed to the results as rows. See assignment.json under meeting,
+     branches and old_worker, and assignment_variations.jsonl.gz.
+
+07   challenge.py
+     Different actual paths to the microphones, an early change of travel
+     time, disturbances and changes to the admissible gap. See
+     challenge.json and paths.jsonl.gz. The label 'broken' means a level
+     outside the range assumed by this reconstruction. No conclusion
+     about the cause is available to the receiver.
+
+08   moving.py
+     Two views, six positions. Fixed, round and near designate staying
+     still, rotating and approaching each other. See moving.json,
+     motion.jsonl.gz and motion_levels.jsonl.gz. The complete movement
+     table is saved once per distinguishable joint history. Each row
+     lists all the motions of the outside controls giving that history.
+
+09   access.py
+     Carrying the effects and reconstructing them on demand. New tests
+     introduced after earlier activity, two histories with a missing
+     distinction and ambiguity with definite comparisons. See access.json
+     under opposite, missing and unresolved, and late_views.jsonl.gz.
+     Uses the earlier saved motion table.
+
+10   crosscheck.py, separate_run.py and wire.py
+     The first imports no experiment procedures. It uses whole paths,
+     direct arithmetic and enumeration of ordered pairs of sites. The
+     second supplies a receiver with a single reading and waits for its
+     report before sending another one. It also sends messages over the
+     original contact worker's published input. Outputs in crosscheck.json
+     and separate_run.json. This tests delivery, not computer security.
+
+11   observation.py
+     During a step on a copy, alter only the operation reporting the
+     comparison. Test the directions of influence. See observation.json
+     and report_edits.jsonl.gz. Also reads the earlier outside record.
+
+12   middle.py
+     The two cases drawn on page 5. The two live views are identical
+     except at the third look. Independently alter the separated places,
+     the intervening history and the comparison reports. See middle.json,
+     cases with initial [1,3], and middle_edits.jsonl.gz.
+
+
+WHAT THE RECEIVERS HAD
+
+apparatus.py is on the examiner's side. It generates the two streams
+and stores or checks the results. It never supplies source labels to a
+receiver. listener.py, interval.py, course.py and apart.py receive one
+pair of numbers per tick. The circle procedures in circle.py and later.py
+receive two triples of neighbouring sums per look. A trial starts with
+the supplied apparatus and a fresh state. Only the examiner knows the
+intended length of a particular trial. Sound trials here take at most
+96 ticks and circle trials at most seven looks.
+
+The listening procedure, the circulation of earlier effects, timing
+and movement restrictions are design contributions. Output words
+such as "below" are labels for the recording of an operation's result.
+They do not signify possession of English or a reason for the report.
+The receiver never reads the files under plans or records.
+
+The old worker is separate. prior/candidate.py is an unchanged copy
+from Before-Ada-relies. It takes its own small public opening and binary
+contact interface. prior/turning.py and prior/receiving.py are the
+earlier files from What-continues. The present procedures reuse trend
+and contrast. The earlier proposal in prior/Proposal.txt is included
+for comparison. Its references to files of that earlier review concern
+the earlier packet. No such packet is needed to replay these trials.
+
+
+HOW TO READ THE NUMBERS
+
+In an acoustic source list each entry is an emission time and a pair
+[left,right]. Repeated times add. Pressure tables leave out ticks at
+which both numbers are zero. Every receiver is actually stepped through
+those ticks. An earlier effect at time t may first reach the receiver
+at t + 5. Before tick 35 means that ticks 0 through 34 have been read.
+
+A simple joint report gives [tick, place, strength, last, mean].
+Acoustic place 0 is left, 1 right. 'first' means no previous positive
+reading available to this operation. Quiet gives no comparison. In a
+course report the entries are [gap, number earlier, comparison, visit].
+The stored record is [gap, number, total, visited]. A visited value of
+1 means left alone, 2 right alone and 3 both. At a given ending equal
+records merge. A list of reports can contain repeated equal indications
+arising from distinct previous records. Neither is a count of emitters.
+
+For the circle, number positions clockwise from 0 at the top. A stored
+effect gives [place, count, total, visited]. Each visited place j adds
+2 to the power j on its first occurrence. Thus 7 stands for 0, 1 and 2.
+A report lists the separated occupied places and strengths, then each
+distinct combination of admissible results. An entry is [place, earlier
+count, comparison, visit]. The added questions append true or false.
+The first concerns an opposite visit. The second is available in the
+extended construction and from a recording. The original receiver
+has no set of previously encountered strengths.
+
+The .jsonl.gz tables use one JSON value per line after decompression.
+Where the two pulse shapes yielded identical rows a shared copy was
+retained only after checking equality. The original streams differ.
+The same treatment is used when data for one result are repeated on
+two new constructions.
+
+
+CORRECTIONS AND SCOPE
+
+The initial summary for the mean procedure looked at the unused field
+for the last reading. I corrected it to count and sum and checked each
+against the history. The previous examples and remaining fields agreed.
+The mistake about exchanging sets of places is recorded in plan 08a.
+In checking the reversed direction of influence for plan 11, I initially
+looked in the old location of a field that had moved on by one tick.
+The examiner now follows its age through the step. Both checks were
+rerun. These corrections concern examination or interpretation.
+
+A step's assignments need not give an account of why two appearances
+belong together. The tests supply no method for acquiring the apparatus,
+selecting its rules or judging them to be right. The theoretical
+conclusions are relative to the stated changes and available access.

@@ -1,0 +1,233 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY                27 DEC 2026
+
+WHICH CLICK WAS STRONGER?
+Why I would do this next, and what could go wrong
+
+1    WHICH QUESTION CHANGED?
+
+I would continue with the question of how two qualities become qualities
+of one thing for Ada. I would change what counts as a convincing
+example.
+
+A relation can be determined while the individual values remain open.
+The panel establishes that point. A relation can also hold among things
+that are quite distinct. We can observe that two switches differ while
+keeping them distinct. It would be a mistake to use the mere presence of
+a comparison to explain how something appears as one.
+
+The microphone study shows why we should ask a further question. In the
+same family of possible disturbances, some recordings settle where a
+sound came from while leaving the rhythm unsettled. Others settle the
+rhythm alone. That is a reason to study the use of each distinction
+separately. What entitles us to write “the rhythm of that sound” in the
+first place? The study starts with one train of clicks for a pair of
+microphones and assumes the clicks correspond. The later study gives
+each station its own train.
+
+In my earlier investigation I made an equivalent concession by giving
+loudness and roughness a common pitch address. There is no fault in
+making either assumption for the original purpose. It would be circular
+to take it over unchanged as our explanation of how two qualities are
+associated.
+
+I would leave the emotion question open. Resetting a common switch
+before the first operation interrupted keeping, looking and pausing
+together. Three separate switches reproduced the intact behaviour. The
+two recording surfaces made a difference to what could be undone. Ada
+had no indication of which surface was in use. So we have discriminated
+two ways of coordinating activities. We have yet to show why anything
+matters to Ada. In particular, nothing in those results identifies which
+readings concern one individual.
+
+I would tentatively assign three roles. Sensing leaves a difference in
+the arriving mixture available to Ada. Observation registers something
+as occurring on this occasion. Perception concerns which of the
+distinguishable things present has which quality. These roles can
+overlap. The comparison may itself be the first thing registered. Giving
+an account of why two indications should be taken together would be a
+further activity. No such account is required of the proposed receiver.
+
+2    WHAT WOULD GO INTO ADA?
+
+The click comparison is my proposal. I have not introduced a new
+receiving mechanism into Ada or run a new experiment on her. The
+predictions below can be checked in advance.
+
+Grant two bounded streams of numbers in the same time units. Each is a
+mixture arriving at a microphone. No microphone receives a source name,
+a list of separately timed clicks, a strength for each source, a
+location for each click, an expected number of events, the intended
+pairing or an instruction to answer a question. If an instrument already
+extracts some of these, name the contribution of the instrument.
+
+Use the geometry in section 8 of the supplied evidence. Initially remove
+delay changes, echoes and the calibration pulse. Strength is a new,
+independently variable multiplier. Equal gains, matched clocks, an
+initially quiet interval and additive mixing without clipping are
+assumptions. We can represent a whole finite trial in a fixed window of
+ticks. For the cases on these pages, a short-pulse input covering 0 to 8
+is enough. These conditions are inventions of the examiner. The listener
+has no need to know which emissions I arranged.
+
+For the first comparison, allow the two starts independently to be 18,
+20 or 22. Each side makes one click, of strength 1 or 2, with one of
+each in the displayed cases. In the more demanding comparison, vary the
+start times, order and strengths independently. Use the two rows on page
+3 as controls, among others. Put the common third click at tick 30,
+leaving the earlier sounds time to arrive completely. Include trials
+with no further click.
+
+3    WHERE ONE MICROPHONE IS INSUFFICIENT
+
+Consider the two clicks on page 2. The stronger left click and weaker
+right click both start at 20. The left microphone receives 2 at 25 and 1
+at 27. The right receives 1 at 25 and 2 at 27.
+
+In another scene a stronger right click starts at 18 and a weaker left
+click at 22. The left microphone receives precisely its former sequence.
+The right now receives 2 at 23 and 1 at 29.
+
+In a third scene a stronger right click starts at 22 and a weaker left
+click at 18. This preserves the entire first scene at the right
+microphone. The left now receives 1 at 23 and 2 at 29.
+
+Each microphone alone admits a contrary scene. The two contrary scenes
+are different. Neither preserves both recordings. The next argument
+shows why no such contrary scene exists under these assumptions. Telling
+the receiver that both sources must start at the same time would already
+remove these particular alternatives.
+
+4    WHY SUCCESS ON EVERY PAIR WOULD STILL BE INCONCLUSIVE
+
+Let each microphone keep one running total. On each tick it adds its
+reading multiplied by the tick number. A click of strength a emitted at
+time t on the left contributes
+
+    Left microphone     a times (t + 5)
+    Right microphone    a times (t + 7)
+
+Subtract the left total from the right. The result from this click is
+twice a. A click on the right contributes minus twice its strength. This
+also holds when arrivals overlap because multiplying a sum by the tick
+number gives the sum of the separate contributions.
+
+So the difference between the totals is twice the difference between the
+total strengths emitted from the two sides. With one click on each side
+this gives the side of the stronger click for every pair of start times.
+Nothing in that calculation needs to separate an incoming mixture into
+two clicks. A similar device could keep just the difference.
+
+There is a limit to what this argument excludes. It exhibits an
+alternative explanation of a report. It does not prove that a device
+keeping only a difference could never register a relation. The relation
+itself may be exactly what interests us. If the receiver has a separate
+path from an intermediate total, that path needs examining too.
+
+5    A DISTINCTION LOST, AND A DISTINCTION NEVER RECEIVED
+
+Page 3, scene A. At tick 27 the left microphone gets the later left
+click of strength 1 and the earlier right click of strength 2. The right
+microphone gets the later right click of strength 2 and the earlier left
+click of strength 3. Thus the two readings are 3 and 5. The final totals
+are
+
+    Left      3 x 25 + 3 x 27 + 2 x 29 = 214
+    Right     2 x 25 + 5 x 27 + 1 x 29 = 214
+
+Scene B exchanges the two microphone histories. It leaves both final
+totals unchanged. A later operation given only those totals and an
+identical continuation cannot distinguish the scenes. A device with
+access to the recordings can.
+
+Here is one way to check that the recordings contain the needed
+difference. For source time t the left microphone reading at t + 5
+equals the left strength now plus the right strength two ticks earlier.
+Subtract the earlier right contribution. Do the corresponding
+subtraction on the other side. Initial silence gives a starting point.
+Repeating this calculation recovers the total emitted on each side at
+every tick. This reconstruction is mine. It is a check on availability.
+Installing it in Ada would give her a way of separating the sides.
+
+When both emissions on each side coincide, even this procedure recovers
+only 4 at each side. Nothing in the two streams distinguishes 3 plus 1
+from 2 plus 2. If one source could itself emit a pulse of strength 4,
+even the number of contributions on that side could be open. The
+comparison assumes no other access. A later independent observation
+could change that.
+
+With the three-sample pulse in the attachment, a unit click contributes
+2, then minus 1, then minus 1. Its sum is zero, so using the simple
+totals directly would fail. First take a running sum of each recording.
+Each unit click now contributes 2 at arrival, 1 at the next tick and
+zero afterwards. Its time-weighted contribution for arrival at u is 3u +
+1. The extra 1 cancels between microphones. The previous difference of
+totals is multiplied by three, preserving the result. Include the whole
+pulse and allow signed mixtures. The full short-pulse mixture can also
+be recovered in time order. Subtract the known tails from earlier ticks
+and divide the remainder by two. No source name is needed.
+
+6    WHAT SHOULD BE OBSERVED IN THE RECEIVER?
+
+Begin with no request for an answer, no withdrawal of permission and no
+feedback about correctness. Keep the examiner’s table outside Ada. Mark
+the time at which a difference first enters the activity being examined.
+
+On page 4 the two incoming third clicks are identical in A and B. A
+receiver comparing with the most recent strength on each side would
+register an increase on different sides. Reversing 3 and 1 changes that
+increase to a decrease. Now hold the last strength on each side fixed
+and vary the first one. A comparison with the last alone should stay as
+it was. A comparison with the average of both earlier strengths could
+behave differently. In the displayed cases both earlier averages are 2.
+An absence of change can have a precise explanation.
+
+Before the third clicks, preserve the recording and disturb any
+candidate earlier strength indication on copies. Then do the converse.
+Keep the indication but remove further access to the old recording.
+Restore each change. If either contribution can replace the other, also
+interrupt both. If there is no way to intervene separately, leave open
+which contribution was used. Introducing a new place to hold the
+indication would change the construction.
+
+If the only registration appears after a question, examine whether an
+earlier organisation was already operating. The timing study is a
+warning here. A perfectly preserved recording can allow an answer to be
+worked out much later. Conversely an earlier registration might have
+been real and left no trace. Failure to recover it later does not prove
+its earlier absence.
+
+This first test concerns strength at a side on an occasion. A continuing
+source, a location and an individual emission are different subjects.
+Only after this contrast is clear would I move a source while another
+takes its old place. Without an accessible difference between exchange
+and replacement I would make no claim about which source continued. This
+limit applies to any number of senses.
+
+7    RECORD OF THE REVIEW
+
+The incoming archive was Before-Ada-relies.zip. Its SHA256 digest is
+
+4c1c30915902cdc8170834bfa392987b2d880e5c11fb22562285b35b305f762a
+
+I ran the supplied full verification on an extracted copy using
+
+    python3 -ISB verify.py --all
+
+The output is in Replay.txt. The submitted experiments and the replay of
+their observations are distinct from the proposed clicks. There was no
+new test on a receiving Ada.
+
+The most relevant places in When can a judgement wait? are pages 3 to 8.
+In Evidence.md see sections 4 to 6 for the changeable panel and the two
+times at which a reading can matter, section 7 for coordination, and
+sections 8 and 10 for the microphones. The separation of the old worker
+and the new comparison is visible in receiver.py under initial,
+comparison and inhibit. The extra collection and later use are separated
+in commands.py under respond. The sound calculation in sound.py assumes
+a single train and obtains corresponding arrivals by position in the
+train. I checked these finite claims and procedures. I have not
+independently assessed the outside literature.
+
+Our own earlier reference is What stays the same for Ada?, pages 3, 6
+and 10. The difference between an observation and its later use in an
+objection matters throughout.

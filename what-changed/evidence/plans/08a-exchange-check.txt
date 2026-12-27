@@ -1,0 +1,14 @@
+Post-run correction to an expectation used in the check in moving.py.
+The first run stopped before writing results. I expected exchanging
+the remembered places just before the last reading to leave both
+reports of first visits unchanged. I had overlooked that the other
+sequence already includes the very place to which this one moves.
+I inspected the four outcomes before correcting the assertion. The
+sets at the last approach are {0,1,2} and {3,4,5}. Thus stopping the
+second set at 5 and exchanging it with the first makes place 0 old
+for the arrival from 5. Similarly for the arrival at 3 from 2.
+The test should therefore check four different combinations and the
+restoration of the two original reports. I kept the receiver, all
+placements, transfers, readings and interventions unchanged. This is
+a check after inspecting the result. An exchange of remembered places
+alone need not be reachable by a history of the specified motions.
