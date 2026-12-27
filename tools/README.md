@@ -28,6 +28,8 @@ An unequal record or failed assertion stops the run. First check the study folde
 - **comparison-order** is a selected question from a larger study. **sensor-limits** is an independent reconstruction. **receipt-logic** is a check by the investigator. It includes a follow-up comparison on the same histories. See [sources and scope](../sources/README.md).
 - To prepare a new study inventory, add its index entry and replay commands first. Run `python3 -ISB tools/check.py --print-manifest STUDY` with its directory name in place of STUDY. Inspect the output and save it as the study's SHA256SUMS after checking the records. Keep old editions in version history.
 
+The [sampling study](../experiments/sampling/README.md#repeat-the-checks) has two levels of verification. The normal replay independently generates the tables from the stated schedule and rules. Four extra commands compare with the identified outside archive, regenerate all 57 original result files and test the original receiver directly. The outside archive is excluded from the public edition.
+
 ## Rebuild the reading copy
 
 This optional step uses [make_report.py](make_report.py), ReportLab and Noto Serif and Sans in regular, italic, bold and bold italic. The research checks above do not depend on them. The reading copy was made with ReportLab 4.4.9. The default font folder is the Debian Noto TrueType directory. A different directory may be supplied with `--fonts`.

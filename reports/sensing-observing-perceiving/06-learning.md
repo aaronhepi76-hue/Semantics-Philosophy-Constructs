@@ -22,6 +22,28 @@ The records support experience changing particular later operations. We still ne
 
 *Earlier work* · [Representation, habits, timing and reusable pieces](../../sources/README.md#learning-and-criticism)
 
+## How did Ada acquire the habit?
+
+The comparison worker could request a reading while answering a question. Between questions it had no way to move a contact. The designer added that possibility, a short-lived store, and a rule for changing the connections that move the contacts.
+
+### What could change a connection?
+
+Each sample carried a trace of the connections active **when it was taken**. Before the reply at 37, comparisons supported both zero and one. At 38 they supported only one. This change strengthened the connections whose trace had travelled with the reply.
+
+In the first copy that meant the connections active at 34. In the other it meant those active at 37. A particular connection had already reached two in each copy. In the first it grew to three. In the second it stayed at two.
+
+The connection links two particular movements four steps apart. The first occurred at 45 in both histories. Only the connection at strength three could produce the second movement at 49. Exchanging just this strength between the copies exchanged the movement. Exchanging all the other strengths preserved the original difference.
+
+### What was acquired?
+
+Both copies had already moved early at 34. On the later occasion one of the earlier triggers was missing. Only the first copy could repeat the movement under those changed conditions. This is the limited sense in which use of the sample helped sustain a habit.
+
+In a comparison version, only connections active at the time of the request could change. The same two pasts now led to the same movement pattern. The designer specified which connections a use could change. Their particular strengths arose during the run.
+
+A change in support need not mean that a reading was indispensable. In a separate study, 12 of 48 omissions left the final forecast unchanged even though the reading had changed the earlier support.
+
+*Evidence* · [Exchanges and controls](../../experiments/sampling/README.md#what-changed-the-movement) · [The two histories](02-sensing.md#can-using-a-reading-change-what-reaches-ada-next)
+
 ## An acquired comparison reached a new job
 
 A clerk working on corrections formed a procedure for handling pieces of work. Later she faced a filing problem. Six envelopes had been grouped together because each available procedure predicted the same reading across those envelopes. Different procedures could disagree with each other. One nominated envelope could not support both deliveries required.

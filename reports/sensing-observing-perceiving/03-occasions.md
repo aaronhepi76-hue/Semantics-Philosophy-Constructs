@@ -25,6 +25,61 @@ An **occasion** has to be an occasion for a specified operation. What distinguis
 
 *Evidence* · [The middle contact, all seven arrangements](../../experiments/occasions/evidence/messages.csv) · [Renewal and repeats](../../experiments/occasions/README.md)
 
+## Which reply came from a saved sample?
+
+All four copies collected zero at step 25 and one at 34. At 28 each comparison received zero. At 37 it received one. Either reply could come from the earlier sample or from an identical fresh replacement.
+
+By step 25 one connection has reached a strength of one. It needs three to move the contact at 49. Vary the source of each reply separately.
+
+| History | Zero at 28 | One at 37 | Strength at 49 | Makes contact |
+| --- | --- | --- | --- | --- |
+| A | Saved | Saved | 3 | Yes |
+| B | Saved | Fresh | 2 | No |
+| C | Fresh | Saved | 2 | No |
+| D | Fresh | Fresh | 1 | No |
+
+Compare A and B. Whether the saved one supplied the second reply makes a difference to the later movement. Now compare B and C. Could either receiver tell which reply came from a saved sample?
+
+Equal strengths alone would leave the question open. We compared **every stored part** of the two receivers. At 38 their movement connections agreed. At 42 one still held a sample the other had lost. At 43 both took the same fresh zero. From then on their entire states agreed.
+
+Give them any identical continuation. The same rules acting on the same state and the same next input give the same next state. Repeat this reasoning at every step. One history requires the answer “the zero”, the other “the one”. No later operation confined to these states and common inputs can always answer correctly.
+
+> A past use can have an effect that lasts longer than the means of distinguishing which occasion produced it.
+
+The examiner kept both histories. A further record made before the difference disappeared could change what was possible for Ada.
+
+*Evidence* · [State comparisons](../../experiments/sampling/evidence/states.json) · [What was compared](../../experiments/sampling/README.md#which-reply-came-from-the-earlier-sample)
+
+## What can still affect Ada once the distinction is lost?
+
+There is an objection to the previous example. B and C both stayed still. How do we know the earlier use can still make a practical difference?
+
+Change just one signal at a different contact. At 42 give all four copies zero instead of one. Now the reading at 43 changes which forecasts have support. The supplied rule adds one to the strength of the connection in every copy at 44.
+
+| Replies from saved samples | Strength at 49 | Collects the passing one |
+| --- | --- | --- |
+| Both (A) | 4 | Yes |
+| Zero alone (B) | 3 | Yes |
+| One alone (C) | 3 | Yes |
+| Neither (D) | 2 | No |
+
+Again, B and C are identical after 43. Both now collect the passing one. Compare either with D. Within these four histories it matters whether **any** earlier sample supplied a reply. Which one supplied it in B and C is already beyond recovery.
+
+### When could the difference still reach the comparison?
+
+Return to the original arrangement. At 43 a fresh zero arrives just when the one collected at 37 is due to expire. Vary the two conditions separately.
+
+| Sample lasts | At 43 | B receives | C receives |
+| --- | --- | --- | --- |
+| Six steps | Nothing new | Nothing | Nothing |
+| Six steps | Fresh zero | Zero | Zero |
+| Seven steps | Nothing new | One from 37 | Nothing |
+| Seven steps | Fresh zero | Zero | Zero |
+
+One more step of storage can make the difference available, provided another sample does not replace it first. Even in that case, receiving one is different from identifying when it was collected. The examiner supplied the dates in the table.
+
+*Evidence* · [Two further tests](../../experiments/sampling/README.md#when-does-the-effect-produce-an-action) · [The four histories under each change](../../experiments/sampling/evidence/followup.csv)
+
 ## When does silence tell us anything?
 
 There are two separate questions. Did an event occur while a working path could have registered it? Did an indication of the opportunity reach the recipient even when the event did not?

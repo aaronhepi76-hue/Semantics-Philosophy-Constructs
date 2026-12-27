@@ -1,0 +1,9 @@
+# Can the history that made a difference still be distinguished?
+
+27 December 2026. A follow-up after the 288 histories were reconstructed. Their reported behaviour and the supplied rules were known. I did not yet compare all the later state fields in the mixed pair.
+
+In the short arrangement the first saved reading is 0 and the second is 1. Take two pasts with one early use and one replacement each. Reverse which one was actually supplied by the saved sample. The connection from D four steps earlier should end with two increments in total in both. Do all the other connections, the worker, its retained samples, and the clocks of the apparatus also agree before the next opportunity? Compare complete states up to step 48. Test every pair of ordinary values under each setting. Check the actual supplied receiver as well as a separately written one.
+
+If any usable field still differs, matching an answer is insufficient. Locate that field. If complete states agree, no subsequent common input to that deterministic construction can always recover which earlier request used the saved reading. An outside record or a different recipient is a different case. This result would limit claims about remembering an occasion, without denying that an earlier return can affect later contact.
+
+Hold the entire display fixed in a separate comparison. Vary only which connections can change after the second return. Intervene on contact at 49, the survival of its mark and the supply of another bit at the next request. Check whether movement, what is registered, and the possibility of a further use still come apart. The original account also reports 126 ordered placements. Test the 120 possible orders within five fixed places as a boundary check. If the earlier requests or pickups change, distinguish that failure of the comparison from a failure of its proposed mechanism.

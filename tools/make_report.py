@@ -32,12 +32,12 @@ WHITE, AQUA, PEACH = '#FFFFFF', '#86DBCC', '#FFB493'
 START, END = H - 79, 96
 SUBTITLES = [
     'A report, a subject and a history',
-    'Range, relations, a second contact and feedback',
-    'A fresh reading, a repeated value and a failed delivery',
+    'Range, feedback and why a contact moved before the next question',
+    'A fresh reading, a saved one and the occasion each concerned',
     'Grouping, shared occurrence and the giving of reasons',
     'How an earlier observation supplies a later one with a subject',
     'Acquisition, transfer, reasoning and criticism',
-    'Three texts, their agreements and their gaps',
+    'What an acquired habit changes in our account of the three roles',
     'What to build first and what the result could establish',
     'A worked check, open claims and a guide to the sources'
 ]
@@ -290,7 +290,7 @@ def cover(c):
     label(c, M, 133, 'The same 2 can be an increase or a decrease.', ITALIC, 15, WHITE)
     label(c, M, 109, 'Which past belongs to the thing being observed?', ITALIC, 15, WHITE)
     rule(c, M, 79, W-M, 79, '#50727A')
-    label(c, M, 48, 'RESEARCH SYNTHESIS     /     27 DECEMBER 2026', BOLD, 9.5, AQUA)
+    label(c, M, 48, 'RESEARCH SYNTHESIS    /    EDITION 2    /    27 DECEMBER 2026', BOLD, 9.5, AQUA)
     label(c, W-M, 48, 'CONTENTS    >', BOLD, 9.5, WHITE, True)
     c.linkAbsolute('', 'contents', (W-M-79, 40, W-M+2, 62), thickness=0)
     c.showPage()
@@ -305,6 +305,15 @@ def contents(c, chapters):
           SANS, 11.6, GREY)
     label(c, M, 699, 'Each title opens its chapter. Source links are at the foot of each page.',
           SANS, 11.6, GREY)
+    pages_by_title = {page[1]: page[0] for _, sections in chapters for page in sections}
+    for x, topic, title in (
+            (M, 'New in edition 2    /    The experiment', 'Can using a reading change what reaches Ada next?'),
+            (M + 287, 'What changes in the theory', 'What changes when a habit affects sensing?')):
+        number = pages_by_title[title]
+        text = f'{topic}    >    {number}'
+        label(c, x, 676, text, BOLD, 10.4, TEAL)
+        c.linkAbsolute('', f'p{number}', (x-2, 671, x+pdfmetrics.stringWidth(text, BOLD, 10.4)+2, 688),
+                       thickness=0)
     for index, ((heading, pages), subtitle) in enumerate(zip(chapters, SUBTITLES)):
         y = 637 - 61*index
         rule(c, M, y+25, W-M, y+25)

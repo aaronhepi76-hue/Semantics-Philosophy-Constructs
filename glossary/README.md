@@ -56,6 +56,10 @@ A pair of reports may enter one operation without being reports of the same even
 
 **Acquisition.** Earlier activity makes a previously unavailable means deployable in a specified use. Test the earlier ability, the change and the later reliance. There can also be a new application of a means the recipient already had.
 
+**Sampling.** Taking a reading through an available contact. A movement can put a contact in position and still collect nothing. A sample can survive until a later request, expire or be replaced.
+
+**Habit.** In the [sampling study](../experiments/sampling/README.md), a change caused by earlier activity in the tendency to act on a later occasion. Hold the later opportunity fixed. Change what remains of the earlier activity and check the effect. An acquired habit can survive the loss of the means to identify which particular occasion contributed to it.
+
 **Simulation.** Working through what would happen under a possible change. Specify which alternatives, what was worked out and what could use it. A representation of a physical scene is one way of doing this. Learning in a simulated environment is a separate developmental question.
 
 **Expectation.** What a practice or account admits before the result arrives. **Conjecture.** A proposal the recipient can entertain as possibly the case. Registering a passing value need not make that value a conjecture.

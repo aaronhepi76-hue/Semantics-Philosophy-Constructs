@@ -4,6 +4,10 @@
 
 [Read the PDF](../sensing-observing-perceiving.pdf) · [Begin chapter 1](01-roles.md) · [Evidence](../../experiments/README.md) · [Glossary](../../glossary/README.md) · [Home](../../README.md)
 
+**What changed in the second edition?** An earlier use can change what Ada senses before she has a new question. She can also lose the means to distinguish which earlier occasion made the difference. [Follow the two copies](02-sensing.md#can-using-a-reading-change-what-reaches-ada-next), [compare their remaining records](03-occasions.md#which-reply-came-from-a-saved-sample) or [go directly to the argument about the three roles](07-semantics.md#what-changes-when-a-habit-affects-sensing).
+
+In the reading copy, start on pages 14 to 16 for the experiments, 19 and 20 for the new comparisons, 39 for the mechanism, 48 for the theory and 58 for the checks. [Reproduction and limits](../../experiments/sampling/README.md) · [First report edition](https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/tree/062e6532f33dba570dd992d7487266c02b802392/reports/sensing-observing-perceiving)
+
 **Can perception supply the individual about which an observation is made?** In one limited sense we can now answer yes. To ask whether this particular thing has become stronger, the recipient must compare its latest reading with the appropriate past. At the same place and with the same strength now, using one past makes the observation an increase, using another a decrease.
 
 In the circle study, an earlier observation of place changed which past the receiver used. Holding the intervening history fixed could prevent the later difference. That provides evidence for the contribution of following an individual. The designer supplied how to continue a history. Whether the recipient can discover that means or recognise when it fails remains a different question.
@@ -49,4 +53,4 @@ Earlier studies show parts of this history in different workers. The proposed [t
 
 Each chapter distinguishes what the designer provided, what actually occurred before a further reply, and what an investigator subsequently inferred. New interpretations can make earlier work intelligible. They cannot endow an earlier worker with a later ability. This is a review of a project, including corrections and negative findings. The [source guide](../../sources/README.md) distinguishes what was repeated, reconstructed or read from earlier records.
 
-*Computational Semantics and Fable Inquiry · Research synthesis · 27 December 2026 · LLM-assisted*
+*Computational Semantics and Fable Inquiry · Research synthesis · Second edition · 27 December 2026 · LLM-assisted*

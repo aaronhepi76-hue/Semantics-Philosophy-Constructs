@@ -11,6 +11,7 @@ Start with a study question. Each guide separates the conditions supplied, the r
 | [What can the two contacts distinguish?](sensor-limits/README.md) | Reconstruction | [Finite calculation](sensor-limits/evidence/check.py) |
 | [What does a second symbolic contact add?](two-exposures/README.md) | Recipient and examiner | [Worked study](two-exposures/evidence/Study.md) |
 | [Did another reading arrive?](occasions/README.md) | Detector and recorder | [56 representative cases](occasions/evidence/messages.csv) |
+| [What did Ada keep?](sampling/README.md) | Rerun, independent reconstruction and new comparisons | [Four matched histories](sampling/evidence/steps.csv) |
 | [Which earlier darkness did the shutter concern?](late-evidence/README.md) | Recorder and examiner | [Selected cases](late-evidence/evidence/readings.csv) |
 | [What was the zero a reply to?](subjects/README.md) | Interventions on a recipient | [Four claims about light](subjects/evidence/four-claims.csv) |
 

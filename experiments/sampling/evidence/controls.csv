@@ -1,0 +1,31 @@
+condition,history,link,L_input,moved_L,new_L,request_at,read,source,forecast
+unchanged,saved-saved,3,3,True,1,52,1,49,1
+unchanged,saved-fresh,2,2,False,none,52,none,none,open
+no signal at 49,saved-saved,3,3,True,none,52,none,none,open
+no signal at 49,saved-fresh,2,2,False,none,52,none,none,open
+zero at 49,saved-saved,3,3,True,0,52,0,49,0
+zero at 49,saved-fresh,2,2,False,none,52,none,none,open
+cancel job,saved-saved,3,3,True,1,-,none,none,cancelled
+cancel job,saved-fresh,2,2,False,none,-,none,none,cancelled
+use request connections at 37,saved-saved,2,2,False,none,52,none,none,open
+use request connections at 37,saved-fresh,2,2,False,none,52,none,none,open
+all requests,saved-saved,1,1,False,none,52,none,none,open
+all requests,saved-fresh,1,1,False,none,52,none,none,open
+no change from step 38,saved-saved,2,2,False,none,52,none,none,open
+no change from step 38,saved-fresh,2,2,False,none,52,none,none,open
+prevent movement at 49,saved-saved,3,3,False,none,52,none,none,open
+prevent movement at 49,saved-fresh,2,2,False,none,52,none,none,open
+make contact at 49,saved-saved,3,3,True,1,52,1,49,1
+make contact at 49,saved-fresh,2,2,True,1,52,1,49,1
+erase new sample,saved-saved,3,3,True,1,52,none,none,open
+erase new sample,saved-fresh,2,2,False,none,52,none,none,open
+read at 54,saved-saved,3,3,True,1,54,1,49,1
+read at 54,saved-fresh,2,2,False,none,54,none,none,open
+read at 55,saved-saved,3,3,True,1,55,none,none,open
+read at 55,saved-fresh,2,2,False,none,55,none,none,open
+fresh zero at 52,saved-saved,3,3,True,1,52,0,52,0
+fresh zero at 52,saved-fresh,2,2,False,none,52,0,52,0
+fresh one at 52,saved-saved,3,3,True,1,52,1,52,1
+fresh one at 52,saved-fresh,2,2,False,none,52,1,52,1
+long setting,saved-saved,4,6,True,1,52,1,49,1
+long setting,saved-fresh,3,4,True,1,52,1,49,1

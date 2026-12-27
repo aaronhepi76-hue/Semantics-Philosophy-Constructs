@@ -37,7 +37,7 @@ These are proposed roles. They give us three lines of investigation. A single pr
 
 ### In what sense is observing active?
 
-Directing a contact, taking a reading and registering it as concerning this occurrence are different activities. A recipient may do the last without directing the contact. Conversely, it can open a shutter and receive no reading. If by active we mean that the recipient contributes to what the reading counts as, we still owe a description of that contribution.
+Directing a contact, taking a reading and registering it as concerning this occurrence are different activities. A recipient may do the last without directing the contact. Conversely, it can open a shutter and receive no reading. Earlier use can even change when a contact moves, while the recipient loses the means of identifying that earlier use. If by active we mean that Ada contributes to what the reading counts as, we still owe a description of that contribution.
 
 *Basis* · [The definitions and their limits](../../glossary/README.md) · [Computational Semantics II, IV and IX](../../sources/README.md#computational-semantics)
 

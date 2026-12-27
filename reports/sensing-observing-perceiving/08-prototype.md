@@ -16,7 +16,7 @@ We could supply trial numbers, object names, trustworthy correspondences, the qu
 
 The first prototype should address a limited question. Can **one continuing recipient** maintain an observation, change what occasion it takes that observation to concern, keep an unaffected consequence, and use a further reading to settle what remains open?
 
-The earlier studies supplied parts of that ability in different constructions. Having the pieces available to us does not establish that they can all reach one another in the course of the same learner's work.
+The sampling study adds a control. First provide the same readings to both copies and test how each uses them. Then let earlier activity determine whether the readings arrive at all. If the answers diverge, restore the missing reading. This separates a failure to obtain evidence from a failure to make use of it.
 
 *Proposal* · [Research agenda and limits of the first claim](../../agenda/README.md) · [Episode record](../../agenda/episode.md)
 
@@ -84,7 +84,7 @@ Neither record alone settles the assignment. If they concern the same marker, th
 
 Suppose the time comes first. It rules out **none** of the possible combinations of opening and lamp history. A recipient that keeps only those possibilities can forget the time entirely. When the second record arrives, that very difference decides which moment the lamp was off at the opening.
 
-Change the retained time while keeping the later reply fixed. Does the particular conclusion change while the general one survives? Remove the only remaining record of the time. The particular answer should now be open. Even with both records, the lamp at the closed moment remains unsettled.
+Change the retained time while keeping the later reply fixed. Does the particular conclusion change while the general one survives? Then give two copies the same habit of looking but reverse which time was marked. If their whole states agree, the habit alone cannot settle the assignment. Even with both records, the lamp at the closed moment remains unsettled.
 
 *Proposal* · [The two records, missing evidence and controls](../../agenda/receipt.md) · [What the examiner can deduce](../../papers/what-must-survive.md#an-attachment-can-remain-open)
 

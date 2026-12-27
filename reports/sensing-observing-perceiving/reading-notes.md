@@ -36,6 +36,7 @@ The question determines how much evidence we need. The right column names what a
 | --- | --- |
 | A second contact can settle something neither contact settles alone. | This recipient formed and used the decisive relation. |
 | A passive report can satisfy the formal direction test. | It counts for this recipient as a primitive judgement about that subject. |
+| Using an earlier sample can affect whether a later signal is collected. | The recipient can identify which earlier occasion contributed or judge a sample worth keeping. |
 | Earlier observations can affect the history used in a new comparison. | The history accurately follows the outside source after an unseen replacement. |
 | A new comparison can be made from earlier work and used in another undertaking. | The worker also acquired the authority or reason to try that kind of comparison. |
 | A clerk can construct a particular argument against a class of proposals. | A learner can discover for itself that the class of proposals has to change. |
@@ -49,13 +50,31 @@ Then try withholding the comparison itself. What earlier work made it available?
 
 *Next work* · [Matched controls](../../experiments/receipt-logic/evidence/light-controls.csv) · [Trial design](../../agenda/receipt.md) · [Record for one episode](../../agenda/episode.md)
 
+## How was the sampling study checked?
+
+The revised edition includes the study called **What did Ada keep?** The study uses several different receivers. In one, earlier activity affects how long a reading lasts. In another it affects whether a contact moves. The example in chapters 2 and 3 uses a further modification that lets a saved reading affect the connections active at collection.
+
+The full supplied check passed. Starting with no result files, I regenerated all 57. Each matched byte for byte. The 47,608 lines of trials include repeated cases, calculations and controls. They tell us how the arrangements behaved under the conditions tried.
+
+I wrote a separate procedure for the study of saved and fresh replies. The example and its reported result were known. All 16,128 steps of 288 histories agreed, as did six further sets of comparisons. I tested both implementations for agreement of complete states across different histories, for the later movement and for the separate effects of expiry and replacement.
+
+### How far does the result travel?
+
+The shorter arrangement was selected after a longer one had been tried. In the longer one, a single replacement could leave both copies moving. In a separate test replacing **both** samples, 114 of 350 settings kept earlier behaviour matched. Later forecasts differed in 73 and agreed in 41.
+
+The original study moved the contacts while preserving their order. Changing that order can change what the worker asks first. Of 120 orders tried in a further check, only five preserved the intended sources and matched the earlier actions and comparisons. Two of those five showed the later difference.
+
+These are limits on a particular construction. No general frequency of habit formation follows.
+
+*Checks* · [Study and records](../../experiments/sampling/README.md) · [New order test](../../experiments/sampling/evidence/orders.csv)
+
 ## Where can a reader check the work?
 
 The links at the foot of each page lead to the companion repository, Semantics-Philosophy-Constructs. The chapter texts are also available there. Study introductions give the conditions supplied, a particular recorded case and the limit on what follows.
 
 ### What can be repeated
 
-The thirteen public collections include symbolic reception, regrouping, joint counts, shutter timing, observation of an occasion, the subject of a reading, comparison order, duration, continuity and the circle studies. They also include a reconstruction of the early lamp claims and the new check on paper. The studies of grouping and further enquiry include a correction concerning the order of comparison.
+The fourteen public collections include symbolic reception, regrouping, joint counts, shutter timing, observation of an occasion, the subject of a reading, comparison order, duration, continuity and the circle studies. They also include reconstructions of the early lamp claims and the sampling study, and the shutter calculation. The studies of grouping and further enquiry include a correction concerning the order of comparison.
 
 The checks repeat the calculations from the supplied rules or inspect their saved results. They cannot establish the date of a discovery or the interpretation of a role. A later plan can make use of an earlier result.
 
@@ -75,6 +94,6 @@ The source guide identifies the earlier editions and passages. Some remain outsi
 
 **Human evidence.** Pinker's 2010 paper The cognitive niche proposes the reuse of inferences. Kibbe and Leslie's 2011 study bears on tracking individuals and keeping their attributes. Kim and colleagues on colour knowledge, Noordzij and colleagues on spatial inference and Amalric and colleagues on mathematics bear on what vision contributes. None settles what every artificial learner must first experience.
 
-**Status of this report.** This is an LLM-assisted synthesis and argument, dated 27 December 2026. The terms used for the three roles are open to revision. The shutter proposal states what would be worth finding out. The finite calculation establishes the limits of its evidence.
+**Status of this report.** This is the second edition of an LLM-assisted synthesis, revised 27 December 2026. The terms used for the three roles are open to revision. The shutter proposal states what would be worth finding out. The finite calculation establishes the limits of its evidence.
 
 *Sources* · [Three texts and clauses](../semantics-audit.md) · [Human studies](../../sources/README.md#human-evidence) · [Glossary](../../glossary/README.md)

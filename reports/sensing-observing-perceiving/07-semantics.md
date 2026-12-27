@@ -61,6 +61,26 @@ That is why a rigid sequence of research stages would have held us back. We can 
 
 *Argument* · [Nine questions for one episode](../../agenda/episode.md) · [Capacity and use](../../papers/what-must-survive.md)
 
+## What changes when a habit affects sensing?
+
+The earlier account allowed feedback. We can now show why keeping a list of the replies Ada received can leave out part of the explanation of what she senses next.
+
+**Sensing.** A contact can respond passively to a passing signal. Ada's earlier activity can determine whether the contact is in use at the time. A further change can determine how long the sample remains available. We need to locate each of these effects when it matters to the proposed use.
+
+**Observing.** At step 37 the comparison in each copy registered one at the same address. It had no separate entry saying when the sample had been taken. The movement connections could be affected by that difference. To say that Ada observed the difference in origin would require evidence of a further registration. We have no such demonstration here.
+
+**Perceiving.** The store kept a value associated with the circumstances of its collection. This is a limited way of keeping two things together for a later operation. The designer supplied the association. The experiment leaves open whether Ada can work out which occasion a report concerns, continue an individual across occasions or correct a mistaken association.
+
+### What this adds to Computational Semantics
+
+Computational Semantics asks which differences a particular operation can still use. Apply that question twice. What remains that can affect an operation? What remains that can tell the recipient which earlier event affected it? The second can disappear while the first still matters.
+
+In the further test, using either saved sample was enough to change what Ada sensed later. By then she had lost every means of telling which of the two she had used.
+
+That distinction lets us explain a change in later sensing without crediting Ada with a reason for expecting the next question. It leaves our three roles intact. It also leaves open what makes a registration a primitive judgement.
+
+*Argument* · [Two pasts that became indistinguishable](03-occasions.md#which-reply-came-from-a-saved-sample) · [What still mattered](03-occasions.md#what-can-still-affect-ada-once-the-distinction-is-lost) · [Manuscript and limits](../semantics-audit.md)
+
 ## Where the descriptions can mislead us
 
 ### Does a report count under this particular set of changes?

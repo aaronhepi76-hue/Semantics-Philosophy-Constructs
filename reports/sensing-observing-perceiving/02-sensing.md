@@ -122,6 +122,75 @@ The count of dark looks at each window agrees. Which key was pressed when each w
 
 *Evidence* · [Brightness records](../../experiments/sensor-limits/evidence/Results.json) · [Attention and habits](../../sources/README.md#learning-and-criticism)
 
+## Can using a reading change what reaches Ada next?
+
+Two copies of Ada are trying to say what a covered contact might show. They can ask for readings at other contacts. Between questions, earlier activity can also bring a contact into use. If it closes as a signal passes, the device keeps a sample for six steps. A fresh sample replaces the old one.
+
+Both copies have already used a saved zero. Now both pick up a one. A second one passes a little sooner in the first history than in the second. That is the only change the examiner makes.
+
+| Step | First copy | Second copy |
+| --- | --- | --- |
+| 34 | Collects a one | Collects a one |
+| 36 | Another one passes while a different contact is in use | No second one yet |
+| 37 | Asks and receives the saved one | Asks just as the fresh one replaces it |
+| 49 | Makes contact and collects a new one | Stays still and misses the same signal |
+| 51 | A new question arrives | The same question arrives |
+| 52 | Asks and receives the one from 49 | Asks and receives nothing |
+| 55 | Forecasts one | Leaves the forecast open |
+
+Through step 48, the two copies make the same movements. Their ordinary requests, replies, grounds for comparison and forecasts agree. There is a difference in how the reply at 37 was obtained. The device allows that difference to alter which contact will move later.
+
+> At 49 neither copy is answering a question. The signal passing now is new. The earlier one has already expired.
+
+The ability of a closed contact to respond to zero or one is unchanged. Earlier activity has changed **whether that contact will be in use when the next signal passes**.
+
+*Evidence* · [Four histories, step by step](../../experiments/sampling/evidence/steps.csv) · [How the movement arose](06-learning.md#how-did-ada-acquire-the-habit)
+
+## What did the movement contribute?
+
+If Ada moves before a question arrives, has she already observed something? Change what happens at the moment of contact. Then change what becomes of the sample afterwards.
+
+| Change to the first copy | At step 49 | At the later request |
+| --- | --- | --- |
+| Cancel the next question | Collects one | No request |
+| Let nothing pass | Moves, collects nothing | No reading |
+| Send zero instead | Collects zero | Receives zero |
+| Erase the new sample | Collects one | No reading |
+| Ask at 54 | Collects one | Receives one |
+| Ask at 55 | Collects one | No reading |
+| Supply a fresh zero at 52 | Collects one | Receives zero |
+
+Make both copies close the contact at 49 with the one present. Both can now use it. Prevent both from closing it and neither can. What the first copy acquired gave it access to a passing event. No comparison of that bit entered the work on a new question at 49.
+
+### What follows for any number of senses?
+
+For each difference that matters, ask what could register it, what actually came within reach, what survived, and which operation used it. One device can do several of these things at once. They can also come apart. An operation can change the conditions for its own future inputs.
+
+Giving Ada the ordinary replies would reproduce her earlier comparisons. **Those replies alone would leave out a difference needed to reproduce her later sampling.** A model that begins with ready-made observations must preserve that difference somewhere if the aim is to explain this habit.
+
+*Evidence* · [Changes on copies](../../experiments/sampling/evidence/controls.csv) · [Substitution and later use](../../papers/what-must-survive.md)
+
+## Can the same inputs leave different readings?
+
+Consider a different construction. Both copies take the same two readings at the same time. Earlier changes in which forecasts had support can affect **how long** a new reading lasts. The copies had different replies during the first two jobs and the same replies during the next five.
+
+At a new step zero both receive a zero on the left and a one on the right. A question arrives at step eight. The worker asks at the left on nine and the right on ten. A lifetime of eleven includes steps zero through ten.
+
+| Copy | Left lasts | Right lasts | Replies at nine and ten | Forecast |
+| --- | --- | --- | --- | --- |
+| First | 11 steps | 4 steps | Zero, then nothing | Zero |
+| Second | 6 steps | 11 steps | Nothing, then one | One |
+
+The two copies had the same opportunity to sample and both took it. They differed over which reading was still available when needed. In the earlier example they differed over whether a sample was taken at all.
+
+### Can a movement matter if it collects nothing?
+
+In a third construction, the left contact moved when nothing was there. The right contact moved one step later and collected a one. Prevent the left movement and the right movement disappears. Restore only the effect that the left movement normally leaves in the mechanism and the right movement returns. Inserting a reading alone failed to restore it.
+
+The movement mattered even though it supplied no reading. Counting only what was observed would leave this part of the history out. The designer gave each construction its own means of retaining an effect. We have yet to show one learner acquiring all these means together.
+
+*Evidence* · [Survival and empty movements](../../experiments/sampling/evidence/other.json) · [Checks on the other constructions](../../experiments/sampling/README.md#what-else-did-the-rerun-show)
+
 ## Must Ada first live in a physical world?
 
 Three claims have been running together. A creature can learn a relation in an environment with moving objects. It can use a relation first learnt there for another purpose. Every learner of that second subject must have learnt the relation in a physical simulation. Each step requires further evidence.
