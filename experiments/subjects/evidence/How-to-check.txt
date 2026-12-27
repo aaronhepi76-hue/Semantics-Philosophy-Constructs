@@ -1,0 +1,177 @@
+FABLE INQUIRY                                            27 DEC 2026
+
+HOW TO CHECK THE RECORD
+
+All procedures here use the Python standard library. They were checked
+with Python 3.12. Use a local copy of this evidence folder as the
+working directory and leave assertions enabled. There is no network,
+training or external service. The commands print their results. They do
+not overwrite the saved answers.
+
+    python3 -ISB verify.py
+
+The independent check reads the saved records, including the original
+device. It imports the earlier alternative.py list procedure. It
+imports neither the comparison worker nor the procedures used to make
+the new records. It verifies the main comparisons, the 48 ordinary
+requests and three reply possibilities at each, the copied history,
+interrupted agreements, earlier histories before piece seven, and each
+prefix of the new history under the four assumptions. It checks the
+consequences of each temporary swap where applicable. It constructs
+possible three-lamp readings from the lamps and missing contacts and
+checks the two-step cases. It does not prove any interpretation of a
+recipient's judgement.
+
+To reproduce the outputs, compare the output of each command with the
+file alongside it. To regenerate four-claims.csv include --table.
+
+    python3 -ISB observations.py           observations.json
+    python3 -ISB observations.py --table   four-claims.csv
+    python3 -ISB reply.py                  reply.json
+    python3 -ISB use.py                    use.json
+    python3 -ISB later.py                  later.json
+    python3 -ISB switch.py                 switch.json
+    python3 -ISB shared.py                 shared.json
+    python3 -ISB groups.py                 groups.json
+
+For example, on a system with cmp installed, from this directory
+
+    python3 -ISB reply.py | cmp - reply.json
+
+prints nothing on a byte match. From the parent directory, the command
+below verifies the packaged files against the included checksums.
+
+    sha256sum --check SHA256SUMS
+
+
+READING ORDER AND ASSUMPTIONS
+
+The Before-*.txt files are separate notes, each made before the
+additional checks it describes. Later notes were informed by earlier
+results. The user did not supply the predictions. They are neither
+blind predictions of unknown devices nor a registration with any
+outside body. The check of a note's digest preserves its correspondence
+with that procedure. It does not establish a date of authorship.
+
+    Before-the-checks            observations
+    Before-the-reply             reply
+    Before-the-use               use
+    Before-the-later-evidence    later
+    Before-the-switch            switch
+    Before-the-shared-subject    shared
+    Before-the-two-groups        groups
+
+In observations, L, R, C and S refer to lamp, room illumination,
+contact illumination and delivery. In the independent table case P, R
+and Q are settings 0, 1 and 2. The third piece in prose is the third
+new row, after eight initial rows. Settings start with zero. Arrival
+numbers and piece numbers in the studies of later evidence begin at
+one. The worker internally uses zero as the first index of the initial
+material and hence 10 for this third new row. Entry 9 in the settings
+view contains the given bare reading on each piece. It is separate from
+the nine settings.
+
+The test worker is always in its existing derive mode. Its choices and
+reports are those of a deterministic procedure. None means no reply for
+hear and no definite answer for a forecast. It never denotes an
+observed zero. For the copy tests the entire worker data means the
+instance fields, including order and all entries of the comparisons. It
+excludes the outside investigator, the delivery device and its sources.
+In use.json the keys R_only and Q_only name what was suppressed. The
+entry named neither leaves both available. In later.json, direct lists calls of
+the reading operation on the disputed cell during act. A call is
+evidence of access. The effect of removing a particular term needs a
+separate test.
+
+In later, switch and groups the nine full source histories are known
+only to an outside examiner with the source names hidden. Where a
+reported setting changes its connection the examiner distinguishes the
+usual source from the temporary socket value. These are additional
+hypotheses introduced here. The observed requests and replies are
+fixed. No probabilities are assigned. Counts are checks on the
+remaining assignments. They include physically separate sources with
+identical sequences.
+
+For later.json a possible bad arrival numbered zero means that all
+replies so far could be right. In switch.json side_marks describe one
+outside detector reporting whether any named socket is high on piece 3,
+for example 68 for 6 or 8. These readings never enter Ada. In
+groups.json each row uses only the indicated prefix. The key of each
+answer is the possible value at the usual source of R on piece 3. A
+witness lists the ordinary assignment. The full list of disagreements
+in witnesses can include replies later than that prefix. The shorter
+list in the answer includes only those so far. The independent check
+builds partial assignments source by source, without reusing the
+enumeration method.
+
+In shared, the earlier recipient is given the two local records and
+their relations. When a contact is missing the comparison to its
+neighbour is also unknown. Three lamps with one common to the readers
+is an assumption in the examiner's calculation. The receiver has its
+own supplied overlap procedure. It never sees the examiner's set of
+possibilities. The broadened set of histories includes conditions
+outside the earlier exposure schedule.
+
+
+EARLIER MATERIAL INCLUDED
+
+    earlier/sense.py
+    earlier/field.py
+
+The full earlier recorder from Before-observation/lab/sense.py and the
+field function from lines 7–8 of that lab's encounters.py. The recorder
+also agrees with source/sense.py from Ada-late-evidence-return.
+
+    earlier/joints_exp1.py
+    earlier/published-exp1.json
+
+From Fable-Joints-Sensing-Observing-Perceiving, study_joints.py lines
+8–10, 14–15 and 26–335. The two nested readers on lines 173–177 are
+exposed once more at the end with their outer indentation removed. The
+other experiments and original writer are omitted. The original first
+experiment returns exactly the saved exp1_sensing_vs_observing.json
+when written with the earlier formatting.
+
+    earlier/pairs.py
+
+From Study 9, GateA.zip, ns1-patched-bridge-gate-a/candidate_bridge.py
+lines 25–30, 55–94 and 410–668. This is the material for the local
+reports, finding the common contact and combining the readings. No new
+method of resolving a pair was added to this recipient.
+
+    earlier/candidate.py
+    earlier/alternative.py
+    earlier/case640.json
+
+From Ada-small-replay.zip, composite/candidate.py and
+tests/alternative.py, together with the intact third line of the
+decompressed results/cross-replay.jsonl.gz, the common family instance
+640. The worker agrees byte for byte with source/candidate.py in
+Ada-late-evidence-return. The earlier demo.py lines 18–40 show how a
+request picks out a value in the ordinary device. The same relation is
+used in the local replay.
+
+Earlier source checksums before taking extracts
+
+    study_joints.py
+    0ecc7bca03b294f15da9cf94bd8dd2c17310bb3e3df292bc1b20a8b65fdb6732
+
+    GateA.zip
+    5237feae3950ba3f10fd0441fdf90d38191fc1f4c58ef45157aefdf6b8b81577
+
+    candidate_bridge.py
+    d586551c6150768cfcc1b5d5d2359d643b27dec421530048a82b6a58d2ed0045
+
+    Ada-small-replay.zip
+    788c3d17810192b2cae25c9deba126a83e8161cf2c4af84ceb8ab58a73231835
+
+
+RELATED TEXTS IN THE PROJECT
+
+Computational Semantics, the opening discussion of the bell, “What is
+the representation about?” and the two pipes, “Representation is
+derived”, and the later discussion of deployment. Claude Fable
+Semantics, revisionTF.md, Parts II, IV and X. These are distinct texts
+in the project. The discussion of directed history is indebted to those
+texts. The further application to a judgement in U095 and the
+interpretation of the present trials are mine.

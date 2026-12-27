@@ -1,0 +1,63 @@
+FABLE INQUIRY                                      27 December 2026
+WHAT CAN THE OLD RECORDER IMITATE?
+
+U138. I have already read the old PulseFile and worked through a
+possible counterexample on paper. This note precedes trying these
+histories with it. The check tests my proposed way of recognising a
+connection. There is no new Ada and no task for the recorder.
+
+Question for me
+
+Could the history of an earlier beginning reach a current duration,
+and the ending of a particular later pitch close that duration,
+entirely because of an arrangement of the contacts?
+
+What I supply
+
+Use the unaltered PulseFile in What-makes-an-occasion/evidence/
+original/sense.py. Its SHA256 is
+e3dc102ad23c10add13317c261960c5f9c79ce05c5dbff7b53885a595ebaa287.
+
+Treat four input positions as four possible pitches, from lowest
+to highest. A pitch is present at 9 and absent at 0. This is my
+description of a list of values. The recorder has no acoustics.
+
+First step       Silence, the lowest alone, or the highest alone.
+Second step      Both outer pitches.
+Third step       Both inner pitches.
+Fourth step      End one of the two inner pitches. Try either one.
+Fifth step       Silence.
+
+Compare the four direct contacts with two further arrangements.
+In each add two broad contacts. One responds to the lowest and one
+of the inner pitches. The other responds to the highest and the
+remaining inner pitch. A broad contact is high if either of its
+two pitches is present. In one arrangement put the lowest with
+the lower inner pitch. In the other put it with the higher inner
+pitch. Give the recorder just the resulting voltages.
+
+What I expect
+
+1. On the direct contacts alone each inner activity begins anew.
+At step three the quantities the recorder uses for its next entry
+will coincide across the three possible beginnings. The earlier
+recorded rows can still differ. Check both facts.
+
+2. In the arrangements with six contacts an early start should
+alter the duration at a particular broad contact. When the lower
+inner pitch ends, which broad duration ends should reverse with my
+wiring. Test both endings and the eventual end of the other.
+
+3. For a given start, even the complete history of the recorder
+should agree between the two wirings through step three. Both broad
+contacts are then active. This is compatible with a difference in
+which later ending affects which duration. Check the input as well
+as the recorder. Distinguish a connection in my wiring from any
+combination in use by the recorder at step three.
+
+No objection to a claim has been proposed or requested. I supply
+every beginning, ending and route. Inspect the existing procedure
+to see if it ever applies a duration to a pitch at a different
+contact. A name such as “conjectured grouping” in a comment would
+not settle this. The recorder's earlier rows and my reading of them
+have to be distinguished from its use of them.

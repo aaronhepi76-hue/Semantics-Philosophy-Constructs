@@ -1,0 +1,39 @@
+# Check the repository
+
+[Home](../README.md) · [Experiment index](../experiments/README.md) · [Contributing](../CONTRIBUTING.md)
+
+Use Python 3.11 or later with assertions enabled. The two checks use the standard library and work offline. Run them from the repository root.
+
+```sh
+python3 -ISB tools/check.py
+python3 -ISB tools/replay.py
+```
+
+[check.py](check.py) checks study inventories, the mapping of the first edition, ordinary relative Markdown links including referenced headings, and the format of the historical source register. It does not visit external sites. [replay.py](replay.py) repeats the studies in temporary directories. It compares saved results with the procedures' output or runs the verifiers bundled with the study. It prints a line on completion of each collection. The original directory remains untouched.
+
+For a shorter inspection use the directory names from the study index. This example repeats two studies and shows their own check messages.
+
+```sh
+python3 -ISB tools/replay.py -v occasions receipt-logic
+```
+
+An unequal record or failed assertion stops the run. First check the study folder, the Python version and the original record. Preserve the divergence. A new outcome can require a correction to the study. Merely regenerating the stored result would lose evidence of the difference.
+
+**Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
+
+## Edition notes
+
+- Each study's **SHA256SUMS** covers the introduction and all deposited study files other than the list itself. The [original checksum list](../sources/first-edition.sha256) is independent of these new locations. The checker uses it to verify the three paper files and 68 evidence files at their new addresses. See the [path guide](../papers/what-got-stronger/README.md#where-the-first-edition-went).
+- The earlier plan in **inquiry** and first plan in **continuity** omit personal material. The plan digest in each procedure and its record refers to that public version. The recorded experimental values are unchanged. The printer for the selected inquiry examples also omits two trailing spaces. Some technical notes have changed directory references. The older pagination refers to separate written editions.
+- **comparison-order** is a selected question from a larger study. **sensor-limits** is an independent reconstruction. **receipt-logic** is a check by the investigator. It includes a follow-up comparison on the same histories. See [sources and scope](../sources/README.md).
+- To prepare a new study inventory, add its index entry and replay commands first. Run `python3 -ISB tools/check.py --print-manifest STUDY` with its directory name in place of STUDY. Inspect the output and save it as the study's SHA256SUMS after checking the records. Keep old editions in version history.
+
+## Rebuild the reading copy
+
+This optional step uses [make_report.py](make_report.py), ReportLab and Noto Serif and Sans in regular, italic, bold and bold italic. The research checks above do not depend on them. The reading copy was made with ReportLab 4.4.9. The default font folder is the Debian Noto TrueType directory. A different directory may be supplied with `--fonts`.
+
+```sh
+python3 tools/make_report.py --output reports/sensing-observing-perceiving.pdf
+```
+
+The eight numbered chapter files and [reading notes](../reports/sensing-observing-perceiving/reading-notes.md) supply the body. Each second-level heading starts a new page, ending with the source links. The cover and contents are drawn by the script. The generated links use this repository's main branch for the reader's convenience. For a fixed historical copy, use the associated Git revision or the downloaded repository and its local Markdown links. Inspect the rendered result after any change.

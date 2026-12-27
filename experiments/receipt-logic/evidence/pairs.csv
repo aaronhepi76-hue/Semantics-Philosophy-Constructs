@@ -1,0 +1,9 @@
+first_kind,first_value,opening_and_lamp_before,later_value,opening_after,lamp_after,off_at_least_once
+time,first,1/00 1/01 2/00 2/10,left,1,00 01,yes
+time,second,1/00 1/01 2/00 2/10,left,2,00 10,yes
+time,first,1/00 1/01 2/00 2/10,right,2,00 10,yes
+time,second,1/00 1/01 2/00 2/10,right,1,00 01,yes
+connection,left,1/00 1/01 2/00 2/10,first,1,00 01,yes
+connection,right,1/00 1/01 2/00 2/10,first,2,00 10,yes
+connection,left,1/00 1/01 2/00 2/10,second,2,00 10,yes
+connection,right,1/00 1/01 2/00 2/10,second,1,00 01,yes

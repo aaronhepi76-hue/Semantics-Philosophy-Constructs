@@ -1,0 +1,1674 @@
+{
+  "brightness": {
+    "adaptive": {
+      "dim": {
+        "ambiguous": 1,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 15,
+        "settled": 14
+      },
+      "first": {
+        "ambiguous": 4,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 12,
+        "settled": 8
+      },
+      "second": {
+        "ambiguous": 2,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 14,
+        "settled": 12
+      }
+    },
+    "adaptive_inverse_rule": {
+      "correct_dim": 15,
+      "correct_second": 12,
+      "dim_errors": [
+        [
+          18,
+          12
+        ]
+      ]
+    },
+    "adaptive_naive_rule": {
+      "correct_dim": 13,
+      "correct_second": 4,
+      "dim_errors": [
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          18,
+          18
+        ]
+      ]
+    },
+    "adaptive_with_flags": {
+      "dim": {
+        "ambiguous": 1,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 15,
+        "settled": 14
+      },
+      "first": {
+        "ambiguous": 4,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 12,
+        "settled": 8
+      },
+      "second": {
+        "ambiguous": 2,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 14,
+        "settled": 12
+      }
+    },
+    "adaptive_with_gain": {
+      "dim": {
+        "ambiguous": 1,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 15,
+        "settled": 14
+      },
+      "first": {
+        "ambiguous": 4,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 12,
+        "settled": 8
+      },
+      "second": {
+        "ambiguous": 2,
+        "cases": 16,
+        "distinct": 10,
+        "most_agreements": 14,
+        "settled": 12
+      }
+    },
+    "fixed": {
+      "dim": {
+        "ambiguous": 1,
+        "cases": 16,
+        "distinct": 9,
+        "most_agreements": 15,
+        "settled": 12
+      },
+      "first": {
+        "ambiguous": 3,
+        "cases": 16,
+        "distinct": 9,
+        "most_agreements": 12,
+        "settled": 8
+      },
+      "second": {
+        "ambiguous": 3,
+        "cases": 16,
+        "distinct": 9,
+        "most_agreements": 12,
+        "settled": 8
+      }
+    },
+    "fixed_half": {
+      "dim": {
+        "ambiguous": 0,
+        "cases": 16,
+        "distinct": 16,
+        "most_agreements": 16,
+        "settled": 16
+      },
+      "first": {
+        "ambiguous": 0,
+        "cases": 16,
+        "distinct": 16,
+        "most_agreements": 16,
+        "settled": 16
+      },
+      "second": {
+        "ambiguous": 0,
+        "cases": 16,
+        "distinct": 16,
+        "most_agreements": 16,
+        "settled": 16
+      }
+    },
+    "fixed_half_inverse_rule": {
+      "correct_dim": 16,
+      "correct_second": 16,
+      "dim_errors": []
+    },
+    "fixed_rule": {
+      "correct_dim": 15,
+      "correct_second": 8,
+      "dim_errors": [
+        [
+          18,
+          12
+        ]
+      ]
+    },
+    "repeat_if_clipped": {
+      "dim": {
+        "ambiguous": 0,
+        "cases": 16,
+        "distinct": 16,
+        "most_agreements": 16,
+        "settled": 16
+      },
+      "first": {
+        "ambiguous": 0,
+        "cases": 16,
+        "distinct": 16,
+        "most_agreements": 16,
+        "settled": 16
+      },
+      "second": {
+        "ambiguous": 0,
+        "cases": 16,
+        "distinct": 16,
+        "most_agreements": 16,
+        "settled": 16
+      }
+    },
+    "repeat_if_clipped_rule": {
+      "correct_dim": 16,
+      "correct_second": 16,
+      "dim_errors": []
+    },
+    "second_reading_only": {
+      "dim": {
+        "ambiguous": 2,
+        "cases": 16,
+        "distinct": 6,
+        "most_agreements": 14,
+        "settled": 10
+      },
+      "first": {
+        "ambiguous": 6,
+        "cases": 16,
+        "distinct": 6,
+        "most_agreements": 7,
+        "settled": 0
+      },
+      "second": {
+        "ambiguous": 2,
+        "cases": 16,
+        "distinct": 6,
+        "most_agreements": 12,
+        "settled": 8
+      }
+    }
+  },
+  "cells": {
+    "changed_right": [
+      [
+        "L",
+        0,
+        0
+      ],
+      [
+        "R",
+        0,
+        0
+      ]
+    ],
+    "changes": {
+      "EE": {
+        "L": [
+          [
+            "L",
+            0,
+            9
+          ],
+          [
+            "R",
+            0,
+            0
+          ]
+        ],
+        "R": [
+          [
+            "R",
+            0,
+            9
+          ],
+          [
+            "L",
+            0,
+            0
+          ]
+        ]
+      },
+      "ER": {
+        "L": [
+          [
+            "L",
+            0,
+            9
+          ],
+          [
+            "R",
+            0,
+            0
+          ]
+        ],
+        "R": [
+          [
+            "L",
+            0,
+            0
+          ],
+          [
+            "R",
+            0,
+            0
+          ]
+        ]
+      },
+      "RE": {
+        "L": [
+          [
+            "R",
+            0,
+            0
+          ],
+          [
+            "L",
+            0,
+            0
+          ]
+        ],
+        "R": [
+          [
+            "R",
+            0,
+            9
+          ],
+          [
+            "L",
+            0,
+            0
+          ]
+        ]
+      },
+      "RR": {
+        "L": [
+          [
+            "R",
+            0,
+            0
+          ],
+          [
+            "L",
+            0,
+            0
+          ]
+        ],
+        "R": [
+          [
+            "L",
+            0,
+            0
+          ],
+          [
+            "R",
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "unchanged_left": [
+      [
+        "L",
+        0,
+        0
+      ]
+    ]
+  },
+  "comparison": {
+    "AT": [
+      {
+        "cases": [
+          "A",
+          "D",
+          "brightness",
+          "velocity"
+        ],
+        "result": 1,
+        "vector": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "cases": [
+          "A",
+          "C",
+          "velocity",
+          "brightness"
+        ],
+        "result": 1,
+        "vector": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "cases": [
+          "B",
+          "D",
+          "brightness",
+          "position"
+        ],
+        "result": 2,
+        "vector": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "cases": [
+          "C",
+          "D",
+          "brightness",
+          "velocity"
+        ],
+        "result": 2,
+        "vector": [
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "full_comparison": {
+      "A": [
+        0,
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1,
+        0
+      ],
+      "C": [
+        0,
+        0,
+        1
+      ],
+      "D": [
+        -1,
+        0,
+        0
+      ]
+    },
+    "matching": {
+      "brightness": [
+        "A",
+        "B",
+        "C"
+      ],
+      "position": [
+        "A",
+        "C",
+        "D"
+      ],
+      "velocity": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "unseen": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "lamp": {
+    "calibrated_stable": 12,
+    "false_positives_plus_one": 6,
+    "first": {
+      "ambiguous": 1,
+      "cases": 12,
+      "distinct": 5,
+      "most_agreements": 10,
+      "settled": 8
+    },
+    "fixed_absolute_difference_rule": 36,
+    "pair": {
+      "ambiguous": 0,
+      "cases": 12,
+      "distinct": 6,
+      "most_agreements": 12,
+      "settled": 12
+    },
+    "plus_one": {
+      "ambiguous": 0,
+      "cases": 12,
+      "distinct": 6,
+      "most_agreements": 12,
+      "settled": 12
+    },
+    "recoded": {
+      "ambiguous": 0,
+      "cases": 12,
+      "distinct": 6,
+      "most_agreements": 12,
+      "settled": 12
+    },
+    "recoded_pairs_different": 12,
+    "symmetry": {
+      "negative_plus_extra_two": [
+        2,
+        0
+      ],
+      "negative_polarity": [
+        0,
+        -2
+      ],
+      "positive_polarity": [
+        0,
+        2
+      ]
+    },
+    "threshold": {
+      "ambiguous": 1,
+      "cases": 12,
+      "distinct": 2,
+      "most_agreements": 10,
+      "settled": 4
+    },
+    "threshold_positive": 8,
+    "unchanged_unadjusted_bits": 6,
+    "with_computed_bit": {
+      "ambiguous": 0,
+      "cases": 12,
+      "distinct": 6,
+      "most_agreements": 12,
+      "settled": 12
+    }
+  },
+  "movement": {
+    "endpoint_given_only_start_and_bound": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "endpoint_if_middle_known_to_be_two": [
+      1,
+      2,
+      3
+    ],
+    "final_light_after_source_removal": {
+      "W1": 0,
+      "W2": 1,
+      "W3": 0,
+      "W4": 1
+    },
+    "middle_given_mover_bound": [
+      2
+    ],
+    "plus_actual_step": {
+      "ambiguous": 0,
+      "cases": 16,
+      "distinct": 15,
+      "most_agreements": 16,
+      "settled": 16
+    },
+    "relative": {
+      "ambiguous": 5,
+      "cases": 16,
+      "distinct": 9,
+      "most_agreements": 10,
+      "settled": 4
+    },
+    "two_contacts": {
+      "ambiguous": 0,
+      "cases": 16,
+      "distinct": 16,
+      "most_agreements": 16,
+      "settled": 16
+    },
+    "visible_pairs": [
+      [
+        "W1",
+        "W2"
+      ],
+      [
+        "W3",
+        "W4"
+      ]
+    ],
+    "visible_to_middle": {
+      "ambiguous": 1,
+      "cases": 4,
+      "distinct": 2,
+      "most_agreements": 3,
+      "settled": 2
+    },
+    "visible_to_mover": {
+      "ambiguous": 2,
+      "cases": 4,
+      "distinct": 2,
+      "most_agreements": 2,
+      "settled": 0
+    }
+  },
+  "other_walls": {
+    "always_different_agrees": 6,
+    "fixed_delimiter": [
+      [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "one_bit_maps_tested_per_question": 64,
+    "shifted_start_instances": 96,
+    "shifted_velocities": [
+      [
+        -1,
+        -1,
+        6
+      ],
+      [
+        -1,
+        0,
+        12
+      ],
+      [
+        -1,
+        1,
+        8
+      ],
+      [
+        0,
+        -1,
+        12
+      ],
+      [
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        1,
+        12
+      ],
+      [
+        1,
+        -1,
+        8
+      ],
+      [
+        1,
+        0,
+        12
+      ],
+      [
+        1,
+        1,
+        6
+      ]
+    ],
+    "strip": {
+      "A": [
+        2,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        2,
+        1
+      ]
+    },
+    "unmatched": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "visible": {
+      "A": [
+        2,
+        0
+      ],
+      "B": [
+        0,
+        0
+      ],
+      "C": [
+        2,
+        0
+      ]
+    },
+    "weighted_fixed": {
+      "A": 2,
+      "B": 4,
+      "C": 6
+    }
+  },
+  "regimes": {
+    "common_decoder_all_answers": 144,
+    "evidence": {
+      "base": {
+        "fixed_labels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "graded": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "raw": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs_of_channels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "thresholds": {
+          "ambient": {
+            "ambiguous": 4,
+            "cases": 36,
+            "distinct": 16,
+            "most_agreements": 28,
+            "settled": 20
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 16,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 16,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 16,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        }
+      },
+      "drift": {
+        "fixed_labels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "graded": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "raw": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 3,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 27,
+            "settled": 18
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 3,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 27,
+            "settled": 18
+          }
+        },
+        "signs_of_channels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 3,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 21,
+            "settled": 12
+          },
+          "change": {
+            "ambiguous": 2,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 30,
+            "settled": 18
+          },
+          "static": {
+            "ambiguous": 3,
+            "cases": 36,
+            "distinct": 9,
+            "most_agreements": 27,
+            "settled": 12
+          }
+        },
+        "thresholds": {
+          "ambient": {
+            "ambiguous": 1,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 28,
+            "settled": 20
+          },
+          "both": {
+            "ambiguous": 4,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 9,
+            "settled": 0
+          },
+          "change": {
+            "ambiguous": 4,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 18,
+            "settled": 0
+          },
+          "static": {
+            "ambiguous": 4,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 18,
+            "settled": 0
+          }
+        }
+      },
+      "flip": {
+        "fixed_labels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "graded": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "raw": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs_of_channels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "thresholds": {
+          "ambient": {
+            "ambiguous": 1,
+            "cases": 36,
+            "distinct": 1,
+            "most_agreements": 24,
+            "settled": 0
+          },
+          "both": {
+            "ambiguous": 1,
+            "cases": 36,
+            "distinct": 1,
+            "most_agreements": 9,
+            "settled": 0
+          },
+          "change": {
+            "ambiguous": 1,
+            "cases": 36,
+            "distinct": 1,
+            "most_agreements": 18,
+            "settled": 0
+          },
+          "static": {
+            "ambiguous": 1,
+            "cases": 36,
+            "distinct": 1,
+            "most_agreements": 18,
+            "settled": 0
+          }
+        }
+      },
+      "scale": {
+        "fixed_labels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 8,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "graded": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "raw": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 36,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 12,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "signs_of_channels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 14,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        },
+        "thresholds": {
+          "ambient": {
+            "ambiguous": 4,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 24,
+            "settled": 0
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 36,
+            "settled": 36
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 36,
+            "distinct": 4,
+            "most_agreements": 36,
+            "settled": 36
+          }
+        }
+      },
+      "undisclosed_regime": {
+        "fixed_labels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 8,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 8,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 8,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 8,
+            "most_agreements": 144,
+            "settled": 144
+          }
+        },
+        "graded": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 42,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 42,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 42,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 42,
+            "most_agreements": 144,
+            "settled": 144
+          }
+        },
+        "raw": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 143,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "both": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 143,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 143,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "static": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 143,
+            "most_agreements": 144,
+            "settled": 144
+          }
+        },
+        "signs": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 27,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "both": {
+            "ambiguous": 3,
+            "cases": 144,
+            "distinct": 27,
+            "most_agreements": 135,
+            "settled": 108
+          },
+          "change": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 27,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "static": {
+            "ambiguous": 3,
+            "cases": 144,
+            "distinct": 27,
+            "most_agreements": 135,
+            "settled": 108
+          }
+        },
+        "signs_of_channels": {
+          "ambient": {
+            "ambiguous": 0,
+            "cases": 144,
+            "distinct": 31,
+            "most_agreements": 144,
+            "settled": 144
+          },
+          "both": {
+            "ambiguous": 3,
+            "cases": 144,
+            "distinct": 31,
+            "most_agreements": 129,
+            "settled": 102
+          },
+          "change": {
+            "ambiguous": 2,
+            "cases": 144,
+            "distinct": 31,
+            "most_agreements": 138,
+            "settled": 114
+          },
+          "static": {
+            "ambiguous": 3,
+            "cases": 144,
+            "distinct": 31,
+            "most_agreements": 132,
+            "settled": 102
+          }
+        },
+        "thresholds": {
+          "ambient": {
+            "ambiguous": 5,
+            "cases": 144,
+            "distinct": 16,
+            "most_agreements": 103,
+            "settled": 39
+          },
+          "both": {
+            "ambiguous": 5,
+            "cases": 144,
+            "distinct": 16,
+            "most_agreements": 90,
+            "settled": 53
+          },
+          "change": {
+            "ambiguous": 5,
+            "cases": 144,
+            "distinct": 16,
+            "most_agreements": 108,
+            "settled": 53
+          },
+          "static": {
+            "ambiguous": 5,
+            "cases": 144,
+            "distinct": 16,
+            "most_agreements": 108,
+            "settled": 53
+          }
+        }
+      }
+    },
+    "outside_scope_equal_readings": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "regimes": {
+      "base": [
+        1,
+        0,
+        0
+      ],
+      "drift": [
+        1,
+        0,
+        1
+      ],
+      "flip": [
+        -1,
+        0,
+        0
+      ],
+      "scale": [
+        2,
+        10,
+        0
+      ]
+    },
+    "scale_reuse": {
+      "fixed_labels": {
+        "equal_to_own_baseline": 36,
+        "has_baseline_entry": 36
+      },
+      "graded": {
+        "equal_to_own_baseline": 9,
+        "has_baseline_entry": 9
+      },
+      "raw": {
+        "equal_to_own_baseline": 0,
+        "has_baseline_entry": 0
+      },
+      "signs": {
+        "equal_to_own_baseline": 36,
+        "has_baseline_entry": 36
+      },
+      "signs_of_channels": {
+        "equal_to_own_baseline": 36,
+        "has_baseline_entry": 36
+      },
+      "thresholds": {
+        "equal_to_own_baseline": 16,
+        "has_baseline_entry": 36
+      }
+    }
+  },
+  "single_component_example": {
+    "bit": [
+      12,
+      0
+    ],
+    "raw": [
+      12,
+      0
+    ]
+  }
+}

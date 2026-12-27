@@ -1,0 +1,49 @@
+{
+  "exhaustive": {
+    "3": {
+      "all_run_counts": 36,
+      "every_independent_count": 16,
+      "families": 128,
+      "one_independent_event_vs_two": 36,
+      "one_run_vs_two": 36
+    },
+    "4": {
+      "all_run_counts": 4608,
+      "every_independent_count": 2048,
+      "families": 32768,
+      "one_independent_event_vs_two": 19020,
+      "one_run_vs_two": 4608
+    }
+  },
+  "note": "Counts of families, not measures of an agent.",
+  "selected_families": {
+    "5": {
+      "all_run_counts": 5,
+      "every_independent_count": 2,
+      "families": 28,
+      "one_independent_event_vs_two": 8,
+      "one_run_vs_two": 5
+    },
+    "6": {
+      "all_run_counts": 5,
+      "every_independent_count": 2,
+      "families": 33,
+      "one_independent_event_vs_two": 9,
+      "one_run_vs_two": 5
+    },
+    "7": {
+      "all_run_counts": 5,
+      "every_independent_count": 2,
+      "families": 38,
+      "one_independent_event_vs_two": 10,
+      "one_run_vs_two": 5
+    },
+    "8": {
+      "all_run_counts": 5,
+      "every_independent_count": 2,
+      "families": 43,
+      "one_independent_event_vs_two": 11,
+      "one_run_vs_two": 5
+    }
+  }
+}

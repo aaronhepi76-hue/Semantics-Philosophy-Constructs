@@ -1,0 +1,131 @@
+EVIDENCE FOR WHAT STAYS THE SAME FOR ADA?                 27 DEC 2026
+
+Read the text of the plan before the result. The plans were written
+as the questions arose. Each new check could use discoveries in the
+previous one. An early question is often restated more precisely in a
+later plan. Each record includes the digest of its plan. This lets a
+reader check which text accompanies which run. A digest cannot by
+itself establish the time or independence of a prediction.
+
+The recipient operates on the deliveries which have reached it.
+Only the examiner has the courses, the saved records, alternative
+conditions, expected consequences and the powers of changing a copy.
+
+Index in order of work
+
+01   Before-the-first-check.txt
+     first.py and first.json, I063, reading page 5
+     runs / first and second / intact / step 4, counting from one
+     edit compares an exchange of counts and a restoration. both_move
+     is a simultaneous replacement at step 5. The former PulseFile
+     takes presence as 9 and absence as 0, with threshold 5.
+
+02   Before-equal-histories.txt
+     equal.py and equal.json, I064, proofs section 2
+     named contains the four histories with the same final state.
+     other includes the effect of a gap and of division and reunion.
+     moves covers every one-step change of presence up to six places.
+
+03   Before-separate-arrivals.txt
+     deliveries.py and deliveries.json, I065, proofs section 3
+     all_orders gives all 24 cases. summary separates the order of
+     events from the two final indications.
+
+04   Before-a-finer-distinction.txt
+     finer.py and finer.json, I066, proofs section 3
+     at_last_two gives the distinct counts and sums and the identical
+     smaller descriptions. extra_level records the added sensitivity.
+     The saved equal.json is an input to this later examination only.
+
+05   Before-two-qualities.txt
+     qualities.py and qualities.json, I067, reading page 6
+     examples / crossed | different earlier gives the combined
+     response to two different earlier qualities at separate places.
+     The pair of orders can also be changed so that they agree.
+
+06   Before-a-common-change.txt
+     common.py and common.json, I068, reading page 6
+     fixed_streams gives the 70 interleavings for two specified orders.
+     examples gives ordinary deliveries and the alternative replacement
+     provision. endpoints classifies all eight-delivery orders.
+
+07   Before-changing-every-quality.txt
+     twice.py and twice.json, I069, reading page 7
+     selected / across / ordinary and double beginning
+     selected / back changes just the two middle departures.
+     edits alters an earlier level. rivals states the examiner's
+     alternatives. The receiver had no information about them.
+
+08   Before-changing-a-source.txt
+     sources.py and sources.json, I070, reading page 8
+     runs / first run / cases / first and third cases, counting from one
+     controls 0 and 1 belong to the examiner. reached gives the pitch
+     of the final change after separately altering each moment.
+
+09   Before-a-turn.txt
+     turn.py and turn.json, I071, reading pages 2 and 3
+     cases / first case / steps and copies
+     A uses the earlier direction. B uses earlier strengths directly.
+     fixed_mean isolates the difference of direction at equal averages.
+
+10   Before-an-ending.txt
+     ending.py and ending.json, I072, reading page 9
+     schedules / last two rows have the same first reading at a new
+     pitch. The old effect can disappear or reappear elsewhere.
+
+Afterwards
+     crosscheck.py and crosscheck.json
+     The examiner reconstructed sequences from the records without
+     importing a receiver. This also checks the external changes and
+     classifies the orders of paired deliveries by completion time.
+     It is a second calculation by the same investigator.
+
+How to read the records
+
+Places 0, 1, 2 and 3 stand for lowest, lower middle, upper middle
+and highest. The procedures can tell places apart. No comparison
+of pitch height determines the course of a sound. A loudness of zero
+means a quiet contact. A missing delivery leaves activity untouched.
+In pairs of qualities 0 is loudness and 1 roughness. "first" means
+there is no inherited earlier value for that comparison.
+
+Tests 1 to 8 use live strengths from 1 to 3, except for the added
+level of 5/2 considered separately in test 4. A retained amount in
+these tests lists the count followed by the sum. "above" and "below"
+compare with the earlier average. Tests 9 and 10 use levels 1 to 5
+and compare with the last level. "rise" and "fall" belong to this
+second comparison. "null" is an empty place. A false flag means that
+the response is absent. It is not a denial of a proposition.
+
+Receiver files
+     sense.py       Unchanged earlier components, including PulseFile
+     receiving.py   Simultaneous comparison and transfer
+     serial.py      One delivery at a time with a waiting store
+     balance.py     Equivalent ordinary comparisons with less detail
+     together.py    Two separate histories and a joint response
+     paired.py      Waiting for the two qualities at one pitch
+     turning.py     The two ways of registering a reversal
+
+Reproduction
+
+Each record is readable as it stands. To repeat a procedure, use
+Python 3 with its standard library in this directory. All examples
+were checked using Python 3.12. Run with assertions enabled. Each
+command prints a fresh result. No output file needs to be changed.
+These are the commands for the full series in order.
+
+     python3 -ISB first.py
+     python3 -ISB equal.py
+     python3 -ISB deliveries.py
+     python3 -ISB finer.py
+     python3 -ISB qualities.py
+     python3 -ISB common.py
+     python3 -ISB twice.py
+     python3 -ISB sources.py
+     python3 -ISB turn.py
+     python3 -ISB ending.py
+     python3 -ISB crosscheck.py
+
+The comparison counts describe finite sets of examples. They are
+not measures of quality. See the repository guide for checksums.
+The first note omits quotations. Its digest was renewed throughout.

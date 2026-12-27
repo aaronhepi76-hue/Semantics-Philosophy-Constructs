@@ -1,0 +1,198 @@
+FABLE INQUIRY                                            27 DECEMBER 2026
+HOW TO CHECK WHICH READINGS BELONG TOGETHER
+
+For a short inspection with no programming, open Selected-records.txt
+one folder up. It is printed from the recorded cases by selected.py.
+This edition omits the earlier interactive page.
+
+The first note omits a quotation. Its digest was renewed throughout.
+All the toy procedures use only the Python standard library. They do
+not access a network, run inputs as commands, train on outcomes or
+change the original records. All saved initial notes begin with Before.
+Read the note for a study before inspecting the results. Where a design
+was added after seeing an earlier case the note identifies that fact.
+
+The digest of each relevant note is checked against its record. These
+checks establish identity of files. They are not independent external
+timestamps. For the earlier movement cases I reused the project
+receptor in sense.py. The later activity and role indications are
+direct symbolic inputs. No claim is made to have built those senses.
+
+
+OPTIONAL CHECKS
+
+With Python 3.11 or later, from this evidence folder, run
+
+    python3 -ISB verify.py
+
+This independent reading does not import the recipients or the toy
+apparatus. It checks the information each example uses, the order
+of the comparisons and the indicated conclusions in the saved cases.
+
+To reproduce the seventeen records as well, run
+
+    python3 -ISB verify.py --replay
+
+This repeats the small procedures, compares the resulting bytes in
+memory with the stored ones and leaves the deposit unchanged. Keep
+assertions enabled. In a few of the initial studies receipt of an
+observation occurs in an assertion. Do not use Python's -O option.
+
+To view the short transcript or expand a machine-readable record
+
+    python3 -ISB selected.py
+    python3 -ISB -m json.tool three.json
+
+For the release as a whole run sha256sum -c SHA256SUMS in the folder
+one level above this one on a system with that command. The manifest
+covers all included files other than itself.
+
+
+READING THE RECORDS
+
+A, B, C and D are local names for places or for deliveries. Where
+numeric places are used they are 0, 1, 2 and 3. Unless otherwise stated,
+the first entry of a list is item 0. The visible turns in the paper
+are numbered from 1. In the original visitor the first four admissions
+also have local numbers, so the first visit to an existing place has
+receipt number 4. In the critic, a proposed bit is a possible report,
+not a prediction that it will actually turn out that way. A blank
+expectation recorded as null means no definite anticipation.
+
+An investigator can see the entire record. The recipients see only
+what is admitted on the particular inputs. Earlier positions and the
+old role of each contact may be supplied without supplying the trial
+it came from. Before and after entries in a record need to be read
+on their own terms. A circuit of movements was prepared before the
+reply to its first movement. A later paper explanation was not.
+
+The plain-text paper starts with the simplest three-record case. The
+following is the order of construction. Each name is both a .py
+procedure and a .json record. The first two pairs of entries and
+the fifth and sixth concern designs that preceded the main P and M
+enquiry. They are separately described in How-the-question-changed.txt.
+
+    01  returns       Initial visits. The recipient in visiting.py
+                      receives signs and can return by local address.
+                      The apparatus in surfaces.py contains the hidden
+                      causes. Cases holds the 15 partitions on four
+                      places for the first signs. Summaries includes
+                      the reversed route and double visits alone.
+
+    02  scope         Inspect initial for the interruption at ten,
+                      controlled for all 8,192 imposed changes, step15
+                      for the interruption at use, cut for the error
+                      due to the unannounced change of movement.
+
+    03  signs         A sign can now be part of a movement retained by
+                      with_signs.py. Four full examples and summaries
+                      for 1,440 conditions. Some proposed intermediate
+                      words do not arrive. The cut is external.
+
+    04  two           Point gives the later use at visit seventeen.
+                      Directed is a separate set of imposed movements
+                      on copies. Previous tests what can be rebuilt
+                      from older records. Unfinished preserves an
+                      example of repeated attempts.
+
+    05  one_edit      The common gauge in gauge.py and the independent
+                      comparisons in comparing.py. Twelve full cases
+                      and 1,450 summaries. In the first law "any",
+                      the value is the number of groups containing at
+                      least one raised mark. Cases at positions 4
+                      and 8 have the common first eleven turns.
+                      For the course with no new trials see agency.
+
+    06  agency        Control holds the common ordinary cycle and
+                      replays of imposed actions. Omit tests missing
+                      earlier records. At_use checks the contribution
+                      of earlier signs in a later comparison.
+                      Interruptions here were made on copies by me.
+
+    07  old_trials    The earlier comparison in early.py, the unchanged
+                      first recipient in comparing.py and a second
+                      use in borrowing.py. Examples 0, 1 and 2 are
+                      intact. Number 3 changes the connections to M.
+                      Examples 4 and 5 suppress the third-step bit.
+                      Steps contains the changes of judgement indexed
+                      by the next movement, including a request before
+                      its original report was opened. All contains 768
+                      summaries across presentation orders and roles.
+
+    08  interrupts    The same initial design note as old_trials.
+                      Examples shows the effect of changing the use,
+                      the observation or the evidence for a connection.
+                      Profiles shows corresponding tables at all 16
+                      settings. Profiles 0 and 4 match even in all
+                      four old P and M reports.
+
+    09  review        The added critic in criticism.py. The crossed
+                      case is entry 18 in cases. Compare 19 through
+                      23 for the controls. Review lists the prospect
+                      before each reply. A verdict of open about the
+                      claim can accompany a settled old consequence.
+
+    10  consequence   Same initial use and procedure for finding a
+                      difference, another subject of criticism.
+                      Cases gives the seven consistent assignments
+                      with 16 comparisons on each. The 010 outcome is
+                      examined by the investigator after the enquiry.
+                      No original trial order is supplied to the critic.
+
+    11  limits        Calculations by the investigator. Partial and
+                      complete check the claims on one to five trials.
+                      Independence compares exact totals with changes
+                      of direction. Read Grounds-and-limits.txt for
+                      which results are proved for arbitrary size.
+
+    12  first         The earlier local operation in role.py produces
+                      the possibilities. Four full old histories.
+                      Conditions named "C only" and "everyone" use
+                      different ranges of access. "After" follows the
+                      two additional readings, "early" starts with
+                      just the two quiet indications. The interruption
+                      cases vary the availability of old evidence.
+
+    13  later_use     The recipient in unfinished.py has only a pending
+                      expression. The table matched compares which
+                      sheet is in use. In apply, compare prior against
+                      no_need. Further is the later action after a new
+                      input. Grounds checks the separate inference
+                      with neither original quiet sign needed.
+
+    14  three         The simplest account in fragments.py. Main holds
+                      each receipt, its local possibilities, records
+                      awaiting placement and the actual attachments.
+                      Prospects is the investigator's separate table.
+                      Truth includes a missed trial. Use gives the
+                      applications. Checks has the missed groupings.
+
+    15  pending       The added operation in comparing_pending.py.
+                      First records the earlier failure. Control
+                      changes current coverage without changing
+                      either exclusion. Failure is a counterexample
+                      to generalising the operation beyond the class
+                      of original local reports.
+
+    16  delivery      Remove attachment of the extra fact to a specific
+                      quiet P. See separate_fact.py. The sequence in
+                      examples is the investigator's record. Only kind,
+                      property and value are delivered. Twins gives
+                      two distinct original assignments. Orders covers
+                      the 60 sequences with C before D under eight
+                      sets of assumptions. Inconsistent includes
+                      impossible schedules when precedence is required.
+
+
+    17  original_scope
+                      My final check restoring the earlier constraint.
+                      The rows compare the same evidence with and
+                      without a common first pair. In shared and
+                      variable, every earlier local sign is available.
+                      This was added after the first reading draft.
+
+CONNECTION TO THE PREVIOUS WORK
+
+The comparison-order study gives the earlier order constraint. The
+original_scope record restores that constraint. Read it alongside
+the three-record example before interpreting the result.

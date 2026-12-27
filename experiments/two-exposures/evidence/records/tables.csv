@@ -1,0 +1,31 @@
+seen,record,outputs_aa_ab_ba_bb,key,first_slot_matters,second_slot_matters
+aa,u,aaaa,uv,False,False
+aa,u,aaab,uv,True,True
+aa,u,aaba,uv,True,True
+aa,u,aabb,uv,True,False
+aa,u,abaa,uv,True,True
+aa,u,abab,uv,False,True
+aa,u,abba,uv,True,True
+aa,u,abbb,uv,True,True
+aa,u,baaa,vu,True,True
+aa,u,baab,vu,True,True
+aa,u,baba,vu,False,True
+aa,u,babb,vu,True,True
+aa,u,bbaa,vu,True,False
+aa,u,bbab,vu,True,True
+aa,u,bbba,vu,True,True
+aa,u,bbbb,vu,False,False
+aa ba,uv,aaba,uv,True,True
+aa ba,uv,aabb,uv,True,False
+aa ba,uv,abba,uv,True,True
+aa ba,uv,abbb,uv,True,True
+aa ba,uv,baaa,vu,True,True
+aa ba,uv,baab,vu,True,True
+aa ba,uv,bbaa,vu,True,False
+aa ba,uv,bbab,vu,True,True
+aa ba ab,uvu,aaba,uv,True,True
+aa ba ab,uvu,aabb,uv,True,False
+aa ba ab,uvu,bbaa,vu,True,False
+aa ba ab,uvu,bbab,vu,True,True
+aa ba ab bb,uvuv,aabb,uv,True,False
+aa ba ab bb,uvuv,bbaa,vu,True,False

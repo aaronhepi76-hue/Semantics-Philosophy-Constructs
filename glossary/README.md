@@ -1,0 +1,71 @@
+# Working glossary
+
+[Home](../README.md) · [Formal terms and tests](formal.md) · [Report](../reports/sensing-observing-perceiving/README.md)
+
+These definitions tell us what to investigate. Some are proposed ways of using a word. The [comparison of the texts](../reports/semantics-audit.md) identifies what comes directly from Computational Semantics.
+
+## The three roles
+
+**Sensing.** A variation has an effect through a particular sensitivity at a particular time. Passive means that a contact can respond without first asking a question. A receptor can transform, accumulate or compare what reaches it. An earlier action may have determined where it is pointed. Ask which differences still reach the next operation. [Lamp and background](../experiments/sensor-limits/README.md)
+
+**Observing.** Something is registered as being so, of something, on an occasion. In the formal test a particular report depends in a specified way on a particular source. Calling a report a **primitive judgement** for Ada makes a further claim about what it counts as for her. Whether that claim has been earned can remain open. Speech, action and a defence of the reading are unnecessary for the formal test. [What was the zero about?](../experiments/subjects/README.md)
+
+**Perceiving.** The contribution by which something is held together, distinguished from something else, continued or related for a recipient. A way of following an individual can determine which past a new observation is compared with. Perception might also organise relations across one display. The term remains a proposal about the work being done. [Following an individual](../reports/sensing-observing-perceiving/05-individuals.md)
+
+**How these can interact.** Earlier observations of place help determine which history is continued. That history supplies the subject of a later observation of change. What has been observed can also alter what the recipient exposes itself to next. There is no requirement for three distinct devices or a single order of events.
+
+## At the contact
+
+| Term | Working use | Important distinction |
+| --- | --- | --- |
+| Sense or channel | A specified route by which variation can reach a recipient | A channel may carry several distinctions. Several channels can carry the same one. |
+| Sensitivity | Which changes can alter a response, at what range, under what conditions | Greater exposure can combine contributions the recipient needs to distinguish. |
+| Exposure | An opportunity for something to affect a contact | A request to look can fail. |
+| Reading | The value produced on a specified occasion | A low value, absence of a reading and absence of an opportunity can differ. |
+| Delivery | A reading reaches a particular place in the recipient | Reading a retained value twice can occur after one delivery. |
+| Receipt | The event or surviving record of what was received | The recipient's account of its origin may be wrong. |
+| Renewal | A fresh effect maintains or extends an earlier change | The visible value can stay the same. |
+| Occasion | What makes this instance distinguishable as an occurrence for the recipient | An examiner's numbered row can divide a series where the recipient has no such boundary. |
+| Feedback | An earlier effect changes later conditions of reception, interpretation or activity | A command and its physical effect can differ. |
+| Attention | Which available influences get access to some further work | Failure to use a report need not show it was never registered. |
+
+See [occasions](../experiments/occasions/README.md), [late evidence](../experiments/late-evidence/README.md) and [the earlier sensory studies](../sources/README.md#early-sensing).
+
+## What goes with what
+
+| Term | Question to ask |
+| --- | --- |
+| Differentiation | What difference in the world or the recipient makes a difference here? |
+| Separation | Can the relevant contributions still be distinguished where needed? |
+| Integration | What relation becomes available when the contributions are considered together? |
+| Grouping | Which elements are treated together, for which particular use? |
+| Assignment or attachment | Which occurrence, place or thing is this reading being used as a reading of? |
+| Source | What actually produced or supplied the effect? |
+| Subject | What is the observation taken to concern? A wrong observation can still have a subject. |
+| Individual | What can be distinguished from another and followed through the changes in question? |
+| Continuation | What carries a particular history into the present comparison? |
+| Identification in CS | Do all permitted histories fitting the evidence agree on the fact? This can concern any fact, including a relation. |
+| Re-identification | Is this appearance attributed to the same earlier individual? What, if anything, warrants the attribution? |
+| End | Did a thing cease, did contact cease, did its usable history disappear, or was an end registered? |
+
+A pair of reports may enter one operation without being reports of the same event. Two readings can concern the same thing without ever entering one comparison. [Different senses of belonging together](../reports/sensing-observing-perceiving/04-together.md)
+
+## Learning and reasoning
+
+**Available.** There is a route to this operation under the stated conditions. **Used.** A particular contribution entered what actually took place. **Retained.** Some effect can still be drawn upon later. Repeating a question can miss the difference between these three.
+
+**Acquisition.** Earlier activity makes a previously unavailable means deployable in a specified use. Test the earlier ability, the change and the later reliance. There can also be a new application of a means the recipient already had.
+
+**Simulation.** Working through what would happen under a possible change. Specify which alternatives, what was worked out and what could use it. A representation of a physical scene is one way of doing this. Learning in a simulated environment is a separate developmental question.
+
+**Expectation.** What a practice or account admits before the result arrives. **Conjecture.** A proposal the recipient can entertain as possibly the case. Registering a passing value need not make that value a conjecture.
+
+**Criticism.** A proposed defect in a particular target, grounds for the challenge and a connection showing how they bear. **Refutation.** A successful challenge under stated assumptions. A failed forecast may expose a conjunction of premises while leaving several individual premises open.
+
+**Justification.** Reasons offered in support of a claim or a reliance. The investigator's grounds for attributing an observation do not establish that the observer has offered those grounds.
+
+**Explanation.** An account of which dependencies answer a question and how the result would differ under relevant changes. A correct prediction alone leaves multiple accounts possible.
+
+**Enquiry.** Work directed at resolving some difficulty or question. Who first made it a problem, who prepared a test and who used the result are separate matters.
+
+[Earlier examples](../reports/sensing-observing-perceiving/06-learning.md) · [What to record next](../agenda/episode.md)

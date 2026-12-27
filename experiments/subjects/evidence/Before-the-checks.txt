@@ -1,0 +1,113 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY                     27 DEC 2026
+
+WHAT IS THE OBSERVATION OF?
+Questions set down before the additional checks
+
+I have read the notebooks, the two manuscripts and the results of
+the preceding investigations. I have inspected the old procedures.
+The predictions below are informed by them. These comparisons
+are for the investigator. I will give neither a question about
+the lamp nor a new interpretation procedure to the old recorder.
+
+
+1   ONE LIGHT, ONE CONTACT, ONE DELIVERY
+
+First keep everything working and let a single lamp provide the
+only light. An open contact in the room receives it. The message
+faithfully reports the contact. The recorder is updated. Every
+one of the following can vary with the other three.
+
+    This lamp is on.
+    There is light in the room.
+    Light reaches this contact.
+    The delivered signal is high.
+
+Call these four claims L, R, C and S in the record only. Supply a
+second source B, a shutter O on the contact and the possibility
+of reversing the message after the detector has been read. Either
+source illuminates this whole little room if it is on. Leave out
+persistence within a reading. Every arranged delivery occurs.
+Low and high are the only levels. The recorder begins low.
+
+I will use the previous field, Receptor in instant mode with
+period one, and PulseFile on one input. I will hold the four
+possible interpretations apart on paper before comparing traces.
+
+    Only this lamp is on. Everything works.          1 1 1 1
+    Only the other source is on. Everything works.   0 1 1 1
+    This lamp is on. The shutter is closed.          1 1 0 0
+    Both are off. A high is delivered instead.       0 0 0 1
+
+I expect the recorder to follow the delivery throughout. Identical
+states should be possible with the earlier facts different. Check
+every setting, including the opposite direction of message change.
+Also change a further input from low to high and vice versa. Which
+retained difference affects the next entry?
+
+Examine the reverse inference. If the delivered signal is known to
+be faithful to the contact, a patch of darkness at the contact can
+have several causes. When do the reports actually settle one of
+the four claims? Ask separately what the recorder does with them.
+
+
+2   A PREVIOUS REPORT CALLED lamp_on
+
+There is already a procedure in the earlier work which describes a
+value as lamp_on. I want to see how far that helps. I have read
+study_joints.py and the published findings on baseline, reversed
+wiring and additional bias. I will repeat the first experiment in
+isolation, preserving the original function bodies. I will separate
+the old record from my further cases.
+
+One input receives two units from the lamp plus a background.
+The other receives just the background. With correct wiring the
+report uses the difference. I expect these comparisons.
+
+    The first reading can stay the same while the result changes.
+    Both readings can change while the result stays the same.
+    The opposite wiring with its own calibration should preserve
+    the result. Altering only the name of the report or the key
+    that identifies the episode should have no effect on the old
+    recipient. Changing just its value should have an effect.
+
+The earlier name for one disturbance is gain_fault. It appears
+as addition of one, before reversal of the wiring. I expect the
+registration to remain high after the disturbance even if the
+calibration is performed again with the disturbance present.
+The calibration procedure seems to return an estimate of this
+extra term which the next calculation never reads. Check the
+actual fields used before attributing an error to the age of the
+calibration. The old history keys can contain the lamp state. Use
+neutral keys in the new tests and check what consumes the keys.
+
+As an additional control put a shutter in the direct path from
+this particular lamp to the first contact. Leave the background
+and the electrical parts alone. This shutter is my addition to the
+earlier two-contact experiment. I expect the old calculation to
+follow the arriving contribution of the lamp. If so, that will
+separate two candidate accurate descriptions. It will not settle
+whether a failure to follow the lamp itself is a mistake about it.
+
+Examine exactly how the original claim of selection was established.
+Agreement under a list of tests and failure upon reversing the
+output can be computed for a procedure installed by an investigator.
+Does a procedure in this example actually get retained because
+of those events? I will keep the conditional argument apart from
+any claim that this history occurred.
+
+
+3   TWO LAMPS AND A CHANGE OF CONNECTION
+
+With two contacts, let one lamp stay high and another stay low.
+Deliver their reports once, exchange which reaches which socket
+and deliver them again. Compare a case where the paths stay put
+and the lamps exchange states. Conversely exchange the paths and
+the lamp states together. The recorder should make entries by
+socket. The same changes can be introduced or hidden by changing
+the connection. No marker of the exchange goes to PulseFile.
+
+Every delivery, connection and identity of a source in these
+comparisons is supplied by me. The later interpretation of an
+equally good description as a belief or a mistake will require
+further grounds. I will keep open that some of the questions may
+have no answer concerning the recipient on this evidence.

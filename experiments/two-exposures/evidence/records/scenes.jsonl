@@ -1,0 +1,9 @@
+{"name":"moved","frames":[{"positions":[0],"ends":[true,false]},{"positions":[1],"ends":[false,false]},{"positions":[2],"ends":[false,true]}]}
+{"name":"second_token","frames":[{"positions":[0,0],"ends":[true,false]},{"positions":[0,1],"ends":[true,false]},{"positions":[0,2],"ends":[true,true]}]}
+{"name":"assigned","frames":[{"names":["f"],"ends":[true,false]},{"names":["s"],"ends":[false,true]}]}
+{"name":"copied_right","frames":[{"names":["f"],"ends":[true,false]},{"names":["f","s"],"ends":[true,true]}]}
+{"name":"gap","frames":[{"names":["f"],"ends":[true,false]},{"names":[],"ends":[false,false]},{"names":["s"],"ends":[false,true]}]}
+{"name":"lamps","frames":[{"ends":[true,false]},{"ends":[false,true]}]}
+{"name":"turn","frames":[{"holder":0,"ends":[true,false]},{"holder":1,"ends":[false,true]}]}
+{"name":"verse","frames":[{"remember":[0],"ends":[true,false]},{"remember":[0,1],"ends":[true,true]}]}
+{"name":"quoted","frames":[{"holder":0,"ends":[true,false]},{"holder":0,"ends":[true,false]}]}

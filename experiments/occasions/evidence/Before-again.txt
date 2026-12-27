@@ -1,0 +1,60 @@
+FABLE INQUIRY                                                27 DEC 2026
+
+A further check after studying the earlier records
+
+I want to distinguish a new high beginning, a high beginning
+again, and the second high stretch beginning. All three concern
+the level at a contact that starts low. I know the results about
+retained lengths and I have read PulseFile. The prediction below
+is based on its existing operations.
+
+For a contact that starts low and receives one update for each
+supplied level, a high after a low gives a rise. A further rise
+requires a previous high somewhere and a return to low between
+the two. To say it is exactly the second requires excluding every
+earlier rise except one.
+
+I will use the old recorder alone. No procedure judging a rise as
+a first or a return will be installed. The comparisons below are
+mine, made on copies and records. No labels of first, second,
+again or earlier occupation are shown to the recorder.
+
+In a single input recorder I expect the following. On the first
+rise, the number of steps in the new row should exceed the length
+of the immediately preceding low by one. On every later rise the
+two numbers should be equal. I expect this difference even when
+the preceding low had exactly the same length.
+
+Check in particular a prior 0 and a prior 10 followed by 1.
+I expect different new rows. Conversely 01110 and 01010 should
+leave the same levels, ages and interval counter. The next rise
+should write the same entry although one is a second rise and
+the other a third. The earlier written rows should differ.
+
+Now repeat the first comparison adding a second contact. In one
+history give a single pair (0,1). In the other give (1,0) then
+(0,1). These are different lengths of input history. There is no
+additional clock in the recorder. Advance each with (1,1). I
+expect the two histories to have the same internal quantities
+used for the next step and to write identical new rows. The
+second contact's change should have reset the shared count since
+the previous entry. The first contact has never before been high
+in the shorter history. It has been high in the longer one.
+
+Compare also a second contact which stays low throughout and a
+matched number of updates in the two histories. Do not ascribe
+the effect to the number of contacts alone. Check every short
+sequence and whether equality of the quantities actually used
+persists for identical continuations.
+
+On paper distinguish what is needed to register onset from the
+additional requirement for a repeat. For a recipient with only
+the current binary input and no free clock, I expect at least
+two distinguishable prior conditions for a rise and three for
+a return. For at least two stretches so far I expect four. For
+exactly two so far I expect six. I will check these lower bounds
+by finding continuing inputs that separate the required answers
+and give the corresponding sufficient distinctions. This counts
+conditions that can still affect this use, wherever they survive.
+These are conditional requirements on exact reports. They
+are no scale of attainment and assert no need for the reports.

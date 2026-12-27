@@ -1,0 +1,36 @@
+27 DEC 2026        Extension after seeing the comparisons in again.json
+
+I have seen the ambiguity for pairs of inputs. I will now check
+a proposed complete condition. At this point I know the workings
+and results of the single and double contact checks.
+
+Assume this same PulseFile begins with every contact low and with
+every length zero. Each step supplies one level per contact. All
+sequences are possible. Examine just the current levels, their
+current lengths and the common number of steps since the most
+recent change. The earlier rows and an independent total step
+count are unavailable to the next writing operation.
+
+A particular contact is now low. Has it ever been high?
+Let M be the greatest current length.
+
+1. If all the contacts are low and the lengths are all equal, I
+   expect either none has previously been high or all have. The
+   common counter should distinguish these cases. In the first
+   case it equals M. In the second it should be one less.
+
+2. Outside that special case, I expect any low contact with length
+   less than M must once have been high. For a low contact with
+   length M I expect both answers to be possible, with histories
+   of lengths M and M + 1 producing the same quantities in use.
+
+I will verify these statements against the actual recorder for
+short histories and for selected longer current lengths over
+several contacts. In a finite enumeration I must not accidentally
+rule out a longer alternative by ending at M instead of M + 1.
+
+I expect the current information in the complete file to differ.
+The sum of all recorded gaps plus the common counter should give
+the total number of supplied steps. In that case a low contact
+whose length equals that total must always have been low.
+These would be my deductions. The recorder is unchanged.

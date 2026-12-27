@@ -1,33 +1,48 @@
-# Semantics, philosophy and constructs
+# Computational Semantics and Fable Inquiry
 
-Research in Computational Semantics and Fable Inquiry. The question here is how sensing, observing and perceiving can contribute to one another.
+**What does Ada have to be able to distinguish before she can observe that something has changed?**
 
-## What got stronger?
+[Read the research report](reports/sensing-observing-perceiving/README.md) · [Download the PDF](reports/sensing-observing-perceiving.pdf) · [Find an experiment](experiments/README.md) · [Glossary](glossary/README.md)
 
-[Read the illustrated study](what-changed/What-changed.pdf) · [Plain text](what-changed/What-changed.txt) · [Working note](what-changed/Working-note.txt)
+Something at the top of a circle gives a strength of 2. In one history the same thing previously gave 1, 2 and 2. In another it gave 3, 2 and 2. Relative to its own earlier average, the new 2 is an increase in one case and a decrease in the other.
 
-Imagine two things moving around a circle. On the final look, the strength at the top is 2. Is that stronger or weaker than usual **for the thing now there**?
+The question is how the earlier readings came to count as readings of **the thing now there**. In the [circle study](papers/what-got-stronger/README.md), an earlier observation of position affected which past entered a later comparison. Following an individual could supply the subject of a new observation. How a learner acquires or questions that way of following something remains open.
 
-In one history the thing now at the top previously gave 1, 2 and 2. In the other it gave 3, 2 and 2. So the final 2 is above one earlier average and below the other. Pages 5 to 7 show how the receiver came to use a different past in each case.
+## Start with a question
 
-- **What the designer supplied.** Two views, a limit on movement, a rule for continuing each individual and a way of comparing strengths. The receiver got no names or marked routes.
-- **What happened during the runs.** An earlier observation of position affected which history entered a later comparison. When the intervening history was held fixed, changing that earlier observation ceased to change the comparison.
-- **What we infer.** Following an individual can supply the subject of a further observation. Calling that contribution perception is a proposal. The experiment leaves open how Ada could acquire the rule for following something, or know when it fails.
+| I want to know | Start here |
+| --- | --- |
+| What are sensing, observing and perceiving? | [Three questions about one event](reports/sensing-observing-perceiving/01-roles.md) |
+| What difference does a second sense make? | [Sensitivity and the conditions for combining evidence](reports/sensing-observing-perceiving/02-sensing.md) |
+| Was there another observation? What was it of? | [Occasions, reports and their subjects](reports/sensing-observing-perceiving/03-occasions.md) |
+| What does it mean to belong together? | [Grouping](reports/sensing-observing-perceiving/04-together.md) and [following an individual](reports/sensing-observing-perceiving/05-individuals.md) |
+| Where did earlier workers already learn or reason? | [Six examples and their limits](reports/sensing-observing-perceiving/06-learning.md) |
+| Which claims survive examination? | [Nine proposed requirements](reports/nine-preconditions.md) and [the three versions of the semantics](reports/semantics-audit.md) |
+| What is missing for a prototype? | [First construction](reports/sensing-observing-perceiving/08-prototype.md) and [proposed tests](agenda/README.md) |
 
-The [selected readings](what-changed/evidence/Readings.txt) show the individual cases. The [evidence guide](what-changed/evidence/Read-me.txt) connects each [plan](what-changed/evidence/plans/) to the [records](what-changed/evidence/records/), including corrections and cases in which the readings left more than one possibility open.
+## Find the work
 
-## Reproduce the experiments
+- [**Reports**](reports/README.md) bring studies together, record corrections and specify open questions.
+- [**Papers**](papers/README.md) develop particular arguments, including *What got stronger?* and *What must survive a change of question?*
+- [**Experiments**](experiments/README.md) hold thirteen collections of plans, procedures, checks and recorded cases. A calculation of possible histories is labelled separately from a test of a recipient.
+- [**Glossary**](glossary/README.md) gives the working meanings. [Formal terms](glossary/formal.md) explain the tests and notation.
+- [**Sources**](sources/README.md) identify earlier project editions, the relevant texts on the computational theory of mind and the limits of the review.
+- [**Agenda**](agenda/README.md) gives the next enquiries and a [record for one episode](agenda/episode.md).
+- [**Tools**](tools/README.md) check the evidence and rebuild the reading copy. [Adding a study](CONTRIBUTING.md) explains the conventions.
 
-From the root of this repository, run the following with Python 3.10 or later.
+## What to test next
+
+Can Ada keep a sound reading while giving up **one mistaken use** of it? In a proposed shutter study, one early reply rules out none of the present alternatives. The very same later reply requires opposite conclusions depending on what the early reply was. The [calculation](experiments/receipt-logic/README.md) establishes the difference a recipient would have to preserve. The [learner experiment](agenda/receipt.md) is still a proposal.
+
+## Check a result
+
+With Python 3.11 or later, run the following from the repository root. The checks work offline on the saved edition and temporary copies.
 
 ```sh
-python3 -ISB what-changed/evidence/verify.py
+python3 -ISB tools/check.py
+python3 -ISB tools/replay.py
 ```
 
-The check uses the Python standard library and runs offline. It verifies the [file checksums](what-changed/SHA256SUMS), repeats the trials, and compares their results with the saved records. The original records stay in place.
+Each investigation distinguishes what the designer supplied, what the recipient prepared and used before the relevant outcome, and what a later interpreter inferred. There is no objective to maximise. The records can support, qualify or defeat a claim.
 
-## Scope and provenance
-
-This is an LLM-assisted research study dated 27 December 2026. It draws on [Computational Semantics at the revision used in the study](https://github.com/aaronhepi76-hue/Computational-Semantics/tree/1fe1c1452b334591dbfba8f62c6268b98324b0fc). The two toy worlds and the earlier Ada contact procedure are distinguished in the working note.
-
-This public edition omits private notebooks and personal quotations. All experimental plans, procedures and result files are preserved. The script that prints selected examples trims spaces at the ends of four table rows.
+*Research edition · 27 December 2026 · LLM-assisted. [Original paper and path changes](papers/what-got-stronger/README.md#where-the-first-edition-went) · [Separate Computational-Semantics reference project](https://github.com/aaronhepi76-hue/Computational-Semantics/tree/1fe1c1452b334591dbfba8f62c6268b98324b0fc)*

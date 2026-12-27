@@ -1,0 +1,92 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY                  U137
+SELECTED RECORDS
+
+The headings and descriptions are mine. Each line of results below
+is prepared from the deposited records by evidence/selected.py.
+
+1   After each delivery, in the three-record case
+
+    Arrived       Value     Held together       Waiting
+    A             quiet     A                   none
+    B             active    A | B               none
+    C             quiet     A | B               C
+    C first       yes       A C | B             none
+
+    The letters on different sides of | have separate accounts.
+    Before the next word, fresh values were given to A, B and C.
+    The next case has A at one, B at zero and C at one.
+
+    Condition                Used       Word      Expected a third
+    as formed                C, A       111       yes
+    interrupted              none       open      open
+    substitute               C, B       101       no
+    restore                  C, A       111       yes
+    Then on the original connection a third occurred.
+
+2   A return to the earlier work without asking for a pair
+
+    Sheet 1    A B C D = 1 0 0 1
+    Prepared a request. Did D come first?
+    Later reply no
+    Prepared a request. Did C come first?
+    Later reply yes
+    Expected a third comparison? no
+    Did it occur? no
+
+    Sheet 2    A B C D = 1 0 0 0
+    Expected a third comparison? no
+    Did it occur? no
+
+3   Crossing two M connections after the original trials
+
+    Original M at C’s trial    B
+    Reconstructed companion   A
+    Judgement on old work     stopped
+    Old trial actually        continued
+    Old signs opened          C quiet  A quiet
+
+    Now a separate critic. Different trials may go differently.
+
+    A joint prospect is available
+    Considered B active, D active (opposes)
+    Requested B
+    Then received active
+    Considered D active (opposes)
+    Requested D
+    Then received active
+    Judgement on the claim    withdraw
+    Remaining M places for C  B
+    What happened at C        continued
+
+    One further report at a time
+    Judgement on the claim    open
+    Remaining M places for C  A  B
+    What happened at C        open
+
+    One report at a time, checking the conclusion of stopping
+    Considered B quiet (supports)
+    Requested B
+    Then received active
+    Considered D active (opposes)
+    Requested D
+    Then received active
+    Judgement on the claim    withdraw
+    Remaining M places for C  B
+    What happened at C        continued
+
+4   The P fact came separately
+
+    F says a P came first. D is a second quiet P report.
+    Prior means F must follow a report of its own P.
+    Same means the same trial. Open means either is possible.
+
+    Receipt order   Prior    Bound    C with F    A with F    A with C
+    A B C F D       yes      2        same        same        same
+    A B C F D       no       2        open        same        open
+    A B C F D       yes      3        same        open        open
+    A B C D F       yes      2        open        same        open
+    A B C D F       no       2        open        same        open
+    A B C D F       yes      3        open        open        open
+    C A B F D       yes      2        same        same        same
+    C A B F D       no       2        open        same        open
+    C A B F D       yes      3        same        open        open

@@ -1,0 +1,53 @@
+A second check made after the seven middle cases                27 Dec 2026
+
+The same two zeroes made the recorder's counter advance whether
+the second was a copy or a fresh reading. An unchanging value
+raises an earlier problem. Does the later reading now sustain it?
+
+This is a follow-up. I know the earlier results. I will compare
+only the level currently held on the recorder's single input,
+separately from its counter and list of changes. The display in
+the discussion means this level inspected from outside.
+
+Supply two successive periods of four elementary updates. Hold
+the light fixed throughout each period. The possible values in
+time order are 00, 01, 10, 11. High means light.
+
+1    Keep the first value by disconnecting the second delivery.
+2    Read and clear at both contacts. Deliver both.
+3    Keep the mark on reading instead. Deliver both.
+4    Use the third arrangement with low and high interchanged on
+     entry into the detector and again on the way to the recorder.
+5    Read and clear as in 2. Transmit the first value and thereafter
+     transmit only a change from the preceding detector report.
+
+I supply these connections. The last uses a comparison performed
+in the apparatus. It is not a discovery by either existing part.
+No question or official interpretation of the levels goes to them.
+
+I expect the current level after the two periods in the first four
+arrangements to give respectively the earlier value, the later
+value, whether either was high, and whether both were high. These
+are all the deterministic binary relations on these two values
+that preserve agreement when the two values agree.
+
+The fifth should give the later value in every ordinary case, just
+like 2. Yet on 00 the recorder in 5 should not have been engaged
+a second time. Vary the first light and the second independently.
+Do not assume that the right display establishes a fresh receipt.
+
+In a further test on copies of 2 and 5, hold both actual light
+values fixed. Change only the value delivered to the recorder on
+the first transfer, after the detector value that determines later
+transmission has been fixed. The detector and transmission control
+must be identical to their ordinary counterparts. I expect the
+second dark sample after a first darkness to leave different held
+values in 2 and 5. The disagreement should disappear if the two
+source values are different. This fault belongs to me. It is not
+evidence of a recipient noticing a mistake.
+
+Also examine a third ordinary high after two darks on both paths.
+I expect the new entries to indicate one or two low deliveries.
+Keep these continuations separate from the two-period snapshots.
+I will check agreements and limits for longer ordinary strings.
+No new detector, judgement mechanism or Ada is to be constructed.

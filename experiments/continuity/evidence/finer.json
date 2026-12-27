@@ -1,0 +1,134 @@
+{
+ "all_two_contact_courses": {
+  "arrivals5": 32768,
+  "steps4": 65536
+ },
+ "amounts": 81,
+ "at_last_two": [
+  [
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     [
+      0,
+      false,
+      false
+     ],
+     [
+      -1,
+      true,
+      true
+     ],
+     [
+      1,
+      true,
+      true
+     ],
+     [
+      0,
+      false,
+      false
+     ]
+    ],
+    [
+     0,
+     false,
+     false
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     [
+      0,
+      false,
+      false
+     ],
+     [
+      -1,
+      true,
+      true
+     ],
+     [
+      1,
+      true,
+      true
+     ],
+     [
+      0,
+      false,
+      false
+     ]
+    ],
+    [
+     0,
+     false,
+     false
+    ]
+   ]
+  ]
+ ],
+ "common_futures": 69904,
+ "extra_level": {
+  "at": "higher",
+  "now": [
+   "above",
+   "equal"
+  ],
+  "strength": "5/2"
+ },
+ "identical_in_equal_check": true,
+ "pair_tests": {
+  "old": 3100,
+  "requires finer": 140
+ },
+ "plan": "b4f242fd1a7bcef0b8c9f6eb968afb2cda0d7f5357113a5649cca5314ae3e273"
+}

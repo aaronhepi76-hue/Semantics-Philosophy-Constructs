@@ -1,0 +1,111 @@
+THE RECORDS AND HOW TO REPEAT THE COMPARISONS
+
+Read the small .txt files beginning with Before for chronology.
+They were written with knowledge of the earlier studies and the
+existing procedures. Each follow-up was proposed after the results
+of the preceding comparisons were known. The notes are preserved
+with the checks. They are neither independent replications nor
+proofs of the time of writing.
+
+The original/sense.py file is copied byte for byte from the earlier
+lab/sense.py in Before-observation. It also agrees with source/sense.py
+in Ada-late-evidence-return. Only Receptor and PulseFile are used.
+The connections, examples and additional questions are mine.
+
+Use Python 3.10 or later with assertions enabled, from this evidence
+directory. No external packages are needed. The commands print their
+outputs. The right column below gives the corresponding saved file.
+
+    python3 -ISB study.py              observations.json
+    python3 -ISB study.py --traces     traces.json
+    python3 -ISB study.py --table      messages.csv
+    python3 -ISB reports.py            reports.json
+    python3 -ISB renewal.py            renewal.json
+    python3 -ISB shutter.py            shutter.json
+    python3 -ISB again.py              again.json
+    python3 -ISB several.py            several.json
+
+The following separate check reads the saved records. It does not
+import the studies or the two components.
+
+    python3 -ISB verify.py
+
+To check that the archive arrived unchanged, the root of the
+extracted study contains SHA256SUMS. Run sha256sum --check SHA256SUMS
+from that root if this command is available.
+
+
+WHAT IS SAVED
+
+study.py checks all 4,096 twelve-step lights in each of seven
+arrangements. The detector steps at each of the twelve updates.
+The first and last contacts at steps four and twelve work. It is
+the middle contact at step eight that is disputed. A request in
+the trace is the examiner's fact. A connection and any erasure
+are supplied to the detector. A delivered 0 is an actual input
+to the recorder. A blank or null is no input there.
+
+F, A and B in messages.csv stand for whether the corresponding
+group of four contained a high. For each pattern the representative
+series in traces.json has a high on the first update of a positive
+group and no others. A blank in the CSV for a read or delivery is
+intentional. The table has 56 cases. The saved traces give all
+twelve steps in each representative. observations.json gives
+the number of concrete histories, groupings and level checks.
+
+The recorder has one input in the middle-contact study. A row
+such as [3, [[0, 1, 2]]] means that three steps elapsed to this
+entry, the first contact (numbered zero) rose to high and the
+previous low lasted two deliveries. The common count since the
+entry restarts at zero. Only a change causes a row.
+
+The separate level check supplies one step per offered level.
+It uses all 510 nonempty histories of lengths one through eight.
+Repeating each level two, three and five times gives 1,530 further
+comparisons. The line histories in the interruption examples use
+one steady high stretch, that same stretch with the contact covered
+in the middle, and a light that actually ceases and returns.
+
+reports.py checks possible families of presence reports. Every
+family is checked for three and four positions. Selected families
+are checked at five to eight. The independent check uses a separate
+count. To exclude each possible containment, the available family
+must contain at least one field covering one specified position and
+missing another. Count the families that violate any collection
+of these conditions, adding and subtracting intersections to
+avoid counting a violation more than once.
+
+renewal.py places each light level at the detector for four updates.
+The five connections are given in Before-renewal.txt. The complete
+two-period records, the altered copies, the three-period continuation
+and the number of longer strings checked are in renewal.json.
+
+shutter.py is a separate enumeration by the examiner. It gives all
+the permitted histories in the five small examples and all possible
+off counts for partial series on up to five positions. In the
+examples the light origins are numbered from one. They include a
+repeat for a copy and both covered positions for the single extended
+reading. The origin lists are for the examiner only.
+
+again.py uses the unmodified recorder directly. Each pair in the
+two-input cases is one update. The five examples name the earlier
+series, the current levels, lengths, common counter, threshold,
+earlier entries and newly written entries. The empty string in
+the grouped earlier histories is a history of no inputs yet.
+The hypothetical questions are never posed to the recorder.
+
+several.py extends the last comparison. It groups a low contact
+with the current values available for the next entry. To avoid
+creating certainty by truncation, the greatest current length in
+the groups is strictly below the longest enumerated history.
+
+The independent case count in verify.py uses the following argument.
+For w contacts and a greatest permitted current length L, choose a
+low contact. If its length m is also the longest, the others have
+(2m)^(w − 1) combinations of levels and lengths at most m. All
+except the one combination of all low and length m are ambiguous.
+That one combination has two possible common counters, distinguishing
+never high from previously high. A shorter low than the longest is
+always a previous high followed by a fall. Add the initial empty
+history and count each possible choice of low contact. This checks
+the finite groups independently of generating the histories.

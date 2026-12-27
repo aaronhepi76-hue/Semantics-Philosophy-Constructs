@@ -1,0 +1,22 @@
+middle_light,marker_records,opening,lamp_at_opening,off_at_least_once,possible_opening_and_lamp
+00,none,unsettled,off,yes,1/00 1/01 2/00 2/10
+00,first left,1,off,yes,1/00 1/01
+00,first right,2,off,yes,2/00 2/10
+00,second left,2,off,yes,2/00 2/10
+00,second right,1,off,yes,1/00 1/01
+10,none,1,on,unsettled,1/10 1/11
+10,first left,1,on,unsettled,1/10 1/11
+10,second right,1,on,unsettled,1/10 1/11
+01,none,2,on,unsettled,2/01 2/11
+01,first right,2,on,unsettled,2/01 2/11
+01,second left,2,on,unsettled,2/01 2/11
+?0,none,unsettled,unsettled,unsettled,1/00 1/01 1/10 1/11 2/00 2/10
+?0,first left,1,unsettled,unsettled,1/00 1/01 1/10 1/11
+?0,first right,2,off,yes,2/00 2/10
+?0,second left,2,off,yes,2/00 2/10
+?0,second right,1,unsettled,unsettled,1/00 1/01 1/10 1/11
+0?,none,unsettled,unsettled,unsettled,1/00 1/01 2/00 2/01 2/10 2/11
+0?,first left,1,off,yes,1/00 1/01
+0?,first right,2,unsettled,unsettled,2/00 2/01 2/10 2/11
+0?,second left,2,unsettled,unsettled,2/00 2/01 2/10 2/11
+0?,second right,1,off,yes,1/00 1/01

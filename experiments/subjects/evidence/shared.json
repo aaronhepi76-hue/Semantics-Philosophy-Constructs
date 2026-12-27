@@ -1,0 +1,541 @@
+{
+  "named": {
+    "coincidence": {
+      "earlier": [
+        "0110",
+        "1111"
+      ],
+      "paired": "ad",
+      "possible_pairs": [
+        "ad",
+        "bc"
+      ],
+      "present": {
+        "change_a": {
+          "inputs": "0001",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "change_b": {
+          "inputs": "1101",
+          "possible": [
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "change_c": {
+          "inputs": "1011",
+          "possible": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "change_d": {
+          "inputs": "1000",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "omit_a": {
+          "inputs": "?001",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_b": {
+          "inputs": "1?01",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "omit_c": {
+          "inputs": "10?1",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "omit_d": {
+          "inputs": "100?",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "ordinary": {
+          "inputs": "1001",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        }
+      },
+      "rejection": null,
+      "retained_map": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "only_ones": {
+      "earlier": [
+        "0?11",
+        "01?0"
+      ],
+      "paired": null,
+      "possible_pairs": [
+        "bc"
+      ],
+      "rejection": "Topology warmup ambiguous: found 4 boundary ports, expected 2.",
+      "retained_map": null
+    },
+    "only_zeros": {
+      "earlier": [
+        "1?00",
+        "10?1"
+      ],
+      "paired": "bc",
+      "possible_pairs": [
+        "bc"
+      ],
+      "present": {
+        "change_a": {
+          "inputs": "0001",
+          "possible": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "change_b": {
+          "inputs": "1101",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "change_c": {
+          "inputs": "1011",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "change_d": {
+          "inputs": "1000",
+          "possible": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_a": {
+          "inputs": "?001",
+          "possible": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "omit_b": {
+          "inputs": "1?01",
+          "possible": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_c": {
+          "inputs": "10?1",
+          "possible": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_d": {
+          "inputs": "100?",
+          "possible": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "ordinary": {
+          "inputs": "1001",
+          "possible": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        }
+      },
+      "rejection": null,
+      "retained_map": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "ordinary_ad": {
+      "earlier": [
+        "0000",
+        "0100",
+        "1001",
+        "0010"
+      ],
+      "paired": "ad",
+      "possible_pairs": [
+        "ad"
+      ],
+      "present": {
+        "change_a": {
+          "inputs": "0001",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "change_b": {
+          "inputs": "1101",
+          "possible": [
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "change_c": {
+          "inputs": "1011",
+          "possible": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "change_d": {
+          "inputs": "1000",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "omit_a": {
+          "inputs": "?001",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_b": {
+          "inputs": "1?01",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "omit_c": {
+          "inputs": "10?1",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "omit_d": {
+          "inputs": "100?",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "ordinary": {
+          "inputs": "1001",
+          "possible": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        }
+      },
+      "rejection": null,
+      "retained_map": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "ordinary_bc": {
+      "earlier": [
+        "0000",
+        "1000",
+        "0110",
+        "0001"
+      ],
+      "paired": "bc",
+      "possible_pairs": [
+        "bc"
+      ],
+      "present": {
+        "change_a": {
+          "inputs": "0001",
+          "possible": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "change_b": {
+          "inputs": "1101",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "change_c": {
+          "inputs": "1011",
+          "possible": [],
+          "regime": "GLUING_OBSTRUCTION"
+        },
+        "change_d": {
+          "inputs": "1000",
+          "possible": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_a": {
+          "inputs": "?001",
+          "possible": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "omit_b": {
+          "inputs": "1?01",
+          "possible": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_c": {
+          "inputs": "10?1",
+          "possible": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        },
+        "omit_d": {
+          "inputs": "100?",
+          "possible": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "AMBIGUOUS"
+        },
+        "ordinary": {
+          "inputs": "1001",
+          "possible": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "regime": "UNIQUE"
+        }
+      },
+      "rejection": null,
+      "retained_map": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "separate_times": {
+      "earlier": [
+        "1?00",
+        "11?0"
+      ],
+      "paired": null,
+      "possible_pairs": [
+        "bc"
+      ],
+      "rejection": "Topology warmup ambiguous: found 4 boundary ports, expected 2.",
+      "retained_map": null
+    },
+    "steady_shared_high": {
+      "earlier": [
+        "0111",
+        "1110"
+      ],
+      "paired": null,
+      "possible_pairs": [
+        "bc"
+      ],
+      "rejection": "Topology warmup ambiguous: found 4 boundary ports, expected 2.",
+      "retained_map": null
+    }
+  },
+  "two_step": {
+    "all_patterns": 6561,
+    "classes": {
+      "forced_no_pair": 464,
+      "forced_selected": 272,
+      "impossible_no_pair": 392,
+      "open_no_pair": 4049,
+      "open_selected": 1384
+    },
+    "subgroups_of_forced": {
+      "complete_no_pair": 24,
+      "complete_selected": 72,
+      "no_joint_reading_no_pair": 120,
+      "no_joint_reading_selected": 40
+    }
+  }
+}

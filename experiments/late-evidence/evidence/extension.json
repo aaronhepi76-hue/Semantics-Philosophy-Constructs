@@ -1,0 +1,1232 @@
+{
+  "all_two_darks": {
+    "different_last_row": 40,
+    "idle_held": {
+      "complete_record_after": {
+        "distinct_values": 44,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 9,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 00",
+            "00/01/10/11"
+          ],
+          [
+            "00 01 / 00 01",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 01",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 7,
+        "groups_disagreeing_on_wiring_sets": 7
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 16,
+        "example_for_lamp_sets": [
+          [
+            "00 01 / 00 01",
+            "00/01/10"
+          ],
+          [
+            "01 01 / 00 01",
+            "00/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 01 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 00",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 8
+      },
+      "live_after": {
+        "distinct_values": 40,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 40,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_and_pair": {
+        "distinct_values": 40,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_without_pair": {
+        "distinct_values": 10,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 00",
+            "00/01/10/11"
+          ],
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 10,
+        "groups_disagreeing_on_wiring_sets": 0
+      }
+    },
+    "ordinary": {
+      "complete_record_after": {
+        "distinct_values": 44,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 9,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ],
+          [
+            "01 10 / 00 01",
+            "00/01"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 00",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 7
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 4,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ],
+          [
+            "01 01 / 00 01",
+            "00/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 00",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 2,
+        "groups_disagreeing_on_wiring_sets": 4
+      },
+      "live_after": {
+        "distinct_values": 25,
+        "example_for_lamp_sets": [
+          [
+            "01 01 / 00 10",
+            "00/01"
+          ],
+          [
+            "01 11 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "01 01 / 00 10",
+            "first"
+          ],
+          [
+            "01 11 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 6
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 40,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_and_pair": {
+        "distinct_values": 40,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_without_pair": {
+        "distinct_values": 10,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 00",
+            "00/01/10/11"
+          ],
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 10,
+        "groups_disagreeing_on_wiring_sets": 0
+      }
+    },
+    "sequences": 44
+  },
+  "comment": "These are investigator deductions, never provided to PulseFile.",
+  "extended": {
+    "different_last_row": 106,
+    "idle_held": {
+      "complete_record_after": {
+        "distinct_values": 113,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 17,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 00",
+            "00/01/10/11"
+          ],
+          [
+            "00 01 / 00 01",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 01",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 16,
+        "groups_disagreeing_on_wiring_sets": 14
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 28,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ],
+          [
+            "00 00 / 10 01",
+            "10/11"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 01",
+            "first/second"
+          ],
+          [
+            "00 00 / 10 01",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 16,
+        "groups_disagreeing_on_wiring_sets": 14
+      },
+      "live_after": {
+        "distinct_values": 72,
+        "example_for_wiring_sets": [
+          [
+            "00 01 / 01 11",
+            "first/second"
+          ],
+          [
+            "01 01 / 01 11",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 6
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 72,
+        "example_for_wiring_sets": [
+          [
+            "00 01 / 01 11",
+            "first/second"
+          ],
+          [
+            "01 01 / 01 11",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 6
+      },
+      "live_before_and_pair": {
+        "distinct_values": 72,
+        "example_for_wiring_sets": [
+          [
+            "00 01 / 01 11",
+            "first/second"
+          ],
+          [
+            "01 01 / 01 11",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 6
+      },
+      "live_before_without_pair": {
+        "distinct_values": 26,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 00",
+            "00/01/10/11"
+          ],
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 01 01",
+            "first"
+          ],
+          [
+            "00 00 / 01 10",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 18,
+        "groups_disagreeing_on_wiring_sets": 10
+      }
+    },
+    "ordinary": {
+      "complete_record_after": {
+        "distinct_values": 113,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 29,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ],
+          [
+            "01 10 / 00 01",
+            "00/01"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 00",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 13
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 7,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ],
+          [
+            "00 00 / 10 01",
+            "10/11"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 00 00",
+            "first/second"
+          ],
+          [
+            "01 01 / 00 00",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 5
+      },
+      "live_after": {
+        "distinct_values": 35,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 01 11",
+            "01"
+          ],
+          [
+            "00 00 / 11 11",
+            "11"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 01 11",
+            "first/second"
+          ],
+          [
+            "01 01 / 01 11",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 5,
+        "groups_disagreeing_on_wiring_sets": 8
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 68,
+        "example_for_wiring_sets": [
+          [
+            "00 01 / 01 11",
+            "first/second"
+          ],
+          [
+            "01 01 / 01 11",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 6
+      },
+      "live_before_and_pair": {
+        "distinct_values": 68,
+        "example_for_wiring_sets": [
+          [
+            "00 01 / 01 11",
+            "first/second"
+          ],
+          [
+            "01 01 / 01 11",
+            "first"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 6
+      },
+      "live_before_without_pair": {
+        "distinct_values": 22,
+        "example_for_lamp_sets": [
+          [
+            "00 00 / 00 00",
+            "00/01/10/11"
+          ],
+          [
+            "00 00 / 00 01",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "00 00 / 01 01",
+            "first"
+          ],
+          [
+            "00 00 / 01 10",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 18,
+        "groups_disagreeing_on_wiring_sets": 10
+      }
+    },
+    "sequences": 113
+  },
+  "last_row_when_only_first_two_lights_vary": {
+    "groups": 44,
+    "groups_with_differences": 0
+  },
+  "original24": {
+    "different_last_row": 24,
+    "idle_held": {
+      "complete_record_after": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 7,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "00 10 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "00 10 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 3,
+        "groups_disagreeing_on_wiring_sets": 7
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 8,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "00 10 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "00 10 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 8
+      },
+      "live_after": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_and_pair": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_without_pair": {
+        "distinct_values": 6,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "10 10 / 00 01",
+            "00/10"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 6,
+        "groups_disagreeing_on_wiring_sets": 0
+      }
+    },
+    "ordinary": {
+      "complete_record_after": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 7,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "00 10 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "00 10 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 7
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 4,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "10 01 / 00 10",
+            "00/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "10 01 / 00 10",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 2,
+        "groups_disagreeing_on_wiring_sets": 4
+      },
+      "live_after": {
+        "distinct_values": 21,
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 11",
+            "first"
+          ],
+          [
+            "10 01 / 00 11",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 2
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_and_pair": {
+        "distinct_values": 24,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_without_pair": {
+        "distinct_values": 6,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "10 10 / 00 01",
+            "00/10"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 6,
+        "groups_disagreeing_on_wiring_sets": 0
+      }
+    },
+    "sequences": 24
+  },
+  "original26": {
+    "different_last_row": 26,
+    "idle_held": {
+      "complete_record_after": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 8,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "00 10 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "00 10 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 8
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 9,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "00 10 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "00 10 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 8
+      },
+      "live_after": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_and_pair": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_without_pair": {
+        "distinct_values": 8,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "10 10 / 00 01",
+            "00/10"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 6,
+        "groups_disagreeing_on_wiring_sets": 0
+      }
+    },
+    "ordinary": {
+      "complete_record_after": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "last_row": {
+        "distinct_values": 9,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "00 10 / 00 10",
+            "00/01/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "00 10 / 00 10",
+            "first/second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 4,
+        "groups_disagreeing_on_wiring_sets": 7
+      },
+      "levels_before_and_pair": {
+        "distinct_values": 5,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "10 01 / 00 10",
+            "00/10"
+          ]
+        ],
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 10",
+            "first"
+          ],
+          [
+            "10 01 / 00 10",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 2,
+        "groups_disagreeing_on_wiring_sets": 4
+      },
+      "live_after": {
+        "distinct_values": 23,
+        "example_for_wiring_sets": [
+          [
+            "10 10 / 00 11",
+            "first"
+          ],
+          [
+            "10 01 / 00 11",
+            "second"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 2
+      },
+      "live_after_with_last_row": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_and_pair": {
+        "distinct_values": 26,
+        "groups_disagreeing_on_lamp_sets": 0,
+        "groups_disagreeing_on_wiring_sets": 0
+      },
+      "live_before_without_pair": {
+        "distinct_values": 8,
+        "example_for_lamp_sets": [
+          [
+            "10 10 / 00 10",
+            "00/01"
+          ],
+          [
+            "10 10 / 00 01",
+            "00/10"
+          ]
+        ],
+        "groups_disagreeing_on_lamp_sets": 6,
+        "groups_disagreeing_on_wiring_sets": 0
+      }
+    },
+    "sequences": 26
+  },
+  "physical_histories": 512,
+  "specific_cases": {
+    "00 10 / 00 10": {
+      "lamps_only_as_deduced_by_inspector": "00/01/10",
+      "last_row": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ],
+      "last_row_holding_idle": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "step_fields_after": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          6
+        ],
+        0
+      ],
+      "step_fields_before": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          2,
+          2,
+          5
+        ],
+        1
+      ]
+    },
+    "01 10 / 00 10": {
+      "lamps_only_as_deduced_by_inspector": "00/10",
+      "last_row": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ],
+      "last_row_holding_idle": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "step_fields_after": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          4,
+          1,
+          1,
+          6
+        ],
+        0
+      ],
+      "step_fields_before": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          2,
+          2,
+          5
+        ],
+        1
+      ]
+    },
+    "10 10 / 00 01": {
+      "lamps_only_as_deduced_by_inspector": "00/10",
+      "last_row": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            5
+          ]
+        ]
+      ],
+      "last_row_holding_idle": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            4,
+            1,
+            5
+          ]
+        ]
+      ],
+      "step_fields_after": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          5,
+          1,
+          3,
+          1
+        ],
+        0
+      ],
+      "step_fields_before": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          2,
+          5
+        ],
+        1
+      ]
+    },
+    "10 10 / 00 10": {
+      "lamps_only_as_deduced_by_inspector": "00/01",
+      "last_row": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      ],
+      "last_row_holding_idle": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ]
+      ],
+      "step_fields_after": [
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          5,
+          1,
+          1,
+          6
+        ],
+        0
+      ],
+      "step_fields_before": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          2,
+          5
+        ],
+        1
+      ]
+    },
+    "10 11 / 00 01": {
+      "lamps_only_as_deduced_by_inspector": "00/01/10",
+      "last_row": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ]
+        ]
+      ],
+      "last_row_holding_idle": [
+        2,
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            0,
+            3
+          ]
+        ]
+      ],
+      "step_fields_after": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          5,
+          1,
+          3,
+          1
+        ],
+        0
+      ],
+      "step_fields_before": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          2,
+          2,
+          2
+        ],
+        1
+      ]
+    }
+  },
+  "step_inversions_checked": 1356,
+  "three_sample_times": {
+    "physical_histories": 24576,
+    "visible_sequences": 1584
+  }
+}

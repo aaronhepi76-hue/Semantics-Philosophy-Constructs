@@ -1,0 +1,736 @@
+{
+  "break_1_part_ii_collapses_all_four": true,
+  "break_2_r_collapses_raw_and_obs": true,
+  "calibration_base": {
+    "commissioning_diff0": 0,
+    "commissioning_diff1": 2,
+    "inferred_gain_fault_term": 0,
+    "inferred_offset": 0,
+    "inferred_polarity": 1
+  },
+  "calibration_recoded": {
+    "commissioning_diff0": 0,
+    "commissioning_diff1": -2,
+    "inferred_gain_fault_term": 0,
+    "inferred_offset": 10,
+    "inferred_polarity": -1
+  },
+  "decoupled_error_gain_fault": {
+    "lamp0_false_positives": 6,
+    "lamp0_total": 6,
+    "lamp1_correct": 6,
+    "lamp1_total": 6,
+    "raw_pair_still_identifies_lamp": true,
+    "rows": [
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          1,
+          0
+        ],
+        "second_witness": 0,
+        "state": {
+          "ambient": 0,
+          "band2": 0,
+          "lamp": 0
+        },
+        "violation": true
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          1,
+          0
+        ],
+        "second_witness": 0,
+        "state": {
+          "ambient": 0,
+          "band2": 1,
+          "lamp": 0
+        },
+        "violation": true
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          2,
+          1
+        ],
+        "second_witness": 0,
+        "state": {
+          "ambient": 1,
+          "band2": 0,
+          "lamp": 0
+        },
+        "violation": true
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          2,
+          1
+        ],
+        "second_witness": 0,
+        "state": {
+          "ambient": 1,
+          "band2": 1,
+          "lamp": 0
+        },
+        "violation": true
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          3,
+          2
+        ],
+        "second_witness": 0,
+        "state": {
+          "ambient": 2,
+          "band2": 0,
+          "lamp": 0
+        },
+        "violation": true
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          3,
+          2
+        ],
+        "second_witness": 0,
+        "state": {
+          "ambient": 2,
+          "band2": 1,
+          "lamp": 0
+        },
+        "violation": true
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          3,
+          0
+        ],
+        "second_witness": 1,
+        "state": {
+          "ambient": 0,
+          "band2": 0,
+          "lamp": 1
+        },
+        "violation": false
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          3,
+          0
+        ],
+        "second_witness": 1,
+        "state": {
+          "ambient": 0,
+          "band2": 1,
+          "lamp": 1
+        },
+        "violation": false
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          4,
+          1
+        ],
+        "second_witness": 1,
+        "state": {
+          "ambient": 1,
+          "band2": 0,
+          "lamp": 1
+        },
+        "violation": false
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          4,
+          1
+        ],
+        "second_witness": 1,
+        "state": {
+          "ambient": 1,
+          "band2": 1,
+          "lamp": 1
+        },
+        "violation": false
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          5,
+          2
+        ],
+        "second_witness": 1,
+        "state": {
+          "ambient": 2,
+          "band2": 0,
+          "lamp": 1
+        },
+        "violation": false
+      },
+      {
+        "obs_stale": 1,
+        "raw_fault": [
+          5,
+          2
+        ],
+        "second_witness": 1,
+        "state": {
+          "ambient": 2,
+          "band2": 1,
+          "lamp": 1
+        },
+        "violation": false
+      }
+    ]
+  },
+  "experiment": "exp1_sensing_vs_observing",
+  "num_states": 12,
+  "part_ii_signatures": {
+    "calibrated_obs": {
+      "baseline_lamp0": 0,
+      "baseline_lamp1": 1,
+      "forward_effect": true,
+      "qualifies_as_part_ii_observation": true,
+      "reporting_edit_effect": true,
+      "reverse_effect": false,
+      "under_gain_fault_lamp0": 1,
+      "under_polarity_flip_lamp0": 0,
+      "under_polarity_flip_lamp1": 0
+    },
+    "r1": {
+      "baseline_lamp0": 0,
+      "baseline_lamp1": 2,
+      "forward_effect": true,
+      "qualifies_as_part_ii_observation": true,
+      "reporting_edit_effect": true,
+      "reverse_effect": false,
+      "under_gain_fault_lamp0": 1,
+      "under_polarity_flip_lamp0": 0,
+      "under_polarity_flip_lamp1": -2
+    },
+    "s_bin": {
+      "baseline_lamp0": 0,
+      "baseline_lamp1": 1,
+      "forward_effect": true,
+      "qualifies_as_part_ii_observation": true,
+      "reporting_edit_effect": true,
+      "reverse_effect": false,
+      "under_gain_fault_lamp0": 0,
+      "under_polarity_flip_lamp0": 0,
+      "under_polarity_flip_lamp1": 0
+    },
+    "uncalibrated_diff": {
+      "baseline_lamp0": 0,
+      "baseline_lamp1": 1,
+      "forward_effect": true,
+      "qualifies_as_part_ii_observation": true,
+      "reporting_edit_effect": true,
+      "reverse_effect": false,
+      "under_gain_fault_lamp0": 1,
+      "under_polarity_flip_lamp0": 0,
+      "under_polarity_flip_lamp1": 0
+    }
+  },
+  "part_iv_r_check": {
+    "calibrated_obs_regulator": {
+      "correct_count": 12,
+      "dir_tracking_sensitive": true,
+      "faithful_on_H": true,
+      "prod": "selected_on_H",
+      "satisfies_R": true,
+      "swapped_pairing_correct_count": 0
+    },
+    "history_size": 12,
+    "raw_pair_regulator": {
+      "correct_count": 12,
+      "dir_tracking_sensitive": true,
+      "faithful_on_H": true,
+      "prod": "selected_on_H",
+      "satisfies_R": true,
+      "swapped_pairing_correct_count": 0
+    }
+  },
+  "part_vii_identification": {
+    "i4_holds_for_raw_pair_and_uncal_diff": true,
+    "r1": {
+      "all_identified": false,
+      "ambiguous_fibres": {
+        "2": {
+          "feature_values": [
+            0,
+            1
+          ],
+          "states": [
+            {
+              "ambient": 2,
+              "band2": 0,
+              "lamp": 0
+            },
+            {
+              "ambient": 2,
+              "band2": 1,
+              "lamp": 0
+            },
+            {
+              "ambient": 0,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 0,
+              "band2": 1,
+              "lamp": 1
+            }
+          ]
+        }
+      },
+      "fibre_sizes": {
+        "0": 2,
+        "1": 2,
+        "2": 4,
+        "3": 2,
+        "4": 2
+      },
+      "num_readings": 5
+    },
+    "raw_pair_base": {
+      "all_identified": true,
+      "ambiguous_fibres": {},
+      "fibre_sizes": {
+        "(0, 0)": 2,
+        "(1, 1)": 2,
+        "(2, 0)": 2,
+        "(2, 2)": 2,
+        "(3, 1)": 2,
+        "(4, 2)": 2
+      },
+      "num_readings": 6
+    },
+    "raw_pair_gain_fault": {
+      "all_identified": true,
+      "ambiguous_fibres": {},
+      "fibre_sizes": {
+        "(1, 0)": 2,
+        "(2, 1)": 2,
+        "(3, 0)": 2,
+        "(3, 2)": 2,
+        "(4, 1)": 2,
+        "(5, 2)": 2
+      },
+      "num_readings": 6
+    },
+    "raw_pair_inverted_offset": {
+      "all_identified": true,
+      "ambiguous_fibres": {},
+      "fibre_sizes": {
+        "(10, 10)": 2,
+        "(6, 8)": 2,
+        "(7, 9)": 2,
+        "(8, 10)": 2,
+        "(8, 8)": 2,
+        "(9, 9)": 2
+      },
+      "num_readings": 6
+    },
+    "s_bin": {
+      "all_identified": false,
+      "ambiguous_fibres": {
+        "1": {
+          "feature_values": [
+            0,
+            1
+          ],
+          "states": [
+            {
+              "ambient": 2,
+              "band2": 0,
+              "lamp": 0
+            },
+            {
+              "ambient": 2,
+              "band2": 1,
+              "lamp": 0
+            },
+            {
+              "ambient": 0,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 0,
+              "band2": 1,
+              "lamp": 1
+            },
+            {
+              "ambient": 1,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 1,
+              "band2": 1,
+              "lamp": 1
+            },
+            {
+              "ambient": 2,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 2,
+              "band2": 1,
+              "lamp": 1
+            }
+          ]
+        }
+      },
+      "fibre_sizes": {
+        "0": 4,
+        "1": 8
+      },
+      "num_readings": 2
+    },
+    "uncalibrated_diff_base": {
+      "all_identified": true,
+      "ambiguous_fibres": {},
+      "fibre_sizes": {
+        "0": 6,
+        "1": 6
+      },
+      "num_readings": 2
+    },
+    "uncalibrated_diff_inverted_offset": {
+      "all_identified": false,
+      "ambiguous_fibres": {
+        "0": {
+          "feature_values": [
+            0,
+            1
+          ],
+          "states": [
+            {
+              "ambient": 0,
+              "band2": 0,
+              "lamp": 0
+            },
+            {
+              "ambient": 0,
+              "band2": 1,
+              "lamp": 0
+            },
+            {
+              "ambient": 1,
+              "band2": 0,
+              "lamp": 0
+            },
+            {
+              "ambient": 1,
+              "band2": 1,
+              "lamp": 0
+            },
+            {
+              "ambient": 2,
+              "band2": 0,
+              "lamp": 0
+            },
+            {
+              "ambient": 2,
+              "band2": 1,
+              "lamp": 0
+            },
+            {
+              "ambient": 0,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 0,
+              "band2": 1,
+              "lamp": 1
+            },
+            {
+              "ambient": 1,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 1,
+              "band2": 1,
+              "lamp": 1
+            },
+            {
+              "ambient": 2,
+              "band2": 0,
+              "lamp": 1
+            },
+            {
+              "ambient": 2,
+              "band2": 1,
+              "lamp": 1
+            }
+          ]
+        }
+      },
+      "fibre_sizes": {
+        "0": 12
+      },
+      "num_readings": 1
+    }
+  },
+  "recoding_invariance": {
+    "calibrated_obs_invariant_count": 12,
+    "downstream_action_accurate_without_edit_count": 12,
+    "raw_pair_changed_count": 12,
+    "rows": [
+      {
+        "obs_base": 0,
+        "obs_recoded": 0,
+        "raw_base": [
+          0,
+          0
+        ],
+        "raw_recoded": [
+          10,
+          10
+        ],
+        "state": {
+          "ambient": 0,
+          "band2": 0,
+          "lamp": 0
+        },
+        "uncal_diff_base": 0,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 0,
+        "obs_recoded": 0,
+        "raw_base": [
+          0,
+          0
+        ],
+        "raw_recoded": [
+          10,
+          10
+        ],
+        "state": {
+          "ambient": 0,
+          "band2": 1,
+          "lamp": 0
+        },
+        "uncal_diff_base": 0,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 0,
+        "obs_recoded": 0,
+        "raw_base": [
+          1,
+          1
+        ],
+        "raw_recoded": [
+          9,
+          9
+        ],
+        "state": {
+          "ambient": 1,
+          "band2": 0,
+          "lamp": 0
+        },
+        "uncal_diff_base": 0,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 0,
+        "obs_recoded": 0,
+        "raw_base": [
+          1,
+          1
+        ],
+        "raw_recoded": [
+          9,
+          9
+        ],
+        "state": {
+          "ambient": 1,
+          "band2": 1,
+          "lamp": 0
+        },
+        "uncal_diff_base": 0,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 0,
+        "obs_recoded": 0,
+        "raw_base": [
+          2,
+          2
+        ],
+        "raw_recoded": [
+          8,
+          8
+        ],
+        "state": {
+          "ambient": 2,
+          "band2": 0,
+          "lamp": 0
+        },
+        "uncal_diff_base": 0,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 0,
+        "obs_recoded": 0,
+        "raw_base": [
+          2,
+          2
+        ],
+        "raw_recoded": [
+          8,
+          8
+        ],
+        "state": {
+          "ambient": 2,
+          "band2": 1,
+          "lamp": 0
+        },
+        "uncal_diff_base": 0,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 1,
+        "obs_recoded": 1,
+        "raw_base": [
+          2,
+          0
+        ],
+        "raw_recoded": [
+          8,
+          10
+        ],
+        "state": {
+          "ambient": 0,
+          "band2": 0,
+          "lamp": 1
+        },
+        "uncal_diff_base": 1,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 1,
+        "obs_recoded": 1,
+        "raw_base": [
+          2,
+          0
+        ],
+        "raw_recoded": [
+          8,
+          10
+        ],
+        "state": {
+          "ambient": 0,
+          "band2": 1,
+          "lamp": 1
+        },
+        "uncal_diff_base": 1,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 1,
+        "obs_recoded": 1,
+        "raw_base": [
+          3,
+          1
+        ],
+        "raw_recoded": [
+          7,
+          9
+        ],
+        "state": {
+          "ambient": 1,
+          "band2": 0,
+          "lamp": 1
+        },
+        "uncal_diff_base": 1,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 1,
+        "obs_recoded": 1,
+        "raw_base": [
+          3,
+          1
+        ],
+        "raw_recoded": [
+          7,
+          9
+        ],
+        "state": {
+          "ambient": 1,
+          "band2": 1,
+          "lamp": 1
+        },
+        "uncal_diff_base": 1,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 1,
+        "obs_recoded": 1,
+        "raw_base": [
+          4,
+          2
+        ],
+        "raw_recoded": [
+          6,
+          8
+        ],
+        "state": {
+          "ambient": 2,
+          "band2": 0,
+          "lamp": 1
+        },
+        "uncal_diff_base": 1,
+        "uncal_diff_recoded": 0
+      },
+      {
+        "obs_base": 1,
+        "obs_recoded": 1,
+        "raw_base": [
+          4,
+          2
+        ],
+        "raw_recoded": [
+          6,
+          8
+        ],
+        "state": {
+          "ambient": 2,
+          "band2": 1,
+          "lamp": 1
+        },
+        "uncal_diff_base": 1,
+        "uncal_diff_recoded": 0
+      }
+    ],
+    "uncalibrated_diff_invariant_count": 6
+  },
+  "uncalibrated_symmetry_limit": {
+    "neg_raw_distribution": [
+      -2,
+      0
+    ],
+    "pos_distribution": [
+      0,
+      2
+    ],
+    "raw_diff_plus_lamp_vs_neg_swapped_lamp_plus_2_identical": true
+  }
+}

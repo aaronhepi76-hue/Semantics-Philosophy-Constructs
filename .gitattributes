@@ -1,0 +1,11 @@
+# Keep the same bytes on every platform where a study checks file identity.
+*.md text eol=lf
+*.py text eol=lf
+experiments/** -text
+papers/what-got-stronger/*.txt -text
+sources/first-edition.sha256 -text
+*.pdf binary
+*.gz binary
+
+# This earlier extract is checked byte for byte by the original shared.py.
+experiments/subjects/evidence/earlier/pairs.py whitespace=-blank-at-eof

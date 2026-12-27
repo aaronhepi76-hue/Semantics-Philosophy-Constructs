@@ -1,0 +1,102 @@
+{
+  "agreement_by_scope": {
+    "regular": {
+      "both": {
+        "open": 0,
+        "records": 162,
+        "settled": 162
+      },
+      "first": {
+        "open": 0,
+        "records": 162,
+        "settled": 162
+      },
+      "gap_without_time": {
+        "open": 81,
+        "records": 81,
+        "settled": 0
+      },
+      "return": {
+        "open": 0,
+        "records": 162,
+        "settled": 162
+      },
+      "source_order": {
+        "open": 0,
+        "records": 162,
+        "settled": 162
+      }
+    },
+    "wide": {
+      "both": {
+        "open": 132,
+        "records": 162,
+        "settled": 30
+      },
+      "first": {
+        "open": 108,
+        "records": 162,
+        "settled": 54
+      },
+      "gap_without_time": {
+        "open": 81,
+        "records": 81,
+        "settled": 0
+      },
+      "return": {
+        "open": 72,
+        "records": 162,
+        "settled": 90
+      },
+      "source_order": {
+        "open": 162,
+        "records": 162,
+        "settled": 0
+      }
+    }
+  },
+  "distinct_arrivals": 162,
+  "edits_per_162_arrivals": {
+    "archive": {
+      "first_edit_changes_return": 216,
+      "first_replacements": 486,
+      "first_value_changes": 324,
+      "report_flip_changes_any": 0,
+      "report_flip_changes_return": 0
+    },
+    "pair": {
+      "first_edit_changes_return": 216,
+      "first_replacements": 486,
+      "first_value_changes": 324,
+      "report_flip_changes_any": 132,
+      "report_flip_changes_return": 72
+    },
+    "separate": {
+      "first_edit_changes_return": 0,
+      "first_replacements": 486,
+      "first_value_changes": 324,
+      "report_flip_changes_any": 132,
+      "report_flip_changes_return": 72
+    },
+    "triple": {
+      "first_edit_changes_return": 216,
+      "first_replacements": 486,
+      "first_value_changes": 324,
+      "report_flip_changes_any": 132,
+      "report_flip_changes_return": 72
+    }
+  },
+  "retention": {
+    "different_answer_lists": {
+      "any_name": 81,
+      "any_pair": 14,
+      "either_first_and_return": 36,
+      "either_return": 4,
+      "first_group_return": 2
+    },
+    "permutations_per_string_checked": 6,
+    "selected_triples": 27,
+    "selected_triples_and_extra_bit": 54
+  },
+  "worlds": 324
+}

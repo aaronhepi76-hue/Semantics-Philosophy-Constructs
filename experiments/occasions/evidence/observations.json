@@ -1,0 +1,528 @@
+{
+  "arrivals": [
+    {
+      "changes": "",
+      "history": "0",
+      "rises": 0
+    },
+    {
+      "changes": "",
+      "history": "00",
+      "rises": 0
+    },
+    {
+      "changes": "1",
+      "history": "01",
+      "rises": 1
+    },
+    {
+      "changes": "1",
+      "history": "001",
+      "rises": 1
+    }
+  ],
+  "explanation": "Examiner records only. No lamp interpretation was supplied.",
+  "levels": {
+    "examples": {
+      "00111100": {
+        "changes": "10",
+        "remaining": 1,
+        "rises": 1,
+        "rows": [
+          [
+            3,
+            [
+              [
+                0,
+                1,
+                2
+              ]
+            ]
+          ],
+          [
+            4,
+            [
+              [
+                0,
+                0,
+                4
+              ]
+            ]
+          ]
+        ]
+      },
+      "01010": {
+        "changes": "1010",
+        "remaining": 0,
+        "rises": 2,
+        "rows": [
+          [
+            2,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          ]
+        ]
+      },
+      "011": {
+        "changes": "1",
+        "remaining": 1,
+        "rises": 1,
+        "rows": [
+          [
+            2,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ]
+        ]
+      },
+      "0110": {
+        "changes": "10",
+        "remaining": 0,
+        "rises": 1,
+        "rows": [
+          [
+            2,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                0,
+                0,
+                2
+              ]
+            ]
+          ]
+        ]
+      },
+      "0110110": {
+        "changes": "1010",
+        "remaining": 0,
+        "rises": 2,
+        "rows": [
+          [
+            2,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                0,
+                0,
+                2
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                0,
+                0,
+                2
+              ]
+            ]
+          ]
+        ]
+      },
+      "01110": {
+        "changes": "10",
+        "remaining": 0,
+        "rises": 1,
+        "rows": [
+          [
+            2,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            3,
+            [
+              [
+                0,
+                0,
+                3
+              ]
+            ]
+          ]
+        ]
+      },
+      "011110": {
+        "changes": "10",
+        "remaining": 0,
+        "rises": 1,
+        "rows": [
+          [
+            2,
+            [
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          [
+            4,
+            [
+              [
+                0,
+                0,
+                4
+              ]
+            ]
+          ]
+        ]
+      },
+      "111": {
+        "changes": "1",
+        "remaining": 2,
+        "rises": 1,
+        "rows": [
+          [
+            1,
+            [
+              [
+                0,
+                1,
+                0
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "initial_high_record_when_preceded_by": {
+      "0": "1",
+      "1": "",
+      "None": "1"
+    },
+    "input_sequences": 510,
+    "interruption": [
+      {
+        "changes": "10",
+        "contact": "01110",
+        "path": "11111",
+        "source": "01110"
+      },
+      {
+        "changes": "1010",
+        "contact": "01010",
+        "path": "11011",
+        "source": "01110"
+      },
+      {
+        "changes": "1010",
+        "contact": "01010",
+        "path": "11111",
+        "source": "01010"
+      }
+    ],
+    "stretched_copies": 1530
+  },
+  "messages": {
+    "block_patterns": [
+      {
+        "concrete_sequences": 1,
+        "delivered": {
+          "Block": "00",
+          "Continue": "00",
+          "Copy": "000",
+          "Erase": "00",
+          "Fresh": "000",
+          "Lost": "00",
+          "Substitute": "000"
+        },
+        "light": "000"
+      },
+      {
+        "concrete_sequences": 15,
+        "delivered": {
+          "Block": "01",
+          "Continue": "01",
+          "Copy": "001",
+          "Erase": "01",
+          "Fresh": "001",
+          "Lost": "01",
+          "Substitute": "001"
+        },
+        "light": "001"
+      },
+      {
+        "concrete_sequences": 15,
+        "delivered": {
+          "Block": "01",
+          "Continue": "01",
+          "Copy": "001",
+          "Erase": "00",
+          "Fresh": "010",
+          "Lost": "00",
+          "Substitute": "000"
+        },
+        "light": "010"
+      },
+      {
+        "concrete_sequences": 225,
+        "delivered": {
+          "Block": "01",
+          "Continue": "01",
+          "Copy": "001",
+          "Erase": "01",
+          "Fresh": "011",
+          "Lost": "01",
+          "Substitute": "001"
+        },
+        "light": "011"
+      },
+      {
+        "concrete_sequences": 15,
+        "delivered": {
+          "Block": "10",
+          "Continue": "10",
+          "Copy": "110",
+          "Erase": "10",
+          "Fresh": "100",
+          "Lost": "10",
+          "Substitute": "110"
+        },
+        "light": "100"
+      },
+      {
+        "concrete_sequences": 225,
+        "delivered": {
+          "Block": "11",
+          "Continue": "11",
+          "Copy": "111",
+          "Erase": "11",
+          "Fresh": "101",
+          "Lost": "11",
+          "Substitute": "111"
+        },
+        "light": "101"
+      },
+      {
+        "concrete_sequences": 225,
+        "delivered": {
+          "Block": "11",
+          "Continue": "11",
+          "Copy": "111",
+          "Erase": "10",
+          "Fresh": "110",
+          "Lost": "10",
+          "Substitute": "110"
+        },
+        "light": "110"
+      },
+      {
+        "concrete_sequences": 3375,
+        "delivered": {
+          "Block": "11",
+          "Continue": "11",
+          "Copy": "111",
+          "Erase": "11",
+          "Fresh": "111",
+          "Lost": "11",
+          "Substitute": "111"
+        },
+        "light": "111"
+      }
+    ],
+    "groups": {
+      "all_dark": {
+        "first_component_at_8": [
+          [
+            "Continue",
+            "Block",
+            "Copy",
+            "Erase"
+          ],
+          [
+            "Lost",
+            "Fresh",
+            "Substitute"
+          ]
+        ],
+        "recorded_messages": [
+          [
+            "Continue",
+            "Block",
+            "Lost",
+            "Erase"
+          ],
+          [
+            "Copy",
+            "Fresh",
+            "Substitute"
+          ]
+        ],
+        "recorder_at_12": [
+          [
+            "Continue",
+            "Block",
+            "Lost",
+            "Erase"
+          ],
+          [
+            "Copy",
+            "Fresh",
+            "Substitute"
+          ]
+        ],
+        "recorder_at_8": [
+          [
+            "Continue",
+            "Block",
+            "Lost",
+            "Erase"
+          ],
+          [
+            "Copy",
+            "Fresh",
+            "Substitute"
+          ]
+        ]
+      },
+      "over_all_variations": {
+        "first_component_at_8": [
+          [
+            "Continue",
+            "Block",
+            "Copy"
+          ],
+          [
+            "Lost",
+            "Fresh",
+            "Substitute"
+          ],
+          [
+            "Erase"
+          ]
+        ],
+        "recorded_messages": [
+          [
+            "Continue",
+            "Block"
+          ],
+          [
+            "Lost",
+            "Erase"
+          ],
+          [
+            "Copy"
+          ],
+          [
+            "Fresh"
+          ],
+          [
+            "Substitute"
+          ]
+        ],
+        "recorder_at_12": [
+          [
+            "Continue",
+            "Block"
+          ],
+          [
+            "Lost",
+            "Erase"
+          ],
+          [
+            "Copy"
+          ],
+          [
+            "Fresh"
+          ],
+          [
+            "Substitute"
+          ]
+        ],
+        "recorder_at_8": [
+          [
+            "Continue",
+            "Block",
+            "Lost",
+            "Erase"
+          ],
+          [
+            "Copy",
+            "Substitute"
+          ],
+          [
+            "Fresh"
+          ]
+        ]
+      }
+    },
+    "light_sequences": 4096,
+    "runs": 28672
+  }
+}

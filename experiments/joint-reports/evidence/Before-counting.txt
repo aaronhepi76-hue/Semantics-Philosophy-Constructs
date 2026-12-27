@@ -1,0 +1,62 @@
+WHAT WE ARE TRYING TO UNDERSTAND
+Computational Semantics and Fable Inquiry
+26 December 2026 • local U127
+
+How much of what is present together could be established from
+limited reports? What would we already have given Ada by delivering
+those reports? This is a paper problem. No Ada will be run.
+
+Give the investigator all possible displays with up to four figures.
+A figure is red or blue, circular or square, large or small. Repeated
+figures are allowed. The order and position of the figures do not
+matter. The only reports available about a still display are exact
+counts for each colour and shape together, each colour and size
+together, and each shape and size together. No shared position,
+name, ordering or difference of timing is carried between reports.
+
+The reports already register pairings within each view. I supply
+the figures and their attributes, what a report counts and what counts
+as one display. These are deliberately generous assumptions about
+what a recipient might already have observed. The problem is what
+remains open even then.
+
+I expect every complete collection of figures through three to be
+fixed by its reports. At four I expect these two displays to agree
+on all reports and disagree on every complete description.
+
+    A                            B
+    Large red circle             Small red circle
+    Small red square             Large red square
+    Small blue circle            Large blue circle
+    Large blue square            Small blue square
+
+I will count every possible display to check for others. I will also
+check the proposed general limit on smaller families of reports.
+For a collection of qualities all allowed to vary freely, let d be
+the smallest number of qualities no report covers together. I expect
+the first possible ambiguity in complete descriptions at 2^(d-1)
+figures. A report of all the qualities together settles the collection
+at any size. I will give a separate proof with its assumptions.
+
+Two extensions
+
+1. Keep a before and an after report. Exactly one whole figure goes
+out of view and all others stay unchanged. No name or indication of
+which one is supplied. The missing pairs should identify the whole
+figure. Check also an alternative where the three contacts can each
+lose sight of a different figure. Can all the same reports be obtained?
+
+2. Remove the counts and keep only whether each pairing occurred.
+The limit on the number of figures might change. Distinguish knowing
+which kinds were present from knowing how many of each there were.
+
+An enumeration describes the investigator's possibilities. Agreement
+with a proof would give no evidence that a recipient already grouped
+the readings, made a judgement, or perceived a whole figure.
+
+Additional consequence to check before counting. For the three
+binary qualities a single further count of large red circles should
+suffice at any size, together with all the pair counts. Merely
+reporting whether at least one large red circle is present should
+suffice through four. I expect it to fail at five when repeated
+figures are allowed.

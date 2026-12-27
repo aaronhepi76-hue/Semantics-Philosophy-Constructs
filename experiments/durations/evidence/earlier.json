@@ -1,0 +1,383 @@
+[
+ {
+  "location": "main",
+  "record": {
+   "added": "",
+   "changed": null,
+   "issued": [
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B"
+    ]
+   ],
+   "lead": 1,
+   "n": 2,
+   "order": "ABC",
+   "prior": true,
+   "steps": [
+    [
+     "A",
+     0,
+     {
+      "bound": 2,
+      "changes": [
+       [
+        "open",
+        "A",
+        0
+       ]
+      ],
+      "formed": [
+       [
+        "A"
+       ]
+      ],
+      "inconsistent": false,
+      "local": [
+       [
+        "PMY",
+        "PYM",
+        "YPM"
+       ]
+      ],
+      "waiting": []
+     }
+    ],
+    [
+     "B",
+     1,
+     {
+      "bound": 2,
+      "changes": [
+       [
+        "open",
+        "A",
+        0
+       ],
+       [
+        "open",
+        "B",
+        1
+       ]
+      ],
+      "formed": [
+       [
+        "A"
+       ],
+       [
+        "B"
+       ]
+      ],
+      "inconsistent": false,
+      "local": [
+       [
+        "PMY",
+        "PYM",
+        "YPM"
+       ],
+       [
+        "MPY"
+       ]
+      ],
+      "waiting": []
+     }
+    ],
+    [
+     "C",
+     0,
+     {
+      "bound": 2,
+      "changes": [
+       [
+        "open",
+        "A",
+        0
+       ],
+       [
+        "open",
+        "B",
+        1
+       ]
+      ],
+      "formed": [
+       [
+        "A"
+       ],
+       [
+        "B"
+       ]
+      ],
+      "inconsistent": false,
+      "local": [
+       [
+        "PMY",
+        "PYM",
+        "YPM"
+       ],
+       [
+        "MPY"
+       ]
+      ],
+      "waiting": [
+       "C"
+      ]
+     }
+    ],
+    [
+     "C first",
+     1,
+     {
+      "bound": 2,
+      "changes": [
+       [
+        "open",
+        "A",
+        0
+       ],
+       [
+        "open",
+        "B",
+        1
+       ],
+       [
+        "add",
+        "C",
+        0
+       ]
+      ],
+      "formed": [
+       [
+        "A",
+        "C"
+       ],
+       [
+        "B"
+       ]
+      ],
+      "inconsistent": false,
+      "local": [
+       [
+        "PYM"
+       ],
+       [
+        "MPY"
+       ]
+      ],
+      "waiting": []
+     }
+    ]
+   ]
+  },
+  "source": "three.json",
+  "source_sha256": "43bfa1b30305692ecd56045507b3242f635a2a93de1a12a1931282fd31299a31"
+ },
+ {
+  "location": "cases[18]",
+  "record": {
+   "allow_both": false,
+   "before": 15,
+   "blocked": false,
+   "crossed": true,
+   "did": "continued",
+   "earlier": {
+    "at": {
+     "companion": 0,
+     "evidence": [
+      [
+       0,
+       [
+        5,
+        14
+       ]
+      ]
+     ],
+     "read": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "rejected": [],
+     "request": null,
+     "state": "stopped"
+    }
+   },
+   "layout": [
+    [
+     1,
+     "M"
+    ],
+    [
+     0,
+     "M"
+    ],
+    [
+     0,
+     "P"
+    ],
+    [
+     1,
+     "P"
+    ]
+   ],
+   "orders": [
+    "MPY",
+    "PMY"
+   ],
+   "reverse": false,
+   "review": [
+    {
+     "judgement": {
+      "alternatives": [
+       3,
+       4
+      ],
+      "candidate": 0,
+      "marks": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "old": "open",
+      "possible": [
+       0,
+       1
+      ],
+      "prospect": [
+       "opposes",
+       [
+        [
+         1,
+         1
+        ],
+        [
+         3,
+         1
+        ]
+       ]
+      ],
+      "request": 1,
+      "state": "ask"
+     },
+     "reply": 1
+    },
+    {
+     "judgement": {
+      "alternatives": [
+       1,
+       2
+      ],
+      "candidate": 0,
+      "marks": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "old": "open",
+      "possible": [
+       0,
+       1
+      ],
+      "prospect": [
+       "opposes",
+       [
+        [
+         3,
+         1
+        ]
+       ]
+      ],
+      "request": 3,
+      "state": "ask"
+     },
+     "reply": 1
+    },
+    {
+     "judgement": {
+      "alternatives": [
+       0,
+       1
+      ],
+      "candidate": 0,
+      "marks": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        3,
+        1
+       ]
+      ],
+      "old": "continued",
+      "possible": [
+       1
+      ],
+      "prospect": null,
+      "request": null,
+      "state": "withdraw"
+     }
+    }
+   ],
+   "shared": false,
+   "single": false,
+   "truth": 1,
+   "without_review": {
+    "companion": 0,
+    "evidence": [
+     [
+      0,
+      [
+       5,
+       14
+      ]
+     ]
+    ],
+    "read": [
+     [
+      2,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "rejected": [],
+    "request": null,
+    "state": "stopped"
+   }
+  },
+  "source": "review.json",
+  "source_sha256": "75f318de43582991899c43175d23e3536e440ca2f5ef0bb49a6ba928778213c7"
+ }
+]

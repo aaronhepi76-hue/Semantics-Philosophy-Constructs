@@ -1,0 +1,57 @@
+# Experiments and finite checks
+
+[Home](../README.md) · [Synthesis](../reports/sensing-observing-perceiving/README.md) · [Papers](../papers/README.md) · [Replay instructions](../tools/README.md)
+
+Start with a study question. Each guide separates the conditions supplied, the recorded effects and the conclusion. Follow the record links to see particular examples. Use the [source guide](../sources/README.md) for related results that are not included as runnable studies.
+
+## What reached the recipient?
+
+| Study | Kind of evidence | Open directly |
+| --- | --- | --- |
+| [What can the two contacts distinguish?](sensor-limits/README.md) | Reconstruction | [Finite calculation](sensor-limits/evidence/check.py) |
+| [What does a second symbolic contact add?](two-exposures/README.md) | Recipient and examiner | [Worked study](two-exposures/evidence/Study.md) |
+| [Did another reading arrive?](occasions/README.md) | Detector and recorder | [56 representative cases](occasions/evidence/messages.csv) |
+| [Which earlier darkness did the shutter concern?](late-evidence/README.md) | Recorder and examiner | [Selected cases](late-evidence/evidence/readings.csv) |
+| [What was the zero a reply to?](subjects/README.md) | Interventions on a recipient | [Four claims about light](subjects/evidence/four-claims.csv) |
+
+## What was held together?
+
+| Study | Kind of evidence | Open directly |
+| --- | --- | --- |
+| [When can a later mark change a grouping?](regrouping/README.md) | Recipient and reconstruction | [First results](regrouping/evidence/Results.json) |
+| [Can every pair agree while the whole differs?](joint-reports/README.md) | Counting argument | [Counts](joint-reports/evidence/results.json) |
+| [Which pair made the difference?](comparison-order/README.md) | Selected timing study | [Calculation](comparison-order/evidence/timing.py) |
+| [Which readings belong together?](inquiry/README.md) | Recipients and critics | [Three reports](inquiry/evidence/three.json) |
+
+## Which history entered a new observation?
+
+| Study | Kind of evidence | Open directly |
+| --- | --- | --- |
+| [How long did this pitch last?](durations/README.md) | Recorder and changed contacts | [Recorded contacts](durations/evidence/recorder.json) |
+| [When is a rise also a reversal?](continuity/README.md) | Continuation procedures | [Reversals](continuity/evidence/turn.json) |
+| [What got stronger?](what-changed/README.md) | Interventions and independent calculations | [Study map](what-changed/evidence/Read-me.txt) |
+
+## A question for a future learner
+
+| Study | Kind of evidence | Open directly |
+| --- | --- | --- |
+| [Can an apparently irrelevant distinction become decisive?](receipt-logic/README.md) | Examiner calculation only | [Enumeration](receipt-logic/evidence/cases.py) |
+
+This last calculation concerns the evidence in the [proposed shutter study](../agenda/receipt.md). It establishes what could follow under the stated conditions. It includes no simulation of a learner.
+
+## Reading the files
+
+- The study introduction is in **README.md**. The files under **evidence** retain each study's own arrangement of plans, procedures and outputs so their relative paths keep working.
+- Files beginning with Before and the numbered plans describe intended comparisons. New designs can be informed by earlier results. A plan for a reconstruction was written with knowledge of the earlier reports. The presence of a plan in this edition supplies no independent date.
+- **CSV** files are tables. **JSON** describes named fields and lists. **JSONL** has a separate record on each line. The compressed files with extension **.gz** contain tables of this last kind. Use the selected examples and summaries first.
+- In most studies, numbers of cases describe the set being examined. Neither a high number of enquiries nor a small number of surviving possibilities is a goal for Ada.
+- Earlier page numbers and project entry identifiers in technical notes refer to the original editions. Only experimental material needed to inspect and check this selection is included. Two earlier plans omit personal material. The checks use the published versions of those plans. See the [edition notes](../tools/README.md#edition-notes).
+
+## Run everything locally
+
+```sh
+python3 -ISB tools/check.py
+python3 -ISB tools/replay.py
+```
+
+Python 3.11 or later suffices. These checks use the standard library. They leave the saved study files unchanged. For example, to repeat only the first study of symbolic reception and the new calculation, run `python3 -ISB tools/replay.py two-exposures receipt-logic` from the repository root.

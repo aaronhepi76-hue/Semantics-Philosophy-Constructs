@@ -1,0 +1,57 @@
+include_middle,tests,actual,compatible
+False,allow,carry,carry independent presence replacement
+False,allow,independent,carry independent presence replacement
+False,allow,presence,carry independent presence replacement
+False,allow,replacement,carry independent presence replacement
+False,remove,carry,carry presence replacement
+False,remove,independent,independent
+False,remove,presence,carry presence replacement
+False,remove,replacement,carry presence replacement
+False,hold,carry,carry replacement
+False,hold,independent,independent presence
+False,hold,presence,independent presence
+False,hold,replacement,carry replacement
+False,allow remove,carry,carry presence replacement
+False,allow remove,independent,independent
+False,allow remove,presence,carry presence replacement
+False,allow remove,replacement,carry presence replacement
+False,allow hold,carry,carry replacement
+False,allow hold,independent,independent presence
+False,allow hold,presence,independent presence
+False,allow hold,replacement,carry replacement
+False,remove hold,carry,carry replacement
+False,remove hold,independent,independent
+False,remove hold,presence,presence
+False,remove hold,replacement,carry replacement
+False,allow remove hold,carry,carry replacement
+False,allow remove hold,independent,independent
+False,allow remove hold,presence,presence
+False,allow remove hold,replacement,carry replacement
+True,allow,carry,carry independent presence replacement
+True,allow,independent,carry independent presence replacement
+True,allow,presence,carry independent presence replacement
+True,allow,replacement,carry independent presence replacement
+True,remove,carry,carry presence replacement
+True,remove,independent,independent
+True,remove,presence,carry presence replacement
+True,remove,replacement,carry presence replacement
+True,hold,carry,carry replacement
+True,hold,independent,independent presence
+True,hold,presence,independent presence
+True,hold,replacement,carry replacement
+True,allow remove,carry,carry presence replacement
+True,allow remove,independent,independent
+True,allow remove,presence,carry presence replacement
+True,allow remove,replacement,carry presence replacement
+True,allow hold,carry,carry replacement
+True,allow hold,independent,independent presence
+True,allow hold,presence,independent presence
+True,allow hold,replacement,carry replacement
+True,remove hold,carry,carry replacement
+True,remove hold,independent,independent
+True,remove hold,presence,presence
+True,remove hold,replacement,carry replacement
+True,allow remove hold,carry,carry replacement
+True,allow remove hold,independent,independent
+True,allow remove hold,presence,presence
+True,allow remove hold,replacement,carry replacement

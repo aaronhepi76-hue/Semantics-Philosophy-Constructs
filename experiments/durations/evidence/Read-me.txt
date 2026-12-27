@@ -1,0 +1,52 @@
+HOW TO CHECK THIS STUDY
+
+The first note, Before-the-recorder-check.txt, was written after
+reading the old procedure and before trying these inputs. The second,
+Before-changing-a-duration.txt, came after the first results. The
+file digests preserve which notes and results the checks refer to.
+They do not certify when a note was written.
+
+sense.py is byte-for-byte the copy in the earlier study
+../../occasions/evidence/original/sense.py. Only PulseFile,
+lines 103 to 132, is used. The interpretation of voltages as pitches
+is mine. The first contact has index zero. “Near” and “crossed”
+refer to the extra contacts described in the study guide here.
+
+From this evidence directory, use Python 3.10 or later with the
+standard library. The first command prints the contents of
+recorder.json. The second reads the saved recorder.json and prints
+the contents of durations.json.
+
+    python3 -ISB recorder_check.py
+    python3 -ISB durations.py
+
+recorder.json contains three beginnings, three arrangements and two
+endings. The record at each step contains every input, current level,
+current length, threshold, distance counter and newly added row.
+Joining the added rows in order recovers the whole written history.
+
+durations.json contains eight cases and seven continuations apiece.
+For the table on page 8 read the two six-contact runs with “lowest
+earlier” and “lower inner ends” in recorder.json. For section 4 of
+What-the-recorder-did.txt use the first case in durations.json.
+Every added row contains a distance and a collection of changes.
+Each change gives contact, new level and length before the change.
+
+An earlier study, separate from both checks
+
+earlier.json preserves three.json's main case and review.json's
+case 18 counting from zero, including the recorded proposal and
+requests. Each excerpt is taken from the earlier study's evidence
+folder. Its source name and the SHA256 of the entire source are
+recorded. The investigator had access to the answer fields in that
+study. The critic did not.
+
+For the first procedure, in three.py see episode and in fragments.py
+see File.see and File.reconcile. The further indication was given an
+address. For the second, in criticism.py see Reconsider.consider and
+in review.py see proceed. The prospective pair is computed before the
+replies. The next address is taken from it. After each reply the
+procedure builds possible histories again. The closing withdrawal is
+triggered by the absence of a remaining history with the proposal.
+That is why the report separates the earlier request, the later
+exclusion, and my explanation in prose.
