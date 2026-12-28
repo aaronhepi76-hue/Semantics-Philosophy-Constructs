@@ -2,13 +2,21 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
-## How could a later reading reach the right occasion?
+## Can a reading survive withdrawal of its use?
 
-**Proposed next comparison.** A later reading can only settle a matter about an earlier sample if some connection licenses using it there. Compare [two histories in series 28](../experiments/connected/README.md#what-changes-with-further-access) with the [reset contact in the survey](../experiments/contact-survey/README.md). In one case a misassignment can pass unnoticed. In the other, repeat access to an equivalent device is granted.
+**Proposed return.** The [shutter proposal](receipt.md) already asked whether a recipient can withdraw one use of a reading and retain another. Its [examiner calculation](../experiments/receipt-logic/README.md) grants a shared marker. In a different setting the [new recipient](../experiments/late-reading/README.md) has now formed a connection from measured intervals. Five ticks really elapsed since a particular opening even when the delayed value travelled for six. This gives the old question a case with a different starting point.
 
-Start with the [two-sample plan](../experiments/contact-survey/evidence/theory/Ada-next-session.md). Give one copy continued access to the earlier source. Replace it in another while matching all delivered readings so far. Before adding anything, write the two histories down and check whether the recipient can distinguish them. If it cannot, vary just one available contact. Require any new distinction to change a later automatic use. Keep an indistinguishable replacement as a limit. A new label naming the true source would supply what we meant to investigate.
+Start from the two [matched histories](../experiments/late-reading/evidence/pairs/witness.csv), rows 2 and 15. The extra contact in the completed tests came **before** the later use. This time let the combination enter an ongoing activity first. Only then open twice at a different spacing. A new example can leave no common duration. The conflict by itself does not tell us which earlier use, if any, was wrong.
 
-This is a recommendation. The investigator sets up the comparison. Ada has no question to originate here. Earlier plans and the survey address related questions under different grants.
+Compare a copy that retains only the set of common ages with one that retains the openings contributing each age and distinguishes a measured interval from a use of that interval. Take away the original displays. Arrange one later operation that still needs the interval itself, one that uses the proposed attachment and one unrelated control. Check which acts continue, which are suspended, and whether an independent restoration can reinstate the affected use. Retain a case in which a constant duration of five actually obtained earlier. A general reset, fresh access to every display or an examiner signal naming the wrong source would defeat the intended distinction.
+
+This remains a proposal. Specify the two histories, the means of restoration and the predicted acts before running it. Automatic handling of a conflict does not require the recipient to diagnose a mistake or originate a question. The earlier investigation of criticism stays separate.
+
+## Completed timing comparison
+
+[Original plan and prior work](before-the-late-reading.md) · [Two ambiguous examples](before-pairing.md) · [Findings](../reports/late-reading/README.md) · [Literature](../reports/late-reading/pinker.md)
+
+In [series 28](../experiments/connected/README.md#what-changes-with-further-access) the examiner supplied the position of a sample. The [two-sample proposal](../experiments/contact-survey/evidence/theory/Ada-next-session.md) allowed a notice to constrain assignment. The new study gives the receiver local openings, ticks, earlier examples and one automatic pulse. The identity of the instrument could change without changing the use. A change of duration on the original instrument could reverse it. In one pair of histories every input agreed and the true sources differed. Those results qualify the earlier proposal about replacement. They do not retest the hosted survey.
 
 ## Which past enters an observation?
 

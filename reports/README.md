@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**Which opening supplied the reading?**](late-reading/README.md) predicts when a delayed reading enters the wrong comparison. A second construction shows how a genuine age can survive even when no delivery took that long. [Read the PDF](late-reading/Which-opening.pdf) · [Try the cases](late-reading/Try-the-timing.html) · [Pinker’s account of perception and its limits](late-reading/pinker.md) · [Deductions for any number of openings](late-reading/conditions.md).
+
 [What can an illusion tell us?](illusions/README.md) follows two accurate readings into a false use, examines deduction and compares the [human studies](illusions/sources.md). [Try the cases offline](illusions/Try-the-cases.html).
 
 [What can perception pass on?](../experiments/moving-lights/README.md) separates the report from what survives. [When can Ada use a distinction again?](../experiments/second-use/README.md) compares the whole set of possible pairings. [What has to stay connected?](../experiments/connected/README.md) asks what changes when a further contact is possible. [Why all nineteen readings mattered](../experiments/contact-survey/README.md) asks what can be held in parts. The [interactive examples](examples/README.md) work offline.

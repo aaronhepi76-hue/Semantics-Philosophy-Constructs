@@ -30,6 +30,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [What has to stay connected?](#connected)
 - [Why all nineteen readings mattered](#contact-survey)
 - [What can an illusion tell us?](#illusion)
+- [Which opening supplied the reading?](#late-reading)
 
 ### Related plans, texts and earlier cases
 
@@ -372,5 +373,15 @@ The dress · blue and black · white and gold · 01 then 10 · false match · il
 Two accurate readings enter a use that can be false of either piece. Compare an earlier choice with fresh use and a copy. Predict which light changes force false assignments, hold the readings fixed and vary the reference.
 
 Review if these change — [connected](studies.md#connected), [logic](clarifications.md#logic), [roles](clarifications.md#roles), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [refute](clarifications.md#refute), [scale](clarifications.md#scale). [illusion](../experiments/illusion/README.md) · [SHA256SUMS](../experiments/illusion/SHA256SUMS) · [26-four.txt](../experiments/connected/evidence/plans/26-four.txt) · [audit.json](../experiments/illusion/evidence/records/audit.json) · [binding.json](../experiments/illusion/evidence/records/binding.json) · [lighting.json](../experiments/illusion/evidence/records/lighting.json) · [extra.json](../experiments/illusion/evidence/records/extra.json) · [illusions](../reports/illusions/README.md) · [sources.md](../reports/illusions/sources.md) · [Try-the-cases.html](../reports/illusions/Try-the-cases.html)
+
+## late-reading
+
+**Which opening supplied the reading?**
+
+late reading · wrong occasion · how long did it travel · five ticks · same duration · paired timing · which earlier sight · Steven Pinker · misplaced reading
+
+A measured pulse can select the wrong earlier record even for the right expression. The first test varies the timing relation and apparatus separately. The second keeps ages common to two examples. The only common age can differ from both true travel times.
+
+Review if these change — [illusion](studies.md#illusion), [connected](studies.md#connected), [occasions](studies.md#occasions), [subjects](studies.md#subjects), [sampling](studies.md#sampling), [contact-survey](studies.md#contact-survey), [comparison-order](studies.md#comparison-order), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [refute](clarifications.md#refute), [roles](clarifications.md#roles). [late-reading](../experiments/late-reading/README.md) · [before-the-late-reading.md](../agenda/before-the-late-reading.md) · [results.json](../experiments/late-reading/evidence/records/results.json) · [traces.json](../experiments/late-reading/evidence/records/traces.json) · [registration-plan.md](../experiments/late-reading/evidence/registration-plan.md) · [registration.json](../experiments/late-reading/evidence/records/registration.json) · [before-pairing.md](../agenda/before-pairing.md) · [witness.csv](../experiments/late-reading/evidence/pairs/witness.csv) · [results.json](../experiments/late-reading/evidence/pairs/results.json) · [item-plan.md](../experiments/late-reading/evidence/item-plan.md) · [items.json](../experiments/late-reading/evidence/pairs/items.json) · [SHA256SUMS](../experiments/late-reading/SHA256SUMS) · [late-reading](../reports/late-reading/README.md) · [pinker.md](../reports/late-reading/pinker.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

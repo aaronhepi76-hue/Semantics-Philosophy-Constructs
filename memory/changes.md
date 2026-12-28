@@ -17,6 +17,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A running return is available](#access)
 - [The earlier worker arrangement is historical](#workers)
 - [What two correct readings can get wrong](#false-match)
+- [A genuine interval can enter an attachment to the wrong opening](#duration-link)
 
 ## level
 
@@ -199,5 +200,19 @@ Review if these change — [ports](studies.md#ports). [coordination](../sources/
 **Keep** — The historical prediction and acts stand. Reversing columns repeats old outcomes. The intervention on stored readings and the simultaneous light comparison add other tests. The specific mechanisms are supplied, subjective appearance remains untested, and the later comparison of apparatus identity is still separate.
 
 Review if these change — [illusion](studies.md#illusion). [26-four.txt](../experiments/connected/evidence/plans/26-four.txt) · [clarifications.md](../experiments/illusion/evidence/plan/clarifications.md) · [illusions](../reports/illusions/README.md)
+
+## duration-link
+
+**A genuine interval can enter an attachment to the wrong opening** · extended
+
+**Earlier** — Series 28 placed a returned value in a supplied position. The pending comparison varied whether the apparatus was replaced. The shutter proposal allowed a later withdrawal of one use.
+
+**Current reading** — The receiver formed a reference using paired durations. A change of the right size and direction could reverse it even without replacing the apparatus. Removing isolated examples showed how an age present in every example could differ from every actual travel time.
+
+**Why** — Identical full inputs led to the same use with opposite true sources. In the second comparison, a two-tick gap can remove the only common age without revealing which past use was wrong. Direct edits separated the original registration from its later copies.
+
+**Keep** — The earlier records and the distinction between automatic operation and criticism stand. One later pulse cannot guarantee the past. The shutter question returns with a connection made by the new recipient. Withdrawing an old use after it entered activity is still proposed.
+
+Review if these change — [late-reading](studies.md#late-reading), [attachment](README.md#attachment), [priority](changes.md#priority), [stage](clarifications.md#stage), [shutter](README.md#shutter). [late-reading](../experiments/late-reading/README.md) · [late-reading](../reports/late-reading/README.md) · [agenda](../agenda/README.md) · [receipt.md](../agenda/receipt.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

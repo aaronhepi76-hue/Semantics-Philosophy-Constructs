@@ -14,6 +14,8 @@ The question is how the earlier readings came to count as readings of **the thin
 
 ## Continue from the latest studies
 
+[**Which opening supplied the reading?**](reports/late-reading/README.md) · [Try the two histories](reports/late-reading/Try-the-timing.html) · [Pinker and the engineering of perception](reports/late-reading/pinker.md) · [Predictions and replay](experiments/late-reading/README.md)
+
 [**What can an illusion tell us?**](reports/illusions/README.md) · [Try the comparisons](reports/illusions/Try-the-cases.html) · [Predictions, controls and replay](experiments/illusion/README.md)
 
 [What can perception pass on?](experiments/moving-lights/README.md) → [Two visits](experiments/second-use/README.md) → [A later sample](experiments/connected/README.md) → [The contact survey and Colab notebook](experiments/contact-survey/README.md)
@@ -48,7 +50,7 @@ The question is how the earlier readings came to count as readings of **the thin
 
 ## What remains open
 
-Which contact, if any, would let a later reading be used as a reading of **that earlier sample**? [Cases 2 and 10](experiments/connected/evidence/records/28-cases.json) show how a misplaced sample can yield the same effect as a genuine one. [The proposed comparison](agenda/README.md) asks how the attachment could be obtained.
+Can Ada withdraw a particular use of an accurate reading while retaining the reading itself? In [one timing study](reports/late-reading/README.md) a real interval of five ticks survived even when neither delivery took five ticks. [The next proposal](agenda/README.md) returns to the earlier shutter question with a connection made by the recipient. It asks what survives after a new contact rules out a common duration.
 
 A separate question remains. When two answers change together, did Ada use one earlier connection twice? She could have kept the displays and calculated each answer separately. The [proposed return trip](agenda/whose-past.md#why-a-return-trip-helps) asks what would contradict these accounts. The [shutter calculation](experiments/receipt-logic/README.md) and the [proposal about withdrawing one use of a reading](agenda/receipt.md) belong to a later enquiry.
 

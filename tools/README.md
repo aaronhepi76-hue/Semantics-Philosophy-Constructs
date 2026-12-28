@@ -21,6 +21,10 @@ An unequal record or failed assertion stops the run. First check the study folde
 
 **Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures and contact-survey, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
 
+## Rebuild the timing comparison
+
+For the [late-reading study](../experiments/late-reading/README.md) use `python3 -ISB tools/replay.py -v late-reading` and `python3 -ISB tools/late_example.py`. The latter [checks the data](late_example.py) embedded in the interactive example. Its optional `--write` updates that data. [The report builder](make_late_reading.py) uses ReportLab and the installed Noto TrueType fonts. Run `python3 tools/make_late_reading.py` and inspect the nine pages when changing the report.
+
 ## Check the handover
 
 [Memory commands](../memory/guide.md) · [Current work](../memory/README.md) · [Reader and checker](memory.py) · [Tests](test_memory.py)

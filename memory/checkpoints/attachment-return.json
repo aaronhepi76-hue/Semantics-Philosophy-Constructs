@@ -1,0 +1,38 @@
+{
+  "id": "attachment-return",
+  "parents": [
+    "duration-plan"
+  ],
+  "action": "advance",
+  "note": "The attachment comparison is complete. Return to the earlier question of retaining a reading while suspending a use. The new comparison would introduce a conflict after a first use. The original marker proposal remains a separate version.",
+  "focus": "shutter",
+  "returns": [],
+  "updates": {
+    "attachment": {
+      "state": "done",
+      "last": "Tested the signed timing difference, changed the original entries across the copy boundary, and removed isolated earlier openings. A common age can differ from every actual journey. The full-history comparisons and the item controls are complete.",
+      "next": "Reuse the recorded cases. Place the next change of spacing after a joint use has already entered an activity."
+    },
+    "shutter": {
+      "state": "proposed",
+      "why": "An opening really was five ticks before delivery. Its use as the source can be wrong. The marker proposal and the measured-duration construction now offer distinct starting points for withdrawal.",
+      "last": "In the new construction a change in spacing before use can remove the common age. It cannot identify which old source is wrong. The earlier shutter calculation used an externally paired marker.",
+      "next": "Write the before and after histories. Let the joint use enter an activity first. Introduce a new spacing only afterwards. Deny the original displays and predict which use is suspended, which interval remains available and what would restore the use.",
+      "test": "Compare actual dependence on retained entries. A general reset, a new look at every old input or a supplied verdict about the wrong source would leave selective withdrawal untested.",
+      "depends": [
+        "receipt-logic",
+        "first-pair",
+        "late-reading",
+        "automatic",
+        "credit"
+      ],
+      "refs": [
+        "agenda/README.md",
+        "agenda/receipt.md",
+        "experiments/late-reading/evidence/pairs/witness.csv",
+        "reports/late-reading/README.md"
+      ]
+    }
+  },
+  "told": []
+}

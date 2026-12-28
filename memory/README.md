@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [duration-plan](checkpoints/duration-plan.json)
+Latest recorded in this copy · [duration-reported](checkpoints/duration-reported.json)
 
-## attachment
+## shutter
 
-**How could a later reading be connected to the earlier occasion?** · active
+**Can a recipient withdraw a use without losing the reading?** · proposed
 
-In series 28 a misassigned sample had the same effect as a genuine one. The survey grants a reset copy. We still owe an account of the connection across contacts.
+An opening really was five ticks before delivery. Its use as the source can be wrong. The marker proposal and the measured-duration construction now offer distinct starting points for withdrawal.
 
-**Last checked** — Matched the two histories at ticks 0, 2 and 6. Recorded the pre-run predictions and controls in agenda/before-the-late-reading.md.
+**Last checked** — In the new construction a change in spacing before use can remove the common age. It cannot identify which old source is wrong. The earlier shutter calculation used an externally paired marker.
 
-**Next** — Run the paired-duration comparison from the recorded predictions and test whether each selected opening contributes to the next act.
+**Next** — Write the before and after histories. Let the joint use enter an activity first. Introduce a new spacing only afterwards. Deny the original displays and predict which use is suspended, which interval remains available and what would restore the use.
 
-**What would change this** — A wrong single reference under a covered duration pair, a mismatch with the signed gap condition, or no effect of changing the earlier registration counted as used would reopen the account.
+**What would change this** — Compare actual dependence on retained entries. A general reset, a new look at every old input or a supplied verdict about the wrong source would leave selective withdrawal untested.
 
-Review if these change — [priority](changes.md#priority), [columns](changes.md#columns), [third](changes.md#third), [scale](clarifications.md#scale), [roles](clarifications.md#roles), [contents](clarifications.md#contents), [credit](clarifications.md#credit), [refute](clarifications.md#refute). [28-cases.json](../experiments/connected/evidence/records/28-cases.json) · [Ada-next-session.md](../experiments/contact-survey/evidence/theory/Ada-next-session.md) · [agenda](../agenda/README.md)
+Review if these change — [receipt-logic](studies.md#receipt-logic), [first-pair](changes.md#first-pair), [late-reading](studies.md#late-reading), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [agenda](../agenda/README.md) · [receipt.md](../agenda/receipt.md) · [witness.csv](../experiments/late-reading/evidence/pairs/witness.csv) · [late-reading](../reports/late-reading/README.md)
 
 ## Before continuing
 
@@ -29,7 +29,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [survey](README.md#survey) | waiting | When a later or final return is available, use a static copy. Confirm the identity and that its chain includes the previous cutoff. Recheck totals and examples. Do not pool snapshots. |
 | [old-opening](README.md#old-opening) | superseded | Use [attachment](README.md#attachment). The earlier visit proposal already has a corresponding opening plan and results. Repeating it by accident would conceal what changed. |
 | [colour](README.md#colour) | deferred | Return when attribution of a common connection is at issue. Trace intermediate access and independently vary the two proposed substitutions. |
-| [shutter](README.md#shutter) | deferred | Return when selective withdrawal is the question. Compare the two uses in one continuing recipient and restore the challenged attachment. |
 | [criticism](README.md#criticism) | deferred | Return when the investigation addresses a learner’s own reliance. Identify the source of the criticism separately from what follows logically. |
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
@@ -50,6 +49,9 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [use-reported](checkpoints/use-reported.json) → [illusion-study](README.md#illusion-study). Explained how two compatible correct receipts can produce an absent combination, why the total hides the difference and what the timing test adds.
 - [illusion-return](checkpoints/illusion-return.json) → [attachment](README.md#attachment). Series 24 was replayed. Two true readings gave a false use without an internal conflict. The new timing and simultaneous light comparisons are complete. The active comparison of apparatus identity over time remains a separate proposal.
 - [duration-plan](checkpoints/duration-plan.json) → [attachment](README.md#attachment). The prior illusion study was published first. This comparison tests automatic attachment to an opening by using the relation between two measured durations.
+- [attachment-return](checkpoints/attachment-return.json) → [shutter](README.md#shutter). The attachment comparison is complete. Return to the earlier question of retaining a reading while suspending a use. The new comparison would introduce a conflict after a first use. The original marker proposal remains a separate version.
+- [duration-checked](checkpoints/duration-checked.json) → [shutter](README.md#shutter). Checked measured relations, matched histories, the copy boundary and the value shortcut. The agenda returns to selective withdrawal. The hosted survey is still waiting. The colour test and later criticism remain separate.
+- [duration-reported](checkpoints/duration-reported.json) → [shutter](README.md#shutter). Explained the change in timing rather than identity, the common age that neither journey took, the matched histories and the proposed return to withdrawing a use after it has entered an activity.
 
 ## survey
 
@@ -92,20 +94,6 @@ Two answers could be produced by separate calculations. The six-place study answ
 **What would change this** — A rival that makes separate early copies can defeat the inference from two changing answers to a single link.
 
 Review if these change — [priority](changes.md#priority), [four-place](studies.md#four-place), [past](changes.md#past). [whose-past.md](../agenda/whose-past.md)
-
-## shutter
-
-**Can a recipient withdraw a use without losing the reading?** · deferred
-
-The investigator checked the outside histories. Actual uptake by the learner proposed here needs a separate test.
-
-**Last checked** — The fixed assignment and one-exchange families have different limits. A light control addresses an earlier shortcut.
-
-**Next** — Return when selective withdrawal is the question. Compare the two uses in one continuing recipient and restore the challenged attachment.
-
-**What would change this** — A fresh computation with access to every earlier display would leave the claimed use unresolved.
-
-Review if these change — [receipt-logic](studies.md#receipt-logic), [first-pair](changes.md#first-pair). [receipt.md](../agenda/receipt.md)
 
 ## criticism
 
@@ -154,6 +142,12 @@ Review if these change — [workers](changes.md#workers). [f12](../agenda/f12/RE
 **Completed** · Publish the research and make it possible to resume. Published study guides distinguish completed follow-ups, controls and open comparisons. The checkpoint sequence reconstructs the two interruptions at the level needed for a public handover.
 
 Review if these change — [communication](clarifications.md#communication), [credit](clarifications.md#credit), [visits](changes.md#visits), [workers](changes.md#workers). [CONTRIBUTING.md](../CONTRIBUTING.md) · [path-guide.md](../sources/path-guide.md)
+
+## attachment
+
+**Completed** · How could a later reading be connected to the earlier occasion?. Tested the signed timing difference, changed the original entries across the copy boundary, and removed isolated earlier openings. A common age can differ from every actual journey. The full-history comparisons and the item controls are complete.
+
+Review if these change — [priority](changes.md#priority), [columns](changes.md#columns), [third](changes.md#third), [scale](clarifications.md#scale), [roles](clarifications.md#roles), [contents](clarifications.md#contents), [credit](clarifications.md#credit), [refute](clarifications.md#refute). [28-cases.json](../experiments/connected/evidence/records/28-cases.json) · [Ada-next-session.md](../experiments/contact-survey/evidence/theory/Ada-next-session.md) · [agenda](../agenda/README.md)
 
 ## log
 

@@ -6,10 +6,11 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
-[Prediction before the delayed-reading experiment](../agenda/before-the-late-reading.md)
+[First timing predictions](../agenda/before-the-late-reading.md) · [Follow-up without isolated examples](../agenda/before-pairing.md)
 
 | Study | What the comparison can separate | Start with the record |
 | --- | --- | --- |
+| [Which opening supplied the reading?](late-reading/README.md) | The time since an opening and the time a reading actually travelled | [Paired examples, lines 2 and 15](late-reading/evidence/pairs/witness.csv) |
 | [Which zero mattered?](zero/README.md) | The completed state and the order of uses | [Six possible orders](zero/evidence/replies.json) |
 | [When does a reading count?](reading-count/README.md) | What is asked next and what the answer changes | [Comparisons](reading-count/evidence/comparisons.json) |
 | [What survived the enquiry?](enquiry-history/README.md) | All reports offered and the reports used before stopping | [Three orders](enquiry-history/evidence/settling.json) |

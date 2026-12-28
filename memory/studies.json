@@ -701,5 +701,50 @@
       "reports/illusions/sources.md",
       "reports/illusions/Try-the-cases.html"
     ]
+  },
+  "late-reading": {
+    "title": "Which opening supplied the reading?",
+    "aliases": [
+      "late reading",
+      "wrong occasion",
+      "how long did it travel",
+      "five ticks",
+      "same duration",
+      "paired timing",
+      "which earlier sight",
+      "Steven Pinker",
+      "misplaced reading"
+    ],
+    "comparison": "A measured pulse can select the wrong earlier record even for the right expression. The first test varies the timing relation and apparatus separately. The second keeps ages common to two examples. The only common age can differ from both true travel times.",
+    "depends": [
+      "illusion",
+      "connected",
+      "occasions",
+      "subjects",
+      "sampling",
+      "contact-survey",
+      "comparison-order",
+      "automatic",
+      "logic",
+      "credit",
+      "refute",
+      "roles"
+    ],
+    "refs": [
+      "experiments/late-reading/README.md",
+      "agenda/before-the-late-reading.md",
+      "experiments/late-reading/evidence/records/results.json",
+      "experiments/late-reading/evidence/records/traces.json",
+      "experiments/late-reading/evidence/registration-plan.md",
+      "experiments/late-reading/evidence/records/registration.json",
+      "agenda/before-pairing.md",
+      "experiments/late-reading/evidence/pairs/witness.csv",
+      "experiments/late-reading/evidence/pairs/results.json",
+      "experiments/late-reading/evidence/item-plan.md",
+      "experiments/late-reading/evidence/pairs/items.json",
+      "experiments/late-reading/SHA256SUMS",
+      "reports/late-reading/README.md",
+      "reports/late-reading/pinker.md"
+    ]
   }
 }
