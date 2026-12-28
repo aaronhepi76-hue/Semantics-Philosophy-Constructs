@@ -1,0 +1,1000 @@
+{
+  "by_gap": {
+    "independent": {
+      "1": {
+        "open": 384,
+        "right": 192
+      },
+      "2": {
+        "open": 192,
+        "right": 384
+      },
+      "3": {
+        "right": 576
+      }
+    },
+    "reversed": {
+      "1": {
+        "empty": 256,
+        "right": 192,
+        "wrong": 128
+      },
+      "2": {
+        "empty": 320,
+        "right": 192,
+        "wrong": 64
+      },
+      "3": {
+        "empty": 384,
+        "right": 192
+      }
+    },
+    "same": {
+      "1": {
+        "empty": 256,
+        "right": 192,
+        "wrong": 128
+      },
+      "2": {
+        "empty": 320,
+        "right": 192,
+        "wrong": 64
+      },
+      "3": {
+        "empty": 384,
+        "right": 192
+      }
+    }
+  },
+  "counts": {
+    "independent": {
+      "open": 576,
+      "right": 1152
+    },
+    "reversed": {
+      "empty": 960,
+      "right": 576,
+      "wrong": 192
+    },
+    "same": {
+      "empty": 960,
+      "right": 576,
+      "wrong": 192
+    }
+  },
+  "episodes_per_round": 1728,
+  "examples": {
+    "early_test_4_keep": {
+      "outside": {
+        "episode": "0696",
+        "exchange": "0",
+        "first": "01",
+        "gap": "2",
+        "second": "10",
+        "source": "E",
+        "test": "4",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0...1",
+        "change_B_L": "......1...1",
+        "episode": "0696",
+        "immediate": "0.1........",
+        "measured_test": "4",
+        "received": "......1...1",
+        "sent": "......1...."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(1,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(1,1)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0696",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0696",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "L",
+            "restore_edits": "eq(0,1)",
+            "round": "reversed",
+            "swap_refs": "eq(1,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "right"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(1,0)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(1,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0696",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "E",
+            "restore_edits": "eq(1,1)",
+            "round": "same",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(1,1)"
+          },
+          "replies": [
+            1
+          ],
+          "status": "wrong"
+        }
+      }
+    },
+    "early_test_4_swap": {
+      "outside": {
+        "episode": "0697",
+        "exchange": "1",
+        "first": "01",
+        "gap": "2",
+        "second": "10",
+        "source": "E",
+        "test": "4",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0...1",
+        "change_B_L": "......1...1",
+        "episode": "0697",
+        "immediate": "0.1........",
+        "measured_test": "4",
+        "received": "......1...1",
+        "sent": "......1...."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(1,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(1,1)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0697",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0697",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "L",
+            "restore_edits": "eq(0,1)",
+            "round": "reversed",
+            "swap_refs": "eq(1,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "right"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(1,0)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(1,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0697",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "E",
+            "restore_edits": "eq(1,1)",
+            "round": "same",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(1,1)"
+          },
+          "replies": [
+            1
+          ],
+          "status": "wrong"
+        }
+      }
+    },
+    "early_test_5_keep": {
+      "outside": {
+        "episode": "0698",
+        "exchange": "0",
+        "first": "01",
+        "gap": "2",
+        "second": "10",
+        "source": "E",
+        "test": "5",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0....1",
+        "change_B_L": "......1....1",
+        "episode": "0698",
+        "immediate": "0.1.........",
+        "measured_test": "5",
+        "received": "......1....1",
+        "sent": "......1....."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(1,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(1,1)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0698",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "-",
+            "edit_B_E_words": "-",
+            "edit_B_L_links": "-",
+            "edit_B_L_words": "-",
+            "edit_E": "-",
+            "edit_L": "-",
+            "episode": "0698",
+            "links": "-",
+            "opposite_order": "-",
+            "other_body": "-",
+            "restore_duration": "L",
+            "restore_edits": "-",
+            "round": "reversed",
+            "swap_refs": "-",
+            "words": "-"
+          },
+          "replies": [],
+          "status": "empty"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "-",
+            "edit_B_E_words": "-",
+            "edit_B_L_links": "-",
+            "edit_B_L_words": "-",
+            "edit_E": "-",
+            "edit_L": "-",
+            "episode": "0698",
+            "links": "-",
+            "opposite_order": "-",
+            "other_body": "-",
+            "restore_duration": "E",
+            "restore_edits": "-",
+            "round": "same",
+            "swap_refs": "-",
+            "words": "-"
+          },
+          "replies": [],
+          "status": "empty"
+        }
+      }
+    },
+    "early_test_5_swap": {
+      "outside": {
+        "episode": "0699",
+        "exchange": "1",
+        "first": "01",
+        "gap": "2",
+        "second": "10",
+        "source": "E",
+        "test": "5",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0....1",
+        "change_B_L": "......1....1",
+        "episode": "0699",
+        "immediate": "0.1.........",
+        "measured_test": "5",
+        "received": "......1....1",
+        "sent": "......1....."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(1,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(1,1)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0699",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "-",
+            "edit_B_E_words": "-",
+            "edit_B_L_links": "-",
+            "edit_B_L_words": "-",
+            "edit_E": "-",
+            "edit_L": "-",
+            "episode": "0699",
+            "links": "-",
+            "opposite_order": "-",
+            "other_body": "-",
+            "restore_duration": "L",
+            "restore_edits": "-",
+            "round": "reversed",
+            "swap_refs": "-",
+            "words": "-"
+          },
+          "replies": [],
+          "status": "empty"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "-",
+            "edit_B_E_words": "-",
+            "edit_B_L_links": "-",
+            "edit_B_L_words": "-",
+            "edit_E": "-",
+            "edit_L": "-",
+            "episode": "0699",
+            "links": "-",
+            "opposite_order": "-",
+            "other_body": "-",
+            "restore_duration": "E",
+            "restore_edits": "-",
+            "round": "same",
+            "swap_refs": "-",
+            "words": "-"
+          },
+          "replies": [],
+          "status": "empty"
+        }
+      }
+    },
+    "early_test_6_keep": {
+      "outside": {
+        "episode": "0700",
+        "exchange": "0",
+        "first": "01",
+        "gap": "2",
+        "second": "10",
+        "source": "E",
+        "test": "6",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0.....1",
+        "change_B_L": "......1.....1",
+        "episode": "0700",
+        "immediate": "0.1..........",
+        "measured_test": "6",
+        "received": "......1.....1",
+        "sent": "......1......"
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(1,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(1,1)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0700",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(1,0)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(1,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0700",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "L",
+            "restore_edits": "eq(1,1)",
+            "round": "reversed",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(1,1)"
+          },
+          "replies": [
+            1
+          ],
+          "status": "wrong"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0700",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "E",
+            "restore_edits": "eq(0,1)",
+            "round": "same",
+            "swap_refs": "eq(1,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "right"
+        }
+      }
+    },
+    "early_test_6_swap": {
+      "outside": {
+        "episode": "0701",
+        "exchange": "1",
+        "first": "01",
+        "gap": "2",
+        "second": "10",
+        "source": "E",
+        "test": "6",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0.....1",
+        "change_B_L": "......1.....1",
+        "episode": "0701",
+        "immediate": "0.1..........",
+        "measured_test": "6",
+        "received": "......1.....1",
+        "sent": "......1......"
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(1,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(1,1)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0701",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(1,0)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(1,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0701",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "L",
+            "restore_edits": "eq(1,1)",
+            "round": "reversed",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(1,1)"
+          },
+          "replies": [
+            1
+          ],
+          "status": "wrong"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0701",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "E",
+            "restore_edits": "eq(0,1)",
+            "round": "same",
+            "swap_refs": "eq(1,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "right"
+        }
+      }
+    },
+    "genuine_late": {
+      "outside": {
+        "episode": "0378",
+        "exchange": "0",
+        "first": "00",
+        "gap": "2",
+        "second": "11",
+        "source": "L",
+        "test": "4",
+        "travel": "4"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......1...1",
+        "change_B_L": "......0...1",
+        "episode": "0378",
+        "immediate": "0.1........",
+        "measured_test": "4",
+        "received": "......1...1",
+        "sent": "......1...."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 1,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,1) eq(1,1)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,0) eq(1,0)",
+            "edit_E": "eq(1,1) eq(1,1)",
+            "edit_L": "eq(0,1) eq(0,1)",
+            "episode": "0378",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(1,1)",
+            "round": "independent",
+            "swap_refs": "eq(1,1) eq(0,1)",
+            "words": "eq(0,1) eq(1,1)"
+          },
+          "replies": [
+            0,
+            1
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 1,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,1)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,0)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0378",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "E",
+            "restore_edits": "eq(0,1)",
+            "round": "reversed",
+            "swap_refs": "eq(1,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "wrong"
+        },
+        "same": {
+          "answer_for_true_occurrence": 1,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(1,1)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(1,0)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0378",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "L",
+            "restore_edits": "eq(1,1)",
+            "round": "same",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(1,1)"
+          },
+          "replies": [
+            1
+          ],
+          "status": "right"
+        }
+      }
+    },
+    "identical_items": {
+      "outside": {
+        "episode": "0589",
+        "exchange": "1",
+        "first": "01",
+        "gap": "2",
+        "second": "01",
+        "source": "E",
+        "test": "4",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0...1",
+        "change_B_L": "......1...1",
+        "episode": "0589",
+        "immediate": "0.0........",
+        "measured_test": "4",
+        "received": "......1...1",
+        "sent": "......1...."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(0,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(0,1)",
+            "edit_E": "eq(1,1) eq(0,1)",
+            "edit_L": "eq(0,1) eq(1,1)",
+            "episode": "0589",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(0,1)",
+            "round": "independent",
+            "swap_refs": "eq(0,1) eq(0,1)",
+            "words": "eq(0,1) eq(0,1)"
+          },
+          "replies": [
+            0,
+            0
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0589",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "L",
+            "restore_edits": "eq(0,1)",
+            "round": "reversed",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "right"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(0,1)",
+            "edit_L": "eq(1,1)",
+            "episode": "0589",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "E",
+            "restore_edits": "eq(0,1)",
+            "round": "same",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "wrong"
+        }
+      }
+    },
+    "same_first_values": {
+      "outside": {
+        "episode": "0481",
+        "exchange": "1",
+        "first": "01",
+        "gap": "2",
+        "second": "00",
+        "source": "E",
+        "test": "4",
+        "travel": "6"
+      },
+      "trace": {
+        "age_E": "6",
+        "age_L": "4",
+        "change_B_E": "......0...1",
+        "change_B_L": "......1...1",
+        "episode": "0481",
+        "immediate": "0.0........",
+        "measured_test": "4",
+        "received": "......1...1",
+        "sent": "......1...."
+      },
+      "uses": {
+        "independent": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "EL",
+            "edit_B_E_words": "eq(0,0) eq(0,0)",
+            "edit_B_L_links": "EL",
+            "edit_B_L_words": "eq(0,1) eq(0,1)",
+            "edit_E": "eq(1,1) eq(0,1)",
+            "edit_L": "eq(0,1) eq(1,1)",
+            "episode": "0481",
+            "links": "EL",
+            "opposite_order": "EL",
+            "other_body": "EL",
+            "restore_duration": "EL",
+            "restore_edits": "eq(0,1) eq(0,1)",
+            "round": "independent",
+            "swap_refs": "eq(0,1) eq(0,1)",
+            "words": "eq(0,1) eq(0,1)"
+          },
+          "replies": [
+            0,
+            0
+          ],
+          "status": "open"
+        },
+        "reversed": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "E",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "E",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(1,1)",
+            "edit_L": "eq(0,1)",
+            "episode": "0481",
+            "links": "E",
+            "opposite_order": "E",
+            "other_body": "E",
+            "restore_duration": "L",
+            "restore_edits": "eq(0,1)",
+            "round": "reversed",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "right"
+        },
+        "same": {
+          "answer_for_true_occurrence": 0,
+          "record": {
+            "before": "EL",
+            "edit_B_E_links": "L",
+            "edit_B_E_words": "eq(0,0)",
+            "edit_B_L_links": "L",
+            "edit_B_L_words": "eq(0,1)",
+            "edit_E": "eq(0,1)",
+            "edit_L": "eq(1,1)",
+            "episode": "0481",
+            "links": "L",
+            "opposite_order": "L",
+            "other_body": "L",
+            "restore_duration": "E",
+            "restore_edits": "eq(0,1)",
+            "round": "same",
+            "swap_refs": "eq(0,1)",
+            "words": "eq(0,1)"
+          },
+          "replies": [
+            0
+          ],
+          "status": "wrong"
+        }
+      }
+    }
+  },
+  "main_uses": 5184,
+  "other_effects": {
+    "independent": {
+      "initially_open": 576,
+      "two_references_different_words": 288,
+      "two_references_same_word": 288
+    },
+    "reversed": {
+      "initially_open": 576,
+      "wrong_E_used_L": 96,
+      "wrong_L_used_E": 96
+    },
+    "same": {
+      "initially_open": 576,
+      "wrong_E_used_L": 96,
+      "wrong_L_used_E": 96
+    }
+  },
+  "wrong_pairs": {
+    "independent": {},
+    "reversed": {
+      "neither": 48,
+      "other_only": 48,
+      "same_as_source": 96
+    },
+    "same": {
+      "neither": 48,
+      "other_only": 48,
+      "same_as_source": 96
+    }
+  }
+}
