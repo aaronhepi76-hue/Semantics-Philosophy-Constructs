@@ -1,0 +1,19 @@
+{
+  "id": "duration-plan",
+  "parents": [
+    "illusion-return"
+  ],
+  "action": "advance",
+  "note": "The prior illusion study was published first. This comparison tests automatic attachment to an opening by using the relation between two measured durations.",
+  "focus": "attachment",
+  "returns": [],
+  "updates": {
+    "attachment": {
+      "state": "active",
+      "last": "Matched the two histories at ticks 0, 2 and 6. Recorded the pre-run predictions and controls in agenda/before-the-late-reading.md.",
+      "next": "Run the paired-duration comparison from the recorded predictions and test whether each selected opening contributes to the next act.",
+      "test": "A wrong single reference under a covered duration pair, a mismatch with the signed gap condition, or no effect of changing the earlier registration counted as used would reopen the account."
+    }
+  },
+  "told": []
+}

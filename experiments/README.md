@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[Prediction before the delayed-reading experiment](../agenda/before-the-late-reading.md)
+
 | Study | What the comparison can separate | Start with the record |
 | --- | --- | --- |
 | [Which zero mattered?](zero/README.md) | The completed state and the order of uses | [Six possible orders](zero/evidence/replies.json) |

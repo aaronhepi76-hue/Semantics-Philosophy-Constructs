@@ -2,19 +2,19 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [illusion-return](checkpoints/illusion-return.json)
+Latest recorded in this copy · [duration-plan](checkpoints/duration-plan.json)
 
 ## attachment
 
-**How could a later reading be connected to the earlier occasion?** · proposed
+**How could a later reading be connected to the earlier occasion?** · active
 
 In series 28 a misassigned sample had the same effect as a genuine one. The survey grants a reset copy. We still owe an account of the connection across contacts.
 
-**Last checked** — Cases 2 and 10 show the same effect in the presence of different attachments. The sample comparison can distinguish some arrangements while leaving this difference unresolved.
+**Last checked** — Matched the two histories at ticks 0, 2 and 6. Recorded the pre-run predictions and controls in agenda/before-the-late-reading.md.
 
-**Next** — Write two histories side by side. Keep the original apparatus in one and replace it in the other. Match every reading up to the later contact. Specify one extra contact and the automatic use it could change before choosing any trials.
+**Next** — Run the paired-duration comparison from the recorded predictions and test whether each selected opening contributes to the next act.
 
-**What would change this** — If every allowed contact can match but the required use differs, the evidence is insufficient under those grants. A label naming the true source gives away the answer.
+**What would change this** — A wrong single reference under a covered duration pair, a mismatch with the signed gap condition, or no effect of changing the earlier registration counted as used would reopen the account.
 
 Review if these change — [priority](changes.md#priority), [columns](changes.md#columns), [third](changes.md#third), [scale](clarifications.md#scale), [roles](clarifications.md#roles), [contents](clarifications.md#contents), [credit](clarifications.md#credit), [refute](clarifications.md#refute). [28-cases.json](../experiments/connected/evidence/records/28-cases.json) · [Ada-next-session.md](../experiments/contact-survey/evidence/theory/Ada-next-session.md) · [agenda](../agenda/README.md)
 
@@ -49,6 +49,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [meaning-checked](checkpoints/meaning-checked.json) → [illusion-study](README.md#illusion-study). Reviewed the earlier prediction, all archived control routes, timing and restoration, the light counterexamples and their limits. The new interpretation changes no historical record or pending comparison.
 - [use-reported](checkpoints/use-reported.json) → [illusion-study](README.md#illusion-study). Explained how two compatible correct receipts can produce an absent combination, why the total hides the difference and what the timing test adds.
 - [illusion-return](checkpoints/illusion-return.json) → [attachment](README.md#attachment). Series 24 was replayed. Two true readings gave a false use without an internal conflict. The new timing and simultaneous light comparisons are complete. The active comparison of apparatus identity over time remains a separate proposal.
+- [duration-plan](checkpoints/duration-plan.json) → [attachment](README.md#attachment). The prior illusion study was published first. This comparison tests automatic attachment to an opening by using the relation between two measured durations.
 
 ## survey
 
