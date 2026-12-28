@@ -1,0 +1,5 @@
+# Optional Codex CLI startup settings for this run only.
+# Use only on versions that support these keys. The host still limits capacity.
+[agents]
+max_concurrent_threads_per_session = 12
+max_depth = 1

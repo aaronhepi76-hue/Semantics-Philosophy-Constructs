@@ -10,6 +10,10 @@ Start with [Which past did Ada use?](whose-past.md). The [counterexample](../rep
 
 We can begin with a small continuing recipient. Finding fault with its own practice belongs to a later stage. The present criticism is ours.
 
+## Which differences must survive a correction?
+
+[One proposed comparison with twelve independent assignments](f12/README.md) asks whether two pasts that give all the same reports now can come apart when a new reading arrives and an old source attribution changes. The plan separates what the investigator supplies from what the recipient would have to retain.
+
 ## Related and later enquiries
 
 These are proposals. The [32 initial histories and 32 matched controls](../experiments/receipt-logic/README.md) check the problem we would give the learner. The proposed learner has yet to be run.
