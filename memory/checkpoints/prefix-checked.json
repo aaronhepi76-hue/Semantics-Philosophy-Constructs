@@ -1,0 +1,24 @@
+{
+  "id": "prefix-checked",
+  "parents": [
+    "prefix-read"
+  ],
+  "action": "resume",
+  "note": "A bounded prefix was inspected. A full return remains pending.",
+  "focus": "publish",
+  "returns": [],
+  "updates": {
+    "snapshot": {
+      "state": "done",
+      "last": "The chain, totals, inputs and per-panel exposure indicators matched in the checked copy."
+    },
+    "survey": {
+      "last": "A committed prefix matched its summary. Selected examples were reconstructed. The complete run has not been checked.",
+      "next": "When a later or final return is available, use a static copy. Confirm the identity and that its chain includes the previous cutoff. Recheck totals and examples. Do not pool snapshots."
+    },
+    "publish": {
+      "state": "active"
+    }
+  },
+  "told": []
+}

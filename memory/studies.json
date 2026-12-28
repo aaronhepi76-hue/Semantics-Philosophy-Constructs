@@ -1,0 +1,663 @@
+{
+  "sensor-limits": {
+    "title": "What can the two contacts distinguish?",
+    "aliases": [
+      "Checking Ada",
+      "magnitude",
+      "lamp",
+      "two contacts"
+    ],
+    "comparison": "An examiner separates lamp states from a magnitude under four stated conditions. Check sensitivity before crediting a recipient.",
+    "depends": [
+      "scale"
+    ],
+    "refs": [
+      "experiments/sensor-limits/README.md",
+      "experiments/sensor-limits/evidence/Results.json"
+    ]
+  },
+  "two-exposures": {
+    "title": "What does a second symbolic contact add?",
+    "aliases": [
+      "two senses",
+      "two exposures",
+      "symbols",
+      "lens",
+      "expression",
+      "letter",
+      "copy",
+      "term rewriting"
+    ],
+    "comparison": "Vary the first letter and use the corresponding reply. A changed copy can sever the connection to an outside expression.",
+    "depends": [
+      "scale",
+      "credit"
+    ],
+    "refs": [
+      "experiments/two-exposures/README.md",
+      "experiments/two-exposures/evidence/Study.md"
+    ]
+  },
+  "occasions": {
+    "title": "Did another reading arrive?",
+    "aliases": [
+      "What makes an occasion",
+      "another reading",
+      "fresh pulse",
+      "copied message",
+      "silence"
+    ],
+    "comparison": "Separate opportunity, actual sample and delivery. One received message can have several histories.",
+    "depends": [
+      "roles"
+    ],
+    "refs": [
+      "experiments/occasions/README.md",
+      "experiments/occasions/evidence/messages.csv"
+    ]
+  },
+  "subjects": {
+    "title": "What was the zero a reply to?",
+    "aliases": [
+      "What is the observation of",
+      "zero reply",
+      "wrong address",
+      "filing"
+    ],
+    "comparison": "A genuine R and a copy from Q entered at R can leave the same worker state. Vary which entry is waiting.",
+    "depends": [
+      "credit",
+      "roles"
+    ],
+    "refs": [
+      "experiments/subjects/README.md",
+      "experiments/subjects/evidence/four-claims.csv"
+    ]
+  },
+  "zero": {
+    "title": "Which zero mattered?",
+    "aliases": [
+      "Fable Roles",
+      "failed comparison",
+      "small replay",
+      "Which zero mattered",
+      "R Q"
+    ],
+    "comparison": "Six orders agree on the stored outcomes and disagree on the first relevant zero. Reconstruction is the examiner’s.",
+    "depends": [
+      "credit"
+    ],
+    "refs": [
+      "experiments/zero/README.md",
+      "experiments/zero/evidence/replies.json"
+    ]
+  },
+  "reading-count": {
+    "title": "When does a reading count?",
+    "aliases": [
+      "When does a reading count",
+      "What did Ada keep",
+      "old page",
+      "request",
+      "clerk"
+    ],
+    "comparison": "The historical page follows rows used in a later comparison. A different study of sampling has the same title.",
+    "depends": [
+      "zero"
+    ],
+    "refs": [
+      "experiments/reading-count/README.md",
+      "experiments/reading-count/evidence/comparisons.json",
+      "reports/examples/What-did-Ada-keep.html"
+    ]
+  },
+  "sampling": {
+    "title": "What did Ada keep?",
+    "aliases": [
+      "What did Ada keep",
+      "18 plans",
+      "sample",
+      "replacement",
+      "earlier value"
+    ],
+    "comparison": "Replay plus independent reconstruction of a retained sample. State and address-order comparisons extend the original study.",
+    "depends": [
+      "roles",
+      "credit"
+    ],
+    "refs": [
+      "experiments/sampling/README.md",
+      "experiments/sampling/evidence/steps.csv",
+      "experiments/sampling/evidence/states.json",
+      "experiments/sampling/evidence/orders.csv"
+    ]
+  },
+  "habit": {
+    "title": "Which earlier reading mattered?",
+    "aliases": [
+      "Before the next question",
+      "habit",
+      "early sample",
+      "reuse",
+      "six contacts",
+      "panel"
+    ],
+    "comparison": "The same forecast can depend on one or six retained entries. Compare withdrawals and restoration. Some comparisons use original receivers.",
+    "depends": [
+      "sampling"
+    ],
+    "refs": [
+      "experiments/habit/README.md",
+      "experiments/habit/evidence/four.csv",
+      "experiments/habit/evidence/pair.csv"
+    ]
+  },
+  "second-question": {
+    "title": "Did the two readings ever disagree at the same time?",
+    "aliases": [
+      "Where did the second question go",
+      "disappeared",
+      "early X late Y",
+      "disagreement"
+    ],
+    "comparison": "Two genuine readings need not describe the same instant. A mixed row can remove a permission that is later needed.",
+    "depends": [
+      "credit",
+      "roles"
+    ],
+    "refs": [
+      "experiments/second-question/README.md",
+      "experiments/second-question/evidence/timed_comparison.json"
+    ]
+  },
+  "durations": {
+    "title": "How long did this pitch last?",
+    "aliases": [
+      "What belongs to what",
+      "pitch",
+      "how long",
+      "length"
+    ],
+    "comparison": "The duration registered for a combination can change while that of one contributing pitch stays fixed.",
+    "depends": [
+      "roles"
+    ],
+    "refs": [
+      "experiments/durations/README.md",
+      "experiments/durations/evidence/durations.json"
+    ]
+  },
+  "continuity": {
+    "title": "When is a rise also a reversal?",
+    "aliases": [
+      "What continues",
+      "reversal",
+      "rising pitch",
+      "rise turned",
+      "ending"
+    ],
+    "comparison": "The order in which prior effects end can change which later rise reverses a fall. Vary source and direction separately.",
+    "depends": [
+      "durations"
+    ],
+    "refs": [
+      "experiments/continuity/README.md",
+      "experiments/continuity/evidence/turn.json"
+    ]
+  },
+  "late-evidence": {
+    "title": "Which earlier darkness did the shutter concern?",
+    "aliases": [
+      "late evidence",
+      "shutter",
+      "delayed pair",
+      "darkness",
+      "fixed correspondence"
+    ],
+    "comparison": "The two contacts have a fixed correspondence across encounters. A live value alone can lose the earlier alternatives.",
+    "depends": [
+      "roles"
+    ],
+    "refs": [
+      "experiments/late-evidence/README.md",
+      "experiments/late-evidence/evidence/readings.csv",
+      "sources/comparisons/late/Protocol.txt"
+    ]
+  },
+  "receipt-logic": {
+    "title": "Can an apparently irrelevant distinction become decisive?",
+    "aliases": [
+      "late evidence",
+      "shutter",
+      "one exchange",
+      "switched",
+      "marker",
+      "future learner"
+    ],
+    "comparison": "Allow one exchange. The first two rows give a common reply and opposite earlier openings. These are outside histories. No learner ran.",
+    "depends": [
+      "late-evidence",
+      "logic"
+    ],
+    "refs": [
+      "experiments/receipt-logic/README.md",
+      "experiments/receipt-logic/evidence/pairs.csv",
+      "experiments/receipt-logic/evidence/light-controls.csv",
+      "agenda/receipt.md"
+    ]
+  },
+  "regrouping": {
+    "title": "When can a later mark change a grouping?",
+    "aliases": [
+      "Ada before learning",
+      "later mark",
+      "equality",
+      "grouping"
+    ],
+    "comparison": "Two earlier equality patterns match. A later mark can force opposite groups. Check which information was kept.",
+    "depends": [
+      "credit"
+    ],
+    "refs": [
+      "experiments/regrouping/README.md",
+      "experiments/regrouping/evidence/Results.json"
+    ]
+  },
+  "joint-reports": {
+    "title": "Can every pair agree while the whole differs?",
+    "aliases": [
+      "joint displays",
+      "figures",
+      "pair reports",
+      "four triples",
+      "parity"
+    ],
+    "comparison": "Four figures can agree on every pair count and differ as a whole. This is a counting argument.",
+    "depends": [
+      "logic",
+      "scale"
+    ],
+    "refs": [
+      "experiments/joint-reports/README.md",
+      "experiments/joint-reports/evidence/results.json"
+    ]
+  },
+  "enquiry-history": {
+    "title": "What survived the enquiry?",
+    "aliases": [
+      "What survived the enquiry",
+      "simultaneous",
+      "settling",
+      "closure",
+      "three orders",
+      "two quiet places"
+    ],
+    "comparison": "Changing arrival order changes which reports enter before stopping. One history can yield a correct answer, a wrong one or a clash.",
+    "depends": [
+      "automatic"
+    ],
+    "refs": [
+      "experiments/enquiry-history/README.md",
+      "experiments/enquiry-history/evidence/settling.json",
+      "experiments/enquiry-history/evidence/together.json"
+    ]
+  },
+  "comparison-order": {
+    "title": "Which pair made the difference?",
+    "aliases": [
+      "pair made the difference",
+      "timing",
+      "comparison order",
+      "earlier study 9"
+    ],
+    "comparison": "This is the timing subset of What survived the enquiry. Switching the available orders changes what counts suffice.",
+    "depends": [
+      "enquiry-history"
+    ],
+    "refs": [
+      "experiments/comparison-order/README.md",
+      "experiments/comparison-order/evidence/timing.json"
+    ]
+  },
+  "inquiry": {
+    "title": "Which readings belong together?",
+    "aliases": [
+      "which readings belong together",
+      "first pair",
+      "ACBF",
+      "grouping",
+      "refutation"
+    ],
+    "comparison": "Holding the first pair fixed can turn a forced grouping into inconsistency. The separate critic has its own inputs.",
+    "depends": [
+      "logic",
+      "refute",
+      "comparison-order"
+    ],
+    "refs": [
+      "experiments/inquiry/README.md",
+      "experiments/inquiry/evidence/original_scope.json",
+      "experiments/inquiry/Selected-records.txt"
+    ]
+  },
+  "what-changed": {
+    "title": "What got stronger?",
+    "aliases": [
+      "circle study",
+      "What got stronger",
+      "What changed",
+      "Which click",
+      "louder",
+      "lights",
+      "individual"
+    ],
+    "comparison": "Compare 2 and 4 against the candidate averages. Dependence in a particular receiver does not prove a unique past is always needed.",
+    "depends": [
+      "roles",
+      "credit"
+    ],
+    "refs": [
+      "experiments/what-changed/README.md",
+      "experiments/what-changed/evidence/records/middle.json",
+      "papers/what-got-stronger/README.md",
+      "reports/whose-past/README.md"
+    ]
+  },
+  "moving-lights": {
+    "title": "What can perception pass on?",
+    "aliases": [
+      "What reaches an explainer",
+      "raw contents",
+      "final state",
+      "movement"
+    ],
+    "comparison": "The 6,441 sequences reuse the circle data. A report and a retained state fail to determine each other.",
+    "depends": [
+      "what-changed",
+      "contents"
+    ],
+    "refs": [
+      "experiments/moving-lights/README.md",
+      "experiments/moving-lights/evidence/read_records.txt"
+    ]
+  },
+  "second-use": {
+    "title": "When can Ada use a distinction again?",
+    "aliases": [
+      "A second use",
+      "first repeat",
+      "two visits",
+      "matching marks",
+      "change of scale"
+    ],
+    "comparison": "Separate reports leave both visits open. Under an added operation a link keeps the visits alike or different.",
+    "depends": [
+      "moving-lights"
+    ],
+    "refs": [
+      "experiments/second-use/README.md",
+      "experiments/second-use/evidence/records/matched.json",
+      "experiments/second-use/evidence/records/one.json",
+      "experiments/second-use/evidence/Next-comparison.txt"
+    ]
+  },
+  "build": {
+    "title": "What Ada can build",
+    "aliases": [
+      "What Ada can build",
+      "two zeros",
+      "free held",
+      "opening proposal",
+      "substitution"
+    ],
+    "comparison": "The earlier closing proposal is the opening plan here. A supplied link turns a visit relation into different permitted substitutions.",
+    "depends": [
+      "second-use"
+    ],
+    "refs": [
+      "experiments/connected/evidence/earlier/What-Ada-can-build/What-Ada-can-build.txt",
+      "experiments/connected/evidence/earlier/What-Ada-can-build/plans/00-earlier-proposal.txt",
+      "experiments/connected/evidence/earlier/What-Ada-can-build/records/19-actions.json"
+    ]
+  },
+  "connected": {
+    "title": "What has to stay connected?",
+    "aliases": [
+      "What can reveal a part",
+      "connected",
+      "two samples",
+      "01 10",
+      "28",
+      "columns",
+      "missing values",
+      "wrongly attached sample",
+      "misassigned sample",
+      "which apparatus",
+      "identical replacements",
+      "orientation and alignment"
+    ],
+    "comparison": "Cases 2 and 10 can give the same effect with a misplaced sample. Distinguish series 27 and 28 by the groupings and access supplied.",
+    "depends": [
+      "build"
+    ],
+    "refs": [
+      "experiments/connected/README.md",
+      "experiments/connected/evidence/records/28-cases.json",
+      "experiments/connected/evidence/plans/32-columns.txt",
+      "experiments/connected/evidence/Construction.md"
+    ]
+  },
+  "contact-survey": {
+    "title": "Why all nineteen readings mattered",
+    "aliases": [
+      "Colab",
+      "panels",
+      "GPU",
+      "pair triple",
+      "position 24",
+      "19 readings",
+      "1001",
+      "restriction",
+      "grouped deletion",
+      "active lists",
+      "expose an extra restriction",
+      "two failed settings",
+      "what a GPU measures",
+      "partial checkpoints"
+    ],
+    "comparison": "The same pair replies can hide a triple. A later procedure adds reset tests. Distinguish contacts counted from cases examined. Endpoints and membership are separate.",
+    "depends": [
+      "connected",
+      "cost"
+    ],
+    "refs": [
+      "experiments/contact-survey/README.md",
+      "experiments/contact-survey/evidence/Local-findings.md",
+      "experiments/contact-survey/evidence/records/one-list.json",
+      "experiments/contact-survey/evidence/records/placements.json",
+      "experiments/contact-survey/evidence/records/after-examples.json"
+    ]
+  },
+  "quiet": {
+    "title": "A contact that left a trace",
+    "aliases": [
+      "silent hit",
+      "quiet contact",
+      "no memory",
+      "silent visit",
+      "Lin",
+      "weights",
+      "trace"
+    ],
+    "comparison": "The count rose from five to six with no new pulse. Exchanging counts did not change the particular use in 32 matched pairs.",
+    "depends": [
+      "roles"
+    ],
+    "refs": [
+      "reports/whose-past/records.md",
+      "sources/observation-archive/records/signals/prior/desk.json",
+      "sources/observation-archive/records/signals/README.md.txt",
+      "sources/observation-archive/papers/When-did-the-flash-get-through.pdf"
+    ]
+  },
+  "direction": {
+    "title": "Where did the change begin?",
+    "aliases": [
+      "replica acknowledge first",
+      "acknowledgement",
+      "confirmation",
+      "order",
+      "reversed notices",
+      "copies",
+      "direction",
+      "Can the copy notify before the original?",
+      "Who reported first?",
+      "notification order"
+    ],
+    "comparison": "Compare calls 1 and 7 with 145 and 151. First arrival and calibrated order can give different origins when the notices reverse.",
+    "depends": [
+      "roles"
+    ],
+    "refs": [
+      "sources/observation-archive/records/order/DIRECTION.md.txt",
+      "sources/observation-archive/records/order/evidence/direction/calls.jsonl"
+    ]
+  },
+  "weighing": {
+    "title": "Can an instruction preserve too little?",
+    "aliases": [
+      "next command replace memory",
+      "weighing",
+      "scale",
+      "instruction",
+      "1260",
+      "980",
+      "1020",
+      "903",
+      "1104"
+    ],
+    "comparison": "An instruction can suffice for the earlier duty. The extra rule L admits an additional rival. Check which rules and how many ticks were supplied.",
+    "depends": [
+      "contents"
+    ],
+    "refs": [
+      "sources/observation-archive/records/weighing/decision-check/README.md.txt",
+      "sources/observation-archive/records/weighing/implication/proof.md.txt",
+      "reports/whose-past/records.md"
+    ]
+  },
+  "bridge": {
+    "title": "Which operation lost the path?",
+    "aliases": [
+      "B09",
+      "E1 E2 E3",
+      "wall",
+      "chained middle",
+      "dead fault",
+      "path failure"
+    ],
+    "comparison": "The recorded loss came from replacing a later result. The earlier fault can matter when a wall reading is absent under changed background conditions.",
+    "depends": [
+      "credit"
+    ],
+    "refs": [
+      "sources/comparisons/README.md",
+      "sources/comparisons/bridge/records/replay.json"
+    ]
+  },
+  "basis": {
+    "title": "Must Ada list every possibility?",
+    "aliases": [
+      "PureOne",
+      "Aelyxune",
+      "common cause",
+      "combinatorial explosion",
+      "motion",
+      "lamp",
+      "creativity",
+      "deletion"
+    ],
+    "comparison": "Separate a restriction already present in an account from recovering one through contacts. Overlap, cancellation and ending access can defeat the shorter procedure.",
+    "depends": [
+      "contents"
+    ],
+    "refs": [
+      "experiments/contact-survey/evidence/theory/Ada-combinations.md",
+      "experiments/contact-survey/evidence/theory/Ada-next-session.md",
+      "experiments/contact-survey/evidence/plan/PLAN.md"
+    ]
+  },
+  "four-place": {
+    "title": "Which past did Ada use?",
+    "aliases": [
+      "four place",
+      "colour color strength",
+      "two independent answers",
+      "return trip",
+      "one earlier link",
+      "individual",
+      "return journey",
+      "answers independently",
+      "two reports about one thing"
+    ],
+    "comparison": "Four places and two later uses. A distinct proposal with outside tables. Two independent early copies are still a rival. The six-place visit result does not discharge this test.",
+    "depends": [
+      "what-changed"
+    ],
+    "refs": [
+      "agenda/whose-past.md",
+      "agenda/whose-past-routes.csv",
+      "agenda/whose-past-cases.csv",
+      "reports/whose-past/criticism.md"
+    ]
+  },
+  "ports": {
+    "title": "Which differences must survive a correction?",
+    "aliases": [
+      "F12",
+      "three workers",
+      "twelve agents",
+      "ports",
+      "review",
+      "correction",
+      "source attribution"
+    ],
+    "comparison": "A three-worker comparison is discussed separately. Audit a correction and a new reading against the exact source assumptions. A setup guide cannot establish a completed run.",
+    "depends": [
+      "credit"
+    ],
+    "refs": [
+      "agenda/f12/README.md",
+      "sources/coordination/README.md",
+      "experiments/contact-survey/evidence/theory/Ada-next-session.md"
+    ]
+  },
+  "scaffolding": {
+    "title": "Scaffolding and the earlier literature",
+    "aliases": [
+      "original verifier",
+      "nine rungs",
+      "dossiers",
+      "neuroscience",
+      "social psychology",
+      "symbolic",
+      "Pinker",
+      "perception",
+      "Before the prototype",
+      "why go upstream",
+      "presupposed records"
+    ],
+    "comparison": "Earlier reviews and limits of the working vocabulary. Compare the actual operation and earlier grants before transferring any claim.",
+    "depends": [
+      "scale",
+      "logic"
+    ],
+    "refs": [
+      "sources/scaffolding/README.md",
+      "reports/nine-preconditions.md",
+      "reports/semantics-audit.md",
+      "reports/whose-past/human-evidence.md",
+      "sources/README.md"
+    ]
+  }
+}

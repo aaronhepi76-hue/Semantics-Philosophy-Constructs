@@ -1,0 +1,158 @@
+{
+  "logic": {
+    "title": "Mathematical inference and epistemological reasoning",
+    "origin": "Project clarification",
+    "statement": "A calculation can tell us what follows if the supplied conditions hold. That alone says nothing about who noticed a problem, proposed an explanation or criticised an assumption. A deduction can be used in such a criticism.",
+    "apply": "Name the premise, the operation and who supplied each. If a rule discards an impossible combination, report that operation. To attribute criticism, identify the undertaking, the conjecture or reliance challenged, and what the recipient itself did about the clash. A person doing mathematics can do both.",
+    "depends": [],
+    "refs": [
+      "CONTRIBUTING.md",
+      "reports/whose-past/criticism.md",
+      "reports/sensing-observing-perceiving/06-learning.md"
+    ],
+    "aliases": [
+      "math vs epistemology",
+      "deduction and criticism",
+      "reasoning or inference",
+      "conjecture",
+      "consequence under a premise"
+    ]
+  },
+  "refute": {
+    "title": "What evidence does",
+    "origin": "Project clarification",
+    "statement": "Use evidence to try to refute a conjecture. Agreement gives it no positive justification. A conflict can implicate an assumption of the test.",
+    "apply": "State the prediction and the rival in advance. After a clash, name the conjunction in difficulty. After agreement, say what is still open. A value described as support in a program can simply count available entries.",
+    "depends": [],
+    "refs": [
+      "CONTRIBUTING.md",
+      "reports/whose-past/criticism.md"
+    ]
+  },
+  "credit": {
+    "title": "Who contributed what, and when?",
+    "origin": "Project clarification",
+    "statement": "Separate the operations and access supplied by the designer, the particular contents the recipient formed and used before the outcome, and the interpretation supplied later.",
+    "apply": "Trace one actual use in the right recipient. An available record can be idle. A separate examiner, replacement procedure or later success cannot supply a missing earlier step.",
+    "depends": [],
+    "refs": [
+      "agenda/episode.md",
+      "reports/sensing-observing-perceiving/reading-notes.md"
+    ],
+    "aliases": [
+      "designer supplied",
+      "what Ada did",
+      "later interpretation",
+      "provenance",
+      "before the reply"
+    ]
+  },
+  "automatic": {
+    "title": "What belongs at the perceptual level",
+    "origin": "Project clarification",
+    "statement": "Study automatic categorisation and conflict resolution here. The investigator can set a comparison, order a trial and pose a question. Do not put that question or an explanatory search inside this level of Ada.",
+    "apply": "Strip the investigator’s vocabulary from the event trace. Identify the actual input, alternatives, change and consequence. If an earlier study supplied a question, keep that grant visible.",
+    "depends": [
+      "logic",
+      "credit"
+    ],
+    "refs": [
+      "experiments/second-use/evidence/Read-me.txt",
+      "experiments/connected/evidence/Construction.md"
+    ]
+  },
+  "scale": {
+    "title": "One, two or any number of senses",
+    "origin": "Project clarification",
+    "statement": "Ask which differences can reach which recipient under which conditions. The general account cannot depend on a special number of inputs, an assumed pairing or a particular physical medium.",
+    "apply": "Describe bounded sensitivity, occasion, access, possible separation, combination and feedback. Add or remove a channel while stating what else changes. Do not infer a universal need for a simulated physical childhood from one example.",
+    "depends": [],
+    "refs": [
+      "reports/sensing-observing-perceiving/02-sensing.md",
+      "reports/whose-past/symbolic.md"
+    ]
+  },
+  "roles": {
+    "title": "The three roles remain a working account",
+    "origin": "Working interpretation",
+    "statement": "Sensing makes variations available through a bounded contact. Observing registers a distinction for a recipient on an occasion. Perceiving organises what the distinctions may concern and how they can continue together.",
+    "apply": "Test each role separately. An earlier observation can contribute to following something. Following it can supply the subject of a later observation. A recorded difference alone leaves open the stronger attribution of a primitive judgement. No fixed processing order follows.",
+    "depends": [
+      "scale",
+      "automatic"
+    ],
+    "refs": [
+      "glossary/README.md",
+      "reports/whose-past/README.md"
+    ],
+    "aliases": [
+      "sensing observing perceiving",
+      "passive sense active observation",
+      "primitive judgement",
+      "category formation"
+    ]
+  },
+  "stage": {
+    "title": "A later question can be deliberately deferred",
+    "origin": "Project clarification",
+    "statement": "How a learner comes to criticise its own way of identifying something belongs to a later part of this programme. Lack of a test at this stage is no demonstrated inability or obstacle to studying perception.",
+    "apply": "The upstream move began because an early proposal already assumed that the machine could record observations, actions and consequences. Return to criticism when that investigation is in scope. Do not promote it solely because an older account called it the greatest gap.",
+    "depends": [
+      "logic"
+    ],
+    "refs": [
+      "agenda/README.md",
+      "agenda/receipt.md"
+    ],
+    "aliases": [
+      "why move upstream",
+      "what came before recording actions",
+      "why was criticism parked",
+      "discovering a problem"
+    ]
+  },
+  "contents": {
+    "title": "What can pass to a later explainer?",
+    "origin": "Project clarification",
+    "statement": "The current inquiry asks what is available to a later operation, how it arose and what would be lost without it. Retain the larger aim of an explainer that can form and criticise explanations.",
+    "apply": "Separate the contents needed for this particular later use from anything alleged to be necessary for every explainer. Specify which contacts or reconstructions remain possible. Test a rival arrangement before claiming necessity.",
+    "depends": [
+      "automatic",
+      "stage"
+    ],
+    "refs": [
+      "experiments/connected/evidence/Construction.md",
+      "experiments/contact-survey/evidence/theory/Ada-next-session.md"
+    ]
+  },
+  "cost": {
+    "title": "Resources for the investigator",
+    "origin": "Project clarification",
+    "statement": "Ada has no optimisation, training, score or speed objective in these studies. The examiner can use computing resources efficiently and preserve work regularly.",
+    "apply": "Keep timing, capacity and saved counts under the instrument. A generated panel count is not a measure of knowledge, success or prevalence. Do not add cumulative snapshots together.",
+    "depends": [],
+    "refs": [
+      "CONTRIBUTING.md",
+      "experiments/contact-survey/evidence/README.md"
+    ],
+    "aliases": [
+      "meter",
+      "GPU utilisation",
+      "GPU utilization",
+      "learning from speed",
+      "training goal",
+      "scoring",
+      "efficiency of the investigator"
+    ]
+  },
+  "communication": {
+    "title": "Make the reasoning recoverable",
+    "origin": "Project clarification",
+    "statement": "Use ordinary language and a short logical chain. A remembered phrase may name several different claims.",
+    "apply": "State what follows and why. Give a case that would come out differently if the premise changed. Define unavoidable technical terms where they enter. Say when a direction has changed and what remains useful.",
+    "depends": [],
+    "refs": [
+      "agenda/episode.md"
+    ]
+  }
+}

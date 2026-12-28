@@ -1,0 +1,162 @@
+{
+  "id": "edition-open",
+  "parents": [],
+  "action": "start",
+  "note": "Reconstructed from the publication work. The links point to the checked research edition.",
+  "focus": "publish",
+  "returns": [],
+  "updates": {
+    "publish": {
+      "title": "Publish the research and make it possible to resume",
+      "state": "active",
+      "why": "A title and a date do not recover why work stopped. Earlier guides still direct readers to proposals with follow-ups.",
+      "last": "Mapped the earlier editions and recovered the guides for four collections. A survey is running separately.",
+      "next": "Prepare the five-input replay of the two zeros and the public survey guide. Then check the indexes, handoff and evidence.",
+      "test": "A fresh reader should recover the right pending task after an interruption, without opening the private notebooks.",
+      "depends": [
+        "communication",
+        "credit",
+        "visits",
+        "workers"
+      ],
+      "refs": [
+        "CONTRIBUTING.md",
+        "sources/path-guide.md"
+      ]
+    },
+    "survey": {
+      "title": "Check the next committed survey return",
+      "state": "waiting",
+      "why": "A scheduled case, a saved prefix and a completed study warrant different statements.",
+      "last": "The CPU edition and recovery tests are available. A hosted return cannot be inferred from them.",
+      "next": "When a committed copy is available, check its study identity, prior range, chain and totals before reading a selected example. Never add cumulative totals.",
+      "test": "An in-scope disagreement, missing batch or changed identity requires review before pooling.",
+      "depends": [
+        "access",
+        "cost",
+        "third",
+        "range"
+      ],
+      "refs": [
+        "experiments/contact-survey/README.md"
+      ]
+    },
+    "attachment": {
+      "title": "How could a later reading be connected to the earlier occasion?",
+      "state": "proposed",
+      "why": "In series 28 a misassigned sample had the same effect as a genuine one. The survey grants a reset copy. We still owe an account of the connection across contacts.",
+      "last": "Cases 2 and 10 show the same effect in the presence of different attachments. The sample comparison can distinguish some arrangements while leaving this difference unresolved.",
+      "next": "Write two histories side by side. Keep the original apparatus in one and replace it in the other. Match every reading up to the later contact. Specify one extra contact and the automatic use it could change before choosing any trials.",
+      "test": "If every allowed contact can match but the required use differs, the evidence is insufficient under those grants. A label naming the true source gives away the answer.",
+      "depends": [
+        "priority",
+        "columns",
+        "third",
+        "scale",
+        "roles",
+        "contents",
+        "credit",
+        "refute"
+      ],
+      "refs": [
+        "experiments/connected/evidence/records/28-cases.json",
+        "experiments/contact-survey/evidence/theory/Ada-next-session.md",
+        "agenda/README.md"
+      ]
+    },
+    "old-opening": {
+      "title": "Earlier plan for reusing the visit relation",
+      "state": "superseded",
+      "why": "The earlier visit proposal already has a corresponding opening plan and results. Repeating it by accident would conceal what changed.",
+      "last": "The transfer and action records address the earlier proposal.",
+      "next": "Reuse that work and move to the source of the later contact. Label a deliberate reproduction explicitly.",
+      "test": "Reopen only if the proposed use or the accessible information differs in a way the existing comparison cannot decide.",
+      "depends": [
+        "visits"
+      ],
+      "refs": [
+        "experiments/connected/evidence/earlier/What-Ada-can-build/records/01-transfer.json"
+      ],
+      "replacement": "attachment"
+    },
+    "colour": {
+      "title": "Did two observations use the same earlier connection?",
+      "state": "deferred",
+      "why": "Two answers could be produced by separate calculations. The six-place study answers a related question, leaving this design distinct.",
+      "last": "The four-place colour and strength tables describe the permitted histories. No recipient run is claimed here.",
+      "next": "Return when attribution of a common connection is at issue. Trace intermediate access and independently vary the two proposed substitutions.",
+      "test": "A rival that makes separate early copies can defeat the inference from two changing answers to a single link.",
+      "depends": [
+        "priority",
+        "four-place",
+        "past"
+      ],
+      "refs": [
+        "agenda/whose-past.md"
+      ]
+    },
+    "shutter": {
+      "title": "Can a recipient withdraw a use without losing the reading?",
+      "state": "deferred",
+      "why": "The investigator checked the outside histories. Actual uptake by the learner proposed here needs a separate test.",
+      "last": "The fixed assignment and one-exchange families have different limits. A light control addresses an earlier shortcut.",
+      "next": "Return when selective withdrawal is the question. Compare the two uses in one continuing recipient and restore the challenged attachment.",
+      "test": "A fresh computation with access to every earlier display would leave the claimed use unresolved.",
+      "depends": [
+        "receipt-logic",
+        "first-pair"
+      ],
+      "refs": [
+        "agenda/receipt.md"
+      ]
+    },
+    "criticism": {
+      "title": "How does criticism of a previous method arise?",
+      "state": "deferred",
+      "why": "This belongs to a later stage. Keep it out of the automatic perceptual task.",
+      "last": "Several constructions resolve conflicts with supplied rules. Their outcomes do not tell us how a problem arose.",
+      "next": "Return when the investigation addresses a learner’s own reliance. Identify the source of the criticism separately from what follows logically.",
+      "test": "A supplied question or a built-in test could explain the same response.",
+      "depends": [
+        "later",
+        "logic",
+        "refute",
+        "credit"
+      ],
+      "refs": [
+        "agenda/receipt.md",
+        "reports/sensing-observing-perceiving/08-prototype.md"
+      ]
+    },
+    "distributed": {
+      "title": "Earlier multi-window division of twelve roles",
+      "state": "superseded",
+      "why": "The proposed concurrency test requires twelve simultaneous direct workers in a single window.",
+      "last": "Role cards and the desk document the earlier design.",
+      "next": "Keep these for provenance. Do not use them to start a run.",
+      "test": "A set of role reports cannot establish actual overlap.",
+      "depends": [
+        "workers"
+      ],
+      "refs": [
+        "sources/coordination/README.md"
+      ],
+      "replacement": "single-window"
+    },
+    "single-window": {
+      "title": "Single-window concurrency proposal",
+      "state": "deferred",
+      "why": "The available capacity was insufficient. The perception research can continue independently.",
+      "last": "The kit specifies a proposed test. No twelve-worker run is recorded.",
+      "next": "Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites.",
+      "test": "Fewer workers, several windows or serial assignments would fail the stated concurrency condition.",
+      "depends": [
+        "workers"
+      ],
+      "refs": [
+        "agenda/f12/README.md"
+      ]
+    }
+  },
+  "told": []
+}

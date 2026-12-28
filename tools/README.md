@@ -21,6 +21,12 @@ An unequal record or failed assertion stops the run. First check the study folde
 
 **Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures and contact-survey, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
 
+## Check the handover
+
+[Memory commands](../memory/guide.md) · [Current work](../memory/README.md) · [Reader and checker](memory.py) · [Tests](test_memory.py)
+
+Use `python3 -ISB tools/memory.py check` to check the handover as well as the evidence. Use `python3 -ISB tools/test_memory.py` to exercise recovery, competing heads, source changes and search on temporary copies. Both are offline.
+
 ## Edition notes
 
 - Each study's **SHA256SUMS** covers the introduction and all deposited study files other than the list itself. The [original checksum list](../sources/first-edition.sha256) is independent of these new locations. The checker uses it to verify the three paper files and 68 evidence files at their new addresses. See the [path guide](../papers/what-got-stronger/README.md#where-the-first-edition-went).

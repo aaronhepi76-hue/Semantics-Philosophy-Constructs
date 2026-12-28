@@ -1,0 +1,33 @@
+{
+  "id": "progress-question",
+  "parents": [
+    "edition-open"
+  ],
+  "action": "pause",
+  "note": "Pause the edition to interpret a running survey.",
+  "focus": "log",
+  "returns": [
+    "publish"
+  ],
+  "updates": {
+    "publish": {
+      "state": "paused",
+      "return_state": "active"
+    },
+    "log": {
+      "title": "Explain the progress counters",
+      "state": "active",
+      "why": "A progress question interrupted publication.",
+      "last": "A partial panel follows a cumulative report.",
+      "next": "Compare the reported counts with the seeded schedule.",
+      "test": "A mismatch would require checking seed, counting units and edition.",
+      "depends": [
+        "access"
+      ],
+      "refs": [
+        "experiments/contact-survey/check_prefix.py"
+      ]
+    }
+  },
+  "told": []
+}

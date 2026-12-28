@@ -14,6 +14,14 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 **How these can interact.** Earlier observations of place help determine which history is continued. That history supplies the subject of a later observation of change. What has been observed can also alter what the recipient exposes itself to next. There is no requirement for three distinct devices or a single order of events.
 
+## Inference and criticism
+
+**A mathematical or logical consequence** follows under stated premises. A supplied procedure can, for example, eliminate an impossible pairing before any question arises. Identify which process performed the calculation and when.
+
+**Epistemological criticism** concerns a conjecture, explanation or reliance that can be mistaken. A deduction can help expose a contradiction. The deduction alone leaves open who proposed the account, recognised the problem or brought an assumption into question. Evidence can conflict with a prediction and the assumptions of its test. Agreement cannot justify the account.
+
+See the [project clarification](../memory/clarifications.md#logic) and [the case where the permitted first pair changed](../memory/changes.md#first-pair). Calling an automated transition a test or a choice in an older study is insufficient to attribute criticism to the recipient.
+
 ## At the contact
 
 | Term | Working use | Important distinction |

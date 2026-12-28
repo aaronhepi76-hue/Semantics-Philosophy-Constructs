@@ -1,0 +1,35 @@
+{
+  "id": "prefix-read",
+  "parents": [
+    "publication-resumed"
+  ],
+  "action": "pause",
+  "note": "A saved return became available after the progress explanation. Inspect a static copy separately.",
+  "focus": "snapshot",
+  "returns": [
+    "publish"
+  ],
+  "updates": {
+    "snapshot": {
+      "title": "Check a committed copy",
+      "state": "active",
+      "why": "Reading a copy can settle which part was committed.",
+      "last": "The shared folder is being written elsewhere.",
+      "next": "Check a private static copy up to a named cursor. Leave the original untouched.",
+      "test": "A missing block or changed input would defeat the comparison.",
+      "depends": [
+        "access"
+      ],
+      "refs": [
+        "experiments/contact-survey/verify_snapshot.py"
+      ]
+    },
+    "publish": {
+      "state": "paused",
+      "last": "The two-zero replay passed on both the five selected inputs and the original archive. The four optional habit checks matched.",
+      "next": "Finish the survey guide, then check the indexes, handoff and evidence.",
+      "return_state": "active"
+    }
+  },
+  "told": []
+}

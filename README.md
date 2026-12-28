@@ -1,5 +1,7 @@
 # Computational Semantics and Fable Inquiry
 
+[**Resume the inquiry**](memory/README.md) · [Clarifications](memory/clarifications.md) · [What changed](memory/changes.md) · [Find prior work](memory/studies.md) · [Working instructions](AGENTS.md)
+
 **What does Ada have to be able to distinguish before she can observe that something has changed?**
 
 [Theory supplement](reports/whose-past/README.md) · [Research report](reports/sensing-observing-perceiving/README.md) · [Second edition PDF](reports/sensing-observing-perceiving.pdf) · [Find an experiment](experiments/README.md) · [Glossary](glossary/README.md)
@@ -53,7 +55,7 @@ A separate question remains. When two answers change together, did Ada use one e
 With Python 3.11 or later, run the following from the repository root. The checks work offline on the saved edition and temporary copies.
 
 ```sh
-python3 -ISB tools/check.py
+python3 -ISB tools/memory.py check
 python3 -ISB tools/replay.py
 ```
 

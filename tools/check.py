@@ -155,9 +155,12 @@ def main():
     print(f'Checked {total} files in {len(folders)} study directories.')
     first_edition()
     files = set(files_below(ROOT))
-    forbidden = {'your-words.txt', 'my-interpretations.md'}
+    forbidden = {'your-words.txt', 'my-interpretations.md', 'private-index.md',
+                 'private-survey.json', 'ada-return.json', 'study-start.json',
+                 'active-0.part.gz', 'active-1.part.gz'}
     for p in files:
-        if p.name.lower() in forbidden or p.suffix in {'.zip', '.bundle'}:
+        if (p.name.lower() in forbidden or p.suffix.lower() in {'.zip', '.bundle'}
+                or 'fable-notebooks' in {part.lower() for part in p.relative_to(ROOT).parts}):
             raise ValueError('Local material in public tree: ' + relative(p))
     navigation(files)
     editions()

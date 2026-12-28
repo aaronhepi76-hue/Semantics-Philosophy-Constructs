@@ -1,0 +1,20 @@
+{
+  "id": "publication-resumed",
+  "parents": [
+    "progress-question"
+  ],
+  "action": "resume",
+  "note": "Return to the exact publication step held before the progress question.",
+  "focus": "publish",
+  "returns": [],
+  "updates": {
+    "log": {
+      "state": "done",
+      "last": "The schedule check matched. Explained completed panels, partial saves and exposure counts. No saved return had been inspected at this point."
+    },
+    "publish": {
+      "state": "active"
+    }
+  },
+  "told": []
+}
