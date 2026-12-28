@@ -1,0 +1,65 @@
+{
+  "constant_through_test": {
+    "occurred_right": 540,
+    "two_open": 18,
+    "two_right": 90
+  },
+  "later": {
+    "empty": 4260,
+    "open": 36,
+    "right": 1116,
+    "wrong": 420
+  },
+  "later_when_duration_never_occurred_in_examples": {
+    "empty": 304,
+    "right": 36,
+    "wrong": 56
+  },
+  "never_occurred_by_retained_duration": {
+    "2": 2,
+    "3": 6,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 6,
+    "8": 2
+  },
+  "starts": {
+    "constant": {
+      "occurred": 90,
+      "two": 18
+    },
+    "variable": {
+      "empty": 128,
+      "never_occurred": 22,
+      "occurred": 60,
+      "two": 6
+    }
+  },
+  "witnesses": {
+    "gap_two_with_4_or_6": "empty for both sources",
+    "gap_two_with_5": "late for both sources",
+    "matched_pairs": 13,
+    "shared_baseline": [
+      [
+        [
+          "01........",
+          ".....1...1",
+          ".....1...."
+        ],
+        [
+          "01.........",
+          "......1...1",
+          "......1...."
+        ]
+      ],
+      [
+        "01.........",
+        "......1...1",
+        "......1...."
+      ],
+      "L",
+      "eq(1,1)"
+    ]
+  }
+}
