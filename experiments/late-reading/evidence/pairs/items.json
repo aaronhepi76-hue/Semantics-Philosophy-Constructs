@@ -1,0 +1,19 @@
+{
+  "beginnings": 324,
+  "checks": {
+    "minimum_wrong_if_always_one": 15552,
+    "shortcut_wrong": 46656,
+    "wrong_with_right_word": 3360
+  },
+  "outcomes": {
+    "empty": 68160,
+    "open": 576,
+    "right": 17856,
+    "wrong": 6720
+  },
+  "per_beginning": {
+    "admit_either": 24,
+    "full_histories": 120
+  },
+  "tests": 93312
+}
