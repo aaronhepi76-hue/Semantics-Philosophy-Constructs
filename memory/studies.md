@@ -29,6 +29,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [When can Ada use a distinction again?](#second-use)
 - [What has to stay connected?](#connected)
 - [Why all nineteen readings mattered](#contact-survey)
+- [What can an illusion tell us?](#illusion)
 
 ### Related plans, texts and earlier cases
 
@@ -361,5 +362,15 @@ original verifier · nine rungs · dossiers · neuroscience · social psychology
 Earlier reviews and limits of the working vocabulary. Compare the actual operation and earlier grants before transferring any claim.
 
 Review if these change — [scale](clarifications.md#scale), [logic](clarifications.md#logic). [scaffolding](../sources/scaffolding/README.md) · [nine-preconditions.md](../reports/nine-preconditions.md) · [semantics-audit.md](../reports/semantics-audit.md) · [human-evidence.md](../reports/whose-past/human-evidence.md) · [sources](../sources/README.md)
+
+## illusion
+
+**What can an illusion tell us?**
+
+The dress · blue and black · white and gold · 01 then 10 · false match · illusory conjunction · Series 24 · wrong combination · lighting · surface · what did Ada use · timing and private copy · deduction and illusion · side effects · what can we predict before rendering
+
+Two accurate readings enter a use that can be false of either piece. Compare an earlier choice with fresh use and a copy. Predict which light changes force false assignments, hold the readings fixed and vary the reference.
+
+Review if these change — [connected](studies.md#connected), [logic](clarifications.md#logic), [roles](clarifications.md#roles), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [refute](clarifications.md#refute), [scale](clarifications.md#scale). [illusion](../experiments/illusion/README.md) · [SHA256SUMS](../experiments/illusion/SHA256SUMS) · [26-four.txt](../experiments/connected/evidence/plans/26-four.txt) · [audit.json](../experiments/illusion/evidence/records/audit.json) · [binding.json](../experiments/illusion/evidence/records/binding.json) · [lighting.json](../experiments/illusion/evidence/records/lighting.json) · [extra.json](../experiments/illusion/evidence/records/extra.json) · [illusions](../reports/illusions/README.md) · [sources.md](../reports/illusions/sources.md) · [Try-the-cases.html](../reports/illusions/Try-the-cases.html)
 
 *Generated from the [working records](guide.md). Change the records first.*

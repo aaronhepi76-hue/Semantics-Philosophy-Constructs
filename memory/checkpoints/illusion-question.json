@@ -1,0 +1,38 @@
+{
+  "id": "illusion-question",
+  "parents": [
+    "reported-scope"
+  ],
+  "action": "pause",
+  "note": "Separate a fixed limitation from a false attribution and test how the latter could diagnose a construction.",
+  "focus": "illusion-study",
+  "returns": [
+    "attachment"
+  ],
+  "updates": {
+    "attachment": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "illusion-study": {
+      "title": "Can a predicted misassignment discriminate perceptual mechanisms?",
+      "why": "Separate a fixed limitation from a false attribution and test how the latter could diagnose a construction.",
+      "state": "active",
+      "last": "Found the prediction in Series 24 and the saved acts in rows 0 and 6.",
+      "next": "State conditions for unavoidable error, then compare constructions and inspect their actual later uses.",
+      "test": "A missed distinction without a false commitment defeats the universal claim. A rival matching a prediction limits the attribution.",
+      "depends": [
+        "connected",
+        "logic",
+        "credit",
+        "automatic",
+        "roles",
+        "refute"
+      ],
+      "refs": [
+        "experiments/connected/evidence/plans/26-four.txt"
+      ]
+    }
+  },
+  "told": []
+}

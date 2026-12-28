@@ -59,6 +59,11 @@ JOBS = {
                       ('check_receiver.py', 'check_receiver.txt')],
     'second-use': [('check.py', None), ('replay.py', None)],
     'connected': [('replay.py --full', None)],
+    'illusion': [('audit_old.py', 'records/audit.json'),
+                 ('binding.py', 'records/binding.json'),
+                 ('lighting.py', 'records/lighting.json'),
+                 ('extra.py', 'records/extra.json'),
+                 ('check_binding.py', None), ('check_light.py', None)],
     'contact-survey': [('checks/one_list.py', 'records/one-list.json'),
                        ('checks/placements.py', 'records/placements.json')],
     'subjects': [('observations.py --table', 'four-claims.csv'),
@@ -79,6 +84,13 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
+        if name == 'illusion':
+            # The historical comparison reads only the four pinned Series 24 records.
+            records = Path('connected/evidence/records')
+            (directory.parent / records).mkdir(parents=True)
+            for f in ('24-conditions.jsonl.gz', '24-formed.jsonl.gz',
+                      '24-after.jsonl.gz', '24-supply.json'):
+                shutil.copy2(STUDIES / records / f, directory.parent / records / f)
         work = directory / 'evidence'
         for command, output in JOBS[name]:
             # These studies import sibling modules by name on the temporary copy.

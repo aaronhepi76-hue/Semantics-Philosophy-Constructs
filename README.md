@@ -14,6 +14,8 @@ The question is how the earlier readings came to count as readings of **the thin
 
 ## Continue from the latest studies
 
+[**What can an illusion tell us?**](reports/illusions/README.md) · [Try the comparisons](reports/illusions/Try-the-cases.html) · [Predictions, controls and replay](experiments/illusion/README.md)
+
 [What can perception pass on?](experiments/moving-lights/README.md) → [Two visits](experiments/second-use/README.md) → [A later sample](experiments/connected/README.md) → [The contact survey and Colab notebook](experiments/contact-survey/README.md)
 
 [Try the interactive cases](reports/examples/README.md) · [Find an old title or a reused result](sources/path-guide.md) · [Read the papers in order](papers/README.md)

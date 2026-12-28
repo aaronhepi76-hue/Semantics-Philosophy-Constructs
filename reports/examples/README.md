@@ -9,6 +9,7 @@ Open an HTML link below, download the file using **Raw** or **Download raw file*
 | Example | Try this | Study or record |
 |---|---|---|
 | [What reaches Ada?](what-did-ada-observe.html) | Compare 01 then 10 with 00 twice. Two successive readings can agree even though neither original piece was 00. | [Two occasions, series 24](../../experiments/connected/README.md#what-changes-with-further-access) |
+| [What did Ada use?](../illusions/Try-the-cases.html) | Keep the readings fixed while changing the surface, or edit what a machine retains before it acts. | [False combinations and timing](../../experiments/illusion/README.md) |
 | [Which letter supplied the reply?](which-letter.html) | Replace the original with a copy. Can its replies still identify which letter the original uses? | [Two exposures](../../experiments/two-exposures/README.md) |
 | [What happened twice?](What-arrived.html) | Compare two deliveries with two readings of one surviving value. | [Occasions and renewal](../../experiments/occasions/README.md) |
 | [What did the zero mean?](What-did-the-zero-mean.html) | Change a forecast on a copy and follow the next request. | [Earlier replay and checks](../../experiments/zero/evidence/checks.json) |

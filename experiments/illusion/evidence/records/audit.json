@@ -1,0 +1,306 @@
+{
+  "checked_route_frame_pairs": 86016,
+  "counts": {
+    "current": 192,
+    "neither": 192,
+    "old": 192,
+    "unchanged": 192
+  },
+  "equal_formed_rows": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "records": 768,
+  "samples": [
+    {
+      "examiner_earlier_frame_4": 0,
+      "first": "aaB",
+      "frames_prepared": 16,
+      "last": "aaB",
+      "machine_frame_4": {
+        "early_switch": 1,
+        "first": "?",
+        "fixed": 0,
+        "none": "?",
+        "restored": 0,
+        "second": 0,
+        "switch": 1
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "remapped_row": 64,
+      "report": [
+        0,
+        0
+      ],
+      "row": 0,
+      "selected": "aaB",
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "examiner_earlier_frame_4": 0,
+      "first": "aaB",
+      "frames_prepared": 16,
+      "last": "baB",
+      "machine_frame_4": {
+        "early_switch": 1,
+        "first": "?",
+        "fixed": 0,
+        "none": "?",
+        "restored": 0,
+        "second": 0,
+        "switch": 1
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "remapped_row": 66,
+      "report": [
+        0,
+        0
+      ],
+      "row": 2,
+      "selected": "aaB",
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "examiner_earlier_frame_4": 0,
+      "first": "aaB",
+      "frames_prepared": 16,
+      "last": "bbA",
+      "machine_frame_4": {
+        "early_switch": 0,
+        "first": "?",
+        "fixed": 1,
+        "none": "?",
+        "restored": 1,
+        "second": "?",
+        "switch": 0
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "remapped_row": 67,
+      "report": [
+        0,
+        1
+      ],
+      "row": 3,
+      "selected": "abA",
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "examiner_earlier_frame_4": 1,
+      "first": "abA",
+      "frames_prepared": 16,
+      "last": "aaB",
+      "machine_frame_4": {
+        "early_switch": 1,
+        "first": "?",
+        "fixed": 0,
+        "none": "?",
+        "restored": 0,
+        "second": 0,
+        "switch": 1
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "remapped_row": 68,
+      "report": [
+        0,
+        0
+      ],
+      "row": 4,
+      "selected": "aaB",
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "examiner_earlier_frame_4": 1,
+      "first": "abA",
+      "frames_prepared": 16,
+      "last": "baB",
+      "machine_frame_4": {
+        "early_switch": 1,
+        "first": "?",
+        "fixed": 0,
+        "none": "?",
+        "restored": 0,
+        "second": 0,
+        "switch": 1
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "remapped_row": 70,
+      "report": [
+        0,
+        0
+      ],
+      "row": 6,
+      "selected": "aaB",
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "examiner_earlier_frame_4": 0,
+      "first": "aaB",
+      "frames_prepared": 16,
+      "last": "bbA",
+      "machine_frame_4": {
+        "early_switch": 0,
+        "first": 0,
+        "fixed": 0,
+        "none": "?",
+        "restored": 0,
+        "second": 0,
+        "switch": 0
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "remapped_row": 3,
+      "report": [
+        0,
+        1
+      ],
+      "row": 67,
+      "selected": "baB",
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "examiner_earlier_frame_4": 1,
+      "first": "abA",
+      "frames_prepared": 16,
+      "last": "abA",
+      "machine_frame_4": {
+        "early_switch": 0,
+        "first": "?",
+        "fixed": 1,
+        "none": "?",
+        "restored": 1,
+        "second": "?",
+        "switch": 0
+      },
+      "placed_in_frame_4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "remapped_row": 389,
+      "report": [
+        0,
+        0
+      ],
+      "row": 197,
+      "selected": "abA",
+      "table": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "transposed_tables": 768
+}

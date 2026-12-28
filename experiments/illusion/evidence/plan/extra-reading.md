@@ -1,0 +1,9 @@
+# What is the least that one further reading must separate?
+
+An extension proposed during review after the first lighting results, before its own run. The question changes from diagnosing the error to making a claim about the precise information missing in this family.
+
+Keep all 27 triples. Allow one additional simultaneous reading Z from a known unit surface in the very same local light as the target. In these units Z equals L. This transport of light is supplied to the examiner. No true surface label enters the recipient. For a given X, Y, Z file a mark when exactly one surface multiplier s has s times Z equal to X. The routing operation has the same form in every trial. No questions, reports, or later corrective signal.
+
+At X = 4, Y = 1 the possible pairs of surface and local light are (1,4), (2,2), (4,1). Any two-valued additional reading, even one tailored to this one delivery, must leave two possibilities together. Check all eight binary partitions by labelled outcomes including the two constant maps. Across the full grid, a single extra reading with three values should allow a fixed device to identify all 27 surfaces if the light-sharing condition holds. A binary separator of the three, or any failure under the specified unit-reference condition, would count against the respective proposal.
+
+As a control let the third reading come from a second unit surface under R. Every extra measurement is still exact at its own site. The device continues to use it as if it shared the target light. Predict the earlier restricted pattern of 9 correct, 10 false and 8 empty rather than a fresh benefit from more channels. Check restoration. These results are conditional on the stated optical mapping. The construction grants the connection it needs between samples. It does not investigate the origin of a connection between contacts across time.

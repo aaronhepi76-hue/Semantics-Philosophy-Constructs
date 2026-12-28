@@ -1,0 +1,1606 @@
+{
+  "complete_sets_changed": {
+    "copy after": 0,
+    "copy before": 1536,
+    "copy none": 0,
+    "copy private": 1536,
+    "copy restore": 0,
+    "fresh after": 1536,
+    "fresh before": 1536,
+    "fresh none": 0,
+    "fresh restore": 0,
+    "keep after": 0,
+    "keep before": 1536,
+    "keep none": 0,
+    "keep restore": 0
+  },
+  "counts": {
+    "AB both": 192,
+    "AB earlier": 192,
+    "AB later": 192,
+    "AB neither": 192,
+    "BA both": 192,
+    "BA earlier": 192,
+    "BA later": 192,
+    "BA neither": 192
+  },
+  "identity_calibration": [
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "00",
+      "member": "aaB",
+      "order": "AB",
+      "status": "both",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "private": "abA",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "00",
+      "member": "aaB",
+      "order": "BA",
+      "status": "both",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "private": "baB",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "01",
+      "later": "01",
+      "member": "abA",
+      "order": "AB",
+      "status": "later",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "private": "aaB",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "01",
+      "member": "aaB",
+      "order": "BA",
+      "status": "earlier",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "private": "baB",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "10",
+      "member": "aaB",
+      "order": "AB",
+      "status": "earlier",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "private": "abA",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "01",
+      "later": "10",
+      "member": "baB",
+      "order": "BA",
+      "status": "later",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "private": "aaB",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "01",
+      "later": "11",
+      "member": "abA",
+      "order": "AB",
+      "status": "neither",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "private": "aaB",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "00",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "01",
+      "later": "11",
+      "member": "baB",
+      "order": "BA",
+      "status": "neither",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "private": "aaB",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "00",
+      "member": "aaB",
+      "order": "AB",
+      "status": "later",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "private": "abA",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "10",
+      "later": "00",
+      "member": "abA",
+      "order": "BA",
+      "status": "earlier",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "private": "bbA",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "01",
+      "later": "01",
+      "member": "abA",
+      "order": "AB",
+      "status": "both",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "private": "aaB",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "10",
+      "later": "01",
+      "member": "abA",
+      "order": "BA",
+      "status": "both",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "private": "bbA",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "10",
+      "member": "aaB",
+      "order": "AB",
+      "status": "neither",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "private": "abA",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "abA",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "10",
+      "member": "bbA",
+      "order": "BA",
+      "status": "neither",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "private": "abA",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "01",
+      "later": "11",
+      "member": "abA",
+      "order": "AB",
+      "status": "earlier",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "private": "aaB",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "aaB",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "01",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "11",
+      "member": "bbA",
+      "order": "BA",
+      "status": "later",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "private": "abA",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "10",
+      "later": "00",
+      "member": "baB",
+      "order": "AB",
+      "status": "earlier",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "private": "bbA",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "00",
+      "member": "aaB",
+      "order": "BA",
+      "status": "later",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "private": "baB",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "01",
+      "member": "bbA",
+      "order": "AB",
+      "status": "neither",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "private": "baB",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabaaBBBBBBBBBBB",
+      "heard": "00",
+      "later": "01",
+      "member": "aaB",
+      "order": "BA",
+      "status": "neither",
+      "used": "00",
+      "uses": {
+        "copy": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "private": "baB",
+          "restore": "aaB"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        },
+        "keep": {
+          "after": "aaB",
+          "before": "baB",
+          "none": "aaB",
+          "restore": "aaB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "10",
+      "later": "10",
+      "member": "baB",
+      "order": "AB",
+      "status": "both",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "private": "bbA",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "01",
+      "later": "10",
+      "member": "baB",
+      "order": "BA",
+      "status": "both",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "private": "aaB",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "11",
+      "member": "bbA",
+      "order": "AB",
+      "status": "later",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "private": "baB",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "10",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "01",
+      "later": "11",
+      "member": "baB",
+      "order": "BA",
+      "status": "earlier",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "private": "aaB",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "aaB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "aaB",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "10",
+      "later": "00",
+      "member": "baB",
+      "order": "AB",
+      "status": "neither",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "private": "bbA",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "10",
+      "later": "00",
+      "member": "abA",
+      "order": "BA",
+      "status": "neither",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "private": "bbA",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "01",
+      "member": "bbA",
+      "order": "AB",
+      "status": "earlier",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "private": "baB",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbababABBBBBBBBBB",
+      "heard": "10",
+      "later": "01",
+      "member": "abA",
+      "order": "BA",
+      "status": "later",
+      "used": "01",
+      "uses": {
+        "copy": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "private": "bbA",
+          "restore": "abA"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        },
+        "keep": {
+          "after": "abA",
+          "before": "bbA",
+          "none": "abA",
+          "restore": "abA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbabbaBBBBBBBBBBB",
+      "heard": "10",
+      "later": "10",
+      "member": "baB",
+      "order": "AB",
+      "status": "later",
+      "used": "10",
+      "uses": {
+        "copy": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "private": "bbA",
+          "restore": "baB"
+        },
+        "fresh": {
+          "after": "bbA",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        },
+        "keep": {
+          "after": "baB",
+          "before": "bbA",
+          "none": "baB",
+          "restore": "baB"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "10",
+      "member": "bbA",
+      "order": "BA",
+      "status": "earlier",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "private": "abA",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "11",
+      "member": "bbA",
+      "order": "AB",
+      "status": "both",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "private": "baB",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "baB",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "baB",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    },
+    {
+      "answers": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "earlier": "11",
+      "frame4": "aaaaaaaaabaabbabbbABBBBBBBBBB",
+      "heard": "11",
+      "later": "11",
+      "member": "bbA",
+      "order": "BA",
+      "status": "both",
+      "used": "11",
+      "uses": {
+        "copy": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "private": "abA",
+          "restore": "bbA"
+        },
+        "fresh": {
+          "after": "abA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        },
+        "keep": {
+          "after": "bbA",
+          "before": "abA",
+          "none": "bbA",
+          "restore": "bbA"
+        }
+      }
+    }
+  ],
+  "reversals": {
+    "0 properties differ": 192,
+    "1 properties differ": 384,
+    "2 properties differ": 192
+  },
+  "staged_sha256": "71e48bcd5052516c5ae59994a93f91e4baa52d9ab0c97613a360170cbfb6093b",
+  "trials": 1536,
+  "variants": 19968,
+  "words": 319488
+}

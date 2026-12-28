@@ -1,0 +1,1630 @@
+{
+  "columns": "triple = surface, local light, reference light. Marks in order 1, 2, 4.",
+  "counts": {
+    "endpoint": {
+      "correct": 15,
+      "empty": 0,
+      "higher": 6,
+      "lower": 6,
+      "multiple": 0
+    },
+    "equal": {
+      "correct": 9,
+      "empty": 8,
+      "higher": 5,
+      "lower": 5,
+      "multiple": 0
+    },
+    "independent": {
+      "correct": 6,
+      "empty": 0,
+      "higher": 0,
+      "lower": 0,
+      "multiple": 21
+    }
+  },
+  "family": [
+    {
+      "equal": 1,
+      "forced_higher": 0,
+      "forced_lower": 0,
+      "free_split": 0,
+      "levels": 1,
+      "minimum_wrong_if_always_definite": 0,
+      "triples": 1,
+      "unique_pairs": 1
+    },
+    {
+      "equal": 4,
+      "forced_higher": 1,
+      "forced_lower": 1,
+      "free_split": 2,
+      "levels": 2,
+      "minimum_wrong_if_always_definite": 2,
+      "triples": 8,
+      "unique_pairs": 6
+    },
+    {
+      "equal": 9,
+      "forced_higher": 5,
+      "forced_lower": 5,
+      "free_split": 8,
+      "levels": 3,
+      "minimum_wrong_if_always_definite": 12,
+      "triples": 27,
+      "unique_pairs": 15
+    },
+    {
+      "equal": 16,
+      "forced_higher": 14,
+      "forced_lower": 14,
+      "free_split": 20,
+      "levels": 4,
+      "minimum_wrong_if_always_definite": 36,
+      "triples": 64,
+      "unique_pairs": 28
+    },
+    {
+      "equal": 25,
+      "forced_higher": 30,
+      "forced_lower": 30,
+      "free_split": 40,
+      "levels": 5,
+      "minimum_wrong_if_always_definite": 80,
+      "triples": 125,
+      "unique_pairs": 45
+    },
+    {
+      "equal": 36,
+      "forced_higher": 55,
+      "forced_lower": 55,
+      "free_split": 70,
+      "levels": 6,
+      "minimum_wrong_if_always_definite": 150,
+      "triples": 216,
+      "unique_pairs": 66
+    },
+    {
+      "equal": 49,
+      "forced_higher": 91,
+      "forced_lower": 91,
+      "free_split": 112,
+      "levels": 7,
+      "minimum_wrong_if_always_definite": 252,
+      "triples": 343,
+      "unique_pairs": 91
+    },
+    {
+      "equal": 64,
+      "forced_higher": 140,
+      "forced_lower": 140,
+      "free_split": 168,
+      "levels": 8,
+      "minimum_wrong_if_always_definite": 392,
+      "triples": 512,
+      "unique_pairs": 120
+    }
+  ],
+  "follow_up": {
+    "free_pairs": [
+      [
+        2,
+        4
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "opposite_disagreements": [
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        1,
+        4
+      ],
+      [
+        2,
+        4,
+        1
+      ],
+      [
+        4,
+        2,
+        1
+      ]
+    ],
+    "policies": [
+      {
+        "free_answers": [
+          1,
+          2
+        ],
+        "wrong_triples": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            4
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "free_answers": [
+          1,
+          4
+        ],
+        "wrong_triples": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            4
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "free_answers": [
+          2,
+          2
+        ],
+        "wrong_triples": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "free_answers": [
+          2,
+          4
+        ],
+        "wrong_triples": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            2,
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  "predictions": {
+    "equal": 9,
+    "forced_higher": 5,
+    "forced_lower": 5,
+    "free_split": 8,
+    "levels": 3,
+    "minimum_wrong_if_always_definite": 12,
+    "triples": 27,
+    "unique_pairs": 15
+  },
+  "trials": [
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        1,
+        1
+      ],
+      "triple": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        1,
+        2
+      ],
+      "triple": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        1,
+        4
+      ],
+      "triple": [
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        2,
+        1
+      ],
+      "triple": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        2,
+        2
+      ],
+      "triple": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        2,
+        4
+      ],
+      "triple": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        4,
+        1
+      ],
+      "triple": [
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        4,
+        2
+      ],
+      "triple": [
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        4,
+        4
+      ],
+      "triple": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        2,
+        1
+      ],
+      "triple": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        2,
+        2
+      ],
+      "triple": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        2,
+        4
+      ],
+      "triple": [
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        4,
+        1
+      ],
+      "triple": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        4,
+        2
+      ],
+      "triple": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        4,
+        4
+      ],
+      "triple": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        8,
+        1
+      ],
+      "triple": [
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "independent": {
+          "candidates": [
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        8,
+        2
+      ],
+      "triple": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        8,
+        4
+      ],
+      "triple": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        4,
+        1
+      ],
+      "triple": [
+        4,
+        1,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        4,
+        2
+      ],
+      "triple": [
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            1
+          ],
+          "marks": [
+            1,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            1,
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        4,
+        4
+      ],
+      "triple": [
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        8,
+        1
+      ],
+      "triple": [
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "independent": {
+          "candidates": [
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        8,
+        2
+      ],
+      "triple": [
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "equal": {
+          "candidates": [
+            2
+          ],
+          "marks": [
+            0,
+            1,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            2,
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "compelled_error": true,
+      "readings": [
+        8,
+        4
+      ],
+      "triple": [
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        16,
+        1
+      ],
+      "triple": [
+        4,
+        4,
+        1
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [],
+          "marks": [
+            0,
+            0,
+            0
+          ]
+        },
+        "independent": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        16,
+        2
+      ],
+      "triple": [
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "acts": {
+        "endpoint": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "equal": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        },
+        "independent": {
+          "candidates": [
+            4
+          ],
+          "marks": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "compelled_error": false,
+      "readings": [
+        16,
+        4
+      ],
+      "triple": [
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

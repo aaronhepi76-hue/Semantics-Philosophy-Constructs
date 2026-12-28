@@ -17,6 +17,7 @@ Start with a study question. Each guide separates the conditions supplied, the r
 | [When can Ada use a distinction again?](second-use/README.md) | Each visit separately and the possible pairs of visits | [Two light histories](second-use/evidence/records/matched.json) |
 | [What Ada can build and what has to stay connected](connected/README.md) | One present use and the same use after a further reading | [One running construction](connected/evidence/records/28-cases.json) |
 | [Why all nineteen readings mattered](contact-survey/README.md) | Pair contacts, a concealed restriction and a fresh contact | [One list](contact-survey/evidence/records/one-list.json) |
+| [Can an illusion distinguish two constructions?](illusion/README.md) | Two true readings, a false match, the effect of timing and what an extra patch must share | [Earlier acts](illusion/evidence/records/audit.json) and [the light comparison](illusion/evidence/records/lighting.json) |
 
 The first four rows recover earlier investigations. The timing comparison also has its own entry below. The two copies record the same test. [Interactive examples](../reports/examples/README.md) let you vary one feature at a time.
 

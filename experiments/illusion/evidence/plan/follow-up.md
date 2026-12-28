@@ -1,0 +1,9 @@
+# A follow-up suggested by the independent count
+
+28 December 2026. After the lighting prediction was checked independently, before the coordinator's implementation. This observation was discovered during review. Keep it separate from the first predictions.
+
+The eight split cases left open by equal-light performance give only six distinct new pairs. An investigator noticed that (2,4) and (8,1) each have two possible true surfaces. This suggests a further comparison.
+
+Require a single surface on every delivery, chosen from the possible surfaces given independent lights, with exact filing on all equal-light cases. Enumerate every such deterministic rule for three levels. Predict four different rules, each with exactly twelve wrong filings on the 27 external triples, including the ten compelled by equal-light accuracy. The two rules with opposite choices on both free pairs should each misfile twelve yet fail on four different triples in total counting the symmetric difference. For X = 2 and Y = 4 the alternatives are surface 1 under local light 2, and surface 2 under local light 1. The two external histories agree on both readings. The rule that takes the end of the range and its rival should fail in opposite histories. A different number of options, collisions, errors or differences would challenge this account.
+
+Even without equal-light accuracy, a compulsory answer on every delivered pair must be wrong on at least n cubed minus n times (2n minus 1) triples on this particular exhaustive grid. This is a cardinality bound, with no distribution over natural scenes. Check the arithmetic separately. If correctly predicting the *same total* permits incompatible architectures, the cases of divergence have greater diagnostic value than the total. A perfect fit on all cases would still leave any behaviourally identical implementation open.

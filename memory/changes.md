@@ -16,6 +16,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [The contact count depends on placement](#range)
 - [A running return is available](#access)
 - [The earlier worker arrangement is historical](#workers)
+- [What two correct readings can get wrong](#false-match)
 
 ## level
 
@@ -184,5 +185,19 @@ Review if these change — [contact-survey](studies.md#contact-survey). [verify_
 **Keep** — The proposed comparison, role cards and handover remain historical sources. No prior instruction here grants authority to launch workers.
 
 Review if these change — [ports](studies.md#ports). [coordination](../sources/coordination/README.md) · [f12](../agenda/f12/README.md)
+
+## false-match
+
+**What two correct readings can get wrong** · reinterpreted
+
+**Earlier** — Series 24 showed what an exchange can conceal and which candidate the recipient went on to use.
+
+**Current reading** — The same recorded pair can describe a sequence accurately and give a false combination when used for the earlier piece. This makes a functional comparison with an illusory conjunction possible. The crossed readings need produce no internal conflict.
+
+**Why** — The later expressions were prepared in advance. Which condition changes, preserves or restores that use can separate proposed mechanisms. Four light tables make the same number of mistakes in different places.
+
+**Keep** — The historical prediction and acts stand. Reversing columns repeats old outcomes. The intervention on stored readings and the simultaneous light comparison add other tests. The specific mechanisms are supplied, subjective appearance remains untested, and the later comparison of apparatus identity is still separate.
+
+Review if these change — [illusion](studies.md#illusion). [26-four.txt](../experiments/connected/evidence/plans/26-four.txt) · [clarifications.md](../experiments/illusion/evidence/plan/clarifications.md) · [illusions](../reports/illusions/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

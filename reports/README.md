@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[What can an illusion tell us?](illusions/README.md) follows two accurate readings into a false use, examines deduction and compares the [human studies](illusions/sources.md). [Try the cases offline](illusions/Try-the-cases.html).
+
 [What can perception pass on?](../experiments/moving-lights/README.md) separates the report from what survives. [When can Ada use a distinction again?](../experiments/second-use/README.md) compares the whole set of possible pairings. [What has to stay connected?](../experiments/connected/README.md) asks what changes when a further contact is possible. [Why all nineteen readings mattered](../experiments/contact-survey/README.md) asks what can be held in parts. The [interactive examples](examples/README.md) work offline.
 
 The second-edition PDF and the supplement below are dated accounts. Read [the later findings and the limits of each comparison](../sources/path-guide.md) before treating one of their closing proposals as current.

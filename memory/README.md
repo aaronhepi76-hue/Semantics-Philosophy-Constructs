@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [reported-scope](checkpoints/reported-scope.json)
+Latest recorded in this copy · [illusion-return](checkpoints/illusion-return.json)
 
 ## attachment
 
@@ -45,6 +45,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [prefix-checked](checkpoints/prefix-checked.json) → [publish](README.md#publish). A bounded prefix was inspected. A full return remains pending.
 - [research-return](checkpoints/research-return.json) → [attachment](README.md#attachment). The public research edition is assembled. The following comparison is a proposal. It can be considered independently of a final hosted return.
 - [reported-scope](checkpoints/reported-scope.json) → [attachment](README.md#attachment). Reported the separation of automatic operations and later criticism, the quiet count, the follow-up already carried out, the distinct proposed return, the origin of the third setting and the limited scope of the running check.
+- [illusion-question](checkpoints/illusion-question.json) → [illusion-study](README.md#illusion-study). Separate a fixed limitation from a false attribution and test how the latter could diagnose a construction.
+- [meaning-checked](checkpoints/meaning-checked.json) → [illusion-study](README.md#illusion-study). Reviewed the earlier prediction, all archived control routes, timing and restoration, the light counterexamples and their limits. The new interpretation changes no historical record or pending comparison.
+- [use-reported](checkpoints/use-reported.json) → [illusion-study](README.md#illusion-study). Explained how two compatible correct receipts can produce an absent combination, why the total hides the difference and what the timing test adds.
+- [illusion-return](checkpoints/illusion-return.json) → [attachment](README.md#attachment). Series 24 was replayed. Two true readings gave a false use without an internal conflict. The new timing and simultaneous light comparisons are complete. The active comparison of apparatus identity over time remains a separate proposal.
 
 ## survey
 
@@ -161,5 +165,11 @@ Review if these change — [access](changes.md#access). [check_prefix.py](../exp
 **Completed** · Check a committed copy. The chain, totals, inputs and per-panel exposure indicators matched in the checked copy.
 
 Review if these change — [access](changes.md#access). [verify_snapshot.py](../experiments/contact-survey/verify_snapshot.py)
+
+## illusion-study
+
+**Completed** · Can a predicted misassignment discriminate perceptual mechanisms?. Series 24 was replayed. Two true readings gave a false use without an internal conflict. The new timing and simultaneous light comparisons are complete. The active comparison of apparatus identity over time remains a separate proposal.
+
+Review if these change — [connected](studies.md#connected), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [automatic](clarifications.md#automatic), [roles](clarifications.md#roles), [refute](clarifications.md#refute). [26-four.txt](../experiments/connected/evidence/plans/26-four.txt)
 
 *Generated from the [working records](guide.md). Change the records first.*
