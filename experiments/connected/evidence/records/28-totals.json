@@ -1,0 +1,26 @@
+{
+  "free": {
+    "cases": 1536,
+    "different immediate acts": 0,
+    "grouped changed late result": 0,
+    "grouped lost equality": 0,
+    "limited visits changed profile": 384,
+    "limited visits contradiction": 96,
+    "limited visits wrong forced equality": 96,
+    "new sample changed profile": 768,
+    "new sample contradiction": 192,
+    "new sample wrong forced equality": 144
+  },
+  "shared": {
+    "cases": 768,
+    "different immediate acts": 384,
+    "grouped changed late result": 96,
+    "grouped lost equality": 96,
+    "limited visits changed profile": 0,
+    "limited visits contradiction": 0,
+    "limited visits wrong forced equality": 0,
+    "new sample changed profile": 384,
+    "new sample contradiction": 96,
+    "new sample wrong forced equality": 192
+  }
+}

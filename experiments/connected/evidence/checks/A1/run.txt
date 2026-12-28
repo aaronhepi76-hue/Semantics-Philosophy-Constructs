@@ -1,0 +1,46 @@
+15 {'incomplete': 768, 'joined bounds': 1512, 'single 2': 2888, 'single 3': 2978, 'correct': 1728, 'wrong': 576}
+Fitting shape counts across all old words {6: 2, 1: 3048, 4: 6, 9: 2, 7: 2, 2: 10, 3: 2}
+Cases left by positive probes 94
+Earlier fit details. Each digit is the arity of the mark in that column.
+0 qruuv qruv 1110=1 1300=16 2010=1 2200=1 3100=1 4000=64
+2 qruvu qruv 1300=16 2200=1 3100=4 4000=256
+4 qruvv qruv 1120=8 1210=4 1300=16 2020=2 2110=8 2200=1 3010=1 3100=4 4000=64
+6 qrvuu qrvu 1300=16 2200=1 3100=4 4000=256
+8 qrvuv qrvu 1201=4 1300=16 2101=1 2200=1 3001=4 3100=1 4000=64
+10 qrvvu qrvu 1300=16 2200=1 3100=4 4000=64
+16 qruvv qruv 1210=4 2200=1
+20 qrvuv qrvu 1201=4 2200=1
+52 qruvv qruv 2110=8 2200=1
+192 qruuv qruv 2010=1 2200=1
+196 qruvv qruv 2020=2 2110=4 2200=1
+200 qrvuv qrvu 2101=1 2200=1
+1527 qruvu qruv 2101=1 2200=1
+1531 qrvuu qrvu 2020=2 2110=4 2200=1
+1535 qrvvu qrvu 2010=1 2200=1
+2967 qruvu qruv 1201=4 2200=1
+2971 qrvuu qrvu 1210=4 2200=1
+3043 qrvuu qrvu 2110=8 2200=1
+3061 qruuv qruv 1300=16 2200=1 3100=4 4000=64
+3063 qruvu qruv 1201=4 1300=16 2101=1 2200=1 3001=4 3100=1 4000=64
+3065 qruvv qruv 1300=16 2200=1 3100=4 4000=256
+3067 qrvuu qrvu 1120=8 1210=4 1300=16 2020=2 2110=8 2200=1 3010=1 3100=4 4000=64
+3069 qrvuv qrvu 1300=16 2200=1 3100=4 4000=256
+3071 qrvvu qrvu 1110=1 1300=16 2010=1 2200=1 3100=1 4000=64
+All other cases admit only 2200. The numbers count table assignments.
+17 case 52 earlier fits among 512 rival settings 8
+17 case 244 earlier fits among 512 rival settings 0
+17 case 1507 earlier fits among 512 rival settings 0
+17 case 3043 earlier fits among 512 rival settings 8
+16 recorded stages {'open': 22, 'combine': 68, 'three': 4}
+17 matching languages {'base only': 12, 'base and pairing': 10}
+18 case 52 conditional event 179 [['text', ['r', 'r', 'v']], 1, 'composed', [175, 24]] substitution from events [28, 36, 24] conflicting routes 6
+18–19 case 52 unique offers 426 short {'rrv': 0} short prediction [[['r', 'r', 'v'], 1, ['r', 'u', 'v'], 1, ['u', 'v'], ['r', 'v']]] adverse results [[0, [2, 1, 1, 0], [[0, 1]]]]
+18 case 3043 conditional event 179 [['text', ['r', 'r', 'u']], 0, 'composed', [175, 24]] substitution from events [28, 36, 24] conflicting routes 6
+18–19 case 3043 unique offers 426 short {'rru': 1} short prediction [[['r', 'r', 'u'], 0, ['r', 'v', 'u'], 1, ['v', 'u'], ['r', 'u']]] adverse results [[0, [2, 1, 1, 0], [[0, 0]]]]
+18 substitutions {'routes': 82250, 'using a composed part': 402}
+18–19 on the 94 cases {'unsettled': 22, 'old': 70, 'new': 2}
+19 control limit. A free 1 on rrv retains both by the recorded procedure.
+Under an unchanged shared law it would exclude the binary form.
+19 recodings and polarity conditions 48
+Checked 17 record files against 24b80a2cd9c9ed4d5c57c8ec0064a120ac73c6e82b273f08bd28651d6139c021
+All comparisons passed. Counts and qualifications are described in the note.

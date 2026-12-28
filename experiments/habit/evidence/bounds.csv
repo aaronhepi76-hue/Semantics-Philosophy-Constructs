@@ -1,0 +1,64 @@
+length,available,question,histories,necessary,constructed,witnesses
+0,later,latest,1,1,1,empty
+0,later,unbroken,1,1,1,empty
+0,later,both,1,1,1,empty
+0,during_0,latest,1,1,1,empty
+0,during_0,unbroken,1,1,1,empty
+0,during_0,both,1,1,1,empty
+0,during_1,latest,1,1,1,empty
+0,during_1,unbroken,1,1,1,empty
+0,during_1,both,1,1,1,empty
+1,later,latest,3,3,3,0 1 .
+1,later,unbroken,3,3,3,0 1 .
+1,later,both,3,3,3,0 1 .
+1,during_0,latest,3,2,2,0 1
+1,during_0,unbroken,3,2,2,0 1
+1,during_0,both,3,2,2,0 1
+1,during_1,latest,3,2,2,0 1
+1,during_1,unbroken,3,2,2,0 1
+1,during_1,both,3,2,2,0 1
+2,later,latest,9,3,3,00 01 ..
+2,later,unbroken,9,4,4,00 01 11 ..
+2,later,both,9,5,5,00 01 10 11 ..
+2,during_0,latest,9,2,2,00 01
+2,during_0,unbroken,9,2,2,00 01
+2,during_0,both,9,3,3,00 01 10
+2,during_1,latest,9,2,2,00 01
+2,during_1,unbroken,9,2,2,00 11
+2,during_1,both,9,3,3,00 01 11
+3,later,latest,27,3,3,000 001 ...
+3,later,unbroken,27,4,4,000 001 111 ...
+3,later,both,27,5,5,000 001 010 111 ...
+3,during_0,latest,27,2,2,000 001
+3,during_0,unbroken,27,2,2,000 001
+3,during_0,both,27,3,3,000 001 010
+3,during_1,latest,27,2,2,000 001
+3,during_1,unbroken,27,2,2,000 111
+3,during_1,both,27,3,3,000 001 111
+4,later,latest,81,3,3,0000 0001 ....
+4,later,unbroken,81,4,4,0000 0001 1111 ....
+4,later,both,81,5,5,0000 0001 0010 1111 ....
+4,during_0,latest,81,2,2,0000 0001
+4,during_0,unbroken,81,2,2,0000 0001
+4,during_0,both,81,3,3,0000 0001 0010
+4,during_1,latest,81,2,2,0000 0001
+4,during_1,unbroken,81,2,2,0000 1111
+4,during_1,both,81,3,3,0000 0001 1111
+5,later,latest,243,3,3,00000 00001 .....
+5,later,unbroken,243,4,4,00000 00001 11111 .....
+5,later,both,243,5,5,00000 00001 00010 11111 .....
+5,during_0,latest,243,2,2,00000 00001
+5,during_0,unbroken,243,2,2,00000 00001
+5,during_0,both,243,3,3,00000 00001 00010
+5,during_1,latest,243,2,2,00000 00001
+5,during_1,unbroken,243,2,2,00000 11111
+5,during_1,both,243,3,3,00000 00001 11111
+6,later,latest,729,3,3,000000 000001 ......
+6,later,unbroken,729,4,4,000000 000001 111111 ......
+6,later,both,729,5,5,000000 000001 000010 111111 ......
+6,during_0,latest,729,2,2,000000 000001
+6,during_0,unbroken,729,2,2,000000 000001
+6,during_0,both,729,3,3,000000 000001 000010
+6,during_1,latest,729,2,2,000000 000001
+6,during_1,unbroken,729,2,2,000000 111111
+6,during_1,both,729,3,3,000000 000001 111111

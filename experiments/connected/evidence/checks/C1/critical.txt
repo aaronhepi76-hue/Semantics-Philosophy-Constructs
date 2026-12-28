@@ -1,0 +1,82 @@
+C1 r1 | A finite list can expose a letter without fixing its count column
+
+I used the grants in 00–02. All words are ordered prefix words, all
+tables are stable and total on bits, and every invalid word returns d.
+The promised opening contains all marks and fixes K = its length minus
+one. Its last mark z must have arity zero. I withheld only that equation
+from the raw rank check. The list and calibration still use z.
+
+Observed cases
+
+Reproduce in this directory with Python 3.11 or later.
+    python3 literal.py | cmp - run.log
+I ran Python 3.12.14 and compared the log again with a changed hash seed.
+initial.py and first-pass.log preserve an earlier, broader augmentation.
+
+ length  opening/arity pairs  devices  no non-default word  raw rank failures
+      1                    1        4                    2                  0
+      2                    1       16                    4                  2
+      3                    4      272                   44                 10
+      4                   16    14032                 1516                 72
+
+Lengths count occurrences. First appearances fix letter names. A device
+counts one opening, arity map, ordered truth table per mark, and default.
+Length three contributes aab (1,0), abb (2,0), abc (1,1,0), abc (2,0,0)
+with 16, 64, 64 and 128 devices, and 0, 2, 0 and 8 failures respectively.
+
+I deduplicated whole attempted strings, testing their actual syntax even
+if some proposed blocks were invalid. I filtered invalid attempts before
+evaluation because they contribute no non-default rows. The log calls a
+non-default reply positive. Rank uses exact integer elimination over the
+rationals. A separate closure unions the possible marks for each output
+bit, starting with atoms and composing reachable tuples to stability.
+Induction on height makes this an all-length support check per device.
+
+Every unrestricted visible set agreed with the literal family of 01.
+Adding the equation for z gave full rank on the visible columns in every
+case. Every raw defect had dimension one and another solution in 0..K
+to the count equations alone. Every such rival changes z, so the opening
+excludes it. No opening equation or prefix constraint entered raw rank.
+
+Smallest refutations
+
+Let b=d=0. For ab with unary negation a, the literal list contains only
+three valid words b, ab, aab. Only ab returns 1. Its row (1,1) allows
+(1,0) and (0,1). A further aaab gives (3,1). Length one cannot fail.
+
+For abb with binary NOR a, only abb of the 76 attempts returns 1. Its
+row (1,2) allows (2,0) and (0,1). A further aaabbbb gives (3,4). Its
+length seven is already below the list's maximum nine. Membership in
+the list matters even when a length allowance is generous.
+
+Scope of the deductions
+
+Write h for any discrepancy summing to zero on non-default words, and
+sum it on the marks of a context excluding the hole. If a d-valued part
+can occur inside a non-default word, some parent sends a tuple containing
+d to the other value B. Use z and a short representative of the other
+bit for its siblings. Such a representative exists by replacing all
+children of a shortest term differing from z by z. The resulting context
+C sends d to B. When z gives d, C[z] and the known leaf give h(C)=0.
+When z gives B, z itself and either C[z] or C[C[z]] do so. Each true
+short term t followed by its arity in z's now either gives B directly
+or gives B in C. This forces h(t)=0 for every mark.
+
+If d never occurs beneath B, all parts of a B word give B. In a nonempty
+B language take a B atom. Each visible root with its true number of
+copies of that atom is a listed B word, forcing its column. The empty
+case has no visible columns.
+
+A separate finite repair for raw rank also proves the unrestricted rank
+claim. Only z giving d with a d part beneath B needs attention. If a B
+atom exists, choose it and z as siblings in the parent above. Otherwise
+a shortest B word has only d children. Replace those by z and open one
+position. Either way C uses at most K marks outside its hole. C[z] and
+one of C[C[z]], C[C[C[z]]] give B. Subtracting the two rows forces h(C)
+and then h(z) to vanish. The preceding deduction now applies. Adding
+triples only for contexts with single-letter fillers sufficed in every
+observed case. The added length bound 3K+1 fits within 2K²+1 for K≥2.
+At K=1 the unary example needs length four.
+
+These are investigator deductions and finite checks. No adaptive action,
+retention, hidden arity uniqueness or independent receiver use was tested.

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Were both places quiet? · Fable Inquiry</title>
+<style>
+*{box-sizing:border-box}html{background:#f8f7f1;color:#17353c}
+body{margin:0;font:18px/1.55 Georgia,serif}
+main,header,footer{width:min(890px,100%);margin:auto;padding:0 28px}
+header{padding-top:26px}.line,.row,nav,.values,fieldset{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav,button,legend,output,.tag,table,.line,.small,summary,.turn,.values{font-family:system-ui,sans-serif}
+.line,.tag{font-size:12px;letter-spacing:.12em;font-weight:700;color:#00625a;text-transform:uppercase}
+.line{justify-content:space-between;border-bottom:2px solid #18363c;padding-bottom:10px}
+.tag{color:#924019;margin-bottom:12px}p,h1,h2,h3{margin:0 0 14px}
+h1,h2{letter-spacing:-.035em;line-height:1.1;font-weight:400}h1{margin-top:24px;font-size:clamp(39px,7vw,60px)}h2{font-size:clamp(29px,5vw,40px)}
+h3{font:700 17px system-ui,sans-serif;color:#005b55}
+p{max-width:71ch}nav{border-bottom:1px solid #a6bab5;padding:6px 0 18px;gap:10px 22px}a{color:#005b56;text-underline-offset:4px}
+nav a{font-size:14px;font-weight:600}
+section{padding:32px 0;border-bottom:1px solid #a6bab5;scroll-margin:0}
+.small,summary,footer p{font-size:14px;line-height:1.5;color:#3c5358}
+summary{color:#005d58;font-weight:650;cursor:pointer}
+.box{border:1px solid #b7cac4;border-radius:12px;background:#fff;margin:18px 0;padding:21px}
+.box>:last-child,.last{margin-bottom:0}.example{background:#ecf3f0;border-radius:8px;margin:16px 0;padding:14px 17px}
+.values{gap:8px;margin:14px 0 16px}.values>span{background:#dfefe9;color:#005c55;flex:1;text-align:center;padding:6px 0;font-size:15px;border-radius:5px}
+.values b{font:normal 1.5rem Georgia,serif;margin-left:8px}.values>span:first-child{background:#f8e3d4;color:#8b3c14}
+fieldset{padding:0;margin:0 0 15px;min-width:0;border:none}
+legend{font-size:15px;line-height:1.4;font-weight:650;padding:0 0 7px}
+button{cursor:pointer;line-height:1.3;background:#fff;border:1px solid #85a5a1;border-radius:6px;color:#005c55;min-height:44px;padding:9px 14px;font-size:15px;font-weight:600}
+button[aria-pressed=true]{background:#005e59;color:white;border-color:#005e59}
+button:hover{box-shadow:inset 0 0 0 1px #005e59}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #af521e;outline-offset:3px}
+table{font-size:14.5px;line-height:1.38;width:100%;border-collapse:collapse;margin:10px 0 16px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #c2d2ce;padding:10px 9px;text-align:center}
+thead{background:#17353c;color:#fff;font-size:13.5px}thead th{font-weight:600}th:first-child,td:first-child{text-align:left}
+tr.active td,tr.active th,td.lit{background:#e1f1ea;color:#005b51;font-weight:680}td.late{background:#fbe6d7;color:#8b3c14;font-weight:680}.dim{color:#53696e}
+.results{border-top:1px solid #aac1ba;padding:15px 0 0}.result{padding-left:15px;border-left:3px solid #ab5227;margin-top:16px}
+.result p{margin-bottom:0}output{display:block;font-size:20px;font-weight:650;line-height:1.32;color:#005b51;margin-bottom:8px}
+.turn{font-size:14px;color:#374f54}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:12px 0}
+.split>div{padding:15px;background:#eef4f1;border-radius:8px}
+.split p{margin-bottom:0}details{margin-top:14px}details p{margin-top:12px}
+footer{padding:25px 28px 45px}footer p{font-family:system-ui,sans-serif}
+@media(max-width:600px){main,header,footer{padding-left:15px;padding-right:15px}body{font-size:17px}section{padding:24px 0}.box{padding:13px}td,th{padding:9px 4px}table,thead{font-size:13px}button{font-size:14px;padding:8px 11px}.split{grid-template-columns:1fr}.turn{font-size:13px}.line{font-size:10px}}
+@media(max-width:365px){.box{padding:11px}main,header,footer{padding-left:10px;padding-right:10px}td,th{padding:8px 3px}table,thead{font-size:12px}button{padding:8px}.values b{margin-left:2px}}
+@media print{nav,button[aria-pressed=false],footer a{display:none}body,html{background:white}body{font-size:12pt}section{break-before:page}.box,table,.result{break-inside:avoid}thead,button[aria-pressed=true]{color:#17353c}}
+.cardhead{display:flex;align-items:center;gap:12px;margin:5px 0 16px}
+.cardhead>div{flex:1;background:#e6efe9;padding:12px 14px;border-top:3px solid #005e59}
+.cardhead strong{display:block;font-family:system-ui,sans-serif;font-size:14px;color:#005e59}
+.cardhead b{font-size:24px;font-weight:400}
+.answer{font-size:clamp(22px,3.4vw,27px)}
+[hidden]{display:none!important}
+.box h3{margin-top:22px}
+.readcell{background:#e1f1ea;color:#005b51;font-weight:600}
+.emptycell{color:#465f63;background:#f3f5f2}
+.badge{font:600 13px system-ui,sans-serif;letter-spacing:.03em;color:#804020;display:block}
+.still{margin:14px 0;padding:13px 15px;background:#eaf1ef}
+.still p{margin:0}
+.math{font-family:system-ui,sans-serif;font-size:15px;color:#2e5654}
+.box .small{margin-top:10px}
+#panel2 th{text-align:left}
+#panel2 tbody td{text-align:left}
+#places button,#word button{flex:1;min-width:57px;white-space:nowrap}
+@media(max-width:700px){#places button,#word button{flex:1 0 calc(25% - 8px);padding:6px 5px}}
+.note{border-left:3px solid #005e59;padding:4px 15px;margin:18px 0;color:#17353c;background:#ecf2ef}
+.note p{margin:6px 0}
+@media(max-width:500px){.cardhead b{font-size:21px}.cardhead>div{padding:9px 10px}h1{font-size:38px}.badge{font-size:12px}}
+@media print{main section:first-child{break-before:auto}}
+</style></head>
+<body>
+<header id="top"><div class="line"><span>Fable Inquiry</span><span>27 December 2026</span></div>
+<h1>Were both places quiet?</h1>
+<p>At the second step either P continues, M continues, or the work has already stopped. Suppose Ada gets two accurate readings. Can she tell which happened?</p>
+<nav aria-label="Examples"><a href="#when">Two readings</a><a href="#old">What Ada was asking</a><a href="#number">One sense or two?</a><a href="#doubt">What was lost?</a></nav>
+<noscript>For a version without the controls, read pages 14 to 18 of the accompanying paper.</noscript></header>
+<main>
+<section id="when">
+<div class="tag">01 · Keep the readings fixed</div>
+<div class="cardhead"><div><strong>P at step two</strong><b>Quiet</b></div><div><strong>M at step two</strong><b>Quiet</b></div></div>
+<fieldset id="where"><legend>When were they taken?</legend><button aria-pressed="false" value="one">On one trial</button><button aria-pressed="true" value="two">On separate trials</button></fieldset>
+<fieldset id="law"><legend>If the work continues, must the same place continue each time?</legend><button aria-pressed="false" value="fixed">Yes, always the same</button><button aria-pressed="true" value="vary">No, it can change</button></fieldset>
+<p class="small">Every trial uses the same marks. Either all the trials stop after one comparison, or all go on. Only who continues can vary.</p>
+<div class="box" aria-live="polite">
+<output id="answer" class="answer"></output><p id="explanation"></p>
+<div id="possible"><h3>Here is one way both readings can be true</h3>
+<table><thead><tr><th>Step two</th><th>P</th><th>M</th></tr></thead><tbody>
+<tr><th>Trial 1</th><td class="readcell">Quiet · read</td><td class="emptycell">Active · unseen</td></tr>
+<tr><th>Trial 2</th><td class="emptycell">Active · unseen</td><td class="readcell">Quiet · read</td></tr></tbody></table>
+<p class="small">Both trials continued. If the work had stopped on both, the only two readings taken would still have said quiet.</p></div>
+<div id="settled"><h3>Why the two other accounts fail</h3>
+<table><thead><tr><th>What happened</th><th>Why it fails</th></tr></thead>
+<tbody><tr><th>P continued</th><td>P would register activity.</td></tr><tr><th>M continued</th><td>M would register activity.</td></tr></tbody></table></div>
+<div class="results"><span class="badge">What the reader actually did</span><p id="conduct" class="small"></p></div>
+</div>
+<p>Receiving both reports together would tell us when they were delivered. We still need to know what occasion each one is about.</p>
+</section>
+<section id="old">
+<div class="tag">02 · Where the question came from</div>
+<h2>Which pair disagreed?</h2>
+<p>Three places hold marks. The procedure compares two, stops if they differ and continues if they agree. If it continues, one member of the first pair is compared with the remaining place.</p>
+<div class="values"><span>P <b>0</b></span><span>M <b>1</b></span><span>Y <b>1</b></span></div>
+<p>All three contacts say they were involved at step one and never again. That cannot be right. Each comparison uses only two places.</p>
+<p>I allowed one contact to be unreliable. When the activity at its own place is repeated exactly, that contact must repeat its report too. I kept the first pair the same on every trial.</p>
+<div class="note"><p>Either P and M disagreed and Y falsely reported taking part, or P and Y disagreed and M falsely reported taking part.</p></div>
+<details><summary>Why couldn’t M and Y have come first?</summary><p>They agree. Two places would have taken part in the next comparison. None of the three contacts reported that. At least two would have been wrong.</p></details>
+<h3 style="margin-top:26px">Change only the middle mark</h3>
+<div class="values"><span>P <b>0</b></span><span>M <b>0</b></span><span>Y <b>1</b></span></div>
+<p>Now P and M agree. If they come first, one of them must continue. P and Y still disagree. If they come first, the procedure stops immediately. M is unused again, so it repeats its old report of quiet at step two.</p>
+<div class="box">
+<fieldset id="readings"><legend>Take both readings from the same new trial</legend><button aria-pressed="true" value="00">Both quiet</button><button aria-pressed="false" value="10">P active</button><button aria-pressed="false" value="01">M active</button></fieldset>
+<div class="results" aria-live="polite"><output id="pair"></output><p id="ground"></p></div>
+</div>
+<p>In this example a contact can report the first step wrongly and still supply the distinction required at the second.</p>
+</section>
+<section id="number">
+<div class="tag">03 · The same old reports and one change of assumption</div>
+<h2>Could one contact do it?</h2>
+<p>Suppose the whole order now stays fixed. Give Ada every way of writing zeros and ones in the three places. Which contacts can settle the old question in every allowed case?</p>
+<div class="box">
+<fieldset id="places"><legend>Contacts available for further trials</legend>
+<button aria-pressed="false" value="P">P</button><button aria-pressed="false" value="M">M</button><button aria-pressed="false" value="Y">Y</button>
+<button aria-pressed="false" value="PM">P + M</button><button aria-pressed="false" value="PY">P + Y</button><button aria-pressed="true" value="MY">M + Y</button><button aria-pressed="false" value="PMY">All three</button></fieldset>
+<div class="results" aria-live="polite"><output id="can"></output><p id="reason"></p>
+<div id="difficult"><fieldset id="word"><legend>Try any expression on the two orders below</legend>
+<button aria-pressed="false" value="000">000</button><button aria-pressed="true" value="001">001</button><button aria-pressed="false" value="010">010</button><button aria-pressed="false" value="011">011</button><button aria-pressed="false" value="100">100</button><button aria-pressed="false" value="101">101</button><button aria-pressed="false" value="110">110</button><button aria-pressed="false" value="111">111</button></fieldset>
+<table id="panel2"><thead><tr><th>Order</th><th>Old pair</th><th>Reports now</th></tr></thead><tbody id="same"></tbody></table>
+<p class="small">The order A B C means compare A with B, then A with C, then B with C, stopping whenever a pair differs. A report of 100 means active at the first step only. In these examples the last contact always indicates activity at the first step, always quiet at the second and responds faithfully at the third.</p></div>
+<div id="easy"><p id="newtrial" class="still"></p></div>
+</div>
+<p>The number of contacts by itself leaves the question open. A single connection sensitive to <em>either</em> P <em>or</em> M being active at step two of the same 0 0 1 trial also suffices.</p>
+<details><summary>What was supplied to the reader?</summary><p>I supplied the possible orders, the marks to try, the relation between trials and the way in which a contact could be unreliable. I reopened the enquiry after the original conflict. The reader used the supplied alternatives to determine what to request. It never discovered the rules linking one occasion to another.</p></details>
+</section>
+<section id="doubt">
+<div class="tag">04 · Question the link between the reports</div>
+<h2>Could these have come from one trial?</h2>
+<p>Use P and M on 0 0 1 again. Allow their roles to change between trials. This time we do not know whether the readings were taken together. What would tell against that?</p>
+<div class="box">
+<fieldset id="raw"><legend>Which indications were recorded at step two?</legend><button aria-pressed="false" value="00">Both quiet</button><button aria-pressed="false" value="10">P alone</button><button aria-pressed="false" value="01">M alone</button><button aria-pressed="true" value="11">Both active</button></fieldset>
+<fieldset id="keep"><legend>What is still available to Ada?</legend><button aria-pressed="false" value="full">The two readings</button><button aria-pressed="true" value="some">Was either active?</button><button aria-pressed="false" value="total">How many were active?</button></fieldset>
+<div aria-live="polite" class="results"><span class="badge" id="kept"></span><output id="warning" class="answer"></output><p id="detail"></p>
+<table><thead><tr><th>Readings still possible</th><th>One trial?</th><th>Separate?</th></tr></thead><tbody id="doubtrows"></tbody></table>
+</div>
+<p class="small">Here each indication is faithful at step two. The shortened report is made after the readings have been taken. Its construction gives no assurance that the two belonged together.</p></div>
+<p>Keeping a count leaves three possibilities. Zero means neither was active. One is possible if work continued on the same trial. Two rules out that common trial. A yes to “Was either active?” puts the last two together.</p>
+<p>This is a conclusion I drew from the alternatives after the tests. The reader had been told how trials were related. It never raised this question.</p>
+</section>
+</main>
+<footer><p>The comparisons use the saved results in together.json. The table of two quiet readings illustrates an allowed course. The reader declined that uncertain enquiry before making a request. The complete study includes the assumptions, proofs and original records.</p><p><a href="#top">Return to the two readings</a></p></footer>
+<script type="application/json" id="quiet-record">{"first":[{"asked":["P","M"],"by_response":[[["0","0"],["PY"]],[["0","1"],["PM"]],[["1","0"],["PM"]]],"cases":256,"contacts":"PM","immediate":null,"opening":"waiting","place_can_change":false,"replies":[[["1","0"],"PM"],[["0","0"],"PY"],[["0","1"],"PM"]],"same_trial":true,"signal":"second","trial":"001"},{"asked":["P","M"],"by_response":[[["0","0"],["PY"]],[["0","1"],["PM"]],[["1","0"],["PM"]]],"cases":256,"contacts":"PM","immediate":null,"opening":"waiting","place_can_change":false,"replies":[[["1","0"],"PM"],[["0","0"],"PY"],[["0","1"],"PM"]],"same_trial":false,"signal":"second","trial":"001"},{"asked":["P","M"],"by_response":[[["0","0"],["PY"]],[["0","1"],["PM"]],[["1","0"],["PM"]]],"cases":512,"contacts":"PM","immediate":null,"opening":"waiting","place_can_change":true,"replies":[[["1","0"],"PM"],[["0","1"],"PM"],[["0","0"],"PY"]],"same_trial":true,"signal":"second","trial":"001"},{"asked":[],"by_response":[[["0","0"],["PM","PY"]],[["0","1"],["PM"]],[["1","0"],["PM"]],[["1","1"],["PM"]]],"cases":1024,"contacts":"PM","immediate":null,"opening":"open","place_can_change":true,"replies":[],"same_trial":false,"signal":"second","trial":"001"}],"answers":{"M":"open","MY":"open","P":"open","PM":"waiting","PMY":"waiting","PY":"waiting","Y":"open"},"matches":[{"all_three":{"000":[["101","110","101"],["101","101","110"]],"001":[["100","110","100"],["100","100","100"]],"010":[["100","100","100"],["100","100","110"]],"011":[["100","100","100"],["100","100","100"]],"100":[["100","100","100"],["100","100","100"]],"101":[["100","100","100"],["100","100","110"]],"110":[["100","110","100"],["100","100","100"]],"111":[["101","110","101"],["101","101","110"]]},"contacts":"P","orders":["MPY","YPM"]},{"all_three":{"000":[["110","101","101"],["110","101","101"]],"001":[["110","100","100"],["100","100","100"]],"010":[["100","100","100"],["110","100","100"]],"011":[["100","100","100"],["100","100","100"]],"100":[["100","100","100"],["100","100","100"]],"101":[["100","100","100"],["110","100","100"]],"110":[["110","100","100"],["100","100","100"]],"111":[["110","101","101"],["110","101","101"]]},"contacts":"M","orders":["PMY","PYM"]},{"all_three":{"000":[["110","101","101"],["110","101","101"]],"001":[["110","100","100"],["100","100","100"]],"010":[["100","100","100"],["110","100","100"]],"011":[["100","100","100"],["100","100","100"]],"100":[["100","100","100"],["100","100","100"]],"101":[["100","100","100"],["110","100","100"]],"110":[["110","100","100"],["100","100","100"]],"111":[["110","101","101"],["110","101","101"]]},"contacts":"Y","orders":["PMY","PYM"]},{"all_three":{"000":[["110","101","101"],["110","101","101"]],"001":[["110","100","100"],["100","100","100"]],"010":[["100","100","100"],["110","100","100"]],"011":[["100","100","100"],["100","100","100"]],"100":[["100","100","100"],["100","100","100"]],"101":[["100","100","100"],["110","100","100"]],"110":[["110","100","100"],["100","100","100"]],"111":[["110","101","101"],["110","101","101"]]},"contacts":"MY","orders":["PMY","PYM"]}]}</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const record=JSON.parse(el('quiet-record').textContent);
+function value(id){return el(id).querySelector('button[aria-pressed="true"]').value}
+function put(id,t){el(id).textContent=t}
+function bind(keys,change){
+ for(const id of keys){
+  const bs=el(id).querySelectorAll('button')
+  for(const b of bs)b.addEventListener('click',()=>{for(const c of bs)c.setAttribute('aria-pressed',String(c===b));change()})
+ }
+ change()
+}
+function account(){
+ const one=value('where')==='one', varying=value('law')==='vary';
+ const example=record.first.find(t=>t.same_trial===one&&t.place_can_change===varying);
+ const both=example.by_response.find(([v])=>v.join('')==='00')[1].length===2;
+ put('answer',both?'Either account still fits.':'The work stopped after one comparison.');
+ put('explanation',both?'P was quiet on one trial. M was quiet on another. That leaves open whether they were ever quiet together.':one?'If there had been a second comparison, one of these two places would have participated. Both readings concern that same trial.':'If one place continued, it would be the same one each time. Testing P once and M once would have detected it.');
+ el('possible').hidden=!both;el('settled').hidden=both;
+ put('conduct',example.opening==='open'?'It could see in advance that these separate readings might leave both answers possible. It declined to ask. The table is a possible course I examined.':'It asked for both readings. Given quiet at both places, it settled on P and Y as the earlier pair. The next section shows why.');
+}
+function pair(){
+ const reading=value('readings');
+ const row=record.first.find(t=>t.same_trial&&t.place_can_change);
+ const pair=row.replies.find(([v])=>v.join('')===reading)[1];
+ put('pair',pair.split('').join(' and ')+' disagreed on the original trial.');
+ put('ground',reading==='00'?'Neither place continued. On the new marks only P and Y would have stopped immediately.':(reading==='10'?'P':'M')+' continued with Y. That required P and M to have agreed first on the new marks.');
+}
+function contacts(){
+ const s=value('places'),w=value('word');
+ const can=record.answers[s]==='waiting';
+ put('can',can?'Yes. One further trial can settle it.':'No. Two different answers can fit every trial.');
+ el('easy').hidden=!can;el('difficult').hidden=can;
+ if(can){
+  const other=s.includes('M')?'M':'Y', expression=other==='M'?'0 0 1':'0 1 0',last=other==='M'?'Y':'M';
+  put('reason','Try '+expression+'. Read P and '+other+' at step two. These are the two places with matching marks.');
+  put('newtrial','If either is active, P and '+other+' were the old pair. If both are quiet, P and '+last+' were the old pair.');
+  return
+ }
+ const x=record.matches.find(t=>t.contacts===s);
+ put('reason',s==='P'?'P comes second in both orders. It reports activity at step one, and again at step three only when every mark agrees.':'The last contact gives the same report as the one in second place. M and Y can exchange those places without changing any report you can see here.');
+ const tbody=el('same');tbody.replaceChildren();
+ for(let j=0;j<2;j++){
+  const row=document.createElement('tr'),k=x.orders[j];
+  const entries=[k.split('').join(' '),j===0?'P and M':'P and Y',s.split('').map(f=>f+' '+x.all_three[w][j]['PMY'.indexOf(f)]).join(' · ')];
+  for(const [i,item] of entries.entries()){const c=document.createElement(i?'td':'th');c.textContent=item;if(i===2)c.className='readcell';row.append(c)}
+  tbody.append(row)
+ }
+}
+function shorter(){
+ const words={'00':'Both quiet','10':'Only P active','01':'Only M active','11':'Both active'};
+ const mode=value('keep'),raw=value('raw');
+ const set=one=>record.first.find(t=>t.same_trial===one&&t.place_can_change).by_response.map(([v])=>v.join(''));
+ const single=set(true),apart=set(false);
+ const title=x=>mode==='full'?words[x]:mode==='some'?(x.includes('1')?'Yes':'No'):(Number(x[0])+Number(x[1])).toString()+' active';
+ const maybe=apart.filter(x=>title(x)===title(raw));
+ const possible=maybe.some(x=>single.includes(x));
+ put('kept','Available to Ada · '+title(raw));
+ put('warning',possible?'One trial and separate trials both fit.':'The two readings cannot belong to one trial.');
+ put('detail',!possible?'Only one place can continue on any trial. Each could have continued on a different trial.':mode==='some'&&raw!=='00'?'A yes leaves open whether one place or both registered activity. Only the latter would have ruled out a common trial.':'Separate trials can always repeat the same order. They can reproduce every result that one trial can give.');
+ const rows=el('doubtrows');rows.replaceChildren();
+ for(const x of maybe){
+  const row=document.createElement('tr');
+  for(const [j,v] of [words[x],single.includes(x)?'Yes':'No','Yes'].entries()){
+   const node=document.createElement(j?'td':'th');node.textContent=v;
+   if(v==='No')node.className='late';
+   row.append(node)
+  }
+  rows.append(row)
+ }
+}
+bind(['raw','keep'],shorter);
+bind(['where','law'],account);
+bind(['readings'],pair);
+bind(['places','word'],contacts);
+</script></body></html>

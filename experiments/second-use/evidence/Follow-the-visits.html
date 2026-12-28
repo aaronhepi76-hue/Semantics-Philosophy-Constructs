@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which visits can go together? · Fable Inquiry</title>
+<style>
+:root{color-scheme:light dark;--bg:#fcfbf8;--ink:#182f3e;--sub:#415f6a;--green:#006156;--rust:#963c13;--accent:#e7f2ee;--line:#c6d7d4;--panel:#fff;--on:#fff;--btn:#005c51}
+@media (prefers-color-scheme:dark){:root{--bg:#141d21;--ink:#f2f4ef;--sub:#b4c8cc;--green:#81dfc8;--rust:#ffb482;--accent:#243d38;--line:#475c5c;--panel:#1c2a2f;--on:#082522;--btn:#91e2d0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+main{margin:auto;max-width:54rem;padding:clamp(.9rem,4vw,2.4rem)}
+header,footer{color:var(--sub);font-size:.84rem}
+header{letter-spacing:.11em;text-transform:uppercase;font-weight:650;color:var(--green)}
+h1,h2{font-family:Georgia,serif;margin:.55rem 0;line-height:1.14}
+h1{font-size:clamp(1.85rem,4.4vw,2.65rem);letter-spacing:-.025em}
+h2{font-size:1.4rem}p{margin:.6rem 0}.lead{font-size:1.05rem;max-width:46rem}
+.modes{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.2rem 0 .65rem}
+button{border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 .94rem system-ui;padding:.62rem .95rem;min-height:2.85rem;border-radius:.38rem;cursor:pointer}
+button[aria-pressed="true"]{color:var(--on);background:var(--btn);border-color:var(--btn);text-decoration:underline;text-underline-offset:.24em}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1rem 0}
+section{background:var(--panel);padding:.8rem 1.1rem 1.05rem;border:1px solid var(--line);border-radius:.6rem}
+section h2{margin-top:0}section h2 span{color:var(--green)}
+.row{display:grid;grid-template-columns:4rem 1fr 4rem;align-items:center;column-gap:.55rem}
+.row b:last-child,.row span:last-child{text-align:right}
+.row b{font-weight:580;font-size:.88rem;color:var(--sub)}
+.row+.row{min-height:2.2rem}
+.first{color:var(--rust);font-weight:640}.repeat{color:var(--green);font-weight:640}
+.arrow{position:relative;border-top:1.7px solid var(--sub)}
+.arrow::after{content:"";display:block;width:.43rem;height:.43rem;border-top:1.8px solid var(--sub);border-right:1.8px solid var(--sub);position:absolute;right:0;top:0;transform:translateY(-58%) rotate(45deg)}
+.separate .arrow{border-top-style:dashed}
+#result{background:var(--accent);border-inline-start:3px solid var(--green);padding:.8rem 1rem;font-weight:520}
+details{border-top:1px solid var(--line);padding:.5rem 0}
+summary{font-weight:630;color:var(--green);cursor:pointer;padding:.55rem 0}
+dl{margin:0}dt{font-weight:650}dd{margin:.1rem 0 .85rem}code{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--green)}
+footer{margin-top:.8rem;border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:38em){.cases{grid-template-columns:1fr;gap:.6rem}.modes{display:grid;grid-template-columns:1fr 1fr}.modes button:last-child{grid-column:1/-1}button{padding:.6rem .25rem;font-size:.9rem}section{padding:.75rem 1rem}section h2{font-size:1.2rem}}
+@media print{button[aria-pressed=false]{display:none}body{font-size:10pt}.cases{grid-template-columns:1fr 1fr}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>Fable Inquiry &nbsp; / &nbsp; A second use</header>
+<h1>Which visits can go together?</h1>
+<p class="lead">A light goes to place 1 and then to place 0. At either place, taken on its own, both cases allow a first visit and a repeat. A repeat means this light has been there before.</p>
+<div class="modes" role="group" aria-label="How the first judgement is carried forward">
+<button type="button" data-mode="joined" aria-pressed="true">Keep the link</button>
+<button type="button" data-mode="separate" aria-pressed="false">Separate the lists</button>
+<button type="button" data-mode="crossed" aria-pressed="false">Exchange the earlier marks</button>
+</div>
+<noscript>With the original links, the two visits must differ in I and agree in II. Separate lists leave both relations open. Exchanging the earlier marks reverses the two results.</noscript>
+<div aria-live="polite" aria-atomic="true">
+<p id="mode"></p>
+<div class="cases" id="cases"></div>
+<p id="result"></p>
+</div>
+<details>
+<summary>Where did the two alternatives come from?</summary>
+<p>Two lights occupy different places on a circle numbered 0 through 5. On each occasion each light can stay put or move one place in either direction. They may pass one another. Both give the same brightness. The receiver gets two groups of brightness sums. It receives no names.</p>
+<p>These are the earlier places of the light that ended at 2, reconstructed outside Ada. In every row the next two places are 1 and 0. Look for an earlier 1 and an earlier 0.</p>
+<dl id="paths"></dl>
+<p>The other light has already visited all six places. The actual mark records whether both lights are returning. On these two occasions that gives exactly the visit status of the light followed here.</p>
+</details>
+<details>
+<summary>Why does the timing matter?</summary>
+<p>Once the light visits 1, every possible history includes 1. In both cases, one remaining history includes 0 and the other does not. Even the full ordinary memories now agree. A record of the earlier displays could still allow a reconstruction.</p>
+<p>The extra connection takes the visit mark before identical reports are combined and carries it with the corresponding history. It then supplies that mark to a comparison on the next occasion. Switching the marks on a copy changes what the comparison receives. The earlier physical visits stay fixed.</p>
+</details>
+<details>
+<summary>What did we supply?</summary>
+<p>We supplied the movement rule, the method of continuing a history, when to carry the mark and how to compare it. The two assignments arose from the earlier displays. The case selection, the exchange and the explanation belong to the investigation. No question was put to Ada.</p>
+<p>Even one earlier two-place movement can change the result. In I, allow the light to have passed through <code>0 0 4 3 2 1 2 2</code>. It can then repeat at both 1 and 0. Its companion can follow <code>4 5 5 4 3 2 1 0</code> and then go to 0 and 5.</p>
+</details>
+<footer>Working note &nbsp;·&nbsp; 27 December 2026 &nbsp;·&nbsp; See pages 1–4 and records/matched.json in the study. This companion displays the recorded possibilities. A separate replay reconstructs them from the sums.</footer>
+</main>
+<script id="source" type="application/json">[{"name":"I","paths":[[4,5,4,3,2,1,2,2],[0,0,5,4,3,2,2,2]],"joined":[[0,1],[1,0]],"crossed":[[0,0],[1,1]]},{"name":"II","paths":[[4,5,4,3,2,3,2,2],[1,0,5,4,3,3,2,2]],"joined":[[0,0],[1,1]],"crossed":[[0,1],[1,0]]}]</script>
+<script>
+'use strict';
+const records=JSON.parse(document.getElementById('source').textContent);
+const buttons=document.querySelectorAll('button[data-mode]');
+const descriptions={
+ joined:['Original runs. Each row follows one possible history through both visits.','The earlier mark stays with the history that produced it. We can rule out two combinations in each case without settling either visit on its own.'],
+ separate:['Only the separate lists remain. A dashed arrow shows a pairing the lists cannot rule out.','We still have both earlier marks and both later marks. The lists alone let us put any earlier mark with any later one. Each case now permits the same four pairings.'],
+ crossed:['Altered copies. Exchange only the marks from place 1 between the two histories in each case.','This reverses the results. At the moment of exchange the original memory stays fixed. Each altered state is also the state reached naturally in the other case.']
+};
+function node(tag,txt,cls){
+ const el=document.createElement(tag);
+ if(txt!==undefined)el.textContent=txt;
+ if(cls)el.className=cls;
+ return el;
+}
+function label(n){return n?'Repeat':'First'}
+function separate(entries){
+ const left=[...new Set(entries.map(v=>v[0]))];
+ const right=[...new Set(entries.map(v=>v[1]))];
+ return left.flatMap(a=>right.map(b=>[a,b]));
+}
+function draw(mode){
+ for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+ document.getElementById('mode').textContent=descriptions[mode][0];
+ document.getElementById('result').textContent=descriptions[mode][1];
+ const host=document.getElementById('cases');
+ host.replaceChildren();
+ for(const c of records){
+  const pairs=(mode==='separate'?separate(c.joined):c[mode].slice()).sort((x,y)=>x[1]-y[1]||x[0]-y[0]);
+  const result=pairs.every(([a,b])=>a===b)?'Always alike':pairs.every(([a,b])=>a!==b)?'Always different':'Either relation';
+  const panel=node('section',undefined,mode);
+  const title=node('h2','Case '+c.name+' · ');
+  title.append(node('span',result));
+  const captions=node('div',undefined,'row');
+  captions.append(node('b','At 1'),node('span'),node('b','At 0'));
+  panel.append(title,captions);
+  for(const [a,b] of pairs){
+   const row=node('div',undefined,'row');
+   const arrow=node('span',undefined,'arrow');
+   arrow.setAttribute('aria-hidden','true');
+   row.append(node('span',label(a),label(a).toLowerCase()),arrow,node('span',label(b),label(b).toLowerCase()));
+   panel.append(row);
+  }
+  host.append(panel);
+ }
+}
+const historyList=document.getElementById('paths');
+for(const c of records){
+ historyList.append(node('dt','Case '+c.name));
+ for(const path of c.paths){
+  const row=node('dd');
+  const seen=[0,1].filter(i=>path.includes(i));
+  const text=seen.length===2?'Both places':seen.length===0?'Neither place':'Only place '+seen[0];
+  row.append(node('code',path.join(' ')),document.createTextNode('  ·  '+text));
+  historyList.append(row);
+ }
+}
+for(const b of buttons)b.addEventListener('click',()=>draw(b.dataset.mode));
+draw('joined');
+</script>
+</body>
+</html>

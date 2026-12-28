@@ -1,0 +1,2995 @@
+{
+  "archive": "788c3d17810192b2cae25c9deba126a83e8161cf2c4af84ceb8ab58a73231835",
+  "boundary": "Ada instance at end of one piece, including collection order",
+  "counts": {
+    "different_final_forecast_on_different_targets": 1,
+    "different_order": 0,
+    "different_prediction_on_same_probe": 0,
+    "equal_full_state": 32,
+    "one_question_is_original": 7,
+    "one_violated_other_not_on_same_probe": 0,
+    "openings": 64,
+    "opposite_definite_final_forecasts_on_different_targets": 0,
+    "opposite_definite_predictions_on_same_probe": 0,
+    "pairs": 2304,
+    "runs": 576
+  },
+  "equal_state_pairs": [
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 0,
+      "piece": 1
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 0,
+      "piece": 1
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 0,
+      "piece": 1
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 8,
+      "piece": 2
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 8,
+      "piece": 2
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 8,
+      "piece": 2
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 7,
+      "piece": 3
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 7,
+      "piece": 3
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 7,
+      "piece": 3
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 4,
+      "piece": 4
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 4,
+      "piece": 4
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 4,
+      "piece": 4
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 6,
+      "piece": 5
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 6,
+      "piece": 5
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 6,
+      "piece": 5
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 3,
+      "piece": 6
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 3,
+      "piece": 6
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            1,
+            1,
+            1,
+            1
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 3,
+      "piece": 6
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 1,
+      "piece": 7
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 1,
+      "piece": 7
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            0,
+            null,
+            0,
+            0,
+            0,
+            0
+          ],
+          "replies": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 1,
+      "piece": 7
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            0,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            0,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 5,
+      "piece": 8
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            0,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            0,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 5,
+      "piece": 8
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            0,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            1,
+            null,
+            0,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "common",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 640,
+      "ordinary_withheld": 5,
+      "piece": 8
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "target_forecasts": [
+            null,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "withheld": 1
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 4
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": true,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 3,
+      "piece": 1
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            0,
+            1,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            null,
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            0,
+            1,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            1,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 3,
+      "piece": 1
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            null,
+            1,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            null,
+            1,
+            1,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            null,
+            1,
+            1,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            1,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": true,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 7,
+      "piece": 2
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 1,
+      "piece": 3
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 6
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 1,
+      "piece": 3
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "requests": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 1,
+      "piece": 3
+    },
+    {
+      "bare": 0,
+      "copies": [
+        {
+          "examiner_target_value": 0,
+          "probe_forecasts": [
+            null,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "target_forecasts": [
+            0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            0,
+            null,
+            null,
+            null,
+            null
+          ],
+          "replies": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "requests": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            null,
+            1,
+            null,
+            null,
+            null
+          ],
+          "withheld": 8
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 5,
+      "piece": 4
+    },
+    {
+      "bare": 1,
+      "copies": [
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "target_forecasts": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 1
+        },
+        {
+          "examiner_target_value": 1,
+          "probe_forecasts": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            0
+          ],
+          "replies": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "requests": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "target_forecasts": [
+            1,
+            1,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "withheld": 7
+        }
+      ],
+      "differing_probes": {},
+      "family": "separate",
+      "flags": {
+        "different_final_forecast_on_different_targets": false,
+        "different_order": false,
+        "different_prediction_on_same_probe": false,
+        "one_question_is_original": false,
+        "one_violated_other_not_on_same_probe": false,
+        "opposite_definite_final_forecasts_on_different_targets": false,
+        "opposite_definite_predictions_on_same_probe": false
+      },
+      "index": 2992,
+      "ordinary_withheld": 0,
+      "piece": 8
+    }
+  ]
+}

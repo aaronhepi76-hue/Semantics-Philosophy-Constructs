@@ -1,0 +1,18 @@
+# O2 r1 | Minimum handoff alphabets
+
+The minimum numbers of distinct saved states are **A 11, B 15, C 9, D 15**. The hypotheses in PLAN.md matter, especially the promise of valid delivery in C. These are cardinalities of deterministic codes for one arbitrary nonempty binary relation. The reader knows the protocol, the requested functions and the permitted public delivery, with no other information.
+
+Two relations must receive different codes if a public input permitted for both produces different required answers. Conversely, any group with no such pair admits one reader. Union the members' input and answer tables. They agree whenever two entries share a key. This proves that testing every partition into conflict-free groups covers arbitrary encodings and readers. Pairwise conflict families give lower bounds even without counting partitions.
+
+* **A.** Each equality mask is empty, full or a two-cell subset. Every two-cell subset occurs since its cells form a row, a column or a diagonal. For a singleton or doubleton, intersect all two-cell masks on which equality is forced true to recover the relation. Each larger relation has no such masks and gives OPEN for every two-cell mask. Thus all ten small relations and any one large relation are mutually separated, and the five large ones can share a code.
+* **B.** Absence retains all separations in A. Any distinct large relations have a differing row present in both. On that delivered row, constant-zero f and identity g distinguish its three possible nonempty sets by T, F or OPEN. This separates all 15. Saving the relation suffices.
+* **C.** The nine relations with both rows present are mutually separated by the same row test. Fill each missing row by any nonempty row and save the completed relation. A valid delivery never consults the filler. The six single-row relations each have three independent filler choices, giving 729 minimum partitions up to code naming.
+* **D.** The row test now also returns ERR on an empty row. Every distinct pair differs in a row and separates, so storing the relation is necessary and sufficient.
+
+Saving just both projections fails in every protocol. The diagonal and off-diagonal relations have identical projections. Identity f and g give T versus F on absence in A and B, or on the common valid delivery 0 in C and D.
+
+The strongest objection to identifying a code with an equivalence class of observations is C. The relations {00}, {10}, {01} are compatible on adjacent pairs because no delivery is shared, yet the endpoints conflict on delivery 0. Partition search never takes transitive closure of compatibility. Also, {00} and {00,10} can share a padded state in C but differ on delivery 1 in D. Results apply only to these public inputs and promises. They say nothing about how Ada acquires, uses or implements any representation.
+
+## Replay and evidence
+
+I ran `python3 -ISB checks/O2/check.py` from the study root. The script enumerates every allowed input, constructs conflicts, enumerates all valid unlabeled partitions by inserting each successive vertex in every compatible existing or fresh class, searches for a maximum pairwise conflict family, and checks a reader built from a minimum partition. The four readers passed 240, 624, 384 and 480 required uses. The conflict sets contain 95, 105, 78 and 105 edges respectively out of 105 possible. See results.txt for each partition count, encoding and pairwise conflict family. In witnesses.txt each edge has a common delivery, the two function tables in argument order 0 then 1, and the two distinct answers. A dash denotes absence.

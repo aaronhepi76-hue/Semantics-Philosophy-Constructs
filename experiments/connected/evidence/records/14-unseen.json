@@ -1,0 +1,246 @@
+[
+  {
+    "cut": false,
+    "difference_possible": false,
+    "ids": [
+      0,
+      0
+    ],
+    "inlets": [
+      [
+        "s",
+        [
+          "a",
+          "ba"
+        ]
+      ],
+      [
+        "s",
+        [
+          "ab",
+          "a"
+        ]
+      ]
+    ],
+    "keys": [
+      [
+        "s",
+        "aba",
+        null
+      ]
+    ],
+    "possible": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "cut": false,
+    "difference_possible": true,
+    "ids": [
+      0,
+      1
+    ],
+    "inlets": [
+      [
+        "s",
+        [
+          "a",
+          "ba"
+        ]
+      ],
+      [
+        "s",
+        [
+          "ab",
+          "b"
+        ]
+      ]
+    ],
+    "keys": [
+      [
+        "s",
+        "aba",
+        null
+      ],
+      [
+        "s",
+        "abb",
+        null
+      ]
+    ],
+    "possible": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "cut": false,
+    "difference_possible": true,
+    "ids": [
+      0,
+      1
+    ],
+    "inlets": [
+      [
+        "s",
+        [
+          "a",
+          "ba"
+        ]
+      ],
+      [
+        "t",
+        [
+          "ab",
+          "a"
+        ]
+      ]
+    ],
+    "keys": [
+      [
+        "s",
+        "aba",
+        null
+      ],
+      [
+        "t",
+        "aba",
+        null
+      ]
+    ],
+    "possible": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "cut": true,
+    "difference_possible": true,
+    "ids": [
+      0,
+      1
+    ],
+    "inlets": [
+      [
+        "s",
+        [
+          "a",
+          "ba"
+        ]
+      ],
+      [
+        "s",
+        [
+          "ab",
+          "a"
+        ]
+      ]
+    ],
+    "keys": [
+      [
+        "s",
+        "aba",
+        0
+      ],
+      [
+        "s",
+        "aba",
+        1
+      ]
+    ],
+    "possible": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "cut": false,
+    "difference_possible": false,
+    "ids": [
+      0,
+      0
+    ],
+    "inlets": [
+      [
+        "s",
+        [
+          "a",
+          "ba"
+        ]
+      ],
+      [
+        "s",
+        [
+          "ab",
+          "a"
+        ]
+      ]
+    ],
+    "keys": [
+      [
+        "s",
+        "aba",
+        null
+      ]
+    ],
+    "possible": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+{
+ "eligibility": {
+  "attempts": 3553,
+  "both_initially_available": 994372,
+  "both_orders_blocked": 2007,
+  "impossible_formal": 280,
+  "including_independent_permissions": 1048576
+ },
+ "filing": {
+  "changes_on_copies": 128,
+  "decisions": 96,
+  "histories": 4,
+  "probes": 32
+ },
+ "our_combination": {
+  "conditions": 32,
+  "decisions": 288
+ },
+ "permissions": {
+  "schedules": 256,
+  "unchanged_by_permission_on_four_probes": 208,
+  "withdrawn": 254
+ },
+ "protocol": {
+  "decisions": 2072,
+  "jobs": 864,
+  "reply_bits": 1208,
+  "sessions": 168
+ },
+ "sampling": {
+  "affected_second": 428,
+  "all_differences": 215,
+  "available_00": 353,
+  "available_01": 2,
+  "available_10": 58,
+  "available_11": 15,
+  "completed": 44,
+  "first_opportunities": 861,
+  "observed_differences": 38
+ },
+ "timing": {
+  "distinct_codes_2": 4,
+  "distinct_codes_3": 216,
+  "histories": 16,
+  "stable": 8,
+  "wrong_despite_stable": 4,
+  "wrong_if_projected": 8
+ }
+}

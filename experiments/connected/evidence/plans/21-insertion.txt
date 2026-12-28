@@ -1,0 +1,9 @@
+28 December 2026 · A failed control in 20, before re-running that part
+
+The first pair check and insertions passed on all 2,211 pairs. The next
+test failed at line 82 of history/remaining_v1.py. I wrote bbAA where I
+intended to insert bB in bA. The spelling bbAA contains neither matched
+pair. There is no reason to expect it to reduce to bA. Use bbBA, which
+removes the central bB. Keep the failed file. No holdout readings for
+that separate use had yet been taken. Recheck earlier results unchanged.
+This repairs the test input and leaves the proposed law intact.

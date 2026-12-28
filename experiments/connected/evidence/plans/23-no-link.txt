@@ -1,0 +1,11 @@
+28 December 2026 · Strengthening the lost control of 18 before retesting
+
+In the initial implementation forego was called with a signal and a
+separate path argument. The signal still contained its own ancestry,
+although forego never inspected that field. So the recorded behaviour
+establishes withholding an operative argument. Complete inaccessibility
+requires a stronger condition. Pass only the value and the intended
+operative argument to the downstream function. Preserve the earlier
+file. Check that every record still matches. Vary the upstream
+transmission separately as before. Neither this nor any other example
+assumes that another whole system cannot have an independent trace.

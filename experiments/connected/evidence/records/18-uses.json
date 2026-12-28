@@ -1,0 +1,629 @@
+{
+  "common_lost_state": [
+    0,
+    [
+      1,
+      [
+        [
+          "separate",
+          "ab"
+        ]
+      ]
+    ],
+    [
+      0,
+      0
+    ],
+    "aab"
+  ],
+  "panel": [
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "withheld",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "withheld",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        1,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": true,
+      "original": 0,
+      "report": 0
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "withheld",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": false,
+      "original": 0,
+      "report": 1
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "withheld",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 0,
+      "report": 2
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 0,
+      "report": 3
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "withheld",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": false,
+      "original": 1,
+      "report": 0
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "withheld",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "withheld",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        1,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": true,
+      "original": 1,
+      "report": 1
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 1,
+      "report": 2
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "withheld",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "receipt"
+          ],
+          [
+            "delivery",
+            "receipt",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 1,
+      "report": 3
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "withheld",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 2,
+      "report": 0
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 2,
+      "report": 1
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "withheld",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "withheld",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        1,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": true,
+      "original": 2,
+      "report": 2
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "withheld",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            0
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": false,
+      "original": 2,
+      "report": 3
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 3,
+      "report": 0
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "withheld",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": false,
+      "depends": false,
+      "original": 3,
+      "report": 1
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "ab",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "ab",
+        "same_source_other_delivery": "withheld",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        0,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": false,
+      "original": 3,
+      "report": 2
+    },
+    {
+      "acts": {
+        "descriptive_copy_only": "ab",
+        "lost": "?",
+        "no_report": "ab",
+        "normal": "withheld",
+        "other_source": "ab",
+        "recomputation": [
+          0,
+          0
+        ],
+        "restored": "withheld",
+        "same_source_other_delivery": "ab",
+        "separate": "ba"
+      },
+      "after_early_change": [
+        1,
+        [
+          [
+            "made",
+            "removal"
+          ],
+          [
+            "delivery",
+            "removal",
+            1
+          ],
+          [
+            "filed",
+            "aab"
+          ]
+        ]
+      ],
+      "coarse_alarm": true,
+      "depends": true,
+      "original": 3,
+      "report": 3
+    }
+  ]
+}

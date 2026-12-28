@@ -1,0 +1,27 @@
+line,order_from_earlier,possible_lamps_before_late_pair,order_after,possible_open_paths_after,possible_lamps_after,first_lamp,second_lamp,at_least_one_off_established
+1,same,00/01/10/11,same,10,00/01,off,open question,yes
+2,swapped,00/01/10/11,swapped,01,00/10,open question,off,yes
+3,same/swapped,00/01/10/11,same/swapped,01/10,00/01/10,open question,open question,yes
+4,same,00/01/10/11,same,01,00/10,open question,off,yes
+5,same,00/01/10/11,same,11,00,off,off,yes
+6,same,00/01/10/11,same,00,00/01/10/11,open question,open question,unsettled
+7,swapped,00/01/10/11,swapped,10,00/01,off,open question,yes
+8,swapped,00/01/10/11,swapped,11,00,off,off,yes
+9,swapped,00/01/10/11,swapped,00,00/01/10/11,open question,open question,unsettled
+10,same/swapped,00/01/10/11,same/swapped,01/10,00/01/10,open question,open question,yes
+11,same/swapped,00/01/10/11,same/swapped,11,00,off,off,yes
+12,same/swapped,00/01/10/11,same/swapped,00,00/01/10/11,open question,open question,unsettled
+13,same/swapped,00/01/10/11,same/swapped,01/10,00/01/10,open question,open question,yes
+14,same/swapped,00/01/10/11,same/swapped,01/10,00/01/10,open question,open question,yes
+15,same/swapped,00/01/10/11,same/swapped,11,00,off,off,yes
+16,same/swapped,00/01/10/11,same/swapped,00,00/01/10/11,open question,open question,unsettled
+17,swapped,00/01/10/11,swapped,01,00/10,open question,off,yes
+18,swapped,00/01/10/11,swapped,10,00/01,off,open question,yes
+19,swapped,00/01/10/11,swapped,11,00,off,off,yes
+20,swapped,00/01/10/11,swapped,00,00/01/10/11,open question,open question,unsettled
+21,same,00/01/10/11,same,10,00/01,off,open question,yes
+22,same,00/01/10/11,same,01,00/10,open question,off,yes
+23,same,00/01/10/11,same,11,00,off,off,yes
+24,same,00/01/10/11,same,00,00/01/10/11,open question,open question,unsettled
+25,same/swapped,10/11,same,10,10/11,on,open question,unsettled
+26,same/swapped,01/11,swapped,01,01/11,open question,on,unsettled

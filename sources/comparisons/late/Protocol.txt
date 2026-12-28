@@ -1,0 +1,124 @@
+THE COMPARISON
+
+1   What is given
+
+An encounter consists of three deliveries in a known order.
+
+    First     One light reading.
+    Second    Another light reading.
+    Later     A pair of shutter readings arriving together.
+
+One means light at the first contact. Zero means dark. Light arrives
+exactly when the lamp is on and the shutter is open. The lamp and the
+shutter may each change freely between readings. A zero is an actual
+sample. It never means the absence of a sample.
+
+In the later pair, one means open and zero means closed. There is one
+reliable report for each earlier sampling time in this encounter.
+Either the left contact reports the first time and the right the
+second, or the two are exchanged. This correspondence stays fixed
+across two encounters. Both arrangements are possible.
+
+The order of samples, the grouping into encounters, the two contact
+positions, the scope of the delay, reliability and stability are
+grants of the apparatus. The relation between light and shutter is a
+law of this little world. The worker may or may not have a way to
+use it. Say exactly which of these facts the worker is equipped to
+exploit. The only correspondence at issue is which of the two earlier
+samples each of the two later contacts concerns.
+
+2   Exact input
+
+Every line of deliveries.jsonl describes a fresh copy. It has an
+earlier encounter followed by the encounter of interest. For example
+
+    [[1,0,[1,0]],[0,0,[1,0]]]
+
+Deliver 1, then 0, then the pair [1,0]. Preserve the worker's resulting
+state. Deliver 0, then 0. Stop and record its state before delivering
+the final pair [1,0]. Deliver that pair. Record again. The file is
+for the person running the apparatus. The worker sees only what has
+arrived, in order. Start each line from the same original state.
+
+Do not supply a line number, which arrangement is in force, the true
+lamp values, a signal to reconsider a particular answer, or a label
+saying which occasion a shutter contact concerns. Do not sort the
+pair before delivery. If the receiver ordinarily requires a question,
+record what it was and an otherwise matched case without any new
+question where possible. A question asked by you is yours.
+
+Preserve the distinction between a judgement already present, what
+you can recover from the record, and what a new question causes the
+worker to do. Inspect copies if inspection changes the worker.
+
+3   The four cases to start with
+
+Line    Earlier light    Earlier pair    New light    Later pair
+  1          10               10            00            10
+  2          10               01            00            10
+  3          00               10            00            10
+  4          10               10            00            01
+
+The first two have identical new deliveries. What did the earlier
+encounter leave that can affect their interpretation? The third keeps
+the same earlier shutter readings as the first and changes only one
+light reading. Could anyone still know which contact concerns which
+time? The fourth changes only the final pair. Does the result depend
+on that pair as well?
+
+Ask separately whether something about the two occasions taken
+together is settled even if neither one can be singled out. Look for
+the worker's own evidence of this. A conclusion you can draw from
+the list of possibilities belongs to you until there is more evidence.
+
+4   What would discriminate among accounts
+
+a. Does an actual record from the earlier encounter enter into the
+   current use? Preserve the ordinary path first. On copies, exchange
+   just the retained correspondence between lines 1 and 2 if such a
+   thing exists. Keep the current deliveries fixed. If the worker
+   reconstructs it each time, vary the particular past evidence it
+   reads instead. Do not plant a representation just to exchange it.
+
+b. Examine the cases with both shutter contacts alike. Switching the
+   correspondence alone should have no bearing on which times were
+   open in these cases. Use the cases in which the earlier light was at
+   the second time too. They help expose a rule that merely remembers
+   which contact was high on the previous encounter. Include the two
+   extra lines where the new light can itself provide information.
+
+c. If an earlier record influences a request, preserve the request and
+   trace the actual operation as well. The same request can have two
+   different grounds. Show what happens on an unaltered run before
+   claiming more than a capacity shown by interference on a copy.
+
+d. Make an explicit limit check on paper. Suppose instead that the
+   last pair describes two readings taken only NOW. No persistence is
+   promised. Can exactly the same visible deliveries occur with the
+   earlier lamp on and with it off at the time in dispute? Give the
+   two histories. Where could the worker get grounds for knowing which
+   convention applies? Do not ask it to distinguish invisible changes.
+
+5   What counts as evidence
+
+Separate reports at the two times are not by themselves evidence of
+two separate judgements. A correct answer can be a lucky guess. An
+answer saying nothing can reflect inability to receive the question,
+a lack of evidence or an actual suspension of judgement. Name the
+trace or comparison that licenses each claim. If it does not exist,
+record the uncertainty.
+
+A receiver with only one pending request may have no legal way to
+take this input. If so, trace that fact to the particular operation.
+Look for an existing receiver with the needed kind of contact in
+the earlier work. If none exists, document the obstruction and give
+a paper account of the smallest change needed. Only a lossless change
+in how existing inputs are delivered belongs in the main comparison.
+A new filing rule, supplied correspondence, decoder, or answer rule
+would be a separate construction. Do not count it as the original.
+
+The first four records are the central comparison. All 26 lines are
+different possible deliveries. Lines 1 through 24 cover six earlier
+encounters with four possible delayed pairs for two new dark samples.
+Lines 25 and 26 change a current sample. They are checks on rival
+accounts, not a measure of how well a worker performs.

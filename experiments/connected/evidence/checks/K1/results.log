@@ -1,0 +1,7 @@
+20-history, before, after agree for 2211 pairs and 32076 pair insertions.
+66 distinct extensions preserve all 340 old bits. Bound 2 gives 0 in both arms of every pair.
+Additional check passed for 128304 insertions of positives of length four.
+20-carried, acts, ports agree. Extension gives 1010, 0010, 1111, 1010. Ordinary gives only 0.
+20-withdraw agrees. The new all-a test distinguishes aab from a.
+Additional one-source test passed for 67 distinct response columns across 66 frames, h=7, k=8.
+8 longer alternatives also gave 1 in shorter frames, including Aaa in the frame for a.

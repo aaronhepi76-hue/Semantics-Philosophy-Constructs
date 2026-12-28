@@ -1,0 +1,34 @@
+{
+  "blocked": {
+    "0": {
+      "first": "ab",
+      "second": "ba",
+      "through": "b"
+    },
+    "1": {
+      "first": "ab",
+      "second": "aaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbb",
+      "through": "ab"
+    }
+  },
+  "ports": {
+    "aaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbb": [
+      "!",
+      0
+    ],
+    "aabb": [
+      "!",
+      "?"
+    ],
+    "ab": [
+      "!",
+      1
+    ]
+  },
+  "raw": {
+    "a": 0,
+    "aaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbb": 0,
+    "ab": 1,
+    "ba": 0
+  }
+}

@@ -1,0 +1,1089 @@
+{
+  "archive": "788c3d17810192b2cae25c9deba126a83e8161cf2c4af84ceb8ab58a73231835",
+  "cases": [
+    {
+      "choices_by_piece": [
+        [
+          0
+        ],
+        [
+          6
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 0,
+      "family": "natural",
+      "index": 259,
+      "possible_question_lists": 1,
+      "recorded_questions": [
+        0,
+        6,
+        2,
+        7,
+        5,
+        3,
+        1,
+        4
+      ],
+      "with_same_unordered_set": [
+        [
+          0,
+          6,
+          2,
+          7,
+          5,
+          3,
+          1,
+          4
+        ]
+      ],
+      "without_repetitions": [
+        [
+          0,
+          6,
+          2,
+          7,
+          5,
+          3,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "choices_by_piece": [
+        [
+          2
+        ],
+        [
+          0
+        ],
+        [
+          8
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 0,
+      "family": "common",
+      "index": 408,
+      "possible_question_lists": 1,
+      "recorded_questions": [
+        2,
+        0,
+        8,
+        5,
+        3,
+        4,
+        6,
+        7
+      ],
+      "with_same_unordered_set": [
+        [
+          2,
+          0,
+          8,
+          5,
+          3,
+          4,
+          6,
+          7
+        ]
+      ],
+      "without_repetitions": [
+        [
+          2,
+          0,
+          8,
+          5,
+          3,
+          4,
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "case640": [
+        {
+          "Q_prediction": 1,
+          "Q_reply": 0,
+          "questions": [
+            0,
+            6,
+            7,
+            4,
+            8,
+            3,
+            1,
+            5
+          ],
+          "target_forecast_when_asking_Q": null,
+          "target_proposals_when_asking_Q": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "third_piece": {
+            "asked": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "forecast": [
+              1,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "heard": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "predicted": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          "withheld_when_asking_Q": 7
+        },
+        {
+          "Q_prediction": 1,
+          "Q_reply": 0,
+          "questions": [
+            0,
+            6,
+            8,
+            4,
+            7,
+            3,
+            1,
+            5
+          ],
+          "target_forecast_when_asking_Q": null,
+          "target_proposals_when_asking_Q": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "third_piece": {
+            "asked": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "forecast": [
+              1,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "heard": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "predicted": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          "withheld_when_asking_Q": 8
+        },
+        {
+          "Q_prediction": 1,
+          "Q_reply": 0,
+          "questions": [
+            0,
+            7,
+            6,
+            4,
+            8,
+            3,
+            1,
+            5
+          ],
+          "target_forecast_when_asking_Q": 1,
+          "target_proposals_when_asking_Q": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "third_piece": {
+            "asked": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "forecast": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null,
+              null
+            ],
+            "heard": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "predicted": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          "withheld_when_asking_Q": 6
+        },
+        {
+          "Q_prediction": 1,
+          "Q_reply": 0,
+          "questions": [
+            0,
+            7,
+            8,
+            4,
+            6,
+            3,
+            1,
+            5
+          ],
+          "target_forecast_when_asking_Q": null,
+          "target_proposals_when_asking_Q": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "third_piece": {
+            "asked": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "forecast": [
+              1,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "heard": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "predicted": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          "withheld_when_asking_Q": 8
+        },
+        {
+          "Q_prediction": 1,
+          "Q_reply": 0,
+          "questions": [
+            0,
+            8,
+            6,
+            4,
+            7,
+            3,
+            1,
+            5
+          ],
+          "target_forecast_when_asking_Q": 1,
+          "target_proposals_when_asking_Q": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "third_piece": {
+            "asked": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "forecast": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null,
+              null
+            ],
+            "heard": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "predicted": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          "withheld_when_asking_Q": 6
+        },
+        {
+          "Q_prediction": 1,
+          "Q_reply": 0,
+          "questions": [
+            0,
+            8,
+            7,
+            4,
+            6,
+            3,
+            1,
+            5
+          ],
+          "target_forecast_when_asking_Q": null,
+          "target_proposals_when_asking_Q": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "third_piece": {
+            "asked": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "forecast": [
+              1,
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "heard": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "predicted": [
+              1,
+              1,
+              1,
+              null,
+              null,
+              null
+            ]
+          },
+          "withheld_when_asking_Q": 7
+        }
+      ],
+      "choices_by_piece": [
+        [
+          0
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          4
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 9,
+      "family": "common",
+      "index": 640,
+      "possible_question_lists": 27,
+      "recorded_questions": [
+        0,
+        8,
+        7,
+        4,
+        6,
+        3,
+        1,
+        5
+      ],
+      "with_same_unordered_set": [
+        [
+          0,
+          6,
+          7,
+          4,
+          8,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          6,
+          8,
+          4,
+          7,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          7,
+          6,
+          4,
+          8,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          7,
+          8,
+          4,
+          6,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          8,
+          6,
+          4,
+          7,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          8,
+          7,
+          4,
+          6,
+          3,
+          1,
+          5
+        ]
+      ],
+      "without_repetitions": [
+        [
+          0,
+          6,
+          7,
+          4,
+          8,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          6,
+          8,
+          4,
+          7,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          7,
+          6,
+          4,
+          8,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          7,
+          8,
+          4,
+          6,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          8,
+          6,
+          4,
+          7,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          8,
+          7,
+          4,
+          6,
+          3,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "choices_by_piece": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          6
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 0,
+      "family": "common",
+      "index": 824,
+      "possible_question_lists": 1,
+      "recorded_questions": [
+        3,
+        0,
+        6,
+        4,
+        8,
+        1,
+        5,
+        7
+      ],
+      "with_same_unordered_set": [
+        [
+          3,
+          0,
+          6,
+          4,
+          8,
+          1,
+          5,
+          7
+        ]
+      ],
+      "without_repetitions": [
+        [
+          3,
+          0,
+          6,
+          4,
+          8,
+          1,
+          5,
+          7
+        ]
+      ]
+    },
+    {
+      "choices_by_piece": [
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          0
+        ],
+        [
+          6
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 0,
+      "family": "common",
+      "index": 888,
+      "possible_question_lists": 1,
+      "recorded_questions": [
+        3,
+        2,
+        1,
+        5,
+        0,
+        6,
+        4,
+        8
+      ],
+      "with_same_unordered_set": [
+        [
+          3,
+          2,
+          1,
+          5,
+          0,
+          6,
+          4,
+          8
+        ]
+      ],
+      "without_repetitions": [
+        [
+          3,
+          2,
+          1,
+          5,
+          0,
+          6,
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "choices_by_piece": [
+        [
+          8
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ],
+        [
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 0,
+      "family": "common",
+      "index": 818,
+      "possible_question_lists": 1,
+      "recorded_questions": [
+        8,
+        1,
+        0,
+        2,
+        7,
+        6,
+        4,
+        3
+      ],
+      "with_same_unordered_set": [
+        [
+          8,
+          1,
+          0,
+          2,
+          7,
+          6,
+          4,
+          3
+        ]
+      ],
+      "without_repetitions": [
+        [
+          8,
+          1,
+          0,
+          2,
+          7,
+          6,
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "choices_by_piece": [
+        [
+          1
+        ],
+        [
+          6
+        ],
+        [
+          0
+        ],
+        [
+          8
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          4
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 0,
+      "family": "common",
+      "index": 3247,
+      "possible_question_lists": 1,
+      "recorded_questions": [
+        1,
+        6,
+        0,
+        8,
+        2,
+        3,
+        7,
+        4
+      ],
+      "with_same_unordered_set": [
+        [
+          1,
+          6,
+          0,
+          8,
+          2,
+          3,
+          7,
+          4
+        ]
+      ],
+      "without_repetitions": [
+        [
+          1,
+          6,
+          0,
+          8,
+          2,
+          3,
+          7,
+          4
+        ]
+      ]
+    },
+    {
+      "choices_by_piece": [
+        [
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          0
+        ]
+      ],
+      "different_probe_predictions": 0,
+      "different_request_orders": 0,
+      "different_target_forecast_sequences_ignoring_name": 1,
+      "family": "separate",
+      "index": 2992,
+      "possible_question_lists": 2,
+      "recorded_questions": [
+        3,
+        7,
+        1,
+        5,
+        6,
+        2,
+        4,
+        0
+      ],
+      "with_same_unordered_set": [
+        [
+          3,
+          7,
+          1,
+          5,
+          6,
+          2,
+          4,
+          0
+        ]
+      ],
+      "without_repetitions": [
+        [
+          3,
+          7,
+          1,
+          5,
+          6,
+          2,
+          4,
+          0
+        ]
+      ]
+    }
+  ],
+  "evidence": "completed derive worker with one reply per request"
+}

@@ -1,0 +1,15 @@
+12-census.jsonl.gz 63702fa0501ec0b5891a60ec17974eba635aacaa233f059d21846f96b64d0b5b
+12-summary.json 9a5f49c3fcf5a9bf01ca7ee1d382fcf1d6e0204f6c9864031b3a07b203b73b2e
+1 {'cases': 2, 'largest_class_count': 1, 'largest_opening_length': 0}
+2 {'cases': 64, 'largest_class_count': 4, 'largest_opening_length': 0}
+3 {'cases': 5832, 'largest_class_count': 24, 'largest_opening_length': 4, 'needed_more_order_0': 720, 'needed_more_order_1': 720}
+Exact two-sided uses by number of cases [(1, 2604), (2, 826), (3, 160), (4, 680), (5, 104), (6, 308), (7, 256), (8, 48), (9, 48), (11, 288), (13, 144), (24, 432)]
+Further encounters required in ab, ba [((False, False), 5134), ((False, True), 44), ((True, False), 44), ((True, True), 676)]
+Number of openings in each order [(('ab', 0), 5178), (('ab', 1), 692), (('ab', 2), 28), (('ba', 0), 5178), (('ba', 1), 692), (('ba', 2), 28)]
+First opening lengths in each order [(('ab', 3), 680), (('ab', 4), 40), (('ba', 3), 680), (('ba', 4), 40)]
+Largest values across runs [(('ab', 'attempts'), 1536), (('ab', 'longest'), 28), (('ab', 'visited'), 28), (('ba', 'attempts'), 1536), (('ba', 'longest'), 28), (('ba', 'visited'), 28)]
+Different fields between orders by number of cases {'attempts': 1772, 'visited': 720, 'events': 1208, 'opened': 460, 'longest': 680, 'first': 104}
+Example (bits, transitions, first ab, first ba, opened ba) ((0, 0, 1), [(1, 1), (1, 2), (0, 2)], 11, 3, ['bbab'])
+ab events {'stable': 6646, 'association': 4476, 'split': 7580, 'new': 11902, 'contact': 7648}
+ba events {'stable': 6646, 'association': 4476, 'split': 7580, 'new': 11902, 'contact': 7648}
+PASS. 5898 machines, 11796 runs, all census fields and summary matched.

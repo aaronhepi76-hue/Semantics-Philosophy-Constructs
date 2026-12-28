@@ -1,0 +1,29 @@
+a 0 family 2 valid 1 longest 2
+n 1 shapes=1 devices=4 empty=2 raw_defect=0 support_miss=0 anchored_defect=0 augmented_defect=0
+ab 10 family 10 valid 3 longest 3
+  first defect ab {'a': 1, 'b': 0} {'a': 1, 'b': 0} d 0 positive ['ab'] rows [(1, 1)] extra aaab
+n 2 shapes=1 devices=16 empty=4 raw_defect=2 support_miss=0 anchored_defect=0 augmented_defect=0
+aab 10 family 76 valid 5 longest 9
+abb 20 family 76 valid 7 longest 9
+  first defect abb {'a': 2, 'b': 0} {'a': 1, 'b': 0} d 0 positive ['abb'] rows [(1, 2)] extra aaabbbb
+abc 110 family 258 valid 19 longest 9
+abc 200 family 258 valid 17 longest 9
+n 3 shapes=4 devices=272 empty=44 raw_defect=10 support_miss=0 anchored_defect=0 augmented_defect=0
+aaab 10 family 404 valid 6 longest 19
+aabc 110 family 1703 valid 29 longest 19
+abac 110 family 1703 valid 29 longest 19
+abbb 30 family 404 valid 19 longest 19
+abbc 110 family 1703 valid 29 longest 19
+abbc 300 family 1703 valid 56 longest 19
+  first defect abbc {'a': 3, 'b': 0, 'c': 0} {'a': 2, 'b': 1, 'c': 0} d 0 positive ['aacccacccb', 'aaccccb', 'acacccb', 'accb', 'b'] rows [(0, 1, 0), (1, 1, 2), (2, 1, 4), (3, 1, 6)] extra aaaccbcbcb
+abcb 201 family 1703 valid 60 longest 19
+abcb 300 family 1703 valid 56 longest 19
+abcc 120 family 1703 valid 60 longest 19
+abcc 210 family 1703 valid 60 longest 19
+abcc 300 family 1703 valid 56 longest 19
+abcd 1110 family 4440 valid 82 longest 19
+abcd 1200 family 4440 valid 90 longest 19
+abcd 2010 family 4440 valid 90 longest 19
+abcd 2100 family 4440 valid 90 longest 19
+abcd 3000 family 4440 valid 105 longest 19
+n 4 shapes=16 devices=14032 empty=1516 raw_defect=72 support_miss=0 anchored_defect=0 augmented_defect=0

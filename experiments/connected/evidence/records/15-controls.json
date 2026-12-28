@@ -1,0 +1,533 @@
+[
+  {
+    "full": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "no_attach": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "reversed": {
+      "residue": "aabb",
+      "value": 0,
+      "via": [
+        "ab",
+        "left",
+        "abaabb"
+      ],
+      "way": "attachment"
+    },
+    "word": "aabb"
+  },
+  {
+    "full": {
+      "residue": "bbaa",
+      "value": 0,
+      "via": [
+        "ba",
+        "left",
+        "babbaa"
+      ],
+      "way": "attachment"
+    },
+    "no_attach": {
+      "residue": "bbaa",
+      "value": "?",
+      "via": null,
+      "way": "unresolved"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "bbaa",
+      "value": 0,
+      "via": [
+        "ba",
+        "left",
+        "babbaa"
+      ],
+      "way": "attachment"
+    },
+    "reversed": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "word": "bbaa"
+  },
+  {
+    "full": {
+      "residue": "aa",
+      "value": 0,
+      "via": [
+        "ba",
+        "right",
+        "aaba"
+      ],
+      "way": "attachment"
+    },
+    "no_attach": {
+      "residue": "aa",
+      "value": "?",
+      "via": null,
+      "way": "unresolved"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "aa",
+      "value": 0,
+      "via": [
+        "ba",
+        "right",
+        "aaba"
+      ],
+      "way": "attachment"
+    },
+    "reversed": {
+      "residue": "aa",
+      "value": 0,
+      "via": [
+        "ab",
+        "left",
+        "abaa"
+      ],
+      "way": "attachment"
+    },
+    "word": "aa"
+  },
+  {
+    "full": {
+      "residue": "b",
+      "value": 0,
+      "via": [
+        "ba",
+        "left",
+        "bab"
+      ],
+      "way": "attachment"
+    },
+    "no_attach": {
+      "residue": "b",
+      "value": "?",
+      "via": null,
+      "way": "unresolved"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "b",
+      "value": 0,
+      "via": [
+        "ba",
+        "left",
+        "bab"
+      ],
+      "way": "attachment"
+    },
+    "reversed": {
+      "residue": "b",
+      "value": 0,
+      "via": [
+        "ab",
+        "right",
+        "bab"
+      ],
+      "way": "attachment"
+    },
+    "word": "b"
+  },
+  {
+    "full": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "no_attach": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "reversed": {
+      "residue": "ab",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "word": "baab"
+  },
+  {
+    "full": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "no_attach": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "reversed": {
+      "residue": "ab",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "word": "abba"
+  },
+  {
+    "full": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "no_attach": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "reversed": {
+      "residue": "ab",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "word": "abab"
+  },
+  {
+    "full": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "no_attach": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "restored": {
+      "residue": "ba",
+      "value": 0,
+      "via": null,
+      "way": "recorded remainder"
+    },
+    "reversed": {
+      "residue": "",
+      "value": 1,
+      "via": null,
+      "way": "empty remainder"
+    },
+    "word": "baba"
+  },
+  {
+    "full": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_attach": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_first": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "restored": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "reversed": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "word": "ab"
+  },
+  {
+    "full": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_attach": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_first": {
+      "residue": null,
+      "value": "?",
+      "via": null,
+      "way": "unavailable"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "restored": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "reversed": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "word": "a"
+  },
+  {
+    "full": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_attach": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_deletion": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_first": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "no_promise": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "restored": {
+      "residue": null,
+      "value": 0,
+      "via": null,
+      "way": "recorded"
+    },
+    "reversed": {
+      "residue": null,
+      "value": 1,
+      "via": null,
+      "way": "recorded"
+    },
+    "word": "ba"
+  }
+]

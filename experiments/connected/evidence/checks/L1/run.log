@@ -1,0 +1,10 @@
+24 verified. 340 common short contacts, 24 calibrations, two orders, 16 transitions.
+768 rows in 192 visible groups. Each group admits two origins and four transitions.
+For each order and stable report, all four acts occur across assignments.
+Rows 0 and 197 have stable report 00 but opposite replies in later frame 4.
+The fixed-position rival matches every fixed act. Rows 0 and 6 hide distinct origins.
+Rejected supply.json ['stock', 0] ValueError: mismatch at 24-supply
+Rejected conditions.jsonl.gz [6, 1] ValueError: mismatch at 24-conditions 6
+Rejected formed.jsonl.gz [197, 'acts', 'switch', 4, 0] ValueError: mismatch at 24-formed 197
+Rejected after.jsonl.gz [720, 'outlets', 'none', 7] ValueError: mismatch at 24-after 720
+Rejected totals.json ['changes', 'neither'] ValueError: mismatch at 24-totals

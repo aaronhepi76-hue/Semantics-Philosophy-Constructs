@@ -19,7 +19,7 @@ python3 -ISB tools/replay.py -v occasions receipt-logic
 
 An unequal record or failed assertion stops the run. First check the study folder, the Python version and the original record. Preserve the divergence. A new outcome can require a correction to the study. Merely regenerating the stored result would lose evidence of the difference.
 
-**Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
+**Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures and contact-survey, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
 
 ## Edition notes
 
@@ -29,6 +29,12 @@ An unequal record or failed assertion stops the run. First check the study folde
 - To prepare a new study inventory, add its index entry and replay commands first. Run `python3 -ISB tools/check.py --print-manifest STUDY` with its directory name in place of STUDY. Inspect the output and save it as the study's SHA256SUMS after checking the records. Keep old editions in version history.
 
 The [sampling study](../experiments/sampling/README.md#repeat-the-checks) has two levels of verification. The normal replay independently generates the tables from the stated schedule and rules. Four extra commands compare with the identified outside archive, regenerate all 57 original result files and test the original receiver directly. The outside archive is excluded from the public edition.
+
+## Scope of the extended replay
+
+The [source map](../sources/path-guide.md) lists the public adaptations. Allow several minutes for the enquiry-history, habit and connected collections. The connected replay includes the earlier 104 records. The second-use command checks the saved longer search. To regenerate that search add the separate command in its [guide](../experiments/second-use/README.md).
+
+The standard checks run no Colab jobs and require no cloud account. They repeat the two standard-library checks of the [contact survey](../experiments/contact-survey/README.md). Its complete CPU distributions and restart tests require NumPy and PyTorch. The survey's own [replay list](../experiments/contact-survey/evidence/README.md#reproduce-the-work) states what each command tests. The studies of [two zeros](../experiments/zero/README.md) and [prior use](../experiments/habit/README.md) also document optional checks against original archives.
 
 ## Rebuild the reading copy
 

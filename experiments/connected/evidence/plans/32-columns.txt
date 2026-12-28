@@ -1,0 +1,28 @@
+28 December 2026 · Correction after the first 28 replay
+
+The examiner in history/sample_v1.py used positions 5,3 from the standard
+assignment across every recoding. Failure at row 112, assignment 1.
+The four rows in candidate order are 00,01,11,10. The comparison of
+earlier B with later A now uses 0110 against 0011, i.e. 6,3 rather than
+5,3. The recorded words, readings and complete reply profiles preceded
+the failure in the examiner. Preserve their files, compare on replay and
+change only the examiner to locate those columns for each assignment.
+If any of these seven files changes the correction has failed. The example
+checks after the loop are for the first assignment only. Its position is
+still 5,3. Aggregate counts below are predictions after the failed check.
+
+An independent hand calculation on the same problem predicts, per
+assignment under the shared switch, four late equality losses due to
+completing the full grouping, eight false forced answers when using the
+later slot as the old one, and four contradictions on that intervention.
+With independent switches it predicts six false forced answers and eight
+contradictions on that intervention. The restricted calibration on free
+switches should produce four wrong forced and four contradictions with
+the true sample. Rerun all 24 assignments and both orders. Check each
+available profile against the existing bit patterns without assuming
+that all sixteen settings retain the same semantic roles across assignments.
+
+Verification housekeeping. An earlier rehearsal completed all 106 records,
+30 review commands and the 104 earlier records. Its final inventory check
+caught addition of plan 31 during that run. Freeze the completed study in
+a clean copy before using the final inventory and replay.

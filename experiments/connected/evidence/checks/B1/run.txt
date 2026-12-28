@@ -1,0 +1,16 @@
+Old family {'devices': 3072, 'longest act': 21, 'some visible': 48, 'ambiguous after opening': 22, 'all visible': 3024}
+Fresh, n = 1 {'devices': 4, 'longest act': 2, 'none visible': 2, 'ambiguous after opening': 0, 'all visible': 2}
+Fresh, n = 2 {'devices': 16, 'longest act': 4, 'none visible': 4, 'ambiguous after opening': 0, 'all visible': 10, 'some visible': 2}
+Fresh, n = 3 {'devices': 272, 'longest act': 7, 'none visible': 44, 'ambiguous after opening': 28, 'all visible': 208, 'some visible': 20}
+Fresh, n = 4 {'devices': 14032, 'longest act': 13, 'none visible': 1516, 'ambiguous after opening': 1300, 'all visible': 12340, 'some visible': 176}
+For n through 5, positive counts plus legal openings gave exactly the same vectors.
+Late pass axaxx at offset 1, ends [2, 4] valid x, malformed xax
+Second substitution needed ['axax', 'ax', 'aax', 'aaax', 'axx', 'axxx', 'ax']
+Third value control, x, ax, aax, aaax [1, 2, 0, 0]
+Shorter words checked directly, k = 2 120
+Shorter words checked directly, k = 3 29523
+Least separating length 1+k² confirmed for k = 2..10. Receiver tested through 6.
+Insufficient range 16. First unavailable act length 17
+Missing opening reading. This comparison needs a delivered bit
+Outside the grant, quietly replacing long replies with zero leaves {'x': 0}
+Checks passed.

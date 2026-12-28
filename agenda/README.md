@@ -2,17 +2,27 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
-## First, which past enters an observation?
+## How could a later reading reach the right occasion?
+
+**Proposed next comparison.** A later reading can only settle a matter about an earlier sample if some connection licenses using it there. Compare [two histories in series 28](../experiments/connected/README.md#what-changes-with-further-access) with the [reset contact in the survey](../experiments/contact-survey/README.md). In one case a misassignment can pass unnoticed. In the other, repeat access to an equivalent device is granted.
+
+Start with the [two-sample plan](../experiments/contact-survey/evidence/theory/Ada-next-session.md). Give one copy continued access to the earlier source. Replace it in another while matching all delivered readings so far. Before adding anything, write the two histories down and check whether the recipient can distinguish them. If it cannot, vary just one available contact. Require any new distinction to change a later automatic use. Keep an indistinguishable replacement as a limit. A new label naming the true source would supply what we meant to investigate.
+
+This is a recommendation. The investigator sets up the comparison. Ada has no question to originate here. Earlier plans and the survey address related questions under different grants.
+
+## Which past enters an observation?
 
 Suppose a light moved, returned and changed strength. Ada gives its old colour and says whether its strength rose. Did she connect the present light to one earlier light before the questions arrived? Were the two answers calculated independently?
 
-Start with [Which past did Ada use?](whose-past.md). The [counterexample](../reports/whose-past/criticism.md#what-if-both-answers-change-together) explains why exchanging a record and restoring both answers cannot decide the issue. The proposed comparisons ask which records have to remain accessible and when.
+The [six-place comparison](../experiments/second-use/README.md) has tested the use of a preserved relation. The distinct four-place colour and strength substitutions remain proposed in [Which past did Ada use?](whose-past.md). The [counterexample](../reports/whose-past/criticism.md#what-if-both-answers-change-together) explains why exchanging a record and restoring both answers cannot decide the issue. The proposed comparisons ask which records have to remain accessible and when.
 
 We can begin with a small continuing recipient. Finding fault with its own practice belongs to a later stage. The present criticism is ours.
 
 ## Which differences must survive a correction?
 
 [One proposed comparison with twelve independent assignments](f12/README.md) asks whether two pasts that give all the same reports now can come apart when a new reading arrives and an old source attribution changes. The plan separates what the investigator supplies from what the recipient would have to retain.
+
+[The handover history](../sources/coordination/README.md) separates the design from any run. The three-worker comparison discussed in [section 7](../experiments/contact-survey/evidence/theory/Ada-next-session.md) cannot establish that twelve workers ran.
 
 ## Related and later enquiries
 

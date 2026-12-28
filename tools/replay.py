@@ -34,6 +34,33 @@ JOBS = {
     'sampling': [('audit.py', 'results.json'), ('audit.py --steps', 'steps.csv'),
                  ('audit.py --controls', 'controls.csv'), ('audit.py --orders', 'orders.csv'),
                  ('states.py', 'states.json'), ('followup.py', 'followup.csv')],
+    'zero': [('verify.py --selected', None)],
+    'reading-count': [*rows('wire', 'clerk_check', 'message', 'relation', 'reversal',
+                            'returns', 'comparisons', 'use', 'past'), ('verify.py', None)],
+    'second-question': rows('timed_comparison', 'move_one_entry', 'check_return'),
+    'enquiry-history': [('verify.py --replay', None), ('check_count.py', None)],
+    'habit': [
+        ('trials.py', 'body.csv'),
+        *[('experiment.py ' + stem, stem + '.csv')
+          for stem in ('experience', 'cases', 'exchange', 'questions', 'fault')],
+        ('experiment.py details', 'details.json'),
+        ('revision.py', 'revision.csv'), ('reopen.py', 'reopen.csv'),
+        ('timing.py', 'timing.csv'), ('timing.py --windows', 'windows.csv'),
+        ('pause.py', 'pause.csv'), ('closure.py', 'closure.csv'),
+        ('current.py', 'current.csv'), ('current.py --replacement', 'replacement.csv'),
+        *[('memory.py ' + stem, stem + '.csv')
+          for stem in ('ages', 'answers', 'bounds', 'missed')],
+        ('relevance.py', 'relevance.csv'), ('relevance.py --blanks', 'blanks.csv'),
+        ('next_use.py', 'next_use.csv'), ('dependence.py', 'dependence.csv'),
+        ('dependence.py --example', 'dependence.json'), ('return_to_panel.py', 'returns.csv'),
+        ('paired.py', 'four.csv'), ('paired.py --pair', 'pair.csv'),
+        ('chain.py', 'chain.csv'), ('verify.py', 'audit.json')],
+    'moving-lights': [('read_records.py', 'read_records.txt'),
+                      ('check_receiver.py', 'check_receiver.txt')],
+    'second-use': [('check.py', None), ('replay.py', None)],
+    'connected': [('replay.py --full', None)],
+    'contact-survey': [('checks/one_list.py', 'records/one-list.json'),
+                       ('checks/placements.py', 'records/placements.json')],
     'subjects': [('observations.py --table', 'four-claims.csv'),
                  *rows('observations', 'reply', 'use', 'later', 'switch', 'shared', 'groups'),
                  ('verify.py', None)],
@@ -54,8 +81,8 @@ def repeat(name, verbose=False):
         shutil.copytree(STUDIES / name, directory)
         work = directory / 'evidence'
         for command, output in JOBS[name]:
-            # The two-exposures program imports sibling modules by name.
-            flags = '-ESsB' if name == 'two-exposures' else '-ISB'
+            # These studies import sibling modules by name on the temporary copy.
+            flags = '-ESsB' if name in {'two-exposures', 'contact-survey'} else '-ISB'
             run = subprocess.run([sys.executable, flags, *command.split()],
                                  cwd=work, stdout=subprocess.PIPE, check=True)
             if output:

@@ -1,0 +1,21 @@
+28 December 2026 · Before testing a reviewer’s objection to the bound
+
+The tests in 01 used the full opening bound. Those in 02 used a supplied
+bound with a catalogue only. A reviewer has identified a third condition,
+a supplied smaller bound together with a promised whole. The first
+implementation used it in contacts but did not impose it on the remaining
+joint assignments. The examiner made the same omission. No result for that
+third condition had been claimed.
+
+Keep the original versions. Try pqa under bound one, with p and q unary
+always returning zero, a an atom returning one and default zero. I expect
+the old version to keep both 110 and 200. Only 110 is legal under the bound.
+An independent manual check will be the criterion. Impose the cap also in
+the final inference and in a separate examiner using a reverse scan.
+Repeat the earlier results unchanged. Test a family of smaller bounds on
+ordered three-mark openings and add the counterexample as a permanent check.
+
+In records 01 and 02 the field first means the first contact taken up by a
+binding operation at head or within. An earlier appearance of the same
+reply can already be available on a different route. Keep this distinction
+rather than transferring the date of a receipt to the use of its content.

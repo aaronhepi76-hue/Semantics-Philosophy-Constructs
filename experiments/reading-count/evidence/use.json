@@ -1,0 +1,1530 @@
+{
+ "complement": [
+  {
+   "course": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     0,
+     0,
+     [
+      0
+     ]
+    ],
+    [
+     3,
+     null,
+     1,
+     []
+    ],
+    [
+     4,
+     1,
+     null,
+     [
+      1
+     ]
+    ],
+    [
+     5,
+     null,
+     1,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     6,
+     null,
+     1,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     null,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "first": 0,
+   "third": 1
+  },
+  {
+   "course": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     0,
+     0,
+     [
+      0
+     ]
+    ],
+    [
+     3,
+     null,
+     1,
+     []
+    ],
+    [
+     4,
+     0,
+     null,
+     [
+      0
+     ]
+    ],
+    [
+     5,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     6,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     null,
+     0,
+     null,
+     [
+      0
+     ]
+    ]
+   ],
+   "first": 0,
+   "third": 0
+  },
+  {
+   "course": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     0,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     0,
+     []
+    ],
+    [
+     4,
+     1,
+     null,
+     [
+      1
+     ]
+    ],
+    [
+     5,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     6,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     null,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "first": 1,
+   "third": 1
+  },
+  {
+   "course": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     0,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     0,
+     []
+    ],
+    [
+     4,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     5,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     6,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     null,
+     0,
+     null,
+     [
+      0
+     ]
+    ]
+   ],
+   "first": 1,
+   "third": 0
+  },
+  {
+   "course": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     0,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ],
+    [
+     4,
+     1,
+     null,
+     [
+      1
+     ]
+    ],
+    [
+     5,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     6,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     null,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "first": null,
+   "third": 1
+  },
+  {
+   "course": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     0,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ],
+    [
+     4,
+     0,
+     null,
+     [
+      0
+     ]
+    ],
+    [
+     5,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     6,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     null,
+     0,
+     null,
+     [
+      0
+     ]
+    ]
+   ],
+   "first": null,
+   "third": 0
+  }
+ ],
+ "history": [
+  {
+   "change": [
+    1,
+    "A"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     0,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     1,
+     []
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    1,
+    "B"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     0,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     1,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    1,
+    "R"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     0,
+     1,
+     [
+      0
+     ]
+    ],
+    [
+     3,
+     null,
+     0,
+     []
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    1,
+    "C"
+   ],
+   "grounds": [],
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ]
+   ],
+   "premises": [],
+   "same": true
+  },
+  {
+   "change": [
+    1,
+    "I"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     0,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     null,
+     []
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    2,
+    "A"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     null,
+     1,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    2,
+    "B"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     0,
+     0,
+     [
+      0
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    2,
+    "R"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     null,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    2,
+    "C"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     null,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    2,
+    "I"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     1,
+     null,
+     [
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     1,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    3,
+    "A"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    3,
+    "B"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    3,
+    "R"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     0,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    3,
+    "C"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     null,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    3,
+    "I"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     null,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    4,
+    "A"
+   ],
+   "grounds": [],
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ]
+   ],
+   "premises": [
+    [
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     9,
+     0,
+     1,
+     1
+    ]
+   ],
+   "same": true
+  },
+  {
+   "change": [
+    4,
+    "B"
+   ],
+   "grounds": [],
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     null,
+     null,
+     []
+    ]
+   ],
+   "premises": [],
+   "same": true
+  },
+  {
+   "change": [
+    4,
+    "R"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     0,
+     0,
+     [
+      0
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    4,
+    "C"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     1,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  },
+  {
+   "change": [
+    4,
+    "I"
+   ],
+   "grounds": null,
+   "prefix": [
+    [
+     0,
+     null,
+     null,
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     1,
+     1,
+     1,
+     [
+      1
+     ]
+    ],
+    [
+     3,
+     1,
+     0,
+     [
+      1
+     ]
+    ]
+   ],
+   "premises": null,
+   "same": false
+  }
+ ],
+ "plan": "520623b8ab733076881c133fe36b1ad755f693c951fc1725f2737ddb48c1a269",
+ "uses": {
+  "altered_fields": [
+   "predict",
+   "premises"
+  ],
+  "initially_missing_or_erased": [
+   [
+    3,
+    null,
+    null,
+    []
+   ],
+   [
+    4,
+    0,
+    null,
+    [
+     0
+    ]
+   ],
+   [
+    5,
+    0,
+    0,
+    [
+     0
+    ]
+   ],
+   [
+    6,
+    0,
+    0,
+    [
+     0
+    ]
+   ],
+   [
+    null,
+    0,
+    null,
+    [
+     0
+    ]
+   ]
+  ],
+  "late": {
+   "ask": 5,
+   "forecast": null,
+   "grounds": [
+    [
+     0,
+     0,
+     51,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     51,
+     1,
+     1
+    ],
+    [
+     0,
+     5,
+     51,
+     1,
+     1
+    ],
+    [
+     0,
+     6,
+     51,
+     1,
+     1
+    ],
+    [
+     0,
+     7,
+     51,
+     1,
+     1
+    ],
+    [
+     1,
+     3,
+     9,
+     1,
+     0
+    ],
+    [
+     1,
+     3,
+     17,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     89,
+     0,
+     0
+    ]
+   ],
+   "menu": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "predict": 0,
+   "premises": [
+    [
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     51,
+     1,
+     0
+    ],
+    [
+     0,
+     4,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     51,
+     1,
+     0
+    ],
+    [
+     0,
+     5,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     51,
+     1,
+     0
+    ],
+    [
+     0,
+     6,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     51,
+     1,
+     0
+    ],
+    [
+     0,
+     7,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     7,
+     51,
+     1,
+     0
+    ],
+    [
+     1,
+     4,
+     -1,
+     -1,
+     0
+    ]
+   ],
+   "why": [
+    [
+     "condition",
+     1,
+     3,
+     37,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     105,
+     0
+    ]
+   ]
+  },
+  "new_terms": [
+   [
+    1,
+    9,
+    17,
+    0,
+    1
+   ]
+  ],
+  "no_early_use": {
+   "ask": 1,
+   "forecast": null,
+   "grounds": [],
+   "menu": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "predict": 1,
+   "premises": [
+    [
+     1,
+     9,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "why": [
+    [
+     "condition",
+     1,
+     3,
+     1,
+     1
+    ],
+    [
+     "condition",
+     1,
+     3,
+     17,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     36,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     37,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     38,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     39,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     40,
+     0
+    ]
+   ]
+  },
+  "original": [
+   [
+    3,
+    null,
+    0,
+    []
+   ],
+   [
+    4,
+    0,
+    null,
+    [
+     0
+    ]
+   ],
+   [
+    5,
+    null,
+    0,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    6,
+    null,
+    0,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    null,
+    null,
+    null,
+    [
+     0,
+     1
+    ]
+   ]
+  ],
+  "reversed_relations": [
+   [
+    3,
+    null,
+    1,
+    []
+   ],
+   [
+    4,
+    0,
+    null,
+    [
+     0
+    ]
+   ],
+   [
+    5,
+    null,
+    0,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    6,
+    null,
+    0,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    null,
+    null,
+    null,
+    [
+     0,
+     1
+    ]
+   ]
+  ],
+  "suppress_late_pieces": {
+   "ask": 5,
+   "forecast": 0,
+   "grounds": [
+    [
+     1,
+     3,
+     9,
+     1,
+     0
+    ],
+    [
+     1,
+     3,
+     17,
+     0,
+     0
+    ],
+    [
+     1,
+     3,
+     89,
+     0,
+     0
+    ]
+   ],
+   "menu": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "predict": 0,
+   "premises": [
+    [
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     7,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     4,
+     -1,
+     -1,
+     0
+    ]
+   ],
+   "why": [
+    [
+     "condition",
+     1,
+     3,
+     37,
+     0
+    ],
+    [
+     "condition",
+     1,
+     3,
+     105,
+     0
+    ]
+   ]
+  }
+ }
+}

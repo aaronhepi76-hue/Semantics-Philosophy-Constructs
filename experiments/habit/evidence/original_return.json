@@ -1,0 +1,106 @@
+{
+  "equal_complete_states_after_61": 4,
+  "histories": [
+    {
+      "fresh": null,
+      "restored": 29,
+      "unused": 0,
+      "with_effect": [
+        [
+          13,
+          5
+        ]
+      ],
+      "withdrawal_results": {
+        "0": 28,
+        "open": 1
+      }
+    },
+    {
+      "fresh": null,
+      "restored": 29,
+      "unused": 1,
+      "with_effect": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ]
+      ],
+      "withdrawal_results": {
+        "0": 23,
+        "open": 6
+      }
+    },
+    {
+      "fresh": 1,
+      "restored": 29,
+      "unused": 0,
+      "with_effect": [
+        [
+          13,
+          5
+        ]
+      ],
+      "withdrawal_results": {
+        "0": 28,
+        "open": 1
+      }
+    },
+    {
+      "fresh": 1,
+      "restored": 29,
+      "unused": 1,
+      "with_effect": [
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ]
+      ],
+      "withdrawal_results": {
+        "0": 23,
+        "open": 6
+      }
+    }
+  ],
+  "source_sha256": "e46c4691ab667c49b9751fcfe388ce5de7c04847fe6356e3b48893af1fc1de38"
+}

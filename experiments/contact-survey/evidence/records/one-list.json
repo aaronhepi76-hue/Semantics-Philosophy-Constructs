@@ -1,0 +1,47 @@
+{
+  "panel_73": {
+    "necessary_arrivals_counting_from_one": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "all_active_possible_0_and_1": [
+      true,
+      false
+    ]
+  },
+  "chain": {
+    "controls": 1000,
+    "readings": 1001,
+    "pair_contacts": 499500,
+    "refusals": [
+      [
+        0,
+        1
+      ]
+    ],
+    "nodes": 6000,
+    "arcs_for_one": 6004,
+    "arcs_for_zero": 6002,
+    "final_zero": true,
+    "final_one": false,
+    "single_withdrawals_restoring_one": 1001,
+    "readings_sha256": "34e45aaf682c0ee230e2ad64bf0f0f22654bc0431cfabd54d4093ea40ce37076"
+  }
+}

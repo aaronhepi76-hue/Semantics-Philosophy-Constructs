@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Which readings belong together? · Fable Inquiry</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#17343b;--sea:#005955;--pale:#e1f1ec;--warm:#973f21;--rose:#fae9dc;--paper:#fffef9;--line:#b6ccc6;--soft:#435e65;--wash:#f3f5f1}
+body{margin:0;color:var(--ink);background:var(--paper);font:18px/1.54 Georgia,'Noto Serif',serif;overflow-wrap:break-word}
+main,header,footer,nav{max-width:890px;width:92%;margin:auto}
+header{padding:31px 0 22px}
+h1,h2,h3,p,ol{margin:0}h1,h2{line-height:1.16;font-weight:400;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(34px,5.3vw,54px);margin:23px 0 13px}
+h2{font-size:clamp(28px,4vw,38px);margin:9px 0 14px}
+h3,summary,button,legend,.tag,.cap,.by,.guide,td,th,nav,small,.chip,.badge,.step,.intro{font-family:'Noto Sans',Arial,sans-serif}
+p{max-width:75ch;margin-bottom:13px}p:last-child{margin-bottom:0}
+.by,.cap,.tag{font-size:12px;font-weight:700;letter-spacing:.095em;text-transform:uppercase}
+.by{display:flex;flex-wrap:wrap;justify-content:space-between;border-bottom:2px solid;padding-bottom:10px;color:var(--sea);gap:8px}
+.cap{color:var(--warm)}.tag{color:var(--sea);display:block;margin-bottom:5px}
+.guide,small{font-size:14px;line-height:1.55;color:var(--soft)}
+.intro{font-size:16px;max-width:75ch;margin-bottom:0;color:var(--soft)}
+nav{display:flex;gap:4px 24px;flex-wrap:wrap;padding:0 0 18px;font-size:14px;line-height:1.8}
+a{color:var(--sea);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+section{border-top:1.5px solid var(--ink);padding:29px 0 40px;scroll-margin-top:8px}
+article{padding:17px 19px;border:1px solid var(--line);border-radius:9px;background:white}
+.task,.grid,.split,.cards,.lineup,.resultgrid{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.split{grid-template-columns:1.05fr 1fr;margin:17px 0;gap:24px}
+.cards,.lineup,.resultgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:17px 0;align-items:stretch}
+.cards div,.item{background:var(--wash);padding:13px 15px;border-radius:8px}
+.cards .em,.item.em{background:var(--rose)}
+.cards span,.item span{display:block;color:var(--soft);font:500 14px/1.4 'Noto Sans',Arial,sans-serif}
+.cards b,.item b{display:block;font-size:21px;font-weight:500;margin-top:5px}
+.cards .em b,.item.em b{color:var(--warm)}
+fieldset{min-width:0;padding:0;border:0;margin:0 0 15px}
+legend,h3{color:var(--ink);font-weight:700;font-size:15px;line-height:1.4;padding:0 0 8px}
+.buttons{display:flex;flex-wrap:wrap;gap:6px}
+button{color:var(--sea);background:white;border:1px solid #729996;border-radius:6px;min-height:42px;padding:9px 14px;line-height:1.35;font-size:14px;font-weight:600;cursor:pointer;max-width:100%;transition:background .1s}
+button:hover{background:var(--pale);border-color:var(--sea)}
+button[aria-pressed=true],button.primary{background:var(--sea);border-color:var(--sea);color:white}
+button.primary:hover{background:var(--ink)}button[hidden]{display:none}
+:focus-visible{outline:3px solid #b85023;outline-offset:3px}
+.output{background:var(--pale);padding:18px 20px;border-radius:8px;font-size:16.5px;line-height:1.52}
+.output.open{background:#f1f3ee}.open .tag{color:var(--soft)}
+.big{font-size:24px;font-weight:400;line-height:1.25;display:block;margin:0 0 8px}
+.badge{font-size:13px;border:1px solid var(--line);padding:3px 8px;display:inline-block;background:white;border-radius:5px;margin-right:6px}
+small{display:block;margin-top:8px}
+details{border-top:1px solid var(--line);padding-top:11px;margin:15px 0 0;color:var(--soft)}
+summary{font-size:15px;color:var(--sea);font-weight:600;cursor:pointer}
+details[open] summary{margin-bottom:12px}
+details,details p{font-size:16px}
+.sheets{border-collapse:collapse;width:100%;margin:14px 0;table-layout:fixed}
+th,td{font-size:14px;text-align:center;padding:9px 4px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:#fff;background:var(--ink)}
+td:first-child,th:first-child{text-align:left;width:32%;padding-left:12px}
+tr.chosen td{background:var(--pale);font-weight:700;color:var(--sea)}
+.pairs{list-style:none;padding:0;margin:4px 0}
+.pairs li{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:7px 0;border-bottom:1px solid var(--line)}
+.pairs li:last-child{border-bottom:0}
+.chip{border-radius:4px;background:white;border:1px solid #7d9996;padding:3px 10px;min-width:41px;text-align:center;font-weight:600;font-size:14px}
+.chip.joint{background:var(--pale);color:var(--sea)}
+ol.log{padding:0 0 0 20px;margin:10px 0 16px}
+.log li{padding-left:4px;margin-bottom:7px}
+.log li::marker{color:var(--sea);font-size:16px;font-weight:bold}
+#notes{border-left:3px solid var(--warm);margin:17px 0 0;padding-left:15px}
+#turns .buttons{margin-top:14px}
+#statusline{display:flex;flex-wrap:wrap;gap:6px 3px;margin:10px 0}
+footer{padding:22px 0 49px;border-top:2px solid var(--sea)}
+@media(max-width:670px){
+body{font-size:17px}header{padding:21px 0 15px}section{padding:23px 0 32px}
+.grid,.split,.task{grid-template-columns:1fr;gap:10px}
+.task fieldset{margin-bottom:5px}
+.cards,.lineup,.resultgrid{gap:5px}
+.cards div,.item{padding:11px 8px}.cards b,.item b{font-size:18px}.cards span,.item span{font-size:12.5px}
+article,.output{padding:14px}.big{font-size:22px}nav{gap:6px 18px}
+button{padding:10px 11px;font-size:14px}
+}
+@media(max-width:360px){.item b,.cards b{font-size:16px}.by{font-size:11px}.guide{font-size:13px}button{padding:8px 9px}.chip{min-width:35px}}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+@media print{body{font-size:12pt}nav,button[aria-pressed=false],#reveal,#again{display:none}section{break-before:page}#one{break-before:auto}article,.output,.cards{break-inside:avoid}details{display:none}*{print-color-adjust:exact}}
+</style>
+</head>
+<body><header id="top">
+<div class="by"><span>Fable Inquiry</span><span>27 December 2026</span></div>
+<h1>Which readings belong together?</h1>
+<p class="intro">Try changing one fact at a time. The examples use recorded cases. Your controls select a case. Ada never received these controls or the investigator’s answer.</p>
+</header>
+<nav aria-label="Contents"><a href="#one">1. Three reports</a><a href="#two">2. A separate arrival</a><a href="#three">3. A reason to look</a><a href="#four">4. A mistaken pairing</a></nav>
+<main><noscript>Open the accompanying reading copy for a complete account. This interactive page needs JavaScript enabled locally.</noscript>
+<section id="one"><div class="cap">01 &nbsp; / &nbsp; One trial or two?</div>
+<h2>Can the two quiet reports be put together?</h2>
+<p>Every trial has a P and an M. In this example, the first pair compared can vary from one trial to the next. Each report is about activity at the second comparison. A quiet report means the place took no part then. The letters A, B and C name deliveries. They give no trial number.</p>
+<div class="cards"><div><span>A &nbsp;·&nbsp; M</span><b>Quiet</b></div><div class="em"><span>B &nbsp;·&nbsp; M</span><b>Active</b></div><div><span>C &nbsp;·&nbsp; P</span><b>Quiet</b></div></div>
+<p><strong>A and B must be separate.</strong> One M cannot be both active and quiet at the same step. In this work, an active M had to be the first place used in its trial.</p>
+<div class="split">
+<div>
+<fieldset id="role"><legend>Was the P in C used first in its trial?</legend><div class="buttons"><button value="u" aria-pressed="true">Unknown</button><button value="1" aria-pressed="false">Yes</button><button value="0" aria-pressed="false">No</button></div></fieldset>
+<fieldset id="capacity"><legend>How many trials could there have been?</legend><div class="buttons"><button value="2" aria-pressed="true">At most two</button><button value="3" aria-pressed="false">At most three</button></div></fieldset>
+<p class="guide">Try Yes, then allow a third trial. Keep every report the same.</p>
+</div>
+<div class="output" id="verdict" aria-live="polite"></div>
+</div>
+<article>
+<h3>Every grouping still possible</h3>
+<div class="guide">Each box is one possible trial. Each row is a different account of all three deliveries. I worked these out separately.</div>
+<ul id="ways" class="pairs"></ul>
+</article>
+<div id="original" class="output" style="margin-top:15px"><span class="tag">My check of the earlier rule</span><p><b>Keep the first pair fixed.</b> B was active, so every trial began with M and P in some order. Every trial continued. A and C must be separate. If C also went first, the reports contradict this rule.</p></div>
+<details><summary>Why did an active M have to come first?</summary>
+<p>P and M each hold zero. Y holds one. Compare the first two places in the trial’s order. Stop at a difference. If they agree, compare the first with the remaining place. Only if those agree too, compare the remaining two.</p>
+<p>The first two have to be P and M, in either order, to get past the first comparison. Only the one used first comes back to be compared with Y. If M came back, M was first. “First” here concerns the order within the work, independently of when reports arrived.</p></details>
+<details><summary>Who supplied what?</summary><p>I supplied the rule of work, reliable local reports, the upper bound and the means to compare incomplete accounts. I offered the extra fact about C. Ada left C unattached or entered it with A. Another procedure could then use the connection on fresh values. The table of possible groupings is my check.</p></details>
+</section>
+<section id="two"><div class="cap">02 &nbsp; / &nbsp; An assumption removed</div>
+<h2>Which P did the extra fact concern?</h2>
+<p>Keep the two M reports, A quiet and B active. This time two reports of a quiet P arrive. Call them C and D in order of receipt. An additional indication says a P went first. It gives no name.</p>
+<div class="task">
+<fieldset id="timing"><legend>When does “P went first” arrive?</legend><div class="buttons"><button value="ABCFD" aria-pressed="true">Between C and D</button><button value="ABCDF" aria-pressed="false">After both</button></div></fieldset>
+<fieldset id="precedence"><legend>Must that P’s own activity report arrive earlier?</legend><div class="buttons"><button value="1" aria-pressed="true">Yes, every time</button><button value="0" aria-pressed="false">No guarantee</button></div></fieldset>
+</div>
+<fieldset id="coverage"><legend>Upper bound on the trials</legend><div class="buttons"><button value="2" aria-pressed="true">Two</button><button value="3" aria-pressed="false">Three</button></div></fieldset>
+<h3>After the two M reports, in order of receipt</h3>
+<div id="timeline" class="lineup"></div>
+<div aria-live="polite" class="output" id="whose"></div>
+<details><summary>How can Ada know one connection and miss another?</summary><p>A is about the M that was quiet. B is about the M that led. The P that led has to be from a different trial than B. With at most two trials that puts it with A.</p><p>But if both P reports have arrived, exchange the trials they concern. The two quiet readings can stay exactly the same. A preference for whichever P arrived last can be wrong.</p></details>
+</section>
+<section id="three">
+<div class="cap">03 &nbsp; / &nbsp; An unfinished expression</div><h2>What would give Ada a reason to look?</h2>
+<p>Now there are exactly two trials with one report from each P and each M. A and B are different M places. C and D are different P places. Only B was active at the second comparison. Ada can ask which places went first.</p>
+<p>There is a fresh expression at D. It reaches the third comparison only when all three values agree. Its M value will come from A or B. Both sheets are visible to Ada. Change which one she has to complete.</p>
+<table class="sheets" aria-label="Values on the two available sheets"><thead><tr><th>Sheet</th><th>D</th><th>A</th><th>B</th><th>Y</th></tr></thead><tbody><tr id="paper0"><td>One</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr id="paper1"><td>Two</td><td>0</td><td>1</td><td>0</td><td>1</td></tr></tbody></table>
+<fieldset id="sheet"><legend>Which expression does Ada need to finish?</legend><div class="buttons"><button value="1" aria-pressed="true">Sheet two</button><button value="0" aria-pressed="false">Sheet one</button></div></fieldset>
+<div class="output" id="issue" aria-live="polite"></div>
+<details><summary>What did the designer supply?</summary><p>I supplied the unfinished use and the means of working through possibilities. I gave her no question about A and C. Before receiving the extra information she could already consider either pairing. This example shows why a particular observation was sought and how it affected which pairing was used.</p></details>
+</section>
+<section id="four">
+<div class="cap">04 &nbsp; / &nbsp; An independent check</div><h2>What could make Ada change her mind?</h2>
+<p>In this study Ada has used a later copy to put A with C. She has concluded that their original trial stopped. Both are quiet. The other M report, B, and the other P report, D, are still closed.</p>
+<p>There were two trials, one P and one M per trial. <b>At most one of those two can be active in a trial.</b> The two trials can differ. The copy might have been put back together incorrectly.</p>
+<div class="task">
+<fieldset id="claim"><legend>What should the critic examine?</legend><div class="buttons"><button value="connection" aria-pressed="true">The pairing</button><button value="consequence" aria-pressed="false">The conclusion of stopping</button></div></fieldset>
+<fieldset id="horizon"><legend>How far can she plan a test?</legend><div class="buttons"><button value="0" aria-pressed="true">Several readings</button><button value="1" aria-pressed="false">One reading</button></div></fieldset>
+</div>
+<fieldset id="example"><legend>Choose a sealed example</legend><div class="buttons"><button value="11" aria-pressed="true">1</button><button value="10" aria-pressed="false">2</button><button value="01" aria-pressed="false">3</button><button value="00" aria-pressed="false">4</button></div></fieldset>
+<article id="turns">
+<div class="tag">What Ada has received</div>
+<div id="statusline"></div>
+<div id="plan" aria-live="polite" aria-atomic="true"></div>
+<div class="buttons"><button class="primary" id="reveal" type="button">Open B</button><button id="again" type="button">Start this case again</button></div>
+</article>
+<p class="guide" id="notes">Try example 1 with one reading allowed. Switch from the pairing to the conclusion of stopping. The critic can always keep what she has already read. The limit concerns what she can consider asking for in advance.</p>
+<details><summary>Why can the question change the first request?</summary><p>The two unopened reports must have come from different trials if both were active. Neither single report could establish that. A critic confined to one further reading could see no way to begin a test of the pairing.</p><p>For the question of stopping, a quiet B would mean both M places were quiet. The P at C was quiet as well. Whichever M belongs with C, that trial must then have stopped. Ada could ask about B on those grounds. If B turns out active, D can now matter.</p></details>
+</section>
+</main>
+<footer><p><strong>What belongs to Ada?</strong> Each section uses a particular small procedure. I supplied the means of comparison and the conditions of each enquiry. The saved records distinguish what the procedure prepared before a reply from my later interpretation.</p>
+<p class="guide">Companion to <i>Which readings belong together?</i> · Recorded cases from three, delivery, later_use and consequence in the evidence folder. All examples run locally in this page.</p><a href="#top">Return to the beginning</a></footer>
+<script type="application/json" id="readings">{"critique":{"00connection0":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":0},{"judgement":{"alternatives":[2,2],"candidate":0,"claim":"connection","marks":[[0,0],[1,0],[2,0]],"old":"stopped","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"00connection1":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"00consequence0":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":0},{"judgement":{"alternatives":[4,0],"candidate":0,"claim":"consequence","marks":[[0,0],[1,0],[2,0]],"old":"stopped","possible":[0,1],"prospect":null,"request":null,"state":"required"}}],"00consequence1":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["supports",[[1,0]]],"request":1,"state":"ask"},"reply":0},{"judgement":{"alternatives":[4,0],"candidate":0,"claim":"consequence","marks":[[0,0],[1,0],[2,0]],"old":"stopped","possible":[0,1],"prospect":null,"request":null,"state":"required"}}],"01connection0":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":0},{"judgement":{"alternatives":[2,2],"candidate":0,"claim":"connection","marks":[[0,0],[1,0],[2,0]],"old":"stopped","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"01connection1":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"01consequence0":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":0},{"judgement":{"alternatives":[4,0],"candidate":0,"claim":"consequence","marks":[[0,0],[1,0],[2,0]],"old":"stopped","possible":[0,1],"prospect":null,"request":null,"state":"required"}}],"01consequence1":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["supports",[[1,0]]],"request":1,"state":"ask"},"reply":0},{"judgement":{"alternatives":[4,0],"candidate":0,"claim":"consequence","marks":[[0,0],[1,0],[2,0]],"old":"stopped","possible":[0,1],"prospect":null,"request":null,"state":"required"}}],"10connection0":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":1},{"judgement":{"alternatives":[1,2],"candidate":0,"claim":"connection","marks":[[0,0],[1,1],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[3,1]]],"request":3,"state":"ask"},"reply":0},{"judgement":{"alternatives":[1,1],"candidate":0,"claim":"connection","marks":[[0,0],[1,1],[2,0],[3,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"10connection1":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"10consequence0":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":1},{"judgement":{"alternatives":[1,2],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[3,1]]],"request":3,"state":"ask"},"reply":0},{"judgement":{"alternatives":[1,1],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0],[3,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"10consequence1":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["supports",[[1,0]]],"request":1,"state":"ask"},"reply":1},{"judgement":{"alternatives":[1,2],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[3,1]]],"request":3,"state":"ask"},"reply":0},{"judgement":{"alternatives":[1,1],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0],[3,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"11connection0":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":1},{"judgement":{"alternatives":[1,2],"candidate":0,"claim":"connection","marks":[[0,0],[1,1],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[3,1]]],"request":3,"state":"ask"},"reply":1},{"judgement":{"alternatives":[0,1],"candidate":0,"claim":"connection","marks":[[0,0],[1,1],[2,0],[3,1]],"old":"continued","possible":[1],"prospect":null,"request":null,"state":"withdraw"}}],"11connection1":[{"judgement":{"alternatives":[3,4],"candidate":0,"claim":"connection","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":null,"request":null,"state":"open"}}],"11consequence0":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[1,1],[3,1]]],"request":1,"state":"ask"},"reply":1},{"judgement":{"alternatives":[1,2],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[3,1]]],"request":3,"state":"ask"},"reply":1},{"judgement":{"alternatives":[0,1],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0],[3,1]],"old":"continued","possible":[1],"prospect":null,"request":null,"state":"withdraw"}}],"11consequence1":[{"judgement":{"alternatives":[5,2],"candidate":0,"claim":"consequence","marks":[[0,0],[2,0]],"old":"open","possible":[0,1],"prospect":["supports",[[1,0]]],"request":1,"state":"ask"},"reply":1},{"judgement":{"alternatives":[1,2],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0]],"old":"open","possible":[0,1],"prospect":["opposes",[[3,1]]],"request":3,"state":"ask"},"reply":1},{"judgement":{"alternatives":[0,1],"candidate":0,"claim":"consequence","marks":[[0,0],[1,1],[2,0],[3,1]],"old":"continued","possible":[1],"prospect":null,"request":null,"state":"withdraw"}}]},"delivery":{"ABCDF20":{"AC":"open","AF":"same","BF":"apart","CD":"open","CF":"open","DF":"open"},"ABCDF21":{"AC":"open","AF":"same","BF":"apart","CD":"open","CF":"open","DF":"open"},"ABCDF30":{"AC":"open","AF":"open","BF":"apart","CD":"open","CF":"open","DF":"open"},"ABCDF31":{"AC":"open","AF":"open","BF":"apart","CD":"open","CF":"open","DF":"open"},"ABCFD20":{"AC":"open","AF":"same","BF":"apart","CD":"open","CF":"open","DF":"open"},"ABCFD21":{"AC":"same","AF":"same","BF":"apart","CD":"open","CF":"same","DF":"open"},"ABCFD30":{"AC":"open","AF":"open","BF":"apart","CD":"open","CF":"open","DF":"open"},"ABCFD31":{"AC":"open","AF":"open","BF":"apart","CD":"open","CF":"same","DF":"open"}},"three":{"20":[[[0,1,0],[0,1,1]],[["A"],["B"]],["C"]],"21":[[[0,1,0]],[["A","C"],["B"]],[]],"2u":[[[0,1,0],[0,1,1]],[["A"],["B"]],["C"]],"30":[[[0,1,0],[0,1,1],[0,1,2]],[["A"],["B"]],["C"]],"31":[[[0,1,0],[0,1,2]],[["A"],["B"]],["C"]],"3u":[[[0,1,0],[0,1,1],[0,1,2]],[["A"],["B"]],["C"]]},"uses":{"0":{"held":[2,3,0,1],"result":0,"steps":[{"prepared":{"focus":3,"forecast":null,"held":[[0,0],[1,1],[2,0],[3,0]],"live":0,"prospect":[1,[[7,1]]],"request":7,"state":"ask"},"reply":0},{"prepared":{"focus":3,"forecast":null,"held":[[0,0],[1,1],[2,0],[3,0],[7,0]],"live":0,"prospect":[0,[[6,1]]],"request":6,"state":"ask"},"reply":1},{"prepared":{"focus":3,"forecast":0,"held":[[0,0],[1,1],[2,0],[3,0],[6,1],[7,0]],"live":0,"prospect":null,"request":null,"state":"prepared"}}]},"1":{"held":[null,null,null,null],"result":0,"steps":[{"prepared":{"focus":3,"forecast":0,"held":[[0,0],[1,1],[2,0],[3,0]],"live":1,"prospect":null,"request":null,"state":"prepared"}}]}}}</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const cases=JSON.parse(el('readings').textContent);
+const setting=k=>el(k).querySelector('[aria-pressed=true]').value;
+const receipt=(a,b)=>a==='same'?'Same trial':a==='apart'?'Different trials':b||'Still open';
+function three(){
+ const h=setting('role'),n=setting('capacity');
+ const [rows,groups,waiting]=cases.three[n+h];
+ const yes=groups.some(g=>g.includes('A')&&g.includes('C'));
+ const why=h==='1'?(yes?'B was first in its trial. C was first in its trial too. They cannot go together. A is the only place left for C.':'C still cannot go with B. An additional trial could now account for C without A.'):(h==='u'?'C could fit the trial of either M. The two quiet readings alone do not settle the matter.':'P can be quiet after M led, or when the work stopped immediately. Learning it did not lead still leaves both possible.');
+ el('verdict').className='output'+(yes?'':' open');
+ el('verdict').innerHTML='<span class="tag">What Ada did</span><b class="big">'+(yes?'Put C with A':'Left C unattached')+'</b><p>'+why+'</p>';
+ el('ways').innerHTML=rows.map(nums=>'<li>'+[...new Set(nums)].map(i=>{const group=nums.map((a,j)=>a===i?'ABC'[j]:'').filter(Boolean);return '<span class="chip '+(group.length>1?'joint':'')+'">'+group.join(' + ')+'</span>';}).join('')+'</li>').join('');
+}
+function delivery(){
+ const seq=setting('timing'),req=setting('precedence'),n=setting('coverage');
+ const hist=cases.delivery[seq+n+req];
+ const info={C:['Record C','Quiet P'],D:['Record D','Quiet P'],F:['Extra fact','P went first']};
+ el('timeline').innerHTML=Array.from(seq.slice(2),(x,i)=>'<div class="item '+(x==='F'?'em':'')+'"><span>'+(i+1)+' · '+info[x][0]+'</span><b>'+info[x][1]+'</b></div>').join('');
+ let s=hist.CF==='same'?'Only one P report had arrived. It has to be the one this extra fact concerns.':req==='0'?'The extra indication could arrive ahead of its own report. Its position in the sequence cannot decide the connection.':'Both P reports had already arrived. The extra indication could concern either.';
+ s+=' '+(n==='3'?'A third trial could account for the P which led.':'B was already first in its trial. The P which led must therefore be from A’s trial.');
+ el('whose').innerHTML='<span class="tag">Could Ada put C with A?</span><b class="big">'+(hist.AC==='same'?'Yes. They must go together.':'She left this open.')+'</b><p>'+s+'</p><p class="guide">C and the extra fact · <b>'+receipt(hist.CF)+'</b><br>A and the extra fact · <b>'+receipt(hist.AF)+'</b></p>';
+}
+function pending(){
+ const num=setting('sheet');
+ for(const j of ['0','1'])el('paper'+j).classList.toggle('chosen',j===num);
+ const r=cases.uses[num], steps=r.steps, queries=steps.filter(x=>x.prepared.request!==null);
+ let html='<span class="tag">Before the new expression was evaluated</span><b class="big">'+(queries.length?'Ada asked about the old work.':'Ada made no request.')+'</b>';
+ html+=num==='0'?'<p>D is one. Its M could be one or zero. The possible expressions give different answers.</p>':'<p>D and Y already differ. Whichever M goes with D, the work must stop before the third comparison.</p>';
+ if(queries.length)html+='<ol class="log">'+queries.map(q=>'<li>Did '+('ABCD'[q.prepared.request-4])+' come first? <b>'+(q.reply?'Yes.':'No.')+'</b></li>').join('')+'</ol><p>C went first, so it goes with A. D therefore goes with B. Its expression is 1 0 1.</p>';
+ el('issue').innerHTML=html+'<p><b>She expected no third comparison.</b> The expression then stopped before the third.</p>';
+}
+let stage=0;
+function challenge(){
+ const claim=setting('claim'),single=setting('horizon');
+ const trace=cases.critique[setting('example')+claim+single];
+ const h=trace[stage].judgement;
+ const marks=new Map(h.marks);
+ el('statusline').innerHTML=[0,1,2,3].map(k=>'<span class="badge">'+'ABCD'[k]+' · '+(marks.has(k)?(marks.get(k)?'active':'quiet'):'closed')+'</span>').join('');
+ let title,body;
+ if(h.request!==null){
+    const test=h.prospect[1],a=test[0];
+    title='Ada requested '+('ABCD'[h.request])+'.';
+    if(test.length===2)body='Before either reply, she considered both B and D being active. They could not then have shared a trial. That would also force A and C apart.';
+    else if(a[0]===1&&a[1]===0)body='If B is quiet, both M places are quiet. The P at C was quiet too. The trial at C must then have stopped.';
+    else if(a[0]===3&&a[1]===1)body='B is active. If D is active too, A and C must have been on different trials. C must go with B.';
+    else body='A further sign could bear on the question.';
+ }else if(stage===0){
+    title='Ada made no request.';
+    body='B on its own could give either answer under either pairing. So could D. With this question and this limit she found no reason for a first request.';
+ }else if(h.possible.length===1){
+    title='Ada withdrew the earlier conclusion.';
+    body='Both B and D were active. They had to be on separate trials. The P at C must go with the M at B. The trial at C continued.';
+ }else if(h.old==='stopped'){
+    title='The trial stopped. The pairing stays open.';
+    body='Both M places were quiet. The P at C was quiet. There is no possible remaining reading that could distinguish the pairings.';
+ }else{
+    title='Both questions remain open.';
+    body='The active M could have been with the quiet P at C or with the other quiet P. All four records are open.';
+ }
+ el('plan').innerHTML='<b class="big">'+title+'</b><p>'+body+'</p>';
+ el('reveal').hidden=h.request===null;
+ if(!el('reveal').hidden)el('reveal').textContent='Open '+('ABCD'[h.request]);
+}
+const render={role:three,capacity:three,timing:delivery,precedence:delivery,coverage:delivery,sheet:pending,claim:challenge,horizon:challenge,example:challenge};
+for(const [id,fn] of Object.entries(render))for(const b of el(id).querySelectorAll('button')){
+ b.addEventListener('click',()=>{
+   if(b.getAttribute('aria-pressed')==='true')return;
+   for(const item of el(id).querySelectorAll('button'))item.setAttribute('aria-pressed',String(item===b));
+   if(fn===challenge)stage=0;
+   fn();
+ });
+}
+el('reveal').addEventListener('click',()=>{if(el('reveal').hidden)return;stage++;challenge();if(el('reveal').hidden)el('again').focus({preventScroll:true});});
+el('again').addEventListener('click',()=>{stage=0;challenge();});
+three();delivery();pending();challenge();
+</script>
+</body></html>

@@ -1,0 +1,42 @@
+# What can an act tell its maker about its own history?
+
+27 December 2026. Plan before new runs. The earlier sampling work, including the tests of restoring a reading and of complete states after 43, is known. The working manuscript already describes loss of order in a habit and distinguishes a practice, its use and its explanation. These tests concern the receiver and an expressly modified version, not an attribution to all learners.
+
+## First question
+
+Can a habit serve as evidence of an earlier event even where the habit does not preserve a record of which event it was? In particular can a recipient work out when that evidence settles a question, including when the answer to a different question about the very same episode is still open? Distinguish recovering a circumstance, using a dependence under a proposed change and knowing how the habit itself was made.
+
+## The old body
+
+Use the six-step arrangement of the sampling study. Keep the contact and comparison mechanisms unchanged. Vary the bit at G at the beginning of each of the last three completed jobs separately (27, 36, 42). Vary whether each of the two duplicate pulses at L comes one instant before the ordinary request or with it. Run each history with the two earlier values 00, 01, 10, 11. Check the new schedules against the supplied receiver as well as the public reconstruction. No new data are to be fed back to the old comparison.
+
+Look at the ordinary returns during jobs five and six, then at the movement between jobs seven and eight. Use the name **fresh** only if an actual new sample at L supplies the reply. Establish separately when the older sample was received. A movement at 49 must be determined before the signal then passing. Work out which earlier episode, if either, changed the particular connection, and whether that change was needed for the movement on this occasion. Replay the actual duplicate timing change at either place. Check whether it also alters earlier ordinary comparisons or other relevant inputs. Inspect single and joint omissions. Keep counterexamples. Do not reason from cases where a control already changes what it is meant to match.
+
+One possible explanation, informed by the old records, is that a contribution occurs when a saved reply coincides with a subsequent change in which forecasts have support. At the later job a fresh zero can also contribute. The connection may have to reach three from one. This is an investigator's conjecture. Do not give any of it to the extension. A changed earlier gate may prevent the required comparison, change the contact path, or expose a further cause. If so, describe that result first. Record where the two implementations agree and disagree.
+
+## The new recipient
+
+Give the same body a separate, persistent means of examining its activity. Reset the comparison worker and the movement mechanism between repetitions of the short arrangement. The examining process keeps its earlier work. It cannot affect the original motions. A claim that the original worker reflected on those motions is excluded.
+
+Permit five local on/off indications. At each of the first two L requests of interest, did that contact receive a new signal just then? At the following comparison did the set of supported values change? Retain just the latter indication at the third comparison. Permit a sixth contact for whether L moved later. The start and end of the relevant jobs, selection of contacts, distinct places in the new memory, pairing of observations to a run and access to the movement are grants. Do not give any source dates, event identity answers, strength, contributions, pulse times, hidden condition, future observation, truth table or correction signal. Test loss of one or both of the indications of a new signal. Preserve the difference between a lost indication and a negative indication.
+
+Supply a finite way of conjecturing. Five unnamed places can be related by summarising two disjoint pairs by one bit each, leaving one place alone. Consider every grouping, every rule for each pair and every rule putting their results and the fifth bit together. No direction of effect, threshold, pattern of pairing or preferred account is given. Retain every possibility consistent with actual earlier indications and movements. Also compare an unrestricted account that admits any relation on the five places. Use exact agreement or conflict. There is no grade, reward, ordering of accounts or preference for a particular action. This is a substantial prior restriction and a supplied way to use it.
+
+## The earlier opportunities
+
+First allow all cases in which either the two new-signal indications agree or the first two changes of support agree, in both settings of the last comparison. Select the corresponding external arrangements, using the proposed relation between G and change in support, and check the correspondence. Present these earlier episodes with the same two values. A proposed rival crosses the two reports of support change. In this earlier experience either way of linking effects can agree. Run a second receiver with the two indication wires exchanged throughout. Its old body is unchanged. Keep the identity of the wires from the examiner inside Ada.
+
+Next put a fresh first reply with no change in support beside a saved second reply with a change, first with the last support unchanged, then on another copy with it changed. One of these exposures might be as uninformative about the grouping as the earlier cases. Try the other crossed histories too. Fix the particular comparison before seeing its return. Hold the answers for subsequent probes fixed outside the examining process. If several accounts still predict different results, keep them. Check transfer to cases that never appeared on the earlier occasions. Record the effect of withholding the extra experience, false or missing records, a change of register names and the order of presentation.
+
+## Questions after the earlier work
+
+1. Before the motion, retain possible movements. Give the actual movement only after this preparation. With the first new-signal mark absent, what can the recipient now determine about that mark? When do different histories with identical accessible evidence still require different answers?
+2. Would the contact have moved if the first duplicate had arrived just as requested? Repeat for the second, both, and for another setting of the last comparison. The correspondence between the proposed change and the measured place to replace is granted. Check the forecast by running an altered history separately. Do not merely change an entry in a log.
+3. With both marks sealed, offer a further use. For a question that remains open, let the process identify every single accessible record which would settle the question whichever value it returned. If precisely one qualifies, let it inspect that one and use the result. Do not pass a hidden value before a request. Change the question while keeping the whole past fixed. Withhold the requested record, substitute the other one or restore access. Inspect what is preserved at the same time. The procedure and permission to make such an enquiry are supplied.
+4. Test a hidden change in the pairing of the two support reports, then admit that change as a possibility. Agreement of observations can be compatible with being wrong. A contradiction with all prior accounts is different from two possible answers. Do not claim knowledge solely because alternatives have disappeared.
+
+## Reasons to withhold the stronger conclusions
+
+A motor dependence by itself shows no historical attribution. A correct answer obtainable by a fixed response, a label or a lookup of an old case gives little evidence about the new comparison. A proof that the investigator can calculate an answer gives no evidence the recipient used it. Inspect earlier alternatives, their application, their consequences before a reply, the effect of changing the earlier work alone and the later use of the reply. An empty set of possibilities should never authorise a definite answer.
+
+If the procedure succeeds, distinguish knowing a particular occurrence, being able to use a rule about effects, and explaining the formation of a particular habit. The question, the class of conjectures, what the apparatus can sense, and what it treats as a difficulty must stay on the designer's side of that account.

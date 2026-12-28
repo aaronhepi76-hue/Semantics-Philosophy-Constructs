@@ -1,0 +1,74 @@
+WHAT CAN PERCEPTION PASS ON?
+Computational Semantics and Fable Inquiry
+27 December 2026
+
+Start with page 2 for the four journeys. Pages 4 and 5 work through
+what follows from a report and who criticised its use. Pages 6 to 9
+take up the general argument. Pages 10 and 11 give an exact condition
+for a family of changes to old readings and a proposed next study.
+The plain text contains the same argument and the source links.
+
+What was supplied
+-----------------
+The original receiver has two bounded views. Each gives three sums.
+On a circle numbered 0 to 5 the first pairs are (0,1), (2,3), (4,5).
+The second pairs are (5,0), (1,2), (3,4). The ordinary movement study
+has two persistent lights, each moving at most one place per step.
+At a reading they occupy different places. The designer gave the
+receiver its separation rule, movement limits, one-to-one continuation,
+history updates and comparisons. No unknown name or true path arrives
+with a reading.
+
+What the receiver did
+---------------------
+Before its fourth input the receiver had already formed the possible
+continuations after three inputs. For each continuing history it kept
+the present position, count, total strength and set of places visited.
+At the fourth input it used those histories to produce its comparisons
+and new histories. Complete alternatives are kept together. Duplicate
+reports and duplicate states are removed separately. This can drop
+information about how many different paths produced them.
+
+What I added
+------------
+I selected A to D retrospectively and regrouped the movement file.
+For E and F the original designer had already selected the two histories
+in plan 9. The calibration change, G, the arithmetic results, the two
+displays example and the second, inconsistent pair of views are later
+analyses. The last pair was also passed once to the original receiver.
+Neither boundary input belongs to the ordinary two-light study.
+The proposal on page 11 has no new learner attached to it.
+
+Reproduce the checks
+--------------------
+Open the extracted folder. With Python 3.10 or later run
+
+    python3 -ISB read_records.py
+    python3 -ISB check_receiver.py
+
+No packages or network connection are needed. The two matching .txt
+files give the expected outputs. Both programs read the existing data.
+The first reconstructs states using the examiner's possible paths.
+The second runs the unchanged receiver with just the two views for
+each saved sequence and compares the results. The state indicator
+for a visited place j is the j-th bit, counting from the right at zero.
+This representation is an implementation choice.
+
+For the original twelve series see original-replay.txt and
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/tree/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/what-changed
+
+The receiver folder contains the five unmodified files required for
+the comparison, copied from the evidence folder of that study. The
+records folder contains four unmodified files from evidence/records.
+The complete original study remains at the link. No private notebook
+is included in this study.
+
+Further reading
+---------------
+The earlier supplement on the roles and the possibility of keeping
+several histories apart is here
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/tree/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/reports/whose-past
+
+The general argument about indistinguishable records and later uses
+is here
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/papers/what-must-survive.md

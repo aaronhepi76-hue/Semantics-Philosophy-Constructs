@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Papers](../papers/README.md) · [Experiments](../experiments/README.md) · [Source guide](../sources/README.md)
 
+## From a reading to a later use
+
+[What can perception pass on?](../experiments/moving-lights/README.md) separates the report from what survives. [When can Ada use a distinction again?](../experiments/second-use/README.md) compares the whole set of possible pairings. [What has to stay connected?](../experiments/connected/README.md) asks what changes when a further contact is possible. [Why all nineteen readings mattered](../experiments/contact-survey/README.md) asks what can be held in parts. The [interactive examples](examples/README.md) work offline.
+
+The second-edition PDF and the supplement below are dated accounts. Read [the later findings and the limits of each comparison](../sources/path-guide.md) before treating one of their closing proposals as current.
+
 ## What changed after returning to the archive?
 
 [**Does Ada have to know which one it was?**](whose-past/README.md) is a supplement to the second edition. [The argument](whose-past/conditions.md) asks when it matters which past is used. [The criticism](whose-past/criticism.md) explains why two answers changing together cannot establish a shared connection. [The symbolic case](whose-past/symbolic.md) asks when evaluating an expression of her own could tell Ada anything about another one. [Earlier records](whose-past/records.md) and [the literature](whose-past/human-evidence.md) trace each comparison to its source. The supplement is separate from the PDF.

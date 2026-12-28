@@ -1,0 +1,490 @@
+COMPUTATIONAL SEMANTICS   /   FABLE INQUIRY
+Research note   /   27 December 2026
+
+01    THE FINDING
+When can Ada use a distinction again?
+=====================================
+
+A light visits place 1 and then place 0. At neither place can Ada tell whether the light has been there before. Can she still register that exactly one of these visits must have been a repeat?
+
+She can in case I, with one addition to the receiver. The addition preserves a distinction at the very moment the ordinary process would lose it. Case II shows why the distinction matters.
+
+Start with the two cases
+------------------------
+
+A repeat means the light had been at that place before. In each case the earlier displays leave two possible histories for the light. Each row below follows one possible history through both visits.
+
+Case   Visit to 1   Visit to 0   Relation
+----   ----------   ----------   ---------
+I      First        Repeat       Different
+I      Repeat       First        Different
+II     First        First        Alike
+II     Repeat       Repeat       Alike
+
+Take either visit on its own. In both cases it could be a first visit or a repeat. Take the two together. In I they must differ. In II they must agree. We can rule out an entire relation without settling either of the individual judgements.
+
+What can pass to another process is a restriction on which judgements can hold together about the same thing. The process can register that restriction while leaving each judgement open.
+
+I supplied the rules for continuing a history, passing a mark on and comparing two marks. The particular combinations arose from the displays. The interpretation of their significance is mine.
+
+Pages 2–4 explain the result. Pages 5–10 trace other uses and the boundary with explanation. Pages 11–14 show what changes with a third light and how much must survive. Page 15 returns to the theory.
+
+
+
+02    WHERE THE POSSIBILITIES CAME FROM
+Which light was it?
+===================
+
+There are six places in a circle, numbered 0 to 5. Two lights can each stay put or move one place in either direction. They must occupy different places at each reading. They can pass one another.
+
+The original receiver gets the total brightness for three neighbouring pairs and then for three pairs shifted one place round. This is enough to recover the occupied places in these examples. It receives no names for the lights.
+
+Below, 04 means places 0 and 4 are occupied. Both lights have strength 2 throughout. Read each row from left to right. The final two displays are identical across cases.
+
+Case   Eight early displays                    Two later displays
+----   -------------------------------------   ------------------
+I      04   05   45   34   23   12   12   02   01    05
+II     14   05   45   34   23   23   12   02   01    05
+
+Follow the light at 2 after the eighth display
+----------------------------------------------
+
+It must next move to 1 and then to 0. Its companion moves from 0 to 0 to 5. Enumerating all movements consistent with each display gives exactly the following alternatives for the light from 2.
+
+Case   Its eight earlier places        Earlier visits to 0 and 1
+----   -----------------------------   -------------------------
+I      4   5   4   3   2   1   2   2   Only 1
+I      0   0   5   4   3   2   2   2   Only 0
+II     4   5   4   3   2   3   2   2   Neither
+II     1   0   5   4   3   3   2   2   Both
+
+The other light has already visited every place in all four alternatives. So the difference between a repeat and a first visit on either of the two later displays comes entirely from the light we are following.
+
+I selected this pair after searching for a comparison that held the number of alternatives fixed. The table is the examiner’s reconstruction. The original receiver keeps sets of visited places, counts and totals for possible continuations.
+
+
+
+03    THE MOMENT THE INFORMATION DISAPPEARS
+What survives the visit to 1?
+=============================
+
+After any visit to place 1, the record says the light has been there. That entry alone can no longer tell us whether it had already been there before this visit.
+
+After this step both cases leave exactly the same ordinary memory. In one remaining possibility the light has already been at 0. In the other it has not. The ordinary report also agrees. It allows both a first visit and a repeat at 1.
+
+One small change to the construction
+------------------------------------
+
+Before combining identical reports, let each possible continuation carry the mark just produced on it. On the next display compare that mark with the one produced along the same continuation.
+
+The actual mark says whether both lights are returning. The companion always returns on these two displays. Here that one mark therefore tells us whether the light we are following is returning. The added process receives no name for it.
+
+Case I     Repeat at 1 goes with first at 0. First at 1 goes with repeat at 0.
+Case II    Repeat at 1 goes with repeat at 0. First at 1 goes with first at 0.
+
+Each copy has one first mark and one repeat mark. I exchanged just their attachments, keeping the readings and every ordinary memory field fixed. Case I then gave “alike” and case II gave “different”. Restoring the attachments restored the results. Reversing the order of whole alternatives changed nothing.
+
+The altered copy of I was exactly the state reached in II, and conversely. Both states could arise from ordinary activity. The difference lay in which mark went with which history.
+
+The additional comparison used equality. The original receiver never made this further registration. The new process received no indication of which path was actual. It ran automatically on the received signals.
+
+
+
+04    WHY WAITING CANNOT REPAIR THIS LOSS
+Could later reports give it away?
+=================================
+
+Give a fresh recipient the ordinary report at the end of the eighth display and every ordinary report thereafter. Leave earlier displays and private memory out of reach. Can it always tell I from II?
+
+Why both cases admit the same reports
+-------------------------------------
+
+At the eighth display one light is at 0. It has visited every place. The other is at 2 and has visited 2, 3, 4 and 5. Its history varies only at 0 and 1. At either of those places taken separately, both cases allow the same two possibilities.
+
+Choose any permitted continuation of the two lights. At a later reading the light from 2 will occupy just one place. If it has visited that place since the eighth display, a repeat is settled. Otherwise the report consults only one entry in its earlier set. The possible values of that entry agree across cases.
+
+The companion’s visits are settled. Counts and earlier strength totals agree. Follow the same route with the same later strengths and all strength comparisons agree too. The movement rules do not consult the earlier visits. The argument therefore works for every legal route, including interchanges.
+
+Every later route can follow either earlier history. Combining the reports from all permitted routes at each step therefore gives the same set in the two cases. The receiver publishes no connection between successive sets.
+
+What this rules out
+-------------------
+
+Even perfect retention of that outward stream, starting at the stated time, cannot guarantee the distinction. A copy of the earlier displays or a connection inside the update can change what is available. After the visit to 1 even the continuing ordinary state has lost the difference.
+
+At every step some history may allow a repeat. It does not follow that there is one history allowing a repeat at every step.
+
+Allow one earlier move of two places. Case I now admits the path 0 0 4 3 2 1 2 2, then 1 0. Both visits are repeats. Its companion goes 4 5 5 4 3 2 1 0, then 0 5. The same displays permit a contrary result. The movement rule is a premise.
+
+
+
+05    THE ORIGINAL PROPOSAL
+What can a second activity recover?
+===================================
+
+We began with a different case. Six earlier readings total 12. The current reading is 2. It equals their mean. Now suppose each old 2 should have been read as 1. Leave the current instrument alone.
+
+Case   Old readings                 Old total   Changed total
+----   --------------------------   ---------   -------------
+E      1    2    3    3    2    1   12          10
+F      1    3    3    3    1    1   12          12
+G      3    2    2    2    2    1   12          8
+
+I fixed what was available to a second operation before the current reading arrived. It then used the current report and whatever had been passed on. Its supplied rule recalculated all the totals consistent with that material. It received no correct total from the examiner.
+
+What it received for E                    Possible changed totals
+---------------------------------------   -----------------------
+Current report alone                      6, 8, 10 or 12
+Same, with the old sequence sealed away   6, 8, 10 or 12
+Also which values had appeared            8 or 10
+Also how often each appeared              10
+The ordered occurrences                   10
+
+For E, knowing that 2 occurred settles that the old mean would fall. The amount remains open. Giving the counts settles the amount. Change only the second occasion instead and the counts can fail too. Exchange the second and third readings of E. The same counts now give a changed total of 12 instead of 11.
+
+A record can exist inside Ada and be out of reach. It can be within reach and go unused. To distinguish these claims I exchanged the old records. Only an accessible record changed the result.
+
+The correction was supplied by the examiner. E and F came from the earlier study. G was a later counterexample. The exhaustive comparison used all 729 sequences of six readings from 1, 2 and 3.
+
+
+
+06    A CONTRIBUTION CAN HAVE MORE THAN ONE USE
+Which visits carried the 2s?
+============================
+
+Now suppose an old 2 is to count as 1 only on a first visit. Leave the opening reading alone. It precedes the receiver’s first comparison.
+
+Keep the strength sequence identical. Keep the timing of movements identical. The light starts at 0 in each case. Its companion stays opposite. The letters below abbreviate the actual visit reports.
+
+                       Journey A                   Journey B
+--------------------   -------------------------   -------------------------
+Places                 0   1   0   1   2   3   3   0   1   2   3   2   3   3
+Strengths              2   2   2   2   1   3   2   2   2   2   2   1   3   2
+Visits after opening   F   R   R   F   F   R       F   F   F   R   R   R
+On first visits        2, 1, 3                     2, 2, 2
+Original total         14                          14
+Changed total          13                          11
+
+F means a first visit. R means a repeat. A return to a place counts as a repeat even if the light has just moved.
+
+The number of first visits agrees. Their total strength is 6 in both cases. The number of 2s in the full sequence agrees too. What differs is how often a 2 and a first visit occurred together.
+
+How the new grouping arose
+--------------------------
+
+For each strength the second process initially kept one accompanying signal and its count. When that strength arrived with a different signal, the process divided the entry. Earlier occurrences stayed with the original signal. There was no need to replay them.
+
+Swapping the visit messages for the focal light exchanged 13 and 11. Swapping the companion’s messages left that calculation alone. The first receiver’s reports and memory were unchanged.
+
+The designer provided the ability to split a group. The arrivals determined which groups divided and which counts went together. The separation preserved an earlier connection that was already available in a simpler form.
+
+
+
+07    A LATE ARRIVAL
+What if the process begins afterwards?
+======================================
+
+A missed distinction can sometimes reach a later process through the ordinary activity of the first. It matters how the first process changes when it is used.
+
+Consider one place. A new recorder begins watching two lights. It has no archive of their earlier movements. It receives the places they occupy and the two possible sorts of visit signal, under arbitrary names.
+
+Use the first appearance of each light at this place
+----------------------------------------------------
+
+If the older process registers a repeat the very first time the new recorder sees this light here, the light had visited before the recorder began. If it registers a first visit, the light had never been here before. A second visit during the recording period would already be a repeat either way.
+
+First appearances carry       What we can infer about the earlier period
+---------------------------   ------------------------------------------
+Two repeat marks              Both lights had visited.
+Two first-visit marks         Neither light had visited.
+One of each                   Exactly one had visited.
+One light has yet to appear   The second registration is missing.
+
+The recorder admitted the first appearance for each continuing light at a place. It then detected recurrence of the same place and mark across those appearances. A duplicate printed its mark. A blank alone leaves mixed visits and incomplete delivery indistinguishable.
+
+In a matched pair, delaying attachment by one display let the light visit the crucial place before the recorder began. That visit made the original memories identical. Everything received afterwards agreed.
+
+A mark can be available only while it is being produced. Even the act that produces it can remove the opportunity to recover it later.
+
+I supplied unique matching of the later movements. On a complete tour a simpler device that already knows which mark denotes a first visit can count those marks. That shortcut can fail when a light has yet to appear.
+
+
+
+08    FORMING A CONNECTION BEFORE ITS LATER USE
+What could Ada do with the marks?
+=================================
+
+I knew which mark meant a repeat. The recorder had simply registered a duplicate. To separate those achievements I changed the names of the marks and gave the next operation no key.
+
+One record goes back further than the other. The younger process produces marks a and b. The older one produces r and s. Each sees the same continuing lights. We permit four possible connections. For example, a might require r whenever a occurs.
+
+Pairs received in order   Effect on the four possible connections
+-----------------------   ------------------------------------------------
+a with r, then a with s   Neither old mark always accompanies a.
+b with r, then b with r   b requiring s fails. Only b requiring r remains.
+a with s, then a with s   The remaining connection stays unchanged.
+
+The automatic operation discards a connection when its first mark arrives without the second. It releases a connection only if exactly one remains. The table shows one actual preparation. Reverse the old coding and the same procedure releases b with s instead.
+
+What difference did that make in another activity?
+--------------------------------------------------
+
+The earlier activity ended. Only the connection went to a fresh arrangement. In one case two lights had visited every place. In the other they had stayed put. Reversing the old coding made the entire later stream of places and marks identical. Both recorders produced the same duplicate marks.
+
+The new arrangement sent a token along the attached route when a duplicate matched the older end of the connection. In the first case it sent two. In the other it sent none. Exchanging just the earlier connection exchanged those effects. Restoring it restored them.
+
+The direction matters. Every local repeat is an older repeat under these conditions. A local first visit can also be an older repeat. The later routing used a match. It did not infer the converse.
+
+I supplied the four candidate forms, the exclusion rule and the later use. Which connection was available before the fresh activity depended on the prior pairings. A rival given the local repeat role could sometimes act even earlier.
+
+
+
+09    A FIRST USE IN A SUPPOSED SITUATION
+What could happen on the next move?
+===================================
+
+I put the very same connection to another use. This time the procedure had to carry its consequences into possible movements before any further reading arrived.
+
+Two lights stand at 1 and 4. Each may stay or move one place either way. The younger process has just begun. Staying would give it a repeat. The connection it has acquired says which older mark would have to accompany that repeat.
+
+On a move to a neighbouring place the younger process would register a first visit. The older light history could already include the place. So the device leaves both older marks possible.
+
+What the connection left out
+----------------------------
+
+I let the initial places in the old histories vary independently. Then I restricted the lights to having begun opposite each other. Everything the forecasting process received stayed the same. Consider the particular next move from 1 and 4 to 0 and 3.
+
+Earlier starting places   Possible reports on the move to 0 and 3
+-----------------------   ----------------------------------------
+Independent               Both first, both repeats, or one of each
+Opposite                  Both first or both repeats
+
+Why? The earlier light that came to 1 could have begun at 0, 1 or 2. The one that came to 4 could have begun at 3, 4 or 5. If they began opposite each other, starting at 0 required the other to start at 3, and conversely. They then stayed at 1 and 4 until the proposed move.
+
+Across the nine movements, the operation admitted 25 combinations of positions and marks. All were possible in the first family. Only 19 were possible in the second. Every list for either light taken alone remained exact.
+
+A relation the process had formed could be used in a new supposition. It lacked a different relation between the earlier places. Repeating the separate comparisons could never supply that missing restriction.
+
+The movement generator, copies and application of the directed connection were supplied. The procedure had no means of choosing a problem or inventing the alternatives.
+
+
+
+10    INFERENCE AND EXPLANATION
+Why did the connection hold?
+============================
+
+We can explain the direction of the connection. Anything the younger recorder has already encountered was also encountered by the older one, provided they kept the same history over the shared period.
+
+If the light returns to a place in the younger record, that place must occur in the older one. The older record can also contain visits made before the younger one began. This explains both the implication and the failure of its converse.
+
+Could the right implication give the wrong account?
+---------------------------------------------------
+
+Build two arrangements. In A, each recorder uses its own history. In B, add a wire. Whenever the younger one issues its repeat signal, the wire forces the older output to say repeat. At other times the older output passes unchanged.
+
+On every ordinary movement the wire forces precisely what the older recorder would have reported anyway. Now take an occasion new to both. Leave the lights and histories alone. Alter only the younger output to say repeat.
+
+Older output               A   Independent   B   Extra wire
+------------------------   ---------------   --------------
+Before the change          First             First
+Force the younger mark     First             Repeat
+Restore the younger mark   First             First
+
+In these constructed cases the intervention distinguishes the mechanisms. The ordinary observations fail to do so. A contrary reading can refute the joint account of the device, background conditions and test. Agreement gives no justification for that account.
+
+The receiver applied a connection under changes we supplied. We constructed the rival mechanism, chose to interfere with the report and explained the difference. Giving those operations to Ada would change what we could attribute to her.
+
+This is the distinction between using a logical consequence and criticising an explanation of why it holds. Deduction is available in both activities.
+
+
+
+11    WHEN BOTH VISITS ARE OPEN
+How many different relations are possible?
+==========================================
+
+F means first and R means repeat. FR means first at 1, then a repeat at 0. Each visit must still allow either mark.
+
+On paper there are seven ways to meet that condition. We can have just the two matching pairs or just the two mixed pairs. We can omit any one of the four pairs. Or we can keep all four.
+
+What the original movement rules allowed
+----------------------------------------
+
+I looked for all seven. The following six arose after nine displays. As on page 2, use two lights of strength 2. After the displays shown, give every copy 01 and then 05.
+
+Nine earlier displays        Possible pairs   Comparison
+--------------------------   --------------   --------------
+03 14 05 45 34 23 23 12 02   FF, RR           Only alike
+03 04 05 45 34 23 12 12 02   FR, RF           Only different
+14 05 05 45 34 23 23 12 02   FF, FR, RR       Either
+14 05 45 34 23 23 12 12 02   FF, RF, RR       Either
+04 05 05 45 34 23 12 12 02   FR, RF, RR       Either
+04 05 45 34 23 23 12 12 02   FF, FR, RF, RR   Either
+
+The last ordinary report in each row is the same. So are the two later reports and both later ordinary memories. Every row has two possible judgements at each visit. All six rows differ in what can go with what.
+
+The missing case allows FF, FR and RF, yet rules out RR. It would permit either visit to be a repeat and also permit neither to be a repeat, while forbidding both to be repeats.
+
+The search through eleven displays did not find it. A finite search of that kind leaves open what might happen if we simply wait longer.
+
+These cases were sought after the first report was drafted. The original receiver forms alternative histories. The added connection carries forward the marks and supplies the pairs. The seven possible sets on paper are our classification.
+
+
+
+12    A DEDUCTION ABOUT TWO CONTINUING THINGS
+Why the seventh case cannot arise here
+======================================
+
+Follow one light backwards from place 2. We want to know whether it had already visited places 1 and 0. The final movements to 1 and then 0 are fixed.
+
+Where can histories diverge?
+----------------------------
+
+Between two displays either one assignment of the two lights is possible, or both are. Where both are possible, either earlier light can continue into either occupied place. The movement rule is independent of what each light has visited.
+
+Cut the sequence at every such ambiguity. Within each remaining part there are just two fixed routes, one for each light. At the end, use the route leading to place 2. In each earlier part either route can be joined to the next one. This is also true if the lights pass one another.
+
+Suppose both visits could be first visits
+-----------------------------------------
+
+Then a complete history exists that avoids both 1 and 0 before the final moves. Its route in every earlier part must avoid both. So at most one other route in that part can contribute a visit to either place.
+
+If some route contributes both places, a history with both visits is possible. Otherwise a route contributing only 1 and a route contributing only 0 must lie in different parts. If each exists, take both. The permitted assignments at the cuts join them into one history.
+
+If the light could have visited neither place, and could have visited each place taken separately, it could have visited both. So FF, FR and RF together force the possibility of RR.
+
+The argument works for any length. It needs both assignments at each cut, histories that do not affect later eligibility and visits that are never removed. Restricting either earlier route on the basis of a later fact could break it.
+
+A separate finite check followed every reachable record of possible visits to 0 and 1. It stopped at 609 different records. Keeping the two lights’ histories paired instead gave 1,000. Projecting them back gave exactly the same possibilities.
+
+
+
+13    CHANGING ONE CONDITION
+What changes with a third light?
+================================
+
+With three lights, two can exchange places while the third stays separate. The same two senses still receive sums.
+
+After each row give displays 013 and 035. The light from 2 must go to 1 and then 0. The other two lights repeat on both occasions on every path.
+
+Case   Five early displays   Possible pairs
+----   -------------------   --------------
+III    015 025 014 023 235   FF, FR, RF
+IV     145 013 013 023 235   FF, RF, RR
+
+The four permitted histories in each case
+-----------------------------------------
+
+A route to 2 can appear twice because the other lights can have different histories.
+
+III    Earlier places   Visits   IV    Earlier places   Visits
+---------------------   ------   --------------------   ------
+1 2 1 2 2               RF       4 3 3 3 2              FF
+5 5 4 3 2               FF       5 0 1 2 2              RR
+0 5 4 3 2               FR       1 1 1 2 2              RF
+1 2 1 2 2               RF       4 3 3 3 2              FF
+
+In III, the route through 1 cannot take the earlier turn through 0. At that turn only the lights at 0 and 5 can exchange. The light at 1 must go to 2. The two opportunities to visit 1 and 0 cannot be combined.
+
+Both cases give the same last report and the same two later reports. Both permit agreement and disagreement.
+
+I reused a rule that carries a mark forward only while every light has made a repeat at every step since the rule began. A mark survives in IV. None survives in III. This happens automatically.
+
+The private memories after the move to 1 differ. Unlike the exchange on page 3, this comparison cannot isolate the attachment as the only difference. We found no match on that stronger condition in the specified search through seven earlier displays.
+
+
+
+14    WHAT KIND OF ACCESS IS NECESSARY?
+What has to survive for a later use?
+====================================
+
+Suppose that, just after the visit to 1, we remove every other route back to the earlier displays. The next display is fixed. What must still be distinguishable among the six cases on page 11?
+
+What a later operation must deliver                               Different states needed
+---------------------------------------------------------------   -----------------------
+The possibilities at either visit separately                      1
+Whether two repeats are possible                                  2
+Whether only agreement, only disagreement or either is possible   3
+Exactly which pairs can occur together                            6
+
+Why six? If two cases shared one remaining state, the same later input would have to give the same result from that state. But the two lists differ on at least one pair. Giving each list its own sign would suffice. The same argument applies to the other rows, counting only the different results required there.
+
+One comparison can hide another
+-------------------------------
+
+Rows three to five on page 11 all allow agreement and disagreement. Even the number of pairs is identical. Yet a first visit followed by a first visit is possible in only two of those rows.
+
+I expected to find a similar difference for two repeats. That failed. Within these six cases, whenever agreement is possible, two repeats are possible. The proof on page 12 explains why. The two cases with three lights break that connection.
+
+Being able to use a relation in one way leaves open whether enough survives to use it in another. Changing the range of earlier histories can expose that difference without changing the later operation.
+
+This applies Derivation 15 of the working Computational Semantics. We count distinguishable states across the six stated cases with exact results required. The bounds allow any fixed way to record and use a difference. They say nothing about how a thinker could invent that way. The later uses here are the examiner’s comparisons.
+
+
+
+15    A PROPOSAL FOR COMPUTATIONAL SEMANTICS
+What must reach a further process?
+==================================
+
+A judgement can be used and then disappear. A history can survive and lose the judgement that changed it. Both can survive separately while their correspondence disappears.
+
+What the three roles contribute
+-------------------------------
+
+Sensing lets differences in the external arrangement make a difference here. The receivers got two groups of sums. The range and grouping were given.
+
+Observing registers a distinction about something on an occasion. A visit can register as a repeat in one possible history and a first visit in another. Part II also asks whether we can change how it is reported while leaving the visit fixed. On page 6 we did exactly that on the way to a second process.
+
+Perceiving, on our present account, supplies the organisation that makes this the history of the thing being followed. The observation then alters what is available for the next observation. An added process can register how the judgements go together.
+
+What I would add
+----------------
+
+When claiming that one activity makes material available to another, identify the differences that survive, the operation that can use them and when it can do so. Where more than one continuation remains possible, identify which differences must still be available together in a single continuation.
+
+This applies to one sense or many. Adding a light changed what the same two senses could make available. A different way of recording the relation could work. No special requirement for space or a fixed list of innate ideas follows.
+
+What this contributes to the theory of an explainer
+---------------------------------------------------
+
+A thinker may need to consider several changes while holding the same subject and background fixed. Here the light can still be followed. What disappears is which judgements can hold of it together. An explainer must be able to preserve or reconstruct that restriction whenever its account depends on it.
+
+I would next test whether the same receiver can organise observations by place in one activity and by light in another without being told which grouping to use. We supplied the procedures here. Whether an activity can give rise to an explanation of its own organisation is a later question.
+
+
+
+16    RECORDS AND LIMITS
+How to check the result
+=======================
+
+I selected the example on page 2 retrospectively. An earlier comparison left two possibilities in one case and three in the other. I then varied the end positions and required the same number of alternatives on both sides. The nine plans record the order of the work.
+
+Three ways to check the main comparison
+---------------------------------------
+
+By hand. Pair each light with a place no more than one step away at the next display. Keep both pairings if both are allowed. The four paths on page 2 exhaust the resulting cases. They leave the earlier identity of the light undecided.
+
+Independently. The checker enumerates all 4,096 brightness fields to read the views. It reconstructs permitted paths, with no import of the tested receiver, and checks whether the relation holds on every one.
+
+By replay. The original receiver runs beside each added use. The replay compares ordinary states and reports, checks the interventions and regenerates the records. A separate search with fixed end positions extends through eleven readings.
+
+Other records in the companion
+------------------------------
+
+Files                      Contents
+------------------------   ------------------------------------------------------------------------------------------------------------------
+one, two                   729 strength histories. 177,147 combinations of movement and strength. Matched swaps and restorations.
+three, rival               56 earlier states paired with 2,561 continuations each. Timing, duplicate delivery and the complete-tour shortcut.
+four, five                 74,368 preparations. Changes of coding, transfer, predictions and interference.
+last, matched              The two-light searches, movement and all 81 settings of the last four strengths.
+counting, scope, partner   Six reachable sets, all possible earlier visits in the two-light check and the three-light comparisons.
+
+Original movement receiver and studies
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/what-changed/README.md
+
+Earlier report on individuals and separate comparisons
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/reports/whose-past/README.md
+
+Computational Semantics and edition guide
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/sources/README.md#computational-semantics
+
+Working manuscript, Parts II, IV, VII, IX (K3), X, XIII and Derivation 15. The first Fable text remains separate. Both manuscripts are unchanged. The study includes a plain text, a guide, records, an offline reader and two checks.

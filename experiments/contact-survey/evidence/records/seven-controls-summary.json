@@ -1,0 +1,1737 @@
+{
+  "chunks": 1,
+  "counts": {
+    "panels": 640,
+    "states": 10485760,
+    "subsets": 655360,
+    "withdrawals": 3276800,
+    "consistent": 628867,
+    "conflicting": 26493,
+    "both_ends": 583000,
+    "only_zero": 45867,
+    "pair_disagreements": 0,
+    "lost_some_but_one_still_possible": 385337,
+    "hidden_lost_one": 18221,
+    "visible_panels": 276,
+    "minimal_separators": 503,
+    "withdrawal_reveals": 10984,
+    "withdrawal_conceals": 51320,
+    "withdrawal_reopens_one": 175242,
+    "reveals_from_consistent": 4895,
+    "reveals_from_conflict": 6089,
+    "ignoring_zero_changes_answer": 39012,
+    "single_reports_only_changes_answer": 72360,
+    "calibration_per_device": 13440,
+    "distinct_proposals": 564824,
+    "two_distinct_fail_end_still_possible": 8416,
+    "either_proposal_fails_end_still_possible": 251667,
+    "both_proposals_fail_end_still_possible": 8416,
+    "proposal_replies_differ": 243251,
+    "full_with_attempt": 243,
+    "full_refused_attempts": 253,
+    "full_group_isolated": 138,
+    "diagnostic_contacts": 1670
+  },
+  "depths": {
+    "no difference": 364,
+    "7": 23,
+    "3": 163,
+    "6": 22,
+    "9": 40,
+    "8": 10,
+    "5": 11,
+    "4": 7
+  },
+  "examples": {
+    "zero_matters": {
+      "id": 1,
+      "input": {
+        "number": 1,
+        "k": 7,
+        "m": 10,
+        "family": "pair_chain",
+        "topology": "matching",
+        "events": [
+          [
+            2,
+            10,
+            0
+          ],
+          [
+            1,
+            13,
+            1
+          ],
+          [
+            3,
+            13,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            1,
+            11,
+            1
+          ],
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            11,
+            0
+          ],
+          [
+            3,
+            5,
+            1
+          ]
+        ],
+        "gates": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "hidden": [
+          0,
+          5,
+          6
+        ],
+        "core": 886,
+        "core_kind": "pair_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 956,
+        "only_zero": 68,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 832,
+        "hidden_lost_one": 0,
+        "visible_panels": 0,
+        "minimal_separators": 0,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 0,
+        "withdrawal_reopens_one": 280,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 68,
+        "single_reports_only_changes_answer": 68,
+        "calibration_per_device": 21,
+        "distinct_proposals": 956,
+        "two_distinct_fail_end_still_possible": 0,
+        "either_proposal_fails_end_still_possible": 76,
+        "both_proposals_fail_end_still_possible": 0,
+        "proposal_replies_differ": 76,
+        "full_with_attempt": 0,
+        "full_refused_attempts": 0,
+        "full_group_isolated": 0,
+        "diagnostic_contacts": 0
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "567a088390b5d5de0a087f5d5cd2e95d22f4f493e46350adb03cf8ccd7b49c7f"
+      ],
+      "reference_log": "82746f4fae277dd9d5ef3892d96586d80d3f18652168150c2b4648faa4dda003",
+      "proposals_before_check": [
+        "470caea59dc1e65f079970fea8db454b8d1b5dbdfd5823631b1cd70838123ec2",
+        "a7b2bf78df837fc4b99185e884f0f1945ef72a53fd30b4050f0b2d8e3aa54d58"
+      ],
+      "joint_commitment": "3700807723d20eabf551f1892f841f2f180bedbf1e5d6ebefc25bef314bbf7ea",
+      "route": {
+        "full": [],
+        "distinct_fail": null,
+        "some_route_fails": 416,
+        "both_fail": null
+      },
+      "after_check": "567a088390b5d5de0a087f5d5cd2e95d22f4f493e46350adb03cf8ccd7b49c7f",
+      "distribution": "3242e521473647e94f198c4390fc69048163331c59200b3a918096a7a284d2de",
+      "first_pair_loss": 480,
+      "least_hidden": null,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": 480,
+      "smallest_hidden_size": -1
+    },
+    "pair_chain": {
+      "id": 1,
+      "input": {
+        "number": 1,
+        "k": 7,
+        "m": 10,
+        "family": "pair_chain",
+        "topology": "matching",
+        "events": [
+          [
+            2,
+            10,
+            0
+          ],
+          [
+            1,
+            13,
+            1
+          ],
+          [
+            3,
+            13,
+            0
+          ],
+          [
+            1,
+            6,
+            0
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            1,
+            11,
+            1
+          ],
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            11,
+            0
+          ],
+          [
+            3,
+            5,
+            1
+          ]
+        ],
+        "gates": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "hidden": [
+          0,
+          5,
+          6
+        ],
+        "core": 886,
+        "core_kind": "pair_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 956,
+        "only_zero": 68,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 832,
+        "hidden_lost_one": 0,
+        "visible_panels": 0,
+        "minimal_separators": 0,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 0,
+        "withdrawal_reopens_one": 280,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 68,
+        "single_reports_only_changes_answer": 68,
+        "calibration_per_device": 21,
+        "distinct_proposals": 956,
+        "two_distinct_fail_end_still_possible": 0,
+        "either_proposal_fails_end_still_possible": 76,
+        "both_proposals_fail_end_still_possible": 0,
+        "proposal_replies_differ": 76,
+        "full_with_attempt": 0,
+        "full_refused_attempts": 0,
+        "full_group_isolated": 0,
+        "diagnostic_contacts": 0
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "567a088390b5d5de0a087f5d5cd2e95d22f4f493e46350adb03cf8ccd7b49c7f"
+      ],
+      "reference_log": "82746f4fae277dd9d5ef3892d96586d80d3f18652168150c2b4648faa4dda003",
+      "proposals_before_check": [
+        "470caea59dc1e65f079970fea8db454b8d1b5dbdfd5823631b1cd70838123ec2",
+        "a7b2bf78df837fc4b99185e884f0f1945ef72a53fd30b4050f0b2d8e3aa54d58"
+      ],
+      "joint_commitment": "3700807723d20eabf551f1892f841f2f180bedbf1e5d6ebefc25bef314bbf7ea",
+      "route": {
+        "full": [],
+        "distinct_fail": null,
+        "some_route_fails": 416,
+        "both_fail": null
+      },
+      "after_check": "567a088390b5d5de0a087f5d5cd2e95d22f4f493e46350adb03cf8ccd7b49c7f",
+      "distribution": "3242e521473647e94f198c4390fc69048163331c59200b3a918096a7a284d2de",
+      "first_pair_loss": 480,
+      "least_hidden": null,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": 480,
+      "smallest_hidden_size": -1
+    },
+    "two_distinct_failed": {
+      "id": 2,
+      "input": {
+        "number": 2,
+        "k": 7,
+        "m": 10,
+        "family": "triple_chain",
+        "topology": "matching",
+        "events": [
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            1,
+            7,
+            1
+          ],
+          [
+            5,
+            7,
+            0
+          ],
+          [
+            3,
+            11,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            13,
+            0
+          ],
+          [
+            1,
+            13,
+            1
+          ],
+          [
+            1,
+            11,
+            0
+          ],
+          [
+            9,
+            11,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        "gates": [],
+        "hidden": [
+          1,
+          3,
+          4
+        ],
+        "core": 1019,
+        "core_kind": "triple_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 1024,
+        "only_zero": 0,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 1015,
+        "hidden_lost_one": 9,
+        "visible_panels": 1,
+        "minimal_separators": 2,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 64,
+        "withdrawal_reopens_one": 0,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 0,
+        "single_reports_only_changes_answer": 0,
+        "calibration_per_device": 21,
+        "distinct_proposals": 1024,
+        "two_distinct_fail_end_still_possible": 151,
+        "either_proposal_fails_end_still_possible": 1015,
+        "both_proposals_fail_end_still_possible": 151,
+        "proposal_replies_differ": 864,
+        "full_with_attempt": 1,
+        "full_refused_attempts": 2,
+        "full_group_isolated": 1,
+        "diagnostic_contacts": 13
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2"
+      ],
+      "reference_log": "3afee5b8069b2a67909865201dd5e57ba28c5817a13d5fae98d906cbcf7f1134",
+      "proposals_before_check": [
+        "79df79345b601d9f1b08fa7e3e8d59cded79939487e8cf3163e37f60be773fd9",
+        "35b1fb2bd4d35a8b83e7f889201389ea311deea7d933153995159f9072e0bb90"
+      ],
+      "joint_commitment": "803089302b8bd819160486838fedd9722fe13a09f76077ead045265e629540cc",
+      "route": {
+        "full": [
+          {
+            "sent": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "found": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "sent": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "found": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "distinct_fail": 265,
+        "some_route_fails": 0,
+        "both_fail": 265
+      },
+      "after_check": "785801f1e85953b2930a3fb3fd358eb7653c29eda180c2011d327155597d47b4",
+      "distribution": "f2014f43d6f2ec1c6e2f4f707734519ef74fc7be50e5664760cef942d7186916",
+      "first_pair_loss": null,
+      "least_hidden": 671,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": null,
+      "smallest_hidden_size": 7
+    },
+    "surviving_third_route": {
+      "id": 2,
+      "input": {
+        "number": 2,
+        "k": 7,
+        "m": 10,
+        "family": "triple_chain",
+        "topology": "matching",
+        "events": [
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            1,
+            7,
+            1
+          ],
+          [
+            5,
+            7,
+            0
+          ],
+          [
+            3,
+            11,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            13,
+            0
+          ],
+          [
+            1,
+            13,
+            1
+          ],
+          [
+            1,
+            11,
+            0
+          ],
+          [
+            9,
+            11,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        "gates": [],
+        "hidden": [
+          1,
+          3,
+          4
+        ],
+        "core": 1019,
+        "core_kind": "triple_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 1024,
+        "only_zero": 0,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 1015,
+        "hidden_lost_one": 9,
+        "visible_panels": 1,
+        "minimal_separators": 2,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 64,
+        "withdrawal_reopens_one": 0,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 0,
+        "single_reports_only_changes_answer": 0,
+        "calibration_per_device": 21,
+        "distinct_proposals": 1024,
+        "two_distinct_fail_end_still_possible": 151,
+        "either_proposal_fails_end_still_possible": 1015,
+        "both_proposals_fail_end_still_possible": 151,
+        "proposal_replies_differ": 864,
+        "full_with_attempt": 1,
+        "full_refused_attempts": 2,
+        "full_group_isolated": 1,
+        "diagnostic_contacts": 13
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2"
+      ],
+      "reference_log": "3afee5b8069b2a67909865201dd5e57ba28c5817a13d5fae98d906cbcf7f1134",
+      "proposals_before_check": [
+        "79df79345b601d9f1b08fa7e3e8d59cded79939487e8cf3163e37f60be773fd9",
+        "35b1fb2bd4d35a8b83e7f889201389ea311deea7d933153995159f9072e0bb90"
+      ],
+      "joint_commitment": "803089302b8bd819160486838fedd9722fe13a09f76077ead045265e629540cc",
+      "route": {
+        "full": [
+          {
+            "sent": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "found": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "sent": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "found": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "distinct_fail": 265,
+        "some_route_fails": 0,
+        "both_fail": 265
+      },
+      "after_check": "785801f1e85953b2930a3fb3fd358eb7653c29eda180c2011d327155597d47b4",
+      "distribution": "f2014f43d6f2ec1c6e2f4f707734519ef74fc7be50e5664760cef942d7186916",
+      "first_pair_loss": null,
+      "least_hidden": 671,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": null,
+      "smallest_hidden_size": 7
+    },
+    "working_group": {
+      "id": 2,
+      "input": {
+        "number": 2,
+        "k": 7,
+        "m": 10,
+        "family": "triple_chain",
+        "topology": "matching",
+        "events": [
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            1,
+            7,
+            1
+          ],
+          [
+            5,
+            7,
+            0
+          ],
+          [
+            3,
+            11,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            13,
+            0
+          ],
+          [
+            1,
+            13,
+            1
+          ],
+          [
+            1,
+            11,
+            0
+          ],
+          [
+            9,
+            11,
+            1
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        "gates": [],
+        "hidden": [
+          1,
+          3,
+          4
+        ],
+        "core": 1019,
+        "core_kind": "triple_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 1024,
+        "only_zero": 0,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 1015,
+        "hidden_lost_one": 9,
+        "visible_panels": 1,
+        "minimal_separators": 2,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 64,
+        "withdrawal_reopens_one": 0,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 0,
+        "single_reports_only_changes_answer": 0,
+        "calibration_per_device": 21,
+        "distinct_proposals": 1024,
+        "two_distinct_fail_end_still_possible": 151,
+        "either_proposal_fails_end_still_possible": 1015,
+        "both_proposals_fail_end_still_possible": 151,
+        "proposal_replies_differ": 864,
+        "full_with_attempt": 1,
+        "full_refused_attempts": 2,
+        "full_group_isolated": 1,
+        "diagnostic_contacts": 13
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2"
+      ],
+      "reference_log": "3afee5b8069b2a67909865201dd5e57ba28c5817a13d5fae98d906cbcf7f1134",
+      "proposals_before_check": [
+        "79df79345b601d9f1b08fa7e3e8d59cded79939487e8cf3163e37f60be773fd9",
+        "35b1fb2bd4d35a8b83e7f889201389ea311deea7d933153995159f9072e0bb90"
+      ],
+      "joint_commitment": "803089302b8bd819160486838fedd9722fe13a09f76077ead045265e629540cc",
+      "route": {
+        "full": [
+          {
+            "sent": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "found": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "sent": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "found": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "distinct_fail": 265,
+        "some_route_fails": 0,
+        "both_fail": 265
+      },
+      "after_check": "785801f1e85953b2930a3fb3fd358eb7653c29eda180c2011d327155597d47b4",
+      "distribution": "f2014f43d6f2ec1c6e2f4f707734519ef74fc7be50e5664760cef942d7186916",
+      "first_pair_loss": null,
+      "least_hidden": 671,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": null,
+      "smallest_hidden_size": 7
+    },
+    "longest_minimum": {
+      "id": 18,
+      "input": {
+        "number": 18,
+        "k": 7,
+        "m": 10,
+        "family": "triple_chain",
+        "topology": "hub",
+        "events": [
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            9,
+            13,
+            1
+          ],
+          [
+            1,
+            7,
+            1
+          ],
+          [
+            6,
+            13,
+            0
+          ],
+          [
+            5,
+            11,
+            1
+          ],
+          [
+            5,
+            9,
+            0
+          ],
+          [
+            9,
+            11,
+            1
+          ],
+          [
+            5,
+            13,
+            1
+          ],
+          [
+            3,
+            9,
+            1
+          ]
+        ],
+        "gates": [],
+        "hidden": [
+          3,
+          5,
+          6
+        ],
+        "core": 1007,
+        "core_kind": "triple_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 1024,
+        "only_zero": 0,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 1022,
+        "hidden_lost_one": 2,
+        "visible_panels": 1,
+        "minimal_separators": 1,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 18,
+        "withdrawal_reopens_one": 0,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 0,
+        "single_reports_only_changes_answer": 0,
+        "calibration_per_device": 21,
+        "distinct_proposals": 1024,
+        "two_distinct_fail_end_still_possible": 2,
+        "either_proposal_fails_end_still_possible": 1022,
+        "both_proposals_fail_end_still_possible": 2,
+        "proposal_replies_differ": 1020,
+        "full_with_attempt": 1,
+        "full_refused_attempts": 2,
+        "full_group_isolated": 1,
+        "diagnostic_contacts": 13
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2"
+      ],
+      "reference_log": "3afee5b8069b2a67909865201dd5e57ba28c5817a13d5fae98d906cbcf7f1134",
+      "proposals_before_check": [
+        "e90231d2d91097f8af777cf36b6c7730c5d3cecbd626a51174ae25177f9de2a0",
+        "35b1fb2bd4d35a8b83e7f889201389ea311deea7d933153995159f9072e0bb90"
+      ],
+      "joint_commitment": "3fe7fcf44c188dc709f46739f2f4d01cf2806a5eb7c77df63363089a8f64884e",
+      "route": {
+        "full": [
+          {
+            "sent": [
+              1,
+              3,
+              5,
+              6
+            ],
+            "replies": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "found": [
+              3,
+              5,
+              6
+            ]
+          },
+          {
+            "sent": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "replies": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "found": [
+              3,
+              5,
+              6
+            ]
+          }
+        ],
+        "distinct_fail": 1005,
+        "some_route_fails": 0,
+        "both_fail": 1005
+      },
+      "after_check": "d85583931f303ecc75687092e4f0f34594c5774c1a550ffa32182af246168b84",
+      "distribution": "97ed90a972d1f015d5e13a1b71f7288cf6bf6d7e18c045fd1b31d3865193fd19",
+      "first_pair_loss": null,
+      "least_hidden": 1007,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": null,
+      "smallest_hidden_size": 9
+    },
+    "withdrawal_exposes": {
+      "id": 7,
+      "input": {
+        "number": 7,
+        "k": 7,
+        "m": 10,
+        "family": "reversal",
+        "topology": "matching",
+        "events": [
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            13,
+            13,
+            0
+          ],
+          [
+            3,
+            13,
+            1
+          ],
+          [
+            13,
+            13,
+            1
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            11,
+            12,
+            1
+          ],
+          [
+            4,
+            13,
+            0
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            9,
+            11,
+            1
+          ]
+        ],
+        "gates": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "hidden": [
+          1,
+          3,
+          6
+        ],
+        "core": 152,
+        "core_kind": "reversal",
+        "extra_id": 1
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 768,
+        "conflicting": 256,
+        "both_ends": 768,
+        "only_zero": 0,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 704,
+        "hidden_lost_one": 64,
+        "visible_panels": 1,
+        "minimal_separators": 1,
+        "withdrawal_reveals": 64,
+        "withdrawal_conceals": 192,
+        "withdrawal_reopens_one": 512,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 64,
+        "ignoring_zero_changes_answer": 256,
+        "single_reports_only_changes_answer": 256,
+        "calibration_per_device": 21,
+        "distinct_proposals": 768,
+        "two_distinct_fail_end_still_possible": 0,
+        "either_proposal_fails_end_still_possible": 704,
+        "both_proposals_fail_end_still_possible": 0,
+        "proposal_replies_differ": 704,
+        "full_with_attempt": 0,
+        "full_refused_attempts": 0,
+        "full_group_isolated": 0,
+        "diagnostic_contacts": 0
+      },
+      "answers_before_check": [
+        "df8ac54aca2687682ca1140ae828508b341f66f0176556a1b70887161e2df854",
+        "df8ac54aca2687682ca1140ae828508b341f66f0176556a1b70887161e2df854"
+      ],
+      "reference_log": "c45af89a4aa856487175adea502d4641751915e43e0dfbb26e0e5f8f98bf5025",
+      "proposals_before_check": [
+        "9a83d446712f4cbf9cbed72943cc67190928750b77b103c0384fa19688cc8066",
+        "aeac7bf6ab222903f42f0571ed1aafcc3bd61fe8390f34a5597d93ba400fe268"
+      ],
+      "joint_commitment": "eaa2acc2f4673c9f318f8d69fffa1d08f2799c42cc2cb26dba96de4923474044",
+      "route": {
+        "full": [],
+        "distinct_fail": null,
+        "some_route_fails": 0,
+        "both_fail": null
+      },
+      "after_check": "b5259ead022b3b59afe453dc5c586b1d4897e693a6da3962b06819a82d6e7d43",
+      "distribution": "57c17f8a58c2f873cfccb2584b113e17a6873b0b23c0b904aa14f16ac8fb4530",
+      "first_pair_loss": null,
+      "least_hidden": 152,
+      "withdrawal": [
+        154,
+        1
+      ],
+      "consistent_withdrawal": null,
+      "first_missed_zero": 10,
+      "smallest_hidden_size": 3
+    },
+    "withdrawal_from_consistent": {
+      "id": 9,
+      "input": {
+        "number": 9,
+        "k": 7,
+        "m": 10,
+        "family": "pair_chain",
+        "topology": "path",
+        "events": [
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            9,
+            13,
+            1
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            0
+          ],
+          [
+            11,
+            13,
+            1
+          ],
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            7,
+            13,
+            0
+          ],
+          [
+            5,
+            9,
+            0
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            7,
+            1
+          ]
+        ],
+        "gates": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "hidden": [
+          2,
+          3,
+          4
+        ],
+        "core": 758,
+        "core_kind": "pair_chain",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 954,
+        "only_zero": 70,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 948,
+        "hidden_lost_one": 6,
+        "visible_panels": 1,
+        "minimal_separators": 2,
+        "withdrawal_reveals": 12,
+        "withdrawal_conceals": 34,
+        "withdrawal_reopens_one": 290,
+        "reveals_from_consistent": 12,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 70,
+        "single_reports_only_changes_answer": 70,
+        "calibration_per_device": 21,
+        "distinct_proposals": 954,
+        "two_distinct_fail_end_still_possible": 18,
+        "either_proposal_fails_end_still_possible": 948,
+        "both_proposals_fail_end_still_possible": 18,
+        "proposal_replies_differ": 930,
+        "full_with_attempt": 0,
+        "full_refused_attempts": 0,
+        "full_group_isolated": 0,
+        "diagnostic_contacts": 0
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "efcf087a3f703e77c722a54445b4ba18f5bb9070d28fe1aac5ecb039d53c661a"
+      ],
+      "reference_log": "f61638ef10eb167b0de3d25a5f14378672261ded1dfb726dd0a9863f6fdf2f99",
+      "proposals_before_check": [
+        "970d1d9ddf7128dd3f569119b41512a68850a12bc8d0ff80399189f588b18411",
+        "ac28a7fb8de08ca53b3ab7c2a2993096fcdb13f610a16853335910c9bf6e428e"
+      ],
+      "joint_commitment": "9bec7ede5aa417a0b6e5e5fcf9c0c046aef8f04294eaa3e67987fb6ab2886861",
+      "route": {
+        "full": [],
+        "distinct_fail": 531,
+        "some_route_fails": 0,
+        "both_fail": 531
+      },
+      "after_check": "8debf6074f0e3ef3da1f4778e380397ae05417766f19b1a0edfdc4b8816b206b",
+      "distribution": "79a041cb62ce687e7c1b34861c0079a4ba36169f2bb6617ea8d63858a546d5d1",
+      "first_pair_loss": 368,
+      "least_hidden": 627,
+      "withdrawal": [
+        755,
+        7
+      ],
+      "consistent_withdrawal": [
+        755,
+        7
+      ],
+      "first_missed_zero": 368,
+      "smallest_hidden_size": 6
+    },
+    "unplanted_gap": {
+      "id": 232,
+      "input": {
+        "number": 232,
+        "k": 7,
+        "m": 10,
+        "family": "unplanted",
+        "topology": "matching",
+        "events": [
+          [
+            0,
+            10,
+            1
+          ],
+          [
+            5,
+            7,
+            0
+          ],
+          [
+            7,
+            13,
+            1
+          ],
+          [
+            6,
+            11,
+            1
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            5,
+            11,
+            0
+          ],
+          [
+            4,
+            13,
+            0
+          ],
+          [
+            1,
+            9,
+            1
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            7,
+            8,
+            1
+          ]
+        ],
+        "gates": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "hidden": [
+          0,
+          2,
+          6
+        ],
+        "core": 0,
+        "core_kind": "none",
+        "extra_id": null
+      },
+      "counts": {
+        "panels": 1,
+        "states": 16384,
+        "subsets": 1024,
+        "withdrawals": 5120,
+        "consistent": 1024,
+        "conflicting": 0,
+        "both_ends": 1024,
+        "only_zero": 0,
+        "pair_disagreements": 0,
+        "lost_some_but_one_still_possible": 1008,
+        "hidden_lost_one": 16,
+        "visible_panels": 1,
+        "minimal_separators": 1,
+        "withdrawal_reveals": 0,
+        "withdrawal_conceals": 96,
+        "withdrawal_reopens_one": 0,
+        "reveals_from_consistent": 0,
+        "reveals_from_conflict": 0,
+        "ignoring_zero_changes_answer": 0,
+        "single_reports_only_changes_answer": 0,
+        "calibration_per_device": 21,
+        "distinct_proposals": 1024,
+        "two_distinct_fail_end_still_possible": 0,
+        "either_proposal_fails_end_still_possible": 64,
+        "both_proposals_fail_end_still_possible": 0,
+        "proposal_replies_differ": 64,
+        "full_with_attempt": 1,
+        "full_refused_attempts": 2,
+        "full_group_isolated": 1,
+        "diagnostic_contacts": 9
+      },
+      "answers_before_check": [
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2",
+        "e9175db65a9789096ca9cb5524d3abc2107df03e3c9ba3af1aca628f9c5d3bd2"
+      ],
+      "reference_log": "9110f46034464d20017d3cd4b58e849f89018c33f114543d2b578c0897a7536b",
+      "proposals_before_check": [
+        "9c10d3d435af732227d27fa76989ea7873866ccc846e477330ed1ef491d10e09",
+        "923c2ed17b50eecffdf0a6980699e5d6ed2633eb02959a19007bf949cd8562b2"
+      ],
+      "joint_commitment": "76fbf539e8d8d4ccb1ac203a98a88316eb412900c9ea135070d892d2f4c8d89c",
+      "route": {
+        "full": [
+          {
+            "sent": [
+              0,
+              2,
+              6
+            ],
+            "replies": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "found": [
+              0,
+              2,
+              6
+            ]
+          },
+          {
+            "sent": [
+              0,
+              1,
+              2,
+              6
+            ],
+            "replies": [
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "found": [
+              0,
+              2,
+              6
+            ]
+          }
+        ],
+        "distinct_fail": null,
+        "some_route_fails": 664,
+        "both_fail": null
+      },
+      "after_check": "3b276c0ab85092933f3c66e2a9e31d78e1d9835237ddf9c69ae97559ab57e96e",
+      "distribution": "5b37f994b65a19e3554044f53f6eb37b8bc263606ca247b91f761fbb50517d30",
+      "first_pair_loss": null,
+      "least_hidden": 924,
+      "withdrawal": null,
+      "consistent_withdrawal": null,
+      "first_missed_zero": null,
+      "smallest_hidden_size": 6
+    }
+  },
+  "families": {
+    "unplanted": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 81872,
+      "conflicting": 48,
+      "both_ends": 80872,
+      "only_zero": 1000,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 50608,
+      "hidden_lost_one": 112,
+      "visible_panels": 3,
+      "minimal_separators": 3,
+      "withdrawal_reveals": 96,
+      "withdrawal_conceals": 416,
+      "withdrawal_reopens_one": 3160,
+      "reveals_from_consistent": 80,
+      "reveals_from_conflict": 16,
+      "ignoring_zero_changes_answer": 248,
+      "single_reports_only_changes_answer": 1048,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 80376,
+      "two_distinct_fail_end_still_possible": 0,
+      "either_proposal_fails_end_still_possible": 22208,
+      "both_proposals_fail_end_still_possible": 0,
+      "proposal_replies_differ": 22208,
+      "full_with_attempt": 70,
+      "full_refused_attempts": 17,
+      "full_group_isolated": 16,
+      "diagnostic_contacts": 215
+    },
+    "pair_chain": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 81802,
+      "conflicting": 118,
+      "both_ends": 79062,
+      "only_zero": 2740,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 59991,
+      "hidden_lost_one": 235,
+      "visible_panels": 22,
+      "minimal_separators": 34,
+      "withdrawal_reveals": 293,
+      "withdrawal_conceals": 1253,
+      "withdrawal_reopens_one": 13462,
+      "reveals_from_consistent": 289,
+      "reveals_from_conflict": 4,
+      "ignoring_zero_changes_answer": 2522,
+      "single_reports_only_changes_answer": 2858,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 78752,
+      "two_distinct_fail_end_still_possible": 177,
+      "either_proposal_fails_end_still_possible": 34119,
+      "both_proposals_fail_end_still_possible": 177,
+      "proposal_replies_differ": 33942,
+      "full_with_attempt": 0,
+      "full_refused_attempts": 0,
+      "full_group_isolated": 0,
+      "diagnostic_contacts": 0
+    },
+    "triple_chain": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 81892,
+      "conflicting": 28,
+      "both_ends": 81860,
+      "only_zero": 32,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 79776,
+      "hidden_lost_one": 588,
+      "visible_panels": 80,
+      "minimal_separators": 128,
+      "withdrawal_reveals": 13,
+      "withdrawal_conceals": 3827,
+      "withdrawal_reopens_one": 352,
+      "reveals_from_consistent": 6,
+      "reveals_from_conflict": 7,
+      "ignoring_zero_changes_answer": 60,
+      "single_reports_only_changes_answer": 60,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 81852,
+      "two_distinct_fail_end_still_possible": 8025,
+      "either_proposal_fails_end_still_possible": 74572,
+      "both_proposals_fail_end_still_possible": 8025,
+      "proposal_replies_differ": 66547,
+      "full_with_attempt": 75,
+      "full_refused_attempts": 150,
+      "full_group_isolated": 75,
+      "diagnostic_contacts": 929
+    },
+    "positive": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 81792,
+      "conflicting": 128,
+      "both_ends": 78918,
+      "only_zero": 2874,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 34734,
+      "hidden_lost_one": 154,
+      "visible_panels": 4,
+      "minimal_separators": 11,
+      "withdrawal_reveals": 62,
+      "withdrawal_conceals": 684,
+      "withdrawal_reopens_one": 8466,
+      "reveals_from_consistent": 62,
+      "reveals_from_conflict": 0,
+      "ignoring_zero_changes_answer": 0,
+      "single_reports_only_changes_answer": 3002,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 76454,
+      "two_distinct_fail_end_still_possible": 62,
+      "either_proposal_fails_end_still_possible": 15958,
+      "both_proposals_fail_end_still_possible": 62,
+      "proposal_replies_differ": 15896,
+      "full_with_attempt": 61,
+      "full_refused_attempts": 12,
+      "full_group_isolated": 10,
+      "diagnostic_contacts": 172
+    },
+    "switches": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 81768,
+      "conflicting": 152,
+      "both_ends": 70192,
+      "only_zero": 11576,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 30152,
+      "hidden_lost_one": 168,
+      "visible_panels": 6,
+      "minimal_separators": 8,
+      "withdrawal_reveals": 256,
+      "withdrawal_conceals": 616,
+      "withdrawal_reopens_one": 35716,
+      "reveals_from_consistent": 256,
+      "reveals_from_conflict": 0,
+      "ignoring_zero_changes_answer": 664,
+      "single_reports_only_changes_answer": 11728,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 64284,
+      "two_distinct_fail_end_still_possible": 8,
+      "either_proposal_fails_end_still_possible": 14260,
+      "both_proposals_fail_end_still_possible": 8,
+      "proposal_replies_differ": 14252,
+      "full_with_attempt": 0,
+      "full_refused_attempts": 0,
+      "full_group_isolated": 0,
+      "diagnostic_contacts": 0
+    },
+    "mixed": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 80788,
+      "conflicting": 1132,
+      "both_ends": 67947,
+      "only_zero": 12841,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 39504,
+      "hidden_lost_one": 64,
+      "visible_panels": 1,
+      "minimal_separators": 1,
+      "withdrawal_reveals": 64,
+      "withdrawal_conceals": 192,
+      "withdrawal_reopens_one": 38758,
+      "reveals_from_consistent": 64,
+      "reveals_from_conflict": 0,
+      "ignoring_zero_changes_answer": 12025,
+      "single_reports_only_changes_answer": 13973,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 67351,
+      "two_distinct_fail_end_still_possible": 0,
+      "either_proposal_fails_end_still_possible": 21835,
+      "both_proposals_fail_end_still_possible": 0,
+      "proposal_replies_differ": 21835,
+      "full_with_attempt": 0,
+      "full_refused_attempts": 0,
+      "full_group_isolated": 0,
+      "diagnostic_contacts": 0
+    },
+    "repeat": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 78576,
+      "conflicting": 3344,
+      "both_ends": 69237,
+      "only_zero": 9339,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 48668,
+      "hidden_lost_one": 12628,
+      "visible_panels": 80,
+      "minimal_separators": 208,
+      "withdrawal_reveals": 4400,
+      "withdrawal_conceals": 31956,
+      "withdrawal_reopens_one": 25048,
+      "reveals_from_consistent": 2836,
+      "reveals_from_conflict": 1564,
+      "ignoring_zero_changes_answer": 2269,
+      "single_reports_only_changes_answer": 12683,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 63697,
+      "two_distinct_fail_end_still_possible": 96,
+      "either_proposal_fails_end_still_possible": 36307,
+      "both_proposals_fail_end_still_possible": 96,
+      "proposal_replies_differ": 36211,
+      "full_with_attempt": 37,
+      "full_refused_attempts": 74,
+      "full_group_isolated": 37,
+      "diagnostic_contacts": 354
+    },
+    "reversal": {
+      "panels": 80,
+      "states": 1310720,
+      "subsets": 81920,
+      "withdrawals": 409600,
+      "consistent": 60377,
+      "conflicting": 21543,
+      "both_ends": 54912,
+      "only_zero": 5465,
+      "pair_disagreements": 0,
+      "lost_some_but_one_still_possible": 41904,
+      "hidden_lost_one": 4272,
+      "visible_panels": 80,
+      "minimal_separators": 110,
+      "withdrawal_reveals": 5800,
+      "withdrawal_conceals": 12376,
+      "withdrawal_reopens_one": 50280,
+      "reveals_from_consistent": 1302,
+      "reveals_from_conflict": 4498,
+      "ignoring_zero_changes_answer": 21224,
+      "single_reports_only_changes_answer": 27008,
+      "calibration_per_device": 1680,
+      "distinct_proposals": 52058,
+      "two_distinct_fail_end_still_possible": 48,
+      "either_proposal_fails_end_still_possible": 32408,
+      "both_proposals_fail_end_still_possible": 48,
+      "proposal_replies_differ": 32360,
+      "full_with_attempt": 0,
+      "full_refused_attempts": 0,
+      "full_group_isolated": 0,
+      "diagnostic_contacts": 0
+    }
+  },
+  "next_id": 640,
+  "sizes": {
+    "7 controls, 10 arrivals": 640
+  }
+}

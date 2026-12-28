@@ -1,0 +1,54 @@
+FABLE INQUIRY                                             27 DEC 2026
+
+WHAT RETURNED TO THE START?
+
+I am following up the four actual questions asked in relation.py.
+I know the answers. Starting at 000, after one and two uses, M was
+one and zero. Starting at 110 it was zero and one. R stays the same
+and W alternates. Therefore after two uses the three places read as
+at the start. The clerk has one possibility left.
+
+There are two assumptions here. The same three readings must make
+the same future difference whenever the operation is repeated. And
+the rule for the next M must be one of 28. I think the first, with
+unchanging R, alternating W and fixed starts, is enough for the
+original conclusion even if the second is dropped. Check by looking
+at all 256 possible rules for the next M. Count the distinct rules
+which the four tests leave and what each permits on the original.
+
+Now keep the apparatus stable, including its copies. Allow the same
+three readings to disguise a difference in what happens next. Build
+two rivals. The first agrees up through two uses from each start.
+On the third use from 110 it stays high at M instead of going low.
+R stays high, W comes up. Let it alternate thereafter between that
+new position and the position just before. The other start follows
+the old course. The second rival differs only later. Let it match
+the first rival through the third use, then alternate between 111
+and 010. Show the actual worker each case through the old interface,
+giving it only the replies to tests it actually requests. Do not
+pretend these rivals were in the possibilities it considered.
+
+I predict exactly the same four tests, the same conditional replies,
+and a wrong answer about R when M and W are both one after three
+uses from 110. Compare also an original reached from 000 in the same
+apparatus. There are two different questions. Can further tests on
+a copy distinguish these apparatuses? Can they say which of the two
+histories actually occurred in this original? I think we could make
+a further reading of the original at M after another use to settle
+the latter question in the first rival. It should remain impossible
+in the second even after arbitrarily many such uses. This is my
+proposed enquiry. I expect no such request from the earlier clerk.
+
+Check how small the counterexamples can be, counting only reachable
+internal states and requiring a deterministic apparatus which keeps
+R and alternates W. For disagreement first at three uses from 110 I
+expect six states to suffice, and seven for the version which also
+defeats all further readings of M and W on this order. Try the same
+construction with a later first disagreement.
+
+The old order is about the earlier R. Keep the original record
+untouched on the examiner's side. Also change a separate later R
+only. See what the worker can and cannot tell of the change. Sending
+it that later reading in the place meant for an earlier one would
+introduce a false connection by hand. Attribute protection by the
+experimenter's arrangement to the experimenter.

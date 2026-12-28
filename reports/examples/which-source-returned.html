@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which source is at the top? · Fable Inquiry</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --foreground:#15363c; --muted-foreground:#405b5f; --paper:#faf9f4;
+  --background:#fff; --border:#b6c9c4; --control:#6e8984; --wash:#e8f2ef;
+  --viz-series-1:#00635e; --viz-series-2:#963f1b; --on-green:#fff;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --foreground:#f1f4ed; --muted-foreground:#bdcecd; --paper:#121f24;
+    --background:#1c2d32; --border:#475f63; --control:#97afad; --wash:#213f41;
+    --viz-series-1:#7adac8; --viz-series-2:#ffb68b; --on-green:#082b2c;
+  }
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--foreground); background:var(--paper); font:1rem/1.52 system-ui,sans-serif}
+main {max-width:55rem; margin:0 auto; padding:clamp(1rem,4vw,2.3rem) clamp(.88rem,4vw,2rem) 2.4rem}
+header {margin:0 0 1.5rem}
+.mast {display:flex; flex-wrap:wrap; justify-content:space-between; gap:.35rem 1rem; border-bottom:2px solid var(--foreground);
+  font-size:.75rem; font-weight:720; letter-spacing:.12em; text-transform:uppercase; color:var(--viz-series-1); padding-bottom:.67rem}
+.mast span+span {color:var(--viz-series-2)}
+h1,h2,.intro,.note {font-family:Georgia,"Times New Roman",serif}
+h1,h2 {font-weight:400; line-height:1.12; text-wrap:balance; letter-spacing:-.027em}
+h1 {font-size:clamp(2.1rem,6vw,3.65rem); margin:1.5rem 0 .63rem}
+h2 {font-size:clamp(1.36rem,3vw,1.78rem); margin:0 0 .33rem}
+p {margin:0}
+.intro {font-size:clamp(1.09rem,2.6vw,1.28rem); max-width:65ch}
+.demo {background:var(--background); padding:clamp(.85rem,3.4vw,1.58rem); border:1px solid var(--border); border-radius:.78rem}
+.demo>*,.viz-controls>*,.fi-panel>*,.viz-row>* {min-width:0}
+.viz-controls {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.85rem; align-items:end}
+.form-label,.form-check,.viz-row {font-weight:620; font-size:.94rem}
+.form-label {display:grid; gap:.36rem}
+select,button {font:500 1rem/1.4 system-ui,sans-serif; color:var(--foreground); background:var(--background);
+  border:1px solid var(--control); border-radius:.4rem; min-height:2.85rem; padding:.52rem .68rem; cursor:pointer}
+select {width:100%; min-width:0; max-width:100%}
+button[aria-pressed=true] {background:var(--viz-series-1); color:var(--on-green); border-color:var(--viz-series-1);
+  text-decoration:underline; text-underline-offset:.22em; font-weight:700}
+select:hover,button:hover {box-shadow:0 0 0 1px var(--viz-series-1)}
+:focus-visible {outline:.2rem solid var(--viz-series-2); outline-offset:3px}
+.viz-row,.form-check {display:flex; flex-wrap:wrap; align-items:center; gap:.45rem}
+.form-check {min-height:2.8rem; cursor:pointer}
+input[type=checkbox] {height:1.22rem; width:1.22rem; margin:0; accent-color:var(--viz-series-1)}
+.note {padding:.2rem 0 .2rem 1rem; border-left:.21rem solid var(--viz-series-2); margin:1.5rem 0; font-size:1.12rem}
+.note strong {font:700 .94rem/1.5 system-ui,sans-serif; color:var(--viz-series-2); margin-right:.35rem}
+footer,.text-small,.text-muted {font-size:.91rem; color:var(--muted-foreground)}
+footer {border-top:1px solid var(--border); padding-top:.85rem}
+noscript {display:block; background:var(--wash); padding:.9rem 1rem; margin-bottom:1rem}
+.tabular-nums,table,.ada-number {font-variant-numeric:tabular-nums}
+.sr-only {position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0}
+hr {border:0; width:100%; border-top:1px solid var(--border); margin:.4rem 0}
+@media(max-width:37rem) {
+  .viz-controls {grid-template-columns:minmax(0,1fr)}
+  .demo {font-size:.92rem}
+  main {padding-top:1.2rem}
+  h1 {margin-top:1.12rem}
+}
+@media print {
+  :root {color-scheme:light}
+  main {max-width:none; padding:0}
+  .demo {break-inside:avoid}
+  button[aria-pressed=false] {display:none}
+}
+
+    #fi-142-source { --quiet-rule:color-mix(in srgb,var(--foreground) 27%,var(--background)); --pointer:color-mix(in srgb,var(--foreground) 59%,var(--background)); display:grid; min-width:0; gap:1em; }
+    #fi-142-source .fi-panel { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75em 1.5em; }
+    #fi-142-source .fi-picture { display:block; width:100%; overflow:visible; }
+    #fi-142-source .fi-report { border-top:1px solid var(--border); padding-top:.8em; display:grid; gap:.3em; }
+    #fi-142-source .fi-output { display:flex; flex-wrap:wrap; align-items:baseline; gap:.25em 1.15em; }
+    #fi-142-source .fi-active { font-weight:500; }
+    #fi-142-source #fi-142-where { display:inline-flex; align-items:center; gap:.45em; }
+
+#fi-142-source .fi-active {font-weight:650}
+#fi-142-what {font-size:1.16rem; color:var(--viz-series-1); font-weight:600}
+#fi-142-source .fi-picture {font-family:system-ui,sans-serif; margin-block:.38rem}
+@supports not (color:color-mix(in srgb, red, white)) {
+  #fi-142-source {--quiet-rule:var(--control); --pointer:var(--foreground)}
+  #fi-142-source circle[stroke^="color-mix"],#fi-142-source rect {fill:var(--wash); stroke:var(--foreground)}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mast"><span>Fable Inquiry</span><span>Following a source</span></div>
+<h1>Which source is at the top?</h1>
+<p class="intro">Two sources move around a ring. The numbers show their strengths. Only the third look changes. Can the same final strength of 2 mean an increase on one journey and a decrease on another?</p>
+</header>
+<noscript>Enable JavaScript to change the example. The comparison below explains what to look for.</noscript>
+<div class="demo">
+<div id="fi-142-source">
+
+
+  <div class="fi-panel">
+    <div class="viz-row" role="group" aria-label="Movement at the third look">
+      <span>Third look</span>
+      <button type="button" class="btn" data-way="back" aria-pressed="true">Stay put</button>
+      <button type="button" class="btn" data-way="round" aria-pressed="false">Move on</button>
+    </div>
+    <label class="form-check form-switch">
+      <input type="checkbox" id="fi-142-trace" class="form-check-input" checked>
+      <span class="form-check-label">Mark the two paths</span>
+    </label>
+  </div>
+  <svg id="fi-142-scene" class="fi-picture" role="img" aria-label="The same first two looks followed by a change at the third look."></svg>
+  <div class="fi-report" aria-live="polite" aria-atomic="true">
+    <div class="text-small text-muted">At the top on the fourth look</div>
+    <div class="fi-output">
+      <span class="fi-active" id="fi-142-where"></span>
+      <span>Earlier strengths <span class="tabular-nums fi-active" id="fi-142-history"></span></span>
+    </div>
+    <div id="fi-142-what"></div>
+  </div>
+  <script>
+  (() => {
+    const root=document.getElementById('fi-142-source');
+    const svg=root.querySelector('#fi-142-scene');
+    const controls=[...root.querySelectorAll('[data-way]')];
+    const trace=root.querySelector('#fi-142-trace');
+    const where=root.querySelector('#fi-142-where');
+    const prior=root.querySelector('#fi-142-history');
+    const what=root.querySelector('#fi-142-what');
+    const ns='http://www.w3.org/2000/svg';
+    const cases={
+      back:{path:[[0,3],[1,4],[1,4],[0,3]],past:[1,2,2],relative:'above',visit:'again'},
+      round:{path:[[0,3],[1,4],[2,5],[3,0]],past:[3,2,2],relative:'below',visit:'new'}
+    };
+    let way='back',marked=true;
+    const edge='var(--quiet-rule)',ink='var(--foreground)',bg='var(--background)';
+    const s1='var(--viz-series-1)',s2='var(--viz-series-2)';
+    function make(parent,tag,attrs,content){
+      const el=document.createElementNS(ns,tag);
+      for(const [key,v] of Object.entries(attrs))el.setAttribute(key,String(v));
+      if(content!==undefined)el.textContent=content;
+      parent.append(el);
+      return el;
+    }
+    function label(x,y,txt,fs,weight=400){
+      make(svg,'text',{x,y,'text-anchor':'middle','font-size':fs,'font-weight':weight,fill:ink},txt);
+    }
+    function arrow(x1,y1,x2,y2){
+      const a=Math.atan2(y2-y1,x2-x1);
+      const u=x2-7*Math.cos(a),v=y2-7*Math.sin(a);
+      const offX=4*Math.sin(a),offY=4*Math.cos(a);
+      const d=['M',x1,y1,'L',x2,y2,'M',u+offX,v-offY,'L',x2,y2,u-offX,v+offY].join(' ');
+      make(svg,'path',{d,stroke:'var(--pointer)','stroke-width':1.4,'stroke-linecap':'round','stroke-linejoin':'round',fill:'none'});
+    }
+    function sign(parent,x,y,r,number){
+      const color=!marked?ink:(number===0?s1:s2);
+      const attrs={fill:'color-mix(in srgb,'+color+' '+(marked?'22%':'9%')+','+bg+')',stroke:'color-mix(in srgb,'+color+' 80%,'+ink+')','stroke-width':1.6};
+      if(marked&&number===1)make(parent,'rect',{...attrs,x:x-r,y:y-r,width:2*r,height:2*r,rx:3.5});
+      else make(parent,'circle',{...attrs,cx:x,cy:y,r});
+    }
+    function draw(){
+      const width=Math.floor(svg.getBoundingClientRect().width);
+      if(width<1)return;
+      const narrow=width<528, col=width/(narrow?2:4);
+      const r=Math.min(53,Math.max(29,(col-56)/2.2));
+      const disk=Math.min(15,Math.max(11,r*.32)),outer=r+disk;
+      const cy=outer+30;
+      const sep=2*outer+38;
+      const height=narrow?2*cy+sep:cy+outer+8;
+      const xs=narrow?[.5,1.5,1.5,.5]:[.5,1.5,2.5,3.5];
+      const centers=xs.map((f,k)=>[f*col,cy+(narrow&&k>1?sep:0)]);
+      const scene=cases[way];
+      svg.setAttribute('viewBox','0 0 '+width+' '+height);
+      svg.setAttribute('height',height);
+      svg.replaceChildren();
+      const names=['First','Second','Third','Fourth'];
+      centers.forEach(([x,y],k)=>{
+        if(k){
+          const [px,py]=centers[k-1];
+          if(py===y){
+            const dir=x>px?1:-1;
+            arrow(px+dir*(r+9),py,x-dir*(r+9),y);
+          }else arrow(px,py+outer+9,x,y-outer-9);
+        }
+        const baseline=narrow&&k>=2?height-6:15;
+        label(x,baseline,names[k],13,k===2?600:400);
+        if(k===2)make(svg,'path',{d:'M '+(x-16)+' '+(baseline+4)+' h 32',stroke:ink,'stroke-width':1.2});
+        make(svg,'circle',{cx:x,cy:y,r,stroke:edge,'stroke-width':1.4,fill:'none'});
+        for(let z=0;z<6;z++){
+          const u=x+r*Math.sin(z*Math.PI/3),v=y-r*Math.cos(z*Math.PI/3);
+          const source=scene.path[k].indexOf(z);
+          if(source<0)make(svg,'circle',{cx:u,cy:v,r:4.4,fill:bg,stroke:'var(--pointer)','stroke-width':1.2});
+          else{
+            const val=k===0?(source===0?1:3):2;
+            sign(svg,u,v,disk,source);
+            const fs=disk>13?15:14;
+            label(u,v+fs*.35,val,fs,500);
+          }
+        }
+      });
+      const step=way==='back'?'They stay at these places.':'They move to lower right and upper left.';
+      svg.setAttribute('aria-label','First, strength 1 at the top and 3 at the bottom. Second, 2 at the upper right and 2 at the lower left. Third, '+step+' Fourth, 2 at the top and 2 at the bottom. '+(marked?'The circle follows the source that started at the top. The square follows the other.':'No path markings.'));
+    }
+    function show(){
+      controls.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.way===way)));
+      trace.checked=marked;
+      const c=cases[way];
+      where.replaceChildren();
+      const icon=make(where,'svg',{width:17,height:17,'aria-hidden':'true',class:'fi-symbol'});
+      sign(icon,8.5,8.5,6.7,c.path[3].indexOf(0));
+      where.append(c.visit==='again'?'A return':'First visit');
+      prior.textContent=c.past.join(', ');
+      what.textContent='2 is '+c.relative+' this source’s earlier average.';
+      draw();
+    }
+    function restore(snapshot){
+      const q=snapshot?.modelContent;
+      way=q?.thirdLook==='round'?'round':'back';
+      marked=typeof q?.pathsMarked==='boolean'?q.pathsMarked:true;
+      show();
+    }
+    function save(){
+      show();
+    }
+    controls.forEach(btn=>btn.addEventListener('click',()=>{
+      if(way!==btn.dataset.way){way=btn.dataset.way;save();}
+    }));
+    trace.addEventListener('change',()=>{marked=trace.checked;save();});
+    restore();
+    new ResizeObserver(draw).observe(root);
+  })();
+  </script>
+</div>
+</div>
+<p class="note"><strong>Try this</strong> Hide the path markings and change the third look. The first and last displays still agree across the two journeys. Show the paths again to see which earlier readings enter the final comparison.</p>
+<footer>What got stronger? · One change of position · The markings are a guide for the reader</footer>
+</main>
+</body>
+</html>

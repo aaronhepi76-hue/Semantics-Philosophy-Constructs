@@ -1,0 +1,29 @@
+CONTROLS, additional to the census.
+Same literal binary shortcut on both fghx devices ((('h', 1), ('x', 0)), (((1, 1, 1, 0), (4, 4, 4, 4)), ((2, 0, 1, 0), (4, 2, 4, 4))))
+Identical acts and replies 70 SHA256 944b2c6c4a937f5542d9b6b25d15f7ae09afc9cbc169f44d5b7f5038326f76e3
+The independent probe ghx gives 1 and 0 respectively.
+wrapped hx Record(default=0, opening=2, mode='interval', known=(('h', 1), ('x', 0)), options=(((1, 0), (2, 2)),), intervals=((0, 1, False, False, False), (0, 2, True, True, True), (1, 2, True, False, False)), representatives=(), sweep_ends=(), context=(), roots=())
+  acts 11 max length 4 SHA256 6bf14cf38ae491608cf1acb248ad8924a77bc6a4375404bff09bda91a310f300
+  full contact (('xx', 0), ('hx', 2), ('h', 0), ('hxx', 0), ('hxxx', 0), ('hx', 2), ('hx', 2), ('hx', 2), ('x', 1), ('hhx', 0), ('hhhx', 0))
+second hx Record(default=0, opening=1, mode='interval', known=(('h', 1), ('x', 0)), options=(((1, 0), (2, 2)),), intervals=((0, 1, False, False, False), (0, 2, True, True, True), (1, 2, False, False, True)), representatives=(), sweep_ends=(), context=(), roots=())
+  acts 11 max length 4 SHA256 9e958213fca4874bf6f8e5cf4d7f403fd3f872cd4ea87561383f0bc8d7b21206
+expose ghx Record(default=0, opening=0, mode='context', known=(('h', 1), ('g', 1), ('x', 0)), options=(((1, 1, 0), (3, 3, 3)),), intervals=(), representatives=((0, 'ghx'), (1, 'hghx'), (2, 'hhghx')), sweep_ends=(2, 3, 3), context=('h', ''), roots=(('h', 1),))
+  acts 83 max length 11 SHA256 b9f1e6f2fb6a40c1a592403bad40895e31cd134d4d7caa116e0a551ea36a9f25
+first fghx Record(default=0, opening=0, mode='closure', known=(('x', 0), ('h', 1), ('g', 1)), options=(((1, 1, 1, 0), (4, 4, 4, 4)),), intervals=(), representatives=((0, 'fghx'), (1, 'x'), (2, 'hx')), sweep_ends=(2, 3, 3), context=(), roots=(('x', 0), ('h', 1), ('g', 1)))
+  acts 238 max length 13 SHA256 e4db71bba239622df75fb4fe12fc248b37f3b52e57cc9d620c9c0192a83895b7
+other fghx Record(default=0, opening=0, mode='closure', known=(('x', 0), ('h', 1)), options=(((1, 1, 1, 0), (4, 4, 4, 4)), ((2, 0, 1, 0), (4, 2, 4, 4))), intervals=(), representatives=((0, 'fghx'), (1, 'x'), (2, 'hx')), sweep_ends=(2, 3, 3), context=(), roots=(('x', 0), ('h', 1)))
+  acts 238 max length 13 SHA256 8182de6b044c9955356cb017780025a86d4c833a144aa2ac3d7a9c4c0f4259ab
+Recodings with identical translated histories and options 30
+CENSUS. Canonical opening, actual arities, cases, interval, closure, context, multiple shapes, wrapped-only failures, maximum length.
+a (0,) 3 2 1 0 0 0 2
+ab (1, 0) 81 54 15 12 0 2 4
+aab (1, 0) 81 54 17 10 0 0 11
+abb (2, 0) 59049 39366 7047 12636 0 2754 23
+abc (1, 1, 0) 2187 1458 171 558 99 94 11
+abc (2, 0, 0) 177147 118098 9153 49896 7047 8586 31
+Summary {'systems': 238548, 'acts': 6673023, 'longest': 31, 'max_acts': 83, 'omitted_true_intervals': 11768, 'wrapped_only_failed_systems': 11436, 'requiring_second_wrap': 35276, 'context_used_on_new_head': 24420}
+Modes {'closure': 16404, 'interval': 159032, 'context': 63112}
+Sweeps {1: 13222, 2: 46706, 3: 19588}
+Joint shape counts {1: 231402, 2: 7146}
+SHA256, ordered records and act histories 397ba575d13d8fdf42415cf90d58654d47afc1c9b56991fa6287a7faf6c8566e
+All assertions passed.

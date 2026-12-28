@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<title>What did the zero mean? · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f5ec;--ink:#172f37;--less:#405a5d;--blue:#005f64;--sea:#e3f0eb;--och:#8e3e1e;--peach:#fae5cc;--line:#b6c3be;--white:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.59 Georgia,'Times New Roman',serif}
+main,header,footer{width:min(848px,90%);margin-inline:auto}
+small,button,.eyebrow,.type,nav,.fine,thead,th,dt,.label,.num,.tag,summary{font-family:'Open Sans',Arial,sans-serif}
+.eyebrow,.type,.num,.label,.tag{font-size:12px;line-height:1.5;letter-spacing:.13em;font-weight:700;text-transform:uppercase;color:var(--blue)}
+.eyebrow{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:2px solid var(--ink);padding:25px 0 13px}
+header{padding-bottom:19px}
+h1,h2,h3{font-weight:normal;margin:0;text-wrap:balance;line-height:1.1}
+h1{font-size:clamp(43px,6vw,67px);letter-spacing:-.045em;margin:.55em 0 .31em}
+.lead{font-size:clamp(21px,3vw,26px);line-height:1.4;max-width:736px}
+p{margin:.85em 0;max-width:739px}
+nav{font-size:14px;display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:24px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+section{border-top:1px solid var(--line);padding:37px 0 41px}
+h2{font-size:clamp(31px,4vw,40px);letter-spacing:-.03em;margin:9px 0 19px}
+h3{font-size:24px;line-height:1.24;margin:1em 0 .3em}
+.card{background:var(--white);border:1px solid var(--line);padding:24px 27px;margin:24px 0}
+.type{letter-spacing:.12em;color:var(--och)}
+.chooser{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 19px}
+button{cursor:pointer;font-size:14px;font-weight:600;border:1px solid #8caaa9;background:white;color:var(--ink);padding:10px 13px;line-height:1.32;border-radius:4px}
+button:hover{border-color:var(--ink);background:var(--sea)}
+button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+:focus-visible{outline:3px solid #ad502a;outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.value{display:block;font:normal 31px/1.4 Georgia,serif;letter-spacing:-.03em;color:var(--ink)}
+.stats>div{border-top:1px solid var(--line);padding:15px 0 0}
+.fine,.note{font-size:15px;line-height:1.62;color:var(--less)}
+.note{font-family:'Open Sans',Arial,sans-serif;margin-top:16px;max-width:100%}
+.path{font:600 18px/1.4 'Open Sans',Arial,sans-serif;letter-spacing:.11em;word-spacing:.7em;padding:.55em .8em;background:var(--sea);margin-top:10px;color:var(--blue)}
+.card p:last-child,.card div:last-child p:last-child{margin-bottom:0}
+dl{padding:4px 0 3px;margin:0}
+dl>div{display:grid;grid-template-columns:145px 1fr;gap:10px;border-top:1px solid var(--line);padding:17px 0}
+dt{font-weight:bold;color:var(--blue);font-size:16px}
+dd{margin:0}
+table{border-collapse:collapse;width:100%;text-align:center;font-variant-numeric:tabular-nums}
+th{font-size:14px;font-weight:600;line-height:1.32;color:var(--less)}
+th,td{padding:9px 5px;border-bottom:1px solid #cfdbd7}
+th:first-child,td:first-child{text-align:left}
+#alloc td{font-size:24px}
+#timing .changed th{color:var(--och)}
+#timing th{width:30%}#timing th:last-child{width:40%}
+.changed{background:var(--peach);color:var(--och);font-weight:700}
+.summary{color:var(--blue);font-size:21px;line-height:1.4;margin-top:18px}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.callout{border-left:3px solid var(--och);padding:0 0 0 18px;margin:25px 0 0;font-size:20px}
+#light tr.match{background:var(--sea);color:var(--ink)}
+#light tr.reject{color:#6c7376}
+#light td,#light th{font:15px/1.45 'Open Sans',Arial,sans-serif}
+#light th{font-weight:700}
+#light tr.match td:last-child{font-weight:700;color:var(--blue)}
+#light tr.reject td:last-child{color:#695948}
+summary{font-size:15px;font-weight:bold;color:var(--blue);cursor:pointer}
+details{border-top:1px solid var(--line);padding:17px 0 2px;margin-top:22px}
+footer{border-top:2px solid var(--ink);padding:18px 0 44px;font-size:15px}
+[hidden]{display:none!important}
+@media(max-width:600px){body{font-size:17px}.card{padding:17px 14px;margin:20px -3px}.stats{gap:9px}.label{letter-spacing:.02em;font-size:10px;display:block;min-height:3em}.value{font-size:23px}.stats>div{padding-top:11px}.mini,dl>div{grid-template-columns:1fr;gap:3px}.chooser button{flex:1 1 120px;padding:10px 6px;font-size:13px}nav{column-gap:13px}th,td{padding:8px 3px}.eyebrow{letter-spacing:.08em;font-size:11px}.path{font-size:16px;word-spacing:.35em}.fine,.note{font-size:14px}#light td,#light th{font-size:13px}h1{margin-top:28px}section{padding:29px 0}#alloc td{font-size:20px}#timing th{font-size:13px}#timing td{font-size:16px}}
+@media print{body{background:#fff;font-size:12pt}nav,.chooser,footer a,summary{display:none}section{break-before:page}section:first-child{break-before:auto}.card,dl>div{break-inside:avoid}details{display:none}h1{font-size:30pt}h2{font-size:21pt}header,main,footer{width:100%}}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="eyebrow"><span>Fable Inquiry &nbsp; / &nbsp; Research note</span><span>26 Dec 2026</span></div>
+<h1>What did the zero mean?</h1>
+<p class="lead">Ada expected a reading of one and received zero. The researcher found that this reply affected a later request. Did it matter that Ada had expected one?</p>
+<nav aria-label="Contents"><a href="#forecast">01 &nbsp; The prediction</a><a href="#filing">02 &nbsp; The filing</a><a href="#history">03 &nbsp; Two zeros</a><a href="#roles">04 &nbsp; The roles</a><a href="#conditions">05 &nbsp; The evidence</a></nav>
+</header>
+<main>
+<noscript><p>With scripting disabled, each example shows its original state. The text explains what changed in the other cases.</p></noscript>
+<section id="forecast">
+<div class="type">01 &nbsp; / &nbsp; Replay of case 640</div>
+<h2>What actually made a difference?</h2>
+<p>On each piece the researcher asks Ada to predict the lamp reading at one hidden setting. She can request readings at other settings. In this example the letters P, Q, R and S name four settings. On piece 3, Q was one of the settings she could try.</p>
+<p>Ada later used a particular rule. If P and Q agree, try using S in place of R. On piece 7, R was hidden. The rule gave her a reason to ask for P first.</p>
+<div class="card">
+<div class="chooser" data-switch="request" role="group" aria-label="Choose a replay" hidden>
+<button type="button" data-id="as_recorded">Original</button>
+<button type="button" data-id="two_grounds_removed_once">No prediction for Q</button>
+<button type="button" data-id="omit_Q_in_original_replay">No reply from Q</button>
+<button type="button" data-id="one_term_at_opening_then_free">Block the later rule once</button>
+</div>
+<div aria-live="polite">
+<div class="stats">
+<div><span class="label">Expected Q · piece 3</span><strong class="value" id="pred">1</strong></div>
+<div><span class="label">Reply · piece 3</span><strong class="value" id="received">0</strong></div>
+<div><span class="label">First ask · piece 7</span><strong class="value" id="first">P</strong></div>
+</div>
+<div class="note">Order of requests on piece 7</div>
+<div class="path" id="path">P Q 3 4 S 6</div>
+<p class="note" id="whynow">The forecast about Q was wrong. The rule about R and S formed after another reading, and P came first on piece 7.</p>
+</div>
+</div>
+<p><strong>Take away the prediction.</strong> The same reply still has the same later effect. <strong>Take away the reply.</strong> The first request changes. All four replays end with the same forecast of zero for R.</p>
+<p>The original guide acknowledges that earlier forecasts were unnecessary. Its opening story gives the error more prominence than the causal evidence supports. Across the eight distinct histories included in the archive, I could remove predictions about already selected requests and preserve all 258 requests and every forecast about a hidden setting.</p>
+<details><summary>Which calculations did I remove?</summary>
+<p class="fine">For Q alone I disabled both sources of its predicted value at that decision. For the wider check I suppressed proposals about the reading of each setting after its selection. I left in place the calculations about the main hidden lamp, including comparisons of conflicting proposals. No later requests were forced. In the fourth example I disabled only the indicated conditional substitution on the first decision of piece 7. These are retrospective checks on copies.</p></details>
+</section>
+<section id="filing">
+<div class="type">02 &nbsp; / &nbsp; Changes to a saved record</div>
+<h2>Which reading belonged where?</h2>
+<p>In the replay, there is only one unanswered request. The worker keeps track of the setting it asked for. When a value arrives, the worker enters it under that setting on the current piece. The experimenter supplied this way of connecting the reply to the request.</p>
+<p>Here is part of the record just before piece 7. Keep all the values. Change which piece some of them are entered under. Then check the rule <em>if P and Q agree, S can stand in for R</em> against the full record.</p>
+<div class="card">
+<div class="chooser" data-switch="file" role="group" aria-label="Which entries to exchange" hidden>
+<button type="button" data-id="ordinary">Original entries</button>
+<button type="button" data-id="exchange_Q">Exchange Q</button>
+<button type="button" data-id="exchange_P">Exchange P</button>
+<button type="button" data-id="exchange_whole_rows">Exchange whole rows</button>
+</div>
+<div aria-live="polite">
+<table id="alloc" aria-label="Entries in the copy just before piece seven">
+<thead><tr><th scope="col">Piece</th><th scope="col">P</th><th scope="col">Q</th><th scope="col">R</th><th scope="col">S</th></tr></thead>
+<tbody><tr><th scope="row">3</th><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><th scope="row">4</th><td>0</td><td>1</td><td>1</td><td>0</td></tr></tbody>
+</table>
+<p class="summary" id="filingResult">The rule is present. Ada asks for P first.</p>
+<p class="note" id="filingWhy">P and Q differ in both rows. Neither row contradicts the rule. Other rows support it.</p>
+</div>
+</div>
+<p>Exchanging Q leaves two rows in which P and Q agree while R and S differ. This removes the rule and the first request changes. Exchanging P also removes the rule, yet P still comes first for other reasons.</p>
+<p>Exchanging both complete rows preserves which readings went together. The rule survives. These are edits to the worker’s stored entries. They tell us how it uses the entries. They cannot tell us how it would detect a mistake in assigning a reply.</p>
+</section>
+<section id="history">
+<div class="type">03 &nbsp; / &nbsp; Two histories of the same worker</div>
+<h2>Which zero made Ada stop predicting one?</h2>
+<p>Go back to the third piece. There were <em>two</em> zeros. Ada asked for P, R and Q in that order. They gave one, zero and zero. She expected one for each of them. She was also trying to answer the researcher’s main question about a hidden setting.</p>
+<p>Keep the worker and the device fixed. Exchange the researcher’s questions on pieces 3 and 5. Watch the forecast for the hidden setting on piece 3.</p>
+<div class="card">
+<div class="chooser" data-switch="history" role="group" aria-label="Question asked by the researcher" hidden>
+<button type="button" data-id="ordinary">Original question · setting 7</button>
+<button type="button" data-id="swapped">Exchanged question · setting 6</button>
+</div>
+<div aria-live="polite">
+<table id="timing" aria-label="Forecast following each reply">
+<thead><tr><th scope="col">Request</th><th scope="col">Reply</th><th scope="col">Forecast just afterwards<br>for <span id="subject">setting 7</span></th></tr></thead>
+<tbody><tr><th scope="row">P</th><td>1</td><td>1</td></tr>
+<tr class="changed"><th scope="row">R</th><td>0</td><td>Undecided</td></tr>
+<tr><th scope="row">Q</th><td>0</td><td>Undecided</td></tr></tbody></table>
+<p id="timingResult" class="summary">R’s zero made the difference. The main forecast was already open when Ada requested Q.</p>
+<p id="timingWhy" class="note">Withhold R’s zero and the next forecast stays at one. Withhold Q’s zero after the actual R and the next forecast is still open. Q supplied an additional reason for zero.</p>
+</div>
+</div>
+<p>With the exchanged question, R no longer supplies a competing zero. Q does. The first conflicting proposal then arrives one request later. “Undecided” here means that the worker gave no definite forecast.</p>
+<p><strong>What was left afterwards?</strong> After every completed piece the two copies of the worker were identical in every stored field. The requests and replies were identical too. The researcher’s own transcript preserves the question. The worker clears it when the piece ends.</p>
+<p class="callout">We can recover that Ada predicted one for Q and received zero. Her completed memory alone cannot tell us what difference that zero made to the answer she was giving at the time.</p>
+<details><summary>How much of that history could be recovered?</summary>
+<p class="fine">I tried all possible lists of hidden settings that the ordinary procedure could have used to produce the saved table, assuming every request received its reply. Six lists remain possible even if we know which eight different questions were asked. All contain the failed prediction of Q. In two, Q’s reply first makes the main forecast indefinite. In four, R’s does. This is a deduction by the examiner. Nothing shows that the worker reconstructed its own past.</p>
+<p class="fine">These are different questions about the same physical piece. Ada did not give conflicting answers to the same main question. The researcher’s generator or a written record of the earlier questions could supply information outside the worker.</p></details>
+</section>
+<section id="roles">
+<div class="type">04 &nbsp; / &nbsp; A proposed distinction</div>
+<h2>What have we assumed by saying<br>“Ada observed that Q gave zero”?</h2>
+<dl>
+<div><dt>Sensing</dt><dd>What differences can reach Ada? A contact could register zero or one without indicating who sent it. To distinguish zero from silence there must be some way of telling that a reading occurred.</dd></div>
+<div><dt>Observing</dt><dd>What does Ada take to have happened? “A zero arrived” can be true even if “Q gave zero” is false. In the stronger sense examined here, calling something an observation requires grounds for attributing a judgement to the recipient.</dd></div>
+<div><dt>Perceiving</dt><dd>What does Ada take to belong together? If she treats the reply as being from Q on this piece, that organisation is already at work in the more specific observation. Some of it can be settled by the physical arrangement.</dd></div>
+</dl>
+<p>We can ask all three questions of one process. A distinction between the roles does not require separate parts, a fixed number of senses or a fixed order of operations.</p>
+<p class="callout">The researcher showed what the worker could do once each reply had a place. The remaining question is what makes it a reply <em>about that particular thing</em>.</p>
+</section>
+<section id="conditions">
+<div class="type">05 &nbsp; / &nbsp; A deduction from four possible cases</div>
+<h2>When does darkness tell us that a lamp was off?</h2>
+<p>Suppose the only way light could reach a contact is from this lamp through an open shutter. With the shutter open, the contact always registers a lit lamp. We know it took a sample and the sample was dark. What can we conclude?</p>
+<div class="card">
+<div class="chooser" data-switch="shutter" role="group" aria-label="Evidence about the shutter" hidden>
+<button type="button" data-id="unknown">Dark alone</button>
+<button type="button" data-id="open">Open then</button>
+<button type="button" data-id="closed">Closed then</button>
+<button type="button" data-id="now">Open now</button>
+</div>
+<div aria-live="polite">
+<table id="light" aria-label="Which earlier circumstances fit all the evidence?">
+<thead><tr><th scope="col">Lamp then</th><th scope="col">Shutter then</th><th scope="col">Sample</th><th scope="col">Fits?</th></tr></thead>
+<tbody>
+<tr class="match"><td>Off</td><td>Open</td><td>Dark</td><td>Yes</td></tr>
+<tr class="reject"><td>On</td><td>Open</td><td>Light</td><td>No</td></tr>
+<tr class="match"><td>Off</td><td>Closed</td><td>Dark</td><td>Yes</td></tr>
+<tr class="match"><td>On</td><td>Closed</td><td>Dark</td><td>Yes</td></tr>
+</tbody></table>
+<p class="summary" id="lampResult">Three possibilities remain. The lamp could have been on or off.</p>
+<p class="note" id="lampWhy">Darkness settles what reached the contact. A closed shutter could have prevented a lit lamp from affecting it.</p>
+</div></div>
+<p>Evidence that the shutter was open <em>then</em> establishes that the lamp was off. Evidence that it was closed leaves both states possible. Learning that it is open <em>now</em> cannot establish its earlier position if it could have moved.</p>
+<p>A second sense can make a difference by telling us when the first was in a position to tell. This holds equally if one sense conveys both facts. A further question remains even with two perfectly reliable senses. Which earlier sample does the later evidence concern?</p>
+<p class="fine">This example develops a point in <em>What did Ada observe?</em>, especially sections 3, 6, 7, 10 and 12. The table is an argument from assumptions. It describes no additional run of Ada.</p>
+</section>
+</main>
+<footer><p class="fine">The first three sections display checks made on copies of <em>Ada-small-replay.zip</em>. The complete study contains more cases than the supplied replay. The next two sections give an interpretation and a thought experiment. All examples here work offline. The earlier paper is identified by title.</p><a href="#top">Back to the beginning ↑</a></footer>
+<script>
+'use strict';
+const record={"request":{"as_recorded":{"predicted":1,"reply":0,"seventh_requests":[0,2,3,4,5,6]},"earlier_reliance_removed_in_original_replay":{"predicted":null,"reply":0,"seventh_requests":[0,2,3,4,5,6]},"omit_Q_in_original_replay":{"predicted":1,"reply":null,"seventh_requests":[2,3,4,5,6,7]},"one_term_at_opening_then_free":{"predicted":1,"reply":0,"seventh_requests":[2,0,3,4,5,6]},"two_grounds_removed_once":{"predicted":null,"reply":0,"seventh_requests":[0,2,3,4,5,6]}},"file":{"exchange_P":{"PQRS_on_pieces_3_and_4":[[0,0,0,1],[1,1,1,0]],"conditional_link":false,"first_request":0},"exchange_Q":{"PQRS_on_pieces_3_and_4":[[1,1,0,1],[0,0,1,0]],"conditional_link":false,"first_request":2},"exchange_whole_rows":{"PQRS_on_pieces_3_and_4":[[0,1,1,0],[1,0,0,1]],"conditional_link":true,"first_request":0},"ordinary":{"PQRS_on_pieces_3_and_4":[[1,0,0,1],[0,1,1,0]],"conditional_link":true,"first_request":0}},"history":{"ordinary":{"Q_prediction":1,"Q_reply":0,"questions":[0,8,7,4,6,3,1,5],"target_forecast_when_asking_Q":null,"target_proposals_when_asking_Q":[[1,0,-1,-1,1],[1,1,-1,-1,0],[1,9,-1,-1,1]],"third_piece":{"asked":[0,1,2,3,4,5],"forecast":[1,1,null,null,null,null,null],"heard":[1,0,0,1,0,1],"predicted":[1,1,1,null,null,null]},"withheld_when_asking_Q":7},"swapped":{"Q_prediction":1,"Q_reply":0,"questions":[0,8,6,4,7,3,1,5],"target_forecast_when_asking_Q":1,"target_proposals_when_asking_Q":[[1,0,-1,-1,1],[1,9,-1,-1,1]],"third_piece":{"asked":[0,1,2,3,4,5],"forecast":[1,1,1,null,null,null,null],"heard":[1,0,0,1,0,1],"predicted":[1,1,1,null,null,null]},"withheld_when_asking_Q":6}}};
+const labels=['P','R','Q','3','4','S','6','7','8'];
+const descriptions={
+as_recorded:'The forecast about Q was wrong. The rule about R and S formed after another reading, and P came first on piece 7.',
+two_grounds_removed_once:'I removed both grounds for the prediction about Q at that one decision. Ada still asked for Q. The reply, the subsequent rule and the order of later requests stayed the same.',
+omit_Q_in_original_replay:'Q was requested, but its reply was withheld. Ada no longer had that value for the comparison. Q came first on piece 7.',
+one_term_at_opening_then_free:'I kept the earlier replies and disabled just this rule on the opening decision of piece 7. Q came first. When the rule was available again, P came second.'
+};
+const howFiled={
+ordinary:'P and Q differ in both rows. Neither row contradicts the rule. Other rows support it.',
+exchange_Q:'Both rows now contradict the rule. Each has equal P and Q but different R and S. The first request changes to Q.',
+exchange_P:'Both rows now contradict the rule. Ada still asks for P first. Other comparisons now support this request.',
+exchange_whole_rows:'Each group of readings stays together. The same rule still supports asking for P first.'
+};
+const shutterText={
+unknown:['Three possibilities remain. The lamp could have been on or off.','Darkness settles what reached the contact. A closed shutter could have prevented a lit lamp from affecting it.'],
+open:['One possibility remains. The lamp was off.','We have evidence about the shutter when the sample was taken. If the lamp had been on, the contact would have registered light.'],
+closed:['Two possibilities remain. The lamp could have been on or off.','We can now say that this sample could not distinguish a lit lamp from an unlit lamp. The dark reading remains true.'],
+now:['Three possibilities remain. The earlier state of the lamp is unresolved.','The shutter might have moved after the sample. If we independently knew it had stayed fixed, knowing it is open now would establish that the lamp was off then.']
+};
+function put(id,value){document.getElementById(id).textContent=value}
+const update={
+request(id){
+ const r=record.request[id];
+ put('pred',r.predicted??'None');put('received',r.reply??'Missing');
+ const path=r.seventh_requests.map(v=>labels[v]);
+ put('first',path[0]);put('path',path.join(' '));put('whynow',descriptions[id]);
+},
+file(id){
+ const r=record.file[id];
+ const orig=record.file.ordinary.PQRS_on_pieces_3_and_4.flat();
+ document.querySelectorAll('#alloc tbody td').forEach((td,i)=>{
+  const v=r.PQRS_on_pieces_3_and_4.flat()[i];td.textContent=v;td.classList.toggle('changed',v!==orig[i]);
+ });
+ put('filingResult','The rule is '+(r.conditional_link?'present':'absent')+'. Ada asks for '+labels[r.first_request]+' first.');
+ put('filingWhy',howFiled[id]);
+},
+history(id){
+ const z=record.history[id];
+ const f=z.third_piece.forecast;
+ const q=z.withheld_when_asking_Q;
+ put('subject','setting '+q);
+ document.querySelectorAll('#timing tbody tr').forEach((row,i)=>{
+  row.cells[1].textContent=z.third_piece.heard[i];row.cells[2].textContent=f[i+1]??'Undecided';
+  row.classList.toggle('changed',i>0&&f[i]!==null&&f[i+1]===null);
+ });
+ if(id==='ordinary'){
+  put('timingResult','R’s zero made the difference. The main forecast was already open when Ada requested Q.');
+  put('timingWhy','Withhold R’s zero and the next forecast stays at one. Withhold Q’s zero after the actual R and the next forecast is still open. Q supplied an additional reason for zero.');
+ }else{
+  put('timingResult','Q’s zero made the difference. The main forecast was still one when Ada requested Q.');
+  put('timingWhy','With or without R’s zero, the next forecast is one. Withhold Q’s zero after the actual R and the forecast stays at one. Q supplied the first conflicting proposal.');
+ }
+},
+shutter(id){
+ document.querySelectorAll('#light tbody tr').forEach(row=>{
+  const possible=row.cells[2].textContent==='Dark'&&(['unknown','now'].includes(id)||row.cells[1].textContent.toLowerCase()===id);
+  row.className=possible?'match':'reject';row.cells[3].textContent=possible?'Yes':'No';
+ });
+ put('lampResult',shutterText[id][0]);put('lampWhy',shutterText[id][1]);
+}
+};
+document.querySelectorAll('.chooser').forEach(group=>{
+ const items=Array.from(group.querySelectorAll('button'));
+ function choose(b){
+  items.forEach(item=>item.setAttribute('aria-pressed',String(item===b)));
+  update[group.dataset.switch](b.dataset.id);
+ }
+ items.forEach(b=>b.addEventListener('click',()=>choose(b)));
+ choose(items[0]);group.hidden=false;
+});
+</script>
+</body>
+</html>

@@ -4,6 +4,22 @@
 
 Start with a study question. Each guide separates the conditions supplied, the recorded effects and the conclusion. Follow the record links to see particular examples. Use the [source guide](../sources/README.md) for related results that are not included as runnable studies.
 
+## From a reading to its later use
+
+| Study | What the comparison can separate | Start with the record |
+| --- | --- | --- |
+| [Which zero mattered?](zero/README.md) | The completed state and the order of uses | [Six possible orders](zero/evidence/replies.json) |
+| [When does a reading count?](reading-count/README.md) | What is asked next and what the answer changes | [Comparisons](reading-count/evidence/comparisons.json) |
+| [What survived the enquiry?](enquiry-history/README.md) | All reports offered and the reports used before stopping | [Three orders](enquiry-history/evidence/settling.json) |
+| [Did the readings ever disagree at the same time?](second-question/README.md) | A disagreement in a row and a disagreement in the world | [Early X, late Y](second-question/evidence/timed_comparison.json) |
+| [Which earlier reading mattered?](habit/README.md) | A carried sample, a fresh reading and dependence of a later forecast | [Four histories](habit/evidence/four.csv) |
+| [What can perception pass on?](moving-lights/README.md) | A report, a retained state and an examiner's history | [6,441 sequences](moving-lights/evidence/read_records.txt) |
+| [When can Ada use a distinction again?](second-use/README.md) | Each visit separately and the possible pairs of visits | [Two light histories](second-use/evidence/records/matched.json) |
+| [What Ada can build and what has to stay connected](connected/README.md) | One present use and the same use after a further reading | [One running construction](connected/evidence/records/28-cases.json) |
+| [Why all nineteen readings mattered](contact-survey/README.md) | Pair contacts, a concealed restriction and a fresh contact | [One list](contact-survey/evidence/records/one-list.json) |
+
+The first four rows recover earlier investigations. The timing comparison also has its own entry below. The two copies record the same test. [Interactive examples](../reports/examples/README.md) let you vary one feature at a time.
+
 ## What reached the recipient?
 
 | Study | Kind of evidence | Open directly |
@@ -48,11 +64,11 @@ This last calculation concerns the evidence in the [proposed shutter study](../a
 - In most studies, numbers of cases describe the set being examined. Neither a high number of enquiries nor a small number of surviving possibilities is a goal for Ada.
 - Earlier page numbers and project entry identifiers in technical notes refer to the original editions. Only experimental material needed to inspect and check this selection is included. Two earlier plans omit personal material. The checks use the published versions of those plans. See the [edition notes](../tools/README.md#edition-notes).
 
-## Run everything locally
+## Repeat the standard checks locally
 
 ```sh
 python3 -ISB tools/check.py
 python3 -ISB tools/replay.py
 ```
 
-Python 3.11 or later suffices. These checks use the standard library. They leave the saved study files unchanged. For example, to repeat only the first study of symbolic reception and the new calculation, run `python3 -ISB tools/replay.py two-exposures receipt-logic` from the repository root.
+Python 3.11 or later suffices. These checks use the standard library. The [larger survey checks](contact-survey/README.md#scope-and-replay) and some [archive checks](habit/README.md#repeat-the-local-checks) have additional requirements. They leave the saved study files unchanged. For example, to repeat only the first study of symbolic reception and the new calculation, run `python3 -ISB tools/replay.py two-exposures receipt-logic` from the repository root.

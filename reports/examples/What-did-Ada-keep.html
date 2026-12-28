@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What did Ada keep? · Fable Inquiry</title>
+<style>
+*{box-sizing:border-box}html{color:#17333b;background:#fbfaf6;scroll-behavior:smooth}body{margin:0 auto;font:17px/1.6 Georgia,serif}main,header,footer{width:min(860px,100%);margin:0 auto;padding:0 25px}header{padding-top:26px}
+h1,h2,h3,p{margin:0 0 1rem}h1,h2{font-weight:400;letter-spacing:-.035em;line-height:1.11}
+h1{font-size:clamp(36px,7vw,58px);margin-top:18px}h2{font-size:clamp(28px,5vw,38px)}h3{font:700 17px/1.35 system-ui;color:#005e5b}
+p{max-width:69ch}a{color:#005e5b;text-underline-offset:4px}.series,.tag,small,nav,button,.sans,table,summary,output{font-family:system-ui,sans-serif}
+nav,fieldset,.opts,.line{display:flex;flex-wrap:wrap;gap:8px;align-items:center}nav{font-size:14px;gap:8px 18px;margin:22px 0 30px}.series,.tag{letter-spacing:.12em;font-size:12px;font-weight:700;text-transform:uppercase;color:#005e5b}.series{border-bottom:2px solid #17333b;padding-bottom:9px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}.tag{color:#873a17;margin-bottom:10px}
+section{padding:26px 0;border-top:1px solid #98b7af;scroll-margin-top:8px}
+.box{border:1px solid #bacec9;border-radius:10px;padding:20px;background:white;margin:16px 0}
+fieldset{min-width:0;margin:0 0 14px;border:0;padding:0}legend{font:650 15px/1.4 system-ui;padding:0 0 7px;color:#17333b}
+button{border-radius:6px;color:#005e5b;background:white;border:1px solid #8faba6;padding:9px 16px;font-size:15px;line-height:1.35;font-weight:600;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:#005e5b;color:#fff;border-color:#005e5b}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #b45626;outline-offset:3px}
+button:hover{box-shadow:0 0 0 1px #005e5b inset}small,.small,summary{font:14px/1.53 system-ui;color:#42585c}summary{font-weight:650;color:#005e5b;cursor:pointer;padding:7px 0}
+table{border-collapse:collapse;margin:15px 0 18px;width:100%;table-layout:fixed;font-size:15px;font-variant-numeric:tabular-nums;line-height:1.35}
+th,td{text-align:center;padding:11px 6px;border-bottom:1px solid #c7d8d3;overflow-wrap:anywhere}th:first-child,td:first-child{text-align:left;padding-left:10px}thead{background:#173740;color:white}thead th{font-size:13px}tbody th{font-weight:600}.wide th:first-child{width:35%}
+tbody tr:nth-child(even){background:#f1f6f4}td.on,tr.on>td,tr.on>th{background:#ffead8;color:#853713;font-weight:700}td.used{background:#deefea;color:#055955;font-weight:700}
+.result{display:block;border-left:3px solid #ac4d1d;padding:4px 0 4px 14px;line-height:1.45;font-size:17px;margin:15px 0 4px}.result p{margin:0}.result p+p{margin-top:8px}
+.outputs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.outputs>div{padding:14px;background:#e5f2ee;border-radius:7px}.outputs>div+div{background:#faebdd}
+output{font-size:27px;line-height:1.25;display:block;font-weight:650;color:#005954}#cResult{color:#843b1a}.mono{font:600 17px/1.4 ui-monospace,monospace;letter-spacing:.06em}.caption{font:600 14px/1.45 system-ui;display:block;margin-bottom:4px}
+footer{padding-top:9px;padding-bottom:48px}.muted{color:#42585c}
+@media(max-width:550px){body{font-size:16px}header,main,footer{padding-left:16px;padding-right:16px}.box{padding:13px}.outputs{gap:7px}.outputs>div{padding:10px}.caption{font-size:13px}output{font-size:22px}th,td{font-size:13px;padding:10px 3px}thead th{font-size:12px}.pair th:first-child{width:28%}.pair td{padding:10px 2px;font-size:13px}.pair th,.pair td{line-height:1.3}.six td,.six th{font-size:12px}.result{font-size:16px}.mono{font-size:15px}button{padding:9px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,button[aria-pressed=false],.return{display:none}section{break-inside:avoid}body{font-size:12pt;background:white}thead{color:#17333b}button[aria-pressed=true]{color:#17333b}}
+</style></head>
+<body><header id="top"><div class="series"><span>Fable Inquiry</span><span>27 December 2026</span></div>
+<h1>What did Ada keep?</h1>
+<p>One reading helped Ada make a forecast. That forecast is gone. Does the reading still matter to her?</p>
+<nav aria-label="Comparisons"><a href="#first">One reading</a><a href="#silence">Two silences</a><a href="#past">An earlier error</a><a href="#switch">Two indications</a><a href="#wire">One wire</a></nav>
+<noscript>This comparison needs JavaScript. The same cases are in the PDF and the plain text account.</noscript>
+</header>
+<main>
+<section id="first"><div class="tag">01 · The same piece</div><h2>Keep B at zero. Change only A.</h2>
+<p>I asked Ada about R. She cannot read it directly. She asked about A, B and C, in that order. Look at what she expected <em>before</em> I answered about C.</p>
+<div class="box">
+<fieldset id="chooseA"><legend>What came back at A?</legend><button value="1" aria-pressed="true">One</button><button value="0" aria-pressed="false">Zero</button><button value="none" aria-pressed="false">No value</button></fieldset>
+<p class="small" id="afterA"></p>
+<div class="outputs" aria-live="polite">
+<div><span class="caption">R after B gave zero</span><output id="rResult"></output></div>
+<div><span class="caption">Expected next at C</span><output id="cResult"></output></div></div>
+<div class="result" id="whyA"></div>
+</div>
+<details open><summary>Which earlier comparisons could she use?</summary>
+<p class="small">The new piece began with one. The highlighted rows are the earlier patterns used for the present forecast of C. Each has been written once here.</p>
+<table class="six"><thead><tr><th style="width:23%">Pattern</th><th style="width:21%">Initial</th><th>A</th><th>B</th><th>R</th><th>C</th></tr></thead><tbody id="patterns"></tbody></table>
+<p class="small">I chose these examples after trying several tables. Ada had an existing procedure for comparing them. I supplied the readings. She worked out each particular comparison. I wrote the explanation afterwards.</p>
+</details></section>
+<section id="silence"><div class="tag">02 · What counted for R</div><h2>Two ways of giving no answer</h2>
+<p>Here A always gives one. B gives zero. Now let C give zero as well. Ada then asks at one more setting, D.</p>
+<div class="box"><fieldset id="whichStep"><legend>Stop the record after</legend>
+<button value="1" aria-pressed="false">A</button><button value="2" aria-pressed="true">B</button><button value="3" aria-pressed="false">C</button><button value="4" aria-pressed="false">D</button></fieldset>
+<div class="outputs" aria-live="polite"><div><span class="caption">Proposed values of R</span><output id="proposals"></output></div><div><span class="caption">Forecast for R</span><output id="rNow"></output></div></div>
+<div class="result" id="whyStep"></div></div>
+<p>Compare B with D. The same silence occurs for two different reasons. At D the zero proposed through C is still there.</p>
+</section><section id="past"><div class="tag">03 · A different example</div><h2>Could she tell she had been wrong?</h2>
+<p>I gave the same material twice. I withheld setting 6 the first time and setting 7 the second. Ada asked for the same six readings in different orders. The highlighted place is setting 2.</p>
+<div id="histories"></div>
+<p>At 2 she was wrong in the first run and right in the second. Once the enquiry closed, every part of her retained state was identical.</p>
+<div class="box">
+<fieldset id="whichPast"><legend>What information may the investigator use?</legend>
+<button value="none" aria-pressed="true">Final state only</button><button value="6" aria-pressed="false">Also know it was 6</button><button value="7" aria-pressed="false">Also know it was 7</button></fieldset>
+<div class="result" id="whyPast" aria-live="polite"></div></div>
+<p class="small">Knowing the question, I could repeat the procedure and read each requested value from the completed table. I carried this out. Ada did not.</p>
+</section>
+<section id="switch"><div class="tag">04 · The clerk, a different worker</div><h2>When do two readings help?</h2>
+<p>A message started with the value of R. A switch may have changed it on the way. The clerk tested a copy and sent the answers for both possible marks, before getting the actual mark.</p>
+<div class="box">
+<fieldset id="whichM"><legend>What was the message?</legend><button value="1" aria-pressed="true">One</button><button value="0" aria-pressed="false">Zero</button></fieldset>
+<table class="wide"><thead><tr><th>Message</th><th>R if even</th><th>R if odd</th></tr></thead><tbody id="prepared"></tbody></table>
+<fieldset id="whichW"><legend>How many times had the switch turned?</legend>
+<button value="none" aria-pressed="true">Not yet told</button><button value="0" aria-pressed="false">Even</button><button value="1" aria-pressed="false">Odd</button></fieldset>
+<div class="result" aria-live="polite" id="whyW"></div></div>
+<p>Try changing the message while keeping the mark fixed. Then change both. The mark by itself cannot tell us which value R had.</p>
+<details><summary>What did the four tests leave open?</summary>
+<p>The four trials settled the answer if the three visible places determined the next result. I also made devices that could retain a difference outside those places. They gave the same replies to the four tests. With one at both the message and the mark, the clerk still gave zero for R. Now R could actually be one.</p>
+<p class="small">The table above concerns the ordinary reversing device. The additional devices and the proof of their difference are in the accompanying study.</p></details>
+</section>
+<section id="wire"><div class="tag">05 · The other investigator’s experiment</div><h2>Two reports from one wire</h2>
+<p>The level recorder registers high at five or more. The pulse receiver fires on a high when ready. It becomes ready again at three or less. Both look every fourth step. A connected source writes at step four. A fresh start charges the wire at step twelve.</p>
+<div class="box">
+<fieldset id="whichOffset"><legend>At which step do the looks begin here?</legend>
+<button value="0" aria-pressed="false">0</button><button value="1" aria-pressed="false">1</button><button value="2" aria-pressed="true">2</button><button value="3" aria-pressed="false">3</button></fieldset>
+<p class="small" id="times"></p>
+<table class="wide"><thead><tr><th>Event</th><th>Levels</th><th>Pulses</th></tr></thead><tbody id="wirebody"></tbody></table>
+<p class="small">Highlighted cells agree with a failed delivery. A one in the first record means high. A one in the second means a pulse.</p>
+<div class="result" id="whyOffset" aria-live="polite"></div>
+</div>
+<p>Both receivers were connected to the same kind of wire in separate runs. I compared their records. Neither was shown to have judged that a delivery had failed.</p>
+</section></main>
+<footer><p class="small">This page uses the saved examples from the evidence folder. It works offline. Each control selects an earlier recorded case or a deduction stated in the study. No new experiment runs in this page.</p>
+<a class="return" href="#top">Back to the first reading</a></footer>
+<script id="record" type="application/json">{"ada":{"0":[{"ask":0,"forecast":null,"grounds":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"menu":[0,1,3,4,5,6,7,8],"predict":null,"premises":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,0],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"why":[["condition",1,3,17,0],["condition",1,3,25,0],["divide",0,-1,-1,1,-1,-1],["divide",1,-1,-1,4,-1,-1],["divide",1,-1,-1,5,-1,-1],["divide",1,-1,-1,6,-1,-1],["divide",1,-1,-1,7,-1,-1]]},{"ask":1,"forecast":null,"grounds":[[0,1,-1,-1,0],[0,2,-1,-1,1]],"menu":[1,3,4,5,6,7,8],"predict":1,"premises":[[0,1,-1,-1,1],[0,2,-1,-1,1],[1,9,-1,-1,1]],"why":[["condition",1,3,1,1],["condition",1,3,17,0],["condition",1,3,36,0],["condition",1,3,37,0],["condition",1,3,38,0],["condition",1,3,39,0],["condition",1,3,40,0]]},{"ask":3,"forecast":null,"grounds":[],"menu":[3,4,5,6,7,8],"predict":1,"premises":[[1,9,17,1,1]],"why":[["donor",1,3,9,1],["donor",1,3,25,0]]},{"ask":4,"forecast":0,"grounds":[[1,3,9,1,0],[1,3,25,0,0]],"menu":[4,5,6,7,8],"predict":null,"premises":[],"why":[["condition",1,3,36,0],["condition",1,3,89,0]]},{"ask":5,"forecast":0,"grounds":[[1,3,9,1,0],[1,3,25,0,0],[1,3,89,0,0]],"menu":[5,6,7,8],"predict":0,"premises":[[1,4,-1,-1,0]],"why":[["condition",1,3,37,0],["condition",1,3,105,0]]}],"1":[{"ask":0,"forecast":null,"grounds":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"menu":[0,1,3,4,5,6,7,8],"predict":null,"premises":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,0],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"why":[["condition",1,3,17,0],["condition",1,3,25,0],["divide",0,-1,-1,1,-1,-1],["divide",1,-1,-1,4,-1,-1],["divide",1,-1,-1,5,-1,-1],["divide",1,-1,-1,6,-1,-1],["divide",1,-1,-1,7,-1,-1]]},{"ask":1,"forecast":1,"grounds":[[0,0,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"menu":[1,3,4,5,6,7,8],"predict":1,"premises":[[0,0,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1],[1,9,-1,-1,1]],"why":[["condition",1,3,1,1],["condition",1,3,17,0],["condition",1,3,36,0],["condition",1,3,37,0],["condition",1,3,38,0],["condition",1,3,39,0],["condition",1,3,40,0]]},{"ask":3,"forecast":null,"grounds":[],"menu":[3,4,5,6,7,8],"predict":0,"premises":[[1,1,25,1,0]],"why":[["donor",1,3,9,1],["donor",1,3,17,0]]},{"ask":4,"forecast":0,"grounds":[[1,3,9,1,0],[1,3,17,0,0]],"menu":[4,5,6,7,8],"predict":null,"premises":[],"why":[["condition",1,3,36,0],["condition",1,3,89,0]]},{"ask":5,"forecast":null,"grounds":[[0,0,51,1,1],[0,4,51,1,1],[0,5,51,1,1],[0,6,51,1,1],[0,7,51,1,1],[1,3,9,1,0],[1,3,17,0,0],[1,3,89,0,0]],"menu":[5,6,7,8],"predict":0,"premises":[[0,0,2,0,0],[0,0,51,1,0],[0,4,2,0,0],[0,4,51,1,0],[0,5,2,0,0],[0,5,51,1,0],[0,6,2,0,0],[0,6,51,1,0],[0,7,2,0,0],[0,7,51,1,0],[1,4,-1,-1,0]],"why":[["condition",1,3,37,0],["condition",1,3,105,0]]}],"none":[{"ask":0,"forecast":null,"grounds":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"menu":[0,1,3,4,5,6,7,8],"predict":null,"premises":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,0],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"why":[["condition",1,3,17,0],["condition",1,3,25,0],["divide",0,-1,-1,1,-1,-1],["divide",1,-1,-1,4,-1,-1],["divide",1,-1,-1,5,-1,-1],["divide",1,-1,-1,6,-1,-1],["divide",1,-1,-1,7,-1,-1]]},{"ask":1,"forecast":null,"grounds":[[0,0,-1,-1,1],[0,1,-1,-1,0],[0,2,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1]],"menu":[1,3,4,5,6,7,8],"predict":1,"premises":[[0,0,-1,-1,1],[0,1,-1,-1,1],[0,2,-1,-1,1],[0,4,-1,-1,1],[0,5,-1,-1,1],[0,6,-1,-1,1],[0,7,-1,-1,1],[1,9,-1,-1,1]],"why":[["condition",1,3,1,1],["condition",1,3,17,0],["condition",1,3,36,0],["condition",1,3,37,0],["condition",1,3,38,0],["condition",1,3,39,0],["condition",1,3,40,0]]},{"ask":3,"forecast":null,"grounds":[],"menu":[3,4,5,6,7,8],"predict":null,"premises":[],"why":[["donor",1,3,9,1]]},{"ask":4,"forecast":0,"grounds":[[1,3,9,1,0]],"menu":[4,5,6,7,8],"predict":null,"premises":[],"why":[["condition",1,3,36,0],["condition",1,3,89,0]]},{"ask":5,"forecast":0,"grounds":[[1,3,9,1,0],[1,3,89,0,0]],"menu":[5,6,7,8],"predict":0,"premises":[[1,4,-1,-1,0]],"why":[["condition",1,3,37,0],["condition",1,3,105,0]]}]},"past":[{"reports":[[0,null,1],[1,0,1],[2,1,0],[3,null,0],[4,1,0],[5,null,1]],"withhold":6},{"reports":[[0,null,1],[2,0,0],[3,null,0],[1,0,1],[4,1,0],[5,null,1]],"withhold":7}],"patterns":["11111","01001","01111","00100"],"plan":{"0":{"alternatives":["s7"],"ask":"s7","assessment":{"s9":{"path":["110",["k0"]],"standing":"fails","witness":"011"}},"cases":{"0":{"s9":0},"1":{"s9":1}},"now":{},"status":"ask"},"1":{"alternatives":["s7"],"ask":"s7","assessment":{"s9":{"path":["000",["k0"]],"standing":"fails","witness":"101"}},"cases":{"0":{"s9":1},"1":{"s9":0}},"now":{},"status":"ask"}},"wire":{"0":{"bright":{"level":"1001111","pulses":"1001000","ready":"0110000","sampled":["9","0","0","9","9","59049/10000","9"]},"dark":{"level":"1001001","pulses":"1001001","ready":"0110110","sampled":["9","0","0","9","0","0","9"]},"failed":{"level":"1001101","pulses":"1001000","ready":"0110000","sampled":["9","0","0","9","59049/10000","387420489/100000000","9"]},"rest":{"level":"1000001","pulses":"1000001","ready":"0111110","sampled":["9","0","0","0","0","0","9"]}},"1":{"bright":{"level":"1001111","pulses":"1001000","ready":"0110000","sampled":["81/10","0","0","81/10","81/10","531441/100000","81/10"]},"dark":{"level":"1001001","pulses":"1001001","ready":"0110110","sampled":["81/10","0","0","81/10","0","0","81/10"]},"failed":{"level":"1001101","pulses":"1001000","ready":"0110000","sampled":["81/10","0","0","81/10","531441/100000","3486784401/1000000000","81/10"]},"rest":{"level":"1000001","pulses":"1000001","ready":"0111110","sampled":["81/10","0","0","0","0","0","81/10"]}},"2":{"bright":{"level":"1001101","pulses":"1001000","ready":"0110000","sampled":["729/100","0","0","729/100","729/100","4782969/1000000","729/100"]},"dark":{"level":"1001001","pulses":"1001001","ready":"0110110","sampled":["729/100","0","0","729/100","0","0","729/100"]},"failed":{"level":"1001001","pulses":"1001000","ready":"0110000","sampled":["729/100","0","0","729/100","4782969/1000000","31381059609/10000000000","729/100"]},"rest":{"level":"1000001","pulses":"1000001","ready":"0111110","sampled":["729/100","0","0","0","0","0","729/100"]}},"3":{"bright":{"level":"1001101","pulses":"1001000","ready":"0110000","sampled":["6561/1000","0","0","6561/1000","6561/1000","43046721/10000000","6561/1000"]},"dark":{"level":"1001001","pulses":"1001001","ready":"0110110","sampled":["6561/1000","0","0","6561/1000","0","0","6561/1000"]},"failed":{"level":"1001001","pulses":"1001001","ready":"0110010","sampled":["6561/1000","0","0","6561/1000","43046721/10000000","282429536481/100000000000","6561/1000"]},"rest":{"level":"1000001","pulses":"1000001","ready":"0111110","sampled":["6561/1000","0","0","0","0","0","6561/1000"]}}}}</script>
+<script>
+"use strict";
+const d=JSON.parse(document.getElementById('record').textContent);
+const el=id=>document.getElementById(id);
+const set=(id,s)=>{el(id).textContent=s};
+const nameOf=v=>v===null?'Open':v===1?'One':'Zero';
+function controls(id,fn){
+ const buttons=Array.from(el(id).querySelectorAll('button'));
+ function activate(b){buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));fn(b.value)}
+ buttons.forEach(b=>b.addEventListener('click',()=>activate(b)));
+ activate(buttons.find(b=>b.getAttribute('aria-pressed')==='true'));
+}
+const tr=(label,xs,cls='')=>'<tr class="'+cls+'"><th scope="row">'+label+'</th>'+xs.map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+controls('chooseA',a=>{
+ const steps=d.ada[a];
+ set('afterA',a==='1'?'After A, Ada forecast one for R. B then gave zero.':'After A, Ada had reasons for both answers at R. B then gave zero.');
+ set('rResult',nameOf(steps[2].forecast)); set('cResult',nameOf(steps[2].predict));
+ set('whyA',a==='1'?'A and the initial reading agree. Where that happened before, B and C agreed. B has just given zero.':a==='0'?'A and B agree. Where that happened before, C and the initial reading agreed. The initial reading was one.':'Without an answer at A neither comparison is available. Ada still asks at C.');
+ el('patterns').innerHTML=d.patterns.map((x,i)=>{
+ const hot=a==='1'?x[0]===x[4]:a==='0'?x[0]===x[1]:false;
+ return tr(['First','Second','Third','Fourth'][i],[x[4],x[0],x[1],x[2],x[3]],hot?'on':'')
+ }).join('')+tr('New',[1,a==='none'?'None':a,0,'?','?']);
+});
+controls('whichStep',k=>{
+ const s=d.ada['1'][+k];
+ const offers=Array.from(new Set(s.grounds.map(z=>z[4]))).sort();
+ set('proposals',offers.length?offers.map(nameOf).join(' and ').toLowerCase().replace(/^./,s=>s.toUpperCase()):'None');
+ set('rNow',nameOf(s.forecast));
+ set('whyStep',({1:'Only the first pattern agrees with the readings so far. It suggests one at R.',2:'The first pattern disagrees at B. No proposal for R remains.',3:'On earlier pieces with the initial one, C and R agreed. The zero at C supplies a reason for zero at R.',4:'A more restricted comparison with earlier pieces becomes possible. It supplies one. The zero from C remains. Both have support.'})[k]);
+});
+el('histories').innerHTML=d.past.map(f=>{
+ const rows=['Asked at','Expected','Received'].map((n,i)=>'<tr><th scope="row">'+n+'</th>'+f.reports.map(t=>'<td class="'+(t[0]===2?'on':'')+'">'+(t[i]===null?'?':t[i])+'</td>').join('')+'</tr>').join('');
+ return '<table class="pair"><caption class="small">Setting '+f.withhold+' withheld. A question mark means no forecast.</caption><tbody>'+rows+'</tbody></table>';
+}).join('');
+controls('whichPast',k=>set('whyPast',k==='none'?'Both questions fit the entire final state. The state alone cannot tell us whether Ada was wrong at 2.':k==='6'?'With 6 withheld, she had read 1 before asking at 2. She expected one and received zero.':'With 7 withheld, she asked at 2 before reading 1. She expected zero and received zero.'));
+let m='1',w='none';
+function showW(){
+ let answers=d.plan[m].cases;
+ el('prepared').innerHTML=tr(nameOf(Number(m)),[answers['0'].s9,answers['1'].s9]);
+ if(w!=='none')el('prepared').querySelectorAll('td')[Number(w)].classList.add('on');
+ set('whyW',w==='none'?'The message has arrived. Either original is possible. Both answers are already prepared.':'The clerk gives '+nameOf(answers[w].s9).toLowerCase()+' for R. The message remains '+nameOf(+m).toLowerCase()+'.');
+}
+controls('whichM',k=>{m=k;showW()});controls('whichW',k=>{w=k;showW()});
+controls('whichOffset',k=>{
+ let g=d.wire[k];
+ set('times','The four looks are at '+[0,4,8,12].map(i=>i+Number(k)).join(', ')+'.');
+ el('wirebody').innerHTML=['rest','dark','failed','bright'].map(code=>{
+ let cells=['level','pulses'].map(col=>{
+ const mark=g[code][col].slice(-4);
+ return '<td class="mono '+(mark===g.failed[col].slice(-4)?'on':'')+'">'+mark+'</td>'}).join('');
+ return '<tr><th scope="row">'+({rest:'No start',dark:'Dark',failed:'Failed',bright:'Bright'})[code]+'</th>'+cells+'</tr>'
+ }).join('');
+ set('whyOffset',Number(k)<2?'The levels already separate all four histories. The pulses still leave a failed delivery and a bright reading together.':k==='2'?'The levels alone allow dark or failed. The pulses alone allow bright or failed. Only failure fits both.':'Even with both records, a dark reading and a failed delivery are still alike. Both receivers are ready for the last rise.');
+});
+</script></body></html>

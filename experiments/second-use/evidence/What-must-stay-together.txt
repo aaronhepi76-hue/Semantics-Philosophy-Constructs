@@ -1,0 +1,248 @@
+WHAT MUST STAY TOGETHER?
+An argument accompanying “When can Ada use a distinction again?”
+27 December 2026   /   Fable Inquiry
+
+1    The precise claim about a second use
+------------------------------------------
+
+Take the point at which an earlier activity has ended or changed what
+it retains. Count as available everything that can still make a difference
+to the particular recipient. This includes anything it can recover from
+the environment, its other activities and the rest of the machine.
+
+Fix the range of earlier histories and the permitted later contacts.
+Suppose two histories leave the recipient in exactly the same condition
+and give it exactly the same subsequent contacts. A deterministic recipient
+will pass through the same later conditions. So it cannot be required to
+produce different exact results in the two cases. An independent random
+choice cannot guarantee different correct results either.
+
+When the subsequent contacts are fixed, this gives a simple test. A later
+exact use is possible in principle, allowing arbitrary fixed finite rules,
+if and only if every two histories left indistinguishable also agree on
+what that use requires. Necessity is the argument above. For sufficiency
+give every distinguishable remaining condition its required consequence.
+That assignment is well defined. This is an existence argument. It gives
+no account of the origin or actual presence of such a rule in Ada.
+
+The same point applies to a fixed family of later uses, all available
+after each earlier history. Compare the whole list of consequences.
+If an operation demands the complete set of possible pairs, two different
+sets cannot be merged. If the only demand is to say whether agreement is
+possible, many of those sets can be merged.
+
+This is an application of Derivation 15 in the working manuscript. The
+experimental difference is that an automatic update can change the very
+condition from which the current judgement has just been made. The use
+can begin during that change. Nothing here requires a question to be put
+to a sense, an observation or a perceptual process.
+
+
+2    Three different claims about two judgements
+------------------------------------------------
+
+F means first visit, R repeat. Take the visits to 1 and 0 in that order.
+In the first two cases, one judgement of each kind at each place remains
+possible. The sets of pairs are
+
+    I       FR  RF
+    II      FF  RR
+
+“Some history permits R at 1, and some history permits R at 0” holds in
+both. “Some one history permits R at 1 and R at 0” holds only in II.
+Nothing here says either history actually occurred.
+
+For a fixed operation that gives one of two results on a pair, there
+are sixteen possible rules. Four input pairs allow two results each.
+Ask what results each rule could give on the paths of I and II.
+
+    Six rules give the same set of results in both cases.
+    Eight give different but overlapping sets.
+    Two give disjoint sets. They test equality and inequality.
+
+Why just two? I and II divide the four pairs between them. Disjoint
+nonempty sets of two possible outputs have to be opposite singletons.
+Every pair in I must give the same result. Every pair in II must give
+the other. The names of the results can be exchanged. The examiner made
+this comparison after the runs. The automatic apparatus did not try
+sixteen accounts and select a successful one.
+
+In general there are fifteen nonempty subsets of four pairs. There are
+only nine combinations of the two separate lists, because each list can
+be F alone, R alone, or both. If both lists are open the possible sets
+of pairs number seven. This counts possibilities on paper. We must still
+ask which a particular construction can produce.
+
+
+3    The result about two lights, in a more general form
+--------------------------------------------------------
+
+Assume exactly two continuing things, both present at every occasion.
+Every allowed step is a one-to-one matching. Its eligibility depends on
+the adjacent displays alone. All such matchings are kept. A history
+accumulates the places it visits and never removes one. No other
+information subsequently eliminates a path. Follow a thing ending at a
+specified position. Choose any finite collection of places of interest.
+
+Suppose some complete history of that thing avoids all the chosen places.
+Then the possible sets of earlier visits to the chosen places are closed
+under taking unions. In other words, if one history visits exactly the
+chosen places in A and another exactly those in B, some admissible history
+visits exactly those in A or B or both.
+
+Proof
+
+Cut the displayed sequence between successive occasions wherever there
+are two possible matchings. Within each piece there are two fixed tracks.
+Either track can be followed by either track in the next piece. This is
+because there are only two bijections on two items, and both are allowed
+at each cut. Selecting one track in each piece determines a consistent
+companion track. The last piece is fixed by the ending position.
+
+Record only visits to the chosen places. The last piece contributes
+none, since one full history avoids them all. In each other piece at
+least one track must likewise contribute none. There is at most one
+nonempty contribution available in that piece. For any two histories,
+take that contribution whenever either history takes it. Otherwise take
+an empty contribution. Join the selected tracks. Their accumulated
+visits give exactly the union. This proves the claim.
+
+With the two places 1 and 0, FF gives the history avoiding both. FR and
+RF then force the availability of RR. These are judgements on the two
+specified later visits of the same continuing thing. The visit to 1
+does not itself put 0 in that thing’s history.
+
+No distances, brightness values, names or number of input channels
+occur in this proof. It can apply to symbolic occurrences with exactly
+the same continuation and accumulation rules. That is a conditional
+application. Nothing requires all symbolic or physical senses to have
+those rules. In particular, a matching whose eligibility depends on
+previous visits would require a new argument.
+
+
+4    What the finite searches add
+----------------------------------
+
+The two-light construction in the note actually produces six of the
+seven open cases. They can agree on the current ordinary report, every
+future ordinary report under a common continuation, and even the
+ordinary memories following the stipulated visit to 1. This is stronger
+than observing that an examiner can write down six lists.
+
+For the check independent of length, retain the occupied places and, at
+each, the possible subsets of visits to 0 and 1. At an allowed step take
+the union of the incoming possibilities for each new position and add
+that position to every corresponding set when it is 0 or 1. This is
+exact for the marginal possibilities of one light. Each permitted
+incoming light belongs to at least one whole matching. That matching
+may follow every earlier history ending in that display. The calculation
+would not in general suffice for a claim about both lights together.
+
+Begin with every legal opening display and repeatedly add every successor
+until none is new. This gives 609 records. A second calculation follows
+both lights together, retaining their joint possibilities. It exhausts
+1,000 records for places 0 and 1 and recovers precisely the same
+individual possibilities. Both calculations concern the stated type of
+record. Neither counts every possible full history. The latter calculation
+also checks separations of two and three places around the circle.
+
+A separate search of the full two-light receiver first used fixed end
+positions and then varied them. The earlier witness with different numbers
+of alternatives is in last.json. The two equal-size cases in matched.json
+do not depend on counting. The six further examples are in counting.json.
+
+Allowing one exceptional step can change I or II even if the last two
+movements and the companion’s earlier coverage are held fixed. The
+following routes admit one move of two places, on the six-place circle.
+
+            Light ending at 2      Companion         Later moves
+    I       0 0 4 3 2 1 2 2        4 5 5 4 3 2 1 0   1 0 and 0 5     RR
+    II      4 5 4 3 2 2 1 2        1 0 5 4 3 3 2 0   1 0 and 0 5     RF
+
+In I the exceptional movement is from 0 to 4. In II it is the companion’s
+move from 2 to 0. These paths contradict the original restrictions on I
+and II once the movement premise is changed. They do not contradict the
+union argument. That argument allows different sets of eligible local
+matchings and describes how they can be combined.
+
+
+5    What fails with three lights
+----------------------------------
+
+A switch between two routes can leave the third route entirely separate.
+Then a later assignment can decide which earlier switches were available
+to the particular thing being followed. The construction in III permits
+
+    FF       Earlier route 5 5 4 3 2
+    FR       Earlier route 0 5 4 3 2
+    RF       Earlier route 1 2 1 2 2
+
+There is no fourth type of route. In the move from 015 to 025 the light
+at 1 must go to 2. The lights at 0 and 5 may swap. After 025, the moves
+to 014 and then 023 are forced. In the move to 235 the lights at 2 and
+3 may exchange and the light at 0 must go to 5. Those two decisions
+about the reconstruction give four complete paths, with the RF route
+occurring in two. They never combine the two visits on the same light.
+These decisions are a way for the examiner to enumerate the paths.
+The receiver maintains alternatives throughout.
+
+The last two displays are 013 and 035. Each of the other two lights
+returns at each step. Consequently the supplied automatic mark for
+all lights returning has here exactly the value for the light followed
+from 2. This needs checking. It is not a property of arbitrary displays.
+
+IV permits FF, RF and RR. Cases III and IV give identical last and two
+later ordinary reports. They leave four alternatives apiece at the end
+of the earlier sequence. They even agree on all the possible outcomes
+of comparing the two marks for equality. A second process restricted
+to that information cannot tell whether two repeats are possible.
+The old rule carrying forward a possible run of repeats distinguishes
+them. Their full ordinary memories after the first move differ. A reader
+with access to those memories falls outside this exclusion.
+
+With three lights the experiment gives existence, not an inventory of
+all attainable relations. It supplies no reason to infer that more
+senses were necessary or that any process originated the explanation.
+
+
+6    What I would take back to the semantics
+----------------------------------------------
+
+The content available for a later use can be a restriction on which
+individual judgements could hold together. Such a restriction can arise
+in the history of an automatic process before anyone has formulated a
+question about it. An active comparison may preserve it, make one of
+its consequences available, or destroy the only remaining means of
+reconstructing it.
+
+The roles remain proposals. Sensing supplies bounded differences.
+Observation makes a particular registration on an occasion. Perception
+organises what successive registrations can concern. The existing
+organisation helps determine the next observation. The observation
+can change that organisation. No serial order of three separate organs
+is assumed.
+
+Where an explanation turns on whether the same thing could undergo
+two changes together, a proposed explainer must have some means of
+constructing or recovering the relevant restriction. It need not have
+kept the original observations in any particular form. It could also
+explain the limitation of a lost record without identifying the original
+history. That distinction matters to the later study of criticism.
+
+Part II gives an additional test for speaking of an observation. There
+must be a way for what is observed to affect the reading. Across the
+specified comparisons, altering the reporting relation can alter the
+reading while what it concerns stays fixed. In the movements on page 6,
+visits determine the normally delivered mark. We could exchange the
+marks at delivery without changing the visit, the old record or the
+earlier comparison. The immediate object of the added operation there
+was a delivered registration. A claim that it perceived the outside
+light for itself would need a separate argument.
+
+The applications above use Part IV on occurrences and contents, Part VII
+on how a difference is produced, Part IX (K3) on what a contradiction
+bears against, Part X on having and using a practice, and Part XIII
+with Derivation 15 on the range of later uses. The extension to sets of
+earlier visits in section 3 is a deduction about the stated construction.
+It is offered here for criticism. Nothing in this study establishes the
+origin of universal explanation.

@@ -1,0 +1,62 @@
+{
+  "extended": {
+    "answers": [
+      {
+        "carried": 1,
+        "independent": 1,
+        "lost": "?",
+        "restored": 1,
+        "supplied": 1,
+        "switched": 0
+      },
+      {
+        "carried": 0,
+        "independent": 0,
+        "lost": "?",
+        "restored": 0,
+        "supplied": 0,
+        "switched": 1
+      }
+    ],
+    "pairs": [
+      [
+        "aaaBBB",
+        1
+      ],
+      [
+        "aabABB",
+        0
+      ]
+    ]
+  },
+  "plain": {
+    "answers": [
+      {
+        "carried": 0,
+        "independent": 0,
+        "lost": 0,
+        "restored": 0,
+        "supplied": 0,
+        "switched": 0
+      },
+      {
+        "carried": 0,
+        "independent": 0,
+        "lost": 0,
+        "restored": 0,
+        "supplied": 0,
+        "switched": 0
+      }
+    ],
+    "pairs": [
+      [
+        "aaaBBB",
+        0
+      ],
+      [
+        "aabABB",
+        0
+      ]
+    ]
+  }
+}

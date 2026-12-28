@@ -1,0 +1,3 @@
+# Release check
+
+After the initial route counts were seen, reviewers flagged that two proposals can be identical. Split the counts by whether they are distinct settings, preserving the total. No numerical prediction. Check that opposite replies never came from identical settings. Tighten the hash to include the ordered events, test both free endpoint choices and check the three actual positions in the retrospective example. These changes leave the eligibility rules intact. The final saved results use this version. Earlier studies supply regression checks only. Colab availability, sustained GPU use, remote storage synchronisation and actual credit price cannot be inferred from a CPU run.

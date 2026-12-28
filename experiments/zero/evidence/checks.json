@@ -1,0 +1,630 @@
+{
+  "archive": "788c3d17810192b2cae25c9deba126a83e8161cf2c4af84ceb8ab58a73231835",
+  "case2992": {
+    "piece6": {
+      "after_removing_one_term": 0,
+      "examiner_target": 1,
+      "forecast": null,
+      "proposals_for_one": 1,
+      "proposals_for_zero": 27
+    },
+    "piece8": {
+      "examiner_fills_0": {
+        "conditional_link": false,
+        "readings_0_3_2_4": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "examiner_fills_1": {
+        "conditional_link": true,
+        "readings_0_3_2_4": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "missing": {
+        "conditional_link": false,
+        "readings_0_3_2_4": [
+          null,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "withheld_at_8": 1
+  },
+  "case640": {
+    "as_recorded": {
+      "grounds_for_predicted_reply": [
+        [
+          1,
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          9,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predicted": 1,
+      "question_on_third": 7,
+      "reply": 0,
+      "requested": 2,
+      "seventh_first_reason": [
+        [
+          "condition",
+          1,
+          5,
+          18,
+          1
+        ]
+      ],
+      "seventh_requests": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seventh_target_forecast": 0
+    },
+    "block_only_the_one_conditional_term_first_request": 2,
+    "earlier_reliance_removed_in_original_replay": {
+      "grounds_for_predicted_reply": [
+        [
+          1,
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          0
+        ],
+        [
+          1,
+          9,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predicted": null,
+      "question_on_third": 7,
+      "reply": 0,
+      "requested": 2,
+      "seventh_first_reason": [
+        [
+          "condition",
+          1,
+          5,
+          18,
+          1
+        ]
+      ],
+      "seventh_requests": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seventh_target_forecast": 0
+    },
+    "identical_after_third_reply": true,
+    "omit_Q_in_original_replay": {
+      "grounds_for_predicted_reply": [
+        [
+          1,
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          9,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predicted": 1,
+      "question_on_third": 7,
+      "reply": null,
+      "requested": 2,
+      "seventh_first_reason": [
+        [
+          "condition",
+          1,
+          4,
+          53,
+          1
+        ],
+        [
+          "condition",
+          1,
+          6,
+          53,
+          1
+        ],
+        [
+          "divide",
+          1,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          4,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          6,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          7,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          9,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ]
+      ],
+      "seventh_requests": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "seventh_target_forecast": 0
+    },
+    "one_term_at_opening_then_free": {
+      "grounds_for_predicted_reply": [
+        [
+          1,
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          9,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "predicted": 1,
+      "question_on_third": 7,
+      "reply": 0,
+      "requested": 2,
+      "seventh_first_reason": [
+        [
+          "condition",
+          1,
+          0,
+          53,
+          1
+        ],
+        [
+          "condition",
+          1,
+          0,
+          57,
+          1
+        ],
+        [
+          "condition",
+          1,
+          3,
+          53,
+          1
+        ],
+        [
+          "condition",
+          1,
+          4,
+          53,
+          1
+        ],
+        [
+          "condition",
+          1,
+          5,
+          57,
+          1
+        ],
+        [
+          "condition",
+          1,
+          6,
+          53,
+          1
+        ],
+        [
+          "condition",
+          1,
+          9,
+          53,
+          1
+        ],
+        [
+          "divide",
+          1,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          4,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          6,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          7,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          9,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ]
+      ],
+      "seventh_requests": [
+        2,
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seventh_target_forecast": 0
+    },
+    "two_grounds_removed_once": {
+      "grounds_for_predicted_reply": [],
+      "predicted": null,
+      "question_on_third": 7,
+      "reply": 0,
+      "requested": 2,
+      "seventh_first_reason": [
+        [
+          "condition",
+          1,
+          5,
+          18,
+          1
+        ]
+      ],
+      "seventh_requests": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seventh_target_forecast": 0
+    }
+  },
+  "case640_reassignment_in_saved_history": {
+    "exchange_P": {
+      "PQRS_on_pieces_3_and_4": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "conditional_link": false,
+      "first_request": 0,
+      "recorded_grounds": [
+        [
+          "donor",
+          1,
+          0,
+          -1,
+          -1
+        ],
+        [
+          "condition",
+          1,
+          5,
+          25,
+          1
+        ],
+        [
+          "divide",
+          1,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          4,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          6,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          7,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ],
+        [
+          "divide",
+          9,
+          -1,
+          -1,
+          11,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "exchange_Q": {
+      "PQRS_on_pieces_3_and_4": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "conditional_link": false,
+      "first_request": 2,
+      "recorded_grounds": [
+        [
+          "condition",
+          1,
+          4,
+          2,
+          1
+        ],
+        [
+          "condition",
+          1,
+          4,
+          53,
+          1
+        ]
+      ]
+    },
+    "exchange_whole_rows": {
+      "PQRS_on_pieces_3_and_4": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "conditional_link": true,
+      "first_request": 0,
+      "recorded_grounds": [
+        [
+          "condition",
+          1,
+          5,
+          18,
+          1
+        ]
+      ]
+    },
+    "ordinary": {
+      "PQRS_on_pieces_3_and_4": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "conditional_link": true,
+      "first_request": 0,
+      "recorded_grounds": [
+        [
+          "condition",
+          1,
+          5,
+          18,
+          1
+        ]
+      ]
+    }
+  },
+  "distinct_histories": 8,
+  "included_entries": 9,
+  "without_predictions_about_the_selected_requests": [
+    {
+      "decisions": 41,
+      "family": "natural",
+      "index": 259,
+      "originally_contradicted": 1,
+      "originally_definite_probe_predictions": 25,
+      "requests": 33,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 30,
+      "family": "common",
+      "index": 408,
+      "originally_contradicted": 3,
+      "originally_definite_probe_predictions": 18,
+      "requests": 22,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 56,
+      "family": "common",
+      "index": 640,
+      "originally_contradicted": 6,
+      "originally_definite_probe_predictions": 28,
+      "requests": 48,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 31,
+      "family": "common",
+      "index": 824,
+      "originally_contradicted": 3,
+      "originally_definite_probe_predictions": 20,
+      "requests": 23,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 32,
+      "family": "common",
+      "index": 888,
+      "originally_contradicted": 2,
+      "originally_definite_probe_predictions": 21,
+      "requests": 24,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 37,
+      "family": "common",
+      "index": 818,
+      "originally_contradicted": 6,
+      "originally_definite_probe_predictions": 22,
+      "requests": 29,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 39,
+      "family": "common",
+      "index": 3247,
+      "originally_contradicted": 5,
+      "originally_definite_probe_predictions": 24,
+      "requests": 31,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    },
+    {
+      "decisions": 56,
+      "family": "separate",
+      "index": 2992,
+      "originally_contradicted": 7,
+      "originally_definite_probe_predictions": 11,
+      "requests": 48,
+      "same_cells_and_links_at_each_step": true,
+      "same_requests_replies_and_target_forecasts": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+28 December 2026 · Extension before tests · One unambiguous value per complete term
+
+The independent reviewers agree the special two-reply tests can fail with
+three. Retain the common default for malformed words. The value returned
+on every whole is still the entire value that enters a surrounding term.
+Try the construction proposed in the review. Given a whole w returning
+a non-default value, at every possible stretch v compare v, C[w] and
+C[C[w]], where C[v]=w. If v itself is non-default, its weight is already
+fixed. Otherwise for a genuine part the second or third must pass. If w
+returns the default, use it as one representative and build new value
+representatives by applying each mark at possible arities to every ordered
+tuple already reached. Repeat until no new value arrives, for a finite
+value set. A non-default application taking a default argument provides
+a surrounding use able to expose otherwise hidden parts. If none does,
+the exposed roots suffice. Test on whole inputs over three values at
+small lengths and preserve the failure of the unchanged earlier test.
+Independent finite calculation and proof must be identified separately.

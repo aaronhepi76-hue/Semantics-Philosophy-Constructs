@@ -4,6 +4,20 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+## Later papers and planning notes
+
+| Read in this order | Argument and companion material |
+| --- | --- |
+| [What can perception pass on?](../experiments/moving-lights/evidence/What-reaches-an-explainer.pdf) | [A report and the retained state](../experiments/moving-lights/README.md) |
+| [When can Ada use a distinction again?](../experiments/second-use/evidence/A-second-use.pdf) | [Which visits can go together?](../experiments/second-use/README.md) |
+| [What Ada can build](../experiments/connected/evidence/earlier/What-Ada-can-build/What-Ada-can-build.txt) | [Using the relation in another setting](../experiments/connected/README.md#what-ada-can-build) |
+| [What has to stay connected?](../experiments/connected/evidence/What-has-to-stay-connected.pdf) | [Cases, proofs and proposed construction](../experiments/connected/evidence/README.md) |
+| [What does Ada need to keep?](../experiments/contact-survey/evidence/theory/What-does-Ada-need-to-keep.pdf) | [Proposal and division of work](../experiments/contact-survey/evidence/theory/Ada-next-session.md) |
+| [Must Ada list every possibility?](../experiments/contact-survey/evidence/theory/Must-Ada-list-every-possibility.pdf) | [PureOne, Aelyxune and the proposed contacts](../experiments/contact-survey/evidence/theory/Ada-combinations.md) |
+| [Why all nineteen readings mattered](../experiments/contact-survey/evidence/Why-all-nineteen-readings-mattered.pdf) | [Local findings and what remains open](../experiments/contact-survey/README.md) |
+
+Each reading copy stays with the version of the study it describes. An earlier paper's proposed next test may already have a result. [Find the corresponding experiments](../sources/path-guide.md).
+
 ## What got stronger?
 
 [Illustrated paper](what-got-stronger/What-changed.pdf) · [Plain text](what-got-stronger/What-changed.txt) · [Working note](what-got-stronger/Working-note.txt) · [Study guide](what-got-stronger/README.md)

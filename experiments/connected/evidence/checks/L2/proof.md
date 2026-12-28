@@ -1,0 +1,25 @@
+# L2 r1 · Timing and the old use
+
+Independent derivation for plans 26 and 27 (digests 0581e56d and 9b1de645, checked), with a static reading of four.py and comparison to records/24-totals.json. No census or experimental code run here.
+
+## What the four rows distinguish
+
+Assume fixed calibration, all four starting rows possible, and a fixed outside law in each history. The four residues contain neither short erasure. No short erasure crosses a boundary of a designated long pattern. The initial run of nine a's occurs only at the start of each pattern. Shorter candidate overlaps of the long patterns fail because the final letter is B. Distinct patterns have equal length. Hence overlapping reductions cannot interfere, and each designated whole erases exactly when included. These are constructed laws.
+
+Write the original row as (a,b) and successor as (c,d). The unqualified match always selects (a,d). By hand, varying whether each coordinate changed yields four equally large classes. No change selects the original, changing only A selects the original, changing only B selects the successor, changing both selects neither. Each class has four ordered pairs per calibration and order, giving 4 × 24 × 2 = 192 as recorded. Reversing the list tests two orders. Each pair of distinct rows differs on eight of sixteen binary functions. For s surviving rows exactly 2^(5−s) functions are constant on them. Under arbitrary changes the first reading retains both possible originals. The second reading alone restricts only the successor.
+
+Fixing a report while varying the calibration can make any row's associated residue the original under stability. Every nonconstant later frame then admits opposite answers. This excludes a universal rule depending only on the report and frame. In four.py the code recomputes selections with altered and original calibrations. Its local deletion removes access along that use path. The caller retains records. The comparison establishes dependence of composed acts, with consequences supplied later by the outside law. It does not show prior knowledge of those consequences or physical destruction of all copies.
+
+## Sharp condition and counts
+
+Give the reader the total relation R, with a nonempty successor set for each predecessor x. Put D(x) = {B(y) for y in R(x)}. On receiving (a,d) the possible originals are precisely those x with A(x) = a and d in D(x). For any specified function f, exact use on every permitted history requires and suffices that f agree across each such nonempty set. Disagreement forces identical inputs with incompatible answers. Agreement lets the reader compose with any surviving representative for that use. An empty set signals inconsistent grants.
+
+Thus wherever f distinguishes (a,0) and (a,1), their D sets must be disjoint. Two nonempty disjoint subsets of two bits force different singletons. The link keeps or flips B within that a group. There are 2 × 3² = 18 choices, since each singleton permits any nonempty subset of two successor rows. An unconstrained group has 15² = 225 choices. If f splits k groups, exactly 18^k × 225^(2−k) relations suffice. For k = 0, 1, 2 there are 4, 8, 4 functions and respectively 50,625, 4,050, 324 relations. Conversely zero, one or two separated groups occur for 207², 2 × 207 × 18, 18² relations and permit 4, 8, 16 functions respectively. Only 81 relations guarantee naive copying of d.
+
+## Limits and extension
+
+A known compulsory B flip permits exact recovery with no unchanged row. Concealing whether the link preserves or flips B defeats even this inference. Compare 00 → 00 with 01 → 00. If either history is possible under the same accessible grants, even the full present row and identical future readings cannot distinguish them. One extra early B bit or a trustworthy change bit b XOR d suffices. A preserved sample likewise supplies an earlier influence. With unrestricted transitions at least two distinguishable messages are needed for those histories.
+
+For any finite series of readings, collect the possible complete transcripts from each starting row under the stated schedule and transition constraints. Exact use requires and suffices that transcript sets of starting rows with different required consequences be disjoint, by the same witness argument. If all 2^n starting rows are possible and only n binary readings arrive, recovery of every row forces one unique transcript per row by counting. Additional readings allow several transcripts per row. For a full p by q array with first and second readings in alphabets of sizes p and q, the same argument forces a permutation of the second alphabet per first value. The number of sufficient total relations is [q! × (2^p−1)^q]^p.
+
+Matching all sixteen consequences entails equality of rows because the family separates every pair. With fewer tests different rows can be functionally interchangeable. Two historical occurrences bearing the same row remain indistinguishable without another route. No inference here discovers the permitted links or certifies identity of the underlying occurrence.

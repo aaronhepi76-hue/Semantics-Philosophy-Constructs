@@ -1,0 +1,60 @@
+K2 r1 • Independent review of plan 24 and panel 22
+
+A comparison can identify which candidate entered the earlier operation if the
+current signal separates the candidates and a known link fixes the earlier
+choice given the current one. In these trials the proposed link is identity.
+A known reversal would also work. Neither the first return nor the comparison
+establishes a link between times. An independent selection with the same
+current choice gives precisely the same public evidence.
+
+Run python3 verify.py STUDY_ROOT with Python 3.10 or later. The checker reads
+only records 16-stream and 22-before/after. It rebuilds stock from the common
+340, evaluates both source rules by repeated global replacement and checks
+all ordered expansions, counterfactual calls, calibrations, candidates, issued
+words, later readings and common results. See run.txt and inputs.sha256.
+
+The 72 ordered pairs per source each occur under all four old/current choices.
+In each extended view the live calibrated reading identifies the current
+candidate. Forcing stability selects the right old candidate on all 144 stable
+rows and the wrong one on all 144 changed rows. Without that grant, each of
+the 144 distinct extended views admits both old choices, with opposite later
+consequences. Rows 288 and 291 share (aAaB, aAbA), old reply 0, live reply 1,
+calibrations and issued baaaBBBB. Their old consequences are 1 and 0. Missing
+the new signal also leaves both. All 288 plain rows keep both with shared 0,
+whereas an invented 1 there conflicts with both calibrated candidates.
+
+The two substitutions, identical source law on the hidden and calibration
+channels, erasure grant, frames, candidate list, allowed continuity and limit
+are supplied. The stock aA,bB comes from the common record. The receiver
+derives shorter forms, retains candidates consistent with the selected link
+and issues later words before their replies. No future prediction is issued.
+The examiner computes a common answer after delivery. None of the later
+words occur in stream 16. Exchanging the retained candidate reverses all
+extended fixed later readings. Removing reduction only on the receiver side
+leaves both candidates under a length-six calibration limit. With unrestricted
+calibration the direct route matches the fixed answer throughout. All actual
+later queries exceed six letters, so the cap is local to calibration.
+
+Strongest objection. The second hidden use is reconstructed from raw[now].
+It does not take the first reduced form as input. The selector relation is the
+whole connection between times. No test shows recovery of an erased effect or
+continued use of the same stored object. Flipping a detached copy of the two
+bits and reissuing an unchanged tuple tests neither mutation of the original
+receipt nor restoration of a disturbed internal state. The intervention flips
+both selectors, though the complete cross also isolates each separately.
+
+A second limit concerns transfer. Every fixed later bit equals the live bit,
+even on wrong historical assignments. Repeating that bit matches all fixed
+answers. The words themselves witness routing, and retained switches matter
+to these words. A simpler selection rule also fits. The excess of a over A
+labels each candidate type through every insertion, without removing anything.
+No insertion or order encodes the old choice in the allowed view. The exported
+panel is privileged. Its row index alone reveals old = (index // 2) % 2, and
+the first sent spelling also reveals the choice. Neither reaches compare.
+
+A further test, proposed only, can use aB and aa instead of aB and bA. The
+same first and current frames still give (0,0) then (1,0) in extended. Add
+ba __ AAAB to the later frames. It gives (0,1) on those two candidates.
+The original bA contains an adjacent mismatch that no surrounding frame can
+remove under these laws. Before either letter could be erased separately a
+rule would have to start with A or end with b. No matching rule contains bA.

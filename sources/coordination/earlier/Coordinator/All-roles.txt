@@ -1,0 +1,37 @@
+REFERENCE FOR THE COORDINATOR   /   F12-1
+
+A1   Build a record from rows
+Construct a record directly from the incoming rows. Show how it produces reports and changes after a fresh port, replacement or withdrawal without rereading W. Work a case where deleting an ineligible row produces a later error. Identify exactly which differences your record may keep unnecessarily. Separate necessary distinctions from an implementation choice.
+
+A2   Force a late difference
+Devise a family of pairs for which every possible shorter history agrees. Give one legal sequence that separates each pair. Aim for arbitrary n,b and account for every reading D, every notice, and the empty notice. Explain why combining several replacement notices cannot expose the difference earlier.
+
+A3   Work the three-port case
+Independently solve the supplied L and M control by hand. For every single attribution and every D before fresh contact, give the reason for agreement or a witness against it. At each step of the second sequence show the eligible wirings and free-source sets explaining the reports. Locate the first lost distinction in a catalogue of current reports.
+
+B1   Build from possible collisions
+Start from what would allow a reading to remain open after further free deliveries. Derive a finite representation with equality exactly when all future reports agree. Given any claimed difference in the record, produce an exposing continuation or remove that redundancy. Give an update using just that record. Treat a conflict separately. The target is behavioural equivalence, not a unique physical format.
+
+B2   Bound every separation
+Start with any distinguishing continuation for arbitrary n,b. Show how to obtain one using a bounded number of distinct fresh ports and justify each transformation. Handle unused notice capacity, forced links, the cases where all or none of the remaining sources are demanded and the boundary values of b. State if the bound could fail to be sharp.
+
+B3   Count all two-port cases
+Build a finite reference calculation independent of any proposed representation. With n=2 use both wirings, all four choices of F per wiring and all nonempty subsets of those eight rows. For b=0,1,2 count the distinct full future behaviours, the distinct behaviours before new contact under all notices including empty and the horizon. Supply repeatable pseudocode and invariants. Say which counts were actually computed. If tools are unavailable derive at least one count by hand.
+
+C1   Defend keeping the complete past
+Try to prove that changing the set of joint rows must change a report someday. Find the strongest counterexample if the claim fails. In particular seek distinct W that have no redundant superset of F at the same wiring, yet agree for every continuation. Locate what changes as b increases. Distinguish a redundant row from two genuinely different encodings of identical possibilities.
+
+C2   Vary the available future
+Independently derive the behaviour a record must retain if at most k distinct ports can receive a fresh zero after opening. Derive the relationship between this finite test and unrestricted equivalence. Locate the first k that suffices for each n,b or prove a partial bound. Account for a repeated event at a port and the difference between a notice and a new measurement.
+
+C3   Change the three-port control
+Take the same six wirings in the supplied order. Let each choose X or Y independently as its one earlier free source, giving 64 possible W. For b=1 compare all unordered pairs by complete response patterns before any fresh events and after 1, 2 and 3 distinct fresh ports with arbitrary legal notices. At k=0,1,2,3 count classes both for all |G| <= k together and for |G| = k alone. Explain any disparity. Include a separating pair or a checkable procedure. Confirm which counts you actually obtained. Check source renaming.
+
+D1   Try to break the update
+Build tests for a record that discards suppressed possibilities or keeps wiring and free ports in separate lists. Include a conflicting attribution, a fresh zero during conflict, recovery, and a second correction. Give a tiny complete W and exact results. Derive conditions a proposed update must satisfy to be safe under arbitrary combinations of these events.
+
+D2   Test the quantifiers
+Audit the difference between finding a sequence for each pair and a single fixed event sequence, chosen in advance with no reset, whose reports over its prefixes separate all distinguishable pairs. Characterise the n,b for which this is possible or give a counterexample. Examine the case n=1, the limits on b, and how freely repeating or changing notices affects your conclusion. Keep any stronger policy claim explicitly separate from h(n,b).
+
+D3   Audit the attribution to Ada
+Give two concrete automatic procedures that agree on current reports yet diverge under a legal later use. Locate a particular distinction supplied, formed, preserved, used or lost. Propose an intervention on that distinction alone and a restoration control. State precisely which necessity claim the outcome could refute. Separate availability for comparison from Ada formulating an explanatory problem.

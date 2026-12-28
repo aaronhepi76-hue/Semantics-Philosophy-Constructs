@@ -1,0 +1,44 @@
+Q2 r2 · Independent replay of the retained sample
+
+Run python3 -ISB check.py STUDY_ROOT. I ran this against the study on
+28 December. It imports no study code. All nine reconstructed payloads
+matched byte for byte after decompression. Each of 24 assignments has
+two panels of 64 demonstrations and 32 shared or 64 free histories. The
+185 distinct lists of acts give 36,864 profiles with 9,437,184 entries.
+
+Write s,t for the two side readings. Under independent switches the
+constraints are s <= x and t <= y. Under the common switch also exclude
+s=t=1 and exclude x=y=1 when s=t=0. These conditions give every possible
+pair on every trial, independently of matching either order of the panels.
+Each resulting nonempty bipartite graph is connected on its occupied
+vertices. Its completed grouping is the product of its projections.
+I checked all handoffs crossed with all four slot interventions against
+these sets, generated words and contact tables. A bit mask for each
+ordered pair gives all 256 equality answers together. Both restorations
+matched. No faithful forced answer opposed its actual history.
+
+Per assignment four shared histories lose a forced disagreement after
+grouping. Misrouting forces eight wrong and four impossible results with
+the shared switch, six wrong and eight impossible with free switches.
+Restricting free visits gives four wrong and four impossible results.
+Across all recodings a misrouted 00 then 01 and an intact 01 then 01
+can give identical effective input, acts and profile. Thus a wrong forced
+answer need not announce its error. An empty set gives a different,
+detectable failure.
+
+The old 5,3 column first gives a false forced result at zero-based row
+112, assignment 1, with the old sample. It says 1 although x differs
+from y. The required columns are 6,3. All 24 positions were recomputed.
+The two versions agree through composition and contact, as well as on
+the main call order. Only the examiner changed.
+
+Limit. The source registers the first delivery before making the later
+holding. It saves the group before probing the retained copy, then stages
+all words before retrieving their answers. This is evidence about the
+written program and its argument boundaries. The files alone cannot
+date those events or distinguish a copied bit from a true physical route.
+The script reconstructs the 340 short judgements from the granted word
+law. It does not authenticate the prior archive. The investigator supplies
+the instrument, coverage, acts and test. A fixed table on the same
+accessible data can reproduce the result. Nothing establishes recovery
+of individual identity or autonomous judgement of source reliability.

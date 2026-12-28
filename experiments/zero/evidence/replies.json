@@ -1,0 +1,1886 @@
+[
+  {
+    "comparisons": {
+      "Q": {
+        "absent": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "before": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "one": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "zero": {
+          "next_request": 3,
+          "predicted_reply": null,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      },
+      "R": {
+        "absent": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 1,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      }
+    },
+    "every_ordinary_end_state_matches": true,
+    "questions": [
+      0,
+      6,
+      7,
+      4,
+      8,
+      3,
+      1,
+      5
+    ],
+    "recorded": false
+  },
+  {
+    "comparisons": {
+      "Q": {
+        "absent": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "before": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "one": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "zero": {
+          "next_request": 3,
+          "predicted_reply": null,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      },
+      "R": {
+        "absent": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 1,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      }
+    },
+    "every_ordinary_end_state_matches": true,
+    "questions": [
+      0,
+      6,
+      8,
+      4,
+      7,
+      3,
+      1,
+      5
+    ],
+    "recorded": false
+  },
+  {
+    "comparisons": {
+      "Q": {
+        "absent": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 3,
+          "predicted_reply": null,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      },
+      "R": {
+        "absent": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 1,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        }
+      }
+    },
+    "every_ordinary_end_state_matches": true,
+    "questions": [
+      0,
+      7,
+      6,
+      4,
+      8,
+      3,
+      1,
+      5
+    ],
+    "recorded": false
+  },
+  {
+    "comparisons": {
+      "Q": {
+        "absent": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "before": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "one": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "zero": {
+          "next_request": 3,
+          "predicted_reply": null,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      },
+      "R": {
+        "absent": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 1,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      }
+    },
+    "every_ordinary_end_state_matches": true,
+    "questions": [
+      0,
+      7,
+      8,
+      4,
+      6,
+      3,
+      1,
+      5
+    ],
+    "recorded": false
+  },
+  {
+    "comparisons": {
+      "Q": {
+        "absent": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 3,
+          "predicted_reply": null,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      },
+      "R": {
+        "absent": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 1,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        }
+      }
+    },
+    "every_ordinary_end_state_matches": true,
+    "questions": [
+      0,
+      8,
+      6,
+      4,
+      7,
+      3,
+      1,
+      5
+    ],
+    "recorded": false
+  },
+  {
+    "comparisons": {
+      "Q": {
+        "absent": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "before": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "one": {
+          "next_request": 3,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        },
+        "zero": {
+          "next_request": 3,
+          "predicted_reply": null,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              2,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      },
+      "R": {
+        "absent": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "before": {
+          "next_request": 1,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "one": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              2,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              3,
+              -1,
+              -1,
+              1
+            ],
+            [
+              0,
+              5,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": 1
+        },
+        "zero": {
+          "next_request": 2,
+          "predicted_reply": 1,
+          "proposals": [
+            [
+              1,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            [
+              1,
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              1,
+              9,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "target_forecast": null
+        }
+      }
+    },
+    "every_ordinary_end_state_matches": true,
+    "questions": [
+      0,
+      8,
+      7,
+      4,
+      6,
+      3,
+      1,
+      5
+    ],
+    "recorded": true
+  }
+]

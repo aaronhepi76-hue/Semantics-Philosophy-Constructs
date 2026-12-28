@@ -1,0 +1,10 @@
+source call sites in reviewed order, no direct examiner references in recipient
+releases 24 words per release 2051 longest 1026
+independent cuts incl endpoints, both spellings 44936
+reconstructed uses 49224 {'attachment': 42936, 'empty remainder': 1632, 'recorded remainder': 4656}
+canonical answers {0: 1983, 1: 68} all panels agree
+control traces 77 gaps {'full': 0, 'no_deletion': 8, 'no_attach': 3, 'no_promise': 8, 'no_first': 9, 'reversed': 0, 'restored': 0}
+two-contact agreement among no_first gaps {'aabb': 1, 'bbaa': 0, 'abab': 1, 'baba': 0} among panel by bit {1: 68, 0: 64}
+fresh conflict 34 marks, both bits excluded, raw record preserved
+two-contact pairs through length 6 including repetitions 8001 rivals checked on this domain 15
+additional counterexample aa=ab=1, ba=bb=0, both contradictions missed by downward test

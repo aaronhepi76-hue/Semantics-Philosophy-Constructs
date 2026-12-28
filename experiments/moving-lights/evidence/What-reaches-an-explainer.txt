@@ -1,0 +1,390 @@
+COMPUTATIONAL SEMANTICS   /   FABLE INQUIRY
+Working note   /   27 December 2026
+
+01    THE DISTINCTION
+What can perception pass on?
+============================
+
+In one of the records Ada registers a first visit. In another she registers a repeat. In the act of recording the place visited, she loses the very difference she has just registered.
+
+A process that receives the registration as it happens has access to the difference. A process that can only consult the updated history has missed it. In this study the report went to the experimenter. We have yet to trace such a use by a higher process in Ada.
+
+What I had put in the wrong place
+---------------------------------
+
+I had made the arrival of a question important to the account of perception. The question belonged to the experimenter. Ada’s automatic activity already gives us something quite definite to investigate.
+
+Take a light that moves. Sensing makes some changes in the display capable of affecting Ada. Observing registers a difference as concerning something on this occasion. Perceiving keeps together, or apart, the effects that determine what a further registration can concern.
+
+An observation of position helps continue a particular history. That history gives a later observation of change its subject. These roles can depend on each other. A single process can contribute to several of them.
+
+Where categorisation and conflict enter
+---------------------------------------
+
+A supplied rule can classify a visit as new, discard an impossible continuation, keep two possible continuations apart or stop. None of this requires a question, a preference or an attempt to establish which rule ought to be used.
+
+I will call something raw for a later process if that process can start from it. A judgement that has already taken considerable work to produce can be raw material for another operation.
+
+Working proposal for Computational Semantics and Fable Inquiry. The findings about the receiver, the deductions we make from them and the proposed account of explanation have different standing.
+
+
+
+02    FOUR RECORDED JOURNEYS
+What Ada registers and keeps
+============================
+
+A light moves among six places. Follow it for four readings. Here 0 and 1 name two neighbouring places. Both are real places.
+
+The light has strengths 1, 2, 2, 2 in every row. Another light stays at place 3. Ada receives sums for neighbouring places. Each display sequence below admits only one journey for each light under the supplied rules.
+
+Row   Places in order    Fourth reading   Places kept after it
+---   ----------------   --------------   --------------------
+A     1    1    1    1   Visited before   1
+B     0    0    1    1   Visited before   0 and 1
+C     0    0    0    1   First visit      0 and 1
+D     0    1    0    1   Visited before   0 and 1
+
+Rows A, B, C and D are lines 4568, 5553, 5568 and 5454 of the movement record. “Visited before” includes staying in place. The table spells out a distinction returned by the procedure.
+
+A and B give the same report
+----------------------------
+
+The retained histories differ. If the light moves next to 0, the same automatic comparison will register a first visit in A and a repeat in B. This follows from the rule. The fifth move is our deduction.
+
+B and C leave the same memory
+-----------------------------
+
+Ada checks for 1 and then adds it. In B it was already there. In C the addition puts it there. Every part of the continuing state now agrees. Given the last report too, we can recover the earlier set. Remove 1 for a first visit. Leave it in for a repeat.
+
+B and D leave both alike
+------------------------
+
+The second and third visits occurred in the opposite order. Even the final report together with the memory cannot recover that order. A process that kept the earlier displays would be in a different position.
+
+A report can carry precisely the distinction that updating a history removes. The history can retain distinctions the report leaves out.
+
+
+
+03    CONFLICTS AND ALTERNATIVES
+What did the automatic rule settle?
+===================================
+
+Two continuations can fit the readings while disagreeing about which light came back. That is different from having no continuation that fits.
+
+When two arrangements remain possible
+-------------------------------------
+
+A light at the top now gives 2. Compare it with its own earlier mean. Two routes fit. Exchanging just the opening strengths reverses which comparison goes with each route.
+
+Opening strengths   If returning   If new to the top
+-----------------   ------------   -----------------
+Top 1, bottom 3     Stronger       Weaker
+Top 3, bottom 1     Weaker         Stronger
+
+The mean of 1, 2, 2 is below 2. The mean of 3, 2, 2 is above it. Separate lists of visits and comparisons are identical in both cases. Ada keeps the combinations apart. We supply the words “if returning”.
+
+When two very different difficulties look the same
+--------------------------------------------------
+
+Earlier in this very receiver, each of two views divides the six places into three neighbouring pairs and gives the brightness total for each pair. The second view shifts the pairs by one place.
+
+First view    Second view   Complete displays that fit
+-----------   -----------   -----------------------------------------
+1    1    1   1    1    1   Two. Alternate dark and light either way.
+1    1    1   3    0    0   None. Every place is at most 1.
+
+The second row even has the same overall total in both views. Two places each at most 1 cannot add to 3. In both rows the unmodified receiver stops with the same state and sends no report. A recipient of that outcome alone cannot tell these cases apart.
+
+Scope matters. The first row comes from the wider display study and needs three lit places. The second is a deliberately inconsistent input I added to check the boundary. Neither occurs in the ordinary two-light journeys.
+
+Resolving what the process will do can leave the identity of a thing open. It can also erase the difference between several fits and no fit.
+
+
+
+04    A DEDUCTION FROM THE RECORD
+What can still be explained?
+============================
+
+Suppose we have lost a particular fact about the past. Can we still explain something about that past? Here is a case where we can.
+
+In two recorded journeys the same moving light has six earlier readings. The original receiver keeps a count of 6, a total of 12 and the same places in both cases. Its entire state agrees. A new reading of 2 equals the old average in each.
+
+History   Six earlier readings         Total   Earlier 2s
+-------   --------------------------   -----   ----------
+E         1    2    3    3    2    1   12      Two
+F         1    3    3    3    1    1   12      None
+
+The six readings are in the experimenter’s record. Earlier outputs exposed the different values. Our restriction here is to what remains in the original receiver, without a copy elsewhere.
+
+Something follows that Ada never registered
+-------------------------------------------
+
+Each reading was 1, 2 or 3. Six 2s would total 12. Each 1 leaves a deficit of one and each 3 adds one. So however the past went, there were as many 1s as 3s. The number of 2s must have been even. It could have been zero.
+
+We can derive this even from the report that the present 2 equals the mean of six such readings. The balance between 1s and 3s was never a field in Ada’s report. The derivation is ours.
+
+Now change the interpretation of one reading type
+-------------------------------------------------
+
+Suppose an old instrument’s 2 should have been read as 1. Leave the other old values alone. The present 2 comes from a separate instrument and stays fixed. E now totals 10. F still totals 12. The present 2 is above the corrected mean in E and equal to it in F.
+
+The same retained information can let us explain why a relation had to hold and prevent us from reconstructing what a particular correction would change.
+
+This correction is a supposition for the reader. The original procedure was never asked to invent it. An instrument error has not been established.
+
+
+
+05    THE DISTINCTION IN REASONING
+How the rule itself enters the work
+===================================
+
+Suppose somebody claims that keeping the number of readings and their sum preserves everything needed to correct the mean later. What would refute that claim?
+
+Histories E and F suffice if the proposed correction is allowed. The same memory would have to yield two different corrected means. We can refute the general claim without finding out which of the two histories actually occurred.
+
+Which part is logical inference?
+--------------------------------
+
+Given a way of reading the marks, a rule of comparison and an assignment to a light, certain consequences follow. A device can produce them automatically. Adding a place to a record is simply an update. It need involve no deduction at all.
+
+Where does epistemological reasoning enter?
+-------------------------------------------
+
+The adequacy of the record has itself become a conjecture. We can vary the interpretation, work out what would follow and use the conflict to criticise the conjecture. Discovering which commitment to reconsider is further work.
+
+Logical inference works here too. In particular, refutation uses it. The distinction concerns the role of the inference. A fixed instruction to apply this correction would already give the recipient the variation that exposed the fault.
+
+A discrepancy with an actual reading would put the joint commitments at risk. The account of the light, the instrument, the assignment to a light and the reading of the record might all enter the prediction. The discrepancy alone does not locate the fault. Agreement gives no justification.
+
+We supplied the procedures. Ada formed particular histories before the next reading. I supplied the claim about future corrections, the correction and the criticism. Their occurrence in this paper tells us nothing about Ada having originated them.
+
+A later capacity to criticise a practice has its own place in the project. We can specify what an act of criticism would need without making that act a condition of observing.
+
+
+
+06    FROM ONE PROCESS TO ANOTHER
+What can a later process use?
+=============================
+
+I would start with differences, what they concern and which of them can vary together or separately. Then I would trace the particular operation to which each difference is available.
+
+Possible material     What it can consist in
+-------------------   ----------------------------------------------------------------------------------------------------------------------------
+A difference now      A reading, an onset, a change or a relation. Silence and a reading of zero may have different effects.
+What it concerns      A place, an occurrence, a continuing thing, a relation, or several possible assignments kept apart.
+What goes with what   Order, recurrence, which reading went with which act, or which properties can belong to the same thing.
+What remains open     Several compatible groupings, one surviving comparison, or a failure to fit. A later process may receive only a consequence.
+How it was obtained   An effect of an earlier movement, contact or transformation, wherever some way of distinguishing its contribution survives.
+
+These are candidates across different constructions. Any line can be absent. They need no words, universal list of senses or set of labelled memory fields.
+
+Three different meanings of “available”
+---------------------------------------
+
+A past contact can still affect what is sensed next. A later process can sometimes use the difference separately from its original effect. A thinker can sometimes represent how the effect arose and consider a change to it. Trace each of these claims separately.
+
+In the sampling study an earlier use affected whether a contact moved after the receiver had lost the means of identifying which sample mattered. In the packing study two clerks had both computed a particular expression. Only one could later use it separately in another calculation.
+
+A procedure can depend on something that its user has no means of taking up as a subject. The reverse matters too. A thinker can construct a description of an operation it has never performed.
+
+
+
+07    AN ARGUMENT ABOUT NECESSITY
+Why do the two displays agree?
+==============================
+
+Imagine a mechanism that sets a light to 1, 2 or 3. One display measures the light. A second display copies the setting on the mechanism.
+
+Whenever the light follows its setting, the displays agree. Vary the setting as often as you like. Every record of the three values still shows agreement. The two ways of producing the readings differ all the same.
+
+What we vary                                          Measures light   Copies setting
+---------------------------------------------------   --------------   --------------
+Set the light to 2 in the usual way.                  2                2
+Keep the setting at 2. Force the light itself to 1.   1                2
+
+The second row is a consequence of the proposed connections. Assume the separate change is possible and leaves both displays working as described. We can consider the row before any such event occurs.
+
+What has to be distinguishable?
+-------------------------------
+
+Consider one explanatory task. Explain why two displays can agree at every setting and come apart under that change. A thinker that can never distinguish the effect of the setting from the effect of the light cannot use that dependence to explain the difference. Keeping every ordinary reading would leave this difficulty intact.
+
+If that explanatory use belongs to the range of a universal explainer, the distinction must be attainable somewhere in its activity. A thinker might construct it by considering how the displays were made, by learning a description, or by proposing a possible connection and trying to refute it.
+
+To claim that a particular sensory content is necessary at the start, we would have to exclude ways of acquiring or constructing the relevant distinction later. Showing that a thinker needs the distinction when using an explanation leaves those routes open.
+
+This is a thought experiment. It applies the distinction between identification and production in Part VII of the working manuscript. It gives no account of how Ada first devises a possible connection.
+
+
+
+08    THE GENERAL CLAIM
+What would universality require?
+================================
+
+The semantics describes a reach that a thinker could attain. A developmental theory has to explain how the thinker came to have that reach.
+
+What follows from the working definition
+----------------------------------------
+
+Understanding. For each explanatory content the thinker must be able, under attainable conditions, to understand and use it. If an explanation turns on what changes when the instrument changes but the light stays fixed, the thinker must be capable of making that distinction in this use.
+
+Advancing an inquiry. For each independently specified problem on which progress is possible, some attainable preparation must leave the thinker able to advance it. Giving the thinker a finished criticism cannot establish that it could devise that criticism.
+
+Further scrutiny. A way of classifying the light can itself become a subject. So can the method by which that classification is criticised. The definition requires this for every admitted finite chain, with the result able to affect practice.
+
+What sort of content does that call for?
+----------------------------------------
+
+My conjecture is that a general explainer must be capable of constructing and relating four things when they matter to an explanation.
+
+What is being accounted for. The light, the reading and the way the reading is classified can become different subjects.
+
+What could be otherwise. A supposed variation can be kept distinct from an occurrence. The rest of the situation can be held fixed where appropriate.
+
+What depends on what. A proposed relation can explain why one change would make a difference and another would leave something unchanged.
+
+What is open to criticism. A consequence can conflict with a registration, another commitment or a requirement. The dependence or the requirement itself can become the subject of further work.
+
+These are roles in possible explanatory work. No single experiment establishes their sufficiency. Part XIII permits different preparations for different contents and problems. It provides no general recipe for finding them.
+
+
+
+09    A PROPOSAL FOR COMPUTATIONAL SEMANTICS
+What must be present at the start?
+==================================
+
+Learning which of two things happened requires some difference that can reach the learner. Constructing those two possibilities need never settle which happened.
+
+A limit that holds for any number of senses
+-------------------------------------------
+
+Start a deterministic learner in the same state in two situations. Suppose every possible interaction returns the same signals in both whenever it does the same thing. Then its first act is the same, its next signals are the same, and so on. No later operation on that history can identify the situation correctly in both cases.
+
+Give Ada the visible letters of an expression and let her try expressions of her own. Suppose her evaluator is independent of the original’s hidden rule. If nothing else responds to that rule, changing it changes nothing she encounters. A thinker could still describe both rules and explain why the tests fail to distinguish them.
+
+A new contact with the original can break that limitation. So can a record retained elsewhere. The number of senses alone tells us little about the distinctions a thinker can reach.
+
+What this asks of a beginning learner
+-------------------------------------
+
+If an encounter is to change what the learner can do later, some effect of it must carry forward. A changed way of making contact can suffice. There need be no stored description of the encounter, or even any way to recall it. Which particular capacities make further construction possible is a developmental problem.
+
+A proposed addition to the semantics
+------------------------------------
+
+For a claimed use of a content, specify which difference can reach which operation, when, and through what surviving means. For a claimed explanation, also specify what the thinker can vary in thought, what it holds fixed and how it can use the resulting dependence. Trace separately how those means became available.
+
+This leaves room for a thinker to invent a possibility it has never sensed and for the world to rule out a consequence of its proposal. The ability to imagine two pasts cannot by itself recover a lost fact about the actual one.
+
+I find no deduction here of an innate inventory of objects, space, time, words, causes or problems. Nor have we established that any arbitrary input would do. A universal explainer need not be capable of recovering every lost event.
+
+
+
+10    A CONDITIONAL RESULT
+Which past differences must survive?
+====================================
+
+Here we can go beyond a list of suggestions. For one family of later uses we can say exactly what has to remain distinguishable.
+
+Fix one light, the readings that belong to it and an exact total to be recomputed. Close off any independent record or new contact with that past. The same retained material must serve whichever reinterpretation is later applied.
+
+1    The new values are evenly spaced
+-------------------------------------
+
+If the three new values are evenly spaced in their original order, the count and total suffice. For instance, doubling each value and adding 1 gives twice the old total plus the number of readings.
+
+The pairs (1, 3) and (2, 2) have equal totals. Unless the new value of 2 is halfway between the new values of 1 and 3, their new totals differ. When it is halfway, start with the new value of 1 for each reading. Add one fixed step for every unit by which the old total exceeds the count. This works for every sequence.
+
+2    Each old value can change independently
+--------------------------------------------
+
+The counts of 1s, 2s and 3s suffice. Multiply each count by its new value and add. Conversely, apply a change that adds one only to a particular old value. The increase in the total is exactly its count. So any record that can supply every such total must distinguish all three counts.
+
+3    The same mark can change on one occasion alone
+---------------------------------------------------
+
+Allow that last change for one chosen place in the sequence. The total increases exactly when the chosen value occurred there. Vary the place and value and every entry can be distinguished. B and D show how even equal counts can conceal order.
+
+The detail required depends on which things must be free to vary separately. An explainer capable of understanding all three arguments can still be unable to reconstruct a single destroyed record.
+
+These are conditions for exact reconstruction across a given family. The variations belong to our analysis. They are neither stored questions nor tasks the automatic recipient has to anticipate.
+
+
+
+11    A FURTHER CONSEQUENCE AND A PROPOSAL
+Can a part be used separately?
+==============================
+
+The earlier study also had a version of the receiver that retained which strengths had ever occurred. We can now specify both the reach and the limit of that addition.
+
+Use the earlier supposition again. Each old 2 is to be read as 1. The new instrument still reads 2. Keep the route fixed. In the following comparison all old means are 2.
+
+Case   Old readings            Values seen   New sum   Present 2
+----   ---------------------   -----------   -------   -------------
+E      1   2   3   3   2   1   1, 2, 3       10        Above mean
+F      1   3   3   3   1   1   1, 3          12        Equal to mean
+G      3   2   2   2   2   1   1, 2, 3       8         Above mean
+
+E and F come from the earlier study. G is a constructed counterexample. All three reinterpretations are my calculations. No new ability is attributed to Ada.
+
+The set of values seen tells us whether the new mean fell at all. It settles the comparison. E and G show why this still leaves open how far it fell. A single retained difference can serve one use completely and leave another impossible.
+
+Where I would go next
+---------------------
+
+I would take an existing registration and trace whether its parts can be used separately in a second activity. Begin with a history already formed. Leave the original activity running unchanged. No question, correction or desired result goes into the lower process.
+
+On matched copies, let the second operation receive the ordinary report, the stored values, or a separately retained record of their occurrences. Include a copy that contains that record but gives the second operation no access. Trace which differences reach the operation before its outcome is known.
+
+A result distinguishing E from G from the shared set alone would expose another route, an error in the comparison or a false account of what was kept. It could not be explained by the set alone.
+
+The further issue is how a thinker comes to make a distinction separately usable when its first use gave it no occasion to do so. Supplying that new use would settle only what the material permits.
+
+
+
+12    RECORDS AND LIMITS
+How to check the argument
+=========================
+
+I replayed the twelve original series in the study of changes in strength. All recorded comparisons reproduced. I then regrouped all 6,441 four-display sequences in the two-light movement file. The selections here are retrospective.
+
+Group sequences by               What still varies inside groups
+------------------------------   ----------------------------------------
+308 different last reports       244 accompany different memories.
+1,230 different final memories   518 accompany different last reports.
+1,986 report and memory pairs    973 occur for different input sequences.
+
+I reconstructed the final states from all the examiner’s permitted paths and compared them with the receiver run on just the views. They agreed on every row. For 18 report groups even the number of permitted paths varies. Lines 3 and 22 give the same two reported alternatives from four and two possible paths respectively.
+
+Reports include the current places, strengths and all linked alternatives. Memory includes every retained alternative, each place, count, total and set of visited places, plus the stopping status. The counts describe this finite file only.
+
+Primary records
+---------------
+
+What got stronger?  /  Study and plans 8 and 9
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/what-changed/README.md
+
+How a visit is registered and the history updated
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/what-changed/evidence/circle.py
+
+Use motion for the journeys, motion_levels lines 1823 and 4739 for the pairs, moving under spatial.three for the ambiguous display and access under missing for E and F. The companion includes the records and a read-only check.
+
+Other constructions and theory
+------------------------------
+
+Sampling and the continuing effect of a contact
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/sampling/README.md
+
+What the symbolic contacts can distinguish
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/two-exposures/README.md
+
+Fable Pieces and the distinction between use and separate reuse
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/sources/README.md#learning-and-criticism
+
+The original text  /  Parts IV, X and XIII
+https://github.com/aaronhepi76-hue/Computational-Semantics/blob/1fe1c1452b334591dbfba8f62c6268b98324b0fc/semantics/claude_fable_semantics_first_text.md
+
+The working manuscript  /  Edition and source guide
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/sources/README.md#computational-semantics
+
+The working text is the 242,257-byte edition. See IV, lines 285 to 303, V, VII, IX especially K3, X on deployment, XI on making explanations available and XIII, lines 1396 to 1477 (RC, U1, U2 and U3). The proposal on page 9 is mine. Both manuscripts remain unchanged.

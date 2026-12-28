@@ -1,0 +1,51 @@
+27 December 2026   After searching for the two histories
+
+A search over the original display rules found the following example with
+seven looks. Both lights give 2. Two digits list occupied positions, in
+ascending order, without indicating the identity of the outside lights.
+
+I    01 02 12 01 01 15 14
+II   01 12 12 01 01 15 14
+
+At the end, the possible visited places for the light now at 1 paired
+with those for the light now at 4 are as follows.
+
+L    01   with   01245
+R    12   with   0145
+B    012  with   01245
+
+I permits L and R. II permits all three. I checked the original reports
+on the next displays 04 14 24. They agree throughout. At the end even
+the original memories agree. I believe a proof covers every common
+ordinary continuation. A report compares ONE place per continuing
+light. If the light from 1 is at 2, R can supply B's report because
+the other light cannot also be at 2. Everywhere else L can supply it.
+Further visits add the same places on any matching continuation.
+
+This stricter pair has differing numbers of held alternatives. In a
+follow-up search I did not find an equal-count pair through eleven
+looks with end positions 1 and 4, identical last reports, identical
+possible paired visit results at all distinct sites and different
+two-end possibilities at 1. The example alone cannot exclude counting.
+I will check the following specific mechanisms instead. These are new
+grants. The old receiver did not have this outlet.
+
+After the seventh look, give each remaining alternative a single yes
+or no mark, initially yes. The incoming view still contains only sums.
+Pass the mark through the same actual continuation as the old report.
+Keep yes only if every current site counts as visited before. Where
+two histories become identical for future use, let a single yes carry
+on if any incoming history still has one. Release whether a yes remains.
+A fixed automatic use of this distinction is supplied by me.
+
+Compare a recorder that admits a fresh combination of separate reports
+at every step. Try a transfer of the two reachable old states before
+the new route. Exchange the two private marks of case I while leaving
+all original operations and the number of marks alone. Permute complete
+possibilities as a control. Test starting just after the first move,
+and starting only after all three moves. Check the results against a
+separate enumeration of whole paths using no receiver. Include trips
+on which two or three alternatives by themselves tell us nothing, and
+a route in which loose and linked tests agree. Quantify the restrictions
+where checks are finite. Do not identify the selective retention of a
+conjunction with knowing which of its possibilities happened.

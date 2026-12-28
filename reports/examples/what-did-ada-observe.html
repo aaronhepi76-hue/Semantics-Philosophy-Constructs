@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>What reaches Ada? · Fable Inquiry</title>
+<style>
+:root {
+  color-scheme:light dark;
+  --foreground:#15363c; --muted-foreground:#405b5f; --paper:#faf9f4;
+  --background:#fff; --border:#b6c9c4; --control:#6e8984; --wash:#e8f2ef;
+  --viz-series-1:#00635e; --viz-series-2:#963f1b; --on-green:#fff;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --foreground:#f1f4ed; --muted-foreground:#bdcecd; --paper:#121f24;
+    --background:#1c2d32; --border:#475f63; --control:#97afad; --wash:#213f41;
+    --viz-series-1:#7adac8; --viz-series-2:#ffb68b; --on-green:#082b2c;
+  }
+}
+* {box-sizing:border-box}
+body {margin:0; color:var(--foreground); background:var(--paper); font:1rem/1.52 system-ui,sans-serif}
+main {max-width:55rem; margin:0 auto; padding:clamp(1rem,4vw,2.3rem) clamp(.88rem,4vw,2rem) 2.4rem}
+header {margin:0 0 1.5rem}
+.mast {display:flex; flex-wrap:wrap; justify-content:space-between; gap:.35rem 1rem; border-bottom:2px solid var(--foreground);
+  font-size:.75rem; font-weight:720; letter-spacing:.12em; text-transform:uppercase; color:var(--viz-series-1); padding-bottom:.67rem}
+.mast span+span {color:var(--viz-series-2)}
+h1,h2,.intro,.note {font-family:Georgia,"Times New Roman",serif}
+h1,h2 {font-weight:400; line-height:1.12; text-wrap:balance; letter-spacing:-.027em}
+h1 {font-size:clamp(2.1rem,6vw,3.65rem); margin:1.5rem 0 .63rem}
+h2 {font-size:clamp(1.36rem,3vw,1.78rem); margin:0 0 .33rem}
+p {margin:0}
+.intro {font-size:clamp(1.09rem,2.6vw,1.28rem); max-width:65ch}
+.demo {background:var(--background); padding:clamp(.85rem,3.4vw,1.58rem); border:1px solid var(--border); border-radius:.78rem}
+.demo>*,.viz-controls>*,.fi-panel>*,.viz-row>* {min-width:0}
+.viz-controls {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.85rem; align-items:end}
+.form-label,.form-check,.viz-row {font-weight:620; font-size:.94rem}
+.form-label {display:grid; gap:.36rem}
+select,button {font:500 1rem/1.4 system-ui,sans-serif; color:var(--foreground); background:var(--background);
+  border:1px solid var(--control); border-radius:.4rem; min-height:2.85rem; padding:.52rem .68rem; cursor:pointer}
+select {width:100%; min-width:0; max-width:100%}
+button[aria-pressed=true] {background:var(--viz-series-1); color:var(--on-green); border-color:var(--viz-series-1);
+  text-decoration:underline; text-underline-offset:.22em; font-weight:700}
+select:hover,button:hover {box-shadow:0 0 0 1px var(--viz-series-1)}
+:focus-visible {outline:.2rem solid var(--viz-series-2); outline-offset:3px}
+.viz-row,.form-check {display:flex; flex-wrap:wrap; align-items:center; gap:.45rem}
+.form-check {min-height:2.8rem; cursor:pointer}
+input[type=checkbox] {height:1.22rem; width:1.22rem; margin:0; accent-color:var(--viz-series-1)}
+.note {padding:.2rem 0 .2rem 1rem; border-left:.21rem solid var(--viz-series-2); margin:1.5rem 0; font-size:1.12rem}
+.note strong {font:700 .94rem/1.5 system-ui,sans-serif; color:var(--viz-series-2); margin-right:.35rem}
+footer,.text-small,.text-muted {font-size:.91rem; color:var(--muted-foreground)}
+footer {border-top:1px solid var(--border); padding-top:.85rem}
+noscript {display:block; background:var(--wash); padding:.9rem 1rem; margin-bottom:1rem}
+.tabular-nums,table,.ada-number {font-variant-numeric:tabular-nums}
+.sr-only {position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0}
+hr {border:0; width:100%; border-top:1px solid var(--border); margin:.4rem 0}
+@media(max-width:37rem) {
+  .viz-controls {grid-template-columns:minmax(0,1fr)}
+  .demo {font-size:.92rem}
+  main {padding-top:1.2rem}
+  h1 {margin-top:1.12rem}
+}
+@media print {
+  :root {color-scheme:light}
+  main {max-width:none; padding:0}
+  .demo {break-inside:avoid}
+  button[aria-pressed=false] {display:none}
+}
+
+  #ada-two-occasions-176 {display:grid;gap:1em;color:var(--foreground)}
+  #ada-two-occasions-176 .ada-fig {display:grid;grid-template-columns:minmax(0,1.1fr) repeat(2,minmax(0,1fr));gap:.48em .65em;align-items:center}
+  #ada-two-occasions-176 .ada-col {text-align:center}
+  #ada-two-occasions-176 .ada-number {display:flex;align-items:center;justify-content:center;gap:.32em;flex-wrap:wrap;padding:.55em .2em;border-radius:.55em}
+  #ada-two-occasions-176 .ada-number b {font:500 1.42em/1.1 ui-monospace,monospace}
+  #ada-two-occasions-176 .ada-number small {font-size:.86em}
+  #ada-two-occasions-176 .ada-read-first {background:color-mix(in srgb,var(--viz-series-1) 17%,var(--background))}
+  #ada-two-occasions-176 .ada-read-last {background:color-mix(in srgb,var(--viz-series-2) 17%,var(--background))}
+  #ada-two-occasions-176 .ada-unread {color:var(--muted-foreground)}
+  #ada-two-occasions-176 .ada-rule {grid-column:1/-1;border-top:1px solid var(--border);margin-block:.22em}
+  #ada-two-occasions-176 .ada-conclusion {display:grid;gap:.45em}
+  #ada-two-occasions-176 .ada-result {font-weight:500}
+
+.ada-col,.ada-fig>div:not(.ada-number) {font-weight:600; overflow-wrap:anywhere}
+.ada-result {font-size:1.22rem; color:var(--viz-series-1)}
+.ada-conclusion {border-top:1px solid var(--border); padding-top:.9rem}
+.ada-unread {border:1px dashed var(--border)}
+@supports not (color:color-mix(in srgb, red, white)) {
+  .ada-number:not(.ada-unread) {background:var(--wash)}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mast"><span>Fable Inquiry</span><span>Two occasions</span></div>
+<h1>What reaches Ada?</h1>
+<p class="intro">A piece has two values. Ada reads the first value early and the second one later. You can see both pieces in full. Which pair of values reaches Ada?</p>
+</header>
+<noscript>Enable JavaScript to change the example. The comparison below explains what to look for.</noscript>
+<div class="demo">
+<section id="ada-two-occasions-176" aria-label="Two successive readings">
+
+  <div class="viz-controls">
+    <label class="form-label">Earlier piece
+      <select class="form-select" data-when="earlier">
+        <option>00</option><option selected>01</option><option>10</option><option>11</option>
+      </select>
+    </label>
+    <label class="form-label">Later piece
+      <select class="form-select" data-when="later">
+        <option>00</option><option>01</option><option selected>10</option><option>11</option>
+      </select>
+    </label>
+  </div>
+  <div class="ada-fig" aria-hidden="true">
+    <span></span><div class="ada-col">First value</div><div class="ada-col">Second value</div>
+    <div>Earlier</div>
+    <div class="ada-number ada-read-first"><b data-place="earlyA">0</b><small>read</small></div>
+    <div class="ada-number ada-unread"><b data-place="earlyB">1</b><small>hidden</small></div>
+    <div>Later</div>
+    <div class="ada-number ada-unread"><b data-place="lateA">1</b><small>hidden</small></div>
+    <div class="ada-number ada-read-last"><b data-place="lateB">0</b><small>read</small></div>
+    <div class="ada-rule"></div>
+    <div>Combined</div>
+    <div class="ada-number ada-read-first"><b data-place="chosenA">0</b></div>
+    <div class="ada-number ada-read-last"><b data-place="chosenB">0</b></div>
+  </div>
+  <div class="ada-conclusion" aria-live="polite" aria-atomic="true">
+    <div class="sr-only" data-place="summary"></div>
+    <div class="ada-result" data-place="match"></div>
+    <div class="text-small" data-place="possible"></div>
+  </div>
+</section>
+<script>
+(() => {
+  const root = document.getElementById('ada-two-occasions-176');
+  const earlier = root.querySelector('[data-when="earlier"]');
+  const later = root.querySelector('[data-when="later"]');
+  const parts = ['00','01','10','11'];
+  const field = Object.fromEntries(Array.from(root.querySelectorAll('[data-place]'), node => [node.dataset.place,node]));
+  const write = (name,text) => { field[name].textContent = text; };
+  function draw(){
+    const a = earlier.value;
+    const b = later.value;
+    const combined = a[0]+b[1];
+    write('earlyA',a[0]);
+    write('earlyB',a[1]);
+    write('lateA',b[0]);
+    write('lateB',b[1]);
+    write('chosenA',a[0]);
+    write('chosenB',b[1]);
+    const match = combined === a && combined === b ? 'both occasions' :
+      combined === a ? 'only the earlier piece' :
+      combined === b ? 'only the later piece' : 'neither piece';
+    write('summary','Ada reads the first value, '+a[0]+', earlier and the second value, '+b[1]+', later.');
+    write('match',combined+' matches '+match+'.');
+    write('possible','If the piece could change, the earlier one could be '+a[0]+'0 or '+a[0]+'1.');
+  }
+  function loadState(state){
+    const current = state?.modelContent;
+    earlier.value = parts.includes(current?.earlier) ? current.earlier : '01';
+    later.value = parts.includes(current?.later) ? current.later : '10';
+    draw();
+  }
+  function update(){
+    draw();
+  }
+  earlier.addEventListener('change',update);
+  later.addEventListener('change',update);
+  loadState();
+})();
+</script>
+</div>
+<p class="note"><strong>Try this</strong> Keep the first piece at 01 and the second at 10. Ada receives 00. Now select 00 twice. The same readings fit both histories, even though the pieces in the first history never had that pair of values.</p>
+<footer>What has to stay connected? · Series 24 · The readings available at two different times</footer>
+</main>
+</body>
+</html>

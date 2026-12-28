@@ -1,0 +1,365 @@
+FABLE INQUIRY   /   EVIDENCE                                         26 DEC 2026
+What I checked in the two archives
+
+Study 7 is identical to the copy in the earlier review. Study 8 is one
+written document. It reports tests KT-1 to KT-8 at lines 77–84. I could
+recreate the reported effects using the study files. The audit supplies
+no scripts for those tests. The comparisons below are my reconstructions
+and further checks, performed after reading both reports.
+
+B01–B12 refer to Study 7's twelve cases. E1 turns local inputs into
+reports. E2 combines reports. E3 follows paths or compares boundaries.
+Line numbers below refer to build_bridge.py unless otherwise indicated.
+The matching records are in records/replay.json. All changed conditions
+are checks of existing procedures. I made no change to the originals.
+
+
+A    THREE DIFFERENT KINDS OF LOST CONTACT                     KT-1
+
+1. A TARGET READING IS ABSENT. In B09 the two contacts for place 3 are
+lost at step 3. The wall signal is present. Both contacts say "?" even
+under L1_silent_dropout. E2 retains the views {5} and {3,5}. E3 carries
+two paths. On the moving run, a final view of {4,5} leaves the right one.
+
+    What changed on the moving run                 Paths at steps 0 to 4
+    No change                                             1 1 1 2 1
+    Named fault switched on in E1                         1 1 1 2 1
+    E2 made to keep the first view only                   1 1 1 1 0
+    Report replaced by {5} in the published comparison    1 1 1 1 0
+
+E1 and E2 records match exactly across the first two rows. The last row
+is labelled as the E1 fault, although the replacement occurs after E2.
+It is legitimate to ask what happens if we take away one possibility.
+The source of its loss needs a different test.
+
+See 175–245 and 1658–1714. See KT1_and_KT2_cover, B09, published.
+
+2. A MESSAGE IS LOST AFTER THE WALL DEVICE HAS PROCESSED A READING.
+The gap example inside B03 sends the listener only a target reading and
+a wall bit. The wall device continues updating. Without an indication
+of timing, the received pairs (14,1), (16,1) are identical in rooms A
+and B. One ends dark and one lit. No function of those pairs alone
+can always give the right final answer. The informed listener also gets
+a signal of when the gap occurred. That changes the question.
+
+3. THE READER ITSELF MISSES THE WALL SAMPLE. The actual E1 reader gets
+a raw wall value when contact is present. When it misses the middle
+exposure in B03 room B, the faulty version retains 1 as its earlier
+bit. On the next exposure it receives wall value 9, below 28/3, and
+forms the new bit 0. It correctly calls 16 lit. The separate listener
+gets bit 1 from the uninterrupted device and calls 16 dark. Both results
+are intelligible because different information reached the two readers.
+
+In room A, lose the first exposure instead. The actual faulty reader
+calls the next dark target at 14 lit. The ordinary reader withholds
+judgement there. Both recognise the final dark state at 16. Here an
+error during the history vanishes in the final comparison.
+
+B03's depletion comparison really calls E1. I counted 21 ordinary calls
+and 21 using floating point. Its gap argument uses a separate listener.
+Across the published cases no E1.observe call used L1_silent_dropout.
+That is the defensible reading of the audit's "dead code" claim.
+See 1276–1358, audit lines 18 and 36–38, and further_comparisons.
+
+AN ACTUAL FAILURE THROUGH ALL THREE STAGES
+
+I kept the B09 moving scene and its original loss of both readings of 3.
+In four of eight replays I also removed the wall reading for the reader
+covering 3 and 4 on that same step. All eight use the original seed 19.
+The two background sequences are 8,8,11,7,9 and 8,8,6,10,14. Each is
+within the stated range and changes by at most four per step.
+
+    Light      Wall at 3     E1 rule      Last pair 3,4     Paths
+    published  present       ordinary        0 1            1 1 1 2 1
+    published  present       faulty          0 1            1 1 1 2 1
+    published  missing       ordinary        ? ?            1 1 1 2 1
+    published  missing       faulty          0 1            1 1 1 2 1
+    rising     present       ordinary        0 1            1 1 1 2 1
+    rising     present       faulty          0 1            1 1 1 2 1
+    rising     missing       ordinary        ? ?            1 1 1 2 1
+    rising     missing       faulty          1 1            1 1 1 2 0
+
+In the last row the retained wall bit is 0 from the background of 6.
+The new bit is 1. E1 uses a cutoff of 13½ and calls a dark reading of
+14 minus 1/16 lit. The neighbouring reader reports darkness at the same
+place. E2 finds no joint view, so E3 has no continuation. Restoring the
+wall, the ordinary rule or the original light separately removes that
+failure. The contradiction arrives a step later than the substitution
+in the published study. The four-place example in Review.txt shows the
+same effect without any cover or missing target readings.
+
+See changed_wall_cases. The selected cases establish a possibility and
+the effects of those changes here. They do not exhaust all causes.
+
+
+B    WHAT IS HIDDEN, AND WHEN?                                  KT-2
+
+The working manuscript, Computational-Semantics.md, line 1650, specifies
+the cover throughout the three-step episode. Its lines 1666–1672 separate
+a specified stop from a hidden one. The canonical revisionTF.md gives
+the appearances at lines 747–753. The bridge extends the scene and adds
+an initial view to infer speed. I use the builder's numbering throughout.
+
+    step 0     0 and 5 visible           additional starting view
+    step 1     1 and 5 visible           first manuscript view
+    step 2     only 5 visible            place 2 is covered
+    step 3     3 and 5, or 5 alone       B08 ends here
+               B09 loses both readings of 3 on this step
+    step 4     4 and 5, or 5 alone       B09 only
+
+Study 7 discloses the cover and reader layout as supplied in its report,
+lines 74–77. The issue is narrower than "hidden subsidy". The driver
+passes the cover list separately into E2. The list is not derived from
+E1's local reports. At step 2 E1 has ordinary contact and reports dark
+at 2. Emptying the supplied lists throughout gives B08 path counts
+1,1,0,0. This tracker uses that extra input. We have no general proof
+that every tracker needs such a list.
+
+To test the cover convention I changed both the list and what a viewer
+would see under it. The following rows concern the stopped run of B09.
+Braces enclose visible places. The object at 5 is always present.
+
+    Convention          Ordinary last views     Actual last    Paths
+    Published           {2,5} or {4,5}             {5}         1 1 1 2 1
+    Stay covered        {5}   or {4,5}             {5}         1 1 1 2 1
+    Lift before step 4  {2,5} or {4,5}             {2,5}       1 1 1 2 1
+    Lift before step 3  no path left              {2,5}       1 1 1 0 0
+
+If the list names all covered cells, the first row leaves a stopped
+object invisible without marking its place covered. On a mismatch,
+lines 781–795 can keep the previously hidden object hidden again without
+checking that its old place is currently covered. That accounts for
+the surviving path despite surprise at step 4. If the list were only
+a notice that a cover had begun, a rule specifying its persistence
+would still be needed to make the ordinary projection agree.
+
+Lifting before step 3 makes the stop visible while place 3 is unread.
+The tracker can revise to a hidden stop. It has no corresponding rule
+for a newly visible stop at 2. By step 4 a stopped path already formed
+at step 3 can simply stay at 2 and be seen. The timing matters.
+
+I reran the tracker on the prefixes with the last input left out. The
+stored paths in Review.txt are present then. The log has no entry for
+the withheld step. In the full run the tracker reads that step's cover
+before forming its ordinary projection and then compares the visible
+places. In the opposite-direction test the view at step 2 is identical
+at E2, including cover. Exchanging the final views changes surprise,
+leaving the ordinary projections unchanged. Removing the extra starting
+view gives 1,0,0 in both directions under this particular rule.
+
+See 643–704, 713–802, 1010–1052, 1578–1622 and 1640–1667.
+Records are KT1_and_KT2_cover and B08_opposite_directions.
+
+
+C    WHAT HAPPENS TO UNCERTAINTY?                               KT-3
+
+I removed both readings of place 2 in a six-place scene. E2 retained
+{0,3} and {0,2,3}. Passing this result to the crossing or support
+procedure gives an assertion error. Giving the fast clock reader a "?"
+causes a conversion error. These are real limits on composing the
+procedures. Each was designed around a narrower input. The persistence
+procedure does handle the B09 ambiguity. A blanket claim about every
+E3 procedure would be wrong.
+
+One must also name the question. The clock procedure can return a single
+fast sequence with two possible offsets. The register procedure returns
+origins in a separate field even when the spatial list is empty. Counting
+one list across all these tasks would misread the results.
+
+See 435–486, 527–570, 829, 908 and records KT3 and two_offsets.
+
+
+D    TWO PATHS THAT CROSS                                       KT-4
+
+I checked both audit examples. The early crossing gives these views.
+
+    {2,3}    {2,4}    {1,6}    {0,8}
+
+    Actual paths          2 4 6 8        3 2 1 0
+    Reported paths        2 2 1 0        3 4 6 8
+
+The first two views allow either initial pairing under the bound of
+two places per step. The procedure takes the smaller sum of squared
+movements. The first assignment costs 0 + 1, the crossing costs 4 + 1.
+The third view rules out continuing the first assignment at those
+speeds. The algorithm updates the speeds and retains the original
+pairing. It cannot revise that first association.
+
+For the second example the views are {0,4}, {1,3}, {2}, {1,3}. There
+are two things and one occupied place at the third reading. Trying to
+read two separate places gives an indexing error.
+
+As a further check I enumerated every pair of distinct starts in 0–11,
+with each signed speed chosen from -2,-1,0,1,2. Keep constant speeds,
+four readings, no exits, no other edits and no hidden identity labels.
+The lower start names the first path for comparison only. Each scene
+went through the original three stages with the B10 two-object settings.
+
+    Histories                                 Cases     Outcome
+    Apart, initial order kept at step 1         578      exact paths
+    Apart, order reversed by step 1             43      wrong paths
+    Same place at some reading                 186      indexing error
+
+I grouped the generated pairs by visible history independently of E3.
+There are 807 pairs and 807 different complete histories. After one,
+two and three readings the counts of distinct histories are 66, 764
+and 807. Thus under these assumptions three readings already suffice
+to distinguish all 807. The tracker can lose a distinction the reports
+jointly permit. A hidden swap of names is a different question.
+
+The original B10 tests use selected paths that never coincide. They
+still reproduce. The swap comparison exchanges the order of two input
+specifications, produces identical visible arrays and uses identical
+noise. Its equality follows from identical input to a deterministic
+procedure. The two separate displacement cases do change the input.
+The promised occlusion variation is missing from that comparison.
+
+See BEFORE.md lines 88–91, builder lines 819–893 and 1719–1786.
+See KT4 and B10_two_objects.
+
+
+E    WHAT DOES THE SENSOR RECEIVE?                              KT-5
+
+Swapping the two input wires in B02 exchanges the raw readings. Its
+polarity switch flips the decoded answers. Feeding the negative raw
+values (-8,-16,-8) instead gives (0,0) where the switch gives (1,0).
+Negative values of this size are outside the original light model.
+The two operations differ. Only the latter was tested in B02.
+
+With a fresh reader on every trial, both the ordinary reader and the
+version that remembers the first wire give the expected answers on
+all 176 trials. Reuse each for two successive views, exchanging the
+wires on the second. The ordinary reader changes (0,1) to (1,0). The
+faulty one keeps (0,1). This confirms a real difference when the
+history is held alike. A first encounter cannot reveal this fault.
+
+The two working target readings in Review.txt also admit a comparison
+without the wall. Conversely, a working target and simultaneous raw
+wall reference permit an even simpler comparison. The absolute gap
+is at most 1/8 when dark and at least 55/8 when lit. The shared
+background cancels. Either comparison can use a threshold of 3½ under
+these assumptions. A common sign reversal preserves absolute gaps.
+
+E1 actually turns the wall reading into a bit and uses successive bits
+to set a cutoff. My two comparisons are deductions under the stated
+bounds. I also checked 7,344 combinations of integer background,
+lamp additions and three error values per reading. The inequalities
+cover the intervening values too. Study 5's T16c limits on receiving
+a single wall bit do not automatically transfer to a recipient with
+access to the raw value. That restricted problem remains meaningful.
+
+See BEFORE.md lines 15–17 and 34–47, Study 5 BEFORE.md lines 28–34,
+builder lines 146–245 and 1229–1274, KT5 and raw_pairs.
+
+DOES A REPORTED JUDGEMENT GET USED?
+
+For three lamps I ran E1 on the pairs (0,1), (1,2), (0,2) with all
+contacts present, background 8, no noise and each lamp adding 0 or 8.
+I gave the same three reports to two existing E2 procedures. Below are
+the numbers of possible arrangements for each of the eight input cases.
+
+    Fields available to E2         Spatial procedure   Triangle procedure
+    Individual answers and agreement       1                   2
+    Hide only agreement                    1                   8
+    Hide only individual answers           8                   2
+
+I hid fields after E1 produced each report. I intervened directly on
+the report while all sensors were working. For the pattern
+off-on-off the agreement fields read different, different, same. They
+leave just that pattern and its opposite. The individual answers also
+determine all three relations. The two procedures read different fields.
+The test locates use of the explicit report. It cannot establish that
+the unused relation would be impossible to compute from other fields.
+
+See 335–433, 489–524 and further_comparisons, use_of_agreement.
+
+
+F    WHAT IS OUTSIDE THE ORIGINAL CASE?                         KT-6
+
+Starting at background 16 from 8 already violates the four-unit change
+limit. A dark target is called lit even with zero error. Adding 1/9
+error is unnecessary. With background 8, the same extra target error
+alone still gives dark in my comparison.
+
+Speed 3 and two separate supports trigger assertions. A visible stop,
+an acceleration or a departure from the grid leaves no path in the
+examples tested. A completely separate box and post get "left" from a
+midpoint comparison. That describes the side on which the midpoint
+lies. It gives no basis for a claim of tipping on a support it never
+touched. The published B11 examples give box and support separately.
+
+These are boundaries on extensions of the examples. An empty set may
+correctly signal that no allowed path fits. A crash, a justified refusal
+and an incorrect confident answer should be recorded separately.
+
+See 715–799, 849–858, 898–981, 1801–1860 and KT6.
+
+
+G    WRONG CONNECTIONS AND INTERRUPTED CONTACT                   KT-7
+
+Exchanging two entries in the supplied map while keeping the signals
+fixed gives 48 conflicting patterns out of 64. Exchange both signals
+and map entries together and all 64 original outputs return. Detecting
+a contradiction under an incorrect map can be appropriate. Neither
+operation tests discovery of an unknown map.
+
+The reader reports "steady" when its last complete pair and its next
+complete pair are both (1,1), separated by two unavailable readings.
+That is correct for equality of the two available endpoints. It cannot
+establish uninterrupted steadiness. Define the time interval first.
+The spatial combiner reads the port values. It does not use this flag.
+
+See 162–296, 335–433 and KT7.
+
+
+H    WHAT DID THE PUBLISHED CHECKERS VERIFY?                     KT-8
+
+I used disposable copies of Studies 1–5 and 7. I first ran their own
+checkers. I then set the saved answers aside, ran the six builders and
+compared every new evidence file with its original. All twelve files
+matched byte for byte. All six checkers accepted the fresh files.
+
+All six also accepted the records when the builders were disabled and
+could no longer execute. They also accepted a version that simply wrote
+back the recorded answers. I retained the original function definitions
+in that control. Study 7 does check two lines of the builder's text.
+An arbitrary replacement need not pass. Some checkers independently
+recalculate parts of the argument. They do not establish that the
+current builder produced the record.
+
+With the original Study 7 builder restored, I changed just the final
+ordinary projection saved for the stopped B08 run from {3,5} to {0}.
+The checker accepted it. Changing only the surprise list from [3] to []
+was rejected. These controls locate a specific gap in what was checked.
+
+See verify_bridge.py lines 238–265 and 338–374, and KT8 for each study.
+
+
+I    OTHER CLAIMS I WOULD NARROW
+
+B01's finite collision loop uses the arithmetic directly. It is not
+a call to the reader on every possible history. Its later steady-room
+and fixed-cutoff checks do call the reader. The exact bounds deserve
+separate consideration from the finite examples (1133–1228).
+
+B04 and B11 use single views at background 8. They establish no response
+to changing background over time. B04 usefully shows how a remaining
+contact settles a missing copy and how losing both leaves two views.
+
+Some B05 conflict records are constructed directly at the input to E2
+(1463–1477). B06 compares two supplied histories. B07 admits two ways
+to explain relative movement within its fixed list and is handed an
+extra reading of the instrument's movement to distinguish them. These
+are legitimate local tests if described at that level.
+
+B12 gives a fixed row of successes and selected checks drawn from earlier
+results. It does not run every fault through every case. The unused
+floating-point field initialised at line 131 weakens a literal claim
+that no such field exists. It gives no evidence of rounding changing
+any ordinary decision. See 130–144 and 1881–1956.
+
+Scope of this review. I checked these studies, the relevant manuscript
+passages and the logic of the proposed criteria. I did not independently
+repeat the whole historical corpus cited by Study 8, or build NS-1, NS-2
+or NS-3. The checks above are retrospective. They establish no new act
+of discovery, learning, explanation or criticism by Ada.

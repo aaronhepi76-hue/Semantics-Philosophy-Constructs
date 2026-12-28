@@ -1,0 +1,45 @@
+B1 revision 1. Review of A2 revision 1
+
+Run python3 -ISB probe_tests.py ../../earlier/What-Ada-can-build
+Python 3.12.14 produced run.txt. The script reads only the saved device
+descriptions and its sibling contexts.py. The latter exposes infer(word, ask).
+It sees the guaranteed complete prefix word and the ordinary replies.
+The designer supplied the Boolean law, copy operations, context choices,
+traversal, loops and stopping rules. Only the checker sees the tables.
+
+No counterexample to A2 under its stated grants. The receiver returned
+exactly the visible marks and their arities on all 3,072 former devices,
+and on 14,324 fresh devices. The latter exhaust equality patterns of
+openings of lengths one to four, admissible arities, Boolean tables and
+defaults, up to renaming. Truth was computed by closing sets of attainable
+marks separately for each returned bit. On all these cases, filtering
+legal opening vectors by the count equalities of actual non-default
+replies yielded exactly the vectors agreeing with these visible arities.
+The opening then fixed the residual choices in 26 of the 48 older
+cases with invisible marks. In 22 cases more than one vector remained.
+
+The passing intervals need not be complete. With binary a and atom x,
+all valid terms returning one and default zero, axaxx has two passing
+ends from its second mark. x is a term but xax finishes before its end.
+Right-to-left recovery tries only the new head followed by complete
+trees. A net loss of one place then forces the exact number of children.
+An inverter on a zero leaf needs both replacements. The bounds on any
+one act are 2n for calibration, 3n−2 for nested tests and 1+n(n−1) for
+the dark opening search including its later context use. Each fits n²
+for n at least two. At n=1 visibility still requires calibrating on two
+marks. The 2n−1 candidate count concerns the tree pass only.
+
+In the swapped family a dark complete term needs at least k marks,
+attained by the smaller head on leaves. A nonleaf non-default reply
+requires k such children. Its 1+k² witness cannot parse after the swap
+because the total arity changes. The independent least-length calculation
+confirmed this for k from 2 through 10. The receiver tried both orders
+through k=6. Every shorter word was enumerated for k=2,3. At k=4 a known
+length cap of 16 and an absent reading halted the run separately. Silently
+giving zero outside range made only x appear visible. A2's separate cost
+argument counts submitted symbols, assumes no free readings, and survives
+review by its deepest non-default node argument. It was not simulated.
+
+The two-replacement test fails on three values. See more-values.txt for
+the distinct full-contact argument. No procedure for arbitrary output
+sets was tested.

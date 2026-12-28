@@ -1,0 +1,48 @@
+28 December 2026 · How much continuity is needed? Before the finite trial
+
+The collision in record 24 is possible when two contributions come
+from different occasions. If the earlier piece has responses 01 and
+the later one 10, taking the first bit then the second produces 00.
+That description matches a candidate present on neither occasion.
+A single fixed piece with 00 could produce both of those observations.
+The two histories can be indistinguishable under the grant that the
+register is gone afterwards. This example is already known.
+
+What must remain connected for an exact old use? The receiver has the
+complete four-row calibration from 24. Take the four rows as 00,01,10,11.
+An arbitrary nonempty set of successor rows for each predecessor is
+supplied to the recipient as the relation actually admitted by design.
+At first it receives column A of the earlier row. Later it receives
+column B of the successor. The earlier row determines which old acts
+are appropriate, including all 16 patterns of consequences in record
+24. No actual gate labels pass. Keep all pairs agreeing with the
+observations and allowed change. Compare one earlier act with its
+actual continuations under the same relation. Try every one of the
+15^4=50,625 such relations for one standard encoding.
+
+Prediction. For two predecessors in one A group the possible later
+B values must be disjoint, else no common reader can identify the
+earlier row on the shared observations. With two values total, each
+predecessor must allow exactly one later B bit. It must be the earlier
+B kept or flipped in a way fixed within each A group. That leaves
+4 possibilities for the link and three choices of a nonempty subset
+of the two allowed successor rows per predecessor. Exactly 324 relations
+should allow guaranteed earlier use. The same person or piece need
+not persist. If one earlier act is wanted, fewer differences may
+matter. Test all 16 consequences as well. A guaranteed use requires
+one reader that works on every admitted case with that record. This
+is an outside argument. No such relation is to be inferred from a
+few past observations. An unrestricted transition may conceal a real
+change even if every passive observation is replayed later.
+
+Under unrestricted changes compare one more bit at the earlier time,
+a stored relation between the earlier and current B (did it change?),
+and full current information at the later time. The first two should
+suffice, the last should fail in some paired histories despite more
+data. Also compare the standard succession, the two readings on the
+same held occasion, and a single timed stream with a preserved sample.
+The timing, switch relation and any memory in the apparatus are grants.
+Detecting the difference between two B values is already a route for
+earlier B to survive. A receiver cannot create it from the present bit.
+Do not confuse a fixed valid inference with having discovered when it
+is safe to use it. No preference, question or criticism inside Ada.

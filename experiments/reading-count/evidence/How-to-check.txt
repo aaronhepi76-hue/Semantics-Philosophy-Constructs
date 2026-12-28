@@ -1,0 +1,195 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY                27 DEC 2026
+
+WHAT IS IN THIS FOLDER?
+
+Each new procedure writes its record to standard output. Its saved
+record of the same name is the .json file. The shorter reading copy
+and interactive page in the earlier edition used those records.
+For Ada, start with trials in comparisons.json. For the comparison
+of the earlier wire receivers, start with wire.json.
+
+The combined record is for the investigator. The actual inputs of a
+recipient are more restricted. In particular, the withheld place,
+the piece itself, a test on a copy, a different history and the
+investigator's knowledge must be kept apart.
+
+
+TO CHECK THE SAVED RECORDS
+
+Use Python 3.11 or later with the standard library and assertions
+enabled. From this directory run
+
+    python3 -ISB verify.py
+
+The verifier reads the saved records. It calculates the wire samples
+from the last event, computes readiness from the preceding high and
+low readings, checks the timing distinctions and compares the
+earlier clerk's orders. For the two new arrangements it filters the
+256 possible message tables for the restricted family independently,
+checks that each pair of announced rival uses and opposed forecasts
+was available at the time and checks the retained possibilities
+and the conditional answers. It does not require a unique order
+among different possible tests. It checks the two additional devices
+and uses the earlier independent list method to recalculate Ada's
+comparisons. This method is in earlier/replay/alternative.py.
+
+To reproduce each new record, run the following from this directory.
+They print the results. The saved files are never replaced. The
+first four use subprocesses or imports of the earlier procedures.
+The later procedures can also read earlier records in this folder.
+
+    python3 -ISB wire.py
+    python3 -ISB clerk_check.py
+    python3 -ISB message.py
+    python3 -ISB relation.py
+    python3 -ISB reversal.py
+    python3 -ISB returns.py
+    python3 -ISB comparisons.py
+    python3 -ISB use.py
+    python3 -ISB past.py
+
+To compare all nine byte for byte with the recorded results on a
+system with the usual shell and cmp, the following is sufficient.
+
+    for item in wire clerk_check message relation reversal returns comparisons use past
+    do
+        python3 -ISB "$item.py" | cmp - "$item.json" || break
+    done
+
+The scripts use only the local toy material. They have no training
+step and no objective to maximise. The counts describe the cases
+checked. There is no sampling claim about a population of minds.
+
+
+WHICH CLAIM GOES WITH WHICH RECORD?
+
+    wire
+
+    Before-the-pulse and Before-the-clock. The original investigator
+    supplied the wire and receivers. The tests of readiness and
+    combinations of reports, and the timing questions, are mine.
+    The first three calls in each saved run are preparation.
+    The final four give the short records in the review.
+
+    clerk_check
+
+    Before-the-clerk. Fourteen earlier orders. Ordinary replays,
+    changed inputs to the assessment of a draft, and interventions
+    on what is available for a later use. The extra distinction
+    in the positive control is explicitly inserted by me.
+
+    message
+
+    Before-one-message. s4 is M, s9 is R and s7 is W except for
+    the renaming control. The spare reads the original order.
+    Trials on the copy begin at specified starts. The record under
+    before_answer precedes the trial result. The record under
+    before_spare precedes the reading from the original.
+
+    relation
+
+    Before-the-relation. Same clerk with W indicating the parity of
+    operations. In copy_tests the proposal precedes the answer.
+    The response in before_marker is emitted before the live mark.
+    In past, earlier trials have continuing consequences. The last
+    apparatus is always the reversing one.
+
+    reversal
+
+    Before-the-reversal. A review of six selected earlier replays
+    and a comparison on a single piece in 408. Includes the
+    incomplete-table control and the original case 824.
+
+    returns
+
+    Before-the-return-to-start. The four test results were already
+    known. All rules on the three visible places and two further
+    devices with concealed positions. Later changes are held outside
+    the earlier order by construction.
+
+    comparisons
+
+    Before-the-two-comparisons and Before-the-four-patterns.
+    The persistence argument followed 408. The four patterns were
+    selected in exploratory trials before the second note. The
+    earlier worker receives its normal input. In each ordinary
+    course an item begins with the actual request and accompanying
+    work. The value following that item is the subsequent reply.
+    A request with no value counts as tried. A final action has
+    no subsequent reply. No value is ever supplied for R.
+
+    use
+
+    Before-changing-the-use. Earlier material held fixed or varied,
+    conditional comparisons reversed on a copy, one reading removed,
+    and full complementary recoding. The examiner initiates the
+    changes. The ordinary procedure only makes the enquiries.
+
+    past
+
+    Before-the-next-piece and Before-recovering-the-question.
+    The earlier prediction is changed or suppressed before C.
+    Two examples of distinct histories with identical final states
+    were selected after inspecting further generated tables. The
+    generator here reconstructs those inputs from their indices.
+    The existence claim rests on the actual courses, independently
+    of the exploratory search. The two rules relating R to the
+    other readings are the investigator's alternatives.
+
+
+ORIGINS AND SCOPE
+
+The public edition supplies selected inputs. Their paths, original
+member names, SHA-256 values and checks are in earlier-inputs.csv.
+Use python3 -ISB prior_inputs.py to check all eighteen inputs. If you
+also have one or more original ZIPs, append their paths to that
+command. It compares the archive digests and the selected members
+without extracting or running the contents.
+
+Did-another-reading-arrive.zip supplied five receiver modules,
+apparatus.py, records/one-wire.jsonl and follow-up/timing.jsonl.
+The selected files in earlier/wire matched the archive. Its SHA-256 is
+
+    44ba4ce610878cfb0f0f9b0d11e5515518ec2f38cba48424b3e1939413dcccd1
+
+For the reference to My-reading-of-the-return.txt the history file
+inside that zip lists
+
+    d50d27349087bb6c9693ef7508f5ed10c42cd4792c433963e783ba2eb75fa655
+
+The earlier copy in Senses-observations-perception/Late-evidence has
+
+    554ce89025657fd2940841f56badd7231955abbc38daaa37cba69b2006d297ea
+
+I could not identify the exact prose copy that was used. This
+discrepancy concerns the reference to earlier prose. The numerical
+records and original receiver files checked out independently.
+
+The SHA-256 for Ada-small-replay.zip is
+
+    788c3d17810192b2cae25c9deba126a83e8161cf2c4af84ceb8ab58a73231835
+
+The two procedures and six records in earlier/replay matched
+composite/candidate.py, tests/alternative.py and
+results/cross-replay.jsonl.gz in that archive.
+
+The seven files under earlier/shop matched an extracted copy of
+Error-correction/shop. README.md has an added .txt extension. Its
+instructions concern the larger original collection. Only the selected
+inputs for this study are included here. The earlier study gives this
+SHA-256 for Error-correction.zip. That archive was unavailable for
+a fresh check in this edition.
+
+    1a40a897a4de06204e764feec6548dce4538824c54aedad00811996048deb656
+
+The Before notes distinguish prior expectations from questions
+formulated after seeing earlier results. Their checksums let someone
+identify the copies used. They are no independent proof of chronology.
+
+The underlying texts are Computational Semantics, especially “Standing
+and refutation” and “Grounds that can be carried forward”, and Claude
+Fable Semantics, revisionTF.md, Parts II, IV, IX and X. Also see
+Did-Ada-revise-a-judgement.txt from Fable-Roles and the previous
+What-would-separate-the-two-uses.txt. I have applied their distinctions
+to this particular work. This study leaves open any stronger account
+of judgement, representation, understanding or explanation.

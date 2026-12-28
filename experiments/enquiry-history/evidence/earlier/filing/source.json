@@ -1,0 +1,44 @@
+{
+  "name": "Fable-Filing.zip",
+  "sha256": "77c6eb064de366c0ec826bbfafd8424b3045052a8c16e5aea949fb2880325ba6",
+  "files": {
+    "machine/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "machine/questions.py": "897f1c94e3de711e7af5708a3a59428c572eed805227a0ddad25845818d6e2e7",
+    "machine/cascade.py": "69e6f334f57a258c7de9bc10b850337293d00af0529ed9380041a37bd17cf455",
+    "machine/desk.py": "ce04a26c9d74470b7f36113cf5e7961fc22c0b6a51fd304a92fcba366524f68c",
+    "machine/worker.py": "8b7af805895436067cb64d227bb8d9e470d2feea655d92a04e3cf4f4726ed75c",
+    "machine/instructions.py": "1f8f5f20f0166de113fe0fd303e117e03b6fe5964c2650eb623257fcedf0ad33",
+    "machine/bind.py": "c4a0047444ad3b87d3f5d6dafeaaef10d6be28cf42a56b4b077c6785799fc77c",
+    "machine/motions.py": "6bd0eda546673438dc61343998b5c14dc3ed3a4dd97507832c8c1d59fbfe310f",
+    "machine/carry.py": "af3081966f0f4aa7039ba3f75ef8753fcddd4c3993215a9bdbee03bff26b1b68",
+    "machine/exchange.py": "091ee47039f24d38baf63ee5563945fcfc38f834d1155efd6aa331e059a23e47",
+    "machine/itinerary.py": "503864dbdcf68c7b50e3ac61c4bf266d2c37a8e0d552256b03b75edc9f3b4da1",
+    "machine/hypotheses.py": "cb65a3b9ac39c8c6278e81e87cf9387ba444e2142ec5854f332d77b712d4890d",
+    "machine/replaceable.py": "2fe75e18aed33ee4d4acb35de9f9795e6e1bd15a0a4969cef712161f19ecaf97",
+    "machine/together.py": "cbfbc6de9b59c7bff11254832015592e59d622e7fe909bc8508c366cd481ccf1",
+    "machine/opening.py": "29489bf22c57cfef1dc195ca222bc2fbf386e728a9ded5f391c96a670c8b2983",
+    "machine/conduct.py": "9f7e5326fba9f1fe0b944beb5f67ffd703d2c41ccfc94358860dd0970f4d5323",
+    "machine/use.py": "70cfea84c64711d18864ed4cf369894f86ff94f3e784e0d42c729334de05ad9d",
+    "machine/borrowing.py": "4fa4d29ec7fd952af987e0243d8d55108272a422f592f5e841d43384fe05b6b5",
+    "machine/standing.py": "e32f0d801a1105c3818fb0761ce07b6a85ca066ff99efbfdfe428f0bb4c8d6ac",
+    "machine/prior_question.py": "a569ea26cc6070719899759cb775a17a547abd6cfd95cff336e131d2c652d83d",
+    "machine/passing.py": "1ae7168f4294735de0e9bd5e603bfe851c3bac66659462cf2ef7e6eae52aec9b",
+    "machine/path.py": "8481b93078281e5449ce91c51c3b68528c85a36da12cdde5fa7a6ed72a971c90",
+    "paired.jsonl.gz": "139ea84cb9601ccd9429bf2cd120104d4701d45614cfba4184bb81ad9c49f145"
+  },
+  "paired.jsonl.gz": {
+    "path": "Fable-Filing/records/paired.jsonl",
+    "rows_starting_at_one": [
+      1,
+      9,
+      17,
+      25
+    ],
+    "original_row_hashes": [
+      "7e40734c75ccc11741db6fd2be08b0676590ce3888c35a6597c434b3fb5a4ae9",
+      "ad287c9859be7137c6f6c94842af1af8a934ca934c1f2a19aa3803f8baa12635",
+      "0e49e9a10b453814cc3dd7b2f98bfc878ac5acd9862d8f9013a1080110d35435",
+      "39419057e1f417b8f0a6cdbae72fa76f5a81a5bab39203597bb327232a7c9567"
+    ]
+  }
+}

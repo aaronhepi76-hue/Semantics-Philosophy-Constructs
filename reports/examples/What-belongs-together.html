@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>What belongs together? · Sensing, observing and perceiving</title>
+<style>
+:root{--ink:#162e34;--sub:#435a61;--teal:#005e58;--pale:#e0eeea;--rust:#904425;--cream:#faf8f2;--white:#fffefa;--edge:#baccc7;--red:#bc382e;--blue:#1f649e;--tan:#f9e6d5}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.58 Georgia,"Times New Roman",serif}
+header,main,footer{width:min(935px,91%);margin:auto}
+.kicker,.small,.overline,nav,button,h3,.tag,.caption,table,summary,dt,.subject,.report,.figure,footer{font-family:"Open Sans",Arial,sans-serif}
+header{padding-top:26px}
+.kicker{display:flex;gap:15px;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:11px;color:var(--teal);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+h1,h2{font-weight:400;line-height:1.1;text-wrap:balance;letter-spacing:-.04em}
+h1{font-size:clamp(42px,6.1vw,65px);margin:33px 0 12px}
+h2{font-size:clamp(30px,4vw,42px);margin:.2em 0 .44em}
+h3{font-size:16px;color:var(--teal);margin:1em 0 .35em}
+p{max-width:755px;margin:.7em 0}
+.lead{font-size:clamp(20px,2.45vw,25px);line-height:1.42;max-width:795px;margin:0}
+.overline,.tag{font-size:12px;color:var(--rust);font-weight:700;line-height:1.4;text-transform:uppercase;letter-spacing:.115em}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:.45em 1.7em;margin:25px 0 27px;font-size:14px}
+section{border-top:1px solid var(--edge);padding:34px 0}
+.small,footer,.caption{font-size:14px;line-height:1.56;color:var(--sub)}
+dl{margin:0;padding:0}
+dl>div{display:grid;grid-template-columns:132px 1fr;padding:13px 0;gap:14px;border-top:1px solid var(--edge)}
+dd{margin:0;max-width:725px}
+dt{font-weight:bold;color:var(--teal);font-size:16px;padding-top:3px}
+.buttons{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+button{font-weight:bold;font-size:14px;line-height:1.3;cursor:pointer;padding:12px 16px;min-height:42px;border:1px solid #869f9e;border-radius:4px;background:var(--white);color:var(--ink)}
+button:hover{background:var(--pale);border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+:focus-visible{outline:3px solid #aa4c23;outline-offset:3px}
+[hidden]{display:none!important}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.panel{border:1px solid var(--edge);padding:16px 15px 15px;background:var(--white)}
+.panelhead{display:flex;align-items:baseline;gap:12px;color:var(--teal);font-size:21px}
+.panelhead .tag{color:var(--teal);flex:none}
+.panelhead .subject{font-size:14px;line-height:1.5;color:var(--sub)}
+.objects{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:14px}
+.figure{font-size:13px;line-height:1.28;color:var(--ink);text-align:center;position:relative;min-width:0}
+.figure .shape{position:relative;height:73px;display:grid;place-items:center}
+.shape b{display:block;width:30px;aspect-ratio:1;background:var(--red);border:1px solid #861d15}
+.shape b.large{width:58px}
+.shape b.circle{border-radius:50%}
+.shape b.blue{background:var(--blue);border-color:#0b4272}
+.shape.gone b{opacity:.19}
+.shape.gone:after{content:"";width:65px;height:2px;background:var(--rust);position:absolute;transform:rotate(-47deg)}
+.figure .desc{display:block;line-height:1.4;margin-top:6px}
+.note{display:block;font-weight:bold;color:var(--rust);font-size:11px;padding-top:4px}
+.show{margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 13px;border-bottom:1px solid var(--edge);text-align:left;vertical-align:middle}
+tr>th{font-weight:600;color:var(--sub)}
+thead th{background:#18383f;color:#fff;font-size:13.5px}
+#delta,#range{table-layout:fixed}
+#delta thead th:nth-child(1),#range thead th:first-child{width:35%}
+#delta td,#range td{font-weight:600;color:var(--ink)}
+.different{background:var(--tan)}
+.caption{margin:11px 0 20px}
+.report{font-size:14px;line-height:1.53;color:var(--sub);margin:.5em 0 0}
+.take{border-left:3px solid var(--teal);margin:21px 0 6px;padding:0 0 0 18px}
+.take p{margin:.3em 0}
+.verdict{font-size:22px;line-height:1.36;color:var(--teal)}
+details{margin:18px 0 0;border-top:1px solid var(--edge);padding-top:14px}
+summary{cursor:pointer;font-weight:bold;font-size:14px;color:var(--teal)}
+details table{margin-top:14px}
+.noMargin{margin:0}.spacer{margin-top:24px}
+.math{font-style:italic}
+footer{border-top:2px solid var(--ink);padding:12px 0 45px}
+@media (max-width:810px){
+ .panels{grid-template-columns:1fr;gap:9px}
+ .panel{padding:14px}
+ .objects{margin-top:6px}
+ .figure .shape{height:61px}
+ .shape b{width:26px}.shape b.large{width:49px}
+ dl>div{grid-template-columns:115px 1fr}
+ .figure .desc{margin-top:2px}
+}
+@media (max-width:560px){
+ body{font-size:17px}.kicker{font-size:10px;letter-spacing:.08em}.kicker span:last-child{text-align:right}
+ header{padding-top:20px}h1{margin-top:23px}.lead{font-size:21px}nav{font-size:13px;gap:10px 16px}
+ section{padding:26px 0}
+ .buttons{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ button{font-size:13px;padding:9px 7px}
+ .panel{padding:12px 6px}.panelhead{gap:8px;padding:0 5px}.panelhead .tag{font-size:11px}
+ .panelhead .subject{font-size:13px}
+ .objects{gap:1px}.figure{font-size:12px}.note{font-size:10.5px}
+ table{font-size:13px}thead th{font-size:12px}th,td{padding:8px 5px}
+ dl>div{grid-template-columns:1fr;gap:3px}dt{font-size:15px}
+ .verdict{font-size:20px}.small,footer,.caption,.report{font-size:13.5px}
+ .take{padding-left:13px}
+}
+@media print{
+ body{background:#fff;font-size:11pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}h1{font-size:27pt}h2{font-size:21pt}
+ header,main,footer{width:100%}nav,button,.buttons,summary,footer a,details{display:none}
+ .panels{grid-template-columns:1fr 1fr}.panelhead{display:block}.panel{padding:9px}.panelhead span{display:block}
+ .figure{font-size:10px}.shape b.large{width:40px}.shape b{width:22px}
+ .panel,.show,.take,dl>div,table{break-inside:avoid}section{padding:16px 0}.lead{font-size:14pt}#roles{break-before:page}
+}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="kicker"><span>Fable Inquiry</span><span>Sensing, observing and perceiving</span></div>
+<h1>What belongs together?</h1>
+<p class="lead">Ada could be right about every colour with its shape, every colour with its size and every shape with its size. Could she still be wrong about which figures were there?</p>
+<nav aria-label="Guide"><a href="#figures">01 &nbsp; The figures</a><a href="#roles">02 &nbsp; The three roles</a><a href="#counts">03 &nbsp; What a sense can leave out</a><a href="#order">04 &nbsp; What comes first?</a></nav>
+</header>
+<main>
+<section id="figures">
+<div class="overline">01 &nbsp; / &nbsp; A thought experiment</div>
+<h2>One figure or three?</h2>
+<p>Find the red circle, the large red figure and the large circle. In A they are one and the same figure. In B they are three different figures.</p>
+<p class="small">You can see the whole display. For Ada, suppose only three sets of counts are available. Each reports on a pair of qualities. The reports carry no position, order or shared name for a figure.</p>
+<div class="buttons" id="mode" aria-label="What happens to the displays?" role="group" hidden>
+<button data-mode="still">Both displays intact</button>
+<button data-mode="whole">One figure leaves each</button>
+<button data-mode="separate">Separate losses in B</button>
+<button data-mode="resize">Sizes also change in B</button>
+</div>
+<div class="panels">
+<div class="panel"><div class="panelhead"><span class="tag">Display A</span><span class="subject" id="capA">Four figures</span></div><div class="objects" id="a"><div class="figure"><span class="shape" aria-hidden="true"><b class="large red circle"></b></span><span class="desc">large red<br>circle</span></div><div class="figure"><span class="shape" aria-hidden="true"><b class="small red square"></b></span><span class="desc">small red<br>square</span></div><div class="figure"><span class="shape" aria-hidden="true"><b class="small blue circle"></b></span><span class="desc">small blue<br>circle</span></div><div class="figure"><span class="shape" aria-hidden="true"><b class="large blue square"></b></span><span class="desc">large blue<br>square</span></div></div></div>
+<div class="panel"><div class="panelhead"><span class="tag">Display B</span><span class="subject" id="capB">Four figures</span></div><div class="objects" id="b"><div class="figure"><span class="shape" aria-hidden="true"><b class="small red circle"></b></span><span class="desc">small red<br>circle</span></div><div class="figure"><span class="shape" aria-hidden="true"><b class="large red square"></b></span><span class="desc">large red<br>square</span></div><div class="figure"><span class="shape" aria-hidden="true"><b class="large blue circle"></b></span><span class="desc">large blue<br>circle</span></div><div class="figure"><span class="shape" aria-hidden="true"><b class="small blue square"></b></span><span class="desc">small blue<br>square</span></div></div></div>
+</div>
+<noscript><p>The two starting displays and their counts are shown. For an example of change, remove the red circle from each. In A the large red count falls. In B the small red count falls.</p></noscript>
+<div class="caption" id="capC">The order in the drawing is solely for comparing the displays.</div>
+<div class="show" aria-live="polite">
+<table id="delta"><thead><tr><th scope="col">Report</th><th scope="col" id="aHead">A</th><th scope="col" id="bHead">B</th></tr></thead><tbody>
+<tr><th scope="row">1 · Colour and shape</th><td>Each pair once</td><td>Each pair once</td></tr>
+<tr><th scope="row">2 · Colour and size</th><td>Each pair once</td><td>Each pair once</td></tr>
+<tr><th scope="row">3 · Shape and size</th><td>Each pair once</td><td>Each pair once</td></tr>
+</tbody></table>
+<div class="take">
+<p class="verdict" id="verdict">All three reports are identical.</p>
+<p id="detail">Each display contains one red circle. Each contains one large red figure and one large circle. Together these reports leave open whether the red circle is large.</p>
+</div>
+</div>
+<details><summary>Inspect all twelve counts</summary>
+<table id="numbers"><thead><tr><th scope="col">Pair of qualities</th><th scope="col">Count in A</th><th scope="col">Count in B</th></tr></thead><tbody><tr><th scope="row">Red circle</th><td>1</td><td>1</td></tr><tr><th scope="row">Red square</th><td>1</td><td>1</td></tr><tr><th scope="row">Blue circle</th><td>1</td><td>1</td></tr><tr><th scope="row">Blue square</th><td>1</td><td>1</td></tr><tr><th scope="row">Large red</th><td>1</td><td>1</td></tr><tr><th scope="row">Small red</th><td>1</td><td>1</td></tr><tr><th scope="row">Large blue</th><td>1</td><td>1</td></tr><tr><th scope="row">Small blue</th><td>1</td><td>1</td></tr><tr><th scope="row">Large circle</th><td>1</td><td>1</td></tr><tr><th scope="row">Small circle</th><td>1</td><td>1</td></tr><tr><th scope="row">Large square</th><td>1</td><td>1</td></tr><tr><th scope="row">Small square</th><td>1</td><td>1</td></tr></tbody></table>
+</details>
+</section>
+<section id="roles">
+<div class="overline">02 &nbsp; / &nbsp; The proposal</div>
+<h2>Where could the difference be lost?</h2>
+<dl>
+<div><dt>Sensing</dt><dd>What can affect Ada differently? A contact that responds separately to each figure can carry a difference between A and B. A contact whose entire response is the count of red circles gives one in both.</dd></div>
+<div><dt>Observing</dt><dd>What does Ada register as being so on this occasion? She may register that a red circle is present. How its indication came to stand for that fact, and whether it actually enters as a present observation, both need evidence.</dd></div>
+<div><dt>Perceiving</dt><dd>What does Ada take to belong together? The size that she attributes to the red circle can be wrong even when each of the three sets of counts is right. She can also leave that part of the scene unsettled.</dd></div>
+</dl>
+<p>Even “a red circle is present” already brings colour and shape together. A particular observation can depend on perceptual organisation. It can also contribute to a more complete perception.</p>
+<h3>Why losing a figure can help</h3>
+<p>If just one whole figure leaves and the others remain unchanged, every missing pair must belong to the figure that left. The three changes can then reveal a connection that the earlier counts left open.</p>
+<p>That conclusion depends on common coverage and stability. The last two comparisons above reproduce the same reports even though B never had a large red circle. Simultaneous changes alone cannot establish a common source.</p>
+</section>
+<section id="counts">
+<div class="overline">03 &nbsp; / &nbsp; Sensory range</div>
+<h2>When is “present” enough?</h2>
+<p>Start afresh with the two intact displays. Keep all the pair counts and add just one further indication about large red circles. Then add the same fifth figure to each display, another large red circle.</p>
+<div class="buttons" id="rangeMode" aria-label="Number of figures in each complete display" role="group" hidden>
+<button data-mode="four">Original four</button>
+<button data-mode="five">Add one to both</button>
+</div>
+<div aria-live="polite">
+<table id="range"><thead><tr><th scope="col">Large red circles</th><th scope="col">Display A</th><th scope="col">Display B</th></tr></thead>
+<tbody><tr><th scope="row">Any present?</th><td>Yes</td><td>No</td></tr><tr><th scope="row">How many?</th><td>1</td><td>0</td></tr></tbody></table>
+<div class="take"><p class="verdict" id="rangeResult">The presence of a large red circle separates A from B.</p><p id="rangeWhy">This is the only ambiguous pair among the 330 displays of four figures, including repetitions. One extra indication of presence therefore settles every case of this size.</p></div>
+</div>
+<p>An exact count of large red circles, together with the pair counts, suffices for <em>any</em> number of these figures. Subtract it from the total number of red circles. That gives the number of small red circles. Every other count can then be recovered by successive subtractions of the same kind.</p>
+<details><summary>Why are three figures always recoverable?</summary><p>Unless all three are alike, at least one quality takes some value only once. Suppose only one figure is blue. Its shape and its size can be matched through that one occurrence of blue. Remove the blue figure’s contributions from all the reports and repeat. This relies on complete counts covering the same display.</p></details>
+</section>
+<section id="order">
+<div class="overline">04 &nbsp; / &nbsp; What comes first?</div>
+<h2>A local judgement can precede a perception. Another can depend on it.</h2>
+<p>“Less light reached this contact” can be registered while the source remains uncertain. “That same light has grown dimmer” already requires some grounds for treating the earlier and later appearances as belonging to one continuing light.</p>
+<p>One contact or many could support these activities. What matters is which differences can still reach the recipient and which relations between them survive.</p>
+<p class="small">I specified the displays, their qualities, the contacts and the allowed changes. I counted the compatible displays. No Ada was run. The arguments show what the reports can settle under those assumptions. The three roles remain a proposal about what a recipient could be doing.</p>
+</section>
+</main>
+<footer><p>Computational Semantics and Fable Inquiry &nbsp; / &nbsp; 26 December 2026</p><p>This guide works offline. The accompanying theory and proofs give the general results and their limits.</p><a href="#top">Back to the beginning ↑</a></footer>
+<script>
+'use strict';
+const A=[[0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 0]], B=[[0, 0, 1], [0, 1, 0], [1, 0, 0], [1, 1, 1]];
+const kinds=[['red','blue'],['circle','square'],['large','small']];
+const byId=id=>document.getElementById(id);
+const rowsOf=id=>Array.from(byId(id).tBodies[0].rows);
+function describe(item){
+ const [c,s,z]=item;
+ return [kinds[2][z],kinds[0][c],kinds[1][s]];
+}
+function draw(id,figures,loss,resize,partial){
+ const target=byId(id);target.replaceChildren();
+ figures.forEach((item,i)=>{
+  const [z,c,s]=describe(item);
+  const gone=loss&&i===0;
+  const badge=gone?'Out of view':partial&&i<3?'Missed by '+(i+1):resize&&i>0?'Size changed':'';
+  const fig=document.createElement('div');fig.className='figure';
+  fig.innerHTML='<span aria-hidden="true" class="shape '+(gone?'gone':'')+'"><b class="'+z+' '+c+' '+s+'"></b></span><span class="desc">'+z+' '+c+'<br>'+s+'</span>'+(badge?'<span class="note">'+badge+'</span>':'');
+  target.append(fig)
+ })
+}
+function measure(items,omission){
+ const counts=[];
+ [[0,1],[0,2],[1,2]].forEach(([a,b],i)=>{
+  const row=[0,0,0,0];
+  items.forEach((entry,n)=>{if(omission[i]!==n)row[entry[a]*2+entry[b]]+=1});
+  counts.push(row)
+ });
+ return counts;
+}
+const note={
+ still:['Four figures','Four figures','The order in the drawing is solely for comparing the displays.','Together the reports leave open whether the red circle is large. No complete figure in A occurs in B.'],
+ whole:['Large red circle gone','Small red circle gone','Crossed figures have left. All remaining figures stay as they were.','When one whole figure leaves each view, the missing pairs have to belong together. The size reports now reveal which red circle was present before.'],
+ separate:['Large red circle gone','All four still present','In B the three readers each miss a different figure. The numbers under the figures identify the readers in the table.','In A one figure has gone. In B three different figures have each gone unseen by one reader. Every earlier and later report looks alike. B never contained a large red circle.'],
+ resize:['Large red circle gone','Small red circle gone','In B every remaining figure also changes size. The two displays end with identical figures.','Even with a common view, these reports cannot settle what was present earlier if the remaining figures could also have changed.']
+};
+function compare(mode){
+ const earlier=mode==='still',partial=mode==='separate',resize=mode==='resize';
+ const bb=B.map(([c,s,z],i)=>[c,s,(resize&&i)?1-z:z]);
+ draw('a',A,!earlier,false,false);draw('b',bb,!earlier&&!partial,resize,partial);
+ const ra=measure(A,earlier?[]:[0,0,0]),rb=measure(bb,earlier?[]:(partial?[0,1,2]:[0,0,0]));
+ const dif=ra.map((values,i)=>values.some((v,j)=>v!==rb[i][j]));
+ const cells=rowsOf('numbers');
+ cells.forEach((row,k)=>{
+  const i=Math.floor(k/4),j=k%4;
+  row.cells[1].textContent=ra[i][j];row.cells[2].textContent=rb[i][j];
+  row.classList.toggle('different',ra[i][j]!==rb[i][j])
+ });
+ for(const l of ['a','b'])byId(l+'Head').textContent=(earlier?'Display ':'Missing in ')+l.toUpperCase();
+ rowsOf('delta').forEach((row,i)=>{
+  [ra,rb].forEach((arr,j)=>row.cells[j+1].textContent=earlier?'Each pair once':cells[4*i+arr[i].indexOf(0)].cells[0].textContent);
+  row.classList.toggle('different',dif[i]);
+ });
+ ['capA','capB','capC','detail'].forEach((id,n)=>byId(id).textContent=note[mode][n]);
+ byId('verdict').textContent=dif.some(Boolean)?'The two reports involving size now differ.':'All three reports are identical across A and B.';
+}
+function range(mode){
+ const more=mode==='five';
+ const displays=[A,B].map(arr=>more?arr.concat([[0,0,0]]):arr);
+ const counts=displays.map(scene=>scene.filter(x=>x.every(v=>v===0)).length);
+ const r=rowsOf('range');
+ counts.forEach((v,i)=>{r[0].cells[i+1].textContent=v?'Yes':'No';r[1].cells[i+1].textContent=v});
+ r.forEach(row=>row.classList.toggle('different',row.cells[1].textContent!==row.cells[2].textContent));
+ byId('rangeResult').textContent=more?'Presence is now the same. The counts still differ.':'The presence of a large red circle separates A from B.';
+ byId('rangeWhy').textContent=more?'Each now contains a large red circle. Adding the same figure changed both sets of pair counts in exactly the same way, so those reports remain identical.':'This is the only ambiguous pair among the 330 displays of four figures, including repetitions. One extra indication of presence therefore settles every case of this size.';
+}
+for(const [id,handler] of [['mode',compare],['rangeMode',range]]){
+ const controls=byId(id),buttons=Array.from(controls.children);
+ function show(b){buttons.forEach(other=>other.setAttribute('aria-pressed',String(other===b)));handler(b.dataset.mode)}
+ buttons.forEach(b=>b.addEventListener('click',()=>show(b)));
+ show(buttons[0]);controls.hidden=false;
+}
+</script>
+</body></html>

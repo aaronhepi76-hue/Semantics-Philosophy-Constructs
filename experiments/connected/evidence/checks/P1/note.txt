@@ -1,0 +1,32 @@
+P1 r1 · 28 December 2026 · Plan 30 and series 27
+
+Run python3 -ISB check.py STUDY_ROOT from this directory. See log.txt.
+All six files matched. The check uses 24 spellings and the supplied fixed
+calibration, reconstructs all 64 rule cases of 26, omits four empty ones
+and compares all 184,320 replies both to the staged words and to the
+bits on each remaining pair. No study code was imported.
+
+For each fixed report the minima are A 11, B 15, C 9, D 15. Each pair
+in the claimed lower bounds has exactly one recorded separating test.
+A uses 220 absences. B uses 380 absences and 40 faithful readings.
+C uses 144 faithful readings. D uses 240 faithful readings and 180
+tests requiring a flag in one history. Only D may use those tests.
+On all 24 impossible branches the exact sender yields an empty list of
+acts and 256 flags. Filling a missing row would lose every such flag.
+
+In one_more.py the main calls freeze, assemble, conclude and audit in
+order. The examiner retains the mask and all four encodings. Stage gets
+only one encoding, the signal, calibration, parts and frames. Equal inputs
+gave equal acts. Compare gets those acts and a fixed device whose cache
+is keyed solely by word. Equal acts gave equal outputs. The device law
+already encodes the later settings when delayed reads the first two.
+The later words reach the device only after assembly.
+
+Strongest objection. The 128 origin entries record possible sources.
+The examiner enumerates the three signals separately for each trial.
+Their supports agree exactly, but this does not show an actual delayed
+sample routed through a live system. Separation rests on program inputs.
+A separate surviving route to the relation could invalidate the bounds.
+
+Run python3 -ISB challenge.py STUDY_ROOT to repeat the eight in-memory
+changes in challenge.log. All were rejected. The intact replay passed.

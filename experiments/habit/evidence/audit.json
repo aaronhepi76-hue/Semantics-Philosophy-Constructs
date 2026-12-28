@@ -1,0 +1,156 @@
+{
+  "after_conflict": {
+    "first_new": {
+      "effects": {
+        "open": 46,
+        "resolved": 2,
+        "stood": 10,
+        "withdrawn": 6
+      },
+      "unsettled_with_mark": 0,
+      "unsettled_with_test": 48,
+      "wrong_using_later_alone": 2
+    },
+    "fresh_first": {
+      "effects": {
+        "resolved": 2,
+        "stood": 56,
+        "withdrawn": 6
+      },
+      "unsettled_with_mark": 4,
+      "unsettled_with_test": 0,
+      "wrong_using_later_alone": 3
+    }
+  },
+  "complete_tables_including_relabellings": 983040,
+  "determinate_settings_of_32": {
+    "prior_24": {
+      "all_five_known": 28,
+      "first_new": 6,
+      "fresh_both": 32,
+      "fresh_first": 29,
+      "fresh_second": 27,
+      "last_change_absent": 30,
+      "last_change_present": 22,
+      "second_new": 32
+    },
+    "unrestricted_24": {
+      "all_five_known": 24,
+      "first_new": 6,
+      "fresh_both": 32,
+      "fresh_first": 25,
+      "fresh_second": 23,
+      "last_change_absent": 22,
+      "last_change_present": 22,
+      "second_new": 32
+    },
+    "unrestricted_25": {
+      "all_five_known": 25,
+      "first_new": 6,
+      "fresh_both": 32,
+      "fresh_first": 27,
+      "fresh_second": 23,
+      "last_change_absent": 22,
+      "last_change_present": 24,
+      "second_new": 32
+    },
+    "with_extra": {
+      "all_five_known": 32,
+      "first_new": 8,
+      "fresh_both": 32,
+      "fresh_first": 32,
+      "fresh_second": 30,
+      "last_change_absent": 30,
+      "last_change_present": 26,
+      "second_new": 32
+    }
+  },
+  "exchange": {
+    "changed_answer_with_other_account": 32,
+    "repeat_current_disagrees": 32,
+    "repeat_previous_disagrees": 32,
+    "rows": 64
+  },
+  "first_new": {
+    "0": 4,
+    "1": 4,
+    "open": 24
+  },
+  "fresh_first": {
+    "0": 28,
+    "1": 4
+  },
+  "gap_after_one": {
+    "00": 40,
+    "10": 25,
+    "11": 16
+  },
+  "orders_and_names": 240,
+  "other_encounters": [
+    {
+      "accounts": 1,
+      "before": "open",
+      "marks": "01101",
+      "movement": 1
+    },
+    {
+      "accounts": 2,
+      "before": "0",
+      "marks": "01100",
+      "movement": 0
+    },
+    {
+      "accounts": 1,
+      "before": "open",
+      "marks": "00111",
+      "movement": 0
+    },
+    {
+      "accounts": 2,
+      "before": "0",
+      "marks": "00110",
+      "movement": 0
+    },
+    {
+      "accounts": 1,
+      "before": "open",
+      "marks": "11001",
+      "movement": 0
+    },
+    {
+      "accounts": 2,
+      "before": "0",
+      "marks": "11000",
+      "movement": 0
+    },
+    {
+      "accounts": 1,
+      "before": "open",
+      "marks": "10011",
+      "movement": 1
+    },
+    {
+      "accounts": 2,
+      "before": "0",
+      "marks": "10010",
+      "movement": 0
+    }
+  ],
+  "reopened": {
+    "requested_with_unasked_also_decisive": 32,
+    "sought": {
+      "-": 768,
+      "receipt": 208,
+      "test": 48
+    },
+    "total": 1024
+  },
+  "surviving_functions": 2,
+  "surviving_raw_tables": 8,
+  "undisclosed_reversal": {
+    "conflict": 2,
+    "correct": 6,
+    "false": 2,
+    "open": 22
+  }
+}

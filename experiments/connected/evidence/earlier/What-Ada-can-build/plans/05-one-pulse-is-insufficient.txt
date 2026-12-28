@@ -1,0 +1,30 @@
+27 December 2026
+After the first named incomplete cases and before the wider check
+
+One prediction in the examiner failed before the wider table was run.
+I had put the following assertion into the first check of the deliveries.
+
+    assert (0,None,None) in out[0][0]['offers'] and (0,None,None) not in out[0][1]['offers']
+
+The second part is false. The first slot can be alone when two groups
+are allowed if the other two slots are together. A single signal confined
+to the first slot cannot distinguish that case from three separate slots.
+This affects an inference about what the examiner could see, not the
+operation forming possible memberships. Preserve the first saved
+preparations unchanged.
+
+Try sending from the first and then the second slot, holding the whole
+grouping fixed for both deliveries. Test whether both can be isolated.
+For all possible limits keep apart which slots can receive a pulse and
+what polarity it might have. The cases originally chosen differ in their
+local conventions. They can agree on pair membership possibilities even
+when a comparison of signs can already distinguish them. Within either
+case, compare unrestricted and two-group transfer. Test every possible
+single pulse in either direction. I now expect identical individual
+results and a difference only when the effects must coexist in the same
+possibility. If so, the failure gives a stronger pair of controls.
+
+Extend the table as written, with direct checking of the reachable
+members and the delivered marks. A test requiring two deliveries to
+belong to the same possibility must also be checked against a rival
+that takes them from independent possibilities.

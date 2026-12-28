@@ -1,0 +1,1194 @@
+{
+  "all_scales": 27,
+  "changes_checked": 20817,
+  "dated": {
+    "E": [
+      [
+        1,
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      {
+        "counts": [
+          11,
+          12
+        ],
+        "last": [
+          11,
+          12
+        ],
+        "ordered": [
+          11
+        ],
+        "present": [
+          11,
+          12
+        ],
+        "sealed": [
+          11,
+          12
+        ]
+      }
+    ],
+    "permuted": [
+      [
+        1,
+        3,
+        2,
+        3,
+        2,
+        1
+      ],
+      {
+        "counts": [
+          11,
+          12
+        ],
+        "last": [
+          11,
+          12
+        ],
+        "ordered": [
+          12
+        ],
+        "present": [
+          11,
+          12
+        ],
+        "sealed": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "examples": {
+    "E": {
+      "before_seventh": {
+        "0": {
+          "counts": [
+            0,
+            6,
+            0
+          ],
+          "ordered": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "present": [
+            2
+          ]
+        },
+        "3": {
+          "counts": [
+            2,
+            2,
+            2
+          ],
+          "ordered": [
+            1,
+            2,
+            3,
+            3,
+            2,
+            1
+          ],
+          "present": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "delivered": {
+        "counts": [
+          [
+            10
+          ],
+          [
+            "above"
+          ]
+        ],
+        "last": [
+          [
+            6,
+            8,
+            10,
+            12
+          ],
+          [
+            "above",
+            "equal"
+          ]
+        ],
+        "ordered": [
+          [
+            10
+          ],
+          [
+            "above"
+          ]
+        ],
+        "present": [
+          [
+            8,
+            10
+          ],
+          [
+            "above"
+          ]
+        ],
+        "sealed": [
+          [
+            6,
+            8,
+            10,
+            12
+          ],
+          [
+            "above",
+            "equal"
+          ]
+        ]
+      },
+      "original": [
+        [
+          false,
+          [
+            [
+              [
+                0,
+                6,
+                12,
+                57
+              ],
+              [
+                3,
+                6,
+                12,
+                15
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                6,
+                "equal",
+                "again"
+              ],
+              [
+                3,
+                6,
+                "equal",
+                "again"
+              ]
+            ]
+          ]
+        ],
+        [
+          false,
+          [
+            [
+              [
+                0,
+                7,
+                14,
+                57
+              ],
+              [
+                3,
+                7,
+                14,
+                15
+              ]
+            ]
+          ]
+        ]
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    "F": {
+      "before_seventh": {
+        "0": {
+          "counts": [
+            0,
+            6,
+            0
+          ],
+          "ordered": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "present": [
+            2
+          ]
+        },
+        "3": {
+          "counts": [
+            3,
+            0,
+            3
+          ],
+          "ordered": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "present": [
+            1,
+            3
+          ]
+        }
+      },
+      "delivered": {
+        "counts": [
+          [
+            12
+          ],
+          [
+            "equal"
+          ]
+        ],
+        "last": [
+          [
+            6,
+            8,
+            10,
+            12
+          ],
+          [
+            "above",
+            "equal"
+          ]
+        ],
+        "ordered": [
+          [
+            12
+          ],
+          [
+            "equal"
+          ]
+        ],
+        "present": [
+          [
+            12
+          ],
+          [
+            "equal"
+          ]
+        ],
+        "sealed": [
+          [
+            6,
+            8,
+            10,
+            12
+          ],
+          [
+            "above",
+            "equal"
+          ]
+        ]
+      },
+      "original": [
+        [
+          false,
+          [
+            [
+              [
+                0,
+                6,
+                12,
+                57
+              ],
+              [
+                3,
+                6,
+                12,
+                15
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                6,
+                "equal",
+                "again"
+              ],
+              [
+                3,
+                6,
+                "equal",
+                "again"
+              ]
+            ]
+          ]
+        ],
+        [
+          false,
+          [
+            [
+              [
+                0,
+                7,
+                14,
+                57
+              ],
+              [
+                3,
+                7,
+                14,
+                15
+              ]
+            ]
+          ]
+        ]
+      ],
+      "values": [
+        1,
+        3,
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    "G": {
+      "before_seventh": {
+        "0": {
+          "counts": [
+            0,
+            6,
+            0
+          ],
+          "ordered": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "present": [
+            2
+          ]
+        },
+        "3": {
+          "counts": [
+            1,
+            4,
+            1
+          ],
+          "ordered": [
+            3,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "present": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "delivered": {
+        "counts": [
+          [
+            8
+          ],
+          [
+            "above"
+          ]
+        ],
+        "last": [
+          [
+            6,
+            8,
+            10,
+            12
+          ],
+          [
+            "above",
+            "equal"
+          ]
+        ],
+        "ordered": [
+          [
+            8
+          ],
+          [
+            "above"
+          ]
+        ],
+        "present": [
+          [
+            8,
+            10
+          ],
+          [
+            "above"
+          ]
+        ],
+        "sealed": [
+          [
+            6,
+            8,
+            10,
+            12
+          ],
+          [
+            "above",
+            "equal"
+          ]
+        ]
+      },
+      "original": [
+        [
+          false,
+          [
+            [
+              [
+                0,
+                6,
+                12,
+                57
+              ],
+              [
+                3,
+                6,
+                12,
+                15
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                6,
+                "equal",
+                "again"
+              ],
+              [
+                3,
+                6,
+                "equal",
+                "again"
+              ]
+            ]
+          ]
+        ],
+        [
+          false,
+          [
+            [
+              [
+                0,
+                7,
+                14,
+                57
+              ],
+              [
+                3,
+                7,
+                14,
+                15
+              ]
+            ]
+          ]
+        ]
+      ],
+      "values": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    }
+  },
+  "exchanges": [
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "last",
+      "donor": "F",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        8,
+        10
+      ],
+      "delivery": "present",
+      "donor": "F",
+      "exchange": [
+        12
+      ],
+      "part": "present",
+      "restored": [
+        8,
+        10
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        10
+      ],
+      "delivery": "counts",
+      "donor": "F",
+      "exchange": [
+        12
+      ],
+      "part": "counts",
+      "restored": [
+        10
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        10
+      ],
+      "delivery": "ordered",
+      "donor": "F",
+      "exchange": [
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        10
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "sealed",
+      "donor": "F",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "last",
+      "donor": "G",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        8,
+        10
+      ],
+      "delivery": "present",
+      "donor": "G",
+      "exchange": [
+        8,
+        10
+      ],
+      "part": "present",
+      "restored": [
+        8,
+        10
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        10
+      ],
+      "delivery": "counts",
+      "donor": "G",
+      "exchange": [
+        8
+      ],
+      "part": "counts",
+      "restored": [
+        10
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        10
+      ],
+      "delivery": "ordered",
+      "donor": "G",
+      "exchange": [
+        8
+      ],
+      "part": "ordered",
+      "restored": [
+        10
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "sealed",
+      "donor": "G",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "E"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "last",
+      "donor": "E",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        12
+      ],
+      "delivery": "present",
+      "donor": "E",
+      "exchange": [
+        8,
+        10
+      ],
+      "part": "present",
+      "restored": [
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        12
+      ],
+      "delivery": "counts",
+      "donor": "E",
+      "exchange": [
+        10
+      ],
+      "part": "counts",
+      "restored": [
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        12
+      ],
+      "delivery": "ordered",
+      "donor": "E",
+      "exchange": [
+        10
+      ],
+      "part": "ordered",
+      "restored": [
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "sealed",
+      "donor": "E",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "last",
+      "donor": "G",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        12
+      ],
+      "delivery": "present",
+      "donor": "G",
+      "exchange": [
+        8,
+        10
+      ],
+      "part": "present",
+      "restored": [
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        12
+      ],
+      "delivery": "counts",
+      "donor": "G",
+      "exchange": [
+        8
+      ],
+      "part": "counts",
+      "restored": [
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        12
+      ],
+      "delivery": "ordered",
+      "donor": "G",
+      "exchange": [
+        8
+      ],
+      "part": "ordered",
+      "restored": [
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "sealed",
+      "donor": "G",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "F"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "last",
+      "donor": "E",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        8,
+        10
+      ],
+      "delivery": "present",
+      "donor": "E",
+      "exchange": [
+        8,
+        10
+      ],
+      "part": "present",
+      "restored": [
+        8,
+        10
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        8
+      ],
+      "delivery": "counts",
+      "donor": "E",
+      "exchange": [
+        10
+      ],
+      "part": "counts",
+      "restored": [
+        8
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        8
+      ],
+      "delivery": "ordered",
+      "donor": "E",
+      "exchange": [
+        10
+      ],
+      "part": "ordered",
+      "restored": [
+        8
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "sealed",
+      "donor": "E",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "last",
+      "donor": "F",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        8,
+        10
+      ],
+      "delivery": "present",
+      "donor": "F",
+      "exchange": [
+        12
+      ],
+      "part": "present",
+      "restored": [
+        8,
+        10
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        8
+      ],
+      "delivery": "counts",
+      "donor": "F",
+      "exchange": [
+        12
+      ],
+      "part": "counts",
+      "restored": [
+        8
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        8
+      ],
+      "delivery": "ordered",
+      "donor": "F",
+      "exchange": [
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        8
+      ],
+      "source": "G"
+    },
+    {
+      "before": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "delivery": "sealed",
+      "donor": "F",
+      "exchange": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "part": "ordered",
+      "restored": [
+        6,
+        8,
+        10,
+        12
+      ],
+      "source": "G"
+    }
+  ],
+  "histories": 729,
+  "modes": [
+    "last",
+    "present",
+    "counts",
+    "ordered",
+    "sealed"
+  ],
+  "packets": {
+    "counts": 28,
+    "last": 3,
+    "ordered": 729,
+    "present": 11,
+    "sealed": 3
+  },
+  "present": 2,
+  "scale": [
+    1,
+    1,
+    3
+  ],
+  "single_changes_checked": 4626,
+  "sum12": 141,
+  "widths": {
+    "counts": {
+      "1": 729
+    },
+    "last": {
+      "3": 294,
+      "4": 141,
+      "6": 294
+    },
+    "ordered": {
+      "1": 729
+    },
+    "present": {
+      "1": 85,
+      "2": 372,
+      "3": 210,
+      "5": 62
+    },
+    "sealed": {
+      "3": 294,
+      "4": 141,
+      "6": 294
+    }
+  }
+}

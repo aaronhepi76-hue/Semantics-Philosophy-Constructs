@@ -1,0 +1,10 @@
+In-memory offline page rendered at 320, 360, 390, 820 and 1190 pixels. No horizontal overflow.
+Four trios, all replies and reviews, three third checks, visible unresolved status, single role and file modes passed.
+Supersession, stale rejection, dependency reopening, saved backup and independent restore in a new page passed.
+No page errors or network requests. These were synthetic messages. No external agents ran.
+
+The browser used for this check blocked opening a local file URL.
+The exact generated page was supplied in memory instead. The tests
+covered layout and interactions, file input, packet downloads and
+backup round trips. The text kit can be used in viewers with no
+scripting. Clipboard permissions vary by browser.

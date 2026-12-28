@@ -1,0 +1,4911 @@
+{
+  "small": {
+    "pair": {
+      "lists": 655360,
+      "proposals": 850870,
+      "deletions": 836896,
+      "no_initial_candidate": 26493,
+      "one_possible": 583000,
+      "excluded_despite_consistency": 45867,
+      "proposal_failed": 182247,
+      "failed_then_succeeded": 136380,
+      "triple_isolated": 0,
+      "triple_isolated_then_succeeded": 0,
+      "contacts": 1687766,
+      "more_than_all_pairs": 907
+    },
+    "altered": {
+      "lists": 655360,
+      "proposals": 875263,
+      "deletions": 995618,
+      "no_initial_candidate": 26493,
+      "one_possible": 564779,
+      "excluded_despite_consistency": 64088,
+      "proposal_failed": 213595,
+      "failed_then_succeeded": 149507,
+      "triple_isolated": 43799,
+      "triple_isolated_then_succeeded": 23420,
+      "contacts": 1870881,
+      "more_than_all_pairs": 1107
+    }
+  },
+  "By_family": {
+    "unplanted": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 100058,
+        "deletions": 48682,
+        "no_initial_candidate": 48,
+        "one_possible": 80872,
+        "excluded_despite_consistency": 1000,
+        "proposal_failed": 13634,
+        "failed_then_succeeded": 12634,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 148740,
+        "more_than_all_pairs": 6
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 100838,
+        "deletions": 51418,
+        "no_initial_candidate": 48,
+        "one_possible": 80760,
+        "excluded_despite_consistency": 1112,
+        "proposal_failed": 13804,
+        "failed_then_succeeded": 12692,
+        "triple_isolated": 634,
+        "triple_isolated_then_succeeded": 490,
+        "contacts": 152256,
+        "more_than_all_pairs": 36
+      }
+    },
+    "pair_chain": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 112326,
+        "deletions": 121216,
+        "no_initial_candidate": 118,
+        "one_possible": 79062,
+        "excluded_despite_consistency": 2740,
+        "proposal_failed": 27879,
+        "failed_then_succeeded": 25139,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 233542,
+        "more_than_all_pairs": 29
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 116352,
+        "deletions": 138065,
+        "no_initial_candidate": 118,
+        "one_possible": 78827,
+        "excluded_despite_consistency": 2975,
+        "proposal_failed": 29452,
+        "failed_then_succeeded": 26477,
+        "triple_isolated": 4479,
+        "triple_isolated_then_succeeded": 4023,
+        "contacts": 254417,
+        "more_than_all_pairs": 95
+      }
+    },
+    "triple_chain": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 85564,
+        "deletions": 13588,
+        "no_initial_candidate": 28,
+        "one_possible": 81860,
+        "excluded_despite_consistency": 32,
+        "proposal_failed": 2440,
+        "failed_then_succeeded": 2408,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 99152,
+        "more_than_all_pairs": 0
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 99546,
+        "deletions": 77576,
+        "no_initial_candidate": 28,
+        "one_possible": 81272,
+        "excluded_despite_consistency": 620,
+        "proposal_failed": 16362,
+        "failed_then_succeeded": 15742,
+        "triple_isolated": 14704,
+        "triple_isolated_then_succeeded": 14116,
+        "contacts": 177122,
+        "more_than_all_pairs": 0
+      }
+    },
+    "positive": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 119922,
+        "deletions": 125696,
+        "no_initial_candidate": 128,
+        "one_possible": 78918,
+        "excluded_despite_consistency": 2874,
+        "proposal_failed": 26813,
+        "failed_then_succeeded": 23939,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 245618,
+        "more_than_all_pairs": 136
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 121458,
+        "deletions": 131827,
+        "no_initial_candidate": 128,
+        "one_possible": 78764,
+        "excluded_despite_consistency": 3028,
+        "proposal_failed": 27505,
+        "failed_then_succeeded": 24477,
+        "triple_isolated": 1542,
+        "triple_isolated_then_succeeded": 1285,
+        "contacts": 253285,
+        "more_than_all_pairs": 180
+      }
+    },
+    "switches": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 159262,
+        "deletions": 271137,
+        "no_initial_candidate": 152,
+        "one_possible": 70192,
+        "excluded_despite_consistency": 11576,
+        "proposal_failed": 47377,
+        "failed_then_succeeded": 35801,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 430399,
+        "more_than_all_pairs": 678
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 160508,
+        "deletions": 275655,
+        "no_initial_candidate": 152,
+        "one_possible": 70024,
+        "excluded_despite_consistency": 11744,
+        "proposal_failed": 47545,
+        "failed_then_succeeded": 35801,
+        "triple_isolated": 1216,
+        "triple_isolated_then_succeeded": 778,
+        "contacts": 436163,
+        "more_than_all_pairs": 740
+      }
+    },
+    "mixed": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 105267,
+        "deletions": 110354,
+        "no_initial_candidate": 1132,
+        "one_possible": 67947,
+        "excluded_despite_consistency": 12841,
+        "proposal_failed": 28458,
+        "failed_then_succeeded": 15617,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 215621,
+        "more_than_all_pairs": 42
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 106102,
+        "deletions": 113212,
+        "no_initial_candidate": 1132,
+        "one_possible": 67883,
+        "excluded_despite_consistency": 12905,
+        "proposal_failed": 28787,
+        "failed_then_succeeded": 15882,
+        "triple_isolated": 904,
+        "triple_isolated_then_succeeded": 686,
+        "contacts": 219314,
+        "more_than_all_pairs": 40
+      }
+    },
+    "repeat": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 93530,
+        "deletions": 82134,
+        "no_initial_candidate": 3344,
+        "one_possible": 69237,
+        "excluded_despite_consistency": 9339,
+        "proposal_failed": 20112,
+        "failed_then_succeeded": 10773,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 175664,
+        "more_than_all_pairs": 12
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 94768,
+        "deletions": 127156,
+        "no_initial_candidate": 3344,
+        "one_possible": 56609,
+        "excluded_despite_consistency": 21967,
+        "proposal_failed": 30805,
+        "failed_then_succeeded": 8838,
+        "triple_isolated": 14706,
+        "triple_isolated_then_succeeded": 1244,
+        "contacts": 221924,
+        "more_than_all_pairs": 12
+      }
+    },
+    "reversal": {
+      "pair": {
+        "lists": 81920,
+        "proposals": 74941,
+        "deletions": 64089,
+        "no_initial_candidate": 21543,
+        "one_possible": 54912,
+        "excluded_despite_consistency": 5465,
+        "proposal_failed": 15534,
+        "failed_then_succeeded": 10069,
+        "triple_isolated": 0,
+        "triple_isolated_then_succeeded": 0,
+        "contacts": 139030,
+        "more_than_all_pairs": 4
+      },
+      "altered": {
+        "lists": 81920,
+        "proposals": 75691,
+        "deletions": 80709,
+        "no_initial_candidate": 21543,
+        "one_possible": 50640,
+        "excluded_despite_consistency": 9737,
+        "proposal_failed": 19335,
+        "failed_then_succeeded": 9598,
+        "triple_isolated": 5614,
+        "triple_isolated_then_succeeded": 798,
+        "contacts": 156400,
+        "more_than_all_pairs": 4
+      }
+    }
+  },
+  "large_full_lists": [
+    {
+      "id": 0,
+      "pair": {
+        "zero": true,
+        "one": true,
+        "groups": [],
+        "attempts": 1,
+        "diagnostics": 0,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              2,
+              5,
+              7,
+              8
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": []
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": true,
+        "groups": [],
+        "attempts": 1,
+        "diagnostics": 0,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              2,
+              5,
+              7,
+              8
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": []
+          }
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "pair": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            1,
+            10
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 13,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              1,
+              10
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                1,
+                10
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            2,
+            9,
+            10
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "attempts": 2,
+        "diagnostics": 26,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              9,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              9,
+              10,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              9,
+              10,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              9,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              2,
+              9,
+              10
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              11,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              11,
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              1,
+              10
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                2,
+                9,
+                10
+              ],
+              [
+                1,
+                10
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "pair": {
+        "zero": true,
+        "one": true,
+        "groups": [
+          [
+            3,
+            9
+          ]
+        ],
+        "attempts": 2,
+        "diagnostics": 14,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              3,
+              9
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              3,
+              4,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": [
+              [
+                3,
+                9
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            4,
+            7,
+            15
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 14,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              12,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              13,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              14,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              4,
+              7,
+              15
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                4,
+                7,
+                15
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "pair": {
+        "zero": true,
+        "one": true,
+        "groups": [
+          [
+            7,
+            10
+          ]
+        ],
+        "attempts": 2,
+        "diagnostics": 6,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              4,
+              5,
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              10
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              7,
+              10
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              4,
+              8,
+              10
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": [
+              [
+                7,
+                10
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": true,
+        "groups": [
+          [
+            7,
+            10
+          ]
+        ],
+        "attempts": 2,
+        "diagnostics": 6,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              4,
+              5,
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              8,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              10
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              7,
+              10
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              4,
+              8,
+              10
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": [
+              [
+                7,
+                10
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "pair": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            9,
+            13
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            4,
+            13
+          ]
+        ],
+        "attempts": 3,
+        "diagnostics": 16,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              4,
+              5,
+              9,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              9,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              9,
+              13
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              4,
+              5,
+              6,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              6,
+              12
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              4,
+              5,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              4,
+              13
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                9,
+                13
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                4,
+                13
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            9,
+            13
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            4,
+            13
+          ]
+        ],
+        "attempts": 3,
+        "diagnostics": 16,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              4,
+              5,
+              9,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              9,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              9,
+              13
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              4,
+              5,
+              6,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              12,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              6,
+              12
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              4,
+              5,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              13
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              6,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              13
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              4,
+              13
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                9,
+                13
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                4,
+                13
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "pair": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            10,
+            15
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 2,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              10,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              10
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              10,
+              15
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                10,
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            10,
+            15
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 2,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              10,
+              15
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              10
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              10,
+              15
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                10,
+                15
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "pair": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "attempts": 2,
+        "diagnostics": 12,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              10,
+              11,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              7,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              7,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              7
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              2,
+              7
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              4,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              11
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              1,
+              11
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                2,
+                7
+              ],
+              [
+                1,
+                11
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            7,
+            10,
+            11
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 6,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10,
+              11,
+              12
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              10,
+              11,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              11,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10,
+              12
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10,
+              11
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              7,
+              10,
+              11
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                7,
+                10,
+                11
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "pair": {
+        "zero": false,
+        "one": false,
+        "groups": [],
+        "attempts": 0,
+        "diagnostics": 0,
+        "log": [
+          {
+            "possible_zero": false,
+            "possible_one": false,
+            "retained": []
+          }
+        ]
+      },
+      "altered": {
+        "zero": false,
+        "one": false,
+        "groups": [],
+        "attempts": 0,
+        "diagnostics": 0,
+        "log": [
+          {
+            "possible_zero": false,
+            "possible_one": false,
+            "retained": []
+          }
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "pair": {
+        "zero": true,
+        "one": true,
+        "groups": [
+          [
+            13,
+            14
+          ],
+          [
+            5,
+            16
+          ]
+        ],
+        "attempts": 3,
+        "diagnostics": 10,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              5,
+              12,
+              13,
+              14,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13,
+              14,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              13,
+              14,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              14,
+              16
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              13,
+              16
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              13,
+              14
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              13,
+              14
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              5,
+              12,
+              13,
+              15,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13,
+              15,
+              16
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              13,
+              15,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              15,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              5,
+              16
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              5,
+              6,
+              12,
+              13,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": [
+              [
+                13,
+                14
+              ],
+              [
+                5,
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": true,
+        "groups": [
+          [
+            13,
+            14
+          ],
+          [
+            5,
+            16
+          ]
+        ],
+        "attempts": 3,
+        "diagnostics": 10,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              5,
+              12,
+              13,
+              14,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13,
+              14,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              13,
+              14,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              14,
+              16
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              13,
+              16
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              13,
+              14
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              13,
+              14
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              5,
+              12,
+              13,
+              15,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              12,
+              13,
+              15,
+              16
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              13,
+              15,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              15,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5
+            ],
+            "refused": 0
+          },
+          {
+            "added": [
+              5,
+              16
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              5,
+              6,
+              12,
+              13,
+              15
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": [
+              [
+                13,
+                14
+              ],
+              [
+                5,
+                16
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "pair": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            7,
+            16
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 14,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              7,
+              16
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                7,
+                16
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            7,
+            16
+          ]
+        ],
+        "attempts": 1,
+        "diagnostics": 14,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              7,
+              16
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                7,
+                16
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "pair": {
+        "zero": true,
+        "one": true,
+        "groups": [
+          [
+            8,
+            16
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "attempts": 3,
+        "diagnostics": 34,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              8,
+              16
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              3,
+              8
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "possible_zero": true,
+            "possible_one": true,
+            "retained": [
+              [
+                8,
+                16
+              ],
+              [
+                3,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "altered": {
+        "zero": true,
+        "one": false,
+        "groups": [
+          [
+            8,
+            16
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "attempts": 3,
+        "diagnostics": 50,
+        "log": [
+          {
+            "kind": "proposal",
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              14,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              15,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              16,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              8,
+              16
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              8,
+              16
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              3,
+              8
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              3,
+              8
+            ]
+          },
+          {
+            "kind": "proposal",
+            "on": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 0
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              11,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              12,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              13,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              14,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              15,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5,
+              17
+            ],
+            "refused": 1
+          },
+          {
+            "kind": "diagnostic deletion",
+            "on": [
+              1,
+              2,
+              5
+            ],
+            "refused": 1
+          },
+          {
+            "added": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "possible_zero": true,
+            "possible_one": false,
+            "retained": [
+              [
+                8,
+                16
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                1,
+                2,
+                5
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "row_sha256": "98a9720687d890ecf118c4f9bf27be670a26e66e49e999a3d61aaea0c8d47a2c"
+}

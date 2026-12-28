@@ -1,0 +1,36 @@
+a 0 family 2 valid 1 longest 2 added 0 devices 4 raw_defect 0 count_rival 0
+n 1 shapes=1 devices=4 empty=2 raw_defect=0 count_rival=0 support_miss=0 anchored_defect=0 augmented_defect=0
+  first defect ab {'a': 1, 'b': 0} {'a': 1, 'b': 0} d 0 positive ['ab'] rows [(1, 1)] extra aaab
+ab 10 family 10 valid 3 longest 3 added 2 devices 16 raw_defect 2 count_rival 2
+n 2 shapes=1 devices=16 empty=4 raw_defect=2 count_rival=2 support_miss=0 anchored_defect=0 augmented_defect=0
+aab 10 family 76 valid 5 longest 9 added 6 devices 16 raw_defect 0 count_rival 0
+  first defect abb {'a': 2, 'b': 0} {'a': 1, 'b': 0} d 0 positive ['abb'] rows [(1, 2)] extra aaabbbb
+abb 20 family 76 valid 7 longest 9 added 6 devices 64 raw_defect 2 count_rival 2
+abc 110 family 258 valid 19 longest 9 added 16 devices 64 raw_defect 0 count_rival 0
+  first defect abc {'a': 2, 'b': 0, 'c': 0} {'a': 1, 'b': 0, 'c': 0} d 0 positive ['abb', 'abc', 'acb', 'acc'] rows [(1, 0, 2), (1, 1, 1), (1, 2, 0)] extra aaacbbb
+abc 200 family 258 valid 17 longest 9 added 16 devices 128 raw_defect 8 count_rival 8
+n 3 shapes=4 devices=272 empty=44 raw_defect=10 count_rival=10 support_miss=0 anchored_defect=0 augmented_defect=0
+aaab 10 family 404 valid 6 longest 19 added 22 devices 16 raw_defect 0 count_rival 0
+aabc 110 family 1703 valid 29 longest 19 added 66 devices 64 raw_defect 0 count_rival 0
+abac 110 family 1703 valid 29 longest 19 added 66 devices 64 raw_defect 0 count_rival 0
+abbb 30 family 404 valid 19 longest 19 added 22 devices 1024 raw_defect 0 count_rival 0
+abbc 110 family 1703 valid 29 longest 19 added 66 devices 64 raw_defect 0 count_rival 0
+  first defect abbc {'a': 3, 'b': 0, 'c': 0} {'a': 2, 'b': 1, 'c': 0} d 0 positive ['aacccacccb', 'aaccccb', 'acacccb', 'accb', 'b'] rows [(0, 1, 0), (1, 1, 2), (2, 1, 4), (3, 1, 6)] extra aaaccbcbcb
+abbc 300 family 1703 valid 56 longest 19 added 66 devices 2048 raw_defect 10 count_rival 10
+abcb 201 family 1703 valid 60 longest 19 added 66 devices 256 raw_defect 0 count_rival 0
+  first defect abcb {'a': 3, 'b': 0, 'c': 0} {'a': 2, 'b': 0, 'c': 1} d 0 positive ['aabbbabbbc', 'aabbbbc', 'ababbbc', 'abbc', 'c'] rows [(0, 0, 1), (1, 2, 1), (2, 4, 1), (3, 6, 1)] extra aaabbcbcbc
+abcb 300 family 1703 valid 56 longest 19 added 66 devices 2048 raw_defect 10 count_rival 10
+abcc 120 family 1703 valid 60 longest 19 added 66 devices 256 raw_defect 0 count_rival 0
+abcc 210 family 1703 valid 60 longest 19 added 66 devices 256 raw_defect 0 count_rival 0
+  first defect abcc {'a': 3, 'b': 0, 'c': 0} {'a': 2, 'b': 1, 'c': 0} d 0 positive ['aacccacccb', 'aaccccb', 'acacccb', 'accb', 'b'] rows [(0, 1, 0), (1, 1, 2), (2, 1, 4), (3, 1, 6)] extra aaaccbcbcb
+abcc 300 family 1703 valid 56 longest 19 added 66 devices 2048 raw_defect 10 count_rival 10
+abcd 1110 family 4440 valid 82 longest 19 added 132 devices 256 raw_defect 0 count_rival 0
+  first defect abcd {'a': 1, 'b': 2, 'c': 0, 'd': 0} {'a': 2, 'b': 2, 'c': 1, 'd': 0} d 0 positive ['aaac', 'aac', 'abdbdc', 'abdc', 'ac', 'badc', 'bbddc', 'bdac', 'bdbdc', 'bdc', 'c'] rows [(0, 0, 1, 0), (0, 1, 1, 1), (0, 2, 1, 2), (1, 0, 1, 0), (1, 1, 1, 1), (1, 2, 1, 2), (2, 0, 1, 0), (3, 0, 1, 0)] extra bbbdccc
+abcd 1200 family 4440 valid 90 longest 19 added 132 devices 512 raw_defect 4 count_rival 4
+  first defect abcd {'a': 2, 'b': 0, 'c': 1, 'd': 0} {'a': 2, 'b': 1, 'c': 2, 'd': 0} d 0 positive ['aaddb', 'acdb', 'adadb', 'adb', 'adcb', 'b', 'cadadb', 'cadb', 'cb', 'ccb', 'cccb'] rows [(0, 1, 0, 0), (0, 1, 1, 0), (0, 1, 2, 0), (0, 1, 3, 0), (1, 1, 0, 1), (1, 1, 1, 1), (2, 1, 0, 2), (2, 1, 1, 2)] extra aaadbbb
+abcd 2010 family 4440 valid 90 longest 19 added 132 devices 512 raw_defect 4 count_rival 4
+  first defect abcd {'a': 2, 'b': 1, 'c': 0, 'd': 0} {'a': 2, 'b': 2, 'c': 1, 'd': 0} d 0 positive ['aaddc', 'abdc', 'adadc', 'adbc', 'adc', 'badadc', 'badc', 'bbbc', 'bbc', 'bc', 'c'] rows [(0, 0, 1, 0), (0, 1, 1, 0), (0, 2, 1, 0), (0, 3, 1, 0), (1, 0, 1, 1), (1, 1, 1, 1), (2, 0, 1, 2), (2, 1, 1, 2)] extra aaadccc
+abcd 2100 family 4440 valid 90 longest 19 added 132 devices 512 raw_defect 4 count_rival 4
+  first defect abcd {'a': 3, 'b': 0, 'c': 0, 'd': 0} {'a': 2, 'b': 0, 'c': 1, 'd': 0} d 0 positive ['aadddadddc', 'aaddddc', 'abbc', 'abdc', 'adadddc', 'adbc', 'addc', 'c'] rows [(0, 0, 1, 0), (1, 0, 1, 2), (1, 1, 1, 1), (1, 2, 1, 0), (2, 0, 1, 4), (3, 0, 1, 6)] extra aaaddcdcdc
+abcd 3000 family 4440 valid 105 longest 19 added 132 devices 4096 raw_defect 30 count_rival 30
+n 4 shapes=16 devices=14032 empty=1516 raw_defect=72 count_rival=72 support_miss=0 anchored_defect=0 augmented_defect=0

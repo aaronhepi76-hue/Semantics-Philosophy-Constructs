@@ -1,0 +1,36 @@
+27 December 2026   After the search in plan 07 and before a change of scope
+
+Six sets of pairs occurred with a common last report at nine displays.
+Through eleven I found no set permitting first–first, first–repeat and
+repeat–first while excluding repeat–repeat. I have also followed a smaller
+record of possible visits to 0 and 1. It stopped growing at 609 records.
+
+There is a proposed reason. At a step admitting both assignments, either
+incoming history can enter either outgoing position. The two outgoing
+positions therefore start from the same possibilities before each adds
+its own new visit. Between two such steps there are just two fixed routes.
+If neither place may have been visited, at least one route must add neither.
+If the other adds one, an earlier possibility of the opposite visit can
+also pass along that route, giving both. Work backwards through such steps.
+This argument uses two continuing lights, alternative assignments independent
+of their histories and no later deletion of visits.
+
+Try to refute it by checking the finite record independently, including every
+position, and inspect what happens when there are three lights. The primary
+three-light test is whether one light at position 2 can have just those three
+possibilities about 1 and 0. Look for actual displays at strength 2 with
+unique decomposition by the old receiver. Also require it to be possible
+to follow that light from 2 to 1 and then 0 without an ambiguous assignment
+for that light. Its two companions may have ambiguous assignments.
+
+A stronger test is whether the existing operation that marks a repeat of
+ALL lights can directly exhibit the same three possibilities, without
+giving it a new outlet for one light. Require returning companions on both
+occasions on every path. Try a bounded search, using only the two sets of
+sums to rerun witnesses, checking full paths separately. If the stronger
+test fails report the difference. Check the distance-one premise and
+that no third visit or signal names a light. Do not compare counts of
+lights as if they were counts of senses. Both arrangements use two views.
+
+This is a new test chosen after the earlier findings, with the number of
+continuing things varied. No claim of explanatory reasoning is at issue.

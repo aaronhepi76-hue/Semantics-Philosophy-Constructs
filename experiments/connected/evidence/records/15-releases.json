@@ -1,0 +1,818 @@
+[
+  {
+    "blocked": {
+      "0": {
+        "first": "ab",
+        "second": "ba",
+        "through": "b"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "a",
+      "ba"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "a",
+        0
+      ],
+      [
+        "ab",
+        1
+      ],
+      [
+        "ba",
+        0
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ba",
+        "second": "ab",
+        "through": "b"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "a",
+      "ba"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "a",
+        0
+      ],
+      [
+        "ba",
+        0
+      ],
+      [
+        "ab",
+        1
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ab",
+        "second": "ba",
+        "through": "b"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "a",
+      "ba"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ab",
+        1
+      ],
+      [
+        "a",
+        0
+      ],
+      [
+        "ba",
+        0
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ab",
+        "second": "ba",
+        "through": "b"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "ba",
+      "a"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ab",
+        1
+      ],
+      [
+        "ba",
+        0
+      ],
+      [
+        "a",
+        0
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ba",
+        "second": "ab",
+        "through": "b"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "ba",
+      "a"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ba",
+        0
+      ],
+      [
+        "a",
+        0
+      ],
+      [
+        "ab",
+        1
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ba",
+        "second": "ab",
+        "through": "b"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "ba",
+      "a"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ba",
+        0
+      ],
+      [
+        "ab",
+        1
+      ],
+      [
+        "a",
+        0
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ab",
+        "second": "ba",
+        "through": "b"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "a",
+      "ba"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "a",
+        1
+      ],
+      [
+        "ab",
+        0
+      ],
+      [
+        "ba",
+        1
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ba",
+        "second": "ab",
+        "through": "b"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "a",
+      "ba"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "a",
+        1
+      ],
+      [
+        "ba",
+        1
+      ],
+      [
+        "ab",
+        0
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ab",
+        "second": "ba",
+        "through": "b"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "a",
+      "ba"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ab",
+        0
+      ],
+      [
+        "a",
+        1
+      ],
+      [
+        "ba",
+        1
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ab",
+        "second": "ba",
+        "through": "b"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "ba",
+      "a"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ab",
+        0
+      ],
+      [
+        "ba",
+        1
+      ],
+      [
+        "a",
+        1
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ba",
+        "second": "ab",
+        "through": "b"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "ba",
+      "a"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ba",
+        1
+      ],
+      [
+        "a",
+        1
+      ],
+      [
+        "ab",
+        0
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ba",
+        "second": "ab",
+        "through": "b"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "ba",
+      "a"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ba",
+        1
+      ],
+      [
+        "ab",
+        0
+      ],
+      [
+        "a",
+        1
+      ]
+    ],
+    "mark": "ab",
+    "removed": [
+      "ab"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ba",
+        "second": "ab",
+        "through": "a"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "b",
+      "ab"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "b",
+        0
+      ],
+      [
+        "ba",
+        1
+      ],
+      [
+        "ab",
+        0
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ab",
+        "second": "ba",
+        "through": "a"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "b",
+      "ab"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "b",
+        0
+      ],
+      [
+        "ab",
+        0
+      ],
+      [
+        "ba",
+        1
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ba",
+        "second": "ab",
+        "through": "a"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "b",
+      "ab"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ba",
+        1
+      ],
+      [
+        "b",
+        0
+      ],
+      [
+        "ab",
+        0
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ba",
+        "second": "ab",
+        "through": "a"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "ab",
+      "b"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ba",
+        1
+      ],
+      [
+        "ab",
+        0
+      ],
+      [
+        "b",
+        0
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ab",
+        "second": "ba",
+        "through": "a"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "ab",
+      "b"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ab",
+        0
+      ],
+      [
+        "b",
+        0
+      ],
+      [
+        "ba",
+        1
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": {
+        "first": "ab",
+        "second": "ba",
+        "through": "a"
+      },
+      "1": null
+    },
+    "chosen": 1,
+    "contrary": [
+      "ab",
+      "b"
+    ],
+    "invert": 0,
+    "log": [
+      [
+        "ab",
+        0
+      ],
+      [
+        "ba",
+        1
+      ],
+      [
+        "b",
+        0
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ba",
+        "second": "ab",
+        "through": "a"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "b",
+      "ab"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "b",
+        1
+      ],
+      [
+        "ba",
+        0
+      ],
+      [
+        "ab",
+        1
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ab",
+        "second": "ba",
+        "through": "a"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "b",
+      "ab"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "b",
+        1
+      ],
+      [
+        "ab",
+        1
+      ],
+      [
+        "ba",
+        0
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ba",
+        "second": "ab",
+        "through": "a"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "b",
+      "ab"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ba",
+        0
+      ],
+      [
+        "b",
+        1
+      ],
+      [
+        "ab",
+        1
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ba",
+        "second": "ab",
+        "through": "a"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "ab",
+      "b"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ba",
+        0
+      ],
+      [
+        "ab",
+        1
+      ],
+      [
+        "b",
+        1
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ab",
+        "second": "ba",
+        "through": "a"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "ab",
+      "b"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ab",
+        1
+      ],
+      [
+        "b",
+        1
+      ],
+      [
+        "ba",
+        0
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  },
+  {
+    "blocked": {
+      "0": null,
+      "1": {
+        "first": "ab",
+        "second": "ba",
+        "through": "a"
+      }
+    },
+    "chosen": 0,
+    "contrary": [
+      "ab",
+      "b"
+    ],
+    "invert": 1,
+    "log": [
+      [
+        "ab",
+        1
+      ],
+      [
+        "ba",
+        0
+      ],
+      [
+        "b",
+        1
+      ]
+    ],
+    "mark": "ba",
+    "removed": [
+      "ba"
+    ]
+  }
+]

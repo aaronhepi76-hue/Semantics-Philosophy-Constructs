@@ -1,0 +1,76 @@
+O2 r1
+Relations list xy cells joined by dots. Each line groups relations sharing one code.
+
+A minimum 11, conflicts 95/105, uses checked 240
+Valid partitions by number of codes {11: 1, 12: 15, 13: 25, 14: 10, 15: 1}
+Pairwise conflicts 00 01 10 11 00.01 00.10 00.11 01.10 01.11 10.11 00.01.10
+Encoding
+00
+01
+10
+11
+00.01
+00.10
+00.11
+01.10
+01.11
+10.11
+00.01.10 00.01.11 00.10.11 01.10.11 00.01.10.11
+Projection collision 00.11 01.10 - 01 01 T F
+
+B minimum 15, conflicts 105/105, uses checked 624
+Valid partitions by number of codes {15: 1}
+Pairwise conflicts 00 01 10 11 00.01 00.10 00.11 01.10 01.11 10.11 00.01.10 00.01.11 00.10.11 01.10.11 00.01.10.11
+Encoding
+00
+01
+10
+11
+00.01
+00.10
+00.11
+01.10
+01.11
+10.11
+00.01.10
+00.01.11
+00.10.11
+01.10.11
+00.01.10.11
+Projection collision 00.11 01.10 - 01 01 T F
+
+C minimum 9, conflicts 78/105, uses checked 384
+Valid partitions by number of codes {9: 729, 10: 2187, 11: 2349, 12: 1140, 13: 261, 14: 27, 15: 1}
+Pairwise conflicts 00.10 00.11 01.10 01.11 00.01.10 00.01.11 00.10.11 01.10.11 00.01.10.11
+Encoding
+00 10 00.10
+01 11 01.11
+00.01 10.11 00.01.10.11
+00.11
+01.10
+00.01.10
+00.01.11
+00.10.11
+01.10.11
+Projection collision 00.11 01.10 0 01 01 T F
+
+D minimum 15, conflicts 105/105, uses checked 480
+Valid partitions by number of codes {15: 1}
+Pairwise conflicts 00 01 10 11 00.01 00.10 00.11 01.10 01.11 10.11 00.01.10 00.01.11 00.10.11 01.10.11 00.01.10.11
+Encoding
+00
+01
+10
+11
+00.01
+00.10
+00.11
+01.10
+01.11
+10.11
+00.01.10
+00.01.11
+00.10.11
+01.10.11
+00.01.10.11
+Projection collision 00.11 01.10 0 01 01 T F

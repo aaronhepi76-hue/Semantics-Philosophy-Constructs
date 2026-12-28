@@ -1,0 +1,74 @@
+28 December 2026 · First prediction before the new enumeration · Revision 1
+The receiver is a fresh construction. No records or code of earlier recipients
+are on its input. See 00 for prior knowledge. Each formula below is my deduction.
+
+Let w be the guaranteed whole of n marks. Every mark in the finite alphabet
+occurs in w. Let z be the last. It is a leaf, because no arguments follow.
+Let d be the observed reply to zz, which is malformed. Both the fixed form
+of a prefix term and the guarantee about w matter here. Set K = n - 1.
+Every arity is at most K. All operations receive the very values their valid
+arguments deliver when tried separately. They are total, stable and have no
+other inputs. We will try a family of words from this alphabet. All invalid
+words return d. No contact distinguishes invalid from valid directly.
+
+For any word returning the other bit, sum the number of argument places
+over its mark occurrences. The sum must be its length minus one. Collect
+these linear equations as readings arrive. I predict that the columns for
+every mark occurring in any such word are linearly independent, given all
+such words. Therefore every arity of those marks is forced by counts alone.
+Attempt to refute this by a dependent set of columns after the finite
+family below. Check against the outside tables only afterwards.
+
+Reason. Compare two solutions. Their differences add to zero on every
+non-default word. If a subterm of value d can occur inside such a word,
+take a surrounding expression C with one place left for a term. Plugging any
+d-valued term there yields a non-default word. For a term b with non-default
+value, either C[b] or C[C[b]] is non-default. In the first case the sum of
+differences on C is zero, in the second twice that sum is zero. It follows
+that the sum on every d-valued term is zero as well. Subtract the sums on
+the children to obtain the difference on the root. Every letter is exposed.
+If no d-valued term can occur in such a word, all its parts are non-default.
+There must be a non-default atom if any non-default word exists. Replace
+every child of a visible mark by that atom to determine its arity. All other
+marks can be assigned constant d, with arbitrary arities that keep w whole.
+Make each visible operation non-default just when all arguments are so.
+This gives precisely the original replies forever. Include the empty
+non-default language. A symbol never exposed by a non-default reply may
+still have its arity forced by the opening.
+
+Finite binary construction to test
+
+Register z, zz and every mark t followed by j copies of z for j from 0 to K.
+Call the latter strings short. They include z. They include a valid witness
+for both values if both occur. A shortest term giving the value other than
+the value of z can have all its children replaced by z. Make contexts with
+root t and between 1 and K children, one place open and all others filled
+by z or one other short string, using the same second string throughout
+that construction. Give every short string its turn. Try every short string
+in the open place. Also use the same context twice around z. This family
+contains t followed by any number up to K of copies of any atom. If some
+d-valued term matters inside a non-default term, look at the first parent
+whose output differs on the way up. The family includes an appropriate
+context for it with simple representatives at the other positions.
+
+If z gives d, C[z] and z's given arity zero fix the sum on C. If z gives
+the other bit, C[z] or C[C[z]] does so. Every short term t with its true
+number of copies of z is either itself visible or visible inside C.
+Length at most 2 K squared plus 1 for these witnesses when K is positive.
+The separate calibration zz requires two contacts with marks in one act.
+This is a sufficient finite range, with no claim of sharpness. For the
+finite runs record any smaller independently granted arity cap and show
+the cost of withdrawing it.
+
+On the old binary instruments, use a new receiver. Do not tell it which two
+symbols have arguments. First constrain it by the earlier deliveries alone.
+Compare counts, the opening and arithmetic constraints, and what the old
+procedure had achieved. Next use the finite construction. I predict the only
+unavoidable ties at full range are the 22 from the old 3,072 sets when K
+comes from the opening. Check every tie against explicit alternatives.
+If the counts alone fall short at an earlier point, distinguish missing use
+of existing replies from information that had yet to arrive. Include a
+separate direct calculation on other small instruments with varied arities.
+Test at least one wrong assumption about the contacts and one transfer
+using the retained structure with removal, exchange and restoration.
+An unresolved rival or failed check will stay in the record.

@@ -1,0 +1,382 @@
+{
+  "logged_inputs": {
+    "by_design": {
+      "aftereffect/sample": 27,
+      "aftereffect/shelf": 27,
+      "aftereffect/tag": 27,
+      "aftereffect/uncoupled": 27,
+      "ask/sample": 64,
+      "carried/sample": 162,
+      "choices/sample": 144,
+      "constant/sample": 64,
+      "different/sample": 72,
+      "disagreement/active": 108,
+      "disagreement/request": 108,
+      "disagreement/sample": 108,
+      "episode/sample": 18,
+      "first/active": 3,
+      "first/request": 3,
+      "first/sample": 3,
+      "five/sample": 128,
+      "matched/active": 18,
+      "matched/request": 18,
+      "matched/sample": 18,
+      "new-role/sample": 162,
+      "next-book/sample": 162,
+      "on/sample": 64,
+      "rhythm/sample": 36,
+      "seventh/sample": 108,
+      "single/sample": 64,
+      "twins/sample": 48
+    },
+    "by_series": {
+      "aftereffect": {
+        "force": 27,
+        "histories": 27,
+        "proposals": 27,
+        "steps": 1269
+      },
+      "ask": {
+        "force": 64,
+        "histories": 64,
+        "proposals": 64,
+        "steps": 3840
+      },
+      "carried": {
+        "force": 162,
+        "histories": 162,
+        "steps": 8100
+      },
+      "choices": {
+        "force": 144,
+        "histories": 144,
+        "proposals": 144,
+        "steps": 9648
+      },
+      "constant": {
+        "captures": 64,
+        "force": 64,
+        "histories": 64,
+        "ordinary_difference": 64,
+        "positions": 64,
+        "proposals": 64,
+        "steps": 1920,
+        "stored": 64
+      },
+      "different": {
+        "force": 72,
+        "histories": 72,
+        "proposals": 72,
+        "steps": 4824
+      },
+      "disagreement": {
+        "force": 108,
+        "histories": 108,
+        "proposals": 108,
+        "steps": 5076
+      },
+      "episode": {
+        "force": 18,
+        "histories": 18,
+        "proposals": 18,
+        "steps": 1206
+      },
+      "first": {
+        "force": 3,
+        "histories": 3,
+        "proposals": 3,
+        "steps": 114
+      },
+      "five": {
+        "force": 128,
+        "histories": 128,
+        "steps": 5504
+      },
+      "matched": {
+        "force": 18,
+        "histories": 18,
+        "proposals": 18,
+        "steps": 972
+      },
+      "new-role": {
+        "force": 162,
+        "histories": 162,
+        "steps": 8028
+      },
+      "next-book": {
+        "captures": 108,
+        "comparisons": 12,
+        "force": 162,
+        "histories": 162,
+        "ordinary_difference": 162,
+        "positions": 162,
+        "proposals": 162,
+        "replies": 12,
+        "steps": 7020,
+        "stored": 108
+      },
+      "on": {
+        "captures": 64,
+        "force": 64,
+        "histories": 64,
+        "ordinary_difference": 64,
+        "positions": 64,
+        "proposals": 64,
+        "steps": 3456,
+        "stored": 64
+      },
+      "rhythm": {
+        "force": 18,
+        "histories": 36,
+        "proposals": 18,
+        "steps": 4464
+      },
+      "seventh": {
+        "captures": 108,
+        "force": 108,
+        "histories": 108,
+        "ordinary_difference": 108,
+        "positions": 108,
+        "proposals": 108,
+        "steps": 5886,
+        "stored": 108
+      },
+      "single": {
+        "captures": 32,
+        "force": 64,
+        "histories": 64,
+        "ordinary_difference": 32,
+        "positions": 32,
+        "proposals": 32,
+        "steps": 3104,
+        "stored": 32
+      },
+      "twins": {
+        "force": 48,
+        "histories": 48,
+        "proposals": 48,
+        "steps": 3216
+      }
+    },
+    "deferred_differences_by_history": {
+      "captures": 376,
+      "comparisons": 12,
+      "force": 1434,
+      "histories": 1452,
+      "ordinary_difference": 430,
+      "positions": 430,
+      "proposals": 950,
+      "replies": 12,
+      "steps": 77647,
+      "stored": 376
+    },
+    "first_example_index_and_step": {
+      "aftereffect/force": [
+        724,
+        6
+      ],
+      "aftereffect/proposals": [
+        724,
+        11
+      ],
+      "ask/force": [
+        282,
+        6
+      ],
+      "ask/proposals": [
+        282,
+        11
+      ],
+      "carried/force": [
+        752,
+        22
+      ],
+      "choices/force": [
+        138,
+        7
+      ],
+      "choices/proposals": [
+        138,
+        13
+      ],
+      "constant/captures": [
+        64,
+        10
+      ],
+      "constant/force": [
+        64,
+        7
+      ],
+      "constant/positions": [
+        64,
+        10
+      ],
+      "constant/proposals": [
+        64,
+        10
+      ],
+      "different/force": [
+        18,
+        7
+      ],
+      "different/proposals": [
+        18,
+        13
+      ],
+      "disagreement/force": [
+        400,
+        6
+      ],
+      "disagreement/proposals": [
+        400,
+        11
+      ],
+      "episode/force": [
+        0,
+        7
+      ],
+      "episode/proposals": [
+        0,
+        13
+      ],
+      "first/force": [
+        838,
+        6
+      ],
+      "first/proposals": [
+        838,
+        11
+      ],
+      "five/force": [
+        462,
+        23
+      ],
+      "matched/force": [
+        346,
+        6
+      ],
+      "matched/proposals": [
+        346,
+        11
+      ],
+      "new-role/force": [
+        590,
+        23
+      ],
+      "next-book/captures": [
+        128,
+        34
+      ],
+      "next-book/comparisons": [
+        130,
+        40
+      ],
+      "next-book/force": [
+        128,
+        7
+      ],
+      "next-book/positions": [
+        128,
+        34
+      ],
+      "next-book/proposals": [
+        128,
+        34
+      ],
+      "next-book/replies": [
+        130,
+        39
+      ],
+      "on/captures": [
+        0,
+        34
+      ],
+      "on/force": [
+        0,
+        7
+      ],
+      "on/positions": [
+        0,
+        34
+      ],
+      "on/proposals": [
+        0,
+        34
+      ],
+      "rhythm/force": [
+        914,
+        50
+      ],
+      "rhythm/proposals": [
+        914,
+        50
+      ],
+      "seventh/captures": [
+        290,
+        34
+      ],
+      "seventh/force": [
+        290,
+        7
+      ],
+      "seventh/positions": [
+        290,
+        34
+      ],
+      "seventh/proposals": [
+        290,
+        34
+      ],
+      "single/captures": [
+        398,
+        34
+      ],
+      "single/force": [
+        398,
+        7
+      ],
+      "single/positions": [
+        398,
+        34
+      ],
+      "single/proposals": [
+        398,
+        32
+      ],
+      "twins/force": [
+        90,
+        7
+      ],
+      "twins/proposals": [
+        90,
+        13
+      ]
+    },
+    "on_release_differences_by_history": {
+      "force": 237,
+      "histories": 1452,
+      "ordinary_difference": 0,
+      "proposals": 86,
+      "steps": 77647,
+      "unentered_gains": 1452
+    },
+    "reproduction": {
+      "histories": 1791,
+      "jobs": 13254,
+      "nonzero_link_vectors_checked": 56728,
+      "not_sent": 150782,
+      "queries": 54073,
+      "stamps": 54071,
+      "steps": 93778
+    }
+  },
+  "separate_schedules": {
+    "carried": 162,
+    "carried_steps": 8100,
+    "exchanges": 256,
+    "next-book": 162,
+    "next-book_steps": 7020,
+    "unseen": 972
+  },
+  "source_sha256": "e46c4691ab667c49b9751fcfe388ce5de7c04847fe6356e3b48893af1fc1de38"
+}

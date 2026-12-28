@@ -1,0 +1,315 @@
+{
+  "seven_and_intervention": {
+    "previously_failed_proposal": [
+      1,
+      3,
+      4
+    ],
+    "new_run": {
+      "zero": true,
+      "one": true,
+      "groups": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "attempts": 2,
+      "diagnostics": 3,
+      "log": [
+        {
+          "kind": "proposal",
+          "on": [
+            1,
+            3,
+            4
+          ],
+          "refused": 1
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            3,
+            4
+          ],
+          "refused": 0
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            1,
+            4
+          ],
+          "refused": 0
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            1,
+            3
+          ],
+          "refused": 0
+        },
+        {
+          "added": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "kind": "proposal",
+          "on": [
+            5
+          ],
+          "refused": 0
+        },
+        {
+          "possible_zero": true,
+          "possible_one": true,
+          "retained": [
+            [
+              1,
+              3,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "withdrawal_and_exchange": {
+      "full": [
+        {
+          "zero": true,
+          "one": false,
+          "groups": [
+            [
+              0,
+              1
+            ]
+          ],
+          "attempts": 1,
+          "diagnostics": 3,
+          "log": [
+            {
+              "kind": "proposal",
+              "on": [
+                0,
+                1,
+                2
+              ],
+              "refused": 1
+            },
+            {
+              "kind": "diagnostic deletion",
+              "on": [
+                1,
+                2
+              ],
+              "refused": 0
+            },
+            {
+              "kind": "diagnostic deletion",
+              "on": [
+                0,
+                2
+              ],
+              "refused": 0
+            },
+            {
+              "kind": "diagnostic deletion",
+              "on": [
+                0,
+                1
+              ],
+              "refused": 1
+            },
+            {
+              "added": [
+                0,
+                1
+              ]
+            },
+            {
+              "possible_zero": true,
+              "possible_one": false,
+              "retained": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "zero": true,
+          "one": false,
+          "groups": [
+            [
+              0,
+              2
+            ]
+          ],
+          "attempts": 1,
+          "diagnostics": 3,
+          "log": [
+            {
+              "kind": "proposal",
+              "on": [
+                0,
+                1,
+                2
+              ],
+              "refused": 1
+            },
+            {
+              "kind": "diagnostic deletion",
+              "on": [
+                1,
+                2
+              ],
+              "refused": 0
+            },
+            {
+              "kind": "diagnostic deletion",
+              "on": [
+                0,
+                2
+              ],
+              "refused": 1
+            },
+            {
+              "kind": "diagnostic deletion",
+              "on": [
+                0
+              ],
+              "refused": 0
+            },
+            {
+              "added": [
+                0,
+                2
+              ]
+            },
+            {
+              "possible_zero": true,
+              "possible_one": false,
+              "retained": [
+                [
+                  0,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "proposals_before_new_replies": [
+        [
+          null,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          null
+        ],
+        [
+          null,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "refusal_if_attempted": [
+        [
+          null,
+          0
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          null,
+          0
+        ]
+      ]
+    },
+    "outside_assumption": {
+      "wrong_exclusion": [
+        {
+          "kind": "proposal",
+          "on": [
+            0,
+            1
+          ],
+          "refused": 1
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            1
+          ],
+          "refused": 0
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            0
+          ],
+          "refused": 0
+        },
+        {
+          "added": [
+            0,
+            1
+          ]
+        },
+        {
+          "possible_zero": true,
+          "possible_one": false,
+          "retained": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "allowed_setting": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "chain": {
+    "first": {
+      "zero": true,
+      "one": false,
+      "groups": [
+        [
+          0,
+          1
+        ]
+      ],
+      "attempts": 1,
+      "diagnostics": 1000,
+      "log": null
+    },
+    "individual_withdrawals": {
+      "withdrawals": 1001,
+      "proposals": 1001,
+      "diagnostics": 0
+    }
+  }
+}

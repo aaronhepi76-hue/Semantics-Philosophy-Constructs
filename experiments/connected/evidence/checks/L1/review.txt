@@ -1,0 +1,54 @@
+L1 r1 | Audit of plan 26, four.py and series 24
+
+Claim and evidence. With a stable source, the supplied four candidates,
+two labelled frames, receipt pairing, comparison rule and a continuing
+held piece, the selected residue gives the right act before future replies.
+The prior 340 contacts are common. Calibration is already different across
+assignments when the held contacts start. The zero on the bare piece is
+checked by the examiner and discarded. Indexes below are zero based.
+
+The independent checker matched all five 24 files. It verified the short
+archive and absence of overlaps even in the union of frame patterns, then
+enumerated compatible histories for each report. The 24 assignments,
+two orders and 16 transitions give 768 rows in 192 groups of identical
+formed records. Each group contains one stable case and one changed case
+of each kind, selecting the old, current or neither piece. With change
+allowed, two originals remain possible, exactly the first-only projection.
+The second-only projection concerns the current piece. These projections
+are calculated in the audit. The studied code masks entire comparison
+columns and does not itself build a relation on changing histories.
+
+Rows 0 and 197 hold different stable pieces, have the same candidate order
+and report 00, and give opposite replies in later frame 4 (mask 0100).
+Each order and report permits every original across assignments. Report
+plus frame alone cannot suffice in general. Rows 0 and 6 have identical
+formed records including calibration. In 6 the first piece codes 01 and
+the next 10. Selection of 00 joins two readings into a never-held piece.
+Any fixed pair differs on 8 of the 16 frames. Two possibilities agree on
+8 and all four agree on 2. These are facts of the designed response table.
+
+Timing. four.py lines 54–78 and 81–121 use stock, candidate order, actual
+calibration, report and future frames to prepare words. The register holds
+only a reduced spelling. The examiner retains the indexes and original
+spellings. The holder disappears before comparison, and only retained
+references and frames enter uses(). The source, including all future laws,
+is constructed earlier. No new whole-word reply is consulted in formation.
+Only finish(), lines 124–163, obtains those replies, applies unanimity or
+'?' and constructs expected bits. They are not prior predictions. Source
+inspection establishes this order, not the record files alone.
+
+Limits. Reassigning the calibration rows moves the reference, just as
+directly cycling the reference does. Recomputing with the original panel
+restores the choice. del panel removes a local name. There is no separate
+intervention changing the panel after selection or physical data wipe.
+The fixed-position rival simply takes the raw tape whose calibration row
+matches the report and inserts tape[2] + tape[5:7] in each future frame.
+It matches every fixed act without using erasure stock. Even unshortened
+tapes yield equivalent replies by disjoint deletion. Neither necessity of
+the learned stock nor discovery of the schedule or continuity follows.
+
+Reproduce from this directory with STUDY_ROOT set to the study directory.
+python3 -ISB check_four.py "$STUDY_ROOT"
+python3 -ISB challenge.py "$STUDY_ROOT"
+run.log records the full match and rejection of one changed field per file.
+inputs.sha256 identifies the reviewed inputs. The audit was retrospective.

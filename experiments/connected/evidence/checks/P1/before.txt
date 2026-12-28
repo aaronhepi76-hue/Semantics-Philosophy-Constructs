@@ -1,0 +1,35 @@
+P1 r1 · independent audit proposed on 28 December 2026
+
+Read the plan and source before writing this. The author predicts 11, 15,
+9, 15 messages per report for A through D, and the brief names 1,204
+witness records. I have seen those claims. No check of the data has run.
+I take the two readings, fixed calibration, allowed pair changes, faithful
+old sample, and equality tests as grants. Programs in the same process are
+separate by their inputs only. No proof of physical isolation is intended.
+
+Rebuild all surviving sets from 26. Compare every saved message, origin,
+assembled word, reply, reported failure and witness of 27 with an
+independent derivation. For each report require one witness for each pair
+of representatives in each claimed lower bound. Verify the branch is
+usable in both histories under that demand. Only D can use an impossible
+arrival as evidence. Require the same message and signal to lead to the
+same acts, and the same acts to give the same replies. Inspect the source
+for order of operations, possible data passed around a stated boundary,
+and further access to a hidden origin. A missing or spurious record, a
+wrong reply on a demanded branch, or later access to an earlier secret
+outside the grants would count against the corresponding claim.
+
+Source hashes in the study at planning time follow.
+8d105b121efe518be3d4330d776420fc6c27480f8bbf29e1e251991774385d9b  plans/30-one-more.txt
+7d4dec96f3c097310d66776e8cf9182320808d99525c4c6820c25371a4b8bba7  one_more.py
+e01782de980cf8118fc5d2863fca7acbc3410c92379d0bc2eb821eae24033d12  four.py
+494a3c02bd08751b4c69b4105666ff2d32bcd147ce5ec5068060528bc6f11ff6  same.py
+00108b106e9b462a481cdf48e53902210f9077c5ebd2778286c554f010e10c23  more.py
+5ab9e998126c54a4f83c1af531ceacce4ed7a3fb6d8135460a7d0e67792fc633  keep.py
+8c9d3dd86492f69e3b7ed5e1ac23f61e2627707dc70096129a07fe7ef294218d  records/26-prior.json
+
+After the first passing run, before sensitivity trials
+Try in-memory changes to the signal, encoded relation, assembled spelling,
+output, witness eligibility, witness coverage, failure totals and source
+access. The study stays untouched. A pass with any change would expose a
+gap in this checker. Rerun intact afterwards.

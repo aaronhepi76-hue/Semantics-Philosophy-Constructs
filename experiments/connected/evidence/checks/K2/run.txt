@@ -1,0 +1,7 @@
+witness 288 extended ('aAaB', 'aAbA') old/current 0 0 receipts 0 1 issued ['baaaBBBB'] old result 1
+witness 291 extended ('aAaB', 'aAbA') old/current 1 0 receipts 0 1 issued ['baaaBBBB'] old result 0
+stock ['aA', 'bB'] crossed rows 576 distinct ordered raw pairs 72
+world, stable, matches historical consequence [(('extended', False, False), 144), (('extended', True, True), 144), (('plain', False, True), 144), (('plain', True, True), 144)]
+views admitting both old choices before/after second receipt 144 216
+extended views with conflicting old consequences 144
+All fixed later bits match the current bit. All file indices expose the old slot.

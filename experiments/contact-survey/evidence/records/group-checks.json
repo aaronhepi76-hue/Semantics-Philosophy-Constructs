@@ -1,0 +1,355 @@
+{
+  "long": {
+    "initial": "all 1000",
+    "pair": [
+      0,
+      1
+    ],
+    "proposals": 1,
+    "diagnostics": 20,
+    "diagnostic_bound": 40,
+    "transcript": [
+      {
+        "first_omitted": 0,
+        "last_omitted": 499,
+        "size_after_deletion": 500,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 249,
+        "size_after_deletion": 750,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 124,
+        "size_after_deletion": 875,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 61,
+        "size_after_deletion": 938,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 30,
+        "size_after_deletion": 969,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 14,
+        "size_after_deletion": 985,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 6,
+        "size_after_deletion": 993,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 2,
+        "size_after_deletion": 997,
+        "refused": 0
+      },
+      {
+        "first_omitted": 0,
+        "last_omitted": 0,
+        "size_after_deletion": 999,
+        "refused": 0
+      },
+      {
+        "first_omitted": 1,
+        "last_omitted": 2,
+        "size_after_deletion": 998,
+        "refused": 0
+      },
+      {
+        "first_omitted": 1,
+        "last_omitted": 1,
+        "size_after_deletion": 999,
+        "refused": 0
+      },
+      {
+        "first_omitted": 2,
+        "last_omitted": 2,
+        "size_after_deletion": 999,
+        "refused": 1
+      },
+      {
+        "first_omitted": 3,
+        "last_omitted": 6,
+        "size_after_deletion": 995,
+        "refused": 1
+      },
+      {
+        "first_omitted": 7,
+        "last_omitted": 14,
+        "size_after_deletion": 987,
+        "refused": 1
+      },
+      {
+        "first_omitted": 15,
+        "last_omitted": 30,
+        "size_after_deletion": 971,
+        "refused": 1
+      },
+      {
+        "first_omitted": 31,
+        "last_omitted": 61,
+        "size_after_deletion": 940,
+        "refused": 1
+      },
+      {
+        "first_omitted": 62,
+        "last_omitted": 124,
+        "size_after_deletion": 877,
+        "refused": 1
+      },
+      {
+        "first_omitted": 125,
+        "last_omitted": 249,
+        "size_after_deletion": 752,
+        "refused": 1
+      },
+      {
+        "first_omitted": 250,
+        "last_omitted": 499,
+        "size_after_deletion": 502,
+        "refused": 1
+      },
+      {
+        "first_omitted": 500,
+        "last_omitted": 999,
+        "size_after_deletion": 2,
+        "refused": 1
+      }
+    ],
+    "relabelled": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "proposals": 1,
+        "diagnostics": 20,
+        "diagnostic_bound": 40
+      },
+      {
+        "pair": [
+          0,
+          999
+        ],
+        "proposals": 1,
+        "diagnostics": 36,
+        "diagnostic_bound": 40
+      },
+      {
+        "pair": [
+          281,
+          694
+        ],
+        "proposals": 1,
+        "diagnostics": 36,
+        "diagnostic_bound": 40
+      },
+      {
+        "pair": [
+          998,
+          999
+        ],
+        "proposals": 1,
+        "diagnostics": 20,
+        "diagnostic_bound": 40
+      },
+      {
+        "pair": [
+          499,
+          500
+        ],
+        "proposals": 1,
+        "diagnostics": 36,
+        "diagnostic_bound": 40
+      }
+    ]
+  },
+  "small": {
+    "2": {
+      "wirings": 1,
+      "refusing_starts": 1,
+      "found_triple": 0,
+      "more_tests_than_singles": 0,
+      "same_tests_as_singles": 1,
+      "fewer_tests_than_singles": 0,
+      "max_diagnostic_contacts": 2
+    },
+    "3": {
+      "wirings": 8,
+      "refusing_starts": 20,
+      "found_triple": 1,
+      "more_tests_than_singles": 8,
+      "same_tests_as_singles": 12,
+      "fewer_tests_than_singles": 0,
+      "max_diagnostic_contacts": 4
+    },
+    "4": {
+      "wirings": 95,
+      "refusing_starts": 663,
+      "found_triple": 44,
+      "more_tests_than_singles": 382,
+      "same_tests_as_singles": 281,
+      "fewer_tests_than_singles": 0,
+      "max_diagnostic_contacts": 6
+    },
+    "5": {
+      "wirings": 2303,
+      "refusing_starts": 42583,
+      "found_triple": 2443,
+      "more_tests_than_singles": 28002,
+      "same_tests_as_singles": 14580,
+      "fewer_tests_than_singles": 1,
+      "max_diagnostic_contacts": 8
+    }
+  },
+  "forced_only": {
+    "forced": [],
+    "refusal_on_forced_only": 0,
+    "feasible_control_set": [
+      1,
+      2
+    ],
+    "possible_final_values": [
+      0
+    ],
+    "discovered": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "cancellation": {
+    "two_failed_starts": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "wrong_exclusions": [
+      [
+        {
+          "kind": "proposal",
+          "on": [
+            0,
+            1
+          ],
+          "refused": 1
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            1
+          ],
+          "refused": 0
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            0
+          ],
+          "refused": 0
+        },
+        {
+          "added": [
+            0,
+            1
+          ]
+        },
+        {
+          "possible_zero": true,
+          "possible_one": false,
+          "retained": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "proposal",
+          "on": [
+            0,
+            1,
+            3
+          ],
+          "refused": 1
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            1,
+            3
+          ],
+          "refused": 0
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            0,
+            3
+          ],
+          "refused": 0
+        },
+        {
+          "kind": "diagnostic deletion",
+          "on": [
+            0,
+            1
+          ],
+          "refused": 1
+        },
+        {
+          "added": [
+            0,
+            1
+          ]
+        },
+        {
+          "possible_zero": true,
+          "possible_one": false,
+          "retained": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    ],
+    "passing_alternative": [
+      0,
+      1,
+      2
+    ]
+  }
+}

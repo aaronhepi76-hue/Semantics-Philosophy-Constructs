@@ -1,0 +1,5 @@
+# Startup settings for Codex CLI. The host can impose a lower limit.
+# The coordinator is separate from the 12 requested subagent slots.
+[agents]
+max_concurrent_threads_per_session = 12
+max_depth = 1

@@ -1,0 +1,127 @@
+FABLE INQUIRY                                                    26 DEC 2026
+Which differences must Ada be able to tell apart?
+
+
+What can we establish before we have a general theory of perception?
+
+We can establish what a particular question requires. That gives us
+a way of investigating which part of Ada, if any, meets the requirement.
+It leaves open why that question should matter to Ada in the first place.
+
+
+ONE EXAMPLE
+
+Take three lamps in a row. Each of two readers receives signals from two
+neighbouring lamps. One lamp is read twice. Each reader reports its two
+answers in the order in which its contacts are connected.
+
+    Reader 1 reports     ON    OFF
+    Reader 2 reports     OFF   ON
+
+Is any lamp on? Yes. To know that, the first report would suffice.
+
+How many are on? Consider two ways the reports could have arisen.
+
+    Case     Reader 1     Reader 2     Same lamp read twice     A    B    C
+      I         A B          B C         the two OFFs           on  off  on
+     II         B A          C B         the two ONs            off on   off
+
+In I, the ONs refer to two different lamps. In II, they refer to one.
+Counting the ONs in the reports would give the same answer in both.
+
+This proves something quite precise. If we require the correct count in
+both cases, there must be some way for information that separates the
+cases to affect the answer. The reports alone cannot do it. Knowing
+which contacts share a lamp is one sufficient way here. We have not
+proved that a particular kind of map or a separate module is necessary.
+
+The only thing we changed between the first question and the second
+was what we wanted to know. What had to be distinguished changed with it.
+
+
+WHAT THE CURRENT MODEL DID
+
+I checked this example with the existing Study 9 procedures. I chose
+the two arrangements and the questions. The designer had already given
+the system paired contacts, a line of places, a rule for finding which
+contacts go together, and a rule for combining the reports.
+
+Before presenting the scene I used the study's familiarisation procedure.
+All three lamps were off. Then each was lit alone in turn from A to C.
+Each copy received its own readings. It computed and stored the layout
+of its contacts before it saw the test readings.
+
+At the test, the raw inputs were identical across the two runs. So were
+the complete reports from the two readers. The program combined them into
+the different arrangements shown above. I then exchanged only the stored
+maps and presented the same reports again. The answers exchanged places.
+With all the lamps on, or all off, exchanging the maps had no effect.
+
+The model returned arrangements. I counted the lit lamps and drew the
+conclusion about what evidence a count requires. I have no evidence
+that Ada herself asked either question.
+
+I also reversed the signs of the physical readings throughout a run,
+including the earlier familiarisation. The program adjusted for this
+and gave the same local reports. So a change in the received values
+can leave a judgement unchanged, and unchanged local judgements can
+contribute to different views of the whole situation.
+
+
+WHICH ROLES HAVE WE ESTABLISHED?
+
+Here is the distinction I would provisionally draw.
+
+    Sensing       What can affect Ada differently through contact?
+    Observing     What does Ada take the evidence to indicate on this
+                  occasion, possibly in error?
+    Perceiving    What does Ada take those indications to belong to,
+                  and how does she relate them in one situation?
+
+The local reports and their combination can be studied separately in
+this example. That is evidence for a division of work here. Whether
+every primitive judgement must involve that division remains open.
+One process could do several jobs. Calling every use of a report
+perception would include simply copying it into a register.
+
+There is a further question about meaning. The same ON could mean that
+extra light above the background reached this contact or that this lamp
+was lit. When the lamp is the only possible source of that extra light
+and the path is clear, the two descriptions agree. Collecting more
+cases of that kind cannot tell them apart.
+
+A useful next comparison would let light from elsewhere reach a contact
+while the lamp is off. Give the system some independent way of detecting
+the extra light. Beforehand, specify what should stay fixed and what
+should change under each interpretation. Trace how the reading is used
+and how that use arose. Without any independent evidence, even a process
+intended to judge the lamp's state could be misled. A wrong answer alone
+would settle little about what it was judging.
+
+This comparison is a proposal. Part II of revisionTF.md, line 130, uses
+a broader sense of observation that can include a passive report. The narrower question
+asks what makes a report a judgement for Ada. The latter is still open.
+
+
+RECORD OF THE CHECK
+
+I used the Study 9 candidate and the supplied encoder in the Drive
+archive Fable-NS1-Patched-Bridge-Gate-A.zip of 26 December 2026.
+The comparison uses the local reports and their combination only.
+It does not assess the full study or its proposed acceptance criteria.
+
+    candidate_bridge.py, lines 173–185, 190–337, 436–538, 540–667,
+    1444–1466. Candidate SHA-256
+    d586551c6150768cfcc1b5d5d2359d643b27dec421530048a82b6a58d2ed0045
+
+    ns1_blind_wire_harness.py, lines 99–161 and 174–188.
+    Three places. Two readers. Background 8. Fixed encoder errors.
+    Initial wall bit 0. Earlier views 000, 100, 010, 001.
+    Maps AB BC and BA CB. Test views 101 and 010 respectively.
+    An additional check exchanged the two test views before encoding.
+    Both sets of local reports then reversed, and the recovered
+    arrangements still followed the corresponding map.
+
+    At the main test the two readers received target values and wall
+    values of (257/16, 127/16, 129/16) and (127/16, 257/16, 127/16)
+    respectively in each run. The earlier histories were different.

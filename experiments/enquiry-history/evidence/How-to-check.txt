@@ -1,0 +1,254 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY                27 DEC 2026
+
+THE EVIDENCE
+
+The procedures run only the local toy cases. The records are for the
+investigator. No recipient receives the complete record. The original
+replay used CPython 3.12.14. For this edition use Python 3.11 or later
+with its standard library and assertions enabled.
+
+From this folder the short check is
+
+    python3 -ISB verify.py
+
+To perform the checks and reproduce all fifteen records, run
+
+    python3 -ISB verify.py --replay
+
+This reads the saved records and compares the fresh outputs in memory.
+It does not update the deposits. A procedure on its own writes its
+record to standard output. For instance
+
+    python3 -ISB settling.py
+
+The order of the studies matters to their stated expectations. I saw
+the earlier results before designing the later tests. The files
+beginning with Before record these stages. The procedures check
+fingerprints of the notes. A fingerprint identifies a text. It does not
+certify when the text was written. Before-either-reply.txt and
+Before-the-symbols.txt omit personal references. Their procedures
+and records identify these versions. The recorded values are unchanged.
+
+
+DID THE READINGS BELONG TO THE SAME TRIAL?
+
+Start in together.json. Its old reports are 100, 100, 100. Under tests
+take trial 001, contacts PM and signal second. The controls are
+same_trial and place_can_change. A response is written in P, M order.
+The digit 1 indicates activity at step two. The earlier pair PM or PY
+is the answer. Look at by_response to find which answers could have
+given two quiet readings.
+
+When same_trial is true, 00 admits PY alone. With the same_trial
+setting false, 00 still admits PY alone if place_can_change is false.
+If both contacts are read separately and the place can change, 00
+admits both PM and PY. In that case the earlier Reader leaves the
+question open before making a request. This is why asked and replies
+are empty. The possible reports in by_response were assembled by
+the investigator. Only replies contains results from requests.
+
+Under shared, take contacts MY and compare all_three on every word.
+The two columns of reports are in P, M, Y order. M and Y agree between
+the two accounts on every word. The earlier disagreements are different.
+Under unresolved find the old reports 100, 100, 100. The table all_forms
+shows which contacts can settle this question in all cases. given_first
+is the separate test where the first member of the order is supplied.
+
+The later calculation called section 4a in check_count.py uses the
+saved 'second' and 'joined' conditions in together.json. Run
+
+    python3 -ISB check_count.py
+
+This checks every assignment of one, two, three or four possible
+retained responses to the four patterns. It asks whether they can
+serve both uses. It introduces no new trial. The two-place example
+and its mirror require at least three distinguishable responses.
+A count is sufficient.
+
+Page 10 in Before-trying-again.txt refers to the old reports in
+again.json, under old. These are 010, 100 and 000.
+The entries in alternatives give every allowed response function on
+inputs that can arise. See openings for the single changes, irreducible
+for sets whose members are all indispensable within that set, and
+survey for the wider check of the 512 possible triples. The 76 examined
+cases each require one departure from an ordinary history. No procedure
+is given an account of why any response was different.
+
+
+WHEN WAS A CONFLICT REACHED?
+
+Start at settling.json. Under experiments take the case with fields PM,
+delay_admitted false and question first. Under cases find actual
+["PYM", true]. This means P and Y were tried first and the indication
+from P was delayed. The ordered delivery ["P", "M"] ends with answer MY
+and M still pending.
+
+Now use question settled and change nothing else. Under the same
+delivery, the possibilities left after P are still [3, 5]. After M the
+state is contradiction. In completion.json, effect gives the four
+courses obtained by varying which distinction mattered at the request
+and at P.
+
+For all three outcomes on the same material, take fields PMY, question
+settled, delay_admitted false and actual ["PMY", true]. Compare ["Y",
+"M", "P"], ["P", "M", "Y"] and ["PMY"]. These give PM, PY and
+contradiction. A single string containing several letters in the
+delivery list denotes one batch. As an answer, two letters denote a
+pair. PM and MP name the same unordered pair. No importance is attached
+to the numerical names of alternatives.
+
+
+THE FIFTEEN RECORDS
+
+Each stem has a .py procedure and .json record.
+
+  1  attempts
+     Before-either-reply.txt
+     The no-value case, copies and ordinary earlier requests.
+     The notice closing a contact is supplied by the harness.
+
+  2  clerk
+     Before-the-clerk.txt
+     The earlier one-handle clerk in bind and the clerk in motions.
+     Episodes, selective posting, fresh calculation, eligibility of
+     earlier handles, and histories through four visits.
+
+  3  order
+     Before-the-order.txt
+     The two-place reversal, earlier records, predictions recovered
+     from sets of available readings, and passive signal histories.
+     References to 508 and 2240 concern previously selected cases.
+
+  4  calculation
+     Before-the-old-calculation.txt
+     Earlier visits, fresh exercise and availability of an expression.
+     The ordinary procedure is Passer. Sixteen arrangements include
+     the ordinary comparison. When an exchange changes, the old replies
+     are no longer fed to the new course.
+
+  5  three
+     Before-the-three-orders.txt
+     Before-following-the-request.txt
+     The intact whole group, all six orders for trying pairs and the
+     separation of earlier use from availability in a later operation.
+     The follow-up supplies responses from the unchanged paper's law
+     after the actual request. Two design notes concern this study.
+
+  6  earlier_use
+     Before-following-the-request.txt
+     Local interruptions of the conflict result on copies during the
+     earlier part of reconsideration. The record stops at the proposal.
+
+  7  symbols
+     Before-the-symbols.txt
+     All eight assignments and all six procedures, then the separate
+     Reader's requests and results. The answer to "settled" means
+     the pair establishing the disagreement in the source 011.
+
+  8  connections
+     Before-aligning-the-contacts.txt
+     Particular signals, their combination and a separate test of
+     which return mattered. The table used by Reader is supplied.
+     Interventions 2Y and 2M are on the second occurrence. E means
+     either result suffices. G uses the whole group separately.
+
+  9  timing
+     Before-changing-the-order-rule.txt
+     Checks of general arguments about ordered truth answers, counts
+     of uses and delayed pulses. Only comparisons up to the first
+     disagreement are relevant to the tests of participation.
+
+ 10  hand
+     Before-the-hand.txt
+     Tests the return which is used to admit a movement, the reported
+     fields, reversed orders of presentation and a change of names.
+
+ 11  names
+     Before-reordering-the-marks.txt
+     Full renamings of three early readers across the twenty papers
+     and a reversal of signs on the earlier edge. The edge can be
+     read on some earlier visits. It is unavailable on the last.
+     In controls, physical is translated back. 1 is left, 3 right.
+
+ 12  settling
+     Before-settling.txt
+     A present or delayed pulse on P. Each nonempty choice of the
+     contacts on P, M and Y. Two lists of permitted histories. Every
+     ordered grouping of the requested reports. Records used before
+     closure are kept separate from the complete offer.
+
+ 13  completion
+     Before-the-question.txt
+     A comparison of the sets of agreements with every delivery of
+     the three records in successive batches. Includes 512 patterns
+     per question, most outside the original apparatus. It checks
+     the general condition proposed in Before-the-question.txt.
+
+ 14  again
+     Before-trying-again.txt
+     The investigator allows one contact to report differently. It
+     must repeat the same report on identical local activity. Check
+     all the ways to change one mark, all the subsets of those nine
+     readings, the effects of dropping two assumptions and the
+     original reports permitting a single departure.
+
+ 15  together
+     Before-one-or-two.txt
+     All nonempty sets of contacts on every binary expression for
+     each of the eight remaining ambiguous old cases. Full records,
+     second-step activity and a combined contact on two trials of
+     interest. Holding the first pair fixed, compare single-trial
+     and separate readings with the same or different continuing
+     member. The tests include examples indistinguishable at every
+     expression for restricted sets of contacts.
+
+verify.py checks source identities, prior notes, independent
+implications of the stored data, selected dependencies, the alternative
+list calculation and the possible outcomes from every subset of the
+three records. For the last two records it
+also computes the use of each place directly from its position. It
+checks whether different orders can agree by imposing equality of
+responses for every repeated local input. This does not require the
+reader or a list of all completed response functions.
+
+With --replay it additionally reruns each procedure and
+checks the full bytes of each JSON file. This is an independent check
+of some inferences and a separate reproduction of the records. The same
+older recipients are used during reproduction.
+
+
+OLDER MATERIAL
+
+The files in earlier/replay are unchanged selections from Ada-small-replay.
+They are composite/candidate.py, tests/alternative.py and the six records
+in results/cross-replay.jsonl.gz. The local file earlier/sense.py is an
+unchanged copy of source/sense.py from Did-another-reading-arrive.
+Receptor and PulseFile are exercised here with new connections and fixed
+observation intervals. The archive names, digests, original paths and
+individual file digests are in earlier/selected.py. verify.py checks
+the four files directly. No outside archive is needed.
+
+earlier/past.json is the earlier When-does-a-reading-count record. Its
+saved public materials and complete histories are used in order.py. The
+reported cases were examined before this investigation.
+
+earlier/filing contains unchanged modules from Fable-Filing.zip and
+only the required rows from its records/paired.jsonl, with their
+original contents compressed. source.json identifies the outer archive,
+the individual modules and the four original rows. Their numbers begin
+at one. The full original archive is unnecessary for reproduction.
+
+The manuscripts I used are Computational Semantics, especially “Having
+a consequence and using it”, and Claude Fable Semantics, revisionTF.md,
+Parts II, IV, IX and X. The earlier project sources include the
+Fable-Filing essay Why did Ada change the question? and the preceding
+investigations Sensing, observing and perceiving, What makes an
+occasion?, What is the observation of? and When does a reading count?
+
+The distinction between one use and a later use is not new to these
+notes. What is new here includes the tests on actual recipients, the
+paired and separated comparisons, the limit of the ordered truth trace,
+the conditions on contact activity, the different demands made on
+identical histories, and the result for all deliveries of fixed
+evidence. The final two studies add the proof for restricted contacts
+and the distinction between a shared occasion and a repeated one.

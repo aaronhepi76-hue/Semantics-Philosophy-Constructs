@@ -1,0 +1,557 @@
+{
+  "alone": {
+    "count": 2,
+    "issues": [
+      [
+        "conflict",
+        "p",
+        "qa",
+        0,
+        1
+      ],
+      [
+        "conflict",
+        "pq",
+        "a",
+        0,
+        1
+      ]
+    ],
+    "mode": "alone",
+    "pieces": {
+      "a": 1,
+      "aa": 0,
+      "ap": 0,
+      "aq": 0,
+      "p": 0,
+      "pa": 0,
+      "pp": 0,
+      "pq": 0,
+      "q": 0,
+      "qa": 0,
+      "qp": 0,
+      "qq": 0
+    },
+    "ready": null
+  },
+  "both": {
+    "count": 7,
+    "issues": [],
+    "mode": "both",
+    "pieces": {
+      "a": 2,
+      "aa": 3,
+      "ap": 3,
+      "aq": 3,
+      "p": 0,
+      "pa": 3,
+      "pp": 3,
+      "pq": 4,
+      "q": 1,
+      "qa": 6,
+      "qp": 5,
+      "qq": 3
+    },
+    "ready": {
+      "inputs": {
+        "a": 2,
+        "p": 0,
+        "q": 1
+      },
+      "operation": [
+        [
+          3,
+          4,
+          3,
+          3,
+          3,
+          0,
+          2
+        ],
+        [
+          5,
+          3,
+          6,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          3,
+          4,
+          3,
+          3
+        ],
+        [
+          3,
+          1,
+          3,
+          3,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "outlet": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "both_short": {
+    "count": 5,
+    "issues": [
+      [
+        "conflict",
+        "pp",
+        "q",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "pp",
+        "qa",
+        2,
+        0
+      ],
+      [
+        "conflict",
+        "pa",
+        "q",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "pa",
+        "qa",
+        2,
+        0
+      ],
+      [
+        "conflict",
+        "qp",
+        "q",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "qp",
+        "qa",
+        2,
+        4
+      ],
+      [
+        "conflict",
+        "qq",
+        "q",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "qq",
+        "qa",
+        2,
+        0
+      ],
+      [
+        "conflict",
+        "ap",
+        "q",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "ap",
+        "qa",
+        2,
+        0
+      ],
+      [
+        "conflict",
+        "aq",
+        "q",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "aq",
+        "qa",
+        2,
+        0
+      ],
+      [
+        "conflict",
+        "aa",
+        "q",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "aa",
+        "qa",
+        2,
+        0
+      ]
+    ],
+    "mode": "both_short",
+    "pieces": {
+      "a": 2,
+      "aa": 0,
+      "ap": 0,
+      "aq": 0,
+      "p": 0,
+      "pa": 0,
+      "pp": 0,
+      "pq": 3,
+      "q": 1,
+      "qa": 4,
+      "qp": 0,
+      "qq": 0
+    },
+    "ready": null
+  },
+  "left": {
+    "count": 3,
+    "issues": [
+      [
+        "conflict",
+        "q",
+        "a",
+        0,
+        2
+      ],
+      [
+        "conflict",
+        "q",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "pp",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "pq",
+        "a",
+        0,
+        1
+      ],
+      [
+        "conflict",
+        "pq",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "pa",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "qp",
+        "qa",
+        1,
+        2
+      ],
+      [
+        "conflict",
+        "qq",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "ap",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "aq",
+        "qa",
+        1,
+        0
+      ],
+      [
+        "conflict",
+        "aa",
+        "qa",
+        1,
+        0
+      ]
+    ],
+    "mode": "left",
+    "pieces": {
+      "a": 1,
+      "aa": 0,
+      "ap": 0,
+      "aq": 0,
+      "p": 0,
+      "pa": 0,
+      "pp": 0,
+      "pq": 0,
+      "q": 0,
+      "qa": 2,
+      "qp": 0,
+      "qq": 0
+    },
+    "ready": null
+  },
+  "one_side": {
+    "count": 5,
+    "issues": [
+      [
+        "conflict",
+        "p",
+        "pp",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "pa",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "qp",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "p",
+        "qq",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "ap",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "aq",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "aa",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "pp",
+        "a",
+        4,
+        1
+      ],
+      [
+        "conflict",
+        "pa",
+        "a",
+        4,
+        1
+      ],
+      [
+        "conflict",
+        "qp",
+        "a",
+        4,
+        1
+      ],
+      [
+        "conflict",
+        "qp",
+        "qa",
+        1,
+        4
+      ],
+      [
+        "conflict",
+        "qq",
+        "a",
+        4,
+        1
+      ],
+      [
+        "conflict",
+        "ap",
+        "a",
+        4,
+        1
+      ],
+      [
+        "conflict",
+        "aq",
+        "a",
+        4,
+        1
+      ],
+      [
+        "conflict",
+        "aa",
+        "a",
+        4,
+        1
+      ]
+    ],
+    "mode": "one_side",
+    "pieces": {
+      "a": 2,
+      "aa": 1,
+      "ap": 1,
+      "aq": 1,
+      "p": 0,
+      "pa": 1,
+      "pp": 1,
+      "pq": 3,
+      "q": 1,
+      "qa": 4,
+      "qp": 1,
+      "qq": 1
+    },
+    "ready": null
+  },
+  "right": {
+    "count": 4,
+    "issues": [
+      [
+        "conflict",
+        "p",
+        "pp",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "pa",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "qp",
+        3,
+        0
+      ],
+      [
+        "conflict",
+        "p",
+        "qq",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "qa",
+        3,
+        2
+      ],
+      [
+        "conflict",
+        "p",
+        "ap",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "aq",
+        3,
+        1
+      ],
+      [
+        "conflict",
+        "p",
+        "aa",
+        3,
+        1
+      ]
+    ],
+    "mode": "right",
+    "pieces": {
+      "a": 2,
+      "aa": 1,
+      "ap": 1,
+      "aq": 1,
+      "p": 0,
+      "pa": 1,
+      "pp": 1,
+      "pq": 3,
+      "q": 1,
+      "qa": 1,
+      "qp": 1,
+      "qq": 1
+    },
+    "ready": null
+  }
+}

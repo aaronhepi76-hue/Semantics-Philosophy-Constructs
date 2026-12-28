@@ -1,0 +1,200 @@
+WHEN CAN ADA USE A DISTINCTION AGAIN?
+Fable Inquiry   /   Computational Semantics   /   27 December 2026
+
+Start with A-second-use.pdf or the identical discussion in A-second-use.txt.
+Pages 1–4 give the simplest case. Open Follow-the-visits.html in an offline
+browser to keep the earlier marks attached, separate the two lists or
+exchange just the earlier marks. The three displays use the recorded runs.
+The plain text and PDF also work without the interactive comparison.
+
+For the original proposal about reusing a reading, go to page 5. Pages
+6–9 trace grouping, a late start and uses of an automatically formed
+connection. Page 10 distinguishes applying a relation from explaining it.
+Pages 11–14 ask which combinations can arise, and what must survive to
+distinguish them. Page 15 proposes a consequence for the theory.
+
+What-must-stay-together.txt gives the argument in greater detail. It
+includes the proof for two continuing things, what changes with three,
+the cases with one exceptional movement and the limits of the deduction.
+Next-comparison.txt describes a possible follow-up. Its consequences
+are deductions to test. No result from that proposal is claimed.
+
+HOW TO REPEAT THE WORK
+
+Extract the whole folder. From this folder use ordinary CPython 3.11 or
+later with assertions enabled. No downloads or third-party modules are
+needed. These commands read the supplied material without overwriting it.
+
+    python3 -ISB check.py
+    python3 -ISB replay.py
+    python3 -ISB replay.py --deep
+
+The first command checks the records independently of the tested programs.
+It reads the sums by enumerating brightness fields. It enumerates legal
+paths, checks the drawings’ pairs, reconstructs visit possibilities from
+joint records and checks the strength, transfer and interference tables.
+Its independent three-light reconstruction starts at the final display
+and works backwards. Its scope is stated by the checks in the file.
+
+The second repeats the experiments and the later searches. It compares
+the regenerated data to the saved records, using the expanded bytes for
+compressed tables. It reads the longer fixed-end search and compares its
+earlier levels. The third command does everything in the second, including
+repeating the extended fixed-end search to length eleven. It is sufficient
+to run just the first and third commands for both kinds of check.
+
+verification contains the two console records. Digests in the replay
+record are short identifiers of expanded record contents. SHA256SUMS
+lists complete digests of the files as packaged, other than itself.
+The nine plans each have an additional digest. These checks can reveal
+changes to a copy. They do not independently establish when a plan was
+written or establish the truth of an interpretation.
+
+THE ORIGINAL PROCESS
+
+The five files under receiver are unchanged copies from the evidence
+folder of What got stronger? The source index and primary materials are at
+
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/tree/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/experiments/what-changed/evidence
+
+The names of the lights and their outside paths never enter Circle.
+On one occasion a display has strengths 0 to 3 at six sites. The first
+view gives sums at pairs (0,1), (2,3), (4,5). The second uses (5,0),
+(1,2), (3,4). A zero strength means unoccupied. Worked examples require
+one decomposition. The two views are received together. They could be
+delivered through different physical arrangements.
+
+The ordinary report holds the current places and strengths followed by
+the alternatives for the two or three current observations. A single
+observation gives place, earlier count, comparison with the earlier
+mean and a visit mark. The first display has no comparison. A memory
+entry holds place, count, accumulated strength and a set of visited places.
+In the records this set is written as the sum of 2 to the power of each
+visited place. For example, 63 includes all six and 62 excludes only 0.
+Repeated paths with identical retained consequences can become one entry.
+Reports and memories are combined separately in the original receiver.
+
+The added recipients get only the inputs shown in their respective plans.
+The extra comparison in matched.py works inside a copy of the ordinary
+transition. One mark says whether every light is returning. Before calling
+it the mark for a single light the examiner checks that every companion
+returns. In the wider movement table, contrary counts concern that joint
+mark. The individual examples in the argument check the companions too.
+
+WHERE TO FIND THE EVIDENCE
+
+Files ending in .json are readable tables. Files ending in .jsonl.gz
+contain one row per line after gzip decompression. Positions and indexes
+start at zero. Visit tags in the source are new and again. Where encoded
+as numbers they are 0 and 1. Compact letters depend on the particular
+coding being tested. A blank printed at a place can have several causes.
+
+Pages 1–4  /  matched.json
+
+    found gives the earlier displays and the shared later sequence.
+    cases in order are I and II. For each case, earlier holds triples
+    of incoming views, ordinary report and state. joined contains the
+    unchanged ordinary record, carried marks, pairs and comparison.
+    crossed exchanges only the first marks between the alternatives.
+    whole lists all complete paths in the examiner’s reconstruction.
+    wider changes movement. strength_changes covers 81 settings.
+    The two sets of views in the offline reader are derived from
+    cases[].whole, cases[].joined.pairs and cases[].crossed.pairs.
+
+    See matched.py, equal_search.py, displays.py and carry.py. Reversing
+    the order and restoring the exchanged marks are replay assertions.
+
+Page 5  /  one.json and one.jsonl.gz
+
+    Each compressed row gives six earlier levels, current report, values
+    present, counts and five sets of possible new totals. Their order is
+    last report alone, present values, counts, ordered occurrences and
+    the copy with inaccessible occurrences. The report contains the
+    present reading, earlier count, strength comparison and visit mark.
+    The separate JSON includes 27 changes of scale and single occasions.
+    See readings.py, uses.py and bench.py.
+
+Page 6  /  two.json and two.jsonl.gz
+
+    strong is the comparison in the report. Each compressed row gives
+    a six-place trajectory, six strengths, changed totals on new and
+    on repeated visits, then two substitutes based on motion and time.
+    The seven-place example in strong is separate from the six-place
+    enumeration. See pairings.py.
+
+Page 7  /  three.json, paths.json, three.jsonl.gz and rival.json
+
+    The two indexes in each compressed row select an earlier state and
+    a later journey in paths.json. The two strings are the responses
+    with and without restricting the comparison to first appearances.
+    The tally in rival.json already knows which mark means new. It can
+    count correctly on complete tours and can fail on incomplete ones.
+    See late.py, uses.py and transfer.py.
+
+Page 8  /  four.json, four-paths.json and four.jsonl.gz
+
+    Each compressed row gives the earlier state, continuation, local
+    alphabet, older coding, delivered word pairs, surviving connections
+    and comparison with a recipient given the local role in advance.
+    Look up earlier states in paths.json and later movements in
+    four-paths.json. See association.py and transfer.py.
+
+Pages 9–10  /  possibilities.json, five.json and five.jsonl.gz
+
+    possibilities holds the consequences formed before seeing the test
+    readings. five compares independent and opposite starting places.
+    The compressed rows are named records of ordinary, altered and
+    restored deliveries under the two proposed mechanisms. They also
+    include the examiner’s actual start positions. See possible.py
+    and possibilities.py.
+
+Earlier search  /  last.json, last-pasts.jsonl.gz, last-moves.jsonl.gz
+
+    These two earlier cases have different numbers of histories. They
+    are separate from cases I and II. The first table holds displays,
+    paired sets of visits, last visit reports, the result along one
+    continuing path and the result of admitting a new witness at each
+    step. The second holds the later displays, strength setting and
+    successive triples of results for both linked cases and the separate
+    comparisons. deep.json extends the fixed-end search. See hidden.py,
+    displays.py and carry.py.
+
+Pages 11–14  /  counting.json, scope.json and partner.json
+
+    counting gives six examples with nine early displays, in page order.
+    scope records all 609 projected two-light states by level counts and
+    the attainable individual sets. Its three-light search stops once
+    it finds an example with returning companions. This first example
+    differs from those later chosen for the matched comparison.
+    partner gives the extra control at five, six and seven early displays.
+    The two cases in the first trial give III and IV. See counting.py,
+    scope.py, partner.py and the independent checker.
+
+ORDER OF WORK AND LIMITS
+
+Plan 01 preceded the new recipients. The arithmetic examples were already
+known. Plans 02 and 03 concern different ways to use the retained link.
+Plans 04–06 record the search and later choice of the two matched cases.
+Plans 07–09 followed the first draft. They ask whether all seven sets
+can arise, vary the number of things and repeat a comparison that failed
+with two lights. The selected examples tell us what is possible under
+these rules. They tell us neither its prevalence nor how intelligent a
+system is.
+
+I supplied the vocabulary of signals, possible operations, timing, motion
+and interventions. The recipients produced their particular states in
+sequence. The interpretations, rival explanations and proofs are ours.
+There is no optimisation, score, training signal or question inside the
+ordinary receiving process. Agreement does not justify the interpretation.
+A contrary path can refute a claimed consequence under the stated rules.
+
+Sources and edition guide
+
+https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/blob/6359cc447e0ec2fa61c51c3dbe2b30339f55c09f/sources/README.md#computational-semantics
+
+The working manuscript used for the argument has 242,257 bytes. See
+Part II, line 193, Part IV, lines 285–303, Part VII from line 733,
+Part IX at K3, Part X
+from line 1025, Part XIII around lines 1396–1477, and Derivation 15
+from line 1870. Line references are to that edition. The first Fable
+text is separate. No manuscript or public repository was modified.

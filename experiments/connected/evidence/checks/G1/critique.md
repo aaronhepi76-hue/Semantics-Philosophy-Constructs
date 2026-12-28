@@ -1,0 +1,31 @@
+# G1 r1 · What has to pass from one activity to another?
+
+**Claim.** Fix one challenge, one preparation and the last point at which an automatic process can convey an old difference. Its contribution, together with the recipient's other resources, must leave the recipient a way to proceed that works in every case it still treats alike. A distinction is required of this particular process only where the rest of the available means cannot do the work. No fixed inventory of objects, spellings, classes, questions or meanings follows.
+
+## A precise test
+
+Take a finite family of histories h. The process can read x(h) and passes m(x(h)). The recipient has b(h) independently of that message. Include timing, earlier copies, operative attachments and any access already available. After this point the process has no other influence. Require one deterministic procedure with guaranteed completion over the family. Specify the challenge and grants independently of the procedure.
+
+For each h let P(h) contain the continuation procedures that would succeed there. A procedure can branch only on observations it can actually make. Include the effects and costs of further contacts and any obligation to frame a question. Use the same description of a procedure across histories. It has no private access to h.
+
+**Necessary condition.** For each occupied pair of values b,m, the sets P(h) over all histories giving that pair must have a common member. The recipient starts those continuations with the same information, hence must follow one procedure. It can still react differently to different later evidence. In particular, where b agrees and no procedure works for two histories, the messages must differ. If x also agrees, no change of encoding can help. With latitude in acceptable acts, test whole groups, since every pair might agree without a common choice for all.
+
+Conversely, if arbitrary fixed readers and the chosen procedures are available, assign a common member to each occupied pair. This proves sufficiency at the level of information alone. Finding, implementing or owning such a reader needs separate evidence. For just an externally supplied question with no further access, the procedure is an answer table. If every question follows every history, exact answers require distinct states for distinct answer profiles. See manuscript 1144–1153, 1357–1370, 1870–1902. Equal records under every available further contact give the stronger obstruction at 359.
+
+This also gives the exact number of messages with unrestricted encoding and reading. Give each distinct x a colour. Forbid a single colour on the x values of any group with the same b and no common procedure. The least number of colours possible is the least number of messages, by the two directions above. A forbidden group with just one x makes the task impossible. The bound need not specify what a message means on its own. If both parties already know a varying bit, the sender can reverse the two messages whenever that bit is set. The recipient can undo this before use.
+
+## Two histories, three demands
+
+Take plan 13's common log ab=1, ba=0. An earlier act singled out one occurrence, either the initial a of ab or the initial b of ba. The only varying fact is which one. The log stays readable in both histories. Count states varying with that fact. The old act cannot be revisited.
+
+1. Someone supplies “read ab” in the first history and “read ba” in the second. One state suffices. The question carries the missing distinction.
+2. The recipient itself must form the request for the logged word beginning at the singled-out occurrence, before anything else arrives. Two states are necessary. Identical states would form the same request. Two suffice with a retained attachment and the log. Treating the request as a later input would give the wrong bound. Conversely, keeping a separate accessible pointer allows a constant message from the process under study.
+3. The task is only to exhibit why the common log alone cannot identify the requested bit. One state suffices again. Both assignments fit the same log and require different readings. The recipient can expose the defect even after losing which case occurred (1416, 1883).
+
+Here the investigator specified all three undertakings. The second tests forming a particular request within a supplied undertaking. It leaves open who came to see a need for that undertaking. If either request is freely acceptable, one fixed request suffices. An unanticipated demand can use an old trace made for other purposes (1404). Its novelty alone implies no lower bound.
+
+**Proposed separating check, unrun.** Withhold the prompt. Record the formed request and its operative input before readout. Exchange only the earlier attachment, then block its use and restore it. In case 2 the expected requests cross, a guaranteed correct choice becomes impossible while blocked, and the dependence returns. A prompt supplied afterwards may restore the answer without explaining the earlier choice. If the choice still crosses under complete blocking, seek another route or reject the proposed account of access. The automatic comparison and recovery rules are designer grants (plans 00 lines 12–21, 10 lines 23–28, 13 lines 24–40). A later observer's reconstruction establishes neither a carrier directed at this subject nor use of that connection. Trace production, binding and actual use before the relevant result (319–335, 347–381, 1041–1053, 1092–1113, 1197–1203).
+
+## Strongest objection and open question
+
+A universal explainer might face every later demand. But the manuscript allows a different attainable preparation for each challenge (1443–1477). A clerk told in advance which of two bits to keep can meet each separate challenge with two states. Four are required for the single challenge allowing either question after the same loss (1400–1402). If that joint challenge is admitted, its bound applies in full. Extending it to every preparation or to a particular lower organ requires another premise (303, 1422). Which independently specified challenges actually require the thinker to originate the demand, and what prior undertaking would show why this difference first mattered to it (1127–1140, 1165–1175)?

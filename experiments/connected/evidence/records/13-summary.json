@@ -1,0 +1,32 @@
+{
+  "first_possible": "pqpqpqpqpqpqpqpqpqpqpqpqpqa",
+  "next_each": [
+    [
+      "pqpqpqpqpqpqpqpqpqpqpqpqpqa",
+      1
+    ],
+    [
+      "pqpqpqpqpqpqpqpqpqpqpqpqpqa",
+      0
+    ]
+  ],
+  "one": {
+    "distinct": 22578,
+    "extra_schedule": [],
+    "longest": 42,
+    "needed": 43,
+    "sizes": [
+      43
+    ]
+  },
+  "repeat": {
+    "distinct": 22600,
+    "extra_schedule": [],
+    "longest": 42,
+    "needed": 43,
+    "sizes": [
+      43
+    ]
+  },
+  "shared_prefix": 3114
+}

@@ -1,0 +1,346 @@
+FABLE INQUIRY
+Where I disagree with the scaffolding report
+26 December 2026
+
+MY ANSWER
+
+I agree with the report’s central warning. If we give Ada a way of grouping
+things, see her use it and then describe why that grouping makes sense, we
+have three different contributions to account for.
+
+I disagree with the proposed order of investigation. The report says that only
+after the earlier stages are complete can we fairly test whether Ada
+originated a conjecture, an explanation or a criticism. I see a reason to
+question that restriction in the report’s own evidence.
+
+I would keep the nine headings as questions to ask of a particular episode.
+The distinction that matters most is whether we supplied the very connection
+we are crediting to Ada. Supplying the letters does not necessarily supply the
+relation between them. Section 5 gives the clearest case.
+
+
+1. WHAT HAS ALREADY BEEN BUILT?
+
+The first diagram calls observation “proven up to T12” and perception
+“unbuilt”. Consider what happened in the very first study.
+
+A light appeared at position 1. The next position, 2, was hidden. The designer
+had given the reader a rule for continuing a movement behind a cover.
+
+The reader used the first two moments to place the moving thing at 2 and
+predict its arrival at 3. With the visible readings held fixed, replacing the
+reader’s internal position and velocity changed both its answer about the
+hidden position and its forecast. Disabling the rule changed them too.
+
+So we have evidence of a particular grouping doing work. We also know who
+supplied the principle by which the reader grouped the appearances. I would
+describe the outstanding question more precisely.
+
+    How could Ada come to take successive appearances to belong to
+    one thing when we have not already told her how to do that?
+
+This distinction matters. Rebuilding the same rule in a more elaborate
+environment could leave us with exactly the same unanswered question.
+
+[Main report, lines 21-25 and 51-53. Study 1, study_joints.py, lines 832-878
+and 973-990. Experiment 4, suite 5.]
+
+
+2. WHERE DOES OBSERVATION END AND PERCEPTION BEGIN?
+
+T12, the study comparing two possible sources of the same readings,
+establishes a real limit. One moving light and a succession of stationary
+lamps can give exactly the same visible record. If the recipient has nothing
+else to go on, no calculation can guarantee which source produced it.
+
+Now keep the recipient, the light and the grouping operation fixed. First
+consider a room in which only a moving light is possible. Then allow the
+stationary lamps as well. The investigator has changed what the evidence
+settles. What activity inside the recipient had to change? None.
+
+That is why I would not locate the beginning of perception at the first
+appearance of ambiguity. A process can organise readings when only one source
+is possible. It can also receive an ambiguous record and do nothing with it. A
+prior assumption can select a reading of events while leaving the evidence
+unchanged.
+
+I would express the distinction through three questions.
+
+    Sensing       Which differences can affect Ada through this contact?
+    Observation   What does she take to be the case on this occasion
+                  because of what arrived?
+    Perception    Which features or occurrences does she take to belong
+                  together, and what does she take them to belong to?
+
+The same process may answer more than one question. These are working
+distinctions. To establish what a report is about we also need its history and
+its use. Sending a signal to two readers can help us examine that use. The
+report gives no reason why a judgement with one use must fail to count.
+
+[Main report, G1-G2. Dossier 02, T12. Computational-Semantics.md, lines 193,
+303, 343-379 and 921-936.]
+
+
+3. WHAT MUST A SENSE PRESERVE?
+
+If two histories give the same readings and call for different answers, no
+reader of those readings alone can always be right. It leaves open which
+arrangement could preserve the missing difference.
+
+For example, adding two readings loses which one was larger if both (1, 2) and
+(2, 1) are allowed. If the second reading is always equal to the first or one
+greater, the sum recovers both. The report itself contains this correction in
+T13. It should carry the correction through to the claims of universal
+necessity.
+
+The same issue arises with the sensitivity setting. Study 1 halves sensitivity
+whenever the first reading reaches 10. Anyone with that reading and the rule
+can work out the next setting. Study 4, T04, compares two cases with a first
+reading of 10 but different next settings. That comparison works if settings
+can vary independently. Under the first study’s rule a reading of 10 fixes the
+next setting at one half in both cases.
+
+There is a further limit even with the setting available. In Study 1 the
+actual brightnesses 12 then 12 and 18 then 12 both give readings 10 then 6. In
+both, the first brightness exceeded the instrument’s range and the next
+sensitivity is one half. The reader can recover the final brightness. Only one
+history involved dimming.
+
+This is why I would specify the fact to be judged, the histories allowed, the
+time and what actually reaches the reader. That applies to one, two or any
+number of senses.
+
+[Dossier 02, T02-T05, T07-T10 and T13. Study 1, experiment 3a. Study 4,
+prove_preconditions.py, lines 203-218.]
+
+
+4. WHY I WOULD CHANGE THE THREE PROPOSED EXPERIMENTS
+
+E1. Separate what should stay the same from what should change.
+
+Exchange the two wires. “Did the readings differ?” should keep its answer.
+“Which source produced the larger reading?” needs a known connection between
+the wires and their sources. Likewise, an unannounced reversal of polarity can
+turn a rise into a fall. Give a reference, limit the changes allowed or leave
+the direction open. Apply the same reasoning to a zero that could mean
+darkness or failed contact.
+
+T17b also claims to separate four stages. Its recorded cases show a comparison
+staying the same while a source attribution reverses. The fourth stage, acting
+on the result, is named in the list of stages. The four rows stop at
+attribution. A further use needs its own evidence.
+
+E2. Preserve which answers remain possible.
+
+I recounted the 44,096 histories in Study 5, T14b. The middle of three
+messages is known to be missing. Each pair gives the total light reading and
+the second detector’s zero or one. The question is whether the lamp was on at
+the last exposure.
+
+    First       Last         Histories with lamp     What follows?
+    reading     reading         off       on
+
+    (4, 0)      (8, 1)           12        0          Off
+    (4, 0)      (20, 1)           0       12          On
+    (8, 1)      (7, 0)            8        4          Either
+
+All three records admit twelve histories. Counting compatible histories alone
+loses the answer. If E2 also keeps the actual possibilities, it can preserve
+the distinction. This is my calculation from the supplied rules. I have
+counted possible cases without assigning them probabilities.
+
+The manuscript’s way of combining constraints is useful here. Keep the
+alternatives long enough to ask what they agree on. If none fit, we know that
+some of the assumptions and readings cannot all be right together. To blame
+the clock, the sensor or the account of the world, we need evidence that
+separates those possibilities.
+
+E3. Separate sensitivity to position, persistence and identity.
+
+A support extending from 30 to 60 covers the centre of a box 100 units wide.
+One extending from 10 to 40 does not. Their lengths agree. Showing that the
+edges distinguish these cases establishes access to position. The creature
+could do this in a single instant without ever recognising anything a second
+time.
+
+Now let two indistinguishable things exchange places behind a cover. If the
+exchange leaves all available evidence unchanged, the demand to identify which
+one emerged where is impossible to meet with certainty. The manuscript itself
+makes this point. Give the investigator the true identities and vary whether a
+distinguishing mark or an effect of intervening on just one thing reaches Ada.
+Keep an unresolved case.
+
+[Main report, lines 178-180. Dossier 07, lines 156-158. Study 5,
+prove_refinements.py, lines 71-95, 119-165 and 571-635. revisionTF.md, lines
+112-117, 488 and 747-757. Creativity-audit, notes/mind.md, lines 61-65.]
+
+
+5. CAN WE ALREADY INVESTIGATE WHO CONTRIBUTED A NEW DISTINCTION?
+
+Yes. This is where I disagree most with the report’s proposed order.
+
+Take the experiment with two lamps in Fable-Explaining and Fable-Guards. The
+first lamp responds to XZX and the second to ZXN. In XZXN the two patterns
+share Z and X. Could a flash of the first lamp supply one of those
+requirements for the second, or both?
+
+In the first worker’s rules, the flash could replace both of those
+requirements, or neither. The later designer knew what had been omitted and
+allowed the new worker to examine parts separately. The buttons and lamps
+remained. No new sense was needed to express this distinction.
+
+In the two relevant records I checked, the new worker received the same
+earlier evidence. Before either reply, it set out two alternatives and
+requested XNNN with the first lamp forced on at the third press.
+
+    If the signal replaces only the shared X, the second lamp needs Z.
+    There is no Z. It should stay dark.
+
+    If the signal replaces both shared requirements when the
+    first letter is X, the final N completes the requirement.
+    The second lamp should light.
+
+The two devices replied differently. The worker retained different
+alternatives accordingly. The designer supplied the wider search and the
+reason to seek a difference. The running worker produced this particular
+comparison and test. The description in terms of the shared letters is our
+interpretation of the operations.
+
+That is enough to locate a missing ability. The earlier restriction was in
+what the worker could put together from the evidence. The question that
+remains is how Ada might come to reconsider that restriction herself. The
+later worker did not change its own rules for making alternatives.
+
+This also shows why I would keep four questions separate.
+
+    Could Ada receive the difference?
+    Could she express it using the operations available to her?
+    Could she bring it to bear on this particular occasion?
+    What gave her a reason to examine it?
+
+This example establishes no independent invention. It does show that the
+supplied symbols can be held fixed while we investigate what a worker forms
+from them. The report needs a further argument for the requirement to finish
+the first four stages before testing the later ones.
+
+[Main report, line 151. Dossier 06, lines 45-53. Dossier 07, lines 140-162.
+Fable-Explaining, README, lines 29-37. Fable-Guards, README, lines 3-20 and
+the two records beginning original-two-return- in records/bench, entries 1-6.]
+
+
+6. A MATCHING RESULT LEAVES THE METHOD OPEN
+
+I compared all 44 pairs of records in Fable-Explaining. At every stage the
+same candidate sets survived. In 18 of the 44 pairs the tests actually
+requested differed. The comparison kept the work that produced the candidates
+and changed how the next test was selected.
+
+Consequently the surviving sets alone cannot tell us how the investigation
+proceeded. It goes too far to conclude from the tie that the underlying
+operation did no causal work.
+
+The same distinction applies to explanation. Part V of revisionTF.md
+explicitly allows a table that genuinely captures the dependencies under the
+admitted changes to count as an account when the other conditions hold.
+Fitting a list of past replies is insufficient. The form of the table settles
+neither question.
+
+We still have to ask separately whether the proposed account meets those
+conditions, whether Ada used it, who constructed which part, and who
+originated the problem. I found no justification here for attributing
+independent creative inquiry to Ada. The catalogue cannot settle its absence
+either.
+
+[Main report, G6-G7. Dossier 07, lines 115-122. revisionTF.md, lines 318-333
+and 494-520. Computational-Semantics.md, line 552.]
+
+
+7. THREE CORRECTIONS THAT CHANGE WHAT I WOULD TEST
+
+In the weighing study, two readings can share a message if it will still let
+the assistant reach the right verdict whenever the scale follows one of the
+allowed rules. A reading of 1000 can share a message with 980 or with 1020,
+although 980 and 1020 cannot share one. I reran the standalone check across
+all 4,140 groupings of the eight readings. Five messages still suffice for the
+original verdict. Six are needed to preserve every later compatibility
+question or reproduce either convention on request. Making six groups
+compulsory would quietly change Ada’s job.
+
+In the words study, all eight returned tables accept “she she walks”.
+Consistently renaming every word preserves their mistake. A test of renaming
+therefore needs a separate test of whether the words play the required roles.
+
+For attention, Dossier 07 requires the new design to outperform one with a
+fixed pace. Making this a condition of progress conflicts with the project’s
+stated purpose. A fixed pace is useful as a rival explanation. Instead, hold
+the number, timing and priority of pending tasks fixed. Change which
+unfinished activity depends on the disputed reading. Does the reader’s
+attention follow that dependence? If we tell Ada which task is threatened, we
+have supplied part of what we wanted to investigate.
+
+[Dossier 03, line 41. Dossier 07, lines 159-160. Roles-experiments,
+bridge/README.md, lines 7-23. Two small examples, README and observations.txt.
+]
+
+
+8. HOW MUCH WEIGHT CAN THE VERIFICATION CARRY?
+
+I counted 119 catalogue entries. All 200 current filenames in Drive folders
+01-04 have a corresponding entry in the correct folder group. All 39 recorded
+expected and actual values agree. The coverage is useful. It does not
+establish the interpretation of every study.
+
+Two things limit the conclusion.
+
+First, the report calls R7 conjecture and R8 explanation. The catalogue calls
+R7 open-ended explanation and R8 reflective conjecture and criticism. The
+report calls R9 criticism and creative inquiry. The catalogue reserves R9 for
+a universal constructor. The verifier rejects any R7-R9 label outside a list
+of permitted categories. Finding zero prohibited labels tells us the labelling
+rule was followed. It gives no independent test of the abilities those tags
+describe.
+
+Second, I reran all five sensing studies in fresh working copies. All eleven
+result files matched byte for byte. T11 is the claim that all nine operations
+together suffice. Its program makes a series of particular checks but sets the
+nine summary entries to true in advance. The second program checks the overall
+flag. I changed one sub-result to false in a temporary copy while leaving the
+overall flag untouched. Verification still passed. The original results
+reproduced. The stronger statement that the second program independently
+recomputes every claim needs revision.
+
+The archive’s catalogue verifier stops here because its external backup index
+is absent. I used the current Drive listings to check coverage directly. For
+the 39 checks it reads saved match flags and checks for source files. I
+compared the values myself and checked the particular sources discussed here.
+I did not independently reconstruct every figure in the seven dossiers.
+
+The nine-stage order is an interpretation added by the report.
+
+[Main report, lines 3-7, 52 and 187. evidence/corpus_catalog.json,
+rung_legend. verify_catalog.py, lines 128-152 and 232-250. Study 4,
+prove_preconditions.py, lines 589-627 and verify_proofs.py, lines 120-124.]
+
+
+WHERE I WOULD RESUME
+
+I would return to the two shared letters in XZXN. The earlier substitution
+rule kept them together. The designer then made it possible to consider them
+separately.
+
+Keep the contacts and available operations fixed. Allow ways of putting
+operations together without requiring every shared pair to be split. Examine
+two earlier histories that differ in whether distinguishing the two
+contributions ever mattered to an activity already under way. Then give both
+readers the same present evidence. Before a revealing reply, look for a new
+separation of the two uses and trace whether it changes what is examined.
+Compare with a reader that always tries every part under a rule we supplied.
+
+If only the earlier experience varied, a later difference could establish an
+effect of that experience. To credit Ada with making the connection, we would
+still have to locate the work she did to form it. To credit her with
+originating the question, we would have to show why her own activity gave her
+a reason to examine it.
+
+That is the gap I would take upstream. The comparison above is a proposal. I
+have not run it.

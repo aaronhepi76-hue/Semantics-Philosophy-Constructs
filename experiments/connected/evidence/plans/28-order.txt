@@ -1,0 +1,11 @@
+28 December 2026 · Fix the first reading of 24 into 25
+
+The assertion of canonical order failed before reaching the census.
+An ordered calibration list can occur in both a forward and reversed
+list of the spelled candidates, with different assignments from actual
+pieces to bits. I used the last set of rows, in reversed order. The
+set of sixteen target patterns was the right one but four entries in
+each target were presented backwards. Select the forward list and
+check the reversed one separately by applying the corresponding
+permutation. Preserve history/across_v1.py. None of the 24 evidence
+or the criterion for the new test changes.

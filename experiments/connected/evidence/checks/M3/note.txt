@@ -1,0 +1,35 @@
+M3 r1 · 28 December 2026 · timing and order
+
+Run python3 -B check.py STUDY_ROOT from this directory. run.log records
+the independent replay under Python 3.12.14. The checker uses no study
+modules. It checks the fields needed to align all 768 histories of 24,
+then the eight unchanged rows with canonical calibration. The historical
+overwrite reverses each four-entry profile. Twelve visibly change. A
+forward selection and separately reversing the backward result agree
+on all sixteen, including 0001 at the second frame.
+
+Given the admitted relation and four calibrated rows, try all sixteen
+readers on the observed pair. A reader gives a well-defined old use
+precisely when each predecessor gives one output over all its successors.
+This recovered every guaranteed list and independent inverse matching
+recovered every candidate list. All three files of 25 matched in full.
+
+Within an earlier A group, distinct old B values can be distinguished
+in exactly 2×3² = 18 of 225 choices. There are two distinct assignments
+of the later B bit and three nonempty subsets per assigned bit. The
+remaining 207 choices force a common consequence for that pair. Across
+the two groups, 207², 2×207×18 and 18² relations admit 4, 8 and 16 uses
+respectively. A specified use varying within zero, one or two groups is
+guaranteed on 50,625, 4,050 or 324 relations respectively.
+
+Under all transitions, 00→10 and 01→10 share the first A, entire later
+row and fact of a row change. The old B differs. Same-time access, an
+earlier B sample or an accurate B-change flag separates every case.
+Such a flag carries earlier information. Exactness assumes that the
+specified relation or extra channel applies. These files establish no
+procedure for discovering it. Row change here means unequal bit pairs,
+which cannot settle continuity of an object with the same responses.
+
+For sensitivity run python3 -B sensitivity.py STUDY_ROOT. sensitivity.log
+records rejection of five altered fields on temporary copies and a
+successful replay after restoration. The original evidence stayed intact.

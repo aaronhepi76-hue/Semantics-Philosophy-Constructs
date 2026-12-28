@@ -1,0 +1,99 @@
+"""The executable Placed from itinerary with descriptions open to application.
+The ordinary projections are unchanged. The new contexts of a call are
+parameters of the operation already at work. A bare descriptor sees only raw.
+"""
+from .itinerary import (Clerk,Journal,Bindery,prepare,FILE,REACH,PRACTICE,RETURNS,
+                        FULL,passage as previous_passage)
+from .exchange import leg as projection
+
+def leg(op,raw,*frame):
+    if callable(op):return op(raw,*frame)
+    return projection(op,raw)
+
+def passage(pages,context,op):
+    book=Journal()
+    where=[]
+    act,h,u=context
+    for i,(src,reply,readers,actions) in enumerate(pages,1):
+        if leg(op,src)!=leg(op,context):continue
+        book.enter(act,u,reply,readers)
+        where.append(i)
+    return where,book
+
+class Placed:
+    """The original entry operation at an address returned by a description."""
+    def __init__(self,program):
+        self.scheme=program
+        self.shelf=Bindery()
+        self.veto={}
+        self.used=set()
+
+    def add(self,raw,reply,readers,writes):
+        self.used.add(FILE)
+        home=leg(self.scheme[FILE],raw)
+        rack=self.shelf.rack
+        previous=rack.get(home,[])
+        self.shelf.rack={raw:previous}
+        entry=self.shelf.enter(raw,reply,readers,writes)
+        rack[home]=self.shelf.rack[raw]
+        self.shelf.rack=rack
+        new=[]
+        for status in entry['first']:
+            key=home,status['address'],status['owners']
+            if key in self.veto:continue
+            birth=self.shelf.number,raw,status['owners'],status['sources']
+            self.veto[key]=birth
+            new.append(birth)
+        return dict(home=home,found=entry,arose=new)
+
+    def see(self,contact,owners):
+        self.used.add(FILE)
+        return self.shelf.find(leg(self.scheme[FILE],contact),owners)
+
+    def against(self,raw,who):
+        block=[]
+        for n,where,needed,origins in self.veto.values():
+            self.used.add(REACH)
+            op=self.scheme[REACH]
+            if leg(op,raw)==leg(op,where) and set(needed)<=who:
+                block.append((n,where,needed,origins))
+        return block
+
+    def possession(self,pages,call,handles):
+        learned={}
+        for k in handles:
+            for i,record in enumerate(pages,1):
+                past=record[0]
+                if not past[2]:continue
+                self.used.add(PRACTICE)
+                op=self.scheme[PRACTICE]
+                if leg(op,past)==leg(op,(call,handles,(k,))):
+                    learned.setdefault(k,i)
+        return learned
+
+    def propose(self,pages,live,handles,call):
+        outer=self
+        class Case(Clerk):
+            def grounds(self,act,take,who):
+                return outer.against((act,handles,take),who)
+        test=Case()
+        test.repertoire=self.possession(pages,call,handles)
+        route,selection=test.proceedings(live,handles)
+        if len(route)!=1:return route,'undecided',dict(selection=selection)
+        contact=call,handles,route[0]
+        op=self.scheme[RETURNS]
+        self.used.add(RETURNS)
+        indices,routine=passage(pages,contact,op)
+        audit=prepare(live,call,route[0],routine)
+        if op==FULL:
+            seen=indices
+            check=audit
+        else:
+            seen,basis=passage(pages,contact,FULL)
+            check=prepare(live,call,route[0],basis)
+        facts=dict(selection=selection,visits=indices,attempt=audit)
+        if op!=FULL:facts.update(original=seen,check=check)
+        status={audit['state'],check['state']}
+        if 'blocked' in status:return route,'blocked',facts
+        if 'untried' in status:return route,'untried',facts
+        return route,'written',facts

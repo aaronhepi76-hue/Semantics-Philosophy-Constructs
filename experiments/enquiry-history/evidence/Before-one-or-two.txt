@@ -1,0 +1,55 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY                27 DEC 2026
+
+DO TWO SENSES HAVE TO WORK ON THE SAME OCCASION?
+
+The survey in again.json contained a case in which all three old
+reports showed activity at the first step alone. I have since looked
+at the separate whole trials and individual readings for each case.
+One contact on one trial could not settle this one. The two requests
+on 001 were P and M. Those on 010 were P and Y. I do not yet know the
+full tables of what the reader would do given other restrictions.
+Here is my argument before testing them.
+
+Hold the original three reports fixed. This question concerns what
+must be available during further investigation, not what could have
+been done with a single contact from the very beginning.
+
+The possibilities for the old 011 are PM disagreeing immediately with
+an exceptional Y, or PY disagreeing immediately with an exceptional M.
+The contact that was active in the report while never used must be
+allowed to respond even to a quiet trial. P belongs to both pairs. I
+expect that any one contact used again on every possible expression
+will fail to settle it in general. Even M and Y together should fail.
+For this take the following particular operation at the exceptional
+place. Report a high at the start, a low at the second opportunity,
+and the actual third input at the end. This law works without advance
+knowledge of future activity. When that place comes third it can look
+exactly like the place that comes second in the order on every word.
+
+Try all nonempty sets of contacts across all eight expressions. Use
+the old Reader and the full family of alternatives of again.py. Check
+also if reducing the two records to a report of activity at the second
+step is enough. If P and M agree on 001 and are the first pair,
+one of them must continue. If PY were first, the comparison would
+finish and the exceptional M would receive the same silence as before.
+Check which further questions make single contacts sufficient, and
+try fixing the identity of the place to be held first.
+
+What if only the unordered pair that came first is held fixed in the
+later uses? The place held against the others could change between
+trials. Test the two contacts on the same trial, then on two distinct
+trials with the same word. If they are taken separately, choose a case
+where P comes second when P alone is received, and P comes first when
+only M and Y or either one of them is received. I think the original
+pairs can then be kept different while all those reports agree. Give
+an explicit construction for every expression, and make the sense in
+which later trials can depend on earlier observations precise. Do not
+supply any extra information to the recipient about the original
+comparison, the change or whether a record was wrong.
+
+Check the whole family of eight outstanding earlier patterns, where
+the original order stays fixed. Which single contacts can settle a
+question by comparing observations from different trials even when no
+one observation will do? Where the answer was already determined by
+the supplied alternatives, distinguish that from a new observation.
+Derive the coverage without assigning a frequency to the patterns.

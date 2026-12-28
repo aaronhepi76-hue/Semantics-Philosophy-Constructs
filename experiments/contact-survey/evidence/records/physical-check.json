@@ -1,0 +1,85 @@
+{
+  "physical": [
+    {
+      "pair_veto": false,
+      "subsets": 1048576,
+      "possible_0": 78044,
+      "possible_1": 78044,
+      "mismatches": 0
+    },
+    {
+      "pair_veto": true,
+      "subsets": 1048576,
+      "possible_0": 78044,
+      "possible_1": 66528,
+      "mismatches": 0
+    }
+  ],
+  "two_wirings": {
+    "I": [
+      {
+        "arrivals": "abcde",
+        "pending_marks": [
+          "00"
+        ]
+      },
+      {
+        "arrivals": "abce",
+        "pending_marks": [
+          "00"
+        ]
+      },
+      {
+        "arrivals": "abc",
+        "pending_marks": [
+          "00",
+          "10"
+        ]
+      },
+      {
+        "arrivals": "abcd",
+        "pending_marks": [
+          "00"
+        ]
+      }
+    ],
+    "II": [
+      {
+        "arrivals": "abcde",
+        "pending_marks": [
+          "00",
+          "10"
+        ]
+      },
+      {
+        "arrivals": "abce",
+        "pending_marks": [
+          "00",
+          "10"
+        ]
+      },
+      {
+        "arrivals": "abc",
+        "pending_marks": [
+          "00",
+          "10"
+        ]
+      },
+      {
+        "arrivals": "abcd",
+        "pending_marks": [
+          "00",
+          "10"
+        ]
+      }
+    ]
+  },
+  "families_checked": 8,
+  "withdrawal_control": {
+    "conflicting": 4,
+    "hidden_lost_one": 1,
+    "withdrawal_reveals": 1,
+    "withdrawal_conceals": 3,
+    "withdrawal_reopens_one": 8
+  }
+}
