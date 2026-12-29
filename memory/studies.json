@@ -1568,5 +1568,40 @@
       "agenda/unused-place.md",
       "agenda/many-senses.md"
     ]
+  },
+  "one-machine": {
+    "title": "How could one part of Ada get a reading made by another?",
+    "aliases": [
+      "distributed comparison",
+      "the two switches",
+      "representing a recipient",
+      "early or late calculation",
+      "continuing ability",
+      "two store interpreter",
+      "product versus parity",
+      "reversed sites",
+      "a machine for many senses"
+    ],
+    "comparison": "One physical return and an earlier setting let the second part use the first part’s old mark. Its own input cancels in the saved answer. Exact obstructions to distributed action, limits on continuing service and a machine respecting local access on the stated class.",
+    "depends": [
+      "later-module",
+      "available-in-one-use",
+      "connected",
+      "one-continuation",
+      "reach",
+      "theory-first"
+    ],
+    "refs": [
+      "experiments/one-machine/README.md",
+      "reports/one-machine/README.md",
+      "reports/one-machine/interface.md",
+      "papers/acting-together.md",
+      "papers/continuing-access.md",
+      "papers/a-machine-for-many-senses.md",
+      "agenda/one-machine.md",
+      "agenda/one-machine-test.md",
+      "experiments/one-machine/evidence/contacts.json",
+      "experiments/one-machine/evidence/local.json"
+    ]
   }
 }

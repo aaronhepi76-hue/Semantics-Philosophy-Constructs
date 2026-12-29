@@ -1,0 +1,20 @@
+{
+  "id": "machine-return",
+  "parents": [
+    "machine-checked"
+  ],
+  "action": "resume",
+  "note": "Interacting processes ran through changes and interruptions. Checked exactly when and how the first reference can be used by the later part.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "one-system": {
+      "state": "done",
+      "last": "Interacting processes ran through changes and interruptions. Checked exactly when and how the first reference can be used by the later part."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

@@ -41,6 +41,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Could the simpler rule work?](#audit-contrast)
 - [Could it have been the same individual?](#enduring)
 - [What could Ada do with a name she had never met?](#later-module)
+- [How could one part of Ada get a reading made by another?](#one-machine)
 
 ### Related plans, texts and earlier cases
 
@@ -559,5 +560,15 @@ appearing later · cups · selective suspension · Dax Bim Ker · where did the 
 Preserve each shared assignment with its minimal suspensions. A later utterance and arithmetic lead to a saved place. An earlier assertion can use a constraint a directive cannot. Two repairs choose the same place but leave different bindings.
 
 Review if these change — [enduring](studies.md#enduring), [reach](clarifications.md#reach), [one-continuation](changes.md#one-continuation), [connected](studies.md#connected), [two-exposures](studies.md#two-exposures), [theory-first](clarifications.md#theory-first). [later-module](../experiments/later-module/README.md) · [many-senses](../reports/many-senses/README.md) · [cups.md](../reports/many-senses/cups.md) · [earlier.md](../reports/many-senses/earlier.md) · [unnamed.md](../reports/many-senses/unnamed.md) · [unused.json](../experiments/later-module/evidence/unused.json) · [every.json](../experiments/later-module/evidence/every.json) · [sets.json](../experiments/later-module/evidence/sets.json) · [later-module.md](../agenda/later-module.md) · [unused-place.md](../agenda/unused-place.md) · [many-senses.md](../agenda/many-senses.md)
+
+## one-machine
+
+**How could one part of Ada get a reading made by another?**
+
+distributed comparison · the two switches · representing a recipient · early or late calculation · continuing ability · two store interpreter · product versus parity · reversed sites · a machine for many senses
+
+One physical return and an earlier setting let the second part use the first part’s old mark. Its own input cancels in the saved answer. Exact obstructions to distributed action, limits on continuing service and a machine respecting local access on the stated class.
+
+Review if these change — [later-module](studies.md#later-module), [available-in-one-use](changes.md#available-in-one-use), [connected](studies.md#connected), [one-continuation](changes.md#one-continuation), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [one-machine](../experiments/one-machine/README.md) · [one-machine](../reports/one-machine/README.md) · [interface.md](../reports/one-machine/interface.md) · [acting-together.md](../papers/acting-together.md) · [continuing-access.md](../papers/continuing-access.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [one-machine.md](../agenda/one-machine.md) · [one-machine-test.md](../agenda/one-machine-test.md) · [contacts.json](../experiments/one-machine/evidence/contacts.json) · [local.json](../experiments/one-machine/evidence/local.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

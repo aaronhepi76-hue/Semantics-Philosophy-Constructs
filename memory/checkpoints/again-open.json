@@ -1,0 +1,42 @@
+{
+  "id": "again-open",
+  "parents": [
+    "machine-return"
+  ],
+  "action": "pause",
+  "note": "The earlier construction uses a distinction across two switches. A further operation might need the result as something on which to act.",
+  "focus": "apply-again",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "The new use and particular connections have been shown. Check what kind of relation could be newly available to the recipient, with the basic laws and the circumstances of combination kept distinct."
+    },
+    "apply-again": {
+      "title": "Can the distinction itself enter a further use?",
+      "why": "The earlier construction uses a distinction across two switches. A further operation might need the result as something on which to act.",
+      "state": "active",
+      "last": "The current apparatus gives the later process an explicit term and reply. The names, combinations and interpretation were supplied.",
+      "next": "Check whether the new question asks for a meaningful change in actual use. If so derive an explanation and its boundary before another trial.",
+      "test": "Do not infer a separate available result from final behavior when raw marks, a lookup or a changed condition could produce that behavior.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "one-machine",
+        "joint-access",
+        "later-module",
+        "connected",
+        "roles",
+        "theory-first"
+      ],
+      "refs": [
+        "agenda/a-result-of-its-own.md",
+        "reports/one-machine/README.md"
+      ]
+    }
+  },
+  "told": []
+}

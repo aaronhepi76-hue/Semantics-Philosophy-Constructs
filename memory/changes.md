@@ -41,6 +41,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What can a reader reproduce from this edition?](#public-research-view)
 - [Can individually obtainable connections be made available together?](#one-continuation)
 - [Can a later use reach what the old recipient could do?](#available-in-one-use)
+- [What must cross between parts before they can act together?](#joint-access)
 
 ## level
 
@@ -559,5 +560,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The earlier uses stand. Minimal suspensions suffice for finite static additions through the stated boundary. The kind of operation is supplied. Admission to a sequence of changing uses remains to be explained. Agenda links leave the other open work unaffected.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [later-module](studies.md#later-module), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [many-senses](../reports/many-senses/README.md) · [unnamed.md](../reports/many-senses/unnamed.md) · [earlier.md](../reports/many-senses/earlier.md) · [unused-place.md](../agenda/unused-place.md) · [unused.json](../experiments/later-module/evidence/unused.json)
+
+## joint-access
+
+**What must cross between parts before they can act together?** · qualified
+
+**Earlier** — Separate access can leave a joint act unavailable. Recording all the marks and giving a common procedure to an examiner can conceal that difficulty.
+
+**Current reading** — On a specified coupling, every local rule can be excluded even if each proper subset of circumstances admits one. A sensory return can transmit the missing distinction. The local operation can eliminate its own contribution while using it. Which earlier or later calculation actually mattered can be tested separately.
+
+**Why** — The two-switch case distinguishes a successful choice of settings per row from a uniform choice of local rules. With fixed first sites, B reverses its own contribution to recover the contribution of A. Reversing the sites can then misdirect an intact calculation.
+
+**Keep** — The previous static constructions stand. One interpreter covers supplied interacting tape processes but confers no additional observation or authorship on a part. A joint effect alone still need not make the relation available for further use. Agenda links leave the other open work unchanged.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [one-middle](README.md#one-middle), [one-system](README.md#one-system), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [one-machine](../reports/one-machine/README.md) · [acting-together.md](../papers/acting-together.md) · [continuing-access.md](../papers/continuing-access.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [contacts.json](../experiments/one-machine/evidence/contacts.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
