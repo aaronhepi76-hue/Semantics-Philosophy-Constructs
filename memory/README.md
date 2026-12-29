@@ -2,21 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [synthesis-explained](checkpoints/synthesis-explained.json)
+Latest recorded in this copy · [checking-deliveries](checkpoints/checking-deliveries.json)
 
-## which-transmission
+## reading-check
 
-**Which departures and arrivals could concern the same transmission?** · proposed
+**Can our saved records refute an overstatement about the recipient?** · active
 
-The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
+A common mistake can be checked against saved records before an attribution reaches the next report.
 
-**Last checked** — The four saved movements, two local comparisons and the unpaired records distinguish access, use and a change of recipient. The general synthesis and working reader are complete.
+**Last checked** — A check of four saved movements distinguishes what was calculated, offered, sent and delivered. The reference reaches the rail and the motor receives only destinations or holds.
 
-**Next** — Before proposing new work, compare permitted order, delay and loss with the earlier delivery studies. Identify an actual difference in available access or close this question as a restatement.
+**Next** — Build an offline checker for actual arrival at a distinct recipient, possible answers from a specified record and joint use of entries. Test on other archived contrasts and reversible errors.
 
-**What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
+**What would change this** — A checker must show its witness, fail explicitly on missing evidence and distinguish a finite claim from an explanation of how a part used a value.
 
-Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
+Review if these change — [logic](clarifications.md#logic), [credit](clarifications.md#credit), [roles](clarifications.md#roles), [automatic](clarifications.md#automatic), [communication](clarifications.md#communication), [means-and-result](clarifications.md#means-and-result), [automatic-layer](changes.md#automatic-layer). [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [reading_routes.py](../tools/reading_routes.py) · [messages.csv](../experiments/occasions/evidence/messages.csv) · [settling.json](../experiments/enquiry-history/evidence/settling.json) · [paths.csv](../experiments/one-path/evidence/paths.csv)
+
+**Return in this order** — [which-transmission](README.md#which-transmission)
 
 ## Before continuing
 
@@ -36,6 +38,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
+| [which-transmission](README.md#which-transmission) | paused | Before proposing an experiment, compare the permitted order, delay and loss of overlapping departures and receipts with existing delivery records. |
 
 ## Return history
 
@@ -189,6 +192,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [synthesis-checked](checkpoints/synthesis-checked.json) → [next-candidate](README.md#next-candidate). Checked the synthesis against the three access qualifications and the original paper. Earlier reference changes are navigation only. Scope of waiting and deferred work is unchanged.
 - [transmission-priority](checkpoints/transmission-priority.json) → [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients.
 - [synthesis-explained](checkpoints/synthesis-explained.json) → [which-transmission](README.md#which-transmission). Explained the effect of supplying rules and the distinction between a rail register and the motor, including the two indistinguishable histories.
+- [checking-deliveries](checkpoints/checking-deliveries.json) → [reading-check](README.md#reading-check). A common mistake can be checked against saved records before an attribution reaches the next report.
 
 ## survey
 
@@ -301,6 +305,20 @@ The switch and private inlet studies supplied examples of forming a particular c
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
 Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+
+## which-transmission
+
+**Which departures and arrivals could concern the same transmission?** · paused
+
+The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
+
+**Last checked** — The four saved movements, two local comparisons and the unpaired records distinguish access, use and a change of recipient. The general synthesis and working reader are complete.
+
+**Next** — Before proposing an experiment, compare the permitted order, delay and loss of overlapping departures and receipts with existing delivery records.
+
+**What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
+
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
 
 ## publish
 

@@ -1,0 +1,44 @@
+{
+  "id": "checking-deliveries",
+  "parents": [
+    "synthesis-explained"
+  ],
+  "action": "pause",
+  "note": "A common mistake can be checked against saved records before an attribution reaches the next report.",
+  "focus": "reading-check",
+  "returns": [
+    "which-transmission"
+  ],
+  "updates": {
+    "which-transmission": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Before proposing an experiment, compare the permitted order, delay and loss of overlapping departures and receipts with existing delivery records."
+    },
+    "reading-check": {
+      "title": "Can our saved records refute an overstatement about the recipient?",
+      "why": "A common mistake can be checked against saved records before an attribution reaches the next report.",
+      "state": "active",
+      "last": "A check of four saved movements distinguishes what was calculated, offered, sent and delivered. The reference reaches the rail and the motor receives only destinations or holds.",
+      "next": "Build an offline checker for actual arrival at a distinct recipient, possible answers from a specified record and joint use of entries. Test on other archived contrasts and reversible errors.",
+      "test": "A checker must show its witness, fail explicitly on missing evidence and distinguish a finite claim from an explanation of how a part used a value.",
+      "depends": [
+        "logic",
+        "credit",
+        "roles",
+        "automatic",
+        "communication",
+        "means-and-result",
+        "automatic-layer"
+      ],
+      "refs": [
+        "papers/which-part-could-have-seen.md",
+        "tools/reading_routes.py",
+        "experiments/occasions/evidence/messages.csv",
+        "experiments/enquiry-history/evidence/settling.json",
+        "experiments/one-path/evidence/paths.csv"
+      ]
+    }
+  },
+  "told": []
+}
