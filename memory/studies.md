@@ -50,6 +50,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Which movements make each earlier possibility matter?](#movement-words)
 - [What did another reading need from the past?](#ongoing-lines)
 - [When can another sense use the past?](#shared-reversals)
+- [Can a sense that missed both contacts determine which one is used?](#incomplete-inlets)
 
 ### Related plans, texts and earlier cases
 
@@ -658,5 +659,15 @@ shared source · silent part · first sample · shared polarity · inversion · 
 Complete local alarm tables compose with globally distinct sources. A sense able to sample since reset can expose the earlier allocation of hidden movements and a polarity constraint. For one old part and newly installed partners the allocation is unnecessary. With common polarity an extra bit per possible connection can still be needed.
 
 Review if these change — [ongoing-lines](studies.md#ongoing-lines), [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [movement-words](studies.md#movement-words), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [shared-reversals](../reports/shared-reversals/README.md) · [when-two-senses-share-a-cause.md](../papers/when-two-senses-share-a-cause.md) · [when-sampling-begins.md](../papers/when-sampling-begins.md) · [shared-reversals.md](../agenda/shared-reversals.md) · [shared-reversals-test.md](../agenda/shared-reversals-test.md) · [shared-reversals](../experiments/shared-reversals/README.md) · [transfer.json](../experiments/shared-reversals/evidence/transfer.json) · [compare.json](../experiments/shared-reversals/evidence/compare.json) · [counts.json](../experiments/shared-reversals/evidence/counts.json) · [scale.json](../experiments/shared-reversals/evidence/scale.json)
+
+## incomplete-inlets
+
+**Can a sense that missed both contacts determine which one is used?**
+
+blind third sense · cap on events · no reference stream · same occurrence · incomplete sequences · two contacts and a word · three incomplete senses · return to a position · single spare event · omitted reports · earliest determination · recomputed link · first write
+
+A common convention for marks and an event limit allow incomplete reports on three inlets to determine a link, even though one never registers either candidate. Any one of r can be required at 2r + 1 events. The motor uses the transferred reference on two releases. With a spare event no particular coincidence is compulsory.
+
+Review if these change — [shared-reversals](studies.md#shared-reversals), [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [one-machine](studies.md#one-machine), [operand](studies.md#operand), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [incomplete-inlets](../reports/incomplete-inlets/README.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [an-inlet-can-omit-a-report.md](../papers/an-inlet-can-omit-a-report.md) · [no-shared-sequence.md](../agenda/no-shared-sequence.md) · [no-shared-sequence-test.md](../agenda/no-shared-sequence-test.md) · [incomplete-inlets](../experiments/incomplete-inlets/README.md) · [acts.json](../experiments/incomplete-inlets/evidence/acts.json) · [arrivals.json](../experiments/incomplete-inlets/evidence/arrivals.json) · [compare.json](../experiments/incomplete-inlets/evidence/compare.json) · [blocks.json](../experiments/incomplete-inlets/evidence/blocks.json) · [survive.json](../experiments/incomplete-inlets/evidence/survive.json) · [keeping-the-first-connection.md](../agenda/keeping-the-first-connection.md) · [early.json](../experiments/incomplete-inlets/evidence/early.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

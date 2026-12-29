@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [partial-informed](checkpoints/partial-informed.json)
+Latest recorded in this copy · [local-mark-informed](checkpoints/local-mark-informed.json)
 
-## incomplete-sequences
+## private-kinds
 
-**Could readings be connected without a complete reference sequence?** · active
+**Can separate senses relate two occurrences using only local recognition of repetition?** · active
 
-Every part in the sharing case received the same visible operations. The general architecture may have only partial reports and no such reference.
+The first three incomplete inputs shared an interpretation for event kinds. A general account needs to say which particular agreements that mechanism requires.
 
-**Last checked** — Different inlets can need a shared condition even after each part kept all its own continuing distinctions. The older occasion paper gives a length criterion for two incomplete streams.
+**Last checked** — The common-kind case needs no complete sequence. The common-operation and hidden comparison studies used different supplied correspondences.
 
-**Next** — Audit the question, then seek an explanation of when any number of separate reports can force or leave open a particular membership and when it can guide an act.
+**Next** — Audit the question and determine what follows from stable local equality alone under a bound. Seek consequences at the actual transfer only if not settled already.
 
-**What would change this** — A result requiring the examiner to supply the pairing, a complete reference, an unannounced close or a preferred shortest history would answer a different question.
+**What would change this** — A previous paired contact, shared mark, fully revealing record or hidden count of kinds could supply what we meant to investigate.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [means-and-result](clarifications.md#means-and-result), [shared-access](changes.md#shared-access). [no-shared-sequence.md](../agenda/no-shared-sequence.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [shared-reversals](../reports/shared-reversals/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [incomplete-inlets](studies.md#incomplete-inlets), [without-a-dictionary](studies.md#without-a-dictionary), [unlabelled](studies.md#unlabelled), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access). [private-kinds.md](../agenda/private-kinds.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Consolidate automatic capacities and their actual use, and make separate and integrated demonstrations available together. |
+| [next-candidate](README.md#next-candidate) | paused | Consolidate limits of the automatic layer and make separate and integrated constructions available together. |
 
 ## Return history
 
@@ -168,6 +168,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [sharing-return](checkpoints/sharing-return.json) → [next-candidate](README.md#next-candidate). Shared causes, shared polarity and earlier sampling now have separate conditions. The corrected transfer and comparisons survive replay.
 - [partial-opening](checkpoints/partial-opening.json) → [incomplete-sequences](README.md#incomplete-sequences). Every part in the sharing case received the same visible operations. The general architecture may have only partial reports and no such reference.
 - [partial-informed](checkpoints/partial-informed.json) → [incomplete-sequences](README.md#incomplete-sequences). Reported the transfer examples, access limit, 48 exclusions and correction to the timing of the two deliveries, with evidence under common and independent conventions.
+- [partial-checked](checkpoints/partial-checked.json) → [incomplete-sequences](README.md#incomplete-sequences). Rechecked the contrast with the complete movement stream, earlier law for stretches, two-inlet result, role of the cap and two actual uses. Changes to older indexes are additional links. Deferred or waiting studies do not require revision.
+- [partial-return](checkpoints/partial-return.json) → [next-candidate](README.md#next-candidate). A third sense blind to the contested kind can settle a link in the incomplete records. The particular entry was formed and used at two releases.
+- [local-mark-opening](checkpoints/local-mark-opening.json) → [private-kinds](README.md#private-kinds). The first three incomplete inputs shared an interpretation for event kinds. A general account needs to say which particular agreements that mechanism requires.
+- [local-mark-informed](checkpoints/local-mark-informed.json) → [private-kinds](README.md#private-kinds). Reported the order difference, false connection from a repeated contact and the agreement on meanings still supplied.
 
 ## survey
 
@@ -275,7 +279,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Consolidate automatic capacities and their actual use, and make separate and integrated demonstrations available together.
+**Next** — Consolidate limits of the automatic layer and make separate and integrated constructions available together.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -454,5 +458,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · Can parts that each keep enough for every further reading lose a joint distinction?. Shared causes, shared polarity and earlier sampling now have separate conditions. The corrected transfer and comparisons survive replay.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [ongoing-lines](studies.md#ongoing-lines), [means-and-result](clarifications.md#means-and-result), [after-another-change](changes.md#after-another-change). [shared-reversals.md](../agenda/shared-reversals.md) · [continuing-source](../reports/continuing-source/README.md)
+
+## incomplete-sequences
+
+**Completed** · Could readings be connected without a complete reference sequence?. A third sense blind to the contested kind can settle a link in the incomplete records. The particular entry was formed and used at two releases.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [means-and-result](clarifications.md#means-and-result), [shared-access](changes.md#shared-access). [no-shared-sequence.md](../agenda/no-shared-sequence.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [shared-reversals](../reports/shared-reversals/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

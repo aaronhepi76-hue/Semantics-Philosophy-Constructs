@@ -50,6 +50,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which differences must reach a recipient depends on its permitted commands](#advance-uses)
 - [What can be forgotten when the source keeps sending readings?](#after-another-change)
 - [When does a silent sense need more than a newly installed one?](#shared-access)
+- [Which agreement was still supplied to the incomplete senses?](#private-kind-access)
 
 ## level
 
@@ -694,5 +695,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Distinct sites throughout still permit plain combination. The sharing proof uses the same visible operations in all parts, distinctness within each, and independent ordered delays. The new installation proof has a single earlier part. A list of possible sources is not the same as the set of joint possibilities.
 
 Review if these change — [shared-drivers](README.md#shared-drivers), [shared-reversals](studies.md#shared-reversals). [shared-reversals](../reports/shared-reversals/README.md) · [when-two-senses-share-a-cause.md](../papers/when-two-senses-share-a-cause.md) · [when-sampling-begins.md](../papers/when-sampling-begins.md) · [transfer.json](../experiments/shared-reversals/evidence/transfer.json)
+
+## private-kind-access
+
+**Which agreement was still supplied to the incomplete senses?** · qualified
+
+**Earlier** — With shared movements a third sense could change the relation between two others. It remained possible that a complete reference sequence was doing the work.
+
+**Current reading** — No supplied complete sequence is needed for this task. With common kinds, local order and an event bound, even a third inlet unable to see the target can determine which physical entry goes with a word. The reference can be used twice after transfer. With identical ordinary packets the first stable calculation can govern both releases in one version while a later calculation governs both in another.
+
+**Why** — All five events are required. The order at an inlet with no report of either physical contact puts the word before or after the separator. One spare event removes a forced coincidence. Repeated sampling at one event can give a false connection from the same raw inputs.
+
+**Keep** — The common source, reset, discrimination of the same kinds, strict sampling order and cap are substantive. The origin of an agreement on kinds does not follow from the unsupplied particular connection. No criticism is attributed to the automatic procedure.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [incomplete-inlets](studies.md#incomplete-inlets), [incomplete-sequences](README.md#incomplete-sequences), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [incomplete-inlets](../reports/incomplete-inlets/README.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [an-inlet-can-omit-a-report.md](../papers/an-inlet-can-omit-a-report.md) · [acts.json](../experiments/incomplete-inlets/evidence/acts.json) · [keeping-the-first-connection.md](../agenda/keeping-the-first-connection.md) · [early.json](../experiments/incomplete-inlets/evidence/early.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

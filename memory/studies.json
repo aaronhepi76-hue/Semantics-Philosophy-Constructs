@@ -1899,5 +1899,50 @@
       "experiments/shared-reversals/evidence/counts.json",
       "experiments/shared-reversals/evidence/scale.json"
     ]
+  },
+  "incomplete-inlets": {
+    "title": "Can a sense that missed both contacts determine which one is used?",
+    "aliases": [
+      "blind third sense",
+      "cap on events",
+      "no reference stream",
+      "same occurrence",
+      "incomplete sequences",
+      "two contacts and a word",
+      "three incomplete senses",
+      "return to a position",
+      "single spare event",
+      "omitted reports",
+      "earliest determination",
+      "recomputed link",
+      "first write"
+    ],
+    "comparison": "A common convention for marks and an event limit allow incomplete reports on three inlets to determine a link, even though one never registers either candidate. Any one of r can be required at 2r + 1 events. The motor uses the transferred reference on two releases. With a spare event no particular coincidence is compulsory.",
+    "depends": [
+      "shared-reversals",
+      "new-switch",
+      "later-contacts",
+      "one-machine",
+      "operand",
+      "reach",
+      "roles",
+      "theory-first",
+      "means-and-result"
+    ],
+    "refs": [
+      "reports/incomplete-inlets/README.md",
+      "papers/without-a-complete-inlet.md",
+      "papers/an-inlet-can-omit-a-report.md",
+      "agenda/no-shared-sequence.md",
+      "agenda/no-shared-sequence-test.md",
+      "experiments/incomplete-inlets/README.md",
+      "experiments/incomplete-inlets/evidence/acts.json",
+      "experiments/incomplete-inlets/evidence/arrivals.json",
+      "experiments/incomplete-inlets/evidence/compare.json",
+      "experiments/incomplete-inlets/evidence/blocks.json",
+      "experiments/incomplete-inlets/evidence/survive.json",
+      "agenda/keeping-the-first-connection.md",
+      "experiments/incomplete-inlets/evidence/early.json"
+    ]
   }
 }

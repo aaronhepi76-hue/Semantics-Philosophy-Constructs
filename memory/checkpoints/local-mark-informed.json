@@ -1,0 +1,16 @@
+{
+  "id": "local-mark-informed",
+  "parents": [
+    "local-mark-opening"
+  ],
+  "action": "tell",
+  "note": "Reported the order difference, false connection from a repeated contact and the agreement on meanings still supplied.",
+  "focus": "private-kinds",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [
+    "private-kind-access"
+  ]
+}
