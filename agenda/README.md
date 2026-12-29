@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## When can another part act on the result of a comparison?
+
+[Scope and decision](act-on-the-result.md) · [Proposed checks](act-on-the-result-test.md) · [What the five machines did](../reports/operand/README.md)
+
 ## Must the detector receive a labelled example?
 
 [Why the first test would fail](a-result-of-its-own.md) · [Prediction and controls](unlabelled-test.md) · [Results](../reports/unlabelled/README.md)

@@ -1,0 +1,184 @@
+{
+  "direct": [
+    {
+      "bits": 2,
+      "subsets": 16,
+      "closed": 16
+    },
+    {
+      "bits": 3,
+      "subsets": 256,
+      "closed": 166
+    },
+    {
+      "bits": 4,
+      "subsets": 65536,
+      "closed": 4170
+    }
+  ],
+  "shapes": [
+    {
+      "old": 1,
+      "record": 1,
+      "binary_answer_tables": 4,
+      "total_closed": 9,
+      "by_distinct_inputs_copied": [
+        7,
+        2
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2
+      ]
+    },
+    {
+      "old": 1,
+      "record": 2,
+      "binary_answer_tables": 4,
+      "total_closed": 135,
+      "by_distinct_inputs_copied": [
+        103,
+        32
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2
+      ]
+    },
+    {
+      "old": 1,
+      "record": 3,
+      "binary_answer_tables": 4,
+      "total_closed": 3839,
+      "by_distinct_inputs_copied": [
+        3129,
+        710
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2
+      ]
+    },
+    {
+      "old": 2,
+      "record": 1,
+      "binary_answer_tables": 16,
+      "total_closed": 23,
+      "by_distinct_inputs_copied": [
+        19,
+        4
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2
+      ]
+    },
+    {
+      "old": 2,
+      "record": 2,
+      "binary_answer_tables": 16,
+      "total_closed": 887,
+      "by_distinct_inputs_copied": [
+        719,
+        160,
+        8
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "old": 2,
+      "record": 3,
+      "binary_answer_tables": 16,
+      "total_closed": 61081,
+      "by_distinct_inputs_copied": [
+        51477,
+        9100,
+        504
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "old": 3,
+      "record": 1,
+      "binary_answer_tables": 256,
+      "total_closed": 61,
+      "by_distinct_inputs_copied": [
+        55,
+        6
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2
+      ]
+    },
+    {
+      "old": 3,
+      "record": 2,
+      "binary_answer_tables": 256,
+      "total_closed": 5983,
+      "by_distinct_inputs_copied": [
+        5287,
+        672,
+        24
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "old": 4,
+      "record": 1,
+      "binary_answer_tables": 65536,
+      "total_closed": 171,
+      "by_distinct_inputs_copied": [
+        163,
+        8
+      ],
+      "fewest_reachable_forms": [
+        1,
+        2
+      ]
+    }
+  ],
+  "single_fetch": {
+    "projections": 171,
+    "decoders_per_projection": 4,
+    "exact_by_selected_pair": [
+      0,
+      0
+    ]
+  },
+  "controls": {
+    "xy_xyt_where_t_le_x": [
+      "00000",
+      "01010",
+      "10100",
+      "10101",
+      "11110",
+      "11111"
+    ],
+    "xyt_where_x_le_t_le_y": [
+      "000",
+      "010",
+      "011",
+      "111"
+    ],
+    "choosing_difference_from_free_t": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ],
+    "missing_majority": "001"
+  }
+}

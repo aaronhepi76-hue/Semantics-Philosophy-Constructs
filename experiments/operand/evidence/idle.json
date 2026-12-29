@@ -1,0 +1,160 @@
+{
+  "elimination": {
+    "binary_families": 16,
+    "three_state_counterexample": [
+      "01",
+      "02",
+      "12"
+    ]
+  },
+  "shared_form": {
+    "example_xy_carrier_state": {
+      "chosen": [
+        "000000",
+        "110001",
+        "010112",
+        "101012"
+      ],
+      "forced_extra": [
+        "000012",
+        "010012",
+        "100012",
+        "110012"
+      ]
+    },
+    "four_state_controls_without_conflict": 10,
+    "profiles_ccpq": [
+      [
+        "0",
+        "0",
+        "1",
+        "1"
+      ],
+      [
+        "00",
+        "00",
+        "01",
+        "10"
+      ],
+      [
+        "00",
+        "00",
+        "01",
+        "11"
+      ],
+      [
+        "00",
+        "00",
+        "11",
+        "01"
+      ],
+      [
+        "000",
+        "000",
+        "011",
+        "101"
+      ]
+    ],
+    "sharing_choices": 2,
+    "three_state_closures_with_conflict": 810
+  },
+  "single_bit": {
+    "by_states": {
+      "1": {
+        "distinct_unions": 28,
+        "exact_choices": 0,
+        "most_correct_without_error": 1,
+        "ordered_choices": 28
+      },
+      "2": {
+        "distinct_unions": 158,
+        "exact_choices": 0,
+        "most_correct_without_error": 2,
+        "ordered_choices": 784
+      },
+      "3": {
+        "distinct_unions": 246,
+        "exact_choices": 0,
+        "most_correct_without_error": 3,
+        "ordered_choices": 21952
+      },
+      "4": {
+        "distinct_unions": 256,
+        "exact_choices": 24,
+        "most_correct_without_error": 4,
+        "ordered_choices": 614656
+      }
+    },
+    "shapes_including_empty": 28,
+    "xyd": [
+      "000",
+      "011",
+      "101",
+      "110"
+    ]
+  },
+  "two_places": {
+    "candidate_fillings": 72,
+    "exact_subsets": [
+      [
+        "x0",
+        "y0",
+        "d0",
+        "x1",
+        "y1",
+        "d1"
+      ]
+    ],
+    "legal_xyd_driver0_driver1": [
+      "0000I",
+      "0111I",
+      "101I0",
+      "110I1"
+    ],
+    "link_subsets": 64,
+    "single_omissions": {
+      "d0": {
+        "fillings": 6,
+        "wrong": [
+          "0010I",
+          "0101I"
+        ]
+      },
+      "d1": {
+        "fillings": 6,
+        "wrong": [
+          "100I0",
+          "111I1"
+        ]
+      },
+      "x0": {
+        "fillings": 8,
+        "wrong": [
+          "001II",
+          "010II"
+        ]
+      },
+      "x1": {
+        "fillings": 8,
+        "wrong": [
+          "100II",
+          "111II"
+        ]
+      },
+      "y0": {
+        "fillings": 6,
+        "wrong": [
+          "0011I",
+          "0100I"
+        ]
+      },
+      "y1": {
+        "fillings": 6,
+        "wrong": [
+          "100I1",
+          "111I0"
+        ]
+      }
+    }
+  }
+}

@@ -52,6 +52,16 @@ For example, after a selection of one pair, either of its two bits by itself lea
 
 With the [earlier permission to leave several replies open](what-must-survive.md#2-what-does-it-cost-to-forget), replace the list of exact answers by the following condition. For each fixed setting of the copied inputs, and for each fresh use, all old histories permitting that use must have some acceptable reply in common. Necessity follows from the common form. Sufficiency follows by reading the copies. The sender is still required to admit the entire input cube. Empty intersections can first occur for three or more histories.
 
+## Can earlier experience switch a rule?
+
+Here is a further deduction about this restriction. The earlier histories h need **not** be independent bits. They may be any admitted set of binary tuples. After each such history let all assignments of a new input x be admissible. Keep the same restrictions throughout. Suppose the result is one determined bit for every admitted combination, with all allowed fillings counted. Take majority of three complete witnesses whenever the resulting input is admitted.
+
+**Either the bit depends only on the history, or it is the same fixed copy or inversion of a fresh input after every history.** It cannot switch which fresh input to use.
+
+At each fixed history the preceding proof applies to x. If there is a nonconstant case at h, take two inputs whose values differ on the coordinate copied there. Their replies are opposite. For any other admitted history k and any new input w take a third row at k,w. The majority is at history h, and on the copied coordinate it has w's value. Its result must be the third row's reply. Hence at k,w the same copy or inversion must apply. If no case is nonconstant, only the history can matter.
+
+For example, requiring the first entry on one old experience and the second on another already exceeds these parts. A real switch changes the permitted construction, its ports or its state law. This statement does not forbid a process with binary storage from changing a rule. It identifies an operation hidden by saying only that the storage was binary. It is a deduction about the combined relation of old conditions, new entries and outputs. If a prior act selects a new installation outside that relation, include that act before applying the argument.
+
 ## Changing one assumption
 
 Drop the requirement that every hidden place be binary. Keep **only restrictions on pairs or single places**. We can say exactly how much is needed for the two-input difference.

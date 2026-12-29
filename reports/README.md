@@ -6,6 +6,8 @@
 
 [**Does the earlier challenge change the research?**](workflow-review/README.md) Compare decisions before and after the change. [Portable workflow](../workflow/START-HERE.md) · [Short review](../workflow/REVIEW.md)
 
+[**What did Ada actually pass on?**](operand/README.md) Two indistinguishable records made in different ways. [What every exact record must copy](../papers/what-a-pair-can-carry.md) · [Try it](../experiments/operand/README.md)
+
 [**Which signal means agreement?**](unlabelled/README.md) Identical signals, opposite meanings. [A guarantee and its limits](../papers/which-mark-means-same.md) · [Run the comparison](../experiments/unlabelled/README.md)
 
 [**How could one part obtain another's reading?**](one-machine/README.md) · [One interpreter](one-machine/interface.md) · [Predictions and independent checks](../experiments/one-machine/README.md)

@@ -106,6 +106,7 @@ JOBS = {
     'later-module': rows('sets', 'every', 'worked', 'unused'),
     'one-machine': rows('local', 'service', 'tapes', 'contacts', 'signals'),
     'unlabelled': rows('records', 'damage', 'readers'),
+    'operand': rows('copies', 'idle', 'vectors', 'exercise'),
 }
 
 
@@ -113,7 +114,7 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
-        if name == 'unlabelled':
+        if name in ('unlabelled', 'operand'):
             source = Path('one-machine/evidence/host.py')
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)

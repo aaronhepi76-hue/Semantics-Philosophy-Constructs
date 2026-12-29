@@ -1,0 +1,158 @@
+{
+  "three_letters": {
+    "replies": {
+      "a": "aac",
+      "b": "aaa",
+      "c": "aaa"
+    },
+    "same_list": [
+      "aa",
+      "bb",
+      "bc",
+      "cb",
+      "cc"
+    ],
+    "pin": {
+      "free": {
+        "unary_images_of_abc": [
+          "aaa",
+          "aba",
+          "abc"
+        ],
+        "visible": [
+          "aa",
+          "ab",
+          "ba",
+          "bb",
+          "bc",
+          "cb",
+          "cc"
+        ],
+        "extra": [
+          "ab",
+          "ba"
+        ]
+      },
+      "c": {
+        "unary_images_of_abc": [
+          "abc"
+        ],
+        "visible": [
+          "aa",
+          "bb",
+          "bc",
+          "cb",
+          "cc"
+        ],
+        "extra": []
+      }
+    }
+  },
+  "four_bits": {
+    "forms": {
+      "00": [
+        "00",
+        "11"
+      ],
+      "01": [
+        "01",
+        "10"
+      ],
+      "10": [
+        "01",
+        "10"
+      ],
+      "11": [
+        "00",
+        "11"
+      ]
+    },
+    "instances": 4096,
+    "candidates": 65536,
+    "free_fillings": 32,
+    "agreement_letter_and_matching_pin": {
+      "0": {
+        "wired": [
+          "000",
+          "011",
+          "101",
+          "110"
+        ],
+        "free_extra": [
+          "001",
+          "010",
+          "100",
+          "111"
+        ],
+        "pinned_fillings": 16,
+        "pinned_extra": []
+      },
+      "1": {
+        "wired": [
+          "001",
+          "010",
+          "100",
+          "111"
+        ],
+        "free_extra": [
+          "000",
+          "011",
+          "101",
+          "110"
+        ],
+        "pinned_fillings": 16,
+        "pinned_extra": []
+      }
+    }
+  },
+  "difference_only": [
+    {
+      "q": 3,
+      "first_rows": 21,
+      "first_fillings": 24,
+      "implication_rows": 63,
+      "implication_fillings": 2976,
+      "comparison_rows": 45,
+      "native_codes_ruled_out": 6
+    },
+    {
+      "q": 4,
+      "first_rows": 52,
+      "first_fillings": 144,
+      "implication_rows": 208,
+      "implication_fillings": 918908928,
+      "comparison_rows": 160,
+      "native_codes_ruled_out": 12
+    }
+  ],
+  "two_marks": {
+    "comparisons": [
+      "0000",
+      "0011",
+      "0101"
+    ],
+    "outside": "0001"
+  },
+  "empty_target": {
+    "uniform_choices": {
+      "reply": [
+        "a"
+      ],
+      "reply_pin_c": [],
+      "even": [
+        0,
+        1
+      ],
+      "even_pin_zero": [
+        0
+      ],
+      "incompatible_pins": [],
+      "different": []
+    },
+    "empty_expressible": [
+      "reply_pin_c",
+      "incompatible_pins",
+      "different"
+    ]
+  }
+}
