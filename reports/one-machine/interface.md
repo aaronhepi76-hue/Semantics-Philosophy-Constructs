@@ -30,7 +30,7 @@ for reading in ("high", "low", "high", "high"):
 
 Only the third step emits a pulse. Low and high can both leave the output quiet in the waiting state. They do different things to the next contact. This reuses the distinction between registering an interruption and passing it on from [the earlier detector work](../a-missing-occasion/README.md).
 
-The [reader checks](../../machine/Checks.md) extend this example to input from a file. The interpreter and the tables used in the original studies are unchanged.
+[Try both examples from files](../../machine/README.md). The [reader checks](../../machine/Checks.md) extend this example to input from a file. The interpreter and the tables used in the original studies are unchanged.
 
 ## Operations at the outside boundary
 

@@ -1,0 +1,10 @@
+["add","D",{"start":"waiting","receive":["waiting","armed"],"rows":[["waiting","",["sense","low"],"armed","",0,null],["waiting","",["sense","high"],"waiting","",0,null],["armed","",["sense","low"],"armed","",0,null],["armed","",["sense","high"],"waiting","",0,["pulse","yes"]]]}]
+# High alone leaves the waiting detector quiet.
+["offer","D","sense","high"]
+["step","D"]
+["offer","D","sense","low"]
+["step","D"]
+["offer","D","sense","high"]
+["step","D"]
+["offer","D","sense","high"]
+["step","D"]

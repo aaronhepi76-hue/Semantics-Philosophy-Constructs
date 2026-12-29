@@ -1,0 +1,17 @@
+["add","D",{"start":"waiting","receive":["waiting","armed"],"rows":[["waiting","",["sense","low"],"armed","",0,null],["waiting","",["sense","high"],"waiting","",0,null],["armed","",["sense","low"],"armed","",0,null],["armed","",["sense","high"],"waiting","",0,["pulse","yes"]]]}]
+["add","C",{"start":"even","receive":["even","odd"],"rows":[["even","",["in","yes"],"odd","",0,null],["odd","",["in","yes"],"even","",0,null],["odd","",["read","now"],"odd","",0,["answer","odd"]],["even","",["read","now"],"even","",0,["answer","even"]]]}]
+["wire","D","pulse","C","in"]
+# All four readings reach D before C takes a step.
+["offer","D","sense","high"]
+["step","D"]
+["offer","D","sense","low"]
+["step","D"]
+["offer","D","sense","high"]
+["step","D"]
+["offer","D","sense","high"]
+["step","D"]
+# The earlier pulse is already in the queue at C.
+["unwire","D","pulse"]
+["offer","C","read","now"]
+["step","C"]
+["step","C"]
