@@ -1,0 +1,45 @@
+{
+  "id": "late-access-open",
+  "parents": [
+    "places-return"
+  ],
+  "action": "pause",
+  "note": "Separate an unrestricted mathematical test of a correspondence from a change for a part that acts on only one name at a time.",
+  "focus": "late-access",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate the automatic layer, an actual machine, the interpretation and the limits of generality."
+    },
+    "late-access": {
+      "title": "What must survive when a sense joins later?",
+      "why": "Separate an unrestricted mathematical test of a correspondence from a change for a part that acts on only one name at a time.",
+      "state": "active",
+      "last": "The common types supporting each whole mapping suffice if later tests are rich enough. Access to old sources and a test of the entire mapping are stronger grants than some recipients have.",
+      "next": "Challenge the question, then examine the information needed by an acting part under changing access to later contacts.",
+      "test": "If the restricted demands are already equivalent to the old ones in every case, or if closed sources cannot support the required changes, revise the scope.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "one-machine",
+        "joint-access",
+        "later-module",
+        "connected",
+        "roles",
+        "theory-first",
+        "without-a-dictionary",
+        "operand",
+        "possible-alignments"
+      ],
+      "refs": [
+        "agenda/later-contacts.md",
+        "reports/without-a-dictionary/README.md"
+      ]
+    }
+  },
+  "told": []
+}

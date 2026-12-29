@@ -44,6 +44,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [How could one part of Ada get a reading made by another?](#one-machine)
 - [Which signal means agreement?](#unlabelled)
 - [What did Ada actually pass on?](#operand)
+- [How can an arithmetic result change where Ada looks?](#without-a-dictionary)
 
 ### Related plans, texts and earlier cases
 
@@ -592,5 +593,15 @@ literal copies · an input of its own · Boolean pair restrictions · forming a 
 Restricted pair conditions force a copy of each essential input. The same stored relation can be made with or without a separate comparison. Replacing a value between earlier components can separate the two where any replacement after storage cannot.
 
 Review if these change — [unlabelled](studies.md#unlabelled), [without-a-labelled-pair](changes.md#without-a-labelled-pair), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [operand](../experiments/operand/README.md) · [operand](../reports/operand/README.md) · [what-a-pair-can-carry.md](../papers/what-a-pair-can-carry.md) · [making-a-relation-available.md](../papers/making-a-relation-available.md) · [act-on-the-result.md](../agenda/act-on-the-result.md) · [act-on-the-result-test.md](../agenda/act-on-the-result-test.md) · [exercise.json](../experiments/operand/evidence/exercise.json) · [copies.json](../experiments/operand/evidence/copies.json) · [idle.json](../experiments/operand/evidence/idle.json) · [vectors.json](../experiments/operand/evidence/vectors.json)
+
+## without-a-dictionary
+
+**How can an arithmetic result change where Ada looks?**
+
+matching names and places · common type · motor and words · no shared names · unknown dictionary · structural correspondence · arithmetic changes an address · independent presentations · all smaller groups
+
+A third presentation can eliminate whole common types but cannot split the support within one type under independent placements. A single changed return changed installed addresses. The two physical comparisons can disagree separately.
+
+Review if these change — [operand](studies.md#operand), [available-as-a-result](changes.md#available-as-a-result), [unlabelled](studies.md#unlabelled), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [without-a-dictionary](../experiments/without-a-dictionary/README.md) · [without-a-dictionary](../reports/without-a-dictionary/README.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md) · [without-shared-names.md](../agenda/without-shared-names.md) · [without-shared-names-test.md](../agenda/without-shared-names-test.md) · [acting.json](../experiments/without-a-dictionary/evidence/acting.json) · [structures.json](../experiments/without-a-dictionary/evidence/structures.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

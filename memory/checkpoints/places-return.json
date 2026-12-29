@@ -1,0 +1,20 @@
+{
+  "id": "places-return",
+  "parents": [
+    "places-checked"
+  ],
+  "action": "resume",
+  "note": "Independent placements can act jointly by restricting the common type. We supplied the kind of connection and the means of using it.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "private-terms": {
+      "state": "done",
+      "last": "Independent placements can act jointly by restricting the common type. We supplied the kind of connection and the means of using it."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

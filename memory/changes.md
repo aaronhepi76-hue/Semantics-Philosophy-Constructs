@@ -44,6 +44,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What must cross between parts before they can act together?](#joint-access)
 - [A comparison can be used before its signal convention is settled](#without-a-labelled-pair)
 - [A relation in the record need not have been an earlier signal](#available-as-a-result)
+- [An added return can change the destination without naming a single old place](#possible-alignments)
 
 ## level
 
@@ -604,5 +605,19 @@ Review if these change — [apply-again](README.md#apply-again), [attachment](RE
 **Keep** — A stored answer can suffice, including a relation on several positions. The copy requirement concerns particular restricted constructions. The new links leave earlier findings and deferred work intact.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [make-operand](README.md#make-operand), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [operand](studies.md#operand), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [operand](../reports/operand/README.md) · [making-a-relation-available.md](../papers/making-a-relation-available.md) · [what-a-pair-can-carry.md](../papers/what-a-pair-can-carry.md) · [exercise.json](../experiments/operand/evidence/exercise.json)
+
+## possible-alignments
+
+**An added return can change the destination without naming a single old place** · qualified
+
+**Earlier** — The earlier arithmetic and language connections shared a numerical scale or supplied points of comparison.
+
+**Current reading** — A new independently placed presentation of the same structure can exclude whole common types. It cannot split the matches within a surviving type. The working receiver installs and uses a particular earlier match. It has been given which sort of agreement to require.
+
+**Why** — Changing one arithmetic reply switches W and X to different destinations. Counting stationary entries agrees on the main examples, then disagrees on two presentations outside the calculator family. Incompatible witnesses cause separate conflicts.
+
+**Keep** — The earlier constructions of explicit links and the distinction between possibility and a usable result remain. No unique meaning or physical identity follows from structural agreement.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [private-terms](README.md#private-terms), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered), [without-a-dictionary](studies.md#without-a-dictionary). [without-a-dictionary](../reports/without-a-dictionary/README.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md) · [acting.json](../experiments/without-a-dictionary/evidence/acting.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

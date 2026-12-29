@@ -1673,5 +1673,39 @@
       "experiments/operand/evidence/idle.json",
       "experiments/operand/evidence/vectors.json"
     ]
+  },
+  "without-a-dictionary": {
+    "title": "How can an arithmetic result change where Ada looks?",
+    "aliases": [
+      "matching names and places",
+      "common type",
+      "motor and words",
+      "no shared names",
+      "unknown dictionary",
+      "structural correspondence",
+      "arithmetic changes an address",
+      "independent presentations",
+      "all smaller groups"
+    ],
+    "comparison": "A third presentation can eliminate whole common types but cannot split the support within one type under independent placements. A single changed return changed installed addresses. The two physical comparisons can disagree separately.",
+    "depends": [
+      "operand",
+      "available-as-a-result",
+      "unlabelled",
+      "one-machine",
+      "later-module",
+      "connected",
+      "reach",
+      "theory-first"
+    ],
+    "refs": [
+      "experiments/without-a-dictionary/README.md",
+      "reports/without-a-dictionary/README.md",
+      "papers/without-a-dictionary.md",
+      "agenda/without-shared-names.md",
+      "agenda/without-shared-names-test.md",
+      "experiments/without-a-dictionary/evidence/acting.json",
+      "experiments/without-a-dictionary/evidence/structures.json"
+    ]
   }
 }
