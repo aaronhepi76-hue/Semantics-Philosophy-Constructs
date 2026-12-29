@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What could depend on the initial state even when the pattern is unchanged?
+
+[Agreement on different continuations](a-reading-on-each-continuation.md) · [Where it arose](../reports/private-kinds/README.md)
+
 ## Does a sense need to know how another names things?
 
 [Private names for kinds](private-kinds.md) · [Test plan](private-kinds-test.md) · [Two and many possible contacts](../papers/private-kinds.md) · [Earlier example with common names](../reports/incomplete-inlets/README.md) · [Which result reaches the movement?](keeping-the-first-connection.md)
