@@ -25,14 +25,16 @@ def catalogue():
     return claims
 
 
-def evaluate(record, claim, minimal=False):
+def evaluate(record, claim, minimal=False, marks=False):
     result = k.check(record, claim)
     if minimal:
         result['minimal'] = k.minimal_views(record, claim)
+    if marks:
+        result['supplement'] = k.exact_marks(record, claim)
     return result
 
 
-def bundled(claims, codes, minimal=False):
+def bundled(claims, codes, minimal=False, marks=False):
     """Cache source bytes only for this invocation. Use the same checker as for new cases."""
     s, records, results = Sources(), {}, {}
     for code in codes:
@@ -41,7 +43,7 @@ def bundled(claims, codes, minimal=False):
         study = item['study']
         if study not in records:
             records[study] = READERS[study](s)
-        answer = evaluate(records[study], item['claim'], minimal)
+        answer = evaluate(records[study], item['claim'], minimal, marks)
         results[code] = dict(study=study, statement=item['statement'], **answer)
     return results
 
@@ -85,6 +87,11 @@ def present(results, one):
         print(detail(r))
         if 'minimal' in r:
             print('All inclusion-minimal sets of the offered fields', json.dumps(r['minimal']))
+        if 'supplement' in r:
+            m = r['supplement']
+            print("Supplement alphabet needed with a fully informed recorder", m['width'])
+            print("One widest group, with a working example of the assignment")
+            emit(m)
         for key, title in [('witness', 'Case against the claim'), ('not_recorded', 'Missing record'),
                            ('example', 'One recorded example')]:
             if key in r:
@@ -110,22 +117,24 @@ def run(args):
     arg.add_argument('--claim', metavar='JSON', help='one claim for --on')
     arg.add_argument('--minimal', action='store_true',
                      help='enumerate minimal subsets for one possible-answer claim, at most ten fields')
+    arg.add_argument('--marks', action='store_true',
+                     help='minimum supplementary alphabet for one exact possible-answer claim')
     arg.add_argument('--json', action='store_true', help='show full machine-readable results')
     arg.add_argument('--strict', action='store_true',
                      help='extend the single-check failure codes to the survey')
     a = arg.parse_args(args)
     k.need((a.on is None) == (a.claim is None), 'use --on and --claim together')
     one = any(x is not None for x in (a.code, a.file, a.on))
-    k.need(one or not a.minimal, '--minimal needs one possible-answer claim')
+    k.need(one or not (a.minimal or a.marks), '--minimal and --marks require one check')
     if a.file is not None:
         payload = sys.stdin.buffer.read() if a.file == '-' else Path(a.file).read_bytes()
         doc = k.parse(payload.decode('utf8'))
         k.fields(doc, ['record', 'claim'], where='input')
-        results = {'custom': evaluate(doc['record'], doc['claim'], a.minimal)}
+        results = {'custom': evaluate(doc['record'], doc['claim'], a.minimal, a.marks)}
     elif a.on is not None:
         k.need(a.on in READERS, f'unknown study {a.on!r}. Try --list')
         results = {'custom': dict(study=a.on, **evaluate(READERS[a.on](Sources()),
-                                                        k.parse(a.claim), a.minimal))}
+                                                        k.parse(a.claim), a.minimal, a.marks))}
     else:
         claims = catalogue()
         if a.list:
@@ -143,7 +152,7 @@ def run(args):
             k.check(data, item['claim'])
             emit(dict(record=data, claim=item['claim']))
             return 0
-        results = bundled(claims, [a.code] if one else claims, a.minimal)
+        results = bundled(claims, [a.code] if one else claims, a.minimal, a.marks)
     if a.json:
         emit(results)
     else:

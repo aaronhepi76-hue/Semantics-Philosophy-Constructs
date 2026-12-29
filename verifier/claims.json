@@ -26,5 +26,15 @@
   ["one-age","intervals","A single age chosen from the strip would be valid in every compatible past on this list.",{"op":"possible","from":["strip"],"want":"age"}],
   ["last-display","last","Free recombination of signs and visits adds no report on line 6441.",{"op":"separate","by":["display"],"left":"signs","right":"visits"}],
   ["all-displays","lights","Free recombination of signs and visits adds no report on any recorded input.",{"op":"separate","by":["display"],"left":"signs","right":"visits"}],
-  ["unchanged-sites","lights","Separating the comparison signs from the fixed list of sites adds nothing.",{"op":"separate","by":["display"],"left":"signs","right":"sites"}]
+  ["unchanged-sites","lights","Separating the comparison signs from the fixed list of sites adds nothing.",{"op":"separate","by":["display"],"left":"signs","right":"sites"}],
+  ["by-sites","lights","Free combination adds no pair if we only ask what can occur at the final sites.",{"op":"separate","by":["sites"],"left":"signs","right":"visits"}],
+  ["two-lists","relations","The two separate sets always determine the complete joint report.",{"op":"possible","from":["signs","visits"],"want":"joint"}],
+  ["is-mixing-safe","relations","The two separate sets always determine whether free combination is harmless.",{"op":"possible","from":["signs","visits"],"want":"harmless"}],
+  ["with-flag","relations","Also recording whether free combination works determines the joint report.",{"op":"possible","from":["signs","visits","free"],"want":"joint"}],
+  ["with-count","relations","Also recording how many joint pairs there were determines the joint report.",{"op":"possible","from":["signs","visits","count"],"want":"joint"}],
+  ["early-displays","relations","With the two separate sets, the first and second displays determine the joint report.",{"op":"possible","from":["signs","visits","first","second"],"want":"joint"}],
+  ["by-place","relations","Two sets of local reports, keeping the comparison and visit paired inside each place, always determine the joint report here.",{"op":"possible","from":["lower","upper"],"want":"joint"}],
+  ["lower-place","relations","The two separate property sets plus associations at the lower site suffice.",{"op":"possible","from":["signs","visits","lower"],"want":"joint"}],
+  ["upper-place","relations","The two separate property sets plus associations at the higher site suffice.",{"op":"possible","from":["signs","visits","upper"],"want":"joint"}],
+  ["which-place","relations","The two separate property sets plus associations at the first site where visits differ, when needed, suffice.",{"op":"possible","from":["signs","visits","selected"],"want":"joint"}]
 ]

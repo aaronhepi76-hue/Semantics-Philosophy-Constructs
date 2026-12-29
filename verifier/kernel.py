@@ -295,3 +295,39 @@ def minimal_views(data, claim):
                    for group in bunches(rows, choice).values()):
                 kept.append(set(choice))
     return [[x for x in names if x in s] for s in kept]
+
+def exact_marks(data, claim):
+    """Minimum alphabet for a supplement, if a recorder knows the exact answer.
+
+    Different acceptable alternatives require another problem. Here every
+    answer is a singleton. The alphabet may be reused in different views.
+    """
+    check(data, claim)
+    need(claim['op']=='possible', 'only possible-answer claims take a supplement')
+    want, names = claim['want'], claim['from']
+    rows = data['rows']
+    need(all(len(r['answers'][want])==1 for r in rows),
+         'marks require one exact answer per case')
+    grouped = bunches(rows, names)
+    codes = {}
+    distribution = defaultdict(int)
+    widest = []
+    for view, same in grouped.items():
+        representative = {}
+        for r in same:
+            representative.setdefault(key(r['answers'][want][0]), r)
+        table = sorted(representative)
+        codes[view] = {target: i for i, target in enumerate(table)}
+        distribution[str(len(table))] += 1
+        if len(table)>len(widest):
+            widest = [representative[t] for t in table]
+    decoder = {(v,n): target for v, table in codes.items() for target,n in table.items()}
+    # The recorder is external. It can see the correct answer before loss.
+    for r in rows:
+        view, target = key(project(r,names)), key(r['answers'][want][0])
+        mark = codes[view][target]
+        need(decoder[view,mark] == target, 'failed to recover an answer')
+    return dict(width=len(widest), histogram=dict(distribution),
+                view=project(widest[0],names), reconstructed=len(rows),
+                example=[dict(**identity(r),mark=i,required=r['answers'][want][0])
+                         for i,r in enumerate(widest)])

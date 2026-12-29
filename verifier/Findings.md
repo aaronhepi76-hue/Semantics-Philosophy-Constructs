@@ -119,6 +119,10 @@ I ran the original F1 checker on **all fifteen tables**. It accepted each separa
 
 The six rejected tables comprise two with only opposite corners of the square present and four with just one corner missing. In the archive, 360 groups miss two pairs and 48 miss one. Thus 360 × 2 + 48 = 768. F1 had to supply one counterexample per rejected table. The local checker did the counting. This comparison uses one boundary, the identity edit and a particular correspondence of the parts. It tests one use of the richer verifier. It says nothing about F1's performance on the other kinds of claim.
 
+## Could a different rule recover the missing report?
+
+This was the next test. [What has to stay together?](Pairings.md) compares keeping the two reports at each site associated with one another and keeping the two kinds of property separately. One works throughout this file. The other loses an indispensable distinction. The follow-up gives a local way to preserve it.
+
 ## How I would use this in the inquiry
 
 1. Before writing that a part received something, name the part and the moment. Look for what was actually taken. A queued offer, an output elsewhere or a later movement cannot substitute for the missing record.

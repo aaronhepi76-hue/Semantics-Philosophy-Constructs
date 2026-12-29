@@ -1,0 +1,212 @@
+{
+  "count": {
+    "conflicting": 30,
+    "groups": 278,
+    "histogram": {
+      "1": 248,
+      "2": 30
+    },
+    "width": 2
+  },
+  "flag": {
+    "conflicting": 42,
+    "groups": 248,
+    "histogram": {
+      "1": 206,
+      "2": 26,
+      "3": 14,
+      "4": 2
+    },
+    "width": 4
+  },
+  "frames": {
+    "": {
+      "conflicting": 42,
+      "groups": 236,
+      "histogram": {
+        "1": 194,
+        "2": 24,
+        "3": 6,
+        "4": 12
+      },
+      "width": 4
+    },
+    "1": {
+      "conflicting": 36,
+      "groups": 1383,
+      "histogram": {
+        "1": 1347,
+        "2": 24,
+        "3": 12
+      },
+      "width": 3
+    },
+    "12": {
+      "conflicting": 0,
+      "groups": 3393,
+      "histogram": {
+        "1": 3393
+      },
+      "width": 1
+    },
+    "123": {
+      "conflicting": 0,
+      "groups": 6441,
+      "histogram": {
+        "1": 6441
+      },
+      "width": 1
+    },
+    "1234": {
+      "conflicting": 0,
+      "groups": 6441,
+      "histogram": {
+        "1": 6441
+      },
+      "width": 1
+    },
+    "124": {
+      "conflicting": 0,
+      "groups": 3393,
+      "histogram": {
+        "1": 3393
+      },
+      "width": 1
+    },
+    "13": {
+      "conflicting": 36,
+      "groups": 2925,
+      "histogram": {
+        "1": 2889,
+        "2": 24,
+        "3": 12
+      },
+      "width": 3
+    },
+    "134": {
+      "conflicting": 36,
+      "groups": 2925,
+      "histogram": {
+        "1": 2889,
+        "2": 24,
+        "3": 12
+      },
+      "width": 3
+    },
+    "14": {
+      "conflicting": 36,
+      "groups": 1383,
+      "histogram": {
+        "1": 1347,
+        "2": 24,
+        "3": 12
+      },
+      "width": 3
+    },
+    "2": {
+      "conflicting": 46,
+      "groups": 970,
+      "histogram": {
+        "1": 924,
+        "2": 38,
+        "3": 8
+      },
+      "width": 3
+    },
+    "23": {
+      "conflicting": 46,
+      "groups": 2004,
+      "histogram": {
+        "1": 1958,
+        "2": 38,
+        "3": 8
+      },
+      "width": 3
+    },
+    "234": {
+      "conflicting": 46,
+      "groups": 2004,
+      "histogram": {
+        "1": 1958,
+        "2": 38,
+        "3": 8
+      },
+      "width": 3
+    },
+    "24": {
+      "conflicting": 46,
+      "groups": 970,
+      "histogram": {
+        "1": 924,
+        "2": 38,
+        "3": 8
+      },
+      "width": 3
+    },
+    "3": {
+      "conflicting": 38,
+      "groups": 737,
+      "histogram": {
+        "1": 699,
+        "2": 20,
+        "3": 10,
+        "4": 8
+      },
+      "width": 4
+    },
+    "34": {
+      "conflicting": 38,
+      "groups": 737,
+      "histogram": {
+        "1": 699,
+        "2": 20,
+        "3": 10,
+        "4": 8
+      },
+      "width": 4
+    },
+    "4": {
+      "conflicting": 42,
+      "groups": 236,
+      "histogram": {
+        "1": 194,
+        "2": 24,
+        "3": 6,
+        "4": 12
+      },
+      "width": 4
+    }
+  },
+  "harmless": {
+    "conflicting": 12,
+    "groups": 236,
+    "histogram": {
+      "1": 224,
+      "2": 12
+    },
+    "width": 2
+  },
+  "local": {
+    "alphabet": 4,
+    "example_lines": [
+      3019,
+      1,
+      87,
+      2719
+    ],
+    "forced_collision": [
+      3019,
+      1
+    ],
+    "reconstructed": 6441,
+    "restored": "holds_on_rows",
+    "selection": {
+      "lower": 300,
+      "unneeded": 6021,
+      "upper": 120
+    }
+  },
+  "minimal": [
+    "12"
+  ]
+}

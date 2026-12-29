@@ -158,6 +158,24 @@ class KernelTests(unittest.TestCase):
         with self.assertRaises(k.Invalid):
             k.check(trial(rows), q | {'by':['a']})
 
+    def test_exact_supplement_against_every_small_assignment(self):
+        # For each deterministic four-row table, try every assignment
+        # of symbols from narrower alphabets. A reader must be single valued.
+        groups = ('one','one','one','two')
+        def legal(t, m):
+            return all(t[i]==t[j] or groups[i]!=groups[j] or m[i]!=m[j]
+                       for i,j in combinations(range(4),2))
+        for values in product(range(3),repeat=4):
+            rows = [r.row(i,'table',{'group':groups[i]},t=values[i]) for i in range(4)]
+            got = k.exact_marks(trial(rows),ask('t','group'))
+            n = next(width for width in range(1,4)
+                     if any(legal(values,m) for m in product(range(width),repeat=4)))
+            self.assertEqual(got['width'], n)
+            self.assertEqual(len(got['example']),n)
+            self.assertEqual(len({x['required'] for x in got['example']}),n)
+        with self.assertRaises(k.Invalid):
+            k.exact_marks(sample('three')['record'],sample('three')['claim'])
+
     def test_minimal_fixed_subsets(self):
         z = sample('smaller')
         self.assertEqual(k.minimal_views(z['record'],z['claim']), [['left']])
@@ -180,10 +198,11 @@ class ArchiveTests(unittest.TestCase):
     def test_expected_claims(self):
         positive = set('''motor-quiet register-bind register-entry motor-seek later-identification
             used-entry four-histories four-mismatch four-wrong both-ends received-answer
-            middle-arrival worker-forecast unchanged-sites'''.split())
+            middle-arrival worker-forecast unchanged-sites by-sites early-displays by-place which-place'''.split())
         negative = set('''motor-bind motor-entry actual-partner what-was-sent offered-set
             issued-alone received-alone all-differing all-initial fresh-read simultaneous
-            one-age last-display all-displays'''.split())
+            one-age last-display all-displays two-lists is-mixing-safe with-flag with-count
+            lower-place upper-place'''.split())
         self.assertEqual({c for c,a in self.results.items() if a['finding']==YES},positive)
         self.assertEqual({c for c,a in self.results.items() if a['finding']==NO},negative)
         self.assertEqual(set(self.results),positive|negative)
@@ -395,6 +414,37 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'possible'):
                 reference_motion.check(p)
 
+    def test_recovery_and_independent_walks(self):
+        import recovery
+        result = recovery.check()
+        saved = k.parse((HERE/'evidence/recovery.json').read_text(encoding='utf8'))
+        self.assertEqual(k.key(result), k.key(saved))
+        self.assertEqual(len(result['frames']),16)
+        self.assertEqual(result['minimal'],['12'])
+        self.assertEqual(result['frames']['']['histogram'],{'1':194,'2':24,'3':6,'4':12})
+        self.assertEqual(result['local']['alphabet'],4)
+        self.assertEqual(sorted(result['local']['example_lines']),[1,87,2719,3019])
+        for code, (groups,conflicts) in {
+                'by-place':(308,0), 'two-lists':(236,42), 'is-mixing-safe':(236,12),
+                'lower-place':(280,16), 'upper-place':(280,16), 'which-place':(308,0),
+                'with-count':(278,30), 'with-flag':(248,42), 'early-displays':(3393,0)
+                }.items():
+            got = self.results[code]
+            self.assertEqual((got['groups'],got['conflicting']),(groups,conflicts))
+
+    def test_relation_input_has_no_order_or_multiplicity_channel(self):
+        d = r.relations(self.s)
+        for row in d['rows']:
+            v = row['view']
+            display = [v[k] for k in ('first','second','third','fourth')]
+            relation, = row['answers']['joint']
+            repeat = r.joint_row(row['id'],display,relation[::-1]+relation[:1])
+            self.assertEqual(row,repeat)
+        bound = k.exact_marks(d,self.claims['two-lists']['claim'])
+        self.assertEqual(bound['width'],4)
+        self.assertEqual({t['id'] for t in bound['example']},{'1','87','2719','3019'})
+        self.assertEqual(bound['reconstructed'],6441)
+
     def test_saved_formal_comparison(self):
         # This validates the saved answers and witnesses without invoking F1.
         import f1
@@ -457,6 +507,11 @@ class CommandTests(unittest.TestCase):
             self.assertEqual(result.returncode,expect,(args,result.stderr))
         x=run('four-mismatch','--json','--minimal')
         self.assertEqual(k.parse(x.stdout)['four-mismatch']['minimal'],[['sent']])
+        self.assertEqual(run('one-age','--marks').returncode,2)
+        self.assertEqual(run('last-display','--marks').returncode,2)
+        y=run('motor-entry','--marks','--json')
+        self.assertEqual(y.returncode,1)
+        self.assertEqual(k.parse(y.stdout)['motor-entry']['supplement']['width'],2)
         y=run('--on','four','--claim',k.key(ask('history','sent','digit')),'--json')
         self.assertEqual(y.returncode,1)
         self.assertEqual(k.parse(y.stdout)['custom']['conflicting'],1)

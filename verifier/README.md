@@ -1,6 +1,6 @@
 # Check a claim about a receiver
 
-[What the tests changed](Findings.md) · [Plan and limits](Plan.md) · [28 statements](claims.json) · [Code](kernel.py) · [Tests](test_verifier.py)
+[What has to stay together?](Pairings.md) · [What the tests changed](Findings.md) · [Plan and limits](Plan.md) · [38 statements](claims.json) · [Code](kernel.py) · [Tests](test_verifier.py)
 
 Use this when the record is right but a sentence about it might be wrong. Pick a receiver, a point in its activity and one statement that every case would have to satisfy. The programme either shows an objection, reports missing evidence for receipt, or says the statement holds on these rows.
 
@@ -87,6 +87,7 @@ Use UTF-8 JSON. Values may be strings, integers, booleans, lists and objects. Ze
 - In `possible`, `from` can be empty to try a single constant. `shared_views` counts distinct views occurring more than once. If every view is unique any assignment with a nonempty answer set can pass. `constant_possible` records whether all cases already have a common answer.
 - The checker intersects *all* acceptable sets in each group. The decision is exact. It tries conflicts in increasing size with a budget of 50,000 subsets after merging duplicate sets within each group. If that search ends early, a real conflict is returned with `smallest` false. No claim of minimum size is then made.
 - `--minimal` tries all necessary fixed subsets of up to ten offered fields. It returns every sufficient subset for which no proper subset suffices. `[]` means none works. `[[]]` means a constant suffices. This concerns the fixed fields offered. There may be other encodings or procedures that inspect fields conditionally.
+- `--marks` applies when there is exactly one acceptable answer per row of a `possible` check. An informed recorder could retain a supplementary mark before information is lost. The tool gives the least number of distinct values required in the worst case, a widest group, an assignment for that group and the number of rows reconstructed. The count assumes an unrestricted shared lookup. Try `python3 -ISB verifier/check.py two-lists --marks`. [Proof and limitations](Pairings.md#why-four-different-marks-are-enough-and-sometimes-necessary)
 - In `separate`, an empty `by` pools all rows. Duplicate occurrences of the same pair in a group count once. A pair absent from the file might occur in an unexamined world. Physical impossibility needs a separate account of coverage.
 
 Add `--json` for full results by name or use `--file -` to read standard input. A single claim exits 0 if it holds on the rows, 1 on a counterexample and 2 on missing coverage without a counterexample, invalid data or an input error. Inspect `finding` or the error message to distinguish them. The default survey completes with 0 even with counterexamples. Use `--strict` to apply the single-claim status rules to it. The programme prints results and never runs commands from a claim.
@@ -103,7 +104,8 @@ Add `--json` for full results by name or use `--file -` to read standard input. 
 | `differing`, `initial` | [Reconstruction](read_batches.py) of all thirteen orders of the three reports for each of two requested answers. The study's own association of a consumed name with a completed file is used. |
 | `messages`, `jobs` | The 56 compressed sampling cases and 32 timing cases. No timing label is added to a binary input. |
 | `intervals` | Four records with a fixed earlier strip, both ages in the range 5 through 7 and later U fixed outside the view. |
-| `last`, `lights` | The last input alone or the complete four-display motion file. Each row holds an allowed joint report, not a fresh journey. |
+| `last`, `lights` | The last input alone or the complete four-display motion file. Each row is an allowed joint report. |
+| `relations` | One row per entire four-display input. The `joint` target is the complete set of reports treated as one exact answer. `lower` and `upper` keep local pairings at the two final places. `selected` keeps those at the first place where visits vary when both properties vary. |
 
 Two commands check the extraction by other means. The [installation observer](capture_rail.py) uses a fresh CPython process and runs the two fixed study modules after checking their bytes. The tests compare its output to the saved file exactly. The [walk reconstruction](reference_motion.py) builds journeys and reports independently, then compares every group with the motion file.
 
@@ -113,6 +115,8 @@ python3 -ISB verifier/reference_motion.py
 ```
 
 The tests also try all 2,401 four-case assignments of nonempty acceptable sets from three answers, all 511 nonempty pair tables on three values per side, changes to either side of the rail comparison, damaged inputs and new examples. These tests concern the tool. The study replays have their own commands in the research edition.
+
+The [two-list comparison](Two-lists.md) asks whether *any* rule could reconstruct the complete reports. Use `python3 -ISB verifier/recovery.py` to repeat the sixteen frame comparisons, check the proposed local association and compare with [independent counts from walks](walk_relations.py). See the [working example](Pairings.md) and the [saved result](evidence/recovery.json).
 
 ## Optional comparison with the original formal verifier
 

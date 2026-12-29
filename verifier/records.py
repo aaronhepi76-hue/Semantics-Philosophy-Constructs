@@ -306,6 +306,46 @@ def lights(s, last=False):
                    'the order and sites within each list. It ignores multiplicity of journeys.', rows)
 
 
+def sorted_set(items):
+    """Canonical order by value, retaining the order inside each item."""
+    values = {key(x): x for x in items}
+    return [values[v] for v in sorted(values)]
+
+
+def joint_row(number, display, pairs):
+    # Each side is a SET of complete ordered lists of site observations.
+    # Remove pair order, duplicates and traversal count independently.
+    signs = sorted_set(a for a,b in pairs)
+    visits = sorted_set(b for a,b in pairs)
+    joint = sorted_set(pairs)
+    count = len(joint)
+    free = count == len(signs)*len(visits)
+    fields = dict(zip(('first','second','third','fourth'), display, strict=True))
+    local = [sorted_set([*s[i], v[i][2]] for s,v in pairs) for i in range(2)]
+    chosen = []
+    if len(signs)>1 and len(visits)>1:
+        i = next(i for i in range(2) if visits[0][i]!=visits[1][i])
+        chosen = local[i]
+    record = dict(signs=signs, visits=visits, count=count, free=free,
+                  lower=local[0], upper=local[1], selected=chosen, **fields)
+    return row(number, f'{MOTION} line {number}', record, joint=joint, harmless=free)
+
+
+def relations(s):
+    by_input = {}
+    for x in lights(s)['rows']:
+        v = x['view']
+        line = int(x['id'].split('.')[0])
+        display, pairs = by_input.setdefault(line, (v['display'], []))
+        pairs.append([v['signs'],v['visits']])
+    rows = [joint_row(i,display,pairs) for i,(display,pairs) in by_input.items()]
+    return dataset('hypothetical reader of selected fields of the final report',
+                   'after four displays, before any further observation',
+                   'One row per complete input in the 6441-input archive. The sides are sets. '
+                   'Neither assignment order nor multiplicity survives. Any extra fields named '
+                   'in a claim are additional grants to that reader.', rows)
+
+
 READERS = {
     'motor': lambda s: installation(s, 'motor'),
     'register': lambda s: installation(s, 'reference'),
@@ -316,5 +356,5 @@ READERS = {
     'differing': lambda s: ordered(s, 'settled'),
     'initial': lambda s: ordered(s, 'first'),
     'messages': messages, 'jobs': jobs, 'intervals': intervals,
-    'lights': lights, 'last': lambda s: lights(s, True),
+    'lights': lights, 'last': lambda s: lights(s, True), 'relations': relations,
 }
