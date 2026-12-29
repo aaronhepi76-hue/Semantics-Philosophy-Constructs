@@ -6,7 +6,7 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
-[**How did a new name reach a switch?**](another-place/README.md) Run [the example](another-place/evidence/demo.py), inspect [the memory cases](another-place/evidence/memory_cases.json) or [compare the interleavings](another-place/evidence/episodes.json).
+[**How did a new name reach a switch?**](new-switch/README.md) Run [the example](new-switch/evidence/demo.py), inspect [the memory cases](new-switch/evidence/memory_cases.json) or [compare the interleavings](new-switch/evidence/episodes.json).
 
 [**Why keep a report that changed nothing?**](later-contacts/README.md) [Try an arrival, a point, or a withdrawal](later-contacts/evidence/demo.py) · [What must survive](../papers/what-a-later-sense-can-use.md)
 

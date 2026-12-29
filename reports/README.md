@@ -4,7 +4,7 @@
 
 ## From a reading to a later use
 
-[**How did the first connection get there?**](another-place/README.md) · [Same streams with different order between them](../experiments/another-place/README.md) · [The memory requirement](../papers/which-switch-could-have-moved.md#how-much-history-can-matter)
+[**How did the first connection get there?**](another-place/README.md) · [Same streams with different order between them](../experiments/new-switch/README.md) · [The memory requirement](../papers/which-switch-could-have-moved.md#how-much-history-can-matter)
 
 [**Why keep a report that made no difference?**](later-contacts/README.md) · [Try the continuing receiver](../experiments/later-contacts/README.md)
 

@@ -45,7 +45,7 @@ A frame is an exclamation mark for a completed reversal, or the delivered bit 0 
 
 ## Checks and evidence
 
-From the repository root, run `python3 -ISB tools/replay.py -v another-place`. Each named check can also be run in the evidence directory with `python3 -ISB filename.py`. It prints the corresponding JSON. Keep assertions enabled. [Study checksums](SHA256SUMS)
+From the repository root, run `python3 -ISB tools/replay.py -v new-switch`. Each named check can also be run in the evidence directory with `python3 -ISB filename.py`. It prints the corresponding JSON. Keep assertions enabled. [Study checksums](SHA256SUMS)
 
 | Check | Record | Scope |
 | --- | --- | --- |

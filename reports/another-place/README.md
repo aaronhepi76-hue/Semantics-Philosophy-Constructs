@@ -1,6 +1,6 @@
 # How did the first connection get there?
 
-29 December 2026 · [Try it](../../experiments/another-place/README.md) · [Predictions and corrections](../../agenda/another-place-test.md) · [Proof for any number of controls](../../papers/which-switch-could-have-moved.md) · [What a complete inventory contributes](../../papers/room-for-another-place.md)
+29 December 2026 · [Try it](../../experiments/new-switch/README.md) · [Predictions and corrections](../../agenda/another-place-test.md) · [Proof for any number of controls](../../papers/which-switch-could-have-moved.md) · [What a complete inventory contributes](../../papers/room-for-another-place.md)
 
 Ada has reversed three switches, P, Q and R, twice each. Her other part has received readings on lines X, Y and W. Nobody has told it which switch any of those lines responds to. There could be other switches Ada has never encountered.
 
@@ -33,9 +33,9 @@ For the fourth history the bench made an additional unreported reversal. Ada was
 
 The device did not start with three places in its records. It registered each control as its first operation arrived. It remembered the last bit delivered on each line and counted changes. It already considered familiar controls for a line that had not changed. At the first change on that line it started its persistent list of controls capable of having produced it. As further changes arrived it checked which controls had already moved often enough **at each relevant delivery**. For each remaining link it found whether the other lines could occupy distinct remaining controls. It published the resulting directions and possibilities.
 
-A [follow-up](../../experiments/another-place/evidence/available.json) corrected our description of when W first became related to R. **Before W high**, the other two lines in the first history already left R as the only familiar possibility for W. It still could have been an unoperated site. The final change excluded those other sites. In the second history the corresponding familiar possibility was P.
+A [follow-up](../../experiments/new-switch/evidence/available.json) corrected our description of when W first became related to R. **Before W high**, the other two lines in the first history already left R as the only familiar possibility for W. It still could have been an unoperated site. The final change excluded those other sites. In the second history the corresponding familiar possibility was P.
 
-There is a [proof](../../papers/which-switch-could-have-moved.md#a-condition-that-is-both-necessary-and-sufficient) that this suffices under the stated sampling conditions. A separate [sample queue calculation](../../experiments/another-place/evidence/delay.py) tried initial settings, reversals, samples and delays directly. It gave the same directions and statuses as the operating receiver on every one of 55,987 visible records through six events on the smaller two-line, two-control alphabet, both with and without one unreported reversal. The general argument does not depend on those particular counts.
+There is a [proof](../../papers/which-switch-could-have-moved.md#a-condition-that-is-both-necessary-and-sufficient) that this suffices under the stated sampling conditions. A separate [sample queue calculation](../../experiments/new-switch/evidence/delay.py) tried initial settings, reversals, samples and delays directly. It gave the same directions and statuses as the operating receiver on every one of 55,987 visible records through six events on the smaller two-line, two-control alphabet, both with and without one unreported reversal. The general argument does not depend on those particular counts.
 
 The apparatus has a fixed way of forming links. A newly encountered control was not present in a populated list of possible links before the run. Its particular entry was produced and used during the activity. We did supply how names repeat, which events constitute a completed operation, which lines have to be distinct and what could cause changes.
 
@@ -62,7 +62,7 @@ We cut off the original operations and readings. We gave the second part a limit
 | R | C | L | L |
 | P | A | J | J |
 
-Changing only the earlier entry for W changed the new Dax address. Withholding it left Dax open. Changing the numerical return, while holding the words fixed, switched the result to the one-step destination. Replacing only the Dax address changed the visit while leaving the writer's result intact. Half of the changes of W led to the same final reading at a different site. A rival working out the answer again from the unchanged record continued to give the original address. These [interventions](../../experiments/another-place/evidence/episodes.json) concern which carrier actually mattered here. They do not identify all possible machines with the same behaviour.
+Changing only the earlier entry for W changed the new Dax address. Withholding it left Dax open. Changing the numerical return, while holding the words fixed, switched the result to the one-step destination. Replacing only the Dax address changed the visit while leaving the writer's result intact. Half of the changes of W led to the same final reading at a different site. A rival working out the answer again from the unchanged record continued to give the original address. These [interventions](../../experiments/new-switch/evidence/episodes.json) concern which carrier actually mattered here. They do not identify all possible machines with the same behaviour.
 
 ### What if we cannot identify W?
 
@@ -75,7 +75,7 @@ If one unobserved reversal leaves open a further site U, the second result need 
 
 ## What exactly did the transfer preserve?
 
-Three [follow-up checks](../../experiments/another-place/evidence/available.py) sharpened the interpretation.
+Three [follow-up checks](../../experiments/new-switch/evidence/available.py) sharpened the interpretation.
 
 * Keep the third history, the same three paths converging on D, and zero hidden reversals. Change only W's last report to another low, sampled at the beginning and delivered late. All three directions still read open. Every line still has precisely P, Q and R as familiar alternatives. Only W's additional possibility of another site changes. D now ceases to follow. **Even all the familiar alternatives can be insufficient without an indication of whether they exhaust the possibilities.**
 * With no hidden reversals, the richer lists and the distinctness requirement determine all simultaneous placements. Each permitted link passes its own change tests. Any selection of such links using different sites therefore works together. Replacing only W by P in the first rich packet produces an impossible combination. X and Y still require P and Q. This is a deliberate intervention on the carrier. The later writer reads W alone. It gives the same answer as replacing the whole packet by the genuine second one. Neither result establishes a consistency check at the writer. A further test installed two different fresh names before any request, then selected each independently and tried an absent name.
@@ -85,13 +85,13 @@ Three [follow-up checks](../../experiments/another-place/evidence/available.py) 
 
 There is a [family of histories](../../papers/which-switch-could-have-moved.md#how-much-history-can-matter) with m lines and m + 1 controls. At a particular stage every direction is open. The streams of operations and of readings each agree separately. Even the actual physical wiring can be identical. Earlier changes have reached the recipient in different relations to the operations.
 
-For each of m(m − 1) possible links, a later pair of reversals and one delivery can expose whether that link still matters. At least **m(m − 1) bits of distinction** must survive somewhere accessible for exact answers to all these continuations. Three lines give six bits. In the [finite check](../../experiments/another-place/evidence/memory_cases.json) all 64 histories had different lists of responses to the six continuations. At six lines we tested three examples, not every history.
+For each of m(m − 1) possible links, a later pair of reversals and one delivery can expose whether that link still matters. At least **m(m − 1) bits of distinction** must survive somewhere accessible for exact answers to all these continuations. Three lines give six bits. In the [finite check](../../experiments/new-switch/evidence/memory_cases.json) all 64 histories had different lists of responses to the six continuations. At six lines we tested three examples, not every history.
 
 The condition is exact service to those later uses. A device with a different use can have different requirements. No fixed finite store can meet this particular requirement at every scale. An extensible construction can admit new entries without knowing their names in advance.
 
 ## What was hidden in the inventory?
 
-Given P → Q and W → X, I initially overlooked the possibility of exchange even with just two positions. Adding Q → Q closes that possibility. One additional position then permits W elsewhere. The [separate calculation](../../experiments/another-place/evidence/spare.json) preserves both versions.
+Given P → Q and W → X, I initially overlooked the possibility of exchange even with just two positions. Adding Q → Q closes that possibility. One additional position then permits W elsewhere. The [separate calculation](../../experiments/new-switch/evidence/spare.json) preserves both versions.
 
 For complete n-entry lists an additional blank part with n distinct positions can help separate **any two different nonempty sets of matches** with at most n − 1 simultaneous points while retaining a possibility under each history. This bound is sharp in the general family for n ≥ 3. With enough spare places and just the positive deterministic rows of the [inventory argument](../../papers/room-for-another-place.md), forcing a difference cannot by itself manufacture a further positive equality. This is why the restriction on what can cause a **change** does so much work here. It locally excludes all switches that could not have changed in time.
 
