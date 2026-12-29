@@ -199,3 +199,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `next-operations` · 131b65e | Missed | 0→∅, 1→0, 2→1. Six messages exceed five for one total map. |
 | `next-operations` · 131b65e | Missed | Eight starts under turn and step left. Four moves give 19 classes, thirteen give 255. |
 | `next-operations` · 131b65e | Missed | Split the copies to {3} and {1,3}. True on the second alone leaves open now and 3 on the next a. |
+| `next-operations` · 3cf73f2 follow-up | Missed | (0,E,1,E) and (0,0,1,1) on 0,1,2,E. Third image 1 is ordinary. {1,E} adds the ninth class. |
+| `next-operations` · 3cf73f2 follow-up | Missed | Opposite rotations, three starts and binary target report. Seven classes in one step without merging sites. |

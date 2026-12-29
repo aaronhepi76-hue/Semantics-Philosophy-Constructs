@@ -129,3 +129,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Continuing the source](../agenda/the-source-continues.md) at 85c8d03. The duties differ at every hidden allowance. Retain the general necessity and continuing implementation question. Stable, distinct wiring is a restriction on an unknown map. One 1.1a comparison.
 
 [Movement recipient](../reports/next-operations/README.md) at 131b65e. The numerical bounds concern total deterministic steps. A possible start can disappear in a partial step. Clarify redesigned tables, check the original reader across source conflict, separate the two copies and recheck invalid patterns. One 1.1a comparison.
+
+[Follow-up on movement](../papers/before-the-next-movement.md#counting-what-remains-during-use) at 3cf73f2. The third image need not be extra. If the only extra image is one of the targets, an open pair with it collapses to an image unique among ordinary starts. Nine classes remain necessary in the example. A type alias in a fabricated header also passed. One 1.1a comparison.
