@@ -1,0 +1,413 @@
+{
+  "single": [
+    {
+      "starts": 1,
+      "stream_pairs": 1,
+      "open_throughout": 0,
+      "left_only": 1,
+      "with_turn": 1
+    },
+    {
+      "starts": 2,
+      "stream_pairs": 1,
+      "open_throughout": 1,
+      "left_only": 3,
+      "with_turn": 3
+    },
+    {
+      "starts": 3,
+      "stream_pairs": 1,
+      "open_throughout": 4,
+      "left_only": 5,
+      "with_turn": 7
+    },
+    {
+      "starts": 4,
+      "stream_pairs": 1,
+      "open_throughout": 11,
+      "left_only": 7,
+      "with_turn": 15
+    },
+    {
+      "starts": 5,
+      "stream_pairs": 1,
+      "open_throughout": 26,
+      "left_only": 9,
+      "with_turn": 31
+    },
+    {
+      "starts": 6,
+      "stream_pairs": 1,
+      "open_throughout": 57,
+      "left_only": 11,
+      "with_turn": 63
+    },
+    {
+      "starts": 7,
+      "stream_pairs": 1,
+      "open_throughout": 120,
+      "left_only": 13,
+      "with_turn": 127
+    },
+    {
+      "starts": 8,
+      "stream_pairs": 1,
+      "open_throughout": 247,
+      "left_only": 15,
+      "with_turn": 255
+    }
+  ],
+  "three": {
+    "controls": [
+      "0",
+      "1",
+      "3"
+    ],
+    "true_driver": "0",
+    "all_starts": [
+      [
+        "read",
+        "W",
+        0
+      ],
+      [
+        "move",
+        "1"
+      ],
+      [
+        "move",
+        "3"
+      ],
+      [
+        "move",
+        "0"
+      ],
+      [
+        "read",
+        "W",
+        1
+      ],
+      [
+        "move",
+        "0"
+      ],
+      [
+        "move",
+        "3"
+      ],
+      [
+        "move",
+        "1"
+      ],
+      [
+        "read",
+        "W",
+        0
+      ],
+      [
+        "move",
+        "0"
+      ],
+      [
+        "move",
+        "1"
+      ],
+      [
+        "move",
+        "3"
+      ],
+      [
+        "read",
+        "W",
+        1
+      ]
+    ],
+    "missing_last": [
+      [
+        "read",
+        "W",
+        0
+      ],
+      [
+        "move",
+        "1"
+      ],
+      [
+        "move",
+        "3"
+      ],
+      [
+        "move",
+        "0"
+      ],
+      [
+        "read",
+        "W",
+        1
+      ],
+      [
+        "move",
+        "0"
+      ],
+      [
+        "move",
+        "3"
+      ],
+      [
+        "move",
+        "1"
+      ],
+      [
+        "read",
+        "W",
+        0
+      ],
+      [
+        "move",
+        "0"
+      ],
+      [
+        "move",
+        "1"
+      ],
+      [
+        "read",
+        "W",
+        1
+      ],
+      [
+        "move",
+        "3"
+      ]
+    ],
+    "samples_both": [
+      [
+        "W",
+        0,
+        0
+      ],
+      [
+        "W",
+        3,
+        1
+      ],
+      [
+        "W",
+        4,
+        0
+      ],
+      [
+        "W",
+        7,
+        1
+      ]
+    ],
+    "shorter": [
+      {
+        "word": "",
+        "reply": [
+          "open"
+        ]
+      },
+      {
+        "word": "a",
+        "reply": [
+          "open"
+        ]
+      },
+      {
+        "word": "b",
+        "reply": [
+          "open"
+        ]
+      },
+      {
+        "word": "aa",
+        "reply": [
+          "open"
+        ]
+      },
+      {
+        "word": "ab",
+        "reply": [
+          "open"
+        ]
+      },
+      {
+        "word": "ba",
+        "reply": [
+          "open"
+        ]
+      },
+      {
+        "word": "bb",
+        "reply": [
+          "open"
+        ]
+      }
+    ],
+    "bba": [
+      {
+        "stage": 0,
+        "test": [
+          "0",
+          "1"
+        ],
+        "changed_tests": 1,
+        "full": false,
+        "omitted": true,
+        "replies": [
+          [
+            "open"
+          ],
+          [
+            "open"
+          ]
+        ]
+      },
+      {
+        "stage": 1,
+        "test": [
+          "0",
+          "3"
+        ],
+        "changed_tests": 1,
+        "full": false,
+        "omitted": true,
+        "replies": [
+          [
+            "open"
+          ],
+          [
+            "open"
+          ]
+        ]
+      },
+      {
+        "stage": 2,
+        "test": [
+          "1",
+          "3"
+        ],
+        "changed_tests": 1,
+        "full": false,
+        "omitted": true,
+        "replies": [
+          [
+            "open"
+          ],
+          [
+            "open"
+          ]
+        ]
+      },
+      {
+        "stage": 3,
+        "test": [
+          "3"
+        ],
+        "changed_tests": 2,
+        "full": false,
+        "omitted": true,
+        "replies": [
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "source_changed_after_transfer": "conflict",
+    "interchange": [
+      [
+        "open"
+      ],
+      [
+        "fixed",
+        "3"
+      ],
+      [
+        "open"
+      ]
+    ],
+    "intermediate_alteration": [
+      [
+        "open"
+      ],
+      [
+        "fixed",
+        "3"
+      ],
+      [
+        "open"
+      ]
+    ],
+    "unaffected_b": [
+      [
+        "open"
+      ],
+      [
+        "open"
+      ]
+    ]
+  },
+  "rival": {
+    "open_inputs": 4,
+    "compatible_selectors": 24,
+    "all_have_separating_continuation": 24
+  },
+  "access": {
+    "rejected": {
+      "elsewhere": "other sites may be possible",
+      "none": "other sites may be possible",
+      "unknown": "unknown site",
+      "empty": "missing or empty list of possible starts",
+      "changed_inventory": "changed contract",
+      "changed_rules": "changed contract",
+      "truncated": "missing or malformed test outcomes",
+      "unknown_command": "missing command"
+    },
+    "silently_omitted": [
+      [
+        "open"
+      ],
+      [
+        "fixed",
+        "3"
+      ]
+    ],
+    "old_left_transfer_equal": true,
+    "with_new_rotation": [
+      [
+        "open"
+      ],
+      [
+        "fixed",
+        "0"
+      ]
+    ]
+  },
+  "batch": [
+    {
+      "lines": 2,
+      "distinct_stream_pairs": 1,
+      "physical_records": 1,
+      "left_only": 1,
+      "rotation_and_left": 4,
+      "told_row_first": 2,
+      "different_continuations": 8
+    },
+    {
+      "lines": 3,
+      "distinct_stream_pairs": 1,
+      "physical_records": 1,
+      "left_only": 1,
+      "rotation_and_left": 64,
+      "told_row_first": 4,
+      "different_continuations": 384
+    }
+  ]
+}

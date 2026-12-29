@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**Before the next movement is known**](next-operations/README.md) Why one more means of moving can make every possible start matter. [Proof](../papers/before-the-next-movement.md) · [Working receiver](../experiments/movement-words/README.md)
+
 [**How did the first connection get there?**](another-place/README.md) · [Same streams with different order between them](../experiments/new-switch/README.md) · [The memory requirement](../papers/which-switch-could-have-moved.md#how-much-history-can-matter)
 
 [**Why keep a report that made no difference?**](later-contacts/README.md) · [Try the continuing receiver](../experiments/later-contacts/README.md)

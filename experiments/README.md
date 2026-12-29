@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**What must reach a later part?**](movement-words/README.md) [Try different movements](movement-words/evidence/demo.py) · [Compare the transfers](movement-words/evidence/delivery.json)
+
 [**How did a new name reach a switch?**](new-switch/README.md) Run [the example](new-switch/evidence/demo.py), inspect [the memory cases](new-switch/evidence/memory_cases.json) or [compare the interleavings](new-switch/evidence/episodes.json).
 
 [**Why keep a report that changed nothing?**](later-contacts/README.md) [Try an arrival, a point, or a withdrawal](later-contacts/evidence/demo.py) · [What must survive](../papers/what-a-later-sense-can-use.md)

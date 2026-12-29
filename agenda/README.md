@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What must pass between parts?
+
+[Question](next-operations.md) · [Conjectures and controls](next-operations-test.md) · [What changes when there are two movements?](../reports/next-operations/README.md) · [What if the source continues?](the-source-continues.md)
+
 ## What if the first list of things can grow?
 
 [Question and correction](another-place.md) · [The contribution of the inventory](../papers/room-for-another-place.md) · [Which switch could have moved?](../papers/which-switch-could-have-moved.md) · [Predictions and rivals](another-place-test.md) · [Findings and corrections](../reports/another-place/README.md)
