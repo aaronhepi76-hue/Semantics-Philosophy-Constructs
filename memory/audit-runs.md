@@ -125,3 +125,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Next operations](../agenda/next-operations.md) at 0c6264a. Fix the repertoire before transfer. An arbitrary table arriving later separates every pair of distinct sets at once. For a known single movement, first coalescence time and place specify the future. One 1.1a comparison.
 
 [Later movements](../agenda/next-operations-test.md) at b17cab8. Count classes at a common remaining length, reach them from legal starts and choose the row only after the whole transfer. On two sites the empty word alone gives four different replies including conflict. Expanded the comparison. One 1.1a comparison.
+
+[Continuing the source](../agenda/the-source-continues.md) at 85c8d03. The duties differ at every hidden allowance. Retain the general necessity and continuing implementation question. Stable, distinct wiring is a restriction on an unknown map. One 1.1a comparison.

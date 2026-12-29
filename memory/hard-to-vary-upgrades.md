@@ -194,3 +194,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `next-operations` · b17cab8 | Missed | Three starts and extra q. The digit pair reaches ten classes. All subsets would give eleven. |
 | `next-operations` · b17cab8 | Missed | 0→0, 1→q, q→0, 2→2. Three-start classes are unchanged through one step, then split. |
 | `next-operations` · b17cab8 | Missed | Choose the row before transfer on three lines. Four messages suffice instead of 64. |
+| `the-source-continues` · 85c8d03 | Caught | W0 P W1 then Q Q R or Q R R. New X0 X1 X0 forces Q versus R at zero allowance. |
+| `the-source-continues` · 85c8d03 | Missed | W0 or W1, P and d+1 alternating samples beginning high. P forced only after W0. |
