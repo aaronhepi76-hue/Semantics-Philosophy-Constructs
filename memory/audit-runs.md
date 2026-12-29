@@ -185,3 +185,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Scope of the attribution checks](../verifier/Plan.md) at 4e007aa. Holding the world and request fixed, changing the answer sought changes full delivery from three to two of thirteen schedules. At T the blank frame is appended to earlier marks. A snapshot does not account for all earlier inputs. One 1.1a comparison.
 
 [Checks of the recipient and record](../verifier/Findings.md) at f35c229. Distinguish setup from the first seek before displacement. One of 23 records uses five positions. Every extra pairing is allowed under a different input. Two checks depend on the definition of change or on a previously reconstructed answer. One 1.1a comparison.
+
+[Could any other rule recover the paired reports?](../verifier/Two-lists.md) at 39b991b. A bad assignment of marks challenges that assignment. Canonicalise the two sets and relation separately. Supplying a count includes the information in the flag. One 1.1a comparison.
