@@ -82,7 +82,7 @@ Thus no fixed limit on the number of inlets in each independent comparison can s
 
 ## How large can the indispensable set be?
 
-Here is a stronger result. The number of additional inlets that can each be individually necessary to force one pair can grow exponentially in K, even for a fixed alphabet. This concerns the amount of **separate evidence**, not the time needed to compute an answer.
+Here is a stronger result. The number of additional inlets that can each be individually necessary to force one pair can grow exponentially in K, even for a fixed alphabet. This concerns the amount of **separate evidence**. Its implications for time depend on how inputs are accessed.
 
 A general upper bound follows just from subsequences. Hold the two target records fixed and restrict attention to the effect of the others on the pair for the present act. Discard a duplicate auxiliary record or any that can be obtained by deleting marks from another. The retained records impose exactly the same restrictions on words. Their own placements can be chosen independently once the word is fixed. This removal is only for the present comparison. The discarded inlets might receive new contacts later or have private uses.
 
@@ -111,6 +111,10 @@ Put cd between successive blocks and append xx. The four fixed records fit. The 
 For example take m = 1. Four non-target letters a, a, b, b must accommodate both orders ab and ba after c. With only one c there is room for at most one letter before it, yet two additional inlets require ac and bc. Giving them a second c uses the event which would have allowed two x's.
 
 For any K ≥ 7 put m = floor(K/7). Prefix each of the four fixed records with K − 7m extra copies of d. Under separation the exact count of d increases by that amount. All four records still use every d and need the same numbers of a, b and c in the blocks after the added prefix. Nothing else fits before the added d's except possible x events, which are erased in the argument. Prefix the same d's to the witnesses. Thus at least 2^floor(K/7) auxiliary records can each be indispensable. The other four fixed records need not all be indispensable. The upper and lower bounds establish exponential growth, leaving the best constants open.
+
+### A lower bound on reading the input
+
+A qualification after 2c81bbe. Assume a deterministic exact reader starting with the lengths and random access to each record, paying for every individual mark inspected. Allow repeated records, with no promise that the input list is exhaustive. On the full instance it must inspect each of the m × 2^m binary choices. Otherwise change an unread a to b or b to a. This leaves a duplicate of another record and removes exactly the original restriction. Its omission witness admits separation of the two x events, but the reader would make the very same observations and return the same answer. At m = 1 replace ac with bc. The word bcabaxx suffices. This reads as a lower bound exponential in K, linear in the size of the displayed binary records. It makes no assertion about parallel depth, the cost after preprocessing or a promised list supplied in a special representation.
 
 ## How a receiver could do it
 

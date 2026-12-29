@@ -217,3 +217,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `no-shared-sequence` · 3e5c1a5 | Missed | n=8 and q=1 gives 16+16+9+8=49 against 50. At 66 an extra a fits. |
 | `no-shared-sequence` · 3e5c1a5 | Caught | aba / abc / bcc vs bcb. Same first link. Sums 7 and 8 give 17 vs 18. |
 | `no-shared-sequence` · 3e5c1a5 | Missed | At fixed second reference change 20 to 19 between movements. Expect 27 then 19. Reusing the old value gives 27 then 20. |
+| `incomplete-inlets` · 2c81bbe | Caught | aba / caca / ccb. Original a still 1. Latest a 2. Grammar no longer ready. |
+| `incomplete-inlets` · 2c81bbe | Caught | aba / abc / bcc forces 1 in abacc, abcac and abcca. |
+| `incomplete-inlets` · 2c81bbe | Missed | Three registered terms give 6 + count(b). No extra information about the sum. |
+| `incomplete-inlets` · 2c81bbe | Missed | Flip one binary letter. Duplicate record admits the omitted witness. All m × 2^m binary input marks matter to serial reading. |
+| `incomplete-inlets` follow-up · 81ab850 | Caught | Rewriting only on equality passes the edits while replacing the ordinary result on delivery nine. |
+| `incomplete-inlets` follow-up · 81ab850 | Missed | A constant 2 on early determination fits both main order sweeps. aba / ab / bcc requires 1 before the last word. Vary the incoming reference. |

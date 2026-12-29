@@ -151,3 +151,7 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Selection by incomplete inlets](../agenda/no-shared-sequence-test.md) at 3e5c1a5. The shared construction needs 49 events against a disjoint minimum of 50. No promise of grammar completion. Vary a physical value between reads and vary the actual sum at a fixed link. One 1.1a comparison.
 
 [Amended selection tests](../agenda/no-shared-sequence-test.md) at a085afa. The 49 and 50 cases, fixed-link change of sum, unpromised completions and change of stored position between uses stand as predictions. Actual use requires examination of the transfer. One 1.1a comparison.
+
+[Three incomplete inlets](../reports/incomplete-inlets/README.md) at 2c81bbe. The ninth calculation replaces the eighth. Both rail reads use the transferred reference. Changing the subject can change readiness. At aba / abc / bcc three source words survive. The arithmetic mark counts determine the sum. For a serial input reader the indispensable-record result does give a lower bound on reads. [Follow-up](../agenda/keeping-the-first-connection.md). One 1.1a comparison.
+
+[Which calculation reached the transfer?](../agenda/keeping-the-first-connection.md) at 81ab850. Rewriting on equality can pass the edits. Check actual writes, both early ranks and the first incoming value. After eight an extra c from A preserves agreement, an extra b conflicts with private inputs still ready after the closing word. One 1.1a comparison.
