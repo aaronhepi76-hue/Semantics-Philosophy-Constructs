@@ -139,3 +139,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `many-senses` · e45030b follow-up | Missed | With *here* always at middle a fixed index passes. Point right and restore Middle 2. Bim is now at 2. |
 | `many-senses` · e45030b follow-up | Missed | A displayed term bypassed by calculation from the original words still allows downstream reply alterations. |
 | `many-senses` · 98d3b44 | Missed | One site. A valid empty assignment and no assignments both give the empty union. Only the former permits the contact. |
+| `many-senses` · 45c73fb | Caught | Two empty route tables. The directive can still report unknown or conflict using name membership and row existence. |
+| `many-senses` · 45c73fb | Missed | Suspend B’s last receipt. Totals three and four both mark all places. Restore it and the fresh sites are right and middle. |

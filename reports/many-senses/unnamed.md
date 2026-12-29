@@ -26,7 +26,7 @@ The old *Look Dax* directed nothing. But the old device could already **use** th
 - Give it the assertion *Dax has one more than Ker*. That would place Dax in the middle with Bim. The stored relations now conflict.
 - Instead assert *Dax has one more than Bim*. Dax is now at 3. A subsequent *Look Dax* directs the detector to the right.
 
-The earlier operation for adding an assertion could already introduce a new name and enforce distinctness. The directive could only look up a route. It had no way of calling that first operation.
+The earlier operation for adding an assertion could already introduce a new name and enforce distinctness. For site selection the directive could only look up a saved route. It also checked missing delivery, conflict and name membership to report a status. Its two empty sets of routes had already given different statuses in the quotation example. The directive could not call the operation for introducing another name.
 
 We tried two changes on the same preparation. One supplied a reader that could register which sites were still possible for the old names. The other let the bare directive apply the old distinctness operation to the new name, without any additional restriction on its site. **Both now gave right.** The second change connected the directive to an existing operation. No new sense or arithmetic was required.
 
@@ -47,6 +47,14 @@ For n places and n − 1 names already in use, every assignment leaves exactly o
 Both new arrangements gave the three predicted directions. Leave everything in the total-three preparation unchanged and deliver **middle and right** instead of left and middle to the added reader. It now directs the contact to the left even when every site looks grey. Restore the delivery and it points right. The route through the old operation still directs right because it never receives that altered report.
 
 With the last receipt suspended in history B, only Left 1 is known. The place for the unnamed cup stays fixed for total five and becomes uncertain for three or four. With all earlier receipts suspended it stays uncertain in each case. A genuinely new spelling works under the granted convention. Permit another spelling of an already named cup and the necessity of the remaining place disappears.
+
+## What is left for another activity?
+
+The first direction agrees in both repairs. What remains in the old system differs. See the [two implementations](../../experiments/later-module/evidence/remaining.py) and the [record of the old state](../../experiments/later-module/evidence/unused.json). In the example with Bim in the middle, the added reader gives a rightward address and leaves the old recipient unchanged. The other operation writes Dax into the recipient's name relation and saves a route. If the next directive goes through the **old** procedure alone, it will therefore meet an unknown name in the first case and direct right in the second. This is a deduction from the checked states and procedure. The follow-up recorded the states, without performing that further ordinary directive.
+
+Nor can we simply retain the present list of occupied places and discard everything else. Suspend the third count receipt in B. For both total three and total four, left is occupied by a named cup and either other place could be occupied by the second. The marked places are all three in both cases. Restore the receipt. Total three now gives right. Total four gives middle. The earlier list of marks by itself could not have produced both responses to restoration.
+
+For the fresh colour check the apparatus passes the selected address to the detector. No result here shows the recipient going on to use that colour. That is a further question about feedback.
 
 ## Why this matters for perception
 
