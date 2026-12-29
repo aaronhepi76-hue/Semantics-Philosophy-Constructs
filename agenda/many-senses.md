@@ -27,3 +27,11 @@ The open step is to connect the general restrictions with a working organisation
 ## What could make this the wrong next question?
 
 If earlier work already supplies the construction under the proposed changes, reproduce it and isolate what remains. If a proposed universal family merely admits everything it can already execute, or if the interpretation enters with every input, narrow the claim before building. If two architectures differ only in an inaccessible description, decide whether any required operation or intervention could come out differently. If no common claim can survive the range from passive contacts to entirely new kinds of agent, identify the obstruction and limit the design. The order is to challenge this question first, then state a theory and its refuting conditions before running new tests.
+
+## Decision after checking acf6560
+
+There is a fourth meaning of cover. **One already prepared recipient must be able to take up any permitted later addition, before knowing which it will be when it keeps the earlier work.** The later addition and its interpretation may be supplied. Nothing in this claim gives the recipient the capacity to invent them.
+
+In the manuscript's two-ticket example, if the selected ticket is known in advance one bit suffices. With the earlier records destroyed, any two different pairs of marks could be separated by an admissible later request. The same earlier preparation needs four states. The manuscript's universal claims expressly allow different preparations for different challenges. This stronger requirement on the timing of preparation is a separate design problem.
+
+Start with that case. Establish what could make a **particular connection newly operative** across the boundary, along with what the late addition cannot recover. Hold fixed everything already delivered and retained when altering the new module. Distinguish a difference that never crossed the contact from one that crossed and was lost or could no longer be used. The packet of earlier results is sufficient to limit the universal claim. The separate [connection question](README.md#how-does-a-connection-first-become-available) stays part of this inquiry.

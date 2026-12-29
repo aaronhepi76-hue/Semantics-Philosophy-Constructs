@@ -1,0 +1,42 @@
+{
+  "id": "join-open",
+  "parents": [
+    "identity-return"
+  ],
+  "action": "pause",
+  "note": "The general scope now includes separate or integrated physical, mathematical and language contacts in one continuing agent.",
+  "focus": "module-join",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Before treating a new connection as an acquisition, check whether later integration has done more than instantiate a supplied kind. The identity case formed particular connections."
+    },
+    "module-join": {
+      "title": "Can one prepared recipient take up a later module and form a particular connection?",
+      "why": "The general scope now includes separate or integrated physical, mathematical and language contacts in one continuing agent.",
+      "state": "active",
+      "last": "Question reviewed. Distinguish a different preparation for each use, one preparation before the later addition, and obtaining the operation for oneself.",
+      "next": "Record an independent use, competing accounts and a boundary on possible extensions. Audit those claims before constructing or running a new test.",
+      "test": "The old preparation must be fixed before the addition is known. A supplied dictionary, privileged record or fresh start cannot count as an achievement of an earlier operation.",
+      "depends": [
+        "reach",
+        "one-continuation",
+        "enduring",
+        "connected",
+        "two-exposures",
+        "one-or-two",
+        "next-candidate",
+        "theory-first"
+      ],
+      "refs": [
+        "agenda/many-senses.md",
+        "reports/enduring/README.md"
+      ]
+    }
+  },
+  "told": []
+}

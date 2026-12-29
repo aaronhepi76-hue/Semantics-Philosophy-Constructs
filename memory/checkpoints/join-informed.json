@@ -1,0 +1,17 @@
+{
+  "id": "join-informed",
+  "parents": [
+    "join-open"
+  ],
+  "action": "tell",
+  "note": "Reported the verified public copy, the difference between truth and joint settlement, the transfer limit and the wider question.",
+  "focus": "module-join",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [
+    "one-continuation",
+    "public-research-view"
+  ]
+}

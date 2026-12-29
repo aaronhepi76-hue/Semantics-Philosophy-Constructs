@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [public-research-check](checkpoints/public-research-check.json)
+Latest recorded in this copy · [join-informed](checkpoints/join-informed.json)
 
-## enduring-contact
+## module-join
 
-**Could the difference between an enduring individual and a replacement become available in one activity?** · active
+**Can one prepared recipient take up a later module and form a particular connection?** · active
 
-Reopen identity first. The last study showed a selective effect on a supplied connection. It left the outside question open.
+The general scope now includes separate or integrated physical, mathematical and language contacts in one continuing agent.
 
-**Last checked** — Two original passive wires allow all the same finite reports. The new question is under independent review before a theory or trial.
+**Last checked** — Question reviewed. Distinguish a different preparation for each use, one preparation before the later addition, and obtaining the operation for oneself.
 
-**Next** — Check the outside criterion, the receiver's access, a competing use and the case for priority.
+**Next** — Record an independent use, competing accounts and a boundary on possible extensions. Audit those claims before constructing or running a new test.
 
-**What would change this** — Decline an identity attribution that describes only a shared property or assigned route. Determine which changes could defeat it.
+**What would change this** — The old preparation must be fixed before the addition is known. A supplied dictionary, privileged record or fresh start cannot count as an achievement of an earlier operation.
 
-Review if these change — [theory-first](clarifications.md#theory-first), [workflow-scope](changes.md#workflow-scope), [one-or-two](studies.md#one-or-two), [conditional-combinations](changes.md#conditional-combinations), [credit](clarifications.md#credit). [enduring.md](../agenda/enduring.md) · [question.md](../reports/one-or-two/question.md)
+Review if these change — [reach](clarifications.md#reach), [one-continuation](changes.md#one-continuation), [enduring](studies.md#enduring), [connected](studies.md#connected), [two-exposures](studies.md#two-exposures), [one-or-two](studies.md#one-or-two), [next-candidate](README.md#next-candidate), [theory-first](clarifications.md#theory-first). [many-senses.md](../agenda/many-senses.md) · [enduring](../reports/enduring/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -26,7 +26,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 
 [Does the investigation assume what it aims to explain?](clarifications.md#circularity) Use the [check before and after a study](../agenda/episode.md#could-the-setup-already-settle-the-claim).
 
-**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers), [public-research-view](changes.md#public-research-view)
+**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers)
 
 | Line | Status | Reason or return condition |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | First review how to distinguish a fixed route opening from forming a new connection under a fixed rule. See one-or-two. No new perception trial has begun. |
+| [next-candidate](README.md#next-candidate) | paused | Before treating a new connection as an acquisition, check whether later integration has done more than instantiate a supplied kind. The identity case formed particular connections. |
 
 ## Return history
 
@@ -124,6 +124,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [workflow-reported](checkpoints/workflow-reported.json) → [next-candidate](README.md#next-candidate). The initial historical comparison was withdrawn. What changed in the two proposals and in the dated record is identified.
 - [identity-reopened](checkpoints/identity-reopened.json) → [enduring-contact](README.md#enduring-contact). Reopen identity first. The last study showed a selective effect on a supplied connection. It left the outside question open.
 - [public-research-check](checkpoints/public-research-check.json) → [enduring-contact](README.md#enduring-contact). Checked the collected edition against the public research and its inventories. Preserve the open identity inquiry and the return order.
+- [enduring-checked](checkpoints/enduring-checked.json) → [enduring-contact](README.md#enduring-contact). The tests separate compulsory identity, direct use and support for future settlement. Retain all other dependencies after checking added agenda links.
+- [identity-return](checkpoints/identity-return.json) → [next-candidate](README.md#next-candidate). An earlier grade was selected by a saved connection. Exact transitions give a joint settlement limit. A hidden transfer defeats identification with a shell.
+- [join-open](checkpoints/join-open.json) → [module-join](README.md#module-join). The general scope now includes separate or integrated physical, mathematical and language contacts in one continuing agent.
+- [join-informed](checkpoints/join-informed.json) → [module-join](README.md#module-join). Reported the verified public copy, the difference between truth and joint settlement, the transfer limit and the wider question.
 
 ## survey
 
@@ -231,7 +235,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — First review how to distinguish a fixed route opening from forming a new connection under a fixed rule. See one-or-two. No new perception trial has begun.
+**Next** — Before treating a new connection as an acquisition, check whether later integration has done more than instantiate a supplied kind. The identity case formed particular connections.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -344,5 +348,11 @@ Review if these change — [audit-rule](clarifications.md#audit-rule), [review-m
 **Completed** · Does challenging the question and proposed tests sooner change what they can decide?. Two proposed tests improved. The earlier grid shortcut answered a different question. The comparison of full procedures is open. Keep the working kit available.
 
 Review if these change — [theory-first](clarifications.md#theory-first), [audit-check-boundary](changes.md#audit-check-boundary), [audit-rule](clarifications.md#audit-rule). [workflow-review.md](../agenda/workflow-review.md) · [test.md](../reports/workflow-review/test.md)
+
+## enduring-contact
+
+**Completed** · Could the difference between an enduring individual and a replacement become available in one activity?. An earlier grade was selected by a saved connection. Exact transitions give a joint settlement limit. A hidden transfer defeats identification with a shell.
+
+Review if these change — [theory-first](clarifications.md#theory-first), [workflow-scope](changes.md#workflow-scope), [one-or-two](studies.md#one-or-two), [conditional-combinations](changes.md#conditional-combinations), [credit](clarifications.md#credit). [enduring.md](../agenda/enduring.md) · [question.md](../reports/one-or-two/question.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -39,6 +39,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Must the contacts happen together?](#unpaired-pulses)
 - [Can the parts still work when the whole fails?](#one-or-two)
 - [Could the simpler rule work?](#audit-contrast)
+- [Could it have been the same individual?](#enduring)
 
 ### Related plans, texts and earlier cases
 
@@ -537,5 +538,15 @@ question theory refutation audit experiment · when to use the workflow · first
 Reading an isolated amount before rewriting it and keeping a site edit reachable improved two proposals. Three recent studies have separately dated versions of their plan changes and results. In the earlier timing grid the delivered bit identifies the sender but already fails to identify which record the device used. A separate pair already defeated the sender shortcut. Withdraw the claimed historical advantage. A challenge after a result still matters. One assisted and two unaided readers can examine completed claims. Leave the method out of exploration and design.
 
 Review if these change — [perception-agenda](studies.md#perception-agenda), [subject-matter](studies.md#subject-matter), [one-past](studies.md#one-past), [another-occasion](studies.md#another-occasion), [count-together](studies.md#count-together), [unpaired-pulses](studies.md#unpaired-pulses), [one-or-two](studies.md#one-or-two), [after-use](studies.md#after-use), [late-reading](studies.md#late-reading), [audit-contrast](studies.md#audit-contrast), [audit-rule](clarifications.md#audit-rule), [theory-first](clarifications.md#theory-first), [automatic](clarifications.md#automatic), [review-method](clarifications.md#review-method). [workflow-review](../reports/workflow-review/README.md) · [workflow-review.md](../agenda/workflow-review.md) · [test.md](../reports/workflow-review/test.md) · [START-HERE.md](../workflow/START-HERE.md) · [WORKFLOW.md](../workflow/WORKFLOW.md) · [STUDY.md](../workflow/STUDY.md) · [REVIEW.md](../workflow/REVIEW.md) · [EXAMPLE.md](../workflow/EXAMPLE.md) · [AUDIT.md](../workflow/AUDIT.md) · [EDITION.md](../workflow/EDITION.md) · [check_workflow.py](../tools/check_workflow.py) · [package_workflow.py](../tools/package_workflow.py)
+
+## enduring
+
+**Could it have been the same individual?**
+
+one or two distinct individuals · survival under later contact · one next operation or two · least starting stock · delayed comparison · alternating switch A B A · an invisible exchange of contents · three then two then five
+
+A later vessel reading can determine which past grades compare. On a two-position switch every shorter link of A B A can be established separately and no continuation establishes both. A transfer breaks attribution to the shell.
+
+Review if these change — [one-or-two](studies.md#one-or-two), [unpaired-pulses](studies.md#unpaired-pulses), [what-changed](studies.md#what-changed), [perception-agenda](studies.md#perception-agenda), [count-together](studies.md#count-together), [credit](clarifications.md#credit), [future-access](changes.md#future-access). [enduring](../experiments/enduring/README.md) · [enduring](../reports/enduring/README.md) · [argument.md](../reports/enduring/argument.md) · [uses.json](../experiments/enduring/evidence/uses.json) · [check_all.json](../experiments/enduring/evidence/check_all.json) · [enduring-test.md](../agenda/enduring-test.md) · [enduring.md](../agenda/enduring.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

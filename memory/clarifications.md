@@ -19,6 +19,7 @@ These are public paraphrases. A project clarification sets the scope of our work
 - [How do we use the review method?](#audit-rule)
 - [What work would another experiment do?](#theory-first)
 - [What part does Computational Semantics play?](#grounding)
+- [The intended scope of the sensing and perception work](#reach)
 
 ## logic
 
@@ -169,5 +170,15 @@ Use the manuscript as a starting account that both collaborators can criticise. 
 Separate what the account says, the strongest competing explanation, what follows on paper, and the earlier conditions that actually directed the use. Try to keep the mechanism fixed while changing what the interpreter supposes it concerns. Record a failure of unique attribution when appropriate.
 
 Review if these change — [theory-first](clarifications.md#theory-first), [refute](clarifications.md#refute), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [grounding.md](../reports/about-an-opening/grounding.md) · [symmetry.md](../reports/about-an-opening/symmetry.md) · [sources.md](../reports/about-an-opening/sources.md) · [sources](../sources/README.md)
+
+## reach
+
+**The intended scope of the sensing and perception work** · Project clarification
+
+Cover what different kinds of agent could need for this layer. Allow any number of separate or integrated processes, including physical contact, mathematics and language. Distinguish compatibility with a proposed architecture from what one continuing agent can do.
+
+Keep the inquiry on this layer. Reopen the development order only if a finding requires it. Keep any substantial proposed revision of the Semantics separate and provisional. Preserve the difference between constructing a machine and crediting an achievement.
+
+Review if these change — [scale](clarifications.md#scale), [logic](clarifications.md#logic). [many-senses.md](../agenda/many-senses.md) · [episode.md](../agenda/episode.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

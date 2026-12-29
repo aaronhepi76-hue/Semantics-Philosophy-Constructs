@@ -39,6 +39,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A useful calculation can already be available in review](#audit-check-boundary)
 - [What does the research procedure improve?](#workflow-scope)
 - [What can a reader reproduce from this edition?](#public-research-view)
+- [Can individually obtainable connections be made available together?](#one-continuation)
 
 ## level
 
@@ -529,5 +530,19 @@ Review if these change — [workflow-check](README.md#workflow-check), [workflow
 **Keep** — The scientific comparisons and their qualifications remain. The question about an enduring individual is open. No change of priority for the other lines follows from collecting this edition.
 
 Review if these change — [access-to-change](changes.md#access-to-change), [after-use](studies.md#after-use), [agenda-shift](changes.md#agenda-shift), [alignment](README.md#alignment), [another-occasion](studies.md#another-occasion), [assumption-review](README.md#assumption-review), [attachment](README.md#attachment), [audit-check-boundary](changes.md#audit-check-boundary), [audit-contrast](studies.md#audit-contrast), [audit-potential](README.md#audit-potential), [audit-rule](clarifications.md#audit-rule), [audit-use](changes.md#audit-use), [before-a-row](README.md#before-a-row), [between-occasions](changes.md#between-occasions), [break-and-loss](changes.md#break-and-loss), [circularity](clarifications.md#circularity), [communication](clarifications.md#communication), [conditional-combinations](changes.md#conditional-combinations), [continued-use](changes.md#continued-use), [count-together](studies.md#count-together), [creative-audit](studies.md#creative-audit), [creative-review](README.md#creative-review), [credit](clarifications.md#credit), [directed-use](README.md#directed-use), [duration-link](changes.md#duration-link), [enduring-contact](README.md#enduring-contact), [forced-grouping](changes.md#forced-grouping), [future-access](changes.md#future-access), [grounding](clarifications.md#grounding), [interval-answer](studies.md#interval-answer), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [omission-scope](changes.md#omission-scope), [one-middle](README.md#one-middle), [one-or-two](studies.md#one-or-two), [one-past](studies.md#one-past), [one-path](studies.md#one-path), [one-selection](README.md#one-selection), [pairing-scope](changes.md#pairing-scope), [partners-and-origin](changes.md#partners-and-origin), [passage](README.md#passage), [passage-and-use](changes.md#passage-and-use), [perception-agenda](studies.md#perception-agenda), [priority](changes.md#priority), [reader-needs](README.md#reader-needs), [report-and-state](changes.md#report-and-state), [review-method](clarifications.md#review-method), [roles](clarifications.md#roles), [shared-example](studies.md#shared-example), [shutter](README.md#shutter), [stage](clarifications.md#stage), [subject-matter](studies.md#subject-matter), [theory-first](clarifications.md#theory-first), [timely-use](changes.md#timely-use), [transmission](changes.md#transmission), [unpaired-pulses](studies.md#unpaired-pulses), [where-entered](README.md#where-entered), [which-end](changes.md#which-end), [whose-error](changes.md#whose-error), [workflow-check](README.md#workflow-check), [workflow-comparison](studies.md#workflow-comparison), [workflow-scope](changes.md#workflow-scope). [publication.md](../sources/publication.md)
+
+## one-continuation
+
+**Can individually obtainable connections be made available together?** · qualified
+
+**Earlier** — One earlier connection could be stopped while its parts stayed usable. Persistence in the ring and the old switch comparison left identity under replacement open.
+
+**Current reading** — A later reading can release comparisons across replacement opportunities if the changes remain with the bodies. A B A permits either shorter relation to be settled separately. No continuation by flipping can settle both together.
+
+**Why** — An extra initial body in either position can exchange roles during one wait. Every assignment with the least starting stock survives every ordinary continuation of the exact transition record.
+
+**Keep** — The earlier uses and their limits stand. A new connection was formed from particular records by a given rule. No evidence of acquiring that rule. Keep the earlier preparation fixed when a later module joins. The other open lines are unaffected by the agenda links.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [enduring](studies.md#enduring), [enduring-contact](README.md#enduring-contact), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reach](clarifications.md#reach), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [enduring](../reports/enduring/README.md) · [argument.md](../reports/enduring/argument.md) · [enduring-test.md](../agenda/enduring-test.md) · [uses.json](../experiments/enduring/evidence/uses.json) · [many-senses.md](../agenda/many-senses.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

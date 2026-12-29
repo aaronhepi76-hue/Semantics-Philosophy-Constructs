@@ -63,3 +63,7 @@ The [proof and test plan](../agenda/enduring-test.md) at b0c4412 left two checks
 Follow-up on 71c06c6. Reconnecting an earlier endpoint changes the inputs while the permission stays fixed. Inspect the record itself because reading a destination twice would also produce equality. The separate unrestricted count includes all four starters. One 1.1a comparison. No additional verified difference.
 
 The [result](../reports/enduring/README.md) at 53ed344 has been checked against its actual operations. One further B after A B A settles neither pair. The two relations can hold together. The count concerns identity pairs, including nonconsecutive visits. The endpoint test uses three vessels. One 1.1a comparison.
+
+## Several kinds of sense in one continuing agent
+
+The [wider question](../agenda/many-senses.md) at acf6560 omitted one preparation before the later addition is known. The two-ticket example distinguishes that from tailoring the recipient to each use. Preserve the question of forming a particular connection. One 1.1a comparison. No verified exclusive difference.
