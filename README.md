@@ -2,6 +2,22 @@
 
 [**Resume the inquiry**](memory/README.md) · [Clarifications](memory/clarifications.md) · [What changed](memory/changes.md) · [Find prior work](memory/studies.md) · [Working instructions](AGENTS.md) · [Scope of the public edition](sources/publication.md)
 
+## Start with the current account
+
+[**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)
+
+Two earlier strengths are 1 and 3. A new reading is 4. Is identification needed to register an increase? Change 4 to 2 and the answer changes. Start with this example for the distinction between sensing, observing and perceiving.
+
+| Follow the question | Working cases | Result and limit |
+| --- | --- | --- |
+| Can light, words and calculations contribute to one movement? | [Three incomplete sequences](reports/incomplete-inlets/README.md) · [Private names for kinds](reports/private-kinds/README.md) | [What had to be shared](papers/private-kinds.md) · [Four identical movements](papers/which-part-could-have-seen.md) |
+| Where do connections come from? | [An unnamed place](reports/many-senses/unnamed.md) · [Unlabelled agreement](reports/unlabelled/README.md) · [A new switch](reports/another-place/README.md) | [Which switch could have moved?](papers/which-switch-could-have-moved.md) |
+| What can different modules do together? | [A common interpreter](reports/one-machine/README.md) · [Same records, different processes](reports/operand/README.md) · [No dictionary](reports/without-a-dictionary/README.md) | [Computational scope](papers/a-machine-for-many-senses.md) · [Where a reading must remain](papers/where-a-reading-has-to-remain.md) |
+| Which earlier distinctions have to survive? | [Later contacts](reports/later-contacts/README.md) · [New movements](reports/next-operations/README.md) · [Continuing sources](reports/continuing-source/README.md) · [Shared causes](reports/shared-reversals/README.md) | [Alternative continuations](papers/two-continuations.md) · [A table instead of a list](papers/a-table-instead-of-the-list.md) |
+| Can one individual be followed over time? | [One or two](reports/one-or-two/README.md) · [Returning vessels](reports/enduring/README.md) | [When further contact cannot help](reports/enduring/argument.md) |
+
+## The earlier question
+
 **What does Ada have to be able to distinguish before she can observe that something has changed?**
 
 [Theory supplement](reports/whose-past/README.md) · [Research report](reports/sensing-observing-perceiving/README.md) · [Second edition PDF](reports/sensing-observing-perceiving.pdf) · [Find an experiment](experiments/README.md) · [Glossary](glossary/README.md)

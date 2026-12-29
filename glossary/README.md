@@ -4,6 +4,8 @@
 
 These definitions tell us what to investigate. Some are proposed ways of using a word. The [comparison of the texts](../reports/semantics-audit.md) identifies what comes directly from Computational Semantics.
 
+[Current account with examples](../reports/what-can-ada-perceive/README.md) · [The machine](../machine/README.md)
+
 ## The three roles
 
 **Constraint.** [Two contacts can constrain what happened or constrain each other](../reports/before-a-row/two-meanings.md). In the first case, taking them together rules out a history each alone still allows. In the second, given the background, either may occur but they cannot both occur. Ask separately whether one contact changed how the recipient could use the other.

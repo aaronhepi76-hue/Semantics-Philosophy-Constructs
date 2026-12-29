@@ -260,3 +260,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | Replacing parts · 5f81986 | Missed | The old part keeps x. The proposed new part has (x,z) for independent z. Every use survives. No operation on x alone installs the new record. |
 | Replacing parts · ebe5e0c | Missed | A two-bit effect has four rows on the old pair. Three rows exceed the replacement side's two, never the old four. |
+
+## 1.1a · Access during a movement
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Transmission · b3cfa05 | Caught | Position and stored give the same two releases. Only stored presents 12 and 11 together to slot 4. The write keeps 11. |
+| Transmission · b3cfa05 | Missed | Reroute matches every nonmotor part of unchanged and the outward motor history of exchange. Restoring entry 2 between releases can match the return as well. |

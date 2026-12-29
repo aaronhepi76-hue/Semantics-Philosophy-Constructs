@@ -21,6 +21,12 @@ An unequal record or failed assertion stops the run. First check the study folde
 
 **Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures and contact-survey, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
 
+## Try the apparatus and check the synthesis
+
+[Enter new readings or tables](../machine/README.md). The command `python3 -ISB machine/test_ada.py` checks the file interface, demonstrations and their agreement with earlier saved results. The command `python3 -ISB tools/reading_routes.py` compares [four saved histories](../papers/which-part-could-have-seen.md) and the two-position controls. Neither replaces a replay of the experiments.
+
+The [current reading copy](../reports/what-can-ada-perceive/Read.html) and [plain text](../reports/what-can-ada-perceive/Read.txt) come from [the synthesis](../reports/what-can-ada-perceive/README.md). Rebuild both with `python3 -ISB tools/read_perception.py` and Pandoc 3 on the path. Each numbered reference points to a file location in this edition. Check links in the source using `tools/check.py` and inspect the resulting documents.
+
 ## Rebuild the timing comparison
 
 For the [late-reading study](../experiments/late-reading/README.md) use `python3 -ISB tools/replay.py -v late-reading` and `python3 -ISB tools/late_example.py`. The latter [checks the data](late_example.py) embedded in the interactive example. Its optional `--write` updates that data. [The report builder](make_late_reading.py) uses ReportLab and the installed Noto TrueType fonts. Run `python3 tools/make_late_reading.py` and inspect the nine pages when changing the report.

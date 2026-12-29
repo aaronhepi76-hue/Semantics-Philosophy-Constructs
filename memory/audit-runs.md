@@ -177,3 +177,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What should survive a change of parts?](../agenda/before-an-unknown-use.md) at 5f81986. Existence and the case-by-case decision were settled. The live question is a structural condition. Comparing two given preparations is distinct from installing the second from the old records. One 1.1a comparison.
 
 [Where the earlier reading has to remain](../papers/where-a-reading-has-to-remain.md) and the two companion results at ebe5e0c. The split exceeds the new group's capacity. Reaching a minimum final storage count can require losing access to the broadcast. A selector with two separate contributors distinguishes a particular replacement from one with a common reader. One 1.1a comparison.
+
+[Does the rail still have the earlier difference?](../agenda/inside-the-same-movement.md) at b3cfa05. Selection and sealed settle the question about the original transfer. Earlier controls already separate a change later reversed, a changed delivery and the effect of a change on a device with access to only one side. The remaining deduction belongs with the saved rows. One 1.1a comparison.
