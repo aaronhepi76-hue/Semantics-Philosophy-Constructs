@@ -87,3 +87,5 @@ Revision 71cb7a2. Check the use following an assertion, which is initially accep
 Continuing access at cb6b8d2. Test each switch separately under the same-position substitution and compare histories through commitment with equal intervening sites. Two different orientations can give B the same return. One 1.1a follow-up comparison.
 
 [Completed machine](../reports/one-machine/README.md) at 0d82a58. Distinguish the two local operands from the cancelling effects of varying B alone. A high or low retained value can change the term while preserving the answer. A finite cutoff for repeated uses needs a further completion test for decidability. Silence blocks a call only under the stated blocking convention. One 1.1a comparison.
+
+[Can the distinction enter another use?](../agenda/a-result-of-its-own.md) at 0162b56. Comparing two binary comparisons is insensitive to the pairing itself. Require access to either particular comparison after a late change and trace the first condition making that possible. One 1.1a comparison.

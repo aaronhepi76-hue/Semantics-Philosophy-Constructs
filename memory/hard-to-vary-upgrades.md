@@ -155,3 +155,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `one-machine` · cb6b8d2 follow-up | Missed | With y = 0 and initial 00 then 01, the second *different* gives B the value of x. |
 | `one-machine` · 0d82a58 | Missed | The middle 00 leaves both last addresses 0. The actual terms are 1&0 and 0&0. |
 | `one-machine` · 0d82a58 | Missed | Early directive 0, erase 1. Independent next access permits reading 0 without a return of x. |
+
+## 1.1a · A distinction as a further operand
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `a-result-of-its-own` · 0162b56 | Caught | First pair lost before a fresh pair. Fix the latter at 00. With just two surviving states the first mismatch is determined up to renaming. |
+| `a-result-of-its-own` · 0162b56 | Missed | Two returns 00 at an unknown common orientation permit both agreements or both mismatches. A known equal reference can separate them. |
