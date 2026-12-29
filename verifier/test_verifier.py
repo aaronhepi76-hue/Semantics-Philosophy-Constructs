@@ -419,6 +419,14 @@ class ArchiveTests(unittest.TestCase):
         result = recovery.check()
         saved = k.parse((HERE/'evidence/recovery.json').read_text(encoding='utf8'))
         self.assertEqual(k.key(result), k.key(saved))
+        routes = reference_motion._groups()
+        disjoint = []
+        for group in routes.values():
+            a,b,c,d = map(set,next(iter(group)))
+            if a==b and max(a)-min(a) in (1,5) and not b&d:
+                disjoint.append({tuple(x[3] for x in t) for t in group.values()})
+        self.assertEqual(len(disjoint),66)
+        self.assertTrue(all(len(t)==1 for t in disjoint))
         self.assertEqual(len(result['frames']),16)
         self.assertEqual(result['minimal'],['12'])
         self.assertEqual(result['frames']['']['histogram'],{'1':194,'2':24,'3':6,'4':12})
@@ -440,6 +448,9 @@ class ArchiveTests(unittest.TestCase):
             relation, = row['answers']['joint']
             repeat = r.joint_row(row['id'],display,relation[::-1]+relation[:1])
             self.assertEqual(row,repeat)
+        redundant = [g for g in k.bunches(d['rows'],['signs','visits']).values()
+                     if g[0]['view']['selected'] and len({k.key(t['answers']['joint']) for t in g})==1]
+        self.assertEqual((len(redundant),sum(map(len,redundant))),(27,58))
         bound = k.exact_marks(d,self.claims['two-lists']['claim'])
         self.assertEqual(bound['width'],4)
         self.assertEqual({t['id'] for t in bound['example']},{'1','87','2719','3019'})

@@ -187,3 +187,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Checks of the recipient and record](../verifier/Findings.md) at f35c229. Distinguish setup from the first seek before displacement. One of 23 records uses five positions. Every extra pairing is allowed under a different input. Two checks depend on the definition of change or on a previously reconstructed answer. One 1.1a comparison.
 
 [Could any other rule recover the paired reports?](../verifier/Two-lists.md) at 39b991b. A bad assignment of marks challenges that assignment. Canonicalise the two sets and relation separately. Supplying a count includes the information in the flag. One 1.1a comparison.
+
+[Two kinds of separation](../verifier/Pairings.md) at 999ddd2. The local rule keeps an association in 58 cases in which the two sets alone already determine the answer. A three-display example rules out a shortest-duration reading. The four-display bound and reconstruction stand. One 1.1a comparison.

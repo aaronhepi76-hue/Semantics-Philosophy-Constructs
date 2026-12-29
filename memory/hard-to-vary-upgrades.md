@@ -273,3 +273,11 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Study · revision | Result | Smallest case |
 | --- | --- | --- |
 | Arrival check · f35c229 | Missed | Change way 6 to PY. Prefix validation rejects it. After extraction the same change conflicts with way 10. |
+
+## 1.1a · Two kinds of separation
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Two lists · 999ddd2 | Caught | 66 inputs with an opening exchange and disjoint final pair. One visit list in every case. |
+| Two lists · 999ddd2 | Missed | 53, 1177 and 1610. Both sets vary, one joint answer. 58 such inputs in 27 groups. |
+| Two lists · 999ddd2 | Missed | 02, 01, 01 and 15, 01, 01. Opposite pairings in three displays. |

@@ -6,7 +6,7 @@
 
 **The most useful thing the verifier did was to make me specify what I meant by keeping “two separate lists”.** Two perfectly accurate descriptions of the same possibilities can lose different information. Here we can say which difference matters, how much has to survive, and where a recorder could find it.
 
-## The smallest example to read
+## Two records we can follow
 
 Two lights move on a circle with six positions numbered 0 to 5. At each step either can remain still or move one place. They can exchange places. They cannot occupy one place together.
 
@@ -34,7 +34,7 @@ On line 87 the dim starter goes 4, 3, 4. The bright starter stays at 5. If the d
 
 On line 2719 the dim starter goes 1, 0, 5. The bright starter stays at 4. If the dim one finishes at 4 it is **new there**. In this case the final exchange gives two first visits with the dim one at 4.
 
-These are all the alternatives. The last step alone allows a choice of assignment in either record. Both records even have the same number of possible answers. A device given the separate possibilities and that number would still have to give the same answer twice.
+The last step is the only one that permits two assignments in either record. Both records even have the same number of possible answers. A device given the separate possibilities and that number would still have to give the same answer twice.
 
 ## Why the earlier result still stands
 
@@ -58,7 +58,7 @@ Our earlier [example with exchanged opening strengths](../experiments/moving-lig
 
 ## Why four different marks are enough and sometimes necessary
 
-Each row below allows exactly the same separate sets. At place 4 the comparison can go either way. At place 5 it is the opposite. Both lights can be returning or both can be new. The four columns specify the permitted **combinations**.
+All four records below allow exactly the same separate sets. At place 4 the comparison can go either way. At place 5 it is the opposite. Both lights can be returning or both can be new. The table shows the permitted **combinations**.
 
 | Line | Above at 4, both returning | Above at 4, both new | Below at 4, both returning | Below at 4, both new |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Each row below allows exactly the same separate sets. At place 4 the comparison 
 | 1 | Yes | No | Yes | Yes |
 | 3019 | Yes | Yes | Yes | No |
 
-There are four distinct answers to recover. With only three different extra marks at least two rows would get the same one. That reader would sometimes have exactly the same evidence for two different required answers.
+There are four distinct answers to recover. With only three different extra marks at least two records would get the same one. That reader would sometimes have exactly the same evidence for two different required answers.
 
 Across the 236 groups, 194 require one answer each, 24 require two, 6 require three and 12 require four. No group requires five. A recorder that can still see the relationship could number the different answers **within each group**. A reader with the two sets and the same table can reuse those numbers in every other group. Four different marks, or two binary distinctions, suffice. They are added to the two sets. The table is a further provision.
 
@@ -92,6 +92,8 @@ The two sets themselves tell the reader which place was used. If either set has 
 This is a general sufficient condition. If a place separates every alternative on each side, the local relationship at that place recovers the full relationship given both sets. There may be no such place in another construction.
 
 **I tried to break this rule.** Always keeping the local pairing at the lower numbered site left 16 groups unresolved. Always keeping it at the higher site also left 16 unresolved. Choosing a site where the visits differ recovered the complete report on every input. The rule used the lower site in 300 inputs and the higher in 120. In the remaining 6,021 one side already had a single member.
+
+This is a sufficient rule. It does not ask whether every association it keeps is essential. In 58 of the 420 cases where both sets vary, a reader with the full archive could already recover the answer from the two sets alone. These 58 cases form 27 groups. The other 362 cases form the 42 groups where the two sets alone fail.
 
 The recorder numbered those local sets within each group. Four marks sufficed again. Forcing records 3019 and 1 to share a mark caused a conflict. Restoring the original numbering removed it. The recorder had access to local associations before they disappeared. We did not ask it to invent them.
 

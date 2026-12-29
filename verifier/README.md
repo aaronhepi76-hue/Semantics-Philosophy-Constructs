@@ -1,6 +1,6 @@
 # Check a claim about a receiver
 
-[What has to stay together?](Pairings.md) · [What the tests changed](Findings.md) · [Plan and limits](Plan.md) · [38 statements](claims.json) · [Code](kernel.py) · [Tests](test_verifier.py)
+[Offline reader](Read.html) · [Plain text](Read.txt) · [What has to stay together?](Pairings.md) · [What the tests changed](Findings.md) · [Plan and limits](Plan.md) · [38 statements](claims.json) · [Code](kernel.py) · [Tests](test_verifier.py)
 
 Use this when the record is right but a sentence about it might be wrong. Pick a receiver, a point in its activity and one statement that every case would have to satisfy. The programme either shows an objection, reports missing evidence for receipt, or says the statement holds on these rows.
 

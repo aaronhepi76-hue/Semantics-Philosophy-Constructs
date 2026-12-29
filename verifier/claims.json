@@ -36,5 +36,5 @@
   ["by-place","relations","Two sets of local reports, keeping the comparison and visit paired inside each place, always determine the joint report here.",{"op":"possible","from":["lower","upper"],"want":"joint"}],
   ["lower-place","relations","The two separate property sets plus associations at the lower site suffice.",{"op":"possible","from":["signs","visits","lower"],"want":"joint"}],
   ["upper-place","relations","The two separate property sets plus associations at the higher site suffice.",{"op":"possible","from":["signs","visits","upper"],"want":"joint"}],
-  ["which-place","relations","The two separate property sets plus associations at the first site where visits differ, when needed, suffice.",{"op":"possible","from":["signs","visits","selected"],"want":"joint"}]
+  ["which-place","relations","The two separate property sets plus associations at the first site where visits differ, when both sets vary, suffice.",{"op":"possible","from":["signs","visits","selected"],"want":"joint"}]
 ]

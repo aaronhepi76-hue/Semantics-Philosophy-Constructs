@@ -32,7 +32,7 @@ There are just two assignments in each case. They give two comparison lists and,
 
 A and B are the same adjacent pair.
 
-**D shares neither site with B.** Fix any continuation from B. Reversing the first assignment reverses the comparisons without affecting visits. Neither final site was occupied at A or B. Every visit list therefore goes with both comparison lists.
+**D shares neither site with B.** Fix any continuation from B. Reversing the first assignment reverses the comparisons without affecting visits. Neither final site was occupied at A or B. Every visit list therefore goes with both comparison lists. In the actual file all 66 inputs with this opening exchange and disjoint final pair have only one visit list. The earlier one-member rule already covers them.
 
 **D equals B.** Any C different from B forces a unique trip out and its inverse. Both lights then return to their sites at B. Variation in the visits requires C equal to B.
 
