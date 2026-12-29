@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [join-informed](checkpoints/join-informed.json)
+Latest recorded in this copy · [machine-informed](checkpoints/machine-informed.json)
 
-## module-join
+## one-system
 
-**Can one prepared recipient take up a later module and form a particular connection?** · active
+**What could make it one continuing capacity?** · active
 
-The general scope now includes separate or integrated physical, mathematical and language contacts in one continuing agent.
+Having a procedure for each use separately can leave a common ability unaccounted for. Cover integrated and separate processes with actual changes of access.
 
-**Last checked** — Question reviewed. Distinguish a different preparation for each use, one preparation before the later addition, and obtaining the operation for oneself.
+**Last checked** — Read the earlier results on shared access and the Semantics. Isolated the wider question for review.
 
-**Next** — Record an independent use, competing accounts and a boundary on possible extensions. Audit those claims before constructing or running a new test.
+**Next** — Check priority, specify the recipient, derive limits and a proposed general construction. Audit its claims and refuting conditions before any new trial.
 
-**What would change this** — The old preparation must be fixed before the addition is known. A supplied dictionary, privileged record or fresh start cannot count as an achievement of an earlier operation.
+**What would change this** — Distinguish the same apparatus supporting many agents from a single agent actually using earlier contents after a change. A privileged inspector could conceal an incapacity.
 
-Review if these change — [reach](clarifications.md#reach), [one-continuation](changes.md#one-continuation), [enduring](studies.md#enduring), [connected](studies.md#connected), [two-exposures](studies.md#two-exposures), [one-or-two](studies.md#one-or-two), [next-candidate](README.md#next-candidate), [theory-first](clarifications.md#theory-first). [many-senses.md](../agenda/many-senses.md) · [enduring](../reports/enduring/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [later-module](studies.md#later-module), [available-in-one-use](changes.md#available-in-one-use), [connected](studies.md#connected), [one-continuation](changes.md#one-continuation), [theory-first](clarifications.md#theory-first). [one-machine.md](../agenda/one-machine.md) · [unnamed.md](../reports/many-senses/unnamed.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Before treating a new connection as an acquisition, check whether later integration has done more than instantiate a supplied kind. The identity case formed particular connections. |
+| [next-candidate](README.md#next-candidate) | paused | Separate a new use of an old operation, a new particular connection and a new kind of operation. Check which of these the work on continuing access already answers. |
 
 ## Return history
 
@@ -128,6 +128,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [identity-return](checkpoints/identity-return.json) → [next-candidate](README.md#next-candidate). An earlier grade was selected by a saved connection. Exact transitions give a joint settlement limit. A hidden transfer defeats identification with a shell.
 - [join-open](checkpoints/join-open.json) → [module-join](README.md#module-join). The general scope now includes separate or integrated physical, mathematical and language contacts in one continuing agent.
 - [join-informed](checkpoints/join-informed.json) → [module-join](README.md#module-join). Reported the verified public copy, the difference between truth and joint settlement, the transfer limit and the wider question.
+- [additions-checked](checkpoints/additions-checked.json) → [module-join](README.md#module-join). Checked the use of a shared boundary and the difference between two repairs. The other changed references are agenda links. Preserve the other work.
+- [additions-return](checkpoints/additions-return.json) → [next-candidate](README.md#next-candidate). A finite record for later additions and a working example are available. A direct command had less access than an assertion. The survival of access across operations remains open.
+- [machine-open](checkpoints/machine-open.json) → [one-system](README.md#one-system). Having a procedure for each use separately can leave a common ability unaccounted for. Cover integrated and separate processes with actual changes of access.
+- [machine-informed](checkpoints/machine-informed.json) → [one-system](README.md#one-system). Reported the absent binding and how the two repairs leave different opportunities after the first use.
 
 ## survey
 
@@ -235,7 +239,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Before treating a new connection as an acquisition, check whether later integration has done more than instantiate a supplied kind. The identity case formed particular connections.
+**Next** — Separate a new use of an old operation, a new particular connection and a new kind of operation. Check which of these the work on continuing access already answers.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -354,5 +358,11 @@ Review if these change — [theory-first](clarifications.md#theory-first), [audi
 **Completed** · Could the difference between an enduring individual and a replacement become available in one activity?. An earlier grade was selected by a saved connection. Exact transitions give a joint settlement limit. A hidden transfer defeats identification with a shell.
 
 Review if these change — [theory-first](clarifications.md#theory-first), [workflow-scope](changes.md#workflow-scope), [one-or-two](studies.md#one-or-two), [conditional-combinations](changes.md#conditional-combinations), [credit](clarifications.md#credit). [enduring.md](../agenda/enduring.md) · [question.md](../reports/one-or-two/question.md)
+
+## module-join
+
+**Completed** · Can one prepared recipient take up a later module and form a particular connection?. A finite record for later additions and a working example are available. A direct command had less access than an assertion. The survival of access across operations remains open.
+
+Review if these change — [reach](clarifications.md#reach), [one-continuation](changes.md#one-continuation), [enduring](studies.md#enduring), [connected](studies.md#connected), [two-exposures](studies.md#two-exposures), [one-or-two](studies.md#one-or-two), [next-candidate](README.md#next-candidate), [theory-first](clarifications.md#theory-first). [many-senses.md](../agenda/many-senses.md) · [enduring](../reports/enduring/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

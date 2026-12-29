@@ -40,6 +40,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What does the research procedure improve?](#workflow-scope)
 - [What can a reader reproduce from this edition?](#public-research-view)
 - [Can individually obtainable connections be made available together?](#one-continuation)
+- [Can a later use reach what the old recipient could do?](#available-in-one-use)
 
 ## level
 
@@ -544,5 +545,19 @@ Review if these change — [access-to-change](changes.md#access-to-change), [aft
 **Keep** — The earlier uses and their limits stand. A new connection was formed from particular records by a given rule. No evidence of acquiring that rule. Keep the earlier preparation fixed when a later module joins. The other open lines are unaffected by the agenda links.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [enduring](studies.md#enduring), [enduring-contact](README.md#enduring-contact), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reach](clarifications.md#reach), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [enduring](../reports/enduring/README.md) · [argument.md](../reports/enduring/argument.md) · [enduring-test.md](../agenda/enduring-test.md) · [uses.json](../experiments/enduring/evidence/uses.json) · [many-senses.md](../agenda/many-senses.md)
+
+## available-in-one-use
+
+**Can a later use reach what the old recipient could do?** · qualified
+
+**Earlier** — The same state can suffice for several later comparisons. This leaves open the reach of a particular operation and the survival of what it uses.
+
+**Current reading** — A new linguistic and arithmetic process could bind a previously unknown name to an old place. Earlier distinctness already constrained an unnamed place. An assertion could use this while a bare directive could not. Two changes led to the same immediate direction. Only one wrote the binding back.
+
+**Why** — An unknown name and a name without a unique address produced the same absence of direction. The states and other operations distinguished them. Old uses can depend on which repair was applied.
+
+**Keep** — The earlier uses stand. Minimal suspensions suffice for finite static additions through the stated boundary. The kind of operation is supplied. Admission to a sequence of changing uses remains to be explained. Agenda links leave the other open work unaffected.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [later-module](studies.md#later-module), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [many-senses](../reports/many-senses/README.md) · [unnamed.md](../reports/many-senses/unnamed.md) · [earlier.md](../reports/many-senses/earlier.md) · [unused-place.md](../agenda/unused-place.md) · [unused.json](../experiments/later-module/evidence/unused.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

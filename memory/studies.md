@@ -40,6 +40,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Can the parts still work when the whole fails?](#one-or-two)
 - [Could the simpler rule work?](#audit-contrast)
 - [Could it have been the same individual?](#enduring)
+- [What could Ada do with a name she had never met?](#later-module)
 
 ### Related plans, texts and earlier cases
 
@@ -548,5 +549,15 @@ one or two distinct individuals · survival under later contact · one next oper
 A later vessel reading can determine which past grades compare. On a two-position switch every shorter link of A B A can be established separately and no continuation establishes both. A transfer breaks attribution to the shell.
 
 Review if these change — [one-or-two](studies.md#one-or-two), [unpaired-pulses](studies.md#unpaired-pulses), [what-changed](studies.md#what-changed), [perception-agenda](studies.md#perception-agenda), [count-together](studies.md#count-together), [credit](clarifications.md#credit), [future-access](changes.md#future-access). [enduring](../experiments/enduring/README.md) · [enduring](../reports/enduring/README.md) · [argument.md](../reports/enduring/argument.md) · [uses.json](../experiments/enduring/evidence/uses.json) · [check_all.json](../experiments/enduring/evidence/check_all.json) · [enduring-test.md](../agenda/enduring-test.md) · [enduring.md](../agenda/enduring.md)
+
+## later-module
+
+**What could Ada do with a name she had never met?**
+
+appearing later · cups · selective suspension · Dax Bim Ker · where did the language enter · unassigned third site · what could adding a sense achieve
+
+Preserve each shared assignment with its minimal suspensions. A later utterance and arithmetic lead to a saved place. An earlier assertion can use a constraint a directive cannot. Two repairs choose the same place but leave different bindings.
+
+Review if these change — [enduring](studies.md#enduring), [reach](clarifications.md#reach), [one-continuation](changes.md#one-continuation), [connected](studies.md#connected), [two-exposures](studies.md#two-exposures), [theory-first](clarifications.md#theory-first). [later-module](../experiments/later-module/README.md) · [many-senses](../reports/many-senses/README.md) · [cups.md](../reports/many-senses/cups.md) · [earlier.md](../reports/many-senses/earlier.md) · [unnamed.md](../reports/many-senses/unnamed.md) · [unused.json](../experiments/later-module/evidence/unused.json) · [every.json](../experiments/later-module/evidence/every.json) · [sets.json](../experiments/later-module/evidence/sets.json) · [later-module.md](../agenda/later-module.md) · [unused-place.md](../agenda/unused-place.md) · [many-senses.md](../agenda/many-senses.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

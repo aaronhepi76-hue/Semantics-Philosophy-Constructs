@@ -1,0 +1,16 @@
+{
+  "id": "machine-informed",
+  "parents": [
+    "machine-open"
+  ],
+  "action": "tell",
+  "note": "Reported the absent binding and how the two repairs leave different opportunities after the first use.",
+  "focus": "one-system",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [
+    "available-in-one-use"
+  ]
+}

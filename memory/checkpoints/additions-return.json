@@ -1,0 +1,20 @@
+{
+  "id": "additions-return",
+  "parents": [
+    "additions-checked"
+  ],
+  "action": "resume",
+  "note": "A finite record for later additions and a working example are available. A direct command had less access than an assertion. The survival of access across operations remains open.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "module-join": {
+      "state": "done",
+      "last": "A finite record for later additions and a working example are available. A direct command had less access than an assertion. The survival of access across operations remains open."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

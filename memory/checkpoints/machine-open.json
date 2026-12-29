@@ -1,0 +1,41 @@
+{
+  "id": "machine-open",
+  "parents": [
+    "additions-return"
+  ],
+  "action": "pause",
+  "note": "Having a procedure for each use separately can leave a common ability unaccounted for. Cover integrated and separate processes with actual changes of access.",
+  "focus": "one-system",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Separate a new use of an old operation, a new particular connection and a new kind of operation. Check which of these the work on continuing access already answers."
+    },
+    "one-system": {
+      "title": "What could make it one continuing capacity?",
+      "why": "Having a procedure for each use separately can leave a common ability unaccounted for. Cover integrated and separate processes with actual changes of access.",
+      "state": "active",
+      "last": "Read the earlier results on shared access and the Semantics. Isolated the wider question for review.",
+      "next": "Check priority, specify the recipient, derive limits and a proposed general construction. Audit its claims and refuting conditions before any new trial.",
+      "test": "Distinguish the same apparatus supporting many agents from a single agent actually using earlier contents after a change. A privileged inspector could conceal an incapacity.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "later-module",
+        "available-in-one-use",
+        "connected",
+        "one-continuation",
+        "theory-first"
+      ],
+      "refs": [
+        "agenda/one-machine.md",
+        "reports/many-senses/unnamed.md"
+      ]
+    }
+  },
+  "told": []
+}
