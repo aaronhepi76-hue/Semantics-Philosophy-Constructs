@@ -109,3 +109,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Correspondence without a dictionary](../agenda/without-shared-names-test.md) at 0dff26e. Separate a two-setting instrument from an unrestricted matcher on partial observations. Withhold 4 or 6, not only the middle input. Memory necessity needs the same isolating tests after the histories compared. One 1.1a comparison.
 
 [Three presentations](../reports/without-a-dictionary/README.md) at 9405865. Equality of the number of fixed entries suffices for the primary pair. Separate it from the actual rule on 666 and 546. Register the single-token change and a request to change an absent exposure. Disconnecting the signal is not a test of changing the law. One 1.1a comparison.
+
+[Later contacts](../agenda/later-contacts.md) at d412f0e. Points can only filter matches. A fixed place can distinguish two histories with the same matches supported in different ways. A single direction and one point can already test an entire three-place match. One 1.1a comparison.

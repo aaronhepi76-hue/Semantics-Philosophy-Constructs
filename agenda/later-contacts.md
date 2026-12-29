@@ -21,3 +21,13 @@ For the first case, allow a supplied pointing contact to associate one name with
 3. Can a continuing finite machine accept the later arrival with the old parts closed, install a new direction before it is asked to act, and still react to a withdrawal? Which new actions actually read the result? If it needs permanent access to an old sensor or a specially provided answer for every case, count it.
 
 If this would repeat a known result, test the objection before programming. Separate the mathematical claim, the consequence for a specified recipient, and any attribution of continuity to the outside things. No discovery about development order is assumed.
+
+## Decision after d412f0e
+
+There are two different sorts of addition. A point W = P restricts the possible **matches** directly. A separate instrument reporting a law can restrict which **structures** made those matches possible. Equal sets of complete bijections stay equal under any identical sequence of points alone. Equal records of each bijection **together with its supporting structures** stay equal after either kind of addition, with the old sources fixed.
+
+For a smallest intervening case, take two places and P → Q. The first word history says W → X and the second X → W. Both bijections fit both histories with exchange. A further contact in its own names reporting a fixed place eliminates exchange. It forces the common function to be constant at Q. W belongs at P in the first history and Q in the second. In fact even the unpaired list of possible structures, constant and exchange, agrees between the two histories. This is a consequence of the previous support rule. It does not call for a new search.
+
+The new question concerns the **amount of jointly usable information**. With three places, after pointing W at P, acting on X already tells us which of the last two possible full matches remain. A conflict excludes both. An open response retains both. A definite destination tells us exactly which one survived. A part with an apparently narrow outlet can sometimes distinguish everything relevant to a part with a much broader outlet.
+
+Study the dependence on the number of points that can apply together, the kinds of operations represented, and what another independent part can impose. Establish bounds separately with and without the ability to introduce conflict. Keep a fixed old pair throughout the first comparison. In a continuing machine specify exactly what may be withdrawn.
