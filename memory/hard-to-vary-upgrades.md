@@ -169,3 +169,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `unlabelled` · ee7706d | Missed | The forwarded bit was already in the next inbox when restored. Only one part consumed it changed. |
 | `unlabelled` · ee7706d | Missed | An AB BC prefix in a triangle computes ?0 but prepares no AC reader there. Ending after BC does. |
 | `unlabelled` · ee7706d | Missed | Preserve all different at three kinds on 001. Summary 10 becomes 1? and only the AC use opens. |
+
+## 1.1a · What a restricted set of parts can carry
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `act-on-the-result` · abd5b23 | Missed | Separately reverse the second bit and its stored inverse. The active address determines which change can matter. |

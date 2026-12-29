@@ -99,3 +99,5 @@ Unlabelled comparisons at c78991e. Use one alternative per partition, compare th
 Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and candidate interventions survived. One 1.1a follow-up comparison. No distinct verified difference.
 
 [Acting on the result](../agenda/act-on-the-result.md) at 0c9f0dd. A late selector itself can fail with ideal inputs. Distinguish the capacity to retain, to form and to apply a relation. Fix the auxiliary domains. One 1.1a comparison. No distinct verified difference.
+
+[Carriers and later acts](../agenda/act-on-the-result-test.md) at abd5b23. Two ways of producing the relative form give identical reactions to every edit at the stores. Trace and replace the actual intermediate before the store. Count fetches before the final line. Check the inverse address separately. One 1.1a comparison.

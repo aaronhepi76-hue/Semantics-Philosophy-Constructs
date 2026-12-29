@@ -40,3 +40,16 @@ If the ordinary reports disagree, check the supplied actuator, addresses, transp
 ### Further limits
 
 This study asks what can be *built* with a stock of parts, including a case that cannot be built within a stated restriction. It grants the particular agencies which put them to work. A working assembly with the desired law supplied in its wiring cannot show how a new class of relations originates or how a receiver discovers the pairing. No performance measure or objective is involved.
+
+## Tightened before construction after abd5b23
+
+“One bit” in the lower bound means a fetch of **one already fixed binary entry**, with no further old information on any route. Counting only the bit on the line after a calculation would miss what was fetched.
+
+The relative pair has two distinguishable production histories. Build both.
+
+* Compute d = x XOR y, then transmit r and r XOR d.
+* Compute u = r XOR x, then transmit r and u XOR y.
+
+Use a separate delivery for the intermediate result in each case. Vary all three source values, trace the actual deliveries and replace the intermediate by a fixed 0 or 1 while leaving the rest unchanged. A reversal alone flips the resulting comparison in both cases. A fixed replacement b should give b as the subsequent comparison in the first and r XOR b XOR y in the second. When r differs from y this separates them. Examine the exact operations before crediting either intermediate. Without intervening there, both arrangements should agree at the stores and all later uses, even under the same changes to stored bits. Use the two old entries in the same order at the inputs of both preparations. Credit a distinct earlier mark only when it occurs.
+
+For the address construction change the second entry and the separately stored inverse independently. With first entry 1 only an edit to the inverse, of those two, should alter the delivered comparison. With first entry 0 the roles should reverse. Replacing the first stored entry alone on a coherent preparation should select the other address. Check the selected path and the gate even where no outward change results. A change below the final delivery must leave the preceding read and its address intact under the declared cuts.
