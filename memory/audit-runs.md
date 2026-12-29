@@ -59,3 +59,5 @@ Follow-up on cba0fae. The corrected comparison separates the question of the out
 29 December 2026 · [Question review](../agenda/enduring.md) at e5dd0ba. The ring already settles the first and fourth contacts under persistence. An equal replacement defeats the extension. The distinction concerns two contacts and can be invariant under exchanging all names. One 1.1a comparison. No verified exclusive difference.
 
 The [proof and test plan](../agenda/enduring-test.md) at b0c4412 left two checks too weak. A saved permission followed by reconstruction could mimic the two perturbations. A bounded enumeration that finds no history cannot measure the exact shortage. Reopen those controls. One 1.1a comparison.
+
+Follow-up on 71c06c6. Reconnecting an earlier endpoint changes the inputs while the permission stays fixed. Inspect the record itself because reading a destination twice would also produce equality. The separate unrestricted count includes all four starters. One 1.1a comparison. No additional verified difference.
