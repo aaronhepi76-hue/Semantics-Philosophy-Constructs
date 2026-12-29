@@ -11,7 +11,17 @@ from table import Table, begin
 
 def detached(state):
     """Examiner cuts old access between events. Fixed d, duty and four fields."""
-    record = json.loads(json.dumps(state.fields()))
+    # A Python string can contain a literal surrogate pair as two values.
+    # Encode names as integer sequences to avoid identifying it with one
+    # Unicode code point in an ASCII-escaped JSON round trip.
+    def wire(item):
+        if type(item) is str:
+            return {"name": list(map(ord, item))}
+        if type(item) is tuple:
+            return [wire(x) for x in item]
+        return item
+    record = json.loads(json.dumps(wire(state.fields())),
+                        object_hook=lambda row: "".join(map(chr, row["name"])))
     if record is None:
         return Table(state.d, state.alarms, None)
     k, required, free, lines = record
@@ -104,5 +114,15 @@ def representatives(d, names=("X", "Y")):
     return list(cases.values())
 
 
+def name_regression():
+    name = chr(0xd800) + chr(0xdc00)
+    for alarms in (False, True):
+        initial = begin(0, alarms).take(("read", name, 0))
+        restored = detached(initial)
+        assert restored == initial and restored.answer(chr(0x10000)) == ("absent",)
+        assert restored.after((("move", "P"), ("read", name, 1))).answer(name) == ("fixed", "P")
+
+
 if __name__ == "__main__":
+    name_regression()
     print(json.dumps([through_five(d) for d in range(3)], indent=2))

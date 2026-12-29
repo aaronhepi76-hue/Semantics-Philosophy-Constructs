@@ -50,6 +50,8 @@ The examiner can use the histories in each of these checks. The source identitie
 
 Version cb4eeb5 allowed m distinct fresh sites in the examiner for m lines. That suffices to display one assignment but can fail when a particular fresh option must have an alternative. With only X0 versus X1, d=0, it missed P X1, which forces P versus open. The live table and independent reconstruction already gave the different answers. The corrected witness generator keeps one spare alternative. It includes the test at allowances 0–11 with the prescribed earlier changes. This correction changes no two-line counts. Of 10,613 pairs in the wider comparison, 10,573 were separated with both histories remaining possible. Only 40 required an alarm.
 
+Version a2206c7 used native JSON string escaping for the examiner's detached record. Outside the study alphabet a literal pair of surrogate code units could change into one different character. The helper now represents names by integer sequences and checks this case under both duties. This affected neither the live update nor the reported finite counts.
+
 ## Limits
 
 The deliberately exhaustive examiner can take much more space than the continuing table. The finite success and failure counts concern particular alphabets and lengths. Theorems about continuing records use the order, stable distinct sites, arbitrary sample delay and additive hidden allowance of the specified law. Multiple reports of one event at a shared site or a bound on queue delay would change the problem.
