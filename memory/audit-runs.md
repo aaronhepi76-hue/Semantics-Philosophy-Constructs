@@ -167,3 +167,7 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Seven and eight events](../reports/private-kinds/README.md) at ce1563a. Added writes to the stored entry before both movements, preserving the earlier change of exposure. With five returns the comparison is available but transfer still awaits its private amount. Both directions of the context deletions now have explicit checks. One 1.1a comparison.
 
 [Two continuations](../agenda/a-reading-on-each-continuation.md) at ad41ac4. Without an initial report compare only nonempty continuations. The common parity cancels in the arithmetic example. Determining agreement need not require rerunning either continuation. One 1.1a comparison.
+
+[Checking a proposed summary](../sources/observation-archive/README.md#where-is-the-verifier) at plan 1dabf902. Scope limited to an external application. Keeping the two sets of answers preserves universal requirements separately even when a joint assertion changes. A control with one isolated high value separates the two whole decisions. One 1.1a comparison.
+
+[Independent comparison with a direct calculation](../sources/observation-archive/README.md#where-is-the-verifier) at external revision 998a9952. The result concerns which pairs can be recovered from a proposed summary. A common criterion can have different extensions in two cases. Distinguish which region changed from the direction of movement. One 1.1a comparison.

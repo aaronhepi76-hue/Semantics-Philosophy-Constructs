@@ -1,0 +1,22 @@
+{
+  "id": "from-checking",
+  "parents": [
+    "checking-scope"
+  ],
+  "action": "resume",
+  "note": "The limited comparison was replayed, including a changed record and its restoration. A direct comparison of pairs sufficed. A common selection law need not preserve the selection itself. Separate report supplied privately.",
+  "focus": "paths",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "verifier-scope": {
+      "state": "done",
+      "last": "The limited comparison was replayed, including a changed record and its restoration. A direct comparison of pairs sufficed. A common selection law need not preserve the selection itself. Separate report supplied privately."
+    },
+    "paths": {
+      "state": "active"
+    }
+  },
+  "told": []
+}

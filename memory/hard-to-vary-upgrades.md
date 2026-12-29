@@ -237,3 +237,12 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `private-kinds` · e9ae97a | Missed | 211222 has same sum, counts and parities 1 and 4 as 212212. Two s before second t require conflict. |
 | `private-kinds` · ce1563a | Missed | The position control changed the incoming strip. Write 11 in slot 4 after transfer. The same packet now gives 21 then 11, or 28 then 18 with slot 7 selected. |
 | `private-kinds` · ce1563a | Missed | Reverse context cases absent. daeae / xxtyy / vvuuu allows 2,3,4 or absence. dadeae / xtyy / vvuuu allows 2,3,5. |
+
+## 1.1a · Two summarised records
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Record comparison · 1dabf902 | Caught | Both baseline records and the two-change control leave whole decisions alike. Change only the first value to 11, next below 10. Consecutive rejection passes, peak limit fails. |
+| Record comparison · 998a9952 | Caught | First matching selection contains 57 positions in one record and 58 in the other. Same rule, different sets. |
+| Record comparison · 998a9952 | Missed | Opposite changes can occur on different pixels during the same movement. No reversal follows. |
+| Record comparison · 998a9952 | Missed | The peak criterion was reapplied to the earlier case. Only the later case requires that judgment in the original procedure. |
