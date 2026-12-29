@@ -109,7 +109,7 @@ JOBS = {
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
     'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route', 'access'),
-    'incomplete-inlets': rows('acts', 'arrivals', 'compare', 'blocks', 'survive'),
+    'incomplete-inlets': rows('acts', 'arrivals', 'compare', 'blocks', 'survive', 'early'),
     'shared-reversals': rows('transfer', 'compare', 'counts', 'scale'),
     'ongoing-lines': rows('oracle', 'verify_matching', 'compare', 'links', 'distinguish', 'bursts'),
     'movement-words': rows('delivery', 'digits', 'forward'),

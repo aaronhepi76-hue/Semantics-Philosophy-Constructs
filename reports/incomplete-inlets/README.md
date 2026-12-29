@@ -65,6 +65,26 @@ The same sum with a different order gave a different connection. Conversely, kee
 
 With two entries both storing 10 and with c b c, a separate consumer could move to 17. The part requiring a particular reference stayed still. A determinate result can be available without a determinate contributor.
 
+## Did the earlier calculation itself reach the motor?
+
+The first apparatus can determine the second entry before receiving *now*. It replaces this calculation when *now* arrives. On that path the [earlier calculation](../../agenda/keeping-the-first-connection.md) could disappear without changing the act.
+
+We added a second arrangement. The first time a particular report has a definite partner, a register takes that partner. It refuses a further write for the same report. Each subsequent delivery still reaches the ordinary comparison. A conflict disables the stored reference and a different language operation changes the subject. The transfer takes its reference from this register.
+
+| Held inputs and private values, changed calculation | Original apparatus | First result retained |
+| --- | --- | --- |
+| No change | 27 then 20 | 27 then 20 |
+| Send 1 instead of 2 from the calculation at delivery eight, before the register can take it | 27 then 20 | 17 then 10 |
+| Send 1 instead of 2 from the calculation at delivery nine, before transfer | 17 then 10 | 27 then 20 |
+| Insert an extra b on A before the final word | No movement | No movement |
+| Insert an extra c on A instead | 27 then 20 | 27 then 20 |
+
+The last two rows change actual inputs. In both the language, sum and two stored positions are ready. The extra b would require six events and breaks the grant. The reference remains stored but disabled. The extra c fits the very same five events as before. A change to the stored reference before this c survived both that delivery and the word.
+
+On the separate *add it now* path the first write selected entry 1. Exchanging its input produced the reverse difference. Across all 1,680 orders of each of these two records and of the c c b case there was one positive write per run and both versions sent identical packets when undisturbed. In the two early cases that write took place on delivery eight in 560 orders apiece. [The writes and the two transfers](../../experiments/incomplete-inlets/evidence/early.json) and [the rule for every write](../../experiments/incomplete-inlets/evidence/first.py) matter. A device allowed to overwrite a value whenever the two agree can pass simple exchanges.
+
+This gives two examples with identical ordinary behaviour and different sources for the same later act. It shows how the first result itself can do work while the recipient remains sensitive to conflict. The retention rule was supplied expressly for this purpose.
+
 ## What would undo it?
 
 Give the source one extra release and keep exactly the original records. In a b a c a c the word can belong to a third a. There need be no matching physical contact at all. The receiver allowed this. A rule favouring the least possible number of events would have hidden it.

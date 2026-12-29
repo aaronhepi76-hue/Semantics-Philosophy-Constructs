@@ -1,0 +1,1273 @@
+{
+  "edits": [
+    {
+      "case": "second",
+      "edit": null,
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "original",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "incoming",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "stored",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [
+            1
+          ],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "erase",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [
+            null
+          ],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": null,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": null,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        null,
+        null
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "restore",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [
+            1,
+            2
+          ],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "latest",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": null,
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": "original",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": "incoming",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": "stored",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [
+            2
+          ],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": "erase",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [
+            null
+          ],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": null,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": null,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        null,
+        null
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": "restore",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [
+            2,
+            1
+          ],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 1,
+          "original_after": 1,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        17,
+        10
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "case": "other_B",
+      "edit": "latest",
+      "extra_A": null,
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 1,
+          "original_after": 1,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 1
+        },
+        {
+          "blocked": false,
+          "computed": 1,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "case": "second",
+      "edit": null,
+      "extra_A": "b",
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": true,
+          "computed": null,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "A",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": null
+        },
+        {
+          "blocked": true,
+          "computed": null,
+          "delivery": 10,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": null,
+          "original_after": null,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        null,
+        null
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ],
+      "retained_movement": [
+        null,
+        null
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ]
+    },
+    {
+      "case": "second",
+      "edit": null,
+      "extra_A": "c",
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "A",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 2,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 10,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 2,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        27,
+        20
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "case": "second",
+      "edit": "stored",
+      "extra_A": "c",
+      "last_deliveries": [
+        {
+          "blocked": false,
+          "computed": null,
+          "delivery": 7,
+          "injected_store": [],
+          "inlet": "C",
+          "offered": null,
+          "original_after": null,
+          "ready": false,
+          "retained_after": null,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 8,
+          "injected_store": [
+            1
+          ],
+          "inlet": "C",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": 2
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 9,
+          "injected_store": [],
+          "inlet": "A",
+          "offered": 2,
+          "original_after": 2,
+          "ready": false,
+          "retained_after": 1,
+          "wrote": null
+        },
+        {
+          "blocked": false,
+          "computed": 2,
+          "delivery": 10,
+          "injected_store": [],
+          "inlet": "B",
+          "offered": 2,
+          "original_after": 2,
+          "ready": true,
+          "retained_after": 1,
+          "wrote": null
+        }
+      ],
+      "original_movement": [
+        27,
+        20
+      ],
+      "original_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "retained_movement": [
+        17,
+        10
+      ],
+      "retained_packet": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ]
+    }
+  ],
+  "ordinary": {
+    "first": {
+      "entry": 1,
+      "write_on_delivery": {
+        "9": 1680
+      }
+    },
+    "other_B": {
+      "entry": 1,
+      "write_on_delivery": {
+        "8": 560,
+        "9": 1120
+      }
+    },
+    "second": {
+      "entry": 2,
+      "write_on_delivery": {
+        "8": 560,
+        "9": 1120
+      }
+    }
+  },
+  "source_words": {
+    "aba / abc / bcc": [
+      "abacc",
+      "abcac",
+      "abcca"
+    ],
+    "aba / ca / bcc": [
+      "abcac",
+      "abcca"
+    ],
+    "aba / cac / bcc": [
+      "abcac"
+    ],
+    "aba / cac / ccb": [
+      "cacba"
+    ]
+  },
+  "subject": {
+    "instruction_ready": false,
+    "new_report_entry": 2,
+    "old_report_entry": 1
+  }
+}
