@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What has to stay available when the contacts continue?
+
+[Question and two early answers](the-source-continues.md) · [Tests and corrected interventions](the-source-continues-test.md) · [What changed](../reports/continuing-source/README.md) · [Experiment](../experiments/ongoing-lines/README.md)
+
 ## What must pass between parts?
 
 [Question](next-operations.md) · [Conjectures and controls](next-operations-test.md) · [What changes when there are two movements?](../reports/next-operations/README.md) · [What if the source continues?](the-source-continues.md)

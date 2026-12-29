@@ -1,0 +1,731 @@
+{
+  "same_joint": {
+    "inputs": [
+      "X0 Y0 X1 P Q Y1 P Q Y0 X0",
+      "X0 Y0 P Q X1 Y1 Y0 P Q X0"
+    ],
+    "joint": "PQ or QP, both spent",
+    "tables": [
+      [
+        1,
+        [
+          "P",
+          "Q"
+        ],
+        [],
+        [
+          [
+            "X",
+            0,
+            [
+              [
+                "P",
+                1
+              ],
+              [
+                "Q",
+                1
+              ]
+            ]
+          ],
+          [
+            "Y",
+            0,
+            [
+              [
+                "P",
+                0
+              ],
+              [
+                "Q",
+                0
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        [
+          "P",
+          "Q"
+        ],
+        [],
+        [
+          [
+            "X",
+            0,
+            [
+              [
+                "P",
+                0
+              ],
+              [
+                "Q",
+                0
+              ]
+            ]
+          ],
+          [
+            "Y",
+            0,
+            [
+              [
+                "P",
+                1
+              ],
+              [
+                "Q",
+                1
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "contrast": {
+      "then": "P X1",
+      "on": "X",
+      "replies": [
+        [
+          "open"
+        ],
+        [
+          "fixed",
+          "P"
+        ]
+      ]
+    },
+    "swap_and_restore": [
+      [
+        "fixed",
+        "P"
+      ],
+      [
+        "open"
+      ],
+      [
+        "fixed",
+        "P"
+      ]
+    ],
+    "forced": {
+      "then": "P P X1 X0",
+      "on": "X",
+      "replies": [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "fixed",
+          "P"
+        ]
+      ]
+    },
+    "shared": [
+      0,
+      [
+        "P",
+        "Q"
+      ],
+      [],
+      [
+        [
+          "X",
+          null,
+          [
+            [
+              "P",
+              null
+            ]
+          ]
+        ],
+        [
+          "Y",
+          null,
+          [
+            [
+              "Q",
+              null
+            ]
+          ]
+        ]
+      ]
+    ],
+    "retain_to_detect_conflict": [
+      [
+        1,
+        [
+          "P",
+          "Q"
+        ],
+        [],
+        [
+          [
+            "X",
+            0,
+            [
+              [
+                "P",
+                1
+              ]
+            ]
+          ],
+          [
+            "Y",
+            0,
+            [
+              [
+                "Q",
+                0
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        [
+          "P",
+          "Q"
+        ],
+        [],
+        [
+          [
+            "X",
+            0,
+            [
+              [
+                "P",
+                0
+              ]
+            ]
+          ],
+          [
+            "Y",
+            0,
+            [
+              [
+                "Q",
+                1
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "extra": {
+      "then": "X1",
+      "on": "X",
+      "replies": [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "conflict"
+        ]
+      ]
+    }
+  },
+  "omitted": {
+    "alarm_tables": [
+      [
+        0,
+        [
+          "P"
+        ],
+        [],
+        [
+          [
+            "W",
+            1,
+            [
+              [
+                "P",
+                0
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        1,
+        [
+          "P"
+        ],
+        [],
+        [
+          [
+            "W",
+            1,
+            [
+              [
+                "P",
+                1
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "shared": [
+      0,
+      [
+        "P"
+      ],
+      [],
+      [
+        [
+          "W",
+          null,
+          [
+            [
+              "P",
+              null
+            ]
+          ]
+        ]
+      ]
+    ],
+    "incompatible_one_side": {
+      "then": "W0",
+      "on": "W",
+      "replies": [
+        [
+          "conflict"
+        ],
+        [
+          "fixed",
+          "P"
+        ]
+      ]
+    },
+    "unaffected": {
+      "then": "Y0 Q Y1",
+      "on": "Y",
+      "replies": [
+        [
+          "fixed",
+          "Q"
+        ],
+        [
+          "fixed",
+          "Q"
+        ]
+      ]
+    },
+    "equal_despite_counts": [
+      "W0 P P W1 W0",
+      "W0 P P P P W1 W0 W1 W0"
+    ]
+  },
+  "one_field": [
+    {
+      "d": 1,
+      "field": "reserve",
+      "inputs": [
+        "W0 W1 P",
+        "W0 P W1"
+      ],
+      "tables": [
+        [
+          0,
+          [],
+          [
+            [
+              "P",
+              1
+            ]
+          ],
+          [
+            [
+              "W",
+              1,
+              [
+                [
+                  null,
+                  0
+                ],
+                [
+                  "P",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [],
+          [
+            [
+              "P",
+              1
+            ]
+          ],
+          [
+            [
+              "W",
+              1,
+              [
+                [
+                  null,
+                  0
+                ],
+                [
+                  "P",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "change": {
+        "then": "Y0 Y1",
+        "on": "Y",
+        "replies": [
+          [
+            "fixed",
+            "P"
+          ],
+          [
+            "open"
+          ]
+        ]
+      },
+      "switch_and_restore": [
+        [
+          [
+            "fixed",
+            "P"
+          ],
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "P"
+          ]
+        ],
+        [
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "P"
+          ],
+          [
+            "open"
+          ]
+        ]
+      ],
+      "control": "W0",
+      "control_line": "W",
+      "unchanged": [
+        "fixed",
+        "P"
+      ]
+    },
+    {
+      "d": 1,
+      "field": "K",
+      "inputs": [
+        "X0 Y0 P Q X1 Y1 P Q X0 Y0",
+        "X0 Y1 X1 P Q X0 Y0"
+      ],
+      "tables": [
+        [
+          1,
+          [
+            "P",
+            "Q"
+          ],
+          [],
+          [
+            [
+              "X",
+              0,
+              [
+                [
+                  "P",
+                  0
+                ],
+                [
+                  "Q",
+                  0
+                ]
+              ]
+            ],
+            [
+              "Y",
+              0,
+              [
+                [
+                  "P",
+                  0
+                ],
+                [
+                  "Q",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            "P",
+            "Q"
+          ],
+          [],
+          [
+            [
+              "X",
+              0,
+              [
+                [
+                  "P",
+                  0
+                ],
+                [
+                  "Q",
+                  0
+                ]
+              ]
+            ],
+            [
+              "Y",
+              0,
+              [
+                [
+                  "P",
+                  0
+                ],
+                [
+                  "Q",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "change": {
+        "then": "Z0 R Z1",
+        "on": "Z",
+        "replies": [
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "R"
+          ]
+        ]
+      },
+      "switch_and_restore": [
+        [
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "R"
+          ],
+          [
+            "open"
+          ]
+        ],
+        [
+          [
+            "fixed",
+            "R"
+          ],
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "R"
+          ]
+        ]
+      ],
+      "control": "Z0 R Z1",
+      "control_line": "X",
+      "unchanged": [
+        "open"
+      ]
+    },
+    {
+      "d": 0,
+      "field": "last",
+      "inputs": [
+        "W0 P W1",
+        "W1 P W0"
+      ],
+      "tables": [
+        [
+          0,
+          [
+            "P"
+          ],
+          [],
+          [
+            [
+              "W",
+              1,
+              [
+                [
+                  "P",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          [
+            "P"
+          ],
+          [],
+          [
+            [
+              "W",
+              0,
+              [
+                [
+                  "P",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "change": {
+        "then": "W0",
+        "on": "W",
+        "replies": [
+          [
+            "conflict"
+          ],
+          [
+            "fixed",
+            "P"
+          ]
+        ]
+      },
+      "switch_and_restore": [
+        [
+          [
+            "conflict"
+          ],
+          [
+            "fixed",
+            "P"
+          ],
+          [
+            "conflict"
+          ]
+        ],
+        [
+          [
+            "fixed",
+            "P"
+          ],
+          [
+            "conflict"
+          ],
+          [
+            "fixed",
+            "P"
+          ]
+        ]
+      ],
+      "control": "Y0 Q Y1",
+      "control_line": "Y",
+      "unchanged": [
+        "fixed",
+        "Q"
+      ]
+    }
+  ],
+  "others": {
+    "old_joint": [
+      6,
+      5
+    ],
+    "lost": "X elsewhere and Y at Q",
+    "inputs": [
+      "X0 Y0 P Q Y1 X1",
+      "X0 Y0 P Y1 Q X1"
+    ],
+    "new": {
+      "then": "Q Y0 Q Y1",
+      "on": "X",
+      "replies": [
+        [
+          "open"
+        ],
+        [
+          "fixed",
+          "P"
+        ]
+      ]
+    },
+    "challenge": [
+      "W0 P W1 P X0",
+      "W0 P W1 X1"
+    ],
+    "alarm": {
+      "then": "W0",
+      "on": "W",
+      "replies": [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "conflict"
+        ]
+      ]
+    },
+    "truthful": {
+      "then": "Q X1",
+      "on": "X",
+      "replies": [
+        [
+          "fixed",
+          "Q"
+        ],
+        [
+          "open"
+        ]
+      ]
+    },
+    "free": [
+      "W0 P W1 Q Q R",
+      "W0 P W1 Q R R"
+    ],
+    "further": {
+      "then": "X0 X1 X0",
+      "on": "X",
+      "replies": [
+        [
+          "fixed",
+          "Q"
+        ],
+        [
+          "fixed",
+          "R"
+        ]
+      ]
+    }
+  }
+}

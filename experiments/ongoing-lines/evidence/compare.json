@@ -1,0 +1,68 @@
+[
+  {
+    "d": 0,
+    "by_length": [
+      1,
+      6,
+      36,
+      216,
+      1296,
+      7776
+    ],
+    "lawful_by_length": [
+      1,
+      6,
+      32,
+      172,
+      964,
+      5332
+    ],
+    "alarm_states_including_reached_conflict": 238,
+    "truthful_states_on_lawful_records": 169,
+    "lowest_K": -1
+  },
+  {
+    "d": 1,
+    "by_length": [
+      1,
+      6,
+      36,
+      216,
+      1296,
+      7776
+    ],
+    "lawful_by_length": [
+      1,
+      6,
+      36,
+      212,
+      1216,
+      7036
+    ],
+    "alarm_states_including_reached_conflict": 362,
+    "truthful_states_on_lawful_records": 337,
+    "lowest_K": -1
+  },
+  {
+    "d": 2,
+    "by_length": [
+      1,
+      6,
+      36,
+      216,
+      1296,
+      7776
+    ],
+    "lawful_by_length": [
+      1,
+      6,
+      36,
+      216,
+      1292,
+      7628
+    ],
+    "alarm_states_including_reached_conflict": 406,
+    "truthful_states_on_lawful_records": 401,
+    "lowest_K": 0
+  }
+]

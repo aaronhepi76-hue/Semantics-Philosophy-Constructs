@@ -1,0 +1,65 @@
+{
+  "families": [
+    {
+      "lines": 2,
+      "controls": 3,
+      "allowance": 0,
+      "independent_entries": 2,
+      "extra_operations_per_control": 0,
+      "events_before_tail": 12,
+      "different_truthful_states": 4,
+      "different_pairs_of_separate_streams_before_tail": 1
+    },
+    {
+      "lines": 2,
+      "controls": 3,
+      "allowance": 1,
+      "independent_entries": 2,
+      "extra_operations_per_control": 0,
+      "events_before_tail": 22,
+      "different_truthful_states": 9,
+      "different_pairs_of_separate_streams_before_tail": 1
+    },
+    {
+      "lines": 2,
+      "controls": 4,
+      "allowance": 1,
+      "independent_entries": 4,
+      "extra_operations_per_control": 0,
+      "events_before_tail": 50,
+      "different_truthful_states": 81,
+      "different_pairs_of_separate_streams_before_tail": 1
+    },
+    {
+      "lines": 3,
+      "controls": 4,
+      "allowance": 1,
+      "independent_entries": 6,
+      "extra_operations_per_control": 0,
+      "events_before_tail": 87,
+      "different_truthful_states": 729,
+      "different_pairs_of_separate_streams_before_tail": 1
+    },
+    {
+      "lines": 2,
+      "controls": 3,
+      "allowance": 1,
+      "independent_entries": 2,
+      "extra_operations_per_control": 1,
+      "events_before_tail": 22,
+      "different_truthful_states": 72,
+      "different_pairs_of_separate_streams_before_tail": 1
+    }
+  ],
+  "larger": {
+    "lines": 40,
+    "actual_entries_before": 1600,
+    "placements_before_by_formula": "815915283247897734345611269596115894272000000000",
+    "settled": [
+      "fixed",
+      "P0"
+    ],
+    "actual_entries_after": 1522,
+    "placements_after_by_formula": "20397882081197443358640281739902897356800000000"
+  }
+}

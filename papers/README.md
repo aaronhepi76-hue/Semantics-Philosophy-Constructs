@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**What would another reading need?**](what-another-reading-needs.md) · [A table instead of the list](a-table-instead-of-the-list.md). Exact continued access and the size of the surviving distinction.
+
 [**Before the next movement is known**](before-the-next-movement.md) A sharp limit on what a later repertoire requires at transfer and during use.
 
 [**Would it follow if there were one more place?**](room-for-another-place.md) The role of a complete inventory. [How changes can lead to new connections](which-switch-could-have-moved.md)
