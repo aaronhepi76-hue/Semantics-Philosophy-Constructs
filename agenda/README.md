@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Does a sense need to know how another names things?
+
+[Private names for kinds](private-kinds.md) · [Earlier example with common names](../reports/incomplete-inlets/README.md) · [Which result reaches the movement?](keeping-the-first-connection.md)
+
 ## What if every record is partial?
 
 [Question](no-shared-sequence.md) · [Plans](no-shared-sequence-test.md) · [Consequences for an act](../reports/incomplete-inlets/README.md) · [Tests](../experiments/incomplete-inlets/README.md)
