@@ -1,0 +1,3608 @@
+{
+  "calculation": {
+    "beyond_a_unit": {
+      "contact": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Dax": "right"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Dax": "right"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            3
+          ],
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": 3,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              3,
+              false
+            ],
+            [
+              2,
+              3,
+              false
+            ],
+            [
+              3,
+              3,
+              true
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            3
+          ],
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": 3,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              3,
+              false
+            ],
+            [
+              2,
+              3,
+              false
+            ],
+            [
+              3,
+              3,
+              true
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            4
+          ],
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": 4,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              4,
+              false
+            ],
+            [
+              2,
+              4,
+              false
+            ],
+            [
+              3,
+              4,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "combined": {
+      "contact": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right",
+          "Ker": "left"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": null,
+          "delivered_trace": null,
+          "evaluated": null,
+          "operand": 2,
+          "sent": null,
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": null,
+          "delivered_trace": null,
+          "evaluated": null,
+          "operand": 3,
+          "sent": null,
+          "tests": [
+            [
+              1,
+              3,
+              false
+            ],
+            [
+              2,
+              3,
+              false
+            ],
+            [
+              3,
+              3,
+              true
+            ]
+          ]
+        },
+        {
+          "delivered_term": null,
+          "delivered_trace": null,
+          "evaluated": null,
+          "operand": 4,
+          "sent": null,
+          "tests": [
+            [
+              1,
+              4,
+              false
+            ],
+            [
+              2,
+              4,
+              false
+            ],
+            [
+              3,
+              4,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "missing": {
+      "contact": {
+        "status": "missing"
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [],
+        "ready": {},
+        "status": {},
+        "worlds": [
+          {
+            "counts": [],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": []
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [],
+        "ready": {},
+        "status": {},
+        "worlds": [
+          {
+            "counts": [],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": []
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": null,
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": null,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": []
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": null,
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": null,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": []
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": null,
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": null,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": []
+        }
+      ]
+    },
+    "new_assignment": {
+      "contact": {
+        "status": "open"
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            2
+          ],
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            1
+          ],
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": 1,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              1,
+              true
+            ],
+            [
+              2,
+              1,
+              false
+            ],
+            [
+              3,
+              1,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            4
+          ],
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": 4,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              4,
+              false
+            ],
+            [
+              2,
+              4,
+              false
+            ],
+            [
+              3,
+              4,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "normal": {
+      "contact": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right",
+          "Ker": "left"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            2
+          ],
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            3
+          ],
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": 3,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              3,
+              false
+            ],
+            [
+              2,
+              3,
+              false
+            ],
+            [
+              3,
+              3,
+              true
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            4
+          ],
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": 4,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              4,
+              false
+            ],
+            [
+              2,
+              4,
+              false
+            ],
+            [
+              3,
+              4,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "restored": {
+      "contact": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right",
+          "Ker": "left"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            2
+          ],
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            3
+          ],
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": 3,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              3,
+              false
+            ],
+            [
+              2,
+              3,
+              false
+            ],
+            [
+              3,
+              3,
+              true
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            4
+          ],
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": 4,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              4,
+              false
+            ],
+            [
+              2,
+              4,
+              false
+            ],
+            [
+              3,
+              4,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "return_only": {
+      "contact": {
+        "read": "left",
+        "signal": "blue",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "left",
+          "Ker": "right"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle",
+              "right"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "right"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            0
+          ],
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": 0,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              0,
+              false
+            ],
+            [
+              2,
+              0,
+              false
+            ],
+            [
+              3,
+              0,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            1
+          ],
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": 1,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              1,
+              true
+            ],
+            [
+              2,
+              1,
+              false
+            ],
+            [
+              3,
+              1,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            2
+          ],
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "term_only": {
+      "contact": {
+        "read": "left",
+        "signal": "blue",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "left",
+          "Ker": "right"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle",
+              "right"
+            ]
+          }
+        ]
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "right"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "-",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            0
+          ],
+          "evaluated": [
+            1,
+            0
+          ],
+          "operand": 0,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              0,
+              false
+            ],
+            [
+              2,
+              0,
+              false
+            ],
+            [
+              3,
+              0,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "-",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            1
+          ],
+          "evaluated": [
+            2,
+            1
+          ],
+          "operand": 1,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              1,
+              true
+            ],
+            [
+              2,
+              1,
+              false
+            ],
+            [
+              3,
+              1,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "-",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            2
+          ],
+          "evaluated": [
+            3,
+            2
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        }
+      ]
+    },
+    "veto_would_agree": {
+      "contact": {
+        "status": "conflict"
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "conflict",
+          "Dax": "conflict",
+          "Ker": "conflict"
+        },
+        "worlds": []
+      },
+      "first": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Bim": "left",
+          "Dax": "middle"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "old_still_works": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "terms_of_first": [
+        {
+          "delivered_term": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            1,
+            2
+          ],
+          "evaluated": [
+            1,
+            2
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            1,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            2,
+            2
+          ],
+          "evaluated": [
+            2,
+            3
+          ],
+          "operand": 2,
+          "sent": [
+            "(",
+            2,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              2,
+              false
+            ],
+            [
+              2,
+              2,
+              true
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        },
+        {
+          "delivered_term": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "delivered_trace": [
+            3,
+            4
+          ],
+          "evaluated": [
+            3,
+            4
+          ],
+          "operand": 4,
+          "sent": [
+            "(",
+            3,
+            "+",
+            1,
+            ")"
+          ],
+          "tests": [
+            [
+              1,
+              4,
+              false
+            ],
+            [
+              2,
+              4,
+              false
+            ],
+            [
+              3,
+              4,
+              false
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "key": "Receipt and site indices start at 0. A suspension value has bit i for receipt i.",
+  "points": {
+    "left": {
+      "after": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "conflict",
+          "Dax": "conflict"
+        },
+        "worlds": []
+      },
+      "before": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "conflict",
+          "Dax": "conflict"
+        },
+        "worlds": []
+      },
+      "result": {
+        "status": "conflict"
+      }
+    },
+    "middle": {
+      "after": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Bim": "left",
+          "Dax": "middle"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "before": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Dax": "middle"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              3,
+              2
+            ],
+            "sites": [
+              "middle",
+              "right"
+            ]
+          }
+        ]
+      },
+      "result": {
+        "read": "left",
+        "signal": "blue",
+        "status": "directed",
+        "via_saved": true
+      }
+    },
+    "no point": {
+      "after": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "before": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              3,
+              2
+            ],
+            "sites": [
+              "middle",
+              "right"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              3,
+              2
+            ],
+            "sites": [
+              "right",
+              "left"
+            ]
+          }
+        ]
+      },
+      "result": {
+        "status": "open"
+      }
+    },
+    "right": {
+      "after": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "before": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {
+          "Dax": "right"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              3,
+              2
+            ],
+            "sites": [
+              "right",
+              "left"
+            ]
+          }
+        ]
+      },
+      "result": {
+        "read": "middle",
+        "signal": "green",
+        "status": "directed",
+        "via_saved": true
+      }
+    }
+  },
+  "receipts": {
+    "B": {
+      "all_single_suspensions": [
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ]
+      ],
+      "earlier_rows": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            7
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      "first_claim": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "receipts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "result": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "second_claim": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right",
+          "Ker": "left"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "without_repeating_words": [
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle",
+            "Dax": "right",
+            "Ker": "left"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "directed",
+            "Ker": "directed"
+          },
+          "suspended": 1,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            }
+          ]
+        },
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle"
+          },
+          "result": {
+            "status": "open"
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "open",
+            "Ker": "open"
+          },
+          "suspended": 3,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            },
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                3,
+                2,
+                1
+              ],
+              "sites": [
+                "left",
+                "middle",
+                "right"
+              ]
+            }
+          ]
+        },
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle",
+            "Dax": "right",
+            "Ker": "left"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "directed",
+            "Ker": "directed"
+          },
+          "suspended": 1,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            }
+          ]
+        },
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle",
+            "Dax": "right",
+            "Ker": "left"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "directed",
+            "Ker": "directed"
+          },
+          "suspended": 0,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "C": {
+      "all_single_suspensions": [
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ]
+        ]
+      ],
+      "earlier_rows": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            7
+          ]
+        ],
+        [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            7
+          ]
+        ]
+      ],
+      "first_claim": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "receipts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "result": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "second_claim": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right",
+          "Ker": "left"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "without_repeating_words": [
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle",
+            "Dax": "right",
+            "Ker": "left"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "directed",
+            "Ker": "directed"
+          },
+          "suspended": 1,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            }
+          ]
+        },
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              1,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Dax": "right"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "open",
+            "Dax": "directed",
+            "Ker": "open"
+          },
+          "suspended": 3,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            },
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                2,
+                1,
+                3
+              ],
+              "sites": [
+                "right",
+                "left",
+                "middle"
+              ]
+            }
+          ]
+        },
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle",
+            "Dax": "right",
+            "Ker": "left"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "directed",
+            "Ker": "directed"
+          },
+          "suspended": 1,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            }
+          ]
+        },
+        {
+          "earlier": [
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "names": [
+            "Dax",
+            "Bim",
+            "Ker"
+          ],
+          "ready": {
+            "Bim": "middle",
+            "Dax": "right",
+            "Ker": "left"
+          },
+          "result": {
+            "read": "right",
+            "signal": "gold",
+            "status": "directed",
+            "via_saved": true
+          },
+          "status": {
+            "Bim": "directed",
+            "Dax": "directed",
+            "Ker": "directed"
+          },
+          "suspended": 0,
+          "worlds": [
+            {
+              "counts": [
+                3,
+                2,
+                1
+              ],
+              "placement": [
+                1,
+                2,
+                3
+              ],
+              "sites": [
+                "right",
+                "middle",
+                "left"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reference": {
+    "after_refresh": {
+      "read": "right",
+      "signal": "gold",
+      "status": "directed",
+      "via_saved": true
+    },
+    "original": {
+      "bim": {
+        "read": "middle",
+        "signal": "green",
+        "status": "directed",
+        "via_saved": true
+      },
+      "dax": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "same_colour": {
+        "read": "right",
+        "signal": "grey",
+        "status": "directed",
+        "via_saved": true
+      }
+    },
+    "redirected": {
+      "bim": {
+        "read": "middle",
+        "signal": "green",
+        "status": "directed",
+        "via_saved": true
+      },
+      "dax": {
+        "read": "left",
+        "signal": "blue",
+        "status": "directed",
+        "via_saved": true
+      },
+      "same_colour": {
+        "read": "left",
+        "signal": "grey",
+        "status": "directed",
+        "via_saved": true
+      }
+    },
+    "restored": {
+      "bim": {
+        "read": "middle",
+        "signal": "green",
+        "status": "directed",
+        "via_saved": true
+      },
+      "dax": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "same_colour": {
+        "read": "right",
+        "signal": "grey",
+        "status": "directed",
+        "via_saved": true
+      }
+    }
+  },
+  "unchanged_words": [
+    "Dax has one more than Bim",
+    "Bim has one more than Ker"
+  ],
+  "utterances": {
+    "clash": {
+      "contact": {
+        "status": "conflict"
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "conflict",
+          "Dax": "conflict",
+          "Ker": "conflict"
+        },
+        "worlds": []
+      },
+      "treatment": [
+        "asserted",
+        "asserted",
+        "asserted"
+      ],
+      "words": [
+        "Dax has one more than Bim",
+        "Bim has one more than Ker",
+        "Ker has one more than Dax"
+      ]
+    },
+    "fewer": {
+      "contact": {
+        "read": "left",
+        "signal": "blue",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "left",
+          "Ker": "right"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle",
+              "right"
+            ]
+          }
+        ]
+      },
+      "treatment": [
+        "asserted",
+        "asserted"
+      ],
+      "words": [
+        "Dax has one fewer than Bim",
+        "Bim has one fewer than Ker"
+      ]
+    },
+    "new_subject": {
+      "contact": {
+        "read": "middle",
+        "signal": "green",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim",
+          "Ker"
+        ],
+        "ready": {
+          "Bim": "left",
+          "Dax": "middle",
+          "Ker": "right"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left",
+              "right"
+            ]
+          }
+        ]
+      },
+      "treatment": [
+        "asserted",
+        "asserted"
+      ],
+      "words": [
+        "Dax has one more than Bim",
+        "Ker has one more than Dax"
+      ]
+    },
+    "quote_first": {
+      "contact": {
+        "status": "unknown"
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "treatment": [
+        "quoted",
+        "asserted"
+      ],
+      "words": [
+        "Quote Dax has one more than Bim",
+        "Bim has one more than Ker"
+      ]
+    },
+    "quote_second": {
+      "contact": {
+        "status": "open"
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Dax",
+          "Bim"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Dax": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "treatment": [
+        "asserted",
+        "quoted"
+      ],
+      "words": [
+        "Dax has one more than Bim",
+        "Quote Bim has one more than Ker"
+      ]
+    },
+    "reversed": {
+      "contact": {
+        "read": "right",
+        "signal": "gold",
+        "status": "directed",
+        "via_saved": true
+      },
+      "final": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker",
+          "Dax"
+        ],
+        "ready": {
+          "Bim": "middle",
+          "Dax": "right",
+          "Ker": "left"
+        },
+        "status": {
+          "Bim": "directed",
+          "Dax": "directed",
+          "Ker": "directed"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              1,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left",
+              "right"
+            ]
+          }
+        ]
+      },
+      "treatment": [
+        "asserted",
+        "asserted"
+      ],
+      "words": [
+        "Bim has one more than Ker",
+        "Dax has one more than Bim"
+      ]
+    }
+  }
+}

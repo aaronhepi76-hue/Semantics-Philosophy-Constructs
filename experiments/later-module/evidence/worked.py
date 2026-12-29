@@ -137,7 +137,7 @@ def language():
     original = file_earlier(B)
     cases = {}
     for tag, claims, result in [
-        ('quote_first', ('Quote ' + FIRST, SECOND), 'open'),
+        ('quote_first', ('Quote ' + FIRST, SECOND), 'unknown'),
         ('quote_second', (FIRST, 'Quote ' + SECOND), 'open'),
         ('new_subject', (FIRST, 'Ker has one more than Dax'), 'middle'),
         ('clash', (FIRST, SECOND, 'Ker has one more than Dax'), 'conflict'),
