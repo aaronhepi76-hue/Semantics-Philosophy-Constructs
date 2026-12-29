@@ -1,0 +1,20 @@
+{
+  "id": "sharing-return",
+  "parents": [
+    "sharing-checked"
+  ],
+  "action": "resume",
+  "note": "Shared causes, shared polarity and earlier sampling now have separate conditions. The corrected transfer and comparisons survive replay.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "shared-drivers": {
+      "state": "done",
+      "last": "Shared causes, shared polarity and earlier sampling now have separate conditions. The corrected transfer and comparisons survive replay."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "partial-opening",
+  "parents": [
+    "sharing-return"
+  ],
+  "action": "pause",
+  "note": "Every part in the sharing case received the same visible operations. The general architecture may have only partial reports and no such reference.",
+  "focus": "incomplete-sequences",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate automatic capacities and their actual use, and make separate and integrated demonstrations available together."
+    },
+    "incomplete-sequences": {
+      "title": "Could readings be connected without a complete reference sequence?",
+      "why": "Every part in the sharing case received the same visible operations. The general architecture may have only partial reports and no such reference.",
+      "state": "active",
+      "last": "Different inlets can need a shared condition even after each part kept all its own continuing distinctions. The older occasion paper gives a length criterion for two incomplete streams.",
+      "next": "Audit the question, then seek an explanation of when any number of separate reports can force or leave open a particular membership and when it can guide an act.",
+      "test": "A result requiring the examiner to supply the pairing, a complete reference, an unannounced close or a preferred shortest history would answer a different question.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "shared-reversals",
+        "one-machine",
+        "roles",
+        "theory-first",
+        "operand",
+        "means-and-result",
+        "shared-access"
+      ],
+      "refs": [
+        "agenda/no-shared-sequence.md",
+        "reports/a-missing-occasion/bounds.md",
+        "reports/shared-reversals/README.md"
+      ]
+    }
+  },
+  "told": []
+}

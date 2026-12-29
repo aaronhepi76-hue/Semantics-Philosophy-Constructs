@@ -49,6 +49,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [How did the first connection get there?](#new-switch)
 - [Which movements make each earlier possibility matter?](#movement-words)
 - [What did another reading need from the past?](#ongoing-lines)
+- [When can another sense use the past?](#shared-reversals)
 
 ### Related plans, texts and earlier cases
 
@@ -647,5 +648,15 @@ conditional reserve · one more reading · continuing directions · K alone · c
 For continuing stable distinct sites the exact distinctions can be kept in a table of viable links and reserves, last bits, required sites, other counts and one shared number. All current assignments with their allowances can still lose a distinction. On truthful records a forced link can lose its bit and reserve when every assignment is exhausted.
 
 Review if these change — [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [movement-words](studies.md#movement-words), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [continuing-source](../reports/continuing-source/README.md) · [what-another-reading-needs.md](../papers/what-another-reading-needs.md) · [a-table-instead-of-the-list.md](../papers/a-table-instead-of-the-list.md) · [the-source-continues.md](../agenda/the-source-continues.md) · [the-source-continues-test.md](../agenda/the-source-continues-test.md) · [ongoing-lines](../experiments/ongoing-lines/README.md) · [links.json](../experiments/ongoing-lines/evidence/links.json) · [bursts.json](../experiments/ongoing-lines/evidence/bursts.json) · [distinguish.json](../experiments/ongoing-lines/evidence/distinguish.json)
+
+## shared-reversals
+
+**When can another sense use the past?**
+
+shared source · silent part · first sample · shared polarity · inversion · early delivery · calibration · joint cause · integrating two complete records · newly installed · interleaving
+
+Complete local alarm tables compose with globally distinct sources. A sense able to sample since reset can expose the earlier allocation of hidden movements and a polarity constraint. For one old part and newly installed partners the allocation is unnecessary. With common polarity an extra bit per possible connection can still be needed.
+
+Review if these change — [ongoing-lines](studies.md#ongoing-lines), [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [movement-words](studies.md#movement-words), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [shared-reversals](../reports/shared-reversals/README.md) · [when-two-senses-share-a-cause.md](../papers/when-two-senses-share-a-cause.md) · [when-sampling-begins.md](../papers/when-sampling-begins.md) · [shared-reversals.md](../agenda/shared-reversals.md) · [shared-reversals-test.md](../agenda/shared-reversals-test.md) · [shared-reversals](../experiments/shared-reversals/README.md) · [transfer.json](../experiments/shared-reversals/evidence/transfer.json) · [compare.json](../experiments/shared-reversals/evidence/compare.json) · [counts.json](../experiments/shared-reversals/evidence/counts.json) · [scale.json](../experiments/shared-reversals/evidence/scale.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

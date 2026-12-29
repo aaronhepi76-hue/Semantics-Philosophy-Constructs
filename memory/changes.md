@@ -49,6 +49,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What an unseen position contributes to forming and passing on a link](#unseen-starts)
 - [Which differences must reach a recipient depends on its permitted commands](#advance-uses)
 - [What can be forgotten when the source keeps sending readings?](#after-another-change)
+- [When does a silent sense need more than a newly installed one?](#shared-access)
 
 ## level
 
@@ -679,5 +680,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The law assumes distinct stable sites and arbitrary delivery delays. Providing that rule is constructive for explaining a particular link. It would not explain how the rule arose. A list for a closed set of movements addresses a different use.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [means-and-result](clarifications.md#means-and-result), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [ongoing-lines](studies.md#ongoing-lines), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [continuing-source](../reports/continuing-source/README.md) · [what-another-reading-needs.md](../papers/what-another-reading-needs.md) · [a-table-instead-of-the-list.md](../papers/a-table-instead-of-the-list.md) · [links.json](../experiments/ongoing-lines/evidence/links.json)
+
+## shared-access
+
+**When does a silent sense need more than a newly installed one?** · qualified
+
+**Earlier** — An alarm table preserves exactly the distinctions a receiver with distinct sources needs for every further ordinary record. Each part could keep such a table.
+
+**Current reading** — A shared site can make the earlier allocation of hidden reversals consequential. Common polarity can require one further bit per possible named connection. With one earlier part and new parts first sampling at transfer, that bit alone can suffice beyond the old table and common counts. Independent inversions then need no extra field.
+
+**Why** — A sample taken before transfer can require a reversal already used on another line. Two samples can straddle an operation even when both deliveries come later. Earlier sampling access and delivery timing must be varied separately.
+
+**Keep** — Distinct sites throughout still permit plain combination. The sharing proof uses the same visible operations in all parts, distinctness within each, and independent ordered delays. The new installation proof has a single earlier part. A list of possible sources is not the same as the set of joint possibilities.
+
+Review if these change — [shared-drivers](README.md#shared-drivers), [shared-reversals](studies.md#shared-reversals). [shared-reversals](../reports/shared-reversals/README.md) · [when-two-senses-share-a-cause.md](../papers/when-two-senses-share-a-cause.md) · [when-sampling-begins.md](../papers/when-sampling-begins.md) · [transfer.json](../experiments/shared-reversals/evidence/transfer.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

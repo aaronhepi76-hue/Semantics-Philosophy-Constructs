@@ -1,0 +1,30 @@
+{
+  "id": "sharing-checked",
+  "parents": [
+    "shared-drivers-informed"
+  ],
+  "action": "review",
+  "note": "Checked the intended duties and reviewed the installation condition against the actual sampling and delivery comparisons. The other standing tasks are unaffected.",
+  "focus": "shared-drivers",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "shared-access",
+    "checked": [
+      "shared-access",
+      "shared-drivers",
+      "shared-reversals"
+    ],
+    "retained": [
+      "shared-drivers"
+    ],
+    "affected": [
+      "shared-access",
+      "shared-drivers",
+      "shared-reversals"
+    ]
+  }
+}

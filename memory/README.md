@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [shared-drivers-informed](checkpoints/shared-drivers-informed.json)
+Latest recorded in this copy · [partial-informed](checkpoints/partial-informed.json)
 
-## shared-drivers
+## incomplete-sequences
 
-**Can parts that each keep enough for every further reading lose a joint distinction?** · active
+**Could readings be connected without a complete reference sequence?** · active
 
-Separate or integrated parts can have contacts with a common cause. Counting each consequence separately could lose a distinction essential to combining them.
+Every part in the sharing case received the same visible operations. The general architecture may have only partial reports and no such reference.
 
-**Last checked** — The exact one-part table uses distinct line sources. It retains all its own possible joint assignments, their allowances and the reserves from earlier contact.
+**Last checked** — Different inlets can need a shared condition even after each part kept all its own continuing distinctions. The older occasion paper gives a length criterion for two incomplete streams.
 
-**Next** — Challenge the question. Compare parts whose sources must differ with parts allowed to share a physical reversal. Find the weakest extra information and actual use.
+**Next** — Audit the question, then seek an explanation of when any number of separate reports can force or leave open a particular membership and when it can guide an act.
 
-**What would change this** — A claimed separation that changes the common control stream, requires a missing pairing or cannot occur under the same global allowance would be inconclusive.
+**What would change this** — A result requiring the examiner to supply the pairing, a complete reference, an unannounced close or a preferred shortest history would answer a different question.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [ongoing-lines](studies.md#ongoing-lines), [means-and-result](clarifications.md#means-and-result), [after-another-change](changes.md#after-another-change). [shared-reversals.md](../agenda/shared-reversals.md) · [continuing-source](../reports/continuing-source/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [means-and-result](clarifications.md#means-and-result), [shared-access](changes.md#shared-access). [no-shared-sequence.md](../agenda/no-shared-sequence.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [shared-reversals](../reports/shared-reversals/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -164,6 +164,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [contacts-return](checkpoints/contacts-return.json) → [next-candidate](README.md#next-candidate). The compact table gives the exact distinctions for a continuing receiver with distinct stable sources under the stated law.
 - [shared-drivers-open](checkpoints/shared-drivers-open.json) → [shared-drivers](README.md#shared-drivers). Separate or integrated parts can have contacts with a common cause. Counting each consequence separately could lose a distinction essential to combining them.
 - [shared-drivers-informed](checkpoints/shared-drivers-informed.json) → [shared-drivers](README.md#shared-drivers). Reported the compact table, the exception for truthful records, the size contrast, the subsequent examiner correction and the distinction between giving a rule and giving the particular connection.
+- [sharing-checked](checkpoints/sharing-checked.json) → [shared-drivers](README.md#shared-drivers). Checked the intended duties and reviewed the installation condition against the actual sampling and delivery comparisons. The other standing tasks are unaffected.
+- [sharing-return](checkpoints/sharing-return.json) → [next-candidate](README.md#next-candidate). Shared causes, shared polarity and earlier sampling now have separate conditions. The corrected transfer and comparisons survive replay.
+- [partial-opening](checkpoints/partial-opening.json) → [incomplete-sequences](README.md#incomplete-sequences). Every part in the sharing case received the same visible operations. The general architecture may have only partial reports and no such reference.
+- [partial-informed](checkpoints/partial-informed.json) → [incomplete-sequences](README.md#incomplete-sequences). Reported the transfer examples, access limit, 48 exclusions and correction to the timing of the two deliveries, with evidence under common and independent conventions.
 
 ## survey
 
@@ -444,5 +448,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · What must remain available when ordinary readings continue?. The compact table gives the exact distinctions for a continuing receiver with distinct stable sources under the stated law.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [advance-uses](changes.md#advance-uses). [the-source-continues.md](../agenda/the-source-continues.md) · [next-operations](../reports/next-operations/README.md)
+
+## shared-drivers
+
+**Completed** · Can parts that each keep enough for every further reading lose a joint distinction?. Shared causes, shared polarity and earlier sampling now have separate conditions. The corrected transfer and comparisons survive replay.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [ongoing-lines](studies.md#ongoing-lines), [means-and-result](clarifications.md#means-and-result), [after-another-change](changes.md#after-another-change). [shared-reversals.md](../agenda/shared-reversals.md) · [continuing-source](../reports/continuing-source/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

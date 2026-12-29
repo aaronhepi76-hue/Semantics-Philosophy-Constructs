@@ -75,6 +75,7 @@
     "new-switch": "ff623156a093450dffc6c6fb41a6975a8ad6e97d02189ecdb0e6ae2a7d128df6",
     "movement-words": "eee273b8255cbc2139316f4b7e6d6ade02782d403fdc459bc1fb51a50e23d459",
     "ongoing-lines": "02fa7af889e0ad6868e67bb32de4c85eb5fe70f596ce39f700e9330e3e4e8c54",
+    "shared-reversals": "cc54f90f5417f2ac2696469925ee9b45afa502fa8cb25d6355ca171da726398c",
     "level": "17f6767fec504fcf5dd55477ab7e760f4d5c8bbb7a76ba306f31ec6f60db5365",
     "later": "30422919293315ead2e9ed0598d03fca884039aebcfe600bf1a7aceea88769bb",
     "trace": "54b3358ead36dd052245418a90ef231fd9908e108e37ebde62c7894b60dcc714",
@@ -120,6 +121,7 @@
     "unseen-starts": "0066f882e6a266d9dbc158dae2cc0774b2eae249a9e12733af31b8248fda4401",
     "advance-uses": "08ce17832fcad564c73641ec7e5efada6a5fdd35d860662d331e8ec6b0cbe6d6",
     "after-another-change": "1233082ed3c61a2fd4304fa5a4baa9cf28e77971c34e37d19240b4a2cddbb36e",
+    "shared-access": "33fd7aef6cb0ca1db84816f31ba7d8a7960ec0414a1a4f8f302dee840ad52ba6",
     "publish": "a85a249c9e493c587ce5190a57272841b7d997db2754b7b24d6ee96cb169c00e",
     "survey": "71b1397de1e15bfc94aa36bb330bba692fca45e873584e563e1e18b77d04382c",
     "attachment": "1fe9ab6c2dda891df12b24f4531157626663415401825fbcc0cd63fc615d9de3",
@@ -156,7 +158,8 @@
     "another-place": "9377d714218696c1efaa29675da38a26c97a5603b6fbae126adb12566172e5f9",
     "future-acts": "ddd2702dca6481c74b316edbb4d9f24ae3b3811c3f9dadfba24dbd869a59f515",
     "continuing-source": "d7e68119195de70afbddcbeff6ba96327a16ed69a1a673541da146646d58abb4",
-    "shared-drivers": "4c5c639050e622b97bb1789b424c07d88f1bdf200b116b012ffa938f94340afe"
+    "shared-drivers": "369eb8fe61c6f1900203bdc360a49697e98ef64564029cd1908f6565e1e5a26f",
+    "incomplete-sequences": "18437761ed82330eef35a1f056a7ae92b9e880d70bd87852d187208da4218a22"
   },
   "changes": {
     "level": "3c4ae8dcd210646afb2188054ad552b21b2436c79c4810dc665dfaa05a3b826a",
@@ -203,7 +206,8 @@
     "remaining-contacts": "f5f02520a848a3c05d279d1c27455fc47d0ea058f6f804139a44911e42607821",
     "unseen-starts": "cf7fa1c8cc35a425079b53e592a4520d028e813c263e01b1856689804a74cfba",
     "advance-uses": "79171209c8b9ee51cee4089ed99f259ac790334501b84914ee35b1c086200aa8",
-    "after-another-change": "1b9951397f29f0ef348b1466a4d254e8e48bad101d6d3bacf1514abd7f385468"
+    "after-another-change": "1b9951397f29f0ef348b1466a4d254e8e48bad101d6d3bacf1514abd7f385468",
+    "shared-access": "5dfc253244a4a0df02579422a4830e662c5f435ac64ad998ebcb6b4583aa787a"
   },
   "checkpoints": {
     "access-scope-read": "298c05ad0d364415c742fa715881530ef81faa2c15cc05f9c9573533827c97bc",
@@ -276,6 +280,7 @@
     "operand-informed": "7738e787e55b48329446bd55830396c44ac6394cdf3f4682eaa35fab53b3639e",
     "operand-open": "440827d2b7e1bd8b8b0f7a59f1e5badc448fe14b1c539d294c9bc144d8e9e0b2",
     "operand-return": "689060ecc9ffb844b836563ba652155868559ee1fb8acc27151a68ffe3ec7272",
+    "partial-opening": "dcb119fd4e349c56ae510a63e638bb0cd77fe336006cd32208a753880493560c",
     "partners-read": "35fe86d0d01cfd1812b78404809cd8242cf238f7667990100fc3a67783140d77",
     "partners-reported": "e3bc2ba1939da1fa80f853c6b356c70301d80ab3cb68939eeae38bc9da62177e",
     "partners-reviewed": "57bf7a2d3417210602eccc3bf49d8c22083356f7d08d3aa0ba7ab4def6991eee",
@@ -307,7 +312,10 @@
     "selection-read": "0a73645a2efe889de2bfa464099f827f2410b218ef1103871d3f0a64a4032f3e",
     "selection-reported": "17a1a8795d08c5c4f2eef128d35d03cbac74471845581b4df2f2b8997b7969d8",
     "selection-reviewed": "588f394aea951e4ef03c15d05c06661a124dd3d871ce665ed5d4400598ad1b39",
+    "shared-drivers-informed": "652211491c22a43c360d7fec3acfba9a09e272336848ea70e3792f6647cd7246",
     "shared-drivers-open": "51204a6e11a44792bdf09ebadbd6f3fe4ad35bfb8d4054099fac7f4cda42bf88",
+    "sharing-checked": "da33a5c7b222dad20a3543a1e747e146dd821e4229ab2def7cfdc4bf6cb33b6d",
+    "sharing-return": "725b9e21ed934f475e5e6b66421e11bdae9fc8ccfde994eb6541b728f39b9be1",
     "source-informed": "9058ee8c587f34a961d0574b9eabcc4ad697700d32d2729bcb98a77df8ecf852",
     "source-open": "9d3aef2a59e84a592b99ce863afe963e14d310bd2839d4ddc59a98da3834dab0",
     "switches-checked": "b13748c38526408b701e26868e0cf110a4b9f78843be60f4d6976f03dd141848",
@@ -326,6 +334,6 @@
     "workflow-reported": "ad3edd4e6d75193875555b5c5316a4334c0fe8d1163909d92be61330a0fe514a",
     "workflow-return": "96c2788e1429d8372b8e01170aa2ca0dbfdfee46a8d716ac7525985376139058",
     "workflow-reviewed": "383b9ebe9e71e6ac64beca1312148be46f56f7d27ea518682625c6b1af3bcd33",
-    "shared-drivers-informed": "652211491c22a43c360d7fec3acfba9a09e272336848ea70e3792f6647cd7246"
+    "partial-informed": "9b7c6d41bb0c9752a47e45d45674b0c93f49f1a4c98303d496991e67d70b00bc"
   }
 }
