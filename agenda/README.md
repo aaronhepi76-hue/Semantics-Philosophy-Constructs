@@ -4,7 +4,7 @@
 
 ## What could depend on the initial state even when the pattern is unchanged?
 
-[Agreement on different continuations](a-reading-on-each-continuation.md) · [Where it arose](../reports/private-kinds/README.md)
+[Agreement on different continuations](a-reading-on-each-continuation.md) · [Where it arose](../reports/private-kinds/README.md) · [The answer](../papers/two-continuations.md) · [Limits](../papers/how-small-can-the-difference-be.md)
 
 ## Does a sense need to know how another names things?
 
