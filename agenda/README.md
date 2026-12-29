@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Can a third sense change how two others are related?
+
+[Question and priority](without-shared-names.md) · [Deductions for any number of parts](../papers/without-a-dictionary.md) · [Predictions and rival accounts](without-shared-names-test.md)
+
 ## When can another part act on the result of a comparison?
 
 [Scope and decision](act-on-the-result.md) · [Proposed checks](act-on-the-result-test.md) · [What the five machines did](../reports/operand/README.md)
