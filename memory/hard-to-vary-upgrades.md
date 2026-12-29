@@ -267,3 +267,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | Transmission · b3cfa05 | Caught | Position and stored give the same two releases. Only stored presents 12 and 11 together to slot 4. The write keeps 11. |
 | Transmission · b3cfa05 | Missed | Reroute matches every nonmotor part of unchanged and the outward motor history of exchange. Restoring entry 2 between releases can match the return as well. |
+
+## 1.1a · Checks of the recipient and record
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Arrival check · f35c229 | Missed | Change way 6 to PY. Prefix validation rejects it. After extraction the same change conflicts with way 10. |

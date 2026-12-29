@@ -183,3 +183,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [General account and machine](../reports/what-can-ada-perceive/README.md) at f17cc48. The entire active group must remain intact, including a site that contributes only a signal. A rail packet and an individual motor delivery have different recipients. Distinguishing four histories requires more than detecting a mismatch on the last transmission. One 1.1a comparison.
 
 [Scope of the attribution checks](../verifier/Plan.md) at 4e007aa. Holding the world and request fixed, changing the answer sought changes full delivery from three to two of thirteen schedules. At T the blank frame is appended to earlier marks. A snapshot does not account for all earlier inputs. One 1.1a comparison.
+
+[Checks of the recipient and record](../verifier/Findings.md) at f35c229. Distinguish setup from the first seek before displacement. One of 23 records uses five positions. Every extra pairing is allowed under a different input. Two checks depend on the definition of change or on a previously reconstructed answer. One 1.1a comparison.

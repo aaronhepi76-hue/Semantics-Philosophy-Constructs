@@ -136,7 +136,8 @@ def transfers(s):
         rows.append(r)
     need(len(rows) == 23, 'expected all completed transfers')
     return dataset('the rail assembly', 'the received packet at setup',
-                   'All completed seven-position study records, including controls and deliberate changes. '
+                   'All 23 transfers, including 22 seven-position cases, the five-position less_context hold '
+                   'and deliberate changes. '
                    'Later writes are outside this view.', rows)
 
 
@@ -162,6 +163,7 @@ def four(s):
                    'Exactly four histories ending in the same reference. The new reader is hypothetical.',
                    rows)
 
+
 def local(s, role):
     cases = s.obj(ACTS)['interventions']['cases']
     rows = []
@@ -180,7 +182,8 @@ def local(s, role):
     who = {'sender': 'offset output alone', 'receiver': 'motor input alone',
            'both': 'examiner comparing both ends'}[role]
     return dataset(who, 'the outward seek, before any return',
-                   'Three two-slot cases, with no information about changed queues or the clock.',
+                   'Three two-slot cases. The examiner pairs the ends and defines a change by inequality. '
+                   'A view of both ends settles this by construction. No queue or clock record.',
                    rows)
 
 
@@ -188,7 +191,8 @@ def ordered(s, question):
     label = {'settled': 'which pair differed', 'first': 'which pair was compared first'}[question]
     return dataset('the earlier Reader', 'at stopping, for ' + label,
                    'Actual PMY with P delayed, PMY fields, delay excluded from the reader table. '
-                   'All thirteen orders of nonempty batches, consuming only the delivered prefix.',
+                   'All thirteen batch orders. Arrival stops with the consumed prefix. '
+                   'Answers are already checked against the prefix during extraction.',
                    batches(s.obj(HEARD), question))
 
 
@@ -237,6 +241,7 @@ def jobs(s):
     return dataset('reader of the worker inputs', 'through the last forecast',
                    '32 timed cases. The simultaneous relation concerns X and Y on both middle frames. '
                    'No record of actual sampling times or outside observations enters the view.', rows)
+
 
 def intervals(s):
     prior = s.obj(OLD+'before.json')['three-CBCA']

@@ -4,7 +4,7 @@
 
 **A replay can reproduce every movement and leave a false sentence about the motor untouched.** We needed a way to challenge the sentence. Here is the one that prompted this tool.
 
-## Did the motor receive the chosen entry before it moved?
+## Did the motor receive the chosen entry during setup?
 
 In two runs the rail assembly was told to use entry 4 or entry 7. I had given that information to the motor in an earlier account. The distinction matters if the next part of the theory concerns what that particular motor could compare.
 
@@ -17,13 +17,13 @@ The old movement records begin too late to exclude a message during setup. I obs
 | Motor's first destination after release | 22 | 28 |
 | Motor's destination on return | 12 | 18 |
 
-Both complete movements matched the archive. The motor's local setup history and final state were identical. A reader limited to that record would have to give the same answer twice, although the entries differ. That refutes the claim about the earlier motor. The later commands distinguish these two runs. That fact alone cannot establish that the motor ever calculated the entry.
+Both complete movements matched the archive. The motor's local setup history and its state at the end of setup were identical. A reader limited to that record would have to give the same answer twice, although the entries differ. That refutes the claim about the earlier motor. After release, even before the first physical displacement, the motor has consumed 22 or 28. That first command already distinguishes these two runs. That fact alone cannot establish that the motor ever calculated the entry.
 
 Try `motor-bind`, `register-bind`, `motor-entry` and `later-identification`. The original wording was corrected by hand before this checker was built. This is a known error used to test the instrument.
 
 ### Can the test itself assume the answer?
 
-My first draft of another check compared the entry used with a number taken from that same use. It could never have exposed a difference. The finished check reads the incoming packet separately. On each release it follows the next part that actually took a read or a hold instruction. All 23 completed records agreed, including holds. On copies, changing only the packet, only the outward route, only the return, or both routes produced a counterexample each time. Restoring them removed it. Try `used-entry`.
+My first draft of another check compared the entry used with a number taken from that same use. It could never have exposed a difference. The finished check reads the incoming packet separately. On each release it follows the next part that actually took a read or a hold instruction. All 23 completed records agreed, including holds. The shorter control has five positions. The other 22 records have seven. On copies, changing only the packet, only the outward route, only the return, or both routes produced a counterexample each time. Restoring them removed it. Try `used-entry`.
 
 **Follow an instruction faithfully and you can still go to the wrong place.** In four of the sixteen records with a definite entry the partner marked by the experimenter was different. The file deliberately includes interventions. Four in sixteen has no interpretation as a natural failure rate. Try `actual-partner`.
 
@@ -107,7 +107,9 @@ We tested this separation across the entire file. One input means the **whole se
 
 Two distinct calculations agree. The checker counts all pairings of distinct lists in each group and subtracts the number of recorded pairs. A separate programme builds all permitted journeys from individual walks, checks every stored journey and report, and tries the mixtures directly. As a control, pairing the comparison list with the sites fixed within each group adds nothing. Try `all-displays` and `unchanged-sites`.
 
-The original receiver did **not** make these 768 reports. We proposed a way of separating its possible reports and showed exactly what that would lose. A different procedure that tracks which lists can go together could reproduce them all. The results are silent about whether an earlier shared arrangement or later reconstruction produced an answer.
+**Every extra report occurs elsewhere in the file.** There are 100 distinct report values among the 768 additions. The combination excluded on line 6441 occurs on line 34. Grouping solely by the final sites gives 15 groups and no extra pairs. This answers a weaker question. A report can be possible at these sites and impossible given how the lights arrived there.
+
+The original receiver excluded these 768 combinations **for those particular inputs**. We proposed a way of separating its possible reports and showed exactly what that would lose. A different procedure that tracks which lists can go together could reproduce them all. The results are silent about whether an earlier shared arrangement or later reconstruction produced an answer.
 
 ### What the original Fable verifier contributes
 
@@ -124,7 +126,13 @@ The six rejected tables comprise two with only opposite corners of the square pr
 3. Before discarding a relationship, check which additional possibilities that would introduce for the intended use. A distinction can matter jointly even if each side alone survives.
 4. If the remaining claim concerns **what caused an operation**, go back to the procedure or a comparison in which the proposed contribution can be changed independently. Neither a finite table nor a successful replay by itself can settle that claim.
 
-The distinction matters for the next enquiry. In three earlier transfers, neither the outgoing command alone nor the incoming command alone settles whether a change occurred. An examiner with **the correct pair** can compare them. Try `issued-alone`, `received-alone` and `both-ends`. If two transmissions overlap, assigning the two ends to the same transmission can already supply what we are trying to explain. The verifier can check a proposed correspondence. It cannot decide that the machine possessed one just because we entered it.
+The distinction matters for the next enquiry. In three earlier transfers, neither the outgoing command alone nor the incoming command alone settles whether a change occurred. An examiner with **the correct pair** can compare them. Try `issued-alone`, `received-alone` and `both-ends`. If two transmissions overlap, assigning the two ends to the same transmission can already supply what we are trying to explain. The verifier checks what follows from a proposed correspondence. Testing the pairing itself requires information obtained independently of that pairing.
+
+### Two checks that have to agree
+
+I exchanged two arrival records in memory. With the original facts about which transmissions had changed held fixed, the new pairing gave a conflict. If I also redefined change by comparing the newly paired ends, the check passed even with the wrong pairing. `both-ends` is therefore a check on a definition.
+
+The reader reconstruction already compares every recorded answer with the expected result of the stopping rule. `received-answer` checks consistency after this comparison. Changing the answer on way 6 to PY in both places in the original record stopped the reconstruction. Changing it only after extraction gave a conflict with way 10. Neither positive control is independent evidence for the corresponding mechanism.
 
 The checks are finite and deliberately include claims already suspected to be false. Their frequency tells us nothing about the reliability of our other work. They test explicit readings of selected records. Selecting the records and attributing them to the right part remain responsibilities of the investigator.
 

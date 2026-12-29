@@ -98,7 +98,7 @@ Add `--json` for full results by name or use `--file -` to read standard input. 
 | Study names for `--on` | Source and limit |
 | --- | --- |
 | `motor`, `register`, `releases` | Two [observed installations](evidence/installation.json) and the later movements. Both assembly packets are fixed. The setup observer is external. |
-| `transfers`, `definite`, `four` | Seven-position movement records, then just definite references, or just four stipulated histories. “Held” denotes absence of a reference in these packets. |
+| `transfers`, `definite`, `four` | 22 seven-position records and the five-position hold `less_context`, then just definite references, or just four stipulated histories. “Held” denotes absence of a reference in these packets. |
 | `sender`, `receiver`, `ends` | Three earlier two-position interventions. The examiner knows which departure goes with which arrival. |
 | `differing`, `initial` | [Reconstruction](read_batches.py) of all thirteen orders of the three reports for each of two requested answers. The study's own association of a consumed name with a completed file is used. |
 | `messages`, `jobs` | The 56 compressed sampling cases and 32 timing cases. No timing label is added to a binary input. |

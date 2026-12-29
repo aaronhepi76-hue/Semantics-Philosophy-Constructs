@@ -244,6 +244,47 @@ class ArchiveTests(unittest.TestCase):
         for code in ('issued-alone','received-alone'):
             self.assertEqual({x['acceptable'][0] for x in self.results[code]['witness']['cases']},{False,True})
 
+    def test_scope_of_transfers(self):
+        d = r.transfers(self.s)
+        short = [x['id'] for x in d['rows'] if len(x['view']['packet'][0])!=7]
+        self.assertEqual(short, ['less_context'])
+        d['rows'] = [x for x in d['rows'] if len(x['view']['packet'][0])==7]
+        self.assertEqual(len(d['rows']),22)
+        for code in ('used-entry','what-was-sent','offered-set'):
+            new = k.check(d,self.claims[code]['claim'])
+            self.assertEqual(new['finding'],self.results[code]['finding'])
+
+    def test_two_controls_depend_on_earlier_grants(self):
+        # Pair the ends differently. If the examiner now *defines* mismatch
+        # from that pairing, the comparison cannot test the pairing itself.
+        data = self.s.obj(r.ACTS)
+        def motor(case):
+            route = data['interventions']['cases'][case]['outward']['route']
+            return next(e for e in route if e['part']=='motor' and e['incoming'])
+        u,e = motor('unchanged'), motor('exchange')
+        u['incoming'],e['incoming'] = e['incoming'],u['incoming']
+        class Copy:
+            def obj(self,path):
+                return data
+        d = r.local(Copy(),'both')
+        claim = self.claims['both-ends']['claim']
+        self.assertEqual(k.check(d,claim)['finding'],YES)
+        for x,y in zip(d['rows'],r.local(self.s,'both')['rows'],strict=True):
+            x['answers'] = y['answers']
+        self.assertEqual(k.check(d,claim)['finding'],NO)
+
+        # Same alteration before and after the extraction's own control.
+        old = self.s.obj(r.HEARD)
+        way = old['experiments'][30]['cases'][1]['ways'][6]
+        way['end']['answer'] = way['used'][0][1]['answer'] = 'PY'
+        with self.assertRaisesRegex(ValueError,'answer'):
+            batches(old,'settled')
+        d = r.ordered(self.s,'settled')
+        d['rows'][6]['answers']['answer'] = ['PY']
+        result = k.check(d,self.claims['received-answer']['claim'])
+        self.assertEqual(result['finding'], NO)
+        self.assertEqual([x['id'] for x in result['witness']['cases']], ['way-6','way-10'])
+
     def test_exact_prefix_and_changed_question(self):
         for code,count in [('all-differing',3),('all-initial',2)]:
             got = self.results[code]
@@ -329,6 +370,20 @@ class ArchiveTests(unittest.TestCase):
             v['whole'] = [v['signs'],v['visits']]
         got = k.check(d,dict(op='separate',by=['display'],left='whole',right='sites'))
         self.assertEqual((got['extra'],got['original']),(0,3))
+
+    def test_the_same_output_can_be_valid_elsewhere(self):
+        d = r.lights(self.s)
+        by_sites = k.check(d,self.claims['all-displays']['claim']|{'by':['sites']})
+        self.assertEqual((by_sites['groups'],by_sites['original'],by_sites['extra']),(15,120,0))
+        extra, seen = [], set()
+        for group in k.bunches(d['rows'],['display']).values():
+            pairs = {(k.key(z['view']['signs']),k.key(z['view']['visits'])) for z in group}
+            extra.extend({(x,y) for x,_ in pairs for _,y in pairs}-pairs)
+            seen.update(pairs)
+        self.assertEqual((len(extra),len(set(extra)),set(extra)-seen),(768,100,set()))
+        w = self.results['last-display']['witness']['invented']
+        self.assertTrue(any(z['id'].startswith('34.') and k.project(z,['signs','visits'])==w
+                            for z in d['rows']))
 
     def test_incorrect_journey_rejected_independently_of_digest(self):
         with tempfile.TemporaryDirectory() as folder:
