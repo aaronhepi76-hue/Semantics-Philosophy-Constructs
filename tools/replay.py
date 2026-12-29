@@ -109,7 +109,7 @@ JOBS = {
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
     'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route', 'access'),
-    'private-kinds': rows('bound', 'minimum', 'checks', 'probes', 'feedback', 'movement'),
+    'private-inlets': rows('bound', 'minimum', 'checks', 'probes', 'feedback', 'movement'),
     'incomplete-inlets': rows('acts', 'arrivals', 'compare', 'blocks', 'survive', 'early'),
     'shared-reversals': rows('transfer', 'compare', 'counts', 'scale'),
     'ongoing-lines': rows('oracle', 'verify_matching', 'compare', 'links', 'distinguish', 'bursts'),
@@ -122,12 +122,12 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
-        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts', 'incomplete-inlets', 'private-kinds'):
+        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts', 'incomplete-inlets', 'private-inlets'):
             source = Path('one-machine/evidence/host.py')
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(STUDIES / source, target)
-        if name == 'private-kinds':
+        if name == 'private-inlets':
             for filename in ('rail.py', 'apparatus.py', 'inlets.py', 'selection.py'):
                 source = Path('incomplete-inlets/evidence') / filename
                 target = directory.parent / source

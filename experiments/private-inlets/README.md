@@ -5,11 +5,11 @@
 Use Python 3.11 or later, standard library only, from the repository root.
 
 ```sh
-python3 -ISB experiments/private-kinds/evidence/demo.py
-python3 -ISB experiments/private-kinds/evidence/demo.py --standalone
-python3 -ISB experiments/private-kinds/evidence/demo.py --records dadeae xxtyy uuuvv
-python3 -ISB experiments/private-kinds/evidence/demo.py --records dadeae xxtyy vvuuu
-python3 -ISB tools/replay.py private-kinds
+python3 -ISB experiments/private-inlets/evidence/demo.py
+python3 -ISB experiments/private-inlets/evidence/demo.py --standalone
+python3 -ISB experiments/private-inlets/evidence/demo.py --records dadeae xxtyy uuuvv
+python3 -ISB experiments/private-inlets/evidence/demo.py --records dadeae xxtyy vvuuu
+python3 -ISB tools/replay.py private-inlets
 ```
 
 The [demo](evidence/demo.py) first gives a reading at entry 4 and then at 7. The standalone option runs just the arithmetic inputs. The last two examples select positions 2 and 5 in the seven-event case. For other small cases give three local strings, the cap and a one-based word position on the second inlet. For instance add `--cap 8 --word 4` with the strings `tstasta pqqwq vuvvuv`. The comparison treats matching marks on different inlets as unrelated spellings. It can require a large enumeration for sparse records and large caps.

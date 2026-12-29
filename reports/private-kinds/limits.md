@@ -1,6 +1,6 @@
 # Why the minimum changes from seven to eight
 
-[The working example](README.md) · [Two seven-event cases](../../papers/private-kinds.md#seven-events) · [Test plan](../../agenda/private-kinds-test.md) · [Complete replay](../../experiments/private-kinds/README.md)
+[The working example](README.md) · [Two seven-event cases](../../papers/private-kinds.md#seven-events) · [Test plan](../../agenda/private-kinds-test.md) · [Complete replay](../../experiments/private-inlets/README.md)
 
 There are two candidate readings of the same kind on A. There is one occurrence of the designated mark on B. A and B remain the same. All three senses give fewer than K readings each. For either rank we require an actual history in which C happens to miss the entire kind, although no one tells the receiver this. Every placement and correspondence that fits the three local records must put B's designated report at the desired occurrence. It is insufficient merely to exhibit a matching history.
 
@@ -28,9 +28,9 @@ Use the order in which new kinds first appear as their names. There is one patte
 | 6 | 203 | 6,864 | 5,188 | 613,950 | 0 |
 | 7 | 877 | 121,056 | 65,631 | 14,576,940 | 14 |
 
-The [first calculation](../../experiments/private-kinds/evidence/minimum.py) takes every pair of placements at each source. If even one gives a different partner or no partner, the whole source is a rival for that rank. A C record must occur on some supporting source and on no rival. Only then check whether some true placement of C misses all occurrences of the target kind. Keep every such witness. [Results](../../experiments/private-kinds/evidence/minimum.json)
+The [first calculation](../../experiments/private-inlets/evidence/minimum.py) takes every pair of placements at each source. If even one gives a different partner or no partner, the whole source is a rival for that rank. A C record must occur on some supporting source and on no rival. Only then check whether some true placement of C misses all occurrences of the target kind. Keep every such witness. [Results](../../experiments/private-inlets/evidence/minimum.json)
 
-The [second calculation](../../experiments/private-kinds/evidence/bound.py) uses that at a given source each of the two reports must have a unique position and those positions must agree. It first erases every event of the designated kind on a supporting source. If the remaining sequence can be placed on any rival, **every** record C could truthfully supply while missing that kind can be placed on that same rival. Otherwise check every subset of the remaining sequence. [All 14 cases](../../experiments/private-kinds/evidence/bound.json)
+The [second calculation](../../experiments/private-inlets/evidence/bound.py) uses that at a given source each of the two reports must have a unique position and those positions must agree. It first erases every event of the designated kind on a supporting source. If the remaining sequence can be placed on any rival, **every** record C could truthfully supply while missing that kind can be placed on that same rival. Otherwise check every subset of the remaining sequence. [All 14 cases](../../experiments/private-inlets/evidence/bound.json)
 
 Both implementations enumerate source patterns and increasing subsets. They use different tests of the crucial universal and existential conditions. The common assumptions, in particular freedom of placement at a fixed source, need their own argument. See [why these tests suffice](../../papers/private-futures.md).
 

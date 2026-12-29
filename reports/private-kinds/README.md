@@ -1,6 +1,6 @@
 # Can Ada establish which contact a word concerns when her senses have no common names?
 
-29 December 2026 · [What could count against this?](../../agenda/private-kinds-test.md) · [General argument](../../papers/private-kinds.md) · [What further senses require](../../papers/private-futures.md) · [Try the apparatus](../../experiments/private-kinds/README.md)
+29 December 2026 · [What could count against this?](../../agenda/private-kinds-test.md) · [General argument](../../papers/private-kinds.md) · [What further senses require](../../papers/private-futures.md) · [Try the apparatus](../../experiments/private-inlets/README.md)
 
 **Yes, under conditions we can specify.** No translation between the marks was given to the comparison. In one pair of cases the order of readings on a third sense determines which earlier physical reading goes with a word. The third sense never registered either of those physical events.
 
@@ -30,7 +30,7 @@ The possible histories t s t t a s t a and t s t a s t a t realise those records
 
 ## What did the apparatus do?
 
-The [source](../../experiments/private-kinds/evidence/exposures.py) has the sampling positions. The machine receives a strip of 32 intensities, a word, or a numeral on its own inlet. It keeps **all seven** physical positions. The arithmetic part makes its own small expressions. The [integrator](../../experiments/private-kinds/evidence/kinds.py) gets the three local patterns. It considers every physical report and the possibility of no report. It is never told to choose between just two entries.
+The [source](../../experiments/private-inlets/evidence/exposures.py) has the sampling positions. The machine receives a strip of 32 intensities, a word, or a numeral on its own inlet. It keeps **all seven** physical positions. The arithmetic part makes its own small expressions. The [integrator](../../experiments/private-inlets/evidence/kinds.py) gets the three local patterns. It considers every physical report and the possibility of no report. It is never told to choose between just two entries.
 
 At the transfer it supplied entry 4 in the first case and 7 in the second. The movement part got seven positions, a sign, an amount of ten and that reference. It moved to 22 then 12, or to 28 then 18. No report of success enters the calculation.
 
@@ -43,11 +43,11 @@ At the transfer it supplied entry 4 in the first case and 7 in the second. The m
 | Change *up* to *down* with entry 4 selected | 2 then 12 |
 | Change the amount to twelve with the relation fixed | 24 then 12 |
 
-The [record of the movements](../../experiments/private-kinds/evidence/movement.json) includes the earlier calculation, what reached the selection, the packet, and the actual values read. The simple integrated calculation shares the same comparison. It computes the ordinary destinations without the physical motor. This agreement cannot decide which arrangement was used.
+The [record of the movements](../../experiments/private-inlets/evidence/movement.json) includes the earlier calculation, what reached the selection, the packet, and the actual values read. The simple integrated calculation shares the same comparison. It computes the ordinary destinations without the physical motor. This agreement cannot decide which arrangement was used.
 
 ## Can the operation be entirely symbolic?
 
-Look at just the [arithmetic process](../../experiments/private-kinds/evidence/recipient.py). It has no input for a spatial position. In the first case the external numerals and the expressions it makes are as follows.
+Look at just the [arithmetic process](../../experiments/private-inlets/evidence/recipient.py). It has no input for a spatial position. In the first case the external numerals and the expressions it makes are as follows.
 
 | | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -61,7 +61,7 @@ With the external digits unchanged, substitute a received 1 for the fourth 2. **
 
 These substitutions alter what arrives after evaluation. They deliberately depart from the ordinary law. On one such change the local pattern fits another history perfectly. No incompatibility within the comparison draws attention to the changed source relationship. This is a precise sense in which the design can produce a systematic misattachment. Calling it an illusion in the human sense would go beyond the result.
 
-If composition always adds zero, the results instead begin 2, 1, 1 and end 2, 1, 1. Four odd returns would force the odd kind to be t. The first t would have to follow a different event, which is impossible. A conflict disables the movement. The [symbolic process run alone](../../experiments/private-kinds/evidence/feedback.json) also exhibits the change in the next expression. Nothing spatial is needed for this particular dependence. The experiment says little about whether the same apparatus could understand physics, language or mathematics.
+If composition always adds zero, the results instead begin 2, 1, 1 and end 2, 1, 1. Four odd returns would force the odd kind to be t. The first t would have to follow a different event, which is impossible. A conflict disables the movement. The [symbolic process run alone](../../experiments/private-inlets/evidence/feedback.json) also exhibits the change in the next expression. Nothing spatial is needed for this particular dependence. The experiment says little about whether the same apparatus could understand physics, language or mathematics.
 
 ## Which part of this did we supply?
 
@@ -73,6 +73,6 @@ Omitting the second sample and losing its message can both deprive the recipient
 
 **How many events?** For the specified two alternatives, seven events are necessary and sufficient if the meanings in the two actual histories may differ. Eight are necessary and sufficient to hold the settings and counts fixed and change only the order on C. The [finite proof and qualifications](limits.md) state the exact question. For r alternatives, between 2r + 1 and 2r + 5 suffice as lower and upper bounds on the least allowance. The [construction for every r](../../papers/private-kinds.md#any-number-of-candidates-with-fixed-settings) holds the settings and counts fixed. At ten events the particular link can be settled while the meaning of a further word remains undecided between two received marks.
 
-**What is worth keeping?** Two earlier records can give exactly the same possibilities on receipt of **any one** further incomplete inlet. Give two more and the possibilities can differ, even if both additions are accurate and both whole histories possible. See [the four-event example](../../papers/private-futures.md#a-difference-only-two-further-inlets-can-expose) and [the actual transfers](../../experiments/private-kinds/evidence/probes.json). A list adequate for every next report in isolation can fail when two reports have to fit the same past.
+**What is worth keeping?** Two earlier records can give exactly the same possibilities on receipt of **any one** further incomplete inlet. Give two more and the possibilities can differ, even if both additions are accurate and both whole histories possible. See [the four-event example](../../papers/private-futures.md#a-difference-only-two-further-inlets-can-expose) and [the actual transfers](../../experiments/private-inlets/evidence/probes.json). A list adequate for every next report in isolation can fail when two reports have to fit the same past.
 
 The result depends on a continuing agreement about the kind of source the senses are exposed to. Parts with unrelated subjects, unbounded repetition from one event, or changing sensitivity within an encounter can defeat the mechanism. Supplied rules have a role in explaining the successes and a role in predicting the failures. That supplies no account of a machine originating or criticising those rules.
