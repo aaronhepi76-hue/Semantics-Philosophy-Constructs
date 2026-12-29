@@ -1,0 +1,20 @@
+{
+  "id": "from-verifier",
+  "parents": [
+    "attributions-reviewed"
+  ],
+  "action": "resume",
+  "note": "The offline verifier tests named records and the consequences of proposed summaries. The four-display comparison, installation check, reversible controls and independent walks are complete. Use verifier/README.md for the commands.",
+  "focus": "which-transmission",
+  "returns": [],
+  "updates": {
+    "reading-check": {
+      "state": "done",
+      "last": "The offline verifier tests named records and the consequences of proposed summaries. The four-display comparison, installation check, reversible controls and independent walks are complete. Use verifier/README.md for the commands."
+    },
+    "which-transmission": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

@@ -56,6 +56,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [All comparisons along a single path can miss a difference across paths](#possible-continuations)
 - [Where does a distinction have to be available if the next use is unknown?](#preserving-uses)
 - [A new entry and a new way of forming entries are different claims](#automatic-layer)
+- [Which facts about a recipient can our records rule out?](#recipient-checks)
 
 ## level
 
@@ -784,5 +785,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The laws and means of comparison are supplied. These results do not establish a mechanism for inventing or criticising them. The next named question remains a proposal. The earlier study evidence and manuscript are unchanged.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered), [which-transmission](README.md#which-transmission). [machine](../machine/README.md) · [ada.py](../machine/ada.py) · [test_ada.py](../machine/test_ada.py) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [reading_routes.py](../tools/reading_routes.py) · [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [inside-the-same-movement.md](../agenda/inside-the-same-movement.md)
+
+## recipient-checks
+
+**Which facts about a recipient can our records rule out?** · qualified
+
+**Earlier** — A replay can agree with the saved movements while a report gives the reference to the wrong part. A shortened index could make two kinds of separation sound alike.
+
+**Current reading** — Check consumption at the named part and time, sufficiency of the actual view and preservation of joint possibilities separately. The motor consumes no message during setup. For the earlier ordered reader, which answer is sought affects what reaches it. In the four-display file, keeping pairs by place preserves the joint answer. Separating comparison and visit reports across places leaves 42 conflicts among 236 distinct views. Four mark values can preserve the missing distinction given the two sets and an informed recorder.
+
+**Why** — A new observation of the same installation distinguishes a register write from a later motor command. Lines 87 and 2719 have the same separate property sets, the same count and opposite pairings. At a place where the alternatives differ on both sides the local relationship can identify the complete one.
+
+**Keep** — The earlier paper kept comparison and visit together at each place. That result, the original procedures and the distinction between automatic operation and criticism stand. No lookup, choice of question or criticism is thereby established inside Ada. A supplied pairing cannot test its own origin. The overlap proposal still depends on finding an unresolved comparison.
+
+Review if these change — [automatic](clarifications.md#automatic), [automatic-layer](changes.md#automatic-layer), [circularity](clarifications.md#circularity), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [perception-agenda](studies.md#perception-agenda), [roles](clarifications.md#roles). [verifier](../verifier/README.md) · [Plan.md](../verifier/Plan.md) · [Findings.md](../verifier/Findings.md) · [Two-lists.md](../verifier/Two-lists.md) · [Pairings.md](../verifier/Pairings.md) · [Why-two-displays.md](../verifier/Why-two-displays.md) · [Read.html](../verifier/Read.html) · [check.py](../verifier/check.py) · [kernel.py](../verifier/kernel.py) · [records.py](../verifier/records.py) · [recovery.py](../verifier/recovery.py) · [test_verifier.py](../verifier/test_verifier.py) · [claims.json](../verifier/claims.json) · [f1.json](../verifier/evidence/f1.json) · [recovery.json](../verifier/evidence/recovery.json) · [installation.json](../verifier/evidence/installation.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
