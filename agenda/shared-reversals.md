@@ -27,3 +27,9 @@ Vary one restriction. In one case every line in the assembled apparatus has a di
 * The [continuing table](../papers/a-table-instead-of-the-list.md) relied on distinct sites for different lines. Test where in that argument the restriction was essential.
 
 When asking how much extra information is required, first compare histories conditional on the same completed control sequence. Its sequence of names can be fixed for that comparison. No later consumer receives an old sequence of readings. A retained result that is useful only if the old movement record can be replayed must be identified separately.
+
+## A further distinction to keep separate
+
+A common cause and a common **polarity** are different assumptions. In the first comparison a high setting may read as low on one line. Its inversion is fixed but unknown independently for each line. In the second, high means the high setting on every line. The initial settings of the sites are free in both. Now an earlier sample on another line could fix an initial setting a part never needed alone. Include the case d=0. Keep the common completed control counts available when quantifying additional distinctions, to avoid treating the absence of a movement log as a failure to keep an old reading. A newly connected sense can have been receiving the shared operations all along.
+
+The old movement order can be held fixed by the examiner. A bound in which only the counts and local retained fields reach a new part must say so. No claim about the perception of an individual follows just from two lines being affected by the same reversing site.
