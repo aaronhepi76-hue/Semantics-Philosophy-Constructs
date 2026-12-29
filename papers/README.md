@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**Where does the earlier reading have to remain?**](where-a-reading-has-to-remain.md) · [Signal range](what-the-new-input-can-change.md) · [How many uses can reveal a loss?](a-fixed-list-of-uses.md). A change of parts before the later activity is known.
+
 [**What could the other operation have revealed?**](two-continuations.md) · [Exact limits](how-small-can-the-difference-be.md). A difference hidden from every comparison on a single path. Why access before the first operation matters.
 
 [**Which occurrence, when the senses have no common names?**](private-kinds.md) · [What further senses could distinguish](private-futures.md). When can the third sense change the meaning of a contact as well as its place in order?

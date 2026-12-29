@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Where would the next calculation need the earlier reading?
+
+[Before a change of parts](before-an-unknown-use.md) · [A structural condition](../papers/where-a-reading-has-to-remain.md) · [How to check a fixed arrangement](../papers/what-the-new-input-can-change.md)
+
 ## What could depend on the initial state even when the pattern is unchanged?
 
 [Agreement on different continuations](a-reading-on-each-continuation.md) · [Where it arose](../reports/private-kinds/README.md) · [The answer](../papers/two-continuations.md) · [Limits](../papers/how-small-can-the-difference-be.md)
