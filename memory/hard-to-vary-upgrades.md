@@ -175,3 +175,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Study and revision | Result | Case and checked finding |
 | --- | --- | --- |
 | `act-on-the-result` · abd5b23 | Missed | Separately reverse the second bit and its stored inverse. The active address determines which change can matter. |
+| `operand` · 62f861c | Missed | Even an inessential input can be a mandatory copy. Only noncopy columns admit a common constant filling. |

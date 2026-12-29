@@ -195,6 +195,12 @@ def between():
             d = bit if kind == RELATIVE[0] or y == refs[k] else opposite(bit)
             profile = unmodified[:k] + d + unmodified[k+1:]
             assert answer(r.prepared) == profile
+            assert r.prepared == "".join(ref + (ref if bit_d == "0" else opposite(ref))
+                                         for ref, bit_d in zip(refs, profile, strict=True))
+            source_case = Run(kind, old, refs)
+            affected = {"second" + selected, "store" + selected + "1"}
+            assert ([e for e in r.events if e.part not in affected]
+                    == [e for e in source_case.events if e.part not in affected])
             assert expect(r, s, t, "01") == profile[int(s)]
             acts.append((r.answer, r.side))
             if (old, refs, s, t, selected) == ("0001", "10", "0", "1", "0"):
