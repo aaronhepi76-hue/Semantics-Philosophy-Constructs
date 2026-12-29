@@ -51,6 +51,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What can be forgotten when the source keeps sending readings?](#after-another-change)
 - [When does a silent sense need more than a newly installed one?](#shared-access)
 - [Which agreement was still supplied to the incomplete senses?](#private-kind-access)
+- [The meanings can be private even when two particular reports are connected](#local-agreement)
 
 ## level
 
@@ -709,5 +710,19 @@ Review if these change — [shared-drivers](README.md#shared-drivers), [shared-r
 **Keep** — The common source, reset, discrimination of the same kinds, strict sampling order and cap are substantive. The origin of an agreement on kinds does not follow from the unsupplied particular connection. No criticism is attributed to the automatic procedure.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [incomplete-inlets](studies.md#incomplete-inlets), [incomplete-sequences](README.md#incomplete-sequences), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [incomplete-inlets](../reports/incomplete-inlets/README.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [an-inlet-can-omit-a-report.md](../papers/an-inlet-can-omit-a-report.md) · [acts.json](../experiments/incomplete-inlets/evidence/acts.json) · [keeping-the-first-connection.md](../agenda/keeping-the-first-connection.md) · [early.json](../experiments/incomplete-inlets/evidence/early.json)
+
+## local-agreement
+
+**The meanings can be private even when two particular reports are connected** · qualified
+
+**Earlier** — The earlier third inlet had the same conventions as the two it connected. Directly removing this agreement from the five-event case destroys that result.
+
+**Current reading** — Faithful local repetition under the same source law permits other records to force particular occurrences. For two candidates, the least cap is seven with variable correspondences and eight to hold all correspondences and counts fixed. A third inlet can determine the entry for any number of candidates. Two new senses together can require information no one new inlet could expose.
+
+**Why** — At a fixed source each inlet has its own placements. A further inlet can exclude whole source patterns. With enough reports every possible placement can agree on the link. The old two records with the same repetition pattern can always copy one another.
+
+**Keep** — The common source, discrimination of the same kinds, strict order and cap remain supplied. The symbolic intake is designed to recover a particular encoded quantity when the ordered signals arrive. A substitution shows a route to action without establishing a discovery of the channel law or a diagnosis of its failure.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [private-inlets](studies.md#private-inlets), [private-kinds](README.md#private-kinds), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [private-kinds](../reports/private-kinds/README.md) · [limits.md](../reports/private-kinds/limits.md) · [private-kinds.md](../papers/private-kinds.md) · [private-futures.md](../papers/private-futures.md) · [movement.json](../experiments/private-inlets/evidence/movement.json) · [probes.json](../experiments/private-inlets/evidence/probes.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -1,0 +1,44 @@
+{
+  "id": "paths-opening",
+  "parents": [
+    "local-mark-return"
+  ],
+  "action": "pause",
+  "note": "The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.",
+  "focus": "paths",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together."
+    },
+    "paths": {
+      "title": "Would the same repetitions persist on two continuations from a common start?",
+      "why": "The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.",
+      "state": "active",
+      "last": "Patterns on one record require no common vocabulary. A further pair of inlets can require more than one alone. They are not continuations of a copied state.",
+      "next": "Audit the scope and seek the exact relation between equality within one sequence and equality between the ends of two continuations. Keep a mathematical guarantee distinct from a capacity to make a copy.",
+      "test": "An initial mark, the ability to run any sequence, the states that are allowed and the possibility of copying can each change the question.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "private-inlets",
+        "movement-words",
+        "one-machine",
+        "roles",
+        "theory-first",
+        "means-and-result",
+        "local-agreement"
+      ],
+      "refs": [
+        "agenda/a-reading-on-each-continuation.md",
+        "papers/continuing-access.md",
+        "reports/private-kinds/README.md"
+      ]
+    }
+  },
+  "told": []
+}

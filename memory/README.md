@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [local-mark-informed](checkpoints/local-mark-informed.json)
+Latest recorded in this copy · [paths-informed](checkpoints/paths-informed.json)
 
-## private-kinds
+## paths
 
-**Can separate senses relate two occurrences using only local recognition of repetition?** · active
+**Would the same repetitions persist on two continuations from a common start?** · active
 
-The first three incomplete inputs shared an interpretation for event kinds. A general account needs to say which particular agreements that mechanism requires.
+The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.
 
-**Last checked** — The common-kind case needs no complete sequence. The common-operation and hidden comparison studies used different supplied correspondences.
+**Last checked** — Patterns on one record require no common vocabulary. A further pair of inlets can require more than one alone. They are not continuations of a copied state.
 
-**Next** — Audit the question and determine what follows from stable local equality alone under a bound. Seek consequences at the actual transfer only if not settled already.
+**Next** — Audit the scope and seek the exact relation between equality within one sequence and equality between the ends of two continuations. Keep a mathematical guarantee distinct from a capacity to make a copy.
 
-**What would change this** — A previous paired contact, shared mark, fully revealing record or hidden count of kinds could supply what we meant to investigate.
+**What would change this** — An initial mark, the ability to run any sequence, the states that are allowed and the possibility of copying can each change the question.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [incomplete-inlets](studies.md#incomplete-inlets), [without-a-dictionary](studies.md#without-a-dictionary), [unlabelled](studies.md#unlabelled), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access). [private-kinds.md](../agenda/private-kinds.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [private-inlets](studies.md#private-inlets), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [local-agreement](changes.md#local-agreement). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [continuing-access.md](../papers/continuing-access.md) · [private-kinds](../reports/private-kinds/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Consolidate limits of the automatic layer and make separate and integrated constructions available together. |
+| [next-candidate](README.md#next-candidate) | paused | Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together. |
 
 ## Return history
 
@@ -172,6 +172,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [partial-return](checkpoints/partial-return.json) → [next-candidate](README.md#next-candidate). A third sense blind to the contested kind can settle a link in the incomplete records. The particular entry was formed and used at two releases.
 - [local-mark-opening](checkpoints/local-mark-opening.json) → [private-kinds](README.md#private-kinds). The first three incomplete inputs shared an interpretation for event kinds. A general account needs to say which particular agreements that mechanism requires.
 - [local-mark-informed](checkpoints/local-mark-informed.json) → [private-kinds](README.md#private-kinds). Reported the order difference, false connection from a repeated contact and the agreement on meanings still supplied.
+- [local-mark-checked](checkpoints/local-mark-checked.json) → [private-kinds](README.md#private-kinds). Checked the fixed settings, independent placement conditions, actual transfers and two possible futures. Earlier navigation changes only add links. The proposed order of later work and inactive studies are unchanged.
+- [local-mark-return](checkpoints/local-mark-return.json) → [next-candidate](README.md#next-candidate). Private mark names now have an exact comparison, finite limits, independent replays and a tested use of arithmetic feedback.
+- [paths-opening](checkpoints/paths-opening.json) → [paths](README.md#paths). The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.
+- [paths-informed](checkpoints/paths-informed.json) → [paths](README.md#paths). Explained the difference between seven and eight events, the contrast with the earlier aligned records, the two-inlet future and what the arithmetic feedback exposed.
 
 ## survey
 
@@ -279,7 +283,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Consolidate limits of the automatic layer and make separate and integrated constructions available together.
+**Next** — Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -464,5 +468,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · Could readings be connected without a complete reference sequence?. A third sense blind to the contested kind can settle a link in the incomplete records. The particular entry was formed and used at two releases.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [means-and-result](clarifications.md#means-and-result), [shared-access](changes.md#shared-access). [no-shared-sequence.md](../agenda/no-shared-sequence.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [shared-reversals](../reports/shared-reversals/README.md)
+
+## private-kinds
+
+**Completed** · Can separate senses relate two occurrences using only local recognition of repetition?. Private mark names now have an exact comparison, finite limits, independent replays and a tested use of arithmetic feedback.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [incomplete-inlets](studies.md#incomplete-inlets), [without-a-dictionary](studies.md#without-a-dictionary), [unlabelled](studies.md#unlabelled), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access). [private-kinds.md](../agenda/private-kinds.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

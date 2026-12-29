@@ -1,0 +1,20 @@
+{
+  "id": "local-mark-return",
+  "parents": [
+    "local-mark-checked"
+  ],
+  "action": "resume",
+  "note": "Private mark names now have an exact comparison, finite limits, independent replays and a tested use of arithmetic feedback.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "private-kinds": {
+      "state": "done",
+      "last": "Private mark names now have an exact comparison, finite limits, independent replays and a tested use of arithmetic feedback."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

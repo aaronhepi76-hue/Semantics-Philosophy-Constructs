@@ -51,6 +51,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [What did another reading need from the past?](#ongoing-lines)
 - [When can another sense use the past?](#shared-reversals)
 - [Can a sense that missed both contacts determine which one is used?](#incomplete-inlets)
+- [Which occurrence, when every inlet has its own names?](#private-inlets)
 
 ### Related plans, texts and earlier cases
 
@@ -669,5 +670,15 @@ blind third sense · cap on events · no reference stream · same occurrence · 
 A common convention for marks and an event limit allow incomplete reports on three inlets to determine a link, even though one never registers either candidate. Any one of r can be required at 2r + 1 events. The motor uses the transferred reference on two releases. With a spare event no particular coincidence is compulsory.
 
 Review if these change — [shared-reversals](studies.md#shared-reversals), [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [one-machine](studies.md#one-machine), [operand](studies.md#operand), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [incomplete-inlets](../reports/incomplete-inlets/README.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [an-inlet-can-omit-a-report.md](../papers/an-inlet-can-omit-a-report.md) · [no-shared-sequence.md](../agenda/no-shared-sequence.md) · [no-shared-sequence-test.md](../agenda/no-shared-sequence-test.md) · [incomplete-inlets](../experiments/incomplete-inlets/README.md) · [acts.json](../experiments/incomplete-inlets/evidence/acts.json) · [arrivals.json](../experiments/incomplete-inlets/evidence/arrivals.json) · [compare.json](../experiments/incomplete-inlets/evidence/compare.json) · [blocks.json](../experiments/incomplete-inlets/evidence/blocks.json) · [survive.json](../experiments/incomplete-inlets/evidence/survive.json) · [keeping-the-first-connection.md](../agenda/keeping-the-first-connection.md) · [early.json](../experiments/incomplete-inlets/evidence/early.json)
+
+## private-inlets
+
+**Which occurrence, when every inlet has its own names?**
+
+unknown mark convention · private recognition · repetition · unlabelled occurrences · third inlet · shared omission · seven or eight · one further probe · returned arithmetic · syntax and feedback · multiple later inlets
+
+A third incomplete inlet can determine which of two repeated contacts concerns a word while seeing neither. The least cap rises from seven to eight when counts and meanings are fixed. The records at every r can leave the meaning open without C. A sensed return can change a further expression and a physical reference. All single future additions together can miss a distinction exposed by two.
+
+Review if these change — [incomplete-inlets](studies.md#incomplete-inlets), [without-a-dictionary](studies.md#without-a-dictionary), [unlabelled](studies.md#unlabelled), [one-machine](studies.md#one-machine), [later-contacts](studies.md#later-contacts), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [private-kinds](../reports/private-kinds/README.md) · [limits.md](../reports/private-kinds/limits.md) · [private-kinds.md](../papers/private-kinds.md) · [private-futures.md](../papers/private-futures.md) · [private-kinds.md](../agenda/private-kinds.md) · [private-kinds-test.md](../agenda/private-kinds-test.md) · [private-inlets](../experiments/private-inlets/README.md) · [minimum.json](../experiments/private-inlets/evidence/minimum.json) · [bound.json](../experiments/private-inlets/evidence/bound.json) · [movement.json](../experiments/private-inlets/evidence/movement.json) · [checks.json](../experiments/private-inlets/evidence/checks.json) · [probes.json](../experiments/private-inlets/evidence/probes.json) · [feedback.json](../experiments/private-inlets/evidence/feedback.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
