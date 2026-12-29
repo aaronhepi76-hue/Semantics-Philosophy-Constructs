@@ -1,0 +1,29 @@
+{
+  "lists": [
+    2,
+    16,
+    512,
+    65536
+  ],
+  "costed": 4096,
+  "queues": {
+    "records": 55987,
+    "max_events": 6,
+    "comparisons": 111974,
+    "some_direction_or_status_changed": 25244
+  },
+  "late_P": [
+    [
+      "open",
+      "conflict",
+      "conflict",
+      "conflict"
+    ],
+    [
+      "open",
+      "open",
+      "open",
+      "P"
+    ]
+  ]
+}

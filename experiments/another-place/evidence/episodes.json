@@ -1,0 +1,830 @@
+{
+  "early": {
+    "conflict": {
+      "actual": {
+        "W": "R",
+        "X": "P",
+        "Y": "Q"
+      },
+      "allowing_one": {
+        "kind": "open",
+        "site": null
+      },
+      "contacts": [
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "W",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "Y",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "W",
+          1
+        ]
+      ],
+      "direction": {
+        "kind": "conflict",
+        "site": null
+      },
+      "feasible": [],
+      "hidden": [
+        "P"
+      ],
+      "local": {
+        "W": {
+          "P": 0,
+          "Q": 0,
+          "R": 0
+        },
+        "X": {
+          "Q": 0
+        },
+        "Y": {
+          "Q": 0
+        }
+      },
+      "samples": [
+        [
+          "X",
+          0,
+          0
+        ],
+        [
+          "Y",
+          0,
+          0
+        ],
+        [
+          "W",
+          0,
+          0
+        ],
+        [
+          "X",
+          1,
+          1
+        ],
+        [
+          "Y",
+          2,
+          1
+        ],
+        [
+          "X",
+          2,
+          0
+        ],
+        [
+          "W",
+          3,
+          1
+        ],
+        [
+          "W",
+          4,
+          0
+        ],
+        [
+          "Y",
+          5,
+          0
+        ],
+        [
+          "X",
+          6,
+          1
+        ]
+      ]
+    },
+    "first": {
+      "actual": {
+        "W": "R",
+        "X": "P",
+        "Y": "Q"
+      },
+      "allowing_one": {
+        "kind": "open",
+        "site": null
+      },
+      "contacts": [
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "W",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "Y",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "W",
+          1
+        ]
+      ],
+      "direction": {
+        "kind": "fixed",
+        "site": "R"
+      },
+      "feasible": [
+        {
+          "W": "R",
+          "X": "P",
+          "Y": "Q"
+        },
+        {
+          "W": "R",
+          "X": "Q",
+          "Y": "P"
+        }
+      ],
+      "hidden": [],
+      "local": {
+        "W": {
+          "P": 0,
+          "Q": 0,
+          "R": 0
+        },
+        "X": {
+          "P": 0,
+          "Q": 0
+        },
+        "Y": {
+          "P": 0,
+          "Q": 0
+        }
+      },
+      "samples": [
+        [
+          "X",
+          0,
+          0
+        ],
+        [
+          "Y",
+          0,
+          0
+        ],
+        [
+          "W",
+          0,
+          0
+        ],
+        [
+          "X",
+          1,
+          1
+        ],
+        [
+          "Y",
+          2,
+          1
+        ],
+        [
+          "W",
+          3,
+          1
+        ],
+        [
+          "W",
+          4,
+          0
+        ],
+        [
+          "Y",
+          5,
+          0
+        ],
+        [
+          "X",
+          6,
+          0
+        ]
+      ]
+    },
+    "open": {
+      "actual": {
+        "W": "R",
+        "X": "P",
+        "Y": "Q"
+      },
+      "allowing_one": {
+        "kind": "open",
+        "site": null
+      },
+      "contacts": [
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "W",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "Y",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "W",
+          1
+        ]
+      ],
+      "direction": {
+        "kind": "open",
+        "site": null
+      },
+      "feasible": [
+        {
+          "W": "P",
+          "X": "Q",
+          "Y": "R"
+        },
+        {
+          "W": "P",
+          "X": "R",
+          "Y": "Q"
+        },
+        {
+          "W": "Q",
+          "X": "P",
+          "Y": "R"
+        },
+        {
+          "W": "Q",
+          "X": "R",
+          "Y": "P"
+        },
+        {
+          "W": "R",
+          "X": "P",
+          "Y": "Q"
+        },
+        {
+          "W": "R",
+          "X": "Q",
+          "Y": "P"
+        }
+      ],
+      "hidden": [],
+      "local": {
+        "W": {
+          "P": 0,
+          "Q": 0,
+          "R": 0
+        },
+        "X": {
+          "P": 0,
+          "Q": 0,
+          "R": 0
+        },
+        "Y": {
+          "P": 0,
+          "Q": 0,
+          "R": 0
+        }
+      },
+      "samples": [
+        [
+          "X",
+          0,
+          0
+        ],
+        [
+          "Y",
+          0,
+          0
+        ],
+        [
+          "W",
+          0,
+          0
+        ],
+        [
+          "X",
+          1,
+          1
+        ],
+        [
+          "Y",
+          2,
+          1
+        ],
+        [
+          "W",
+          3,
+          1
+        ],
+        [
+          "W",
+          4,
+          0
+        ],
+        [
+          "Y",
+          5,
+          0
+        ],
+        [
+          "X",
+          6,
+          0
+        ]
+      ]
+    },
+    "second": {
+      "actual": {
+        "W": "P",
+        "X": "R",
+        "Y": "Q"
+      },
+      "allowing_one": {
+        "kind": "open",
+        "site": null
+      },
+      "contacts": [
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "W",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "Y",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "Y",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "W",
+          1
+        ]
+      ],
+      "direction": {
+        "kind": "fixed",
+        "site": "P"
+      },
+      "feasible": [
+        {
+          "W": "P",
+          "X": "Q",
+          "Y": "R"
+        },
+        {
+          "W": "P",
+          "X": "R",
+          "Y": "Q"
+        }
+      ],
+      "hidden": [],
+      "local": {
+        "W": {
+          "P": 0,
+          "Q": 0,
+          "R": 0
+        },
+        "X": {
+          "Q": 0,
+          "R": 0
+        },
+        "Y": {
+          "Q": 0,
+          "R": 0
+        }
+      },
+      "samples": [
+        [
+          "X",
+          0,
+          0
+        ],
+        [
+          "Y",
+          0,
+          0
+        ],
+        [
+          "W",
+          0,
+          0
+        ],
+        [
+          "W",
+          1,
+          1
+        ],
+        [
+          "Y",
+          2,
+          1
+        ],
+        [
+          "X",
+          3,
+          1
+        ],
+        [
+          "X",
+          4,
+          0
+        ],
+        [
+          "Y",
+          5,
+          0
+        ],
+        [
+          "W",
+          6,
+          0
+        ]
+      ]
+    }
+  },
+  "later": {
+    "examples": [
+      {
+        "W": "R",
+        "assertion": "W steps 1 to Dax",
+        "history": "first",
+        "other_W": "A",
+        "other_return": "L",
+        "visit": "C"
+      },
+      {
+        "W": "R",
+        "assertion": "W steps 1 + 1 to Dax",
+        "history": "first",
+        "other_W": "J",
+        "other_return": "C",
+        "visit": "L"
+      },
+      {
+        "W": "P",
+        "assertion": "W steps 1 to Dax",
+        "history": "second",
+        "other_W": "C",
+        "other_return": "J",
+        "visit": "A"
+      },
+      {
+        "W": "P",
+        "assertion": "W steps 1 + 1 to Dax",
+        "history": "second",
+        "other_W": "L",
+        "other_return": "A",
+        "visit": "J"
+      }
+    ],
+    "new_visit_same_reading": 8,
+    "variations": 16
+  },
+  "merge": [
+    {
+      "converge": false,
+      "direct": {
+        "kind": "fixed",
+        "site": "L"
+      },
+      "history": "first",
+      "starts_carried": {
+        "kind": "fixed",
+        "site": "L"
+      },
+      "status_only": {
+        "kind": "fixed",
+        "site": "L"
+      }
+    },
+    {
+      "converge": true,
+      "direct": {
+        "kind": "fixed",
+        "site": "D"
+      },
+      "history": "first",
+      "starts_carried": {
+        "kind": "fixed",
+        "site": "D"
+      },
+      "status_only": {
+        "kind": "fixed",
+        "site": "D"
+      }
+    },
+    {
+      "converge": false,
+      "direct": {
+        "kind": "fixed",
+        "site": "J"
+      },
+      "history": "second",
+      "starts_carried": {
+        "kind": "fixed",
+        "site": "J"
+      },
+      "status_only": {
+        "kind": "fixed",
+        "site": "J"
+      }
+    },
+    {
+      "converge": true,
+      "direct": {
+        "kind": "fixed",
+        "site": "D"
+      },
+      "history": "second",
+      "starts_carried": {
+        "kind": "fixed",
+        "site": "D"
+      },
+      "status_only": {
+        "kind": "fixed",
+        "site": "D"
+      }
+    },
+    {
+      "converge": false,
+      "direct": {
+        "kind": "open",
+        "site": null
+      },
+      "history": "open",
+      "starts_carried": {
+        "kind": "open",
+        "site": null
+      },
+      "status_only": {
+        "kind": "open",
+        "site": null
+      }
+    },
+    {
+      "converge": true,
+      "direct": {
+        "kind": "fixed",
+        "site": "D"
+      },
+      "history": "open",
+      "starts_carried": {
+        "kind": "fixed",
+        "site": "D"
+      },
+      "status_only": {
+        "kind": "open",
+        "site": null
+      }
+    },
+    {
+      "converge": false,
+      "direct": {
+        "kind": "conflict",
+        "site": null
+      },
+      "history": "conflict",
+      "starts_carried": {
+        "kind": "conflict",
+        "site": null
+      },
+      "status_only": {
+        "kind": "conflict",
+        "site": null
+      }
+    },
+    {
+      "converge": true,
+      "direct": {
+        "kind": "conflict",
+        "site": null
+      },
+      "history": "conflict",
+      "starts_carried": {
+        "kind": "conflict",
+        "site": null
+      },
+      "status_only": {
+        "kind": "conflict",
+        "site": null
+      }
+    }
+  ],
+  "misdirection": {
+    "actual_with_omission": "U",
+    "driver_for_both": "R",
+    "indicators": [
+      "R",
+      "other-object"
+    ],
+    "one_grant": {
+      "kind": "open",
+      "site": null
+    },
+    "same_record": true,
+    "unreported": [
+      "U"
+    ],
+    "zero_grant": "R"
+  },
+  "renamings": 72
+}

@@ -4,7 +4,7 @@
 
 ## What if the first list of things can grow?
 
-[Question and correction](another-place.md) · [The contribution of the inventory](../papers/room-for-another-place.md) · [Which switch could have moved?](../papers/which-switch-could-have-moved.md) · [Predictions and rivals](another-place-test.md)
+[Question and correction](another-place.md) · [The contribution of the inventory](../papers/room-for-another-place.md) · [Which switch could have moved?](../papers/which-switch-could-have-moved.md) · [Predictions and rivals](another-place-test.md) · [Findings and corrections](../reports/another-place/README.md)
 
 ## When a new sense arrives after the old ones close
 

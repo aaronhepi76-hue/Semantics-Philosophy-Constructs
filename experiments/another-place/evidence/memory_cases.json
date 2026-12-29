@@ -1,0 +1,40 @@
+{
+  "exhaustive": [
+    {
+      "lines": 2,
+      "variable_entries": 2,
+      "histories": 4,
+      "possible_histories": 4,
+      "tested_continuations": 8,
+      "different_response_lists": 4,
+      "stream_lengths": [
+        6,
+        6
+      ]
+    },
+    {
+      "lines": 3,
+      "variable_entries": 6,
+      "histories": 64,
+      "possible_histories": 64,
+      "tested_continuations": 384,
+      "different_response_lists": 64,
+      "stream_lengths": [
+        24,
+        21
+      ]
+    }
+  ],
+  "examples_only": {
+    "lines": 6,
+    "variable_entries": 30,
+    "histories": 3,
+    "possible_histories": 1073741824,
+    "tested_continuations": 90,
+    "different_response_lists": 3,
+    "stream_lengths": [
+      210,
+      186
+    ]
+  }
+}

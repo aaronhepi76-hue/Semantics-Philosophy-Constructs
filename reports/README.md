@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**How did the first connection get there?**](another-place/README.md) · [Same streams with different order between them](../experiments/another-place/README.md) · [The memory requirement](../papers/which-switch-could-have-moved.md#how-much-history-can-matter)
+
 [**Why keep a report that made no difference?**](later-contacts/README.md) · [Try the continuing receiver](../experiments/later-contacts/README.md)
 
 [**Does the earlier challenge change the research?**](workflow-review/README.md) Compare decisions before and after the change. [Portable workflow](../workflow/START-HERE.md) · [Short review](../workflow/REVIEW.md)
