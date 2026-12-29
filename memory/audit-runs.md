@@ -173,3 +173,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Independent comparison with a direct calculation](../sources/observation-archive/README.md#where-is-the-verifier) at external revision 998a9952. The result concerns which pairs can be recovered from a proposed summary. A common criterion can have different extensions in two cases. Distinguish which region changed from the direction of movement. One 1.1a comparison.
 
 [Across continuations](../papers/two-continuations.md) and [sharp limits](../papers/how-small-can-the-difference-be.md) at 4c20abf. With the full state withheld until after acting, L and RL separate in the four-state example. With only two marks any failure along a path has an adjacent witness. One 1.1a comparison.
+
+[What should survive a change of parts?](../agenda/before-an-unknown-use.md) at 5f81986. Existence and the case-by-case decision were settled. The live question is a structural condition. Comparing two given preparations is distinct from installing the second from the old records. One 1.1a comparison.

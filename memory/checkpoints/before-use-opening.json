@@ -1,0 +1,41 @@
+{
+  "id": "before-use-opening",
+  "parents": [
+    "paths-explained"
+  ],
+  "action": "pause",
+  "note": "One common interpreter can realise many recipients. This leaves open when one change of recipient preserves the family of possible later uses without knowing which one is coming.",
+  "focus": "before-use",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Finish the general account and a common entry point for the existing machines, including an input-only demonstration and example tables."
+    },
+    "before-use": {
+      "title": "Where would a replacement need the earlier record?",
+      "why": "One common interpreter can realise many recipients. This leaves open when one change of recipient preserves the family of possible later uses without knowing which one is coming.",
+      "state": "active",
+      "last": "The earlier commitment test handles one fixed act. The interpreter construction preserved access by design. A local record and a pooled record can support different later activities.",
+      "next": "Review the proposed scope. Seek a general derivation and challenge it before concluding that the earlier placement is necessary.",
+      "test": "Independent fresh inputs, what the joint physical operation does, and the ability to replace local rules all matter.",
+      "depends": [
+        "next-candidate",
+        "one-machine",
+        "reach",
+        "logic",
+        "theory-first",
+        "means-and-result"
+      ],
+      "refs": [
+        "agenda/before-an-unknown-use.md",
+        "papers/acting-together.md",
+        "papers/a-machine-for-many-senses.md"
+      ]
+    }
+  },
+  "told": []
+}

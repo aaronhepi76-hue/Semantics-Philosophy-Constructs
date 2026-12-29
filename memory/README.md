@@ -2,21 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [paths-explained](checkpoints/paths-explained.json)
+Latest recorded in this copy · [before-use-opening](checkpoints/before-use-opening.json)
 
-## next-candidate
+## before-use
 
-**How could a connection first become available in an activity?** · proposed
+**Where would a replacement need the earlier record?** · active
 
-The new receiver and the table reader both have a supplied list of possible connections. A new selection can already be used without a dedicated detector. This leaves a question about how a particular connection becomes a candidate at all.
+One common interpreter can realise many recipients. This leaves open when one change of recipient preserves the family of possible later uses without knowing which one is coming.
 
-**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
+**Last checked** — The earlier commitment test handles one fixed act. The interpreter construction preserved access by design. A local record and a pooled record can support different later activities.
 
-**Next** — Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together.
+**Next** — Review the proposed scope. Seek a general derivation and challenge it before concluding that the earlier placement is necessary.
 
-**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
+**What would change this** — Independent fresh inputs, what the joint physical operation does, and the ability to replace local rules all matter.
 
-Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+Review if these change — [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [reach](clarifications.md#reach), [logic](clarifications.md#logic), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [before-an-unknown-use.md](../agenda/before-an-unknown-use.md) · [acting-together.md](../papers/acting-together.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md)
+
+**Return in this order** — [next-candidate](README.md#next-candidate)
 
 ## Before continuing
 
@@ -35,6 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
+| [next-candidate](README.md#next-candidate) | paused | Finish the general account and a common entry point for the existing machines, including an input-only demonstration and example tables. |
 
 ## Return history
 
@@ -180,6 +183,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [paths-checked](checkpoints/paths-checked.json) → [paths](README.md#paths). Checked both conventions for initial access, the minima, the scope of recoverability and the distinct requirement for repeated access. Earlier navigation adds links without changing those older results.
 - [from-paths](checkpoints/from-paths.json) → [next-candidate](README.md#next-candidate). The comparison of continuations is settled under a finite range of readings. Construction of a further sensor is unnecessary for this deduction.
 - [paths-explained](checkpoints/paths-explained.json) → [next-candidate](README.md#next-candidate). Explained how a first operation can lose the distinction needed to compare two possible readings and why being able to reach all states still allows the difference.
+- [before-use-opening](checkpoints/before-use-opening.json) → [before-use](README.md#before-use). One common interpreter can realise many recipients. This leaves open when one change of recipient preserves the family of possible later uses without knowing which one is coming.
 
 ## survey
 
@@ -278,6 +282,20 @@ We supplied corresponding positions for the new use of two marks. The same count
 **What would change this** — If a hidden timer separates the histories, revise the access claim. An operation can be given the correct pairing or a fixed standard. Those grants cannot explain their own origin. A correct pulse at the return alone cannot establish use of an earlier fraction.
 
 Review if these change — [one-path](studies.md#one-path), [after-use](studies.md#after-use), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [circularity](clarifications.md#circularity). [before-alignment.md](../agenda/before-alignment.md) · [passage](../reports/passage/README.md) · [lamp.csv](../experiments/one-path/evidence/lamp.csv) · [comparable-intervals](../reports/comparable-intervals/README.md) · [audit.md](../reports/comparable-intervals/audit.md) · [in-time.md](../reports/comparable-intervals/in-time.md)
+
+## next-candidate
+
+**How could a connection first become available in an activity?** · paused
+
+The new receiver and the table reader both have a supplied list of possible connections. A new selection can already be used without a dedicated detector. This leaves a question about how a particular connection becomes a candidate at all.
+
+**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
+
+**Next** — Finish the general account and a common entry point for the existing machines, including an input-only demonstration and example tables.
+
+**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
+
+Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
 
 ## publish
 

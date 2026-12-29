@@ -253,3 +253,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | Continuations · 4c20abf | Caught | Four full states reported after acting. L and R always differ. L and RL separate. |
 | Continuations · 4c20abf | Missed | With two marks an adjacent difference flips the mark. A path failure appears by step one with an initial report, two without. |
+
+## 1.1a · Changing the parts
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Replacing parts · 5f81986 | Missed | The old part keeps x. The proposed new part has (x,z) for independent z. Every use survives. No operation on x alone installs the new record. |
