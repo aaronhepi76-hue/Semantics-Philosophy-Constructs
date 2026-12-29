@@ -1,0 +1,29 @@
+{
+  "future_closure_two_bodies": {
+    "directed_graphs": 16,
+    "nonempty_collections": 30628,
+    "reachable_sets_including_start": 2965,
+    "separately_only": 246,
+    "settleable": 3358,
+    "valid_prefixes_in_graphs": 780
+  },
+  "two_states_to_length_five": {
+    "bound_checks": 4095,
+    "different": 5984,
+    "direct_comparisons": 1664,
+    "inconsistent": 1856,
+    "open": 10600,
+    "same": 2488,
+    "words": 1365
+  },
+  "unit_drains_to_length_six": {
+    "bound_checks": 3279,
+    "different": 1960,
+    "direct_comparisons": 308,
+    "full_vessel_extensions": 375,
+    "inconsistent": 2904,
+    "open": 1204,
+    "same": 349,
+    "words": 1093
+  }
+}

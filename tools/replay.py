@@ -102,6 +102,7 @@ JOBS = {
                   ('qualify.py', 'qualifications.txt'), ('bridge.py', 'bridge.txt'),
                   ('audit_replay.py', None)],
     'creative-audit': [('repeat.py ../../inputs', None)],
+    'enduring': rows('check_all', 'uses'),
 }
 
 
