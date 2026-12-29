@@ -21,3 +21,11 @@ The simplest version treats just one entry at a time. The earlier comparison whe
 * A result that changes what one should actually retain in constructing the automatic layer. A distinction that matters only to a reader given an arbitrary answer function would add little to [the comparison of carriers](../papers/making-a-relation-available.md).
 
 If these requirements are already satisfied elsewhere, reproduce the earlier argument, identify its actual scope and move on. No claim about the origin of a movement rule or about the development order of an explainer is implied.
+
+## Decision after 0c6264a
+
+The **starting set varies** and it is the **operation tables** that are fixed and known before the transfer. Every finite sequence of their names, including the empty one, is allowed afterwards in the first comparison. A length bound, if present, is on the entire sequence. A further word can act on the state left by the earlier one.
+
+If an arbitrary table could arrive after transfer the general issue would be settled. Map a single disputed position to one output and every other position to another. Any two different nonempty start sets then give different responses. These sets can be made in the existing switch receiver. Receive W low, operate just the members of the proposed set, receive W high, then operate the other controls. No hidden reversals. Earlier work already establishes preservation of the response criterion under common prefixes. Counting positions reached later can differ from counting initial messages.
+
+For one known total movement the first arrival of all possibilities at a common position determines every subsequent act. The unresolved question concerns sharp limits across repertoires and what can be achieved by a small working mechanism. Any missing movement rows and what the system can learn from actual observations require separate treatment.

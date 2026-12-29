@@ -121,3 +121,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which switch could have moved](../agenda/another-place-test.md) at 1b20fb0. With one hidden reversal, low, high, first P, low forces P. A new control inherits earlier shortage. Three different first steps can have the same second step. A single open status then loses what the list of starts retains. One 1.1a comparison.
 
 [New connections](../reports/another-place/README.md) at 09b58d9. W can have a sole familiar option before changing. The last change can exclude only elsewhere. At zero allowance distinct combinations suffice. An altered W entry can break joint consistency. One hidden reversal lets equal individual lists admit six versus five placements. One 1.1a comparison.
+
+[Next operations](../agenda/next-operations.md) at 0c6264a. Fix the repertoire before transfer. An arbitrary table arriving later separates every pair of distinct sets at once. For a known single movement, first coalescence time and place specify the future. One 1.1a comparison.

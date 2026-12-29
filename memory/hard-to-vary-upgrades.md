@@ -190,3 +190,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `another-place` · 09b58d9 | Caught | One hidden reversal. X0 Y0 P Q Y1 X1 versus X0 Y0 P Y1 Q X1. Same individual lists, six versus five joint placements. |
 | `another-place` · 09b58d9 | Missed | Before W high, R alone is familiar in the first history. In the open case W low instead keeps the same familiar lists and removes the visit to D. |
 | `another-place` · 09b58d9 | Missed | The sole new name also selects the latest address. Two names written before selection separate the readings. |
+| `next-operations` · 0c6264a | Missed | One total movement. First common time and place, or no such time, determine all later directions. |
