@@ -32,7 +32,7 @@ Enlarge S by keeping every start that belongs to all the regions containing S. T
 
 There is no need to list infinitely many sequences. On all sites, begin with the single destinations. For each movement and region already present take the sites whose next step enters that region. Repeat until no region is added. At most one region for each subset can enter. Restrict to starts only at the end. A non-start may lie on a path. With a length bound, take at most that many rounds.
 
-**A continuing machine.** With all sites allowed in the ongoing calculation, send the enlargement, apply the next movement to that set, enlarge again and continue. If two sets agree for every sequence, after the same movement they must agree for every remaining sequence. Prepending the movement proves this. In a bounded calculation decrease the remaining length by one. At initial transfer one may first enlarge just within P. For ongoing service distinguish the enlargements on all reachable states, using all sites as the common domain. Enlargements can include sites that are not physically possible. Using them for a new operation outside the specified collection can give a false answer.
+**A continuing machine.** With all sites allowed in the ongoing calculation, send the enlargement, apply the next movement to that set, enlarge again and continue. If two sets agree for every sequence, after the same movement they must agree for every remaining sequence. Prepending the movement proves this. In a bounded calculation decrease the remaining length by one. At initial transfer one may first enlarge just within P. For indefinitely repeated service distinguish the enlargements on all reachable states, using all sites as the common domain. With a bound, the exact count applies at a common remaining length. Do not add together the different lengths to obtain a minimum. For example, let starts be 0 and 1, with one step available, either identity or a map taking both to q and q to 0. Initially the open pair has enlargement {0,1}. After identity and with no steps left the same open pair has enlargement {0,1,q}. One open state alongside the three singletons serves both times exactly. Enlargements can include sites that are not physically possible. Using them for a new operation outside the specified collection can give a false answer.
 
 One implementation can keep an index of these sets. Another can keep the outcomes of all the region-containment tests and update those directly, by reading the test for the corresponding preceding region. The count above concerns distinguishable states. The number of bits consumed by a particular implementation need not be the least possible.
 
@@ -70,7 +70,7 @@ The ability to move is only one possible origin of the requirement. Keep the cyc
 
 ## How short can the separating sequences be?
 
-Let d ≥ 2 be the number of distinct commands available. Keep n ≥ 3. We may design the d tables once, before the transfer. For **all** sets to be distinguished, the least achievable bound H on sequence length is as follows. Here ceil means round up and log base d counts digits.
+Let d ≥ 2 be the number of command names available. Keep n ≥ 3. We may design the d tables once, before the transfer. For **all** sets to be distinguished, the least achievable bound H on sequence length is as follows. Here ceil means round up and log base d counts digits.
 
 | Sites | Least H |
 | --- | --- |
@@ -113,7 +113,7 @@ The [earlier many-line construction](which-switch-could-have-moved.md#how-much-h
 * With just the step to the left, every line stays open until m steps and then agrees at zero. On this family **one message** suffices.
 * Add the rotation. Selecting a row and isolating an optional start on that row exposes any one of the m(m−1) differences without a further sensory arrival. Exactly **2^(m(m−1))** messages are required on that family. It has that many members.
 
-These are requirements for any one later selection, made after transfer. The examiner compares different continuations of the same past. No one run used all those selections. No recipient had to choose which command would settle a question.
+These are requirements for any one later selection, made after a single transfer covering the entire collection of lines. If the selected line were given before transfer the required message count on the second task would fall to 2^(m−1). The examiner compares different continuations of the same past. No one run used all those selections. No recipient had to choose which command would settle a question.
 
 ## Scope
 

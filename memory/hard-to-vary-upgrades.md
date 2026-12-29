@@ -191,3 +191,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `another-place` · 09b58d9 | Missed | Before W high, R alone is familiar in the first history. In the open case W low instead keeps the same familiar lists and removes the visit to D. |
 | `another-place` · 09b58d9 | Missed | The sole new name also selects the latest address. Two names written before selection separate the readings. |
 | `next-operations` · 0c6264a | Missed | One total movement. First common time and place, or no such time, determine all later directions. |
+| `next-operations` · b17cab8 | Missed | Three starts and extra q. The digit pair reaches ten classes. All subsets would give eleven. |
+| `next-operations` · b17cab8 | Missed | 0→0, 1→q, q→0, 2→2. Three-start classes are unchanged through one step, then split. |
+| `next-operations` · b17cab8 | Missed | Choose the row before transfer on three lines. Four messages suffice instead of 64. |
