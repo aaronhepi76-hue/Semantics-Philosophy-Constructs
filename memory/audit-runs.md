@@ -149,3 +149,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Incomplete streams](../agenda/no-shared-sequence.md) at 14afd5a. Preserve source order as well as delivery order. Joint opportunities with unmarked omissions remain a rival origin. Separate the third inlet’s effect on a particular association from the consequences available to an examiner. One 1.1a comparison.
 
 [Selection by incomplete inlets](../agenda/no-shared-sequence-test.md) at 3e5c1a5. The shared construction needs 49 events against a disjoint minimum of 50. No promise of grammar completion. Vary a physical value between reads and vary the actual sum at a fixed link. One 1.1a comparison.
+
+[Amended selection tests](../agenda/no-shared-sequence-test.md) at a085afa. The 49 and 50 cases, fixed-link change of sum, unpromised completions and change of stored position between uses stand as predictions. Actual use requires examination of the transfer. One 1.1a comparison.
