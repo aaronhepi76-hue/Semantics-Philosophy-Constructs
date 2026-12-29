@@ -63,7 +63,7 @@ class Movement:
 
 
 class Binding:
-    """One-way continuation. One assertion about one fresh target per trial.
+    """One-way continuation. One fresh target per independent assertion.
 
     This rule propagates a direction forward through known movement rows.
     It makes no inference from the new assertion back to other assertions.

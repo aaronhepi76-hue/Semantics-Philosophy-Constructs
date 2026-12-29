@@ -28,7 +28,7 @@ An unchanged line can be outside the familiar inventory. It is never forced to a
 
 ### How a connection can enter without an advance list
 
-On the first difference at w, register just the controls already operated. Every other control has so far been used zero times. A control first encountered tomorrow cannot have caused yesterday's received change. On each further difference, strike out retained controls whose count is now below the accumulated count for w. More use of an excluded control cannot repair a shortage at an earlier cut. Repeated readings leave this condition unchanged.
+An unchanged line may already be considered against familiar controls, as well as unoperated sites. On the first difference at w, start its persistent list with just the controls already operated. Every other control has so far been used zero times. A control first encountered tomorrow cannot have caused yesterday's received change. On each further difference, strike out retained controls whose count is now below the accumulated count for w. More use of an excluded control cannot repair a shortage at an earlier cut. Repeated readings leave this condition unchanged.
 
 Check which of these links can be used together. For a proposed w to p, set that pair aside and ask whether the remaining changed lines can occupy different remaining controls on their lists. This is an ordinary finite matching calculation. A fixed procedure can do it by tracing paths that reassign already occupied controls until a free one is reached. The machine need never enumerate a list of objects that could conceivably exist. The means of creating a local entry, counting a contact and testing exclusivity remain supplied.
 

@@ -187,3 +187,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `later-contacts` · d412f0e | Caught | Point W at P on three places. Conflict, open, or the direction for X identifies the surviving subset of the last two bijections. |
 | `later-contacts` · d09310a | Missed | With centre 5, leaves 12 or 34, point word 1 and place 1 to distinct blank entries. Place 2 versus open on a common test. |
 | `another-place` · 1b20fb0 | Caught | W low, W high, first P, W low. One hidden reversal forces the later control P. |
+| `another-place` · 09b58d9 | Caught | One hidden reversal. X0 Y0 P Q Y1 X1 versus X0 Y0 P Y1 Q X1. Same individual lists, six versus five joint placements. |
+| `another-place` · 09b58d9 | Missed | Before W high, R alone is familiar in the first history. In the open case W low instead keeps the same familiar lists and removes the visit to D. |
+| `another-place` · 09b58d9 | Missed | The sole new name also selects the latest address. Two names written before selection separate the readings. |

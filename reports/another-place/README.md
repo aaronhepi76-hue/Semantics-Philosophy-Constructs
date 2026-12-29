@@ -31,7 +31,9 @@ For the fourth history the bench made an additional unreported reversal. Ada was
 
 ## What Ada did before the next demand
 
-The device did not start with three places in its records. It registered each control as its first operation arrived. It remembered the last bit delivered on each line and counted changes. At a first change it entered the controls capable of having produced it. As further changes arrived it checked which controls had already moved often enough **at each relevant delivery**. For each remaining link it found whether the other lines could occupy distinct remaining controls. It published the resulting directions and possibilities.
+The device did not start with three places in its records. It registered each control as its first operation arrived. It remembered the last bit delivered on each line and counted changes. It already considered familiar controls for a line that had not changed. At the first change on that line it started its persistent list of controls capable of having produced it. As further changes arrived it checked which controls had already moved often enough **at each relevant delivery**. For each remaining link it found whether the other lines could occupy distinct remaining controls. It published the resulting directions and possibilities.
+
+A [follow-up](../../experiments/another-place/evidence/available.json) corrected our description of when W first became related to R. **Before W high**, the other two lines in the first history already left R as the only familiar possibility for W. It still could have been an unoperated site. The final change excluded those other sites. In the second history the corresponding familiar possibility was P.
 
 There is a [proof](../../papers/which-switch-could-have-moved.md#a-condition-that-is-both-necessary-and-sufficient) that this suffices under the stated sampling conditions. A separate [sample queue calculation](../../experiments/another-place/evidence/delay.py) tried initial settings, reversals, samples and delays directly. It gave the same directions and statuses as the operating receiver on every one of 55,987 visible records through six events on the smaller two-line, two-control alphabet, both with and without one unreported reversal. The general argument does not depend on those particular counts.
 
@@ -70,6 +72,14 @@ Make P, Q and R all lead to D after two steps. In the third history the earlier 
 * Pass the remaining starting positions P, Q and R, including that there are no others. The part sends Dax to D.
 
 If one unobserved reversal leaves open a further site U, the second result need no longer follow. The earlier device might need to transmit both what is still possible and whether the alternatives it supplies are exhaustive for **this use**.
+
+## What exactly did the transfer preserve?
+
+Three [follow-up checks](../../experiments/another-place/evidence/available.py) sharpened the interpretation.
+
+* Keep the third history, the same three paths converging on D, and zero hidden reversals. Change only W's last report to another low, sampled at the beginning and delivered late. All three directions still read open. Every line still has precisely P, Q and R as familiar alternatives. Only W's additional possibility of another site changes. D now ceases to follow. **Even all the familiar alternatives can be insufficient without an indication of whether they exhaust the possibilities.**
+* With no hidden reversals, the richer lists and the distinctness requirement determine all simultaneous placements. Each permitted link passes its own change tests. Any selection of such links using different sites therefore works together. Replacing only W by P in the first rich packet produces an impossible combination. X and Y still require P and Q. This is a deliberate intervention on the carrier. The later writer reads W alone. It gives the same answer as replacing the whole packet by the genuine second one. Neither result establishes a consistency check at the writer. A further test installed two different fresh names before any request, then selected each independently and tried an absent name.
+* With one hidden reversal shared across the lines, separate lists can lose a joint restriction. X and Y both begin low. Operate P and Q, then receive Y high and X high. Alternatively operate P, receive Y high, operate Q, receive X high. In each history both lines could refer to P, Q or a further site. In the first history X at an unoperated site and Y at Q can coexist. In the second that combination needs two hidden reversals. We counted six simultaneous placements in the first history and five in the second, grouping unoperated sites by renaming. The richer lists still served the one-name activity. They cannot generally answer for two names together.
 
 ## How much can be hidden by the word “open”?
 

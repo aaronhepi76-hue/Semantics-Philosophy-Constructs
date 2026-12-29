@@ -109,7 +109,7 @@ JOBS = {
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
     'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route', 'access'),
-    'another-place': rows('blank', 'spare', 'delay', 'verify', 'memory_cases', 'episodes'),
+    'another-place': rows('blank', 'spare', 'delay', 'verify', 'memory_cases', 'episodes', 'available'),
 }
 
 

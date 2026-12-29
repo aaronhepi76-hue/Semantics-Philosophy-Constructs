@@ -56,4 +56,6 @@ From the repository root, run `python3 -ISB tools/replay.py -v another-place`. E
 | [Earlier differences](evidence/memory_cases.py) | [memory_cases.json](evidence/memory_cases.json) | Exhaustive at two and three lines. Three selected histories only at six lines. A common continuation for each variable entry. |
 | [Activity and interventions](evidence/episodes.py) | [episodes.json](evidence/episodes.json) | Delayed samples and full interleavings, relabelling, relay versus location, hidden reversal, prior link, later term and new address. |
 
+[Follow-up check](evidence/available.py) · [available.json](evidence/available.json) records what was already associated before the first change, a matched test of exhaustiveness, two late selections and a joint difference lost by separate lists. In the two-line lists, lower-case x and y denote independent further sites.
+
 The first two checks concern the separate abstract inventory question. They are not events carried out inside the switch device. The later records keep explicit outside controls and world details for inspection. They are never inputs to the machine. The paper's arguments about unbounded families are deductions. No numerical target is optimized.

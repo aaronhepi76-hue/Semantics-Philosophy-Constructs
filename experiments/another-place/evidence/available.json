@@ -1,0 +1,256 @@
+{
+  "first_entry": {
+    "first": [
+      {
+        "W": [
+          "R"
+        ],
+        "outside": true,
+        "address": {
+          "kind": "open",
+          "site": null
+        },
+        "simultaneous": 4
+      },
+      {
+        "W": [
+          "R"
+        ],
+        "outside": false,
+        "address": {
+          "kind": "fixed",
+          "site": "R"
+        },
+        "simultaneous": 2
+      }
+    ],
+    "second": [
+      {
+        "W": [
+          "P"
+        ],
+        "outside": true,
+        "address": {
+          "kind": "open",
+          "site": null
+        },
+        "simultaneous": 4
+      },
+      {
+        "W": [
+          "P"
+        ],
+        "outside": false,
+        "address": {
+          "kind": "fixed",
+          "site": "P"
+        },
+        "simultaneous": 2
+      }
+    ],
+    "open": [
+      {
+        "W": [
+          "P",
+          "Q",
+          "R"
+        ],
+        "outside": true,
+        "address": {
+          "kind": "open",
+          "site": null
+        },
+        "simultaneous": 12
+      },
+      {
+        "W": [
+          "P",
+          "Q",
+          "R"
+        ],
+        "outside": false,
+        "address": {
+          "kind": "open",
+          "site": null
+        },
+        "simultaneous": 6
+      }
+    ],
+    "conflict": [
+      {
+        "W": [],
+        "outside": false,
+        "address": {
+          "kind": "conflict",
+          "site": null
+        },
+        "simultaneous": 0
+      },
+      {
+        "W": [],
+        "outside": false,
+        "address": {
+          "kind": "conflict",
+          "site": null
+        },
+        "simultaneous": 0
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "last": [
+        "read",
+        "W",
+        1
+      ],
+      "familiar": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "outside": false,
+      "visited": [
+        "D"
+      ]
+    },
+    {
+      "last": [
+        "read",
+        "W",
+        0
+      ],
+      "familiar": [
+        "P",
+        "Q",
+        "R"
+      ],
+      "outside": true,
+      "visited": []
+    }
+  ],
+  "edits": [
+    {
+      "first_mixed_second_first": [
+        "L",
+        "J",
+        "J",
+        "L"
+      ],
+      "legal": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "later_selections": [
+        "C",
+        "L",
+        "L",
+        "C"
+      ]
+    },
+    {
+      "first_mixed_second_first": [
+        "J",
+        "L",
+        "L",
+        "J"
+      ],
+      "legal": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "later_selections": [
+        "A",
+        "J",
+        "J",
+        "A"
+      ]
+    }
+  ],
+  "common_allowance": {
+    "independent_combinations": [
+      [
+        "P",
+        "Q"
+      ],
+      [
+        "P",
+        "y"
+      ],
+      [
+        "Q",
+        "P"
+      ],
+      [
+        "Q",
+        "y"
+      ],
+      [
+        "x",
+        "P"
+      ],
+      [
+        "x",
+        "Q"
+      ],
+      [
+        "x",
+        "y"
+      ]
+    ],
+    "actual": [
+      [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "P",
+          "y"
+        ],
+        [
+          "Q",
+          "P"
+        ],
+        [
+          "Q",
+          "y"
+        ],
+        [
+          "x",
+          "P"
+        ],
+        [
+          "x",
+          "Q"
+        ]
+      ],
+      [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "P",
+          "y"
+        ],
+        [
+          "Q",
+          "P"
+        ],
+        [
+          "Q",
+          "y"
+        ],
+        [
+          "x",
+          "P"
+        ]
+      ]
+    ]
+  }
+}
