@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**Which signal means agreement?**](which-mark-means-same.md) Conditions for arbitrary numbers of marks and comparisons. [What the machine used](../reports/unlabelled/README.md)
+
 ## Which differences can the same agent use?
 
 1. [When do separate readings suffice for one act?](acting-together.md) The smallest obstruction to using readings at different places. A message delivered to the wrong place can leave it intact.

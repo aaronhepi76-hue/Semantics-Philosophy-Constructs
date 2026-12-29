@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Must the detector receive a labelled example?
+
+[Why the first test would fail](a-result-of-its-own.md) · [Prediction and controls](unlabelled-test.md) · [Results](../reports/unlabelled/README.md)
+
 ## Can the same parts continue to act together?
 
 [Scope and priority](one-machine.md) · [Predictions and refuting conditions](one-machine-test.md) · [What needs to survive](../papers/continuing-access.md)

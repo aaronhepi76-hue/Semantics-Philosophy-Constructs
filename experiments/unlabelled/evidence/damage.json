@@ -1,0 +1,163 @@
+{
+  "additional_diagrams": {
+    "K5_four_kinds": {
+      "D": 1,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 22,
+        "s1_t0": 20,
+        "s1_t1": 582
+      },
+      "opposite_distance": 1,
+      "pairs": "AB AC AD AE BC BD BE CD CE DE",
+      "q": 4
+    },
+    "K5_three_kinds": {
+      "D": 2,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 20,
+        "s1_t0": 0,
+        "s1_t1": 580
+      },
+      "opposite_distance": 2,
+      "pairs": "AB AC AD AE BC BD BE CD CE DE",
+      "q": 3
+    },
+    "each_pair_thrice": {
+      "D": 3,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 0,
+        "s1_t0": 0,
+        "s1_t1": 72
+      },
+      "opposite_distance": 3,
+      "pairs": "AB BC CA AB BC CA AB BC CA",
+      "q": 2
+    },
+    "each_pair_twice": {
+      "D": 2,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 24,
+        "s1_t0": 0,
+        "s1_t1": 168
+      },
+      "opposite_distance": 2,
+      "pairs": "AB BC CA AB BC CA",
+      "q": 2
+    },
+    "last_pair_twice": {
+      "D": 1,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 16,
+        "s1_t0": 8,
+        "s1_t1": 48
+      },
+      "opposite_distance": 1,
+      "pairs": "AB BC CA CA",
+      "q": 2
+    },
+    "one_pair_twice": {
+      "D": 0,
+      "common_receipts_up_to": {
+        "s0_t0": 2,
+        "s0_t1": 4,
+        "s1_t0": 6,
+        "s1_t1": 8
+      },
+      "opposite_distance": 0,
+      "pairs": "AB AB",
+      "q": 2
+    },
+    "three_disjoint_triangles": {
+      "D": 3,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 0,
+        "s1_t0": 0,
+        "s1_t1": 1152
+      },
+      "opposite_distance": 3,
+      "pairs": "AB BC CA DE EF FD GH HI IG",
+      "q": 2
+    },
+    "three_triangles_common_base": {
+      "D": 1,
+      "common_receipts_up_to": {
+        "s0_t0": 0,
+        "s0_t1": 32,
+        "s1_t0": 16,
+        "s1_t1": 480
+      },
+      "opposite_distance": 1,
+      "pairs": "AB BC CA BD DA BE EA",
+      "q": 2
+    }
+  },
+  "discrepancies": [],
+  "missing_relation": {
+    "pairs": "AB AC AD AE BC BD BE CD CE DE",
+    "possibilities": [
+      {
+        "AB_equal": false,
+        "complete": "1111111000",
+        "p": 0
+      },
+      {
+        "AB_equal": true,
+        "complete": "0111111000",
+        "p": 0
+      }
+    ],
+    "q": 3,
+    "received": "-111111000",
+    "t": 0
+  },
+  "simple_diagrams_by_D": {
+    "q2_n0": {
+      "0": 1
+    },
+    "q2_n1": {
+      "0": 1
+    },
+    "q2_n2": {
+      "0": 2
+    },
+    "q2_n3": {
+      "0": 7,
+      "1": 1
+    },
+    "q2_n4": {
+      "0": 41,
+      "1": 22,
+      "2": 1
+    },
+    "q3_n0": {
+      "0": 1
+    },
+    "q3_n1": {
+      "0": 1
+    },
+    "q3_n2": {
+      "0": 2
+    },
+    "q3_n3": {
+      "0": 8
+    },
+    "q3_n4": {
+      "0": 63,
+      "1": 1
+    }
+  },
+  "totals": {
+    "budget_tests": 2955,
+    "diagrams": 160,
+    "erasure_patterns": 4806,
+    "fixed_pattern_tests": 23302,
+    "opposite_record_pairs": 15855,
+    "received_words": 168802
+  }
+}

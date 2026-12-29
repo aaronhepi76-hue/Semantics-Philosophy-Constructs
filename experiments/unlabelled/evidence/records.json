@@ -1,0 +1,687 @@
+{
+  "DE_after_AB_BC_with_or_without_CA": {
+    "different": 14,
+    "open": 20,
+    "same": 14
+  },
+  "additional_families": [
+    {
+      "all_subsets": {
+        "0": 16,
+        "01": 211,
+        "1": 16
+      },
+      "allowed": [
+        "AB",
+        "BC",
+        "CD",
+        "DE",
+        "AE"
+      ],
+      "diagrams": 32,
+      "feasible_prefixes": 243,
+      "full_diagram": {
+        "0": 16,
+        "1": 16
+      },
+      "guarantee": 1,
+      "next_pair": {
+        "already_settled": 320,
+        "forced_both_settle": 460,
+        "open_none_settle": 1650,
+        "repeated": 810,
+        "unmeasured": 1620
+      },
+      "q": 2,
+      "sites": "ABCDE",
+      "words": 243
+    },
+    {
+      "all_subsets": {
+        "0": 13806,
+        "01": 7625,
+        "1": 13806,
+        "neither": 23812
+      },
+      "allowed": [
+        "AB",
+        "AC",
+        "AD",
+        "AE",
+        "BC",
+        "BD",
+        "BE",
+        "CD",
+        "CE",
+        "DE"
+      ],
+      "diagrams": 1024,
+      "feasible_prefixes": 35237,
+      "full_diagram": {
+        "0": 51,
+        "1": 51,
+        "neither": 922
+      },
+      "guarantee": 1,
+      "next_pair": {
+        "already_settled": 276120,
+        "forced_both_settle": 13180,
+        "open_none_settle": 44330,
+        "open_one_settles": 18740,
+        "repeated": 211460,
+        "unmeasured": 140910
+      },
+      "q": 4,
+      "sites": "ABCDE",
+      "words": 59049
+    },
+    {
+      "all_subsets": {
+        "0": 36,
+        "01": 657,
+        "1": 36
+      },
+      "allowed": [
+        "AB",
+        "BC",
+        "CD",
+        "AD",
+        "AE",
+        "AF"
+      ],
+      "diagrams": 64,
+      "feasible_prefixes": 729,
+      "full_diagram": {
+        "0": 16,
+        "01": 32,
+        "1": 16
+      },
+      "guarantee": 0,
+      "next_pair": {
+        "already_settled": 1080,
+        "forced_both_settle": 1166,
+        "open_none_settle": 6635,
+        "open_one_settles": 2054,
+        "repeated": 2916,
+        "unmeasured": 8019
+      },
+      "q": 3,
+      "sites": "ABCDEF",
+      "words": 729
+    }
+  ],
+  "binary_triangle": {
+    "identity": {
+      "000": {
+        "AB_without": {
+          "AB": "same",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "000",
+        "p": "0"
+      },
+      "001": {
+        "AB_without": {
+          "AB": "different",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "110",
+        "p": "1"
+      },
+      "010": {
+        "AB_without": {
+          "AB": "different",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "101",
+        "p": "1"
+      },
+      "011": {
+        "AB_without": {
+          "AB": "same",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "011",
+        "p": "0"
+      },
+      "100": {
+        "AB_without": {
+          "AB": "same",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "011",
+        "p": "1"
+      },
+      "101": {
+        "AB_without": {
+          "AB": "different",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "101",
+        "p": "0"
+      },
+      "110": {
+        "AB_without": {
+          "AB": "different",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "110",
+        "p": "0"
+      },
+      "111": {
+        "AB_without": {
+          "AB": "same",
+          "BC": "open",
+          "CA": "open"
+        },
+        "differences": "000",
+        "p": "1"
+      }
+    },
+    "support_missing": 48,
+    "target_missing": 24,
+    "withdraw_third": {
+      "000": {
+        "before": "0",
+        "duplicate": "0",
+        "single": "01"
+      },
+      "001": {
+        "before": "1",
+        "duplicate": "1",
+        "single": "01"
+      },
+      "010": {
+        "before": "1",
+        "duplicate": "1",
+        "single": "01"
+      },
+      "011": {
+        "before": "0",
+        "duplicate": "0",
+        "single": "01"
+      },
+      "100": {
+        "before": "1",
+        "duplicate": "1",
+        "single": "01"
+      },
+      "101": {
+        "before": "0",
+        "duplicate": "0",
+        "single": "01"
+      },
+      "110": {
+        "before": "0",
+        "duplicate": "0",
+        "single": "01"
+      },
+      "111": {
+        "before": "1",
+        "duplicate": "1",
+        "single": "01"
+      }
+    }
+  },
+  "examples": {
+    "q=2": {
+      "AB_BC_CA": {
+        "000": "0",
+        "001": "1",
+        "010": "1",
+        "011": "0",
+        "100": "1",
+        "101": "0",
+        "110": "0",
+        "111": "1"
+      },
+      "AB_BC_CD": {
+        "000": "01",
+        "001": "01",
+        "010": "01",
+        "011": "01",
+        "100": "01",
+        "101": "01",
+        "110": "01",
+        "111": "01"
+      },
+      "AB_BC_CD_DA": {
+        "0111": "neither",
+        "1000": "neither"
+      },
+      "before_CA": {
+        "00": {
+          "AC": "same",
+          "p": "01",
+          "p_after_CA": {
+            "0": "0",
+            "1": "1"
+          }
+        },
+        "01": {
+          "AC": "different",
+          "p": "01",
+          "p_after_CA": {
+            "0": "1",
+            "1": "0"
+          }
+        },
+        "10": {
+          "AC": "different",
+          "p": "01",
+          "p_after_CA": {
+            "0": "1",
+            "1": "0"
+          }
+        },
+        "11": {
+          "AC": "same",
+          "p": "01",
+          "p_after_CA": {
+            "0": "0",
+            "1": "1"
+          }
+        }
+      }
+    },
+    "q=3": {
+      "AB_BC_CA": {
+        "000": "01",
+        "001": "1",
+        "010": "1",
+        "011": "0",
+        "100": "1",
+        "101": "0",
+        "110": "0",
+        "111": "01"
+      },
+      "AB_BC_CD": {
+        "000": "01",
+        "001": "01",
+        "010": "01",
+        "011": "01",
+        "100": "01",
+        "101": "01",
+        "110": "01",
+        "111": "01"
+      },
+      "AB_BC_CD_DA": {
+        "0111": "0",
+        "1000": "1"
+      },
+      "before_CA": {
+        "00": {
+          "AC": "open",
+          "p": "01",
+          "p_after_CA": {
+            "0": "01",
+            "1": "1"
+          }
+        },
+        "01": {
+          "AC": "different",
+          "p": "01",
+          "p_after_CA": {
+            "0": "1",
+            "1": "0"
+          }
+        },
+        "10": {
+          "AC": "different",
+          "p": "01",
+          "p_after_CA": {
+            "0": "1",
+            "1": "0"
+          }
+        },
+        "11": {
+          "AC": "open",
+          "p": "01",
+          "p_after_CA": {
+            "0": "0",
+            "1": "01"
+          }
+        }
+      },
+      "namings_of_AC_together_B_apart_on_001": 6
+    }
+  },
+  "key": "01 means both conventions. Missing count categories are zero.",
+  "orders": [
+    {
+      "decisive_position": 3,
+      "order": "AB BC CA AD",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "1",
+        "1"
+      ],
+      "q": 2,
+      "relation_before": "same",
+      "word": "0011"
+    },
+    {
+      "decisive_position": 3,
+      "order": "AB BC CA AD",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "0",
+        "0"
+      ],
+      "q": 2,
+      "relation_before": "same",
+      "word": "1100"
+    },
+    {
+      "decisive_position": 4,
+      "order": "AD BC CA AB",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "0"
+      ],
+      "q": 2,
+      "relation_before": "different",
+      "word": "0011"
+    },
+    {
+      "decisive_position": 4,
+      "order": "AD BC CA AB",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "1"
+      ],
+      "q": 2,
+      "relation_before": "different",
+      "word": "1100"
+    },
+    {
+      "decisive_position": 6,
+      "order": "AE AF AB BC CD DA",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "1"
+      ],
+      "q": 3,
+      "relation_before": "open",
+      "word": "110001"
+    },
+    {
+      "decisive_position": 6,
+      "order": "AE AF AB BC CD DA",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "0"
+      ],
+      "q": 3,
+      "relation_before": "open",
+      "word": "001110"
+    },
+    {
+      "decisive_position": 6,
+      "order": "AB BC CD AE AF DA",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "0"
+      ],
+      "q": 3,
+      "relation_before": "open",
+      "word": "110001"
+    },
+    {
+      "decisive_position": 6,
+      "order": "AB BC CD AE AF DA",
+      "p_from_start": [
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "1"
+      ],
+      "q": 3,
+      "relation_before": "open",
+      "word": "001110"
+    }
+  ],
+  "scope": "One prefix per subset and word. Next pairs include every repeat and every unused pair.",
+  "simple": [
+    {
+      "all_subsets": {
+        "01": 1
+      },
+      "allowed": [],
+      "diagrams": 1,
+      "feasible_prefixes": 1,
+      "full_diagram": {
+        "01": 1
+      },
+      "guarantee": 0,
+      "next_pair": {},
+      "q": 2,
+      "sites": "A",
+      "words": 1
+    },
+    {
+      "all_subsets": {
+        "01": 3
+      },
+      "allowed": [
+        "AB"
+      ],
+      "diagrams": 2,
+      "feasible_prefixes": 3,
+      "full_diagram": {
+        "01": 2
+      },
+      "guarantee": 0,
+      "next_pair": {
+        "open_none_settle": 3,
+        "repeated": 2,
+        "unmeasured": 1
+      },
+      "q": 2,
+      "sites": "AB",
+      "words": 3
+    },
+    {
+      "all_subsets": {
+        "0": 4,
+        "01": 19,
+        "1": 4
+      },
+      "allowed": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "diagrams": 8,
+      "feasible_prefixes": 27,
+      "full_diagram": {
+        "0": 4,
+        "1": 4
+      },
+      "guarantee": 1,
+      "next_pair": {
+        "already_settled": 24,
+        "forced_both_settle": 12,
+        "open_none_settle": 45,
+        "repeated": 54,
+        "unmeasured": 27
+      },
+      "q": 2,
+      "sites": "ABC",
+      "words": 27
+    },
+    {
+      "all_subsets": {
+        "0": 168,
+        "01": 225,
+        "1": 168,
+        "neither": 168
+      },
+      "allowed": [
+        "AB",
+        "AC",
+        "AD",
+        "BC",
+        "BD",
+        "CD"
+      ],
+      "diagrams": 64,
+      "feasible_prefixes": 561,
+      "full_diagram": {
+        "0": 8,
+        "1": 8,
+        "neither": 48
+      },
+      "guarantee": 23,
+      "next_pair": {
+        "already_settled": 2016,
+        "forced_both_settle": 384,
+        "open_none_settle": 966,
+        "repeated": 2052,
+        "unmeasured": 1314
+      },
+      "q": 2,
+      "sites": "ABCD",
+      "words": 729
+    },
+    {
+      "all_subsets": {
+        "01": 1
+      },
+      "allowed": [],
+      "diagrams": 1,
+      "feasible_prefixes": 1,
+      "full_diagram": {
+        "01": 1
+      },
+      "guarantee": 0,
+      "next_pair": {},
+      "q": 3,
+      "sites": "A",
+      "words": 1
+    },
+    {
+      "all_subsets": {
+        "01": 3
+      },
+      "allowed": [
+        "AB"
+      ],
+      "diagrams": 2,
+      "feasible_prefixes": 3,
+      "full_diagram": {
+        "01": 2
+      },
+      "guarantee": 0,
+      "next_pair": {
+        "open_none_settle": 3,
+        "repeated": 2,
+        "unmeasured": 1
+      },
+      "q": 3,
+      "sites": "AB",
+      "words": 3
+    },
+    {
+      "all_subsets": {
+        "0": 3,
+        "01": 21,
+        "1": 3
+      },
+      "allowed": [
+        "AB",
+        "AC",
+        "BC"
+      ],
+      "diagrams": 8,
+      "feasible_prefixes": 27,
+      "full_diagram": {
+        "0": 3,
+        "01": 2,
+        "1": 3
+      },
+      "guarantee": 0,
+      "next_pair": {
+        "already_settled": 18,
+        "forced_both_settle": 6,
+        "open_none_settle": 51,
+        "open_one_settles": 6,
+        "repeated": 54,
+        "unmeasured": 27
+      },
+      "q": 3,
+      "sites": "ABC",
+      "words": 27
+    },
+    {
+      "all_subsets": {
+        "0": 176,
+        "01": 293,
+        "1": 176,
+        "neither": 84
+      },
+      "allowed": [
+        "AB",
+        "AC",
+        "AD",
+        "BC",
+        "BD",
+        "CD"
+      ],
+      "diagrams": 64,
+      "feasible_prefixes": 645,
+      "full_diagram": {
+        "0": 14,
+        "1": 14,
+        "neither": 36
+      },
+      "guarantee": 1,
+      "next_pair": {
+        "already_settled": 2112,
+        "forced_both_settle": 264,
+        "open_none_settle": 1170,
+        "open_one_settles": 324,
+        "repeated": 2460,
+        "unmeasured": 1410
+      },
+      "q": 3,
+      "sites": "ABCD",
+      "words": 729
+    }
+  ]
+}
