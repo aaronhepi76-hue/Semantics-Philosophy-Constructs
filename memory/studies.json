@@ -1782,5 +1782,44 @@
       "experiments/new-switch/evidence/memory_cases.json",
       "experiments/new-switch/evidence/available.json"
     ]
+  },
+  "movement-words": {
+    "title": "Which movements make each earlier possibility matter?",
+    "aliases": [
+      "later movement",
+      "continuing states",
+      "at transfer",
+      "carrier size",
+      "test outcomes",
+      "full start set",
+      "one command",
+      "two commands",
+      "extra site",
+      "closed source",
+      "counting response profiles",
+      "complement tests",
+      "after transmission"
+    ],
+    "comparison": "One total map needs at most 2n−1 messages for a definite destination or open. Two can require 2^n−1. Eight sites under turn and left reached all sets by thirteen steps. Other tables need only four steps, or three with one more site. With a single left movement 64 actual histories share one transfer. Rotation can expose all six optional links.",
+    "depends": [
+      "new-switch",
+      "later-contacts",
+      "one-machine",
+      "operand",
+      "reach",
+      "roles",
+      "credit",
+      "theory-first"
+    ],
+    "refs": [
+      "reports/next-operations/README.md",
+      "papers/before-the-next-movement.md",
+      "agenda/next-operations.md",
+      "agenda/next-operations-test.md",
+      "experiments/movement-words/README.md",
+      "experiments/movement-words/evidence/delivery.json",
+      "experiments/movement-words/evidence/forward.json",
+      "experiments/movement-words/evidence/digits.json"
+    ]
   }
 }

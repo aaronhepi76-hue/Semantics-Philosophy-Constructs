@@ -47,6 +47,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [How can an arithmetic result change where Ada looks?](#without-a-dictionary)
 - [Why keep a report that made no difference?](#later-contacts)
 - [How did the first connection get there?](#new-switch)
+- [Which movements make each earlier possibility matter?](#movement-words)
 
 ### Related plans, texts and earlier cases
 
@@ -625,5 +626,15 @@ new control · control and reading · unknown site · open universe · spare pos
 Two streams may each agree while their interleaving settles a previously unsupplied address. With m lines at least m(m−1) bits of distinction can be necessary. One extra unknown cause can force a late control. An unseen possibility can defeat even an otherwise unanimous direction.
 
 Review if these change — [later-contacts](studies.md#later-contacts), [remaining-contacts](changes.md#remaining-contacts), [one-or-two](studies.md#one-or-two), [one-machine](studies.md#one-machine), [without-a-dictionary](studies.md#without-a-dictionary), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first), [credit](clarifications.md#credit). [new-switch](../experiments/new-switch/README.md) · [another-place](../reports/another-place/README.md) · [which-switch-could-have-moved.md](../papers/which-switch-could-have-moved.md) · [room-for-another-place.md](../papers/room-for-another-place.md) · [another-place.md](../agenda/another-place.md) · [another-place-test.md](../agenda/another-place-test.md) · [memory_cases.json](../experiments/new-switch/evidence/memory_cases.json) · [available.json](../experiments/new-switch/evidence/available.json)
+
+## movement-words
+
+**Which movements make each earlier possibility matter?**
+
+later movement · continuing states · at transfer · carrier size · test outcomes · full start set · one command · two commands · extra site · closed source · counting response profiles · complement tests · after transmission
+
+One total map needs at most 2n−1 messages for a definite destination or open. Two can require 2^n−1. Eight sites under turn and left reached all sets by thirteen steps. Other tables need only four steps, or three with one more site. With a single left movement 64 actual histories share one transfer. Rotation can expose all six optional links.
+
+Review if these change — [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [one-machine](studies.md#one-machine), [operand](studies.md#operand), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [theory-first](clarifications.md#theory-first). [next-operations](../reports/next-operations/README.md) · [before-the-next-movement.md](../papers/before-the-next-movement.md) · [next-operations.md](../agenda/next-operations.md) · [next-operations-test.md](../agenda/next-operations-test.md) · [movement-words](../experiments/movement-words/README.md) · [delivery.json](../experiments/movement-words/evidence/delivery.json) · [forward.json](../experiments/movement-words/evidence/forward.json) · [digits.json](../experiments/movement-words/evidence/digits.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

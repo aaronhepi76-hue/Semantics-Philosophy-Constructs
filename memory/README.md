@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [future-acts-informed](checkpoints/future-acts-informed.json)
+Latest recorded in this copy · [source-informed](checkpoints/source-informed.json)
 
-## future-acts
+## continuing-source
 
-**Which differences must reach another part before its next operation is known?** · active
+**What must remain available when ordinary readings continue?** · active
 
-The transfer for one use can omit just the difference needed for another. Determine what a repertoire of operations requires.
+The prior source closed. Extra readings can need different information. The existing switch procedure is sufficient. Determine the exact distinctions and when dispensing with alarms changes them.
 
-**Last checked** — All surviving starts can lead to D. Their individual status can stay open. A common allowance can lose a joint restriction in separate deliveries.
+**Last checked** — Two duties already differ after a forced link exhausts the allowance. A common truthful record has to be possible from each history. The wiring restrictions are supplied, not the actual assignment.
 
-**Next** — Challenge the question. Seek a result about the receiving operations themselves, and check reachability from existing sensory activities.
+**Next** — Check the general necessity and update arguments for additional readings. Reopen a finite comparison only to check a construction or challenge the theorem.
 
-**What would change this** — An arbitrary answer function or an unreachable set of starting positions could give a spurious necessity result.
+**What would change this** — Two equal descriptions requiring different replies to a common legal sequence would defeat the update. Any cheaper merger that survives every common record threatens necessity.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [unseen-starts](changes.md#unseen-starts). [next-operations.md](../agenda/next-operations.md) · [another-place](../reports/another-place/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [advance-uses](changes.md#advance-uses). [the-source-continues.md](../agenda/the-source-continues.md) · [next-operations](../reports/next-operations/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -156,6 +156,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [switches-return](checkpoints/switches-return.json) → [next-candidate](README.md#next-candidate). A control need not have a preallocated link. Crossing out unseen alternatives uses an explicit premise about causes of change.
 - [future-acts-open](checkpoints/future-acts-open.json) → [future-acts](README.md#future-acts). The transfer for one use can omit just the difference needed for another. Determine what a repertoire of operations requires.
 - [future-acts-informed](checkpoints/future-acts-informed.json) → [future-acts](README.md#future-acts). Reported the correction on when a familiar place becomes forced, the unseen possibility and the relation lost by separate lists.
+- [acts-checked](checkpoints/acts-checked.json) → [future-acts](README.md#future-acts). The command bound and actual access are checked. Updated navigation keeps the other return tasks unchanged.
+- [acts-return](checkpoints/acts-return.json) → [next-candidate](README.md#next-candidate). Fixed operation tables can make every start matter, transmit much less in other cases, or require more states on continued activity.
+- [source-open](checkpoints/source-open.json) → [continuing-source](README.md#continuing-source). The prior source closed. Extra readings can need different information. The existing switch procedure is sufficient. Determine the exact distinctions and when dispensing with alarms changes them.
+- [source-informed](checkpoints/source-informed.json) → [continuing-source](README.md#continuing-source). Reported the one and two movement limits, the row selection condition, the separated wires and the partial movement exception.
 
 ## survey
 
@@ -424,5 +428,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · What if there is room for another place?. A control need not have a preallocated link. Crossing out unseen alternatives uses an explicit premise about causes of change.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [without-a-dictionary](studies.md#without-a-dictionary), [later-contacts](studies.md#later-contacts), [remaining-contacts](changes.md#remaining-contacts). [another-place.md](../agenda/another-place.md) · [later-contacts](../reports/later-contacts/README.md)
+
+## future-acts
+
+**Completed** · Which differences must reach another part before its next operation is known?. Fixed operation tables can make every start matter, transmit much less in other cases, or require more states on continued activity.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [unseen-starts](changes.md#unseen-starts). [next-operations.md](../agenda/next-operations.md) · [another-place](../reports/another-place/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

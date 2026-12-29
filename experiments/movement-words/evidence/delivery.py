@@ -183,7 +183,10 @@ def transfer_limits():
     endpoint = Starts(frozenset(("0", "3")), False)
     full = Starts(frozenset(TRIO), False)
     assert left.deliver(endpoint) == left.deliver(full)
+    single = maps(("0",), ((0,),))
+    bool_contract = replace(single.transmit(1), contract=(("0",), ((True,),), ("0",)))
     checks = {
+        "boolean_for_integer": lambda: single.receive(bool_contract),
         "elsewhere": lambda: TEST.deliver(Starts(frozenset(TRIO), True)),
         "none": lambda: TEST.deliver(None),
         "unknown": lambda: TEST.deliver(Starts(frozenset("Z"), False)),
@@ -235,7 +238,25 @@ def revisions():
     assert eight.signature(255, 12) == eight.signature(254, 12)
     assert [apply(eight.receive(eight.transmit(m)), isolate(8, 0)) for m in (255, 254)] == [
         ("open",), ("fixed", "0")]
-    return dict(accepted_patterns=len(possible), rejected_patterns=rejected,
+    changed = maps(tuple("012E"), ((0, 3, 1, 3), (0, 0, 1, 1)))
+    ordinary = set(changed.signature(m) for m in range(1, 8))
+    chosen = changed.receive(changed.transmit(6)).advance(0)
+    assert chosen == changed.receive(changed.transmit(10))   # {1,E}
+    assert chosen.answer() == ("open",) and chosen.advance(0).answer() == ("fixed", "E")
+    assert chosen.bits not in ordinary and len(ordinary) == 7
+    seen = set()
+    todo = [changed.receive(changed.transmit(m)) for m in range(1, 8)]
+    while todo:
+        state = todo.pop()
+        if state.bits not in seen:
+            seen.add(state.bits)
+            todo.extend(state.advance(a) for a in (0, 1))
+    assert len(seen) == 9
+    turns = maps(tuple("012"), ((1, 2, 0), (2, 0, 1)), ("yes", "no", "no"))
+    target = len({turns.signature(m, 1) for m in range(1, 8)})
+    assert target == 7
+    return dict(extra_is_target=len(seen), target_after_opposite_turns=target,
+                accepted_patterns=len(possible), rejected_patterns=rejected,
                 partial_movement=counts[0], filters=counts[1], turn_and_left_by_depth=stages)
 
 

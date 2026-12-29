@@ -47,6 +47,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [An added return can change the destination without naming a single old place](#possible-alignments)
 - [Which earlier differences can change a later act?](#remaining-contacts)
 - [What an unseen position contributes to forming and passing on a link](#unseen-starts)
+- [Which differences must reach a recipient depends on its permitted commands](#advance-uses)
 
 ## level
 
@@ -649,5 +650,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Earlier inventory bounds remain conditional on their coverage. This gives a way to form particular entries in a fixed procedure, not the origin of that rule or an identification of an enduring object. The new names, movement law and parsers have supplied meanings.
 
 Review if these change — [another-place](README.md#another-place), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [new-switch](studies.md#new-switch), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [another-place](../reports/another-place/README.md) · [which-switch-could-have-moved.md](../papers/which-switch-could-have-moved.md) · [room-for-another-place.md](../papers/room-for-another-place.md) · [available.json](../experiments/new-switch/evidence/available.json)
+
+## advance-uses
+
+**Which differences must reach a recipient depends on its permitted commands** · qualified
+
+**Earlier** — Response equivalence at transfer was known. All possibilities can agree after one act and still be needed individually under a different act.
+
+**Current reading** — One repeatable total movement can require 2n−1 messages. Two can require all nonempty sets, even on earlier sensory histories with identical separate streams. At a common remaining length the necessary distinctions are computable from backward tests. Continued use can need extra states.
+
+**Why** — Changing only the ability to rotate separates all 64 earlier histories, against one class for left alone. Naming the row before transfer reduces 64 to four. One partial movement can already exceed the single total movement bound.
+
+**Keep** — An arbitrary future rule can expose each distinction. The earlier switch receiver supplied all starts. The later reader actually copies test results. No conclusion about discovery of these rules or exact use by another process follows.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [future-acts](README.md#future-acts), [missing-reading](README.md#missing-reading), [movement-words](studies.md#movement-words), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [next-operations](../reports/next-operations/README.md) · [before-the-next-movement.md](../papers/before-the-next-movement.md) · [delivery.json](../experiments/movement-words/evidence/delivery.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

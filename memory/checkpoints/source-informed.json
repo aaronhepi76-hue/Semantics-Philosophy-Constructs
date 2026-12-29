@@ -1,0 +1,16 @@
+{
+  "id": "source-informed",
+  "parents": [
+    "source-open"
+  ],
+  "action": "tell",
+  "note": "Reported the one and two movement limits, the row selection condition, the separated wires and the partial movement exception.",
+  "focus": "continuing-source",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [
+    "advance-uses"
+  ]
+}

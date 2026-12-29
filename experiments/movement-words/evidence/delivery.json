@@ -382,6 +382,7 @@
   },
   "access": {
     "rejected": {
+      "boolean_for_integer": "changed contract",
       "elsewhere": "other sites may be possible",
       "none": "other sites may be possible",
       "unknown": "unknown site",
@@ -412,6 +413,8 @@
     ]
   },
   "followup": {
+    "extra_is_target": 9,
+    "target_after_opposite_turns": 7,
     "accepted_patterns": 8,
     "rejected_patterns": 248,
     "partial_movement": 6,

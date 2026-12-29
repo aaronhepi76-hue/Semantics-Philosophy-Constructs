@@ -7,6 +7,16 @@ No state-selection or search is performed while a command is processed.
 from dataclasses import dataclass
 
 
+def same_form(given, expected):
+    """The header contains only tuples, plain strings and integer masks."""
+    if type(given) is not type(expected):
+        return False
+    if type(expected) is tuple:
+        return (len(given) == len(expected)
+                and all(same_form(a, b) for a, b in zip(given, expected)))
+    return given == expected
+
+
 @dataclass(frozen=True, slots=True)
 class Packet:
     contract: tuple
@@ -50,7 +60,7 @@ class Wires:
         return self.transmit(sites)
 
     def receive(self, packet):
-        if type(packet) is not Packet or packet.contract != self.contract:
+        if type(packet) is not Packet or not same_form(packet.contract, self.contract):
             raise ValueError("changed contract")
         if (type(packet.bits) is not tuple or len(packet.bits) != len(self.regions)
                 or any(type(x) is not bool for x in packet.bits)):

@@ -1,0 +1,45 @@
+{
+  "id": "source-open",
+  "parents": [
+    "acts-return"
+  ],
+  "action": "pause",
+  "note": "The prior source closed. Extra readings can need different information. The existing switch procedure is sufficient. Determine the exact distinctions and when dispensing with alarms changes them.",
+  "focus": "continuing-source",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate the automatic layer, the working constructions and their limits of generality."
+    },
+    "continuing-source": {
+      "title": "What must remain available when ordinary readings continue?",
+      "why": "The prior source closed. Extra readings can need different information. The existing switch procedure is sufficient. Determine the exact distinctions and when dispensing with alarms changes them.",
+      "state": "active",
+      "last": "Two duties already differ after a forced link exhausts the allowance. A common truthful record has to be possible from each history. The wiring restrictions are supplied, not the actual assignment.",
+      "next": "Check the general necessity and update arguments for additional readings. Reopen a finite comparison only to check a construction or challenge the theorem.",
+      "test": "Two equal descriptions requiring different replies to a common legal sequence would defeat the update. Any cheaper merger that survives every common record threatens necessity.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "movement-words",
+        "one-machine",
+        "later-module",
+        "roles",
+        "theory-first",
+        "operand",
+        "later-contacts",
+        "new-switch",
+        "advance-uses"
+      ],
+      "refs": [
+        "agenda/the-source-continues.md",
+        "reports/next-operations/README.md"
+      ]
+    }
+  },
+  "told": []
+}

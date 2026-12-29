@@ -1,0 +1,20 @@
+{
+  "id": "acts-return",
+  "parents": [
+    "acts-checked"
+  ],
+  "action": "resume",
+  "note": "Fixed operation tables can make every start matter, transmit much less in other cases, or require more states on continued activity.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "future-acts": {
+      "state": "done",
+      "last": "Fixed operation tables can make every start matter, transmit much less in other cases, or require more states on continued activity."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}
