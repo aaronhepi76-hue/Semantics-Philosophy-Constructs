@@ -352,7 +352,28 @@
       [
         "open"
       ]
-    ]
+    ],
+    "split": {
+      "unattainable": true,
+      "to_site_3": [
+        [
+          "fixed",
+          "3"
+        ],
+        [
+          "open"
+        ]
+      ],
+      "to_pair_13": [
+        [
+          "open"
+        ],
+        [
+          "fixed",
+          "3"
+        ]
+      ]
+    }
   },
   "rival": {
     "open_inputs": 4,
@@ -388,6 +409,28 @@
         "fixed",
         "0"
       ]
+    ]
+  },
+  "followup": {
+    "accepted_patterns": 8,
+    "rejected_patterns": 248,
+    "partial_movement": 6,
+    "filters": 7,
+    "turn_and_left_by_depth": [
+      9,
+      10,
+      12,
+      15,
+      19,
+      24,
+      35,
+      49,
+      70,
+      96,
+      133,
+      175,
+      223,
+      255
     ]
   },
   "batch": [

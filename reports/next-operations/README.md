@@ -37,6 +37,8 @@ The table is our reconstruction. What passed between parts in this implementatio
 
 We substituted the other legal value of that one entry just before the final a. The direction changed from open to 3. Restoring it restored open. Following the same two b commands with a third b left both outcomes open. A new conflict induced in the old receiver after transfer had no effect. [Records of the contacts, copies and interventions](../../experiments/movement-words/evidence/delivery.json)
 
+In a follow-up we separated the two uses of that last copy. On the full-set path we changed just the wire to the definite-3 register for one movement. This gave 3 immediately and open after one more a. Changing only the second wire, which updates the pair 1 and 3, left open now and gave 3 on the next a. The two artificially split records cannot arise by normal delivery. The test concerns what each wire did. The receiver now also checks the supplied test pattern at transfer by temporarily reconstructing the largest compatible set. The first version accepted impossible patterns of the right shape.
+
 The test registers collectively identify the entire starting set in the two-command example. An unlimited reader retaining the whole set could reproduce the answers. This comparison establishes a particular way the link operated here. It cannot identify a hidden mechanism from its answers. A rival that chooses any one compatible start to represent the whole set must fail somewhere, even if allowed to choose differently in each history. Four open sets compete for just three representatives. All 24 ways of making those selections had a separating continuation.
 
 ## When several parts might use the information

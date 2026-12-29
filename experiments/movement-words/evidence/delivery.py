@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from recipient import maps
+from recipient import maps, compile_wires
 from source import OPEN, Starts, emit, names, one, register, run, separate
 
 TRIO = ("0", "1", "3")
@@ -104,13 +104,16 @@ def wire_example():
         assert set(replies) == {OPEN}
         packet = TEST.deliver(source.hand_over(True)["W"])
         actual = TEST.receive(packet)
+        before = apply(actual, (1, 1, 0))
+        other_source, _ = register(bench)
+        control = TEST.receive(TEST.deliver(other_source.hand_over(True)["W"]))
         source.receive("read", "W", 0)
         assert source.address("W").kind == "conflict"
-        assert actual.bits == packet.bits
-        outputs.append((tuple(bench.contacts), tuple(bench.samples), packet))
-    (history0, samples0, p), (history1, samples1, q) = outputs
+        assert other_source.address("W") == OPEN
+        assert apply(actual, (1, 1, 0)) == before == apply(control, (1, 1, 0))
+        outputs.append((tuple(bench.contacts), tuple(bench.samples), packet, actual))
+    (history0, samples0, p, left), (history1, samples1, q, right) = outputs
     assert samples0 == samples1 and separate(history0) == separate(history1)
-    left, right = TEST.receive(p), TEST.receive(q)
     earlier = []
     for k in range(3):
         for word in product(range(2), repeat=k):
@@ -123,7 +126,7 @@ def wire_example():
         a, b = chain
         source_index = TEST.regions.index(regions[stage])
         different = [i for i in range(len(a.bits)) if a.bits[i] != b.bits[i]]
-        assert different == ([source_index] if stage < 3 else [source_index, TEST.regions.index(6)])
+        assert set(different) == ({source_index} if stage < 3 else {source_index, TEST.regions.index(6)})
         assert a.bits[source_index] is False and b.bits[source_index] is True
         region = [x for j, x in enumerate(TRIO) if regions[stage] >> j & 1]
         wiring.append(dict(stage=stage, test=region, changed_tests=len(different), full=a.bits[source_index],
@@ -143,13 +146,34 @@ def wire_example():
             assert control == [("open",)] * 2
             lesion = [device.advance(0).answer() for device in (a, altered, a)]
             assert lesion == [("open",), ("fixed", "3"), ("open",)]
+            split = copy_destinations(a)
         chain = [r.advance(command) for r in chain]
     interchange = [apply(TEST.receive(value), (1, 1, 0)) for value in (p, q, p)]
     assert interchange == lesion
     return dict(controls=TRIO, true_driver="0", all_starts=history0, missing_last=history1,
                 samples_both=samples0, shorter=earlier, bba=wiring,
                 source_changed_after_transfer="conflict", interchange=interchange,
-                intermediate_alteration=lesion, unaffected_b=control)
+                intermediate_alteration=lesion, unaffected_b=control, split=split)
+
+
+def copy_destinations(reader):
+    # Redirect one receiving wire for a single step, then restore all the
+    # original wires before reading or continuing. This is a hardware change.
+    valid = {TEST.signature(i) for i in range(8)}
+    changed = {}
+    for mask in (4, 6):
+        row = list(reader.instructions[0])
+        target = TEST.regions.index(mask)
+        assert row[target] == TEST.regions.index(6)
+        row[target] = TEST.regions.index(7)
+        modified = replace(reader, instructions=(tuple(row), reader.instructions[1]))
+        after = replace(modified.advance(0), instructions=reader.instructions)
+        assert after.bits not in valid
+        changed[str(mask)] = [after.answer(), after.advance(0).answer()]
+    assert changed["4"] == [("fixed", "3"), ("open",)]
+    assert changed["6"] == changed["4"][::-1]
+    assert reader.advance(0).answer() == reader.advance(0).advance(0).answer() == ("open",)
+    return dict(unattainable=True, to_site_3=changed["4"], to_pair_13=changed["6"])
 
 
 def transfer_limits():
@@ -186,6 +210,33 @@ def transfer_limits():
     assert selected == [("open",), ("fixed", "0")]
     return dict(rejected=rejected, silently_omitted=altered, old_left_transfer_equal=True,
                 with_new_rotation=selected)
+
+
+def revisions():
+    possible = {TEST.transmit(mask) for mask in range(8)}
+    rejected = 0
+    for bits in product((False, True), repeat=len(TEST.regions)):
+        value = replace(TEST.transmit(7), bits=bits)
+        try:
+            TEST.receive(value)
+        except ValueError:
+            assert value not in possible
+            rejected += 1
+        else:
+            assert value in possible
+    assert rejected == 248
+    partial = compile_wires(TRIO, ((0, 1, 2),))
+    filters = compile_wires(TRIO, ((1, 0, 0), (0, 2, 0), (0, 0, 4)))
+    counts = [len({w.signature(m) for m in range(1, 8)}) for w in (partial, filters)]
+    assert counts == [6, 7]
+    eight = directions(tuple(map(str, range(8))), True)
+    stages = [len({eight.signature(m, h) for m in range(1, 256)}) for h in range(14)]
+    assert stages[4] == 19 and stages[12:] == [223, 255]
+    assert eight.signature(255, 12) == eight.signature(254, 12)
+    assert [apply(eight.receive(eight.transmit(m)), isolate(8, 0)) for m in (255, 254)] == [
+        ("open",), ("fixed", "0")]
+    return dict(accepted_patterns=len(possible), rejected_patterns=rejected,
+                partial_movement=counts[0], filters=counts[1], turn_and_left_by_depth=stages)
 
 
 def collection(m):
@@ -227,5 +278,5 @@ def collection(m):
 
 if __name__ == "__main__":
     print(json.dumps(dict(single=one_line(), three=wire_example(), rival=rival(),
-                          access=transfer_limits(), batch=[collection(m) for m in (2, 3)]),
+                          access=transfer_limits(), followup=revisions(), batch=[collection(m) for m in (2, 3)]),
                      indent=2))

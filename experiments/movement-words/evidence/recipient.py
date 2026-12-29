@@ -55,6 +55,14 @@ class Wires:
         if (type(packet.bits) is not tuple or len(packet.bits) != len(self.regions)
                 or any(type(x) is not bool for x in packet.bits)):
             raise ValueError("missing or malformed test outcomes")
+        # The largest possible witness is the intersection of all asserted
+        # regions. This checks realizability on the declared sites only.
+        witness = (1 << len(self.names)) - 1
+        for included, region in zip(packet.bits, self.regions, strict=True):
+            if included:
+                witness &= region
+        if self.signature(witness) != packet.bits:
+            raise ValueError("unattainable test pattern")
         return Reader(self.labels, self.instructions, packet.bits)
 
 
