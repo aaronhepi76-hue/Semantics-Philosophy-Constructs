@@ -27,3 +27,11 @@ The richer descriptions must permit directions to be computed without seeing the
 Ordinary joining may examine one common setting and hidden count per site and test distinct links within each part for that trial. It can also examine joint placements directly on small displays. For genuine installation test placement by placement with remaining allowance from the earlier table. Preserve only the declared fields across deliveries. Report which procedure actually ran, where it might grow too large and which conclusions concern mere sufficiency. A shortcut using any actual additional copy is a different implementation.
 
 A discrepancy between recipient and examiner requires the shortest failing case, a reconstruction from the actual law and correction of whichever account failed. An impossible record, an intervention changing unrelated fields or a comparison in which both descriptions agree cannot identify a contribution merely because an output changes.
+
+## Scope check after 0ca2bff
+
+The small Y prediction in the installation comparison is **for newly installed Y**. If Y was able to sample since reset, it stays open on both records even with common polarity. In A it can have sampled low at P before the first P movement and high after that movement. X still uses P.
+
+Include two controls on access at d = 0. In `X0 P | Z0 Z1` a silent Z can use P but a physically new Z gives conflict. In `P X0 | Q Z0 Z1` a silent Z can use P or Q while a new Z must use Q. Both records in this latter comparison are possible and X stays open. Here the bar marks transfer.
+
+Treat the two exchanged counts as **one allocation**. Their sum is constrained by the fixed local table and the common counts. In the counting comparison hold the table fixed within each U. The remaining allowances differ between U = 0 and U = 2.
