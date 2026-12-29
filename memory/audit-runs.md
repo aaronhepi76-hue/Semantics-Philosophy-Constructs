@@ -85,3 +85,5 @@ Revision 71cb7a2. Check the use following an assertion, which is initially accep
 [Access and implementation proposal](../agenda/one-machine-test.md) at 552d1d7. Reversal comparisons require the second return to be fixed or the target to be evaluated within each run. Count identified table entries together. Change both calculation returns and vary the word at the same position. Preserve completion and timing restrictions. One 1.1a comparison.
 
 Continuing access at cb6b8d2. Test each switch separately under the same-position substitution and compare histories through commitment with equal intervening sites. Two different orientations can give B the same return. One 1.1a follow-up comparison.
+
+[Completed machine](../reports/one-machine/README.md) at 0d82a58. Distinguish the two local operands from the cancelling effects of varying B alone. A high or low retained value can change the term while preserving the answer. A finite cutoff for repeated uses needs a further completion test for decidability. Silence blocks a call only under the stated blocking convention. One 1.1a comparison.

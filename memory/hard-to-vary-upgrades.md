@@ -153,3 +153,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `one-machine` · cb6b8d2 follow-up | Caught | At y = 0, (0, 01) and (1, 10) both return 0. An orientation pin independent of x still gives B the missing bit. |
 | `one-machine` · cb6b8d2 follow-up | Missed | At x = t = 1 changing the word changes only A. At x = 0, t = 1 only B changes. |
 | `one-machine` · cb6b8d2 follow-up | Missed | With y = 0 and initial 00 then 01, the second *different* gives B the value of x. |
+| `one-machine` · 0d82a58 | Missed | The middle 00 leaves both last addresses 0. The actual terms are 1&0 and 0&0. |
+| `one-machine` · 0d82a58 | Missed | Early directive 0, erase 1. Independent next access permits reading 0 without a return of x. |

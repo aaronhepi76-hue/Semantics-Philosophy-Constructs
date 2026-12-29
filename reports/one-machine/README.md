@@ -18,7 +18,7 @@ Place a low mark on the left and a high one on the right. We supply this convent
 
 B registered high on its own switch. The low return means that the shutter corresponding to agreement opened, given the convention about these sites. Agreement with B's high setting gives high for A. B can therefore keep high while receiving low.
 
-Here is the actual operation. One process receives a pair of marks from B and returns high if they differ, low if they agree. The inputs this time were B's earlier high and the new low. The result was high. B wrote that result in a place on its own tape. The calculation, the interpretation of the first sites and the use of a particular place on the tape were all supplied. The particular written value depended on both parts' earlier contributions.
+Here is the actual operation. One process receives a pair of marks from B and returns high if they differ, low if they agree. The inputs this time were B's earlier high and the new low. The result was high. B wrote that result in a place on its own tape. The calculation, the interpretation of the first sites and the use of a particular place on the tape were all supplied. B retained the mark it used to set its switch. It has no separate report of the setting that reached the shutter. The two operands in B's calculation each matter with the other held fixed. But change B's initial mark alone in the intact apparatus, with these sites. The detector changes direction and its return reverses too. These two changes cancel. For A high, B low gives a high return and B high gives a low return. **The written result is high in both.** This corrects my earlier description of dependence. The distinction B used is precisely the one its operation removes from the final result.
 
 Now put a high mark behind **both** shutters. Give *different* again. Only A is now high. The right shutter opens. B receives a new high, whichever shutter opens. That makes the current reading independent of the earlier direction. B has kept the result of the first calculation.
 
@@ -42,7 +42,7 @@ Reverse just the first pair without altering the supplied convention. Both parts
 | Different, sites both high | High | High | Left | High | Low |
 | Both, sites low and high | Low | Low | Left | Low | Low |
 
-In the third act the required direction was right. The changed opening follows from ordinary operation throughout. If both final sites are high, even that wrong opening returns the required high. If the intervening reading is low, the third direction is left in both histories and the difference in what was retained has no effect on this use.
+In the third act the required direction was right. The changed opening follows from ordinary operation throughout. If both final sites are high, even that wrong opening returns the required high. If the intervening reading is low, the third direction is left in both histories and the two openings and the two final readings agree. The term itself still changes from `1&0` to `0&0` in the wired version. An effect on an intermediate act can disappear at the output.
 
 We predicted the mistake before construction. We had to improve the comparison. With *unequal* sites in the middle, the changed direction in the second act can change the mark on which the third is supposed to operate. Comparing final answers across those histories as though the inputs were the same would confound two changes. The [amendment](../../agenda/one-machine-test.md) specifies when to hold that reading fixed.
 
@@ -96,7 +96,7 @@ The grammar has just two operative words and two ways of presenting them. The wi
 
 ### What did the investigator get wrong?
 
-In the first implementation check I treated giving B the first opportunity to move as a guarantee that B committed first. When I withheld a mathematical reply, B had no available step. A could still commit. The shutter then waited for the second setting. [The original check](../../agenda/one-machine-test.md) and local revision `b906444` locate the issue. The corrected check requires A to commit before the withheld reply is supplied, even on a schedule that gives B priority. We changed the examiner alone. The same device continued after release. It required no restart. The incident is a small instance of the distinction under investigation.
+In the first implementation check I treated giving B the first opportunity to move as a guarantee that B committed first. When I withheld a mathematical reply, B had no available step. A could still commit. The shutter then waited for the second setting. The [proposal](../../agenda/one-machine-test.md) called for both orders in ordinary trials. The first examiner in local revision `b906444` went further by imposing that order even during a block. The corrected check requires A to commit before the withheld reply is supplied, even on a schedule that gives B priority. We changed the examiner alone. The same device continued after release. It required no restart. The incident is a small instance of the distinction under investigation.
 
 ## What generalises?
 
