@@ -83,3 +83,5 @@ Revision 71cb7a2. Check the use following an assertion, which is initially accep
 [One continuing recipient](../agenda/one-machine.md) at 35df207. Separate the ability to run each interaction from the existence of local rules for the whole set. In the two-switch case any three of four input pairs admit the required directions. Delivering a signal after commitment cannot repair the fourth. One 1.1a comparison.
 
 [Access and implementation proposal](../agenda/one-machine-test.md) at 552d1d7. Reversal comparisons require the second return to be fixed or the target to be evaluated within each run. Count identified table entries together. Change both calculation returns and vary the word at the same position. Preserve completion and timing restrictions. One 1.1a comparison.
+
+Continuing access at cb6b8d2. Test each switch separately under the same-position substitution and compare histories through commitment with equal intervening sites. Two different orientations can give B the same return. One 1.1a follow-up comparison.

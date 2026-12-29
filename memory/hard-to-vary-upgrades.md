@@ -150,3 +150,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `one-machine` · 35df207 | Missed | Replace xy by x XOR y. Both switches can operate without communication. |
 | `one-machine` · 552d1d7 | Missed | A fixed different, different, both sequence survives scripted words. At x = t = 1 the third *different* selects 0, *both* 1. |
 | `one-machine` · 552d1d7 | Missed | A preparation can complete successfully on one branch and loop on another. Checking only completed ends admits it. |
+| `one-machine` · cb6b8d2 follow-up | Caught | At y = 0, (0, 01) and (1, 10) both return 0. An orientation pin independent of x still gives B the missing bit. |
+| `one-machine` · cb6b8d2 follow-up | Missed | At x = t = 1 changing the word changes only A. At x = 0, t = 1 only B changes. |
+| `one-machine` · cb6b8d2 follow-up | Missed | With y = 0 and initial 00 then 01, the second *different* gives B the value of x. |
