@@ -93,3 +93,5 @@ Continuing access at cb6b8d2. Test each switch separately under the same-positio
 [Unlabelled returns](../agenda/unlabelled-test.md) at a363fd8. Separate a missing edge from withdrawal. Vary the order of the same comparisons at fixed returns, trace actual use of the surviving candidates and test the local state before the cue. A late reoffering needs a receiver able to register a pending directive. One 1.1a comparison.
 
 Unlabelled comparisons at c78991e. Use one alternative per partition, compare the complemented word at each fixed order and make AC available separately from the convention. One 1.1a follow-up comparison. No distinct verified difference.
+
+[Unlabelled activity](../reports/unlabelled/README.md) at ee7706d. The colouring, serial and alteration arguments survive. The first order rows held the relations fixed. Match all the raw bits as well. Separate delivery from consumption and a prefix calculation from readiness to act. With two kinds and the diagram known, withdrawal need not demand a richer record. One 1.1a comparison.

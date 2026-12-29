@@ -165,3 +165,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `unlabelled` · a363fd8 | Caught | Three kinds. Word 110001, same six lines. The square takes 0001 or 1101. Both closing pairs still open before the final 1, opposite conventions afterwards. |
 | `unlabelled` · a363fd8 | Missed | An old reader storing both operands can postpone calculation until selected. Check its entire local state for 00 against 11. |
 | `unlabelled` · a363fd8 | Missed | A new final endpoint with the old mark still gives 000. |
+| `unlabelled` · ee7706d | Caught | Withdraw CA from AB BC CA BD DA. At three kinds 01111 and 01100 have equal summaries, then give 0 versus open. Two kinds and known remaining diagram suffice for recomputing the convention from its old value. |
+| `unlabelled` · ee7706d | Missed | The forwarded bit was already in the next inbox when restored. Only one part consumed it changed. |
+| `unlabelled` · ee7706d | Missed | An AB BC prefix in a triangle computes ?0 but prepares no AC reader there. Ending after BC does. |
+| `unlabelled` · ee7706d | Missed | Preserve all different at three kinds on 001. Summary 10 becomes 1? and only the AC use opens. |
