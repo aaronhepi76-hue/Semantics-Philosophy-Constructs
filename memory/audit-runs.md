@@ -79,3 +79,5 @@ Revision 6487b52 separates the bounded substitutions, the operator and the locat
 Revision 71cb7a2. Check the use following an assertion, which is initially accepted as a constraint even when the result is conflict. Limit the additional operation claim to the directive. One 1.1a follow-up comparison. No additional verified difference.
 
 [Completed later use](../reports/many-senses/unnamed.md) at 45c73fb. Only address selection is limited to the saved route. Equal immediate directions can leave different bindings. The current list of possible places need not survive restoration as a sufficient record. The colour response goes no further in this construction. One 1.1a comparison.
+
+[One continuing recipient](../agenda/one-machine.md) at 35df207. Separate the ability to run each interaction from the existence of local rules for the whole set. In the two-switch case any three of four input pairs admit the required directions. Delivering a signal after commitment cannot repair the fourth. One 1.1a comparison.

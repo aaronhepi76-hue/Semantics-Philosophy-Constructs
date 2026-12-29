@@ -141,3 +141,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `many-senses` · 98d3b44 | Missed | One site. A valid empty assignment and no assignments both give the empty union. Only the former permits the contact. |
 | `many-senses` · 45c73fb | Caught | Two empty route tables. The directive can still report unknown or conflict using name membership and row existence. |
 | `many-senses` · 45c73fb | Missed | Suspend B’s last receipt. Totals three and four both mark all places. Restore it and the fresh sites are right and middle. |
+
+## 1.1a · Continuing access
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `one-machine` · 35df207 | Caught | Two switches with parity xy. Any three of the four input pairs admit local rules. All four do not. |
+| `one-machine` · 35df207 | Missed | Replace xy by x XOR y. Both switches can operate without communication. |
