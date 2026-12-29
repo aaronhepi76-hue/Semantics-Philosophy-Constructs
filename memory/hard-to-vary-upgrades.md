@@ -246,3 +246,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Record comparison · 998a9952 | Caught | First matching selection contains 57 positions in one record and 58 in the other. Same rule, different sets. |
 | Record comparison · 998a9952 | Missed | Opposite changes can occur on different pixels during the same movement. No reversal follows. |
 | Record comparison · 998a9952 | Missed | The peak criterion was reapplied to the earlier case. Only the later case requires that judgment in the original procedure. |
+
+## 1.1a · Two continuations
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Continuations · 4c20abf | Caught | Four full states reported after acting. L and R always differ. L and RL separate. |
+| Continuations · 4c20abf | Missed | With two marks an adjacent difference flips the mark. A path failure appears by step one with an initial report, two without. |

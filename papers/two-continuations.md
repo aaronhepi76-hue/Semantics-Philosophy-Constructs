@@ -79,7 +79,7 @@ In either argument there are at most k factorial classes, since a list of r dist
 | --- | --- |
 | Two possible marks and an initial reading | Every endpoint either agrees with the initial mark or is the only other mark. All comparisons across continuations are fixed. |
 | Full state after each operation **and initially**, finitely many states | Repeating any operation returns some state to itself. Since that equality to the initial state holds everywhere, the same power restores all states. Every operation is a permutation. |
-| Full state only **after acting**, finitely many states | Even this may leave the first comparison open. Three states suffice. If each state can reach every other the minimum is four. Two marks also suffice for the four-state case. |
+| Full state only **after acting**, finitely many states | Even this may leave a comparison between two continuations open. Three states suffice. If each state can reach every other the minimum is four. Two marks also suffice for the four-state case. |
 | A coarser mark, even including the initial mark | The five-state example is smallest. A machine in which every state is reachable from every other can exhibit the same difference. Twelve states then suffice and are necessary. |
 
 For the third case take states 0, 1 and x. Both operations fix 0 and 1. From x, L goes to 0 and R to 1. Every sequence of **reported** states is constant. The two operations disagree only at x. An initial reading would immediately spoil the premise. Counting a report at a place where none was delivered changes the problem.

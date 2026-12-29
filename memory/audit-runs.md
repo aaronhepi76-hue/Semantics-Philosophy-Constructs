@@ -171,3 +171,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Checking a proposed summary](../sources/observation-archive/README.md#where-is-the-verifier) at plan 1dabf902. Scope limited to an external application. Keeping the two sets of answers preserves universal requirements separately even when a joint assertion changes. A control with one isolated high value separates the two whole decisions. One 1.1a comparison.
 
 [Independent comparison with a direct calculation](../sources/observation-archive/README.md#where-is-the-verifier) at external revision 998a9952. The result concerns which pairs can be recovered from a proposed summary. A common criterion can have different extensions in two cases. Distinguish which region changed from the direction of movement. One 1.1a comparison.
+
+[Across continuations](../papers/two-continuations.md) and [sharp limits](../papers/how-small-can-the-difference-be.md) at 4c20abf. With the full state withheld until after acting, L and RL separate in the four-state example. With only two marks any failure along a path has an adjacent witness. One 1.1a comparison.
