@@ -48,6 +48,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which earlier differences can change a later act?](#remaining-contacts)
 - [What an unseen position contributes to forming and passing on a link](#unseen-starts)
 - [Which differences must reach a recipient depends on its permitted commands](#advance-uses)
+- [What can be forgotten when the source keeps sending readings?](#after-another-change)
 
 ## level
 
@@ -664,5 +665,19 @@ Review if these change — [another-place](README.md#another-place), [attachment
 **Keep** — An arbitrary future rule can expose each distinction. The earlier switch receiver supplied all starts. The later reader actually copies test results. No conclusion about discovery of these rules or exact use by another process follows.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [future-acts](README.md#future-acts), [missing-reading](README.md#missing-reading), [movement-words](studies.md#movement-words), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [next-operations](../reports/next-operations/README.md) · [before-the-next-movement.md](../papers/before-the-next-movement.md) · [delivery.json](../experiments/movement-words/evidence/delivery.json)
+
+## after-another-change
+
+**What can be forgotten when the source keeps sending readings?** · qualified
+
+**Earlier** — The earlier receiver could already continue and detect conflict. Separate lists can omit a joint restriction and future movement can need all the possibilities.
+
+**Current reading** — All assignments with their remaining allowances can agree while a later report forces P only in one history. A table of possible connections, reserves, counts and a signed number preserves the exact continuing distinctions. In truthful-only service a compulsory link can lose its reserve and last bit when every assignment is exhausted.
+
+**Why** — A delivered change can use a reversal already counted. Which link still has room is consequential. The assignment calculation tests every link without storing every possible combination. Additional contacts can expose any difference in the exact description for the stated duty.
+
+**Keep** — The law assumes distinct stable sites and arbitrary delivery delays. Providing that rule is constructive for explaining a particular link. It would not explain how the rule arose. A list for a closed set of movements addresses a different use.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [means-and-result](clarifications.md#means-and-result), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [ongoing-lines](studies.md#ongoing-lines), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [continuing-source](../reports/continuing-source/README.md) · [what-another-reading-needs.md](../papers/what-another-reading-needs.md) · [a-table-instead-of-the-list.md](../papers/a-table-instead-of-the-list.md) · [links.json](../experiments/ongoing-lines/evidence/links.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

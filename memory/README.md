@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [source-informed](checkpoints/source-informed.json)
+Latest recorded in this copy · [shared-drivers-informed](checkpoints/shared-drivers-informed.json)
 
-## continuing-source
+## shared-drivers
 
-**What must remain available when ordinary readings continue?** · active
+**Can parts that each keep enough for every further reading lose a joint distinction?** · active
 
-The prior source closed. Extra readings can need different information. The existing switch procedure is sufficient. Determine the exact distinctions and when dispensing with alarms changes them.
+Separate or integrated parts can have contacts with a common cause. Counting each consequence separately could lose a distinction essential to combining them.
 
-**Last checked** — Two duties already differ after a forced link exhausts the allowance. A common truthful record has to be possible from each history. The wiring restrictions are supplied, not the actual assignment.
+**Last checked** — The exact one-part table uses distinct line sources. It retains all its own possible joint assignments, their allowances and the reserves from earlier contact.
 
-**Next** — Check the general necessity and update arguments for additional readings. Reopen a finite comparison only to check a construction or challenge the theorem.
+**Next** — Challenge the question. Compare parts whose sources must differ with parts allowed to share a physical reversal. Find the weakest extra information and actual use.
 
-**What would change this** — Two equal descriptions requiring different replies to a common legal sequence would defeat the update. Any cheaper merger that survives every common record threatens necessity.
+**What would change this** — A claimed separation that changes the common control stream, requires a missing pairing or cannot occur under the same global allowance would be inconclusive.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [advance-uses](changes.md#advance-uses). [the-source-continues.md](../agenda/the-source-continues.md) · [next-operations](../reports/next-operations/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [ongoing-lines](studies.md#ongoing-lines), [means-and-result](clarifications.md#means-and-result), [after-another-change](changes.md#after-another-change). [shared-reversals.md](../agenda/shared-reversals.md) · [continuing-source](../reports/continuing-source/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Consolidate the automatic layer, the working constructions and their limits of generality. |
+| [next-candidate](README.md#next-candidate) | paused | Consolidate automatic capacities and their actual use, and make separate and integrated demonstrations available together. |
 
 ## Return history
 
@@ -160,6 +160,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [acts-return](checkpoints/acts-return.json) → [next-candidate](README.md#next-candidate). Fixed operation tables can make every start matter, transmit much less in other cases, or require more states on continued activity.
 - [source-open](checkpoints/source-open.json) → [continuing-source](README.md#continuing-source). The prior source closed. Extra readings can need different information. The existing switch procedure is sufficient. Determine the exact distinctions and when dispensing with alarms changes them.
 - [source-informed](checkpoints/source-informed.json) → [continuing-source](README.md#continuing-source). Reported the one and two movement limits, the row selection condition, the separated wires and the partial movement exception.
+- [contacts-checked](checkpoints/contacts-checked.json) → [continuing-source](README.md#continuing-source). Checked the table and examiner after correction. Additional navigation and the clarification about supplied rules preserve the other tasks.
+- [contacts-return](checkpoints/contacts-return.json) → [next-candidate](README.md#next-candidate). The compact table gives the exact distinctions for a continuing receiver with distinct stable sources under the stated law.
+- [shared-drivers-open](checkpoints/shared-drivers-open.json) → [shared-drivers](README.md#shared-drivers). Separate or integrated parts can have contacts with a common cause. Counting each consequence separately could lose a distinction essential to combining them.
+- [shared-drivers-informed](checkpoints/shared-drivers-informed.json) → [shared-drivers](README.md#shared-drivers). Reported the compact table, the exception for truthful records, the size contrast, the subsequent examiner correction and the distinction between giving a rule and giving the particular connection.
 
 ## survey
 
@@ -267,7 +271,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Consolidate the automatic layer, the working constructions and their limits of generality.
+**Next** — Consolidate automatic capacities and their actual use, and make separate and integrated demonstrations available together.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -434,5 +438,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · Which differences must reach another part before its next operation is known?. Fixed operation tables can make every start matter, transmit much less in other cases, or require more states on continued activity.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [unseen-starts](changes.md#unseen-starts). [next-operations.md](../agenda/next-operations.md) · [another-place](../reports/another-place/README.md)
+
+## continuing-source
+
+**Completed** · What must remain available when ordinary readings continue?. The compact table gives the exact distinctions for a continuing receiver with distinct stable sources under the stated law.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [operand](studies.md#operand), [later-contacts](studies.md#later-contacts), [new-switch](studies.md#new-switch), [advance-uses](changes.md#advance-uses). [the-source-continues.md](../agenda/the-source-continues.md) · [next-operations](../reports/next-operations/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

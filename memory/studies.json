@@ -1821,5 +1821,44 @@
       "experiments/movement-words/evidence/forward.json",
       "experiments/movement-words/evidence/digits.json"
     ]
+  },
+  "ongoing-lines": {
+    "title": "What did another reading need from the past?",
+    "aliases": [
+      "conditional reserve",
+      "one more reading",
+      "continuing directions",
+      "K alone",
+      "compact table",
+      "allowance remains",
+      "hidden charge",
+      "new line",
+      "receiving after transfer",
+      "permitted future",
+      "when an alarm is required",
+      "maximum shortage",
+      "no list of assignments"
+    ],
+    "comparison": "For continuing stable distinct sites the exact distinctions can be kept in a table of viable links and reserves, last bits, required sites, other counts and one shared number. All current assignments with their allowances can still lose a distinction. On truthful records a forced link can lose its bit and reserve when every assignment is exhausted.",
+    "depends": [
+      "new-switch",
+      "later-contacts",
+      "movement-words",
+      "reach",
+      "roles",
+      "theory-first",
+      "means-and-result"
+    ],
+    "refs": [
+      "reports/continuing-source/README.md",
+      "papers/what-another-reading-needs.md",
+      "papers/a-table-instead-of-the-list.md",
+      "agenda/the-source-continues.md",
+      "agenda/the-source-continues-test.md",
+      "experiments/ongoing-lines/README.md",
+      "experiments/ongoing-lines/evidence/links.json",
+      "experiments/ongoing-lines/evidence/bursts.json",
+      "experiments/ongoing-lines/evidence/distinguish.json"
+    ]
   }
 }

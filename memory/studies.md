@@ -48,6 +48,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Why keep a report that made no difference?](#later-contacts)
 - [How did the first connection get there?](#new-switch)
 - [Which movements make each earlier possibility matter?](#movement-words)
+- [What did another reading need from the past?](#ongoing-lines)
 
 ### Related plans, texts and earlier cases
 
@@ -636,5 +637,15 @@ later movement · continuing states · at transfer · carrier size · test outco
 One total map needs at most 2n−1 messages for a definite destination or open. Two can require 2^n−1. Eight sites under turn and left reached all sets by thirteen steps. Other tables need only four steps, or three with one more site. With a single left movement 64 actual histories share one transfer. Rotation can expose all six optional links.
 
 Review if these change — [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [one-machine](studies.md#one-machine), [operand](studies.md#operand), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [theory-first](clarifications.md#theory-first). [next-operations](../reports/next-operations/README.md) · [before-the-next-movement.md](../papers/before-the-next-movement.md) · [next-operations.md](../agenda/next-operations.md) · [next-operations-test.md](../agenda/next-operations-test.md) · [movement-words](../experiments/movement-words/README.md) · [delivery.json](../experiments/movement-words/evidence/delivery.json) · [forward.json](../experiments/movement-words/evidence/forward.json) · [digits.json](../experiments/movement-words/evidence/digits.json)
+
+## ongoing-lines
+
+**What did another reading need from the past?**
+
+conditional reserve · one more reading · continuing directions · K alone · compact table · allowance remains · hidden charge · new line · receiving after transfer · permitted future · when an alarm is required · maximum shortage · no list of assignments
+
+For continuing stable distinct sites the exact distinctions can be kept in a table of viable links and reserves, last bits, required sites, other counts and one shared number. All current assignments with their allowances can still lose a distinction. On truthful records a forced link can lose its bit and reserve when every assignment is exhausted.
+
+Review if these change — [new-switch](studies.md#new-switch), [later-contacts](studies.md#later-contacts), [movement-words](studies.md#movement-words), [reach](clarifications.md#reach), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [continuing-source](../reports/continuing-source/README.md) · [what-another-reading-needs.md](../papers/what-another-reading-needs.md) · [a-table-instead-of-the-list.md](../papers/a-table-instead-of-the-list.md) · [the-source-continues.md](../agenda/the-source-continues.md) · [the-source-continues-test.md](../agenda/the-source-continues-test.md) · [ongoing-lines](../experiments/ongoing-lines/README.md) · [links.json](../experiments/ongoing-lines/evidence/links.json) · [bursts.json](../experiments/ongoing-lines/evidence/bursts.json) · [distinguish.json](../experiments/ongoing-lines/evidence/distinguish.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

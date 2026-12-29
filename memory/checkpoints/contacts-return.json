@@ -1,0 +1,20 @@
+{
+  "id": "contacts-return",
+  "parents": [
+    "contacts-checked"
+  ],
+  "action": "resume",
+  "note": "The compact table gives the exact distinctions for a continuing receiver with distinct stable sources under the stated law.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "continuing-source": {
+      "state": "done",
+      "last": "The compact table gives the exact distinctions for a continuing receiver with distinct stable sources under the stated law."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "shared-drivers-open",
+  "parents": [
+    "contacts-return"
+  ],
+  "action": "pause",
+  "note": "Separate or integrated parts can have contacts with a common cause. Counting each consequence separately could lose a distinction essential to combining them.",
+  "focus": "shared-drivers",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate automatic capacities and their actual use, and make separate and integrated demonstrations available together."
+    },
+    "shared-drivers": {
+      "title": "Can parts that each keep enough for every further reading lose a joint distinction?",
+      "why": "Separate or integrated parts can have contacts with a common cause. Counting each consequence separately could lose a distinction essential to combining them.",
+      "state": "active",
+      "last": "The exact one-part table uses distinct line sources. It retains all its own possible joint assignments, their allowances and the reserves from earlier contact.",
+      "next": "Challenge the question. Compare parts whose sources must differ with parts allowed to share a physical reversal. Find the weakest extra information and actual use.",
+      "test": "A claimed separation that changes the common control stream, requires a missing pairing or cannot occur under the same global allowance would be inconclusive.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "movement-words",
+        "one-machine",
+        "later-module",
+        "roles",
+        "theory-first",
+        "operand",
+        "later-contacts",
+        "new-switch",
+        "ongoing-lines",
+        "means-and-result",
+        "after-another-change"
+      ],
+      "refs": [
+        "agenda/shared-reversals.md",
+        "reports/continuing-source/README.md"
+      ]
+    }
+  },
+  "told": []
+}
