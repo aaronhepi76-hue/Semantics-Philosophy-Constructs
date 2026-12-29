@@ -71,3 +71,5 @@ The [wider question](../agenda/many-senses.md) at acf6560 omitted one preparatio
 [Earlier preparation](../reports/many-senses/earlier.md) and [test plan](../agenda/later-module.md) at 82c68a1. A wrong reply equal to its input leaves open a veto. A prior site indexed by count could imitate changing a new named route. Require an actual name reference, suspensions during use, an effective way to obtain the earlier witnesses, and a case with dependent alternatives. One 1.1a comparison.
 
 Revision e45030b distinguishes the original veto. The terms, the numerical reply and the location of a pointing contact can still have different roles. Vary the term with words fixed, include replies beyond a unit step and vary the indicated site. One 1.1a follow-up comparison.
+
+Revision 6487b52 separates the bounded substitutions, the operator and the location of a point. Receiving the same outcome still leaves implementation open. One 1.1a follow-up comparison. No additional verified difference.
