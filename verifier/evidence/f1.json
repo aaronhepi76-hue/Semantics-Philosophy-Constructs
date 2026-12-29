@@ -1,0 +1,303 @@
+{
+  "distinct_tables_in_file": 7,
+  "groups": {
+    "certified": 6033,
+    "refuted": 408
+  },
+  "joint_calls": 15,
+  "line_6441": {
+    "signs": [
+      [
+        0,
+        3,
+        "above"
+      ],
+      [
+        1,
+        3,
+        "below"
+      ]
+    ],
+    "visits": [
+      [
+        0,
+        3,
+        "new"
+      ],
+      [
+        1,
+        3,
+        "new"
+      ]
+    ]
+  },
+  "single_calls": 30,
+  "tables": [
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 5793,
+      "missing_pair": null,
+      "table": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 0,
+      "missing_pair": null,
+      "table": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 0,
+      "missing_pair": null,
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 0,
+      "missing_pair": null,
+      "table": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 228,
+      "missing_pair": null,
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "direct_extra": 2,
+      "f1": "refuted",
+      "groups": 112,
+      "missing_pair": [
+        0,
+        0
+      ],
+      "table": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "direct_extra": 1,
+      "f1": "refuted",
+      "groups": 16,
+      "missing_pair": [
+        1,
+        1
+      ],
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 0,
+      "missing_pair": null,
+      "table": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 2,
+      "f1": "refuted",
+      "groups": 248,
+      "missing_pair": [
+        0,
+        1
+      ],
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 0,
+      "missing_pair": null,
+      "table": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 1,
+      "f1": "refuted",
+      "groups": 0,
+      "missing_pair": [
+        1,
+        0
+      ],
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 0,
+      "missing_pair": null,
+      "table": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 1,
+      "f1": "refuted",
+      "groups": 32,
+      "missing_pair": [
+        0,
+        1
+      ],
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 1,
+      "f1": "refuted",
+      "groups": 0,
+      "missing_pair": [
+        0,
+        0
+      ],
+      "table": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "direct_extra": 0,
+      "f1": "certified",
+      "groups": 12,
+      "missing_pair": null,
+      "table": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ]
+}

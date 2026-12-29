@@ -4,6 +4,8 @@
 
 [**What can Ada perceive?**](what-can-ada-perceive/README.md) · 29 December · [Single reading copy](what-can-ada-perceive/Read.html) · [Plain text](what-can-ada-perceive/Read.txt) · [Try it](../machine/README.md). Start here for the current account, its assumptions and the limits of its application to an explainer.
 
+[**What did the motor receive?**](../verifier/Findings.md) · [Use the verifier](../verifier/README.md). Which earlier claims survive a check of the recipient, the moment and the relationships that must be preserved?
+
 ## From a reading to a later use
 
 [**Can the senses connect a light and a word without a common vocabulary?**](private-kinds/README.md) · [Why the minimum changes](private-kinds/limits.md) · [Try it](../experiments/private-inlets/README.md)

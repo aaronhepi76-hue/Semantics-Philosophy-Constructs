@@ -1,0 +1,12 @@
+{
+  "record": {
+    "recipient": "left inlet",
+    "cut": "from setup to release",
+    "scope": "Invented example. Only the first run has a complete list of arrivals.",
+    "rows": [
+      {"id":"A","source":"run A","view":{},"answers":{},"arrivals":[["pulse",0]]},
+      {"id":"B","source":"run B","view":{},"answers":{},"context":{"requested":["pulse"]}}
+    ]
+  },
+  "claim":{"op":"received","ports":["pulse"]}
+}

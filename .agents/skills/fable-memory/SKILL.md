@@ -26,6 +26,8 @@ Before a new investigation and again when interpreting it, use the [circularity 
 
 If a provision already settles the claim, flag it. State the narrower consequence worth deriving or checking. To investigate the origin of the distinction, specify a comparison that leaves it to be made. Keep an explicit simpler starting case when it helps explain a later use. See the [timing correction](../../../memory/changes.md#pairing-scope).
 
+For a claim about receipt, possible answers or keeping two lists separately, consider the [offline verifier](../../../verifier/README.md). Name the part, time and alternatives first. Run `python3 -ISB verifier/check.py --list` for existing contrasts. If there is a match, inspect the case and the source. Check that the facts being compared were obtained separately. A finite match alone cannot establish what a recipient did. Leave claims about causes, criticism or understanding to a suitable argument or investigation.
+
 ## On an interruption or correction
 
 Save the exact unfinished step **before** switching. Brief interruptions can be noted privately immediately and recorded in sanitised form during the same task. Use `pause` and `resume` to retain nested work. Before resuming, check for changed premises, later input and explicit cancellation. Use `redirect` with a recorded replacement when a task is superseded. Never revive an obsolete step from an old plan. If two windows left competing heads, retain both and resolve them explicitly.

@@ -1,0 +1,13 @@
+{
+  "record": {
+    "recipient": "reader of one lamp",
+    "cut": "before the second pulse",
+    "scope": "Invented example. Give any colour that is present in each actual case.",
+    "rows": [
+      {"id":"A","source":"example A","view":{"lamp":1},"answers":{"colour":["green","red"]}},
+      {"id":"B","source":"example B","view":{"lamp":1},"answers":{"colour":["red","blue"]}},
+      {"id":"C","source":"example C","view":{"lamp":1},"answers":{"colour":["blue","green"]}}
+    ]
+  },
+  "claim":{"op":"possible","from":["lamp"],"want":"colour"}
+}

@@ -6,6 +6,8 @@
 
 **Read the subsequent correction.** [Does Ada have to know which one it was?](../whose-past/README.md) limits the claim about an individual's past. [A counterexample to our proposed test](../whose-past/criticism.md) explains why a pair of answers might change together. The supplement and the [source collection](../../sources/observation-archive/README.md) are separate from the second edition PDF.
 
+**A later qualification to chapter 4.** [Which reports reached the reader?](../../verifier/Findings.md#a-qualification-to-chapter-4) The three files were complete. In some orders the reader had already stopped after taking only one. This distinction limits the sentence about receiving all three.
+
 **What changed in the second edition?** An earlier use can change what Ada senses before she has a new question. She can also lose the means to distinguish which earlier occasion made the difference. [Follow the two copies](02-sensing.md#can-using-a-reading-change-what-reaches-ada-next), [compare their remaining records](03-occasions.md#which-reply-came-from-a-saved-sample) or [go directly to the argument about the three roles](07-semantics.md#what-changes-when-a-habit-affects-sensing).
 
 In the reading copy, start on pages 14 to 16 for the experiments, 19 and 20 for the new comparisons, 39 for the mechanism, 48 for the theory and 58 for the checks. [Reproduction and limits](../../experiments/sampling/README.md) · [First report edition](https://github.com/aaronhepi76-hue/Semantics-Philosophy-Constructs/tree/062e6532f33dba570dd992d7487266c02b802392/reports/sensing-observing-perceiving)

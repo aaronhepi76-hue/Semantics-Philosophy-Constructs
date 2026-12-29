@@ -6,6 +6,8 @@
 
 [**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)
 
+[**Check a claim about a receiver**](verifier/README.md) · [What did the motor receive?](verifier/Findings.md) · [Try a claim from the archive](verifier/claims.json)
+
 Two earlier strengths are 1 and 3. A new reading is 4. Is identification needed to register an increase? Change 4 to 2 and the answer changes. Start with this example for the distinction between sensing, observing and perceiving.
 
 | Follow the question | Working cases | Result and limit |

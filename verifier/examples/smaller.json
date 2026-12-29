@@ -1,0 +1,13 @@
+{
+  "record": {
+    "recipient": "reader of two levels",
+    "cut": "immediately after the second arrival",
+    "scope": "Invented example. Give the tone heard in each run.",
+    "rows": [
+      {"id":"A","source":"example A","view":{"left":0,"right":1},"answers":{"tone":["low"]}},
+      {"id":"B","source":"example B","view":{"left":1,"right":1},"answers":{"tone":["high"]}},
+      {"id":"C","source":"example C","view":{"left":1,"right":0},"answers":{"tone":["high"]}}
+    ]
+  },
+  "claim":{"op":"possible","from":["left","right"],"want":"tone"}
+}
