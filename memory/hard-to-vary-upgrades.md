@@ -176,3 +176,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | `act-on-the-result` · abd5b23 | Missed | Separately reverse the second bit and its stored inverse. The active address determines which change can matter. |
 | `operand` · 62f861c | Missed | Even an inessential input can be a mandatory copy. Only noncopy columns admit a common constant filling. |
+
+## 1.1a · Connections across vocabularies
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `without-a-dictionary` · 0dff26e | Caught | Identity and exchange allow all matches. A future truthful full copy reveals the type. Necessity used a common test including conflict. |
+| `without-a-dictionary` · 0dff26e | Missed | Omit 4 from 5,6,6. Both W locations survive arbitrary completion. Knowing the two arithmetic functions would select Q. |

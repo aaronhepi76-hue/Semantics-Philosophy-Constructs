@@ -105,3 +105,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Five ways of passing on a comparison](../reports/operand/README.md) at 62f861c. The mathematical and directed claims survived. Check complete stored words after intermediate edits, since reversing both entries preserves parity. Constant filling concerns all noncopy columns. One 1.1a comparison.
 
 [Without shared names](../agenda/without-shared-names.md) at f00b1ad. A complete compatible third copy can control the act without changing the possible matches. Distinguish a constraint on the destination from a new route to it and from simple inhibition. One 1.1a comparison.
+
+[Correspondence without a dictionary](../agenda/without-shared-names-test.md) at 0dff26e. Separate a two-setting instrument from an unrestricted matcher on partial observations. Withhold 4 or 6, not only the middle input. Memory necessity needs the same isolating tests after the histories compared. One 1.1a comparison.
