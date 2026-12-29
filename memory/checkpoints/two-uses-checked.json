@@ -1,0 +1,28 @@
+{
+  "id": "two-uses-checked",
+  "parents": [
+    "paths-informed"
+  ],
+  "action": "review",
+  "note": "Checked the earlier account of parity. Hold the two compared uses distinct throughout the argument.",
+  "focus": "paths",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "repeat-and-compare",
+    "checked": [
+      "paths",
+      "repeat-and-compare"
+    ],
+    "retained": [
+      "paths"
+    ],
+    "affected": [
+      "paths",
+      "repeat-and-compare"
+    ]
+  }
+}

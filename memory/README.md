@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [paths-informed](checkpoints/paths-informed.json)
+Latest recorded in this copy · [checking-scope](checkpoints/checking-scope.json)
 
-## paths
+## verifier-scope
 
-**Would the same repetitions persist on two continuations from a common start?** · active
+**What can be checked before accepting a decision from other records?** · active
 
-The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.
+A separate application asks what the earlier verifier can establish about a supplied test.
 
-**Last checked** — Patterns on one record require no common vocabulary. A further pair of inlets can require more than one alone. They are not continuations of a copied state.
+**Last checked** — The archive distinguishes the formal checker from record comparison and from the adequacy of the test.
 
-**Next** — Audit the scope and seek the exact relation between equality within one sequence and equality between the ends of two continuations. Keep a mathematical guarantee distinct from a capacity to make a copy.
+**Next** — Inspect the actual checks and separate a missing observation from a valid counterexample. Keep the application and its records outside the research tree.
 
-**What would change this** — An initial mark, the ability to run any sequence, the states that are allowed and the possibility of copying can each change the question.
+**What would change this** — An existing check could already catch the same defect. An additional criterion changes the question.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [private-inlets](studies.md#private-inlets), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [local-agreement](changes.md#local-agreement). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [continuing-access.md](../papers/continuing-access.md) · [private-kinds](../reports/private-kinds/README.md)
+Review if these change — [theory-first](clarifications.md#theory-first), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [observation-archive](../sources/observation-archive/README.md)
 
-**Return in this order** — [next-candidate](README.md#next-candidate)
+**Return in this order** — [paths](README.md#paths) → [next-candidate](README.md#next-candidate)
 
 ## Before continuing
 
@@ -26,7 +26,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 
 [Does the investigation assume what it aims to explain?](clarifications.md#circularity) Use the [check before and after a study](../agenda/episode.md#could-the-setup-already-settle-the-claim).
 
-**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers)
+**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers), [repeat-and-compare](changes.md#repeat-and-compare)
 
 | Line | Status | Reason or return condition |
 | --- | --- | --- |
@@ -38,6 +38,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | paused | Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together. |
+| [paths](README.md#paths) | paused | Write and independently review the deduction about two continuations. Compare five and twelve states, initial access, finite marks, and copies. Resume consolidation afterwards. |
 
 ## Return history
 
@@ -176,6 +177,8 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [local-mark-return](checkpoints/local-mark-return.json) → [next-candidate](README.md#next-candidate). Private mark names now have an exact comparison, finite limits, independent replays and a tested use of arithmetic feedback.
 - [paths-opening](checkpoints/paths-opening.json) → [paths](README.md#paths). The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.
 - [paths-informed](checkpoints/paths-informed.json) → [paths](README.md#paths). Explained the difference between seven and eight events, the contrast with the earlier aligned records, the two-inlet future and what the arithmetic feedback exposed.
+- [two-uses-checked](checkpoints/two-uses-checked.json) → [paths](README.md#paths). Checked the earlier account of parity. Hold the two compared uses distinct throughout the argument.
+- [checking-scope](checkpoints/checking-scope.json) → [verifier-scope](README.md#verifier-scope). A separate application asks what the earlier verifier can establish about a supplied test.
 
 ## survey
 
@@ -288,6 +291,20 @@ The new receiver and the table reader both have a supplied list of possible conn
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
 Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+
+## paths
+
+**Would the same repetitions persist on two continuations from a common start?** · paused
+
+The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.
+
+**Last checked** — Patterns on one record require no common vocabulary. A further pair of inlets can require more than one alone. They are not continuations of a copied state.
+
+**Next** — Write and independently review the deduction about two continuations. Compare five and twelve states, initial access, finite marks, and copies. Resume consolidation afterwards.
+
+**What would change this** — An initial mark, the ability to run any sequence, the states that are allowed and the possibility of copying can each change the question.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [private-inlets](studies.md#private-inlets), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [local-agreement](changes.md#local-agreement). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [continuing-access.md](../papers/continuing-access.md) · [private-kinds](../reports/private-kinds/README.md)
 
 ## publish
 

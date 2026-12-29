@@ -52,6 +52,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [When does a silent sense need more than a newly installed one?](#shared-access)
 - [Which agreement was still supplied to the incomplete senses?](#private-kind-access)
 - [The meanings can be private even when two particular reports are connected](#local-agreement)
+- [Rerunning two operations and determining whether they agree](#repeat-and-compare)
 
 ## level
 
@@ -724,5 +725,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The common source, discrimination of the same kinds, strict order and cap remain supplied. The symbolic intake is designed to recover a particular encoded quantity when the ordered signals arrive. A substitution shows a route to action without establishing a discovery of the channel law or a diagnosis of its failure.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [private-inlets](studies.md#private-inlets), [private-kinds](README.md#private-kinds), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [private-kinds](../reports/private-kinds/README.md) · [limits.md](../reports/private-kinds/limits.md) · [private-kinds.md](../papers/private-kinds.md) · [private-futures.md](../papers/private-futures.md) · [movement.json](../experiments/private-inlets/evidence/movement.json) · [probes.json](../experiments/private-inlets/evidence/probes.json)
+
+## repeat-and-compare
+
+**Rerunning two operations and determining whether they agree** · qualified
+
+**Earlier** — Our first question treated access to a common starting state as a requirement for any actual determination of agreement.
+
+**Current reading** — The parity of each continued sum includes the same unknown starting bit. It cancels in a comparison, even if neither original run can be made again. If there is no initial report both compared ends have to follow at least one operation.
+
+**Why** — An agreement is a different result from the two executions or the two amounts.
+
+**Keep** — We can require a common start for the comparison being explained. This alone gives the machine no capacity to carry it out.
+
+Review if these change — [paths](README.md#paths). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [private-kinds](../reports/private-kinds/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

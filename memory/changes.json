@@ -1506,5 +1506,25 @@
       "experiments/private-inlets/evidence/movement.json",
       "experiments/private-inlets/evidence/probes.json"
     ]
+  },
+  "repeat-and-compare": {
+    "title": "Rerunning two operations and determining whether they agree",
+    "kind": "qualified",
+    "before": "Our first question treated access to a common starting state as a requirement for any actual determination of agreement.",
+    "now": "The parity of each continued sum includes the same unknown starting bit. It cancels in a comparison, even if neither original run can be made again. If there is no initial report both compared ends have to follow at least one operation.",
+    "why": "An agreement is a different result from the two executions or the two amounts.",
+    "survives": "We can require a common start for the comparison being explained. This alone gives the machine no capacity to carry it out.",
+    "aliases": [
+      "same starting point",
+      "unreported initial mark",
+      "two copies"
+    ],
+    "depends": [
+      "paths"
+    ],
+    "refs": [
+      "agenda/a-reading-on-each-continuation.md",
+      "reports/private-kinds/README.md"
+    ]
   }
 }

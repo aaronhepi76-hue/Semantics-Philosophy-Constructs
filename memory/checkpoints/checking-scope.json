@@ -1,0 +1,37 @@
+{
+  "id": "checking-scope",
+  "parents": [
+    "two-uses-checked"
+  ],
+  "action": "pause",
+  "note": "A separate application asks what the earlier verifier can establish about a supplied test.",
+  "focus": "verifier-scope",
+  "returns": [
+    "next-candidate",
+    "paths"
+  ],
+  "updates": {
+    "paths": {
+      "state": "paused",
+      "return_state": "active",
+      "next": "Write and independently review the deduction about two continuations. Compare five and twelve states, initial access, finite marks, and copies. Resume consolidation afterwards."
+    },
+    "verifier-scope": {
+      "title": "What can be checked before accepting a decision from other records?",
+      "why": "A separate application asks what the earlier verifier can establish about a supplied test.",
+      "state": "active",
+      "last": "The archive distinguishes the formal checker from record comparison and from the adequacy of the test.",
+      "next": "Inspect the actual checks and separate a missing observation from a valid counterexample. Keep the application and its records outside the research tree.",
+      "test": "An existing check could already catch the same defect. An additional criterion changes the question.",
+      "depends": [
+        "theory-first",
+        "logic",
+        "credit"
+      ],
+      "refs": [
+        "sources/observation-archive/README.md"
+      ]
+    }
+  },
+  "told": []
+}
