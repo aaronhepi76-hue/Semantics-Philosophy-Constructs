@@ -1,0 +1,632 @@
+{
+  "access": [
+    {
+      "d": 1,
+      "earlier": [
+        "X0 Y1 X1 Y1 P Q",
+        "X1 Y0 X1 Y1 P Q"
+      ],
+      "further": "Z0 Z1 Z0 P X0 X1 Q Y0 Y1",
+      "installed_Z": [
+        [
+          "conflict"
+        ],
+        [
+          "conflict"
+        ]
+      ],
+      "polarity": "common",
+      "silent_Z": [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "fixed",
+          "Q"
+        ]
+      ]
+    },
+    {
+      "d": 1,
+      "earlier": [
+        "X0 Y1 X1 Y1 P Q",
+        "X1 Y0 X1 Y1 P Q"
+      ],
+      "further": "Z0 Z1 Z0 P X0 X1 Q Y0 Y1",
+      "installed_Z": [
+        [
+          "conflict"
+        ],
+        [
+          "conflict"
+        ]
+      ],
+      "polarity": "free",
+      "silent_Z": [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "fixed",
+          "Q"
+        ]
+      ]
+    },
+    {
+      "d": 0,
+      "earlier": [
+        "X0 P",
+        "P X0"
+      ],
+      "further": "Z0 P X1 Q Z1",
+      "installed_Z": [
+        [
+          "fixed",
+          "Q"
+        ],
+        [
+          "open"
+        ]
+      ],
+      "polarity": "common",
+      "silent_Z": [
+        [
+          "open"
+        ],
+        [
+          "open"
+        ]
+      ]
+    },
+    {
+      "d": 0,
+      "earlier": [
+        "X0 P",
+        "P X0"
+      ],
+      "further": "Z0 P X1 Q Z1",
+      "installed_Z": [
+        [
+          "open"
+        ],
+        [
+          "open"
+        ]
+      ],
+      "polarity": "free",
+      "silent_Z": [
+        [
+          "open"
+        ],
+        [
+          "open"
+        ]
+      ]
+    },
+    {
+      "d": 0,
+      "earlier": [
+        "X0 P"
+      ],
+      "further": "Z0 Z1",
+      "installed_Z": [
+        [
+          "conflict"
+        ]
+      ],
+      "polarity": "common",
+      "silent_Z": [
+        [
+          "fixed",
+          "P"
+        ]
+      ]
+    },
+    {
+      "d": 0,
+      "earlier": [
+        "P X0"
+      ],
+      "further": "Q Z0 Z1",
+      "installed_Z": [
+        [
+          "fixed",
+          "Q"
+        ]
+      ],
+      "polarity": "common",
+      "silent_Z": [
+        [
+          "open"
+        ]
+      ]
+    }
+  ],
+  "changes_at_use": [
+    {
+      "common_table": [
+        0,
+        [
+          "P",
+          "Q"
+        ],
+        [],
+        [
+          [
+            "X",
+            0,
+            [
+              [
+                "P",
+                0
+              ],
+              [
+                "Q",
+                0
+              ]
+            ]
+          ],
+          [
+            "Y",
+            0,
+            [
+              [
+                "P",
+                0
+              ],
+              [
+                "Q",
+                0
+              ]
+            ]
+          ]
+        ]
+      ],
+      "control": [
+        "B",
+        "Z"
+      ],
+      "counts": [
+        [
+          [
+            "X",
+            2
+          ],
+          [
+            "Y",
+            1
+          ]
+        ],
+        [
+          [
+            "X",
+            1
+          ],
+          [
+            "Y",
+            2
+          ]
+        ]
+      ],
+      "d": 1,
+      "earlier_part": [
+        "X0 Y1 P Q X1 Y0 X0 Y0",
+        "X1 Y0 P Q X0 Y1 X0 Y0"
+      ],
+      "flags": [
+        [],
+        []
+      ],
+      "further": "",
+      "law": "free",
+      "partner": "Z0 P Z1 Z0 Q",
+      "target": [
+        "A",
+        "X"
+      ],
+      "target_and_control_before_intervention_after_restoration": [
+        [
+          [
+            [
+              "fixed",
+              "P"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "P"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "P"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "common_table": [
+        -1,
+        [],
+        [
+          [
+            "P",
+            2
+          ],
+          [
+            "Q",
+            1
+          ]
+        ],
+        [
+          [
+            "X",
+            1,
+            [
+              [
+                "P",
+                1
+              ],
+              [
+                "Q",
+                0
+              ]
+            ]
+          ]
+        ]
+      ],
+      "control": [
+        "B",
+        "Z"
+      ],
+      "counts": [
+        [
+          [
+            "X",
+            1
+          ]
+        ],
+        [
+          [
+            "X",
+            1
+          ]
+        ]
+      ],
+      "d": 0,
+      "earlier_part": [
+        "X0 P P Q X1",
+        "P X0 P Q X1"
+      ],
+      "flags": [
+        [
+          [
+            "X",
+            "P"
+          ],
+          [
+            "X",
+            "Q"
+          ]
+        ],
+        [
+          [
+            "X",
+            "Q"
+          ]
+        ]
+      ],
+      "further": "",
+      "law": "common",
+      "partner": "Z1 P Z0 P Q",
+      "target": [
+        "A",
+        "X"
+      ],
+      "target_and_control_before_intervention_after_restoration": [
+        [
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "open"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "open"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "open"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "common_table": [
+        0,
+        [],
+        [
+          [
+            "P",
+            1
+          ]
+        ],
+        [
+          [
+            "X",
+            0,
+            [
+              [
+                null,
+                0
+              ],
+              [
+                "P",
+                1
+              ]
+            ]
+          ]
+        ]
+      ],
+      "control": [
+        "A",
+        "X"
+      ],
+      "counts": [
+        [],
+        []
+      ],
+      "d": 0,
+      "earlier_part": [
+        "X0 P",
+        "P X0"
+      ],
+      "flags": [
+        [
+          [
+            "X",
+            "P"
+          ]
+        ],
+        []
+      ],
+      "further": "Z0 P X1 Q Z1",
+      "law": "install-common",
+      "partner": "",
+      "target": [
+        "B",
+        "Z"
+      ],
+      "target_and_control_before_intervention_after_restoration": [
+        [
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "open"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "open"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "fixed",
+              "Q"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ],
+          [
+            [
+              "open"
+            ],
+            [
+              "fixed",
+              "P"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "X": [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "fixed",
+          "Q"
+        ]
+      ],
+      "d": 1,
+      "law": "free",
+      "partner": "Z0 P Z1 Z0 Q"
+    },
+    {
+      "X": [
+        [
+          "conflict"
+        ],
+        [
+          "conflict"
+        ]
+      ],
+      "d": 1,
+      "law": "disjoint",
+      "partner": "Z0 P Z1 Z0 Q"
+    },
+    {
+      "X": [
+        [
+          "fixed",
+          "Q"
+        ],
+        [
+          "open"
+        ]
+      ],
+      "d": 0,
+      "law": "common",
+      "partner": "Z1 P Z0 P Q"
+    },
+    {
+      "X": [
+        [
+          "open"
+        ],
+        [
+          "open"
+        ]
+      ],
+      "d": 0,
+      "law": "free",
+      "partner": "Z1 P Z0 P Q"
+    },
+    {
+      "X": [
+        [
+          "fixed",
+          "Q"
+        ],
+        [
+          "fixed",
+          "Q"
+        ]
+      ],
+      "d": 0,
+      "law": "disjoint",
+      "partner": "Z1 P Z0 P Q"
+    }
+  ]
+}

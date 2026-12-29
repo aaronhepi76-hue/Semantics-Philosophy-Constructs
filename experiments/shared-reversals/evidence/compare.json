@@ -1,0 +1,862 @@
+{
+  "long": [
+    {
+      "conflicts": 6,
+      "cut": 3,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          1
+        ]
+      ],
+      "fixed": 4,
+      "open": 32,
+      "records": 15
+    },
+    {
+      "conflicts": 3,
+      "cut": 5,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ]
+      ],
+      "fixed": 5,
+      "open": 43,
+      "records": 15
+    },
+    {
+      "conflicts": 12,
+      "cut": 4,
+      "events": [
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ]
+      ],
+      "fixed": 0,
+      "open": 12,
+      "records": 15
+    },
+    {
+      "conflicts": 0,
+      "cut": 4,
+      "events": [
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ]
+      ],
+      "fixed": 0,
+      "open": 60,
+      "records": 15
+    },
+    {
+      "conflicts": 11,
+      "cut": 6,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ]
+      ],
+      "fixed": 6,
+      "open": 6,
+      "records": 15
+    },
+    {
+      "conflicts": 11,
+      "cut": 6,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "move",
+          "P"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ]
+      ],
+      "fixed": 6,
+      "open": 6,
+      "records": 15
+    },
+    {
+      "conflicts": 6,
+      "cut": 2,
+      "events": [
+        [
+          "move",
+          "P"
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ],
+        [
+          "move",
+          "Q"
+        ],
+        [
+          "move",
+          "R"
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          1
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ]
+      ],
+      "fixed": 2,
+      "open": 34,
+      "records": 15
+    },
+    {
+      "conflicts": 11,
+      "cut": 1,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          0
+        ],
+        [
+          "read",
+          "C",
+          "V",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          1
+        ],
+        [
+          "read",
+          "A",
+          "Y",
+          0
+        ]
+      ],
+      "fixed": 0,
+      "open": 16,
+      "records": 15
+    },
+    {
+      "conflicts": 9,
+      "cut": 2,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "C",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "C",
+          "X",
+          1
+        ]
+      ],
+      "fixed": 0,
+      "open": 18,
+      "records": 15
+    },
+    {
+      "conflicts": 0,
+      "cut": 3,
+      "events": [
+        [
+          "read",
+          "A",
+          "X",
+          1
+        ],
+        [
+          "move",
+          "\ud800\udc00"
+        ],
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "move",
+          "\ud800\udc00"
+        ],
+        [
+          "read",
+          "B",
+          "X",
+          1
+        ],
+        [
+          "read",
+          "B",
+          "X",
+          0
+        ]
+      ],
+      "fixed": 8,
+      "open": 22,
+      "records": 15
+    }
+  ],
+  "short": [
+    {
+      "d": 0,
+      "difference_from_silent": {
+        "common": {
+          "any": 1188,
+          "both_possible": 176,
+          "direction": 824
+        },
+        "free": {
+          "any": 880,
+          "both_possible": 176,
+          "direction": 880
+        }
+      },
+      "each_admissible_installation_cut": {
+        "common": {
+          "conflicts": 6952,
+          "fixed": 5188,
+          "open": 23270,
+          "records": 25263
+        },
+        "free": {
+          "conflicts": 6868,
+          "fixed": 5356,
+          "open": 23270,
+          "records": 25263
+        }
+      },
+      "reset": {
+        "common": {
+          "conflicts": 2760,
+          "fixed": 2088,
+          "open": 8932,
+          "records": 9331
+        },
+        "disjoint": {
+          "conflicts": 2824,
+          "fixed": 1960,
+          "open": 8932,
+          "records": 9331
+        },
+        "free": {
+          "conflicts": 2696,
+          "fixed": 2216,
+          "open": 8932,
+          "records": 9331
+        }
+      }
+    },
+    {
+      "d": 1,
+      "difference_from_silent": {
+        "common": {
+          "any": 244,
+          "both_possible": 84,
+          "direction": 192
+        },
+        "free": {
+          "any": 172,
+          "both_possible": 44,
+          "direction": 172
+        }
+      },
+      "each_admissible_installation_cut": {
+        "common": {
+          "conflicts": 1700,
+          "fixed": 1372,
+          "open": 35930,
+          "records": 25263
+        },
+        "free": {
+          "conflicts": 1520,
+          "fixed": 1276,
+          "open": 36386,
+          "records": 25263
+        }
+      },
+      "reset": {
+        "common": {
+          "conflicts": 708,
+          "fixed": 480,
+          "open": 14196,
+          "records": 9331
+        },
+        "disjoint": {
+          "conflicts": 824,
+          "fixed": 512,
+          "open": 13932,
+          "records": 9331
+        },
+        "free": {
+          "conflicts": 592,
+          "fixed": 448,
+          "open": 14460,
+          "records": 9331
+        }
+      }
+    }
+  ]
+}

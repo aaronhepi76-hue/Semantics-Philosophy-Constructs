@@ -35,3 +35,9 @@ The small Y prediction in the installation comparison is **for newly installed Y
 Include two controls on access at d = 0. In `X0 P | Z0 Z1` a silent Z can use P but a physically new Z gives conflict. In `P X0 | Q Z0 Z1` a silent Z can use P or Q while a new Z must use Q. Both records in this latter comparison are possible and X stays open. Here the bar marks transfer.
 
 Treat the two exchanged counts as **one allocation**. Their sum is constrained by the fixed local table and the common counts. In the counting comparison hold the table fixed within each U. The remaining allowances differ between U = 0 and U = 2.
+
+## Further implementation check
+
+The initial checks of the direct and matching procedures and small physical comparisons have run. This is an extension for the matching implementation. Check its output against direct placements on constructed row tables, including holes, zero-charge and paid anonymous columns and unused sites. The tables may be more general than the physical histories. A mismatch then challenges the proposed arithmetic, but might not affect a physical use.
+
+Make a physical case with twelve parts and eight sites at d = 0. Each part has four lines first reading low and four high. Reverse each site once and let every line report the opposite value. All 8! assignments work within each part. Across parts each needs the same four initially low sites, but every entry can use every site. Now give a further part one line that went low to high before any visible reversal except the first. It must use that first site. No initially high line can use it. Every initially low line is still open to all eight sites. Independent inversions should remove the restriction on the high lines. The criterion concerns admissible links. Reporting a determined address for one of the originally open lines would fail it.

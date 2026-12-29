@@ -1,0 +1,92 @@
+{
+  "large": [
+    {
+      "U": 0,
+      "adjacent_pairs": {
+        "both_kinds_of_access": 64,
+        "longest": 106,
+        "pairs": 32,
+        "shortest": 94
+      },
+      "common": 16,
+      "d": 0,
+      "free": 1,
+      "m": 2,
+      "movement_sequences": 1,
+      "p": 2,
+      "per_allocation": [
+        16
+      ],
+      "separate_stream_pairs": 1,
+      "tables": 1
+    },
+    {
+      "U": 2,
+      "common": 9,
+      "d": 2,
+      "free": 3,
+      "m": 2,
+      "movement_sequences": 1,
+      "p": 2,
+      "per_allocation": [
+        1,
+        4,
+        4
+      ],
+      "separate_stream_pairs": 3,
+      "tables": 1
+    },
+    {
+      "U": 0,
+      "adjacent_pairs": {
+        "both_kinds_of_access": 64,
+        "longest": 181,
+        "pairs": 32,
+        "shortest": 140
+      },
+      "common": 16,
+      "d": 2,
+      "free": 1,
+      "m": 2,
+      "movement_sequences": 1,
+      "p": 2,
+      "per_allocation": [
+        16
+      ],
+      "separate_stream_pairs": 1,
+      "tables": 1
+    }
+  ],
+  "short": {
+    "first": {
+      "common": 36,
+      "d": 0,
+      "free": 1,
+      "movement_sequences": 1,
+      "per_allocation": [
+        36
+      ],
+      "separate_stream_pairs": 2,
+      "tables": 1
+    },
+    "first_order_one_flag": {
+      "both_kinds_of_access": 168,
+      "longest": 112,
+      "pairs": 84,
+      "shortest": 104
+    },
+    "intersection": 16,
+    "reverse": {
+      "common": 36,
+      "d": 0,
+      "free": 1,
+      "movement_sequences": 1,
+      "per_allocation": [
+        36
+      ],
+      "separate_stream_pairs": 2,
+      "tables": 1
+    },
+    "union": 56
+  }
+}
