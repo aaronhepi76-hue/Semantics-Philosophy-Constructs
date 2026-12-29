@@ -1,0 +1,398 @@
+{
+  "inspections": {
+    "ordinary": {
+      "erasures": {
+        "early 0": {
+          "first_contacts": [
+            1
+          ],
+          "procedures": 32,
+          "rank": 3
+        },
+        "early 1": {
+          "first_contacts": [
+            0
+          ],
+          "procedures": 32,
+          "rank": 3
+        },
+        "late": {
+          "first_contacts": [],
+          "procedures": 512,
+          "rank": null
+        }
+      },
+      "indexed_y": {
+        "fixed 0": {
+          "first": [],
+          "procedures": 32,
+          "rank": null
+        },
+        "fixed 1": {
+          "first": [],
+          "procedures": 32,
+          "rank": null
+        },
+        "free": {
+          "first": [
+            "x"
+          ],
+          "next y by registration": {
+            "0": [
+              0
+            ],
+            "1": [
+              1
+            ]
+          },
+          "procedures": 96,
+          "rank": 2
+        }
+      },
+      "screen": {
+        "one request": {
+          "possible": 16,
+          "procedures": 62,
+          "scripts": 16
+        },
+        "ordered pair known in advance": {
+          "possible": 88,
+          "procedures": 236,
+          "scripts": 256
+        },
+        "report first mark then second": false
+      }
+    },
+    "possible refusal": {
+      "erasures": {
+        "early 0": {
+          "first_contacts": [
+            1
+          ],
+          "procedures": 128,
+          "rank": 3
+        },
+        "early 1": {
+          "first_contacts": [
+            0
+          ],
+          "procedures": 128,
+          "rank": 3
+        },
+        "late": {
+          "first_contacts": [],
+          "procedures": 8192,
+          "rank": null
+        }
+      },
+      "indexed_y": {
+        "fixed 0": {
+          "first": [],
+          "procedures": 128,
+          "rank": null
+        },
+        "fixed 1": {
+          "first": [],
+          "procedures": 128,
+          "rank": null
+        },
+        "free": {
+          "first": [],
+          "procedures": 640,
+          "rank": null
+        }
+      },
+      "screen": {
+        "one request": {
+          "possible": 2,
+          "procedures": 122,
+          "scripts": 16
+        },
+        "ordered pair known in advance": {
+          "possible": 4,
+          "procedures": 932,
+          "scripts": 256
+        },
+        "report first mark then second": false
+      }
+    },
+    "reported absence": {
+      "erasures": {
+        "early 0": {
+          "first_contacts": [
+            1
+          ],
+          "procedures": 32,
+          "rank": 3
+        },
+        "early 1": {
+          "first_contacts": [
+            0
+          ],
+          "procedures": 32,
+          "rank": 3
+        },
+        "late": {
+          "first_contacts": [],
+          "procedures": 512,
+          "rank": null
+        }
+      },
+      "indexed_y": {
+        "fixed 0": {
+          "first": [],
+          "procedures": 32,
+          "rank": null
+        },
+        "fixed 1": {
+          "first": [],
+          "procedures": 32,
+          "rank": null
+        },
+        "free": {
+          "first": [
+            "x"
+          ],
+          "next y by registration": {
+            "1": [
+              1
+            ],
+            "empty": [
+              0
+            ]
+          },
+          "procedures": 96,
+          "rank": 2
+        }
+      },
+      "screen": {
+        "one request": {
+          "possible": 16,
+          "procedures": 62,
+          "scripts": 16
+        },
+        "ordered pair known in advance": {
+          "possible": 88,
+          "procedures": 236,
+          "scripts": 256
+        },
+        "report first mark then second": false
+      }
+    },
+    "silence": {
+      "erasures": {
+        "early 0": {
+          "first_contacts": [],
+          "procedures": 8,
+          "rank": null
+        },
+        "early 1": {
+          "first_contacts": [],
+          "procedures": 8,
+          "rank": null
+        },
+        "late": {
+          "first_contacts": [],
+          "procedures": 32,
+          "rank": null
+        }
+      },
+      "indexed_y": {
+        "fixed 0": {
+          "first": [],
+          "procedures": 8,
+          "rank": null
+        },
+        "fixed 1": {
+          "first": [],
+          "procedures": 8,
+          "rank": null
+        },
+        "free": {
+          "first": [],
+          "procedures": 16,
+          "rank": null
+        }
+      },
+      "screen": {
+        "one request": {
+          "possible": 2,
+          "procedures": 33,
+          "scripts": 16
+        },
+        "ordered pair known in advance": {
+          "possible": 4,
+          "procedures": 65,
+          "scripts": 256
+        },
+        "report first mark then second": false
+      }
+    }
+  },
+  "service": {
+    "common_rule": {
+      "always 0": {
+        "W": [
+          [
+            "0",
+            "1",
+            "start"
+          ],
+          [
+            "0",
+            "start"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "continuing_preparations": [
+          "only 0"
+        ]
+      },
+      "always 1": {
+        "W": [
+          [
+            "0",
+            "1",
+            "start"
+          ],
+          [
+            "1",
+            "start"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ]
+        ],
+        "continuing_preparations": [
+          "only 1"
+        ]
+      },
+      "observer sees bit": {
+        "W": [
+          [
+            "0",
+            "1",
+            "start"
+          ],
+          [
+            "0",
+            "1",
+            "start"
+          ],
+          [
+            "0",
+            "1",
+            "start"
+          ],
+          [
+            "0",
+            "1",
+            "start"
+          ],
+          [
+            "0",
+            "1",
+            "start"
+          ]
+        ],
+        "continuing_preparations": [
+          "either hidden bit",
+          "only 0",
+          "only 1",
+          "start"
+        ]
+      }
+    },
+    "completion": {
+      "all_preparation_runs_acceptable": [
+        "serve",
+        "two good starts"
+      ],
+      "no_demand": true,
+      "preparations": [
+        "serve",
+        "blocked",
+        "refuse",
+        "cycle",
+        "again",
+        "can block",
+        "can refuse",
+        "no runs",
+        "two good starts"
+      ],
+      "promised_use": {
+        "again": false,
+        "blocked": false,
+        "can block": false,
+        "can refuse": false,
+        "cycle": false,
+        "refuse": false,
+        "serve": true
+      }
+    },
+    "graphs_by_sizes_of_W0_through_W3": {
+      "2 0 0 0": 841,
+      "2 1 0 0": 100,
+      "2 1 1 1": 50,
+      "2 2 2 2": 33
+    },
+    "supplies": {
+      "W_at_capacity_3": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [],
+        []
+      ],
+      "first_failed_use_by_starting_stock": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7
+      },
+      "reusable_W": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**What can the same parts do together?**](one-machine/README.md) Use the [shutter demonstration](one-machine/evidence/demo.py) or compare [all local functions](one-machine/evidence/local.json) with the [general argument](../papers/acting-together.md).
+
 [**What could an added module do?**](later-module/README.md) An [older filing](later-module/evidence/before.py), [names and arithmetic](later-module/evidence/after.py) and [an unnamed place](later-module/evidence/unused.json).
 
 [**Did the same individual return?**](enduring/README.md) Compare [saved connections and changes of source](enduring/evidence/uses.json) with [possible future contacts](enduring/evidence/check_all.json).

@@ -1,0 +1,65 @@
+{
+  "deliveries and edits": {
+    "blocked attempts": 3,
+    "configurations": 56,
+    "edits": 30,
+    "histories": 3,
+    "moves": 17,
+    "refused removals": 3
+  },
+  "four moves and writes, zero or two extra blanks at each end": {
+    "configurations": 25920,
+    "edits": 12960,
+    "histories": 2592,
+    "moves": 10368
+  },
+  "observations": {
+    "C's output by order of senders": {
+      "AB": "ab",
+      "BA": "ba"
+    },
+    "after moving A's outlet from B to C, consuming C first": [
+      [
+        "C",
+        "out",
+        "a"
+      ],
+      [
+        "B",
+        "out",
+        "b"
+      ]
+    ]
+  },
+  "reverse": {
+    "additional lengths": [
+      97,
+      258
+    ],
+    "all words over a,b through length": 8,
+    "comparisons": {
+      "blocked attempts": 513,
+      "configurations": 14901,
+      "edits": 4967,
+      "histories": 513,
+      "moves": 8908
+    },
+    "selected outputs including terminator": {
+      "": [
+        "end"
+      ],
+      "a": [
+        "a",
+        "end"
+      ],
+      "aabab": [
+        "b",
+        "a",
+        "b",
+        "a",
+        "a",
+        "end"
+      ]
+    }
+  }
+}

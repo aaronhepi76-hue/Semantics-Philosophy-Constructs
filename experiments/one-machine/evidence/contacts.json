@@ -1,0 +1,5988 @@
+{
+  "controls": {
+    "altered_early_late_at_term_or_return": [
+      {
+        "reverse": false,
+        "trials": 64,
+        "use": "early"
+      },
+      {
+        "reverse": true,
+        "trials": 64,
+        "use": "early"
+      },
+      {
+        "reverse": false,
+        "trials": 64,
+        "use": "late"
+      },
+      {
+        "reverse": true,
+        "trials": 64,
+        "use": "late"
+      },
+      {
+        "reverse": false,
+        "trials": 64,
+        "use": "agreement"
+      },
+      {
+        "reverse": true,
+        "trials": 64,
+        "use": "agreement"
+      }
+    ],
+    "example_x1_y0_t1_reversals_early_then_late": {
+      "agreement": {
+        "00": {
+          "head": "1",
+          "site": "1",
+          "term": "1&1",
+          "used": "original:011"
+        },
+        "01": {
+          "head": "1",
+          "site": "1",
+          "term": "1&1",
+          "used": "saved:011"
+        },
+        "10": {
+          "head": "0",
+          "site": "0",
+          "term": "0&1",
+          "used": "saved:011"
+        },
+        "11": {
+          "head": "0",
+          "site": "1",
+          "term": "1&1",
+          "used": "original:011"
+        }
+      },
+      "early": {
+        "00": {
+          "head": "1",
+          "site": "1",
+          "term": "1&1",
+          "used": "saved:011"
+        },
+        "01": {
+          "head": "1",
+          "site": "1",
+          "term": "1&1",
+          "used": "saved:011"
+        },
+        "10": {
+          "head": "0",
+          "site": "0",
+          "term": "0&1",
+          "used": "saved:011"
+        },
+        "11": {
+          "head": "0",
+          "site": "0",
+          "term": "0&1",
+          "used": "saved:011"
+        }
+      },
+      "late": {
+        "00": {
+          "head": "1",
+          "site": "1",
+          "term": "1&1",
+          "used": "recent:011"
+        },
+        "01": {
+          "head": "0",
+          "site": "0",
+          "term": "0&1",
+          "used": "recent:011"
+        },
+        "10": {
+          "head": "1",
+          "site": "1",
+          "term": "1&1",
+          "used": "recent:011"
+        },
+        "11": {
+          "head": "0",
+          "site": "0",
+          "term": "0&1",
+          "used": "recent:011"
+        }
+      }
+    }
+  },
+  "examples_x1_y1": [
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "00",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "1",
+          "b": "0",
+          "mode": "different",
+          "pair": "00",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "0",
+          "b": "0",
+          "mode": "both",
+          "pair": "01",
+          "returned": "0"
+        }
+      ],
+      "first": "00",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "00",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "00"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "00",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:10",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "save:10",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "00",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "00"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:10",
+          "before": "ready:100",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "00",
+          "incoming": [
+            "address",
+            "1"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:100",
+          "before": "ready:100",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:100",
+          "before": "late:100",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:10",
+          "before": "saved:100",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "1&0"
+          ],
+          "symbol": "1",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:10",
+          "before": "clear:10",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "1",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1&0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:10",
+          "before": "result:10",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "0"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "00",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:101",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "1",
+          "b": "0",
+          "mode": "different",
+          "pair": "11",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:101",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "1",
+          "b": "1",
+          "mode": "both",
+          "pair": "01",
+          "returned": "1"
+        }
+      ],
+      "first": "00",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "00",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "00"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "00",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:10",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "save:10",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "11",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "11"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:10",
+          "before": "ready:100",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "11",
+          "incoming": [
+            "address",
+            "1"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:101",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:101",
+          "before": "ready:101",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:101",
+          "before": "late:101",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:10",
+          "before": "saved:101",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "1&1"
+          ],
+          "symbol": "1",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:10",
+          "before": "clear:10",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "1",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1&1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:10",
+          "before": "result:10",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "1"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:101",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "1"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "01",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "1",
+          "b": "0",
+          "mode": "different",
+          "pair": "00",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "0",
+          "b": "0",
+          "mode": "both",
+          "pair": "01",
+          "returned": "0"
+        }
+      ],
+      "first": "01",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:10",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "save:10",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "00",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "00"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:10",
+          "before": "ready:100",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "00",
+          "incoming": [
+            "address",
+            "1"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:100",
+          "before": "ready:100",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:100",
+          "before": "late:100",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:10",
+          "before": "saved:100",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "1&0"
+          ],
+          "symbol": "1",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:10",
+          "before": "clear:10",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "1",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1&0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:10",
+          "before": "result:10",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "0"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:100",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "01",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:101",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "1",
+          "b": "0",
+          "mode": "different",
+          "pair": "11",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:101",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "1",
+          "b": "1",
+          "mode": "both",
+          "pair": "01",
+          "returned": "1"
+        }
+      ],
+      "first": "01",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:10",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:100",
+          "before": "save:10",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "11",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "11"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:10",
+          "before": "ready:100",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "11",
+          "incoming": [
+            "address",
+            "1"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:101",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:101",
+          "before": "ready:101",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^0"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:101",
+          "before": "late:101",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:10",
+          "before": "saved:101",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "1&1"
+          ],
+          "symbol": "1",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:10",
+          "before": "clear:10",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "1",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1&1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:10",
+          "before": "result:10",
+          "incoming": [
+            "answer",
+            "1"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "1"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:101",
+          "before": "listen:10",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "1"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:111",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "10",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:110",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "00",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:110",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "0",
+          "b": "0",
+          "mode": "both",
+          "pair": "01",
+          "returned": "0"
+        }
+      ],
+      "first": "10",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "10",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "10"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "10",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:11",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:111",
+          "before": "save:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "00",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "00"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:11",
+          "before": "ready:111",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "00",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:110",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:110",
+          "before": "ready:110",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:110",
+          "before": "late:110",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:11",
+          "before": "saved:110",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "0&0"
+          ],
+          "symbol": "0",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:11",
+          "before": "clear:11",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "0",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "0&0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:11",
+          "before": "result:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:110",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "0"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:111",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "10",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:111",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "11",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:110",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "0",
+          "b": "0",
+          "mode": "both",
+          "pair": "01",
+          "returned": "0"
+        }
+      ],
+      "first": "10",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "10",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "10"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "10",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:11",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:111",
+          "before": "save:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "11",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "11"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:11",
+          "before": "ready:111",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "11",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:111",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:111",
+          "before": "ready:111",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:111",
+          "before": "late:111",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:11",
+          "before": "saved:111",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "0&1"
+          ],
+          "symbol": "0",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:11",
+          "before": "clear:11",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "0",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "0&1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:11",
+          "before": "result:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:110",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "1"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:111",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "11",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:110",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "00",
+          "returned": "0"
+        },
+        {
+          "B": [
+            "ready:110",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "0",
+          "b": "0",
+          "mode": "both",
+          "pair": "01",
+          "returned": "0"
+        }
+      ],
+      "first": "11",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "11",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "11"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "11",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:11",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:111",
+          "before": "save:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "00",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "00"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:11",
+          "before": "ready:111",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "00",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:110",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:110",
+          "before": "ready:110",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:110",
+          "before": "late:110",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:11",
+          "before": "saved:110",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "0&0"
+          ],
+          "symbol": "0",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:11",
+          "before": "clear:11",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "0",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "0&0"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:11",
+          "before": "result:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:110",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "0"
+    },
+    {
+      "acts": [
+        {
+          "B": [
+            "ready:111",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "11",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:111",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "1",
+          "address": "0",
+          "b": "1",
+          "mode": "different",
+          "pair": "11",
+          "returned": "1"
+        },
+        {
+          "B": [
+            "ready:110",
+            {
+              "1": "0"
+            },
+            []
+          ],
+          "a": "0",
+          "address": "0",
+          "b": "0",
+          "mode": "both",
+          "pair": "01",
+          "returned": "0"
+        }
+      ],
+      "first": "11",
+      "rows": [
+        {
+          "after": "hold:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "A",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "first:1",
+          "before": "start",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "11",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "11"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "initial:1",
+          "before": "first:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "11",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "save:11",
+          "before": "initial:1",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "ready:111",
+          "before": "save:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "11",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "11"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "different",
+          "before": "do",
+          "incoming": [
+            "word",
+            "different"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "different",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "different"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:1",
+          "before": "start",
+          "incoming": [
+            "one",
+            "1"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "listen:11",
+          "before": "ready:111",
+          "incoming": [
+            "order",
+            "different"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:1",
+          "incoming": [
+            "two",
+            "1"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "11",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:111",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "1"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "01",
+          "before": "start",
+          "incoming": [
+            "sites",
+            "01"
+          ],
+          "part": "field",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "do",
+          "before": "start",
+          "incoming": [
+            "word",
+            "do"
+          ],
+          "part": "words",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "both",
+          "before": "do",
+          "incoming": [
+            "word",
+            "both"
+          ],
+          "part": "words",
+          "send": [
+            "one",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "A",
+            "order"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "both",
+          "incoming": null,
+          "part": "words",
+          "send": [
+            "two",
+            "both"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "order"
+          ]
+        },
+        {
+          "after": "hold:1",
+          "before": "hold:1",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "A",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "one"
+          ]
+        },
+        {
+          "after": "await:two:0",
+          "before": "start",
+          "incoming": [
+            "one",
+            "0"
+          ],
+          "part": "shutter",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "late:111",
+          "before": "ready:111",
+          "incoming": [
+            "order",
+            "both"
+          ],
+          "part": "B",
+          "send": [
+            "term",
+            "1^1"
+          ],
+          "symbol": "",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "1^1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "saved:111",
+          "before": "late:111",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "clear:11",
+          "before": "saved:111",
+          "incoming": null,
+          "part": "B",
+          "send": [
+            "term",
+            "0&1"
+          ],
+          "symbol": "0",
+          "to": [
+            "math",
+            "term"
+          ]
+        },
+        {
+          "after": "result:11",
+          "before": "clear:11",
+          "incoming": null,
+          "part": "B",
+          "send": null,
+          "symbol": "0",
+          "to": null
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "term",
+            "0&1"
+          ],
+          "part": "math",
+          "send": [
+            "value",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "answer"
+          ]
+        },
+        {
+          "after": "listen:11",
+          "before": "result:11",
+          "incoming": [
+            "answer",
+            "0"
+          ],
+          "part": "B",
+          "send": [
+            "set",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "shutter",
+            "two"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "await:two:0",
+          "incoming": [
+            "two",
+            "0"
+          ],
+          "part": "shutter",
+          "send": [
+            "site",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "field",
+            "address"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "01",
+          "incoming": [
+            "address",
+            "0"
+          ],
+          "part": "field",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "B",
+            "reading"
+          ]
+        },
+        {
+          "after": "ready:110",
+          "before": "listen:11",
+          "incoming": [
+            "reading",
+            "0"
+          ],
+          "part": "B",
+          "send": null,
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "t": "1"
+    }
+  ],
+  "first_or_product_changes_with_controls": 192,
+  "four_acts": 24576,
+  "initial_ranges": {
+    "00": [],
+    "00 01": [],
+    "00 01 10": [],
+    "00 01 10 11": [],
+    "00 01 11": [],
+    "00 10": [],
+    "00 10 11": [],
+    "00 11": [],
+    "01": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "01 10": [],
+    "01 10 11": [],
+    "01 11": [],
+    "10": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "10 11": [],
+    "11": []
+  },
+  "interruptions": {
+    "releases": 96,
+    "x1_y0_t0": [
+      {
+        "after": {
+          "A": [
+            "hold:1",
+            {},
+            []
+          ],
+          "B": [
+            "ready:010",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "field": [
+            "start",
+            {},
+            []
+          ],
+          "math": [
+            "start",
+            {},
+            []
+          ],
+          "shutter": [
+            "start",
+            {},
+            []
+          ],
+          "words": [
+            "start",
+            {},
+            []
+          ]
+        },
+        "before": {
+          "A": [
+            "hold:1",
+            {},
+            []
+          ],
+          "B": [
+            "late:010",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "field": [
+            "01",
+            {},
+            []
+          ],
+          "math": [
+            "start",
+            {},
+            []
+          ],
+          "shutter": [
+            "await:two:0",
+            {},
+            []
+          ],
+          "words": [
+            "start",
+            {},
+            []
+          ]
+        },
+        "held": [
+          "B",
+          "answer",
+          "1"
+        ],
+        "site": "0"
+      },
+      {
+        "after": {
+          "A": [
+            "hold:1",
+            {},
+            []
+          ],
+          "B": [
+            "ready:010",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "field": [
+            "start",
+            {},
+            []
+          ],
+          "math": [
+            "start",
+            {},
+            []
+          ],
+          "shutter": [
+            "start",
+            {},
+            []
+          ],
+          "words": [
+            "start",
+            {},
+            []
+          ]
+        },
+        "before": {
+          "A": [
+            "hold:1",
+            {},
+            []
+          ],
+          "B": [
+            "result:01",
+            {
+              "1": "1"
+            },
+            []
+          ],
+          "field": [
+            "01",
+            {},
+            []
+          ],
+          "math": [
+            "start",
+            {},
+            []
+          ],
+          "shutter": [
+            "await:two:0",
+            {},
+            []
+          ],
+          "words": [
+            "start",
+            {},
+            []
+          ]
+        },
+        "held": [
+          "B",
+          "answer",
+          "0"
+        ],
+        "site": "0"
+      }
+    ]
+  },
+  "three_acts": {
+    "agreement inside AB": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "agreement inside BA": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "agreement returned AB": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "agreement returned BA": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "early inside AB": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "early inside BA": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "early returned AB": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "early returned BA": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "late inside AB": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "late inside BA": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "late returned AB": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    },
+    "late returned BA": {
+      "initial_value_differs": 128,
+      "overlap_pairs": 32,
+      "product_misdirections": 64,
+      "reversed_wrong_site": 32,
+      "reversed_wrong_site_same_last_reading": 16,
+      "three_acts": 256
+    }
+  },
+  "words": [
+    {
+      "first_mark": "0",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "0"
+    },
+    {
+      "first_mark": "0",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "0"
+    },
+    {
+      "first_mark": "0",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "0"
+    },
+    {
+      "first_mark": "0",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "0"
+    },
+    {
+      "first_mark": "1",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "0"
+    },
+    {
+      "first_mark": "1",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "0"
+    },
+    {
+      "first_mark": "1",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "0"
+    },
+    {
+      "first_mark": "1",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "0",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "0"
+    },
+    {
+      "first_mark": "0",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "1",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "1"
+    },
+    {
+      "first_mark": "0",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "1",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "1"
+    },
+    {
+      "first_mark": "0",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "1"
+        ],
+        "different": [
+          "1",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "1"
+    },
+    {
+      "first_mark": "0",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "1"
+        ],
+        "different": [
+          "1",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "1"
+    },
+    {
+      "first_mark": "1",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "1",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "1"
+    },
+    {
+      "first_mark": "1",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "0"
+        ],
+        "different": [
+          "1",
+          "0"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "0",
+      "x": "1"
+    },
+    {
+      "first_mark": "1",
+      "position": 3,
+      "settings": {
+        "both": [
+          "0",
+          "1"
+        ],
+        "different": [
+          "1",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "1"
+    },
+    {
+      "first_mark": "1",
+      "position": 4,
+      "settings": {
+        "both": [
+          "0",
+          "1"
+        ],
+        "different": [
+          "1",
+          "1"
+        ],
+        "quote both": [],
+        "quote different": []
+      },
+      "t": "1",
+      "x": "1"
+    }
+  ]
+}

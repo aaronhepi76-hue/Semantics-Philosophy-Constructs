@@ -104,6 +104,7 @@ JOBS = {
     'creative-audit': [('repeat.py ../../inputs', None)],
     'enduring': rows('check_all', 'uses'),
     'later-module': rows('sets', 'every', 'worked', 'unused'),
+    'one-machine': rows('local', 'service', 'tapes', 'contacts', 'signals'),
 }
 
 

@@ -6,6 +6,8 @@
 
 [**Does the earlier challenge change the research?**](workflow-review/README.md) Compare decisions before and after the change. [Portable workflow](../workflow/START-HERE.md) · [Short review](../workflow/REVIEW.md)
 
+[**How could one part obtain another's reading?**](one-machine/README.md) · [One interpreter](one-machine/interface.md) · [Predictions and independent checks](../experiments/one-machine/README.md)
+
 [**A place for a name that has not been heard**](many-senses/README.md) · [The older record](many-senses/earlier.md) · [Words and arithmetic](many-senses/cups.md) · [What the old operation could do](many-senses/unnamed.md)
 
 [**Could it have been the same individual?**](enduring/README.md) A third reading can settle which two earlier grades to compare. Some relations could be settled separately and never together. [General proof](enduring/argument.md) · [Checks](../experiments/enduring/README.md)

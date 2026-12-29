@@ -33,10 +33,10 @@ def through_setting(history, part):
     return tuple(e.incoming for e in history[:end+1] if e.part == part and e.incoming)
 
 
-def check_done(scene, rows, reverse, direction, sites):
+def check_done(scene, rows, b_first, direction, sites):
     assert site(rows) == direction
     sets = [e.part for e in rows if e.send and e.send[0] == "set"]
-    assert sets == (["B", "A"] if reverse else ["A", "B"])
+    assert sets == (["B", "A"] if b_first else ["A", "B"])
     assert sent(rows, "field", "return") == [sites[int(direction)]]
     g = scene.engine
     assert all(not g.enabled(k) and not g.view(k)[2] for k in g.names)
@@ -282,9 +282,10 @@ def interruption():
         assert not sent(prefix, "B", "set") and not sent(prefix, "shutter", "site")
         held = s.held
         suffix = s.release()
-        check_done(s, prefix + suffix, reverse, expected(x, t, P), "01")
+        # A is allowed to finish before release even if B has scheduling priority.
+        check_done(s, prefix + suffix, False, expected(x, t, P), "01")
         assert not sent(suffix, "A", "set")
-        if (x, y, t, use, reverse) == ("1", "0", "0", "early", False):
+        if (x, y, t, use, reverse) == ("1", "0", "0", "early", True):
             worked.append(dict(held=held, before=pending, after=s.pending(), site=site(suffix)))
         count += 1
     return dict(releases=count, x1_y0_t0=worked)

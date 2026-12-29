@@ -1,0 +1,173 @@
+{
+  "all_pairs": {
+    "example_x1_y1": {
+      "carry old": [
+        {
+          "message": [
+            "A to B",
+            1
+          ],
+          "mode": "different",
+          "remaining": 0,
+          "return_to_B": 1,
+          "settings": [
+            1,
+            1
+          ],
+          "site": 0
+        },
+        {
+          "message": null,
+          "mode": "both",
+          "remaining": 0,
+          "return_to_B": 1,
+          "settings": [
+            0,
+            1
+          ],
+          "site": 1
+        },
+        {
+          "message": null,
+          "mode": "both",
+          "remaining": 0,
+          "return_to_B": 0,
+          "settings": [
+            0,
+            1
+          ],
+          "site": 1
+        }
+      ],
+      "current each time": [
+        {
+          "message": null,
+          "mode": "different",
+          "remaining": 2,
+          "return_to_B": 1,
+          "settings": [
+            1,
+            1
+          ],
+          "site": 0
+        },
+        {
+          "message": [
+            "B to A",
+            1
+          ],
+          "mode": "both",
+          "remaining": 1,
+          "return_to_B": 1,
+          "settings": [
+            1,
+            0
+          ],
+          "site": 1
+        },
+        {
+          "message": [
+            "B to A",
+            1
+          ],
+          "mode": "both",
+          "remaining": 0,
+          "return_to_B": 0,
+          "settings": [
+            1,
+            0
+          ],
+          "site": 1
+        }
+      ],
+      "spend early": [
+        {
+          "message": [
+            "B to A",
+            1
+          ],
+          "mode": "different",
+          "remaining": 1,
+          "return_to_B": 1,
+          "settings": [
+            0,
+            0
+          ],
+          "site": 0
+        },
+        {
+          "message": [
+            "B to A",
+            1
+          ],
+          "mode": "both",
+          "remaining": 0,
+          "return_to_B": 1,
+          "settings": [
+            1,
+            0
+          ],
+          "site": 1
+        }
+      ]
+    },
+    "trials_by_length": {
+      "1": 16,
+      "2": 128,
+      "3": 1024,
+      "4": 8192
+    }
+  },
+  "two_products": {
+    "feasible": {
+      "2": 13824
+    },
+    "one_available_table_pair": {
+      "A": {
+        "0:-": 0,
+        "0:--": 0,
+        "0:-0": 0,
+        "0:0": 0,
+        "0:0-": 0,
+        "0:00": 0,
+        "1:-": 0,
+        "1:--": 0,
+        "1:-0": 1,
+        "1:0": 1,
+        "1:0-": 0,
+        "1:00": 1
+      },
+      "B": {
+        "0": [
+          "-",
+          0
+        ],
+        "00": [
+          "-",
+          0
+        ],
+        "01": [
+          "0",
+          0
+        ],
+        "1": [
+          "0",
+          0
+        ],
+        "10": [
+          "-",
+          0
+        ],
+        "11": [
+          "0",
+          0
+        ]
+      }
+    },
+    "tested_by_maximum_spend": {
+      "0": 64,
+      "1": 7680,
+      "2": 38912
+    }
+  }
+}

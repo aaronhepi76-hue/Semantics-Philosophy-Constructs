@@ -1,0 +1,417 @@
+{
+  "binary_all_nonempty_access_families": [
+    {
+      "alphabets": [
+        2
+      ],
+      "families": 3,
+      "modulus": 2,
+      "outcomes": {
+        "2": 2,
+        "possible": 10
+      },
+      "targets_per_family": 4
+    },
+    {
+      "alphabets": [
+        2,
+        2
+      ],
+      "families": 15,
+      "modulus": 2,
+      "outcomes": {
+        "2": 62,
+        "4": 16,
+        "possible": 162
+      },
+      "targets_per_family": 16
+    },
+    {
+      "alphabets": [
+        2,
+        2,
+        2
+      ],
+      "families": 255,
+      "modulus": 2,
+      "outcomes": {
+        "2": 8966,
+        "4": 15120,
+        "8": 2048,
+        "possible": 39146
+      },
+      "targets_per_family": 256
+    }
+  ],
+  "commitments": {
+    "joint": {
+      "access": [
+        [
+          0,
+          1
+        ]
+      ],
+      "both": "possible",
+      "different": "possible",
+      "outcomes": {
+        "possible": 16
+      }
+    },
+    "separate": {
+      "access": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "both": 4,
+      "different": "possible",
+      "outcomes": {
+        "4": 8,
+        "possible": 8
+      }
+    },
+    "third_blind": {
+      "access": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        []
+      ],
+      "both": 4,
+      "different": "possible",
+      "outcomes": {
+        "4": 8,
+        "possible": 8
+      }
+    },
+    "x_after_commitment": {
+      "access": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "both": 4,
+      "different": "possible",
+      "outcomes": {
+        "4": 8,
+        "possible": 8
+      }
+    },
+    "x_to_second": {
+      "access": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "both": "possible",
+      "different": "possible",
+      "outcomes": {
+        "possible": 16
+      }
+    },
+    "x_to_third": {
+      "access": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "both": 4,
+      "different": "possible",
+      "outcomes": {
+        "4": 8,
+        "possible": 8
+      }
+    }
+  },
+  "correlated_three_individual_switches": {
+    "domains": 255,
+    "even_outcomes": {
+      "4": 8,
+      "possible": 8
+    },
+    "even_rows": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "outcomes": {
+      "4": 3488,
+      "possible": 3072
+    }
+  },
+  "cyclic_groups_one_switch_per_contact": [
+    {
+      "alphabets": [
+        3,
+        3
+      ],
+      "families": 1,
+      "modulus": 3,
+      "outcomes": {
+        "4": 19440,
+        "possible": 243
+      },
+      "settings_first_and_second_contact": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "targets_per_family": 19683
+    },
+    {
+      "alphabets": [
+        3,
+        2
+      ],
+      "constant_one_first_failure": 1,
+      "families": 1,
+      "modulus": 4,
+      "outcomes": {
+        "1": 4032,
+        "4": 48,
+        "possible": 16
+      },
+      "settings_first_and_second_contact": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "targets_per_family": 4096
+    },
+    {
+      "alphabets": [
+        2,
+        2
+      ],
+      "families": 1,
+      "modulus": 6,
+      "outcomes": {
+        "2": 1260,
+        "possible": 36
+      },
+      "settings_first_and_second_contact": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      "targets_per_family": 1296
+    }
+  ],
+  "key": "Access lists start at contact 0. Outcomes count targets by smallest failing number of rows or possible. Message counts are alphabet sizes.",
+  "messages": {
+    "all_two_bit_two_index_targets": [
+      {
+        "index_after_signal": 1,
+        "index_before_signal": 1,
+        "targets": 1024
+      },
+      {
+        "index_after_signal": 2,
+        "index_before_signal": 2,
+        "targets": 21504
+      },
+      {
+        "index_after_signal": 3,
+        "index_before_signal": 2,
+        "targets": 36864
+      },
+      {
+        "index_after_signal": 4,
+        "index_before_signal": 2,
+        "targets": 6144
+      }
+    ],
+    "examples": [
+      {
+        "bits": 2,
+        "index_after_signal": 1,
+        "index_before_signal": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "partitions": 15,
+        "use": "different"
+      },
+      {
+        "bits": 2,
+        "index_after_signal": 4,
+        "index_before_signal": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "partitions": 15,
+        "use": "both"
+      },
+      {
+        "bits": 3,
+        "index_after_signal": 1,
+        "index_before_signal": 1,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "partitions": 4140,
+        "use": "different"
+      },
+      {
+        "bits": 3,
+        "index_after_signal": 8,
+        "index_before_signal": 2,
+        "indices": [
+          0,
+          1,
+          2
+        ],
+        "partitions": 4140,
+        "use": "both"
+      },
+      {
+        "bits": 3,
+        "index_after_signal": 1,
+        "index_before_signal": 1,
+        "indices": [
+          0,
+          1
+        ],
+        "partitions": 4140,
+        "use": "different"
+      },
+      {
+        "bits": 3,
+        "index_after_signal": 4,
+        "index_before_signal": 2,
+        "indices": [
+          0,
+          1
+        ],
+        "partitions": 4140,
+        "use": "both"
+      }
+    ]
+  },
+  "product_of_three_bits": [
+    {
+      "access": [
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "outcome": 2
+    },
+    {
+      "access": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "outcome": 4
+    },
+    {
+      "access": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "outcome": 8
+    },
+    {
+      "access": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "outcome": "possible"
+    }
+  ],
+  "table_constraints": {
+    "at_most_one_high_entry_different_first_failure": 2,
+    "first_fixed_to_x": {
+      "2": 12,
+      "possible": 4
+    },
+    "free": {
+      "possible": 2
+    },
+    "tied": {
+      "1": 1,
+      "possible": 1
+    }
+  }
+}
