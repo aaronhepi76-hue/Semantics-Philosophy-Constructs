@@ -50,3 +50,13 @@ Retain every initial prediction. Add the following checks. The class of implemen
 4. **Separate and combined.** Both constructions must match on ordinary declared uses. The detached return line is an intervention available only on the separate route. Where the combined rule directly computes the quantity, do not claim a difference in arithmetical power on the basis of a missing physical line. Treat the new term, words, placement and evaluator result as distinct contributions. A sparse or faulty signal does not become an assertion of absence.
 
 For the small relation check use two binary columns per module, one shared and one private, with any combination of two withdrawal labels at each of four assignments or a permanent exclusion. Use labels 1,2 on one side and 2,3 on the other. Test all pairs of these modules with all eight withdrawal choices. Compare hiding the private column before joining with direct assembly, then test what fails if that hidden column is shared later.
+
+## Revision 3 before construction
+
+The revised controls at e45030b distinguish the veto. To establish what the mechanism reads, close three remaining gaps.
+
+- Keep the claim fixed and deliver all possible triples of replies in 0 through 4, one reply for each of the three arguments, on each of the two operations. In a settled placement a single claim must keep exactly the pairs with **different counts** for which the left count equals the delivered number indexed by the right count. For example reporting 3 on 1 + 1 must admit (3,1). Taking just a unit step in the direction of the change would give 2. Values outside the cup range can have identical effects. Inspect the actual inputs to equality separately.
+- Change the operator in the formal term only, after assembly and before its structural reading, from plus to minus on both more claims. Leave the original words and the evaluator's rule untouched. Normal reception of that altered term should deliver 0,1,2 and direct the left contact. Calculation directly from the original words would still give 2,3,4 and the right contact.
+- With the same *Dax is here*, move the pointing contact from middle to right in the restoration test. With Middle 2 restored, Dax is now at 3. Bim must be in the middle. A fixed interpretation of the word *here* as the middle would send Bim left. With a point to the left, there is conflict under Left 1 and the more claim because no cup has 0. Trace the site that enters the claim.
+
+The finite controls can exclude the named rivals and detect a discrepancy in the delivered operands. An alternative that reproduces every allowed intervention still cannot be excluded by observations confined to those interventions.

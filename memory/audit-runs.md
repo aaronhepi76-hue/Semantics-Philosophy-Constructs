@@ -69,3 +69,5 @@ The [result](../reports/enduring/README.md) at 53ed344 has been checked against 
 The [wider question](../agenda/many-senses.md) at acf6560 omitted one preparation before the later addition is known. The two-ticket example distinguishes that from tailoring the recipient to each use. Preserve the question of forming a particular connection. One 1.1a comparison. No verified exclusive difference.
 
 [Earlier preparation](../reports/many-senses/earlier.md) and [test plan](../agenda/later-module.md) at 82c68a1. A wrong reply equal to its input leaves open a veto. A prior site indexed by count could imitate changing a new named route. Require an actual name reference, suspensions during use, an effective way to obtain the earlier witnesses, and a case with dependent alternatives. One 1.1a comparison.
+
+Revision e45030b distinguishes the original veto. The terms, the numerical reply and the location of a pointing contact can still have different roles. Vary the term with words fixed, include replies beyond a unit step and vary the indicated site. One 1.1a follow-up comparison.
