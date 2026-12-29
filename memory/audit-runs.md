@@ -133,3 +133,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Follow-up on movement](../papers/before-the-next-movement.md#counting-what-remains-during-use) at 3cf73f2. The third image need not be extra. If the only extra image is one of the targets, an open pair with it collapses to an image unique among ordinary starts. Nine classes remain necessary in the example. A type alias in a fabricated header also passed. One 1.1a comparison.
 
 [Continuing source](../agenda/the-source-continues-test.md) at 7150abf. A single change of reserve in the description can also alter K in the compact table. Reopened the substitution check with reachable pairs, including K alone. Distinct raw totals can encode exactly the same continuation. One 1.1a comparison.
+
+[Continuing table](../reports/continuing-source/README.md) at cb4eeb5. At d=0 after X0 versus X1 the table handles P X1 but the examiner lacked a second unnamed site. Reopen the comparison for every registered line set and check continuation from just the transferred fields. One 1.1a comparison.

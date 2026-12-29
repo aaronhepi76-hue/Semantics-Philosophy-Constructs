@@ -36,3 +36,9 @@ In item 3 the proposed one-cell substitution at d=0 cannot occur. W0 P W1 versus
 * **Reserve alone.** At d=1, W0 W1 P versus W0 P W1 has P optional, K = 0, reserve at P 1 versus 0. W0 forces P on **both**. The common Y0 Y1 from the original cuts forces Y to P versus open. The difference in remaining allowance on W at P is encoded by this reserve.
 * **K alone.** At d=1, X0 Y0 P Q X1 Y1 P Q X0 Y0 versus X0 Y1 X1 P Q X0 Y0 has all reserves zero and both assignments possible. K is 1 versus 0. Z0 R Z1 gives open versus R on Z.
 * **Last bit alone in alarm service.** At d=0 compare W0 P W1 with W1 P W0. W0 conflicts only in the first. Both truthful records leave W permanently at P.
+
+## Further checks after cb4eeb5
+
+The original two-line range missed a fault in the examiner. At d=0 after X0 and X1 it returned agreement for truthful service, though P X1 forces P only after X0. The new table already made that distinction. Enumerating m fresh sites suffices to exhibit one placement of m lines. Singling one out may need a **further** fresh site to serve as an alternative. Check the opposite last bits after d changes at a single line, plus all registered line sets on the alphabet through four events. Recheck the earlier two-line counts. Require the examiner to give a truthful witness whenever these descriptions differ. Avoid relying on a particular choice of fresh label.
+
+Require the delivery checks to pass through a fresh record of just the four fields. The first version's whole-table exchange reordered frozen states. Challenge every short state with a detached reconstruction before advancing. A forced link can also require its last bit on **truthful** future contacts. At d=1, W0 P P W1 W0 and W1 P P W0 W1 force W to P but still have one unit left. From both try W1 Z0 R Z1. Expect Z at R versus open. W must stay at P. Changing just this bit should exchange those results without affecting W.

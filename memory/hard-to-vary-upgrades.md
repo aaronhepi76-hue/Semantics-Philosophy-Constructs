@@ -204,3 +204,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `the-source-continues` · 7150abf | Missed | d=1. X0 Y0 P Q X1 Y1 P Q X0 Y0 vs X0 Y1 X1 P Q X0 Y0. Only K differs. Z0 R Z1 gives open vs R. |
 | `the-source-continues` · 7150abf | Missed | d=0. W0 P W1 P X0 vs W0 P W1 X1. W0 exposes a conflict. Q X1 gives a truthful distinction. |
 | `the-source-continues` · 7150abf | Caught | d=1. W0 W1 P vs W0 P W1 changes only the reserve at optional P. |
+| `continuing-source` · cb4eeb5 | Missed | d=1. W0 P P W1 W0 vs W1 P P W0 W1. W1 Z0 R Z1 gives Z at R vs open with W fixed at P throughout. |
