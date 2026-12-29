@@ -46,6 +46,8 @@ The statements so far are about arbitrary R or two freely completable tables. Th
 
 ## One additional sense can make the bound grow with the whole arrangement
 
+Here and in the next section all points and requested acts relate the **old names to the old places**. A third instrument filters the possible matches. If an action can address one of its own entries, this is a wider comparison.
+
 Take only **one operation on one argument**. Let n ≥ 3, a = floor(n/2), and c = n − a. At a names in A and c places in B we have observed that the movement leaves the entry fixed. In a second history drop one of the name observations.
 
 With the two original records alone, all matches are possible in both histories. A common movement fixing everything would fit. Now an independent instrument gives a complete table in its own names. Exactly one entry moves, to an entry that stays fixed. This contact can coexist with either earlier history.

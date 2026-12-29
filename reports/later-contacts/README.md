@@ -33,11 +33,13 @@ A different difficulty arises with only two places. In one history W leads to X.
 
 The old part can lose something important even if it remembers **every entire match** and every possible movement separately. It needs the connection between them, or some other means that can do the same work.
 
-What if all Ada can do is go to one place at a time? How much of a whole match can this expose?
+What if all Ada can do is go to one place at a time? How much of a whole match can this expose? **For the following three comparisons, points and directions are confined to the two original parts.** The extra sense constrains the movement. Its entries are inaccessible to the act.
 
 * With just two partial tables of one movement, no further restrictions on the missing rows, and conflict visible, one point at a time suffices to expose any difference between the sets of matches. If a proposed match fails, some row gives incompatible results. Identify its starting point. The discrepancy then appears as conflict or as a different forced destination.
 * Give a third part the means to restrict which **whole movement** is possible. With six places we obtained two histories in which even three compatible points could never expose the difference. With four particular points one history forced the direction to 6 and the other left it open.
-* The [argument for n places](../../papers/after-the-sources-close.md#one-additional-sense-can-make-the-bound-grow-with-the-whole-arrangement) gives n − 2 points in this family when both histories must remain possible. It gives half the number of places, rounded down, when points causing conflict count as a test too. Without a sufficiently informative test, different complete matches can even agree on **every** continuation both admit. See the [nine-entry cases](../../experiments/later-contacts/evidence/loops.json).
+* The [argument for n places](../../papers/after-the-sources-close.md#one-additional-sense-can-make-the-bound-grow-with-the-whole-arrangement) gives n − 2 points in this family when both histories must remain possible. It gives half the number of places, rounded down, when points causing conflict count as a test too. Without a sufficiently informative test, different complete matches can even agree on **every** such continuation both admit. See the [nine-entry cases](../../experiments/later-contacts/evidence/loops.json).
+
+An earlier version of this report did not make that restriction explicit enough. The receiver we built actually has further possibilities. With access to the late instrument's named mover, the four-point statement no longer holds. The [scope check](../../agenda/later-contacts-test.md#where-a-point-may-land) identifies the exact comparisons.
 
 In the six-place receiver the common movement type was supplied. [A separate check](../../experiments/later-contacts/evidence/loops.py) placed the late table in all orientations to test how that constraint arises. We did not ask the six-place receiver to work out where its common law came from.
 
