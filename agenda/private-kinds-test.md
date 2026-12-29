@@ -64,3 +64,11 @@ An event that **is not sampled** changes no state on this line. A sampled signal
 A device comparing only the first and fourth returned parities could choose entry 4 or 7 on the main rows. Substitute a different singleton or an open set on the connection **from** the general calculation **before** the selection of an entry, without changing the received marks. Expect 28 then 18 or no movement. Also keep the first B and C but give A just t s t a a. In t s t t a a s t, B can use either a. Expect no fixed entry. All physical records available in this control keep the two contested contacts. No downstream edit can establish the origin of the supplied reference.
 
 The physical settings and two source laws are now explicit. The construction can establish the use of an agreement whose particular content was withheld from the recipient. It cannot show that any three arbitrary senses on unrelated sources will agree.
+
+### Scope and two further controls after e9ae97a
+
+C's actual apparatus here samples only s and t, never a. Its external digit intake includes zero. The subset sampling both s events alone must receive 1, 0. Neither this selective access nor an a label is supplied to the integrator. The general r examples are tests of the comparison alone. The physical apparatus uses seven cells and an 8-entry limit.
+
+Make **both** substitutions into the comparison result before making the packet. Offer {7} on the first path, and {4} on the second. A rule using entry 7 whenever the offered singleton was 7 **or** the first and fourth returned parities differed would pass the first substitution and fail the second. Offer a set allowing both and one allowing no partner too.
+
+With unchanged digits, an intervention yielding the sequence 2 1 1 2 2 2 has the same length, sum, counts, first and fourth parities as the first path. Both s events would have to occur before the second t, impossible under A. Expect conflict. These alterations are upstream tests with raw digits held fixed, outside the ordinary arithmetic law. They attribute no diagnosis to the recipient.

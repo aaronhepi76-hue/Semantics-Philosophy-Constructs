@@ -233,3 +233,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `private-kinds` · 9991aa0 | Missed | Remove the second prepared digit. The third return changes parity. A missed sample and loss after preparation differ. |
 | `private-kinds` · 9991aa0 | Missed | Earlier offset table admits 0 through 9. Both 10 and 12 are rejected. |
 | `private-kinds` · 9991aa0 | Missed | Write 11 between releases. Return to 11 after outward 22 differs from return to cached 12. |
+| `private-kinds` · e9ae97a | Caught | Choose 7 if offered 7 or parities 1 and 4 differ. First exchange passes. Offering 4 on second path separates. |
+| `private-kinds` · e9ae97a | Missed | 211222 has same sum, counts and parities 1 and 4 as 212212. Two s before second t require conflict. |
