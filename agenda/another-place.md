@@ -28,3 +28,7 @@ Stay at the automatic level. Tests here belong to the investigation. An unplaced
 P → Q and W → X, distinct locally, can settle W at P and X at Q in a two-place world. One extra position R permits P → Q → R with W at Q. Given W = P the equality of the results follows even with unlimited room. The extra point made a difference. Its own origin remains unexplained.
 
 **First**, settle by proof how far the additional blank part can change the tests, and what removing a fixed inventory does to that result. **Second**, for a working recipient, trace where a common contact came from. Distinguish a supplied correspondence of starting entries, a particular connection registered in an activity, and the subsequent use of a result. Give the rival that recalculates all the information it could retain. Repeating the forced two-arrow inference alone would add little.
+
+## Correction to the example at d335a7c
+
+I overlooked exchange. The two arrows alone do **not** fix W and X even on two places. Exchange allows W at Q and X at P. Add Q → Q. Then two places force W at P and X at Q, whereas three permit R → P → Q → Q with W at R. The given equality W = P still suffices without an inventory limit. This correction precedes any trial of the proposal. See the [derivation](../papers/room-for-another-place.md).

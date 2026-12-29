@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What if the first list of things can grow?
+
+[Question and correction](another-place.md) · [The contribution of the inventory](../papers/room-for-another-place.md) · [Which switch could have moved?](../papers/which-switch-could-have-moved.md) · [Predictions and rivals](another-place-test.md)
+
 ## When a new sense arrives after the old ones close
 
 [Scope and decision](later-contacts.md) · [What a single act can expose](../papers/after-the-sources-close.md) · [Construction and limits](../papers/what-a-later-sense-can-use.md) · [Refutations and controls](later-contacts-test.md) · [What happened](../reports/later-contacts/README.md)
