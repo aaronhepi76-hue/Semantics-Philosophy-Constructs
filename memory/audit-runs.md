@@ -137,3 +137,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Continuing table](../reports/continuing-source/README.md) at cb4eeb5. At d=0 after X0 versus X1 the table handles P X1 but the examiner lacked a second unnamed site. Reopen the comparison for every registered line set and check continuation from just the transferred fields. One 1.1a comparison.
 
 [Further check on the examiner](../experiments/ongoing-lines/README.md) at a2206c7. The 10,613 comparisons stand. Outside that alphabet, a two-code-unit name could become one code point in the examiner's JSON round trip. Use integer sequences to keep arbitrary Python names distinct. One 1.1a comparison.
+
+[Sharing a source](../agenda/shared-reversals.md) at 54fd8a5. Distinguish prior samples and prior deliveries. Fix the old control sequence and availability of its counts. Specify whether a common partner suffices and whether revealing a difference requires an impossible record. One 1.1a comparison.
