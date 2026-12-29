@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [placement-explained](checkpoints/placement-explained.json)
+Latest recorded in this copy · [synthesis-explained](checkpoints/synthesis-explained.json)
 
-## next-candidate
+## which-transmission
 
-**How could a connection first become available in an activity?** · proposed
+**Which departures and arrivals could concern the same transmission?** · proposed
 
-The new receiver and the table reader both have a supplied list of possible connections. A new selection can already be used without a dedicated detector. This leaves a question about how a particular connection becomes a candidate at all.
+The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
 
-**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
+**Last checked** — The four saved movements, two local comparisons and the unpaired records distinguish access, use and a change of recipient. The general synthesis and working reader are complete.
 
-**Next** — Finish the general account and a common entry point for the existing machines, including an input-only demonstration and example tables.
+**Next** — Before proposing new work, compare permitted order, delay and loss with the earlier delivery studies. Identify an actual difference in available access or close this question as a restatement.
 
-**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
+**What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
 
-Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
 
 ## Before continuing
 
@@ -35,6 +35,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
+| [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 
 ## Return history
 
@@ -184,6 +185,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [replacement-checked](checkpoints/replacement-checked.json) → [before-use](README.md#before-use). Checked the placement proof, signals, installation and limits of a fixed list of uses. Earlier references changed only in navigation. The new argument belongs with the construction.
 - [from-replacement](checkpoints/from-replacement.json) → [next-candidate](README.md#next-candidate). The location required for an unknown later use has an exact condition under the stated assumptions. A demonstration in the interpreter is a separate matter.
 - [placement-explained](checkpoints/placement-explained.json) → [next-candidate](README.md#next-candidate). Explained how the physical rule, range of fresh inputs and location of an earlier record can determine whether a division of labour preserves later uses.
+- [transmission-proposed](checkpoints/transmission-proposed.json) → [next-candidate](README.md#next-candidate). Record a narrower possible next inquiry before changing the earlier proposal.
+- [synthesis-checked](checkpoints/synthesis-checked.json) → [next-candidate](README.md#next-candidate). Checked the synthesis against the three access qualifications and the original paper. Earlier reference changes are navigation only. Scope of waiting and deferred work is unchanged.
+- [transmission-priority](checkpoints/transmission-priority.json) → [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients.
+- [synthesis-explained](checkpoints/synthesis-explained.json) → [which-transmission](README.md#which-transmission). Explained the effect of supplying rules and the distinction between a rail register and the motor, including the two indistinguishable histories.
 
 ## survey
 
@@ -282,6 +287,20 @@ We supplied corresponding positions for the new use of two marks. The same count
 **What would change this** — If a hidden timer separates the histories, revise the access claim. An operation can be given the correct pairing or a fixed standard. Those grants cannot explain their own origin. A correct pulse at the return alone cannot establish use of an earlier fraction.
 
 Review if these change — [one-path](studies.md#one-path), [after-use](studies.md#after-use), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [circularity](clarifications.md#circularity). [before-alignment.md](../agenda/before-alignment.md) · [passage](../reports/passage/README.md) · [lamp.csv](../experiments/one-path/evidence/lamp.csv) · [comparable-intervals](../reports/comparable-intervals/README.md) · [audit.md](../reports/comparable-intervals/audit.md) · [in-time.md](../reports/comparable-intervals/in-time.md)
+
+## next-candidate
+
+**How could a connection first become available in an activity?** · superseded
+
+The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients.
+
+**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
+
+**Superseded by** — [which-transmission](README.md#which-transmission)
+
+**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
+
+Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
 
 ## publish
 

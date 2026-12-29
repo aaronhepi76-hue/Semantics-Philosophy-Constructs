@@ -1,0 +1,36 @@
+{
+  "id": "transmission-proposed",
+  "parents": [
+    "placement-explained"
+  ],
+  "action": "advance",
+  "note": "Record a narrower possible next inquiry before changing the earlier proposal.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "which-transmission": {
+      "title": "Which departures and arrivals could concern the same transmission?",
+      "state": "proposed",
+      "why": "The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.",
+      "last": "The four saved movements, two local comparisons and the unpaired records distinguish access, use and a change of recipient. The general synthesis and working reader are complete.",
+      "next": "Before proposing new work, compare permitted order, delay and loss with the earlier delivery studies. Identify an actual difference in available access or close this question as a restatement.",
+      "test": "A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.",
+      "depends": [
+        "credit",
+        "logic",
+        "automatic",
+        "reach",
+        "means-and-result",
+        "private-kind-access",
+        "preserving-uses",
+        "possible-continuations"
+      ],
+      "refs": [
+        "reports/what-can-ada-perceive/README.md",
+        "papers/which-part-could-have-seen.md",
+        "reports/a-missing-occasion/bounds.md",
+        "machine/README.md"
+      ]
+    }
+  }
+}

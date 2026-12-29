@@ -55,6 +55,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Rerunning two operations and determining whether they agree](#repeat-and-compare)
 - [All comparisons along a single path can miss a difference across paths](#possible-continuations)
 - [Where does a distinction have to be available if the next use is unknown?](#preserving-uses)
+- [A new entry and a new way of forming entries are different claims](#automatic-layer)
 
 ## level
 
@@ -769,5 +770,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The result concerns potential local computations. It does not establish an installation, exercise of an actual capacity, understanding or a universal need to store a particular subject. Simultaneous delivery of decodable earlier records at all required recipients is an additional constraint.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [before-use](README.md#before-use), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [before-an-unknown-use.md](../agenda/before-an-unknown-use.md) · [where-a-reading-has-to-remain.md](../papers/where-a-reading-has-to-remain.md) · [what-the-new-input-can-change.md](../papers/what-the-new-input-can-change.md) · [a-fixed-list-of-uses.md](../papers/a-fixed-list-of-uses.md)
+
+## automatic-layer
+
+**A new entry and a new way of forming entries are different claims** · superseded
+
+**Earlier** — The early inquiry asked how a connection could become available if each possible link had to be listed in advance.
+
+**Current reading** — The receiver can add encountered sites, rule out familiar and unseen alternatives and form a particular reference across incomplete private readings. The selected entry reaches a rail register. The motor receives destinations and holds only. Four routes into the same action delimit what this machine could disclose later.
+
+**Why** — The earlier goal concerned the origin of an entry. Some final records coincide even where selection and receipt differed. A new study would need to distinguish where information was available without giving away the pairing or asking the recipient to criticise a rule.
+
+**Keep** — The laws and means of comparison are supplied. These results do not establish a mechanism for inventing or criticising them. The next named question remains a proposal. The earlier study evidence and manuscript are unchanged.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered), [which-transmission](README.md#which-transmission). [machine](../machine/README.md) · [ada.py](../machine/ada.py) · [test_ada.py](../machine/test_ada.py) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [reading_routes.py](../tools/reading_routes.py) · [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [inside-the-same-movement.md](../agenda/inside-the-same-movement.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

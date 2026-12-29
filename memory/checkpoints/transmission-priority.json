@@ -1,0 +1,27 @@
+{
+  "id": "transmission-priority",
+  "parents": [
+    "synthesis-checked"
+  ],
+  "action": "redirect",
+  "note": "The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients.",
+  "focus": "which-transmission",
+  "returns": [],
+  "updates": {
+    "next-candidate": {
+      "state": "superseded",
+      "replacement": "which-transmission",
+      "why": "The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients.",
+      "hold": []
+    },
+    "which-transmission": {
+      "state": "proposed"
+    }
+  },
+  "told": [],
+  "change": "automatic-layer",
+  "route": [
+    "next-candidate",
+    "which-transmission"
+  ]
+}
