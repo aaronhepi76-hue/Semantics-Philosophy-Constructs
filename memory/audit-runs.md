@@ -89,3 +89,5 @@ Continuing access at cb6b8d2. Test each switch separately under the same-positio
 [Completed machine](../reports/one-machine/README.md) at 0d82a58. Distinguish the two local operands from the cancelling effects of varying B alone. A high or low retained value can change the term while preserving the answer. A finite cutoff for repeated uses needs a further completion test for decidability. Silence blocks a call only under the stated blocking convention. One 1.1a comparison.
 
 [Can the distinction enter another use?](../agenda/a-result-of-its-own.md) at 0162b56. Comparing two binary comparisons is insensitive to the pairing itself. Require access to either particular comparison after a late change and trace the first condition making that possible. One 1.1a comparison.
+
+[Unlabelled returns](../agenda/unlabelled-test.md) at a363fd8. Separate a missing edge from withdrawal. Vary the order of the same comparisons at fixed returns, trace actual use of the surviving candidates and test the local state before the cue. A late reoffering needs a receiver able to register a pending directive. One 1.1a comparison.

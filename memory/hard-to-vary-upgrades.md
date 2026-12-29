@@ -162,3 +162,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | `a-result-of-its-own` · 0162b56 | Caught | First pair lost before a fresh pair. Fix the latter at 00. With just two surviving states the first mismatch is determined up to renaming. |
 | `a-result-of-its-own` · 0162b56 | Missed | Two returns 00 at an unknown common orientation permit both agreements or both mismatches. A known equal reference can separate them. |
+| `unlabelled` · a363fd8 | Caught | Three kinds. Word 110001, same six lines. The square takes 0001 or 1101. Both closing pairs still open before the final 1, opposite conventions afterwards. |
+| `unlabelled` · a363fd8 | Missed | An old reader storing both operands can postpone calculation until selected. Check its entire local state for 00 against 11. |
+| `unlabelled` · a363fd8 | Missed | A new final endpoint with the old mark still gives 000. |
