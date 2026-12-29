@@ -117,3 +117,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Retaining later contacts](../reports/later-contacts/README.md) at d09310a. Four compatible points pertain to old names and old places. Using the late mover exposes a difference after two points, or after three for an old direction. Distinct entries in a blank view can impose inequality. One 1.1a comparison.
 
 [Room for another place](../agenda/another-place.md) at d12d004. Distinct local arrows can coexist on disjoint domains. A shared point or a constant can connect the inputs. Neither deductive consequence nor an unchanged later direction establishes that a prior binding was used. One 1.1a comparison.
+
+[Which switch could have moved](../agenda/another-place-test.md) at 1b20fb0. With one hidden reversal, low, high, first P, low forces P. A new control inherits earlier shortage. Three different first steps can have the same second step. A single open status then loses what the list of starts retains. One 1.1a comparison.

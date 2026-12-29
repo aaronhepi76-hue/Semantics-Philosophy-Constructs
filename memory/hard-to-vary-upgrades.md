@@ -186,3 +186,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `without-a-dictionary` · 9405865 | Missed | A count of fixed entries suffices on 556 and 566. On 666 or 546 it gives QRP where the full rule gives conflict. |
 | `later-contacts` · d412f0e | Caught | Point W at P on three places. Conflict, open, or the direction for X identifies the surviving subset of the last two bijections. |
 | `later-contacts` · d09310a | Missed | With centre 5, leaves 12 or 34, point word 1 and place 1 to distinct blank entries. Place 2 versus open on a common test. |
+| `another-place` · 1b20fb0 | Caught | W low, W high, first P, W low. One hidden reversal forces the later control P. |
