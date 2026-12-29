@@ -97,3 +97,5 @@ Unlabelled comparisons at c78991e. Use one alternative per partition, compare th
 [Unlabelled activity](../reports/unlabelled/README.md) at ee7706d. The colouring, serial and alteration arguments survive. The first order rows held the relations fixed. Match all the raw bits as well. Separate delivery from consumption and a prefix calculation from readiness to act. With two kinds and the diagram known, withdrawal need not demand a richer record. One 1.1a comparison.
 
 Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and candidate interventions survived. One 1.1a follow-up comparison. No distinct verified difference.
+
+[Acting on the result](../agenda/act-on-the-result.md) at 0c9f0dd. A late selector itself can fail with ideal inputs. Distinguish the capacity to retain, to form and to apply a relation. Fix the auxiliary domains. One 1.1a comparison. No distinct verified difference.

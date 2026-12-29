@@ -25,3 +25,15 @@ An old pair becomes inaccessible. A later operation can act on the result for th
 An intact copy of the old inputs and an unrestricted calculation performed later is a serious alternative. A whole mechanism might also have changed its way of acting without sending any report. Separate the existence of a construction, the direction in which it works, the residue after the old contact, what a particular recipient can do with it and what that recipient actually did. Changes of time, access, memory, the number of states or what happens on failure must be charged to the operation that uses them.
 
 The question would lose priority if the prior work already settled it, if one of the grants directly contained every proposed result, or if all conclusions about activity rested on reinterpreting an outside calculation. This inquiry concerns automatic composition and use. There is no proposed test of creativity or of the formation of a problem.
+
+## Decision on 0c9f0dd
+
+Keep the question of restricted composition. The final trial alone would be misleading. Even if someone supplied two perfect answer bits, selecting between them with a fresh switch would itself require a capability the proposed two-valued parts lack. Hold the first answer at zero. The selector then requires both the second answer and the switch to be high. The triples 010, 100 and 111 (two inputs, then result) have a majority of 110 position by position. Every permitted two-place condition survives taking such majorities, but this requirement fails it. We would have learned very little from a failed act.
+
+Separate three demands.
+
+1. A carrier admits exact recovery by **any** reader we care to provide. Find how much besides the answer it necessarily retains and whether it can group different old inputs.
+2. The parts themselves can make a specified answer, or a bearer of the relation that can be used again by those parts. Each claim must say which.
+3. A directed machine does it. Charge the selector, memory and later actuator separately and try them first with the alleged result already in hand. A change to a delivered value may require interrupting the sender's influence. Asserting a contradictory restriction in a static arrangement would establish only a conflict.
+
+Start with wholly independent inputs. In the two-valued case **all** additional entries must have two values too. A single place with four distinguishable states could already stand for the complete raw pair, with pairwise links to each old entry and to the answer. Changing the available kinds of state is a substantive change.
