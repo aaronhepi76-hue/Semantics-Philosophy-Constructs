@@ -1,0 +1,20 @@
+{
+  "id": "audit-return",
+  "parents": [
+    "potential-reviewed"
+  ],
+  "action": "resume",
+  "note": "The scope justified one trial. All four decisive consequences were already identified. Leave the active skill unchanged.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "audit-potential": {
+      "state": "done",
+      "last": "The scope justified one trial. All four decisive consequences were already identified. Leave the active skill unchanged."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

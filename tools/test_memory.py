@@ -330,10 +330,20 @@ class LocalHandover(unittest.TestCase):
 
 
 class PriorWork(unittest.TestCase):
+    def test_circularity_reminder_survives_a_new_handover(self):
+        book = m.Book()
+        self.assertIn(book.rules["circularity"]["title"], output(book.status))
+        handover = m.pages(book)[m.MEM / "README.md"].split("## Return history")[0]
+        self.assertIn("clarifications.md#circularity", handover)
+        self.assertIn("episode.md#could-the-setup-already-settle-the-claim", handover)
+
     def test_retrieve_prior_records(self):
         book = m.Book()
         for phrase, expected in [
             ("math and epistemology", ["logic"]), ("silent hit no memory", ["quiet"]),
+            ("tautological investigations", ["circularity"]),
+            ("circular reasoning", ["circularity"]),
+            ("unambiguous environment", ["pairing-scope"]),
             ("can the copy notify before the original", ["direction"]),
             ("what did Ada keep", ["sampling", "reading-count"]),
             ("could the next command replace memory", ["weighing"]),

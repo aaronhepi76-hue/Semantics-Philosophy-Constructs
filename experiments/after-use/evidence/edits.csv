@@ -1,0 +1,57 @@
+series,step,admitted4,admitted5,passed1,passed2,deposit1,deposit2,timer1,timer2
+before,initial,5,5,L,L,1,1,5,5
+before,change E,5,5,L,L,1,1,5,5
+before,restore E,5,5,L,L,1,1,5,5
+before,change L,5,5,L,L,0,1,5,5
+before,restore L,5,5,L,L,1,1,5,5
+before,change arrival,5,5,L,L,0,1,5,5
+before,restore arrival,5,5,L,L,1,1,5,5
+before,change interval L,5,5,L,L,1,1,6,5
+before,restore interval L,5,5,L,L,1,1,5,5
+suspended,initial,-,5,-,L,-,1,5,5
+suspended,change E,-,5,-,L,-,1,5,5
+suspended,restore E,-,5,-,L,-,1,5,5
+suspended,change L,-,5,-,L,-,1,5,5
+suspended,restore L,-,5,-,L,-,1,5,5
+suspended,change arrival,-,5,-,L,-,1,5,5
+suspended,restore arrival,-,5,-,L,-,1,5,5
+suspended,change interval L,-,5,-,L,-,1,6,5
+suspended,restore interval L,-,5,-,L,-,1,5,5
+association,before,5,5,L,L,1,1,5,5
+association,after C,-,5,-,L,-,1,5,5
+association,exchange stored pulse associations,-,5,L,-,1,-,5,5
+association,restore associations,-,5,-,L,-,1,5,5
+association,restore earlier table entry,5,5,L,L,1,1,5,5
+association,restore later table entry,-,5,-,L,-,1,5,5
+changed dormant input depend,suspended,-,5,-,L,-,1,5,5
+changed dormant input depend,change L,-,5,-,L,-,1,5,5
+changed dormant input depend,1 add C,6,5,-,L,-,1,5,5
+changed dormant input depend,2 add A,4,5,-,L,-,1,5,5
+changed dormant input depend,3 add B,-,5,-,L,-,1,5,5
+changed dormant input depend,4 add A,5,5,L,L,0,1,5,5
+changed dormant input depend,restore L,5,5,L,L,1,1,5,5
+changed dormant input delete,suspended,-,5,-,L,-,1,5,5
+changed dormant input delete,change L,-,5,-,L,-,1,5,5
+changed dormant input delete,1 add C,6,5,-,L,-,1,5,5
+changed dormant input delete,2 add A,4,5,-,L,-,1,5,5
+changed dormant input delete,3 add B,-,5,-,L,-,1,5,5
+changed dormant input delete,4 add A,5,5,-,L,-,1,5,5
+changed dormant input delete,restore L,5,5,-,L,-,1,5,5
+changed dormant input fresh,suspended,-,5,-,L,-,1,5,5
+changed dormant input fresh,change L,-,5,-,L,-,1,5,5
+changed dormant input fresh,1 add C,6,5,E,L,0,1,5,5
+changed dormant input fresh,2 add A,4,5,-,L,-,1,5,5
+changed dormant input fresh,3 add B,-,5,-,L,-,1,5,5
+changed dormant input fresh,4 add A,5,5,L,L,0,1,5,5
+changed dormant input fresh,restore L,5,5,L,L,1,1,5,5
+changed dormant input copy,suspended,-,5,-,L,1,1,5,5
+changed dormant input copy,change L,-,5,-,L,1,1,5,5
+changed dormant input copy,1 add C,6,5,-,L,1,1,5,5
+changed dormant input copy,2 add A,4,5,-,L,1,1,5,5
+changed dormant input copy,3 add B,-,5,-,L,1,1,5,5
+changed dormant input copy,4 add A,5,5,L,L,0,1,5,5
+changed dormant input copy,restore L,5,5,L,L,1,1,5,5
+same class 44,before,5,5,L,L,1,1,5,5
+same class 44,after C,-,5,-,-,-,-,5,5
+same class 55,before,5,5,L,L,1,1,5,5
+same class 55,after C,-,5,L,L,1,1,5,5

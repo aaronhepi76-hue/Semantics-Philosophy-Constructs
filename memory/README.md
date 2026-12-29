@@ -2,27 +2,31 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [duration-reported](checkpoints/duration-reported.json)
+Latest recorded in this copy · [public-research-check](checkpoints/public-research-check.json)
 
-## shutter
+## enduring-contact
 
-**Can a recipient withdraw a use without losing the reading?** · proposed
+**Could the difference between an enduring individual and a replacement become available in one activity?** · active
 
-An opening really was five ticks before delivery. Its use as the source can be wrong. The marker proposal and the measured-duration construction now offer distinct starting points for withdrawal.
+Reopen identity first. The last study showed a selective effect on a supplied connection. It left the outside question open.
 
-**Last checked** — In the new construction a change in spacing before use can remove the common age. It cannot identify which old source is wrong. The earlier shutter calculation used an externally paired marker.
+**Last checked** — Two original passive wires allow all the same finite reports. The new question is under independent review before a theory or trial.
 
-**Next** — Write the before and after histories. Let the joint use enter an activity first. Introduce a new spacing only afterwards. Deny the original displays and predict which use is suspended, which interval remains available and what would restore the use.
+**Next** — Check the outside criterion, the receiver's access, a competing use and the case for priority.
 
-**What would change this** — Compare actual dependence on retained entries. A general reset, a new look at every old input or a supplied verdict about the wrong source would leave selective withdrawal untested.
+**What would change this** — Decline an identity attribution that describes only a shared property or assigned route. Determine which changes could defeat it.
 
-Review if these change — [receipt-logic](studies.md#receipt-logic), [first-pair](changes.md#first-pair), [late-reading](studies.md#late-reading), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [agenda](../agenda/README.md) · [receipt.md](../agenda/receipt.md) · [witness.csv](../experiments/late-reading/evidence/pairs/witness.csv) · [late-reading](../reports/late-reading/README.md)
+Review if these change — [theory-first](clarifications.md#theory-first), [workflow-scope](changes.md#workflow-scope), [one-or-two](studies.md#one-or-two), [conditional-combinations](changes.md#conditional-combinations), [credit](clarifications.md#credit). [enduring.md](../agenda/enduring.md) · [question.md](../reports/one-or-two/question.md)
+
+**Return in this order** — [next-candidate](README.md#next-candidate)
 
 ## Before continuing
 
 Check the [distinction between deduction and criticism](clarifications.md#logic), [who did what](clarifications.md#credit) and [the place of questions](clarifications.md#automatic). The [comparison of earlier titles](../sources/path-guide.md) helps identify reused work.
 
-**Changes to mention before relying on them** — [past](changes.md#past), [first-pair](changes.md#first-pair), [columns](changes.md#columns), [range](changes.md#range), [workers](changes.md#workers)
+[Does the investigation assume what it aims to explain?](clarifications.md#circularity) Use the [check before and after a study](../agenda/episode.md#could-the-setup-already-settle-the-claim).
+
+**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers), [public-research-view](changes.md#public-research-view)
 
 | Line | Status | Reason or return condition |
 | --- | --- | --- |
@@ -32,6 +36,8 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [criticism](README.md#criticism) | deferred | Return when the investigation addresses a learner’s own reliance. Identify the source of the criticism separately from what follows logically. |
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
+| [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
+| [next-candidate](README.md#next-candidate) | paused | First review how to distinguish a fixed route opening from forming a new connection under a fixed rule. See one-or-two. No new perception trial has begun. |
 
 ## Return history
 
@@ -52,6 +58,72 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [attachment-return](checkpoints/attachment-return.json) → [shutter](README.md#shutter). The attachment comparison is complete. Return to the earlier question of retaining a reading while suspending a use. The new comparison would introduce a conflict after a first use. The original marker proposal remains a separate version.
 - [duration-checked](checkpoints/duration-checked.json) → [shutter](README.md#shutter). Checked measured relations, matched histories, the copy boundary and the value shortcut. The agenda returns to selective withdrawal. The hosted survey is still waiting. The colour test and later criticism remain separate.
 - [duration-reported](checkpoints/duration-reported.json) → [shutter](README.md#shutter). Explained the change in timing rather than identity, the common age that neither journey took, the matched histories and the proposed return to withdrawing a use after it has entered an activity.
+- [assumption-start](checkpoints/assumption-start.json) → [assumption-review](README.md#assumption-review). Check the reported scope of both timing studies and add a recurring check for circularity before future investigations.
+- [assumption-checked](checkpoints/assumption-checked.json) → [assumption-review](README.md#assumption-review). Checked the single source and the supplied common-age rule. The timing results stand. The new episode questions clarify attribution and reporting. The withdrawal proposal needs the same check before use. The survey, colour, criticism and concurrency work retain their own return conditions.
+- [assumption-explained](checkpoints/assumption-explained.json) → [assumption-review](README.md#assumption-review). Explained why a reading at tick 5 had one possible source in the isolated examples and two in the follow-up. The first arrangement tested later use and the second still supplied the comparison rule.
+- [assumption-return](checkpoints/assumption-return.json) → [shutter](README.md#shutter). Recorded a recurring circularity check and qualified what the two timing studies show. The earlier proposal remains unrun.
+- [withdrawal-scope](checkpoints/withdrawal-scope.json) → [shutter](README.md#shutter). Check whether the design itself already specifies which use must stop. If it does, restrict the claim to what follows from that instruction.
+- [redesign-start](checkpoints/redesign-start.json) → [creative-review](README.md#creative-review). Review the older skill against the current accounts of explanation and creation. Test its use by three fresh auditors and check the evidence independently.
+- [redesign-checked](checkpoints/redesign-checked.json) → [creative-review](README.md#creative-review). Compared all three first passes and cross-reviews with the records. Earlier conditional results survive. The example removed in the new calculation was named by an examiner.
+- [redesign-told](checkpoints/redesign-told.json) → [creative-review](README.md#creative-review). Reported that one removal restores alternatives while preserving every formerly common age. Also reported what an audit trial can show without comparing against an untreated group.
+- [redesign-return](checkpoints/redesign-return.json) → [shutter](README.md#shutter). Rebuilt the six creative functions as hard-to-vary, tested with three fresh auditors on 25 studies, replayed the key comparisons and checked the revised skill on three further short tasks.
+- [after-creative-audit](checkpoints/after-creative-audit.json) → [shutter](README.md#shutter). The audit narrowed the planned withdrawal. Omitting an example cannot expel an age shared by all examples. Keep the after-use study at proposal stage.
+- [audit-scope-checked](checkpoints/audit-scope-checked.json) → [shutter](README.md#shutter). Checked the edition against the pilot and the four-audit rule. The instructions restrict use, the checks are unchanged, and the prior omission calculation survives.
+- [audit-scope-told](checkpoints/audit-scope-told.json) → [shutter](README.md#shutter). Reported one assisted first pass, two unaided, four comparisons, the stopping condition and no exploratory use. The pilot is outside this count.
+- [timing-resumed](checkpoints/timing-resumed.json) → [shutter](README.md#shutter). Resume the timing investigation. The separate marker apparatus stays proposed. Follow agenda/before-after-use.md.
+- [after-use-checked](checkpoints/after-use-checked.json) → [shutter](README.md#shutter). Checked the replays, review corrections, unchanged earlier admissions and scope. The agenda now concerns access to a retained distinction. The colour case, the separately granted marker, criticism and the hosted return keep their own conditions.
+- [after-use-told](checkpoints/after-use-told.json) → [shutter](README.md#shutter). Reported selective suspension, the missed conflict, the limits of timer sharing, audit run one and the comparison of matched earlier answers.
+- [after-use-return](checkpoints/after-use-return.json) → [passage](README.md#passage). The timing version of selective withdrawal has been examined. Follow the matched histories into a later recipient. Keep diagnosis and criticism separate.
+- [passage-reviewed](checkpoints/passage-reviewed.json) → [passage](README.md#passage). The working scope now names two recipients and one actual continuation. Neither receives the examiner's comparison of alternative futures.
+- [passage-start](checkpoints/passage-start.json) → [passage](README.md#passage). Explained the two kinds of access and the difference between a possible consequence and an actual delivery.
+- [passage-return](checkpoints/passage-return.json) → [alignment](README.md#alignment). The study one-path tested the passage of an earlier distinction and a use of it after the lower process lost it. Leave correspondence between the clocks as a separate proposal.
+- [transmission-checked](checkpoints/transmission-checked.json) → [alignment](README.md#alignment). Timing now separates the original disposition, its delivery and a use that outlasts it. The new proposal concerns clock correspondence. The earlier study of colour, criticism, marker proposal and external survey have different conditions and retain their status.
+- [transmission-reported](checkpoints/transmission-reported.json) → [alignment](README.md#alignment). Reported the lamp reversal with both old comparisons silent and the supplied correspondence between ticks. The next comparison is proposed.
+- [reader-open](checkpoints/reader-open.json) → [reader-needs](README.md#reader-needs). Separate the supplied report from the information needed by the single use before changing the comparison of durations.
+- [reader-checked](checkpoints/reader-checked.json) → [reader-needs](README.md#reader-needs). The shared example qualifies what must reach the lamp. The clock proposal still concerns different durations. The earlier attribution, criticism and hosted survey have different scopes and remain open on their own terms.
+- [reader-told](checkpoints/reader-told.json) → [reader-needs](README.md#reader-needs). Explained the forced false match of three with seven, the contingent two with seven example and the consequence of separating a seventh value.
+- [reader-return](checkpoints/reader-return.json) → [alignment](README.md#alignment). The shared-example study established the conditional six and 21 message bounds. An unchanged short comparison must match three with seven incorrectly after expiry under the six-message limit. The clock proposal remains separate.
+- [clock-before](checkpoints/clock-before.json) → [alignment](README.md#alignment). The clock question has a conditional answer and a special review. Keep the proposed comparison separate from the completed paper argument.
+- [clock-checked](checkpoints/clock-checked.json) → [alignment](README.md#alignment). Checked the two clock histories, the reference assignment, route constraints and the two distinct moments of information loss. Earlier numerical comparisons use aligned units. The proposal now separates shared slowing from a change in the reference. The agenda additions leave the hosted survey, colour attribution and later criticism on their existing terms.
+- [clock-reported](checkpoints/clock-reported.json) → [alignment](README.md#alignment). Explained the missing relation between yesterday and today, how a repeated event supplies a standard, and why the information remaining at the comparison matters. The new bounds concern stated access conditions.
+- [clock-act](checkpoints/clock-act.json) → [alignment](README.md#alignment). Separate comparing two completed intervals from repeating one of them in time. The three readers checked the additional argument in the same assignments. No new experimental result.
+- [timing-checked](checkpoints/timing-checked.json) → [alignment](README.md#alignment). Checked the identical early records and the two remaining waits after the replies. A correct answer later cannot repair a missing earlier pulse. The study of alignment remains a proposal and now includes a check against simply echoing the return.
+- [timing-reported](checkpoints/timing-reported.json) → [alignment](README.md#alignment). Explained the difference between a retrospective answer and possible action, including the special case in which an echo would work.
+- [perception-priority](checkpoints/perception-priority.json) → [directed-use](README.md#directed-use). Research agenda prepared and checked. Keep the clock work available while replacing the immediate priority. This agenda does not authorise an experiment.
+- [agenda-reviewed](checkpoints/agenda-reviewed.json) → [directed-use](README.md#directed-use). The plan now distinguishes the production of a subject from the measured relation used to select an earlier value. The record of attachment and withdrawal still stands. The clock question is deferred with a condition for reopening. Shared use follows the first task. The survey return still awaits its own evidence and criticism by the learner belongs to a later stage.
+- [agenda-reported](checkpoints/agenda-reported.json) → [directed-use](README.md#directed-use). The new priority, the failed search proposal, the different limits on holding readings and the conditions for reopening the earlier work have been communicated in the agenda.
+- [opening-read](checkpoints/opening-read.json) → [one-selection](README.md#one-selection). Task one examined from surviving records. A practical crossing of contributions is determinate. A false report of the sender and its range depend on further facts. Task two is a proposal to read existing records. No new experiment.
+- [opening-reviewed](checkpoints/opening-reviewed.json) → [one-selection](README.md#one-selection). Compared the originating plan, prior records and two accounts of one operation. Keep the claims about what was passed. Withhold a definite judgement of source. Shared use is proposed using existing material. Distinct colour substitutions, learner criticism and timing remain deferred. The survey is independent and still awaits a return.
+- [opening-reported](checkpoints/opening-reported.json) → [one-selection](README.md#one-selection). The result about application, the open status of a false report, the audit decision and the proposed shared-use question were communicated.
+- [selection-read](checkpoints/selection-read.json) → [missing-reading](README.md#missing-reading). Task two traced one earlier assignment and separated the report from the surviving effects in both directions. The remaining ambiguity concerns stronger uses and the outside subject. The third task is proposed for existing records. No study ran.
+- [selection-reviewed](checkpoints/selection-reviewed.json) → [missing-reading](README.md#missing-reading). Reviewed the accepted assignment, exclusions, registers and other recipients against their ordinary uses. The new agenda heading advances to the third question. The earlier delivery argument, colour proposal, timing question, origin of criticism and independent survey retain their old conditions.
+- [selection-reported](checkpoints/selection-reported.json) → [missing-reading](README.md#missing-reading). Communicated the shared two-light contribution, the distinction between present report and remaining state, the limit on a late symbolic reply and the next proposed comparison of absence with a delivered zero.
+- [occasion-read](checkpoints/occasion-read.json) → [where-entered](README.md#where-entered). The third inquiry found a dependence on recovery and a partial match to the required joint use. Follow how a grouping is formed. The earlier question about which entries contribute already has a positive example. No study ran.
+- [occasion-reviewed](checkpoints/occasion-reviewed.json) → [where-entered](README.md#where-entered). Checked the supplied groupings, transferred amounts, evidence of prior recovery, timing of internal and returned results and the later reconstruction. The agenda now asks where a reading applies. The original delivery limits, placement rule, shutter, deferred criticism, clock proposal, colour study and independent survey keep their conditions.
+- [occasion-reported](checkpoints/occasion-reported.json) → [where-entered](README.md#where-entered). Reported the readiness and missing-report distinction, how two possible pairings can give the same or different results, the change of examiner columns for row 112, and the earlier X and Y result superseding a wider proposed search.
+- [partners-read](checkpoints/partners-read.json) → [before-a-row](README.md#before-a-row). The cross-display grouping and identical-state results provide the stopping point. Retain the question about the source of a common display as a proposal, with no follow-on experiment begun.
+- [partners-reviewed](checkpoints/partners-reviewed.json) → [before-a-row](README.md#before-a-row). Checked the old timing comparison, the changed remote position, the complete states and the retained reports. The roles and the next line are qualified by supplied displays. No reinterpretation of losses, duration or shutter calculations, no source of independent criticism, change of survey basis or reason to run the deferred colour or clock comparisons follows.
+- [partners-reported](checkpoints/partners-reported.json) → [before-a-row](README.md#before-a-row). Reported the change of operand with both candidates fixed, why a single change may miss it, the limit on repeated exclusions and the preceding visit report lost at state convergence.
+- [access-scope-read](checkpoints/access-scope-read.json) → [before-a-row](README.md#before-a-row). Checked both complete states, prior visit reports, the deterministic update and earlier detector supplies. Distinguishing future contact is open. No calculation or proposed task has changed.
+- [access-scope-told](checkpoints/access-scope-told.json) → [before-a-row](README.md#before-a-row). Explained that a saved visit report could distinguish the histories if later made available, however long the delay.
+- [unpaired-read](checkpoints/unpaired-read.json) → [one-middle](README.md#one-middle). The two kinds of exclusion and the separate test of transfer supply a stopping point. The next proposed inquiry concerns the shared identity supplied in the switch example. No new stage begun.
+- [unpaired-reviewed](checkpoints/unpaired-reviewed.json) → [one-middle](README.md#one-middle). Checked the two meanings of exclusion, the prior studies of assignment, the correction to the active source and the absence of a judgement of order. The new proposal isolates a supplied identity. There is no new interval comparison, colour attribution, act of criticism or survey return. Those lines retain their existing conditions.
+- [unpaired-reported](checkpoints/unpaired-reported.json) → [one-middle](README.md#one-middle). Reported what a background passage changes, the correction to the test of transfer and the question left by one or two middle switches.
+- [ends-reviewed](checkpoints/ends-reviewed.json) → [one-middle](README.md#one-middle). The two histories, all arrow tables and the control with a reset compare Left with Right. Specifying the two ends removes a possible reading that included Middle. No change to the evidence or to the proposed next question.
+- [ends-reported](checkpoints/ends-reported.json) → [one-middle](README.md#one-middle). Explained that Middle rises before both ends in the reset example, even though Right precedes Left.
+- [combination-read](checkpoints/combination-read.json) → [next-candidate](README.md#next-candidate). Question review, deductions, pre-trial review, controlled comparisons and repaired tests complete. Stop at the limit on new uses and new reports. No experiment on how candidates arise has begun.
+- [combination-reviewed](checkpoints/combination-reviewed.json) → [next-candidate](README.md#next-candidate). The agenda and glossary qualify the role of joint possibility. The older readings and their time conditions remain available. The new receiver cannot count middle individuals. No intervention here compares clocks or colour substitutions, supplies criticism or changes a survey cutoff. The remaining proposal concerns the list of possible connections, which was fixed throughout.
+- [combination-reported](checkpoints/combination-reported.json) → [next-candidate](README.md#next-candidate). Reported the passive two-wire limit, survival of both uses separately, the difference between new selections and new reports, and the supplied candidate list.
+- [audit-pause](checkpoints/audit-pause.json) → [audit-potential](README.md#audit-potential). Before examining where the list of candidate connections comes from, assess whether the audit material warrants a change to the review method.
+- [potential-reviewed](checkpoints/potential-reviewed.json) → [audit-potential](README.md#audit-potential). The finite common-answer test and the first readings support keeping the old edition. No sensory conclusions change.
+- [audit-return](checkpoints/audit-return.json) → [next-candidate](README.md#next-candidate). The scope justified one trial. All four decisive consequences were already identified. Leave the active skill unchanged.
+- [potential-reported](checkpoints/potential-reported.json) → [next-candidate](README.md#next-candidate). The test left no room to show an improvement on the four primary findings.
+- [workflow-pause](checkpoints/workflow-pause.json) → [workflow-check](README.md#workflow-check). Evaluate the last half-day of practice before any further perception investigation.
+- [workflow-reviewed](checkpoints/workflow-reviewed.json) → [workflow-check](README.md#workflow-check). Checked the revised verdict, the first-use comparisons and practical limits of the kit. No change to the next research question.
+- [workflow-return](checkpoints/workflow-return.json) → [next-candidate](README.md#next-candidate). Two proposed tests improved. The earlier grid shortcut answered a different question. The comparison of full procedures is open. Keep the working kit available.
+- [workflow-reported](checkpoints/workflow-reported.json) → [next-candidate](README.md#next-candidate). The initial historical comparison was withdrawn. What changed in the two proposals and in the dated record is identified.
+- [identity-reopened](checkpoints/identity-reopened.json) → [enduring-contact](README.md#enduring-contact). Reopen identity first. The last study showed a selective effect on a supplied connection. It left the outside question open.
+- [public-research-check](checkpoints/public-research-check.json) → [enduring-contact](README.md#enduring-contact). Checked the collected edition against the public research and its inventories. Preserve the open identity inquiry and the return order.
 
 ## survey
 
@@ -137,6 +209,34 @@ The available capacity was insufficient. The perception research can continue in
 
 Review if these change — [workers](changes.md#workers). [f12](../agenda/f12/README.md)
 
+## alignment
+
+**What would make measured intervals comparable?** · deferred
+
+We supplied corresponding positions for the new use of two marks. The same count of local ticks can represent different durations.
+
+**Last checked** — Timing argument and later usable signal checks complete. No clock experiment. The priority moved to a theory of sensory organisation.
+
+**Next** — Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act.
+
+**What would change this** — If a hidden timer separates the histories, revise the access claim. An operation can be given the correct pairing or a fixed standard. Those grants cannot explain their own origin. A correct pulse at the return alone cannot establish use of an earlier fraction.
+
+Review if these change — [one-path](studies.md#one-path), [after-use](studies.md#after-use), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [circularity](clarifications.md#circularity). [before-alignment.md](../agenda/before-alignment.md) · [passage](../reports/passage/README.md) · [lamp.csv](../experiments/one-path/evidence/lamp.csv) · [comparable-intervals](../reports/comparable-intervals/README.md) · [audit.md](../reports/comparable-intervals/audit.md) · [in-time.md](../reports/comparable-intervals/in-time.md)
+
+## next-candidate
+
+**How could a connection first become available in an activity?** · paused
+
+The new receiver and the table reader both have a supplied list of possible connections. A new selection can already be used without a dedicated detector. This leaves a question about how a particular connection becomes a candidate at all.
+
+**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
+
+**Next** — First review how to distinguish a fixed route opening from forming a new connection under a fixed rule. See one-or-two. No new perception trial has begun.
+
+**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
+
+Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+
 ## publish
 
 **Completed** · Publish the research and make it possible to resume. Published study guides distinguish completed follow-ups, controls and open comparisons. The checkpoint sequence reconstructs the two interruptions at the level needed for a public handover.
@@ -148,6 +248,12 @@ Review if these change — [communication](clarifications.md#communication), [cr
 **Completed** · How could a later reading be connected to the earlier occasion?. Tested the signed timing difference, changed the original entries across the copy boundary, and removed isolated earlier openings. A common age can differ from every actual journey. The full-history comparisons and the item controls are complete.
 
 Review if these change — [priority](changes.md#priority), [columns](changes.md#columns), [third](changes.md#third), [scale](clarifications.md#scale), [roles](clarifications.md#roles), [contents](clarifications.md#contents), [credit](clarifications.md#credit), [refute](clarifications.md#refute). [28-cases.json](../experiments/connected/evidence/records/28-cases.json) · [Ada-next-session.md](../experiments/contact-survey/evidence/theory/Ada-next-session.md) · [agenda](../agenda/README.md)
+
+## shutter
+
+**Completed** · Can a recipient withdraw a use without losing the reading?. Both timers and the unrelated pairing survived. A correct pairing can stop too. A conflict can pass between cycles. Ordinary recovery required the supplied expiry rule. See after-use and continued-use.
+
+Review if these change — [receipt-logic](studies.md#receipt-logic), [first-pair](changes.md#first-pair), [late-reading](studies.md#late-reading), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [agenda](../agenda/README.md) · [receipt.md](../agenda/receipt.md) · [witness.csv](../experiments/late-reading/evidence/pairs/witness.csv) · [late-reading](../reports/late-reading/README.md)
 
 ## log
 
@@ -166,5 +272,77 @@ Review if these change — [access](changes.md#access). [verify_snapshot.py](../
 **Completed** · Can a predicted misassignment discriminate perceptual mechanisms?. Series 24 was replayed. Two true readings gave a false use without an internal conflict. The new timing and simultaneous light comparisons are complete. The active comparison of apparatus identity over time remains a separate proposal.
 
 Review if these change — [connected](studies.md#connected), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [automatic](clarifications.md#automatic), [roles](clarifications.md#roles), [refute](clarifications.md#refute). [26-four.txt](../experiments/connected/evidence/plans/26-four.txt)
+
+## assumption-review
+
+**Completed** · Did the comparison assume what it was meant to explain?. Recorded a recurring circularity check and qualified what the two timing studies show. The earlier proposal remains unrun.
+
+Review if these change — [late-reading](studies.md#late-reading), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [before-the-late-reading.md](../agenda/before-the-late-reading.md) · [before-pairing.md](../agenda/before-pairing.md)
+
+## creative-review
+
+**Completed** · Rebuild and try the creative investigation skill. Rebuilt the six creative functions as hard-to-vary, tested with three fresh auditors on 25 studies, replayed the key comparisons and checked the revised skill on three further short tasks.
+
+Review if these change — [logic](clarifications.md#logic), [refute](clarifications.md#refute), [credit](clarifications.md#credit), [circularity](clarifications.md#circularity). [semantics-audit.md](../reports/semantics-audit.md) · [coordination](../sources/coordination/README.md)
+
+## passage
+
+**Completed** · Which differences can reach another activity?. The next contact and the recipient’s access determined which difference was transmitted. A later activity used a surviving mark. The study one-path separates this result from identifying a hidden past.
+
+Review if these change — [after-use](studies.md#after-use), [continued-use](changes.md#continued-use), [contents](clarifications.md#contents), [automatic](clarifications.md#automatic), [moving-lights](studies.md#moving-lights), [connected](studies.md#connected). [after-use](../reports/after-use/README.md) · [order.txt](../experiments/after-use/evidence/order.txt)
+
+## reader-needs
+
+**Completed** · Which parts of a report does the later activity require?. The shared-example study established the conditional six and 21 message bounds. An unchanged short comparison must match three with seven incorrectly after expiry under the six-message limit. The clock proposal remains separate.
+
+Review if these change — [one-path](studies.md#one-path), [transmission](changes.md#transmission), [contents](clarifications.md#contents), [automatic](clarifications.md#automatic), [circularity](clarifications.md#circularity). [before-shared-example.md](../agenda/before-shared-example.md) · [cases.md](../reports/passage/cases.md)
+
+## directed-use
+
+**Completed** · Whose error was the attachment to the wrong opening?. Compared two explanations of the same preparation in reports/about-an-opening. The actual release was an earlier standard of the inquiry. A conditional use and an unconditional attribution remain distinguishable in principle. No exclusive attribution follows from the record. The paper arguments and independent review are complete.
+
+Review if these change — [perception-agenda](studies.md#perception-agenda), [theory-first](clarifications.md#theory-first), [automatic](clarifications.md#automatic), [roles](clarifications.md#roles), [late-reading](studies.md#late-reading), [subjects](studies.md#subjects), [contents](clarifications.md#contents). [programme.md](../reports/perception-agenda/programme.md) · [sources.md](../reports/perception-agenda/sources.md) · [review.md](../reports/perception-agenda/review.md) · [before-the-late-reading.md](../agenda/before-the-late-reading.md) · [stage.py](../experiments/late-reading/evidence/stage.py) · [receiver.py](../experiments/late-reading/evidence/receiver.py)
+
+## one-selection
+
+**Completed** · Did two later activities use the same earlier selection?. Compared the two-light rule with exact archived rows, an independent replay account, a duplicate calculation and three other uses. See reports/one-selection. The assignment constrains two later registrations. The first sign itself does not enter the later visit. Stronger claims require different evidence.
+
+Review if these change — [subject-matter](studies.md#subject-matter), [perception-agenda](studies.md#perception-agenda), [grounding](clarifications.md#grounding), [theory-first](clarifications.md#theory-first), [automatic](clarifications.md#automatic), [what-changed](studies.md#what-changed), [second-use](studies.md#second-use), [colour](README.md#colour). [consequences.md](../reports/about-an-opening/consequences.md) · [programme.md](../reports/perception-agenda/programme.md) · [timing.md](../reports/perception-agenda/timing.md) · [circle.py](../experiments/what-changed/evidence/circle.py) · [course.py](../experiments/what-changed/evidence/course.py) · [second-use](../experiments/second-use/README.md)
+
+## missing-reading
+
+**Completed** · Can an independently described recipient expose the effect of a missing reading?. Read the five original cases against an existing receiver. See reports/a-missing-occasion. A joint fall occurs and is overwritten. This device does not resolve unmarked loss. Greedy late reconstruction remains possible. The X and Y worker has a real later use, with the grouping supplied.
+
+Review if these change — [one-past](studies.md#one-past), [one-selection](README.md#one-selection), [subject-matter](studies.md#subject-matter), [perception-agenda](studies.md#perception-agenda), [grounding](clarifications.md#grounding), [theory-first](clarifications.md#theory-first), [automatic](clarifications.md#automatic). [consequences.md](../reports/one-selection/consequences.md) · [survival.md](../reports/one-selection/survival.md) · [programme.md](../reports/perception-agenda/programme.md) · [timing.md](../reports/perception-agenda/timing.md) · [absence.md](../reports/perception-agenda/absence.md) · [agenda](../agenda/README.md)
+
+## where-entered
+
+**Completed** · What makes two readings count together when their places have not been assigned together?. The sound archive supplied an earlier instance. On the ring a position outside the two candidates changes which total enters the comparison. The 025 prefix isolates that position. The three-block case distinguishes an unidentifiable earlier contribution from its retained effects.
+
+Review if these change — [another-occasion](studies.md#another-occasion), [missing-reading](README.md#missing-reading), [one-past](studies.md#one-past), [subject-matter](studies.md#subject-matter), [perception-agenda](studies.md#perception-agenda), [grounding](clarifications.md#grounding), [theory-first](clarifications.md#theory-first), [automatic](clarifications.md#automatic). [consequences.md](../reports/a-missing-occasion/consequences.md) · [inside.md](../reports/a-missing-occasion/inside.md) · [rivals.md](../reports/a-missing-occasion/rivals.md) · [second-question](../experiments/second-question/README.md) · [programme.md](../reports/perception-agenda/programme.md) · [consequences.md](../reports/one-selection/consequences.md) · [agenda](../agenda/README.md)
+
+## before-a-row
+
+**Completed** · What can make separate contacts constrain one another without a common display or clock?. Separate gates can connect a waiting amount to a later comparison. The end order can be forced without delivery order settling it. A third passage can make the first two mutually exclusive. A reset or a second Middle defeats the outside conclusion with identical arrivals.
+
+Review if these change — [count-together](studies.md#count-together), [where-entered](README.md#where-entered), [theory-first](clarifications.md#theory-first), [automatic](clarifications.md#automatic), [roles](clarifications.md#roles), [scale](clarifications.md#scale), [grounding](clarifications.md#grounding), [continuity](studies.md#continuity), [occasions](studies.md#occasions). [count-together](../reports/count-together/README.md) · [argument.md](../reports/count-together/argument.md) · [results.md](../reports/count-together/results.md) · [serial.py](../experiments/continuity/evidence/serial.py) · [Before-separate-arrivals.txt](../experiments/continuity/evidence/Before-separate-arrivals.txt) · [occasions](../experiments/occasions/README.md) · [agenda](../agenda/README.md)
+
+## one-middle
+
+**Completed** · What could distinguish one enduring switch from two?. The two original passive inlets permit exactly the same finite records with one irreversible switch or two independent switches. The use can depend on a weaker restriction. A later effect can selectively prevent just one joint application. See one-or-two.
+
+Review if these change — [unpaired-pulses](studies.md#unpaired-pulses), [before-a-row](README.md#before-a-row), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [scale](clarifications.md#scale), [grounding](clarifications.md#grounding), [roles](clarifications.md#roles), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [continuity](studies.md#continuity). [before-a-row](../reports/before-a-row/README.md) · [argument.md](../reports/before-a-row/argument.md) · [results.md](../reports/before-a-row/results.md) · [two-meanings.md](../reports/before-a-row/two-meanings.md) · [outside.json](../experiments/unpaired-pulses/evidence/outside.json) · [relay.py](../experiments/unpaired-pulses/evidence/relay.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+
+## audit-potential
+
+**Completed** · Do the recorded differences support a specific improvement to Hard to Vary?. The scope justified one trial. All four decisive consequences were already identified. Leave the active skill unchanged.
+
+Review if these change — [audit-rule](clarifications.md#audit-rule), [review-method](clarifications.md#review-method), [audit-use](changes.md#audit-use), [theory-first](clarifications.md#theory-first). [audit-comparison.md](../agenda/audit-comparison.md) · [checks.md](../.agents/skills/hard-to-vary/references/checks.md)
+
+## workflow-check
+
+**Completed** · Does challenging the question and proposed tests sooner change what they can decide?. Two proposed tests improved. The earlier grid shortcut answered a different question. The comparison of full procedures is open. Keep the working kit available.
+
+Review if these change — [theory-first](clarifications.md#theory-first), [audit-check-boundary](changes.md#audit-check-boundary), [audit-rule](clarifications.md#audit-rule). [workflow-review.md](../agenda/workflow-review.md) · [test.md](../reports/workflow-review/test.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

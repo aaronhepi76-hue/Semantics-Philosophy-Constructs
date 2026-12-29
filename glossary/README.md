@@ -6,6 +6,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Constraint.** [Two contacts can constrain what happened or constrain each other](../reports/before-a-row/two-meanings.md). In the first case, taking them together rules out a history each alone still allows. In the second, given the background, either may occur but they cannot both occur. Ask separately whether one contact changed how the recipient could use the other.
+
+[Read the three roles in a single example](../reports/count-together/README.md). When a later comparison uses an earlier total, ask separately which readings contributed to it and whether their origins are still distinguishable. A restriction can keep additional applications out even when it never triggers the surviving one.
+
 **Sensing.** A variation has an effect through a particular sensitivity at a particular time. Passive means that a contact can respond without first asking a question. A receptor can transform, accumulate or compare what reaches it. An earlier action may have determined where it is pointed. Ask which differences still reach the next operation. [Lamp and background](../experiments/sensor-limits/README.md)
 
 **Observing.** Something is registered as being so, of something, on an occasion. In the formal test a particular report depends in a specified way on a particular source. Calling a report a **primitive judgement** for Ada makes a further claim about what it counts as for her. We can ask which alternative accounts of her response have been excluded. Speech, action and a defence of the reading are unnecessary for the formal test. [What was the zero about?](../experiments/subjects/README.md)
@@ -13,6 +17,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 **Perceiving.** The contribution by which something is held together, distinguished from something else, continued or related for a recipient. A way of following an individual can determine which past a new observation is compared with. Perception might also organise relations across one display. The term remains a proposal about the work being done. [Following an individual](../reports/sensing-observing-perceiving/05-individuals.md)
 
 **How these can interact.** Earlier observations of place help determine which history is continued. That history supplies the subject of a later observation of change. What has been observed can also alter what the recipient exposes itself to next. There is no requirement for three distinct devices or a single order of events.
+
+**Using several connections together.** Here each connection is something a later operation could rely on, such as the entrance having closed by the time the exit opened. Separate possibility means that for each connection some history fits. Joint possibility requires one history that fits them all. Even when all pairs remain possible the entire selection can fail. A receiver may be built to prevent just that use. [Example and proof](../reports/one-or-two/retaining.md)
 
 ## Inference and criticism
 

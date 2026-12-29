@@ -253,5 +253,761 @@
       "agenda/README.md",
       "agenda/receipt.md"
     ]
+  },
+  "pairing-scope": {
+    "title": "Using an earlier pairing and explaining how it arose",
+    "kind": "qualified",
+    "before": "The summary blurred two questions. When does reusing earlier pairings mislead the recipient? How did the recipient come to pair events in the first place?",
+    "now": "Only the source of the delayed reading in the first study’s earlier examples was unambiguous. Each example started empty with one opening. No earlier delivery could carry over. Ada measured the elapsed time. The later test had two openings and no source label. The follow-up allowed two openings even in the earlier examples and supplied a rule for retaining common ages. Neither study explained how that rule originated.",
+    "why": "A reading arriving at tick 5 could have travelled five ticks from the opening at tick 0 or four from the opening at tick 1. If the apparatus opens only at tick 0, the setup settles the source. With both openings present, keeping common ages forces 5 from {4, 5} and {5, 6}. The same accessible history occurs with journeys of 5 and 5 or of 4 and 6. A common age cannot by itself establish a common journey time.",
+    "survives": "The conditional timing predictions, actual uses and indistinguishable histories stand. For the proposed withdrawal study, identify in advance whether the design already names the affected use or directly instructs which use to suspend. Such a design can test the consequences of suspension while leaving its origin open.",
+    "depends": [
+      "circularity",
+      "duration-link",
+      "late-reading",
+      "credit",
+      "communication"
+    ],
+    "refs": [
+      "agenda/before-the-late-reading.md",
+      "experiments/late-reading/evidence/stage.py",
+      "experiments/late-reading/evidence/records/calibration.csv",
+      "experiments/late-reading/evidence/pairs/starts.csv",
+      "agenda/before-pairing.md",
+      "experiments/late-reading/evidence/two_openings.py",
+      "experiments/late-reading/evidence/pairs/witness.csv",
+      "agenda/episode.md"
+    ],
+    "aliases": [
+      "tautology in the timing study",
+      "circularity in pairing",
+      "five ticks",
+      "single opening",
+      "origin of the pairing rule",
+      "unambiguous environment",
+      "unambiguous source",
+      "one possible source"
+    ]
+  },
+  "omission-scope": {
+    "title": "Omitting an example and suspending a use",
+    "kind": "qualified",
+    "before": "The return proposal asked how the use of five as a journey time could stop while an observation survived. Setting aside an earlier example might be mistaken for the same operation.",
+    "now": "An age present in every earlier example stays present if one is omitted. Omission can restore alternatives. Adding another example can remove five, but an empty intersection then stays empty at that pulse. Suspending a former use while retaining its observation is a separate question.",
+    "why": "Starts (1,2) and (1,10) agree on every ordinary probe. With example 1 omitted their remaining pairs give opposite attachments at ages seven and six. The examiner specified the example to disregard. Ordinary matching never needed the lost distinction.",
+    "survives": "The recorded timing findings stand. Keep the proposed comparison after use. Identify what selects the reliance to suspend, who supplies that selection and which operation could restore it. The audit did not implement that change.",
+    "depends": [
+      "creative-audit",
+      "review-method",
+      "pairing-scope",
+      "credit"
+    ],
+    "aliases": [
+      "deleting a premise",
+      "what to withdraw",
+      "single omission",
+      "age versus journey time"
+    ],
+    "refs": [
+      "reports/creative-review/README.md",
+      "experiments/creative-audit/evidence/k1.txt",
+      "experiments/creative-audit/evidence/k2.txt",
+      "experiments/late-reading/evidence/two_openings.py",
+      "reports/late-reading/README.md"
+    ]
+  },
+  "audit-use": {
+    "title": "Restrict Hard to Vary to one audit reviewer",
+    "kind": "qualified",
+    "before": "The general-purpose edition suggested exploratory work and gave all three reviewers the method.",
+    "now": "Use the designated audit entry for one reviewer only. Keep it out of brainstorming. Compare with two unaided first passes in each of four distinct audits and record the decision in memory/audit-runs.md.",
+    "why": "Three assisted reviews cannot separate what this prompt added from what another review would have found. Even a distinct return in the new comparison cannot establish that the method caused it.",
+    "survives": "The pilot, short follow-ups and replayable findings stand. The 1.1 audit checks remain unchanged. The earlier recommendations for use are superseded.",
+    "aliases": [
+      "skill retirement",
+      "review instruction"
+    ],
+    "depends": [
+      "audit-rule",
+      "review-method",
+      "creative-audit"
+    ],
+    "refs": [
+      "agenda/audit-comparison.md",
+      ".agents/skills/hard-to-vary/README.md"
+    ]
+  },
+  "continued-use": {
+    "title": "A continuing comparison can stop without identifying a mistake",
+    "kind": "qualified",
+    "before": "The timing work could change an attachment before use. The proposed suspension had not tested whether a use already delivering results would change, whether it could miss a conflict or what could recover it.",
+    "now": "A connection to the return duration can distinguish two otherwise identical uses. The interval and an unrelated use remain active. Deletion occurs when a cycle encounters a loss. A lower process can distinguish two histories with matching earlier outputs. Do not infer a past mistake or grant that distinction to another process.",
+    "why": "The two hidden sender histories can have identical contacts. By contrast changing the order of earlier contacts can leave every earlier admission and delivery the same yet change the next delivery. The reviewed moving-window case and the unchanged interval separate these claims.",
+    "survives": "The marker proposal is separate. The timing, omission, earlier access and survey results stand. The last-three construction supplies the rule, not an origin for criticism. Examine what can cross into the later activity. The first paired review is recorded in memory/audit-runs.md.",
+    "depends": [
+      "after-use",
+      "attachment",
+      "duration-link",
+      "priority",
+      "shutter",
+      "stage",
+      "contents",
+      "omission-scope"
+    ],
+    "aliases": [
+      "selective suspension",
+      "before and after C",
+      "latent difference",
+      "missed conflict",
+      "first comparison of auditors"
+    ],
+    "refs": [
+      "reports/after-use/README.md",
+      "reports/after-use/limits.md",
+      "reports/after-use/review.md",
+      "experiments/after-use/evidence/order.txt"
+    ]
+  },
+  "access-to-change": {
+    "title": "Distinguish a possible further use from an actual communication",
+    "kind": "qualified",
+    "before": "The two old histories have different consequences on one later continuation. The examiner can reproduce each history with different additions.",
+    "now": "Compare what reaches one later recipient under the single continuation that actually occurs. Specify whether it receives old comparisons, all common ages, original contacts or several independent continuations.",
+    "why": "Possible consequences computed by an examiner do not by themselves give a difference to a later process.",
+    "survives": "The exact distinctions for every admitted set remain conditional results. The newer task concerns which differences are actually passed on.",
+    "depends": [
+      "passage",
+      "after-use",
+      "contents"
+    ],
+    "refs": [
+      "reports/after-use/README.md",
+      "experiments/after-use/evidence/order.txt"
+    ],
+    "aliases": [
+      "which future",
+      "higher access",
+      "available versus received"
+    ]
+  },
+  "transmission": {
+    "title": "What reaches a recipient can outlast what the original process can recover",
+    "kind": "qualified",
+    "before": "The last three age pairs could leave an unexpressed difference. An examiner could choose a future to expose it. Whether it affected another activity on the actual continuation still needed a test.",
+    "now": "Separate registration, potential effect, received effect and subsequent use. The next contact and access determined which differences were conveyed. A saved mark could still affect a lamp after the original processes became identical. Identical lamp results sometimes concealed dependence on different earlier marks.",
+    "why": "Exchanging only the stored marks reversed the lamps in a case with two silent comparisons. Blanking both saved marks extinguished both lamps in a different case. Unobserved variations in the new contacts can hide the earlier history. Indirect deductions about omitted ages can also follow from the allowed pairs.",
+    "survives": "Neither identifying the sender nor originating an explanation follows. The old state counts concern all potential responses. The supplied correspondence of ticks is a separate problem. See the second independent comparison in memory/audit-runs.md.",
+    "depends": [
+      "alignment",
+      "attachment",
+      "duration-link",
+      "one-path",
+      "priority",
+      "shutter",
+      "stage",
+      "contents"
+    ],
+    "aliases": [
+      "selective transmission",
+      "which difference reaches",
+      "retained versus used",
+      "two lamps",
+      "hidden input",
+      "earlier marks"
+    ],
+    "refs": [
+      "reports/passage/README.md",
+      "reports/passage/review.md",
+      "experiments/one-path/evidence/lamp.csv",
+      "experiments/one-path/evidence/boundaries.txt",
+      "agenda/before-alignment.md"
+    ]
+  },
+  "forced-grouping": {
+    "title": "A loss of shared conditions can force a particular false match",
+    "kind": "qualified",
+    "before": "The full age report gave a lamp a later use. The two earlier histories alone allowed a simpler signal based on five and whether a single age remained. Neither showed what any comparison under these conditions would need.",
+    "now": "Six possible messages suffice while a common example constrains the reports. Once the windows are independent, the counts change. Three and seven alone must have the same first message under the six-value limit. With the same access and unchanged comparison they must then produce a false match. Two with seven is particular to one grouping.",
+    "why": "Any two of six separating first reports admit the same later report requiring opposite results. Seven conflicts with five of their labels. The remaining label belongs to three. All four feasible singleton groupings and a seventh-message control were checked. One, two and three additions were replayed over the fifteen pairs.",
+    "survives": "The lamp result and timing comparisons stand. This is a necessity conditional on a purpose, a family of histories and access. It neither implies that every fixed architecture has illusions nor supplies the origin of criticism. Clock correspondence remains a separate proposal. The audit record now covers three distinct comparisons.",
+    "depends": [
+      "attachment",
+      "duration-link",
+      "priority",
+      "shared-example",
+      "shutter",
+      "stage",
+      "contents"
+    ],
+    "aliases": [
+      "which illusion is forced",
+      "unnamed ages",
+      "shared example",
+      "false match after expiry",
+      "three and seven"
+    ],
+    "refs": [
+      "reports/shared-example/README.md",
+      "reports/shared-example/review.md",
+      "experiments/shared-example/evidence/classes.txt",
+      "agenda/before-alignment.md"
+    ]
+  },
+  "between-occasions": {
+    "title": "Two clocks can agree now and still fail to connect two occasions",
+    "kind": "qualified",
+    "before": "The lamp used corresponding tick positions. The first paper answer said that a shared event could supply a relative scale if it persisted. That could be read as requiring the same ratio of the two clocks at each instant.",
+    "now": "The comparison depends on the actual ticks used at the two different targets. Doubling both tick lengths only at the second target preserves every simultaneous ratio and can turn a match into four against eight. If only proportions survive, consider possible counts and tick lengths together within each history.",
+    "why": "A repeated duration and a stable tick for both measurements in each episode suffice if each target stays connected to its own reference. A reference that stretches too can conceal the change. The later reader may also have lost what a correct conversion could compare.",
+    "survives": "The supplied lamp comparisons and the earlier message counts stand under their original assumptions. The separate limits on memory concern changed access. The clock experiment remains proposed. This special two-assisted review leaves the fourth ordinary comparison pending.",
+    "depends": [
+      "alignment",
+      "attachment",
+      "duration-link",
+      "interval-answer",
+      "priority",
+      "shutter",
+      "stage",
+      "contents"
+    ],
+    "aliases": [
+      "shared scale",
+      "both clocks slowed",
+      "common drift",
+      "fixed travel time",
+      "both rates double",
+      "counts versus duration",
+      "3,366",
+      "two reviewers with the skill"
+    ],
+    "refs": [
+      "reports/comparable-intervals/first-answer.md",
+      "reports/comparable-intervals/README.md",
+      "reports/comparable-intervals/transfer.md",
+      "reports/comparable-intervals/audit.md",
+      "reports/comparable-intervals/memory.md",
+      "agenda/before-alignment.md"
+    ]
+  },
+  "timely-use": {
+    "title": "An exact comparison can arrive too late to guide the act",
+    "kind": "qualified",
+    "before": "The argument about durations asked what the complete record determines. This left open whether a comparison could affect the act when it was required.",
+    "now": "Compare the first usable difference with the earliest tick requiring different responses. When the trip and activity start together, a four-unit wait cannot be repeated on both clocks. Twelve can be repeated only under immediate access. Sixteen works even if the first influence comes one tick later.",
+    "why": "The required pulses for a four-unit wait are due on tick one or two, but the first possible difference arrives at tick three. With a sixteen-unit wait the replies precede the pulses in both histories. A direct echo suffices for the twelve-unit case under immediate access and fails at sixteen.",
+    "survives": "The earlier argument about comparing measured durations and its memory bounds stand for their stated uses. The boundary for action depends on the twelve-unit reference, the two permitted tick lengths, access and the required response. The reference and timing rule are grants. No clock experiment ran.",
+    "depends": [
+      "alignment",
+      "between-occasions",
+      "interval-answer",
+      "automatic",
+      "logic",
+      "contents"
+    ],
+    "aliases": [
+      "first usable difference",
+      "early enough to act",
+      "echo",
+      "twelve and sixteen",
+      "one tick late",
+      "when to act",
+      "which tick"
+    ],
+    "refs": [
+      "reports/comparable-intervals/in-time.md",
+      "reports/comparable-intervals/audit.md"
+    ]
+  },
+  "agenda-shift": {
+    "title": "A theory of perceptual organisation takes priority over another clock comparison",
+    "kind": "qualified",
+    "before": "The proposed next operation was to vary two clocks together and alter the travel time of a signal. The first draft of the new agenda also proposed looking for matching earlier lists with different ordinary joint reports in three recorded series.",
+    "now": "Defer the clock comparison. The restricted archive cannot yield that pair on the original rules. Separate the distinctions which reach one use, the combinations that can reach several uses, and which contribution really ran. The fixed summary question for one lost delivery has a conditional answer. Concentrate on what directed a particular practice at the subject of an observation.",
+    "why": "The causally effective unit depends on the use. The movement law preserves separate future lists even when joint reports differ. A distinction that settles a later use can disappear from the present verdict. Equivalent relations can be rebuilt. We need a proposed mechanism and discriminating alternatives before any new experiment.",
+    "survives": "The earlier deductions about comparable intervals, the echo alternative and time of action survive. Revisit only when a specific perceptual use depends on comparing durations. The stronger criterion for judgement and the origin of continuity remain open. The special audit does not count toward the standing fourth comparison.",
+    "depends": [
+      "theory-first",
+      "perception-agenda",
+      "alignment",
+      "interval-answer",
+      "timely-use",
+      "between-occasions",
+      "priority",
+      "roles",
+      "automatic",
+      "attachment",
+      "duration-link",
+      "stage",
+      "directed-use",
+      "shutter"
+    ],
+    "aliases": [
+      "defer clock",
+      "what now",
+      "before the clock",
+      "new priority",
+      "research agenda",
+      "do not run",
+      "sensing observation perception"
+    ],
+    "refs": [
+      "reports/perception-agenda/programme.md",
+      "reports/perception-agenda/open.md",
+      "reports/perception-agenda/transfer.md",
+      "reports/perception-agenda/review.md",
+      "reports/comparable-intervals/README.md"
+    ]
+  },
+  "whose-error": {
+    "title": "A wrong attachment and a false report of origin",
+    "kind": "qualified",
+    "before": "The two-opening comparison located a wrong single address against the recorded release. A stronger reading treated that as an established mistake of perception for the recipient.",
+    "now": "Keep the predicted cross-occasion use. Ask separately what made a given address an indication of the actual sender and where that responsibility applied. A correct conditional list, a directive to read an entry and a report of the actual sender have different conditions of success. Even a practice allowed to say nothing can be responsible for each answer given.",
+    "why": "The planned comparison with the source was real and the composer used the measured address. The same provisions allow a demonstration of the failure of a timing relation. Identical signals in 0805 and 0811 preclude both a required correct single answer in 0811 and a guarantee that every single answer is true across both. Later retention cannot make earlier actions into reports retrospectively.",
+    "survives": "All archived calculations, controls and conditional results stand. The attribution of primitive judgement and a subject-specific responsibility beyond covered journeys remain open. Continue with the history of a shared use independently of deciding origin. Preserve the deferred timing comparison. The fourth ordinary audit leaves the designated-reviewer arrangement in place.",
+    "aliases": [
+      "what was wrong",
+      "illusion for Ada",
+      "correct conditional",
+      "withhold answer",
+      "reliable timing",
+      "misattachment",
+      "purpose",
+      "automatic recipient",
+      "truth versus silence",
+      "scope of duty"
+    ],
+    "depends": [
+      "subject-matter",
+      "grounding",
+      "directed-use",
+      "one-selection",
+      "attachment",
+      "duration-link",
+      "priority",
+      "shutter",
+      "stage",
+      "agenda-shift",
+      "audit-use",
+      "alignment"
+    ],
+    "refs": [
+      "reports/about-an-opening/uses.md",
+      "reports/about-an-opening/preparation.md",
+      "reports/about-an-opening/return.md",
+      "reports/about-an-opening/symmetry.md",
+      "reports/about-an-opening/consequences.md",
+      "reports/about-an-opening/review.md"
+    ]
+  },
+  "report-and-state": {
+    "title": "The report and what survives can differ in either direction",
+    "kind": "qualified",
+    "before": "The shared selection had been traced within a single report. It was still open which particular earlier contribution would reach two registrations on separate arrivals. A later reading of the remaining record could be mistaken for a history of what had been used.",
+    "now": "Keep a history of the first use, its time, and what survives to the next. On the ring a single earlier assignment supplies both a later comparison and a still later visit registration. That is enough for two uses in the recurring procedure. Leave the stronger claim about separate users of a standing identity open. Check whether a retained provision is still active when the later act arrives.",
+    "why": "Two recent reports coincide while a later identical input exposes a different visit. Conversely identical states follow two distinct visit reports. Recomposition can mimic both. In the symbolic case an earlier clash can remove a candidate before a reply arrives. The same surviving replacements conceal a difference in which reply mattered.",
+    "survives": "Keep the original movement study, the earlier joined comparison and the proposition about a possible subject distinct. The four-place colour substitution remains unrun. Move to the missing-reading problem on existing material. Keep the clock and the origin of criticism deferred.",
+    "aliases": [
+      "separate fields",
+      "agreement hides recalculation",
+      "scope of sharing",
+      "evidence of earlier use",
+      "two activities",
+      "what survives",
+      "unused prediction",
+      "display three",
+      "display four"
+    ],
+    "depends": [
+      "one-past",
+      "one-selection",
+      "stage",
+      "duration-link",
+      "missing-reading",
+      "attachment",
+      "shutter",
+      "whose-error",
+      "perception-agenda",
+      "colour",
+      "alignment",
+      "priority",
+      "audit-use"
+    ],
+    "refs": [
+      "reports/one-selection/conditions.md",
+      "reports/one-selection/survival.md",
+      "reports/one-selection/rivals.md",
+      "reports/one-selection/other-uses.md",
+      "reports/one-selection/consequences.md",
+      "reports/one-selection/review.md"
+    ]
+  },
+  "break-and-loss": {
+    "title": "A fresh response, a change in a shared condition and a lost report can come apart",
+    "kind": "qualified",
+    "before": "The detector study already separated requests, samples, deliveries and uses. The one-loss comparison supplied a complete reference and one missing delivery. The proposal to look for recovery affecting a later contribution would repeat a case that already exists.",
+    "now": "Ask what changed before the next act and at what boundary. A contact can use a break without reporting it separately. Two records can force an extra change without a common sampling rhythm. Inferring a missing report takes more. The contact can affect which rows supply a forecast even when we have supplied which readings share a row. Focus on what determines that grouping.",
+    "why": "The readiness exchange changes a later pulse. A pulse can spend a supply with no immediate current. Three X and Y cases separate the choice of earlier contributions under given grouping from the inaccessible timing of the entries. The opposing triples and the length limits separate outside change, loss and later access. A temporary joint result may have no recipient.",
+    "survives": "Keep the original one-loss bounds, shared use of a light history, distinction between a report and what remains, corrected columns and open problem about the outside subject. There is no general requirement to save every history and no evidence of self-criticism here.",
+    "aliases": [
+      "quiet and absent",
+      "silent pulse",
+      "fresh reading",
+      "missing mark",
+      "sealed list",
+      "clockless boundary",
+      "crossed signs",
+      "transient result",
+      "loss and delay",
+      "expenditure",
+      "which rows count"
+    ],
+    "depends": [
+      "another-occasion",
+      "where-entered",
+      "missing-reading",
+      "report-and-state",
+      "whose-error",
+      "perception-agenda",
+      "alignment",
+      "colour",
+      "audit-use",
+      "priority",
+      "attachment",
+      "duration-link",
+      "shutter",
+      "stage"
+    ],
+    "refs": [
+      "reports/a-missing-occasion/inside.md",
+      "reports/a-missing-occasion/delivery.md",
+      "reports/a-missing-occasion/stretches.md",
+      "reports/a-missing-occasion/recipient.md",
+      "reports/a-missing-occasion/rivals.md",
+      "reports/a-missing-occasion/bounds.md",
+      "reports/a-missing-occasion/consequences.md",
+      "reports/a-missing-occasion/review.md"
+    ]
+  },
+  "partners-and-origin": {
+    "title": "The history that contributed and what can still be identified",
+    "kind": "qualified",
+    "before": "The next task was to seek a case where the contacts can alter which available earlier reading enters a particular use, without the investigator assigning the pair.",
+    "now": "Timing already does this under a given equal-gap rule. A change elsewhere can also alter the unique earlier input between displays even with both candidate records fixed. A surviving total can depend on an earlier amount after the receiver has lost the distinction between its possible origins.",
+    "why": "The closing comparison changes with the remote position alone in reachable states. Restricting attention to a single changed view or individual links can hide a dependence. In two longer histories, a different earlier visit report is followed by identical complete retained states. Lowering one opening amount exposes the separate routes.",
+    "survives": "We still need to explain what can constrain contacts without a shared row or clock. Assignment across displays, later use, acquisition of a rule and an observation about actual sources are distinct. The one-loss and contact results survive. No change to the deferred clock, criticism or colour questions.",
+    "aliases": [
+      "lost source of a contribution",
+      "moving the other light",
+      "pairing between displays",
+      "common row"
+    ],
+    "depends": [
+      "count-together",
+      "where-entered",
+      "break-and-loss",
+      "one-past",
+      "another-occasion",
+      "roles",
+      "stage",
+      "shutter",
+      "priority",
+      "duration-link",
+      "attachment",
+      "missing-reading",
+      "before-a-row"
+    ],
+    "refs": [
+      "reports/count-together/README.md",
+      "reports/count-together/results.md",
+      "reports/count-together/limits.md",
+      "reports/count-together/reservation.md",
+      "agenda/README.md",
+      "experiments/count-together/evidence/operands.json"
+    ]
+  },
+  "future-access": {
+    "title": "What can a later observation reveal after two records become identical?",
+    "kind": "qualified",
+    "before": "The summary of the moving lights could be read as ruling out recovery throughout the future of a reasoning machine.",
+    "now": "Two histories leave Circle in the same complete state. Each identical next input then produces the same report and state. This holds for any number of common steps. To rule out later discrimination altogether we would also have to rule out a distinguishing response from every available way of investigating the past.",
+    "why": "At place 4 the receiver reported a first visit in one history and a return in the other. The examiner kept this report. An agent that could consult it later and relate it to the two histories could exclude one. Circle had no such access. Equal outward reports alone would be weaker still, as the earlier detector with unequal remaining supplies illustrates.",
+    "survives": "An earlier reading can contribute even when its origin cannot be recovered from the state then retained. The argument sets no time limit and leaves later access open. A conjecture could be true in either case. The question about contacts before a common display is unchanged.",
+    "aliases": [
+      "future observations",
+      "irreversible loss",
+      "same future inputs",
+      "common continuation"
+    ],
+    "depends": [
+      "partners-and-origin",
+      "contents",
+      "another-occasion"
+    ],
+    "refs": [
+      "reports/count-together/results.md",
+      "experiments/count-together/evidence/operands.json",
+      "experiments/what-changed/evidence/circle.py",
+      "reports/a-missing-occasion/inside.md"
+    ]
+  },
+  "passage-and-use": {
+    "title": "The order outside, which reports can coexist and what passes inside",
+    "kind": "qualified",
+    "before": "The moving lights were already given as displays. Could separately arriving contacts constrain one another earlier? The first pulse example risked treating a restriction on the order of two rises as a restriction on the reports themselves.",
+    "now": "With one enduring switch that stays up, two reports can jointly force an order of the ends in either order of receipt. A background path can make the two reports individually possible and jointly impossible. This is a different restriction. A receiver can use the separate arrivals to let a strength reach a comparison even when the outside explanation fails. The source intervention now changes the live cell. The second receiver transmits only permission at each step.",
+    "why": "Left through Middle and Middle through Right permit both reports together. Add Right through Left and those same reports would close a circuit. With one reset or two middle switches the same delivered record permits the opposite outside order. In the corrected devices, after the first transfer, only the receiver fetching at the end responds to the original source changing. Only the other responds to a substitute amount at Middle.",
+    "survives": "The order-only limit with independent streams still applies. The new conclusion depends on persistent shared physical structure and on what reaches the particular use. It assigns no judgement of order or identity to Ada. A fresh contact could distinguish histories now indistinguishable. The separate clock, colour, survey and criticism work retains its conditions.",
+    "aliases": [
+      "persistent shared condition",
+      "common event",
+      "two possible reports",
+      "opposite order",
+      "live source correction",
+      "permission to fetch",
+      "one Middle or two"
+    ],
+    "depends": [
+      "unpaired-pulses",
+      "before-a-row",
+      "one-middle",
+      "future-access",
+      "partners-and-origin",
+      "roles",
+      "credit",
+      "another-occasion",
+      "scale",
+      "contents",
+      "logic",
+      "automatic",
+      "attachment",
+      "duration-link",
+      "missing-reading",
+      "priority",
+      "shutter",
+      "stage",
+      "where-entered"
+    ],
+    "refs": [
+      "reports/before-a-row/README.md",
+      "reports/before-a-row/two-meanings.md",
+      "reports/before-a-row/results.md",
+      "reports/before-a-row/limits.md",
+      "agenda/README.md",
+      "experiments/unpaired-pulses/evidence/distinguish.json",
+      "experiments/unpaired-pulses/evidence/outside.json"
+    ]
+  },
+  "which-end": {
+    "title": "Which end rose earlier?",
+    "kind": "qualified",
+    "before": "In the first reading copy the words “Right rose first” could include Middle in the comparison.",
+    "now": "The comparison is between Right and Left. With just the second report, Middle, Right, Left is possible. Right can precede Left even though it must follow Middle.",
+    "why": "In the reset history Middle rises and sends its pulse through Right. Only then does Right rise. Middle drops, allowing Left to rise later and send its own pulse through Middle.",
+    "survives": "The calculations compared the two ends throughout. The conclusions about incompatible reports, the transferred amount and the need to examine the supplied identity of Middle are unchanged.",
+    "aliases": [
+      "order of the ends",
+      "Middle can rise before both"
+    ],
+    "depends": [
+      "unpaired-pulses",
+      "passage-and-use",
+      "one-middle"
+    ],
+    "refs": [
+      "reports/before-a-row/README.md",
+      "reports/before-a-row/results.md",
+      "experiments/unpaired-pulses/evidence/outside.json"
+    ]
+  },
+  "conditional-combinations": {
+    "title": "Counting the switches gave way to asking which uses survive together",
+    "kind": "qualified",
+    "before": "The pulse study suggested distinguishing one enduring Middle from two. An early version of the next investigation then proposed asking whether every new combination needs its own detector.",
+    "now": "The original two wires admit the same finite reports in both arrangements. The activity can lose the use of two connections together and retain both singles. A separate reader handles any later selection on fixed candidates using one table of directions. That record can fail with fresh arrivals. The candidate list is still supplied.",
+    "why": "One switch that can drop can defeat the order. Two coupled switches can preserve it. A return across two connections defeats their conjunction while leaving each possible. Deactivating just the block brings the earlier 1 back into the final read. All pairs can work when a triple fails. One earlier report on which two sets differ provides the location for a separating later pair. The first account also missed one operand and reversed two counts of orders. See results sections 6 and 7.",
+    "survives": "The earlier deductions still require the stated persistence. The actual contact effect can arrive late. No fixed continuation distinguishes all 512 sets and a new kind of access can change what is recoverable. No individual has been counted by the receiver. No explanation or criticism was attributed to it. The clock, colour, survey and criticism proposals retain their conditions.",
+    "aliases": [
+      "a continuing middle",
+      "possible separately but impossible jointly",
+      "fixed candidate list",
+      "an extra detector per use",
+      "later selection or later report",
+      "formation versus activation"
+    ],
+    "depends": [
+      "one-or-two",
+      "one-middle",
+      "next-candidate",
+      "passage-and-use",
+      "which-end",
+      "future-access",
+      "roles",
+      "unpaired-pulses",
+      "one-past",
+      "after-use",
+      "automatic",
+      "logic",
+      "credit",
+      "contents",
+      "scale",
+      "attachment",
+      "before-a-row",
+      "duration-link",
+      "missing-reading",
+      "partners-and-origin",
+      "priority",
+      "shutter",
+      "stage",
+      "where-entered"
+    ],
+    "refs": [
+      "reports/one-or-two/README.md",
+      "reports/one-or-two/question.md",
+      "reports/one-or-two/results.md",
+      "reports/one-or-two/stretches.md",
+      "reports/one-or-two/retaining.md",
+      "agenda/README.md",
+      "experiments/one-or-two/evidence/repairs.json",
+      "experiments/one-or-two/evidence/table.json"
+    ]
+  },
+  "audit-check-boundary": {
+    "title": "A useful calculation can already be available in review",
+    "kind": "qualified",
+    "before": "Two earlier comparisons left a shortcut standing. An explicit check of every rule with the same information might expose a material weakness.",
+    "now": "Keep Hard to Vary 1.1a for one designated auditor alongside two unaided. The additional instruction did not meet the advance rule on four new works. Its check remains available as an argument.",
+    "why": "The old reviews already settled all four primary consequences. Stronger examples could add useful detail but could not provide a missing primary finding.",
+    "survives": "No conclusion about a causal effect of either edition. Keep verified differences without any subagent trace. Leave formation of a connection as a proposal.",
+    "aliases": [
+      "upgrade potential",
+      "trial edition",
+      "do we adopt the new audit"
+    ],
+    "depends": [
+      "audit-contrast",
+      "audit-potential",
+      "audit-use",
+      "audit-rule",
+      "review-method",
+      "theory-first",
+      "count-together",
+      "unpaired-pulses",
+      "one-or-two",
+      "next-candidate"
+    ],
+    "refs": [
+      "reports/audit-potential/README.md",
+      "reports/audit-potential/scope.md",
+      "reports/audit-potential/results.md",
+      "agenda/audit-trial.md"
+    ]
+  },
+  "workflow-scope": {
+    "title": "What does the research procedure improve?",
+    "kind": "qualified",
+    "before": "Two comparisons extended before use looked like earlier exposure of shortcuts than in the preceding investigations.",
+    "now": "The old shortcut predicted a sender. The recent tests concerned a selected input or a device response. The record supports keeping a practical plan check and separately dated changes. It cannot establish a generally superior workflow.",
+    "why": "Same 1 and same sender E in the first three rows of the old grid. Uses EL, L and none. A separate original pair already defeated the sender rule. Recent plans were repaired before recorded results but the identical values and the source copy needed later review.",
+    "survives": "Keep the active audit edition. Use the optional question check at consequential changes of direction. Keep the plan review, the possibility of stopping at a deduction and the final interpretation check distinct. Formation of a connection remains proposed.",
+    "aliases": [
+      "claim about earlier detection withdrawn",
+      "which question did the shortcut answer",
+      "working kit"
+    ],
+    "depends": [
+      "workflow-check",
+      "workflow-comparison",
+      "audit-check-boundary",
+      "next-candidate",
+      "theory-first",
+      "review-method",
+      "audit-rule"
+    ],
+    "refs": [
+      "reports/workflow-review/README.md",
+      "workflow/REVIEW.md",
+      "workflow/START-HERE.md",
+      "tools/check_workflow.py"
+    ]
+  },
+  "public-research-view": {
+    "title": "What can a reader reproduce from this edition?",
+    "kind": "clarified",
+    "before": "The working reports referred to their local revision history and earlier review records.",
+    "now": "Use the public studies and the public calculations to check the research. Earlier working revision numbers do not establish chronology in this collected edition.",
+    "why": "The public edition excludes private and individual review material. The reading editions and affected inventories have been rebuilt.",
+    "survives": "The scientific comparisons and their qualifications remain. The question about an enduring individual is open. No change of priority for the other lines follows from collecting this edition.",
+    "aliases": [
+      "scope of collected edition",
+      "working revisions"
+    ],
+    "depends": [
+      "access-to-change",
+      "after-use",
+      "agenda-shift",
+      "alignment",
+      "another-occasion",
+      "assumption-review",
+      "attachment",
+      "audit-check-boundary",
+      "audit-contrast",
+      "audit-potential",
+      "audit-rule",
+      "audit-use",
+      "before-a-row",
+      "between-occasions",
+      "break-and-loss",
+      "circularity",
+      "communication",
+      "conditional-combinations",
+      "continued-use",
+      "count-together",
+      "creative-audit",
+      "creative-review",
+      "credit",
+      "directed-use",
+      "duration-link",
+      "enduring-contact",
+      "forced-grouping",
+      "future-access",
+      "grounding",
+      "interval-answer",
+      "missing-reading",
+      "next-candidate",
+      "omission-scope",
+      "one-middle",
+      "one-or-two",
+      "one-past",
+      "one-path",
+      "one-selection",
+      "pairing-scope",
+      "partners-and-origin",
+      "passage",
+      "passage-and-use",
+      "perception-agenda",
+      "priority",
+      "reader-needs",
+      "report-and-state",
+      "review-method",
+      "roles",
+      "shared-example",
+      "shutter",
+      "stage",
+      "subject-matter",
+      "theory-first",
+      "timely-use",
+      "transmission",
+      "unpaired-pulses",
+      "where-entered",
+      "which-end",
+      "whose-error",
+      "workflow-check",
+      "workflow-comparison",
+      "workflow-scope"
+    ],
+    "refs": [
+      "sources/publication.md"
+    ]
   }
 }

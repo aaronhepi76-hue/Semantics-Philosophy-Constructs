@@ -1,0 +1,20 @@
+{
+  "id": "workflow-return",
+  "parents": [
+    "workflow-reviewed"
+  ],
+  "action": "resume",
+  "note": "Two proposed tests improved. The earlier grid shortcut answered a different question. The comparison of full procedures is open. Keep the working kit available.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "workflow-check": {
+      "state": "done",
+      "last": "Two proposed tests improved. The earlier grid shortcut answered a different question. The comparison of full procedures is open. Keep the working kit available."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

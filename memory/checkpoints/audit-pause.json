@@ -1,0 +1,38 @@
+{
+  "id": "audit-pause",
+  "parents": [
+    "combination-reported"
+  ],
+  "action": "pause",
+  "note": "Before examining where the list of candidate connections comes from, assess whether the audit material warrants a change to the review method.",
+  "focus": "audit-potential",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "First review how to distinguish a fixed route opening from forming a new connection under a fixed rule. See one-or-two. No new perception trial has begun."
+    },
+    "audit-potential": {
+      "title": "Do the recorded differences support a specific improvement to Hard to Vary?",
+      "why": "Before examining where the list of candidate connections comes from, assess whether the audit material warrants a change to the review method.",
+      "state": "active",
+      "last": "The prior comparison retained one assisted and two unaided readings. It did not identify an effect of the instructions.",
+      "next": "Scope the potential on the recorded differences and check the question before proposing an amendment. Stop if there is no defensible target.",
+      "test": "A recurring label, a raw count or a difference already fully addressed by an explicit procedure is insufficient. Try to refute any proposed operational distinction before testing it.",
+      "depends": [
+        "audit-rule",
+        "review-method",
+        "audit-use",
+        "theory-first"
+      ],
+      "refs": [
+        "agenda/audit-comparison.md",
+        ".agents/skills/hard-to-vary/references/checks.md"
+      ]
+    }
+  },
+  "told": []
+}

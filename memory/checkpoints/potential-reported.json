@@ -1,0 +1,14 @@
+{
+  "id": "potential-reported",
+  "parents": [
+    "audit-return"
+  ],
+  "action": "tell",
+  "note": "The test left no room to show an improvement on the four primary findings.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "audit-check-boundary"
+  ]
+}

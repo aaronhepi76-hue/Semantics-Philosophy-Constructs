@@ -1,0 +1,38 @@
+{
+  "id": "reader-open",
+  "parents": [
+    "transmission-reported"
+  ],
+  "action": "pause",
+  "note": "Separate the supplied report from the information needed by the single use before changing the comparison of durations.",
+  "focus": "reader-needs",
+  "returns": [
+    "alignment"
+  ],
+  "updates": {
+    "alignment": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "reader-needs": {
+      "title": "Which parts of a report does the later activity require?",
+      "why": "Separate the supplied report from the information needed by the single use before changing the comparison of durations.",
+      "state": "active",
+      "last": "The two histories established that some communication matters. All marks were supplied. The lamp comparison and timing remain fixed here.",
+      "next": "Compare pairs of reports that still share an example with pairs that no longer can rely on one. Prove which distinctions are forced.",
+      "test": "Reproduce both lamp outcomes with the same pair of messages, or disprove necessity with fewer distinctions under the same access.",
+      "depends": [
+        "one-path",
+        "transmission",
+        "contents",
+        "automatic",
+        "circularity"
+      ],
+      "refs": [
+        "agenda/before-shared-example.md",
+        "reports/passage/cases.md"
+      ]
+    }
+  },
+  "told": []
+}

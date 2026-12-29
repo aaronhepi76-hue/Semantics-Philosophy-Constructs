@@ -1,0 +1,2749 @@
+{
+  "key": "Read = [operands, count, total, registration]. Across = [source track, amount, registration].",
+  "installed": {
+    "before": {
+      "1": {
+        "origins": [
+          1
+        ],
+        "read": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      },
+      "2": {
+        "origins": [
+          1,
+          2
+        ],
+        "read": [
+          [
+            1,
+            3
+          ],
+          2,
+          4,
+          "equal"
+        ]
+      }
+    },
+    "before_final_block": {
+      "1": {
+        "origins": [
+          1
+        ],
+        "read": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      },
+      "2": {
+        "origins": [
+          1,
+          2
+        ],
+        "read": [
+          [
+            1,
+            3
+          ],
+          2,
+          4,
+          "equal"
+        ]
+      }
+    },
+    "after": {
+      "1": {
+        "origins": [
+          1
+        ],
+        "read": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      },
+      "2": {
+        "origins": [
+          2
+        ],
+        "read": [
+          [
+            3
+          ],
+          1,
+          3,
+          "below"
+        ]
+      }
+    },
+    "moves": [
+      [
+        [
+          "carry",
+          1,
+          -1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          "carry",
+          1,
+          0,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          "carry",
+          1,
+          1,
+          2
+        ],
+        1
+      ],
+      [
+        [
+          "carry",
+          2,
+          0,
+          1
+        ],
+        3
+      ],
+      [
+        [
+          "carry",
+          2,
+          1,
+          2
+        ],
+        3
+      ],
+      [
+        [
+          "mark",
+          "L",
+          "L",
+          "X1"
+        ],
+        "L"
+      ],
+      [
+        [
+          "mark",
+          "Y1",
+          "Y1",
+          "X2"
+        ],
+        "Y1"
+      ],
+      [
+        [
+          "mark",
+          "Y2",
+          "Y2",
+          "R"
+        ],
+        "Y2"
+      ],
+      [
+        [
+          "mark",
+          "Y2",
+          "Y2",
+          "N"
+        ],
+        "Y2"
+      ],
+      [
+        [
+          "mark",
+          "N",
+          "N",
+          "X1"
+        ],
+        "N"
+      ],
+      [
+        [
+          "mark",
+          "Y2",
+          "N",
+          "X1"
+        ],
+        "Y2"
+      ],
+      [
+        [
+          "block",
+          "Y2",
+          "X1",
+          1,
+          2
+        ],
+        "on"
+      ]
+    ],
+    "cells": {
+      "(1, -1)": 1,
+      "(1, 0)": 1,
+      "(1, 1)": 1,
+      "(1, 2)": 1,
+      "(2, 0)": 3,
+      "(2, 1)": 3,
+      "(2, 2)": 3
+    }
+  },
+  "one": [
+    {
+      "extra": [
+        [
+          "X1",
+          "N"
+        ],
+        [
+          "N",
+          "Y1"
+        ]
+      ],
+      "share": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      "close": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      },
+      "pulse": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      }
+    },
+    {
+      "extra": [
+        [
+          "Y1",
+          "N"
+        ],
+        [
+          "N",
+          "X1"
+        ]
+      ],
+      "share": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      "close": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      "pulse": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      }
+    },
+    {
+      "extra": [
+        [
+          "R",
+          "L"
+        ]
+      ],
+      "share": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      "close": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      "pulse": {
+        "tap": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ],
+        "through": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      }
+    }
+  ],
+  "old_and_new": [
+    {
+      "stage": "before return",
+      "old": [
+        0,
+        1,
+        "above"
+      ],
+      "new": [
+        0,
+        1,
+        "above"
+      ],
+      "before_junction": [
+        [
+          1
+        ],
+        1,
+        1,
+        "above"
+      ],
+      "installed": 1
+    },
+    {
+      "stage": "return before opposite amount",
+      "old": [
+        0,
+        1,
+        "above"
+      ],
+      "new": [
+        null,
+        null,
+        "waiting"
+      ],
+      "before_junction": [
+        [
+          1
+        ],
+        1,
+        1,
+        "above"
+      ],
+      "installed": 1
+    },
+    {
+      "stage": "opposite amount installed",
+      "old": [
+        null,
+        null,
+        "inhibited"
+      ],
+      "new": [
+        1,
+        3,
+        "below"
+      ],
+      "before_junction": [
+        [
+          1
+        ],
+        1,
+        1,
+        "above"
+      ],
+      "installed": 1
+    }
+  ],
+  "bypass": [
+    {
+      "rule": "share",
+      "other_held": [
+        "neither",
+        [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      ],
+      "both_wired": [
+        "other",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "candidate_cut": [
+        "other",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "both_cut": [
+        "neither",
+        [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      ]
+    },
+    {
+      "rule": "close",
+      "other_held": [
+        "candidate",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "both_wired": [
+        "candidate",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "candidate_cut": [
+        "other",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "both_cut": [
+        "neither",
+        [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      ]
+    },
+    {
+      "rule": "pulse",
+      "other_held": [
+        "candidate",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "both_wired": [
+        "candidate",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "candidate_cut": [
+        "other",
+        [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      ],
+      "both_cut": [
+        "neither",
+        [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      ]
+    }
+  ],
+  "calls": {
+    "at_two": [
+      {
+        "levels": [
+          1,
+          1
+        ],
+        "before": [
+          {
+            "operands": [
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          },
+          {
+            "operands": [
+              1,
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                2,
+                2
+              ],
+              "above"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "operands": [
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          },
+          {
+            "operands": [
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          }
+        ]
+      },
+      {
+        "levels": [
+          1,
+          3
+        ],
+        "before": [
+          {
+            "operands": [
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          },
+          {
+            "operands": [
+              1,
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                2,
+                4
+              ],
+              "equal"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "operands": [
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          },
+          {
+            "operands": [
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          }
+        ]
+      },
+      {
+        "levels": [
+          3,
+          1
+        ],
+        "before": [
+          {
+            "operands": [
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          },
+          {
+            "operands": [
+              3,
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                2,
+                4
+              ],
+              "equal"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "operands": [
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          },
+          {
+            "operands": [
+              1
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          }
+        ]
+      },
+      {
+        "levels": [
+          3,
+          3
+        ],
+        "before": [
+          {
+            "operands": [
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          },
+          {
+            "operands": [
+              3,
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                2,
+                6
+              ],
+              "below"
+            ]
+          }
+        ],
+        "after": [
+          {
+            "operands": [
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          },
+          {
+            "operands": [
+              3
+            ],
+            "actual_call": [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          }
+        ]
+      }
+    ],
+    "inspected": 48,
+    "reverse_settings": 144
+  },
+  "isolated": [
+    {
+      "stored_first": 1,
+      "isolated": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "lifted_untouched": [
+        [
+          1,
+          3
+        ],
+        2,
+        4,
+        "equal"
+      ],
+      "erasure_lifted": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "changed_while_blocked": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "lifted_after_change": [
+        [
+          3,
+          3
+        ],
+        2,
+        6,
+        "below"
+      ],
+      "blocked_again": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "earlier": [
+        [
+          1
+        ],
+        1,
+        1,
+        "above"
+      ]
+    },
+    {
+      "stored_first": 3,
+      "isolated": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "lifted_untouched": [
+        [
+          3,
+          3
+        ],
+        2,
+        6,
+        "below"
+      ],
+      "erasure_lifted": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "changed_while_blocked": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "lifted_after_change": [
+        [
+          1,
+          3
+        ],
+        2,
+        4,
+        "equal"
+      ],
+      "blocked_again": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ],
+      "earlier": [
+        [
+          3
+        ],
+        1,
+        3,
+        "below"
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "rule": "close",
+      "edge": [
+        "Y1",
+        "X1"
+      ],
+      "before": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "without_spread": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "after": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            2
+          ],
+          "read": [
+            [
+              3
+            ],
+            1,
+            3,
+            "below"
+          ]
+        }
+      },
+      "moves": [
+        [
+          [
+            "mark",
+            "Y1",
+            "Y1",
+            "X1"
+          ],
+          "Y1"
+        ],
+        [
+          [
+            "block",
+            "Y1",
+            "X1",
+            1,
+            1
+          ],
+          "on"
+        ],
+        [
+          [
+            "extend",
+            1,
+            1,
+            1,
+            2
+          ],
+          "on"
+        ]
+      ]
+    },
+    {
+      "rule": "close",
+      "edge": [
+        "Y2",
+        "X2"
+      ],
+      "before": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "without_spread": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        }
+      },
+      "after": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        }
+      },
+      "moves": [
+        [
+          [
+            "mark",
+            "Y2",
+            "Y2",
+            "X2"
+          ],
+          "Y2"
+        ],
+        [
+          [
+            "block",
+            "Y2",
+            "X2",
+            2,
+            2
+          ],
+          "on"
+        ],
+        [
+          [
+            "extend",
+            2,
+            2,
+            1,
+            2
+          ],
+          "on"
+        ]
+      ]
+    },
+    {
+      "rule": "share",
+      "edge": [
+        "X1",
+        "Y1"
+      ],
+      "before": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "without_spread": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "after": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            2
+          ],
+          "read": [
+            [
+              3
+            ],
+            1,
+            3,
+            "below"
+          ]
+        }
+      },
+      "moves": [
+        [
+          [
+            "mark",
+            "L",
+            "X1",
+            "Y1"
+          ],
+          "L"
+        ],
+        [
+          [
+            "mark",
+            "L",
+            "Y1",
+            "X2"
+          ],
+          "L"
+        ],
+        [
+          [
+            "mark",
+            "X1",
+            "X1",
+            "Y1"
+          ],
+          "X1"
+        ],
+        [
+          [
+            "block",
+            "X1",
+            "Y1",
+            1,
+            1
+          ],
+          "on"
+        ],
+        [
+          [
+            "mark",
+            "X1",
+            "Y1",
+            "X2"
+          ],
+          "X1"
+        ],
+        [
+          [
+            "extend",
+            1,
+            1,
+            1,
+            2
+          ],
+          "on"
+        ]
+      ]
+    },
+    {
+      "rule": "share",
+      "edge": [
+        "X2",
+        "Y2"
+      ],
+      "before": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "without_spread": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        }
+      },
+      "after": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        }
+      },
+      "moves": [
+        [
+          [
+            "mark",
+            "X2",
+            "X2",
+            "Y2"
+          ],
+          "X2"
+        ],
+        [
+          [
+            "block",
+            "X2",
+            "Y2",
+            2,
+            2
+          ],
+          "on"
+        ],
+        [
+          [
+            "mark",
+            "X2",
+            "Y2",
+            "R"
+          ],
+          "X2"
+        ],
+        [
+          [
+            "mark",
+            "Y1",
+            "X2",
+            "Y2"
+          ],
+          "Y1"
+        ],
+        [
+          [
+            "mark",
+            "Y1",
+            "Y2",
+            "R"
+          ],
+          "Y1"
+        ],
+        [
+          [
+            "extend",
+            2,
+            2,
+            1,
+            2
+          ],
+          "on"
+        ]
+      ]
+    },
+    {
+      "rule": "pulse",
+      "edge": [
+        "X2",
+        "L"
+      ],
+      "before": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "without_spread": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "after": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            2
+          ],
+          "read": [
+            [
+              3
+            ],
+            1,
+            3,
+            "below"
+          ]
+        }
+      },
+      "moves": [
+        [
+          [
+            "mark",
+            "X2",
+            "X2",
+            "L"
+          ],
+          "X2"
+        ],
+        [
+          [
+            "block",
+            "X2",
+            "L",
+            1,
+            1
+          ],
+          "on"
+        ],
+        [
+          [
+            "mark",
+            "X2",
+            "L",
+            "X1"
+          ],
+          "X2"
+        ],
+        [
+          [
+            "mark",
+            "Y1",
+            "X2",
+            "L"
+          ],
+          "Y1"
+        ],
+        [
+          [
+            "mark",
+            "Y1",
+            "L",
+            "X1"
+          ],
+          "Y1"
+        ],
+        [
+          [
+            "extend",
+            1,
+            1,
+            1,
+            2
+          ],
+          "on"
+        ]
+      ]
+    },
+    {
+      "rule": "pulse",
+      "edge": [
+        "R",
+        "Y1"
+      ],
+      "before": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "without_spread": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        }
+      },
+      "after": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        }
+      },
+      "moves": [
+        [
+          [
+            "mark",
+            "R",
+            "R",
+            "Y1"
+          ],
+          "R"
+        ],
+        [
+          [
+            "block",
+            "R",
+            "Y1",
+            2,
+            2
+          ],
+          "on"
+        ],
+        [
+          [
+            "mark",
+            "R",
+            "Y1",
+            "X2"
+          ],
+          "R"
+        ],
+        [
+          [
+            "mark",
+            "Y2",
+            "R",
+            "Y1"
+          ],
+          "Y2"
+        ],
+        [
+          [
+            "mark",
+            "Y2",
+            "Y1",
+            "X2"
+          ],
+          "Y2"
+        ],
+        [
+          [
+            "extend",
+            2,
+            2,
+            1,
+            2
+          ],
+          "on"
+        ]
+      ]
+    }
+  ],
+  "remote": [
+    {
+      "extra": [
+        [
+          "Y2",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "X1"
+        ]
+      ],
+      "result": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            2
+          ],
+          "read": [
+            [
+              3
+            ],
+            1,
+            3,
+            "below"
+          ]
+        }
+      }
+    },
+    {
+      "extra": [
+        [
+          "Y2",
+          "A"
+        ],
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "X1"
+        ]
+      ],
+      "result": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      }
+    },
+    {
+      "extra": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "X1"
+        ]
+      ],
+      "result": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      }
+    },
+    {
+      "extra": [
+        [
+          "Y2",
+          "A"
+        ],
+        [
+          "B",
+          "X1"
+        ]
+      ],
+      "result": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      }
+    },
+    {
+      "extra": [
+        [
+          "Y2",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "result": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      }
+    }
+  ],
+  "joint": {
+    "table": [
+      {
+        "extra": [
+          [
+            "Y3",
+            "X1"
+          ]
+        ],
+        "blocked": [
+          [
+            1,
+            3
+          ]
+        ],
+        "local": {
+          "1": {
+            "origins": [
+              1
+            ],
+            "read": [
+              [
+                1
+              ],
+              1,
+              1,
+              "above"
+            ]
+          },
+          "2": {
+            "origins": [
+              1,
+              2
+            ],
+            "read": [
+              [
+                1,
+                3
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          },
+          "3": {
+            "origins": [
+              2,
+              3
+            ],
+            "read": [
+              [
+                3,
+                1
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          }
+        },
+        "joint": [
+          [
+            1,
+            1
+          ],
+          2,
+          2,
+          "above"
+        ],
+        "detectors": []
+      },
+      {
+        "extra": [
+          [
+            "Y3",
+            "X1"
+          ],
+          [
+            "Y1",
+            "X3"
+          ]
+        ],
+        "blocked": [
+          [
+            1,
+            3
+          ]
+        ],
+        "local": {
+          "1": {
+            "origins": [
+              1
+            ],
+            "read": [
+              [
+                1
+              ],
+              1,
+              1,
+              "above"
+            ]
+          },
+          "2": {
+            "origins": [
+              1,
+              2
+            ],
+            "read": [
+              [
+                1,
+                3
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          },
+          "3": {
+            "origins": [
+              2,
+              3
+            ],
+            "read": [
+              [
+                3,
+                1
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          }
+        },
+        "joint": [
+          [],
+          0,
+          0,
+          "empty"
+        ],
+        "detectors": [
+          1,
+          3
+        ]
+      },
+      {
+        "extra": [
+          [
+            "Y2",
+            "X1"
+          ]
+        ],
+        "blocked": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "local": {
+          "1": {
+            "origins": [
+              1
+            ],
+            "read": [
+              [
+                1
+              ],
+              1,
+              1,
+              "above"
+            ]
+          },
+          "2": {
+            "origins": [
+              2
+            ],
+            "read": [
+              [
+                3
+              ],
+              1,
+              3,
+              "below"
+            ]
+          },
+          "3": {
+            "origins": [
+              2,
+              3
+            ],
+            "read": [
+              [
+                3,
+                1
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          }
+        },
+        "joint": [
+          [
+            1,
+            1
+          ],
+          2,
+          2,
+          "above"
+        ],
+        "detectors": []
+      },
+      {
+        "extra": [
+          [
+            "Y2",
+            "X1"
+          ],
+          [
+            "Y1",
+            "X3"
+          ]
+        ],
+        "blocked": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "local": {
+          "1": {
+            "origins": [
+              1
+            ],
+            "read": [
+              [
+                1
+              ],
+              1,
+              1,
+              "above"
+            ]
+          },
+          "2": {
+            "origins": [
+              2
+            ],
+            "read": [
+              [
+                3
+              ],
+              1,
+              3,
+              "below"
+            ]
+          },
+          "3": {
+            "origins": [
+              2,
+              3
+            ],
+            "read": [
+              [
+                3,
+                1
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          }
+        },
+        "joint": [
+          [
+            1,
+            1
+          ],
+          2,
+          2,
+          "above"
+        ],
+        "detectors": []
+      },
+      {
+        "extra": [
+          [
+            "Y2",
+            "X1"
+          ],
+          [
+            "Y3",
+            "X1"
+          ]
+        ],
+        "blocked": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "local": {
+          "1": {
+            "origins": [
+              1
+            ],
+            "read": [
+              [
+                1
+              ],
+              1,
+              1,
+              "above"
+            ]
+          },
+          "2": {
+            "origins": [
+              2
+            ],
+            "read": [
+              [
+                3
+              ],
+              1,
+              3,
+              "below"
+            ]
+          },
+          "3": {
+            "origins": [
+              2,
+              3
+            ],
+            "read": [
+              [
+                3,
+                1
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          }
+        },
+        "joint": [
+          [
+            1,
+            1
+          ],
+          2,
+          2,
+          "above"
+        ],
+        "detectors": []
+      },
+      {
+        "extra": [
+          [
+            "Y2",
+            "X1"
+          ],
+          [
+            "Y1",
+            "X3"
+          ],
+          [
+            "Y3",
+            "X1"
+          ]
+        ],
+        "blocked": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "local": {
+          "1": {
+            "origins": [
+              1
+            ],
+            "read": [
+              [
+                1
+              ],
+              1,
+              1,
+              "above"
+            ]
+          },
+          "2": {
+            "origins": [
+              2
+            ],
+            "read": [
+              [
+                3
+              ],
+              1,
+              3,
+              "below"
+            ]
+          },
+          "3": {
+            "origins": [
+              2,
+              3
+            ],
+            "read": [
+              [
+                3,
+                1
+              ],
+              2,
+              4,
+              "equal"
+            ]
+          }
+        },
+        "joint": [
+          [],
+          0,
+          0,
+          "empty"
+        ],
+        "detectors": [
+          1,
+          3
+        ]
+      }
+    ],
+    "fresh_cuts": [
+      {
+        "cut": [],
+        "returns": [
+          1,
+          3
+        ],
+        "result": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      {
+        "cut": [
+          1
+        ],
+        "returns": [
+          1
+        ],
+        "result": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      {
+        "cut": [
+          3
+        ],
+        "returns": [
+          3
+        ],
+        "result": [
+          [],
+          0,
+          0,
+          "empty"
+        ]
+      },
+      {
+        "cut": [
+          1,
+          3
+        ],
+        "returns": [],
+        "result": [
+          [
+            1,
+            1
+          ],
+          2,
+          2,
+          "above"
+        ]
+      }
+    ],
+    "longer_return": {
+      "held": [
+        [
+          1,
+          1
+        ],
+        2,
+        2,
+        "above"
+      ],
+      "restored": [
+        [],
+        0,
+        0,
+        "empty"
+      ],
+      "local": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            2
+          ],
+          "read": [
+            [
+              3
+            ],
+            1,
+            3,
+            "below"
+          ]
+        },
+        "3": {
+          "origins": [
+            2,
+            3
+          ],
+          "read": [
+            [
+              3,
+              1
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "movements": [
+        [
+          [
+            "mark",
+            "N",
+            "N",
+            "X1"
+          ],
+          "N"
+        ],
+        [
+          [
+            "mark",
+            "Y3",
+            "N",
+            "X1"
+          ],
+          "Y3"
+        ],
+        [
+          [
+            "other",
+            "N",
+            "N",
+            "X1"
+          ],
+          "N"
+        ],
+        [
+          [
+            "other",
+            "N",
+            "X1",
+            "Y1"
+          ],
+          "N"
+        ],
+        [
+          [
+            "other",
+            "N",
+            "Y1",
+            "X2"
+          ],
+          "N"
+        ],
+        [
+          [
+            "other",
+            "N",
+            "Y1",
+            "X3"
+          ],
+          "N"
+        ],
+        [
+          [
+            "other",
+            "N",
+            "X3",
+            "Y3"
+          ],
+          "N"
+        ],
+        [
+          [
+            "other",
+            "N",
+            "Y3",
+            "R"
+          ],
+          "N"
+        ],
+        [
+          [
+            "other",
+            "X3",
+            "N",
+            "X1"
+          ],
+          "X3"
+        ],
+        [
+          [
+            "other",
+            "X3",
+            "X1",
+            "Y1"
+          ],
+          "X3"
+        ],
+        [
+          [
+            "other",
+            "X3",
+            "Y1",
+            "X2"
+          ],
+          "X3"
+        ],
+        [
+          [
+            "other",
+            "Y1",
+            "N",
+            "X1"
+          ],
+          "Y1"
+        ],
+        [
+          [
+            "alarm",
+            1
+          ],
+          "on"
+        ],
+        [
+          [
+            "other",
+            "Y3",
+            "N",
+            "X1"
+          ],
+          "Y3"
+        ],
+        [
+          [
+            "other",
+            "Y3",
+            "X1",
+            "Y1"
+          ],
+          "Y3"
+        ],
+        [
+          [
+            "other",
+            "Y3",
+            "Y1",
+            "X2"
+          ],
+          "Y3"
+        ],
+        [
+          [
+            "other",
+            "Y3",
+            "Y1",
+            "X3"
+          ],
+          "Y3"
+        ],
+        [
+          [
+            "alarm",
+            3
+          ],
+          "on"
+        ]
+      ]
+    }
+  }
+}

@@ -20,6 +20,12 @@ Run `python3 -ISB tools/memory.py find "older wording or a distinctive case"`. T
 
 Compare who received what, when, the allowed histories, the supplied operations, the intervention, the contribution actually used and the consequence. Map both ways before calling two tests equivalent. Reuse an existing result or label the next work as a deliberate replay, independent reconstruction, extension or reinterpretation. Show the smallest difference. A search miss establishes only what was searched.
 
+## Check for circular explanations
+
+Before a new investigation and again when interpreting it, use the [circularity check](../../../agenda/episode.md#could-the-setup-already-settle-the-claim). State the exact distinction or operation to be explained. Look for it in earlier examples, the way events are separated or paired, supplied rules and the examiner's definition of success. Ask what could still come out differently if all those provisions were kept.
+
+If a provision already settles the claim, flag it. State the narrower consequence worth deriving or checking. To investigate the origin of the distinction, specify a comparison that leaves it to be made. Keep an explicit simpler starting case when it helps explain a later use. See the [timing correction](../../../memory/changes.md#pairing-scope).
+
 ## On an interruption or correction
 
 Save the exact unfinished step **before** switching. Brief interruptions can be noted privately immediately and recorded in sanitised form during the same task. Use `pause` and `resume` to retain nested work. Before resuming, check for changed premises, later input and explicit cancellation. Use `redirect` with a recorded replacement when a task is superseded. Never revive an obsolete step from an old plan. If two windows left competing heads, retain both and resolve them explicitly.

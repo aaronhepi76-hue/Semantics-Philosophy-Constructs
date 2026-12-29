@@ -1,0 +1,29 @@
+{
+  "id": "audit-scope-checked",
+  "parents": [
+    "after-creative-audit"
+  ],
+  "action": "review",
+  "note": "Checked the edition against the pilot and the four-audit rule. The instructions restrict use, the checks are unchanged, and the prior omission calculation survives.",
+  "focus": "shutter",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "audit-use",
+    "checked": [
+      "audit-rule",
+      "audit-use",
+      "creative-audit",
+      "review-method"
+    ],
+    "retained": [],
+    "affected": [
+      "audit-rule",
+      "audit-use",
+      "creative-audit",
+      "omission-scope",
+      "review-method"
+    ]
+  }
+}

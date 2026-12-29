@@ -25,9 +25,19 @@ An unequal record or failed assertion stops the run. First check the study folde
 
 For the [late-reading study](../experiments/late-reading/README.md) use `python3 -ISB tools/replay.py -v late-reading` and `python3 -ISB tools/late_example.py`. The latter [checks the data](late_example.py) embedded in the interactive example. Its optional `--write` updates that data. [The report builder](make_late_reading.py) uses ReportLab and the installed Noto TrueType fonts. Run `python3 tools/make_late_reading.py` and inspect the nine pages when changing the report.
 
+For [the two lamps](../reports/passage/cases.md), use `python3 -ISB tools/read_times.py`. The [short calculation](read_times.py) checks the old comparisons, marks, interventions and [interactive data](../reports/passage/Read.html) directly from the contact times.
+
+For [a comparison across two reports](../experiments/shared-example/README.md) use `python3 -ISB tools/replay.py -v shared-example`. This includes both constructions, the independent enumeration, the additional distinction between forced and optional mergers.
+
 ## Check the handover
 
 [Memory commands](../memory/guide.md) · [Current work](../memory/README.md) · [Reader and checker](memory.py) · [Tests](test_memory.py)
+
+Run both timing studies with `python3 -ISB tools/replay.py -v after-use one-path`. The [later recipient](../experiments/one-path/README.md) includes the single continuation, fixed copies, later use of a saved mark and independent recalculations of the public results.
+
+The [continuing-use study](../experiments/after-use/README.md) runs with `python3 -ISB tools/replay.py -v after-use`. It includes initial deposits, the later comparisons, edits and controls, the counts, the matched histories and a separate reading of the saved data.
+
+For the [creative review](../experiments/creative-audit/README.md) run `python3 -ISB tools/replay.py -v creative-audit`. It stages the 36 earlier data files used by the new calculations. The [earlier edition](../.agents/skills/hard-to-vary/README.md) contained an optional [comparison record](../.agents/skills/hard-to-vary/references/records.md). Test that helper with `python3 -ISB .agents/skills/hard-to-vary/scripts/test_readings.py`. Neither command contacts readers.
 
 Use `python3 -ISB tools/memory.py check` to check the handover as well as the evidence. Use `python3 -ISB tools/test_memory.py` to exercise recovery, competing heads, source changes and search on temporary copies. Both are offline.
 

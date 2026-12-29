@@ -1,0 +1,14 @@
+{
+  "id": "ends-reported",
+  "parents": [
+    "ends-reviewed"
+  ],
+  "action": "tell",
+  "note": "Explained that Middle rises before both ends in the reset example, even though Right precedes Left.",
+  "focus": "one-middle",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "which-end"
+  ]
+}

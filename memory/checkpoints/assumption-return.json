@@ -1,0 +1,20 @@
+{
+  "id": "assumption-return",
+  "parents": [
+    "assumption-explained"
+  ],
+  "action": "resume",
+  "note": "Recorded a recurring circularity check and qualified what the two timing studies show. The earlier proposal remains unrun.",
+  "focus": "shutter",
+  "returns": [],
+  "updates": {
+    "assumption-review": {
+      "state": "done",
+      "last": "Recorded a recurring circularity check and qualified what the two timing studies show. The earlier proposal remains unrun."
+    },
+    "shutter": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

@@ -1,0 +1,59 @@
+# Independent audits
+
+The original four comparisons are complete. Use one explicitly assigned reviewer with Hard to Vary 1.1a and two independent reviewers without it. Do not use the method for brainstorming, search or design. Keep independent findings in the live session until checked. Never record a subagent trace. The [current guide](../workflow/AUDIT.md) takes precedence over superseded instructions in historical reports.
+
+The four original studies concerned [continued use](../reports/after-use/README.md), [a later activity](../reports/passage/README.md), [expiry](../reports/shared-example/README.md) and [the subject of a reading](../reports/about-an-opening/README.md). In three of the four, a distinct contribution from the assigned side survived checking. The condition for retiring the procedure did not hold. These differences cannot show what caused a discovery.
+
+[The earlier pilot](../reports/creative-review/README.md), the [interval argument](../reports/comparable-intervals/README.md) and the [perception programme](../reports/perception-agenda/README.md) used different arrangements. Further ordinary comparisons covered [one selection](../reports/one-selection/README.md) and [a possible extra occasion](../reports/a-missing-occasion/README.md). The [upgrade file](hard-to-vary-upgrades.md) contains only concise, checked differences. Keep it out of reviewer materials.
+
+## What makes two readings count together?
+
+29 December 2026 · [Pre-test argument](../reports/count-together/argument.md) · [Additional result](../reports/count-together/reservation.md) · [Corrected pre-test conditions](../agenda/count-together.md)
+
+One ordinary comparison on the proposed explanation and tests, first at 16a5a96 and again on the repairs at 227e8e6. The finite scope is explicit at 3bf66bc. Overlap included the eight-place counterexample, separating reuse on the last call from reuse throughout, and the need for a finite assignment. No checked exclusive assisted contribution in this comparison. The [upgrade notes](hard-to-vary-upgrades.md) record the distinct findings. No reviewer materials were saved.
+
+A separate ordinary comparison at 3badefa checked the completed argument and results. The time of accepting a continuing assignment and the exclusion of its alternatives are now explicit. The identical-state claim is about what remains available inside the receiver. A further check of its preceding report is in the operational record. No checked exclusive assisted contribution.
+
+## Must the contacts happen together?
+
+29 December 2026 · [Proposal and revisions](../agenda/before-a-row.md) · [Two different restrictions](../reports/before-a-row/two-meanings.md) · [Checks and corrections](../reports/before-a-row/results.md)
+
+One ordinary comparison of the pre-experiment explanation at 957637f with repairs at 22a7b5b. The permission alternative, timing condition and protected distance were examined before the trials. No checked exclusive assisted contribution.
+
+A separate ordinary comparison of the results at e7b535e. Further checks were specified at 146a6c3 and the repaired evidence is at ae35202. The assisted first reading distinguished the directions possible on the line from exclusion with a background and supplied a separate check of sampling order. The review distinguished the live emitting store from a copy. The numerical conclusions survived the corrected intervention. The final account explicitly returns to the original line after adding a third wire. Only checked differences appear in the [upgrade notes](hard-to-vary-upgrades.md). No reviewer materials were saved.
+
+## When should two contacts cease to count together?
+
+29 December 2026 · The [question review](../reports/one-or-two/question.md) concerns the proposal at db46af8. The two-wire obstruction covers every finite passive record under the old grants. The consequence for selective use narrows the next task. No checked exclusive assisted contribution.
+
+The independent pre-trial review at 16e2f70 found that deleting all spread to longer uses could escape the first examples. The proposed cell edit might also recreate an erased amount. The [revised conditions](../agenda/one-or-two.md) require isolation and a read without rewriting, interruption of both spread directions, controls on the separated uses and independent continuations. No verified exclusive assisted contribution.
+
+The pre-trial follow-up at 32c196d corrected the prediction for a single cut. Each detector has its own return. Both paths are now tested separately before any attribution of lost use. This belongs to the same comparison.
+
+A new comparison of the completed results at 13747cb corrected an attribution to the third local read and the order of two counts. A rival doubling one of two identical amounts agrees across the first 128 records. A change to the earlier gates can interrupt later propagation. Additional controls at a250849 separate these cases. The assisted first reading uniquely supplied the check interrupting one input copy and identified the difference between records of eligible origins and the numerical edits actually executed. See [the checked differences](hard-to-vary-upgrades.md).
+
+The review of the [retention argument](../reports/one-or-two/retaining.md) at 45e004d exposed a shortcut that passes both original families. The added cases at c4a13e0 separate it on sharing. They also separate testing all pairs from testing a larger selection. The [checked differences](hard-to-vary-upgrades.md) contain one omission and no verified exclusive assisted contribution for this comparison.
+
+In the follow-up to that comparison at 2962875 the distinction between what holds in one order and what remains possible on the reports changed the headings on page 3. Pages 9 and 10 now specify receipt, the closing requirement and the exact shortcut. The separating later pair can depend on which earlier records differ. These are follow-up corrections, recorded separately from the first comparison.
+
+## Is a more specific audit check worth investigating?
+
+29 December 2026 · Review of the [scope](../reports/audit-potential/scope.md) at 79380de and its repair at 33658ce. The totals alone did not attach the two cases to ordinary first readings. Source checks supplied those classifications independently of the revision chronology. The two discriminations concern a wider range of cases. Neither refutes the restricted claim. One completed 1.1a comparison with follow-up. No checked exclusive difference.
+
+The pre-trial [comparison plan](../agenda/audit-trial.md) at 6a1daf2 required a distinction between a decisive conclusion and a correct extra check. A revised rule at c0aa537 resolved the example of the printer’s proofs. The follow-up fixed which comparison governs a new false attribution. One 1.1a audit, no exclusive first-pass contribution. The readings on the following four works form a separate exercise.
+
+The four [new works](../reports/audit-potential/README.md) at 6a1daf2 were read under the rule completed at a15d493. Eight separate comparisons, four per edition. Each used one assigned and two unaided readings. All four decisive results were already present under 1.1a and were present with the amendment. No exclusive primary gain in either direction. Additional verified differences appear separately in the [upgrade notes](hard-to-vary-upgrades.md). The exercise leaves 1.1a in use. It is outside the historic series.
+
+## Is the new research sequence working better?
+
+29 December 2026 · The [question](../agenda/workflow-review.md) at 4d4e338 admitted two repaired plans against two earlier sound first proposals. An unresolved third decision could reverse the comparison. Compare decisions at commitment and credit sound first proposals. One 1.1a audit. No verified exclusive difference.
+
+The [protocol](../reports/workflow-review/test.md) at cf0d6fa could combine the benefits of one operation with a comparative advantage for another. Revision 2 follows the same operation through the decision, compares groups without selecting convenient pairs and distinguishes first use from the deposit of a result. One 1.1a audit. A difference on pairing is recorded separately.
+
+The completed review at 53678e8 paired an outside sender with an internal use. In rows 2–4 of the earlier regular collection, a 1 sent by E leads to EL, L and no address. The added historical claim is withdrawn. The original matched pair also defeated the sender shortcut. The guide now names the outcome to hold fixed and removes the worked solution link from the blank sheet. One comparison using 1.1a. No exclusive credit for the main correction.
+
+Follow-up on cba0fae. The corrected comparison separates the question of the outside sender from that of the active input. The earlier matched pair and both successful early repairs remain visible. No further material correction and no additional verified difference.
+
+## Two contacts with one individual
+
+29 December 2026 · [Question review](../agenda/enduring.md) at e5dd0ba. The ring already settles the first and fourth contacts under persistence. An equal replacement defeats the extension. The distinction concerns two contacts and can be invariant under exchanging all names. One 1.1a comparison. No verified exclusive difference.

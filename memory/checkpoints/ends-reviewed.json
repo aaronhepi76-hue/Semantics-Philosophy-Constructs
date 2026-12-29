@@ -1,0 +1,30 @@
+{
+  "id": "ends-reviewed",
+  "parents": [
+    "unpaired-reported"
+  ],
+  "action": "review",
+  "note": "The two histories, all arrow tables and the control with a reset compare Left with Right. Specifying the two ends removes a possible reading that included Middle. No change to the evidence or to the proposed next question.",
+  "focus": "one-middle",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "which-end",
+    "checked": [
+      "one-middle",
+      "passage-and-use",
+      "unpaired-pulses",
+      "which-end"
+    ],
+    "retained": [
+      "one-middle"
+    ],
+    "affected": [
+      "one-middle",
+      "passage-and-use",
+      "unpaired-pulses",
+      "which-end"
+    ]
+  }
+}

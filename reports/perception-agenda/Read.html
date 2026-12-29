@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Which past belongs to this reading? · Fable Inquiry</title>
+<style>
+:root{--bg:#fdfcf8;--text:#162e3c;--fore:#425966;--accent:#00675e;--line:#c2d5d3;--pale:#eef5f1;--label:#934024;--panel:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:1.14rem/1.63 Georgia,"Noto Serif",serif;overflow-wrap:anywhere}
+main,header,nav{margin:auto;width:min(44rem,90vw)}
+header{padding:3.2rem 0 1.7rem}
+h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw + 1em,3.4rem);letter-spacing:-.036em;margin:1.15rem 0 1.2rem}
+h2{font-size:clamp(1.65rem,3vw + .4em,2.35rem);letter-spacing:-.022em;margin:1rem 0}
+h3{font-size:1.38rem;color:var(--accent);margin:1.9rem 0 .7rem}
+h4{font-size:1.15rem}
+p{margin:.8rem 0 1.05rem}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:1px}
+a:hover,a:focus{color:var(--label)}
+nav,.meta,.top,.small,table,figcaption,summary,aside,footer{font:1rem/1.5 system-ui,sans-serif}
+.meta{font-size:.81rem;letter-spacing:.115em;color:var(--label);text-transform:uppercase;font-weight:700}
+.top{display:flex;justify-content:space-between;gap:.7rem;align-items:baseline}
+.top a{font-size:.9rem;white-space:nowrap}
+nav{border-block:1px solid var(--line);padding:1.1em 0 1.4em}
+nav ol{display:grid;grid-template-columns:1fr 1fr;gap:.45rem 2rem;list-style:none;padding:0;margin:0}
+nav li a{display:block;text-decoration:none;padding:.52rem .2rem;border-bottom:1px solid var(--line)}
+nav span{display:inline-block;min-width:2.2rem;font-size:.82em;color:var(--fore);font-variant-numeric:tabular-nums}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+section:target{border-top:3px solid var(--accent)}
+:target{scroll-margin-top:1rem}
+li{margin:.35rem 0}
+ul,ol{padding-left:1.6em}
+aside,blockquote,pre{background:var(--pale);border-left:3px solid var(--accent);padding:1em 1.2em;margin:1.4rem 0}
+blockquote p{margin:0}
+code{font: .88em/1.55 ui-monospace,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font-size:1rem}
+.scroll{overflow-x:auto;margin:1.4rem 0;border:1px solid var(--line);border-radius:.25rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:20rem;background:var(--panel);overflow-wrap:normal}
+table th,td{text-align:left;padding:.6rem .75rem;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#183749;color:#fff}
+tr:nth-child(even){background:var(--pale)}
+tr:last-child td{border-bottom:0}
+small,.small{color:var(--fore);font-size:.94rem}
+footer{padding:2rem 0 5rem}
+@media(max-width:650px){nav ol{grid-template-columns:1fr;gap:0}header{padding-top:1.7rem}body{font-size:1.07rem}nav li a{padding:.45em .1em}section{padding:1.6em 0}.scroll{margin:1em 0}td,th{font-size:.88rem}th,td{padding:.53rem}h3{font-size:1.26rem}.meta{font-size:.74rem}}
+@media(prefers-color-scheme:dark){:root{--bg:#111f26;--text:#e8f0ee;--fore:#b8ccca;--accent:#81dac7;--line:#3e575f;--pale:#1c3339;--panel:#14272e;--label:#ffbb94}}
+@media print{*{color:#111!important;background:white!important}body{font-size:11pt}main,header,nav{width:100%}section{break-before:page}h2,h3,h4{break-after:avoid}.scroll{overflow:visible}table{font-size:9pt}tr{break-inside:avoid}.top a,footer{display:none}}
+
+.desc{max-width:36em;font-family:system-ui,sans-serif;font-size:1.15rem;line-height:1.5}
+em{font-style:italic}
+.path{font-family:ui-monospace,monospace;font-size:.91rem}
+a.ref{font: .91em/1.2 system-ui,sans-serif}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--label)}
+details{margin:1.2rem 0}summary{font-weight:bold;color:var(--accent);cursor:pointer}
+h3{border-top:1px solid var(--line);padding-top:1.1rem}
+.journey td{text-align:center;min-width:3.5em;font-variant-numeric:tabular-nums}
+.journey td:first-child{text-align:left}
+.aids{display:flex;justify-content:space-between;gap:1em;font: .9rem/1.45 system-ui,sans-serif}
+small{display:block;font-size:.95rem}
+pre{padding:.85em 1em}
+.grid{white-space:pre;overflow-x:auto}
+sup{font-size:.69em;vertical-align:super;line-height:0}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><header id="top"><div class="meta">Fable Inquiry &nbsp; / &nbsp; 28 December 2026</div>
+<h1>Which past belongs to this reading?</h1>
+<p class="desc">A proposed theory of sensing, observation and perception, and an agenda for finding where it fails.</p>
+<small>Existing records and new deductions. No new experiment was run.</small>
+</header><nav class="book" aria-label="Contents"><ol>
+<li><a href="#one-example">One example</a></li>
+<li><a href="#ideas">Which past belongs to this reading?</a></li>
+<li><a href="#agenda">A programme for trying to break the account</a></li>
+<li><a href="#waiting">When two readings are waiting</a></li>
+<li><a href="#transfer">When can a relation alter one observation?</a></li>
+<li><a href="#open">What did an open result conceal?</a></li>
+<li><a href="#journeys">When do separate lists suffice?</a></li>
+<li><a href="#empty">What can an empty place contribute?</a></li>
+<li><a href="#timing">Did the work happen early enough?</a></li>
+<li><a href="#sources">What the argument owes to earlier work</a></li>
+<li><a href="#review">What the criticism changed</a></li>
+</ol></nav>
+<main>
+<aside id="one-example" aria-label="A worked example">
+<div class="meta">One example</div>
+<h2>Can Ada tell without knowing when?</h2>
+<p>Two contacts register the same three occasions in order. At each, both are active or both register zero for inactivity. One reading from the second contact is missing. Ada gets no indication of where the gap is.</p>
+<p>The second contact delivers <b>3, then 0</b>. When it registered 3, did the first contact also register more than 2?</p>
+<div class="scroll" role="region" aria-label="Three possible first sequences" tabindex="0"><table><thead><tr><th>First contact</th><th>Possible partners of the 3</th><th>Answer</th></tr></thead>
+<tbody><tr><td>3 3 0</td><td>3 or 3</td><td>Yes</td></tr>
+<tr><td>3 2 0</td><td>3 or 2</td><td>Open</td></tr>
+<tr><td>2 2 0</td><td>2 or 2</td><td>No</td></tr></tbody></table></div>
+<p>The zero matches the last reading. The missing delivery can belong to either of the first two occasions. Only the middle row leaves the comparison unsettled.</p>
+<p><a href="#agenda">See the assumptions and agenda</a></p></aside>
+
+<section class="chapter" id="ideas">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="ideas--which-past-belongs-to-this-reading">Which past belongs to this reading?</h2>
+<p><em>Computational Semantics and Fable Inquiry · A proposed theory and research agenda · 28 December 2026</em></p>
+<p><a href="#agenda">Research programme</a> · <a href="#open">An open result</a> · <a href="#timing">Earlier use</a> · <a href="#transfer">When a relation matters</a> · <a href="#journeys">Two journeys worked through</a> · <a href="#empty">An empty place</a> · <a href="#sources">Evidence and sources</a> · <a href="#review">Corrections and limits</a> · <a href="#top">Offline reader</a></p>
+<h3 id="ideas--the-problem">The problem</h3>
+<p>A light appears on the left. The instrument registers a strength of two. A moment later it registers two on the right.</p>
+<p>To register <em>two here</em> takes one kind of work. To register <em>this light has stayed at the same strength</em> takes more. A second light could have replaced the first. Even two perfectly accurate readings could enter a false observation about a continuing thing.</p>
+<p>My proposal is that <strong>perception can determine which earlier observations may qualify one another while leaving open which individual is which</strong>. The particular mechanism I want to criticise does this continually. A new contact can exclude a combination of pasts before any later activity calls for a comparison. The recipient need never formulate a question.</p>
+<p>The proposed explanation turns on <strong>what is allowed to continue</strong>. One mechanism keeps alternatives for a whole journey. Another may carry an agreement between properties across cases that otherwise differ. A third can give the same answer by inspecting the original readings later. I think premature insistence on a whole individual as the unit of every perceptual act would conceal some of this work.</p>
+<p>Here is what is at stake. If each activity can recover everything it needs independently when it starts, the claim that this organisation has already done causal work may be false. If the activities require different continuities, organising them around one thing can itself produce a mistake.</p>
+<p>I would put the clock comparison aside. We already know ways in which two clocks can change together without either betraying the change. We need to say which <em>ordinary use</em> of a past is supposed to depend on their agreement, and why. The first enquiry below can fail without our building another machine.</p>
+<h3 id="ideas--what-i-think-the-three-activities-do">What I think the three activities do</h3>
+<p><strong>Sensing makes a difference available.</strong> Vary the strength at a contact. Which changes can alter the detector while it is open? Which can get to the recipient in time? A bounded detector can transform what reaches it. Its surroundings, its orientation and its last exposure may matter. A detector can respond even if the next process receives nothing.</p>
+<p><strong>Observing gives a difference a particular application.</strong> The recipient registers <em>empty at this place on this occasion</em>, or <em>stronger than before</em>. What the registration concerns and what is registered of it can come apart. A fresh arrival of a message need not be a fresh contact with its source. A primitive judgement can be automatic and wrong. Calling it active commits us to finding what the recipient does in applying a distinction. No defence of the judgement is required.</p>
+<p><strong>Perceiving organises the subjects and relations available for such applications.</strong> Which effects count as one occasion? Which earlier strengths can still belong to this light? Can these two apparent returns have occurred together? These are our ways of describing the work. Perception can supply a provisional subject, keep alternatives apart or settle a relation without settling either identity.</p>
+<p>These are roles. A single change can do more than one job. Registering <em>empty here</em> can contribute to organising a journey. That organisation can supply the subject of <em>stronger now</em>. A movement made in consequence can change the next sensory contact. This order allows feedback without making the last contact cause the first. It also allows comparison between two readings without positing an enduring thing at all.</p>
+<p>The working manuscript gives a precise, structural test of the direction of dependence between a source and a report. A passive switch can pass it. The additional claims about application and organisation above are conjectures. We still lack a sufficient test for when a switch's effect amounts to a judgement <strong>for that recipient</strong>. <a href="#sources">Why the distinction matters</a></p>
+<h3 id="ideas--how-the-proposed-organisation-works">How the proposed organisation works</h3>
+<p>Suppose two lights persist, each can move only one place at a time, and neither can be in two places at once. No names come through the contacts. The designer has supplied considerable knowledge of the world already.</p>
+<ol type="1">
+<li>Keep the arrangements that can continue together. In each, attach the earlier count, accumulated strength and places visited to the appropriate current positions.</li>
+<li>Extend each arrangement by the allowed movements. Remove extensions incompatible with the new contact. Never take one predecessor twice in a single continuation.</li>
+<li>Compare a new strength with the earlier mean along each surviving continuation. Check for a return against the places visited on that same continuation. Only then incorporate the present reading. Equal records with the same future effects can be combined.</li>
+<li>A comparison common to every survivor is settled under these rules. Different comparisons can remain possible. No survivor means that the conditions cannot all hold. A missed contact is a fourth circumstance. An actual device can fail to signal these differences.</li>
+</ol>
+<p>This explains a particular selectivity. A difference in the input can matter to the arrangement and have no effect on the present comparison. It matters to that comparison when the change in surviving arrangements changes the comparisons they permit. It can matter later even after an identical present report. We have to trace which consequences the recipient actually takes up.</p>
+<p>The rule of continuation is a grant. The particular continuations depend on the contacts. Saying <em>Ada recognised the same light</em> adds an interpretation. It requires an account of how this activity came to concern that light, what it actually used and how it could be mistaken. The procedure by itself does not explain the origin of persistence, individuation or judgement.</p>
+<h3 id="ideas--an-absence-and-a-mistake">An absence and a mistake</h3>
+<p>Consider a scanner that looks at one place at a time along a line. Two lights are moving. Only one can have reached the far end, because the other would have had to pass a place the scanner registered as empty. That leaves the other light to account for a reading in the middle. Its strength has risen.</p>
+<p>Remove just the scan of the empty place while keeping the elapsed time. Either a rise or a fall is now possible. On another journey the same omission leaves only a fall. The empty place supplied no strength to average. It eliminated a way of assigning the strengths.</p>
+<p>Now allow one light to move two places in a single step while the recipient still admits only one. Every scan can be accurate. The same exclusion that settled the first case can now leave just <em>rise</em> when the actual light has weakened. This is a precise way a fixed organisation can mislead. A deduction from its assumptions can be valid throughout. There is no claim about conscious experience or an inevitable illusion in every possible architecture.</p>
+<p><a href="#empty">The paths and the calculation</a> are deductions. The existing moving-light receiver takes two complete views at each step. It could not simply be handed this sequence of sparse scans.</p>
+<h3 id="ideas--a-finding-that-changes-the-agenda">A finding that changes the agenda</h3>
+<p>An older study exposed a tempting mistake. List every possible past for the left light, do the same for the right and combine the lists freely. The same earlier light can then get used twice. I was about to infer that a recipient given only separate lists must lose the joint answer.</p>
+<p>That inference fails for one substantial body of our own evidence. I read the <strong>6,441 saved four-display journeys</strong>. At each final place I kept its full set of reported comparisons paired with first visits or returns. Wherever both lists agreed between journeys, the complete joint report agreed too. A table indexed by those lists would suffice on this collection. The lists already come from a process that used joint constraints. Computing them from raw contact is a different problem.</p>
+<p>Why did this work? Over so few steps, if we fix which light went where, there is too little freedom for the two uncertain returns to vary independently. The geometry forces some answers to occur together. The <a href="#journeys">proof</a> explains the agreement and the point at which that explanation ceases to apply.</p>
+<p>On paper we can do better than simply adding more alternatives. In two longer journeys, immediately before the last contact, <strong>each place has the same possible counts, totals and complete sets of places visited</strong>. Even the number of possible joint records agrees. The final contact is identical. In one journey only the light finishing at place 2 can be the sole returner. In the other only the light finishing at place 3 can be. Which combinations remain possible makes the difference.</p>
+<p>This is a limit on what a recipient could recover from the separate lists alone. It leaves room for a single additional distinction, a fresh calculation from the earlier displays, or an already organised joint record. A claim about what the existing receiver actually does must be settled separately.</p>
+<h3 id="ideas--a-restriction-may-never-reach-one-observation">A restriction may never reach one observation</h3>
+<p>Here is the part that most changed my thinking. In this same construction we can discard the combinations <strong>between</strong> places and retain the complete list for each place. Provided we still determine which movements fit the whole display, we can recover every separate possibility list at every later step on common displays. We can do this even on the two longer journeys where the joint answer is already out of reach.</p>
+<p>Why? A permitted movement can be made from every retained past at its starting place. The comparison and update on that movement consult only that past and the new reading. No later display can select one such past because of what it was paired with elsewhere. The whole arrangement of current positions still matters. So do the connections among count, total and places visited <strong>within</strong> a particular history.</p>
+<p>What would make the lost restriction matter to a single place? Imagine knowing that the light at 3 is there for the first time. In one journey that leaves either possibility at 2. In the other it rules out a return at 2. A contact elsewhere could remove the last companion of one of the possibilities here. We have to explain how such a contact could actually arrive and take effect. A real example of this difference in the symbolic archive is worked through in <a href="#transfer">When can a relation alter one observation?</a>.</p>
+<h3 id="ideas--the-next-problem">The next problem</h3>
+<p>Three old responses were all open. Two had no contributions to combine. The third had a zero and a one. Also, an earlier relation which seemed to persist into the next use had been <strong>formed again</strong> from retained readings. <a href="#open">The record and the failed predictions</a> separate both issues.</p>
+<p>In all of this work we have been remarkably generous about something more elementary. We often arrange in advance which deliveries concern the same occasion. In one two-quality receiver the first arrival waits at an address until its partner comes. We guarantee the correspondence in the terms of the problem.</p>
+<p><strong>What would allow two deliveries to count as observations of one occasion if a reading can go missing?</strong></p>
+<p>The <a href="#agenda">agenda</a> takes away one guarantee at a time. It starts from a specific conjecture about how indications of activity and silence could restrict which readings count together. It says when the pairing ought to be unique, when an observation can be settled with the pairing still open, and when the same rule ought to produce a false attachment. It also gives conditions under which a much simpler rule could do the job.</p>
+<p>Here is why it matters when that organisation is available. In <a href="#waiting">one family of cases</a>, if the only use is at the end and at least one history must fit, a single odd-or-even distinction suffices for the waiting readings. If the same comparison has to remain available while readings come in, every different waiting pattern can matter. When the missing delivery can be anywhere, allowing even one disagreement about activity can make every fixed limit on the number of different summaries fail, even for a final answer alone.</p>
+<p><strong>What makes a wrong attachment a mistake about an occasion for Ada?</strong> I would start here. Two old records have exactly the same received history. The same attachment tracks the releasing opening in one and misses it in the other. It fits the registered durations in both. We can explain what was combined. We still have to say what in the history of this practice made it concern the opening that actually released the reading. The <a href="#agenda">first task</a> pits two accounts of the same preparation against one another.</p>
+<p>A second question is whether the recipient has already organised the possible occasions while the activity is under way. A correct final response may be obtained by going back through all the contacts at the end. <a href="#timing">The timing of a contribution</a> explains how to keep that rival alive until there is a real difference to observe.</p>
+<p>An explainer could have reasons to revisit a particular assignment, the fallible rule that made it or the instrument that supplied a reading. A final verdict can discard just what those criticisms would need. That gives us a problem about future access. It gives us no general inventory of everything a universal explainer must retain.</p>
+
+</section>
+<section class="chapter" id="agenda">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="agenda--a-programme-for-trying-to-break-the-account">A programme for trying to break the account</h2>
+<p><a href="#ideas">Main report</a> · <a href="#journeys">Two journeys</a> · <a href="#empty">Absence</a> · <a href="#sources">Sources</a></p>
+<h3 id="agenda--one-problem-three-claims">One problem, three claims</h3>
+<p>When a new registration constrains which earlier observations could belong together, <strong>where, when and for which use does that constraint become effective?</strong></p>
+<p>My proposal for the continuing activity below is that <strong>a common arrangement of earlier effects is altered as contact proceeds, before the dependent acts begin</strong>. What survives can control several later applications of a distinction. Losing one possible continuation can then alter two registrations together, spare one of them, or have an effect only on a later contact. The activity need neither settle a unique identity nor retain every event. The part most in doubt is the common contribution.</p>
+<p>To prevent that suggestion from surviving by changing its meaning, separate three claims.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Claim</th>
+<th>What could defeat it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Information. Separate records of the specified kind suffice for the specified use.</td>
+<td>Two admissible histories leave those records equal and require different results under a common permitted continuation.</td>
+</tr>
+<tr class="even">
+<td>Process. In this recipient and episode a particular earlier arrangement enters both named uses.</td>
+<td>The ordinary computation lacked that arrangement at the stated time, or one use came entirely by a different route.</td>
+</tr>
+<tr class="odd">
+<td>Subject. Those uses track one continuing thing or occasion in the specified world.</td>
+<td>A permitted change of that thing leaves the uses tied to something else, or an exchange the mechanism treats as persistence makes its attribution false. A single error defeats infallibility. It need not destroy the directed history that made the error possible.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The first can be decided by proof in a stated family. The second requires particulars about the recipient. The third also requires an independently described source and a history relating this practice to it. No result in one row settles the other two.</p>
+<h3 id="agenda--what-distinguishes-these-roles-in-a-difficult-case">What distinguishes these roles in a difficult case?</h3>
+<p>Suppose a working detector changes, its output reaches a register, and a later comparison is altered. That sequence alone is compatible with all three descriptions. To separate them, locate three possible failures.</p>
+<ul>
+<li>If changing the contact within its stated range cannot affect the detector under any admitted setting, withdraw the claim about that sensitivity. If the detector changes but its output cannot get through, locate the break before crediting the recipient with access.</li>
+<li>Hold the sampled effect fixed. Can a change confined to how it is registered alter <em>empty</em> to <em>occupied</em> for this same location while leaving the location and contact fixed? If those alternatives are never distinguished in this recipient, withhold the attribution that it observed emptiness here. A successful reversal would still be compatible with a switch.</li>
+<li>Hold the current strength fixed. Can changing the intervening arrangement alter whose earlier strength is applied while the old strengths themselves remain available? If a direct comparison with a maximum accounts for every use and the intervening arrangement is idle, withdraw this proposed role in that episode.</li>
+</ul>
+<p>These are tests of particular attributions. Where a single operation admits no separation, leave the division unresolved. A detector can be passive with respect to an individual contact even while a wider process directs it. An automatic conflict can prevent an assignment without the recipient conjecturing that its rules are mistaken.</p>
+<h3 id="agenda--first-problem--what-makes-one-occasion">First problem · What makes one occasion?</h3>
+<p>Consider the receiver for two qualities at one pitch. One reading waits for the other. The study supplies a common address, one delivery of each quality during a change, no overlap at that address and compatible indications of activity. The procedure checks an empty slot and compatible activity. Those checks can pass for two different occasions. The <a href="#open">earlier records and a counterexample</a> show the limit. Its successful pairing under those provisions cannot explain how to pair deliveries when one is missing.</p>
+<p>My conjecture is that <strong>a change which is registered in more than one way can restrict which readings belong to one occasion, even when it cannot identify the occasion uniquely</strong>. The mechanism I propose carries the possible correspondences as readings arrive. A dependent operation receives just the applications that are still possible. It may produce a settled registration when every surviving application agrees. This is one candidate for automatic categorisation and conflict resolution. It can produce specific false combinations.</p>
+<p>The interesting part is whether a real sensitivity to such changes is doing the work. We could easily supply it in disguise by handing out event numbers, a shared reset at every event, an indication of the exact place of a missing reading, or a rule declaring every pair correct.</p>
+<h4 id="agenda--a-sharp-version-on-paper">A sharp version on paper</h4>
+<p>Take two contacts at one address. There are three occasions in the outside description. Each contact would give 0, 2 or 3 on each. A zero is a delivered indication of inactivity. A lost delivery leaves no entry. The contacts can measure different qualities. Grant for now that at one occasion either both are inactive or both are active, though their positive values can differ.</p>
+<p>The first sequence is complete. Exactly one delivery is missing in the second. The recipient gets the two ordered sequences, their channel of origin and a common beginning and end. Neither the gap's position nor cross-channel arrival times are accessible. A common beginning and end bound the record. They do not mark the individual occasions. No further restriction on values applies.</p>
+<p>Fix one use before looking at the cases. For each received 3 on the second contact, distinguish whether the first contact also exceeded its own threshold of 2 on that occasion. This use is ours. It avoids assuming that one quality and another are comparable in magnitude. Keep separate yes, no, both possible and no compatible assignment. There is no claim that the old receiver has this outlet.</p>
+<p>Process the two streams in order. Allow either a matching pair with compatible activity or, once, a move past a first-channel entry without consuming a second one. Keep only possibilities that can finish with exactly one omission. A partial path can be extended as more arrives. It cannot consult a future value. Delay final registration if the path could still be disqualified. A fresh calculation after the end is the principal timing rival.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>First sequence</th>
+<th>Second sequence</th>
+<th>Possible omitted positions, counted from 1</th>
+<th>First also high when second gives 3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2 0 3</td>
+<td>0 3</td>
+<td>1</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>3 3 0</td>
+<td>3 0</td>
+<td>1 or 2</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>3 2 0</td>
+<td>3 0</td>
+<td>1 or 2</td>
+<td>Either</td>
+</tr>
+<tr class="even">
+<td>2 2 0</td>
+<td>3 0</td>
+<td>1 or 2</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>2 0 3</td>
+<td>0 0</td>
+<td>None</td>
+<td>Conflict</td>
+</tr>
+</tbody>
+</table>
+</div><p>In the first row the zero of the second sequence can go only with the middle zero. Its 3 must go with the last reading. Simply taking the second arrival on each channel gives the wrong comparison. In the second row either positive reading can be the partner, yet both are high. Requiring unique pairing before every settled application fails. In the third row one is high and one is low. Counting the compatible assignments cannot tell these rows apart. The last row lies outside the promised world. It also contains no 3. Only a separate indication that no assignment survives can expose this conflict. An empty list of comparisons could equally occur with 0 0 0 and 0 0.</p>
+<h4 id="agenda--the-point-at-which-the-rule-misleads">The point at which the rule misleads</h4>
+<p>Consider first readings 0, 3, 2 and second deliveries 3, 2. The rule excludes anything except a missing first entry on the second contact. It gives yes. Now allow one genuine difference in sensitivity. The first contact can read 0 when the second reads 3. Suppose the full second sequence was 3, 2, 2 and its middle entry was lost. All delivered readings are accurate. The first contact was low when the second was high.</p>
+<p>The false attachment is forced by the very restriction that previously fixed one. If the recipient itself permits that disagreement, both comparisons become possible. This is a consequence of the proposed rules. It would take an ordinary use of the false attachment in a specified recipient to establish the stronger functional resemblance to an illusion.</p>
+<h3 id="agenda--how-much-of-the-pairing-has-to-survive">How much of the pairing has to survive?</h3>
+<p>The first attack can be made on paper. Take any finite record length and one unmarked loss in the second stream. Replace values by active or inactive for matching only. Under the strict promise, deleting position i or a later position j in the first activity pattern gives the same remaining pattern precisely when every indication from i through j is the same. Between the two positions each entry is compared with its immediate neighbour. Outside that interval nothing shifts. So the possible omissions in a consistent record form one uninterrupted run. The strength comparison can still change within the run.</p>
+<p>Now permit one mismatch of activity at a paired occasion. The observations 0 3 0 and 3 3 allow omissions at 1 and 3. Omitting the middle entry would require both paired occasions to disagree. <strong>The permitted positions can have a hole.</strong> This example works even when disagreement is allowed only in the direction first inactive, second active. Reversing the activity patterns gives the same hole for the other direction.</p>
+<p>Even so, given the first channel's high indications and the position of a particular second-channel 3, the earliest and latest possible omissions suffice for that one comparison. The k-th received value matches first-channel entry k if the omission is later than k, and entry k+1 otherwise. The extremes tell us whether each is possible. Record separately if there is no compatible assignment. This argument works for any nonempty set of allowed positions with exactly one loss.</p>
+<p><strong>Now keep two applications together.</strong> Compare first-channel readings 0 3 0 with 2 3 2. The second channel still delivers 3 3. With one mismatch allowed, these histories have the same high indications, the same second readings and the same earliest and latest omissions. Each individual answer is open. With 0 3 0, exactly one of the two answers must be yes. With 2 3 2 the middle omission is also possible. Both answers can be no.</p>
+<p>A recipient keeping just those separate answers, high indications and extremes cannot recover this distinction. It could do so if it still had the original activity indications and the matching rule. The point is to identify the use and what is still accessible. This is the same difficulty as the longer light journeys in a smaller setting.</p>
+<h3 id="agenda--what-can-a-later-delivery-change">What can a later delivery change?</h3>
+<p>An end-of-record proof permits a fresh calculation. A later agreement cannot guide an earlier act. Consider the first received 3 on the second channel. Under the strict law, let the first stream have delivered 3 2 0 and the second just 3. If the second later supplies 0, either of the first two occasions could have supplied its 3. If it supplies 2, only the last occasion can have been missed. Its 3 must accompany the first 3. A later contact can settle a comparison even after both candidate partners were available.</p>
+<p>A record adequate at the end can fail earlier. Take first sequences 3 2 0 and 3 2 2, each fully received. So far only 3 has arrived on the second. Under the strict law all three omissions remain possible in both. Both first channels have the same high indications. Now the second delivers 2 in both. One comparison settles as above. The other stays open. With one mismatch allowed, use 3 2 0 0 versus 3 2 2 2 and the common continuation 2 2 after the first 3. In the first history an omission at position 1 or 2 would leave two discrepancies. The first 3 must pair with the first 3. In the second history either pairing remains possible.</p>
+<p>The <a href="#waiting">waiting argument</a> settles a question I had intended to put first. Let the second sequence begin with 3 and finish before the first begins to arrive. Only the final comparison about that 3 is required, and some assignment must fit. If activity always agrees, two odd-or-even distinctions suffice to summarise the whole second sequence. Permit one disagreement. No fixed number of alternatives suffices across all lengths. Require the answer to stay available as the readings arrive, or require recognition of impossible records, and even more distinctions can become essential. The proof identifies what a recipient could lose. It cannot establish what any recipient has already done.</p>
+<h3 id="agenda--the-work-to-do-next-in-order">The work to do next, in order</h3>
+<h4 id="agenda--1-what-would-make-the-wrong-attachment-a-mistake-about-an-occasion-for-ada">1. What would make the wrong attachment a mistake about an occasion for Ada?</h4>
+<p><strong>The first task is an argument about one existing activity.</strong> Use the two-opening study to try to defeat a particular interpretation. Is the operation supposed to apply a delayed property to the opening which released it, so that it can get that opening wrong? Consider the completed use after the pulse returns. On the rival account the whole job at this point is to combine the property with every earlier record whose age and measured pulse duration form a registered pair. Only the investigator requires this to recover the release. Both descriptions could apply at different levels. Neither description requires Ada to notice a mistake.</p>
+<p>Here is the difference. On two occasions a first property is delivered immediately. Only one occasion also releases a second property. The recipient later combines this delayed property with an earlier first property. In the <em>same</em> round, earlier isolated cases paired equal durations. In the examples below the earlier records are six and four ticks old at receipt. The new pulse takes four ticks. The operation uses the second record in all three.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Episode</th>
+<th>Properties at first and second openings</th>
+<th>Actual release</th>
+<th>Values joined</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0378</td>
+<td>00 then 11</td>
+<td>Second</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>0697</td>
+<td>01 then 10</td>
+<td>First</td>
+<td>11</td>
+</tr>
+<tr class="odd">
+<td>0589</td>
+<td>01 then 01</td>
+<td>First</td>
+<td>01</td>
+</tr>
+</tbody>
+</table>
+</div><p>The received histories for 0378 and 0697 agree including silence, pulse and return. In 0697 the joined properties come from different openings and the result describes neither item. In 0589 the same error of assignment changes no value. The outside conditions, changes of source properties and prepared acts establish a contrast for the investigator. In 0589 changing the first opening's delayed property changes the delayed reading. Changing the first record's immediate value in the copy used for composition leaves the result alone. Changing the second's alters it. The later check distinguishes an original entry from a copy.</p>
+<p><strong>My conjecture.</strong> A receiver can apply a distinction to an occasion through a fallible way of locating it. Following that way exactly can still give an error about the occasion. To say this here, we owe an account of how the practice came to be directed at the releasing occasion independently of exactly how the receiver goes about finding it. What fixes that application has to come from the history of the practice. A mismatch in the examiner's ledger alone cannot supply it.</p>
+<p>Begin with the original prediction, registration of isolated pairs, calibration record and actual uses. The investigator explicitly asked about release before the trial. The actual source affects what arrives. Both accounts grant this. Each calibration episode has a fresh register, only one opening and item 01. The register counts and the surrounding procedure keeps the set of all measured pairs. There is no competition between openings during calibration and no rejection because a source was misidentified. That rules out one easy story about how the practice acquired its direction. It leaves the constructor's contribution to explain.</p>
+<p>The same two episodes give a useful check. Applying the reversed calibration to 0378 and 0697 selects the first opening in both. Admitting all nine duration pairs selects both in each. Literal equality of durations is therefore too narrow a rival. Under the equal calibration, if the actual pair of durations occurs in the table, the actual opening's age necessarily survives. A single wrong attachment is impossible under that condition. In 0697 the actual pair, six and four, is absent. That puts the case outside this guarantee. Whether the practice was supposed to cover this case is precisely what needs an independent answer.</p>
+<p><strong>An existing result sharpens the difficulty.</strong> On the ordinary completed cases of this study the selected records are exactly the openings that <em>could have released the reading if the registered relation held</em>. Any such release needs a travel time equal to that opening's age at receipt. The pulse duration is given. Conversely, for an age and pulse in the relation, take that opening as the source. Give it the received second property. Keep both first properties, the gap, the instant of delivery and the pulse unchanged. That age as travel time gives the same delivered history. The permitted cases include every such combination.</p>
+<p>Hence a correct account of the possibilities under an assumption can give the wrong opening in fact. No further agreement on cases satisfying that assumption will tell us which job the receiver was given. See the original grouping check and the saved group containing 0378 and 0697. This check was proposed after preparation of the acts. It did not direct them. The control marked <em>before</em> stops a separate copy at pulse emission. It admits either opening in these examples using the registered ages alone. Those references do not enter the completed use.</p>
+<p><strong>Work still owed.</strong> Write two accounts of the very same preparation, beginning before the disputed episodes. In one, trace a purpose of this construction through the use of an opening's two properties together and into the actual restriction of which earlier value can enter. In the other, trace everything to the reuse of a measured relation and the investigator's independent assessment of release. Use the same boundary, the operation that produces the references for composition, and the same admissible preparations. For each, name the stage at which the proposed subject was fixed and what earlier work would have gone differently had a different pairing mattered. Keep the history of the constructor distinct from the recipient's encounters.</p>
+<ul>
+<li>A claim that calibration kept a relation because it had selected the right opening from several already fails. Likewise, a later comparison made by the examiner cannot have directed the earlier act. The preparation could nevertheless direct the act without sending a label for the source.</li>
+<li>An earlier preparation of this operation that depended specifically on its recovering properties from one opening, even where timing and release could diverge, would challenge the claim that only the examiner required that correspondence. Trace its effect into the particular use. A constructor interested in demonstrating a wrong attachment could have reason to build a completely reliable timing operation. The stated aim of the study alone does not settle the matter.</li>
+<li>Preserve the measured history and its effects while considering the rival target. If every relevant act of preparation and use still has the same explanation, withdraw the claim that those acts single out the release uniquely. Report what evidence about their production is missing. Matching future pulses cannot retrieve a lost history of preparation.</li>
+</ul>
+<p>Return a short account of <strong>whose error, in what respect and under what conditions</strong>. In particular distinguish a mistake within the intended circumstances from taking the operation beyond those circumstances. The operating range of the apparatus does not decide this. <a href="#sources">The manuscript on direction and error</a> makes this a question even for a very simple automatic practice.</p>
+<h4 id="agenda--2-did-a-single-earlier-restriction-enter-more-than-one-use">2. Did a single earlier restriction enter more than one use?</h4>
+<p>Only carry forward the strength of attribution that survives the first criticism. A question about the operation remains possible even if its outside subject is unsettled. Separate having a reference, using it once and using the same contribution twice. The two-opening record demonstrates a reference entering composition. Editing an original followed by making a fresh copy does not turn it into two independent uses of the old copy.</p>
+<p>Take the <a href="#open">two-light record</a> as a separate case. For one predecessor the report contains both a comparison of strength and a visit flag. Follow the actual source of each down to what they share. A whole earlier group can be supplied to both even when neither needs its full contents. The stored total and the set of places visited can be read independently. The relevant contribution is <strong>which earlier record is applied here</strong>. In the specified operation each accepted assignment feeds one predecessor into both calculations at this place. The total and the visit set travel together. This answers a question about that procedure. It does not show that two distinct subsequent activities relied on a common restriction formed earlier.</p>
+<p>For that stronger claim pick two distinct later activities before following either one. Demand a trace through the selection and each use. An intervening stage that only copies already calculated results is too late. An actual second selection with no use of the first defeats the claim of one shared selection for that episode. One selection feeding both challenges the rival of exclusive independent calculation. If the record stops at the outputs, give the rival in full and stop there. <a href="#timing">The timing argument</a> gives the contrasts, including how replay could imitate a common reversal. Do not count the two-light case as a second use in the two-opening recipient.</p>
+<h4 id="agenda--3-risk-the-missing-reading-account-on-an-independently-described-recipient">3. Risk the missing-reading account on an independently described recipient</h4>
+<p>A suitable independent recipient would already accept the relevant ordered effects, sometimes miss an entry, and have an ordinary use depending on both contacts. Specify it by these conditions before looking at its responses. Match the unit of time and all available cues, including unintended information about delivery order. Identify what an unresolved application and a conflict would actually do to this use. No such recipient is established in the material relied on here.</p>
+<ul>
+<li><strong>Position alone.</strong> Pair by rank from the start. It fails the first row if the comparison must be made as stated. A receiver that signals missing data instead has a different rule.</li>
+<li><strong>Require a unique assignment.</strong> This misses the determined uses on rows two and four. A device that suppresses every ambiguous act may still be following this rule.</li>
+<li><strong>Carry compatible alternatives.</strong> For the strict activity law, settling the third comparison contradicts the proposed use if the conditions and readout are correct. Declaring the fifth feasible would contradict the separate conflict check. Silence there settles neither claim. Losing one alternative is different from deliberately emitting a single action compatible with one of them.</li>
+<li><strong>Recompute from the deliveries.</strong> Every final answer above can agree. Look for an ordinary intervening contribution, before the end, that can affect a dependent act. If the sole source of the comparison is a fresh reading of the whole tape, withdraw the claim of earlier operative organisation in that episode. A correlating earlier record alone does not settle this.</li>
+</ul>
+<p>A stronger claim says that two later uses share one actual restriction. One consumer can be exposed to a difference that another cannot use. Two copies can also agree everywhere. <a href="#timing">The cases for testing actual sharing</a> give the needed contrasts and where to stop.</p>
+<h3 id="agenda--what-would-earn-a-new-experiment">What would earn a new experiment?</h3>
+<p>Require a live disagreement about one specified use after these readings and deductions. State a feasible change that would separate the surviving accounts, what must stay fixed, what will be measured before the result, what would count against each and what would remain open. A programme that fits every result by moving the boundary between the roles has failed. If no decisive change is available, report the limit.</p>
+<p>With one contact the problem can recur between earlier and later effects. With more, specify which share a condition and whether a single assignment can meet all of their demands. A complete reference sequence, one loss, reliable order and known boundaries are large grants. Defer removing the reference or enlarging the family until the first dependency is understood.</p>
+<p>Reopen the clock question only if a named exclusion depends on comparing durations across occasions and a change in the time reference could separate the remaining accounts. Defer a search for the origin of the grouping rule until the target has some history in which that grouping was not already given. The same applies to the origin of explanatory criticism.</p>
+<h3 id="agenda--decisions-after-a-conflict">Decisions after a conflict</h3>
+<p>A contradiction may concern the account, the assumed world, the intervention, the reading or the mapping between them. Preserve the first prediction and the observation separately. Name what would distinguish these failures. A rival producing the same result defeats an inference of uniqueness. If both predict the wrong result, reopen their common premises as well. If the two agree wherever we can look, report that limit.</p>
+<p>For each completed enquiry return the supplied conditions, the recipient's contribution before the outcome, its actual use, our later interpretation and the strongest surviving objection. Record which earlier claim must change and which survives. The aim is a narrower, better explanation of what happens. Frequency of agreement, performance and success at reproducing our own grants confer no authority on it.</p>
+
+</section>
+<section class="chapter" id="waiting">
+<div class="chapter-nav"><span>Chapter 03</span><a href="#top">Contents ↑</a></div>
+<h2 id="waiting--when-two-readings-are-waiting">When two readings are waiting</h2>
+<p><a href="#ideas">Theory</a> · <a href="#agenda">Agenda</a> · <a href="#open">Earlier records</a></p>
+<h3 id="waiting--why-count-what-is-waiting">Why count what is waiting?</h3>
+<p>If a receiver has to be ready during an activity, it may have to preserve distinctions that can be discarded for a verdict at the end. Here is a deduction in the missing-reading problem. No new recipient has been run.</p>
+<p>The first channel delivers one entry on every occasion. The second loses exactly one without marking the gap. Both keep order. An entry is inactive at 0 and active at 2 or 3. High means 3. Allow at most one matched pair to disagree about activity. No other correlation of strengths is promised. We want the possibilities for <strong>whether the first contact was high at the occasion of the first delivered 3 on the second channel</strong>. An answer can be yes alone, no alone or both possible. A history with no admissible completion is considered separately.</p>
+<p>The third draft suggested that when the lengths so far differed by just one, it might suffice to keep one waiting reading alongside the status of the alternatives. This fails. A channel that has already lost a delivery can have two entries waiting when its delivered count is only one ahead.</p>
+<h3 id="waiting--why-one-waiting-reading-can-be-too-few">Why one waiting reading can be too few</h3>
+<p>Take five occasions. So far the first channel has delivered <strong>0 3 0</strong>. The second has finished with <strong>3 0 u v</strong>. Each of the last two entries, u and v, can be 0 or 2. Use the same order of arrivals in the four histories.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Omission from the second channel</th>
+<th>What partners its first 3 and following 0?</th>
+<th>Disagreements already used</th>
+<th>Was the partner of 3 high?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Occasion 1</td>
+<td>3 then 0</td>
+<td>None</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Occasion 2</td>
+<td>0 then 0</td>
+<td>One</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Occasion 3 or later</td>
+<td>0 then 3</td>
+<td>Two</td>
+<td>Excluded</td>
+</tr>
+</tbody>
+</table>
+</div><p>Both surviving possibilities still have to compare u and v with <strong>future first-channel entries</strong>. A first mismatch there eliminates the no possibility but leaves yes. This is why an activity indication that comes later can affect an earlier attachment.</p>
+<p>Suppose the process forgets u. Let 0 arrive next on the first channel. With u equal to 0 both answers remain possible. With u equal to 2 only yes remains. Neither prefix is impossible. Forgetting v fails too. Let the first channel match u, then give 0. The difference now depends on v. All four waiting patterns must be distinguished if an answer can be required after either arrival. Retaining one specially encoded value with four possibilities is one way to distinguish them. There is no requirement for two physical storage locations.</p>
+<h3 id="waiting--a-change-in-the-use-changes-the-requirement">A change in the use changes the requirement</h3>
+<p>Lengthen the waiting part to any positive number t of zeros and twos. Use t + 3 occasions. The first channel has delivered 0 3 0, the second 3 0 followed by all t waiting readings. At that boundary the same two branches survive. All earlier values, lengths and schedules are fixed apart from the waiting readings. No other access to those readings remains. Compare the information needed <strong>at this boundary</strong> for this family only.</p>
+<p><strong>If the current possibilities must be available after each new first-channel delivery</strong>, every pair of different waiting patterns can be separated. Match one pattern up to and including the first point at which the two differ. Both answers remain possible in one history and only yes in the other. Stop the comparison there. Each prefix can still be completed. In fact the rest can be chosen separately if needed. This requires all 2^t patterns to be distinguishable. Saving the ordered activity indications suffices by direct comparison.</p>
+<p><strong>If the only use is at the end and a compatible history is guaranteed</strong>, a single distinction suffices for that same waiting part. Remember whether the number of active entries among the t readings is even or odd. Compare it with the same distinction for the t later arrivals on the first channel. The two <strong>activity patterns</strong> may differ in at most one place. A 2 and a 3 count alike here. Equal parity therefore means no difference. Both answers remain possible. Opposite parity means one difference. Only yes remains. One fixed message could not suffice. Hold all the later arrivals at zero and compare a waiting part of all zeros with one containing a single 2. Both histories are allowed and the final answers differ.</p>
+<p><strong>If the terminal use must also detect impossible records</strong>, every different waiting pattern again needs to be distinguished. Supply one whole pattern on the first channel. For itself both possibilities remain. For a different pattern either only yes remains or it is impossible. For t of at least two the parity shortcut would confuse two differences with none. At t equal to one all three requirements take two messages.</p>
+<p>This is a statement of what a use could require. No biological limit, learning objective or preference for making smaller records is implied. The uncertainty about the original occasion can remain while the work of keeping that uncertainty applicable changes sharply.</p>
+<h3 id="waiting--one-way-of-continuing-the-comparisons">One way of continuing the comparisons</h3>
+<p>Here is a constructive upper bound for arbitrary interleavings under the stated law, including the stricter version permitting no mismatch. The total length and channel lengths are known. Only the first delivered high of the second channel is of interest.</p>
+<ol type="1">
+<li>Each time a first-channel entry arrives, allow it to have lost its second-channel partner if that loss has not yet been assigned. On this branch skip this first entry. On the other branch keep it for matching. Disallow an unused loss after the final first entry. Every second-channel entry is kept for matching. Mark its first 3.</li>
+<li>Within each alternative, take waiting entries from the front in delivery order within each channel until one queue is empty. Record whether the loss has been assigned, how many activity discrepancies have been used and, if the marked entry has been paired, whether its partner was high. Reject an excess discrepancy. Keep a still unpaired marked entry in its place.</li>
+<li>Eliminate a branch if the remaining lengths could not exhaust its queues using exactly one loss. For the rest, every outstanding comparison can be completed in activity agreement. Each waiting entry can have an unseen partner with matching activity. An unspent loss must concern a first entry still to arrive and can be placed there. New matched entries can agree. This argument uses the freedom to choose undelivered values.</li>
+<li>For the first high already received, take the union of the possibilities on all remaining branches. If its first-channel partner has yet to arrive, either 2 or 3 could accompany it. No surviving branch means conflict. Before any such high there is no application yet.</li>
+</ol>
+<p>Every legal completion takes one of the branches, according to the true position of the gap. Conversely the completion argument gives a witness for every retained branch and high result. Two branches with the same queues, loss and discrepancy status, and target status admit the same updates. Merging them is safe for this use. To record several comparisons jointly, their results must stay together within each branch.</p>
+<p>If the counts received so far are equal, a branch has either nothing waiting or one second-channel entry waiting. In general subtract the number of losses already assigned, zero or one, from the number of first entries received. The magnitude of the difference from the number of second deliveries is exactly the number of entries still waiting in that branch. With a lead of at most one on either side it can reach two. When arrivals are arbitrarily far apart this argument gives no fixed bound. A later return to equal lengths cannot undo a demand that came during a long delay.</p>
+<h3 id="waiting--a-caution-about-impossible-continuations">A caution about impossible continuations</h3>
+<p>When detection of impossibility is excluded, two records can agree wherever both can still be used and it need not be safe to put all such agreements together. Here is a hand check under the strict activity law.</p>
+<p>Let the second channel finish first with one of three strings, 0030, 2230 or 0032. No first-channel entry has arrived. The first high is third. Up to two first-channel deliveries that high's partner is unseen and can be 2 or 3 on every compatible prefix. By the third first-channel delivery, 0030 and 0032 each require at least two zeros among the first three positions. The middle string 2230 requires at least two active entries. It has no common feasible continuation that far with either neighbour.</p>
+<p>Yet giving 0 0 3 2 0 on the first channel separates the two outer strings. With 0030 the missing entry can be third or fourth, giving either high result. With 0032 it must be fifth, giving yes. Thus agreement on common permitted cases is not transitive here. Prove that a proposed single record and updating rule work across all the cases to be combined. Separate pairwise reassurances are insufficient.</p>
+<h3 id="waiting--what-happens-if-a-whole-channel-finishes-first">What happens if a whole channel finishes first?</h3>
+<p>The previous draft asked whether a fixed number of messages could suffice, independently of the number of occasions. The answer changes when the two contacts can disagree even once. This can be settled by deduction.</p>
+<p>Fix n occasions, n at least four. The second stream finishes before the first begins to arrive. Its first delivered value is 3. Count positions from 1. One second-channel entry is missing. Retain just one message about this stream. No return to the source, time of arrival or other record is accessible. After the first stream arrives the reader has it in full, the message and n. Any fixed rule for each length is allowed. For now the only use is to report all possible answers about the partner of the first 3 at the end, with at least one compatible assignment guaranteed. Count the alternatives the message must distinguish at this boundary. Ignore the work and temporary space used to prepare or read it.</p>
+<h4 id="waiting--if-activity-always-agrees">If activity always agrees</h4>
+<p>Four possible messages suffice. Keep two facts about the second sequence. Was the number of active entries odd? Was the length of the initial uninterrupted run of active entries odd?</p>
+<p>Compare with the corresponding two facts about the complete first sequence. If the first entry there is inactive, it must have been skipped. The second entry supplies the answer. If the first entry is active and the two totals of active entries have the same parity, an inactive entry was skipped. The first entry then supplies the answer.</p>
+<p>Otherwise the first entry is active and an active entry was skipped. The initial run either shortened by one or stayed the same length. Shortening means that the omission can be anywhere within the initial run, including position 1. This run must have had at least two entries, since the second stream starts active. Both possible partners must be considered. An unchanged run leaves only position 1 as partner. Parity distinguishes these two cases. The actual high indications in the first sequence settle the permitted answers. This proves sufficiency without claiming four is the least number.</p>
+<h4 id="waiting--allow-just-one-disagreement">Allow just one disagreement</h4>
+<p>Here a fixed number fails. Consider four occasions. Give the same first stream <strong>3 0 2 0</strong> after either <strong>3 2 0</strong> or <strong>3 0 2</strong> has been delivered on the second. With either second sequence the third occasion could have been missed. The 3s then coincide and one activity indication disagrees. So yes is always possible. For no, only a missing first occasion will do. It makes the first 3 on the second channel accompany a 0, using the one allowed disagreement. The remaining two entries must now match in activity. They do with 3 2 0. They fail with 3 0 2.</p>
+<p>For each position i from 2 through n−1, take a second sequence starting with 3, with 2 at i and zeros everywhere else. To distinguish it from any other in the family, give a first sequence starting with 3, with 2 at i+1 and zeros elsewhere.</p>
+<ul>
+<li>An omission at i+1 permits yes with <strong>every</strong> second sequence. Every comparison meets the promise.</li>
+<li>An omission at 1 permits no <strong>only</strong> with the sequence having 2 at i. The initial disagreement uses the entire allowance. All other omissions give the first 3 as partner if feasible.</li>
+</ul>
+<p>Thus every two of the n−2 sequences need different messages. All have the same number of active entries. The uncertainty is over where an indication occurred. Even a perfect answer about one partner at the end can depend on its position far away.</p>
+<h4 id="waiting--how-far-does-that-need-go">How far does that need go?</h4>
+<p>There is also a ceiling. Replace every positive level on the second channel by an active indication, retaining the known fact that it starts with 3. There is no further use for its levels. For any first activity pattern, at most n² second patterns could fit. Choose one of n omissions and either change no indication or reverse one of the n−1 that remain. For any second pattern, at most 2n² first patterns could fit. Undo at most one disagreement and insert one of two activities into one of n positions. These are upper bounds which count some patterns more than once.</p>
+<p>Make a list of the second patterns in any fixed order. Give each a number different from those of all earlier patterns that could fit <strong>any one common first pattern</strong> with it. At most 2n⁴ numbers are forbidden at each step. So 2n⁴ + 1 numbers suffice. The reader lists the second patterns compatible with its first pattern and finds the unique one with the received number. It can then recover the permitted omissions and answer. This is a possibly enormous supplied table. It asserts nothing about the actual form of a recipient's memory.</p>
+<h4 id="waiting--why-the-timing-of-use-matters">Why the timing of use matters</h4>
+<p>Keep the allowance of one disagreement. If a verdict must be available after each further first-channel reading, the earlier waiting proof already forces at least 2^(n−3) messages even <strong>before</strong> the first stream begins. Let the second sequence be 3 0 followed by n−3 variable activities. Now give the common first prefix 0 3 0. Identical messages remain identical after this prefix. The same first difference as before would require different answers. The bound also applies to a terminal reader required to detect impossible records, by supplying the whole distinguishing continuation. Saving the complete second activity pattern always suffices for these demands.</p>
+<p>So a guarantee about the contacts, the time of use and the need to register failure each change what can be discarded. A fixed number, a number between n−2 and 2n⁴ + 1, and at least 2^(n−3) are quite different allowances as n grows. These are counts of possible messages. They say nothing about an aim to save space. Crucially, the large table could reconstruct a relation late. Even a sharp limit on what can be discarded does not establish that the recipient organised the readings early.</p>
+
+</section>
+<section class="chapter" id="transfer">
+<div class="chapter-nav"><span>Chapter 04</span><a href="#top">Contents ↑</a></div>
+<h2 id="transfer--when-can-a-relation-alter-one-observation">When can a relation alter one observation?</h2>
+<p><a href="#ideas">Main report</a> · <a href="#journeys">Journeys</a> · <a href="#agenda">Research programme</a></p>
+<h3 id="transfer--a-distinction-the-first-draft-missed">A distinction the first draft missed</h3>
+<p>Suppose the possible records for the light at each place are unchanged. Only the combinations of records across places differ. Can this ever alter what the moving-light receiver reports about <strong>one</strong> place?</p>
+<p><strong>No, for this rule and common future displays.</strong> A complete list at one place here means every possible tuple of count, total and set of visited places kept together. The observation list at one place keeps comparison and return together. We compare sets, with no weights, multiplicities or ordering. Breaking apart the fields in a tuple would lose more.</p>
+<p>To see why, take the next display. For each new position, find each old position that can supply it in at least one legal matching of the whole display. This uses all the positions. A reachable edge by itself need not belong to a complete matching.</p>
+<ol type="1">
+<li>Each possible earlier tuple at such a position occurs in at least one whole arrangement. The chosen matching works with <strong>every</strong> such arrangement because movement eligibility consults positions alone.</li>
+<li>The comparison and update at the new position use just the tuple along that edge and the new position and strength. Thus every result obtained in this way really occurs in a complete extension.</li>
+<li>Conversely, every complete extension uses one of these edges and one of the listed tuples. The procedure just given therefore recovers exactly the next separate lists. If no matching exists both constructions have no extension.</li>
+</ol>
+<p>Repeat for every further common legal display. The same conclusion follows at every finite step. A common undecodable display stops the ordinary receiver in either case. The argument applies to any number of lights with these conditions. It does not cover motions constrained by earlier strengths, selective loss of branches, a response about several places at once, or a response that changes which contact arrives next.</p>
+<p>Here, an earlier pairing <strong>within</strong> a tuple can matter at one place. Finding which moves are possible also requires the whole current arrangement of positions. Only the extra correlation <strong>between the retained tuples</strong> has been removed. Calling all three things <em>binding</em> would obscure the result.</p>
+<p>This extends the earlier argument for separate visits, section 4. In the longer journeys, no ordinary sequence of common future displays can separate the individual possibility lists, yet the very next joint report differs. A later process reading both entries of one joint report has different access again.</p>
+<h3 id="transfer--why-the-first-proposed-search-is-closed">Why the first proposed search is closed</h3>
+<p>The first draft proposed searching the ordinary records of series 8, 9 and 12 for two equal separate lists just before the last input, equal numbers of joint groups and different exact joint reports on that input. Under the documented generation it cannot succeed. This is about the original one-step receiver with exclusive matching. Deliberate edits, relaxed motion, augmented fields and other recipients fall outside it.</p>
+<p>Here is a direct proof using the recorded families. Count distinguishes different lengths. For a single group the two lists already specify it.</p>
+<ul>
+<li>The standard four-display journeys in moving.py and their series 9 replay have distinct preceding totals 5 and 7. Each group pairs opposite totals. Fix where each starter arrives after three displays. More than one route for that assignment requires two transitions allowing exchanges. Then all three occupied pairs are the same adjacent pair. Exchanged starters have both visited both positions. Starters ending at home either both stayed or both exchanged twice. Hence pair a single visited place with a single one and two with two. Otherwise the assignment already fixes both visit records. This reconstructs the groups from the lists whenever the totals identify the starters in this family.</li>
+<li>Arbitrary strengths occur on three named four-display routes. <em>Fixed</em> and <em>round</em> have unique matchings. In <em>near</em> the two visit sets at 1 are {0,1} and {1,2,3}. At 2 they are {2,3} and {0,1,2}. Each has one attached total. A complete arrangement must cover every position ever occupied, hence the union of all four listed sets. The wrong pairings lose 3 or 0. This forces the grouping even against a matching list from another family. The same reasoning covers the variants in access.py.</li>
+<li>The longer ordinary prefixes in access.py and middle.py have unique matchings. The short exclusion case begins with just one display. Nothing there adds a possible separation.</li>
+</ul>
+<p>A contrary recorded row would require inspection of our reading of the generator or the record. It would be a mistake to treat a fruitless search here as support for separate processing in general.</p>
+<h3 id="transfer--what-can-make-an-exclusion-matter">What can make an exclusion matter?</h3>
+<p>Take two candidate arrangements that admit the same individual values. A later contact restricts the allowed values on the first side. For each value of interest on the second side ask whether it still has <strong>at least one permitted companion</strong> on the first. It can disappear from one list while staying in the other exactly when the contact removes its last companion on one account and leaves a companion on the other.</p>
+<p>If the recipient groups several values under the same description, make this check for the whole group. Every way of getting that description has to go before the description disappears. This is a necessary and sufficient condition for a difference in the <strong>set of possible descriptions</strong> under pure restriction. A downstream switch can still ignore that difference. A joint comparison, a change to the descriptions themselves and feedback into sensing need their own account.</p>
+<p>Return to <a href="#journeys">the longer journeys</a>. Suppose we somehow receive a faithful indication that the light now at 3 is visiting for the first time. In L the light at 2 may be returning or new. In R it must be new. This indication would reveal a difference about 2 without itself naming a visit at 2. It is a deliberately strong additional grant. Ordinary future displays do not supply it in the way supposed here.</p>
+<h3 id="transfer--a-recorded-contact-that-does-some-of-this-work">A recorded contact that does some of this work</h3>
+<p>In series 28 two hidden properties can each be 0 or 1. Write them in order, earlier then later. The recipient gets incomplete readings, a calibration covering the allowed pairs, and subsequently a reading from an earlier sample. The designer provides the apparatus, the history of demonstrations, the means of combining them and the use. A side contact can pass a property or send zero. With a common switch exactly one side passes its property. With independent switches both can be hidden.</p>
+<p>The numbers below are zero-based cases under the first assignment. Follow the same line, case number plus one, through the conditions, received, acts and answers files. Interpret the stored piece numbers through the register. Position 83 in the answer string, also zero-based, compares the two missing properties for this assignment only.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Case</th>
+<th>Admitted hidden pairs</th>
+<th>Faithful earlier value</th>
+<th>Remaining later values</th>
+<th>Equality result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4 and 40</td>
+<td>01, 11</td>
+<td>0</td>
+<td>1</td>
+<td>Different</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>00, 01, 10</td>
+<td>1</td>
+<td>0</td>
+<td>Different</td>
+</tr>
+<tr class="odd">
+<td>57, complete calibration</td>
+<td>00, 01, 10, 11</td>
+<td>1</td>
+<td>0 or 1</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Case 4.</strong> The later side reading is 1. It already fixes the later value. The pairs are all combinations of their individual lists. The earlier sample settles disagreement without any missing combination. Case 40 has the same feature with independent switches. The ordinary and grouped routes both select expression set 9 after delivery.</p>
+<p><strong>Case 8.</strong> Both side readings are zero. A common switch makes two hidden ones impossible. Both individual lists are still open. With the earlier value 1, the later value 1 loses its last companion. The exact route selects expression set 13 and gives disagreement. Filling the missing corner before the delivery selects 14 and leaves equality open. The earlier lists and sample agree. In case 57 under free switching the fourth pair really is possible. The fully calibrated route selects 14. Restricting the demonstrations can produce the false exclusion and select 13.</p>
+<p><strong>Where did the difference first matter?</strong> The exact and completed lists already differ before the sample is read. Separate calls <strong>without</strong> a sample in case 8 produce expression sets 0 and 2 with the same immediate equality results. In calls <strong>with</strong> the sample, the sets are 13 and 14. The first two calls are alternatives to the sampled use. They are not preparatory acts feeding into it. The procedure obtains the sample before staging any of these calls and even composes 13 before 2. Using the sample restricts which later values occur in the selected pairs. The recipient composes expressions from those pairs. The later values above are our reading of them. We have no separate report from Ada of the later value by itself. The calculation in sample.py prepares the expressions before the replies and reuses replies for identical work within an assignment. A distinct entry in a file need not be another contact.</p>
+<p>These cases distinguish a causal question from a logical one. The programmed route can read a group even when a simpler representation would do. A restriction on combinations makes a difference to exact versus completed use in case 8. The same spoken conclusion in case 4 would be a poor test of that restriction. Neither shows that the recipient discovered why the switch stayed fixed or recognised a false calibration.</p>
+
+</section>
+<section class="chapter" id="open">
+<div class="chapter-nav"><span>Chapter 05</span><a href="#top">Contents ↑</a></div>
+<h2 id="open--what-did-an-open-result-conceal">What did an open result conceal?</h2>
+<p><a href="#ideas">Theory</a> · <a href="#agenda">Programme</a> · <a href="#journeys">The lights</a></p>
+<h3 id="open--when-no-whole-example-fits">When no whole example fits</h3>
+<p>Start with the four-pattern record. This is a boundary case. There is a later process making requests and forecasts. We use what reaches it as a way to investigate the earlier organisation. A request belongs to that later activity. It is no part of our definition of sensing or perception.</p>
+<p>The constructor supplies the earlier pieces, their division into columns, the access and comparison operations and the new replies. The initial mark is already available. A and B arrive before the forecast of C. R is withheld. The first row occurs five times. Each other row occurs once.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Earlier pattern</th>
+<th>Initial</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>R</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Known difficulty.</strong> On the new piece Initial is 1, A is 1 and B is 0. No earlier row has Initial 1 and B 0. Discarding every row incompatible with these current values leaves nothing from which to read C. Yet the recorded prediction is 0 before C arrives. Wholesale matching alone fails. This is a different recipient from the lights. We are testing the reach of an explanation across constructions.</p>
+<p>Consider instead this earlier relation. On patterns 1 and 4, A equals Initial. On those same patterns B equals C. A procedure able to apply this second equality under the first condition can use the new B even without a matching earlier piece. This explains the possible use of a relation. The record of an interruption to this particular comparison already challenges copying B regardless of that route. We need to know what makes the relation eligible and which operation actually used it.</p>
+<h3 id="open--predictions-for-the-three-recorded-changes">Predictions for the three recorded changes</h3>
+<p>I used the old study's own change plan and saved history. I checked the selection marks while preparing this agenda. Three of the twenty single changes preserve the chosen request sequence A, B, C and the specified forecasts of R after A and B. The original patterns were themselves selected after exploration. This is a retrospective comparison. The three entries can refute accounts of these cases. They cannot estimate the prevalence of a mechanism.</p>
+<p>I fixed the prediction field for C at the third request, before the return. With current A equal to Initial and B equal to 0, I compared three deliberately exclusive accounts of this field. The first simply copies B. The second copies B only if among the old rows with A equal to Initial there is at least one row and every such row has B equal to C. The third additionally requires both 0 and 1 to have occurred as B on those rows. Otherwise the latter two accounts predict no definite value.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Change to the old table</th>
+<th>Copy B</th>
+<th>Agreement suffices</th>
+<th>Both values required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pattern 1, change C in all copies</td>
+<td>0</td>
+<td>Open</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>Pattern 4, change A</td>
+<td>0</td>
+<td>0</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>Pattern 4, change B</td>
+<td>0</td>
+<td>Open</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table>
+</div><p>The first and last changes leave a counterexample to the equality. The middle change removes pattern 4 from the qualifying group. Only repeated instances of B and C both equal to 1 remain. This is the dividing case between agreement and requiring a witness to each value. Changing the fourth C, an initially attractive comparison, does not preserve the stated conditions.</p>
+<h3 id="open--what-the-entries-actually-say">What the entries actually say</h3>
+<p>All three predictions of C are <strong>open</strong>. Copying B fails on all three. Agreement alone fails on the middle case. Requiring both values survives as a prediction of this one field, but gives an incomplete explanation of the middle result.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Old pattern changed</th>
+<th>Contributions to C before its return</th>
+<th>Registration for C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1, change C</td>
+<td>None</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>4, change A</td>
+<td>One supplies 0 and another 1</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>4, change B</td>
+<td>None</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table>
+</div><p>In the middle case A equals Initial only on repeated copies of pattern 1. The old relation that required both values therefore drops out. But A is now 1 on both patterns 1 and 4. On those patterns B and Initial each agree with C, once at a low value and repeatedly at a high one. Today A is 1. The current B supplies 0. The current Initial supplies 1. The opposition at the point of combination accounts for the open result. Attributing all three outcomes to an absence of contributions would be false.</p>
+<p><strong>How to check the contrast.</strong> In the history section of use.json, take the entries with <code>same</code> true. The field <code>prefix[2][2]</code> is null in each. In the middle entry, <code>premises</code> contains the two records [1,1,0,1,0] and [1,9,0,1,1]. The second fields identify B and Initial and the last fields give the proposals. There are no premises in the other two cases. The empty field <code>grounds</code> concerns R, a different use. The procedure, functions <code>relations</code>, <code>borrow</code>, <code>consider</code> and <code>fcast</code>, specifies the source and the combination rule. The requirement for witnesses to both values here applies to conditional relations in this mode. A plain equality has different conditions.</p>
+<h3 id="open--did-the-earlier-relation-survive">Did the earlier relation survive?</h3>
+<p>In the original table, comparisons.json records [1,1,25,1,0] as the sole C premise after B. The condition numbered 25 is agreement between A and Initial. Suppressing this use takes away the prediction of 0 while C is still requested. The intervention on a different relation leaves it alone.</p>
+<p>There is an easy mistake here. After each new value, including B, the procedure discards the catalogue of relations and rebuilds it from the retained facts. The conditional relation can be available earlier and appear again. It is the rebuilt entry that is used. This defeats the stronger claim that the earlier entry itself was carried into this prediction.</p>
+<p>Consider losing just one proposed value at the point of combination. With no proposals the result stays open. With a sole 0 and a sole 1, losing the 1 leaves 0. This is a deduction about the combination rule. A related intervention was actually recorded for <strong>R at a later step</strong>, in <code>uses.late</code> and <code>uses.suppress_late_pieces</code>. Suppressing the group contributing ones leaves zero. That was a different occasion and field.</p>
+<p>The examiner can see the premises. The procedure uses them to form a prediction. The next action need not use the prediction or an explicit description of the conflict. The record of an earlier opposition and the ability to reconstruct an opposition later are different achievements.</p>
+<h3 id="open--two-properties-two-lights-and-two-visits">Two properties, two lights and two visits</h3>
+<p>In <code>moving.json</code> under <code>endpoints.examples.near.observed</code>, before the last display one arrangement has total 5 at place 1 with 0 previously visited and total 7 at 2 with 3 previously visited. The other has total 7 at 1 without 0 and total 5 at 2 without 3. Counts are three. The new positions force 1 to 0 and 2 to 3. The new strengths are both 2. The first arrangement gives above and below with two returns. The second reverses the signs with two first visits. The update never combines the first arrangement's place 1 with the second's place 2. That would give two increases and only one return.</p>
+<p>The same earlier groups occur in <code>access.json</code> at <code>changed.near.earlier</code>. Reversing the opening strengths changes the coupling of direction and return in <code>changed.near_other</code>. The source iterates over the groups. Within an extension, the strength and visit operations read the same predecessor. This is a reading of the saved groups and procedure, not a log of every internal operation. Replacing stored effects in one implementation and views in another is no substitute for changing the two independently in a single recipient.</p>
+<p>The second-use study raises a different question. Could the relation between two visits by one light survive without an ongoing cross-light comparison? In the matched record, the two lights begin the final approach at 0 and 2. Occupied places then change to 0 and 1, then 0 and 5. The movements force the light from 2 to 1 and then 0. Its companion goes from 0 to 0 to 5.</p>
+<p>In all four saved complete paths, the companion has already visited all six places. The record for the focal light lacks just 1 or just 0 in the first case. In the second it lacks both or neither. Thus the visits to 1 then 0 give one first and one return in either order in the first case. They are both first or both returns in the second. The earlier possibilities for <strong>this light alone</strong>, followed along that forced route with its first flag kept with each alternative, suffice for these two uses.</p>
+<p>The actual operation uses the conjunction of the two lights' returns on each occasion. The companion is always a return here, so the result agrees with the focal flag. The earlier search amendment acknowledges selection of the cases. These results cannot establish a general need to carry the relation between lights. They do expose a cost of separating two visits of one light when their relation is needed.</p>
+<h3 id="open--what-the-earlier-receiver-actually-did">What the earlier receiver actually did</h3>
+<p>In the independent record, take <code>examples</code>, then <em>crossed | different earlier</em>. In the paired record use the first entry under each of the three examples, with the combining policy. The earlier high values were at address 0 for the first quality and 3 for the second. The two later addresses, 1 and 2, receive twos. The registration in the archive is a decrease relative to an earlier mean. It differs from the fixed high threshold of the new paper problem.</p>
+<p>The first stream ends 0, starts 1, ends 3, starts 2. The second ends 3, starts 1, ends 0, starts 2. The order within each stream stays fixed. The ways of interleaving their entries vary.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Stored illustration</th>
+<th>First quality decreased at</th>
+<th>Second quality decreased at</th>
+<th>Both decreased at</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Independent, crossed</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Paired, low to higher</td>
+<td>2</td>
+<td>1</td>
+<td>Neither</td>
+</tr>
+<tr class="odd">
+<td>Paired, low to lower</td>
+<td>1</td>
+<td>2</td>
+<td>Neither</td>
+</tr>
+<tr class="even">
+<td>Paired, merged</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+</div><p>In the independent record the earlier high at 0 for one quality and the earlier high at 3 for the other each enter a decrease at 1. In <em>low to higher</em> the first quality's change at 0 waits. Both changes at 3 are completed first. The opening at 1 takes their contribution. Only later is the ending at 0 complete, followed by the opening at 2. In <em>merged</em> the opening at 1 completes before either ending. Both earlier amounts are available when 2 opens. Thus an apparent conjunction can draw on qualities originally at different addresses even when the local pairs have been kept together.</p>
+<p>These are readings of particular saved examples. The first two rows alone do not isolate a change of procedure, because their interleavings differ. The independent updates read only their own streams for the final separate signs. Their joint response reads the current signs and never enters those updates. This explains why the independent final signs survive interleaving at fixed within-stream orders. Intermediate indications may change. The three paired rows show the difference within one procedure.</p>
+<p><strong>What was assumed.</strong> The paired procedure checks for an empty slot for the arriving quality and for agreement about activity on completing a pair. It cannot verify that every delivery arrived or that two entries concerned the same outside occasion. The examiner generates complete orders and checks cleared slots.</p>
+<p>For instance, outside that guarantee let the original first values be 3 2 2 and the delivered second values 3 2, with the first occasion's second reading lost. Alternate the surviving deliveries, starting with the first channel. Both completed pairs cross occasions. The last 2 waits. The two checks can pass throughout. This is a deduction about receiving those signals, not a recorded lost-delivery trial. An unmatched entry can wait, an assertion can fail, or an incorrect pairing can pass. The older code offers no independent procedure for detecting all three.</p>
+
+</section>
+<section class="chapter" id="journeys">
+<div class="chapter-nav"><span>Chapter 06</span><a href="#top">Contents ↑</a></div>
+<h2 id="journeys--when-do-separate-lists-suffice">When do separate lists suffice?</h2>
+<p><a href="#ideas">Main report</a> · <a href="#agenda">Programme</a> · <a href="#sources">Source guide</a></p>
+<h3 id="journeys--a-question-about-records-already-in-hand">A question about records already in hand</h3>
+<p>Take the original six-place study, with places 0 to 5 in a circle. A display is one occasion. Each occupied place contributes to two sets of adjacent sums. With just two lights, some adjacent pair is empty. Its zero sum fixes both places. Successive sums then fix all the other strengths. Thus an examiner can use occupied positions in the argument even though the receiver gets only totals.</p>
+<p>The lights move at most one step in either direction or stay. No shared place on a display. Neighbours may exchange between displays. Both continue. At the opening the lower numbered place has strength 1 and the other 3. All later occupied places have strength 2. A new 2 is above the earlier mean of the light that started at 1 and below that of the light that started at 3. A return means this particular light previously occupied this place.</p>
+<p>For each recorded last report, preserve place, previous count, direction of change and return status together. At each of the two places make a <strong>set</strong> of the entries occurring there. Drop their correspondence across places. Would two such lists ever be identical between rows whose full sets of paired reports differ?</p>
+<p>This was asked after seeing earlier work, including the first line. It concerns the saved field named <code>observations</code>, not the earlier local variant named <code>local</code>. The lookup note gives the exact question and reading procedure. No paths or new responses were generated.</p>
+<p><strong>Result of reading the file.</strong> No such disagreement in 6,441 saved lines. This establishes a finite lookup under those conditions. It does not establish that the receiver uses it, or that independent processes could have obtained the two lists in the first place.</p>
+<h3 id="journeys--why-four-displays-can-hide-the-loss">Why four displays can hide the loss</h3>
+<p>On line 1 both lights stay within the same pair of occupied places, 4 and 5, throughout. The three reported possibilities, in place order, are</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Place 4</th>
+<th>Place 5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Above, return</td>
+<td>Below, return</td>
+</tr>
+<tr class="even">
+<td>Below, return</td>
+<td>Above, return</td>
+</tr>
+<tr class="odd">
+<td>Below, first visit</td>
+<td>Above, first visit</td>
+</tr>
+</tbody>
+</table>
+</div><p>Even a rule requiring opposite directions could combine <em>below, return</em> with <em>above, first visit</em>. It would invent a pair. Whenever one of these two lights occupied the other's place, the other was at its place too. This accounts for the restriction in this example. Can we recover all such restrictions here?</p>
+<p><strong>Proof for the four-display family.</strong> Fix a proposed direction at each final place. They must be opposite. With these strengths this fixes the opening place of each arrival. If each direction is listed at its place, that assignment occurs in at least one common history, since either direction fixes the other.</p>
+<p>Between successive displays there is one allowed matching or there are two. Two require each old place to be within one step of both new places. On this circle the closed one-step neighbourhoods of distinct places share two places only for neighbours, and those are the neighbours themselves. Thus two matchings require the same adjacent pair twice.</p>
+<p>Cut at the transitions allowing both matchings. Within each piece the two tracks are fixed. At each cut either track may lead to either subsequent track, with the companion taking the other. Fixing the opening and closing assignments fixes the first and last pieces. Only the middle two displays can belong to freely orientable pieces. This uses the earlier argument about cuts, here applied to two different arrivals.</p>
+<ul>
+<li>If either visit status is fixed for these directions, it pairs with every listed status of the other. That follows directly from how the lists were extracted.</li>
+<li>If both vary, neither can have a guaranteed return on a fixed piece. With one freely orientable display, it must contain both final places for both returns to vary. In one orientation both have visited and in the other neither has.</li>
+<li>If the two middle displays form one free piece, the last of them repeats the final pair at the cut. One orientation gives two returns. With only one other orientation and both statuses variable, the other must give two first visits.</li>
+<li>If each middle display is a free piece, all three cuts allow exchanges. Every display contains the same two places. At each earlier display the eventual arrivals either both occupy their own final places or both occupy the opposite ones. Their return statuses therefore agree.</li>
+</ul>
+<p>With no free piece both are fixed. These cases exhaust the possibilities. Whenever both statuses can vary for fixed directions, keep the two equal pairs only. This gives a reconstruction rule for the intended four-display reports. It also explains why finding a false pair by free combination is insufficient to establish loss of information.</p>
+<h3 id="journeys--a-stronger-challenge-on-the-same-circle">A stronger challenge on the same circle</h3>
+<p>The rest is a deduction about longer histories under the same rule. It is <strong>not a recorded run</strong>. We will even give the recipient all the separate lists <em>before</em> the last display, including all visited places. Keep the number of joint records as well.</p>
+<p>Write 23 for occupied places 2 and 3. The examiner calls the light that started at 2 the dim starter and the light that started at 3 the bright starter. These names are absent from the readings. Start both journeys with the same 17 displays.</p>
+<pre class="text"><code>23 13 03 35 34 35 03 13 23 24 25 02 12 02 25 24 23</code></pre>
+<p>First one travels from 2 through 1, 0, 5 to 4 and back while the other stays at 3. Then the other goes from 3 through 4, 5, 0 to 1 and back while the first stays at 2. No consecutive occupied pairs are identical. Every continuation is forced. Each light has therefore visited every place except its companion's opening place.</p>
+<p>The last 23 above is also column 0 below. Count it once. Only column 6 differs. The last contact is column 11.</p>
+<pre class="text"><code>Column      0  1  2  3  4  5  6  7  8  9 10 11
+Journey L  23 23 14 05 05 14 24 14 05 05 14 23
+Journey R  23 23 14 05 05 14 13 14 05 05 14 23</code></pre>
+<p><strong>What can change?</strong> At column 1 they may exchange or stay. An exchange fills in both missing visits. If they stay, neither missing visit has been made. At 05 in columns 3 and 4 they can exchange again, since 0 and 5 are neighbours. Either starter can therefore be on either side at column 5.</p>
+<p>In L, only place 2 of the two opening places appears at column 6. The bright starter can fill in its missing visit on its own. In R only place 3 appears. The dim starter can fill in its missing visit on its own. No other display through column 10 after column 1 can add either missing visit. The second exchange opportunity at 05, columns 8 and 9, leaves either starter able to reach either side at column 10 for every allowed pair of visit records.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Just after column 10</th>
+<th>L</th>
+<th>R</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Neither has filled in the missing visit</td>
+<td>Possible</td>
+<td>Possible</td>
+</tr>
+<tr class="even">
+<td>Both have</td>
+<td>Possible</td>
+<td>Possible</td>
+</tr>
+<tr class="odd">
+<td>Bright starter alone has</td>
+<td>Possible</td>
+<td>Excluded</td>
+</tr>
+<tr class="even">
+<td>Dim starter alone has</td>
+<td>Excluded</td>
+<td>Possible</td>
+</tr>
+</tbody>
+</table>
+</div><p>For a direct check, let them stay at column 1, exchange at 4 and stay at 9. At column 5 the bright starter is at 1 and the dim starter at 4. In L the bright starter visits 2 at column 6. In R the dim starter visits 3 instead. They are back at 1 and 4 respectively just before the last contact.</p>
+<p><strong>What has survived separately?</strong> At each of places 1 and 4 in either journey there are four possible earlier records. The dim starter has count 27, total 53 and has visited either all six places or all but 3. The bright starter has count 27, total 55 and has visited either all six or all but 2. The counts include the opening and 26 later twos. There are three visit patterns times two placements, hence six joint records in either journey. The relation between the entries differs.</p>
+<p><strong>What can the next contact reveal?</strong> The move from 14 to 23 forces 1 to 2 and 4 to 3. If the starters return to their opening places, both are returns. If they end at one another's opening places, the following pairs are possible. The comparison precedes adding this visit.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>At 2, below</th>
+<th>At 3, above</th>
+<th>L</th>
+<th>R</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First visit</td>
+<td>First visit</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Return</td>
+<td>Return</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Return</td>
+<td>First visit</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>First visit</td>
+<td>Return</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+</div><p>The separate last reports also agree as sets, and the number of full reports is four in each. Only L allows a sole return at 2. Only R allows a sole return at 3. Asking merely whether <em>some</em> sole return is possible would miss the difference.</p>
+<h3 id="journeys--exactly-what-fails">Exactly what fails</h3>
+<p>A deterministic reader given just the two separate records as sets, their positions, the number of joint records and the same last input must give the same result in both cases. It cannot give both exact joint reports. The same argument applies to a reader given just the two final lists and the report count. An independent random choice cannot guarantee both correct results either.</p>
+<p>This excludes a whole class of proposals even if their final rule is arbitrarily clever. It excludes no procedure retaining a further distinguishing fact. For these two histories alone one bit would do. A record of column 6, a pair of prepared answers or a larger memory can evade the argument. Their availability and actual use have to be investigated independently.</p>
+<p>The example gives no shortest length. It does establish that the four-display reconstruction cannot be promoted to a general law. The earlier two-visit example concerned two occasions of one continuing light. Here two lights report together, with the complete individual histories of visited places, counts and totals still available as alternatives immediately before the report.</p>
+
+</section>
+<section class="chapter" id="empty">
+<div class="chapter-nav"><span>Chapter 07</span><a href="#top">Contents ↑</a></div>
+<h2 id="empty--what-can-an-empty-place-contribute">What can an empty place contribute?</h2>
+<p><a href="#ideas">Main report</a> · <a href="#agenda">Programme</a></p>
+<h3 id="empty--a-deduction-about-one-bounded-sense">A deduction about one bounded sense</h3>
+<p>This is a way to criticise the theory on paper. No scanner has been built or run. Use a <strong>line</strong> of seven places, 0 through 6. The only contact samples one known place per beat. A working scan gives zero for an empty place or the light's strength, 1, 2 or 3. A known failure to sample advances time with no exclusion. No names or complete displays arrive.</p>
+<p>Grant two persistent lights, one place of movement at most per beat, no shared place on a beat and arbitrary changes of strength. They may stay put or pass each other between beats. Also grant the scan schedule, a reliable indication of missed scans, a common scale and the update rule. Begin with every admissible pair of positions. Extend by allowable movements and reject continuations that disagree with the scan. For a positive reading compare with the mean of earlier <strong>sampled positive readings of this light</strong> on that continuation before adding this one. With none earlier, register a first reading.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Beat</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Place scanned</td>
+<td>1</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+<td>6</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>A</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>B</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+</div><p>The first two readings must be of different lights. The second place is four steps from the first and only one beat has passed. At beat 3 either light can account for the central 2. The two rows share all the contacts up to that point.</p>
+<p><strong>A.</strong> Only the first light can reach place 0 at beat 4. From place 5 at beat 1 the other would need five moves in three beats. The light at 0 cannot supply either central 2, three places away with one or two beats to travel. Both central readings therefore belong to the second light. The final 2 is below the mean of 3 and 2.</p>
+<p><strong>B.</strong> For the first light to reach 6 at beat 5 it would need every step from 1 to 6. This puts it at 3 at beat 2. That place was empty. So the second light is at 6 at beat 5. It cannot have supplied either central 2. The final 2 belongs to the first light and is above the mean of 1 and 2.</p>
+<p>Witnesses in order of first detection follow. Each digit gives a place at one beat.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Circumstance</th>
+<th>First light</th>
+<th>Second light</th>
+<th>Final comparison on these paths</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>1111000</td>
+<td>5543333</td>
+<td>Below</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>1123333</td>
+<td>5555566</td>
+<td>Above</td>
+</tr>
+<tr class="odd">
+<td>B with beat 2 unsampled</td>
+<td>1234566</td>
+<td>5543333</td>
+<td>Below</td>
+</tr>
+<tr class="even">
+<td>B with one extra step allowed</td>
+<td>1224566</td>
+<td>5543333</td>
+<td>Below</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="empty--what-would-defeat-a-simpler-account">What would defeat a simpler account?</h3>
+<ul>
+<li>Erase only the sample at beat 2. A still forces below. B now permits the second and third rows of the witness table, so both directions remain possible. Treating a missed scan as an observed zero would conceal this difference.</li>
+<li>With beat 2 still missing in B, make the last reading 3. The endpoint again leaves both central readings to the other light. Its previous mean is either 1.5 or 2.5. An increase follows without identifying that light. Requiring unique identity before every comparison fails.</li>
+<li>Exchange just the opening strengths in the full A and B histories. The directions reverse. A fixed instruction to report a rise or a fall according to which end lit up fails. A rule consulting both the end and the earlier strengths remains possible.</li>
+<li>Make both endpoints positive at beats 4 and 5. They require different lights. Neither could have been at the centre at beat 3. Two lights cannot supply these readings. No continuation survives. An apparatus might send the same silence for this conflict and for indecision. Silence alone would not tell us which happened.</li>
+</ul>
+<p>The agreement up to beat 3 and the two possible endings defeat a rule that attaches that reading irrevocably to a single starter if it must preserve the exact assignment in both cases. They leave open waiting for the endpoint, revising the attachment or calculating afresh. The change concerns what can be done <strong>later</strong> with the reading. Nothing changes a signal already sent.</p>
+<h3 id="empty--a-fallible-organisation">A fallible organisation</h3>
+<p>The last witness allows a single move from 2 to 4 in the outside world. The place scanned at beat 2 really is empty. All the B readings agree. The actual central light is the second one. A recipient still applying the original one-step rule excludes that history and gives only above. A different fault, a false zero on the third witness, could produce the same deliveries. If the two histories have identical effects on the recipient, their cause cannot be distinguished from these effects alone.</p>
+<p>This separates a wrong attachment from a conflict the recipient can register. A perfectly consistent arrangement inside the recipient may be false of the world. The failure of our explanation of a recipient and the recipient's failure to follow a light are different events.</p>
+<h3 id="empty--what-a-further-sense-could-change">What a further sense could change</h3>
+<p>Remove the fixed number of lights. Retain a constant population and strengths of at least 1. A simultaneous whole-line sum of 2 at beat 0 bounds the population by two. The first two focal readings require at least two. Together they recover the former restriction without sending a name.</p>
+<p>A sum of 3 at beat 0 allows two lights in A with initial strengths 1 and 2. It also allows three, initially all at 1, with paths 1123333, 5555555 and 0000000. The third supplies the 2 at place 0 at beat 4. The first now accounts for both central readings. Both comparisons are possible.</p>
+<p>Now replace the whole-line sum with two partial readings. A sum for places 3 to 6 at beat 0 and a sum for 0 to 2 at beat 3 can each be 1 in the three-light history. The moving light misses both parts. Two-light A can also give those two sums of 1. Treating these partial readings as a simultaneous complete total would falsely exclude the third light.</p>
+<p>This argument works for any number of channels by specifying which variations can reach which use together, at what time, and under what conditions. An independently available extra record can be ignored if every old contact and route remains intact. A working device may instead combine it incorrectly, reset a counter or change its next contact. The count of senses by itself predicts none of this.</p>
+
+</section>
+<section class="chapter" id="timing">
+<div class="chapter-nav"><span>Chapter 08</span><a href="#top">Contents ↑</a></div>
+<h2 id="timing--did-the-work-happen-early-enough">Did the work happen early enough?</h2>
+<p><a href="#agenda">Programme</a> · <a href="#journeys">Journeys</a></p>
+<h3 id="timing--two-accounts-that-can-sound-alike">Two accounts that can sound alike</h3>
+<p>Name one recipient and one boundary. For the <a href="#journeys">longer journeys</a>, take the instant after column 10. Account for every accessible difference, including a clock, branch order, the environment, earlier reports and private stores. A count or ordering is an extra input if it can be read. Keep fixed which use must succeed.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Proposed account</th>
+<th>Consequence to confront</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Only the separate records and their joint count survive.</td>
+<td>Both journeys must yield the same response. They cannot both yield the exact joint report.</td>
+</tr>
+<tr class="even">
+<td>Only the earlier joint arrangement feeds the update.</td>
+<td>For the stated rule, the possible sole returner changes from 2 to 3. Changing the relevant held arrangement alone transfers that difference.</td>
+</tr>
+<tr class="odd">
+<td>Only earlier raw displays are used on arrival.</td>
+<td>The ordinary reports can agree with those of the continuing account. Only the raw record matters at this boundary.</td>
+</tr>
+<tr class="even">
+<td>Each result is prepared separately or calculated by a duplicate.</td>
+<td>The same reports and even a coordinated reversal can occur. There need be no common active contribution to the two uses.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>A future criticism, conditional on actual access.</strong> In a recipient with both records identify an ordinary path before disturbing it. Consider changing only the earlier raw record after formation, or only the candidate arrangement, in each direction between the matched cases. Check the actual read of the changed field. Restore the original. Keep the last display fixed. If only the first change transfers the sole return, the pure continuing account fails. If only the second does, pure replay fails. If both do, or neither does despite verified access, neither exclusive prediction explains the pattern. Check interference, copies and prepared results. An unavailable intervention has no outcome.</p>
+<p>Reverse the opening strengths. The two possible pairs of signs by final place are still above and below, or below and above. The possible sole returner is still on the same side. <strong>Keep signs paired with returns.</strong> In L, when only 2 is a return, the signs in place order 2, 3 must now be above and below instead of below and above. A movement-only rule for that combined report fails. To challenge a prepared result, change the accessible strength information <strong>after preparation</strong>, holding the prepared result fixed. A later calculation using those strengths should follow the change. Reading only the prepared result should not. If the recipient retains just a total, editing an inaccessible opening value is futile.</p>
+<p>To claim sharing, locate a common contribution, trace each outgoing route separately, and examine alternatives that can take over. Editing an entire store can shift two independent copies. Stop where the available routes do not separate the accounts. Do not install a common record to discover whether the previous mechanism had one.</p>
+<h3 id="timing--when-one-sense-changes-what-another-is-compared-with">When one sense changes what another is compared with</h3>
+<p>I would risk a stronger claim about the use of more than one sense. Where two readings recur together in a common activity, a change confined to the second can alter <strong>which past the first is compared with</strong>. A rival lets each part continue independently. Neither is a universal prescription. Independently replaceable parts give the rival a good reason to exist.</p>
+<p>Here is a concrete dividing case for these accounts. Give two contacts a small reversible disturbance on each visit. The old undisturbed levels were 1 and 1 on a visit when both rose under disturbance, and 3 and 3 when the first rose and the second fell. Today both start at 2, and the first rises under disturbance. The comparison concerns the undisturbed levels. Grant the boundaries of visits, the order of the disturbance, reliable response signs and retention of both visits.</p>
+<p>On the common account match both signs before comparing with the old levels. Changing only the second response from up to down switches the first contact's comparison from above 1 to below 3. On the independent account match only the sign at each contact and require the same direction against every match. The first straddles its two old levels in either case and produces no settled direction. The second's comparison switches on both accounts. Reverse the old levels at the first contact alone while retaining their response signs. The predicted switch under common use reverses. A fixed instruction sent by the second response alone fails.</p>
+<p>The jointly matching visits form a subset of each separate set. When a joint match exists, a definite separate direction cannot reverse under this common rule. Seek a change from unsettled to settled. An opposite definite direction under the same conditions would challenge the analysis. Two separate calculations reading both histories could still mimic every common result. The role of a shared prior contribution remains at risk.</p>
+<p>This deduction extends to any number of contacts by specifying which combinations must match. With just one contact these two matching rules coincide. Across times one contact can still supply several effects. This is a comparison of explanations, not a proposal to build machinery to follow the rules.</p>
+<p>A generalisation to active contact faces another rival. A recipient moving a detector might group readings by the sign of the received change alone, or by that sign relative to the direction moved. Rightward movements alone cannot distinguish them. Reversing both direction and change preserves only the second classification. A copy of the command and the executed movement may differ. Establish what reaches the use before pursuing this. Neither rule identifies a unique source when sources can respond alike.</p>
+
+</section>
+<section class="chapter" id="sources">
+<div class="chapter-nav"><span>Chapter 09</span><a href="#top">Contents ↑</a></div>
+<h2 id="sources--what-the-argument-owes-to-earlier-work">What the argument owes to earlier work</h2>
+<p><a href="#ideas">Main report</a> · <a href="#agenda">Programme</a></p>
+<p>The manuscript proposes a semantics. The studies contain several different recipients. Reusing the name Ada does not give one of them another's history. The new account of their roles is an interpretation open to criticism.</p>
+<h3 id="sources--the-text-and-the-proposal">The text and the proposal</h3>
+<p>The primary source is the working manuscript of Computational Semantics, 242,257 bytes, SHA-256 beginning 35e5b024c9f9. Line numbers count blank lines. The two earlier Fable editions are separate texts. The linked source register identifies them. The working manuscript is not reproduced.</p>
+<p><strong>Part II, lines 168–193.</strong> Name the effects and circumstances. Some feasible setting of the source must make a difference to the reading. Throughout the stated reverse comparisons, setting the reading must leave the source alone. Both families must be nonempty and the comparisons feasible. A change to the reporting rule must be able to change the reading with the source fixed. Setting a value is different from selecting rows in which it already has that value. In feedback, distinguish times.</p>
+<p>For example, let a report register whether two independent bits agree. Either bit can change the report while the other is fixed. Altering the report can leave both bits alone. Inverting the reporting rule can change the report without changing either. On this scope it can be an observation of each bit under Part II. Nothing there determines whether its recipient is registering the persistence of one thing, comparing two things or merely closing a switch. The proposed stronger sense of observation in the main report needs further explanation.</p>
+<p><strong>Part IV, lines 289–303 and 325–381.</strong> A primitive organisation of persistent things and an organisation that simulates changes to them are considered. Persistence and re-identification can come apart. Relations between readings can also be used directly. Distinguish the history directing a representation at a subject from how faithfully it represents it. If exchanging two candidate subjects preserves every admitted contact and the whole relevant history of use, we cannot single one out on that basis. Part XV, lines 1517–1539, puts such difficulties back to the semantics itself.</p>
+<p><strong>A consequence for the first task.</strong> Part IV, lines 325–355 and 361–379, distinguishes a correspondence entered by an author, one retained through the conditions its use met, one prepared for explanatory use and one produced by applying an existing rule to new encounters. A single episode can owe different parts to different histories. Ask which history connected the proposed subject to the very operation at issue. The present signal could show what the device now follows while telling us nothing further about how that connection arose. Keep the conditions fixed in advance when distinguishing a defect in a working rule, a damaged operation and a failure outside the rule's intended range.</p>
+<p><strong>Parts V and VI, lines 409–556 and 666–720.</strong> A proposed explanation owes an account of the parts, their assembly, the point at issue and the work done by the dependence it cites. The five conditions are themselves a proposal. In the scan deduction, dropping just the empty contact opens a second comparison in B. The distance from the other endpoint preserves A. The movement limit and absence do different work. Allowing an extra step undoes the effect of the absence. Merely renaming the winning assignment as a percept would explain neither result. Establishing the relevance of these relations in an independently specified recipient remains a separate obligation.</p>
+<p><strong>Parts VII and IX, lines 743–807, 921–936 and 979–999.</strong> A difference recoverable somewhere, a difference available to this activity, a difference that actually entered its ordinary operation and one indispensable to the final result are separate claims. A second route can mask a contribution. A failed prediction bears on a combination of assumptions, including the investigator's reading. Two accounts agreeing with the record can defeat a claim of unique determination without deciding what actually happened.</p>
+<p><strong>Parts I, X, XIII and XIV, lines 17–55, 99–115, 1027–1155, 1398–1422 and 1497–1501.</strong> A practice can precede its criticism. A new relation exhibited by our construction need never have become the subject of explanatory work by the recipient. The suggestion that explanatory creativity involves making a connection newly available and using that very connection in enquiry sets a much stronger question. It does not follow from automatic filtering. Which differences have to survive depends on the permitted later uses and subsequent access.</p>
+<h3 id="sources--six-places-to-check-our-reading">Six places to check our reading</h3>
+<p>The public research baseline is revision <code>a024f3fd3057f1806b6a611e473c386b263e3dc8</code> of Semantics-Philosophy-Constructs. The following are existing records. No experimental procedure was rerun.</p>
+<p><strong>1. Contact, delivery and subject.</strong> In messages.csv, lines 5, 6 and 8, three deliveries of zero conceal different operations. With a high in the middle block alone, lines 19, 20 and 22 give 001 for Copy, 010 for Fresh and 000 for Substitute. Substitute read and cleared a high. The histories affect what can be read later. In four-claims.csv, lines 3, 8 and 12, an inverted signal in darkness, the other lamp and the first lamp can each leave the recorder high. Naming the first lamp as the subject already requires more than that high.</p>
+<p><strong>2. Which comparisons can coexist?</strong> In moving.json, <code>exclusion</code>, the occupied pair 0 and 2 goes to 1 and 3. Place 3 requires the predecessor at 2. The local rule can use 2 again for place 1 and yields an extra pair of decreases. The joint rule disallows it. In plan 08a, a predicted invariance of first visits under an exchange failed. The amended check followed inspection. This is a reason to preserve the failed expectation. It is also a reason to reject a blanket claim that the earlier work never exposed a conjecture to criticism.</p>
+<p><strong>3. What had already been formed?</strong> Series 9, access.json and the alternative procedures separate carrying, comparing and replay. The archived replay has a seven-display limit. An unrestricted tape rival for longer journeys is a hypothetical extension. Series 12 and middle.json distinguish changing a separated field, holding the intervening arrangement fixed and changing intermediate reports. The third display can change the fifth comparison while both fifth arrivals count as returns. The later visit study added a mark and selected the matched histories after a search. Its extra operation belongs to that recipient.</p>
+<p><strong>4. What reaches a later use?</strong> Series 27 and 28 distinguish immediate equality, a later restriction and attachment to the right occasion. Read the original plan and the examiner correction. In case 8 the immediate equality results agree even though the expressions prepared for use can already differ. A later reply reveals a distinction to an examiner who had looked only at equality. It need not be the first point of divergence.</p>
+<p><strong>5. Why defer timing?</strong> The late-reading study, episodes 0378 and 0697 in the outside, signals and prepared files, has identical received histories and different actual sources. The same use is right in one and wrong in the other. The earlier examples make the regularity supplied by the investigator explicit. Explaining what follows from that regularity differs from explaining its origin. The two-clock argument survives. Agreement of clocks can hide a common change. It cannot on its own determine which past is at issue.</p>
+<p><strong>6. Which relation can be applied?</strong> The four-pattern plan, earlier comparisons, interventions and records describe a later activity making requests. The pattern table was selected after exploration. The first response can affect a forecast for another reading even after a forecast about the withheld property has become open. This is a source of objections to simple whole-row matching. Its selection and its task differ from the ordinary light studies. No discovery of the rules or change in the recipient's epistemology follows.</p>
+<h3 id="sources--other-domains-and-the-research-method">Other domains and the research method</h3>
+<p>Symbolic contact raises the same question about the source. A deterministic reading of structure and a return from a private evaluator can both be real contacts. Two external interpreters can nevertheless differ while every private return agrees. A claim about the external one needs some connection capable of carrying that difference. This leaves the necessity of physical simulation for language, mathematics or general understanding open.</p>
+<p>The review of tracking studies describes Hollingworth and Franconeri's experiment 4. Keeping the earlier shape and colour together affected responses even when positional continuity was disrupted. This puts pressure on a simple path-only interpretation. Remembering a pairing can do work without identifying a unique persisting object. This is a secondary reading. No transfer of the toy movement law to human vision is assumed.</p>
+<p>The method note contains a useful warning. A reference answer can contain a false premise. The study of an amended story also separated a reader being alerted by a comparison from anticipation on an ordinary reading. An objection can change our account. Agreement alone carries no special authority. A later account of a decision cannot stand in for an identifiable contribution in a record.</p>
+
+</section>
+<section class="chapter" id="review">
+<div class="chapter-nav"><span>Chapter 10</span><a href="#top">Contents ↑</a></div>
+<h2 id="review--what-the-criticism-changed">What the criticism changed</h2>
+<p><a href="#ideas">Theory</a> · <a href="#agenda">Programme</a> · <a href="#sources">Evidence</a></p>
+<h3 id="review--what-can-be-recovered-from-separate-lists">What can be recovered from separate lists?</h3>
+<p>The proposed search in series 8, 9 and 12 required the same separate lists just before the final input, the same number of joint groups and different joint reports on that input. The families generated in those series exclude this combination. The <a href="#transfer">original proposed search is closed</a>.</p>
+<p>Compare cases 4 and 40 in series 28 with cases 8 and 57. A single later property could already be fixed. The same final disagreement could depend on a missing combination on another occasion. Distinguish changing a history before any answer is prepared from altering accessible information after preparation. The latter qualification is essential to the criticism of a prepared result.</p>
+<h3 id="review--an-open-answer-can-have-different-causes">An open answer can have different causes</h3>
+<p>The next comparison concerned three actual entries in the earlier four-pattern record. Two accounts of the final field failed. The third coincided with every open answer yet omitted the competing contributions in the middle case. The procedure rebuilt the relation after B. I checked the recorded contributions and the operations that compute each field. The <a href="#open">revised account</a> gives the original predictions alongside their failures.</p>
+<p>In case 8 the no-sample procedure is an alternative reader. Its expression is not an earlier stage of the sampled procedure. In the <a href="#journeys">longer journeys</a>, reversing the opening strengths leaves both pairs of signs possible. Only the signs kept together with particular visit patterns show the change. I checked the order of calls and both possible terminal placements. These corrections change what one has to observe.</p>
+<p>The original matched visits also have a companion that had already visited all six places. I checked each recorded path. A conclusion about two visits of one light need not require maintaining the relation between lights. The programme now asks about the earlier provision of a common occasion and the time by which it could be used.</p>
+<h3 id="review--how-much-can-be-waiting">How much can be waiting?</h3>
+<p>Two second-channel readings can be waiting even when the difference in the numbers delivered is one. A five-occasion case suffices. The <a href="#waiting">derivation for any number of waiting readings</a> separates a verdict required as readings arrive, a final verdict alone and the detection of impossible records. When only common feasible continuations count, agreement between two records need not be transitive. A joint rule must work across all the cases being combined.</p>
+<p>The older receiver checked a vacant slot and agreement in activity. A false pairing can pass both. I traced the independent and paired examples, the order of completion and the examiner's checks, and made this distinction explicit in <a href="#open">the reading of the records</a>. The question about when the first registration becomes usable now has a proposed construction and a limit on what it can discard.</p>
+<h3 id="review--can-a-fixed-number-of-messages-suffice">Can a fixed number of messages suffice?</h3>
+<p>The <a href="#waiting">four-occasion example and general proof</a> rule out a fixed bound when one disagreement is allowed. A different family works too. Use active values throughout except for one inactive position i after the first 3 on the second channel. Put the single inactive entry at i+1 on the first channel. Use 2 for every other entry after the initial 3 on each. Omitting i+1 permits yes for any placement of the second-channel zero. Omitting 1 permits no only for matching placements after the shift. Different placements give two disagreements. This also rules out every fixed bound.</p>
+<p>When there is no high reading yet, there is no comparison to make. With just one reading waiting in the parity example, two messages suffice under all three demands. Two of the lower bounds already apply before the first channel starts. See the <a href="#waiting">strict case and the finite list argument</a>.</p>
+<h3 id="review--what-makes-an-application-correct">What makes an application correct?</h3>
+<p>The checks covered the original prediction, the registration and use of calibration, the three outside records, the received signals, the prepared expressions and the distinction between original registrations and copies. These checks locate a difference between the intended and actual opening by the investigator's criterion. Which history makes that criterion applicable to the recipient remains at issue.</p>
+<p>The original plan already expressed the investigator’s interest in the opening that actually released the property. The source contributes causally to delivery as well as entering the subsequent assessment. The issue is <strong>what made a particular application correct for this practice</strong>. A reliable test of a duration relation could have been exactly what a constructor interested in demonstrating false combinations wanted.</p>
+<p>A rule requiring equal durations would itself fail as an account of all three preparations. I checked the <em>same</em>, <em>reversed</em> and <em>independent</em> rows for 0378, 0589 and 0697 and the order of the saved operations. The revised rival uses membership in the measured relation. Under the equal relation the pair six and four is absent. We still have to give the intended circumstances of the claim about the release. The separate waiting result above requires permission for a disagreement.</p>
+<h3 id="review--which-sources-were-possible">Which sources were possible?</h3>
+<p>The rival in the <a href="#agenda--1-what-would-make-the-wrong-attachment-a-mistake-about-an-occasion-for-ada">first task</a> concerns the completed use. In the separate control the pulse has yet to return and only registered ages are used. In the <a href="#empty">scan example</a> the two partial sums replace the whole-line sum.</p>
+<p>The grouping argument was written after the acts were prepared. I checked the group containing 0378 and 0697, the grouping procedure and the two directions of the argument against the possible item pairs, trip durations and openings. The result strengthens the reason for keeping the first task. A correct registration of possible sources under the measured relation can coexist with applying a property to the wrong actual opening.</p>
+<p>To say which openings <em>could</em> have supplied a reading, hold the delivered history and the calibration fixed. The hidden properties can vary. Holding both hidden items fixed in 0697 would make the construction fail. Its second item cannot send a 1. That is a different question. Even if the actual pair is covered, both references can survive.</p>
+<p>I checked the advance instructions and the prepared acts in 0589. Under all nine duration pairs, two references give two copies of the same expression. Under the equal relation there is one. This defeats a rule keeping only distinct expressions. The actual rival retains every qualifying record. Another success at the same comparison cannot settle its purpose.</p>
+<p>The deductions rely on the specified procedures, records and passages. These checks establish neither the origin of the proposed organisation nor a general condition for a judgement to be the recipient’s own.</p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main></body></html>

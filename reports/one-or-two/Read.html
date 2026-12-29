@@ -1,0 +1,760 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Can the parts still work when the whole fails?</title><style>
+:root{color-scheme:light dark;--paper:#fffefa;--ink:#142f38;--light:#d5e0dc;--muted:#3a5762;--teal:#006557;--mist:#e8f4ef;--rust:#973a16;--sand:#fff0df;--logo:#143e45}
+@media(prefers-color-scheme:dark){:root{--paper:#11262c;--ink:#f0f5f5;--light:#436269;--muted:#c3d6dd;--teal:#73e2c6;--mist:#133d37;--rust:#ffa785;--sand:#3f3029;--logo:#163d40}}
+*{box-sizing:border-box}html{scroll-padding-top:1em}body{background:var(--paper);color:var(--ink);font:1.14rem/1.64 Charter,Georgia,serif;margin:0}
+main{max-width:47rem;margin:auto;padding:26px clamp(16px,4vw,38px) 7rem}
+.top,small,nav,.facts,.detail,.back,legend,label,table{font:normal .94rem/1.48 system-ui,sans-serif;color:var(--muted)}
+.top{padding:1rem 0;font-weight:650;color:var(--teal);letter-spacing:.04em;border-bottom:1px solid var(--light)}
+h1,h2,h3,h4{line-height:1.24;overflow-wrap:anywhere;text-wrap:balance}
+h1{font-size:clamp(2rem,5.4vw,2.8rem);letter-spacing:-.03em;margin:.7em 0 .5em}
+h2{color:var(--teal);font:700 1.35rem/1.27 system-ui,sans-serif;margin:1.7em 0 .4em}
+h3{font-size:1.24rem;margin:1.65em 0 .35em}
+a{color:var(--teal);text-underline-offset:.22em}
+nav{display:flex;flex-wrap:wrap;gap:.45em 1.1em;padding:.8rem 0 1.05rem}nav a{font-weight:570}
+p{margin:.84em 0}b,strong{font-weight:bold}li{margin:.7em 0}ul,ol{padding-left:1.35em}
+section+section{border-top:2px solid var(--light);padding-top:1.15rem;margin-top:3rem}
+.table{overflow:auto;margin:1.4em 0 .8em;max-width:100%;background:var(--paper)}
+table{font-size:.9rem;width:100%;text-align:left;color:var(--ink);border-collapse:collapse}
+td,th{padding:.65rem;vertical-align:top;border-bottom:1px solid var(--light);min-width:6.5rem}
+th{background:var(--mist);color:var(--teal)}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem}
+pre{background:var(--mist);padding:1rem}p,li{overflow-wrap:anywhere}small{display:block;margin-top:1em;font-size:.85rem}
+.choose{margin:1.45em 0 2em}.choose h2{margin-top:.7em}
+fieldset{border:0;padding:0;margin:1em 0;min-inline-size:0}
+legend{font-weight:700;color:var(--ink);padding:0 0 .55rem}
+label{display:inline-block;cursor:pointer;font-weight:600;line-height:1.2;padding:.72rem .83rem;margin:0 .39rem .5rem 0;border:1px solid var(--teal);border-radius:5px;color:var(--teal)}
+input{width:1px;height:1px;position:absolute;clip:rect(0,0,0,0);opacity:0}
+input:focus-visible+label{outline:3px solid var(--rust);outline-offset:2px}
+input:checked+label{background:var(--teal);color:var(--paper)}
+.answer{display:none;border-left:4px solid;padding:1rem 1.15rem;margin-top:.6em}
+
+.green{background:var(--mist);border-color:var(--teal)}.red{background:var(--sand);border-color:var(--rust)}
+.facts{display:flex;gap:.8rem;flex-wrap:wrap}.facts div{flex:1 0 7em}.facts strong{display:block;font-size:1.35rem;color:var(--ink)}
+.mainanswer{font-size:1.25em;font-weight:700;color:var(--teal);line-height:1.3}
+.red .mainanswer{color:var(--rust)}.explain{font-size:1rem}
+.detail{font-size:.84rem;border-top:1px solid var(--light);padding-top:.7em}
+@media(max-width:520px){body{font-size:1.08rem}label{font-size:.9rem;padding:.7rem .6rem}table{font-size:.86rem}}
+@media print{.answer{display:block!important;break-inside:avoid}input,label,.back,nav{display:none}.table{overflow:visible}table{font-size:8pt}th,td{min-width:1px;padding:.3rem}}
+
+.choose{margin-block:2.3rem;border-block:1px solid var(--light);padding:1.1rem 0}
+.choose h3{font:700 1.2rem/1.36 system-ui,sans-serif;margin-top:0;color:var(--teal)}
+.diagram{font:650 14px system-ui,sans-serif;width:100%;height:auto;display:block;max-width:31rem;margin:auto}
+.answer{padding:.95em 1em}.answer p{margin:.65rem 0}
+.detail{color:var(--ink)}.answer .sequence{font:600 1.05rem/1.6 system-ui,sans-serif;color:var(--muted)}
+.casecaption{margin:0;font:650 .94rem/1.5 system-ui,sans-serif;color:var(--teal)}
+@media(max-width:420px){.choose input+label{font-size:.86rem}.answer{padding:.8em}.answer .sequence{font-size:.92rem}}
+.facts strong{font-size:1.08rem}.facts div{min-width:7.4rem}.table{overscroll-behavior-x:contain}.choose .diagram{max-width:23em}.casecaption{color:var(--muted)} .choose{scroll-margin-top:.65rem}#wire-r0:checked~#wire-r0-out{display:block}
+#wire-r1:checked~#wire-r1-out{display:block}
+#wire-r2:checked~#wire-r2-out{display:block}
+#transfer-t0:checked~#transfer-t0-out{display:block}
+#transfer-t1:checked~#transfer-t1-out{display:block}
+#transfer-t2:checked~#transfer-t2-out{display:block}
+#transfer-t3:checked~#transfer-t3-out{display:block}
+#transfer-t4:checked~#transfer-t4-out{display:block}
+#transfer-t5:checked~#transfer-t5-out{display:block}
+#histories-d0:checked~#histories-d0-out{display:block}
+#histories-d1:checked~#histories-d1-out{display:block}
+#histories-d2:checked~#histories-d2-out{display:block}
+#histories-d3:checked~#histories-d3-out{display:block}
+#histories-d4:checked~#histories-d4-out{display:block}
+#histories-d5:checked~#histories-d5-out{display:block}
+#histories-d6:checked~#histories-d6-out{display:block}
+#histories-d7:checked~#histories-d7-out{display:block}
+#histories-d8:checked~#histories-d8-out{display:block}
+#cycle-u12:checked~#cycle-u12-out{display:block}
+#cycle-u13:checked~#cycle-u13-out{display:block}
+#cycle-u23:checked~#cycle-u23-out{display:block}
+#cycle-u123:checked~#cycle-u123-out{display:block}
+#cycle-u1:checked~#cycle-u1-out{display:block}
+#cycle-u2:checked~#cycle-u2-out{display:block}
+#cycle-u3:checked~#cycle-u3-out{display:block}
+#cycle-u0:checked~#cycle-u0-out{display:block}
+#bridge-0:checked~#bridge-0-out{display:block}
+#bridge-1:checked~#bridge-1-out{display:block}
+</style></head><body>
+<main id="top"><div class="top">FABLE INQUIRY &nbsp; / &nbsp; PERCEPTION</div><nav aria-label="Contents"><a href="#wire">Change the reports</a><a href="#transfer">Lift the block</a><a href="#bridge">Separate uses</a><a href="#histories">Select a later pair</a><a href="#cycle">Test a combination</a><a href="#answer">The answer</a><a href="#question">Why change the question?</a><a href="#theory">The conjecture</a><a href="#proof">Proof for a line</a><a href="#device">Inside the receiver</a><a href="#limits">What must survive?</a><a href="#evidence">Results and corrections</a><a href="#plan">Plan and revisions</a><a href="#check">Replay guide</a></nav><section id="answer"><h1>Can the parts still work when the whole fails?</h1>
+<p>Computational Semantics and Fable Inquiry · 29 December 2026</p>
+<p><strong>Yes. A later contact can prevent Ada using two connections together even when each can still be used separately.</strong> What has become untenable can be the combination itself. Nothing need single out one of the two connections as the one that failed.</p>
+<p><a href="#question">Why change the question?</a> · <a href="#evidence">What ran</a> · <a href="#check">Replay</a></p>
+<h2>The question we almost asked</h2>
+<p>Last time we supplied one switch called Middle. It let a pulse through while down. When it rose, it could send another pulse on its way. It stayed up. I suggested we ask how Ada might distinguish that one enduring individual from two.</p>
+<p>There is a problem with that question. On the original two wires, <strong>every finite sequence of reports possible with one switch is possible with two independent switches, and conversely</strong>. This holds under the <a href="#question">particular rules</a> we were using, however long we watch. More importantly, one switch that can drop again can defeat our explanation. Two separate switches can preserve it if the entrance closes before the exit can send.</p>
+<p>I had assumed that what did the work was having one thing in the middle. We needed to know what had to continue for the next observation to be possible.</p>
+<h2>Start with one connection</h2>
+<p>A pulse may leave an up switch. It may pass through a down switch. A report of that passage can arrive much later. No clock tells Ada when the switches rose.</p>
+<p>Suppose a pulse from Left passed through an entrance. Another left an exit and passed through Right. Three different claims would each let us put Left’s rise before Right’s.</p>
+<ol type="1">
+<li>The entrance closed and the exit became active in one change.</li>
+<li>The entrance had closed by the time the exit became active.</li>
+<li>This particular pulse had passed the entrance before the next pulse left the exit.</li>
+</ol>
+<p>The first implies the second. The second implies the third. Try going back the other way.</p>
+<p>Suppose a further pair of reports shows that the entrance rose before some other switch, which in turn rose before the exit. There must have been <strong>two different rises</strong>. Yet we can now be sure, under the rules, that the incoming pulse passed before the outgoing pulse left. We can lose the first claim while gaining a definite answer about the third.</p>
+<div class="choose" id="wire"><h3>What exactly does the use depend on?</h3><fieldset><legend>Keep the pulses from Left through X and Y through Right. Change the extra reports.</legend><input name="wire" type="radio" id="wire-r0" checked aria-controls="wire-r0-out"><label for="wire-r0">X before Y</label><input name="wire" type="radio" id="wire-r1" aria-controls="wire-r1-out"><label for="wire-r1">Y before X</label><input name="wire" type="radio" id="wire-r2" aria-controls="wire-r2-out"><label for="wire-r2">Right before Left</label><div class="answer green" id="wire-r0-out"><div class="casecaption">X before Y</div><p class="sequence">Extra reports &nbsp; X → N · N → Y</p><div class="facts"><div>One rise<strong>Blocked</strong></div><div>Closed in time<strong>Use 1</strong></div><div>Pulses in order<strong>Use 1</strong></div></div><p>The entrance rose before the exit. They cannot have risen together. The other two uses remain possible.</p></div><div class="answer green" id="wire-r1-out"><div class="casecaption">Y before X</div><p class="sequence">Extra reports &nbsp; Y → N · N → X</p><div class="facts"><div>One rise<strong>Blocked</strong></div><div>Closed in time<strong>Blocked</strong></div><div>Pulses in order<strong>Use 1</strong></div></div><p>The entrance rose later. The pulses can still have passed in the required order.</p></div><div class="answer red" id="wire-r2-out"><div class="casecaption">Right before Left</div><p class="sequence">Extra reports &nbsp; R → L</p><div class="facts"><div>One rise<strong>Blocked</strong></div><div>Closed in time<strong>Blocked</strong></div><div>Pulses in order<strong>Blocked</strong></div></div><p>The pulse through Right had to get through before the pulse from Left could even leave.</p></div></fieldset><small>N is an extra switch. We supplied three separate receivers. Each still uses the 1 at an earlier place. Here we inspect the later read.</small></div><h2>What happens with two connections?</h2>
+<p>Imagine two such proposed connections in succession. Each has an entrance and an exit. For this example, a connection can be used while it is still possible that its entrance closed by the time its exit opened.</p>
+<p>An ordinary report has already established that <strong>the first exit opened before the second entrance closed</strong>. Suppose one further path of reports establishes that <strong>the second exit opened before the first entrance closed</strong>.</p>
+<p>Try to keep both connections.</p>
+<ul>
+<li>The first entrance must close by the time the first exit opens.</li>
+<li>That exit opened before the second entrance closed.</li>
+<li>The second entrance must close by the time the second exit opens.</li>
+<li>That exit opened before the first entrance closed.</li>
+</ul>
+<p>The first entrance would have to close before itself. Drop either of the two proposed connections and a possible history remains. The reports are all consistent. They defeat only the attempt to use both connections together.</p>
+<h2>What changed inside Ada?</h2>
+<p>We supplied an earlier strength of 1 that could travel across both connections. An earlier 3 could travel across just the second. A new sample of 2 automatically registers how it compares with the average of the amounts allowed through at that place.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Where the new 2 is registered</th>
+<th>Before the additional path</th>
+<th>After its effect arrives</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>At the end of the first connection</td>
+<td>Above 1</td>
+<td>Above 1</td>
+</tr>
+<tr class="even">
+<td>At the end of the second</td>
+<td>Equal to the average of 1 and 3</td>
+<td>Below 3</td>
+</tr>
+</tbody>
+</table>
+</div><p>At the second place we disconnected every incoming gate. We let the comparison use the previously blocked contribution again. <strong>Without rewriting any amount, the 1 reappeared beside the 3.</strong> We erased it on a different copy. This time only 3 remained.</p>
+<p>A receiver that destroyed the first connection everywhere would also lose the earlier comparison. Destroying the second everywhere would lose the contribution of 3. Each fails a different part of the example.</p>
+<p>We supplied the possible routes and the general rule for restricting their use. The receiver retained the particular amounts, passed a signal over the contacts that had opened and prevented one read of an amount already there. We established which outside histories remained possible. Ada did not decide which switch existed or conjecture that a previous observation was wrong.</p>
+<div class="choose" id="transfer"><h3>Was the earlier 1 lost?</h3><fieldset><legend>Follow the signal, then change access at the final comparison.</legend><input name="transfer" type="radio" id="transfer-t0" checked aria-controls="transfer-t0-out"><label for="transfer-t0">Before</label><input name="transfer" type="radio" id="transfer-t1" aria-controls="transfer-t1-out"><label for="transfer-t1">Signal arrives</label><input name="transfer" type="radio" id="transfer-t2" aria-controls="transfer-t2-out"><label for="transfer-t2">Block takes effect</label><input name="transfer" type="radio" id="transfer-t3" aria-controls="transfer-t3-out"><label for="transfer-t3">Lift the block</label><input name="transfer" type="radio" id="transfer-t4" aria-controls="transfer-t4-out"><label for="transfer-t4">Erase and lift</label><input name="transfer" type="radio" id="transfer-t5" aria-controls="transfer-t5-out"><label for="transfer-t5">Replace and lift</label><div class="answer green" id="transfer-t0-out"><div class="casecaption">Before</div><p>The return has not yet been completed.</p><div class="facts"><div>First place<strong>Still reads 1</strong></div><div>Last place<strong>Reads 1 and 3</strong></div></div><p class="mainanswer">2 is equal to the average of 1 and 3 at the last place.</p></div><div class="answer green" id="transfer-t1-out"><div class="casecaption">Signal arrives</div><p>The signal has reached the first entrance. Hold the final step that would prevent use of 1 at the last place.</p><div class="facts"><div>First place<strong>Still reads 1</strong></div><div>Last place<strong>Reads 1 and 3</strong></div></div><p class="mainanswer">2 is equal to the average of 1 and 3 at the last place.</p></div><div class="answer red" id="transfer-t2-out"><div class="casecaption">Block takes effect</div><p>Allow that step. The stored 1 can no longer enter this comparison.</p><div class="facts"><div>First place<strong>Still reads 1</strong></div><div>Last place<strong>Reads 3</strong></div></div><p class="mainanswer">2 is below 3 at the last place.</p></div><div class="answer green" id="transfer-t3-out"><div class="casecaption">Lift the block</div><p>Disconnect the incoming gates and lift just this block without writing to the stored amounts.</p><div class="facts"><div>First place<strong>Still reads 1</strong></div><div>Last place<strong>Reads 1 and 3</strong></div></div><p class="mainanswer">2 is equal to the average of 1 and 3 at the last place.</p></div><div class="answer red" id="transfer-t4-out"><div class="casecaption">Erase and lift</div><p>On a separate copy erase the stored 1 at the last place first. Lifting the block cannot restore it.</p><div class="facts"><div>First place<strong>Still reads 1</strong></div><div>Last place<strong>Reads 3</strong></div></div><p class="mainanswer">2 is below 3 at the last place.</p></div><div class="answer green" id="transfer-t5-out"><div class="casecaption">Replace and lift</div><p>On another copy change the stored 1 to 3 before lifting the block. The sign alone cannot tell you whether one or two amounts were used.</p><div class="facts"><div>First place<strong>Still reads 1</strong></div><div>Last place<strong>Reads 3 and 3</strong></div></div><p class="mainanswer">2 is below the average of 3 and 3 at the last place.</p></div></fieldset><small>The last three interventions start from isolated copies. Each leaves the first comparison alone.</small></div><h2>What might be lost on the way to a later process?</h2>
+<p>Suppose we retain the answer for <strong>every uninterrupted stretch</strong>. With three proposed connections that means the three singles, both adjacent pairs and the whole chain.</p>
+<p>In two of our preparations all six answers were the same. So were the actual numerical comparisons. Then another operation needed the first and third connections together, without the second. It could use them in one preparation and could not in the other.</p>
+<div class="choose" id="bridge"><h3>Keep all the ordinary comparisons fixed</h3><fieldset><legend>Use the first and third connections together, skipping the second.</legend><input name="bridge" type="radio" id="bridge-0" checked aria-controls="bridge-0-out"><label for="bridge-0">One direction</label><input name="bridge" type="radio" id="bridge-1" aria-controls="bridge-1-out"><label for="bridge-1">Both directions</label><div class="answer green" id="bridge-0-out"><div class="casecaption">One direction</div><p class="sequence">Y3 → X1</p><div class="facts"><div>Place 1<strong>1</strong></div><div>Place 2<strong>1 and 3</strong></div><div>Place 3<strong>3 and 1</strong></div></div><p>At all three places these inputs are unchanged. Both outer connections can still hold together.</p><div class="detail">Separate read using the first and third starting amounts</div><p class="mainanswer">2 is above the average of 1 and 1.</p></div><div class="answer red" id="bridge-1-out"><div class="casecaption">Both directions</div><p class="sequence">Y3 → X1 · Y1 → X3</p><div class="facts"><div>Place 1<strong>1</strong></div><div>Place 2<strong>1 and 3</strong></div><div>Place 3<strong>3 and 1</strong></div></div><p>At all three places these inputs are unchanged. The added direction completes the return between the outer two.</p><div class="detail">Separate read using the first and third starting amounts</div><p class="mainanswer">No comparison.</p></div></fieldset><small>Y denotes an exit and X an entrance. In this version we supplied a further detector for precisely this use.</small></div><p>There is also a difficulty over time. Return to one proposed connection. Use the rule that its entrance must have closed by the time its exit opened. Elsewhere, imagine three possible starting sites and three possible destinations. Any of the nine reports of a passage from a starting site through a destination may already have arrived. That gives 512 different sets of reports. All let the same present comparison take place.</p>
+<p>A later report can connect the exit to one chosen starting site. Another can connect one destination back to the entrance. If a passage between those sites was registered earlier, the return path is now complete. Once its effect reaches the comparison the use stops. If the report is missing the use stays open. <strong>Take any two different earlier sets of reports.</strong> Pick a report on which they differ. The two later contacts for that particular report separate those sets. We tried each alternative on a fresh copy. No single pair reveals all nine earlier reports.</p>
+<p>If those future uses are required, the receiver and whatever it can still consult must preserve a difference between all 512 situations. If all that will ever be required is the present comparison, one result suffices on this family. This is one reason a list of contents for a universal explainer cannot simply be read off from what a perceptual process currently reports.</p>
+<div class="choose" id="histories"><h3>Can a report that made no difference earlier matter now?</h3><fieldset><legend>Compare an empty set of A to B reports with just A2 → B3. Choose the later contacts.</legend><input name="histories" type="radio" id="histories-d0" checked aria-controls="histories-d0-out"><label for="histories-d0">A1 · B1</label><input name="histories" type="radio" id="histories-d1" aria-controls="histories-d1-out"><label for="histories-d1">A1 · B2</label><input name="histories" type="radio" id="histories-d2" aria-controls="histories-d2-out"><label for="histories-d2">A1 · B3</label><input name="histories" type="radio" id="histories-d3" aria-controls="histories-d3-out"><label for="histories-d3">A2 · B1</label><input name="histories" type="radio" id="histories-d4" aria-controls="histories-d4-out"><label for="histories-d4">A2 · B2</label><input name="histories" type="radio" id="histories-d5" aria-controls="histories-d5-out"><label for="histories-d5">A2 · B3</label><input name="histories" type="radio" id="histories-d6" aria-controls="histories-d6-out"><label for="histories-d6">A3 · B1</label><input name="histories" type="radio" id="histories-d7" aria-controls="histories-d7-out"><label for="histories-d7">A3 · B2</label><input name="histories" type="radio" id="histories-d8" aria-controls="histories-d8-out"><label for="histories-d8">A3 · B3</label><div class="answer green" id="histories-d0-out"><div class="casecaption">A1 · B1</div><p class="sequence">Later &nbsp; Y → A1 &nbsp; and &nbsp; B1 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer green" id="histories-d1-out"><div class="casecaption">A1 · B2</div><p class="sequence">Later &nbsp; Y → A1 &nbsp; and &nbsp; B2 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer green" id="histories-d2-out"><div class="casecaption">A1 · B3</div><p class="sequence">Later &nbsp; Y → A1 &nbsp; and &nbsp; B3 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer green" id="histories-d3-out"><div class="casecaption">A2 · B1</div><p class="sequence">Later &nbsp; Y → A2 &nbsp; and &nbsp; B1 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer green" id="histories-d4-out"><div class="casecaption">A2 · B2</div><p class="sequence">Later &nbsp; Y → A2 &nbsp; and &nbsp; B2 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer red" id="histories-d5-out"><div class="casecaption">A2 · B3</div><p class="sequence">Later &nbsp; Y → A2 &nbsp; and &nbsp; B3 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>No comparison</strong></div></div><p>Only the past with the earlier report A2 → B3 now blocks the comparison.</p></div><div class="answer green" id="histories-d6-out"><div class="casecaption">A3 · B1</div><p class="sequence">Later &nbsp; Y → A3 &nbsp; and &nbsp; B1 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer green" id="histories-d7-out"><div class="casecaption">A3 · B2</div><p class="sequence">Later &nbsp; Y → A3 &nbsp; and &nbsp; B2 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div><div class="answer green" id="histories-d8-out"><div class="casecaption">A3 · B3</div><p class="sequence">Later &nbsp; Y → A3 &nbsp; and &nbsp; B3 → X</p><div class="facts"><div>No earlier report<strong>2 is above 1</strong></div><div>Earlier A2 → B3<strong>2 is above 1</strong></div></div><p>The two pasts still give the same comparison.</p></div></fieldset><small>Each selection begins afresh with the same two earlier preparations. The earlier A2 → B3 report affects this use only if both ends of its return are completed.</small></div><h2>What has to survive?</h2>
+<p>I thought the next question would be whether we had to provide a separate detector for each combination. We can already answer that question within these rules.</p>
+<p>Suppose the first connection needs its entrance to close by the time its exit opens. A path from that exit to the second entrance puts the first entrance before the second if we use the first connection. Record the direction <strong>first to second</strong>. Do the same for every direction between the proposed connections. When a later operation needs some of them together, look at just those entries. If following the directions leads back to a starting point, the selected connections are impossible together. Otherwise they are possible. The <a href="#limits">proof</a> gives the corresponding directions for the other two requirements.</p>
+<p>Here is what that changes. If 1 leads to 2, 2 to 3 and 3 back to 1, each pair by itself may work. The three together cannot. A list saying yes to every pair has lost the directions. A table with one place for each direction still has them.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>What later activity can require</th>
+<th>What suffices under the stated rules</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Any uninterrupted stretch of a fixed line</td>
+<td>At each end, where the possible beginnings start.</td>
+</tr>
+<tr class="even">
+<td>Any selection of these connections on the same reports</td>
+<td>A square table of directions among connections.</td>
+</tr>
+<tr class="odd">
+<td>Further reports on the same sites, even for one connection</td>
+<td>A square table of paths between sites, updated on each arrival.</td>
+</tr>
+</tbody>
+</table>
+</div><p>These refer only to whether a use remains possible. They assume consistent reports with all primary passages present. The first record can be written in a number of on-or-off places proportional to the line length. The other two can require a number proportional to the square of the number of connections or sites respectively. The <a href="#limits">lower bounds</a> explain why a much shorter record sometimes cannot suffice. The result concerns the distinctions that have to be accessible somewhere. It puts no limit on what future enquiry might find by other means.</p>
+<p>We built and tested the operation for a later selection separately. We did <strong>not</strong> find a general procedure hidden in the earlier receiver. That receiver had been given a special detector for the first and third connections.</p>
+<div class="choose" id="cycle"><h3>What did a list of pair answers lose?</h3><fieldset><legend>Each connection requires one pulse to pass before the next leaves. Keep only the selected connections.</legend><input name="cycle" type="radio" id="cycle-u12" checked aria-controls="cycle-u12-out"><label for="cycle-u12">1 + 2</label><input name="cycle" type="radio" id="cycle-u13" aria-controls="cycle-u13-out"><label for="cycle-u13">1 + 3</label><input name="cycle" type="radio" id="cycle-u23" aria-controls="cycle-u23-out"><label for="cycle-u23">2 + 3</label><input name="cycle" type="radio" id="cycle-u123" aria-controls="cycle-u123-out"><label for="cycle-u123">1 + 2 + 3</label><input name="cycle" type="radio" id="cycle-u1" aria-controls="cycle-u1-out"><label for="cycle-u1">1</label><input name="cycle" type="radio" id="cycle-u2" aria-controls="cycle-u2-out"><label for="cycle-u2">2</label><input name="cycle" type="radio" id="cycle-u3" aria-controls="cycle-u3-out"><label for="cycle-u3">3</label><input name="cycle" type="radio" id="cycle-u0" aria-controls="cycle-u0-out"><label for="cycle-u0">None</label><div class="answer green" id="cycle-u12-out"><div class="casecaption">1 + 2</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 1 + 2. No return."><path stroke="var(--teal)" fill="none" stroke-width="3" d="M88.3956 100.6L160.604 38.4002M151.932 40.5907 L160.604 38.4002 L157.154 46.652"/><circle cx="74" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--teal)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>All selected connections can hold together.</p></div><div class="answer green" id="cycle-u13-out"><div class="casecaption">1 + 3</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 1 + 3. No return."><path stroke="var(--teal)" fill="none" stroke-width="3" d="M257 113L93 113M101 117 L93 113 L101 109"/><circle cx="74" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--muted)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>All selected connections can hold together.</p></div><div class="answer green" id="cycle-u23-out"><div class="casecaption">2 + 3</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 2 + 3. No return."><path stroke="var(--teal)" fill="none" stroke-width="3" d="M189.396 38.4002L261.604 100.6M258.154 92.348 L261.604 100.6 L252.932 98.4093"/><circle cx="74" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--teal)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>All selected connections can hold together.</p></div><div class="answer red" id="cycle-u123-out"><div class="casecaption">1 + 2 + 3</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 1 + 2 + 3. The directed path returns to 1."><path stroke="var(--teal)" fill="none" stroke-width="3" d="M88.3956 100.6L160.604 38.4002M151.932 40.5907 L160.604 38.4002 L157.154 46.652"/><path stroke="var(--teal)" fill="none" stroke-width="3" d="M189.396 38.4002L261.604 100.6M258.154 92.348 L261.604 100.6 L252.932 98.4093"/><path stroke="var(--teal)" fill="none" stroke-width="3" d="M257 113L93 113M101 117 L93 113 L101 109"/><circle cx="74" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--teal)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Impossible</p><p>No order can put 1 before 2 before 3 before 1.</p></div><div class="answer green" id="cycle-u1-out"><div class="casecaption">1</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 1. No return."><circle cx="74" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--muted)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>All selected connections can hold together.</p></div><div class="answer green" id="cycle-u2-out"><div class="casecaption">2</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 2. No return."><circle cx="74" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--teal)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>All selected connections can hold together.</p></div><div class="answer green" id="cycle-u3-out"><div class="casecaption">3</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections 3. No return."><circle cx="74" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--muted)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--teal)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>All selected connections can hold together.</p></div><div class="answer green" id="cycle-u0-out"><div class="casecaption">None</div><svg class="diagram" viewBox="0 0 350 147" role="img" aria-label="Selected connections None. No return."><circle cx="74" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="74" y="118" fill="var(--paper)">1</text><circle cx="175" cy="26" r="16" fill="var(--muted)"/><text text-anchor="middle" x="175" y="31" fill="var(--paper)">2</text><circle cx="276" cy="113" r="16" fill="var(--muted)"/><text text-anchor="middle" x="276" y="118" fill="var(--paper)">3</text></svg><p class="mainanswer">Possible</p><p>With no demand, the original reports alone remain consistent.</p></div></fieldset><small>Numbers here label possible connections. Arrows show the directions that remain among the selected ones. This is the three-connection case with the return from Right to Left in section 7.</small></div><h2>What I would change in the theory</h2>
+<p><strong>Sensing</strong> made the separate arrivals effective. <strong>Perceptual organisation</strong>, on our working account, included which applications of retained contents could proceed together. <strong>Observation</strong> registered a comparison with the contents that actually reached it. All three depended on the construction. The effect could reach the observation too late.</p>
+<p>I would now distinguish <em>keeping a reading</em>, <em>keeping a possible use of it</em>, and <em>keeping the conditions under which that use can coexist with others</em>. A later process can have the first two and still lack the third. We held earlier amounts and changed their use. We did not demonstrate that Ada keeps every completed comparison.</p>
+<p><strong>What makes a connection a candidate in the first place?</strong> In both constructions I supplied the possible entrances and exits, which ones could form a connection and what would use them. We have shown how a particular combination can be excluded. We have yet to distinguish a connection first formed in the activity from the activation of a connection that was already provided. I would audit that distinction before designing another trial.</p>
+<p><a href="#theory">Theory</a> · <a href="#proof">General proof and counts</a> · <a href="#limits">What must survive</a> · <a href="#device">Inside the receiver</a> · <a href="#plan">Predictions and revisions</a> · <a href="#evidence">Evidence</a> · All reports</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="question"><h1>Did we need to count the individuals?</h1>
+<p>29 December 2026 · Review of the proposed next step at db46af8, before making a new theory or running a trial</p>
+<h2>The reason for asking</h2>
+<p>In the last study, a pulse from Left passed through a lowered contact. A different pulse left a raised contact and passed through Right. We treated the two contacts in the middle as parts of one switch. We had made it stay up after rising. This let us conclude that Left rose before Right even if the reports reached Ada in reverse order.</p>
+<p>Suppose the first contact belongs to a switch X and the second to another switch Y. Ada can receive exactly the same signals with the opposite outside order. We proposed asking how the distinction between one enduring individual and two could become available to her.</p>
+<p><strong>I would narrow that question.</strong> First find out whether the assumed continuation can be made to fail selectively in something Ada already does. We have yet to establish a use that requires counting the things outside.</p>
+<h2>Three objections to my proposal</h2>
+<ol type="1">
+<li><strong>The whole two-wire record can fail to separate them.</strong> Keep the two wire inlets and their directions. Every switch starts down and stays up once raised. Emissions are optional, repetitions allowed and delays unrestricted. A wire cannot report both directions. Every other finite pattern can occur on the line. Draw the reported arrows. The line has no circuit. Raise the switches in an order respecting those arrows, arrange every reported passage between its two rises, and delay delivery until it can be made in the requested order. The same construction works on two disconnected wires. The independent end strengths can agree. No number of passive arrivals of these kinds settles the difference. This claim does not cover new kinds of access.</li>
+<li><strong>One can fail and two can work.</strong> A single Middle allowed to drop can release a pulse through Right, then admit one from Left after Right has risen. Conversely, let X close its entrance and only then enable Y to emit. The two pulses again force Left to rise before Right. The number of switches has changed independently of the relevant restriction. A common control or a connection between two devices remains a rival even if an effect can pass from side to side.</li>
+<li><strong>A failure can already be exposed without another sense.</strong> Restore the third wire from Right to Left in the previous example. In the split layout the three reports form the chain Y → Right → Left → X. One irreversible Middle would have to precede itself. But even the old receiver only inhibits a settled comparison when both strengths have crossed. The third report on its own still supports the route from Right to Left. Can the connection through the disputed Middle cease to carry weight while that direct route remains usable?</li>
+</ol>
+<p>In general, take a consistent finite record on a split layout. Reuniting X and Y makes it inconsistent exactly when a directed path connects them in either direction. Such a path would close a circuit. Conversely a new simple circuit must pass through the joined point. Cutting it there gives the path. Splitting an ordinary switch can never spoil an existing legal record under these assumptions. One can replace its rise by two adjacent rises with no operation between them.</p>
+<h2>What has already been done?</h2>
+<ul>
+<li>Following a sound already separated following an internally continued history from following the independently varied outside source. Two senders separated successful use from unique reference.</li>
+<li>Withdrawing a comparison left a timer and another comparison working. That recipient had tick counts and supplied groups. We need a difference that reaches a particular use without that grouping.</li>
+<li>The pulse receiver had no common display and did have an actual later comparison. We had supplied which gates were joined. Its passage rule checks a destination without changing that switch. A new action changing the switch would add a power.</li>
+</ul>
+<h2>Decision</h2>
+<p><strong>When can later sensory contacts stop an earlier reading from being used through one particular connection, while leaving its other uses available?</strong> Ask also whether the stronger claim of one continuing individual and the weaker condition needed for a particular use ever come apart for the same contacts.</p>
+<p>The restriction must have a consequence in an automatic activity before its result. No question, diagnosis, search for justification or criticism is assigned to Ada. The examiner may know which physical arrangements produced the reports. The receiver gets none of those labels. A general alarm, erasing a source or merely recalculating the right answer for an observer would leave the central issue unresolved.</p>
+<p>I would give the original question priority if an ordinary use depended specifically on the difference in individuals, with an independent criterion for that difference and available contacts capable of distinguishing the relevant alternatives. We have no such demonstration here.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="theory"><h1>How much continuity does this use require?</h1>
+<p>29 December 2026 · Conjecture and deductions before testing · <a href="#question">Why change the question?</a></p>
+<h2>What I think happens</h2>
+<p>A passive contact can change the conditions under which an earlier effect can be used again. My conjecture for the kind of perception at issue is that the recipient can carry <strong>several conditional connections between the same contents</strong>. A later signal can prevent a particular combination from reaching its next application. The signal need neither name a faulty reading nor cause the original reading to disappear.</p>
+<p>There are three quite different scopes.</p>
+<ol type="1">
+<li>In any deterministic receiver an effect must reach a still open part of the particular use in time to change it. This follows by holding every influence after the last possible difference fixed.</li>
+<li>In the finite class below we can derive precisely which combinations are still possible. These are mathematical restrictions on histories. The derivation says nothing about what the receiver has done.</li>
+<li>The proposed circuit realises one policy. It carries a contribution until a particular obstruction reaches the place where that contribution is used. Its characteristic vulnerability is a provisional comparison made before the obstruction arrives. A process which recomputes everything at the sample could agree on the answers and fail our account of when the connections formed.</li>
+</ol>
+<p>This would explain one form of automatic organisation. No assumption that every perceptual system does this is required. The first result is necessary under its assumptions. The proposed organisation is one sufficient way to do a much narrower job.</p>
+<h2>Three claims we had been running together</h2>
+<p>The earlier construction treated an entrance and an exit as belonging to a single switch. Give the entrance the name X and the exit the name Y. Those are names for <strong>places where effects can arrive or leave</strong>. It is still open whether one change governs both.</p>
+<p>A pulse from Left passes X. Another pulse leaves Y and passes Right. A release requires its source up. A passage requires its destination down. Switches start down and stay up once raised. Reports can arrive in either order. Consider three requirements independently.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Requirement</th>
+<th>What it would take</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>One change</td>
+<td>The entrance closes and the exit becomes active at the very same rise.</td>
+</tr>
+<tr class="even">
+<td>Entrance closes by the time the exit opens</td>
+<td>The entrance may close earlier. There is no period with the exit active and the entrance still open.</td>
+</tr>
+<tr class="odd">
+<td>These two pulses pass in succession</td>
+<td>The incoming pulse gets through X before the outgoing pulse leaves Y. This can happen even if the two mechanisms would have allowed the opposite.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Each implies the one below. The third implies Left rose before Right. That end order can happen even if the outgoing pulse was the first to pass. None of these statements by itself identifies a physical individual. In particular a single change shared by two parts could reflect a common controller.</p>
+<p>Now add a pair of successful passages from X through a fresh switch and from that switch through Y. X had to rise before Y. This rules out one change and <strong>requires</strong> the separation between the pulses. The end order now follows by an independent path. Even complete agreement at the final comparison would not show that an earlier tentative connection was used.</p>
+<p>Reverse both added passages. Y had to rise before X. This defeats the first two requirements. Yet the outgoing pulse could have been released late and the incoming one could have passed early. Both orders of these actions remain possible in a suitable history.</p>
+<p>Instead add a report from Right through Left. The outgoing pulse had to be released before Right rose. Left rose later still. Its pulse could only have passed after that. All three requirements fail.</p>
+<p>A report can therefore exclude the <strong>stronger description of a connection</strong> while the particular service we wanted from it is still possible, or even forced. This gives us a way of trying to tell which service an arrangement depends on.</p>
+<h2>The general comparison</h2>
+<p>Take any finite set of labelled contacts. Keep the wiring and sensitivities fixed for a trial. A directed inlet and its destination in the circuit are supplied. For the outside calculation distinct ordinary switches rise eventually in some strict order. We allow a specified pair of sites to share the same change when investigating that possibility. Otherwise separate rises are allowed. No conclusions here concern unobserved simultaneity of independent switches.</p>
+<p>One direction report A → B requires the rise at A before the rise at B. We allow optional emissions, positive unbounded delays, independent travel, omission of reports and arbitrary later delivery order. No deadline, pairing of arrivals or declaration of completion reaches the recipient. There is no lower bound on the gap between distinct actions. Unseen events can be inserted when they impose no further condition. In the finite trials each working passage is reported at most once. The continuing episode, fixed apparatus and stable inlets are important grants. Renewing the episode would require an additional account.</p>
+<p>Let a <strong>path</strong> mean one or more reported arrows in succession, except where a zero length path is explicitly allowed. First require the reported arrows themselves to have no directed circuit. An inconsistent background gives no positive attribution. We separately test what a device might do even then.</p>
+<p>With distinct L, X, Y and R, suppose the two reports L → X and Y → R are present. Consider all histories satisfying the reports, with the freedom to split X and Y. A restriction is <em>possible</em> when at least one such history admits it and <em>forced</em> when every one does.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>What we require</th>
+<th>Impossible exactly when</th>
+<th>Forced exactly when</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>X and Y share a rise</td>
+<td>A path connects them in either direction</td>
+<td>Never under these grants</td>
+</tr>
+<tr class="even">
+<td>X rises no later than Y</td>
+<td>A path leads from Y to X</td>
+<td>A path leads from X to Y</td>
+</tr>
+<tr class="odd">
+<td>The incoming passage precedes the outgoing release</td>
+<td>A path leads from R to L</td>
+<td>A path leads from X to Y</td>
+</tr>
+<tr class="even">
+<td>L rises before R</td>
+<td>A path leads from R to L</td>
+<td>A path leads from L to R</td>
+</tr>
+</tbody>
+</table>
+</div><p>The last two rows have the same condition of possibility. This is a warning. A procedure sensitive only to whether a continuation is still possible could perfectly mimic the third row by checking just the end order in this case. It need have no record of the two physical moments.</p>
+<h3>Why the table holds</h3>
+<p>For every allowed order of rises, put the release and passage of a reported pulse in the open interval between its two rises. There is room for all the necessary actions. Delay the reports. This realises the required records. Conversely each report imposes its stated order. A finite diagram without a directed circuit can be ordered by successively taking a point with no incoming arrow. If no such point existed, following predecessors would revisit a point.</p>
+<p>Sharing the rise at X and Y means identifying those points. The <a href="#question">cutting argument</a> gives the first row. Taking all sites separate always realises a consistent record. For the second row add a requirement that X cannot be later than Y. Only a return path from Y to X obstructs it. If neither path exists one can put the two in either order. The same argument with a strict order gives the last row.</p>
+<p>For the third row, if L can rise before R, send the first pulse just after L rises and pass it before X rises. Let the second pulse leave just before R rises, after Y is up, and pass it before R rises. The desired succession is possible. If R must precede L it is impossible. Conversely, if Y can rise before X, release the second pulse just after Y rises and let the first pass just before X rises. If X must precede Y the succession is unavoidable. In each case the other events can be fitted around these actions. We compare a <strong>passage at the entrance</strong> with a <strong>release at the exit</strong>. Neither is the delivery to Ada.</p>
+<h3>Many contacts and many uses</h3>
+<p>Make one point for each rise and one for each relevant pulse, with arrows from its source rise to the pulse and from the pulse to its destination rise. To call two sites one change, require each rise no later than the other. For the weaker closing requirement add just one such direction. To require succession of two pulses, add a strict arrow from the first pulse to the second.</p>
+<p><strong>A collection of these requirements is possible exactly when no closed directed walk contains a strict step.</strong> A strict step on such a walk would put an event before itself. Conversely group points reachable from each other. Inside a group all requirements are weak and can be met by giving its rise sites one change. Order the groups as above. Replace every pulse point by a release immediately followed by a passage. These two separate actions respect all required successions. Necessity can also be seen by putting a point inside each actual pulse journey. This proof concerns positive demands for succession. Treating an overlap as a demand for succession in reverse would be an error.</p>
+<p>This comparison permits sites to be joined where required and otherwise detached. There is no independently fixed number of individuals, binding resource count, minimum travel time or duty to transmit. Imposing such restrictions could change the answer. To forbid an unwanted equality, where needed, specify it separately. In the serial result below proposed pairs are disjoint.</p>
+<h3>Conflict can be arbitrarily large</h3>
+<p>Take k proposed connections. Each joins an entrance Xᵢ to an exit Yᵢ. Supply independent reports Yᵢ → Xᵢ₊₁ around a ring, including the last back to the first. All are possible, since every arrow goes from an exit to an entrance. Let each proposed connection require its entrance to close no later than its exit opens. Every proper subset can hold. Taking all k would give a strict circuit. This also works if each connection requires one change. No test restricted to a fixed number of connections suffices in general.</p>
+<p>For succession alone give each i its own two pulses Aᵢ → Xᵢ and Yᵢ → Bᵢ. Add Bᵢ → Aᵢ₊₁ around the ring. The reports alone admit the order of groups Y, B, A, X. Connecting both pulses at every i requires a strict circuit. Omitting any one connection breaks it. No one connection is singled out by this conflict.</p>
+<p><a href="#proof">What can be retained on a chain</a> · <a href="#device">What actually reaches the comparison</a> · <a href="#plan">Test plan</a></p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="proof"><h1>When all the short connections still work</h1>
+<p>29 December 2026 · Deductions before testing · <a href="#theory">Three possible requirements</a></p>
+<h2>The smallest example</h2>
+<p>Three reports give three separate passages.</p>
+<blockquote>
+<p>L → X₁     Y₁ → X₂     Y₂ → R</p>
+</blockquote>
+<p>There are two proposed continuations. The first connects X₁ with Y₁, the second X₂ with Y₂. For now let each require that the entrance closes no later than the exit opens. An arrow describes a passage outside. The space between two arrows marks a connection whose use we are investigating. The layout of possible connections is supplied.</p>
+<p>A new report arrives from Y₂ through X₁. Keep the first continuation alone. An allowed order of rises is L, Y₂, X₁, Y₁, X₂, R. Keep the second alone. One order is L, Y₁, X₂, Y₂, X₁, R. But accepting both would require</p>
+<blockquote>
+<p>X₁ no later than Y₁, before X₂, no later than Y₂, before X₁.</p>
+</blockquote>
+<p><strong>The long application fails although each short application remains possible.</strong> A device restricted to switching either connection off for all uses cannot give those three answers at once. It can erase too much or keep too much.</p>
+<p>Replacing Y₂ → X₁ with Y₂ → N and N → X₁ gives the same obstruction. Either extra report alone leaves the long connection possible. They need not arrive together. No new inlet names the long connection.</p>
+<h2>Any finite chain</h2>
+<p>Fix k prospective connections. Write Y₀ for L and Xₖ₊₁ for R. All 2k + 2 sites have distinct places on the wiring. Each of the k + 1 primary reports Pᵢ goes from Yᵢ through Xᵢ₊₁ for i from 0 to k. There can be any number of other reported arrows among these and other sites. Keep the whole reported diagram consistent. We first suppose all primary reports have arrived. Below we also consider an individual stretch as soon as its own primary reports are present.</p>
+<p>A stretch [a,b] uses Pₐ₋₁ through P_b, relying on the consecutive connections a through b. We ask in turn about each stretch <strong>by itself</strong>, with the same background of reports. A success for each of two stretches need not be a success for their union.</p>
+<p>For each of the three requirements below, mark certain intervals [i,j], with 1 ≤ i ≤ j ≤ k. Paths use <strong>only actual reports</strong>, including the primary ones. No proposed continuation is on such a path.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Requirement all along the stretch</th>
+<th>Mark [i,j] when</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Each entrance closes by the time its exit opens</td>
+<td>A path goes from Yⱼ to Xᵢ.</td>
+</tr>
+<tr class="even">
+<td>Each pair shares a rise</td>
+<td>Apply the preceding test. Also mark [i,i] when a path goes from Xᵢ to Yᵢ.</td>
+</tr>
+<tr class="odd">
+<td>Each incoming passage precedes its next release</td>
+<td>A path goes from Xⱼ₊₁ to Yᵢ₋₁.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>A stretch is impossible exactly when it contains a marked interval.</strong> The proofs work for any length and for arbitrary additional contacts allowed by the <a href="#theory">outside rules</a>. No time readings enter them.</p>
+<h3>Proof for closing by the time of opening</h3>
+<p>A marked interval contradicts the chain of earlier and no-later steps from Xᵢ to Yⱼ. Conversely suppose adding the required weak steps Xₕ to Yₕ makes a circuit. Read their indices round it. At some point the next index i does not exceed the previous index j. The intervening reported path Yⱼ to Xᵢ gives a mark. All sites were distinct on the split layout. The path contains a strict step.</p>
+<h3>Proof for a shared rise at each pair</h3>
+<p>Contract each proposed pair in the stretch to one point. A new circuit includes a reported path between two contracted points, say j and i, where i ≤ j. It may be from a point back to itself. For i = j a path in either direction between the two sites gives one of our marks. For i &lt; j the path can start at Yⱼ or Xⱼ and end at Xᵢ or Yᵢ.</p>
+<p>If it starts at Xⱼ, prepend the primary arrow from Yⱼ₋₁. If it ends at Yᵢ, append the primary arrow to Xᵢ₊₁. This leaves a path from an exit to an entrance. The exit index is at least the entrance index unless j = i + 1 and both adjustments were made. That exception would already give a circuit with the primary arrow Yᵢ to Xᵢ₊₁, contrary to consistency. Thus we have a marked interval contained in the stretch. Each prescribed mark also precludes the claimed identifications by direct substitution.</p>
+<h3>Proof for these particular passages</h3>
+<p>Use the separate pulse points from <a href="#theory">the general comparison</a>. The proposed arrows give a chain Pₐ₋₁ to Pₐ to … to P_b. A circuit appears exactly when an old path goes from a later point Pⱼ back to an earlier point Pᵢ₋₁ in this chain. To see necessity, trace the circuit between visits to chain points. Some old segment has to decrease the index. Conversely such a path closes a circuit. Its reported part goes from Xⱼ₊₁ to Yᵢ₋₁. No other pulse ordering is being assumed.</p>
+<h2>A short record with an exact limit</h2>
+<p>For an end b, retain the largest i among all marks [i,j] with j ≤ b, or zero if there is none. Call this number t(b). A beginning a can still be used at b exactly when <strong>a is greater than t(b)</strong>. Thus we can describe every surviving stretch by one unbroken suffix of beginnings at each end. This is conditional on the primary passages being present. A still missing primary report can separately prevent use. The obstruction part can be maintained throughout. Adding a report never revives an excluded stretch under these rules.</p>
+<p>Here is a sharp count for <em>one chosen requirement at a time</em>, after all primary reports have arrived. The possible records of t are precisely the nondecreasing sequences with 0 ≤ t(b) ≤ b. Necessity follows from the definition. To realise any such sequence, start with the primary arrows. At each strict increase to i at position j, add Yⱼ → Xᵢ. For the first two requirements this realises exactly the desired record. All arrows go from exits to entrances, so none combines with another to give an extra path.</p>
+<p>For the third requirement add Xⱼ₊₁ → Yᵢ₋₁ instead. Treat P₀,…,Pₖ as successive blocks of two rise sites. The new arrows all move backwards to an earlier block. The diagram is consistent. Every longer backwards path spans at least one original marked interval. It therefore rules out no new stretch.</p>
+<p>The number of records is the Catalan number C(k + 1) = (2k + 2 choose k + 1) / (k + 2). Start t(0) at zero. On a square grid with k + 1 steps in each direction, take the horizontal step from column b at height t(b), moving up beforehand as necessary. Finish vertically. These are exactly the paths never above the diagonal. Of all balanced paths, those that first step above it correspond by reflecting their prefix through that first crossing to paths with k + 2 horizontal and k vertical steps. Subtract their count.</p>
+<p>For one, two, three and four connections there are 2, 5, 14 and 42 different patterns of usable stretches. Two different patterns differ on a particular stretch. A system required to preserve every current permission, with no further access, must distinguish at least that many situations. Storing t suffices for that demand. This is a claim about permissions. One arithmetic sign can conceal many different permissions. The proof requires no explicit list of integers inside Ada.</p>
+<h2>The same record fails for a different use</h2>
+<p>Suppose a second operation needs connections 1 and 3 together without using 2. This is the first possible gap. Use the closing requirement. Start with the primary reports and add Y₃ → X₁. Using the whole chain is impossible. Every shorter stretch is still possible. Using 1 and 3 together is possible.</p>
+<p>Now add Y₁ → X₃. Every contiguous answer remains the same. But using 1 and 3 together would put X₁ no later than Y₁, before X₃, no later than Y₃, before X₁. The second operation has lost its permission. The two histories have <strong>the same answers to every uninterrupted application</strong>. They differ on the interrupted one. With fewer than three connections every nonempty selection is contiguous.</p>
+<h3>How large can this difference be?</h3>
+<p>For k connections, add all Yᵢ → Xⱼ with i &lt; j, and Yᵢ₊₁ → Xᵢ for every adjacent pair. Keep the outer primary reports too. Every single connection is possible and every longer stretch fails. For each non-neighbouring pair i &lt; j one may independently add Yⱼ → Xᵢ. All these records remain consistent since every reported arrow goes from an exit to an entrance.</p>
+<p>The pair {i,j} alone fails exactly when its reverse arrow was added. With just those two connections permitted, a cycle must use both, and no two reported arrows concatenate. The construction works for the shared-rise and closing requirements. Thus at least <strong>2 to the power (k − 1)(k − 2)/2</strong> different collections of answers to further uses can agree on every uninterrupted stretch, for k ≥ 2. This is a lower bound for the broader demand. It charges no cost for computing the answers.</p>
+<h3>The same use later can also require more</h3>
+<p>For closing or sharing, keep one proposed connection, its two primary reports and m + n further sites A and B. Allow any subset of the m × n arrows from an A to a B. No such subset by itself affects the connection. Later give the same two additional reports in both histories, Y → Aₚ and B_q → X. The connection now fails exactly when Aₚ → B_q was present. All reports remain consistent. Each earlier difference can therefore matter to this <strong>one</strong> future use. For succession, use R → Aₚ and B_q → L instead. Each possible continuation starts afresh from the same earlier situation. The claim is about which histories a recipient must be able to tell apart before it knows which continuation will occur.</p>
+<p>With these exact later possibilities, all 2^(mn) earlier records must be distinguishable somewhere still accessible. Keeping the m × n presences suffices on this family. Storing only what was usable at the time loses the distinction. Fresh inspection of the original reports would itself be extra access. These are requirements on particular future activities. There is no conclusion about every future investigation or every universal explainer.</p>
+<p><a href="#device">Mechanism</a> · <a href="#plan">What could refute it</a></p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="device"><h1>How a use could stop without losing a reading</h1>
+<p>29 December 2026 · Construction proposed before the trials · <a href="#question">Question</a> · <a href="#theory">Outside conditions</a> · <a href="#proof">Several connections</a></p>
+<h2>What has to reach the comparison?</h2>
+<p>Consider the two-connection case.</p>
+<blockquote>
+<p>L → X₁     Y₁ → X₂     Y₂ → R</p>
+</blockquote>
+<p>A strength of 1 enters at the source of the first passage. Another of 3 enters at the source of the middle passage. These are independently supplied readings, as in the earlier example. Their actual deliveries can precede or follow either passage. Neither amount announces how the pulses belong together.</p>
+<p>Suppose both readings reach the end of the line. A new strength of 2, compared with their average, gives equality. A comparison at the end of the first connection uses just 1 and gives an increase.</p>
+<p>Two additional passage reports link Y₂ to a separate place N and N to X₁. Suppose the connections are used on the condition that each entrance closes by the time its exit opens. The application across both connections has become impossible. The two short applications still work. Only 3 can now enter the comparison at R. A new 2 gives a decrease there. The comparison at the earlier place can still give an increase. Which short connection was wrong? The reports do not decide that.</p>
+<p>This is a conjecture about the next automatic operations of a specified device. It has no rule for deciding which thing outside is trustworthy. The order constraints in the <a href="#proof">previous argument</a> would still hold in a room without this device.</p>
+<h2>What I supplied</h2>
+<ul>
+<li>One bounded inlet for each available directed report. Each arrival can activate one gate. The gates start closed. A repeated activation can have no further effect. No common sample, packet identifying a partner, delay limit or report of termination.</li>
+<li>Physical places Xᵢ and Yᵢ. An arranged line of <strong>possible</strong> continuations. The particular incoming and outgoing passages that could be used along the line are specified in the wiring. The assignment of an incoming contact to a particular candidate is a substantial grant. The actual sharing of a change, if any, is withheld. This is no explanation of how Ada acquires these candidates.</li>
+<li>Separate lines carrying earlier strengths. A strength at Yᵢ₋₁ can take the designated primary passage Pᵢ₋₁ and is then available at Xᵢ. The copies on this line can continue through the tentative connection and the next open primary gate. A later arrival of a strength can use an earlier opening. Each destination has room for one copy per origin. A transferred amount is held until the end of this preparation. Other directed contacts can affect the conditions of use without being routes for an amount. Circumventing a gate by a different numerical route is a separate control.</li>
+<li>A second, independent effect of each directed report. A mark local to a place can propagate along any activated reported arrow, and an arriving mark can propagate further. Each place can hold at most one such mark per origin, including its own initial mark. These origins are internal lines in the apparatus. The arriving pulses carry no names. No proposal to limit the number of lines independently of the size of the construction.</li>
+<li>The rule by which marks restrict applications. At a receipt of the mark from Yⱼ at Xᵢ with i ≤ j, send a blocking signal to the application [i,j]. This is the closing requirement. For a receiver sensitive to a shared rise add the opposite test at each individual connection. For a receiver sensitive only to succession use the mark from Xⱼ₊₁ at Yᵢ₋₁ instead. Each blocking signal can spread one step towards an earlier beginning and one step towards a later end, repeatedly. It stays in place. Those local wires implement the asymmetry of a longer application requiring every part it crosses.</li>
+<li>A local comparison with each fresh sample. At end b the input is all amounts that reached this comparator from beginnings a ≤ b while the corresponding read of [a,b] is currently unblocked. The branch is checked <strong>at use</strong>. A blocked contribution remains stored. A local total and count enter the old contrast. If none is readable the device makes no numerical comparison. A separate tap can read a strength before it crosses the first connection.</li>
+</ul>
+<p>The positions, different lines of influence, condition on each receiver, arithmetic, test opportunities and local indivisible read are all supplied. There is no command that names a connection to withdraw when a pulse arrives. In particular the two reports involving N can each affect a great many destinations. Their significance to a particular read depends on what has already passed. The recipients operate on arrivals and retained effects. They are never given a list of possible outside histories. The calculated obstructions are still part of the explanation of <strong>our design</strong>.</p>
+<h2>Why this can work without a completion signal</h2>
+<p>A gate opens once. A mark, a copied amount or a block can arrive at a given place only once on its line. Each transfer preserves its input. In a finite preparation, if every enabled transfer is eventually allowed, the marks at rest give exactly the directed paths. Every mark that travelled has its series of gates. Induction on path length gives the converse. The same argument on a line gives the amount copies. Induction on extensions of an interval gives exactly the blocked applications from the marked intervals. All three effects accumulate independently. The comparator receives no notification of rest.</p>
+<p>At rest, for an occupied contribution all the primary reports of its stretch must already be present. So the <a href="#proof">stretch result</a> applies even if other primary reports are missing. Several admitted beginnings at one end can be used together. The earliest admitted stretch at that end contains all the shorter ones, and its possible history works for all. Different ends may rely on conflicting possibilities. Before propagation finishes even that local guarantee about the reported set need not hold.</p>
+<h3>What if a further operation needs two separated stretches?</h3>
+<p>Supply one further operation whose two inputs are the amounts from the first and the third short applications. Give it another copy of the mark mechanism. Here we examine only the closing requirement. Include a one-way internal passage from Xᵢ to Yᵢ for each connection required by this operation. A mark returning from Yᵢ to Xᵢ for any required i blocks the joint use. A circuit must contain a real reported step, since these internal passages alone are disjoint. Conversely any new circuit must use an internal passage. This reasoning presumes the reported background is consistent.</p>
+<p>These are prearranged destinations. A local test there uses both amounts or neither. A device that accepts the pair whenever the two short applications work will disagree on the proposed case. The difference concerns this extra activity. No claim that every recipient must be prepared for it.</p>
+<h2>What can never be guaranteed just by waiting?</h2>
+<p>A pulse passes X and one from Y passes Right. Compare an ordinary single Middle with a split history Y, Right, Left, X. In the latter a successful return from Right through Left can be held back. All the earlier deliveries, internal transfers and any finite number of tests can be identical. Whenever an automatic recipient makes a definite use after a finite wait in the first case, it can have made the same use in the second before that report arrives.</p>
+<p>Consequently no rule with this access can both act eventually on the silent history and guarantee that a further admissible delivery will never defeat this continuation. Even an additional delivery to a distant inlet can be too late to affect the current sample. There is no claim against a system able to inspect the connection independently, or one given a deadline on arrivals. A later effect can alter a new use. It cannot retract an act already made.</p>
+<h2>Why the output alone is insufficient</h2>
+<ol type="1">
+<li>After the first use a strength might have been erased from one branch. With no more admissions on that branch, erasure could mimic every ordinary later comparison. Isolate the occupied cell from refill. Interrupt just the block and test it before making any change to a value. The original amount must return. Only then vary that occupied amount. Otherwise the intervention itself might refill an empty store. The original edit-only proposal is preserved at 16e2f70.</li>
+<li>The circuit might turn off one short connection permanently. The two short uses distinguish this account from blocking only their conjunction.</li>
+<li>A procedure might store all the arrows and recalculate at every sample. It could give every settled answer. Identify an actual earlier change at the read, then prevent access to those arrows while retaining that change. Check the contrary manipulation too.</li>
+<li>A receiver wired to the last conspicuous report can imitate the triangle. Keep that report and change an earlier link somewhere else. Check also for a direct numerical route and for a policy that merely favours the competing amount.</li>
+</ol>
+<p>The <a href="#plan">plan</a> sets out the limits and predictions. Testing a procedure built to use this rule can expose errors in our sufficiency argument or implementation. Its success would give no independent reason for attributing the rule to a different recipient.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="limits"><h1>What has to survive if the next use is unknown?</h1>
+<p>29 December 2026 · Further deduction prompted by the ordinary-mark rival at 42f1792 · <a href="#proof">Original limits</a></p>
+<p>In the first construction I gave the new operation a monitor designed for exactly the first and third connections. Another procedure could obtain the same ordinary result from the marks already present. Could a later operation use a combination that was never separately prepared?</p>
+<p>There is a mathematical answer for a restricted but general class of uses. It matters <strong>when the reports stop changing</strong>. There is also a difference between keeping enough information to make a comparison and being equipped to make it.</p>
+<h2>After the reports have settled</h2>
+<p>Fix k proposed connections along the same line, with all the primary reports present and consistent. Choose one of the three requirements. Any later operation may require some subset of those connections to hold in one history. Its task here is only to distinguish possible from impossible. The numerical values, their origins and the apparatus for any further observation are separate.</p>
+<p>For closing, keep one table. In row i and column j put a mark if the reported arrows lead from exit Yᵢ to entrance Xⱼ. These are ordinary signals the local construction already spreads. The table has k times k places.</p>
+<p><strong>Keep only the rows and columns required by the new use. That use is impossible exactly when the remaining arrows between row numbers form a circuit, including a return to the same number.</strong></p>
+<p>To see why, suppose each selected entrance is required to close by the time its exit opens. Travel from that entrance to its exit along the proposed connection, then follow a path of reports to another selected entrance. A circuit would bring us back to the start with at least one strict step. Conversely any impossibility has such a circuit by the <a href="#theory">general comparison</a>. It must use proposed connections since the reports alone are consistent. Cut it at successive proposed connections. The pieces between them are precisely marks in the table.</p>
+<p>For two connections this is the rival already checked. Both singles must work and the two crossing marks cannot both be present. Testing just the yes or no answers for all pairs would miss longer circuits. The table preserves <strong>which way the restriction runs</strong>.</p>
+<h3>The other two requirements</h3>
+<ul>
+<li><strong>Shared rise.</strong> Mark i to j when a nonempty path of reported arrows runs from either site of pair i to either site of pair j. A mark on the diagonal means a nonempty path between the two sites of that pair. Identifying the selected pairs permits entry at either side and departure from either side. Cutting a new circuit at visits to the selected pairs gives exactly the table test. Conversely every table circuit supplies a closed walk with a strict reported step.</li>
+<li><strong>Succession.</strong> Use the pulse points of the original argument. Mark i to j when the end pulse Pᵢ of connection i can reach the beginning pulse Pⱼ₋₁ of connection j in the diagram <strong>before</strong> adding any proposed successions. Include a zero-step path when they are the same pulse. Equivalently mark j = i + 1, and also every case with a reported path from Xᵢ₊₁ to Yⱼ₋₁. A selected connection adds the strict step Pᵢ₋₁ to Pᵢ. Cutting a circuit at those steps, or joining them through the indicated old paths, proves the same criterion.</li>
+</ul>
+<p>A finite operation can now repeatedly remove any remaining index with no incoming mark from the remaining indices. If it removes all, there was no circuit. Otherwise, following predecessors inside the residue eventually revisits one. This is an example of an operation which can be given the required subset later. All candidate indices, input lines, the kind of use and this rule are still supplied. The marks do not supply an instruction about what to ask.</p>
+<h2>How much smaller could the table be?</h2>
+<p>Count distinguishable prior situations when the whole earlier apparatus and all other records can be consulted no more. Give the later reader only the retained message and any requested subset of the fixed k connections. Use a fixed number of two-valued places, each off or on. Assume the response has to be exact on every consistent background of the stated class. We make no claim about the time required, the size of a processor or what must be stored in a particular physical location.</p>
+<p>For closing and sharing the <a href="#proof">non-neighbouring pair construction</a> gives at least (k − 1)(k − 2)/2 such places for k ≥ 2. All uninterrupted answers can be held fixed. Each independent earlier arrow changes one possible joint answer. If two of those histories had the same message, the separating later use would receive identical inputs.</p>
+<p>For succession take just the odd connection numbers. Let m be their number. To mark odd i to a different odd j, add a report from Xᵢ₊₁ to Yⱼ₋₁, using R and L at the ends. In terms of primary pulses this places the odd pulse Pᵢ before the even pulse Pⱼ₋₁. All additions go from odd pulse blocks to even ones. No two added reports can form a further such path through the primary arrows. The whole diagram stays consistent.</p>
+<p>Mark every earlier odd index towards every later odd index. Between successive members of the odd list also mark the reverse. Independently allow either setting of each other reverse mark. On two selected odd indices there is no automatic zero-step connection. Those two uses are incompatible precisely when the reverse mark is present. All uninterrupted answers stay fixed. Any uninterrupted stretch containing both ends of a variable reverse mark already contains two successive odd indices with both directions marked. A stretch missing one of the ends cannot see that variable mark. This gives at least (m − 1)(m − 2)/2 two-valued places for m ≥ 2.</p>
+<p><strong>For each of the three requirements a square table suffices, and in the worst case the amount of information grows at least as a constant times the square of the chain length.</strong> This is an order of growth for the stated range of possible future uses. We have not claimed that every entry must be stored separately or that the leading constant is optimal. With only uninterrupted uses the much smaller record in the earlier proof suffices. The path used in the <a href="#proof">counting proof</a> needs just 2(k + 1) on-or-off places, recording the direction of each step. At least k places can be needed since the k individual prohibitions can be varied independently. Equivalently choose t(b) to stay at its previous value or jump to b at each end b. Every such choice gives a different permitted record.</p>
+<h2>While new reports can still arrive</h2>
+<p>The small table can now fail even with k = 1. All the old A-to-B contacts of the <a href="#proof">512 example</a> give the same one-place table. A later pair of reports can distinguish them. A table giving just the relations between candidate connections is sufficient for new combinations of the <em>existing</em> constraints. New evidence is a different demand.</p>
+<p>For n fixed physical sites keep all paths between sites, including each site’s path of length zero. When u → v arrives, join each old path ending at u to each old path starting at v. Keep all old paths too. This gives exactly the new reachability relation. A new simple path uses the new arrow once. Conversely each new indicated connection is a genuine walk. We require consistent additions. For a consistency check reject a new arrow if v could already reach u. A positive report of an already implied direction adds no new order restriction.</p>
+<p>Thus n times n two-valued places suffice to maintain the necessary information under further insertions on fixed sites, after all primary passages are present. For a fixed single proposed connection let the n − 4 spare sites be divided as evenly as possible between the A sites and B sites. The earlier delayed-contact argument gives the product of those two group sizes as a lower bound. Those independent bits already have to remain distinguishable before the future additions. Here again the worst-case growth is quadratic.</p>
+<p>This last construction uses access to the old path table when adding a new contact. The <a href="#evidence">actual pulse circuit</a> traverses earlier gates and can fail when a gate is removed. A procedure updating a table could have kept the old relation in a different way. The two depend on different hardware. Neither establishes that a perceptual system invents its own uses.</p>
+<p><a href="#evidence">Results, section 7</a> · <a href="#plan">Revised checks</a> · <a href="#question">Question</a></p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="evidence"><h1>Which claims survived?</h1>
+<p>29 December 2026 · <a href="#answer">Start</a> · <a href="#plan">Plan</a> · <a href="#check">Programs and records</a></p>
+<h2>What was worked out when?</h2>
+<p>The question was narrowed at aaa7d2a. The <a href="#theory">argument</a>, <a href="#proof">proof for a line</a> and <a href="#device">receiver</a> were specified at 16e2f70. Review exposed an intervention that could reinsert an erased amount and cases where a device missing all spread from a short to a long application could pass. The revised controls are at 32c196d. The further correction at a708c31 predicts that either single interruption of the joint monitor can still leave a working detector.</p>
+<p>The first outside calculations, late reconstruction and individual interventions are at c04084c. We then specified <a href="#plan">additional checks</a> at fc961ba. These included the full examination of internal orders on the seven-input case and the wider comparison between two different mechanisms. The further results are at 25cc567. The temporary replay copy needed a correction to the location of its earlier inputs. The saved results did not have to change.</p>
+<h2>1. Could the proposed requirements come apart in actual histories?</h2>
+<p>Order calculation · Orders and witnesses</p>
+<p>With one prospective connection we used four terminal sites and a fifth site. Two directed reports were fixed. Each of the other eight unordered pairs could be absent or report in either direction. For the primary pulses the check orders each release and passage separately between the rises of its two sites. There are 630 such orders with separate rises and 8 with the two middle sites sharing a rise. Each extra report can be inserted between its endpoint rises if they are in that order. With free delays, reports can be delivered afterwards. The comparison uses no arrival time.</p>
+<p>Of 6,561 backgrounds, 2,656 allow a history. For each requirement, count each such background once.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Requirement</th>
+<th style="text-align: right;">Impossible</th>
+<th style="text-align: right;">Possible either way</th>
+<th style="text-align: right;">Forced</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>One change at entrance and exit</td>
+<td style="text-align: right;">2,304</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Entrance closed by the time the exit opened</td>
+<td style="text-align: right;">1,888</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">416</td>
+</tr>
+<tr class="odd">
+<td>Incoming passage before outgoing release</td>
+<td style="text-align: right;">416</td>
+<td style="text-align: right;">1,824</td>
+<td style="text-align: right;">416</td>
+</tr>
+<tr class="even">
+<td>Left rose before Right</td>
+<td style="text-align: right;">416</td>
+<td style="text-align: right;">352</td>
+<td style="text-align: right;">1,888</td>
+</tr>
+</tbody>
+</table>
+</div><p>The different columns matter. A receiver that blocks only on impossibility cannot distinguish the last two requirements by this test. In the record <strong>fixed_ends_with_L_to_R</strong>, even the same rise order allows either succession and an overlap of the two journeys.</p>
+<p>For two connections we fixed three primary arrows on six sites and varied the remaining twelve unordered pairs. The primary actions admit 34,650 orders with both pairs split, 330 with just the first joined, 330 with just the second joined and one with both joined. Of 531,441 backgrounds, 96,832 are consistent. For each of those we asked separately about the short uses and their conjunction <strong>in a single compatible history</strong>.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Assumption</th>
+<th style="text-align: right;">Both singles possible, combination impossible</th>
+<th style="text-align: right;">Combination possible</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Each pair shares a rise</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">1,024</td>
+</tr>
+<tr class="even">
+<td>Each entrance closes by opening</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">4,096</td>
+</tr>
+<tr class="odd">
+<td>Each incoming passage precedes the next release</td>
+<td style="text-align: right;">4,608</td>
+<td style="text-align: right;">62,528</td>
+</tr>
+</tbody>
+</table>
+</div><p>The remaining backgrounds defeat one or both singles. The direct order check agreed with the predicted consistency in every case, and with 21,248 possibility or necessity comparisons in the first table and 871,488 possibility comparisons in the second family. The two 204s admit a simple explanation. To defeat the long closing condition alone requires Y₂ to reach X₁. A forward path X₁ to Y₁ would then defeat connection 2 via Y₁ → X₂. A forward path X₂ to Y₂ would defeat connection 1 via the same primary arrow. Hence neither forward path can exist when both singles survive this joint failure. Neither single is then defeated by requiring a shared change either.</p>
+<p><strong>Matched directions.</strong> Ordinary and separate controls can supply the same two reports. The common-control case stipulates the same change at both sites. A split, one dropping switch and a misdirected inlet can supply the same three reports including the return. The latter two change the grants. The comparisons do not establish how many independently enduring things produced the activity.</p>
+<h2>2. What did the receiver apply?</h2>
+<p>Actual moves and comparisons · Device · Interventions</p>
+<p>The entries in <strong>one</strong> test the previously installed 1. An additional path through N from entrance to exit stopped only the shared-change receiver. Reversing that path stopped the shared-change and closing receivers. A return from Right through Left stopped all three. Their taps still compared 2 with 1. For each path through N, either leg alone left the use open.</p>
+<p>In <strong>bypass</strong>, allow a second path to carry an amount as well. When both routes are wired, the shared-change receiver takes the other path and the closing receiver takes the candidate. Both compare 2 with 1. Holding the other transfer distinguishes them. Cutting both leaves no operand. The preference for the candidate when available was given to this control. It is not a conclusion about Ada’s own preferences.</p>
+<p>In <strong>old_and_new</strong>, install 1 and add the direct return before supplying the 3. The previous relay continues to compare with 1. The new relay has already suspended that read, despite no competing amount. After 3 crosses, the old relay inhibits both. The new one compares with 3. Merely favouring a present opposing amount fails in the gap.</p>
+<p>For two connections the <strong>installed</strong> record takes 1 from its source to the tap and on to both end stores. The 3 arrives at the final store on a separate line. Either extra report alone permits both. The second report completes the mark’s way from Y₂ via N to X₁. With that mark already present, but its final blocking step held back, 2 still compares equal to the average. After that step 2 is below 3. The shorter first comparison remains above 1. The stored amounts have not changed.</p>
+<p><strong>Controls on attribution</strong></p>
+<ul>
+<li>With the incoming gates disconnected and no new transfers, interrupt the block at the read. The old 1 enters again without any write. Deleting just that copy prevents this. On the intact device, after changing the occupied 1 to 3, lifting the block changes count and sum from one and three to two and six. The comparison says below both times. Starting with a 3 instead also exposes the old 3 first and distinguishes a later edit to 1. See <strong>isolated</strong>.</li>
+<li>The actual earlier contrast was observed on 48 calls across the two destinations, four level settings, two stages and three samples. Replacing only its registration in 144 cases left the amounts and blocks intact. This shows the direction on these assignments. No reverse change by a reasoning process was tried.</li>
+<li>A mark directed at only the first short use stops the long application once its effect spreads. Holding just the extension leaves equality at the last site. Releasing it leaves only 3. For the other direction of spread, only 1 is available during the hold and neither afterwards. This was tested for each requirement. In the succession case X₂ → L prevents the long use while the outside ends alone need not be reversed. Inspect <strong>extension</strong>.</li>
+<li>In <strong>remote</strong>, hold Y₂ → A and B → X₁. Change A → B to B → A. The final use changes from just 3 to both amounts, even though no report incident to a primary site changed. Removing any one of the three legs instead also permits both. A response to the middle arrow alone would not do this.</li>
+</ul>
+<h2>3. Did the effect have time to reach the use?</h2>
+<p>Schedules · Counting procedure</p>
+<p>In the two-connection closing example there are three primary arrivals, two further arrivals via N and two strengths. For all 5,040 delivery orders with transfers completed after each delivery the first read at rest was above and the second below. For all 5,040 with internal transfers postponed and prioritised in reverse order the same held. Let the block arrive before either amount. The 1 is still installed at the last site but it cannot be used there.</p>
+<p>The follow-up allowed any pending delivery or enabled internal transfer next. States were combined only with identical remaining inputs, occupied cells and contents, gates, marks and blocks. Other options of the device were fixed and inactive. A sample here leaves no trace in the working state. Repeating it with no intervening change gives the same response.</p>
+<p>The calculation found <strong>3,900 states and one terminal state</strong>. It counted 619,386,443,424 complete orders by adding the numbers of histories leading into each state. An independent count of the two disjoint sets of prerequisites gives 1,902,386 orders of the thirteen primary operations, 12 orders of the other six and 27,132 ways to place the six among nineteen. Their product agrees. These are orders of operations in a finite model. No probability is assigned to any of them.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>After all seven deliveries</th>
+<th style="text-align: right;">No comparison at the last site</th>
+<th style="text-align: right;">Above</th>
+<th style="text-align: right;">Equal</th>
+<th style="text-align: right;">Below</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mark from Y₂ still missing at X₁</td>
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">96</td>
+</tr>
+<tr class="even">
+<td>Mark there, read still open</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr class="odd">
+<td>Block reached read</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">64</td>
+</tr>
+</tbody>
+</table>
+</div><p>These are counts of distinct states. The final comparison can be below even without the block if only the 3 got there. The completed histories agree. An earlier observation need never have done so.</p>
+<h2>4. When is it too late to reconstruct?</h2>
+<p>Independent late procedure · Late readings · Comparison at use · Small backgrounds</p>
+<p>A second procedure starts afresh. It tries imposing each entire proposed stretch on the reports it can still access. It can test the equality of two rises by replacing the pair with one rise. For closing it can put X strictly before Y. The weak requirement permits equality, but a common rise can be separated in that order while preserving every strict report. For pulse succession the procedure gives each release and passage its own place in the order.</p>
+<p>On the 128 subsets of the seven deliveries, each of the three local receivers agreed at rest with the corresponding recalculation. We also generated all consistent backgrounds on five and six sites by taking subsets of rise orders containing the primary reports. The wider run compared the actual eligible origins, amounts, counts, totals and signs on 588,960 local numerical tests, including tests that had no operands. It applies one schedule to each background. No disagreement appeared on this scope. The independent comparison of procedures is stronger than merely replaying saved results, but it does not exclude further mechanisms.</p>
+<p>Take the two-connection preparation with the return through N. The following are interventions <strong>after</strong> propagation and before the sample. A local read can use only its installed amounts and blocks. The rival has the earlier source strengths but needs the directional reports again.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Access changed at the read</th>
+<th>Local amounts</th>
+<th>Late reconstruction</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All ordinary inputs available</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Hide only N → X₁</td>
+<td>3</td>
+<td>1 and 3</td>
+</tr>
+<tr class="odd">
+<td>Hide all arrows</td>
+<td>3</td>
+<td>None</td>
+</tr>
+<tr class="even">
+<td>Restore arrows, lift just the local block</td>
+<td>1 and 3</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+</div><p>The local read does not call the transfer procedure to restore an edited block. All changes of access in this table are examiner controls. The local mechanism retained the effect before the test. This is also a difference in the access supplied to the two constructions.</p>
+<p>An inconsistent background gave a real limit. Three unrelated arrows in a circuit elsewhere leave the local numerical use of 1 intact. The whole-diagram check permits no history. The claim of agreement requires a consistent background. Nothing in a particular working comparison certifies the global coherence of the input.</p>
+<h2>5. What disappears if only the surviving stretches are kept?</h2>
+<p>Order calculations · Tests on the local circuit · Interruption of the extra use</p>
+<p>For one, two, three and four connections we enumerated 2, 8, 64 and 1,024 subsets of the additional arrows for each corresponding construction in the proof. These are constructed families. They are not every possible background. Under each rule they gave 2, 5, 14 and 42 different complete records of currently possible uninterrupted stretches, matching the <a href="#proof">general count</a>. For closing and sharing with six connections we also obtained 1,024 different answers about the separated pairs with all uninterrupted permissions fixed.</p>
+<p><strong>A smallest example.</strong> Keep the first and third connections and omit the second from the demand. With only Y₃ → X₁ added, 17 of the 40,320 strict rise orders on eight sites satisfy that joint demand and all the reports. With Y₁ → X₃ added as well, none do. All six uninterrupted answers agree between the two cases. At end 1, the local comparison uses 1. At end 3, it uses the mean of 3 and 1. The further operation copies the first and third starting amounts, both 1, into its own stores in both cases. It reads them jointly in the first case and reads neither in the second.</p>
+<p>We also fixed Y₂ → X₁ and varied the other two reports independently. The four cases keep all uninterrupted answers fixed. In order of neither extra, Y₁ → X₃ only, Y₃ → X₁ only and both, there are 55, 8, 17 and 0 strict rise orders satisfying the joint demand. These are counts of orders of distinct rises. Strict orders suffice to test possibility of closing on disjoint pairs. Allowing ties need not preserve the counts.</p>
+<p>In the last case, interrupting either one of the joint monitor’s two internal passages left the detector at that same index active. Only interrupting both removed both indications. With a longer path through N we held just the reported leg N → X₁ in the extra monitor. Its local amounts could then be used together. Letting the signals pass stopped the joint use without changing any ordinary comparison. These are manipulations of an internal mechanism on copies. They leave the outside inconsistency of the proposed conjunction intact.</p>
+<p>For three connections we tried all 128 subsets of the seven other possible Y-to-X directions, with the two interior primary ones fixed. On 96 records one or both singles of interest failed. On 24 the pair worked. On 8 both worked separately but the pair failed. Five different tables of uninterrupted permissions occurred both with and without this joint permission. The local and late answers agreed on the whole family.</p>
+<p><strong>One future use.</strong> With three earlier A sites and three B sites all 512 sets of A-to-B reports allowed the same comparison of 2 with 1. A later contact on either side alone also left it intact. For each of the three conditions, the nine alternative pairs of later reports produced 512 different response patterns. We branched from copies of each earlier preparation. In the circuit we tried both delivery orders of each pair. See <strong>delayed</strong> in checked.json. For succession the new contacts extend from R and back to L, for the other two from Y₁ and back to X₁.</p>
+<p>This last requirement concerns what has to be distinguishable by <strong>the receiver plus the records or world it can still reach</strong>. We explicitly gave the device separate paths with enough capacity. The result does not say that Ada has to keep a copy of every event, that any one comparison distinguishes 512 histories or that discarding an internal record ends all future enquiry.</p>
+<h2>6. What the review changed</h2>
+<p>Direct tests of the corrections · Saved cases · <a href="#plan">Additional conditions</a></p>
+<p>The first report at 13747cb treated a contribution of 1 at the third site as if it were the entire input there. In fact the other contribution, 3, is also read. It also transposed the counts for the two single additions in the four-case comparison. Counting the permitted next rises independently gives 8 orders for only Y₁ → X₃ and 17 for only Y₃ → X₁ with Y₂ → X₁ fixed. Both errors were in the prose. The displayed access edits in section 4 were first recorded as eligible origins. The new calculation checks the amounts and numerical calls too.</p>
+<p><strong>The two identical 1s concealed a rival.</strong> A joint operation doubling just the first 1 agreed with the actual operation across all 128 original backgrounds. The amounts were equal throughout those tests. Varying them independently gives a separation. For 1 and 3 the joint comparison is equal and the duplicate gives above. Holding the third copy before it reaches the extra consumer prevents the actual read even though the original local comparisons go ahead. Releasing it restores that read. In the blocked case both unequal amounts can still be present.</p>
+<p><strong>Another arrangement can do without the extra paths.</strong> Give a late operation access to the ordinary marks and both individual permissions. For these two closing connections the use fails if either short use fails or if both Y₁ can reach X₃ and Y₃ can reach X₁. It matched all 128 settled cases. Holding the last leg only in the extra monitor allowed the original joint consumer to use both amounts while the ordinary-mark rival still refused. This distinction between the mechanisms prompted the further test in section 7.</p>
+<p><strong>The earlier contacts were still doing work.</strong> On all nine single-arrow prefixes for each requirement, removing the earlier A-to-B gate before the later pair of reports prevented the block, even with the old propagated mark still held. Removing just the mark while leaving the gate allowed the propagation to recur. Removing that gate after the block arrived left the block in place. This receiver can retain a condition in an open path or in an already produced effect. Which suffices depends on the future operation.</p>
+<h2>7. Could the combination be specified only later?</h2>
+<p><a href="#limits">Further proof</a> · Procedure · Saved tests</p>
+<p>The rival in section 6 suggested a stronger account. Its two crossing marks already say which way each connection could restrict the other. Could a later operation apply such directions to any selection <strong>without a separate device for that selection</strong>? The additional deduction and proposed checks are at 45e004d. The review introduced three further tests at c4a13e0 before this trial.</p>
+<p><strong>What was supplied.</strong> A fixed line of proposed connections, the primary reports, a choice of one requirement and a rule for preparing and reading a table. We still supply the subset to be used. This reader was built separately. The original local receiver continues to have its special monitor.</p>
+<p><strong>What the reader actually used.</strong> Only the resulting rows and the selected numbers go to the later read. It repeatedly removes a selected number if no remaining number points to it. With nothing left, the use is possible. If removal stops with some left, those that remain include a circuit. An outside calculation imposes the same demands afresh on the original sites, including separate release and passage events for succession.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Family</th>
+<th style="text-align: right;">Consistent backgrounds</th>
+<th style="text-align: right;">Selections per background</th>
+<th style="text-align: right;">Comparisons per requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Three connections, added directions from exits to entrances</td>
+<td style="text-align: right;">128 of 128</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1,024</td>
+</tr>
+<tr class="even">
+<td>Four connections, optional local directions and short returns</td>
+<td style="text-align: right;">553 of 648</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">8,848</td>
+</tr>
+</tbody>
+</table>
+</div><p>All 29,616 comparisons across the three requirements agreed with the outside calculation. Empty selections are included. The 95 inconsistent backgrounds were excluded. <strong>All the succession selections worked on these two families</strong>. Those results alone could not distinguish a device which always allowed succession.</p>
+<p><strong>Two failures of inadequate tests</strong></p>
+<ul>
+<li>Apply the sharing rule within each single connection, but use only directions from exits to entrances between different connections. This wrong procedure also agreed on all 9,872 sharing tests above. Now put X₃ before X₁ and add Y₁ before Y₃. If each entrance and exit shared a rise, the third rise would have to precede the first and the first precede the third. The separate uses survive, the combination fails and the shortcut misses it. Every uninterrupted answer remained fixed. The shortcut also failed with only X₁ → Y₃ and X₃ → Y₁ added.</li>
+<li>With four connections and a return from R through L, succession of all four fails. Every smaller selection works. Now add X₃ → Y₃. This supplies precisely the step between the second and fourth uses. Requiring just 1, 2 and 4 now completes the circuit. Each pair still works. Missing the shared pulse between successive connections wrongly lets the three through. With three connections and R → L, the full triple alone fails.</li>
+</ul>
+<p><strong>How many differences can be hidden?</strong> Using odd positions on lines of 5, 7, 9 and 11 connections we obtained 2, 8, 64 and 1,024 distinct records of the selected pair permissions for succession. At each fixed length the uninterrupted answers were identical. This is the <a href="#limits">further construction</a>, checked against independent reconstruction on all uninterrupted stretches and all odd pairs. Section 5 gives the corresponding check on the two other requirements.</p>
+<p><strong>A second change of demand.</strong> For each requirement the single-connection table had just one setting across the 512 earlier histories. The larger table of paths between sites had 512. Updating the latter without reading the old reports preserved all 512 later patterns. We compared every entry with a fresh search after each of 30,984 insertions, including repeated preparations, separate continuations and controls. Connecting two three-site chains in sequence added all nine new paths across them. Reporting an already implied direction changed nothing. The reverse was rejected as inconsistent.</p>
+<p>These examples test the procedures and particular deductions. The claims about the information required for any finite size depend on the proof. They concern the distinction between possible and impossible under the supplied requirements. They leave the numerical contents, independent origins, timing and formation of new candidates open.</p>
+<h2>What this does and does not explain</h2>
+<p>The diagram calculation is ours. The local receiver actually passes marks and amounts, blocks particular uses and compares the available values. A numerical comparison has been demonstrated under supplied assignments. There is no measurement of the number of individuals by Ada, no demonstration that she acquired the rule, and no explanation of why a hypothesis should occur to her. Calling these organisations perceptual remains a working proposal. Earlier work on the subject of a reading still limits the stronger claim.</p>
+<p>The last procedure answers a question the first result left open. A later operation can be supplied with a new combination of known connections without a separate detector for that combination. Every connection still had a place in the original list. <a href="#answer">Where the list came from</a> remains a different problem.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="plan"><h1>Could a comparison lose its history while its parts remain usable?</h1>
+<p>29 December 2026 · Revision 1 before the theory review and new trials</p>
+<p><a href="#question">Question review</a> · <a href="#theory">Conjecture</a> · <a href="#proof">Proof for several connections</a> · <a href="#device">Mechanism and rivals</a></p>
+<h2>Scope and earlier evidence</h2>
+<p>The previous line at db46af8 supplied one enduring middle switch for the outside deduction and a fixed junction for the receiver. The <a href="#question">review</a> at aaa7d2a explains why the original question about number of individuals is premature. The previous circuit could deliver both amounts and inhibit the comparison. In the age study the consumer could withhold one use and keep a timer by consulting supplied groups. The moving-light study supplies the displays. This investigation reuses the numerical comparison. It changes the condition making a contribution eligible and withholds a common time base. It adds a proposal about which earlier information a further use can require.</p>
+<p>The working manuscript <em>Computational Semantics</em>, Parts II and VII, separates changes of a reporting operation from changes to its inputs, and what is identifiable from what is actually used. The rise and occurrence calculations are our own restricted examples. The manuscript supplies no verdict on their adequacy. Version</p>
+<p>The scientist names the histories and conducts the tests. The receiver faces no questions and knows neither a physical assignment of common switches nor a run length. It has the wiring, possible connections, sensitivity to positive arrivals, persistent stores and licences to inhibit described in <a href="#device">the construction</a>. There is a single continuing preparation at a time. Incompatible raw reports are outside the main claim. Test their significance separately. No score, training or search for an efficient recipient.</p>
+<h2>Tests that could defeat the argument</h2>
+<ol type="1">
+<li><strong>One proposed connection.</strong> Derive actual orders of the source and destination rises, releases and passages on the line L → X, Y → R. Include one additional site N. Compare all consistent extra reported directions among these sites with the three possible requirements and the order of the ends. Generate admissible orders independently of the path tests. For one change explicitly contract X and Y. For succession keep the release and the passage distinct. A disagreement about possibility or necessity defeats the corresponding table entry. Include histories with the end order fixed but the pulses in the reverse order.</li>
+<li><strong>Two connections.</strong> With three primary arrows fixed on six sites consider every direction or absence on the other twelve pairs. Compare the criterion for each contiguous stretch and each requirement with a direct test of compatible orders. Classify a diagram admitting no background order as inconsistent. Count only backgrounds admitting orders. Include cases where both single applications survive and the combination fails. A longer example that defeats the proof matters as much as the smallest ones.</li>
+<li><strong>The general bound.</strong> For k = 1 to 4 exhaust both constructions of intervals in the proof by choosing subsets of the proposed extra arrows. Check admissibility independently by retaining the requirements for just the selected stretch in a whole diagram. Expected numbers of complete patterns for each requirement are 2, 5, 14, 42. Test the stated family of non-neighbouring pairs through k = 6. On the delayed-contact family take three A and three B sites. The 512 arrangements should give one present permission and 512 distinct responses over the nine possible pairs of further reports. An indistinguishable claimed pair refutes the lower bound on its scope. A consistent counterexample to either implication in a proof takes priority over enumeration.</li>
+<li><strong>A limit on attribution.</strong> In each comparison isolate the current condition from the cause the examiner supposes. A two-switch history under common control, a dropped switch and misdirected wiring are still rivals when admitted. Record where one version produces the very same signals as another. A physically realised split record that had no realisation in the supposed calculation would expose a faulty model of the receiver’s access.</li>
+</ol>
+<h2>Tests that could defeat the mechanism</h2>
+<p>These concern new devices. The independent orders calculation is never an input to them. Compare rested predictions only after the examiner has permitted pending transfers. Test early samples separately. Preserve the first results and specify any revised conditions before further tests.</p>
+<ul>
+<li>Take L → X and Y → R with 1 at L and a test of 2. After the candidate amount is installed, separately add X → N → Y, Y → N → X or R → L. In that order of cases the three receivers, sensitive to one change, closing and succession respectively, should cease using the contribution in the following combinations. First only the first, then the first two, then all three. In each case both halves of a two-step report sequence have to be present to make that path. Check the tap. Exclude an ordinary bypass as the source of a claimed effect. Contrast with the old relay and a separately admitted direct route from R carrying 3. Hold 3 back. Blocking without any opponent should still prevent reuse. After the 3 arrives, the direct amount can still enter a fresh comparison. In the old triangle the two contributions together inhibit.</li>
+<li>With two continuations give 1 to the first beginning and 3 to the second. Test 2. Y₂ → N and N → X₁ should change equality to below at the last sample in the closing receiver, keeping the earlier increase and the shorter final contribution. Before propagation or with either extra report absent the extra restriction need not occur. A direct R → L should also stop the long succession. Distinguish the result from a switch responding to one salient inlet or to two coexisting amounts. Change both earlier levels independently, including equal settings. Confirm actual numbers read when the final sign conceals a change.</li>
+<li>For the seven deliveries of that closing example try all 7! receipt orders, allowing transfers after each delivery. Repeat with internal propagation postponed until all seven have arrived and a different transfer order. This checks schedules under two conventions. Neither enumerates every internal ordering. Look for a premature settled claim by sampling after the last delivery and before its blocking effect can reach an already occupied read. A further sample after propagation should differ. Include the opposite case where the block is in place before an amount reaches its store. Changing the numerical registration alone must leave the available contributions intact.</li>
+<li>Isolate the final copy from refilling. Change its 1 to 3 with the block present, then lift just that block, then restore. The edit should be hidden, exposed and hidden again. An erased copy cannot do this without another route. Also compare with a fresh late calculation, with the incoming diagram made unavailable after preparation, and with a single global stop. Separately trace an amount from its original source to both applications. A masked idle copy is inadequate.</li>
+<li>At three connections apply the two backgrounds in <a href="#proof">the proof</a>. Every uninterrupted permission and its numerical use should agree, yet a consumer of the first and third together should change. Trace the receipt, intermediate effect and final operands. If a single uninterrupted use already separates these backgrounds the stated example is lost. An examiner’s compatibility calculation cannot substitute for this consumer.</li>
+</ul>
+<p>If time, labels, truth, a list boundary or a directly supplied verdict reaches the machine, withdraw the attribution based on that access. The proposed construction already grants which potential arrangements to examine, and the tests on them. It cannot demonstrate discovery of those arrangements. A rival with the same response to every intervention on this scope remains open.</p>
+<h2>Revision 2. Additional discriminating cases before testing</h2>
+<p>The first version is preserved at 16e2f70. The order tests have not run. The following controls and qualifications apply to that version.</p>
+<ol type="1">
+<li><strong>Recover before replacing.</strong> Interrupt any refill or alternate access after both contributions reach the last comparator. Lift the read block before writing to any occupied cell. Unaltered 1 and 3 must both enter, restoring equality. A rival that removed the amount or cleared its value while leaving an occupied flag cannot reproduce this by the same intervention. Only now edit the value of a still occupied cell. With two 3s present, hiding one changes the count and sum but can leave the sign unchanged. Record these and the operands on every test. A sister tap on another copy alone proves too little.</li>
+<li><strong>Force both directions of spread.</strong> Y₁ → X₁ marks only [1,1] directly. Hold its effect on [1,2]. The first use is blocked while the final use still takes both amounts. Let it pass. Only the 3 remains readable at the end. Mirror this with Y₂ → X₂, which should first leave 1 and later neither at the last comparator. Interrupt just the corresponding extension rather than removing a recorded report. Try X₂ → L for the succession rule. It defeats the first short and long uses while R need not precede L. Checking only the outer ends fails. Checking the ends of every contained stretch remains an equivalent <em>calculation</em> for this rule.</li>
+<li><strong>Keep the local inlets fixed.</strong> In the two-connection example use additional sites A and B. Keep Y₂ → A and B → X₁. Flip only A → B to B → A. The first arrangement should prevent just the long closing use and the second should permit all three. In separate trials delete each of the legs. Test a gate responding to the middle arrow alone. For a numerical bypass on the one-connection forward path, distinguish the direct and tentative inputs by cutting each in turn. A new receipt could preserve a sign through a different input.</li>
+<li><strong>Protect against a single switch impersonating combination.</strong> For three connections compare all four settings of Y₁ → X₃ and Y₃ → X₁ with Y₂ → X₁ fixed. Both long stretches starting at 1 are blocked. Every other uninterrupted stretch is usable throughout. The joint use of {1,3} should fail only with both optional arrows. On a fresh preparation interrupt just the joint consumer’s internal passage X₃ to Y₃. The conflict should then be invisible to it. Also lengthen one return via a neutral contact and interrupt propagation along that path.</li>
+<li><strong>Which later use?</strong> The delayed A and B example at the end of the proof concerns closing and sharing. For succession use R → Aₚ and B_q → L. Apply the nine possible continuations to separate copies of each earlier situation. One accumulating sequence of nine binary tests that can only cease to work has at most ten possible patterns. The 512 claim concerns the distinctions available across nine alternative continuations.</li>
+</ol>
+<h2>Revision 3. One remaining return before any trial</h2>
+<p>The follow-up reading of 32c196d found a false prediction in revision 2, item 4. Cutting the joint consumer’s X₃ → Y₃ passage does remove the return from Y₁ to X₁. It still permits Y₃ → X₁ → Y₁ → X₃. The detector at X₃ will therefore still block the use. I had confused interrupting a circuit with silencing both detectors for it.</p>
+<p>Record both indications. With both optional reports present, predict returns at 1 and 3 with no cut, only 3 when cutting X₃ → Y₃, only 1 with the opposite cut, and neither with both cuts. These manipulations act on the auxiliary mark paths alone, on fresh preparations before transfer. The two local detectors and both numerical inputs remain intact. Separately interrupt one leg of the lengthened reported path in this consumer alone. That interruption should remove both returns. Releasing the hold should restore both returns and prevent a new joint use. Do not equate an intervention on the monitor with changing the background outside.</p>
+<p>Keep the delayed tests on independent branches from the same prefix. For the order and count calculations, separately compare the short graph tests with explicit rise orders, direct feasibility after imposing a requirement, or both as specified. For the receiver record how each effect reached the read in the ordinary case before any examiner edits. The registered outputs depend on which samples have arrived. No mechanism is given an end signal.</p>
+<h2>Revision 4. Additional checks after seeing the first cases</h2>
+<p>The outside tables, the patterns, the late reconstruction and the individual receiver controls are recorded at c04084c. In particular the untouched 1 reappeared on lifting the block. The two scheduled permutations and direct comparison between local and late procedures still have to run. The following stronger checks are follow-ups, not first predictions.</p>
+<ul>
+<li>The two schedules for the seven deliveries leave many possible interleavings open. In the closing example with the return via N, also allow each possible next external arrival or enabled single transfer. Combine identical states only when their outstanding inputs and every variable affecting the next step agree. Try a sample without changing each state. There should be only one terminal state. Among states after all receipts, both equality and decrease should be possible. If a sample with 1 still included can occur with the corresponding block already at the read, or if a completed state still permits the long contribution, the local explanation fails. A mark at the entrance alone might not yet suffice.</li>
+<li>Compare the working devices with the independent fresh calculation on every subset of the seven deliveries. Also take all consistent simple backgrounds in the one- and two-connection tables with the primary reports present. Use one ordinary schedule at rest on each. Compare which earlier amounts were admitted including their origins, not just their averages. Compare with access to the obstruction removed only at the read and separately interrupt its already established block. A control with a disconnected contradictory component should expose the limit of local detection.</li>
+<li>The mathematical counts do not establish that the recipient can distinguish all 512 situations. Apply the nine alternative <strong>pairs</strong> of later reports to the local circuits as well. Keep each prefix intact, including its marks. Observe the current comparison, each one-legged addition and all nine independent continuations. A single confused pair would defeat the realisation for the indicated requirement. Equal earlier numerical results alone would not.</li>
+<li>For the separated use, compare joint eligibility with the independent late reconstruction. Mere agreement with our hand-selected cases would leave accidental wiring a rival. On three connections vary every subset of additional Yᵢ → Xⱼ reports on those three connections without duplicating primary reports. All such backgrounds are consistent. Compare both the local uninterrupted applications and the separated one with rebuilding each from scratch. Retain any disagreement.</li>
+</ul>
+<h2>Revision 5. Controls after the results review</h2>
+<p>The first report at 13747cb misdescribed the third ordinary read and transposed two counts. The existing entries already give 3 and 1 at the third comparator, yielding equality, and 55, 8, 17 and 0 strict orders when only the outward arrow precedes only the return in the printed list. Separate reads of each <strong>eligible origin</strong> are not what the joint consumer uses. It copies the selected amounts.</p>
+<p>The following are checks prompted by inspection of the results. Some separating cases have already been tried in review. They are not original predictions.</p>
+<ol type="1">
+<li>Keep the initial three-connection reference case. A rival using the first amount twice in place of the separated pair could mimic all reported joint arithmetic. Install unequal levels in each order, vary the unselected middle one too, and withhold each single copy independently at the joint receiver. Test actual numerical inputs with and without the second optional arrow. Check a proposed alternative using only ordinary marks for the two possible return paths and the ordinary singleton permissions. It could read the wrong answer when delayed or cut differently. Compare both untouched and held paths. Record the additional access needed.</li>
+<li>Check all four conditional order counts independently by counting possible next rises, respecting their labels. Report direction and count together. Record the actual arithmetic for both the stored and recalculated comparisons under the four access changes, not only eligible indices.</li>
+<li>In the 3 by 3 example an already open input gate can itself be consulted in later propagation. On a preparation with just one old A-to-B arrow keep its earlier marks but remove the gate before adding the later pair. Also keep just the gate and clear the old propagated mark before letting signals pass again. Contrast both with keeping everything, and with removing the gate only after the final block has arrived. Repeat over all nine locations and all three rules. Distinguish loss of access to reports, loss of current permissions and loss of the ability to form a later restriction.</li>
+</ol>
+<h2>Revision 6. Can an additional monitor be dispensed with?</h2>
+<p>The <a href="#limits">additional deduction</a> follows from the successful two-connection rival at 42f1792. It extends the same issue of what can be used together. It concerns a fixed line of proposed connections, a single type of reliance each time, all its primary reports present, settled conditions between new uses, and a later selected subset. It does not supply the machine with any epistemic questions. The examiner will vary an activation pattern over fixed lines. An empty subset requires no connection.</p>
+<p>Before any tests of that further argument, review the table, its scope and the counterexamples. Try especially the shared middle pulse in two consecutive uses, several individually harmless connections completing a circuit, and an extra arrow that matters only after later additions.</p>
+<p>The following are proposals for refutation.</p>
+<ul>
+<li>Give a separate procedure only the square table and the currently selected subset after formation. Compare it with imposing the selected requirements afresh on the whole diagram in reconstruct.py. Test all eight subsets of three connections with the 128 backgrounds of the joint test under all three requirements. For a second family, take four connections. Independently add or omit each Xᵢ → Yᵢ and each reverse return Yᵢ → Xᵢ or neither, plus all subsets of the three Yᵢ₊₁ → Xᵢ returns. Skip inconsistent backgrounds as a separate count. Include a reversal across the outer ends alone to expose omission of the zero-step pulse connections. At least one case must agree on every pair but fail as a triple. Compare with a procedure checking all pairs separately.</li>
+<li>Recheck the new lower bound on succession with three to six odd indices. Independently vary the non-neighbouring reverse marks. Check whole-diagram consistency, every uninterrupted answer and the selected odd pairs. A single accidental dependence would defeat the stated encoding. Compare with the table. All earlier closing and sharing constructions are already at c04084c.</li>
+<li>Change only how an earlier report survives. In the three by three delayed family, with one proposed connection, check whether storing only the candidate table fails and whether storing the full relation among sites suffices for the three requirements. Apply the alternatives to independent retained copies. Confirm on each added report that the result matches a fresh calculation. Include redundant reports, a contradictory addition and a path of more than one link on both sides of a new arrival. No earlier raw record can be read by the update. A single disagreement in scope defeats the proposed sufficiency.</li>
+<li>Record any access a later procedure needs. Do not credit a new calculation to the earlier circuit. No claim that every application requires a quadratic memory, that the exact minimum has been established or that the cost of solving arbitrary problems has been bounded.</li>
+</ul>
+<h2>Revision 7. Three further checks on the additional deduction</h2>
+<p>Before testing, the review of 45e004d found a wrong shortcut likely to survive both small families in revision 6. At each pair test both directions within that pair, but between pairs reuse only the closing marks. Keep X₃ → X₁ fixed on the three-connection line and toggle Y₁ → Y₃. The two singles and all uninterrupted answers should stay fixed, as should the closing marks. Sharing {1,3} should become impossible. A second case uses just X₁ → Y₃ and X₃ → Y₁ in addition to the primaries. Check that the shortcut fails on both, and record its errors separately on the original families.</p>
+<p>For succession at k = 4 add both X₃ → Y₃ and R → L. Predict a circuit through 1, 2 and 4 with all its pairs possible. Without the former, the ordinary four-pulse-link chain with R → L should require all four connections for failure. The four-connection families give each of the four pairs just one of three settings (neither, forward, reverse) and independently admit each of the three short returns.</p>
+<p>After each change of the retained site table, compare the <strong>whole</strong> relation with fresh reachability. In the case with several links on each side of a fresh report, test every previously separated source and destination. Check a redundant report and attempt a contradictory insertion on a copy. No inconsistent history will be counted as an answer.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="check"><h1>Can the parts still work when the whole fails?</h1>
+<p>29 December 2026 · <a href="#answer">Read the answer</a> · <a href="#question">Earlier question</a> · <a href="#plan">Predictions and changes</a> · <a href="#evidence">Results</a> · Experiments</p>
+<h2>A case to inspect first</h2>
+<p>Open uses.json at <strong>installed</strong>. Follow the moves labelled carry from beginning 1 into both destinations. The mark from Y2 reaches X1 by way of N. Before the block, test 2 uses 1 and 3 at the second destination. Afterwards that test uses 3. The first test still uses 1. Under <strong>isolated</strong> the read is opened on an untouched copy with all incoming gates disconnected. The old amount comes back.</p>
+<p>Compare <strong>joint</strong>. There the two local uses can look exactly alike in two histories. Only a further operation using both at once distinguishes them. See <strong>fresh_cuts</strong> before interpreting what it took to block the use.</p>
+<h2>Replay</h2>
+<p>From the repository root use Python 3.11 or later with assertions enabled.</p>
+<div class="sourceCode"><pre class="sourceCode sh"><code class="sourceCode bash"><span><span class="ex">python3</span> <span class="at">-ISB</span> tools/replay.py one-or-two</span></code></pre></div>
+<p>The last line should read <code>Passed  one-or-two</code>. The replay compares all nine outputs byte for byte in a disposable directory. It needs only local files and the Python standard library. The old numerical contrast and earlier relay are copied as inputs. Their identities are checked by circuit.py. The programmes do not import investigator histories into the working receiver.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>What the investigator checked</th>
+<th>Procedure and evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rise orders and the moments of release and passage. Optional extra arrows require their two actions to fit between their endpoint rises.</td>
+<td>orders.py · orders.json</td>
+</tr>
+<tr class="even">
+<td>Which stretches survive, how many different patterns arise, what else can be used jointly and what can still be exposed by later input.</td>
+<td>patterns.py · patterns.json</td>
+</tr>
+<tr class="odd">
+<td>An independent alternative recalculating each permission from the available reports at the read.</td>
+<td>reconstruct.py · reconstruct.json</td>
+</tr>
+<tr class="even">
+<td>What the local signals and amounts actually did under the proposed interventions. Registration replacements are examiner edits.</td>
+<td>circuit.py · uses.py · uses.json</td>
+</tr>
+<tr class="odd">
+<td>Alternative later contact pairs, missing data, the extra consumer and removal of access at the sample.</td>
+<td>checked.py · checked.json</td>
+</tr>
+<tr class="even">
+<td>Every receipt order under two transfer schedules, followed by the full analysis of individual transfers and receipts for the specified seven inputs.</td>
+<td>timing.py · timing.json</td>
+</tr>
+<tr class="odd">
+<td>The local preparations and late reconstruction on all consistent small backgrounds with their primary reports.</td>
+<td>wide.py · wide.json</td>
+</tr>
+<tr class="even">
+<td>Two copies, direct reads after access changes, an alternative using ordinary marks, and when a gate still matters.</td>
+<td>repairs.py · repairs.json</td>
+</tr>
+<tr class="odd">
+<td>A later selection over retained relations, a false shortcut, a three-way failure and changes to the relations as reports arrive.</td>
+<td>table.py · table.json</td>
+</tr>
+</tbody>
+</table>
+</div><p>The last programme gives a separate reader the rows of one <a href="#limits">table</a> and a subset of connection numbers. For example, a row of 12 means columns 3 and 4 are marked, since 12 = 4 + 8 and column 1 has weight 1. The independent check in reconstruct.py sees all reports. The two procedures have different inputs.</p>
+<h2>Reading the records</h2>
+<p>Each directed inlet is a pair of site labels. X1 is the first entrance, Y1 its proposed exit. L and R are the outer sites. A direction in a report identifies the affected inlet. It gives no direct instruction to use two reports together. The index of a beginning starts at 1. In a cell (a,h), a identifies the internal track. At h = a − 2 the track holds the source amount. At a − 1 it holds the pre-connection tap. At h ≥ a it holds a copy at comparison h.</p>
+<p>The three separate receivers are called share, close and pulse. They test whether the reports still permit, respectively, a shared change, closing the entrance by the time the exit opens, or the succession of particular passages. An open track does not distinguish a forced requirement from a merely possible one. A sample at 2 compares 2 to the mean of the admitted earlier amounts. Empty means no operands. The paired consumer has its own access. Under <strong>old_and_new</strong> the older comparator also distinguishes waiting for an amount from inhibition by both amounts. None of these names attributes a reason to Ada.</p>
+<p>The <a href="#proof">proof</a> and the enumerations have different scopes. The earlier construction had no corresponding way to prevent just one use of an occupied end store. No trial supplies evidence of an acquired policy, a settled judgement about a physical individual or an explanation invented by the receiver.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><p><small>Offline edition · 29 December 2026. The evidence files and replay instructions are also available in the study archive.</small></p></main></body></html>

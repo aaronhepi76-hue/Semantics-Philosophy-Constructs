@@ -1,0 +1,43 @@
+{
+  "id": "perception-priority",
+  "parents": [
+    "timing-reported"
+  ],
+  "action": "advance",
+  "note": "Research agenda prepared and checked. Keep the clock work available while replacing the immediate priority. This agenda does not authorise an experiment.",
+  "focus": "directed-use",
+  "returns": [],
+  "updates": {
+    "alignment": {
+      "state": "deferred",
+      "last": "Timing argument and later usable signal checks complete. No clock experiment. The priority moved to a theory of sensory organisation.",
+      "next": "Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act."
+    },
+    "directed-use": {
+      "title": "Whose error was the attachment to the wrong opening?",
+      "state": "proposed",
+      "why": "The investigator can tell which opening released the value. What directed the practice at that opening, beyond registering a duration fit?",
+      "last": "The first study preserved equal inputs in 0378 and 0697 despite different release. Even a correct pair of values can use the wrong opening in 0589. The isolated examples contain only one opening each and their measured durations are all kept. We know the matching operation.",
+      "next": "Read task 1 in reports/perception-agenda/programme.md. Compare the histories of preparation for the release and timing interpretations of the same act. Identify any earlier work which depended on treating two properties as from one opening, and trace it to the references. Give the strongest remaining rival. No experiment.",
+      "test": "A target first introduced by the examiner cannot explain earlier work by that route. Seek a prior preparation specifically sensitive to correspondence with the release. If the two accounts coincide across all relevant histories, withhold unique attribution.",
+      "depends": [
+        "perception-agenda",
+        "theory-first",
+        "automatic",
+        "roles",
+        "late-reading",
+        "subjects",
+        "contents"
+      ],
+      "refs": [
+        "reports/perception-agenda/programme.md",
+        "reports/perception-agenda/sources.md",
+        "reports/perception-agenda/review.md",
+        "agenda/before-the-late-reading.md",
+        "experiments/late-reading/evidence/stage.py",
+        "experiments/late-reading/evidence/receiver.py"
+      ]
+    }
+  },
+  "told": []
+}

@@ -1,0 +1,199 @@
+{
+  "constructions": {
+    "m_inclusive": [
+      3,
+      20
+    ],
+    "two_consecutive_second_views": {
+      "k": "ceil(m/2) through m-1",
+      "m_k_pairs": 99,
+      "gap_patterns_up_to_rotation": 2224,
+      "all_cases": {
+        "target": 2,
+        "incoming": 2,
+        "previous_count": 3,
+        "previous_totals": [
+          5,
+          7
+        ],
+        "comparisons": [
+          "above",
+          "below"
+        ]
+      }
+    },
+    "one_second_view": {
+      "k": "m",
+      "d": "1 through m-2",
+      "m_d_pairs": 171,
+      "all_cases": {
+        "target": 0,
+        "incoming": 2,
+        "previous_count": 2,
+        "previous_totals": [
+          5,
+          3
+        ],
+        "comparisons": [
+          "below",
+          "above"
+        ]
+      },
+      "largest_distance_to_nearest_site_of_changed_sum": 18
+    }
+  },
+  "searches": {
+    "scope": "Uniform 2, unordered distinct feasible field histories. Compare sets of complete rank maps.",
+    "one_step_same_cell_counts_at_both_ends": [
+      {
+        "m": 3,
+        "k": 1,
+        "pairs": 18,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 4,
+        "k": 1,
+        "pairs": 24,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 4,
+        "k": 2,
+        "pairs": 834,
+        "unequal": 62,
+        "disjoint": 2
+      },
+      {
+        "m": 5,
+        "k": 1,
+        "pairs": 30,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 5,
+        "k": 2,
+        "pairs": 1400,
+        "unequal": 75,
+        "disjoint": 0
+      },
+      {
+        "m": 6,
+        "k": 1,
+        "pairs": 36,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 6,
+        "k": 2,
+        "pairs": 2112,
+        "unequal": 90,
+        "disjoint": 0
+      },
+      {
+        "m": 6,
+        "k": 3,
+        "pairs": 52958,
+        "unequal": 6410,
+        "disjoint": 2
+      },
+      {
+        "m": 7,
+        "k": 1,
+        "pairs": 42,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 7,
+        "k": 2,
+        "pairs": 2968,
+        "unequal": 105,
+        "disjoint": 0
+      },
+      {
+        "m": 7,
+        "k": 3,
+        "pairs": 93576,
+        "unequal": 9366,
+        "disjoint": 0
+      }
+    ],
+    "two_steps_fixed_endpoints_same_middle_cell_counts": [
+      {
+        "m": 3,
+        "k": 1,
+        "pairs": 12,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 3,
+        "k": 2,
+        "pairs": 462,
+        "unequal": 75,
+        "disjoint": 0
+      },
+      {
+        "m": 3,
+        "k": 3,
+        "pairs": 1794,
+        "unequal": 1134,
+        "disjoint": 288
+      },
+      {
+        "m": 4,
+        "k": 1,
+        "pairs": 16,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 4,
+        "k": 2,
+        "pairs": 968,
+        "unequal": 100,
+        "disjoint": 0
+      },
+      {
+        "m": 4,
+        "k": 3,
+        "pairs": 17776,
+        "unequal": 4920,
+        "disjoint": 0
+      },
+      {
+        "m": 5,
+        "k": 1,
+        "pairs": 20,
+        "unequal": 0,
+        "disjoint": 0
+      },
+      {
+        "m": 5,
+        "k": 2,
+        "pairs": 1650,
+        "unequal": 125,
+        "disjoint": 0
+      },
+      {
+        "m": 5,
+        "k": 3,
+        "pairs": 47860,
+        "unequal": 9400,
+        "disjoint": 0
+      },
+      {
+        "m": 5,
+        "k": 4,
+        "pairs": 585170,
+        "unequal": 212650,
+        "disjoint": 0
+      }
+    ]
+  }
+}

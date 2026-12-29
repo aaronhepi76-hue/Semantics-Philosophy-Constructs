@@ -1,0 +1,35 @@
+# Question for the existing record · 28 December 2026 · before filtering
+
+Scope. Use the saved last reports (observations) in what-changed/evidence/records/motion.jsonl.gz (df47bdd88d70b8c78b068f23d7035aa58dfc08e7a3913748644c0856c0c0d0e0). The copy in moving-lights has the same digest. Nothing will be run on Ada. We already know the exclusion case, the failure of separate property lists, a first line where individual place reports have several possibilities and do not freely combine, and the earlier work on these records. This question is suggested by that evidence.
+
+The positions, comparison and visit properties at each position are already given. Preserve *all* alternatives within a place, including pairings of comparison and visit, places and counts. Retain sets, without ordering or multiplicity. Is there any pair of lines in the existing file with exactly the same two such sets and different full joint reports? If so, a recipient of these two sets alone cannot always reconstruct even this recorded joint answer. If no such pair exists, inferring that impossibility here from failure of free recombination would overreach. A table would work on this corpus. Neither result locates a process in the existing receiver.
+
+Read lines in saved order. Give the first disagreement, if any, and its first corresponding earlier record. Keep a record of this narrow archival lookup. No new episodes, movements or recipient outcomes. No claim of a prospective experiment.
+
+The source path is relative to the experiments directory. The following document lookup uses a path relative to the repository root.
+
+"""Read a saved field. Make no calls to the receiver."""
+from pathlib import Path
+import gzip, json
+path = Path("experiments/what-changed/evidence/records/motion.jsonl.gz")
+earlier = {}
+with gzip.open(path, "rt") as source:
+    for line, raw in enumerate(source, 1):
+        row = json.loads(raw)
+        answer = frozenset(tuple(tuple(item) for item in alternative)
+                           for alternative in row["observations"])
+        # All observations have two components in order of position.
+        assert answer and all(len(a)==2 and a[0][0] < a[1][0] for a in answer)
+        assert len({(a[0][0], a[1][0]) for a in answer}) == 1
+        key = tuple(frozenset(column) for column in zip(*answer))
+        first, prior, old = earlier.setdefault(key, (line,answer,row))
+        if answer != prior:
+            print("first differing pair", first, line)
+            for r in (old, row):
+                print(r["views"],r["observations"],r["possible"])
+            break
+    else:
+        print("no differing pair in", line, "lines")
+
+Recorded lookup result
+no differing pair in 6441 lines

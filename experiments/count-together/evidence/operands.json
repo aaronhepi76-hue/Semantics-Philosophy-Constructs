@@ -1,0 +1,5291 @@
+{
+ "contrast": {
+  "back_to_014": {
+   "distinct": [
+    [
+     1,
+     "equal",
+     "again"
+    ]
+   ],
+   "joint": [
+    [
+     [
+      0,
+      1,
+      "above",
+      "again"
+     ],
+     [
+      1,
+      1,
+      "below",
+      "again"
+     ],
+     [
+      4,
+      1,
+      "equal",
+      "again"
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      "below",
+      "new"
+     ],
+     [
+      1,
+      1,
+      "above",
+      "new"
+     ],
+     [
+      4,
+      1,
+      "equal",
+      "again"
+     ]
+    ]
+   ],
+   "target": 4,
+   "uses": [
+    {
+     "answer": [
+      1,
+      "equal",
+      "again"
+     ],
+     "current": [
+      4,
+      2
+     ],
+     "source": {
+      "count": 1,
+      "site": 4,
+      "total": 2,
+      "visits": [
+       4
+      ]
+     },
+     "updated": {
+      "count": 2,
+      "site": 4,
+      "total": 4,
+      "visits": [
+       4
+      ]
+     }
+    },
+    {
+     "answer": [
+      1,
+      "equal",
+      "again"
+     ],
+     "current": [
+      4,
+      2
+     ],
+     "source": {
+      "count": 1,
+      "site": 4,
+      "total": 2,
+      "visits": [
+       4
+      ]
+     },
+     "updated": {
+      "count": 2,
+      "site": 4,
+      "total": 4,
+      "visits": [
+       4
+      ]
+     }
+    }
+   ],
+   "views": [
+    [
+     4,
+     0,
+     2
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ]
+  },
+  "back_to_12": {
+   "distinct": [
+    [
+     1,
+     "above",
+     "again"
+    ],
+    [
+     1,
+     "below",
+     "new"
+    ]
+   ],
+   "joint": [
+    [
+     [
+      1,
+      1,
+      "above",
+      "again"
+     ],
+     [
+      2,
+      1,
+      "below",
+      "again"
+     ]
+    ],
+    [
+     [
+      1,
+      1,
+      "below",
+      "new"
+     ],
+     [
+      2,
+      1,
+      "above",
+      "new"
+     ]
+    ]
+   ],
+   "target": 1,
+   "uses": [
+    {
+     "answer": [
+      1,
+      "above",
+      "again"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 1,
+      "site": 1,
+      "total": 1,
+      "visits": [
+       1
+      ]
+     },
+     "updated": {
+      "count": 2,
+      "site": 1,
+      "total": 3,
+      "visits": [
+       1
+      ]
+     }
+    },
+    {
+     "answer": [
+      1,
+      "below",
+      "new"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 1,
+      "site": 2,
+      "total": 3,
+      "visits": [
+       2
+      ]
+     },
+     "updated": {
+      "count": 2,
+      "site": 1,
+      "total": 5,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    }
+   ],
+   "views": [
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ]
+   ]
+  },
+  "through_03": {
+   "distinct": [
+    [
+     2,
+     "above",
+     "again"
+    ]
+   ],
+   "joint": [
+    [
+     [
+      1,
+      2,
+      "above",
+      "again"
+     ],
+     [
+      2,
+      2,
+      "below",
+      "again"
+     ]
+    ]
+   ],
+   "target": 1,
+   "uses": [
+    {
+     "answer": [
+      2,
+      "above",
+      "again"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 2,
+      "site": 0,
+      "total": 3,
+      "visits": [
+       0,
+       1
+      ]
+     },
+     "updated": {
+      "count": 3,
+      "site": 1,
+      "total": 5,
+      "visits": [
+       0,
+       1
+      ]
+     }
+    }
+   ],
+   "views": [
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ]
+   ]
+  },
+  "through_12": {
+   "distinct": [
+    [
+     2,
+     "above",
+     "again"
+    ],
+    [
+     2,
+     "below",
+     "again"
+    ],
+    [
+     2,
+     "below",
+     "new"
+    ]
+   ],
+   "joint": [
+    [
+     [
+      1,
+      2,
+      "above",
+      "again"
+     ],
+     [
+      2,
+      2,
+      "below",
+      "again"
+     ]
+    ],
+    [
+     [
+      1,
+      2,
+      "below",
+      "again"
+     ],
+     [
+      2,
+      2,
+      "above",
+      "again"
+     ]
+    ],
+    [
+     [
+      1,
+      2,
+      "below",
+      "new"
+     ],
+     [
+      2,
+      2,
+      "above",
+      "new"
+     ]
+    ]
+   ],
+   "target": 1,
+   "uses": [
+    {
+     "answer": [
+      2,
+      "above",
+      "again"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 2,
+      "site": 1,
+      "total": 3,
+      "visits": [
+       1
+      ]
+     },
+     "updated": {
+      "count": 3,
+      "site": 1,
+      "total": 5,
+      "visits": [
+       1
+      ]
+     }
+    },
+    {
+     "answer": [
+      2,
+      "below",
+      "new"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 2,
+      "site": 2,
+      "total": 5,
+      "visits": [
+       2
+      ]
+     },
+     "updated": {
+      "count": 3,
+      "site": 1,
+      "total": 7,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "answer": [
+      2,
+      "below",
+      "again"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 2,
+      "site": 1,
+      "total": 5,
+      "visits": [
+       1,
+       2
+      ]
+     },
+     "updated": {
+      "count": 3,
+      "site": 1,
+      "total": 7,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "answer": [
+      2,
+      "above",
+      "again"
+     ],
+     "current": [
+      1,
+      2
+     ],
+     "source": {
+      "count": 2,
+      "site": 2,
+      "total": 3,
+      "visits": [
+       1,
+       2
+      ]
+     },
+     "updated": {
+      "count": 3,
+      "site": 1,
+      "total": 5,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    }
+   ],
+   "views": [
+    [
+     2,
+     2,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ]
+   ]
+  }
+ },
+ "three": {
+  "incoming": {
+   "025": {
+    "after_longer_prefix": {
+     "distinct": [
+      [
+       3,
+       "above",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        3,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        3,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        3,
+        "below",
+        "again"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        3,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 4,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "at_014": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "at_245": {
+     "distinct": [
+      [
+       3,
+       "above",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        2,
+        3,
+        "equal",
+        "again"
+       ],
+       [
+        4,
+        3,
+        "below",
+        "again"
+       ],
+       [
+        5,
+        3,
+        "above",
+        "new"
+       ]
+      ]
+     ],
+     "target": 5,
+     "uses": [
+      {
+       "answer": [
+        3,
+        "above",
+        "new"
+       ],
+       "current": [
+        5,
+        2
+       ],
+       "source": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 4,
+        "site": 5,
+        "total": 7,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       0,
+       2,
+       4
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "before": [
+     {
+      "count": 2,
+      "site": 0,
+      "total": 3,
+      "visits": [
+       0
+      ]
+     },
+     {
+      "count": 2,
+      "site": 2,
+      "total": 4,
+      "visits": [
+       2,
+       3
+      ]
+     },
+     {
+      "count": 2,
+      "site": 5,
+      "total": 5,
+      "visits": [
+       4,
+       5
+      ]
+     }
+    ],
+    "longer_prefix": [
+     {
+      "count": 3,
+      "site": 0,
+      "total": 5,
+      "visits": [
+       0
+      ]
+     },
+     {
+      "count": 3,
+      "site": 2,
+      "total": 6,
+      "visits": [
+       2,
+       3
+      ]
+     },
+     {
+      "count": 3,
+      "site": 5,
+      "total": 7,
+      "visits": [
+       4,
+       5
+      ]
+     }
+    ],
+    "middle": [
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      4,
+      2,
+      0
+     ]
+    ],
+    "opening": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      0,
+      5
+     ]
+    ],
+    "remote_replacement_and_restoration_match_natural_states": true,
+    "restored_exclusion": true,
+    "reuse_final": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "again"
+      ],
+      [
+       2,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "reuse_throughout": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "again"
+      ],
+      [
+       2,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "above",
+        "new"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "above",
+        "new"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         0,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         0,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "totals_restored": true,
+    "variations": [
+     {
+      "answer": [
+       2,
+       "above",
+       "again"
+      ],
+      "opening": [
+       1,
+       2,
+       1
+      ],
+      "source": 0,
+      "total": 3
+     },
+     {
+      "answer": [
+       2,
+       "above",
+       "again"
+      ],
+      "opening": [
+       1,
+       2,
+       2
+      ],
+      "source": 0,
+      "total": 3
+     },
+     {
+      "answer": [
+       2,
+       "above",
+       "again"
+      ],
+      "opening": [
+       1,
+       2,
+       3
+      ],
+      "source": 0,
+      "total": 3
+     },
+     {
+      "answer": [
+       2,
+       "equal",
+       "again"
+      ],
+      "opening": [
+       2,
+       2,
+       1
+      ],
+      "source": 0,
+      "total": 4
+     },
+     {
+      "answer": [
+       2,
+       "equal",
+       "again"
+      ],
+      "opening": [
+       2,
+       2,
+       2
+      ],
+      "source": 0,
+      "total": 4
+     },
+     {
+      "answer": [
+       2,
+       "equal",
+       "again"
+      ],
+      "opening": [
+       2,
+       2,
+       3
+      ],
+      "source": 0,
+      "total": 4
+     },
+     {
+      "answer": [
+       2,
+       "below",
+       "again"
+      ],
+      "opening": [
+       3,
+       2,
+       1
+      ],
+      "source": 0,
+      "total": 5
+     },
+     {
+      "answer": [
+       2,
+       "below",
+       "again"
+      ],
+      "opening": [
+       3,
+       2,
+       2
+      ],
+      "source": 0,
+      "total": 5
+     },
+     {
+      "answer": [
+       2,
+       "below",
+       "again"
+      ],
+      "opening": [
+       3,
+       2,
+       3
+      ],
+      "source": 0,
+      "total": 5
+     }
+    ],
+    "with_remote_record_replaced": {
+     "distinct": [
+      [
+       2,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "with_totals_swapped": {
+     "distinct": [
+      [
+       2,
+       "below",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "below",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "above",
+        "again"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "below",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    }
+   },
+   "035": {
+    "after_longer_prefix": {
+     "distinct": [
+      [
+       3,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        3,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        3,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        3,
+        "equal",
+        "new"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        3,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 3,
+        "site": 5,
+        "total": 7,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 4,
+        "site": 0,
+        "total": 9,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "at_014": {
+     "distinct": [
+      [
+       2,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "at_245": {
+     "distinct": [
+      [
+       3,
+       "below",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        2,
+        3,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        3,
+        "equal",
+        "again"
+       ],
+       [
+        5,
+        3,
+        "below",
+        "again"
+       ]
+      ]
+     ],
+     "target": 5,
+     "uses": [
+      {
+       "answer": [
+        3,
+        "below",
+        "again"
+       ],
+       "current": [
+        5,
+        2
+       ],
+       "source": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 4,
+        "site": 5,
+        "total": 9,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       0,
+       2,
+       4
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "before": [
+     {
+      "count": 2,
+      "site": 0,
+      "total": 3,
+      "visits": [
+       0
+      ]
+     },
+     {
+      "count": 2,
+      "site": 3,
+      "total": 4,
+      "visits": [
+       3
+      ]
+     },
+     {
+      "count": 2,
+      "site": 5,
+      "total": 5,
+      "visits": [
+       4,
+       5
+      ]
+     }
+    ],
+    "longer_prefix": [
+     {
+      "count": 3,
+      "site": 0,
+      "total": 5,
+      "visits": [
+       0
+      ]
+     },
+     {
+      "count": 3,
+      "site": 3,
+      "total": 6,
+      "visits": [
+       2,
+       3
+      ]
+     },
+     {
+      "count": 3,
+      "site": 5,
+      "total": 7,
+      "visits": [
+       4,
+       5
+      ]
+     }
+    ],
+    "middle": [
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      4,
+      0,
+      2
+     ]
+    ],
+    "opening": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      0,
+      5
+     ]
+    ],
+    "remote_replacement_and_restoration_match_natural_states": true,
+    "restored_exclusion": true,
+    "reuse_final": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "again"
+      ],
+      [
+       2,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "reuse_throughout": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "again"
+      ],
+      [
+       2,
+       "below",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "above",
+        "new"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ],
+      [
+       [
+        0,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         0,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         0,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         0,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         0,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      },
+      {
+       "answer": [
+        2,
+        "below",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 5,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 7,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "totals_restored": true,
+    "variations": [
+     {
+      "answer": [
+       2,
+       "above",
+       "new"
+      ],
+      "opening": [
+       1,
+       2,
+       1
+      ],
+      "source": 5,
+      "total": 3
+     },
+     {
+      "answer": [
+       2,
+       "equal",
+       "new"
+      ],
+      "opening": [
+       1,
+       2,
+       2
+      ],
+      "source": 5,
+      "total": 4
+     },
+     {
+      "answer": [
+       2,
+       "below",
+       "new"
+      ],
+      "opening": [
+       1,
+       2,
+       3
+      ],
+      "source": 5,
+      "total": 5
+     },
+     {
+      "answer": [
+       2,
+       "above",
+       "new"
+      ],
+      "opening": [
+       2,
+       2,
+       1
+      ],
+      "source": 5,
+      "total": 3
+     },
+     {
+      "answer": [
+       2,
+       "equal",
+       "new"
+      ],
+      "opening": [
+       2,
+       2,
+       2
+      ],
+      "source": 5,
+      "total": 4
+     },
+     {
+      "answer": [
+       2,
+       "below",
+       "new"
+      ],
+      "opening": [
+       2,
+       2,
+       3
+      ],
+      "source": 5,
+      "total": 5
+     },
+     {
+      "answer": [
+       2,
+       "above",
+       "new"
+      ],
+      "opening": [
+       3,
+       2,
+       1
+      ],
+      "source": 5,
+      "total": 3
+     },
+     {
+      "answer": [
+       2,
+       "equal",
+       "new"
+      ],
+      "opening": [
+       3,
+       2,
+       2
+      ],
+      "source": 5,
+      "total": 4
+     },
+     {
+      "answer": [
+       2,
+       "below",
+       "new"
+      ],
+      "opening": [
+       3,
+       2,
+       3
+      ],
+      "source": 5,
+      "total": 5
+     }
+    ],
+    "with_remote_record_replaced": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "again"
+       ],
+       [
+        1,
+        2,
+        "equal",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "below",
+        "again"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "again"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 0,
+        "total": 3,
+        "visits": [
+         0
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    },
+    "with_totals_swapped": {
+     "distinct": [
+      [
+       2,
+       "above",
+       "new"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        0,
+        2,
+        "above",
+        "new"
+       ],
+       [
+        1,
+        2,
+        "below",
+        "new"
+       ],
+       [
+        4,
+        2,
+        "equal",
+        "new"
+       ]
+      ]
+     ],
+     "target": 0,
+     "uses": [
+      {
+       "answer": [
+        2,
+        "above",
+        "new"
+       ],
+       "current": [
+        0,
+        2
+       ],
+       "source": {
+        "count": 2,
+        "site": 5,
+        "total": 3,
+        "visits": [
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 3,
+        "site": 0,
+        "total": 5,
+        "visits": [
+         0,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       4,
+       0,
+       2
+      ],
+      [
+       2,
+       2,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "same_prefix_034_025": {
+   "012": {
+    "distinct": [
+     [
+      2,
+      "below",
+      "new"
+     ]
+    ],
+    "joint": [
+     [
+      [
+       0,
+       2,
+       "below",
+       "new"
+      ],
+      [
+       1,
+       2,
+       "above",
+       "new"
+      ],
+      [
+       2,
+       2,
+       "equal",
+       "again"
+      ]
+     ]
+    ],
+    "target": 0,
+    "uses": [
+     {
+      "answer": [
+       2,
+       "below",
+       "new"
+      ],
+      "current": [
+       0,
+       2
+      ],
+      "source": {
+       "count": 2,
+       "site": 5,
+       "total": 5,
+       "visits": [
+        4,
+        5
+       ]
+      },
+      "updated": {
+       "count": 3,
+       "site": 0,
+       "total": 7,
+       "visits": [
+        0,
+        4,
+        5
+       ]
+      }
+     }
+    ],
+    "views": [
+     [
+      4,
+      2,
+      0
+     ],
+     [
+      2,
+      4,
+      0
+     ]
+    ]
+   },
+   "013": {
+    "distinct": [
+     [
+      2,
+      "below",
+      "new"
+     ]
+    ],
+    "joint": [
+     [
+      [
+       0,
+       2,
+       "below",
+       "new"
+      ],
+      [
+       1,
+       2,
+       "above",
+       "new"
+      ],
+      [
+       3,
+       2,
+       "equal",
+       "again"
+      ]
+     ]
+    ],
+    "target": 0,
+    "uses": [
+     {
+      "answer": [
+       2,
+       "below",
+       "new"
+      ],
+      "current": [
+       0,
+       2
+      ],
+      "source": {
+       "count": 2,
+       "site": 5,
+       "total": 5,
+       "visits": [
+        4,
+        5
+       ]
+      },
+      "updated": {
+       "count": 3,
+       "site": 0,
+       "total": 7,
+       "visits": [
+        0,
+        4,
+        5
+       ]
+      }
+     }
+    ],
+    "views": [
+     [
+      4,
+      2,
+      0
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   },
+   "014": {
+    "distinct": [
+     [
+      2,
+      "above",
+      "again"
+     ]
+    ],
+    "joint": [
+     [
+      [
+       0,
+       2,
+       "above",
+       "again"
+      ],
+      [
+       1,
+       2,
+       "equal",
+       "new"
+      ],
+      [
+       4,
+       2,
+       "below",
+       "again"
+      ]
+     ]
+    ],
+    "target": 0,
+    "uses": [
+     {
+      "answer": [
+       2,
+       "above",
+       "again"
+      ],
+      "current": [
+       0,
+       2
+      ],
+      "source": {
+       "count": 2,
+       "site": 0,
+       "total": 3,
+       "visits": [
+        0
+       ]
+      },
+      "updated": {
+       "count": 3,
+       "site": 0,
+       "total": 5,
+       "visits": [
+        0
+       ]
+      }
+     }
+    ],
+    "views": [
+     [
+      4,
+      0,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "two": {
+  "blocks": {
+   "E": [
+    "03",
+    "14",
+    "25"
+   ],
+   "R": [
+    "02",
+    "15",
+    "25"
+   ]
+  },
+  "different_strengths": [
+   {
+    "amounts": [
+     2,
+     2
+    ],
+    "block": "R",
+    "final": {
+     "answer": [
+      3,
+      "above",
+      "again"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 3,
+      "site": 1,
+      "total": 5,
+      "visits": [
+       1,
+       2
+      ]
+     },
+     "updated": {
+      "count": 4,
+      "site": 2,
+      "total": 7,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    },
+    "prior": [
+     [
+      [
+       1,
+       2,
+       "above",
+       "new"
+      ],
+      [
+       5,
+       2,
+       "below",
+       "again"
+      ]
+     ]
+    ]
+   },
+   {
+    "amounts": [
+     1,
+     3
+    ],
+    "block": "R",
+    "final": {
+     "answer": [
+      3,
+      "above",
+      "again"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 3,
+      "site": 1,
+      "total": 4,
+      "visits": [
+       1,
+       2
+      ]
+     },
+     "updated": {
+      "count": 4,
+      "site": 2,
+      "total": 6,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    },
+    "prior": [
+     [
+      [
+       1,
+       2,
+       "below",
+       "new"
+      ],
+      [
+       5,
+       2,
+       "above",
+       "again"
+      ]
+     ]
+    ]
+   },
+   {
+    "amounts": [
+     3,
+     1
+    ],
+    "block": "R",
+    "final": {
+     "answer": [
+      3,
+      "equal",
+      "again"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 3,
+      "site": 1,
+      "total": 6,
+      "visits": [
+       1,
+       2
+      ]
+     },
+     "updated": {
+      "count": 4,
+      "site": 2,
+      "total": 8,
+      "visits": [
+       1,
+       2
+      ]
+     }
+    },
+    "prior": [
+     [
+      [
+       1,
+       2,
+       "above",
+       "new"
+      ],
+      [
+       5,
+       2,
+       "below",
+       "again"
+      ]
+     ]
+    ]
+   },
+   {
+    "amounts": [
+     2,
+     2
+    ],
+    "block": "E",
+    "final": {
+     "answer": [
+      3,
+      "below",
+      "new"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 3,
+      "site": 1,
+      "total": 7,
+      "visits": [
+       0,
+       1,
+       5
+      ]
+     },
+     "updated": {
+      "count": 4,
+      "site": 2,
+      "total": 9,
+      "visits": [
+       0,
+       1,
+       2,
+       5
+      ]
+     }
+    },
+    "prior": [
+     [
+      [
+       1,
+       2,
+       "below",
+       "new"
+      ],
+      [
+       4,
+       2,
+       "above",
+       "new"
+      ]
+     ]
+    ]
+   },
+   {
+    "amounts": [
+     1,
+     3
+    ],
+    "block": "E",
+    "final": {
+     "answer": [
+      3,
+      "equal",
+      "new"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 3,
+      "site": 1,
+      "total": 6,
+      "visits": [
+       0,
+       1,
+       5
+      ]
+     },
+     "updated": {
+      "count": 4,
+      "site": 2,
+      "total": 8,
+      "visits": [
+       0,
+       1,
+       2,
+       5
+      ]
+     }
+    },
+    "prior": [
+     [
+      [
+       1,
+       2,
+       "below",
+       "new"
+      ],
+      [
+       4,
+       2,
+       "above",
+       "new"
+      ]
+     ]
+    ]
+   },
+   {
+    "amounts": [
+     3,
+     1
+    ],
+    "block": "E",
+    "final": {
+     "answer": [
+      3,
+      "below",
+      "new"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 3,
+      "site": 1,
+      "total": 8,
+      "visits": [
+       0,
+       1,
+       5
+      ]
+     },
+     "updated": {
+      "count": 4,
+      "site": 2,
+      "total": 10,
+      "visits": [
+       0,
+       1,
+       2,
+       5
+      ]
+     }
+    },
+    "prior": [
+     [
+      [
+       1,
+       2,
+       "above",
+       "new"
+      ],
+      [
+       4,
+       2,
+       "below",
+       "new"
+      ]
+     ]
+    ]
+   }
+  ],
+  "equal_whole_states": {
+   "EEE": {
+    "before": [
+     false,
+     [
+      [
+       [
+        1,
+        9,
+        18,
+        63
+       ],
+       [
+        4,
+        9,
+        18,
+        63
+       ]
+      ]
+     ]
+    ],
+    "changed_before": [
+     false,
+     [
+      [
+       [
+        1,
+        9,
+        18,
+        63
+       ],
+       [
+        4,
+        9,
+        17,
+        63
+       ]
+      ]
+     ]
+    ],
+    "changed_final": {
+     "answer": [
+      9,
+      "equal",
+      "again"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 9,
+      "site": 1,
+      "total": 18,
+      "visits": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     "updated": {
+      "count": 10,
+      "site": 2,
+      "total": 20,
+      "visits": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    },
+    "final": {
+     "distinct": [
+      [
+       9,
+       "equal",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        2,
+        9,
+        "equal",
+        "again"
+       ],
+       [
+        5,
+        9,
+        "equal",
+        "again"
+       ]
+      ]
+     ],
+     "target": 2,
+     "uses": [
+      {
+       "answer": [
+        9,
+        "equal",
+        "again"
+       ],
+       "current": [
+        2,
+        2
+       ],
+       "source": {
+        "count": 9,
+        "site": 1,
+        "total": 18,
+        "visits": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 10,
+        "site": 2,
+        "total": 20,
+        "visits": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       2,
+       2,
+       0
+      ]
+     ]
+    },
+    "previous_report": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      [
+       [
+        1,
+        8,
+        "equal",
+        "again"
+       ],
+       [
+        4,
+        8,
+        "equal",
+        "again"
+       ]
+      ]
+     ]
+    ]
+   },
+   "REE": {
+    "before": [
+     false,
+     [
+      [
+       [
+        1,
+        9,
+        18,
+        63
+       ],
+       [
+        4,
+        9,
+        18,
+        63
+       ]
+      ]
+     ]
+    ],
+    "changed_before": [
+     false,
+     [
+      [
+       [
+        1,
+        9,
+        17,
+        63
+       ],
+       [
+        4,
+        9,
+        18,
+        63
+       ]
+      ]
+     ]
+    ],
+    "changed_final": {
+     "answer": [
+      9,
+      "above",
+      "again"
+     ],
+     "current": [
+      2,
+      2
+     ],
+     "source": {
+      "count": 9,
+      "site": 1,
+      "total": 17,
+      "visits": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     "updated": {
+      "count": 10,
+      "site": 2,
+      "total": 19,
+      "visits": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    },
+    "final": {
+     "distinct": [
+      [
+       9,
+       "equal",
+       "again"
+      ]
+     ],
+     "joint": [
+      [
+       [
+        2,
+        9,
+        "equal",
+        "again"
+       ],
+       [
+        5,
+        9,
+        "equal",
+        "again"
+       ]
+      ]
+     ],
+     "target": 2,
+     "uses": [
+      {
+       "answer": [
+        9,
+        "equal",
+        "again"
+       ],
+       "current": [
+        2,
+        2
+       ],
+       "source": {
+        "count": 9,
+        "site": 1,
+        "total": 18,
+        "visits": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5
+        ]
+       },
+       "updated": {
+        "count": 10,
+        "site": 2,
+        "total": 20,
+        "visits": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5
+        ]
+       }
+      }
+     ],
+     "views": [
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       2,
+       2,
+       0
+      ]
+     ]
+    },
+    "previous_report": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      [
+       [
+        1,
+        8,
+        "equal",
+        "again"
+       ],
+       [
+        4,
+        8,
+        "equal",
+        "new"
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  "mixed": {
+   "02-14": {
+    "no_assignments": true,
+    "recovered": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      2
+     ]
+    ]
+   },
+   "03-15": {
+    "no_assignments": true,
+    "recovered": [
+     [
+      1,
+      2
+     ],
+     [
+      5,
+      2
+     ]
+    ]
+   }
+  },
+  "trials": [
+   {
+    "answer": [
+     3,
+     "above",
+     "again"
+    ],
+    "blocks": "R",
+    "operand": {
+     "count": 3,
+     "site": 1,
+     "total": 5,
+     "visits": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "answer": [
+     3,
+     "below",
+     "new"
+    ],
+    "blocks": "E",
+    "operand": {
+     "count": 3,
+     "site": 1,
+     "total": 7,
+     "visits": [
+      0,
+      1,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     6,
+     "above",
+     "again"
+    ],
+    "blocks": "RR",
+    "operand": {
+     "count": 6,
+     "site": 1,
+     "total": 11,
+     "visits": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "answer": [
+     6,
+     "below",
+     "new"
+    ],
+    "blocks": "RE",
+    "operand": {
+     "count": 6,
+     "site": 1,
+     "total": 13,
+     "visits": [
+      0,
+      1,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     6,
+     "below",
+     "again"
+    ],
+    "blocks": "ER",
+    "operand": {
+     "count": 6,
+     "site": 1,
+     "total": 13,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     6,
+     "above",
+     "again"
+    ],
+    "blocks": "EE",
+    "operand": {
+     "count": 6,
+     "site": 1,
+     "total": 11,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "above",
+     "again"
+    ],
+    "blocks": "RRR",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 17,
+     "visits": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "below",
+     "new"
+    ],
+    "blocks": "RRE",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 19,
+     "visits": [
+      0,
+      1,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "below",
+     "again"
+    ],
+    "blocks": "RER",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 19,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "above",
+     "again"
+    ],
+    "blocks": "REE",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 17,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "below",
+     "again"
+    ],
+    "blocks": "ERR",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 19,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "above",
+     "again"
+    ],
+    "blocks": "ERE",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 17,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "above",
+     "again"
+    ],
+    "blocks": "EER",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 17,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     9,
+     "below",
+     "again"
+    ],
+    "blocks": "EEE",
+    "operand": {
+     "count": 9,
+     "site": 1,
+     "total": 19,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "RRRR",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "new"
+    ],
+    "blocks": "RRRE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "RRER",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "RREE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "RERR",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "RERE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "REER",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "REEE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "ERRR",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "ERRE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "ERER",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "EREE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "EERR",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "EERE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "below",
+     "again"
+    ],
+    "blocks": "EEER",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 25,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     12,
+     "above",
+     "again"
+    ],
+    "blocks": "EEEE",
+    "operand": {
+     "count": 12,
+     "site": 1,
+     "total": 23,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "RRRRR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "new"
+    ],
+    "blocks": "RRRRE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "RRRER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "RRREE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "RRERR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "RRERE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "RREER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "RREEE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "RERRR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "RERRE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "RERER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "REREE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "REERR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "REERE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "REEER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "REEEE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "ERRRR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "ERRRE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "ERRER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "ERREE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "ERERR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "ERERE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "EREER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "EREEE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "EERRR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "EERRE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "EERER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "EEREE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "EEERR",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "EEERE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "above",
+     "again"
+    ],
+    "blocks": "EEEER",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 29,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "answer": [
+     15,
+     "below",
+     "again"
+    ],
+    "blocks": "EEEEE",
+    "operand": {
+     "count": 15,
+     "site": 1,
+     "total": 31,
+     "visits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ]
+ }
+}

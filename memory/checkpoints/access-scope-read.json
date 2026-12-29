@@ -1,0 +1,22 @@
+{
+  "id": "access-scope-read",
+  "parents": [
+    "partners-reported"
+  ],
+  "action": "review",
+  "note": "Checked both complete states, prior visit reports, the deterministic update and earlier detector supplies. Distinguishing future contact is open. No calculation or proposed task has changed.",
+  "focus": "before-a-row",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "future-access",
+    "checked": [
+      "future-access"
+    ],
+    "retained": [],
+    "affected": [
+      "future-access"
+    ]
+  }
+}

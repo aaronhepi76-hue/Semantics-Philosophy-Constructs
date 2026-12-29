@@ -1,0 +1,897 @@
+{
+  "scope": "Ordered pairs of equally large nonempty supports, all lights at 2. Both fields must be unique among all fields with entries 0 through 3.",
+  "comparison": "Enumeration and alternating cycles must agree on feasibility and every possible link. Sole options are tested on feasible pairs only, on both sides at once. No possible link may be lost.",
+  "counts": "Assignments and possible links are summed over feasible pairs. Extra pairs count steps retaining at least one impossible link, locally, after one round, or at the fixed point.",
+  "order": "First by k, then lexicographically by old and new support. A string of digits lists sites. Arrows run from old to new.",
+  "rings": [
+    {
+      "n": 6,
+      "totals": {
+        "supports": 48,
+        "pairs": 666,
+        "feasible": 420,
+        "infeasible": 246,
+        "assignments": 561,
+        "possible_links": 1470,
+        "local_extra_pairs": 294,
+        "once_extra_pairs": 36,
+        "repeated_extra_pairs": 0
+      },
+      "by_k": [
+        {
+          "k": 1,
+          "supports": 6,
+          "pairs": 36,
+          "feasible": 18,
+          "infeasible": 18,
+          "assignments": 18,
+          "possible_links": 18,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        },
+        {
+          "k": 2,
+          "supports": 15,
+          "pairs": 225,
+          "feasible": 111,
+          "infeasible": 114,
+          "assignments": 117,
+          "possible_links": 234,
+          "local_extra_pairs": 48,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "01->02"
+          }
+        },
+        {
+          "k": 3,
+          "supports": 18,
+          "pairs": 324,
+          "feasible": 210,
+          "infeasible": 114,
+          "assignments": 270,
+          "possible_links": 750,
+          "local_extra_pairs": 180,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "012->013"
+          }
+        },
+        {
+          "k": 4,
+          "supports": 9,
+          "pairs": 81,
+          "feasible": 81,
+          "infeasible": 0,
+          "assignments": 156,
+          "possible_links": 468,
+          "local_extra_pairs": 66,
+          "once_extra_pairs": 36,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "0123->0125",
+            "once": "0123->0125"
+          }
+        },
+        {
+          "k": 5,
+          "supports": 0,
+          "pairs": 0,
+          "feasible": 0,
+          "infeasible": 0,
+          "assignments": 0,
+          "possible_links": 0,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        },
+        {
+          "k": 6,
+          "supports": 0,
+          "pairs": 0,
+          "feasible": 0,
+          "infeasible": 0,
+          "assignments": 0,
+          "possible_links": 0,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        }
+      ],
+      "first_extra": {
+        "local": "01->02",
+        "once": "0123->0125"
+      },
+      "hand_cases": [
+        "0123->1234"
+      ],
+      "witnesses": {
+        "01->02": {
+          "destinations_in_old_site_order": [
+            "02"
+          ],
+          "possible": [
+            "0->0",
+            "1->2"
+          ],
+          "extra": {
+            "local": [
+              "1->0"
+            ],
+            "once": [],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 1,
+            "target": 0,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        },
+        "0123->0125": {
+          "destinations_in_old_site_order": [
+            "5012"
+          ],
+          "possible": [
+            "0->5",
+            "1->0",
+            "2->1",
+            "3->2"
+          ],
+          "extra": {
+            "local": [
+              "0->0",
+              "0->1",
+              "1->1",
+              "1->2",
+              "2->2"
+            ],
+            "once": [
+              "1->1"
+            ],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 1,
+            "target": 1,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        },
+        "0123->1234": {
+          "destinations_in_old_site_order": [
+            "1234"
+          ],
+          "possible": [
+            "0->1",
+            "1->2",
+            "2->3",
+            "3->4"
+          ],
+          "extra": {
+            "local": [
+              "1->1",
+              "2->1",
+              "2->2",
+              "3->2",
+              "3->3"
+            ],
+            "once": [
+              "2->2"
+            ],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 2,
+            "target": 2,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 8,
+      "totals": {
+        "supports": 224,
+        "pairs": 11168,
+        "feasible": 4884,
+        "infeasible": 6284,
+        "assignments": 7664,
+        "possible_links": 25032,
+        "local_extra_pairs": 4152,
+        "once_extra_pairs": 1528,
+        "repeated_extra_pairs": 40
+      },
+      "by_k": [
+        {
+          "k": 1,
+          "supports": 8,
+          "pairs": 64,
+          "feasible": 24,
+          "infeasible": 40,
+          "assignments": 24,
+          "possible_links": 24,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        },
+        {
+          "k": 2,
+          "supports": 28,
+          "pairs": 784,
+          "feasible": 220,
+          "infeasible": 564,
+          "assignments": 228,
+          "possible_links": 456,
+          "local_extra_pairs": 64,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "01->02"
+          }
+        },
+        {
+          "k": 3,
+          "supports": 56,
+          "pairs": 3136,
+          "feasible": 968,
+          "infeasible": 2168,
+          "assignments": 1096,
+          "possible_links": 3160,
+          "local_extra_pairs": 704,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "012->013"
+          }
+        },
+        {
+          "k": 4,
+          "supports": 68,
+          "pairs": 4624,
+          "feasible": 1936,
+          "infeasible": 2688,
+          "assignments": 2652,
+          "possible_links": 9136,
+          "local_extra_pairs": 1784,
+          "once_extra_pairs": 432,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "0123->0124",
+            "once": "0123->0127"
+          }
+        },
+        {
+          "k": 5,
+          "supports": 48,
+          "pairs": 2304,
+          "feasible": 1480,
+          "infeasible": 824,
+          "assignments": 2816,
+          "possible_links": 9792,
+          "local_extra_pairs": 1392,
+          "once_extra_pairs": 912,
+          "repeated_extra_pairs": 16,
+          "first_extra": {
+            "local": "01234->01235",
+            "once": "01234->01237",
+            "repeated": "01245->01345"
+          }
+        },
+        {
+          "k": 6,
+          "supports": 16,
+          "pairs": 256,
+          "feasible": 256,
+          "infeasible": 0,
+          "assignments": 848,
+          "possible_links": 2464,
+          "local_extra_pairs": 208,
+          "once_extra_pairs": 184,
+          "repeated_extra_pairs": 24,
+          "first_extra": {
+            "local": "012345->012347",
+            "once": "012345->012347",
+            "repeated": "012356->013456"
+          }
+        },
+        {
+          "k": 7,
+          "supports": 0,
+          "pairs": 0,
+          "feasible": 0,
+          "infeasible": 0,
+          "assignments": 0,
+          "possible_links": 0,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        },
+        {
+          "k": 8,
+          "supports": 0,
+          "pairs": 0,
+          "feasible": 0,
+          "infeasible": 0,
+          "assignments": 0,
+          "possible_links": 0,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        }
+      ],
+      "first_extra": {
+        "local": "01->02",
+        "once": "0123->0127",
+        "repeated": "01245->01345"
+      },
+      "hand_cases": [
+        "01245->01345"
+      ],
+      "witnesses": {
+        "01->02": {
+          "destinations_in_old_site_order": [
+            "02"
+          ],
+          "possible": [
+            "0->0",
+            "1->2"
+          ],
+          "extra": {
+            "local": [
+              "1->0"
+            ],
+            "once": [],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 1,
+            "target": 0,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        },
+        "0123->0127": {
+          "destinations_in_old_site_order": [
+            "7012"
+          ],
+          "possible": [
+            "0->7",
+            "1->0",
+            "2->1",
+            "3->2"
+          ],
+          "extra": {
+            "local": [
+              "0->0",
+              "0->1",
+              "1->1",
+              "1->2",
+              "2->2"
+            ],
+            "once": [
+              "1->1"
+            ],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 1,
+            "target": 1,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        },
+        "01245->01345": {
+          "destinations_in_old_site_order": [
+            "01345",
+            "01354",
+            "10345",
+            "10354"
+          ],
+          "possible": [
+            "0->0",
+            "0->1",
+            "1->0",
+            "1->1",
+            "2->3",
+            "4->4",
+            "4->5",
+            "5->4",
+            "5->5"
+          ],
+          "extra": {
+            "local": [
+              "2->1",
+              "4->3"
+            ],
+            "once": [
+              "2->1",
+              "4->3"
+            ],
+            "repeated": [
+              "2->1",
+              "4->3"
+            ]
+          },
+          "change_only_opening_to_1": {
+            "source": 2,
+            "target": 1,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "above",
+                "equal"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "n": 10,
+      "totals": {
+        "supports": 960,
+        "pairs": 173750,
+        "feasible": 50410,
+        "infeasible": 123340,
+        "assignments": 93130,
+        "possible_links": 337870,
+        "local_extra_pairs": 46490,
+        "once_extra_pairs": 22500,
+        "repeated_extra_pairs": 930
+      },
+      "by_k": [
+        {
+          "k": 1,
+          "supports": 10,
+          "pairs": 100,
+          "feasible": 30,
+          "infeasible": 70,
+          "assignments": 30,
+          "possible_links": 30,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        },
+        {
+          "k": 2,
+          "supports": 45,
+          "pairs": 2025,
+          "feasible": 365,
+          "infeasible": 1660,
+          "assignments": 375,
+          "possible_links": 750,
+          "local_extra_pairs": 80,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "01->02"
+          }
+        },
+        {
+          "k": 3,
+          "supports": 120,
+          "pairs": 14400,
+          "feasible": 2320,
+          "infeasible": 12080,
+          "assignments": 2540,
+          "possible_links": 7400,
+          "local_extra_pairs": 1360,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "012->013"
+          }
+        },
+        {
+          "k": 4,
+          "supports": 210,
+          "pairs": 44100,
+          "feasible": 8290,
+          "infeasible": 35810,
+          "assignments": 10165,
+          "possible_links": 36840,
+          "local_extra_pairs": 7180,
+          "once_extra_pairs": 600,
+          "repeated_extra_pairs": 0,
+          "first_extra": {
+            "local": "0123->0124",
+            "once": "0123->0129"
+          }
+        },
+        {
+          "k": 5,
+          "supports": 250,
+          "pairs": 62500,
+          "feasible": 16270,
+          "infeasible": 46230,
+          "assignments": 24140,
+          "possible_links": 96070,
+          "local_extra_pairs": 15580,
+          "once_extra_pairs": 5120,
+          "repeated_extra_pairs": 20,
+          "first_extra": {
+            "local": "01234->01235",
+            "once": "01234->01239",
+            "repeated": "01245->01345"
+          }
+        },
+        {
+          "k": 6,
+          "supports": 200,
+          "pairs": 40000,
+          "feasible": 16040,
+          "infeasible": 23960,
+          "assignments": 31965,
+          "possible_links": 123140,
+          "local_extra_pairs": 15650,
+          "once_extra_pairs": 10660,
+          "repeated_extra_pairs": 240,
+          "first_extra": {
+            "local": "012345->012346",
+            "once": "012345->012349",
+            "repeated": "012356->012456"
+          }
+        },
+        {
+          "k": 7,
+          "supports": 100,
+          "pairs": 10000,
+          "feasible": 6470,
+          "infeasible": 3530,
+          "assignments": 20090,
+          "possible_links": 65040,
+          "local_extra_pairs": 6140,
+          "once_extra_pairs": 5640,
+          "repeated_extra_pairs": 560,
+          "first_extra": {
+            "local": "0123456->0123457",
+            "once": "0123456->0123459",
+            "repeated": "0123467->0123567"
+          }
+        },
+        {
+          "k": 8,
+          "supports": 25,
+          "pairs": 625,
+          "feasible": 625,
+          "infeasible": 0,
+          "assignments": 3825,
+          "possible_links": 8600,
+          "local_extra_pairs": 500,
+          "once_extra_pairs": 480,
+          "repeated_extra_pairs": 110,
+          "first_extra": {
+            "local": "01234567->01234569",
+            "once": "01234567->01234569",
+            "repeated": "01234578->01235678"
+          }
+        },
+        {
+          "k": 9,
+          "supports": 0,
+          "pairs": 0,
+          "feasible": 0,
+          "infeasible": 0,
+          "assignments": 0,
+          "possible_links": 0,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        },
+        {
+          "k": 10,
+          "supports": 0,
+          "pairs": 0,
+          "feasible": 0,
+          "infeasible": 0,
+          "assignments": 0,
+          "possible_links": 0,
+          "local_extra_pairs": 0,
+          "once_extra_pairs": 0,
+          "repeated_extra_pairs": 0,
+          "first_extra": {}
+        }
+      ],
+      "first_extra": {
+        "local": "01->02",
+        "once": "0123->0129",
+        "repeated": "01245->01345"
+      },
+      "hand_cases": [
+        "01245->01345",
+        "0123467->0134567"
+      ],
+      "witnesses": {
+        "01->02": {
+          "destinations_in_old_site_order": [
+            "02"
+          ],
+          "possible": [
+            "0->0",
+            "1->2"
+          ],
+          "extra": {
+            "local": [
+              "1->0"
+            ],
+            "once": [],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 1,
+            "target": 0,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        },
+        "0123->0129": {
+          "destinations_in_old_site_order": [
+            "9012"
+          ],
+          "possible": [
+            "0->9",
+            "1->0",
+            "2->1",
+            "3->2"
+          ],
+          "extra": {
+            "local": [
+              "0->0",
+              "0->1",
+              "1->1",
+              "1->2",
+              "2->2"
+            ],
+            "once": [
+              "1->1"
+            ],
+            "repeated": []
+          },
+          "change_only_opening_to_1": {
+            "source": 1,
+            "target": 1,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "equal"
+              ]
+            }
+          }
+        },
+        "01245->01345": {
+          "destinations_in_old_site_order": [
+            "01345",
+            "01354",
+            "10345",
+            "10354"
+          ],
+          "possible": [
+            "0->0",
+            "0->1",
+            "1->0",
+            "1->1",
+            "2->3",
+            "4->4",
+            "4->5",
+            "5->4",
+            "5->5"
+          ],
+          "extra": {
+            "local": [
+              "2->1",
+              "4->3"
+            ],
+            "once": [
+              "2->1",
+              "4->3"
+            ],
+            "repeated": [
+              "2->1",
+              "4->3"
+            ]
+          },
+          "change_only_opening_to_1": {
+            "source": 2,
+            "target": 1,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "above",
+                "equal"
+              ]
+            }
+          }
+        },
+        "0123467->0134567": {
+          "destinations_in_old_site_order": [
+            "0134567",
+            "0134576",
+            "1034567",
+            "1034576"
+          ],
+          "possible": [
+            "0->0",
+            "0->1",
+            "1->0",
+            "1->1",
+            "2->3",
+            "3->4",
+            "4->5",
+            "6->6",
+            "6->7",
+            "7->6",
+            "7->7"
+          ],
+          "extra": {
+            "local": [
+              "2->1",
+              "3->3",
+              "4->3",
+              "4->4",
+              "6->5"
+            ],
+            "once": [
+              "2->1",
+              "3->3",
+              "4->3",
+              "4->4",
+              "6->5"
+            ],
+            "repeated": [
+              "2->1",
+              "3->3",
+              "4->3",
+              "4->4",
+              "6->5"
+            ]
+          },
+          "change_only_opening_to_1": {
+            "source": 2,
+            "target": 1,
+            "signs": {
+              "exact": [
+                "equal"
+              ],
+              "local": [
+                "above",
+                "equal"
+              ],
+              "once": [
+                "above",
+                "equal"
+              ],
+              "repeated": [
+                "above",
+                "equal"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

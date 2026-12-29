@@ -1,0 +1,26 @@
+{
+  "id": "passage-reviewed",
+  "parents": [
+    "after-use-return"
+  ],
+  "action": "review",
+  "note": "The working scope now names two recipients and one actual continuation. Neither receives the examiner's comparison of alternative futures.",
+  "focus": "passage",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "access-to-change",
+    "checked": [
+      "access-to-change",
+      "passage"
+    ],
+    "retained": [
+      "passage"
+    ],
+    "affected": [
+      "access-to-change",
+      "passage"
+    ]
+  }
+}

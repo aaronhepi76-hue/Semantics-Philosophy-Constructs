@@ -1,0 +1,27 @@
+{
+  "id": "clock-act",
+  "parents": [
+    "clock-reported"
+  ],
+  "action": "advance",
+  "note": "Separate comparing two completed intervals from repeating one of them in time. The three readers checked the additional argument in the same assignments. No new experimental result.",
+  "focus": "alignment",
+  "returns": [],
+  "updates": {
+    "alignment": {
+      "state": "proposed",
+      "last": "The two readings and later check on timing are complete. Shared slowing can hide a change. An exact comparison can also arrive too late. An immediate reply at twelve can mimic use of the past, but echoing fails at sixteen. No clock experiment ran.",
+      "next": "If pursuing the experiment, record each route by which elapsed time reaches the recipient. Hold target counts fixed, slow both clocks together, and change the round trip independently. Vary the pairing separately. For a timed act, locate the first usable difference. Keep today fixed and change yesterday from twelve to sixteen to challenge the echo account.",
+      "test": "If a hidden timer separates the histories, revise the access claim. An operation can be given the correct pairing or a fixed standard. Those grants cannot explain their own origin. A correct pulse at the return alone cannot establish use of an earlier fraction.",
+      "refs": [
+        "agenda/before-alignment.md",
+        "reports/passage/README.md",
+        "experiments/one-path/evidence/lamp.csv",
+        "reports/comparable-intervals/README.md",
+        "reports/comparable-intervals/audit.md",
+        "reports/comparable-intervals/in-time.md"
+      ]
+    }
+  },
+  "told": []
+}

@@ -1,0 +1,13 @@
+One opening during calibration: {'same': {'right': 576, 'empty': 960, 'wrong': 192}, 'reversed': {'empty': 960, 'right': 576, 'wrong': 192}, 'independent': {'right': 1152, 'open': 576}}
+Complete groups / ambiguous / always-single minimum / equal-only minimum: 360 72 288 192
+Predicted edit counts from the prepared selections agree with the registration summary.
+These calculations do not repeat in-memory interventions.
+Earlier pairs by number of actual durations and shared ages: {(1, 'both'): 18, (2, 'seen'): 60, (2, 'empty'): 128, (1, 'seen'): 90, (2, 'never'): 22, (2, 'both'): 6}
+All 324 digests and 5,832 restricted later uses match.
+Crossed items: {'open': 576, 'wrong': 6720, 'empty': 68160, 'right': 17856} wrong with right word: 3360 shortcut misses: 46656
+New calculation. All three episodes grouped by complete visible traces: 27000
+By number of distinct constant origins, groups: {1: 5136, 0: 21840, 2: 24} constant histories: {1: 10272, 0: 0, 2: 96}
+All constant histories: 10368 always-single minimum: 15552
+Raw wrong singles by chosen age: {2: 96, 3: 384, 4: 1920, 5: 1920, 6: 1920, 7: 384, 8: 96}
+Minimum when exact on uniquely determined constant origins only: 5760
+Rival with range: {'right': 18048, 'wrong': 5760, 'empty': 69120, 'open': 384} raw to rival: {('open', 'right'): 192, ('wrong', 'wrong'): 5760, ('right', 'right'): 17856, ('empty', 'empty'): 68160, ('wrong', 'empty'): 960, ('open', 'open'): 384}

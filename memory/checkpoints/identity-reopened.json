@@ -1,0 +1,38 @@
+{
+  "id": "identity-reopened",
+  "parents": [
+    "workflow-reported"
+  ],
+  "action": "pause",
+  "note": "Reopen identity first. The last study showed a selective effect on a supplied connection. It left the outside question open.",
+  "focus": "enduring-contact",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "enduring-contact": {
+      "title": "Could the difference between an enduring individual and a replacement become available in one activity?",
+      "why": "Reopen identity first. The last study showed a selective effect on a supplied connection. It left the outside question open.",
+      "state": "active",
+      "last": "Two original passive wires allow all the same finite reports. The new question is under independent review before a theory or trial.",
+      "next": "Check the outside criterion, the receiver's access, a competing use and the case for priority.",
+      "test": "Decline an identity attribution that describes only a shared property or assigned route. Determine which changes could defeat it.",
+      "depends": [
+        "theory-first",
+        "workflow-scope",
+        "one-or-two",
+        "conditional-combinations",
+        "credit"
+      ],
+      "refs": [
+        "agenda/enduring.md",
+        "reports/one-or-two/question.md"
+      ]
+    }
+  },
+  "told": []
+}

@@ -14,6 +14,11 @@ These are public paraphrases. A project clarification sets the scope of our work
 - [What can pass to a later explainer?](#contents)
 - [Resources for the investigator](#cost)
 - [Make the reasoning recoverable](#communication)
+- [Does the investigation assume what it aims to explain?](#circularity)
+- [What did the audit actually examine?](#review-method)
+- [How do we use the review method?](#audit-rule)
+- [What work would another experiment do?](#theory-first)
+- [What part does Computational Semantics play?](#grounding)
 
 ## logic
 
@@ -114,5 +119,55 @@ Use ordinary language and a short logical chain. A remembered phrase may name se
 State what follows and why. Give a case that would come out differently if the premise changed. Define unavoidable technical terms where they enter. Say when a direction has changed and what remains useful.
 
 [episode.md](../agenda/episode.md)
+
+## circularity
+
+**Does the investigation assume what it aims to explain?** · Project clarification
+
+Check for circular or tautological claims before designing an investigation and when interpreting it. If the setup supplies the distinction to be explained, studying its consequences can still be useful. Explaining its origin requires a further step.
+
+Name the exact claim. Could Ada appear to satisfy it without doing the work attributed to her? Check the examples, labels, rules and the examiner’s criterion. State what the design already settles, what could still fail and what would distinguish the alternatives.
+
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [refute](clarifications.md#refute). [episode.md](../agenda/episode.md) · [SKILL.md](../.agents/skills/fable-memory/SKILL.md) · [Proposal.txt](../experiments/what-changed/evidence/prior/Proposal.txt) · [before-the-late-reading.md](../agenda/before-the-late-reading.md) · [before-pairing.md](../agenda/before-pairing.md)
+
+## review-method
+
+**What did the audit actually examine?** · Working interpretation
+
+A review can produce a new objection or a checkable comparison. The skill trial does not settle whether the instructions caused the result or whether a group is better than one reader.
+
+Check that the reviewer received the exact target before returning a verdict. An earlier response can be a proposal for an audit. Compare first readings in the live session only. Check the key itself, the reason given, a compensating change, what a rival received and the smallest family that can actually occur. A single case can defeat a universal claim. Never exclude a dissent by group label or award credit from agreement.
+
+Review if these change — [credit](clarifications.md#credit), [refute](clarifications.md#refute), [circularity](clarifications.md#circularity). [SKILL.md](../.agents/skills/hard-to-vary/SKILL.md) · [team.md](../.agents/skills/hard-to-vary/references/team.md) · [method.md](../reports/creative-review/method.md) · [before.md](../experiments/creative-audit/evidence/before.md)
+
+## audit-rule
+
+**How do we use the review method?** · Project clarification
+
+No brainstorming with Hard to Vary. In each audit one assigned reviewer uses it and two work without it. If the assisted first passes add nothing distinct over four completed comparisons, discontinue the method.
+
+Consult memory/audit-runs.md before an audit. Give equivalent material and keep the first readings independent without saving them. Verify distinct substantive consequences before giving credit. Count one completed comparison per audit. The all-assisted pilot is excluded. No quotas for reviewers.
+
+Review if these change — [review-method](clarifications.md#review-method), [credit](clarifications.md#credit), [refute](clarifications.md#refute). [audit-comparison.md](../agenda/audit-comparison.md) · [SKILL.md](../.agents/skills/hard-to-vary/SKILL.md) · [checks.md](../.agents/skills/hard-to-vary/references/checks.md)
+
+## theory-first
+
+**What work would another experiment do?** · Project clarification
+
+Begin with a problem and fallible explanatory proposal. State what would count against it and use the existing record to look for those conflicts first. Experiments answer to the explanatory problem. Both collaborators can be mistaken about the aim, the proposal or the evidence.
+
+Give the mechanism, what was granted, a serious rival, where they disagree, the observation that could refute each and the result that would leave them tied. Distinguish a check of a consequence from an account of its origin. Preserve failed expectations. When the archive or a deduction settles the issue, change the agenda. An agenda alone authorises no run.
+
+Review if these change — [refute](clarifications.md#refute), [credit](clarifications.md#credit), [circularity](clarifications.md#circularity), [logic](clarifications.md#logic). [programme.md](../reports/perception-agenda/programme.md) · [review.md](../reports/perception-agenda/review.md) · [CONTRIBUTING.md](../CONTRIBUTING.md)
+
+## grounding
+
+**What part does Computational Semantics play?** · Project clarification
+
+Use the manuscript as a starting account that both collaborators can criticise. A definition can locate a missing explanation. Quoting it cannot decide which physical history occurred or what a recipient used a distinction to report.
+
+Separate what the account says, the strongest competing explanation, what follows on paper, and the earlier conditions that actually directed the use. Try to keep the mechanism fixed while changing what the interpreter supposes it concerns. Record a failure of unique attribution when appropriate.
+
+Review if these change — [theory-first](clarifications.md#theory-first), [refute](clarifications.md#refute), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [grounding.md](../reports/about-an-opening/grounding.md) · [symmetry.md](../reports/about-an-opening/symmetry.md) · [sources.md](../reports/about-an-opening/sources.md) · [sources](../sources/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

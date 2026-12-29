@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-zDZ6dugjjPr/EpJcn3gQc7ipnUeOg5/2em76OJJ216M='; base-uri 'none'; form-action 'none'">
+<title>Five ticks still passed. · Fable Inquiry</title>
+<style>*{box-sizing:border-box}
+:root{--page:#f8f7f2;--paper:#fffefa;--ink:#122f32;--muted:#4a6265;--light:#d4ddda;--green:#086758;--mint:#e1f2e9;--copper:#994729;--peach:#fae9dc;--font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--book:Georgia,"Times New Roman",serif}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.63 var(--font);-webkit-font-smoothing:antialiased}
+header,main,footer,.strip>div{max-width:50rem;margin:auto;padding:0 1.8rem}
+.strip{background:var(--ink);color:#fff;font-size:.83rem}
+.strip>div,footer,nav,.action,.key,.scale{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.strip>div{padding-top:.9rem;padding-bottom:.9rem}.strip strong{font-size:1rem;letter-spacing:.035em}
+.strip span{color:#bcdad6;flex:auto}
+header{padding-top:3.7rem;padding-bottom:1.4rem}
+.eyebrow,.num,.label{color:var(--green);text-transform:uppercase;letter-spacing:.125em;font-weight:750;font-size:.74rem;line-height:1.5}
+.eyebrow{margin-top:0}
+h1,h2,h3{font-family:var(--book);font-weight:400;letter-spacing:-.036em;line-height:1.11}
+h1{font-size:clamp(2.75rem,7vw,4.35rem);margin:.5rem 0 1rem}
+.lead{font-family:var(--book);font-size:clamp(1.31rem,3vw,1.62rem);line-height:1.38;max-width:44rem;letter-spacing:-.011em}
+p{margin:1rem 0}b,strong{font-weight:690}
+.verdict{color:var(--green);padding:0 0 .15rem}
+nav{justify-content:flex-start;flex-wrap:wrap;gap:.6rem 1.4rem;padding-top:.7rem}
+nav a,footer{font-size:.89rem;font-weight:620}a{color:var(--green);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+section{padding-top:2.4rem;padding-bottom:2.7rem;border-top:1px solid #bbc9c4}
+.num{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem}
+.num:after{content:"";display:block;width:2.2rem;height:2px;background:var(--green)}
+h2{font-size:clamp(2rem,4.6vw,2.8rem);margin:.4rem 0 1.1rem}
+h3{font-size:1.7rem;margin:1.5rem 0 .5rem}
+h4{font-size:1.1rem;margin:1.8rem 0 .4rem}
+.panel{background:var(--paper);border:1px solid var(--light);border-radius:1.2rem;padding:1.55rem;margin:1.55rem 0;color:var(--ink);font-size:1rem;box-shadow:0 6px 24px #142f2e06}
+.ruler{margin:1.15rem .2rem 1.4rem;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:auto auto auto auto;text-align:center;font-variant-numeric:tabular-nums}
+.mark{font-size:.82rem;line-height:1.3}
+.mark b{font-size:1.3rem;font-weight:630;border-radius:50%;display:grid;place-items:center;margin:.35rem auto .6rem;background:var(--ink);color:white;width:2.45rem;height:2.45rem}
+.m0{grid-column:1}.m1{grid-column:2;color:var(--green)}.m1 b{background:var(--green)}.m6{grid-column:7;color:var(--copper)}.m6 b{background:var(--copper)}
+.scale{grid-column:1/-1;gap:0;position:relative}
+.scale:before{content:"";position:absolute;top:.3rem;left:7.14%;right:7.14%;border-top:1px solid #89a09a}
+.scale span{width:14.285%;font-size:.8rem;color:var(--muted);font-weight:650;z-index:1}
+.scale span:before{content:"";width:.54rem;height:.54rem;border-radius:50%;display:block;margin:0 auto .15rem;background:var(--muted)}
+.measure{grid-column:1/-1;margin:.35rem 7.14% 0;font-size:.86rem;padding:.22rem 0;font-weight:630;line-height:1.4;background:#ecf0ef;border-left:2px solid;border-right:2px solid}
+.measure.five{margin-left:21.428%;color:var(--green);background:var(--mint)}
+fieldset{padding:0;border:0;margin:1.05rem 0;min-width:0}
+legend,.selectlabel{font-size:.93rem;font-weight:650;display:block;padding:0 0 .42rem}
+.choices,.displays{display:grid;grid-template-columns:1fr 1fr;gap:.58rem}
+.choices input{position:absolute;opacity:0;width:1px;height:1px}
+button,.choices span,select{font:610 .92rem/1.35 var(--font);cursor:pointer;min-height:2.85rem;color:var(--ink);border:1px solid #a0b6b0;background:var(--paper);border-radius:.62rem;text-align:center;padding:.6rem .65rem}
+.choices span{display:flex;align-items:center;justify-content:center;height:100%}
+.choices input:checked+span,.events button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+select{text-align:left;width:100%;font-weight:550;padding-right:1rem;text-overflow:ellipsis}
+:focus-visible,.choices input:focus-visible+span{outline:3px solid #c75f24;outline-offset:3px}
+button:disabled{opacity:.48;cursor:default}
+button:not(:disabled):hover,.choices span:hover{box-shadow:0 0 0 1.7px var(--green)}
+output,.note{display:block;font-size:.96rem;border-left:.22rem solid var(--green);padding:.75rem .95rem;background:var(--mint);line-height:1.55}
+.note{background:none;color:var(--muted);margin-top:1.5rem}
+.events{display:grid;grid-template-columns:repeat(6,1fr);gap:.35rem;margin:1.5rem 0 .8rem}
+.events button{padding:.45rem 0;font-size:.9rem;display:grid;gap:.14rem;place-content:center}
+.events small{font-size:.73rem;font-weight:500}
+.small{color:var(--muted);font-size:.9rem}
+.displays{margin:.75rem 0}
+.displays>div{border:1px solid var(--light);border-radius:.86rem;padding:.8rem;background:#f4f7f4}
+.displays .off{background:#f1f0eb}
+.displays b,.displays small,.displays strong{display:block}
+.displays b{font-size:.88rem}
+.displays small{font-size:.85rem;color:var(--muted);line-height:1.45}
+.displays strong{font-family:var(--book);font-size:1.75rem;font-weight:400;color:var(--green);line-height:1.25;margin:.38rem 0}
+.displays .off strong{color:var(--copper)}
+.action{margin-top:1rem;gap:.48rem;flex-wrap:wrap}
+.action button{padding:.5rem .9rem}
+.action .quiet{border:0;color:var(--muted)}
+.action button:last-child{background:var(--ink);color:white;border-color:var(--ink)}
+.key{justify-content:flex-start;gap:.5rem;margin:.9rem 0;font-size:.78rem;color:var(--muted)}
+.key span{padding:.25rem .38rem;border-radius:.3rem}
+.under{background:var(--mint);color:var(--green)}.dim{color:#637471;border:1px dashed #b0bdb7}
+.history{margin:1.3rem 0 .6rem}
+.histrow{display:grid;grid-template-columns:repeat(7,1fr);gap:.35rem;margin:.4rem 0}
+.histrow span{border-radius:.48rem;background:#f0f1ed;font-size:1rem;display:flex;justify-content:center;align-items:center;flex-direction:column;font-variant-numeric:tabular-nums;line-height:1.45;padding:.28rem}
+.histrow .under{background:var(--mint);box-shadow:inset 0 -3px var(--green)}
+.histrow .dim{background:transparent}
+.histrow span:last-child.under{background:var(--peach);color:var(--copper);box-shadow:inset 0 -3px var(--copper)}
+.history p{margin:.34rem 0;font-size:.9rem}.history em{font-style:normal;color:var(--green);font-weight:675}
+#future{margin:1rem 0}
+.conclusion{margin-top:1.7rem;background:var(--ink);color:white;padding:1.4rem 1.65rem;border-radius:.95rem}
+.conclusion h3{margin:0}.conclusion p{margin-bottom:0}
+details{margin:.55rem 0;border:1px solid var(--light);padding:.1rem 1rem;background:var(--paper);border-radius:.65rem;overflow-wrap:anywhere}
+summary{font-weight:650;padding:.72rem 0;cursor:pointer;line-height:1.5}
+details[open]{padding-bottom:.6rem}
+details[open] summary{border-bottom:1px solid var(--light);margin-bottom:1rem}
+details h3{font:680 1rem/1.4 var(--font);letter-spacing:0}
+details h4{font:640 1.06rem/1.4 var(--font)}
+details p,details li{font-size:.98rem}
+details ul,details ol{padding-left:1.3rem}
+.wrap,pre{max-width:100%;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.4}
+th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--light);vertical-align:top}
+thead{background:#eef2f0}
+pre{font-size:.81rem;line-height:1.45;padding:.85rem;background:#eef2f0}
+footer{padding-top:1.45rem;padding-bottom:3rem;border-top:1px solid var(--light);font-weight:480;color:var(--muted)}
+@media(max-width:620px){
+body{font-size:16px}
+header,main,footer,.strip>div{padding-left:1.1rem;padding-right:1.1rem}
+.strip span{display:none}
+header{padding-top:2.2rem}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+section{padding:2rem 0}
+.panel{padding:1rem;margin:1.2rem -.15rem}
+.mark{font-size:.71rem}.m1{transform:translateX(.16rem)}.ruler{margin-left:0;margin-right:0}.mark b{width:2.1rem;height:2.1rem}
+.events{gap:.23rem}.events button{font-size:.82rem}.events small{font-size:.65rem}
+.displays>div{padding:.6rem}.displays b,.displays small{font-size:.78rem}.displays strong{font-size:1.45rem}
+button,.choices span,select,.action button{font-size:.84rem;padding:.48rem}
+.choices,.displays{gap:.42rem}
+.key{font-size:.69rem;gap:.25rem}
+.histrow{gap:.22rem}.histrow span{font-size:.9rem}
+details{padding-left:.72rem;padding-right:.72rem}
+footer{display:block}footer span{display:block;font-size:.8rem;margin-top:.5rem}
+th,td{padding:.45rem;font-size:.8rem}
+.conclusion{padding:1.15rem}
+}
+@media print{nav,.action,.events,.strip,fieldset,select,.selectlabel{display:none}
+body{background:white;font-size:11pt}.panel,details{break-inside:avoid}header{padding-top:0}section{padding-top:1rem}.conclusion{background:white;color:black;border:1px solid}
+}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><div class="strip"><div><strong>Fable Inquiry</strong> <span>Computational Semantics</span><time datetime="2026-12-28">28 Dec 2026</time></div></div>
+<header id="top">
+<p class="eyebrow">Perception &nbsp; / &nbsp; A continuing activity</p>
+<h1>Five ticks still passed.</h1>
+<p class="lead">Ada used an interval to pair two readings. Later she stopped using the pair. She could still use the interval. Did she discover that the pairing was wrong?</p>
+<p class="verdict"><b>No.</b> The same change stopped a correct pairing and an incorrect one.</p>
+<nav class="book" aria-label="Contents"><ol>
+<li><a href="#one">The readings</a></li>
+<li><a href="#two">The interruption</a></li>
+<li><a href="#three">What survived</a></li>
+<li><a href="#read">What stopped when the pairing stopped?</a></li>
+<li><a href="#limits">How much of the past is needed for this operation?</a></li>
+<li><a href="#review">When does a change of evidence affect the activity?</a></li>
+</ol></nav></header>
+<main>
+<noscript><p>The controls require JavaScript. You can read the full study below.</p></noscript>
+<section id="one">
+<div class="num">01</div>
+<h2>What came in?</h2>
+<p>Two openings occur one tick apart. The first registers 0, the second 1. Another 1 arrives later. Only one opening sent it. The apparatus conceals which one.</p>
+<div class="panel">
+<div class="label">What Ada receives</div>
+<div class="ruler">
+<div class="mark m0">First<br><b>0</b></div><div class="mark m1">Second<br><b>1</b></div><div class="mark m6">Arrival<br><b>1</b></div>
+<div class="scale"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+<div class="measure six">6 ticks since the first</div><div class="measure five">5 ticks since the second</div>
+</div>
+<fieldset><legend>Change which opening actually sent the delayed 1</legend>
+<div class="choices"><label><input type="radio" name="sender" value="I" checked><span>Second opening</span></label><label><input type="radio" name="sender" value="J"><span>First opening</span></label></div></fieldset>
+<output id="hidden"></output>
+</div>
+<p>At the arrival, the receiver automatically sends a pulse. Its return time gives us a way to group examples. This time can vary independently of the journey just completed.</p>
+<p>Suppose in one group the earlier examples gave ages <b>5 and 4</b>, then <b>6 and 5</b>. Only five occurs in both. We gave Ada a rule to use that common age. Here it picks the second opening. Comparing its 1 with the delayed 1 gives <b>1</b> for equal. A separate timer uses the measured five ticks.</p>
+</section>
+<section id="two">
+<div class="num">02</div>
+<h2>Which comparison stops?</h2>
+<p>Give two activities the same start. Both have already delivered 1 and both timers have fired at five. One used a pulse that returned in four ticks. The other used a pulse that returned in five.</p>
+<div class="panel" id="interruption">
+<div class="label">A new example in the four-tick return group</div>
+<fieldset><legend>Which comparison used that group?</legend>
+<div class="choices"><label><input type="radio" name="slot" value="45" checked><span>First comparison</span></label><label><input type="radio" name="slot" value="54"><span>Second comparison</span></label></div></fieldset>
+<label class="selectlabel" for="rule">What does the activity do on each cycle?</label>
+<select id="rule"><option value="depend">Check the age used by the old pair</option><option value="fresh">Form a fresh pair from the readings</option><option value="any">Accept any remaining age</option><option value="copy">Keep a copy of the old answer</option><option value="delete">Delete the pair on encountering loss</option><option value="global">Stop both if either loses its age</option><option value="keep">Keep both old pairs in use</option></select>
+<fieldset><legend>Which examples count?</legend><div class="choices"><label><input type="radio" name="mem" value="three" checked><span>Last three</span></label><label><input type="radio" name="mem" value="all"><span>All so far</span></label></div></fieldset>
+<div id="events" class="events" role="group" aria-label="Cycle after each new pair of observed ages"></div>
+<div id="cyclebox" aria-live="polite">
+<div id="steptext" class="small"></div>
+<div class="displays"><div id="slot0"></div><div id="slot1"></div></div>
+<output id="because"></output></div>
+<div class="action"><button id="back" type="button">← Previous</button><button id="reset" class="quiet" type="button">Reset</button><button id="next" type="button">Next →</button></div>
+</div>
+<p>At step 2 the remaining age is six under the last-three rule. Try each of the first three operations. Keeping the old pairing suspended gives <b>silence</b>. A fresh pair gives <b>0</b>. Accepting any remaining age gives <b>1</b>. The incoming readings agree across the three versions.</p>
+<p class="note">Each step here includes a cycle. If an activity never runs during a conflict, the version that deletes a pair can miss it. The original deliveries remain in the record.</p>
+</section>
+<section id="three">
+<div class="num">03</div>
+<h2>Can all the earlier answers agree?</h2>
+<p>Use the last three examples in one group. These two histories contain the same examples in different orders. Each column is one more example. The two numbers in a column are the ages of the openings when the delayed reading arrived.</p>
+<div class="panel" id="past">
+<div class="label">What each old pairing can still do</div>
+<div class="key"><span>Earlier examples</span><span class="under">Latest three</span><span class="dim">Yet to arrive</span></div>
+<div id="hist0" class="history"></div><div id="hist1" class="history"></div>
+<div class="action"><button id="earlier" type="button">← Back</button><button id="same" type="button">Add the same reading →</button></div>
+<output id="future" aria-live="polite"></output>
+<details><summary>See the earlier answers side by side</summary>
+<div class="wrap"><table><thead><tr><th>After</th><th>Common age<br>History 1</th><th>Common age<br>History 2</th><th>First comparison<br>History 1 / 2</th></tr></thead><tbody id="old"></tbody></table></div>
+<p>Up to the final addition both histories also have the same second comparison and timers. The earlier spacing of two openings differs in two episodes. The raw contacts are distinguishable.</p></details>
+</div>
+<div class="conclusion"><h3>What this tells us</h3><p>A process can be sensitive to a difference that appears in none of its answers so far. It may need that difference when the next reading arrives. For this particular activity, it can retain just how many consecutive examples contained five, counting up to three.</p><p>The designer supplied that rule. Ada formed and used the particular pairings. We compared them with what really happened. The experiment gives Ada no question to answer and no criticism to make.</p></div>
+</section>
+
+<section class="chapter" id="read">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="read--what-stopped-when-the-pairing-stopped">What stopped when the pairing stopped?</h2>
+<p>28 December 2026 · Computational Semantics and Fable Inquiry</p>
+<p><a href="#top">Try the two histories offline</a> · <a href="#review">Corrections and limits</a> · <a href="#limits">How much of the past matters?</a> · First plan · Evidence and replay · Earlier timing result · Reports</p>
+<p><strong>Five ticks had passed since the second opening. That remained true. What changed was whether Ada continued to combine a property registered at that opening with a property that arrived later.</strong></p>
+<p>In this construction we can interrupt one such use, leave another use of exactly the same number alone, and keep both intervals active. The interruption can happen even when the original pairing was correct. A further result concerns what can be lost if a higher process receives only the outcomes of perception.</p>
+<h3 id="read--what-was-available-to-ada">What was available to Ada?</h3>
+<p>The first opening registered 0. A tick later the second registered 1. A delayed 1 arrived when the first opening was six ticks old and the second five. Only one had sent it. Ada got no indication of which.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What really occurred in the apparatus</th>
+<th>First opening</th>
+<th>Second opening</th>
+<th>What Ada received</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The second sent it</td>
+<td>Registered 0</td>
+<td>Registered 1 and sent 1</td>
+<td>0, then 1, then the delayed 1</td>
+</tr>
+<tr class="even">
+<td>The first sent it</td>
+<td>Registered 0 and sent 1</td>
+<td>Registered 1</td>
+<td>Exactly the same contacts at the same times</td>
+</tr>
+</tbody>
+</table>
+</div><p>On arrival the receiver automatically sends a pulse. The time until that pulse returns can vary independently of how long the delayed 1 took. We gave Ada a rule for grouping examples by the return time. For each group she keeps the ages present in every example under consideration. She receives no guarantee that those ages reveal the sender.</p>
+<p>Suppose the first example gives ages <strong>5 and 4</strong>, the second <strong>6 and 5</strong>. Five alone remains. On the later occasion the second opening is five ticks old. Ada uses its 1 with the arriving 1. Comparing them for equality produces 1. In one history the two properties came from the same opening. In the other they came from different openings.</p>
+<p>We let that comparison deliver its result. We also let a timer run for the recorded interval since the second opening. It fired at five. Then we took away the original displays. Only retained records remained.</p>
+<h3 id="read--which-use-stops">Which use stops?</h3>
+<p>Repeat the construction for pulses returning after four and after five ticks. Give the two ongoing comparisons separate destinations. Both deliver 1. Both timers fire at five.</p>
+<p>Now present a further example. It has ages <strong>6 and 4</strong>. Its pulse returns after four ticks. In that group no age occurs in all three examples. The other group has received nothing new.</p>
+<p>We supplied a general condition for repeating a comparison. The age on which the particular pairing depended must still be available in its own group. Nothing in the new input names a destination or says that anyone made a mistake.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Earlier use associated with the four-tick return</th>
+<th>First comparison next time</th>
+<th>Second comparison next time</th>
+<th>Both timers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First</td>
+<td>Silent</td>
+<td>1</td>
+<td>Five ticks</td>
+</tr>
+<tr class="even">
+<td>Second</td>
+<td>1</td>
+<td>Silent</td>
+<td>Five ticks</td>
+</tr>
+</tbody>
+</table>
+</div><p>Exchange and restoration records · All ordinary continuations</p>
+<p>Changing the stored 1 from the second opening changed the active comparison. During suspension the same edit had no effect on that destination. Changing only the interval used by the timer shifted its signal from five to six even during suspension. Exchanging the stored connections exchanged the interrupted destination. Restoring them reversed this. A control that kept forwarding a copy of the earlier answer still delivered 1 after the comparison stopped. An earlier delivery itself was never undone.</p>
+<p>We supplied the condition for interruption. Seeing it operate is a check on the construction. The further question is <strong>which distinctions could be absent while still making this particular interruption possible?</strong></p>
+<h4 id="read--what-has-to-survive">What has to survive?</h4>
+<p>Suppose the later process gets both pairs of operands, both ages, both earlier results, and the whole table of example ages by return time. It loses the correspondence between the two old uses and the two return times. No other record of the earlier signals, timing or assignment is available to it.</p>
+<p>The two rows above now give it the same information. The next input is the same. A deterministic process in the same state must do the same thing. It cannot give both required answers. Remembering which order occurred suffices here. This is <strong>one additional distinction between two possibilities</strong>, often called one bit. The experiment also works by retaining the measured return counts. A particular kind of pointer is unnecessary. The original compact construction shares one number between timer and pairing. Under an <a href="#review">independent edit of the interval</a>, keeping the two fields separate preserves the result with the same one bit of ordering information.</p>
+<p>The qualification matters. If only the number of identical deliveries matters, either row gives one. If both uses always depend on the same condition, the exchange cannot separate them. The result concerns two separately addressed uses and two independently changeable conditions, one use per condition. It is no bound on the total size of perception.</p>
+<h4 id="read--why-this-cannot-identify-a-past-mistake">Why this cannot identify a past mistake</h4>
+<p>The histories of the two actual senders give identical contacts, including the return pulse, for a fixed order. We kept the later contacts identical too. In one history the stopped use had the right sender. In the other it had the wrong one. We allowed the transit time to change. An apparatus guaranteed to take five ticks for ever would exclude the new six-and-four example in the first place.</p>
+<p>The sets {4,5}, {5,6} and {4,6} have nothing in common. Set aside the first and 6 remains. Set aside the second and 4 remains. Set aside the third and 5 remains. The conflict constrains what can be jointly held. It cannot by itself specify an offending example, establish which opening sent the earlier value, or decide that an example should be discarded.</p>
+<h3 id="read--what-would-make-it-return">What would make it return?</h3>
+<p>If Ada continues to intersect all examples, nothing can bring five back after that conflict. We supplied a different rule to a second version. Only the three most recent examples for each return time count. Each new example displaces the oldest once there are three. We made this choice to expose a difference. Ada did not discover a reason to forget anything.</p>
+<p>A second instance of <strong>6 and 4</strong> now leaves <strong>6</strong> as the sole common age. The original openings were six and five ticks old.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What the construction does</th>
+<th>Consequence at the affected destination</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Repeat the old pairing only while its age remains eligible</td>
+<td>Silence. Five is absent.</td>
+</tr>
+<tr class="even">
+<td>Repeat the old pairing whenever any age is eligible</td>
+<td>1. The old second opening is used again.</td>
+</tr>
+<tr class="odd">
+<td>Make a fresh pairing from the retained observations</td>
+<td>0. The first opening supplies 0 and the delayed value was 1.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Silence differs from an actual comparison returning zero. When five becomes available again, the first construction resumes using the saved operand. Editing it during the silence changes what comes back. A version that deletes the pairing the first time the activity encounters its absence stays silent. If the activity does not run during the conflict, this version can miss it completely. A new pairing can also use the edited operand. The final result alone cannot establish continuity of a particular pairing.</p>
+<h3 id="read--what-a-complete-history-of-the-answers-leaves-out">What a complete history of the answers leaves out</h3>
+<p>Call the examples A for <strong>5 and 4</strong>, B for <strong>6 and 5</strong>, and C for <strong>6 and 4</strong>. Start after A and B have led to the same first use as before. Allow only the latest three examples to count. Compare the following two sequences at the four-tick return.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>First history</th>
+<th>Second history</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Four further examples</td>
+<td>C, B, C, A</td>
+<td>C, C, B, A</td>
+</tr>
+<tr class="even">
+<td>Common ages after each</td>
+<td>None, 6, 6, none</td>
+<td>None, 6, 6, none</td>
+</tr>
+<tr class="odd">
+<td>Old comparison after each</td>
+<td>Silent every time</td>
+<td>Silent every time</td>
+</tr>
+<tr class="even">
+<td>Other comparison and both timers</td>
+<td>1 and two signals at five each time</td>
+<td>Same throughout</td>
+</tr>
+<tr class="odd">
+<td>Latest three examples</td>
+<td>B, C, A</td>
+<td>C, B, A</td>
+</tr>
+<tr class="even">
+<td>Give both one more A</td>
+<td>C, A, A</td>
+<td>B, A, A</td>
+</tr>
+<tr class="odd">
+<td>Now in common</td>
+<td>4</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>Old comparison</td>
+<td>Still silent</td>
+<td>Delivers 1 again</td>
+</tr>
+</tbody>
+</table>
+</div><p>Actual deliveries · What was known before looking</p>
+<p>Even the lengths of all the episodes, all the delayed signals and the return pulses agree. Only the spacing of two earlier pairs of openings differs. The raw histories are distinguishable. The complete sequence of previous common ages and delivered results, together with the last example and unordered totals, has lost that distinction.</p>
+<p>Why does it matter? In the first history, five last occurred in <strong>one</strong> consecutive example. In the second, five occurred in <strong>two</strong>. One more A brings the second up to three. Remembering which of those situations holds is enough for this particular difference.</p>
+<h4 id="read--how-far-can-this-result-be-taken">How far can this result be taken?</h4>
+<p>For one old pairing that depends on five, keep the length of the present run of examples containing five, counting no further than three. An example missing five resets the count. One containing five advances it. All four states, zero through three, can occur. Each two states differ in how many further examples containing five are required before the pairing can act. If a cycle can happen immediately, <strong>all four must be distinguished</strong>. If each demand is answered on arrival of another example <strong>in that same group</strong> and no reply must be kept for a separate reading, two and three can be treated alike. For a separate read between updates the distinction matters again. This is after the group already has at least three examples.</p>
+<p>For every possible age the same argument applies separately. Only the latest pair can have positive counts. In the earlier collection there are 15 different pairs. Of the 3,375 possible ordered triples, just <strong>129</strong> different records are needed to reproduce all present and future admitted sets after the window fills. Any two of those records can be separated by an immediate use or at most two more examples. The calculation and proof explain the six combinations that cannot occur. Keeping only the current common ages leaves 23 records. For a full window of w examples from these 15 pairs, <a href="#limits">the exact number for all present and future admissions is 14w² + w</a>. At ten, 1,410 distinctions suffice for this duty across over 576 billion possible histories. The earlier 303 answered a different demand, omitting any one named example.</p>
+<h3 id="read--what-this-changes-in-the-theory">What this changes in the theory</h3>
+<ol type="1">
+<li><strong>Sensing</strong> supplies the differences in contact. The spacing difference can reach the system. The source of the delayed property need never reach it.</li>
+<li><strong>Observing</strong> registers the separate openings, their values and the intervals. One opening's age can still govern another activity after its use in a pairing stops.</li>
+<li><strong>Perceiving</strong> in this construction organises which observed properties can be used together. A distinction that changes no current pairing can still affect how a subsequent contact reorganises those pairings. A conflict can also pass between occasions on which an activity consults the current arrangement.</li>
+</ol>
+<p>These are roles. The clock, grouping, comparison, memory rules and permitted activities were supplied. Ada formed the actual records, matches and acts before any comparison with the true history. We supplied that comparison and this explanation.</p>
+<p>For a higher process, access to every previous conclusion can still leave out <strong>what would change the present organisation</strong>. It may be enough for the lower process to keep that difference and act on it. We have yet to distinguish that capacity from making the relevant difference independently available to a higher process. Nothing here requires a question at the perceptual level, demonstrates criticism by Ada, or establishes a necessary architecture for a universal explainer.</p>
+
+</section>
+<section class="chapter" id="limits">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="limits--how-much-of-the-past-is-needed-for-this-operation">How much of the past is needed for this operation?</h2>
+<p>28 December 2026 · Further calculation after the study</p>
+<p><a href="#read">Main argument</a> · First count · Second calculation · Further prediction · Calculation · Results</p>
+<p>The first test concerned a single old pairing. This page asks what would be required to reproduce <strong>every admitted set</strong>, including ages unrelated to that old pairing. The distinction matters. We can reduce the information needed by a later activity if we know which differences can ever matter to it.</p>
+<h3 id="limits--why-the-number-58-appeared-twice">Why the number 58 appeared twice</h3>
+<p>Write X, Y and Z for the three most recent pairs of observed ages in one group, in order. Only the last three examples count. Suppose the next demand always comes <strong>after another example for this group</strong>.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>When asked</th>
+<th>Ages still possible</th>
+<th>Which part of the old history matters</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>After T</td>
+<td>Those in Y, Z and T</td>
+<td>What Y and Z share</td>
+</tr>
+<tr class="even">
+<td>After T then U</td>
+<td>Those in Z, T and U</td>
+<td>Z</td>
+</tr>
+<tr class="odd">
+<td>After T, U and V</td>
+<td>Those in T, U and V</td>
+<td>Nothing from the original three</td>
+</tr>
+</tbody>
+</table>
+</div><p>So retaining what Y and Z share, and Z itself, suffices. Is it necessary to distinguish different values of either?</p>
+<ul>
+<li>Suppose two records differ about whether a particular age was shared by Y and Z. Choose an allowed T containing that age. The next answers differ about it.</li>
+<li>Suppose the records differ about whether that age was in Z. Present the same T twice. The next pair of additions makes the difference visible.</li>
+</ul>
+<p>Every age in the earlier collection occurs in at least one allowable pair. Repetition is permitted. These arguments identify exactly what the old histories must distinguish. They do not require the recipient to store two explicit sets.</p>
+<p>In the earlier comparison an examiner could probe Y and Z together and could also set Y aside and probe Z alone. The same two distinctions were sufficient and necessary there. We have checked the correspondence in both directions on all 225 ordered pairs of the original 15 different sets. There are 58 different patterns of answers. The two operations still differ. In one, an examiner specifies an omission. In the other, an assigned rule displaces the oldest example when another arrives.</p>
+<p>Permit an immediate demand and the equivalence fails. A means {4,5}, B means {5,6}, C means {4,6}. For <strong>A,A,B</strong> the answer now is 5. For <strong>C,A,B</strong> it is empty. The last two pairs agree, as do all answers after further inputs.</p>
+<h3 id="limits--a-bound-for-any-fixed-number-of-recent-examples">A bound for any fixed number of recent examples</h3>
+<p>Assume a full window of <strong>w</strong> examples in one group, with w at least one. Use the 15 actual pairs in the old table, in any order with repetitions. The process must be able to give the complete common set now and after any continuation. No fresh access to old inputs is available.</p>
+<p>For each age, count consecutive examples containing it, working back from the latest example and stopping at w. Only the two ages in the latest pair can have positive counts.</p>
+<p><strong>Sufficiency.</strong> At each new example drop absent ages. For each present age increase its previous count by one, up to w. A missing count starts at zero. Admit an age exactly when its count is w. This reproduces the rule indefinitely.</p>
+<p><strong>Necessity.</strong> Suppose two such records differ. For an age with different counts let h be the larger. Give both histories exactly w minus h further copies of an allowed pair containing it. It now appears throughout the last w examples of only one history. If h already equals w, the immediate response separates them. Any exact deterministic process must keep these records distinguishable somewhere.</p>
+<p><strong>Reachability.</strong> There are 15 possible latest pairs. For each, the two counts can range from one through w. A longer count for one age needs a pair containing that age without its current partner. This is impossible for 1 in {1,4} and for 9 in {6,9}. In each case precisely w times (w minus one) divided by two assignments are excluded.</p>
+<p>There are no other exclusions. Each latest pair has an allowed disjoint pair. Put copies of that disjoint pair at the beginning to fill the time before either run. If the counts differ, put in enough copies containing the longer-running age with another partner to make up the difference. End with as many copies of the latest pair as the shorter count requires. This constructs every assignment just described.</p>
+<p>Thus the number of different states required under these assumptions is <strong>14w² + w</strong>. The proof holds for all positive w. The calculation checked the constructions up to ten, and directly enumerated every ordered history only up to four.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Recent examples counted</th>
+<th style="text-align: right;">Possible ordered histories</th>
+<th style="text-align: right;">Distinct states for every admitted set, now and later</th>
+<th style="text-align: right;">States for five alone</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3,375</td>
+<td style="text-align: right;">129</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">50,625</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">576,650,390,625</td>
+<td style="text-align: right;">1,410</td>
+<td style="text-align: right;">11</td>
+</tr>
+</tbody>
+</table>
+</div><p>For five alone, the same reasoning gives w plus one cases. We can realise any of them with a sufficient number of examples missing five followed by the desired number containing it. These numbers count possible internal situations. The storage cells and work required to implement such a process are separate questions.</p>
+<h3 id="limits--which-demand-changes-the-answer">Which demand changes the answer?</h3>
+<p>For three recent examples the direct second calculation began with histories grouped by their present answer. It separated two histories whenever some next example led to different groups. Repeating this until no new difference appeared gave 23, 73, 129, then 129 again. For five alone the counts were 2, 3, 4, then 4. This calculation did not assume a counter.</p>
+<p>With no immediate demand and at least one new example for this group required, the two largest counts for five may be combined. On receiving an example the process can emit the answer at once. If it must also keep that answer for a later separate reading, the last distinction has to be available again. An example sent only to <strong>another</strong> group does not remove the distinction either. See the schedule tests.</p>
+<h4 id="limits--what-this-does-and-does-not-settle">What this does and does not settle</h4>
+<p>An enormous number of histories can agree under every permitted continuation for this particular operation. We can give an exact reason for keeping a difference or forgetting it here. A later process asking which earlier contact made the difference, setting aside an arbitrary example, changing the grouping rule, or reconstructing the sender has a different demand. Nor does the formula combine independently varying pulse groups, include assignments to destinations, or say how the rule arose. A universal explainer cannot be assumed to have only the demands fixed in advance by this designer.</p>
+
+</section>
+<section class="chapter" id="review">
+<div class="chapter-nav"><span>Chapter 03</span><a href="#top">Contents ↑</a></div>
+<h2 id="review--when-does-a-change-of-evidence-affect-the-activity">When does a change of evidence affect the activity?</h2>
+<p>28 December 2026 · Corrections and limits</p>
+<p><a href="#read">Updated study</a> · Follow-up plan · New checks · Their results</p>
+<p>The main result survived. A particular dependence can stop governing a new delivery while a timer continues to use the observed interval. The interruption by itself still cannot identify a past error. Two qualifications concern <strong>when</strong> the change takes effect and <strong>what information</strong> a recipient has to keep.</p>
+<h3 id="review--when-does-deletion-occur">When does deletion occur?</h3>
+<p>The original guide said that one version deletes the old pairing on first loss. In fact, the activity must run while the age is absent. Updating the example table and running the activity are separate events.</p>
+<p>The investigation had run the activity after every example. We repeated the very same five examples, C, C, A, B, A. Each time the activity could run or wait. We then required one final use. In 30 of the 32 schedules the pairing had been deleted. In the two others every opportunity when five was absent went by without a cycle. It made no difference whether the activity ran on the fifth update, when five was back.</p>
+<p>A conflict can arise and disappear without changing a later activity if the relevant operation never encounters it. Recording only whether a conflict once existed cannot settle whether the activity encountered it.</p>
+<h3 id="review--can-one-saved-number-do-both-jobs">Can one saved number do both jobs?</h3>
+<p>The compact construction uses a single five for two jobs. That suffices on the ordinary histories we tested. The full recipient keeps the original age for the pairing separately from the timer interval. The compact version cannot change the timer interval independently.</p>
+<p>The examiner changes the first timer's interval from five to six. In the compact construction the only corresponding numerical field is also used to permit the old pairing. This is an artificial change of state, outside the ordinary inputs.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Group currently admits</th>
+<th>Full construction</th>
+<th>One shared field</th>
+<th>Two fields, still one ordering bit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5</td>
+<td>Comparison delivers 1</td>
+<td>Silent</td>
+<td>Comparison delivers 1</td>
+</tr>
+<tr class="even">
+<td>Nothing</td>
+<td>Silent</td>
+<td>Silent</td>
+<td>Silent</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Silent</td>
+<td>Old comparison delivers 1</td>
+<td>Silent</td>
+</tr>
+</tbody>
+</table>
+</div><p>At 6 the shared field can <strong>restart the old pairing</strong>. Its original opening is still the second one. It does not form the fresh pairing to the first opening that a new comparison would have formed. Simply looking for an unwanted disappearance would miss this effect. In every row the edited timer fires on six.</p>
+<p>We separated the field carrying the timer interval and kept the same single assignment bit. This matched the full construction on all 1,920 edited cycles, including the opposite assignment and both target destinations. The one-bit claim is about assignment information when the other necessary information is already retained.</p>
+<h3 id="review--when-are-three-states-enough">When are three states enough?</h3>
+<p>For a single group with a full window, the run of examples containing five can have length 0, 1, 2 or 3. A further example for that group takes both 2 and 3 to the same next state. Three distinctions suffice to <strong>emit</strong> the next answer on receiving each such example.</p>
+<p>If the device must hold the answer for a separate read, the three possible progress values and the last emitted answer together have four reachable combinations. A different qualification applies when the next example can go to another group. Runs of two and three in the first group remain distinguishable. The original plan fixed one group. The <a href="#limits">general calculation</a> considers a wider range of uses.</p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main><script>const records={"45/all/depend/0":["5","L","L","1","1","5","5"],"45/all/depend/1":["-","-","L","-","1","5","5"],"45/all/depend/2":["-","-","L","-","1","5","5"],"45/all/depend/3":["-","-","L","-","1","5","5"],"45/all/depend/4":["-","-","L","-","1","5","5"],"45/all/depend/5":["-","-","L","-","1","5","5"],"45/all/keep/0":["5","L","L","1","1","5","5"],"45/all/keep/1":["-","L","L","1","1","5","5"],"45/all/keep/2":["-","L","L","1","1","5","5"],"45/all/keep/3":["-","L","L","1","1","5","5"],"45/all/keep/4":["-","L","L","1","1","5","5"],"45/all/keep/5":["-","L","L","1","1","5","5"],"45/all/global/0":["5","L","L","1","1","5","5"],"45/all/global/1":["-","-","-","-","-","5","5"],"45/all/global/2":["-","-","-","-","-","5","5"],"45/all/global/3":["-","-","-","-","-","5","5"],"45/all/global/4":["-","-","-","-","-","5","5"],"45/all/global/5":["-","-","-","-","-","5","5"],"45/all/any/0":["5","L","L","1","1","5","5"],"45/all/any/1":["-","-","L","-","1","5","5"],"45/all/any/2":["-","-","L","-","1","5","5"],"45/all/any/3":["-","-","L","-","1","5","5"],"45/all/any/4":["-","-","L","-","1","5","5"],"45/all/any/5":["-","-","L","-","1","5","5"],"45/all/fresh/0":["5","L","L","1","1","5","5"],"45/all/fresh/1":["-","-","L","-","1","5","5"],"45/all/fresh/2":["-","-","L","-","1","5","5"],"45/all/fresh/3":["-","-","L","-","1","5","5"],"45/all/fresh/4":["-","-","L","-","1","5","5"],"45/all/fresh/5":["-","-","L","-","1","5","5"],"45/all/delete/0":["5","L","L","1","1","5","5"],"45/all/delete/1":["-","-","L","-","1","5","5"],"45/all/delete/2":["-","-","L","-","1","5","5"],"45/all/delete/3":["-","-","L","-","1","5","5"],"45/all/delete/4":["-","-","L","-","1","5","5"],"45/all/delete/5":["-","-","L","-","1","5","5"],"45/all/copy/0":["5","L","L","1","1","5","5"],"45/all/copy/1":["-","-","L","1","1","5","5"],"45/all/copy/2":["-","-","L","1","1","5","5"],"45/all/copy/3":["-","-","L","1","1","5","5"],"45/all/copy/4":["-","-","L","1","1","5","5"],"45/all/copy/5":["-","-","L","1","1","5","5"],"45/three/depend/0":["5","L","L","1","1","5","5"],"45/three/depend/1":["-","-","L","-","1","5","5"],"45/three/depend/2":["6","-","L","-","1","5","5"],"45/three/depend/3":["4","-","L","-","1","5","5"],"45/three/depend/4":["-","-","L","-","1","5","5"],"45/three/depend/5":["5","L","L","1","1","5","5"],"45/three/keep/0":["5","L","L","1","1","5","5"],"45/three/keep/1":["-","L","L","1","1","5","5"],"45/three/keep/2":["6","L","L","1","1","5","5"],"45/three/keep/3":["4","L","L","1","1","5","5"],"45/three/keep/4":["-","L","L","1","1","5","5"],"45/three/keep/5":["5","L","L","1","1","5","5"],"45/three/global/0":["5","L","L","1","1","5","5"],"45/three/global/1":["-","-","-","-","-","5","5"],"45/three/global/2":["6","-","-","-","-","5","5"],"45/three/global/3":["4","-","-","-","-","5","5"],"45/three/global/4":["-","-","-","-","-","5","5"],"45/three/global/5":["5","L","L","1","1","5","5"],"45/three/any/0":["5","L","L","1","1","5","5"],"45/three/any/1":["-","-","L","-","1","5","5"],"45/three/any/2":["6","L","L","1","1","5","5"],"45/three/any/3":["4","L","L","1","1","5","5"],"45/three/any/4":["-","-","L","-","1","5","5"],"45/three/any/5":["5","L","L","1","1","5","5"],"45/three/fresh/0":["5","L","L","1","1","5","5"],"45/three/fresh/1":["-","-","L","-","1","5","5"],"45/three/fresh/2":["6","E","L","0","1","5","5"],"45/three/fresh/3":["4","-","L","-","1","5","5"],"45/three/fresh/4":["-","-","L","-","1","5","5"],"45/three/fresh/5":["5","L","L","1","1","5","5"],"45/three/delete/0":["5","L","L","1","1","5","5"],"45/three/delete/1":["-","-","L","-","1","5","5"],"45/three/delete/2":["6","-","L","-","1","5","5"],"45/three/delete/3":["4","-","L","-","1","5","5"],"45/three/delete/4":["-","-","L","-","1","5","5"],"45/three/delete/5":["5","-","L","-","1","5","5"],"45/three/copy/0":["5","L","L","1","1","5","5"],"45/three/copy/1":["-","-","L","1","1","5","5"],"45/three/copy/2":["6","-","L","1","1","5","5"],"45/three/copy/3":["4","-","L","1","1","5","5"],"45/three/copy/4":["-","-","L","1","1","5","5"],"45/three/copy/5":["5","L","L","1","1","5","5"],"54/all/depend/0":["5","L","L","1","1","5","5"],"54/all/depend/1":["-","L","-","1","-","5","5"],"54/all/depend/2":["-","L","-","1","-","5","5"],"54/all/depend/3":["-","L","-","1","-","5","5"],"54/all/depend/4":["-","L","-","1","-","5","5"],"54/all/depend/5":["-","L","-","1","-","5","5"],"54/all/keep/0":["5","L","L","1","1","5","5"],"54/all/keep/1":["-","L","L","1","1","5","5"],"54/all/keep/2":["-","L","L","1","1","5","5"],"54/all/keep/3":["-","L","L","1","1","5","5"],"54/all/keep/4":["-","L","L","1","1","5","5"],"54/all/keep/5":["-","L","L","1","1","5","5"],"54/all/global/0":["5","L","L","1","1","5","5"],"54/all/global/1":["-","-","-","-","-","5","5"],"54/all/global/2":["-","-","-","-","-","5","5"],"54/all/global/3":["-","-","-","-","-","5","5"],"54/all/global/4":["-","-","-","-","-","5","5"],"54/all/global/5":["-","-","-","-","-","5","5"],"54/all/any/0":["5","L","L","1","1","5","5"],"54/all/any/1":["-","L","-","1","-","5","5"],"54/all/any/2":["-","L","-","1","-","5","5"],"54/all/any/3":["-","L","-","1","-","5","5"],"54/all/any/4":["-","L","-","1","-","5","5"],"54/all/any/5":["-","L","-","1","-","5","5"],"54/all/fresh/0":["5","L","L","1","1","5","5"],"54/all/fresh/1":["-","L","-","1","-","5","5"],"54/all/fresh/2":["-","L","-","1","-","5","5"],"54/all/fresh/3":["-","L","-","1","-","5","5"],"54/all/fresh/4":["-","L","-","1","-","5","5"],"54/all/fresh/5":["-","L","-","1","-","5","5"],"54/all/delete/0":["5","L","L","1","1","5","5"],"54/all/delete/1":["-","L","-","1","-","5","5"],"54/all/delete/2":["-","L","-","1","-","5","5"],"54/all/delete/3":["-","L","-","1","-","5","5"],"54/all/delete/4":["-","L","-","1","-","5","5"],"54/all/delete/5":["-","L","-","1","-","5","5"],"54/all/copy/0":["5","L","L","1","1","5","5"],"54/all/copy/1":["-","L","-","1","1","5","5"],"54/all/copy/2":["-","L","-","1","1","5","5"],"54/all/copy/3":["-","L","-","1","1","5","5"],"54/all/copy/4":["-","L","-","1","1","5","5"],"54/all/copy/5":["-","L","-","1","1","5","5"],"54/three/depend/0":["5","L","L","1","1","5","5"],"54/three/depend/1":["-","L","-","1","-","5","5"],"54/three/depend/2":["6","L","-","1","-","5","5"],"54/three/depend/3":["4","L","-","1","-","5","5"],"54/three/depend/4":["-","L","-","1","-","5","5"],"54/three/depend/5":["5","L","L","1","1","5","5"],"54/three/keep/0":["5","L","L","1","1","5","5"],"54/three/keep/1":["-","L","L","1","1","5","5"],"54/three/keep/2":["6","L","L","1","1","5","5"],"54/three/keep/3":["4","L","L","1","1","5","5"],"54/three/keep/4":["-","L","L","1","1","5","5"],"54/three/keep/5":["5","L","L","1","1","5","5"],"54/three/global/0":["5","L","L","1","1","5","5"],"54/three/global/1":["-","-","-","-","-","5","5"],"54/three/global/2":["6","-","-","-","-","5","5"],"54/three/global/3":["4","-","-","-","-","5","5"],"54/three/global/4":["-","-","-","-","-","5","5"],"54/three/global/5":["5","L","L","1","1","5","5"],"54/three/any/0":["5","L","L","1","1","5","5"],"54/three/any/1":["-","L","-","1","-","5","5"],"54/three/any/2":["6","L","L","1","1","5","5"],"54/three/any/3":["4","L","L","1","1","5","5"],"54/three/any/4":["-","L","-","1","-","5","5"],"54/three/any/5":["5","L","L","1","1","5","5"],"54/three/fresh/0":["5","L","L","1","1","5","5"],"54/three/fresh/1":["-","L","-","1","-","5","5"],"54/three/fresh/2":["6","L","E","1","0","5","5"],"54/three/fresh/3":["4","L","-","1","-","5","5"],"54/three/fresh/4":["-","L","-","1","-","5","5"],"54/three/fresh/5":["5","L","L","1","1","5","5"],"54/three/delete/0":["5","L","L","1","1","5","5"],"54/three/delete/1":["-","L","-","1","-","5","5"],"54/three/delete/2":["6","L","-","1","-","5","5"],"54/three/delete/3":["4","L","-","1","-","5","5"],"54/three/delete/4":["-","L","-","1","-","5","5"],"54/three/delete/5":["5","L","-","1","-","5","5"],"54/three/copy/0":["5","L","L","1","1","5","5"],"54/three/copy/1":["-","L","-","1","1","5","5"],"54/three/copy/2":["6","L","-","1","1","5","5"],"54/three/copy/3":["4","L","-","1","1","5","5"],"54/three/copy/4":["-","L","-","1","1","5","5"],"54/three/copy/5":["5","L","L","1","1","5","5"]};
+"use strict";
+const byId = (id) => document.getElementById(id);
+const value = (field) => document.querySelector('input[name="'+field+'"]:checked').value;
+let cycle=1;
+const observed=["First use","6 and 4","6 and 4","5 and 4","6 and 5","5 and 4"];
+function setRadio(name,v){document.querySelector('input[name="'+name+'"][value="'+v+'"]').checked=true}
+function sender(){
+ const earlier=value("sender")==="J";
+ byId("hidden").textContent=earlier?
+ "The delayed 1 travelled for six ticks. The first opening sent it. Ada still uses the second opening. This time the pairing is wrong.":
+ "The delayed 1 travelled for five ticks. The second opening sent it. Ada uses the second opening. This time the pairing is correct.";
+}
+function renderCycle(){
+ const order=value("slot"), mem=value("mem"), rule=byId("rule").value;
+ const row=records[[order,mem,rule,cycle].join("/")];
+ const [common,a,b,x,y,t1,t2]=row;
+ const selected=order.indexOf("4");
+ const through=[a,b], deposits=[x,y], ticks=[t1,t2];
+ byId("steptext").textContent=(cycle===0?"Before any change. ":"Step "+cycle+". The new ages are "+observed[cycle]+". ")+(common==="-"?"No age remains in common in this group.":"Only "+common+" remains in common in this group.");
+ for(let k=0;k<2;k++){
+   const label=k===0?"First":"Second";
+   const result=deposits[k], via=through[k];
+   const source=via==="L"?"Second opening":via==="E"?"First opening":result==="-"?"No comparison":"Copied answer";
+   const output=result==="-"?"Silent":"Delivers "+result;
+   const area=byId("slot"+k);
+   area.className=result==="-"?"off":"";
+   area.innerHTML="<b>"+label+" comparison</b><small>Return in "+order[k]+" ticks</small><strong>"+output+"</strong><small>"+source+"<br>Timer fires at "+ticks[k]+"</small>";
+ }
+ const alive=through[selected], result=deposits[selected];
+ let why="";
+ if(cycle===0) why="Both use the second opening. Both already delivered 1 before any further example.";
+ else if(rule==="global" && alive==="-") why="One group lost five. This rule stops both comparisons, even the one whose group still admits five.";
+ else if(alive==="-" && result!=="-") why="The comparison stopped. A saved copy of its earlier answer still reaches the destination.";
+ else if(alive==="E") why="Six belongs to the first opening. Its 0 and the delayed 1 differ. A fresh comparison delivers 0.";
+ else if(alive==="L" && common!=="5") why=rule==="keep"?"The activity keeps using the second opening without consulting its current group.":"An age remains available. The activity repeats the old pairing even though its age, five, has disappeared.";
+ else if(alive==="L") why="Five is available. The second opening supplies 1 and the delayed value is 1.";
+ else if(rule==="delete") why="The activity encountered a loss of five. It removed the pairing and cannot restart it on its own.";
+ else if(rule==="fresh") why="No available age matches either of the two old openings. A fresh comparison cannot be formed.";
+ else if(rule==="any") why="No common age remains. Even the rule that accepts any available age falls silent.";
+ else why="The old pair needs five in its own group. It is absent. The five ticks already measured still determine the timer.";
+ byId("because").textContent=why;
+ byId("back").disabled=cycle===0;byId("next").disabled=cycle===5;
+ [...byId("events").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===cycle)));
+}
+observed.forEach((v,i)=>{
+ const b=document.createElement("button");
+ b.type="button";b.innerHTML="<small>"+(i?"Step "+i:"Use")+"</small>"+(i?v.replace(" and ",", "):"Start");
+ b.setAttribute("aria-label",i?"Step "+i+", ages "+v:"Initial use");
+ b.addEventListener("click",()=>{cycle=i;renderCycle()});
+ byId("events").appendChild(b);
+});
+document.querySelectorAll('input[name="slot"], input[name="mem"], #rule').forEach(n=>n.addEventListener("change",renderCycle));
+document.querySelectorAll('input[name="sender"]').forEach(n=>n.addEventListener("change",sender));
+byId("back").onclick=()=>{cycle=Math.max(0,cycle-1);renderCycle()};
+byId("next").onclick=()=>{cycle=Math.min(5,cycle+1);renderCycle()};
+byId("reset").onclick=()=>{cycle=1;setRadio("slot","45");setRadio("mem","three");byId("rule").value="depend";renderCycle()};
+let n=6;
+const pairs={A:[5,4],B:[6,5],C:[6,4]}, histories=["ABCBCAA","ABCCBAA"];
+function at(h,num){
+ const recent=[...h.slice(Math.max(0,num-3),num)];
+ const ages=pairs[recent[0]].filter(x=>recent.every(letter=>pairs[letter].includes(x)));
+ let streak=0;for(let i=num-1;i>=0 && streak<3 && pairs[h[i]].includes(5);i--)streak++;
+ return [ages.length?ages.join(", "):"None",ages.includes(5)?"1":"Silent",streak];
+}
+function historyPanel(){
+ histories.forEach((h,i)=>{
+   const v=at(h,n);
+   const chips=[...h].map((row,j)=>{
+    const style=j>=n?"dim":j>=n-3?"under":"";
+    const x=pairs[row];
+    return '<span class="'+style+'" aria-label="Ages '+x[0]+' and '+x[1]+'"><b>'+x[0]+'</b><b>'+x[1]+'</b></span>';
+   }).join("");
+   byId("hist"+i).innerHTML="<b>History "+(i+1)+'</b><div class="histrow">'+chips+'</div><p>Common age <b>'+v[0]+'</b> &nbsp;·&nbsp; Consecutive fives <b>'+v[2]+'</b><br>Old comparison <em>'+(v[1]==="1"?"delivers 1":"stays silent")+"</em></p>";
+ });
+ byId("earlier").disabled=n===2;
+ byId("same").textContent=n===7?"Return to before the last addition":n===6?"Add 5 and 4 →":"Add next example →";
+ byId("future").textContent=n===6?"The preceding common ages and answers have agreed throughout. One history ends in a single example containing five. The other ends in two. Add the same example to both.":n===7?"Only the second history now has three consecutive examples containing five. That old pairing acts again. The first history has four in common, so its old pairing stays silent.":n===2?"Both histories start with five in common. The old comparisons have already run.":"The old pairing is silent in both. Keep the earlier spacing in view as you move forward.";
+ let table="";
+ for(let i=2;i<=7;i++){
+  const [a,b]=histories.map(h=>at(h,i));
+  table+="<tr><td>"+(i===2?"First use":"Addition "+(i-2))+"</td><td>"+a[0]+"</td><td>"+b[0]+"</td><td>"+a[1]+" / "+b[1]+"</td></tr>";
+ }
+ byId("old").innerHTML=table;
+}
+byId("earlier").onclick=()=>{n=Math.max(2,n-1);historyPanel()};
+byId("same").onclick=()=>{n=n===7?6:n+1;historyPanel()};
+function reveal(){
+ const target=byId(location.hash.slice(1));
+ if(target && target.tagName==="DETAILS"){target.open=true;target.scrollIntoView({block:"start"})}
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",()=>{
+ const target=byId(a.getAttribute("href").slice(1));if(target && target.tagName==="DETAILS"){target.open=true;}
+}));
+window.addEventListener("hashchange",reveal);
+sender();renderCycle();historyPanel();reveal();
+</script></body></html>

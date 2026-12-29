@@ -1,0 +1,14 @@
+{
+  "id": "combination-reported",
+  "parents": [
+    "combination-reviewed"
+  ],
+  "action": "tell",
+  "note": "Reported the passive two-wire limit, survival of both uses separately, the difference between new selections and new reports, and the supplied candidate list.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "conditional-combinations"
+  ]
+}

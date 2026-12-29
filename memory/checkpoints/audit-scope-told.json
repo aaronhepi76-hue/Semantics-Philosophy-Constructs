@@ -1,0 +1,14 @@
+{
+  "id": "audit-scope-told",
+  "parents": [
+    "audit-scope-checked"
+  ],
+  "action": "tell",
+  "note": "Reported one assisted first pass, two unaided, four comparisons, the stopping condition and no exploratory use. The pilot is outside this count.",
+  "focus": "shutter",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "audit-use"
+  ]
+}

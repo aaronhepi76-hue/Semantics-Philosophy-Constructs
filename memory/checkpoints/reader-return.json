@@ -1,0 +1,20 @@
+{
+  "id": "reader-return",
+  "parents": [
+    "reader-told"
+  ],
+  "action": "resume",
+  "note": "The shared-example study established the conditional six and 21 message bounds. An unchanged short comparison must match three with seven incorrectly after expiry under the six-message limit. The clock proposal remains separate.",
+  "focus": "alignment",
+  "returns": [],
+  "updates": {
+    "reader-needs": {
+      "state": "done",
+      "last": "The shared-example study established the conditional six and 21 message bounds. An unchanged short comparison must match three with seven incorrectly after expiry under the six-message limit. The clock proposal remains separate."
+    },
+    "alignment": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

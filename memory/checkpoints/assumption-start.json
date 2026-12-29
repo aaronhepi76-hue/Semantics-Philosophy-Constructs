@@ -1,0 +1,36 @@
+{
+  "id": "assumption-start",
+  "parents": [
+    "duration-reported"
+  ],
+  "action": "pause",
+  "note": "Check the reported scope of both timing studies and add a recurring check for circularity before future investigations.",
+  "focus": "assumption-review",
+  "returns": [
+    "shutter"
+  ],
+  "updates": {
+    "shutter": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "assumption-review": {
+      "title": "Did the comparison assume what it was meant to explain?",
+      "why": "Check the reported scope of both timing studies and add a recurring check for circularity before future investigations.",
+      "state": "active",
+      "last": "Read the original plans, the two matching procedures, and the witness with identical inputs.",
+      "next": "Identify which relation was supplied, what was actually formed and used, and which claim remains open.",
+      "test": "A case in which an operation is already supplied cannot by itself explain the origin of that operation.",
+      "depends": [
+        "late-reading",
+        "credit",
+        "logic"
+      ],
+      "refs": [
+        "agenda/before-the-late-reading.md",
+        "agenda/before-pairing.md"
+      ]
+    }
+  },
+  "told": []
+}

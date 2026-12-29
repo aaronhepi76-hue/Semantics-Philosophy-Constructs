@@ -1,0 +1,6 @@
+interface:
+  display_name: "Hard to vary · assigned audit"
+  short_description: "Inspect completed claims as the assigned reviewer"
+  default_prompt: "Use $hard-to-vary for this designated independent audit."
+policy:
+  allow_implicit_invocation: false

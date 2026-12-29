@@ -1,0 +1,620 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What makes two readings count together?</title><style>
+:root{color-scheme:light dark;--paper:#fffefa;--ink:#142f38;--light:#d5e0dc;--muted:#3a5762;--teal:#006557;--mist:#e8f4ef;--rust:#973a16;--sand:#fff0df;--logo:#143e45}
+@media(prefers-color-scheme:dark){:root{--paper:#11262c;--ink:#f0f5f5;--light:#436269;--muted:#c3d6dd;--teal:#73e2c6;--mist:#133d37;--rust:#ffa785;--sand:#3f3029;--logo:#163d40}}
+*{box-sizing:border-box}html{scroll-padding-top:1em}body{background:var(--paper);color:var(--ink);font:1.14rem/1.64 Charter,Georgia,serif;margin:0}
+main{max-width:47rem;margin:auto;padding:26px clamp(16px,4vw,38px) 7rem}
+.top,small,nav,.facts,.detail,.back,legend,label,table{font:normal .94rem/1.48 system-ui,sans-serif;color:var(--muted)}
+.top{padding:1rem 0;font-weight:650;color:var(--teal);letter-spacing:.04em;border-bottom:1px solid var(--light)}
+h1,h2,h3,h4{line-height:1.24;overflow-wrap:anywhere;text-wrap:balance}
+h1{font-size:clamp(2rem,5.4vw,2.8rem);letter-spacing:-.03em;margin:.7em 0 .5em}
+h2{color:var(--teal);font:700 1.35rem/1.27 system-ui,sans-serif;margin:1.7em 0 .4em}
+h3{font-size:1.24rem;margin:1.65em 0 .35em}
+a{color:var(--teal);text-underline-offset:.22em}
+nav{display:flex;flex-wrap:wrap;gap:.45em 1.1em;padding:.8rem 0 1.05rem}nav a{font-weight:570}
+p{margin:.84em 0}b,strong{font-weight:bold}li{margin:.7em 0}ul,ol{padding-left:1.35em}
+section+section{border-top:2px solid var(--light);padding-top:1.15rem;margin-top:3rem}
+.table{overflow:auto;margin:1.4em 0 .8em;max-width:100%;background:var(--paper)}
+table{font-size:.9rem;width:100%;text-align:left;color:var(--ink);border-collapse:collapse}
+td,th{padding:.65rem;vertical-align:top;border-bottom:1px solid var(--light);min-width:6.5rem}
+th{background:var(--mist);color:var(--teal)}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem}
+pre{background:var(--mist);padding:1rem}p,li{overflow-wrap:anywhere}small{display:block;margin-top:1em;font-size:.85rem}
+.choose{margin:1.45em 0 2em}.choose h2{margin-top:.7em}
+fieldset{border:0;padding:0;margin:1em 0;min-inline-size:0}
+legend{font-weight:700;color:var(--ink);padding:0 0 .55rem}
+label{display:inline-block;cursor:pointer;font-weight:600;line-height:1.2;padding:.72rem .83rem;margin:0 .39rem .5rem 0;border:1px solid var(--teal);border-radius:5px;color:var(--teal)}
+input{width:1px;height:1px;position:absolute;clip:rect(0,0,0,0);opacity:0}
+input:focus-visible+label{outline:3px solid var(--rust);outline-offset:2px}
+input:checked+label{background:var(--teal);color:var(--paper)}
+.answer{display:none;border-left:4px solid;padding:1rem 1.15rem;margin-top:.6em}
+#north:checked~#north-out,#south:checked~#south-out,#other:checked~#other-out{display:block}
+.green{background:var(--mist);border-color:var(--teal)}.red{background:var(--sand);border-color:var(--rust)}
+.facts{display:flex;gap:.8rem;flex-wrap:wrap}.facts div{flex:1 0 7em}.facts strong{display:block;font-size:1.35rem;color:var(--ink)}
+.mainanswer{font-size:1.25em;font-weight:700;color:var(--teal);line-height:1.3}
+.red .mainanswer{color:var(--rust)}.explain{font-size:1rem}
+.detail{font-size:.84rem;border-top:1px solid var(--light);padding-top:.7em}
+@media(max-width:520px){body{font-size:1.08rem}label{font-size:.9rem;padding:.7rem .6rem}table{font-size:.86rem}}
+@media print{.answer{display:block;break-inside:avoid}input,label,.back,nav{display:none}.table{overflow:visible}table{font-size:8pt}th,td{min-width:1px;padding:.3rem}}
+</style></head><body>
+<main id="top"><div class="top">FABLE INQUIRY &nbsp; / &nbsp; PERCEPTION</div><nav aria-label="Contents"><a href="#answer">The answer</a><a href="#evidence">What ran</a><a href="#question">Initial argument</a><a href="#limits">The ring proof</a><a href="#group">Exclusion proof</a><a href="#plan">Before the tests</a><a href="#check">Replay guide</a></nav><section id="answer"><h1>What makes two readings count together?</h1>
+<p>Computational Semantics and Fable Inquiry · 29 December 2026</p>
+<div class="choose"><h2>Follow the actual comparison</h2><p>Six places form a circle. Each light stays or moves one place. Each continues once. The record at 0 has readings 1 then 2. The record at 5 has 3 then 2. These candidates remain the same throughout.</p><fieldset><legend>Where was the third light?</legend><input name="cases" type="radio" id="north" checked ><label for="north">At 3</label><input name="cases" type="radio" id="south" ><label for="south">At 2</label><input name="cases" type="radio" id="other" ><label for="other">Change the finish</label><div id="north-out" class="answer red">
+ <div class="facts"><div>Earlier places<strong>0 · 3 · 5</strong></div><div>New arrivals<strong>0 · 1 · 4</strong></div></div>
+ <p>Only 0 can supply the new 1. That leaves 5 for the new 0.</p>
+ <p class="mainanswer">The 2 at place 0 is a <b>decrease</b>.</p>
+ <p class="explain">The record at 0 was needed elsewhere. Place 5 supplies the earlier mean of 2½.</p>
+ <div class="detail">Middle views &nbsp; (2, 2, 2) &nbsp; (4, 0, 2)<br>Final views &nbsp; (4, 0, 2) &nbsp; (2, 2, 2)</div>
+ </div><div id="south-out" class="answer green">
+ <div class="facts"><div>Earlier places<strong>0 · 2 · 5</strong></div><div>New arrivals<strong>0 · 1 · 4</strong></div></div>
+ <p>Only 5 can supply the new 4. That leaves 0 for the new 0.</p>
+ <p class="mainanswer">The 2 at place 0 is an <b>increase</b>.</p>
+ <p class="explain">The record at 5 was needed elsewhere. Place 0 supplies the earlier mean of 1½.</p>
+ <div class="detail">Middle views &nbsp; (2, 2, 2) &nbsp; (4, 2, 0)<br>Final views &nbsp; (4, 0, 2) &nbsp; (2, 2, 2)</div>
+ </div><div id="other-out" class="answer red">
+ <div class="facts"><div>Earlier places<strong>0 · 2 · 5</strong></div><div>New arrivals<strong>0 · 1 · 3</strong></div></div>
+ <p>The earlier display is the same as in “At 2”. Now the new 3 needs 2. So 1 needs 0. That leaves 5 for the new 0.</p>
+ <p class="mainanswer">The 2 at place 0 is a <b>decrease</b>.</p>
+ <p class="explain">A switch responding only to the earlier position would miss this change. Place 5 supplies the earlier mean of 2½.</p>
+ <div class="detail">Middle views &nbsp; (2, 2, 2) &nbsp; (4, 2, 0)<br>Final views &nbsp; (4, 2, 0) &nbsp; (2, 2, 2)</div>
+ </div></fieldset><small>These are recorded cases. The last option changes a new arrival, with the other earlier light at 2. The proof about fixed endpoints applies to the first two only.</small></div><p>I think we now have part of an explanation. <strong>Which earlier reading must enter a comparison can depend on which readings are needed elsewhere.</strong> Neither of the readings need change. Even the two earlier histories available to the comparison can stay exactly the same.</p>
+<p>The qualification matters. This explains a class of automatic processes in which each contribution must continue exactly once. Other processes, including an earlier one of ours that uses sounds, can bring together several histories without excluding any. There is no general law requiring perception to pair things one to one.</p>
+<h2>A change from an increase to a decrease</h2>
+<p>There are six places around a circle. Follow them in order from 0 to 5, with 5 next to 0. A light can stay where it is or move one place. Each light continues exactly once. No two can occupy the same place on a display.</p>
+<p>A new reading of <strong>2</strong> arrives at place 0. These are the histories available to it in <strong>both</strong> cases.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Where the earlier history ends</th>
+<th>Earlier readings</th>
+<th>Their mean</th>
+<th>What 2 would mean</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Place 0</td>
+<td>1, then 2</td>
+<td>1½</td>
+<td>An increase</td>
+</tr>
+<tr class="even">
+<td>Place 5</td>
+<td>3, then 2</td>
+<td>2½</td>
+<td>A decrease</td>
+</tr>
+</tbody>
+</table>
+</div><p>The other new readings are at 1 and 4. All three new readings are 2. We change the place of just one <strong>earlier</strong> light, the one that cannot reach 0 in either case.</p>
+<p><strong>It was at 3.</strong> The reading at 1 can only continue the history at 0. That leaves the history at 5 for the new 0. The result is a decrease.</p>
+<p><strong>It was at 2.</strong> The reading at 4 can only continue the history at 5. That leaves the history at 0 for the new 0. The result is an increase.</p>
+<p>The recipient was given two overlapping views of sums, with no list saying which light went where. In the actual calculation, changing the other light altered which total entered the comparison and which history was extended. The next display used the altered total again. Giving the procedure permission to reuse a history at the last step made <strong>both</strong> results possible in both cases.</p>
+<p>There is a distinction between <strong>forming a comparison</strong> and <strong>making it the only one</strong>. In the second history the procedure uses 0 at 0 before testing any proposal to put 5 there. Elimination prevents further comparisons from being added. It cannot have triggered the earlier one.</p>
+<p>This is why I would change how we investigate grouping. Studying the two candidates and the reading they might qualify, however thoroughly, would miss the difference. On larger rings the decisive change can be as far from the comparison as we like. A sequence of ordinary exclusions can convey that consequence.</p>
+<h2>What if no reading has just one possible destination?</h2>
+<p>Think of two earlier readings that can reach only places 0 and 1. Each can reach either. A third reading could reach place 1 or place 3. Nothing about either of the first two alone rules out the third going to 1. <strong>Together they need both places.</strong> So the third has to go to 3.</p>
+<p>Under the finite one-to-one conditions, that explanation is exact. A locally possible link is excluded precisely when some other group needs every destination it can reach, including the proposed destination. There must be at least one possible arrangement of the whole. The <a href="#group">proof</a> works for any finite set of such possibilities, regardless of how many senses supplied them.</p>
+<p>A simpler rule repeatedly takes any match that has only one option left. On six places it gives <strong>every possible individual partner</strong> on every feasible step. It can disagree with complete assignment on eight places. A test confined to individual partners on the six-place apparatus could have gone on indefinitely without exposing the difference. This says nothing about which combinations are jointly possible.</p>
+<h2>Can something contribute without being identifiable?</h2>
+<p>Yes. There are two longer histories in which a different opening reading contributes to the same later operation. While the strengths are equal, the complete state before that operation is identical. Any identical continuation from that state must have identical effects.</p>
+<p>On the preceding display Ada had reported a first visit at place 4 in one history and a return in the other. A process with access to that report could distinguish these two histories. Ada's continuing records no longer do.</p>
+<p>Lower just one opening strength and repeat the histories. The total entering the comparison changes in only one of them. The distinction we have exposed concerns <strong>how the total got there</strong>. The old receiver cannot recover that distinction from the original identical states. A later explainer could reason perfectly and still lack the particular information needed to identify that earlier reading.</p>
+<h2>What changes in the theory?</h2>
+<ul>
+<li><strong>Sensing</strong> determines which differences can reach a process, including differences that only affect a later response. Here the incoming sums change elsewhere. The two sums covering the target stay fixed.</li>
+<li><strong>Observing</strong> includes the exercise of a distinction on particular operands. Here the receiver actually compares a strength with an earlier mean. Whether it judges something about a particular outside source is a further question.</li>
+<li><strong>Perceiving</strong>, on our working account, can determine which earlier effects can enter that observation together. Here positions recovered from several readings and a restriction on their joint continuation supply the operands. The operation can preserve a consequence while losing the information needed to reconstruct its origin.</li>
+</ul>
+<p>The investigator can prove the exclusion by counting places. The receiver tries possible assignments. These are two ways of arriving at the same restriction. Ada did not propose the rule, infer a physical theory, pose a question or criticise a conjecture.</p>
+<h2>Where this leaves the original question</h2>
+<p>We have explained how a particular grouping between displays can be formed without supplying that grouping, under specified rules. We still supplied which two views constitute a display. The <a href="#question">earlier sound example</a> makes a different grant, a clock and a rule about intervals. Bare independent orders with arbitrary omissions do not suffice to establish a shared occasion.</p>
+<p>The next question I would put to the theory is <strong>what could make two contacts constrain one another before any common display or unit of time is given?</strong> This would require some other accessible relation. Begin by specifying what the two contacts can actually change in one another's subsequent operation. If the supposed alternatives are identical at every such point, stop. Giving them a common row or awarding the correct grouping afterwards would settle the question for the machine.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="evidence"><h1>What happened in the checks?</h1>
+<p>29 December 2026 · <a href="#answer">Overview</a> · <a href="#check">Procedure and records</a> · <a href="#plan">Predictions</a></p>
+<h2>One change in the past</h2>
+<p>In the operand record see three → incoming → 035 and 025. Numbers such as 035 list occupied sites. Both cases start at 034 with strengths 1, 2, 3. Both end at 014. Every occupied place after the opening shows 2. At each step the procedure receives the two triples of adjacent sums. In the middle the first triple stays (2, 2, 2). The second changes from (4, 0, 2) to (4, 2, 0).</p>
+<p>The earlier record at 0 has total 3 over two readings and has visited only 0. At 5 it has total 5 over two readings and has visited 4 and 5. Both records are identical across cases. Each has the same right to reach 0 considered alone. The remote record has total 4 in either case.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Intervention</th>
+<th>Through 035</th>
+<th>Through 025</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ordinary comparison at 0</td>
+<td>Uses 5, below, new</td>
+<td>Uses 0, above, again</td>
+</tr>
+<tr class="even">
+<td>Exchange just the two local totals</td>
+<td>Uses 5, above, new</td>
+<td>Uses 0, below, again</td>
+</tr>
+<tr class="odd">
+<td>Exchange the entire remote record instead</td>
+<td>Uses 0, above, again</td>
+<td>Uses 5, below, new</td>
+</tr>
+<tr class="even">
+<td>Permit reuse of an old site on this last call only</td>
+<td>Both reports</td>
+<td>Both reports</td>
+</tr>
+<tr class="odd">
+<td>Restore exclusion and original state</td>
+<td>Uses 5, below, new</td>
+<td>Uses 0, above, again</td>
+</tr>
+<tr class="even">
+<td>After the ordinary comparison, present 245</td>
+<td>At 5, below, again</td>
+<td>At 5, above, new</td>
+</tr>
+</tbody>
+</table>
+</div><p>For 025 to 014 the old candidates are 0 or 5 at 0, 0 or 2 at 1, and 5 alone at 4. In destination order the procedure tests (0, 0, 5), then accepts (0, 2, 5), then rejects (5, 0, 5) and (5, 2, 5). The calls on the accepted combination therefore precede both proposals to use 5 at 0. The downstream use of 0 and the exclusion of extra answers have different explanations. The more permissive version still performs the accepted calculation.</p>
+<p>The program records the old site from the assignment being applied and the actual count, total and visits passed to the comparison and the update. The old site number itself is absent from the comparison's argument. One unobserved copy repeats each of these selected steps and checks the same returned results and complete state. No observation of the program supplies a future answer to the receiver.</p>
+<p>The two totals were exchanged on copies. Each exchanged state also occurs under the ordinary opening amounts 3, 2, 1. Across all nine combinations of opening amounts at 0 and 4, varying 4 alone changes the total read at final 0 through 035. Varying 0 alone does it through 025. The current comparison can register equality when its two possible origins would have the same effect on strength. The visit reports can still differ.</p>
+<p>The further use on 245 takes the updated record at 0 as its operand at 5, with total 7 or 5 over three. The earlier report of a decrease or increase is never needed as an input. The two operations use the same earlier record separately. These are new executions of the old procedure, not historical observations of what it did in a previous session.</p>
+<h2>What was wrong with the first controls?</h2>
+<p><strong>The moved record had two differences.</strong> A record of having visited only 3 is impossible at 2. Moving a whole reachable record from the other history also changes its set of visits. A longer test fixes this. Start at 025 with strengths 1, 2, 3, then 034, then 035 or 025, finally 014. All strengths after the opening are 2. Before the last display, the entire states agree except for the position of one record. Both remote records have visited 2 and 3, both total 6 over three readings. The two local totals are 5 at 0 and 7 at 5. Moving only the remote position exchanges two ordinarily reached states and reverses the result. Restoration recovers it. Starting at 024 would let the same sums be separated in several ways. Circle declines that display.</p>
+<p><strong>Reuse throughout changes the past.</strong> Allowing the same earlier light to supply several new ones on the last call gives two old records in four applications at 0. Allowing it throughout also permits the path from 0 to 5 to 0. Its total is 3, with visits to 0 and 5. This third record adds no sign or visit report at that final site. The numbers of applications are now 16 and 8, respectively, across the two cases. Simply counting the different answers would hide that change in activity.</p>
+<p><strong>A switch can imitate the original contrast.</strong> Take the total from 5 when the other light is at 3 and from 0 when it is at 2. This rule survives the first exchanges. Keep the entire 034 then 025 prefix fixed. Finish at 014, 013 or 012. The actual predecessor at 0 is 0, 5 and 5, respectively. For 013 the arrival at 3 needs 2. The arrival at 1 consequently takes 0. For 012 only the arrival at 0 can take 5. The sums covering 0 stay fixed throughout the three finishes. These cases defeat that particular switch. They deliberately vary the endpoint, so they are outside the fixed-endpoint bound. A switch responsive to the whole situation and a later reconstruction are still possible implementations for the same outputs.</p>
+<h2>A contribution that can no longer be identified</h2>
+<p>The letters in this table abbreviate displays given to the investigator only. Return (R) adds 02, 15, 25. Exchange (E) adds 03, 14, 25. Start once at 25. Each R preserves the two opening histories at those sites and each E exchanges them. See <a href="#question">the two journeys</a> and the actual operands under two → equal_whole_states.</p>
+<p>Give <strong>every</strong> occupied place strength 2. Stop just before the last 25.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Blocks</th>
+<th>Opening reaching final 2 by the permitted motions</th>
+<th>State at 1</th>
+<th>State at 4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R, E, E</td>
+<td>2</td>
+<td>9 readings, total 18, all six places</td>
+<td>9 readings, total 18, all six places</td>
+</tr>
+<tr class="even">
+<td>E, E, E</td>
+<td>5</td>
+<td>9 readings, total 18, all six places</td>
+<td>9 readings, total 18, all six places</td>
+</tr>
+</tbody>
+</table>
+</div><p>These are the only two records in the one surviving arrangement. The stopping flag is false in both. The recipient's settings agree. On the final display 1 supplies 2 in both cases. Every common continuation must agree, by induction on the steps. The reports the investigator saved earlier are outside this state.</p>
+<p>A further check after reviewing the result made the boundary explicit. The paths into the last 2 are 2 → 2 → 1 → 2 → 3 → 4 → 5 → 0 → 1 → 2 and 5 → 0 → 1 → 2 → 3 → 4 → 5 → 0 → 1 → 2. At the other place, 4 on the penultimate display, the receiver reports a first visit in the first history and a return in the second. See previous_report. A recipient retaining that report could separate these two cases. Circle adds 4 to the visited places in either case. Just after that update its own records agree. At the last application there is no choice between opening identities.</p>
+<p>Now lower just the opening amount at 2 to 1. The two pre-final totals at 1 are <strong>17 and 18</strong>. At 4 they are 18 and 17. The final comparison at 2 becomes above in the first and stays equal in the second. The original equal amounts followed different routes to an identical state. The result does not show that the recipient has a recoverable record of which opening provided the original 2.</p>
+<p>The experiment checked all 62 ordered choices of one through five blocks with opening 1 and 3. A device copying a sign or remembering only whether an odd number of exchanges occurred can match their final direction at 2. But in a single R, change the penultimate amounts from 2, 2 to 3, 1. In a single E change them to 1, 3. Both previous comparison and visit reports stay fixed in their respective cases. Both final comparisons change to equality. Each direction still has the same number of exchanges as before. The mixed middle displays 02 then 14 and 03 then 15 each leave no complete assignment.</p>
+<h2>How hard did we try to break the bound?</h2>
+<p>The six-place sweep tries all three-display placements with two or three occupied places, distinct opening amounts in increasing site order (1 and 3, or 1, 2 and 3), then 2 throughout. The examiner keeps histories with uniquely separated fields and legal movements. Pair two different middle displays with the same first view and identical endpoints. Count each occupied target once for each unordered pair. The possible <strong>opening sites</strong> are recovered from the actual earlier totals entering the final calculation and compared with independent complete movements.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Lights</th>
+<th>Legal histories</th>
+<th>Pairs</th>
+<th>Targets</th>
+<th>Same origins</th>
+<th>Changed with overlap</th>
+<th>Disjoint, at least one set multiple</th>
+<th>Different single origins</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2</td>
+<td>843</td>
+<td>462</td>
+<td>924</td>
+<td>774</td>
+<td>150</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>2,514</td>
+<td>1,794</td>
+<td>5,382</td>
+<td>2,664</td>
+<td>1,998</td>
+<td>132</td>
+<td>588</td>
+</tr>
+</tbody>
+</table>
+</div><p>The last column counts targets, not histories. The 588 switches occur in 276 pairs. With two lights one changed view can still narrow the possibilities. For example from 12 to 12, through 12 the final 1 can inherit either opening. Through 03 it must inherit 1. A conflict and a failure to separate the field are outside this table. The counts describe the stated tests only.</p>
+<p>For an additional one-step check, the examiner considered all 4,096 fields. There are 2,702 uniquely separable fields including silence. Of the 63 nonempty sets of occupied sites, only 024 and 135 have no separable representative. The test prefers uniform 2 where possible and then takes the first separable positive levels in numerical order. This gives 847 ordered pairs of equal-sized sets, of which 601 permit a complete assignment. The old receiver exercised 3,822 comparisons and as many updates on those feasible pairs. Distinct individual links summed over pairs number 2,790. Across all 847 cases, the arguments, joint reports and stored effects agreed with direct movement enumeration. This check is by representative position sets, not every possible amplitude sequence.</p>
+<h2>Which rivals survived?</h2>
+<p>The mathematical comparison puts all occupied strengths at 2 and keeps only uniquely separable fields. It counts ordered pairs of earlier and later sets. The right columns count feasible pairs retaining at least one link that no complete legal assignment could use.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Places</th>
+<th>Feasible</th>
+<th>Infeasible</th>
+<th>Use every local link</th>
+<th>Remove sole options once</th>
+<th>Repeat to exhaustion</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>6</td>
+<td>420</td>
+<td>246</td>
+<td>294</td>
+<td>36</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>4,884</td>
+<td>6,284</td>
+<td>4,152</td>
+<td>1,528</td>
+<td>40</td>
+</tr>
+<tr class="odd">
+<td>10</td>
+<td>50,410</td>
+<td>123,340</td>
+<td>46,490</td>
+<td>22,500</td>
+<td>930</td>
+</tr>
+</tbody>
+</table>
+</div><p>No elimination lost a legal link. Both sides were inspected simultaneously in each round. For 0123 to 1234, the first round settles 0 to 1 and 3 to 4 but still permits 2 to 2. The next round removes it. The <a href="#group">eight-place case</a> defeats any number of these rounds. Changing the old 2 alone to strength 1 exposes an extra increase at the new 1 under repeated deletion. Finding any complete assignment and checking cycles gave exactly the enumerated links in every row. A later independent calculation counted destinations for each subset and reproduced the exclusion counts.</p>
+<p>Identical possible partners at one site need not mean identical activity. On two successive 014 displays the old 4 can only go to 4. The old procedure actually compares it twice, once per way of assigning 0 and 1, with one distinct answer there. On two successive 12 displays it returns opposite signs together, excluding the two spurious combinations of identical signs. The proof about single sites does not guarantee those joint results.</p>
+<p>Separate finite checks covered the constructions on even rings from 6 to 40 places. For two altered displays they examined 2,224 permitted gap patterns up to rotation over 99 choices of size and population. For one altered display they tried 171 placements of the moving light. At the greatest separation the nearest endpoint of either changed sum was 18 places from the target. A small independent search for disjoint complete maps also tested the sparse argument and the common empty pair. See <a href="#limits">the proofs</a> for the unbounded claims.</p>
+<h2>Interpretation and scope</h2>
+<p>The results distinguish the proposed operation from target-only calculation, unrestricted reuse, a particular switch, copying the earlier sign and several ways of resolving conflicts. The six-place individual answers leave the repeated sole-option explanation intact as a rival implementation. The procedure we actually read instead tries complete assignments. We have no evidence of discovery of the movement rule or access to an enduring name. Nothing in the proof requires the true outside lights to obey that rule.</p>
+<p>The full manuscript of Computational Semantics reviewed locally matches the registered digest. The earlier programme, contact and loss study, two applications and sound and movement procedures supply the context. Existing material was searched locally. The report makes no priority claim about the wider literature.</p>
+<p>The first argument and plan were recorded at 16a5a96, the revised controls and exclusion proof at 227e8e6, and the finite qualification at 3bf66bc. The original ten-place obstruction was superseded by the smaller eight-place deduction before running. These local revisions record the order of the work. They provide no independent timestamp or evidence that the supplied assumptions are true.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="question"><h1>Which earlier reading enters this comparison?</h1>
+<p>29 December 2026 · Argument before the new test</p>
+<h2>What would count as an answer?</h2>
+<p>An earlier strength of 1 is still available. So is an earlier strength of 3. The arriving strength is 2. What determines whether this 2 registers as an increase or a decrease?</p>
+<p>Start with the <strong>application</strong>. Find a particular comparison, update or composition in the working procedure before picking the histories. Two readings count together in that application if effects of both actually enter it as operands in the same instance. An earlier report can enter through its contribution to a running total. An earlier event can also prevent a combination from being used while contributing nothing to that total. Those are different roles.</p>
+<p>My conjecture is that <strong>automatic grouping can be explained by what the other contacts permit to proceed together</strong>. In the class I can describe precisely, the process makes local continuations available, then carries through those that can coexist with the other required continuations. A change can matter by altering the alternatives elsewhere, even if it changes nothing available at either candidate. A receiver could also act by taking the most recent entry, or by pooling every input. I would abandon the account of competing continuations for a receiver that ignores that competition. It is a conjecture about a mechanism. The term perception cannot decide which mechanisms exist.</p>
+<p>Three different claims need different checks.</p>
+<ol type="1">
+<li><strong>Recoverable.</strong> Consider the outside histories consistent with what reached the recipient under the stated conditions. They force a partner for an act only if they are possible and agree on that partner. They may agree on the answer while permitting different partners. One must allow for no partner where that is possible.</li>
+<li><strong>Applied.</strong> Identify the old contribution read by the actual operation. Change each candidate amount independently where possible, with the selection conditions fixed. Then vary those conditions with the amounts fixed. Trace selection into use. A common effect, an examiner's reconstruction or a selected position with no effect on an operation is insufficient.</li>
+<li><strong>Carried forward.</strong> Locate what was already organised before the later contact. Seek a route that starts afresh and would give the same reports. A later reconstruction can form the very same grouping at the time of use. Dependence on an earlier selection needs its own evidence.</li>
+</ol>
+<p>These distinctions apply with one, two or any number of senses. They do not turn every addition into perception of an individual. For the stronger proposal, specify the outside continuity the grouping is supposed to concern, how that use came about, and what else draws on it. The selection rule, the grouping formed on a particular occasion and the acquisition of the rule are separate problems.</p>
+<h2>A limit with no joint schedule</h2>
+<p>Assume only order within each channel, at most one reading from that channel per occasion, arbitrary independent omissions, and no further constraints on payloads, date or source. Give the investigator N possible occasions. Unobserved occasions are allowed. A channel supplied r readings. Its jth reading, counting from one, fits anywhere from j through N−r+j. There must be room for the j−1 earlier and r−j later readings. Placing those before and after shows every such position works.</p>
+<p>For two readings on different channels, overlapping ranges permit a common occasion. Only two identical single-position ranges force it. The choices for different channels are independent. Adding any number of other such records leaves the result intact at fixed N. With no bound at all one can always place the two records one after the other. Two different readings on a single channel already occupy different occasions under this grant.</p>
+<p>A request, clock, mark of interruption, common property, constraint on movement or response to an earlier action can change the problem. The architecture must discriminate the relevant alternatives somehow for its own application to change systematically. Two histories with the same complete effects, initial state and evolution, including any tie-breaking inputs, give the same internal operation step by step. The world can still differ. A device can also make a fixed arbitrary pairing in both histories.</p>
+<h2>What the earlier work already answers</h2>
+<p>The earlier X and Y case gives the worker its row. In the change of one entry the examiner moves a completed entry. In the waiting-address study a supplied pending request affects the use. None explains how the readings reached a common row without that provision.</p>
+<p>There is a closer result. See the interval plan, the two recipients and the records. We had an answer for one kind of contact already. Take the comparison between the middle and last strengths of an evenly spaced triple. Work in recovered arrival times. The six sides are left, right, left, right, right, left. Their strengths in order are 3, 2, 1, 2, 2, 2.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Earlier contacts</th>
+<th>Same last four</th>
+<th>Triple ending at 36</th>
+<th>Triple ending at 38</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>14, 20</td>
+<td>25, 29, 36, 38</td>
+<td>14, 25, 36</td>
+<td>20, 29, 38</td>
+</tr>
+<tr class="even">
+<td>12, 22</td>
+<td>25, 29, 36, 38</td>
+<td>22, 29, 36</td>
+<td>12, 25, 38</td>
+</tr>
+</tbody>
+</table>
+</div><p>At 36 both candidates still fit in the window. The 2 is compared with 1 in the first row and 2 in the second. At 38 those earlier operands exchange. The study varied the two earlier strengths separately. The archived effects are indexed by emission times 31 and 33, five ticks before receipt.</p>
+<p>One device schedules a consequence of each earlier pair to arrive after the same interval again. Another scans its retained window on arrival. For every permitted interval d from 1 to 14, scheduling a pair at t−2d and t−d brings its effect to t exactly when the scan would find it. This correspondence also preserves repeated contributions. Ordinary answers cannot decide between the two procedures. Here timing and a supplied rule bring effects together without an assigned destination in the incoming signal. Nothing requires a unique winner. The older intervention on the scheduled effects distinguishes earlier use. The apparatus supplies ticks, separation of the sounds and an equal-interval test.</p>
+<h2>What a single change can establish</h2>
+<p>Fix the circumstances we undertake to preserve. Specify what one change means. List the admissible input histories, joining two if a single permitted alteration can take one to the other. Use reversible comparisons for this argument. No timetable or number of senses is prescribed. Hold all other influences fixed or include them in the histories.</p>
+<p>If a property never differs across one such alteration, it is constant along every chain of such alterations. Conversely a property constant on each connected part passes every one-change check. So <strong>the power of those checks to detect every nonconstant property is equivalent to the ability to get between every two cases by permitted steps</strong>. If two parts are separate, the binary property of belonging to the first part defeats the inference. This is a statement about comparisons available to the investigator. It does not say which property the recipient uses.</p>
+<p>For a forced partner, restrict that argument to histories with a single possible partner at the specified target. An unresolved intermediate history can be an informative outcome in its own right. A conflict is different again. Even on a connected family a check around just one starting history need not expose a dependence.</p>
+<p>Part II of Computational Semantics, working text lines 168–193, already distinguishes feasible single settings from joint interventions. Our question concerns the conditions under which a sequence of single changes suffices. Two naturally possible inputs are not by themselves a surgical intervention on an internal part. We test a dependence in a specified direction of calculation. We have not established all the reverse interventions in the manuscript's account of observation.</p>
+<h2>A stronger prediction about an existing recipient</h2>
+<p>Use the unmodified Circle and its comparison and update. The six places run around a ring, 5 next to 0. One view gives the sums at 01, 23 and 45. The other gives the sums at 50, 12 and 34. Here 01 means the places 0 and 1. A display contains both views. The receiver must separate the field uniquely. A light can stay or move one place. Every old light supplies one new light and every new light takes one predecessor. Earlier histories never disqualify an otherwise possible positional assignment. All permitted arrangements proceed.</p>
+<p>Fix the operation that compares the present amount at one place with the earlier mean. It receives the total and count for a permitted journey. Which <strong>opening contribution</strong> enters that total? This may differ from the much narrower question of which site was visited one step ago. An opening contribution is forced if every complete assignment through the present gives that same contribution by origin. We may calculate this independently. The receiver need only carry the count, total and visited places. It may merge identical records.</p>
+<p>This is an old procedure. We supply the simultaneous readings within each display, the ring, movement, separation, exclusive continuation and the comparison. We do not supply the links <strong>between</strong> displays. Nothing here explains the origin of within-display simultaneity. Nor does it make these assignments correct if the lights can be replaced.</p>
+<h3>A hand example with two lights</h3>
+<p>Start at 2 and 5 with strengths 1 and 3. Give every later occupied site 2. Each entry in the table lists occupied sites. The columns are displays.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Continuation</th>
+<th>Opening</th>
+<th>Next</th>
+<th>Next</th>
+<th>Finish</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Return</td>
+<td>25</td>
+<td>02</td>
+<td>15</td>
+<td>25</td>
+</tr>
+<tr class="even">
+<td>Exchange</td>
+<td>25</td>
+<td>03</td>
+<td>14</td>
+<td>25</td>
+</tr>
+</tbody>
+</table>
+</div><p>Both histories give the same first view throughout. In Return the light at 2 goes to 2, then 1, then 2. In Exchange it goes to 3, then 4, then 5. All links are forced. At the final 2 the two earlier totals are 5 and 7 over three readings. The final comparison is above and below, respectively. In the two mixed versions, 02 cannot supply 14 and 03 cannot supply 15. The second view has to change at both intervening displays for this comparison of forced origins.</p>
+<p>Concatenate any r blocks, keeping the opening only once and all further occupied strengths at 2. Each Exchange interchanges the two histories. At the last 2 there are 3r previous readings with total 6r−1 for an even number of exchanges and 6r+1 for odd. Any one block can matter, however far back. A device that merely toggles between two possibilities can mimic this restricted sign. This is no lower bound of r memory bits and no demonstration of r simultaneous senses.</p>
+<h3>The comparison that puts the local explanation at risk</h3>
+<p>Now start at 0, 3, 4 with strengths 1, 2, 3, respectively. End at 0, 1, 4. All noninitial lights show 2. Change only the position of the middle light in the intermediate display.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Opening</th>
+<th>Middle</th>
+<th>Finish</th>
+<th>First view in the middle</th>
+<th>Second view in the middle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>034</td>
+<td>035</td>
+<td>014</td>
+<td>2, 2, 2</td>
+<td>4, 0, 2</td>
+</tr>
+<tr class="even">
+<td>034</td>
+<td>025</td>
+<td>014</td>
+<td>2, 2, 2</td>
+<td>4, 2, 0</td>
+</tr>
+</tbody>
+</table>
+</div><p>At the middle display, 0 inherits 0 and 5 inherits 4 in both histories. The two candidate records for the final 0 have identical positions, counts, totals and visited places across the cases. Both are within reach. Even the two sums directly covering 0 agree across the cases throughout.</p>
+<p>In the first history only 0 can go to 1. The arrival at 0 must take 5. In the second only 5 can go to 4. The arrival at 0 must take 0. At 0 the comparison therefore uses 5 over two readings in the first and 3 over two in the second. Against 2, these give <strong>below</strong> and <strong>above</strong>. Either site alone could have supplied the target in either history. Without the exclusion, both signs should enter in both. Nothing is sent backwards by the other lights. The specified procedure admits complete assignments before applying their operands, and skips a duplicated predecessor. We still have to test the procedure.</p>
+<p>An account confined to the target's candidates cannot give those two forced answers. A switch responsive to the distant input could. We can study the way a selection is made without postulating a representation of identity.</p>
+<p><a href="#limits">Proof and scope</a> · <a href="#plan">Plan for trying to refute it</a></p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="limits"><h1>When can a change elsewhere force a different grouping?</h1>
+<p>29 December 2026 · Mathematical argument · <a href="#question">Question and hand cases</a></p>
+<p>Take an even ring of <strong>2m places</strong>, with m at least 3. There are k lights, one per occupied place, with 1 ≤ k ≤ m. The first view reports the strength sums in m fixed adjacent pairs, starting at 0 and 1. The second reports the other m adjacent pairs, starting with the last place and 0. Call each pair in the first view a cell. Cell i consists of places 2i and 2i+1. Treat indices around the ring cyclically.</p>
+<p>Keep the complete opening and closing fields fixed between two histories. Use the same number of displays and keep the first view throughout. Give every occupied site on every intermediate display strength 2. This makes the number of lights in each cell the same across histories at each step. We need that equality of counts for the first bound. We do not need to change the starting amounts to change the assignment.</p>
+<p>Consider only legal histories whose fields are uniquely determined by the views and whose transitions admit complete one-to-one assignments. Each light can stay or move one place. There is no further restriction on combining assignments across steps. We compare sets of possible mappings from opening sites to closing sites. The strongest examples below force different origins for the very same final site.</p>
+<h2>Result</h2>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Lights</th>
+<th>Fewest intermediate displays on which the second view must change to force different origins in some pair of histories</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2k &lt; m</td>
+<td>Impossible, however long the histories</td>
+</tr>
+<tr class="even">
+<td>k &lt; m and 2k ≥ m</td>
+<td>Two. A change on isolated displays only cannot suffice. Two consecutive displays can.</td>
+</tr>
+<tr class="odd">
+<td>k = m</td>
+<td>One can suffice.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The minimum is over choices of endpoints and lengths. It need not be attainable for any one fixed start or finish. A change means changing the <strong>whole report from one view on one display</strong>. It may alter several of its measured sums. The claim is about changing one forced partner into a different forced partner. It does not promise identical lists, identical reports about visits, or immunity to a change from a single possibility to several.</p>
+<p>Only the six-place receiver belongs to the old study. The statement for larger rings concerns a mathematical extension with the same rules.</p>
+<h2>Why sorting can be used in the proof</h2>
+<p>If a transition has an assignment crossing no particular cut in the ring, open the ring at that cut. On the resulting line there is a legal assignment from the first occupied site in order to the first new site, the second to the second, and so on. Indeed, if two assignments cross, swapping their destinations still leaves both within one step. With sites one unit apart the only strict crossing exchanges adjacent sites. Staying at those sites removes it. Repeat to eliminate crossings. This proves existence. It does not say the receiver sorts the assignments this way.</p>
+<h3>When the ring is sparse</h3>
+<p>At a single transition choose a legal assignment in each history. There are m edges between the fixed cells. Each assignment traverses at most k such edges. If 2k &lt; m there is a boundary neither traverses. Use the same cut there and sort both transitions as above.</p>
+<p>For each display identify positions across histories by their rank starting at 0 in the usual numbering. The rank where the cut starts depends only on the counts in the intervening cells. Those counts agree across histories, both before and after the step. The two sorted transitions therefore map the same old ranks to the same new ranks. The cut can be different on the next step. The rank correspondence at the shared display is unchanged. Compose. The two histories have <strong>at least one complete opening-to-closing assignment in common</strong>. They cannot force different origins.</p>
+<h3>One differing display with a common gap</h3>
+<p>Whenever k &lt; m, there is an empty cell in the unchanged view of that display. Cut <strong>inside</strong> it. Both endpoints of this cut are empty at the intermediate time in both histories. No assignment can cross that edge on either adjoining step. Sort those two steps from the same cut. The combined mapping from the earlier unchanged display to the later unchanged display is identical in the two histories. Use any common assignments everywhere else. The same argument works separately for any number of isolated differences. Two such intervals may meet at an unchanged display.</p>
+<p>The common gap alone suffices here. Neither the same internal records on the changed display nor a unique global assignment was assumed. In particular if some cell is empty, the one-display obstruction applies even for more lights.</p>
+<h3>Why these fields can actually be separated</h3>
+<p>For two fields with identical adjacent sums, differences at neighbouring sites are negatives of one another. Differences therefore alternate with a single magnitude around the ring. If a field has a zero at an even site and another at an odd site, any nonzero such change makes some entry negative. All fields used below have both kinds of zero. When k &lt; m this is automatic.</p>
+<h2>Two changed displays suffice as soon as 2k ≥ m and k &lt; m</h2>
+<p>Choose k of the m cells around the ring with gaps of one or two cells between successive selected indices. For example, use m−k gaps of two and 2k−m gaps of one in any cyclic order. At least one gap is two. Call this set S. Start at the first site of each cell in S. End at the first site of each cell <strong>one cell ahead</strong> of S. Use two intervening displays.</p>
+<ul>
+<li>In the first history, go to the second site of each starting cell, then take one further step forward. Stay for the last display.</li>
+<li>In the second, stay for the first step. For each starting cell i, let p be the previous selected cell in cyclic order. If i is one after p, stay. If i is two after p, step back one site. In either case the light is now in cell p+1. Finish at that cell's first site.</li>
+</ul>
+<p>On the first intervening display both histories occupy precisely S, one light per cell. On the second they both occupy precisely the cells one ahead of S. The other view changes at both times. All paths are forced.</p>
+<p>In the first history the first light of each consecutive run of selected cells cannot take the preceding vacant cell. It must go forward. Its successor must go forward too. This forces the first step. On the second step the first light in each run cannot move back to a first site in a cell with no preceding selected cell. Propagate again. The last step is between identical sets of separated even sites.</p>
+<p>In the second history a first site in the second intervening display could be supplied only by itself. A second site there is in a previously unselected cell and can be reached only from the first site of the following cell. On the last step its forward destination is absent because its own cell was unselected at the start. It must go back to the first site of its cell. Every stationary first site can only stay.</p>
+<p>Thus the two histories send each opening to different destinations. An opening of strength 1 and the other openings of strength 3 can expose a selected difference in the subsequent mean comparison at a fixed destination. The <a href="#question">six-place example</a> uses the same principle.</p>
+<h2>A single distant difference suffices at k = m</h2>
+<p>Write L = 2m. Choose d from 1 to m−2. Use the following sets of occupied sites. Successive entries within each range differ by two.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Display</th>
+<th>Occupied sites</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Opening</td>
+<td>Evens 0 through 2d−2, odds 2d+1 through L−3, and L−2</td>
+</tr>
+<tr class="even">
+<td>Middle in the first history</td>
+<td>Evens 0 through 2d−2, odds 2d+1 through L−1</td>
+</tr>
+<tr class="odd">
+<td>Middle in the second</td>
+<td>Replace 2d+1 by 2d in the first middle display</td>
+</tr>
+<tr class="even">
+<td>Finish</td>
+<td>0, odds 1 through 2d−1, evens 2d+2 through L−2</td>
+</tr>
+</tbody>
+</table>
+</div><p>Give the opening 0 strength 1 and L−2 strength 3, the rest 2. After that every occupied site has strength 2. Both middle displays put one light in each cell of the unchanged view. Only the two sums of the other view adjacent to the shifted pair change. All fields have a vacant even and odd place.</p>
+<p>On the first step, 0 at the middle can only take the old 0. The last site therefore takes L−2. All other lights stay apart from the indicated shift in the second history. Each remaining destination has its own available predecessor only, after L−2 has been taken. In particular <strong>the two earlier records at 0 and L−1 available to the final 0 agree exactly across histories</strong>.</p>
+<p>On the second step, in the first history, the final site 2d−1 can take only 2d−2. Then 2d−3 can take only 2d−4. Work backwards through the odd destinations to 1. The middle 0 has to go to 1. The final 0 therefore takes L−1. The remaining assignments along the other side are forced in succession.</p>
+<p>In the second history the final site 2d+2 can take only 2d+3. Work forwards through the even destinations to L−2. This uses L−1 there, leaving 0 to supply the final 0. Again the others are forced.</p>
+<p>So the current strength 2 compares with 5/2 in the first case and 3/2 in the second. Taking d near m/2 places the only moved light arbitrarily far from 0 as the ring grows. <strong>There is no fixed radius around the target that supplies this comparison on every ring in the family</strong>, even granting all earlier local records and all readings in that radius. Here distance refers to sites and the neighbouring sums they affect. A message from outside the radius could of course convey the difference. A succession of nearby exclusions can do that work. The proof does not require an instantaneous distant effect or a particular means of computation.</p>
+<h2>What can still be wrong</h2>
+<p>The mechanism can be wrong about actual sources if replacement is allowed. Losing an observation, allowing jumps, encoding unequal strengths in the same sum, or carrying further restrictions across steps can change the comparisons. A list of allowed journeys is an examiner's tool. It does not entitle us to attribute an explicit journey list to the recipient. The <a href="#plan">test plan</a> separates the arithmetic from which contributions the old procedure actually uses.</p>
+<h2>An exact alternative for this kind of grouping</h2>
+<p>There is a way to find the possible partners without constructing every complete history. This is the familiar alternating-cycle argument for bipartite matchings, applied here. It requires one-to-one continuation between two known finite sets, equal in size. It applies to any number of senses providing the eligibility information.</p>
+<p>First find one complete legal assignment, if there is one. Start empty. Add a pair when possible, or follow a chain from an unused old site through a possible new site, back through that site's current assignment, and so on to a free new site. Exchange the used and unused links on that chain. If an old site remains unmatched and no such chain exists from it, every reachable new site is already taken by another reachable old site. Together with the starting site there are more of these old sites than possible destinations. A complete assignment is impossible.</p>
+<p>Given a complete assignment, draw an arrow between old sites u and v if u could serve the destination now given to v. For a different proposed link from u to v's destination, ask whether there is a path back from v to u. If so, rotate the assignments on the resulting cycle. That exhibits the link. Conversely any other complete assignment permutes the old suppliers of the destinations. Its changed links form cycles, so every changed link passes the test. A link already used obviously qualifies.</p>
+<p>This finds exactly which old sites may feed each new one. When eligibility depends on positions alone, a possible history ending at an old site can use any such link. Its companions can take the other links of a completing assignment. Apply the argument step by step. The same conclusion need not hold if movements depend on the past payload, or if two separate answers must be attainable in the same history. The method does not keep all correlations and says nothing about the number of different payloads a single site can acquire.</p>
+<p>A simpler rival would repeatedly take a pair required by a single old or new site with only one option, remove those two sites, and allow all remaining links. It works for the forced steps we used above. We should test its range before recommending it.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="group"><h1>When does an eligible partner have to be left out?</h1>
+<p>29 December 2026 · Further deductions before the test · <a href="#limits">Bounds</a></p>
+<p><strong>Consider a group of earlier readings that between them can go to exactly as many places as there are readings in the group.</strong> Every one of those places is needed. An earlier reading outside that group cannot go to any of them, even if it could reach the place in isolation.</p>
+<p>Is this just one reason a possible-looking link can fail? Under finite one-to-one continuation it is the <strong>only</strong> reason. This gives a general explanation of the exclusion, with one or many contacts and any arrangement of possible destinations. It requires a feasible complete assignment, equal finite numbers on the two sides and no further conditions on a combination of links. It does not require a ring.</p>
+<p>Finiteness matters. With destinations 0, 1, 2 and so on indefinitely, let each numbered old reading reach its own number or the next one. Add an old reading that reaches only 0. The numbered readings have as many possible destinations as members in the sense of infinite cardinality. Nevertheless all can move up one place and leave 0 for the extra reading.</p>
+<h2>Why the converse holds</h2>
+<p>Take a complete assignment. Consider an eligible link from an earlier reading u to the place currently supplied by another reading v. Begin with v. Include the old suppliers of every place v can reach. Repeat from the readings just included until no more can enter. This is a finite set.</p>
+<ul>
+<li>If it contains u, there is a chain from v to u. Let each reading on the chain take the next one's place. Give u the place originally held by v. We have just made a complete assignment containing the link.</li>
+<li>If it omits u, every place any member can reach is already assigned to another member or itself. The reachable places are exactly as numerous as the members. This group needs v's place and excludes u.</li>
+</ul>
+<p>This is a form of the classical matching argument, equivalent to the <a href="#limits">cycle test</a>. It also gives a precise account of necessity for a <strong>particular</strong> old contribution. At least one candidate for a destination must survive. If every other candidate is excluded by such a group, that one must supply it. Different groups can explain different exclusions. More than one surviving link can give the same sign.</p>
+<p>The group need never have a name in the mechanism. The comparison, the use of the assignment and the examiner's reason for ruling out another assignment are distinct. In the existing Circle, enumeration of legal assignments does the work.</p>
+<h2>When does repeatedly taking a sole option suffice?</h2>
+<p>The simple procedure uses a pair as soon as an old site has one remaining destination or a destination has one remaining supplier. Remove those two sites and continue. Such a step is necessary in every complete assignment. On a feasible input, when the procedure can go no further, every remaining site has at least two options.</p>
+<p>On rings of at least six places, <strong>up to four lights</strong>, all links then remaining really can be used individually. Suppose some cannot. The preceding argument gives a group occupying exactly its own destinations and excluding some outside link. Each old member needs at least two choices, so the group contains at least two old sites. Each destination outside the group needs at least two suppliers, all from outside. With at most four old sites left this forces two inside and two outside.</p>
+<p>Each old site inside can reach both destinations inside. Each outside destination can be reached from both outside old sites. On this ring the only two old sites sharing two destinations are adjacent, and those destinations are those same two sites. Therefore both groups have identical old and new positions. Any proposed link across the groups could simply be exchanged with its reverse, with everyone else staying. This contradicts the exclusion.</p>
+<h2>A consequence for six places</h2>
+<p>Five occupied places leave one vacancy. If the old and new vacancy agree, any eligible movement can be paired with its reverse. The same holds for six occupied places. Otherwise start at the site about to become vacant. Shift everyone from there up to the previously vacant place by one step along either arc between the vacancies. Everyone off that arc can stay. This realises every directed edge along either such shift. A reverse move between two interior neighbours can be made by exchanging them while shifting along the other arc. This covers every individually eligible movement.</p>
+<p>Thus for <strong>every feasible step</strong> of this six-place rule, repeatedly acting on sole options suffices for individual links. As long as later eligibility depends on position alone, the same holds for the collection of possible records at a single site at any later time, keeping count, total and visits together within each record. Continue each earlier record along every individually possible link, taking unions at each site. A legal past containing that record can be combined with any compatible full movement using that link. Conversely every legal path uses one of those links. This proves the claim by induction. Conflict detection is a separate requirement.</p>
+<p>When jointly attainable reports matter this argument stops. From sites 1 and 2 back to 1 and 2, either previous light can reach either place. With opening amounts 1 and 3 and then 2 at both places, each site permits either above or below. The two increases cannot occur together. The two decreases cannot occur together either. A consumer that combines the separate lists freely would admit both spurious pairs.</p>
+<h2>Five lights can defeat this procedure elsewhere</h2>
+<p>Consider eight places in a ring. The old sites are 0, 1, 2, 4, 5. The new sites are 0, 1, 3, 4, 5. Every site on both sides has at least two options. No sole option can start the procedure. Yet the two old sites 0 and 1 between them can occupy only 0 and 1. Both are needed. So the old 2 cannot supply 1. It has to supply 3. The old 4 therefore cannot supply 3 either. The assignment in which all others stay shows that the step is possible.</p>
+<p>Give 2 the opening strength 1, and every other occupied place 2 throughout. At 1 the comparison under the supplied rule must be equality. A reader permitting 2 as well adds an increase. Exactly the same obstruction works on larger even rings. This is a mathematical example outside the six-place implementation. The missing constraint concerns groups, even when there is no uncertainty about the incoming values.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="plan"><h1>What makes two readings count together?</h1>
+<p>29 December 2026 · Starting question, before inspecting further cases · Local starting edition 10163c2</p>
+<h2>The act to explain</h2>
+<p>Take a recipient that can apply an incoming contribution to a comparison or update involving an earlier one. There are at least two earlier candidates. Keep their payloads and order, and the later payload, the same between histories. The study concerns <strong>which earlier contribution enters the same application as the later one</strong>. A different sign on the answer, a missing reading or a different number of applications would not by itself settle this.</p>
+<p>By an application I mean a particular exercise of an operation we can locate independently of which result we expect. Begin with the incoming amount going into a comparison with a prior amount or into an update of an existing record. Identify which operation and which receiver before selecting any test histories. Ask what, if anything, changes for a further use. The occurrence of contact, where it is registered and the use of that registration can be different events.</p>
+<h2>Starting conjecture and objections</h2>
+<p>Suppose a difference in the way contact occurs can change which earlier effect the same incoming value acts on. My initial conjecture is that something available to this recipient must distinguish the possible applications, and its activity must turn that difference into a selective dependence on earlier contributions. Try to defeat the stronger suggestion that this always needs an earlier assignment held separately from the operation. Try to produce the same consequences by changed availability, a supplied destination, a single indiscriminate aggregate, a fixed count, or a fresh calculation at use. Check the case where the outside histories differ and nothing distinguishable reaches the receiver. Seek a condition that applies with any number of senses and say when a particular choice cannot be warranted by the available distinctions.</p>
+<h2>What is already known</h2>
+<p>The previous study found that a contact can change which earlier rows contribute when the rows are given. A temporary joint response can be overwritten. A late calculation can reproduce final comparisons. No assumption that different studies form one machine. No requirement to discover the origin of the rule, recognise a mistake or justify a conjecture.</p>
+<p>Before any experiment, read earlier constructions, work out the general argument and a rival, state the grants, derive opposing predictions and arrange an independent audit. Correct any exposed defects before testing. An experiment must leave room for the proposed account to fail.</p>
+<h2>Before running anything</h2>
+<p>29 December 2026 · First proposed comparison · <a href="#question">Argument</a> · <a href="#limits">Bounds and rival</a></p>
+<p>The operation is the comparison at the specified final site in the original Circle, followed by the update at that site. Record the inputs to that comparison separately from the output and the stored result. The existing two-light survey, its plan 08, the timing study, the earlier use of one assignment and the procedure have been inspected. The two-light hand cases can occur in those tables. Treat these as reinterpretations and targeted replays. The three-light case uses the same receiver beyond the two-light survey. The larger rings are deductions and separate mathematical checks.</p>
+<h3>Risk the prediction on the old recipient</h3>
+<ol type="1">
+<li>Give the existing procedure only the two triples of sums at each display. Supply no routes. Test the two blocks and the two three-light histories in the argument. Preserve the actual earlier totals, counts and visit sets that reach the target and the records after update. Separately establish admissibility and possible origins from position changes. Any different use or extra sign in a predicted forced case calls the reading of the mechanism into question. A change in origin without any use of its earlier strength would defeat the stronger attribution to the strength comparison.</li>
+<li>For 034 through 035 or 025 to 014, the two candidates at 0 and 5 should be identical across the two histories before the final call. At 0 expect below and above. Vary opening 0 and 4 independently across strengths 1, 2, 3. With the middle and final strengths fixed at 2, only changing 4 should affect the first target mean and only changing 0 the second. Hold amounts equal for a control in which the sign fails to reveal origin. Give the same inputs to the older version allowing reuse. Expect both earlier records at 0 in both histories for the original 1 and 3. Restore the ordinary version. A rule using the target's candidate records only cannot produce both different singleton signs under the ordinary rule.</li>
+<li>Use copies just before the last call. Exchange the two candidate <strong>totals alone</strong>, exchange just the remote site using the other reachable state, then restore. Check reachability. A bypass relying only on the remote sighting will ignore the totals. A reader using only the local records will ignore the remote site. Trace whether the earlier report itself enters the calculation. Repeat one identical final display or another named legal continuation to check what survives. A full reconstruction from the tape can still match ordinary results. We do not infer an early identity judgement.</li>
+<li>For two lights, include the two mixed intermediate displays as conflicts. Also use 12 to 12 through 12 versus 03. One changed view should leave both opening partners in the first case and only one in the other. Test repeated blocks with one through five choices, all orders. Cross both penultimate amounts 3,1 and 1,3 with each one-block route. A pure exchange counter or sign copy cannot explain a final equality after the previous signs still disagree. Use the two chosen controls to tell a routed total from a fixed response to a route.</li>
+<li>Search every three-display field history on six sites with two and three occupied places, unique separation and legal complete assignments. Set later strengths to 2. Compare attainable pairs of middles with identical first view and fixed endpoints. Seek disjoint opening origins for a common target. Distinguish a changed possibility set from opposite forced partners. Check by independent enumeration of movement and by the actual old procedure with distinct initial strengths. An empty set or a failure to separate is no choice. Compare the hand constructions for other sizes independently where practicable. Finite results cannot establish the unbounded claims.</li>
+</ol>
+<h3>Could the simpler process do the work?</h3>
+<p>Test a stronger and fallible claim about formation. For every feasible single step on uniquely separable six-site fields with equal numbers of lights, the repeated sole-option procedure in <a href="#limits">the proof</a> should leave exactly the individual links that can occur in some complete assignment. Discard neither direction of sole options. Consider all positive occupancies with strength 2. Use positions only. Also check whether one simultaneous round is enough. A leftover link absent from every complete assignment refutes the corresponding proposal. A sound procedure must preserve every usable link. Detect infeasibility separately. For a fixed eligible graph, ask whether the distinction could enter a comparison by giving an opening site a different amount.</p>
+<p>Contrast the exact cycle calculation with direct enumeration. Verify all separable six-site cases in the existing procedure. Try the same mathematical question on eight and ten places. These latter fields do not go into the six-site recipient. I expect a limit to simple deletion. A possible obstruction on ten places has old sites 0,1,2,3,4,6,7 and new sites 0,1,3,4,5,6,7. The pair 0 and 1 may make both demands on destinations 0 and 1 without either having a single option. This is a hand lead, supplied before the search. Whether earlier failures exist on the smaller rings or for smaller populations on these rings needs checking. Keep the smallest case within this declared search even if it changes the proposal.</p>
+<p>The three rivals are unrestricted local use, repeated forced assignment and exact shared feasibility. A test where they agree leaves the mechanism open. In particular the sparse forced examples cannot distinguish the last two. The supplied movement and coverage rules, not reasoning by Ada, give this problem its form. No claim about finding those rules, forming a shared display in the first place, or judging its truth is being tested.</p>
+<p>For the further use in check 3 present 245 with strengths 2 after 014. Only the record at 0 can then go to 5, since 1 must serve 2 and 4 must serve 4. Expect the same direction of comparison there on totals 7 and 5 over three. Presenting 014 again would instead allow an exchange of adjacent lights. Count a change of one view at a time as a whole three-sum report, holding every other such report fixed. Only the investigator knows the frame index, permitted contrasts and origin calculation.</p>
+<h2>Corrections before the first run</h2>
+<p>The earlier proposal is preserved above. The following changes govern the test. No experiment has yet run. The first version is at 16a5a96.</p>
+<ul>
+<li>The display number is recoverable from each successful record's count. No separate time label or route is sent. The prior sign report itself does not feed either the update or the next calculation. The comparison and the update take the same earlier record. Record the operand actually received, its use and the updated record, separately from later interpretation.</li>
+<li>With reuse allowed from the opening, the path 0 to 5 to 0 adds another record with total 3 and visits to 0 and 5. It can duplicate an existing sign. Allow reuse <strong>only at the last call on copies</strong> as well. In that case two old records should appear. Check the unchanged starting procedure again. Keep distinct inputs separate from repeated invocations and from distinct reports.</li>
+<li>In the original example, putting 3's old record at 2 without updating its visits makes an impossible history. Moving the entire record changes both position and visits. For a pure change of position, prefix the example with <strong>025</strong> at strengths 1, 2, 3 and give 034 and all subsequent displays strength 2. The first transition forces 2 to 3. The next leaves visits to 2 and 3 in either remote record. Compare the states before 014. Only that position should differ. Predict earlier means of 7/3 and 5/3. Check the complete states against ordinary reception after the exchange. The alternative 024 start is invalid for this test. Its alternating occupied sites allow several fields with the very same sums.</li>
+<li>A switch taking 5 whenever the remote position is 3 and 0 when it is 2 also passes the original amounts and exchange checks. Keep the whole 034 to 025 prefix and change the last display from 014 to <strong>013</strong> or <strong>012</strong>. At 013 only 2 can supply 3, so 1 needs 0 and 0 takes 5. At 012 only 0 can receive 5. The predicted sign at 0 reverses from above to below. Both sums directly covering 0 stay fixed. Only the first view changes for 013. This tests the switch outside the fixed-endpoint theorem. It leaves a switch responsive to the whole situation open.</li>
+<li>Distinguish the history that supplied a contribution from a record that identifies its source. Give all lights 2. Compare Return–Exchange–Exchange with Exchange–Exchange–Exchange. Before the last 25 both records have traversed all six places, with count 9 and total 18. The entire state should agree across histories although the origin entering 2 differs. Lower just the opening 2 from 2 to 1. Expect 17 in the first case at the predecessor of 2 and 18 there in the other. No final identity label is implied.</li>
+<li>An exhaustive field sweep at uniform 2 is a test of that family only. Separation can also be secured by the upper bound 3. For every occupied subset of the six sites find a uniquely separable example if one exists, test every equal-sized pair of such subsets, and include the impossible transitions separately. Compare the links the old recipient applies to the full positional calculation. Check 12 to 12 for the loss of joint answers under independent recombination and 014 to 014 for two calls on the single possible link to 4. Both claims go beyond the list of possible individual links.</li>
+<li>The <a href="#group">additional deductions</a> settle two planned questions by hand. Single-site possibilities in this six-site model cannot separate repeated elimination from exact assignment. A single simultaneous round should already fail at 0123 to 1234. On eight and ten sites 01245 to 01345 defeats repetition. Check this and search the declared families for smaller contradictions. Appraise the six-place receiver by its actual route and the opposed controls. The larger checks exercise mathematics only. No search result counts as an independent prediction of a case already identified by hand.</li>
+</ul>
+<p>The general claims concern permitted assignments. The new tests can contradict our reading of the working receiver, show a missing condition in a proof, or distinguish specified rivals. Reproducing the stipulated movement law would not explain how it arose.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><section id="check"><h1>What makes two readings count together?</h1>
+<p>29 December 2026 · <a href="#answer">Report</a> · <a href="#plan">Plan and revisions</a> · All studies</p>
+<h2>The first contrast</h2>
+<p>Open at places 0, 3 and 4 with amounts 1, 2 and 3 in that order. All later occupied places show 2. Read 035 as places 0, 3 and 5. The old Circle receives just the two triples of adjacent sums on each display. Each light may stay or move one place around six sites. Each must continue once.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Displays</th>
+<th>Earlier records in range of final 0</th>
+<th>Actually used at 0</th>
+<th>Further use at 5 on 245</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>034, 035, 014</td>
+<td>0 with total 3 and 5 with total 5, each over two</td>
+<td>5. Below, new</td>
+<td>Below, again</td>
+</tr>
+<tr class="even">
+<td>034, 025, 014</td>
+<td>The same two records</td>
+<td>0. Above, again</td>
+<td>Above, new</td>
+</tr>
+</tbody>
+</table>
+</div><p>Both numerical candidates remain present. Changing the position of a different light changes which of the candidates is needed elsewhere. The measurement, separation of each display, possible moves, use exactly once, comparison, visits and update were supplied. The particular continuations proceed from the sums. The investigator records the inputs to the automatic operations, intervenes on copies and infers which earlier contributions reached each comparison. No external names, chosen assignment or schedule of future displays is sent to Circle.</p>
+<h2>Inspect or replay</h2>
+<p>Run from the repository root with Python 3.11 or later. No network or external packages are needed.</p>
+<div class="sourceCode"><pre class="sourceCode sh"><code class="sourceCode bash"><span><span class="ex">python3</span> <span class="at">-ISB</span> tools/replay.py count-together</span></code></pre></div>
+<p>Expected final line is <code>Passed  count-together</code>. The replay compares the five regenerated outputs byte for byte with the saved files. The staged inputs are five unchanged files of What got stronger? at local base 10163c2. The procedure checks their digests. Normal operation leaves the records untouched.</p>
+<div class="table" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr class="header">
+<th>Result</th>
+<th>How to find it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Actual operands · Procedure</td>
+<td>Under three → incoming, compare 035 and 025. Read before, at_014 and at_245. For a change in position alone compare longer_prefix and after_longer_prefix. Under two, equal_whole_states contains the identical records with different pasts.</td>
+</tr>
+<tr class="even">
+<td>Six-place comparisons · Procedure</td>
+<td>three_displays_by_occupancy counts individual target sites separately from pairs of histories. one_step_by_occupancy gives every representative and the unresolvable supports.</td>
+</tr>
+<tr class="odd">
+<td>Bounds · Procedure</td>
+<td>The two families up to 40 places and small searches for disjoint sets of complete mappings. The latter need not give two forced origins at one target.</td>
+</tr>
+<tr class="even">
+<td>Alternative procedures · Procedure</td>
+<td>In each ring, read totals and witnesses. On eight sites look for 01245 to 01345. This is a separate positional calculation.</td>
+</tr>
+<tr class="odd">
+<td>Independent totals · Procedure</td>
+<td>An additional check written after seeing the results. It counts the destinations of every subset. It imports neither the old receiver nor another calculation.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The operands and fields programs observe the specified comparison and update arguments of the toy recipient. One accepted arrangement can exercise the same comparison as another. Counts of calls, distinct old records, different reports, possible origins and complete assignments are different quantities. The examiner also uses an unobserved copy for the selected operand tests. Larger rings are not implemented by the old receiver.</p>
+<p>The <a href="#plan">first plan</a> preceded review and the <a href="#limits">finite bounds</a> preceded the checks. The smaller counterexample and corrected controls were derived before running. The enumeration could expose an error in the proof or its application. Agreement does not determine how the supplied conditions arose.</p>
+<p class="back"><a href="#top">Return to contents ↑</a></p></section><p><small>Offline edition · 29 December 2026. The evidence files and replay instructions are also available in the study archive.</small></p></main></body></html>

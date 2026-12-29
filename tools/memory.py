@@ -345,6 +345,9 @@ class Book:
                 print("Review before using", k, "— see", ", ".join(outstanding(task)))
         for field in ("why", "last", "next", "test"):
             print(field.title(), "—", current_use(item) if field == "next" else item[field])
+        if "circularity" in self.rules:
+            print("Before investigating —", self.rules["circularity"]["title"],
+                  "See memory/clarifications.md#circularity.")
         print("Return order", " → ".join(reversed(self.head["returns"])) or "empty")
         for status in ("waiting", "deferred", "superseded"):
             for k, v in self.tasks.items():
@@ -475,6 +478,9 @@ def pages(b):
             "Check the [distinction between deduction and criticism](clarifications.md#logic), "
             "[who did what](clarifications.md#credit) and [the place of questions](clarifications.md#automatic). "
             "The [comparison of earlier titles](../sources/path-guide.md) helps identify reused work."]
+    if "circularity" in b.rules:
+        now.append(f"[{b.rules['circularity']['title']}](clarifications.md#circularity) "
+                   "Use the [check before and after a study](../agenda/episode.md#could-the-setup-already-settle-the-claim).")
     if b.pending:
         now += ["**Changes to mention before relying on them** — " + ", ".join(link(k) for k in b.pending)]
     visible = [k for k, v in b.tasks.items() if k != focus and v["state"] != "done"]

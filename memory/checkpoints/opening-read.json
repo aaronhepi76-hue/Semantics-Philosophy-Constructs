@@ -1,0 +1,44 @@
+{
+  "id": "opening-read",
+  "parents": [
+    "agenda-reported"
+  ],
+  "action": "advance",
+  "note": "Task one examined from surviving records. A practical crossing of contributions is determinate. A false report of the sender and its range depend on further facts. Task two is a proposal to read existing records. No new experiment.",
+  "focus": "one-selection",
+  "returns": [],
+  "updates": {
+    "directed-use": {
+      "state": "done",
+      "last": "Compared two explanations of the same preparation in reports/about-an-opening. The actual release was an earlier standard of the inquiry. A conditional use and an unconditional attribution remain distinguishable in principle. No exclusive attribution follows from the record. The paper arguments and independent review are complete.",
+      "next": "Reopen if evidence of the earlier preparation of this use settles whether a single address had to indicate the actual sender even on misleading timing. Distinguish a requirement to issue an address from a requirement about its truth."
+    },
+    "one-selection": {
+      "title": "Did two later activities use the same earlier selection?",
+      "state": "proposed",
+      "why": "An address can enter one act while an observer can reconstruct the same result later. Does any single selection actually enter two separately identifiable uses? We can ask this without assuming the address was a judgement of origin.",
+      "last": "Task one finished. In the two-opening composer each address makes one expression. The separate earlier comparison and the examiner do not supply two recipient uses. In the two-light calculation a single predecessor feeds two fields in one comparison. A shared restriction across activities still needs its own account.",
+      "next": "Read task 2 in reports/perception-agenda/programme.md and timing.md. Trace an accepted predecessor in experiments/what-changed/evidence/circle.py lines 22–35 into course.py lines 11–20. Identify which fields depend on that predecessor. Then name two distinct activities before tracing either one in a suitable existing record. Check the earlier second-use work and the deferred colour proposal for overlap. Avoid a new experiment.",
+      "test": "A fresh selection made without the first defeats the proposed sharing on that route. One earlier selection demonstrably entering both would defeat an account entirely by fresh choices. Outputs alone or two fields of a single result do not settle it. Leave it open if the history cannot decide.",
+      "depends": [
+        "subject-matter",
+        "perception-agenda",
+        "grounding",
+        "theory-first",
+        "automatic",
+        "what-changed",
+        "second-use",
+        "colour"
+      ],
+      "refs": [
+        "reports/about-an-opening/consequences.md",
+        "reports/perception-agenda/programme.md",
+        "reports/perception-agenda/timing.md",
+        "experiments/what-changed/evidence/circle.py",
+        "experiments/what-changed/evidence/course.py",
+        "experiments/second-use/README.md"
+      ]
+    }
+  },
+  "told": []
+}

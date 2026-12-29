@@ -1,0 +1,45 @@
+{
+  "id": "occasion-read",
+  "parents": [
+    "selection-reported"
+  ],
+  "action": "advance",
+  "note": "The third inquiry found a dependence on recovery and a partial match to the required joint use. Follow how a grouping is formed. The earlier question about which entries contribute already has a positive example. No study ran.",
+  "focus": "where-entered",
+  "returns": [],
+  "updates": {
+    "missing-reading": {
+      "state": "done",
+      "last": "Read the five original cases against an existing receiver. See reports/a-missing-occasion. A joint fall occurs and is overwritten. This device does not resolve unmarked loss. Greedy late reconstruction remains possible. The X and Y worker has a real later use, with the grouping supplied.",
+      "next": "Reopen with a previously specified recipient whose use combines ordered streams under unmarked loss and distinguishes disagreement from conflict. Keep the four and six occasion minima in their stated scope."
+    },
+    "where-entered": {
+      "title": "What makes two readings count together when their places have not been assigned together?",
+      "state": "proposed",
+      "why": "In the X and Y comparison, the contact changes which earlier rows apply. The examiner supplies the job and chooses the times. Changing a completed entry by hand tests the use of the relation and leaves its formation unexplained.",
+      "last": "Near has two operative consumers of one pickup. The X and Y worker in another study receives a selected pickup reply directly. No route through the first circuit to that worker is shown. A pairing by rank can form an intermediate conjunction that is overwritten before a contrary contact arrives.",
+      "next": "Read reports/a-missing-occasion/consequences.md, inside.md and rivals.md. Before inspecting further outcomes, identify a later use that can accept the same values with different assignments. Inspect the earlier work on assigning an entry, continuity and grouping before proposing any new comparison. Require a possible difference at the contacts that can change where a reading applies with relevant values and orders fixed.",
+      "test": "Separate grouping from a change of availability, supplied route or count, and later recalculation. Locate the first use and any overwritten result. If the recipient receives exactly the same effects in both histories, identify the missing input and stop. Do not repeat the search for recovery affecting row contributions.",
+      "depends": [
+        "another-occasion",
+        "missing-reading",
+        "one-past",
+        "subject-matter",
+        "perception-agenda",
+        "grounding",
+        "theory-first",
+        "automatic"
+      ],
+      "refs": [
+        "reports/a-missing-occasion/consequences.md",
+        "reports/a-missing-occasion/inside.md",
+        "reports/a-missing-occasion/rivals.md",
+        "experiments/second-question/README.md",
+        "reports/perception-agenda/programme.md",
+        "reports/one-selection/consequences.md",
+        "agenda/README.md"
+      ]
+    }
+  },
+  "told": []
+}

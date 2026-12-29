@@ -1,6 +1,6 @@
 # Computational Semantics and Fable Inquiry
 
-[**Resume the inquiry**](memory/README.md) · [Clarifications](memory/clarifications.md) · [What changed](memory/changes.md) · [Find prior work](memory/studies.md) · [Working instructions](AGENTS.md)
+[**Resume the inquiry**](memory/README.md) · [Clarifications](memory/clarifications.md) · [What changed](memory/changes.md) · [Find prior work](memory/studies.md) · [Working instructions](AGENTS.md) · [Scope of the public edition](sources/publication.md)
 
 **What does Ada have to be able to distinguish before she can observe that something has changed?**
 
@@ -13,6 +13,50 @@ The question is how the earlier readings came to count as readings of **the thin
 **Now suppose the new strength is 4.** Either average is lower. The increase follows even if we cannot say which earlier history belongs to the thing now at the top. [Does Ada have to know which one it was?](reports/whose-past/README.md) asks where identification matters, and [what could refute our account](reports/whose-past/criticism.md) of how a recipient makes the comparison.
 
 ## Continue from the latest studies
+
+[**How to test a research explanation**](workflow/START-HERE.md) · [Is the process working better?](workflow/REVIEW.md) · [Comparison with earlier decisions](reports/workflow-review/README.md) · [One study sheet](workflow/STUDY.md)
+
+[**Can the parts still work when the whole fails?**](reports/one-or-two/README.md) · [Illustrated report](reports/one-or-two/Read.pdf) · [Try five comparisons](reports/one-or-two/Read.html) · [Full text](reports/one-or-two/Read.txt) · [Evidence and replay](experiments/one-or-two/README.md)
+
+Ada can continue using an earlier 1 in one comparison and stop using it in another. Both connections remain individually possible. Their combination fails. [What does a later activity need to retain?](reports/one-or-two/retaining.md) The answer changes when it can use separated parts together, and again when fresh reports can arrive.
+
+[**Must the contacts happen together?**](reports/before-a-row/README.md) · [Illustrated report](reports/before-a-row/Read.pdf) · [Try the four comparisons](reports/before-a-row/Read.html) · [Full text](reports/before-a-row/Read.txt) · [Evidence and replay](experiments/unpaired-pulses/README.md)
+
+One pulse gets through while a switch is down. Another leaves it when it is up. If it stays up once it rises, the two passages can tell us which end rose first even if the reports arrive in reverse order. [What actually reached Ada's next observation?](reports/before-a-row/results.md)
+
+[**What makes two readings count together?**](reports/count-together/README.md) · [Illustrated report](reports/count-together/Read.pdf) · [Try the three comparisons](reports/count-together/Read.html) · [Full text](reports/count-together/Read.txt) · [Evidence and replay](experiments/count-together/README.md)
+
+Both earlier candidates can stay exactly the same while a third light changes which history must be used. [When does that become possible?](reports/count-together/limits.md) In a separate case the contribution of an opening reading is real even though the [entire remaining state](reports/count-together/results.md) cannot distinguish which reading it was.
+
+[**Was there another occasion?**](reports/a-missing-occasion/README.md) · [Two illustrations](reports/a-missing-occasion/Read.pdf) · [Compare the histories offline](reports/a-missing-occasion/Read.html) · [Plain text](reports/a-missing-occasion/Read.txt) · [Independent review](reports/a-missing-occasion/review.md)
+
+A break can restore a contact without producing a pulse. [An extra pulse can affect two paths without either sending a current](reports/a-missing-occasion/inside.md). Two senses together can require an extra change even when no report was missed. [What the existing receiver loses](reports/a-missing-occasion/recipient.md) narrows what a later process can recover.
+
+[**Can Ada use the same past twice?**](reports/one-selection/README.md) · [Two journeys](reports/one-selection/journey.md) · [PDF](reports/one-selection/Read.pdf) · [Try the nine cases offline](reports/one-selection/Read.html) · [Independent review](reports/one-selection/review.md)
+
+The other light rules out one past. A later strength comparison and a later visit both depend on it. The cases where [what Ada reports and what survives come apart](reports/one-selection/survival.md) give a new limit on what a later process could recover.
+
+[**What was the reading about?**](reports/about-an-opening/README.md) · [Two openings](reports/about-an-opening/uses.md) · [PDF](reports/about-an-opening/Read.pdf) · [Offline edition](reports/about-an-opening/Read.html) · [Independent review](reports/about-an-opening/review.md)
+
+The first opening sent the reading. Ada used the second record. What would make this a mistake for Ada? The first inquiry in the perception agenda separates using an address from reporting a source.
+
+[**Which past belongs to this reading?**](reports/perception-agenda/README.md) · [Research agenda](reports/perception-agenda/programme.md) · [Reading copy](reports/perception-agenda/Read.pdf) · [Offline edition](reports/perception-agenda/Read.html) · [What the criticism changed](reports/perception-agenda/review.md)
+
+Two registrations can be accurate even when their combination is false. What made them observations of one occasion for this recipient? The new programme takes priority over the proposed clock experiment.
+
+[**Can Ada compare durations without a common clock?**](reports/comparable-intervals/README.md) · [Short reading copy](reports/comparable-intervals/Read.pdf) · [Full offline reader](reports/comparable-intervals/Read.html) · [First answer](reports/comparable-intervals/first-answer.md) · [What three readers changed](reports/comparable-intervals/audit.md) · [What must survive](reports/comparable-intervals/memory.md)
+
+The clocks can agree at each instant while an earlier measurement and a later one no longer correspond. This is an argument before experimentation.
+
+[**What changed when the last shared example expired?**](reports/shared-example/README.md) · [Try all three studies](reports/shared-example/Read.html) · [Why three and seven?](reports/shared-example/review.md) · [Six or twenty-one messages](experiments/shared-example/README.md)
+
+[**What can reach a later activity?**](reports/passage/README.md) · [Try both studies offline](reports/passage/Read.html) · [The 30 cases](reports/passage/cases.md) · [Prediction](agenda/before-passage.md) · [What the review changed](reports/passage/review.md) · [Deferred timing proposal](agenda/before-alignment.md) · [One continuation and several copies](experiments/one-path/README.md)
+
+[**What stopped when the pairing stopped?**](reports/after-use/README.md) · [Interactive study](reports/after-use/Read.html) · [Before the test](agenda/before-after-use.md) · [Matched histories](experiments/after-use/evidence/order.txt) · [Evidence and replay](experiments/after-use/README.md)
+
+[**Could the simpler rule work?**](reports/audit-potential/README.md) · [What four comparisons settled](reports/audit-potential/results.md) · [Why keep 1.1a?](reports/audit-potential/scope.md)
+
+[**What did the question require?**](reports/creative-review/README.md) · [Current audit rule](memory/audit-runs.md) · [Assigned review only](.agents/skills/hard-to-vary/README.md) · [Scientific calculations](experiments/creative-audit/README.md)
 
 [**Which opening supplied the reading?**](reports/late-reading/README.md) · [Try the two histories](reports/late-reading/Try-the-timing.html) · [Pinker and the engineering of perception](reports/late-reading/pinker.md) · [Predictions and replay](experiments/late-reading/README.md)
 
@@ -50,9 +94,9 @@ The question is how the earlier readings came to count as readings of **the thin
 
 ## What remains open
 
-Can Ada withdraw a particular use of an accurate reading while retaining the reading itself? In [one timing study](reports/late-reading/README.md) a real interval of five ticks survived even when neither delivery took five ticks. [The next proposal](agenda/README.md) returns to the earlier shutter question with a connection made by the recipient. It asks what survives after a new contact rules out a common duration.
+[The two original wires](reports/one-or-two/question.md) admit the same finite reports with one enduring switch or two. A restriction can reach a later use without settling that difference. In the new study we supplied which connections could be tried. [How could a new connection become available in the first place?](agenda/README.md)
 
-A separate question remains. When two answers change together, did Ada use one earlier connection twice? She could have kept the displays and calculated each answer separately. The [proposed return trip](agenda/whose-past.md#why-a-return-trip-helps) asks what would contradict these accounts. The [shutter calculation](experiments/receipt-logic/README.md) and the [proposal about withdrawing one use of a reading](agenda/receipt.md) belong to a later enquiry.
+Earlier questions have different conditions. We traced how a past enters [two observations](reports/one-selection/README.md) within a single activity. [Withdrawal of one use of a reading](agenda/receipt.md), [matching intervals](reports/comparable-intervals/README.md) and the [shutter calculation](experiments/receipt-logic/README.md) are separate enquiries.
 
 ## Check a result
 
@@ -65,4 +109,4 @@ python3 -ISB tools/replay.py
 
 Each investigation distinguishes what the designer supplied, what the recipient prepared and used before the relevant outcome, and what a later interpreter inferred. There is no objective to maximise. We use evidence to try to refute conjectures. Agreement with a prediction gives the conjecture no justification.
 
-*Research edition · 28 December 2026 · LLM-assisted. [Original paper and path changes](papers/what-got-stronger/README.md#where-the-first-edition-went) · [Separate Computational-Semantics reference project](https://github.com/aaronhepi76-hue/Computational-Semantics/tree/1fe1c1452b334591dbfba8f62c6268b98324b0fc)*
+*Research edition · 29 December 2026 · LLM-assisted. [Original paper and path changes](papers/what-got-stronger/README.md#where-the-first-edition-went) · [Separate Computational-Semantics reference project](https://github.com/aaronhepi76-hue/Computational-Semantics/tree/1fe1c1452b334591dbfba8f62c6268b98324b0fc)*

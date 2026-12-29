@@ -1,0 +1,457 @@
+{
+  "extra": {
+    "ambiguity_without_eight": [
+      [
+        20,
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        21,
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      [
+        21,
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        22,
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      [
+        30,
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    ],
+    "ambiguity_without_twelve": [
+      [
+        20,
+        [
+          1,
+          1,
+          4
+        ]
+      ],
+      [
+        21,
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      [
+        21,
+        [
+          1,
+          1,
+          4
+        ]
+      ],
+      [
+        22,
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      [
+        23,
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      [
+        30,
+        [
+          2,
+          4,
+          4
+        ]
+      ],
+      [
+        30,
+        [
+          3,
+          4,
+          4
+        ]
+      ],
+      [
+        31,
+        [
+          3,
+          4,
+          4
+        ]
+      ]
+    ],
+    "greedy_misses_known_maximum": {
+      "actual": 1,
+      "dots": [
+        2,
+        2,
+        2
+      ],
+      "lengths": [
+        7,
+        7,
+        8
+      ],
+      "maximum": 2,
+      "total": 22
+    },
+    "same_longest": [
+      {
+        "actual": 1,
+        "dots": [
+          0,
+          2,
+          3
+        ],
+        "lengths": [
+          1,
+          8,
+          12
+        ],
+        "maximum": 2,
+        "total": 21
+      },
+      {
+        "actual": 1,
+        "dots": [
+          0,
+          2,
+          3
+        ],
+        "lengths": [
+          2,
+          7,
+          12
+        ],
+        "maximum": 1,
+        "total": 21
+      }
+    ]
+  },
+  "input_files": {
+    "boat": "ceb71b37754b9c92ac6725edde1a4d66f44877504ecd7fa7f233a1e00b125a18",
+    "poems": "9906fcfcbde71cbf2156768778644a62b23969391170c48833e95c411bd9c99a",
+    "ties": "057949629e11be3a1257872257cb5329b241d77963340b83cfdad726b458f432",
+    "tiles": "bc59960a2ba60aa476fd9891d39aa7359eb4505c8ba743384575827c9f64319b"
+  },
+  "poems": {
+    "all_pairs": 24,
+    "allowed": [
+      [
+        "BF"
+      ],
+      [
+        "CH"
+      ],
+      [
+        "DG"
+      ],
+      []
+    ],
+    "checked_proofs": {
+      "Chapel": [
+        "BF",
+        "CH",
+        "DG",
+        "AH"
+      ],
+      "Orchard": [
+        "BG",
+        "DH",
+        "DF",
+        "BE"
+      ]
+    },
+    "failures": [
+      [
+        "Alder",
+        "Bishop",
+        "Chapel",
+        "Dock",
+        "Moor",
+        "Orchard"
+      ]
+    ],
+    "licensed": 8,
+    "reuse_march_older": {
+      "Alder": "CH",
+      "Bishop": "BF",
+      "Chapel": "BF",
+      "Dock": "BF",
+      "Moor": "BF",
+      "Orchard": "BF"
+    },
+    "subset_count": 64,
+    "with_club": [
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "tables": {
+    "any_one": 1892,
+    "cases": 4096,
+    "constant_rule_fails": true,
+    "false_permissions_pairwise": 12,
+    "full_sets": 400
+  },
+  "theatre": {
+    "coat_gone_office_kept": {
+      "costume": 1,
+      "name": 2,
+      "office": 2
+    },
+    "office_gone_coat_kept": {
+      "costume": 2,
+      "name": 2,
+      "office": 1
+    },
+    "original_pair": [
+      {
+        "costume": 2,
+        "name": 2,
+        "office": 2
+      },
+      {
+        "costume": 1,
+        "name": 2,
+        "office": 1
+      }
+    ],
+    "pairs": 4
+  },
+  "ties": {
+    "ambiguous": 9,
+    "bags": 364,
+    "examples": [
+      {
+        "actual": 1,
+        "dots": [
+          2,
+          2,
+          2
+        ],
+        "lengths": [
+          6,
+          7,
+          8
+        ],
+        "maximum": 2,
+        "total": 21
+      },
+      {
+        "actual": 1,
+        "dots": [
+          2,
+          2,
+          2
+        ],
+        "lengths": [
+          7,
+          7,
+          7
+        ],
+        "maximum": 1,
+        "total": 21
+      },
+      {
+        "actual": 1,
+        "dots": [
+          2,
+          2,
+          2
+        ],
+        "lengths": [
+          6,
+          7,
+          9
+        ],
+        "maximum": 2,
+        "total": 22
+      },
+      {
+        "actual": 2,
+        "dots": [
+          1,
+          1,
+          3
+        ],
+        "lengths": [
+          4,
+          4,
+          12
+        ],
+        "maximum": 2,
+        "total": 20
+      },
+      {
+        "actual": 1,
+        "dots": [
+          1,
+          1,
+          3
+        ],
+        "lengths": [
+          4,
+          5,
+          11
+        ],
+        "maximum": 1,
+        "total": 20
+      }
+    ],
+    "friday": {
+      "Brick": {
+        "actual": 1,
+        "dots": [
+          2,
+          2,
+          2
+        ],
+        "lengths": [
+          7,
+          7,
+          7
+        ],
+        "maximum": 1,
+        "total": 21
+      },
+      "Chalk": {
+        "actual": 1,
+        "dots": [
+          0,
+          1,
+          2
+        ],
+        "lengths": [
+          1,
+          4,
+          7
+        ],
+        "maximum": 1,
+        "total": 12
+      },
+      "Ink": {
+        "actual": 1,
+        "dots": [
+          0,
+          0,
+          3
+        ],
+        "lengths": [
+          1,
+          1,
+          10
+        ],
+        "maximum": 1,
+        "total": 12
+      },
+      "Moss": {
+        "actual": 2,
+        "dots": [
+          1,
+          1,
+          3
+        ],
+        "lengths": [
+          4,
+          4,
+          12
+        ],
+        "maximum": 2,
+        "total": 20
+      },
+      "Oat": {
+        "actual": 0,
+        "dots": [
+          0,
+          0,
+          2
+        ],
+        "lengths": [
+          2,
+          3,
+          7
+        ],
+        "maximum": 0,
+        "total": 12
+      },
+      "Slate": {
+        "actual": 0,
+        "dots": [
+          1,
+          1,
+          1
+        ],
+        "lengths": [
+          5,
+          5,
+          5
+        ],
+        "maximum": 0,
+        "total": 15
+      }
+    },
+    "overpromises": 21,
+    "suboptimal": 20,
+    "summary_types": 140,
+    "yields": {
+      "0": 59,
+      "1": 162,
+      "2": 125,
+      "3": 18
+    }
+  },
+  "tiles": {
+    "ordinary": 27,
+    "unrestricted": 81,
+    "varying": {
+      "both": 6,
+      "equality": 1,
+      "neither": 52,
+      "slip": 6
+    },
+    "views": 65
+  },
+  "versions": {
+    "1.1a": {
+      "README.md": "e33a2ad9b0a3db9ff36e6225b8bd9649c3a3c178a95b8c821dffedb3ba88bc07",
+      "SKILL.md": "114ac4bdc135fbbcb55395c22b6a3bb776c4c7bf942eff864abf7ea0f8920c47",
+      "references/checks.md": "f78c1c6c10c7f2eae24c2e5a9cfbff72edb61a732f5b94ade10b805852edd335"
+    },
+    "1.1b-test": {
+      "README.md": "e33a2ad9b0a3db9ff36e6225b8bd9649c3a3c178a95b8c821dffedb3ba88bc07",
+      "SKILL.md": "3201e6f11e0cb746f39c9682e98ebf24c4d86d38a314cb9d6a0b5b745a25294f",
+      "references/checks.md": "17a7bd2e23d6bc646bc31f450306b6e430a381bae1d11723ee420503521f79ac"
+    }
+  }
+}

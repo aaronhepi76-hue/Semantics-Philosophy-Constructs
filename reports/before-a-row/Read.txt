@@ -1,0 +1,1405 @@
+Must the contacts happen together?
+
+Computational Semantics and Fable Inquiry · 29 December 2026
+
+Two separately arriving contacts can jointly rule out an outside history.
+With one further fact, the very same contacts can rule each other out. What
+matters is which changes the system can make and which it cannot undo.
+
+The smallest case
+
+Imagine three switches, Left, Middle and Right. Each starts down. Once it
+rises it stays up.
+
+A pulse can leave a switch only while it is up. It takes time to get to
+another switch. It can pass that switch only while the second switch is still
+down. A report of the passage can reach Ada much later.
+
+  The two passages                            What Middle had to be doing
+  ------------------------------------------- -----------------------------
+  A pulse from Left passed through Middle.    Middle was still down.
+  A pulse from Middle passed through Right.   Middle was already up.
+
+Take the first report by itself. Right could have risen before Left. Take the
+second by itself. Right could still have risen before Left.
+
+Now try to arrange both passages that way.
+
+For the first pulse to get through, Left had to rise before Middle. For the
+second to get through, Middle had to rise before Right. So Left had to rise
+before Right. Deliver the reports in the opposite order. Nothing about the
+argument changes.
+
+A crucial part of the explanation is easy to overlook. The two reports
+concern different pulses. The incoming passage and the outgoing release occur
+on opposite sides of a change in Middle. The order follows because Middle
+cannot return to its earlier condition. Just requiring the two events to
+occur separately would tell us nothing about which came first.
+
+Do they actually rule each other out?
+
+So far, no. All four directions of the two wires in combination are possible.
+We have excluded one order of the ends.
+
+Now suppose there is one earlier report on a third wire. A pulse from Right
+passed through Left. Right must have risen before Left.
+
+Either of our original reports could still occur by itself. But if the pulse
+from Left got through Middle, Middle must have risen after Right. Its own
+pulse could never have got through Right. The exclusion also works the other
+way round.
+
+That one added fact changes the relationship between the same two reports.
+The exact tests work for any finite network under these rules. They concern
+what the outside process allows. They tell us nothing yet about what Ada
+does.
+
+Could this make any difference inside Ada?
+
+Return to the original two-wire line. Set the third wire from Right to Left
+aside. We needed to show what actually reached a later operation. A deduction
+we can make from the reports cannot show that.
+
+In a small receiver, a report opens a particular internal gate. A strength
+waiting at that gate can travel through. If the strength arrives later, it
+can still travel through. Either order works. Each report arrives separately.
+
+Suppose Left supplies 1 and Right supplies 3. Ada has a separate input of 2
+to compare with a previous strength. We let a strength reach the comparator
+when it travels all the way from one end to the other. That is our design.
+
+In the example, the first gate alone can carry 1 as far as Middle. The second
+alone has nothing from Left to carry. Together they let 1 reach the
+comparison. Ada registers an increase. A later sample can use the amount
+again. Injecting the third report as well would let both strengths through
+and inhibit this comparison.
+
+We then kept both strengths, the new 2 and every local report at both ends
+the same. In a six-switch circuit, changing just two reports in the interior
+made the 3 travel instead. Ada registered a decrease. We tried all 40,320
+delivery orders in each case. The contrast stayed the same within each case
+once the signals had passed. A sample that arrived sooner could miss the
+effect altogether.
+
+Something else could have travelled
+
+In the corrected construction a second receiver passed along only permission
+to fetch a strength. When that permission arrived, the receiver obtained the
+amount from its original source. The two receivers agreed on every ordinary
+three-switch comparison we tried, even partway through transmission.
+
+We let the 1 reach Middle. We disconnected its incoming gate before letting
+anything pass onward. We then changed just one thing at a time.
+
+  What we changed                                                   Receiver carrying the amount   Receiver carrying permission
+  ----------------------------------------------------------------- ------------------------------ ------------------------------
+  Nothing                                                           2 exceeds 1                    2 exceeds 1
+  Only the stored 1 at Middle became 3, where a number was stored   2 falls below 3                2 exceeds 1
+  Only the original 1 at Left became 3                              2 exceeds 1                    2 falls below 3
+
+The first version of my source check changed a spare copy. I corrected the
+test and changed the very cell that supplies the first transfer. Changing it
+before that transfer reversed both results. Changing it after the transfer
+reversed only the second. The record of the correction preserves the
+difference.
+
+So the fact that an earlier connection made the later use possible leaves
+open what that connection made available. Even seeing the correct numerical
+input at the final comparison would not settle this.
+
+The condition that breaks the explanation
+
+Let Middle rise, let its pulse through Right, then let Right rise. Now let
+Middle drop. Left can rise and send its pulse through Middle. All the reports
+can reach Ada in exactly the same order as before. Now Right rose before
+Left, even though Middle rose before either of them.
+
+Every individual passage report was accurate. The internal comparison can be
+arithmetically correct as well. What failed was our assumption about what
+Middle could do between the two passages.
+
+The general result lets us say in advance when that explanation is
+vulnerable. A line of any length can be defeated by one such reset in the
+middle. Multiple routes help against a single reset only if the reported
+connection need not depend on any one intermediate switch. Two routes whose
+interiors never meet suffice. A hundred routes through one common switch can
+all fail together.
+
+What this changes in our account
+
+-   Sensing. A change can affect what will be able to pass later. Its date
+    and even the change itself need never be reported. Here a passage reaches
+    a bounded, directed input. Failure to receive one has no fixed meaning.
+-   Observing. A recipient applies a distinction on particular contents. We
+    located the amount entering a comparison with 2. We changed the
+    registration separately from the amount. The receiver did not report
+    which end rose first. Nor do we know which strength was sampled first.
+-   Perceiving. On the working account, separately retained effects can
+    determine which contents reach that act. An arrangement can exist in the
+    gates and occupied stores before the sample. It need never take the form
+    of a common row, a date or an assertion that two events were the same.
+
+There are limits. We supplied the identity and sensitivity of the
+connections, the organisation that carries strengths, and the comparison. Ada
+did not discover that Middle was one enduring switch. Indeed, the same
+delivered record can come from two different middle switches connected to the
+same inlets. Independent signals can also activate those inlets without any
+outside switches. Her local use would be just the same. Whether a later
+investigation could expose the difference depends on what else could reach
+her.
+
+I would keep two questions distinct from now on. What made an earlier effect
+available for this observation? What, if anything, makes that effect
+informative about the outside history? We can answer the first even in a case
+where the answer to the second has failed.
+
+
+Do the reports constrain one another, or what follows from them?
+
+29 December 2026 · Qualification after the first results at e7b535e · What
+ran
+
+I had made too much of the fact that the contacts could not happen together.
+The reset case also keeps Middle from being down and up at once. It permits
+the opposite order. What matters in the ordinary case is that, once up,
+Middle cannot go down again. The incoming passage must precede the outgoing
+release. Merely saying that Middle rises once would even permit a final drop
+with no further rise.
+
+There was a second ambiguity. In the three-switch example both directions on
+the first wire are compatible with both directions on the second. Both orders
+of delivery are possible in each case. Learning the direction of one does not
+exclude either direction of the other. The reports together can exclude one
+outside order of the ends. They can also jointly make an amount reach a
+comparison. A third and stronger kind of constraint on possible reports needs
+a different example.
+
+A case where one reading actually excludes another
+
+Take the six-switch circuit. Keep just these four earlier reports.
+
+  Left to A. B to Right. Right to D. C to Left.
+
+Now a pulse from A through B is possible. A pulse from D through C is also
+possible. But accepting both would require this sequence of rises.
+
+  Left before A before B before Right before D before C before Left.
+
+It cannot be done. A pulse from A through B rules out a successful passage
+from D through C anywhere in that ordinary history. The exclusion works in
+reverse as well. It does not require either report to arrive first. If we
+actually inject both reports, the gates will open anyway. Once the two
+amounts reach the comparator it inhibits use. The outside impossibility, an
+inlet's physical ability to receive a signal, and the receiver's response to
+conflict are distinct.
+
+An exact test, derived after the first runs
+
+Consider any consistent background of earlier reports and two different new
+arrows, each possible against that background by itself. Write them as a to b
+and c to d. A path of no steps at the same switch is allowed here. Paths in
+this paragraph use only the background.
+
+The reports exclude one another exactly when there is a path from b to c and
+one from d to a. Both paths and the new arrows close a directed walk, which
+contains a circuit. Conversely, any circuit made by adding both must use
+both. Cutting the two new arrows out of a simple circuit leaves exactly the
+two paths required. On two distinct previously unreported wires, with no
+background, this kind of exclusion is impossible.
+
+Now suppose the two reports fit together and neither alone forces Left before
+Right in the background. Together they force that order exactly when the
+background allows a path from Left to a, one from b to c and one from d to
+Right, or the same condition with the two reports exchanged. Any path
+settling the order must have used both new arrows. Cutting them out leaves
+those three pieces. Joining the pieces proves the converse.
+
+Those are two different ways a set of contacts can matter. The receiver need
+not have formed either test. The only outside order asserted here concerns
+the rises. Even if Left rises before Right, its strength can be sampled after
+Right's.
+
+What we will try to refute in the repair
+
+On all labelled simple backgrounds through five sites, set aside two
+different unreported wires. For each direction on each, find the actual rise
+orders admitting it, admitting both, and settling the end order. Check both
+criteria wherever their premises hold. A single mismatch defeats the
+corresponding scope. Distinguish the two reports excluding one another from
+their jointly excluding an outside order. The comparisons are retrospective.
+They were prompted by the first audit of the results.
+
+
+Which observations could have defeated the explanation?
+
+29 December 2026 · Start · Replay and records
+
+The plan, first argument and failure conditions are at 957637f. The proposed
+controls and distance bound were revised at 22a7b5b before building or
+running this study. Parts of the explanation use established facts about
+order, reachability and disjoint paths. The contribution here is to derive
+and separate the consequences for this problem. I make no claim of
+mathematical priority.
+
+1. Could both reports be true with the opposite outside order?
+
+Physical records · Method
+
+First fix ordinary switches. For a chain of three we tried every ordering of
+nine distinct events. These are three rises, a release, passage and receipt
+for each of two pulses. A release looks at the source, a passage looks at the
+destination, and a report requires a passed pulse. No comparison of the two
+end rises is used to admit an event. These tests exclude ties and use one
+pulse per wire. They do not count unobserved moves or possible real-valued
+times.
+
+  Reports on the two wires     Event orders tried   All local conditions hold   Receipts opposite to passages Possible first end
+  -------------------------- -------------------- --------------------------- ------------------------------- --------------------
+  L to M, M to R                          362,880                          12                               3 L
+  L to M, R to M                          362,880                         180                              60 Either
+  M to L, M to R                          362,880                         280                              96 Either
+  M to L, R to M                          362,880                          12                               3 R
+
+For example, let L rise, send a pulse and get it through M. M then rises,
+sends a pulse and gets it through R. R rises. Deliver the second report and
+only then the first. The order of receipt alone favours neither outside
+interpretation. The counts have no probabilistic meaning.
+
+We then admitted four physical histories with this same sequence at the
+receiver.
+
+  Left strength 1, Right strength 3, gate from Left to Middle, gate from
+  Middle to Right, test 2.
+
+In the ordinary history L rose before R. In the other three, R rose before L.
+We allowed one reset at M, substituted different middle switches on the two
+wires, or let a passage from M to L activate the inlet for L to M. These
+changes to the grants are separate. Delays alone in the ordinary model cannot
+do this. The relay received the four actual records without their outside
+labels. With propagation allowed, its full state and comparison agreed. This
+concerns the available records. A later contact capable of distinguishing the
+switches, for instance, would change the problem.
+
+2. Did an amount get there before the sample?
+
+Comparison records · Local relay · Inspection
+
+We allowed either level and either gate to arrive next on the line. After
+each step any enabled transfer was also eligible to go next. Each of the four
+orientations has its own initial empty case. There are 200 complete orders of
+these operations and 684 prefixes, counting a prefix once within its
+orientation even if several completions share it. These are internal
+schedules and deliveries. The 484 legal outside event orders above count
+different events.
+
+At each prefix, test with 2 without changing the stores. The strength relay
+and the procedure passing only permission agreed at all 684. Both agreed with
+fresh reconstruction in all 380 prefixes with no transfer pending. At 156
+prefixes the reconstruction could already use a strength which the relay
+could not yet use. Other unfinished transfers need make no difference to this
+sample.
+
+  Specific change on L to M to R                                   Amount relay           Fresh reconstruction from open gates
+  ---------------------------------------------------------------- ---------------------- --------------------------------------
+  Both gates open, stop the last transfer just before first test   Neither amount there   1
+  Same deliveries, let the last transfer occur before first test   1                      1
+  Force the first gate closed before anything crosses it           Neither                Neither
+  Same closure after the strength reaches the end                  1 remains              Neither
+  Restore the interrupted route and let the amount through         1                      1
+
+The two first tests start from separate copies. On the delayed copy a further
+test after transfer uses 1 too. Holding out the occupied comparator input
+itself prevented the comparison. Restoring it restored use. A rival retaining
+a second uncut log need not fail after the cut. The procedure sensitive only
+at opening worked when the first transfer preceded the next opening. It
+missed the use both with reverse openings and with forward openings when that
+transfer was delayed.
+
+The intermediate substitutions separated carriage from fetching. With 1
+installed, changing the occupied amount at M to 3 gave 3 at the end of the
+amount relay. Changing just the isolated original to 3 left 1 at that end.
+The permission relay has no numerical field at Middle. It transmitted the
+occupied signal in both preparations, fetching 1 and 3 respectively. The
+preparation with the original restored returned to 1. This is a comparison of
+specified circuits, including different access to a source. The
+within-circuit edits at Middle and at the source have different targets. No
+substitution at a nonexistent field is claimed.
+
+The old numerical comparison really was called with one earlier contribution,
+total 1 or 3. An outside observer recorded its arguments and return. We also
+isolated a single local use on either occupied line. For each test level from
+1 to 3, setting the input amount to 1 versus 3 changed the ordinary
+registration. Imposing each possible sign at the report assignment left the
+input alone, all 36 reverse settings. This is the direction for these
+elementary assignments on this scope only. The reverse edit replaces the
+numeric reporting operation. It is not a subsequent action by a learner.
+
+3. What if the comparison only depends on two special inlets?
+
+Six-switch cases · Procedure
+
+On the six reporting wires we tried all 64 arrangements. The order of outside
+rises admitted 62. Of those, 13 forced L before R, 13 R before L, and 36
+allowed either. Exactly two unordered pairs of opposite forced records agreed
+on every wire touching an end.
+
+For each of the four hand cases, we tried all 40,320 permutations of six gate
+arrivals and two levels. Here the examiner allowed every enabled transfer to
+complete after each delivery. The test arrived after these eight deliveries.
+No code told the relay that eight deliveries were expected. The first three
+cases gave above, below and no comparison respectively. In the fourth,
+deliberately injecting an impossible circuit, both arrivals reached the
+comparator and inhibited it. These permutations are not an enumeration of all
+internal interleavings on six switches. The earlier induction covers the
+settled effect. The three-switch test also examines unsettled states.
+
+A second ordinary sample of 3 compared with 1 or 3 gives above or equal
+respectively. We tried both settings of each level independently, including
+equal levels. The line used can change with the numerical sign unchanged. The
+full return still identifies the line. Reading only the two middle directions
+would fit the four hand cases but disagrees with the full outcome including
+inhibition on 39 of the 62 legal orientations. In particular, reverse just
+the outer B to R wire in the upper case. There is now no route. The two-inlet
+shortcut would still deliver 1.
+
+4. When will the device overlook a contradiction?
+
+Here is a limit anticipated before the run and made precise afterwards. With
+both reference levels present and propagation finished, both lines are
+occupied exactly when each end can reach the other. That requires a circuit.
+A circuit somewhere else does not imply this condition.
+
+Use four switches. Report R to L and a circuit L to B, B to A, A to L. No
+rise order exists. Nevertheless 3 from R reaches L. There is no path from L
+to R. The test 2 registers below. This is a deliberately inconsistent input
+to the receiver. The outside switch model could not have produced it.
+
+Four switches are the fewest for this failure when at most one direction can
+be reported on each wire. A directed circuit needs at least three vertices.
+With only three switches it must include both ends and would inhibit the
+settled comparison. Even then, if one line reached the comparator first, an
+earlier test could already have produced a sign. Both intermediate signs
+occur in the six-switch injection according to which line is allowed through
+first.
+
+Local inhibition, inconsistency of the whole record and a wrong outside
+attribution are three different things. In the reset example even a check of
+all reports for a circuit would find none. That receiver can meet its rule
+exactly while an interpreter relying on the one-rise premise gets the order
+wrong.
+
+5. How far do the claims extend?
+
+Order enumeration · Reset calculation · Independent counts · Proofs and scope
+
+Take every labelled simple layout with the two ends fixed. Count each
+direction record just once, regardless of the number of orders producing it.
+A missing link is simply absent from this set of reports. "Opposite pairs"
+counts unordered pairs on the same layout that each compel an order and
+compel opposite ones.
+
+    Switches   Layouts   Legal records   Left must precede Right   Right must precede Left   Either   Opposite pairs
+  ---------- --------- --------------- ------------------------- ------------------------- -------- ----------------
+           2         2               3                         1                         1        1                1
+           3         8              25                         9                         9        7               19
+           4        64             543                       207                       207      129            1,227
+           5     1,024          29,281                    11,649                    11,649    5,983          241,603
+
+Every settled actual selection agreed with the possible rise orders on all
+29,852 legal records. The unrestricted minimum predicted by splitting at
+separating switches held for every layout with connected ends. Of 242,850
+opposite pairs none kept every direction touching either end fixed. On two
+longer paths from L to R, protecting one, two or three steps gave just two
+opposite pairs in each corresponding layout of 6, 10 and 14 switches. Two
+changes suffice in each. With ten steps protected, the 42-switch example
+checked the construction, not all pairs.
+
+The reset calculation separately orders physical changes. In each gap any
+finite number of high switches can send. Previously released pulses survive
+source drops and can pass a destination that is low again. The enumeration
+covers 219,092 orders of changes and 488,908 combinations of report set and
+designated resetting switches for sizes 2 through 5. Through four it includes
+both directions reported on a wire. At five it permits at most one. All
+possible orders of reliable rises agreed with deleting the incident
+restrictions of resetting switches. For acyclic inputs with a forced order
+the least number needed to admit the opposite order agreed with the
+independent disjoint-path count, except that a direct link cannot be defeated
+that way.
+
+  Reporting layout and directions used for loss and reset     Fewest losses to reopen   Fewest reversed directions over pairs   Fewest internal resets to reopen
+  --------------------------------------------------------- ------------------------- --------------------------------------- ----------------------------------
+  Ten wires in a line pointing right                                                1                                      10                                  1
+  Two separate two-wire paths pointing right                                        2                                       2                                  2
+  Two ways into Middle, two out, all pointing right                                 2                                       4                                  1
+  The six-wire upper case                                                           1                                       2                                  1
+
+The middle column minimises over pairs. Neither member has to be the
+specified starting record for the other columns. The independent check was
+written after seeing the results. It counts physical event orders by sets of
+preceding events, computes all small reachability tables by successively
+allowing each intermediate site, compares reversal counts and checks shared
+cases. It imports no original program. Its agreement cannot settle the
+interpretation.
+
+6. Which part of the explanation was essential?
+
+A deduction after the tests. For a single chain it is enough that at each
+interior switch the passage used to enter it must precede the release used to
+leave it. A single irreversible rise is one way of making that condition
+hold. Any number of unrelated changes could take place inside the switch. No
+common date of transition between switches is needed. The result follows by
+composing the local orders with the positive travel times along each wire.
+Without the local condition, the reset history is possible in the enlarged
+family. Another independent route can still settle the end order.
+
+The important shared provision is a constraint on what the same place can do
+on different encounters. Dividing that place into two unrelated sites can
+preserve every receiver input and destroy its external significance. This is
+a limit on inference from these records. It leaves future investigations
+open.
+
+7. Corrections and additional checks
+
+The first trial was preserved in e7b535e. The revised predictions were
+recorded at 146a6c3 before making these checks. Additional records ·
+Procedure
+
+When did the original amount cease to matter?
+
+At first I had separate copies for the external source register and the cell
+that emitted the first transfer. Editing the former in the carrying circuit
+left the other copy untouched. Even changing it before any transfer would
+have failed to change the amount carried. I also found that after the
+permission signal reached the opposite end, the old procedure could record a
+numerical value as sent on a further gate. The next store ignored that digit.
+On L to R to A the reported second transfer on L's track was 1 sent and
+permission stored.
+
+Both circuits now use one live source cell per end. All permission hops pass
+only an occupied signal to the receiving operation. At the crossing alone
+that operation fetches from the original cell. We inspected its input at
+actual calls, including beyond the crossing and on all four six-wire
+arrangements. With both sources installed on L to R to A there are three
+transfers, since R also sends on its own track. The inspection includes all
+three.
+
+Change Left's 1 to 3 in fresh preparations. Cut its incoming route to Middle
+immediately after the first hop in each. Open the onward gate after the edit
+and cut. These are the actual operands at the test of 2.
+
+  Time of changing the emitting cell                       Carry   Fetch
+  -------------------------------------------------------- ------- -------
+  Before the first hop                                     3       3
+  After the first hop                                      1       3
+  After the first hop and restored before onward passage   1       1
+
+Changing 3 to 1 reverses the levels in the table. We repeated the separate
+edit at Middle itself. All previously archived comparison answers and
+numerical inputs survived. The original source-only control could not
+establish when the initial copying happened. The corrected control identifies
+a change across the first hop. No universal claim that a matching rival is
+impossible follows.
+
+What is forced and what remains free?
+
+Both orders of sampling the two reference levels worked with the same
+switches rising in the same order and identical input deliveries. Only the
+rise order is forced. In the reset example even a permanent drop of Middle
+with no second rise allows Right to rise before Left. All ordinary switches
+must remain up after rising.
+
+The two criteria for reports address different comparisons. For each
+consistent background, choose an unordered pair of distinct unreported wires
+and orient each. Compare the possible rise orders for the background, each
+addition and the combination. Compare these sets with joining paths in the
+background. The enumeration is exhaustive through five switches within that
+family. No direction on a wire is privileged by its name.
+
+    Switches   Both possible individually   Incompatible together   Only together force Left before Right   Only together force Right before Left
+  ---------- ---------------------------- ----------------------- --------------------------------------- ---------------------------------------
+           3                           36                       6                                       1                                       1
+           4                        3,492                     420                                      36                                      36
+           5                      518,280                  45,240                                   2,343                                   2,343
+
+Of 819,804 combinations considered, 521,808 admit each report alone. Among
+those, 45,666 forbid the pair, whereas 4,760 admit the pair and require an
+end order that neither added report by itself requires. Many other pairs are
+possible without doing either of those things. The two tests agreed with the
+independently calculated rise orders in every applicable case. Two opposite
+reports on the same wire lie outside the table. The exclusion uses two paths
+of zero length in that case.
+
+These are counts of different restrictions on possible records. They are not
+new abilities of the relay. No further inquiry or new training process is
+implied.
+
+
+Must two contacts concern the same occasion to constrain one another?
+
+29 December 2026 · Argument before testing · Proposed comparisons
+
+A switch starts down and stays up after rising. While it is up, a small pulse
+can leave it. At the other end of the wire the pulse can get through only
+while that switch is still down. A pulse that gets through can take an
+arbitrarily long time to reach the recipient. Some pulses never arrive.
+
+Put three such switches in a line. Call them Left, Middle and Right.
+
+-   A pulse from Left got through Middle.
+-   A pulse from Middle got through Right.
+
+Consider the two things Middle had to do. It had to be down when the first
+pulse got through. It had to be up when the second pulse left. It could not
+have done both on the same occasion. Its rise separates the two.
+
+That is precisely why these two records together require Left to have risen
+before Right, if both rose. Either record alone permits the opposite order.
+The second report could arrive first. We need never have measured how long
+anything took.
+
+We can now put two different claims at risk.
+
+1.  In this world two passage reports can force an order of the outside
+    changes because the incoming passage at Middle must precede its outgoing
+    release.
+2.  A receiver can let those contacts alter which earlier strength enters an
+    actual comparison, before anyone asks it about an order. The physical
+    connection may settle late or fail to reach that use.
+
+Without further reports the two readings do not themselves exclude one
+another. See the later distinction. The first claim could hold without a
+receiver. The second could hold with two independent pulse generators and no
+outside switches at all.
+
+What has been supplied?
+
+Take any finite network of distinct switches joined by wires. Each switch
+starts down. Once up, it stays up. For the order calculation take every
+switch to rise eventually at a distinct, freely chosen position in the order.
+A finite history need not have finished. Unchanged switches may simply rise
+later. There is no beginning signal, deadline, fixed interval, guaranteed
+delivery or announcement of the end.
+
+Each wire allows passage in either direction, with a separate inlet at the
+receiver for each direction. A high switch can release a pulse along a wire.
+The far switch passes that pulse only while low. The passage is local. No
+comparison reads both switches at the same instant. Any finite number of
+emissions or none is possible. Travel takes positive time, with no common
+lower or upper bound, and a passed pulse can wait before delivery. Releases,
+passages and receptions can all be distinct. Assume independent operation, no
+spurious reports and fixed wiring. Unless a restriction is explicitly added,
+silence tells us nothing.
+
+On each arrival the toy receiver gets activity at one inlet. It receives no
+switch states, passage dates, sender labels in a message, mates or list of
+predecessors. The inlet itself identifies a directed wire. Its access to
+orientation and stable places is substantial. Lumping the two directions or
+confusing which Middle is involved would change the result. A wire does not
+announce which other wire it will combine with.
+
+There is a shared physical condition, the state of Middle, acting at
+different moments. We grant its persistence and the sensitivity of each end
+of a wire. We have not explained their origin. What is absent is an
+assignment of individual samples to a common exposure. It would be a mistake
+to describe this as starting without any shared structure.
+
+Why something has to survive
+
+Fix the later act, including its inputs and whether it occurs. In a
+deterministic construction, follow all influences back from it. Hold the
+other influences fixed. If changing a contact can change this act, some
+difference from that contact must still reach it, even if only through its
+effect on what another part is ready to do. The surroundings can carry the
+difference back. If all possible routes have identical effects before the
+act, the same remaining operations on the same inputs give the same act. This
+is a necessary condition. A wire drawn between two parts does not show that a
+difference actually got through.
+
+There is a particular difficulty when arrival order can vary. Take a finite
+set of operations with specified causal prerequisites. Permit every ordering
+that respects them. Give the recipient no other access to the scheduling.
+Specify an operation U in that set, treating an unused opportunity as a
+possible outcome too.
+
+If U must give exactly the same result in every ordering, it cannot require
+an independent contact that can always be placed after U. Schedule just the
+prerequisites of U, then U, then everything else. For two settings to be
+compared, this common early performance must be possible with the very same
+prior influences. No later contact can change that performance. If the
+activity cannot happen before the other contact has an effect, a prerequisite
+has been introduced. That can be an ordinary physical fact about the device.
+
+More precisely, independence of schedule is equivalent to invariance of the
+specified result under every reachable swap of adjacent operations with no
+required order, with the rest of the schedule fixed. To transform one legal
+order into another, bring the next wanted operation forward. All the
+operations it passes are incomparable to it. Repeat. If any two results
+differ, at least one such swap separates them. Include swaps across U itself.
+Two deposits may commute while one arrives too late to be spent. This
+argument compares fixed sets with fixed prerequisites. A change that creates
+new operations needs its own analysis.
+
+Consequently we predict a stable selection after the effects reach the
+comparison. We do not predict an identical first response to a sample that
+can overtake them. Nor can Ada detect that every possible future arrival has
+occurred.
+
+What can constrain an outside interpretation?
+
+A motor response can combine two inputs regardless of their external origins.
+To exclude an outside possibility we need a restriction on how the contacts
+could have arisen. If every history of one channel can accompany every
+history of the others with either answer to the specific outside comparison,
+none of those records decides it. The older placement argument gives one
+example.
+
+Here is a broader limit. Take an outside system described by a finite diagram
+of possible states and moves. Start at a permitted state. At any visit to a
+state allow each sense to sample from its specified range independently and
+repeatedly, or to miss the visit altogether. No limit on unobserved moves, no
+prescribed last state, no disturbance from sampling. Preserve only the local
+order of each record.
+
+Put two states in the same region if each can be reached from the other. Once
+the system leaves such a region it cannot return. A finite family of records
+fits a single movement of the system exactly when there is one possible route
+through regions from an allowed start such that each record, separately, can
+place its readings in order along that route, allowing repeats. A reading can
+be placed in a region if some state there can produce it.
+
+Necessity follows by tracing the actual route. For sufficiency, in each
+region visit the required states one by one in any interleaving preserving
+each sense's order. Paths inside the region let us do that and then reach the
+exit used by the route. Extra visits can be missed. Thus no common sampling
+occasions are needed, even in this construction of a possible outside
+history.
+
+If the entire accessible system is one such region, any locally available
+readings in any finite orders can coexist. This concerns compatibility of
+records. A sample can still identify a property at the instant of sampling.
+The result also says nothing about a fixed number of moves, deadlines,
+compulsory samples, or operations that change what can be visited. The
+receiver below does not run this mathematical construction.
+
+The exact outside condition for switches
+
+Draw an arrow from x to y for each report of a passage from x through y.
+Repetitions do not add restrictions in this model. A report implies
+
+  x rose before release, release preceded passage, and passage preceded the
+  rise of y.
+
+Consequently a closed directed circuit of arrows is impossible. Conversely if
+there is no directed circuit, every ordering of the rises respecting the
+arrows can produce the records. Raise the switches in that order. For each
+arrow arrange its releases after its source rises and its passages before its
+destination rises. There is room for any finite number. Delay the deliveries
+until the necessary passages have occurred and present them in any specified
+order. A switch that supplies an independent strength can release that
+reading separately after rising. The investigator may choose this
+construction without giving the receiver any of its order.
+
+For two distinct ends L and R the result follows.
+
+-   A directed route from L to R forces L earlier.
+-   A directed route from R to L forces R earlier.
+-   Without either route both orders are possible. Add the desired ordering
+    as an extra arrow. No circuit is created. Repeatedly take a switch with
+    no incoming arrow among those left. Such a switch exists, since following
+    predecessors forever in a finite set would close a circuit. The resulting
+    order works for the original observations.
+-   A circuit anywhere is a conflict with the grants. It supplies no true
+    order by default.
+
+These are standard facts about finite partial orders. Their application here
+depends on the converse construction with actual passages and delays. Even a
+single direct connection can settle an order if its operation is sound.
+Conversely an arbitrarily long chain can be indispensable. Delete any one
+link in a simple directed chain and both orders of its ends become possible.
+The number of switches, wires, receptors, reports and distinct times need not
+agree.
+
+The arrivals themselves can be unrelated in time. But in a directed chain the
+passages have a necessary order. This gives us something stronger than
+grouping by proximity. It also shows where the explanation would fail if the
+middle of the chain could be used twice under different conditions.
+
+What would undo the order? · How it could enter a comparison
+
+
+How can the order change?
+
+29 December 2026 · Predictions on paper · World and assumptions
+
+Keep the two readings to be compared fixed. A set of reports forces Left
+before Right. Three changes to that situation are easy to confuse.
+
+  What changes?                                            What would defeat the conclusion?                                          What to count
+  -------------------------------------------------------- -------------------------------------------------------------------------- ------------------------------------------------------------------
+  Some reports never reach the recipient.                  Both orders become possible.                                               How many directed connections must be lost to break every route?
+  The same wires report under a different legal history.   The opposite order becomes compulsory.                                     How many wires must change direction between two such histories?
+  A few switches can drop and rise again.                  The opposite outside order becomes possible with every report unchanged.   How many intermediate switches would have to be able to reset?
+
+For the first two counts take one effective report per reporting wire.
+Repetition would require distinguishing removal of one copy from removal of
+all its copies. The first and third counts concern a given consistent record.
+The second minimises over pairs on one fixed layout of reporting wires.
+
+Losing a report
+
+With a consistent set of reports, removing some can never force the opposite
+order. The original history remains possible. A deletion makes the order open
+exactly when it breaks every directed route from Left to Right. Both
+statements follow from the outside condition.
+
+Reversing a forced comparison
+
+Take a finite simple undirected graph of reporting wires. Orient every wire
+once in each history and require both orientations to be free of directed
+circuits. Count the wires pointing different ways. For disconnected ends
+there is no forced comparison. Otherwise the following rule gives the least
+cost of forcing opposite orders.
+
+1.  If the two ends are neighbours, count one.
+2.  If deleting some intermediate switch would separate the ends, split
+    there. Work from the first end to that switch and from it to the other
+    end. Add the two counts. Use just each end's remaining connected part and
+    the separating switch.
+3.  Otherwise count two.
+
+Any branches hanging off a separating switch without either end can be left
+alike. The rule works whichever separator we use first.
+
+Why a single remote reversal cannot suffice
+
+Suppose only the wire x to y changes. Any route forcing L before R must use
+it, since an unchanged route would survive. So we have unchanged paths from L
+to x and from y to R. In the opposite history we similarly have unchanged
+paths from R to y and from x to L. A path can have length zero. As the
+unchanged arrows contain no circuit, we must have L equal to x and R equal to
+y. Only a direct wire can do this alone.
+
+A direct wire suffices. Put the ends next to each other in an order of all
+rises and exchange them. Every other wire keeps its orientation.
+
+Why the counts add
+
+Every simple route between the ends must pass through a separating switch.
+For either direction, both parts must carry that same direction along some
+route. Their wires are disjoint. The sum is therefore a lower bound. Choose
+best pairs of orientations for the parts independently, with the
+corresponding directions. Their union has no directed circuit since a simple
+circuit crossing the join would have to visit the separating switch twice.
+Each combined orientation has an order of rises. The bound is attained.
+
+Why two suffice without a separator
+
+When the ends are nonadjacent and no one intermediate switch separates them,
+two paths exist with no common intermediate switch. This is the two-path case
+of the vertex form of Menger's theorem. A short argument is given below.
+Shorten each path past any extra neighbour of L on it so that only its first
+step is to a neighbour of L.
+
+Write the first path from its first neighbour all the way to R. Continue back
+on the second path, stopping at its neighbour of L. These are distinct
+vertices with no other neighbour of L between those two neighbours. Put all
+unused vertices before this list. Place L immediately before the list in one
+order and immediately after it in the other.
+
+In the first order the first path leads from L to R. In the second the
+reversed second path leads from R to L. The only edges whose directions
+change are the two between L and its neighbours on the list. Other edges,
+including any extra edges between the paths, cause no problem because each
+orientation comes from an actual order.
+
+The path fact used here
+
+To check the two-path assertion, replace each intermediate switch by an
+entrance and exit joined in that direction with capacity one. A wire allows
+two units in each direction from the exit at one end to the entrance at the
+other. Leave L and R unsplit. Send a unit along a path from L to R. Seek a
+second path using any capacity left, allowing one to undo a previous use by
+travelling backwards on it.
+
+If no second path exists, mark everything reachable from L in these remaining
+directions. Every original edge going out of the marked set is full and no
+flow comes in, since either would otherwise give a further step. The net flow
+out is one. Thus exactly one unit of capacity crosses out. It must be the
+inside of a single switch. Its removal would separate the ends, contrary to
+the assumption. So a second unit can be sent, cancelling any backwards uses.
+Following positive flow from L and dropping circuits yields two paths to R.
+They cannot share the inside of a switch. The same argument with larger wire
+capacities and successive units proves the finite disjoint-path count used
+below.
+
+Keeping every report while defeating the conclusion
+
+Keep L and R reliable. Allow a specified set S of other switches each to
+rise, drop once and rise again. No timing commitments are added. A pulse
+already sent can survive its source dropping. A passage needs its destination
+down only at the instant of passage.
+
+Exactly the restrictions among the remaining switches obtained by deleting S
+and its incident arrows still have to be met. Here the issue is possible
+orders of the remaining rises, with endpoints reliable. We have only the wire
+reports and independent endpoint levels, no report of the reset itself.
+
+Necessity follows on wires joining two reliable switches. To see sufficiency,
+raise the switches of S early. Let them send all their required pulses. Hold
+those pulses in transit while all of S drop. Pass them while all switches are
+low. Now let the remaining switches rise in any order respecting their own
+arrows, making their required emissions. All those destined for S can pass
+while S stays low. Finally raise S again. Deliver all passed pulses in the
+required order. For an originally acyclic record one can even arrange a
+switch in S to send to a destination in S before the latter's first rise by
+following their internal order.
+
+Thus a consistent record forcing L before R withstands every choice of up to
+f resetting internal switches exactly when every set of at most f internal
+switches misses some directed L to R route. A direct report between reliable
+ends is immune to this fault. Without a direct wire this is equivalent to
+having at least f + 1 routes with no common internal switches between any two
+of them. Use the preceding flow argument on the directed graph with wire
+capacities greater than the number of vertices. This is a condition on the
+information. A receiver need not test it.
+
+The smallest reversal of the outside order
+
+Ordinary. Left rises, its pulse passes through Middle, Middle rises, its
+pulse passes through Right, Right rises.
+
+With one reset. Middle rises, its pulse passes through Right, Right rises,
+Middle drops, Left rises, its pulse passes through Middle, Middle rises
+again.
+
+In both cases delay the reports, then deliver Left through Middle and Middle
+through Right. The end levels can be exactly alike. The order of the two
+passages differs. Nothing carrying that difference has to reach the receiver.
+
+Why length and redundancy differ
+
+A line of ten wires needs ten reversed reports to compel the opposite order,
+yet one missing wire or one resetting intermediate switch can destroy the
+original conclusion. Two routes whose interiors never meet can force the
+order despite one resetting switch. Many different routes through one common
+intermediate switch cannot. A third case has two independent ways of reaching
+Middle and two independent ways of leaving it. Here a single lost wire can be
+harmless even though a single reset is enough.
+
+These distinctions do not measure how well Ada performs. They tell the
+investigator which changes can possibly discriminate the explanations.
+
+How it could enter a comparison · Programme
+
+Added before testing. How far away can both changes be?
+
+One might read the minimum of two as applying even if every report touching L
+and R had to remain the same. A square with opposite ends already disproves
+that reading. Every wire touches one of the two ends. The original minimum
+allowed their reports to change.
+
+Here is the sharper question. Fix a positive integer r. Keep the reporting
+wires fixed. Keep the direction of every wire with at least one end fewer
+than r steps from L or R. Distances count wires in the undirected reporting
+graph, ignoring direction. Thus the first r steps of any route out of either
+end are protected. The reference levels and local receipts on these wires can
+be the same.
+
+The least number of switches allowing opposite orders to be forced is 4r + 2.
+Exactly two changed directions can suffice at that size. The minimum is over
+layouts and consistent pairs of orientations. Particular layouts can still
+forbid the reversal.
+
+Take a simple directed path P from L to R in one history, and a simple
+directed path Q from R to L in the other. Each needs at least 2r + 1 steps.
+Otherwise all of it would be fixed and the opposite path would close a
+directed circuit. On P take the first r interior switches reached from L and
+the first r interior switches reached back from R. Those two groups are
+disjoint. The same is true of Q.
+
+No switch in either group on P can appear anywhere on Q. In the first group a
+fixed directed path leads to it from L. Q would lead from it back to L. In
+the second group a fixed path leads from it to R, whereas Q leads to it from
+R. Both would make circuits in the second history. Thus the four groups need
+4r distinct interior switches.
+
+To attain the bound, put two paths of 2r + 1 wires each between L and R with
+disjoint interiors and no other wires. Point every outer wire of the first
+path towards R along the path. Point every outer wire of the second towards
+L. With both central wires pointing along their respective paths from L
+towards R, only the first path works. Reverse just the two central wires. Now
+only the second works. Neither history contains a directed circuit. One
+changed direction cannot suffice by the single-wire argument.
+
+For r = 1 this gives the six-switch example. For r = 2 it gives ten. The
+limit concerns the unaltered reports around the endpoints. The subsequent
+internal arrival of a strength at an endpoint had better change, or this
+particular relay could not use the difference.
+
+
+Where the effect must enter
+
+29 December 2026 · Proposed automatic operation · Argument
+
+The earlier activity
+
+An older serial receiver already works without a clock or a paired delivery.
+A delivered zero empties one local record into a common store. A newly active
+contact consumes everything there. In the saved examples, give site 0 two
+ones and site 3 a two. End 0, start 1 at 3, end 3, start 2 at 3. The next 2
+at site 1 is above 5/3. Exchange the endings of 0 and 3. It is now below 5/2.
+All four local input histories agree between cases. The earlier plan
+explicitly recognises that a scanner could supply that order.
+
+The two-quality version updates a joint indication at a given address. A
+later local contrast does not read that indication. Its paired variant waits
+at the same address for an assured pair. In the precedence work, order of
+receipt can matter under a promise about when a report can arrive. The late
+marker is assumed to refer to the same outside occurrence. The last study
+gives two views together.
+
+So an automatic effect across separate deliveries already exists. We need to
+separate the role of a contact's route from the use of its place in a
+sequence, and both from a shared outside occurrence.
+
+What we supply this time
+
+Take two reference terminals L and R. Each can independently send a strength,
+1 or 3, to its own end of an internal network after its outside switch has
+risen. Each has one stable strength. Sample it separately from the passages.
+A further contact can present a test strength at any time. There is no
+question sent to Ada. The ordinary activity is to apply a test strength to a
+previous reference when one reaches the comparator. We reuse the old contrast
+operation with one earlier amount. “Earlier” here refers to a switch rising.
+The two independent strengths may be sampled in either order. Which two
+terminals feed this device, and the use of a reference that has crossed to
+the opposite end, are design decisions.
+
+The internal network starts with empty stores and closed gates. Each possible
+directed passage has a fixed connection to one gate. Its report opens the
+gate and leaves it open. There are two independent copies of this wiring, one
+carrying L's strength, one R's. A store that receives an amount keeps it. A
+gate passes a stored amount when both it and the amount are present,
+regardless of which arrived first. A previously empty store can then feed
+other open gates. A repeat of the same amount has no further effect. No step
+queries a history or knows when the outside movement ended.
+
+If exactly one amount has reached the opposite end, a sample operates on that
+stored amount. Neither gives no comparison. Both inhibit the comparison as a
+conflict. A sample cannot be recalled. When a later sample arrives, it uses
+what has reached the two end stores by then. These controls are supplied.
+This is a new toy receiver. The old receiver supplied the numerical operation
+alone.
+
+What should happen before a test
+
+Every amount that spreads has a chain of actually opened gates behind it.
+Trace back the first delivery to each newly occupied store. Conversely take
+any finite chain of opened gates from an installed reference. If every
+enabled transfer is eventually allowed through, the first store passes to the
+next, the next passes on, and the end is eventually reached. Induction gives
+both directions. A finite network has at most two first occupations per site.
+Use the same argument for propagation continuing during later independent
+reports.
+
+The stored effect after propagation therefore depends on the available routes
+and reference inputs. It is unchanged under rearranging the arrivals of these
+same reports. This holds for any finite network and any internal order that
+gives each enabled transfer its turn. No promise about equal elapsed times
+follows. The examiner may inspect a settled configuration. There is no signal
+of settlement to the receiver.
+
+With all grants intact and both strengths present, a directed route implies
+the earlier end's strength reaches the other. The other direction is
+impossible. In an unresolved case neither arrives. There is no procedure here
+to recognise an arbitrary inconsistent set. A cycle elsewhere can go
+undetected. Missing a strength can prevent use even when the outside order is
+settled.
+
+A comparison that can go either way
+
+Use two ways from L to R. The upper is L, A, B, R. The lower is L, C, D, R.
+Both end strengths stay fixed at 1 on L and 3 on R. Deliver the same four
+outer connections in both cases.
+
+-   L to A and B to R.
+-   R to D and C to L.
+
+The two internal wires make the difference.
+
+  A and B   C and D   Crossed strength after propagation               Incoming 2
+  --------- --------- ------------------------------------------------ ---------------
+  A to B    C to D    L's 1                                            Above
+  B to A    D to C    R's 3                                            Below
+  B to A    C to D    Neither                                          No comparison
+  A to B    D to C    Both. The outside reports would form a circuit   Inhibited
+
+The fourth row is an injection into the receiver, impossible under the
+ordinary outside assumptions. In the first two rows every gate touching
+either end has exactly the same direction. The same list of undirected wires
+can be used in the same order. The individual directed inlets in the middle
+differ. A procedure using only receipt order without the direction cannot
+distinguish the rows. A procedure given all the inlet identities could.
+
+Measure the amount entering the old contrast. Change each reference
+separately. Make the two references equal too, since the selected origin
+might then change without being apparent in an answer.
+
+How the earlier gates could matter
+
+Take L, Middle, R on a line. Open Middle to R before L to Middle. After the
+second arrives it can now pass an amount through the waiting first gate.
+Reverse the arrival order. A waiting amount at Middle can now be forwarded by
+the second gate. Prevent the effect of either contact from persisting and the
+consequence can disappear. This is mutual dependence of the use on two
+effects. No later contact changes a past passage. The forward relay does not
+show feedback into both senses.
+
+Consider two competing procedures.
+
+-   An alternative gate offers a transfer only of what is present when the
+    gate opens. It cannot use a strength that arrives later. With strengths
+    already available, it works in the forward arrival order on this line if
+    the first transfer arrives before the second opening but fails in the
+    reverse order.
+-   A procedure stores the open gates and reads the original strengths. On
+    each test it follows all currently open paths afresh. This agrees on
+    every ordinary comparison after propagation, by the preceding proof. It
+    needs no earlier occupation of intermediate stores.
+
+Hold the full delivered word fixed. Delay a single internal transfer, sample
+before it reaches its destination, let it through and sample again. The first
+use should differ from late reconstruction even though the same exterior
+reports have arrived. In another comparison, let the wave through, then sever
+an upstream gate before sampling while leaving the filled stores untouched.
+The late procedure reads the same altered gates and original sources, with no
+uncut copy. In the relay the amount should persist. A late procedure with an
+independent log might still agree. Interrupt the occupied end store itself at
+use and restore it. Inspect both the control of the comparison and the actual
+operand.
+
+The relevant distinction is between the gate recording a report, a transfer
+that was possible, a transfer that had already occurred, and a strength
+subsequently read. An output common to two procedures establishes none of
+those times.
+
+Relation to Computational Semantics
+
+In the working text, Part II, lines 125–193, a restriction on compatible
+values is distinguished from the effect of an intervention. Both directions
+must be considered on a stated scope to assert a downstream relation. Our
+switch proof restricts histories. It cannot itself establish the receiver's
+operations. We will examine the direction from reference amount to numerical
+registration and the reverse at a single use. Setting the report cannot alter
+the stored amount in this construction. The display of a relation is itself
+variable with the earlier amount fixed. No broad claim about an external
+object of observation follows from that local fact.
+
+Programme · World
+
+Added before testing. A relay that carries no amount
+
+Give a rival a private connection to each original, stable source. A gate
+passes only an occupied signal along each of the two tracks. When the signal
+first reaches the opposite end, copy the original amount directly to its
+final store. Keep that amount there. Give the rival the same store cuts,
+gates and delays.
+
+The same positions are occupied step for step. Whenever the rival fetches an
+amount, its source still has the amount that would have travelled in the
+ordinary relay. Both final stores therefore agree in both constructions,
+including during propagation. The earlier delay, cut, terminal substitution
+and restoration tests cannot alone establish that a numerical amount passed
+through Middle.
+
+Let L's 1 reach Middle. Isolate the incoming line there. Before opening
+Middle to R, replace only Middle's occupied amount by 3 without changing
+occupancy, the level at L or any gate setting between the two compared
+preparations. A test of 2 should then be below in the amount relay and above
+in the rival. Give the rival an idle location for the substituted digit if
+needed. Conversely change just the original from 1 to 3 after the same
+isolation. The amount relay should keep 1 and the rival should fetch 3.
+Restore both on fresh copies. These are deliberate changes to internal
+locations outside the ordinary run. Record the actual transmitted input and
+distinguish a digit carried as far as Middle from its onward use.
+
+Even these tests do not exclude a machine with other access and arbitrary
+compensating rules. They discriminate the stated mechanisms. A claim that a
+local effect reached a later comparison does not need all intervening
+processes to carry its whole content.
+
+Where the timing is supplied
+
+The opposite-end stores are two local comparator latches. Placing an amount
+in the final one includes any travel to the comparator. The sample is one
+local operation. A fill either precedes it there or follows it. There is no
+poll of separated stores or common sampling signal. These provisions matter
+especially for the injected conflict. A comparison after just one fill can
+differ from a later inhibited response. In an ordinary history a forced
+direction cannot reverse as reports are added. Reversals above compare
+different histories.
+
+The first edition at e7b535e was corrected to use one live cell per source
+and send only permission even beyond the first crossing. See the repairs.
+
+The earlier description of the opening-only rival succeeding in forward order
+needs one extra condition. The strength must already have reached Middle when
+the second gate opens. Even with forward delivery, delay the first transfer
+past that opening and the rival fails. Compare with the persistent gates
+after the same delay. When comparing first uses take two copies with the same
+first sample and different prior transfer schedules. Also keep the later
+sample in the ordinary device.
+
+A shortcut using the two middle wires
+
+The four rows admit a procedure that just reads A to B as permission for L
+and D to C as permission for R. Reverse only B to R in the first row. The
+inputs are consistent but neither end can now be reached from the other. The
+shortcut would still use L. Check the other outer directions too. For
+instance start with the fourth row. Reverse C to L alone and L can supply R.
+Instead reverse B to R alone and R can supply L. Both central directions
+agree between these legal records.
+
+An independent pulse generator can activate the same inlets with no common
+switch at all. A fully split Middle can do so too. The internal influence
+survives the loss of the outside interpretation. This is one way the receiver
+could be entirely faithful to its construction and still be an unreliable
+guide to the order in its surroundings.
+
+
+Before a common display
+
+29 December 2026 · First version before audit and experiment · Local base
+ea7cfb9
+
+Explanation · Limits · Actual use to inspect
+
+Question
+
+What makes separately arriving sensory contacts constrain one another without
+a supplied common display, occasion or clock? In particular, can a change in
+two distant reports reverse the earlier reference that a later automatic
+operation actually uses, even when the two ends, their local inputs and the
+sequence of reporting wires stay fixed?
+
+The last comparison was among two views delivered together. The old serial
+apparatus already lets one contact affect another through delivery order. We
+are looking for a relationship that remains even when the order of receipt is
+free. A pair of terminal names and a common structure are supplied. No pair
+of sampled events is designated as one occurrence.
+
+Best conjecture and its scope
+
+Some effect from each relevant contact must still be able to reach the use,
+perhaps through another part or the environment. With no shared timing, an
+accessible lasting change can restrict what another pathway can convey. In
+the proposed world it is a limited sensitivity to a pulse on opposite sides
+of a one-way change. In the device it is a gate that can still pass a
+strength, or a strength waiting when a gate opens. The operation depends on
+the combination. Neither the conjunction nor the truth of the outside order
+entails that the device represented an occasion.
+
+We propose exact claims under the stated assumptions. They are conditional.
+We have no claim that every perceiver needs switches, a permanent direction
+of change, stored events, or a unique grouping. A reader of a single signal
+can respond to several changes. A single anonymous stream is not thereby
+given the wiring of many directed inlets.
+
+The investigator knows the outside sequence, all interventions, the set of
+comparisons and when a test is to be made. Keep all of those out of the
+relay. Deliver only individual port activations, independent bounded
+reference strengths, and individual test strengths. No clocks, deadlines or
+simultaneous presentations. Do not signal that a list is complete. Permit an
+immediate test at an arbitrary prefix. "Settled" is the examiner's
+description when no further transfer enabled by present inputs is
+outstanding.
+
+Where the answer could already be given
+
+The gates, persistence, known wiring, irreversible rises, sensitivity on
+release and passage, distinct terminals, channels to the comparator, the
+choice of contrast and the operation reading a crossed amount are ours.
+Passage is a local relationship given by design. An inlet names a possible
+traversal. Passage along several gates, its particular consequences by a
+specified use and a dependence on earlier propagation have to be checked. We
+do not ask whether a receiver given a path-finding routine can find a path.
+We ask what the world permits, whether local effects suffice, which uses
+change, and when apparently identical alternatives separate. The exact costs
+of reversal and reset are proposals about this construction. No receiver is
+expected to prove them.
+
+Checks to undertake only after independent review
+
+1.  Outside. For three switches independently order the rises, releases,
+    passages and receipts for the two links, testing the actual local
+    conditions. Include a receipt order opposite to the order of the
+    passages. Keep a record of a legal schedule and the opposite-order
+    construction with a reset. No match to arrival times is required. A legal
+    counterhistory without resetting defeats the relevant order claim. The
+    same accessible word with and without a reset puts an unconditional
+    outside reading at risk. Removing the identity of the intermediate
+    switch, reversing a connection or separating the two halves of Middle
+    must also be considered.
+2.  End use. Build the local relay and a separate delayed reconstruction.
+    Reuse the numerical contrast from receiving.py unchanged, checking its
+    identity. With both levels 1 and 3, and an incoming 2, test all four
+    rows, every order of their six wire reports and two strength deliveries.
+    The inconsistent row is a control. Name which settings are possible
+    outside. Vary the levels independently. Trace the real inputs to the
+    contrast. A selection left unchanged across the forced reversal defeats
+    the claimed operation. Changing an idle level should leave the contrast
+    alone. Equal levels should hide a difference in origin. Compare a
+    protocol depending on receipt order and one passing a strength only upon
+    gate opening.
+3.  No hidden all-clear. Inspect a sample before and after a delayed internal
+    transfer with the entire earlier delivered input word held fixed. Compare
+    an early cut with the same cut after transmission. Hold the other gates
+    and the stored references fixed. Test the final occupied store
+    separately. Restore each deliberate change. Explore all small orders of
+    receipt and propagation, including uses in the middle. A late procedure
+    with access to the original levels and the currently open gates agrees at
+    rest, so ordinary agreement is uninformative. Agreement under every
+    proposed disturbance would leave the claimed early contribution in
+    trouble. Compare both directions between a stored amount at use and the
+    contrast registration for all specified settings. Do not infer influence
+    merely from selecting a subset of records.
+4.  Generality. Derive all legal orientations independently from orders of
+    the rises on each labelled simple layout through five switches with two
+    ends fixed. Check the possible orders against actual propagation. Compare
+    the least reversal counts with all opposite pairs. Test the forced
+    conclusion under resets with orders of physical state changes on small
+    networks, including multiple possible resets. Separate one loss, one
+    reversal and one reset. Include the distant contrast, a long line,
+    disjoint routes, and a shared internal switch with several routes on each
+    side. If any exact bound fails, keep the witness, correct the scope and
+    reopen dependent claims.
+5.  Reproduction. Repeat the principal calculations independently. Inspect
+    the strongest alternative left and audit the finished work, including any
+    claim about the roles of sensing, observing and perceiving. Preserve the
+    argument and any revisions before interpreting agreement.
+
+Stopping rule for this investigation
+
+Stop if we can isolate a mechanism and a falsifiable boundary that explain
+something the older work did not, or identify a missing provision that the
+available work cannot supply. No initialisation of a new clock experiment.
+Separate future access from access at today's use. No optimisation, training
+or credit for proposing or criticising the mechanism is attributed to the
+device.
+
+Prior study · Questions to ask of an episode
+
+Revision two, still before any trial
+
+Keep 957637f as the first proposal. In addition to its checks do the
+following.
+
+-   Use the timing and transmission controls. A desire to distinguish the
+    amount that travelled from permission to fetch it requires independent
+    substitutions at Middle and at its source. Preserve occupation. Isolate
+    the incoming gate at Middle in both. Delay the first transfer past the
+    second opening as well as allowing it through before. The opening-only
+    rival can fail in forward order. The two end stores are local to a single
+    atomic use.
+-   Apply the four-row shortcut to the changed outer wires specified in the
+    receiver proposal. Check all orientations on the six reporting wires at
+    rest. The four rows alone do not demand use of the whole path.
+-   Distinguish the unrestricted cost from the distance bound. Look for any
+    opposite pair protecting the first layer through five switches, and for
+    attaining pairs on the two long paths for several radii including one and
+    two. Do not turn a statement about a favourable layout into one about
+    every layout.
+-   Check whether the same outside input to the device can arise when no
+    common event at Middle exists. Check the two local comparator writes in
+    turn in the injected cycle. Distinguish absence of a report, present
+    inability to compare, and an inhibited contrast. Check what a further
+    contact can still do.
+-   The hand cases called "above" and "below" assume the ordinary numerical
+    operation. An edit to the registration itself can impose any of its three
+    ordinary comparison signs. Check the reverse influence on the occupied
+    operand explicitly at the same use. No assignment to an outside origin is
+    performed by that contrast.
+
+These are changes to the proposed tests after review. No answer to the
+revised tests has been read.
+
+Revision three, after the first results
+
+The first evidence and reports remain at e7b535e. The two meanings of
+constraint and the following repairs are later deductions and checks. The
+original three-switch case settles an outside order without limiting the
+directions the two reports can take individually or together. Check the
+sharper criteria on the same finite family.
+
+-   Replace the ambiguous description "rises once" by the actual ordinary
+    premise, initially down with no further drop after rising. Try the reset
+    witness without a second rise. Check both emission orders of the two
+    reference strengths without changing delivery. The precedence asserted
+    concerns the switches rising.
+-   At e7b535e the carrying circuit copied the received level immediately. A
+    separate source edit missed its emitting store even before the first
+    transfer. Use one live source per end in both circuits. Change that very
+    store before sending to Middle, or after sending to Middle and isolating
+    it. Keep the later propagation the same. Before transmission, both should
+    take the changed level. Afterwards only the fetching rival should. Check
+    the changes in both directions, with restoration. Preserve the
+    independent Middle substitution.
+-   At e7b535e a permission gate leaving an already reached terminal could
+    report sending its numerical latch, although the next store ignored the
+    number. Require the signal at every hop to be just permission, including
+    after crossing. Check L to R to another place, on the six-wire circuit
+    and along every small schedule, and inspect what the receiving store
+    does. Reopen the tests of agreement and reversal.
+-   State that the two lines are distinct even at equal levels. A common
+    numerical sign does not identify the line used. Retain failures from the
+    original edition and compare repeated results, including numerical
+    arguments, after the repair.
+
+
+Must the contacts happen together?
+
+29 December 2026 · Start with three switches · Proposals before testing ·
+Results · All studies
+
+Replay
+
+From the repository root use Python 3.11 or later. The programs need only the
+standard library and local files.
+
+    python3 -ISB tools/replay.py unpaired-pulses
+
+The last line should be Passed  unpaired-pulses. Seven printed records are
+compared byte for byte against the saved copies in a temporary directory. The
+only earlier program is copied there too. Its identity is checked by
+relay.py. Only the numerical contrast is reused. This is a new circuit. The
+earlier one had no such path through Middle.
+
+  What to look for                                                                          Record and method
+  ----------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  A pulse can arrive last despite passing first. Four histories deliver the same signals.   outside.json under ordinary_one_pulse_per_wire and matched_histories. outside.py tests local conditions on orders of individual events.
+  Change what has reached Middle. Hold the source fixed. Then do the converse.              compare.json under substitutions. The two first uses with identical reports are under first_uses. compare.py also inspects the actual call to the old contrast, tries the reverse intervention and schedules every small transfer.
+  Reverse both central wires. Hold the end reports and strengths constant.                  sweep.json under schedules, upper and lower. The ordinary_or_injected field gives each transfer and two subsequent uses. Compare outer_changes and conflict_first_line. sweep.py also runs the relay on the reports in outside.json.
+  How many reports have to change to force the opposite direction?                          orders.json under totals_through_five and two_paths_by_radius. orders.py compares orders of rises to all orientations and calculates what must change on a fixed layout.
+  Could the same record come from the opposite order if an interior switch can reset?       resets.json under small and examples. resets.py orders changes and determines which pulses could pass in the intervening gaps.
+  Which reports exclude each other? When did the live source stop affecting use?            distinguish.json records the post-review tests in distinguish.py. See pair_checks, active_source, all_permission_signals and ordered_records.
+  Check the counts by a different calculation written after seeing them.                    checked.txt from recheck.py. No other program is imported.
+
+Reading the records
+
+In compare and sweep, terminals 0 and 1 are Left and Right. In the line, 2 is
+Middle. On the six-site circuit the numbers 2 through 5 are A through D. The
+label LM in the outside calculation is a successful passage from Left through
+Middle. It arrives at the inlet that opens that particular internal gate. No
+rise order, outside time, arrangement of pulses or list boundary is passed to
+the relay. The two end latches are local to one use.
+
+An entry labelled waiting means that neither reference had crossed when the
+test arrived. The device does not wait for an answer and revise that test.
+Another sample is needed. Inhibited means both references had crossed. The
+examiner names both states. Neither implies general awareness of a
+contradiction.
+
+The derivations cover arbitrary finite layouts within their assumptions. The
+programs have stated finite ranges. They are not a test of how Ada acquired
+the local rules or of whether she could reconstruct an earlier event with new
+access.

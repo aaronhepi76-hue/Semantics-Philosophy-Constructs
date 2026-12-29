@@ -6,10 +6,21 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**Can the parts still work when the whole fails?**](one-or-two/README.md) Trace a [blocked use and an intact amount](one-or-two/evidence/uses.json), [early versus settled comparisons](one-or-two/evidence/timing.json) [which future contacts matter](one-or-two/evidence/checked.json) and [what a later selection uses](one-or-two/evidence/table.json).
+
+[**Must the contacts happen together?**](unpaired-pulses/README.md) Compare [passage with receipt](unpaired-pulses/evidence/outside.json), [the transfer of a strength with permission to fetch it](unpaired-pulses/evidence/compare.json) and [what breaks the outside conclusion](unpaired-pulses/evidence/resets.json). The [report](../reports/before-a-row/argument.md) starts from a three-switch example.
+
+[**What makes two readings count together?**](count-together/README.md) Compare the [two actual operands](count-together/evidence/operands.json) and the [limits of resolving one option at a time](count-together/evidence/links.json).
+
 [First timing predictions](../agenda/before-the-late-reading.md) · [Follow-up without isolated examples](../agenda/before-pairing.md)
 
 | Study | What the comparison can separate | Start with the record |
 | --- | --- | --- |
+| [What changes when the last shared example expires?](shared-example/README.md) | Reporting an age versus preserving a comparison for two receipts | [Two histories for each necessary distinction](shared-example/evidence/forced.csv) and [verification](shared-example/evidence/checked.txt) |
+| [What can reach a later activity?](one-path/README.md) | A possible effect, the report on one continuation and what its recipient kept | [New contacts](one-path/evidence/paths.csv) and [checks](one-path/evidence/check.txt) |
+| [What stopped when the pairing stopped?](after-use/README.md) | A timer, a use of the same interval, an interruption and a fresh pairing | [Identical earlier activity](after-use/evidence/order.txt) and [changed associations](after-use/evidence/edits.csv) |
+| [Could the simpler rule work?](audit-contrast/README.md) | Four new works, a comparison of audit instructions and a test of which answers are possible | [Decision rule](../agenda/audit-trial.md) and [deductions](audit-contrast/evidence/verify.json) |
+| [What did the question require?](creative-audit/README.md) | Which answers a record permits now, after another example or after setting one aside | [Audit plan](creative-audit/evidence/before.md) and [two histories](creative-audit/evidence/k1.txt) |
 | [Which opening supplied the reading?](late-reading/README.md) | The time since an opening and the time a reading actually travelled | [Paired examples, lines 2 and 15](late-reading/evidence/pairs/witness.csv) |
 | [Which zero mattered?](zero/README.md) | The completed state and the order of uses | [Six possible orders](zero/evidence/replies.json) |
 | [When does a reading count?](reading-count/README.md) | What is asked next and what the answer changes | [Comparisons](reading-count/evidence/comparisons.json) |
@@ -22,7 +33,7 @@ Start with a study question. Each guide separates the conditions supplied, the r
 | [Why all nineteen readings mattered](contact-survey/README.md) | Pair contacts, a concealed restriction and a fresh contact | [One list](contact-survey/evidence/records/one-list.json) |
 | [Can an illusion distinguish two constructions?](illusion/README.md) | Two true readings, a false match, the effect of timing and what an extra patch must share | [Earlier acts](illusion/evidence/records/audit.json) and [the light comparison](illusion/evidence/records/lighting.json) |
 
-The first four rows recover earlier investigations. The timing comparison also has its own entry below. The two copies record the same test. [Interactive examples](../reports/examples/README.md) let you vary one feature at a time.
+Zero, reading-count, enquiry-history and second-question recover earlier investigations. The comparison of order also has its own entry below. The two copies record the same test. [Interactive examples](../reports/examples/README.md) let you vary one feature at a time.
 
 ## What reached the recipient?
 

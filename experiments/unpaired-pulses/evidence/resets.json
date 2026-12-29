@@ -1,0 +1,207 @@
+{
+  "examples": {
+    "direct_with_detour": {
+      "losses": {
+        "count": 2,
+        "right_first_by_minimum_edit": {
+          "LR AR": "RLA",
+          "LR LA": "ARL"
+        }
+      },
+      "opposite_pair": {
+        "count": 1,
+        "left_first": "LR AL AR",
+        "right_first": "RL AL AR",
+        "touching_ends": 1
+      },
+      "reports": "LR LA AR",
+      "resets": {
+        "count": null
+      }
+    },
+    "distant": {
+      "losses": {
+        "count": 1,
+        "right_first_by_minimum_edit": {
+          "AB": "BCRDLA",
+          "BR": "CRDLAB",
+          "LA": "ABCRDL"
+        }
+      },
+      "opposite_pair": {
+        "count": 2,
+        "left_first": "LA AB BR CL CD RD",
+        "right_first": "LA BA BR CL DC RD",
+        "touching_ends": 0
+      },
+      "reports": "LA AB BR CL CD RD",
+      "resets": {
+        "count": 1,
+        "right_first_by_minimum_edit": {
+          "A": "AABCRDLA",
+          "B": "BBCRDLAB"
+        }
+      }
+    },
+    "parallel": {
+      "losses": {
+        "count": 2,
+        "right_first_by_minimum_edit": {
+          "AR BR": "RLAB",
+          "AR LB": "BRLA",
+          "LA BR": "ARLB",
+          "LA LB": "ABRL"
+        }
+      },
+      "opposite_pair": {
+        "count": 2,
+        "left_first": "AL AR LB BR",
+        "right_first": "AL AR BL RB",
+        "touching_ends": 2
+      },
+      "reports": "LA AR LB BR",
+      "resets": {
+        "count": 2,
+        "right_first_by_minimum_edit": {
+          "A B": "AABBRLAB"
+        }
+      }
+    },
+    "shared_middle": {
+      "losses": {
+        "count": 2,
+        "right_first_by_minimum_edit": {
+          "AM BM": "MCDRLAB",
+          "AM LB": "BMCDRLA",
+          "CR DR": "RLABMCD",
+          "CR MD": "DRLABMC",
+          "LA BM": "AMCDRLB",
+          "LA LB": "ABMCDRL",
+          "MC DR": "CRLABMD",
+          "MC MD": "CDRLABM"
+        }
+      },
+      "opposite_pair": {
+        "count": 4,
+        "left_first": "AL AM LB BM MC CR MD RD",
+        "right_first": "AL MA LB MB CM CR DM RD",
+        "touching_ends": 0
+      },
+      "reports": "LA AM LB BM MC CR MD DR",
+      "resets": {
+        "count": 1,
+        "right_first_by_minimum_edit": {
+          "M": "MCDMRLABM"
+        }
+      }
+    },
+    "ten_wire_line": {
+      "losses": {
+        "count": 1,
+        "right_first_by_minimum_edit": {
+          "AB": "BCDEFGHIRLA",
+          "BC": "CDEFGHIRLAB",
+          "CD": "DEFGHIRLABC",
+          "DE": "EFGHIRLABCD",
+          "EF": "FGHIRLABCDE",
+          "FG": "GHIRLABCDEF",
+          "GH": "HIRLABCDEFG",
+          "HI": "IRLABCDEFGH",
+          "IR": "RLABCDEFGHI",
+          "LA": "ABCDEFGHIRL"
+        }
+      },
+      "opposite_pair": {
+        "count": 10,
+        "left_first": "LA AB BC CD DE EF FG GH HI IR",
+        "right_first": "AL BA CB DC ED FE GF HG IH RI",
+        "touching_ends": 2
+      },
+      "reports": "LA AB BC CD DE EF FG GH HI IR",
+      "resets": {
+        "count": 1,
+        "right_first_by_minimum_edit": {
+          "A": "AABCDEFGHIRLA",
+          "B": "BBCDEFGHIRLAB",
+          "C": "CCDEFGHIRLABC",
+          "D": "DDEFGHIRLABCD",
+          "E": "EEFGHIRLABCDE",
+          "F": "FFGHIRLABCDEF",
+          "G": "GGHIRLABCDEFG",
+          "H": "HHIRLABCDEFGH",
+          "I": "IIRLABCDEFGHI"
+        }
+      }
+    }
+  },
+  "examples_key": "Losses and resets open both orders from the listed record. Null means impossible. Each appearance of a site in a change order toggles it, starting low. Opposite pairs minimise reversals over all legal pairs on the layout.",
+  "small": [
+    {
+      "change_orders_by_reset_count": {
+        "0": 2
+      },
+      "feasible_reliable_orders": 4,
+      "forced_either_direction_by_least_resets": {
+        "direct": 2
+      },
+      "oriented": 3,
+      "report_and_reset_sets": 4,
+      "sites": "LR",
+      "two_way": 1
+    },
+    {
+      "change_orders_by_reset_count": {
+        "0": 6,
+        "1": 20
+      },
+      "feasible_reliable_orders": 112,
+      "forced_either_direction_by_least_resets": {
+        "1": 2,
+        "direct": 16
+      },
+      "impossible_without_reset_but_possible_with_some_reset": 23,
+      "oriented": 27,
+      "report_and_reset_sets": 128,
+      "sites": "LAR",
+      "two_way": 37
+    },
+    {
+      "change_orders_by_reset_count": {
+        "0": 24,
+        "1": 240,
+        "2": 1120
+      },
+      "feasible_reliable_orders": 11776,
+      "forced_either_direction_by_least_resets": {
+        "1": 72,
+        "2": 6,
+        "direct": 336
+      },
+      "impossible_without_reset_but_possible_with_some_reset": 2529,
+      "oriented": 729,
+      "report_and_reset_sets": 16384,
+      "sites": "LABR",
+      "two_way": 3367
+    },
+    {
+      "change_orders_by_reset_count": {
+        "0": 120,
+        "1": 2520,
+        "2": 30240,
+        "3": 184800
+      },
+      "feasible_reliable_orders": 889788,
+      "forced_either_direction_by_least_resets": {
+        "1": 4782,
+        "2": 834,
+        "3": 50,
+        "direct": 17632
+      },
+      "impossible_without_reset_but_possible_with_some_reset": 29768,
+      "oriented": 59049,
+      "report_and_reset_sets": 472392,
+      "sites": "LABCR"
+    }
+  ],
+  "two_way": "Additional records with both directions on at least one wire, through four sites."
+}

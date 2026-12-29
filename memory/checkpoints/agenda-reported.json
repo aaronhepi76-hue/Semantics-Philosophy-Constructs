@@ -1,0 +1,14 @@
+{
+  "id": "agenda-reported",
+  "parents": [
+    "agenda-reviewed"
+  ],
+  "action": "tell",
+  "note": "The new priority, the failed search proposal, the different limits on holding readings and the conditions for reopening the earlier work have been communicated in the agenda.",
+  "focus": "directed-use",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "agenda-shift"
+  ]
+}

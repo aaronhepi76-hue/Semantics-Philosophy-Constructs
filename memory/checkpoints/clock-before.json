@@ -1,0 +1,26 @@
+{
+  "id": "clock-before",
+  "parents": [
+    "reader-return"
+  ],
+  "action": "advance",
+  "note": "The clock question has a conditional answer and a special review. Keep the proposed comparison separate from the completed paper argument.",
+  "focus": "alignment",
+  "returns": [],
+  "updates": {
+    "alignment": {
+      "state": "proposed",
+      "last": "The answer at 4763b04 was reviewed twice. Simultaneous rate agreement can coexist with a four-unit target yesterday and an eight-unit target today. Later clock information can arrive after the necessary distinction was lost. No clock experiment ran.",
+      "next": "If pursuing the experiment, specify all paths by which elapsed time could affect the recipient. Hold counts fixed, slow both clocks together for the second target, and vary a separate round trip independently. Then vary the pairing while preserving the counts. Record the first accessible difference before attributing use.",
+      "test": "A hidden timer or early access to an original count could defeat a loss claim. A route or label can already supply the correct pairing. Mere agreement under a stipulated fixed duration leaves its origin unexplained.",
+      "refs": [
+        "agenda/before-alignment.md",
+        "reports/passage/README.md",
+        "experiments/one-path/evidence/lamp.csv",
+        "reports/comparable-intervals/README.md",
+        "reports/comparable-intervals/audit.md"
+      ]
+    }
+  },
+  "told": []
+}

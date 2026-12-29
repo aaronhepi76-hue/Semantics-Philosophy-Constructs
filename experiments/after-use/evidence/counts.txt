@@ -1,0 +1,31 @@
+Single-example sets 15 ages [1, 2, 3, 4, 5, 6, 7, 8, 9]
+Warm triples 3375 complete one-step transitions 50625
+Full current intersections 23
+Current sets with more than one future pattern 8
+All ages, future and current 129
+All ages, current and any one named omission 303
+Five alone, current and future 4
+Five alone, only after another example 3
+Pairs first separated now, after one, after two [6363, 1682, 211]
+Unreachable run combinations
+1 4 [(2, 1), (3, 1), (3, 2)]
+6 9 [(1, 2), (1, 3), (2, 3)]
+Drop A, B, C respectively [[6], [4], [5]]
+From A,B,C and zero through three more A, now and next two A
+---
+--1
+-11
+111
+Same last pair and intersection, add B
+AB+ACA [4] then []
+AB+CAA [4] then [5]
+Checked startup on 240 nonempty short histories
+Classes, destinations, assignments, addressed patterns, totals patterns
+2 1 2 2 2
+2 2 4 4 3
+2 3 8 8 4
+2 4 16 16 5
+3 1 3 3 3
+3 2 9 9 6
+3 3 27 27 10
+3 4 81 81 15

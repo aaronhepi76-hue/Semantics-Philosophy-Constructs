@@ -1,0 +1,46 @@
+{
+  "id": "partners-read",
+  "parents": [
+    "occasion-reported"
+  ],
+  "action": "advance",
+  "note": "The cross-display grouping and identical-state results provide the stopping point. Retain the question about the source of a common display as a proposal, with no follow-on experiment begun.",
+  "focus": "before-a-row",
+  "returns": [],
+  "told": [],
+  "updates": {
+    "where-entered": {
+      "state": "done",
+      "last": "The sound archive supplied an earlier instance. On the ring a position outside the two candidates changes which total enters the comparison. The 025 prefix isolates that position. The three-block case distinguishes an unidentifiable earlier contribution from its retained effects.",
+      "next": "Read count-together and its controls. Do not repeat the search for a contact changing an assignment under a supplied clock or across already formed displays."
+    },
+    "before-a-row": {
+      "title": "What can make separate contacts constrain one another without a common display or clock?",
+      "state": "proposed",
+      "why": "The moving-light receiver is given both views together. The sound recipient has a common tick. Under independent omissions and orders alone, extra channels cannot settle a shared occasion unless the relevant slots are already forced.",
+      "last": "The last study isolated a grouping between displays and a lost distinction of origin. See reports/count-together/Read.html and page 6 of Read.pdf. The caller of a serial operation can already be providing a relation.",
+      "next": "Read the order-only bound and earlier serial arrival and receipt work. Name a particular later application first. Look for a reciprocal effect available before that application without assigning two inputs to one row. Contrast a mechanism using only order of receipt. Work out the general claim, a failure case and an audit before any new trial.",
+      "test": "Distinguish placing effects together in an operation from their being caused by the same occurrence. Check what is supplied by calls, wiring, durations and contacts. If changing outside coincidence leaves every accessible condition fixed, record the missing distinction. A successful timing rule alone cannot settle the origin of a common display.",
+      "depends": [
+        "count-together",
+        "where-entered",
+        "theory-first",
+        "automatic",
+        "roles",
+        "scale",
+        "grounding",
+        "continuity",
+        "occasions"
+      ],
+      "refs": [
+        "reports/count-together/README.md",
+        "reports/count-together/argument.md",
+        "reports/count-together/results.md",
+        "experiments/continuity/evidence/serial.py",
+        "experiments/continuity/evidence/Before-separate-arrivals.txt",
+        "experiments/occasions/README.md",
+        "agenda/README.md"
+      ]
+    }
+  }
+}

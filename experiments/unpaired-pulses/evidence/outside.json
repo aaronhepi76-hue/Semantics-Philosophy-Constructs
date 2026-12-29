@@ -1,0 +1,148 @@
+{
+  "key": "+ rise, - drop, ! release, > passage, @ receipt. XY goes from X to Y.",
+  "readings": "L1 and R3 are endpoint strengths. T2 is a separate test.",
+  "ordinary_one_pulse_per_wire": {
+    "LM MR": {
+      "tried": 362880,
+      "first_obstruction": {
+        "destination up at passage": 1995,
+        "premature receipt": 129447,
+        "passage before release": 125136,
+        "source down at release": 106290
+      },
+      "legal": 12,
+      "release_orders": {
+        "LM MR": 12
+      },
+      "receipts_opposite_passages": 3,
+      "counts_by_rises_passages_receipts": {
+        "LMR / LM MR / LM MR": 9,
+        "LMR / LM MR / MR LM": 3
+      },
+      "opposite_receipt_examples_by_rises": {
+        "LMR": "+L !LM >LM +M !MR >MR +R @MR @LM"
+      }
+    },
+    "LM RM": {
+      "tried": 362880,
+      "first_obstruction": {
+        "destination up at passage": 1800,
+        "premature receipt": 129564,
+        "passage before release": 125136,
+        "source down at release": 106200
+      },
+      "legal": 180,
+      "release_orders": {
+        "LM RM": 90,
+        "RM LM": 90
+      },
+      "receipts_opposite_passages": 60,
+      "counts_by_rises_passages_receipts": {
+        "LRM / LM RM / LM RM": 38,
+        "LRM / LM RM / RM LM": 18,
+        "LRM / RM LM / LM RM": 12,
+        "LRM / RM LM / RM LM": 22,
+        "RLM / LM RM / LM RM": 22,
+        "RLM / LM RM / RM LM": 12,
+        "RLM / RM LM / LM RM": 18,
+        "RLM / RM LM / RM LM": 38
+      },
+      "opposite_receipt_examples_by_rises": {
+        "LRM": "+L +R !LM >LM !RM >RM +M @RM @LM",
+        "RLM": "+R +L !LM >LM !RM >RM +M @RM @LM"
+      }
+    },
+    "ML MR": {
+      "tried": 362880,
+      "first_obstruction": {
+        "destination up at passage": 2672,
+        "premature receipt": 131112,
+        "passage before release": 125136,
+        "source down at release": 103680
+      },
+      "legal": 280,
+      "release_orders": {
+        "ML MR": 140,
+        "MR ML": 140
+      },
+      "receipts_opposite_passages": 96,
+      "counts_by_rises_passages_receipts": {
+        "MLR / ML MR / ML MR": 62,
+        "MLR / ML MR / MR ML": 30,
+        "MLR / MR ML / ML MR": 18,
+        "MLR / MR ML / MR ML": 30,
+        "MRL / ML MR / ML MR": 30,
+        "MRL / ML MR / MR ML": 18,
+        "MRL / MR ML / ML MR": 30,
+        "MRL / MR ML / MR ML": 62
+      },
+      "opposite_receipt_examples_by_rises": {
+        "MLR": "+M !ML >ML +L !MR >MR +R @MR @ML",
+        "MRL": "+M !ML >ML !MR >MR +R +L @MR @ML"
+      }
+    },
+    "ML RM": {
+      "tried": 362880,
+      "first_obstruction": {
+        "destination up at passage": 1995,
+        "premature receipt": 129447,
+        "passage before release": 125136,
+        "source down at release": 106290
+      },
+      "legal": 12,
+      "release_orders": {
+        "RM ML": 12
+      },
+      "receipts_opposite_passages": 3,
+      "counts_by_rises_passages_receipts": {
+        "RML / RM ML / ML RM": 3,
+        "RML / RM ML / RM ML": 9
+      },
+      "opposite_receipt_examples_by_rises": {
+        "RML": "+R !RM >RM +M !ML >ML +L @ML @RM"
+      }
+    }
+  },
+  "matched_histories": {
+    "ordinary": {
+      "wire_to_inlet": {
+        "LM": "LM",
+        "MR": "MR"
+      },
+      "schedule": "+L !LM >LM +M !MR >MR +R !L1 !R3 @L1 @R3 @LM @MR @T2",
+      "end_rises": "LR",
+      "passages": "LM MR",
+      "delivered": "L1 R3 LM MR T2"
+    },
+    "reset": {
+      "wire_to_inlet": {
+        "LM": "LM",
+        "MR": "MR"
+      },
+      "schedule": "+M !MR >MR +R -M +L !LM >LM +M !L1 !R3 @L1 @R3 @LM @MR @T2",
+      "end_rises": "RL",
+      "passages": "MR LM",
+      "delivered": "L1 R3 LM MR T2"
+    },
+    "split": {
+      "wire_to_inlet": {
+        "LX": "LM",
+        "YR": "MR"
+      },
+      "schedule": "+Y !YR >YR +R +L !LX >LX +X !L1 !R3 @L1 @R3 @LX @YR @T2",
+      "end_rises": "RL",
+      "passages": "YR LX",
+      "delivered": "L1 R3 LM MR T2"
+    },
+    "first_inlet_reversed": {
+      "wire_to_inlet": {
+        "ML": "LM",
+        "MR": "MR"
+      },
+      "schedule": "+M !MR >MR +R !ML >ML +L !L1 !R3 @L1 @R3 @ML @MR @T2",
+      "end_rises": "RL",
+      "passages": "MR ML",
+      "delivered": "L1 R3 LM MR T2"
+    }
+  }
+}

@@ -1,0 +1,854 @@
+COMPUTATIONAL SEMANTICS   /   FABLE INQUIRY
+
+Can Ada use the same past twice?
+
+1.  Can Ada use the same past twice?
+2.  How the other light makes a difference
+3.  When does the same restriction matter twice?
+4.  What a report leaves out, and what a history loses
+5.  What would count as two activities?
+6.  Could two separate calculations do it?
+7.  What changes in the theory?
+8.  How to check the argument
+9.  Which earlier restriction made a difference?
+
+CHAPTER 01
+
+Can Ada use the same past twice?
+
+Computational Semantics and Fable Inquiry · Second inquiry in the perception programme ·
+29 December 2026
+
+Illustrated PDF · Nine cases offline · Plain text · Corrections and limits
+
+Follow the reading · When it matters · What survives · Two kinds of work · Rival accounts
+· Consequences · Evidence
+
+Suppose two lights move. One arrives at a place that either could have reached. Does
+anything happen then that matters to two different observations Ada will make later?
+
+Yes, in the two-light procedure we examined. The position of the other light can rule out
+one of the two pasts here. The past that proceeds supplies earlier strengths for the next
+comparison and earlier visits for a further arrival. The exclusion matters to both because
+the other past would have added a different answer each time. Both effects can be traced
+to one application of the movement rule, completed before either arrival.
+
+The two acts are different comparisons on different occasions within one recurring
+activity. The procedure gives us no second, independently engaged user of a surviving map
+of the lights. It keeps the consequences of the assignment. It can even lose the
+information needed to tell how the assignment came about.
+
+What surprised me
+
+I expected to find that a history could contain more than the latest report. The converse
+matters just as much.
+
+-   In two cases Ada gives identical reports twice running. Given the same next input, she
+    then registers a return in one and a first visit in the other.
+-   In two other cases she registers a return in one and a first visit in the other. As
+    soon as those reports are made, everything available to her next step is identical. No
+    common sequence of future inputs can expose that earlier difference through this
+    procedure.
+
+So we cannot reconstruct everything retained from what was just registered. We cannot
+reconstruct everything just registered from what was retained either.
+
+That gives us a more precise proposal about the jobs of observing and perceiving. A
+difference in what Ada registers now can vanish before the next step. A difference she
+carries forward can be invisible in the present report. An observation can be completed
+and lost. The organisation of a possible history can affect several observations without
+Ada keeping a separate account of why that history was used.
+
+How far does that go?
+
+The designer supplied movement, exclusion, comparison, memory and the way of resolving
+competing continuations. The particular histories that proceed depend on the incoming
+readings. We traced the prescribed operations and checked old records. No new experiment
+ran. These are retrospective arguments. In particular, the main archive saves the last
+report. The intervening calculations here are deductions from the procedure.
+
+A symbolic procedure uses one substitution to initiate a contact and apply the reply to a
+particular expectation. That gives a better example of two different jobs. When the
+designer permits a longer list of contacts, the reply to that expression has the same
+value but comes too late to do the second job. It leaves open the attribution of
+perception of an individual to either device.
+
+An investigator can reproduce all the two-light answers with independent late
+calculations. We have grounds for saying how this particular procedure works because we
+can follow its operations. The same answers from a device we could only watch would leave
+that question open.
+
+First inquiry about the subject of a reading · The research programme · Next step
+
+CHAPTER 02
+
+How the other light makes a difference
+
+Overview · Conditions · Sources
+
+Before following either use
+
+I picked two things to trace. On one arrival, Ada compares the present strength with the
+mean of the earlier strengths. On a later arrival, she registers whether a place has been
+visited before on that journey. I wanted one particular restriction, already made before
+either comparison, to matter to both. Merely finding the same movement rule in two
+calculations would fail.
+
+The familiar five-display example failed in this order. On display four a strength
+comparison at place 0 changes with the journey. On display five place 0 must count as a
+return in both. The light was there a display ago. Reversing which measurement we take
+first gives a useful further case. It cannot rescue the original one.
+
+What enters
+
+There are six places on a ring, numbered 0 through 5. Place 5 is next to 0. On each
+display the two lights can each stay or move one place. Two places are occupied. Every
+earlier light must continue exactly once.
+
+Ada receives two views of sums over neighbouring places. If the six levels in order are a,
+b, c, d, e, f, the views are (a+b, c+d, e+f) and (f+a, b+c, d+e). A zero means no light. A
+positive level is 1, 2 or 3. Both views are given together. The designer supplies the
+separation procedure.
+
+For example, the two opening views are both (1, 3, 0). The corresponding levels are (1, 0,
+3, 0, 0, 0). Why are there no others? Any change preserving the six sums would have to
+alternate in sign with the same magnitude around the ring. At least one even place and one
+odd place are empty whenever there are only two lights. Either direction of change would
+give a negative level somewhere. This also settles every later display below. The views
+determine the occupied places here. They give no names to the lights.
+
+Make one difference on display two
+
+Read each row from left to right. The numbers name places. On display one the light at 0
+has strength 1 and the light at 2 has strength 3. Afterwards all strengths are 2.
+
+  Case   First     Second    Third     Fourth
+  ------ --------- --------- --------- ---------
+  A      0 and 2   1 and 3   1 and 4   0 and 4
+  B      0 and 2   1 and 5   1 and 4   0 and 4
+
+The input sums on display two change. The change is confined to the companion's position
+in the recovered display. In both cases, considered on its own, 1 can receive either of
+the two earlier histories.
+
+In A, only the light at 2 could have reached 3. So 1 takes the past from 0. In B, only the
+light at 0 could have reached 5. So 1 takes the past from 2.
+
+Ada's procedure tests each proposed assignment as it comes. If a pair uses the same old
+place twice, the procedure skips that pair. For each pair that passes, the count of
+readings, their sum and the places visited go into the new entries. Several arrangements
+can proceed.
+
+The order matters to the explanation. In A, the procedure takes 0 for 1 and 2 for 3 before
+it encounters the proposal to use 2 twice. In B the duplicated 0 comes first. In neither
+case does the rejection issue an instruction to take the other past. It keeps an
+additional arrangement out of the next step.
+
+Two new arrivals
+
+After the second display, the entry at 1 already differs in two respects.
+
+  At 1   Count   Sum         Places visited
+  ------ ------- ----------- ----------------
+  A      2       1 + 2 = 3   0 and 1
+  B      2       3 + 2 = 5   1 and 2
+
+On display three, only 1 can supply the history at 1. The new 2 is above the earlier mean
+of 1½ in A and below the mean of 2½ in B. In both it is a return to 1. The procedure
+separately extends the history using the input. The counts become 3, the sums 5 and 7.
+Visiting 1 again changes neither set of places.
+
+On display four, only 1 can supply the history at 0. The earlier set contains 0 in A and
+omits it in B. The registration is a return in A and a first visit in B.
+
+The other light goes to 4 and stays there. In both later transitions, distance alone
+forces every link. Neither comparison needs the later history of the other light. Its
+position on the second display had already done the relevant work.
+
+Follow the two operations
+
+For each accepted assignment the procedure takes one earlier entry. It uses that entry to
+register differences and also to prepare the next entry. The register compares before the
+next entry adds the current reading. When display three arrives, the earlier total enters
+the strength comparison. The visit information travels through the separate update to the
+test at display four. The sign of the comparison at three never enters the test at four.
+
+So there are fresh applications of the movement rule on displays three and four. What
+those applications can draw on has already been restricted. Neither starts from the
+earlier raw views. The assignment made on display two is no longer available as a separate
+instruction to consult.
+
+The saved rows are 5855 and 5796 of the motion record. They contain the input views and
+the last reports. The display-three results follow by hand from the actual update and the
+two calculations. An examiner's separate list of outside journeys plays no part in these
+calculations.
+
+CHAPTER 03
+
+When does the same restriction matter twice?
+
+The two cases · What survives · Sources
+
+Was excluding the other past doing any work?
+
+A second version in the archive lets one previous light supply both current places. In A
+it can take the old 2 for both 1 and 3. In B it can take the old 0 for both 1 and 5. These
+are precisely the extra assignments. Releasing the restriction on later displays adds
+nothing further on these particular inputs.
+
+Follow the extra assignment in A. On display three the registration at 1 would be below.
+On display four the registration at 0 would be new. The one excluded assignment would add
+a possibility to each of the two sets of results. In B the one extra assignment would add
+above and return. Without the restriction, both cases allow both signs at 1 and both visit
+statuses at 0. Other parts of the full reports can still differ.
+
+There is a distinction here. Ada would also do the arithmetic for the surviving journey in
+the more permissive version. What the exclusion changes is which further calculations and
+results are possible. What supplies the actual numbers to each calculation is the
+assignment that proceeds.
+
+Change what arrives afterwards
+
+Keep the two openings and second displays as before. Let the strength arriving at 1 on
+display three vary. Keep the other light at 4 with strength 2. On display four let the
+first light arrive at 0, 1 or 2 with strength 2. The companion stays at 4. All those final
+destinations have to take their history from 1.
+
+The earlier means at 1 are 1½ and 2½. Only one allowed strength lies between them. After
+display three the sets of places visited are still {0, 1} and {1, 2}. Only a place
+belonging to exactly one set distinguishes them.
+
+  Strength on display three   Finish at 0   Finish at 1     Finish at 2
+  --------------------------- ------------- --------------- -------------
+  1                           Visit only    Neither         Visit only
+  2                           Both          Strength only   Both
+  3                           Visit only    Neither         Visit only
+
+Each cell says which of the two named registrations differ between A and B. Other
+registrations are outside the question. At 0, A gives return and B gives new. At 2 these
+answers reverse. At 1 both give return. With strength 1 both give below, with strength 3
+both give above.
+
+The six records for the middle row end at 0 in 5855 and 5796, at 1 in 5854 and 5795, and
+at 2 in 5851 and 5792, A first. They save the last results. All earlier signs and the
+other two rows of the table are deductions from the rule. The archive's survey of these
+journeys fixes the later strengths at 2. By itself it could never expose a device that
+copied the earlier sign along each journey. If the opening strength is 1, every later mean
+stays below 2. If it is 3, every later mean stays above 2.
+
+Even the word neither needs care. Give 1 on display three and end at 1. Both register
+below, then return. But the sums before the final reading are now 4 and 6. At the fourth
+display the strength 2 is above the first mean and equal to the second. One more field on
+the very same report reveals what those two registrations hid.
+
+An older check on copying
+
+In a separate archived comparison the lights stay at 0 and 3. The first three strengths at
+0 are 1, 2, 2. A final 1 gives below and a final 2 gives above. Now hold the last 2 fixed
+and change the third strength to 3. The final comparison gives equal. Both the last
+arrival and what went into the earlier mean can matter.
+
+A rule that copied the sign from the second display unconditionally would always give
+above here. This defeats that simple rule across the wider study. It still leaves a
+separate calculation from all the raw readings possible. These are saved final comparisons
+in a different family. They cannot document an intermediate act in A or B.
+
+A condition that extends beyond these examples
+
+Consider a procedure that extends each surviving history separately, then reports the set
+of answers, keeping all possibilities and ignoring duplicates. Fix the subsequent inputs.
+Add back one excluded continuation at an earlier point while keeping every other
+continuation and all later rules fixed.
+
+For a particular later registration the exclusion matters to the set of answers exactly
+when the restored continuation can reach that registration with a value no survivor
+supplies. All the old answers are still produced. Only a new value can change the set. A
+path that ends before that registration cannot supply one.
+
+Apply this test separately at the two times. To show one excluded possibility mattered to
+both, check the same exclusion each time. Removing two restrictions together can disguise
+the fact that each did a different job. Even one earlier alternative might split again.
+Where the claim concerns a single continuing journey, trace both effects through one
+extension. In A and B there is only one extension of the extra assignment.
+
+This argument concerns sets of individual answers. Joining the answers across time can
+expose effects that both separate sets miss. A process that picks one answer, counts
+duplicates, acts on the first arrival or feeds a result back into the next input needs its
+own argument.
+
+CHAPTER 04
+
+What a report leaves out, and what a history loses
+
+When the difference matters · Other uses · Sources
+
+In the first comparison it would be easy to predict the later return from the earlier sign
+and the new destination. Could those results be all that survive? We can rule that out for
+the procedure as a whole. We can also rule out the converse.
+
+We need to be precise about the boundary. Count the current occupied places and strengths
+and every comparison returned by the ordinary two-light procedure as the report. Count
+everything the same procedure has available for the next step as the continuing state. The
+investigator saves more. The ordinary procedure cannot read that archive.
+
+In this chapter 05 means places 0 and 5 together. As before, on the opening display the
+lower numbered place has strength 1 and the higher 3. All subsequent strengths are 2.
+
+Same reports, different futures
+
+  Record   Displays in order   At 1 on display three   At 0 on display four
+  -------- ------------------- ----------------------- ----------------------
+  4168     05, 15, 14, 04      Above, return           Above, return
+  1931     25, 15, 14, 04      Above, return           Above, new
+
+The light reaching 1 started at 0 in the first journey and 2 in the second. Both started
+at strength 1. The other light started at 5 with strength 3 in both.
+
+On display two the complete reports agree. The light at 1 gives above and new, the one at
+5 below and return. On display three they agree again. The light at 1 gives above and
+return, the one at 4 below and new. Positions, strengths and counts agree too.
+
+At the end of display three the only difference within the continuing state is the set
+at 1. It contains 0 and 1 in the first case, 2 and 1 in the second. Display four exposes
+the difference at 0. End at 2 and the answers reverse. End at 1 and both report return.
+
+No calculation restricted to the two complete reports from displays two and three and the
+new fourth display could give both fourth reports correctly. Retaining the opening as well
+would escape the argument. So would remembering one relevant difference from it.
+
+Different reports, identical futures
+
+  Record   Displays in order   At 1 on display three   At 0 on display four
+  -------- ------------------- ----------------------- ----------------------
+  5871     02, 13, 13, 04      Above, return           Above, return
+  5985     02, 03, 13, 04      Above, new              Above, return
+
+In the first journey the light from 0 passes through 0, 1, 1. In the second it passes
+through 0, 0, 1. In both, the companion goes 2, 3, 3.
+
+On display three the light at 1 has been there before in the first case alone. Ada
+registers that difference. Now incorporate the visit just made.
+
+  Place now   Count   Sum   Visited in either case
+  ----------- ------- ----- ------------------------
+  1           3       5     0 and 1
+  3           3       7     2 and 3
+
+There is just one arrangement in each. The rule, movement limit and running status are
+identical. That accounts for the entire continuing state.
+
+From there the same next input must give the same next report and state. Apply the same
+reasoning to that new state. It follows for every common continuation, including any point
+where the procedure stops. The particular fourth reports are only an illustration.
+
+There is a further loss. In 5871, both opening places could have reached 1 on display two.
+The other light had to take the past from 2, excluding it at 1. In 5985, distance alone
+settled each link. By the end of display three Ada could no longer recover from her
+continuing state whether that earlier exclusion had been needed.
+
+What the two cases rule out
+
+The current report need not contain all that can affect a future observation. Even the
+complete continuing state need not preserve the observation just made. A record sufficient
+for continuing a practice can lose a distinction needed to examine how that practice
+proceeded.
+
+A device keeping the entire record could avoid both losses. The two cases say nothing
+against such a device. They concern the boundary actually drawn here. In particular the
+separate examiner can read back a difference that Ada can no longer recover.
+
+CHAPTER 05
+
+What would count as two activities?
+
+What survives · Rivals · Sources
+
+Strength and visit are two kinds of registration on two arrivals. They still belong to the
+same recurring report. If two activities means something stronger, the existing studies
+let us pull apart three possibilities. Each has its own recipient. No one of them inherits
+abilities demonstrated only in another.
+
+Can a first registration enter a later act?
+
+A second light procedure, Join, carries one mark from a visit to the next comparison.
+
+In case I, after eight displays, the possible journeys at place 2 have visited exactly one
+of places 0 and 1. Which one remains open. The companion has visited both. The next two
+displays force the journey at 2 through 1 and then 0. The companion returns to places
+already visited on both occasions.
+
+The first new registration supplies a mark for whether both lights returned. That mark
+stays attached to its own continuation. At the next display the recipient makes a new mark
+and combines it with the earlier one carried on that continuation.
+
+  Already visited at the end of display eight   Both return on nine   Both return on ten
+  --------------------------------------------- --------------------- --------------------
+  0 alone of the two places                     No                    Yes
+  1 alone of the two places                     Yes                   No
+
+Join assembles the pairs. A separate operation tests each for agreement. Both pairs give
+disagreement. Exchange the two earlier marks between the surviving continuations and both
+pairs give agreement. Case II reaches agreement without the exchange. Each individual
+visit has the same separate possibilities in both cases.
+
+On display nine the procedure forms the updated history before combining the two
+individual visit registrations into one mark. That mark travels with the updated history.
+On display ten this history supplies the new visit tests. The procedure pairs the marks
+before merging histories that now coincide. That extra connection was supplied. The
+earlier two-light recipient does not feed its strength report forward this way. An
+examiner must also check the companion before reading the mark for both lights as a report
+about the one passing through 1 and 0.
+
+Can different operations read the same surviving entry?
+
+In a timing study, two entries are six and five ticks old. Only five fits the initial
+relation. A compact procedure keeps the selected value 1, the delayed value 1 and age
+five. Take the first destination in the recorded case JJ-45, changing pulse 4, with the
+rule called depend. After preparation the five new examples are called C, C, A, B, A. At
+the start there are two earlier examples for that pulse. An age fits if it appears in
+every example still kept. This version keeps at most the last three for each pulse.
+
+On cycle zero a countdown reads that age and runs to tick five. Intervening arrivals alter
+which ages fit. The admitted ages for this destination progress from five to none, six,
+four, none and finally five. On cycle five the same stored age lets a fresh equality test
+proceed. The timer result plays no part in the test. Both operations belong to scheduled
+cycles. If every example must continue to agree, the same first C leaves no age admitted
+and none can return. The recovery depends on which examples can cease to constrain the
+comparison.
+
+An alternate, fuller procedure gives the same ordinary results. It always times from the
+second position. A separate record of the match controls comparison. In checks on copies,
+replacing the interval by six moves both timers to six. At cycle five only the compact
+procedure loses its comparison. At cycle two the same edit enables that procedure to
+compare the still retained 1 with 1. A separate fresh match with the original ages six and
+five would take the other entry, 0, and compare it with 1. If we also gave a fresh matcher
+the edited full list, both entries would be six ticks old. Both would pass and it would
+report 0 and 1. This last contrast follows by hand.
+
+The compact procedure really reads one field for two jobs. But its initial matches in this
+study always take the second position. The edits alter age while leaving the operand in
+place. They do not show an ordinary change of which entry was selected governing both
+jobs.
+
+Can the selection affect what Ada does next and how she treats the reply?
+
+In series 19 a symbolic recipient has two ways of dividing expressions into parts. Call
+them A and B, independently of the names in the light study.
+
+Under A the last two marks of ruv form the complete part uv. The separate expression rv
+also counts as complete. Both previously returned 0. Substituting the second for the first
+gives rrv. Under this arrangement the new expression should give what ruv gave, namely 1.
+Under B the part there is just u, and rv is incomplete.
+
+The designer had seen 426 distinct offers, including just one of length three or less.
+Limiting the second contact to that length left a single offer. One substitution under A
+then had two consequences before the reply arrived.
+
+1.  Its expression goes into the list to be sent. It is the only offer within the supplied
+    length limit. The connection sends rrv to the source.
+2.  Its expression and expected result stay associated with A. The source takes each r to
+    require two arguments. The inner r in rrv has only v. The source returns its default
+    for an incomplete expression, 0. The registered delivery route permits comparison. The
+    mismatch with 1 removes A and changes the possible later replacements.
+
+A held 0 leaves both arrangements. An imposed 0 incorrectly marked as freely returned has
+the same effect as the ordinary reply. The comparison depends on the supplied registration
+of the route. It cannot itself tell how the reply was made.
+
+Which reply actually mattered?
+
+The source sends only the resulting mark. The connection supplies the outgoing expression
+alongside it. The checking operation compares that expression with the one kept with each
+prediction. In the short case it can only match. Omitting this identity check alone would
+leave the result unchanged.
+
+Now remove the short limit, as the earlier study also did. The same procedure has many
+predictions. The first 0 agrees with the prediction under A for the first expression.
+Applying it to every prediction would immediately remove both arrangements. A predicts 1
+for rrv. B predicts 1 for rruuv. Neither arrangement could then supply the later
+replacements. The actual procedure keeps both through nine replies.
+
+  Free reply in the longer list   Predicted under A    Received   Effect on A
+  ------------------------------- -------------------- ---------- ----------------
+  Ninth, rruv                     0                    0          Remains
+  Tenth, rqruvv                   1                    0          Removed
+  Eleventh, rrv                   1 prepared earlier   0          Already absent
+
+The earlier assignment of a prediction to a particular expression now does work that
+comparing the returned mark indiscriminately could never do. A rival with reliable order
+could associate each place in the outgoing list with all the predictions for that place.
+The unrestricted lists have 426 outgoing expressions and 540 prediction entries. Several
+predictions can concern the same outgoing expression. Matching by order would then work
+too.
+
+The expression rrv is sent in both cases. The reply is registered in both. The final
+surviving replacements agree. Yet the reply to rrv contributes to removing A only in the
+short case. In the longer list its prediction was prepared but A was gone by the time it
+could be used.
+
+Neither version repeats the search for the substituted part on receipt of a reply. The
+adjacent series 18 actually repeats that search on retained material. A common earlier
+preparation can coexist with a fresh later search.
+
+This is the clearest example here of different jobs, initiating a contact and applying its
+result. The designer supplied both jobs, stable operations, the comparison and its
+consequences. The device generated a particular substitution. Whether to regard such a
+selection as perceptual requires a further argument. It gives us no reason to attribute
+the investigator's problem, criticism or explanation to the device.
+
+CHAPTER 06
+
+Could two separate calculations do it?
+
+Different jobs · Consequences · Sources
+
+A rival that gives all the answers
+
+Yes. Keep the raw views. Give two calculators independent access to them. Whenever a
+report is due, each reconstructs every permitted journey from the beginning. One
+calculates the signs of the comparisons. The other calculates the visits.
+
+There is a catch. Combining signs and visits freely would sometimes invent an answer.
+Instead, give the calculators the same fixed order for listing possible assignments at
+each step. Keep one entry per whole assignment history. Pair the two lists by position
+before removing duplicate answers. This ordering is a substantial grant. The calculators
+can now reproduce the entire joint report, even when several histories give the same
+answer.
+
+On line 6441 the occupied places stay at 0 and 1. Eight journeys give three distinct final
+reports. One report gives above at 0 and below at 1. Another gives first visits at both
+places. No report combines those two signs with those two first visits. Two first visits
+require a last exchange by lights that had always stayed where they started. That puts the
+initially stronger one at 0, giving below there. A free mixture of the lists would add a
+false report.
+
+Why does the ordered calculation work? Both start with the same possible opening. Each
+extends each possible history by exactly the permitted assignments. If the continuing
+procedure combines two identical arrangements, both have the same possible future effects.
+Keeping both in the lists can repeat an answer but cannot add a new one. Repeating the
+argument through the displays gives the same reports on these journeys.
+
+In this rival there is no application of the display-two restriction already made on that
+occasion that has to reach both later calculations. Each starts over. A second rival runs
+two complete continuing procedures independently, one for each job, with their results
+coordinated in the same way. This time both do the work early. Early timing alone cannot
+establish sharing.
+
+What distinguishes the specified procedure
+
+In Circle the only earlier arrangements available to the next step are the ones formed by
+the preceding step. One assignment of earlier records supplies both the counts and sums
+and the visited places for the update. Each later calculation takes a consequence of that
+same assignment. We can see where each reads it. We can also see where a raw history would
+have to enter for the first rival to describe this procedure. There is no such input.
+
+That is a claim about the prescribed procedure. The stored final reports alone could also
+have come from either rival. A machine that calculated from two copies could even change
+both answers together when someone altered their common input.
+
+A sharper challenge for an accessible recipient
+
+Here is a way of making the accounts disagree on paper. It is supplementary to the old
+records. Start with lights at 0 and 5, or at 2 and 5. Give the light at 5 strength 3. Give
+its companion either 1 or 3. The next occupied places are 1 and 5, both with strength 2.
+All four beginnings are permitted by the receiver. The two high starts go beyond the fixed
+opening strengths in the survey of journeys.
+
+The companion of 5 must take place 1. After this display, the entry at 5 is identical in
+all four beginnings. The only variations in the continuing record are the following two
+fields at 1.
+
+  Opening place and strength   Sum   Places already visited   Next at 1   Then at 0
+  ---------------------------- ----- ------------------------ ----------- -----------
+  0 with 1                     3     0, 1                     Above       Return
+  0 with 3                     5     0, 1                     Below       Return
+  2 with 1                     3     1, 2                     Above       New
+  2 with 3                     5     1, 2                     Below       New
+
+Use 14 and 04 as before. Suppose the two fields can be changed separately after display
+two. Hold the raw opening record, any other stores, earlier reports and all later arrivals
+fixed.
+
+-   Exchange the sum alone. The first named registration should change, the second stay
+    fixed.
+-   Exchange the set of places alone. The reverse should happen.
+-   Change only a separate archive of the opening. A procedure relying solely on that
+    archive for both later calculations should follow the altered opening. The continuing
+    procedure here should be unaffected.
+
+Each substituted continuing state arises ordinarily under the allowed inputs. Disagreement
+with a separate archive would be artificial. The first two changes test use of the fields.
+They cannot by themselves identify a shared origin. A store could contain the results of
+two independent earlier selections.
+
+For that claim follow the actual formation of each field back to the assignment. Where
+possible vary one application after the inputs have been read and before its consequences
+separate. A second selector could follow the original input while the first follows the
+change. A single selector could also be followed by a correction or a redundant route.
+Establish the ordinary route and check those alternatives before attributing the result.
+In a recipient with only one surviving permitted assignment, substituting a disallowed one
+can take it outside its ordinary conditions.
+
+If only the reports are available, stop at the equivalence. None of the changes in this
+section was performed.
+
+CHAPTER 07
+
+What changes in the theory?
+
+Overview · Other explanations · Sources
+
+Can perception supply something for observation?
+
+Here is my amended conjecture. Perception can constrain the past applicable to several
+observations before their new contents arrive. What survives can be a restriction on their
+separate ingredients. There need be no separate assertion of identity and no subsequent
+consultation of the reason for that restriction.
+
+The strongest reason I would give for treating this as a candidate for perceptual
+organisation is the contribution of the other light. At place 1, distance and local
+strength leave both pasts open. What can continue at a different place rules one out here.
+This happens before the later strength and destination arrive, and it changes which
+earlier contributions enter both comparisons. A device that merely stored two unrelated
+numbers could also supply two uses. Mere reuse misses this dependence.
+
+Here is how I would distinguish the roles in this example.
+
+-   Sensing makes differences available through the two bounded views. With two lights the
+    combined sums determine every place and strength. Extend the field to three lights and
+    a limit appears. The two alternating patterns 010101 and 101010 give identical sums.
+    In this example each digit gives the strength at one place.
+-   Observing applies a distinction on an occasion. For instance the new strength is above
+    a particular earlier mean. An observation of place can itself enter the organisation
+    of a journey.
+-   Perceiving, on this proposal, organises which observations can concern a continuing
+    thing together. Here it constrains which set of visits and which earlier strengths go
+    forward to the same place.
+
+These are roles we are trying to explain. They can occur in one operation. There is no
+reason to insist on three pieces of equipment. Nothing about the argument counts senses.
+One sense with successive contacts could supply both the earlier and later differences.
+Having many senses by itself says nothing about whether they affect a common assignment.
+
+Where I would resist a stronger reading
+
+One could describe all of this as automatic bookkeeping under supplied laws. I think that
+description is correct. The open issue is which organisation of such operations merits the
+perceptual attribution. We have isolated one candidate role. A revealed dependence between
+numbers cannot decide what, if anything, a registration is about for the recipient.
+
+The first inquiry still stands. Mistaking an actual sender for another requires a use
+directed at the actual sender. Applying a conditional rule can be entirely faithful to
+that rule when the world has ceased to obey it. The movement grant in the present case is
+particularly strong. We supplied that each light must continue exactly once. Nothing here
+explains how that practice originated.
+
+The working Computational Semantics helps separate what an interpreter can recover, what
+reaches an operation, what that operation uses and what remains available. The light cases
+put independent pressure on those distinctions. They do not have to follow from a
+definition of perception in the manuscript.
+
+What would a later explainer be missing?
+
+Suppose a later process needed to distinguish having visited 1 before the third display
+from first reaching it then. In 5871 and 5985 the whole continuing state after that
+display is identical. Even perfect reasoning on that state and identical subsequent inputs
+cannot recover the answer in both cases.
+
+A record of the third report would discriminate these two histories. So could another
+accessible effect of the earlier visit. Neither by itself gives a general account of why a
+particular past was applied. To criticise whether the one-to-one rule was appropriate, a
+later process might need access to the rule, what was excluded, or independent contact
+with something that could expose a failure of the rule.
+
+This is a conditional requirement on a particular later task. It gives no universal list
+of contents for an explainer. An explainer could also invent a criticism in the absence of
+that history. Nothing here requires a machine to save every possibility or to explain
+itself while perceiving.
+
+What I would do next
+
+The four-place proposal would ask how colour and strength draw on an earlier connection
+under separately controlled changes. That remains a proposal. No colour was given to the
+six-place mechanism here.
+
+I would take the third question in the programme. Two readings arrive in order on one
+contact while three arrive on another. When does an omitted reading change what the other
+readings belong with?
+
+First seek an existing recipient, described independently of the desired result, that
+normally uses both streams and can lack a delivery. Locate what tells it that a position
+was empty, that a reading failed to arrive, or that no proposed alignment can work. Check
+for unintended timing and order information. Name the actual act that would differ. If it
+cannot distinguish any of those circumstances, say so.
+
+The present result suggests a specific precaution. Equal final acts can conceal different
+continuing states. Identical continuing states can conceal different earlier acts. Record
+the earliest application, what is available immediately afterwards and which ordinary
+continuation could expose a difference. If the candidate only reconstructs on demand,
+withdraw the early organisation claim for it. If no independent candidate fits, report the
+missing premise. Supplying the required organisation would only demonstrate another
+construction.
+
+CHAPTER 08
+
+How to check the argument
+
+Overview · Theory · Research programme
+
+Scope and order
+
+The baseline for this reading is local revision bc238d6. The second task objects to
+treating two fields of one answer as two later activities. The timing argument already
+gave the replay objection. The earlier analysis already traced one assignment within one
+report. The particular checks here concern different arrivals, the consequences of one
+exclusion, the two directions of information loss and the distinction between kinds of
+reuse.
+
+The earlier reports and some procedures were known. The kinds of use were fixed before
+following these particular paths. Examples were refined during reading. Line 116 shows the
+value of making both later movements inevitable by distance alone. The main pair and later
+controls were then developed by hand. These are retrospective comparisons of archived
+records. None is a blind prediction or a fresh run.
+
+We used the working manuscript identified in the edition guide, lines 921–937 on
+availability and use, 1325–1332 and 1355–1358 on implementation and the recipient's
+boundary, and 1497–1501 on incomplete evidence. The manuscript is a source of problems and
+distinctions. The arguments can be checked without accepting it.
+
+Two lights
+
+In the project start at What got stronger?, in experiments/what-changed/evidence/. The
+original plan, lines 43–54, already proposes the transition 02 to 13. Its amendment
+records a corrected expectation in a different exchange. Do not credit this inquiry with
+discovering that initial exclusion.
+
+-   moving.py, lines 11–40, 65–93, 121–141 and 192–222, specifies the views, ordinary and
+    permissive runs, outside check and saved records. circle.py, lines 8–35 and 45–67,
+    separates the views, admits assignments and carries effects. course.py, lines 11–20,
+    and prior/receiving.py, lines 30–37, give the calculations.
+-   In moving.json, lines 8179–8429, the separate two-display example records A's prefix.
+    At 1 the old count, sum and set encoded as a number are 2, 3, 3. The permissive
+    version adds 2, 5, 6. A set is encoded by adding 1 for place 0, 2 for place 1, 4 for
+    place 2 and so on, doubling each time.
+-   The motion file has one case per line after decompression. Count from 1. In each case
+    read views, observations and local. The last two contain only final comparisons,
+    ordinary and permissive respectively. The outside journeys in possible are unavailable
+    to the recipient. The 6,441 inputs and the two sets of final answers are old evidence.
+
+  Check                                          Lines in the motion file
+  ---------------------------------------------- -------------------------------------
+  A then B, finish at 0                          5855 and 5796
+  Finish at 1, then at 2                         5854 and 5795, then 5851 and 5792
+  Equal reports through displays two and three   4168 and 1931, ending at 0
+  Same comparison ending at 1 or 2               4167 and 1930, then 4164 and 1927
+  Equal states after different visit reports     5871 and 5985
+  Further checks below                           116, 4882, 4981, 3010, 2034 and 316
+
+The alternating three-light patterns are in moving.json 8698–8729. The separate varying
+strengths control uses the first group of results on lines 1820, 1823, 1826 and 1850. See
+moving.py 177–191. The test of mixing signs and visits uses motion line 6441.
+
+Attempts to find a simpler explanation
+
+An early failure. See Readings.txt, lines 75–107, and middle.py, lines 22–64, 75–111 and
+127–173. In 03, 14, 14 or 25, 03, 03, changing the third display can affect the fourth
+visit and fifth strength at 0. The fifth visit is necessarily a repeat. Replacing the
+comparison results alone leaves the update intact. That last check was made in the earlier
+study.
+
+Branches. In moving.json, lines 1493–1779, 03, 12, 12, 03 allows both staying and crossing
+at the third display. The first comparison coincides with that branching. On motion line
+4882, 12, 12, 13, 24 branches on the second display. Staying gives above at 1 on three and
+new at 2 on four. Crossing gives below and return. Both branches proceed. The procedure
+stores reports and future arrangements separately. It never reports these cross-time pairs
+as pairs.
+
+A second clean exclusion. Line 116 gives 45, 35, 25, 24. Place 3 needs the history from 4
+on display two. The history at 5 then gives below at 5 on three and new at 4 on four.
+Permitting 4 to serve twice adds above and return. Only the second display needs the
+exclusion to settle those histories.
+
+Four combinations within the old survey. Use 12, 14, 25 or 45 as the opening, followed by
+03, 03, 02 in every case. In that order the signs at 3 on the third display and visits to
+2 on the fourth are below with return, below with new, above with return, above with new.
+Distance settles the links. The later sign and visit are separable even without
+competition.
+
+The other recipients
+
+-   Second use in experiments/second-use/evidence/. Read the retrospective selection,
+    matched.py 14–72 and 102–120, and matched.json 96–285, 618–1042 and 2262–2485. After
+    eight, the ordinary possibilities at 2 have codes 61 and 62 in case I, 60 and 63
+    in II. In case I, after nine, the codes at 1 are 62 and 63 carrying marks 1 and 0
+    respectively.
+-   After use in experiments/after-use/evidence/. Read activity.py 8–42, 62–78 and 99–177,
+    prepare.py 44–69, follow.py 45–74, first.json 602–701 and cycles.csv 2018–2023,
+    2074–2079 and 2100. The full machine supplies the saved rows. The compact calculation
+    runs within checks when assertions are enabled. For the separate age edits on copies
+    see qualify.py 31–77 and qualifications.txt 3–10. Each cycle's edit is separate.
+-   What Ada can build in experiments/connected/evidence/earlier/What-Ada-can-build/. See
+    plans/24-what-made-that-zero.txt 4–22, within.py 66–82, passage.py 11–56,
+    boundaries.py 12–37 and passage_tests.py 10–32 and 63–102. In records/19-actions.json
+    see 24710–24717, 24900–24938, 24996–25002 and 26260–26355. The two arrangements give
+    the numbers of arguments for q, r, u, v as (2,1,1,0) and (2,2,0,0). In
+    19-conditions.json see free, held and misconnected starting at 12388, 13145 and 13946.
+    Compare the unrestricted preparation in 19-actions.json 7203–7230, 7460–7530,
+    8690–8703 and 11288–11311 with the broad condition in 19-conditions.json 82–220 and
+    5795–5811. The clash is numbered 9, counting from zero. The lists in 19-actions.json
+    at 1614–5621 and 7203–22995 have 426 outgoing expressions and 540 prediction entries
+    respectively. For the repeated search see new_use.py 20–41 and 49–69.
+
+All four constructions are different. The comparison concerns their written operations and
+selected saved outcomes. Nobody can recover a certified history of every internal read
+from those outcomes alone.
+
+CHAPTER 09
+
+Which earlier restriction made a difference?
+
+Overview · Sources
+
+The question
+
+Could we trace two different later acts to one earlier restriction in an existing
+procedure?
+
+The order and use of the operations
+
+On display two, order matters. In A, the first successful candidate has already supplied
+its entries when the procedure rejects the second. In B the order is reversed. An accepted
+assignment supplies the operands. An exclusion prevents an additional possibility from
+proceeding. The procedure does test for duplication. What fails to survive is a distinct
+account of that test.
+
+A check can run while its answer makes no difference. The connection passes back the
+outgoing expression with the reply. With one prediction the expression check cannot
+discriminate. In the longer list it matters. A different expression removes A before the
+short expression receives its reply. I checked the two forecasts and the order of the
+returns. Comparing the first 0 with every prediction would remove B as well. The resulting
+loss would persist to the end.
+
+Keep the ages of the fresh comparison explicit. The fresh match uses the original ages.
+Applying the same edit there would pass both entries. Keeping only the latest three
+examples permits recovery here. Keeping every example prevents it.
+
+A visit and a mark for two visits are made at different times. The history update is
+already complete when the combined mark is made. The next visit tests read that updated
+history. Producing pairs and comparing those pairs are separate operations.
+
+Limits on the alternatives
+
+The motion records at lines 6441 and 4882 show why independently recovering the signs and
+the visits requires a way of keeping the allowed combinations. Under the fixed later
+strengths the sign can be copied. The separate set of varying strengths in the same study
+rules out unconditional copying.
+
+In the wider family of alternating three-light patterns, the same two views can conceal
+different strengths. The two-light calculation has a narrower scope. The symbolic
+comparison involves 426 outgoing expressions and 540 predictions in the unrestricted case.
+In the separate timing study the first window contains two examples.
+
+Checking the written procedure can settle a question about the particular operations it
+specifies. It cannot certify every read during an earlier execution, or decide on its own
+what the judgements concerned for the recipient.

@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Can Ada compare durations without a common clock? · Fable Inquiry</title>
+<style>
+:root{--bg:#fdfcf8;--text:#162e3c;--fore:#425966;--accent:#00675e;--line:#c2d5d3;--pale:#eef5f1;--label:#934024;--panel:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:1.14rem/1.63 Georgia,"Noto Serif",serif;overflow-wrap:anywhere}
+main,header,nav{margin:auto;width:min(44rem,90vw)}
+header{padding:3.2rem 0 1.7rem}
+h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw + 1em,3.4rem);letter-spacing:-.036em;margin:1.15rem 0 1.2rem}
+h2{font-size:clamp(1.65rem,3vw + .4em,2.35rem);letter-spacing:-.022em;margin:1rem 0}
+h3{font-size:1.38rem;color:var(--accent);margin:1.9rem 0 .7rem}
+h4{font-size:1.15rem}
+p{margin:.8rem 0 1.05rem}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:1px}
+a:hover,a:focus{color:var(--label)}
+nav,.meta,.top,.small,table,figcaption,summary,aside,footer{font:1rem/1.5 system-ui,sans-serif}
+.meta{font-size:.81rem;letter-spacing:.115em;color:var(--label);text-transform:uppercase;font-weight:700}
+.top{display:flex;justify-content:space-between;gap:.7rem;align-items:baseline}
+.top a{font-size:.9rem;white-space:nowrap}
+nav{border-block:1px solid var(--line);padding:1.1em 0 1.4em}
+nav ol{display:grid;grid-template-columns:1fr 1fr;gap:.45rem 2rem;list-style:none;padding:0;margin:0}
+nav li a{display:block;text-decoration:none;padding:.52rem .2rem;border-bottom:1px solid var(--line)}
+nav span{display:inline-block;min-width:2.2rem;font-size:.82em;color:var(--fore);font-variant-numeric:tabular-nums}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+section:target{border-top:3px solid var(--accent)}
+:target{scroll-margin-top:1rem}
+li{margin:.35rem 0}
+ul,ol{padding-left:1.6em}
+aside,blockquote,pre{background:var(--pale);border-left:3px solid var(--accent);padding:1em 1.2em;margin:1.4rem 0}
+blockquote p{margin:0}
+code{font: .88em/1.55 ui-monospace,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font-size:1rem}
+.scroll{overflow-x:auto;margin:1.4rem 0;border:1px solid var(--line);border-radius:.25rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:20rem;background:var(--panel);overflow-wrap:normal}
+table th,td{text-align:left;padding:.6rem .75rem;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#183749;color:#fff}
+tr:nth-child(even){background:var(--pale)}
+tr:last-child td{border-bottom:0}
+small,.small{color:var(--fore);font-size:.94rem}
+footer{padding:2rem 0 5rem}
+@media(max-width:650px){nav ol{grid-template-columns:1fr;gap:0}header{padding-top:1.7rem}body{font-size:1.07rem}nav li a{padding:.45em .1em}section{padding:1.6em 0}.scroll{margin:1em 0}td,th{font-size:.88rem}th,td{padding:.53rem}h3{font-size:1.26rem}.meta{font-size:.74rem}}
+@media(prefers-color-scheme:dark){:root{--bg:#111f26;--text:#e8f0ee;--fore:#b8ccca;--accent:#81dac7;--line:#3e575f;--pale:#1c3339;--panel:#14272e;--label:#ffbb94}}
+@media print{*{color:#111!important;background:white!important}body{font-size:11pt}main,header,nav{width:100%}section{break-before:page}h2,h3,h4{break-after:avoid}.scroll{overflow:visible}table{font-size:9pt}tr{break-inside:avoid}.top a,footer{display:none}}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><header id="top"><div class="meta">Fable Inquiry &nbsp; / &nbsp; 28 December 2026</div>
+<h1>Can Ada compare durations without a common clock?</h1>
+<p>Imagine two clocks. Yesterday, four ticks of the first took as long as two of the second. Today, they agree in exactly the same way. Could both clocks have slowed down?</p>
+</header><nav class="book" aria-label="Contents"><ol>
+<li><a href="#answer">Can Ada compare durations without a common clock?</a></li>
+<li><a href="#timing">Could the comparison guide an act in time?</a></li>
+<li><a href="#transfer">When is a comparison of proportions legitimate?</a></li>
+<li><a href="#signals">What can the order of signals actually establish?</a></li>
+<li><a href="#groups">What can be lost before the unit is known?</a></li>
+<li><a href="#memory">Why a yes-or-no comparison can need a detailed past</a></li>
+<li><a href="#first">Can Ada compare two durations without a common clock?</a></li>
+<li><a href="#audit">Which durations must remain comparable?</a></li>
+</ol></nav>
+<main>
+
+<section class="chapter" id="answer">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="answer--can-ada-compare-durations-without-a-common-clock">Can Ada compare durations without a common clock?</h2>
+<p>28 December 2026 · Revised answer and timing check · No clock experiment</p>
+<p>Reading copy · <a href="#top">Offline edition</a> · <a href="#first">First answer</a> · <a href="#audit">Corrections and limits</a> · Original proposal · Reports</p>
+<p><strong>Yes. For instance, Ada could register that each activity took a third as long as a separate event that lasts equally long on both occasions.</strong> She need never be told how long a second lasts. Even two clocks that agree perfectly about their relative rates can leave her unable to tell whether two intervals lasted equally long.</p>
+<p>By a common clock I mean one counter whose ticks both activities use. A repeated event of fixed duration would still give them a <strong>common standard</strong>. If we let every process that could connect the occasions change freely, the general answer becomes no.</p>
+<p>The hardest part is easy to miss. We can establish a relation between two clocks <strong>today</strong> and still be missing a relation between <strong>today and yesterday</strong>.</p>
+<p>Here is the general test I would apply. Take everything still able to affect the comparison. Could exactly that have reached Ada both when the durations were equal and when they differed? If so, the same automatic response must fail in at least one case if it has to give a definite answer. If every possible history behind an attainable record agrees, the answer is determined. We would still have to show how a particular operation made use of the difference.</p>
+<h3 id="answer--what-changed-my-answer">What changed my answer</h3>
+<p>Imagine that, yesterday, one tick of A lasted one unit and a tick of B lasted two. Both clocks counted during an activity. A counted four, B counted two. The activity lasted four units.</p>
+<p>Today A again counts four and B counts two. Here are two possible histories. The units in the last columns are available to the investigator alone.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What happened today</th>
+<th style="text-align: right;">A counted</th>
+<th style="text-align: right;">B counted</th>
+<th style="text-align: right;">Length of one A tick</th>
+<th style="text-align: right;">Length of one B tick</th>
+<th style="text-align: right;">Duration today</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Both ran as before</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td>Both took twice as long per tick</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">8</td>
+</tr>
+</tbody>
+</table>
+</div><p>B takes twice as long per tick as A throughout. Every count agrees. Even a check of one clock against the other during each activity gives exactly the same answer. In the second history both clocks can return to their original rates before any further check.</p>
+<p>Suppose Ada gets only the counts and the order of the contacts. Her starting condition and every other influence on her comparison are the same. She cannot make a different automatic response in the two histories. If she registers a match in the first, she must register a false match in the second. She could instead leave both cases unresolved. The loss forces an inability to distinguish them. A false match also depends on what the response does with that loss.</p>
+<p>My first answer was too loose about which relative rate had to persist. To compare yesterday’s four A ticks with today’s two B ticks we need the relation between <strong>yesterday’s A tick and today’s B tick</strong>. A relation between A and B at each moment is insufficient.</p>
+<h3 id="answer--what-could-supply-the-missing-relation">What could supply the missing relation?</h3>
+<p>Suppose a separate event recurs in each episode. It leaves a count on the same clock that measures the activity we want to compare. In this example the separate event lasts twelve units on both occasions. The target and this reference use the same tick length within each occasion. Assume that the starts and stops fall exactly on tick boundaries. The mechanism connects each pair of counts while both are available.</p>
+<p>Yesterday the target took four A ticks and the reference twelve. The target lasted a third as long as the reference. Today the target took two B ticks.</p>
+<ul>
+<li>If the reference took six B ticks, today’s target lasted a third as long as that reference. The two targets lasted equally long.</li>
+<li>If the reference took three B ticks, today’s target lasted two thirds as long. It lasted twice as long as yesterday’s.</li>
+</ul>
+<p>An automatic operation could receive the two counts together, retain their proportion and compare it with the next proportion. The number twelve in the investigator’s units need never reach Ada. The same operation works if the whole pair of local measurements is transferred to a different clock of constant rate.</p>
+<p><strong>What if the reference slows down too?</strong> If its duration doubles today to twenty-four units and B now takes four units per tick, the reference again takes six B ticks. The two targets now last four and eight units. The comparison of proportions still gives a match. We have located a dependency on the relation between the references. We have yet to account for what keeps that relation in place.</p>
+<p>Two clocks can also measure one shared event. They need no agreement on when zero was. That event can give a relation between the tick lengths during the event. To carry it across separate later measurements we still need a condition linking those measurements. <a href="#transfer">Exact condition, mistaken pairings and hidden timing</a></p>
+<h3 id="answer--can-a-correct-comparison-come-too-late">Can a correct comparison come too late?</h3>
+<p>Suppose an automatic mechanism has to emit one pulse after the same interval as yesterday’s four-unit activity. It can act only at a local tick. If the trip finishes before today’s activity starts, the earlier fraction and today’s trip count give the number of local ticks to wait. A third of six gives two. A third of three gives one.</p>
+<p>Now start the trip with today’s activity. At the first tick Ada has the old fraction, a start, one tick and no reply. In the first history two units have passed and she must wait. In the second four units have passed and the pulse is due now. If nothing else can affect that act, no amount of memory can help. By the time the reply arrives, the comparison is exact in either history. The opportunity to act has passed.</p>
+<p>Change yesterday’s duration to sixteen units. The two possible pulses are now due at tick eight or four. The replies arrive at six or three respectively. Both are early enough. <strong>What a record settles afterwards and what it could have affected in time are different claims.</strong> <a href="#timing">The precise timing and a competing explanation of a correct pulse</a></p>
+<h3 id="answer--must-there-be-a-repeated-reference">Must there be a repeated reference?</h3>
+<p>Sometimes even the order of contacts is enough. Start an operation here. A signal from it starts another operation elsewhere. The second finishes and sends a reply. The reply arrives before the first finishes. With positive travel times, the second operation took less time. There is no need to convert either clock’s ticks.</p>
+<p>This is the reasoning in the two offices of <em>Computational Semantics</em>, Part XVI, derivation 16. We can sometimes narrow the possible durations until only one remains among a restricted set. The restriction does real work. <a href="#signals">What the signal order establishes</a></p>
+<h3 id="answer--what-could-perception-have-lost-already">What could perception have lost already?</h3>
+<p>Take three examples. Each gives two possible ages, measured from the two openings to the arrival of a reading. We want to know whether one duration occurs in every example. An age may belong to the opening that did not send the reading.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Earlier operation</th>
+<th>History A</th>
+<th>History B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First example in local ticks</td>
+<td>5 and 2</td>
+<td>5 and 3</td>
+</tr>
+<tr class="even">
+<td>Second example in local ticks</td>
+<td>6 and 4</td>
+<td>6 and 4</td>
+</tr>
+<tr class="odd">
+<td>Third example in local ticks</td>
+<td>7 and 4</td>
+<td>7 and 4</td>
+</tr>
+<tr class="even">
+<td>Numbers found in all three</td>
+<td>None</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+</div><p>Now suppose every tick in the first example lasted twice as long as a tick in either later example. The first pair of elapsed durations, in units of the later tick, becomes ten and four in A, ten and six in B. Four is common to all three examples only in A.</p>
+<p>If a recipient kept only the empty report, even a perfect account of the clocks arriving later is too late. A different rule could have preserved the relevant distinction. <strong>Learning how to compare the units and retaining what has to be compared are separate requirements.</strong></p>
+<p>When any of a wide range of conversions can arrive after three examples, a reader may have to distinguish <strong>3,366 different cases among 3,375 possible histories</strong> just to answer yes or no. The proof concerns those particular later uses. With one unit throughout each group of three, an earlier report can be much shorter.</p>
+<p><a href="#groups">What can be lost between groups of examples</a> · <a href="#memory">What can be lost inside one group</a></p>
+<h3 id="answer--what-belongs-to-ada">What belongs to Ada?</h3>
+<p>Here is one possible division of the work. It is a proposal about roles. It does not prescribe three separate modules.</p>
+<ul>
+<li><strong>Sensing</strong> exposes openings, closings and pulses within the range of the contacts. Two histories can differ in elapsed time and leave every such registration unchanged.</li>
+<li><strong>Observing</strong> can register, for instance, that a pulse arrived before a contact closed, or that four local ticks occurred between two edges. The choice of edges matters.</li>
+<li><strong>Perceiving</strong> can keep the count associated with its occasion and its means of measurement. That organisation can make a later comparison possible. It can also merge two cases a later use would separate.</li>
+</ul>
+<p>The same processing step could contribute to more than one role. A sensor that already delivers a labelled duration has been given some of this organisation. The designer must account for it. No mechanism here has to originate a question, pronounce its clocks reliable, or understand why an inference follows.</p>
+<h3 id="answer--what-i-would-test-first">What I would test first</h3>
+<p>I would test whether a separate event can make the change visible. An example would be the time for a signal to travel out and back along a fixed path. If distance, speed and turnaround time stay the same, it gives the same duration. A local contact could count from departure to return. Using just one pending signal and the same counter for that event and its target would supply the pairing. That would answer what the pairing permits. Its origin would remain open.</p>
+<p>Keep the two target counts fixed. Allow both clocks to slow together for one episode. Vary the travel time separately. With a fixed return time, a B counter should go from six to three ticks by the return, comparing the two versions of today. If that travel time doubles with the ticks and no other timing influence survives, the same registrations should conceal the change. Look for the first difference anywhere in the actual contacts, including any process that changes while it waits. Then hold the delivered counts fixed and break only the connection between a target and its own reference. Include a case in which they change channels together.</p>
+<p>For timing an act, keep today’s clock and trip unchanged and vary yesterday’s activity from twelve to sixteen units. A direct connection from the return to the pulse would succeed for twelve with immediate access, even if every record from yesterday had been erased. For sixteen it would act too soon. This is the first comparison I would use to question an attribution of memory.</p>
+<p>This is a proposal. <strong>No clock experiment has been run.</strong> The examples are deductions about specified access. The unresolved issue is which ordinary activity could actually supply and preserve a useful relation, how it could fail, and whether its effect reaches the later operation before the relevant distinction is lost.</p>
+
+</section>
+<section class="chapter" id="timing">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="timing--could-the-comparison-guide-an-act-in-time">Could the comparison guide an act in time?</h2>
+<p>28 December 2026 · Further deduction after the two readings, checked separately · Before a clock experiment</p>
+<p><a href="#answer">Main answer</a> · Original proposal · The earlier active use of marks</p>
+<p><strong>A comparison can be exact and still arrive too late to guide the act it concerns.</strong> There are two reasons for separating these cases. An earlier process might have discarded part of its history. Or the first contact that distinguishes the two clocks might still be on its way. Perfect retention does nothing to remedy the second loss of opportunity.</p>
+<h3 id="timing--what-was-supplied">What was supplied</h3>
+<p>Yesterday’s clock A measured an activity of four ticks and a separate round trip of twelve ticks. Each A tick lasted one of our units. The only record carried forward is the fraction one third. More generally let the earlier activity last d units, a positive multiple of four. What survives is its fraction d/12. The earlier action can be shorter or longer than the separate reference.</p>
+<p>Today the same trip still takes twelve units. A new activity begins at a marked start. The required response is a single pulse after as much time has passed since that start as yesterday’s activity lasted. Only local tick boundaries are opportunities to act. B’s tick lasts either two or four units throughout today’s measurements. Either possibility can follow any earlier activity. Tick boundaries, including the beginning of the trip, are exact. All counts and retained fractions needed for the particular cases fit.</p>
+<p>The automatic recipient has the earlier fraction, local starts and ticks, the departure and return contacts, and whatever it can retain from these. When two records agree, neither timing between contacts nor a separate waiting process gives it any other influence that varies across histories. The response changes no earlier contacts. We require the act to occur on time, with no earlier or extra pulses. We supply the rule below. Neither an instruction naming the right tick nor our external units enter the recipient.</p>
+<h3 id="timing--place-the-same-trip-at-two-different-times">Place the same trip at two different times</h3>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Tick duration today</th>
+<th style="text-align: right;">Ticks for the trip</th>
+<th style="text-align: right;">Tick required to repeat yesterday’s four units</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Two of our units</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>Four of our units</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Trip completed before the new activity starts.</strong> Multiply the retained one third by the local count for the trip. That gives two ticks or one. Count from the new start and emit once at that position. A different earlier wait changes the pulse. If the earlier activity lasted eight units, its fraction would be two thirds and the same operation would give four ticks or two.</p>
+<p><strong>Trip starts with the new activity.</strong> At today’s first tick both histories have just the same earlier fraction, the same starts, one tick and no return. In one history four units have passed. The pulse is due now. In the other only two units have passed. A pulse now would be early. No deterministic operation with that access can meet the requirement in both. Later, either completed trip lets the recipient work out exactly which tick was required.</p>
+<h3 id="timing--what-if-the-activity-lasts-longer">What if the activity lasts longer?</h3>
+<p>With the trip starting at the new start, the local records must agree before tick three. At tick three the trip ends in one history and in the other it continues. With a prior activity of sixteen units the pulse is due at tick four or eight. In either history the return now arrives before the pulse is due. The same multiplication works. The clocks and the travel times were left alone. Only the earlier duration changed.</p>
+<p>For each allowed d, the earliest required tick is d/4. With sufficient counting and retention for the chosen range, this gives an exact boundary for this example.</p>
+<ul>
+<li>If the return contact can affect an act on the tick on which it arrives, the task is possible for d at least twelve. A return at three or six can determine the act by the required tick. For d below twelve the earlier of the two required acts precedes the first possible difference.</li>
+<li>If the return can first affect the next tick, twelve itself fails. At the decision for tick three, both histories are still identical. Sixteen is the first allowed duration that works.</li>
+</ul>
+<p>The statement concerns the possible responses for each retained fraction. An architecture required to handle the entire range including four cannot succeed throughout in the simultaneous-start arrangement.</p>
+<h3 id="timing--a-way-to-get-the-right-pulse-while-ignoring-yesterday">A way to get the right pulse while ignoring yesterday</h3>
+<p>For a twelve-unit activity under immediate access, an ordinary connection could pass the return contact straight through to the output. It would always produce the correct pulse on that one task. It need never consult yesterday’s fraction. Keep today’s trip and clock unchanged and change yesterday’s activity to sixteen. Passing the return straight through would now act too soon. A mechanism that used the earlier fraction by the supplied rule would wait. This separates the two accounts of the pulse. Other ways of making the same distinction remain possible.</p>
+<p>For a direct check of the timing boundary, put k = d/4. The required pulse positions are k and 2k, with returns at three and six respectively. The times left after each return, in local ticks, are k − 3 and 2 × (k − 3). Both allow immediate action from k = 3 onwards. Both allow a one-tick delay from k = 4 onwards. Before the first usable difference, a test for the absence of a return cannot distinguish the histories either. If such a test could already affect the act at tick three, that would itself be immediate access.</p>
+<p><a href="#audit--could-a-late-answer-still-guide-an-earlier-act">The specific check on this extension</a></p>
+<h3 id="timing--what-this-adds">What this adds</h3>
+<p>A later observer might give a completely accurate account of which tick the pulse belonged to. It would be a mistake to attribute the same access to the process that had to act earlier. We should look for <strong>the first difference that can affect the act</strong>, and compare it with the first opportunity at which the required acts differ.</p>
+<p>Using one clock for today’s trip and target, a faithful reference, the representation of a fraction, the operation and the required response are supplied. These make a conditional example of timing passing from one activity to another possible. No run has shown that Ada constructed this comparison, that she selected a repeatable event, or that a physical mechanism could respond without delay. The investigator asks the question.</p>
+
+</section>
+<section class="chapter" id="transfer">
+<div class="chapter-nav"><span>Chapter 03</span><a href="#top">Contents ↑</a></div>
+<h2 id="transfer--when-is-a-comparison-of-proportions-legitimate">When is a comparison of proportions legitimate?</h2>
+<p><a href="#answer">Main answer</a> · <a href="#first">First answer</a> · What a reading settles</p>
+<h3 id="transfer--state-the-target-before-reasoning-from-counts">State the target before reasoning from counts</h3>
+<p>The toy construction supplies an external measure of elapsed time. A pure sequence of events without a measure has an order. Equal duration in external time is an extra claim. The targets need not start together. We can compare their lengths without identifying a sender or specifying a shared zero.</p>
+<p>Assume positive tick lengths, positive whole counts, exactly registered target and reference endpoints and complete counts. Where a tick length is used, take it to be constant throughout the indicated measurement. In the examples the actual times are ours to describe. They do not enter the recipient except through the indicated contact effects.</p>
+<p>Consider the <strong>attainable</strong> complete record for a recipient at the comparison. Include the state it starts with, what has survived and anything still able to influence it. If no permitted history produces the record, the assumptions and the record are inconsistent. No duration follows. If permitted histories give different answers, no deterministic operation with only that record can always give the right definite answer. If all agree, the relation is determined under those assumptions. For finitely many records a designer could supply a lookup. Showing that an actual operation formed and used a comparison would be a further task.</p>
+<p>This applies the working <em>Computational Semantics</em>, Part VII, lines 743–759, and the prior analysis of joint access. An actual recipient need never list possible histories.</p>
+<h3 id="transfer--which-quantity-matters">Which quantity matters?</h3>
+<p>Suppose the first target lasts m ticks of length a and the second lasts n ticks of length b. Their durations are equal exactly when b/a = m/n. Consider the two ratios <strong>in the same permitted history</strong>. Across all histories with this record, if they always agree the durations are equal. If they never agree the durations differ. If they agree in some histories and differ in others, the comparison is open.</p>
+<p>When the record or the construction fixes the count ratio m/n, this reduces to a test on b/a.</p>
+<ul>
+<li>If only m/n remains, equality follows.</li>
+<li>If m/n is excluded, the durations must differ. Their order can still be undetermined.</li>
+<li>If both m/n and some other value remain, equality is undetermined.</li>
+</ul>
+<p>This gives a necessary and sufficient condition for the record to settle equality. A particular reference is only one means of satisfying it. For example, a four-tick interval must be longer than a one-tick interval if the second tick can last at most twice the first. The exact conversion remains open. If both counts are equal and the second tick can last half or twice the first, inequality follows while the order remains open.</p>
+<h3 id="transfer--what-if-only-the-proportion-survives">What if only the proportion survives?</h3>
+<p>Both references last eight units. The first target and its reference could have left four and eight counts at one unit per tick. They could instead have left two and four counts at two units per tick. All that remains of the first episode is the fraction one half. In the second episode the counts are two and four at two units per tick.</p>
+<p>In the first history the count ratio and tick ratio are both two. In the other both are one. Each target lasts four units in either history. Taking the count ratio from one history and the tick ratio from the other would invent a possibility the construction excludes. This is why two separate lists of possibilities need not say what their joint occurrence says.</p>
+<h3 id="transfer--why-the-product-rule-can-fail">Why the product rule can fail</h3>
+<p>Let R and S be the reference counts for the two targets. A supplied comparison indicates a match when m × S = n × R. The product rule compares the two target-to-reference fractions. It needs no division.</p>
+<p>Let C and D be the actual durations the reference contacts span. Let u be the length of a tick at the first target divided by its length at that target’s reference. Let v be the corresponding ratio for the second. Then</p>
+<ul>
+<li>First target duration = (m / R) × C × u.</li>
+<li>Second target duration = (n / S) × D × v.</li>
+</ul>
+<p>The two fractions use the same unit of duration exactly when C × u = D × v. This equality suffices for every numerical comparison. When the fractions match, it is also necessary for that match to be correct. When the fractions differ, a particular mismatch may still be correct with unequal units. A correct individual response cannot certify the underlying relation.</p>
+<p>One common reference event registered faithfully makes C = D. For later targets we still need the appropriate transfer across occasions. The lengths of the two ticks could both change by the same factor from reference to their <strong>respective</strong> targets. Then u = v. Changing both clocks together only during the second target instead preserves the simultaneous ratio and changes v alone. This is the qualification missing from the informal first answer.</p>
+<p>A constant shift of the zero cancels between endpoints. A fixed delay on a route cancels if the start and stop signals travel with the same delay on that route. Different delays at the two ends change what was measured. With rounding, missed pulses, or a partial tick at a boundary, the exact formula needs to be replaced by a comparison of the permitted durations.</p>
+<h3 id="transfer--a-different-failure-with-perfectly-stable-clocks">A different failure with perfectly stable clocks</h3>
+<p>Suppose a common interval lasts six ticks on A and three on B. Let A ticks last one unit and B ticks two. The target counters stop at four and two ticks. Each uses one clock. The recipient gets the reference counts with their clock names, then the two target counts in order, with no indication of which clock drove which.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Assignment of the same target counts</th>
+<th style="text-align: right;">First duration</th>
+<th style="text-align: right;">Second duration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A then B</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td>B then A</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</div><p>Some way of connecting the right reference to the right target matters here. A physical connection could retain it without a name. A paired target and reference can move together to another channel without disturbing their fraction. Moving the target alone can defeat that use. If both assignments independently imply inequality, assignment is unnecessary for that one answer.</p>
+<h3 id="transfer--what-the-record-might-omit">What the record might omit</h3>
+<p>A waiting process can act as another clock. If it changes during the interval, a different arrival time could already make two ostensibly identical records different. A route label, an earlier stored count, a retrievable source, a start or end pulse, or the phase of an oscillator could also distinguish them. If such a difference is accessible, include it in the record and reconsider the histories.</p>
+<p>Conversely, if all the accessible processes in an isolated episode can be stretched together, including all contacts, responses and internal waiting, the same local order and counts can survive the change. A cross-episode duration comparison can then change without any change in the record. This conditional argument does not presume that such a stretching is possible in every apparatus.</p>
+
+</section>
+<section class="chapter" id="signals">
+<div class="chapter-nav"><span>Chapter 04</span><a href="#top">Contents ↑</a></div>
+<h2 id="signals--what-can-the-order-of-signals-actually-establish">What can the order of signals actually establish?</h2>
+<p><a href="#answer">Main answer</a> · <a href="#first--can-a-relation-arise-without-counting-the-same-interval">Original timing table</a> · Working manuscript</p>
+<p>The letter example in <em>Computational Semantics</em>, Part XVI, derivation 16, lines 1927–1940, uses containment of two intervals to derive a strict inequality. It then uses assumptions about repeatability to apply a bound on another occasion. Here is an extension and a check on what can physically produce the proposed record.</p>
+<h3 id="signals--how-the-order-could-reach-one-recipient">How the order could reach one recipient</h3>
+<p>Use two local mechanisms A and B. No shared counter is wired to them. There is only one active exchange. Each signal has the stipulated source. Positive travel times may vary from one journey to another. A’s ticks have equal lengths from zero through the fifth mark, including the wait for the last reply. B’s two ticks are equal to one another. Local receipt marks at A are exact in this construction.</p>
+<ol type="1">
+<li>A sends at its zero. Receipt starts B, which immediately sends a start reply. The reply reaches A at its tick one.</li>
+<li>A sends a second pulse at its tick four. A contact at B records its arrival between B’s first and second ticks.</li>
+<li>B finishes at its second tick. The end reply carries the contact’s state. It reaches A at its tick five.</li>
+</ol>
+<p>The distinct paths, allocation to this exchange and the contact at B are design grants. This explains what could carry the order to A without handing A a list of the investigator’s times. If an unrelated pulse could set the contact, or B’s exact fractional arrival phase were available, the assumptions would change.</p>
+<h3 id="signals--the-exact-range">The exact range</h3>
+<p>Use A ticks as units in the argument. Let D be B’s duration. B starts strictly between zero and one and finishes strictly between four and five. Consequently</p>
+<pre><code>3 &lt; D &lt; 5.</code></pre>
+<p>Every duration in that open interval is possible if B’s tick length is unrestricted. Start B at (5 − D)/2 and finish it at (5 + D)/2. Its first tick ends at 2.5. Let A’s second pulse reach B halfway between four and B’s finish. Both replies have time to reach A at one and five. Each journey takes a positive time. B has the same local order throughout. There is no remaining measurement of those journeys in the specified record.</p>
+<p>Allow B ticks of only one, two or three A units. The candidate durations are then two, four and six. <strong>Only four fits.</strong> A designer could supply an operation that registers equality with four A ticks on this record. The restriction on possible rates is essential to this inference. Admit a tick of one and three quarters as well and a duration of three and a half becomes possible with the same registrations.</p>
+<p>An assumption about A matters too. Let only its fifth tick stretch from one unit to three. B can now start at 0.5, tick at 3.5, receive the second pulse at 4.125 and finish at 6.5. Replies can reach A at one and seven, still its first and fifth marks. B has lasted six units. The earlier bound used A’s uniform ticks through receipt of the last reply.</p>
+<h3 id="signals--which-delays-may-we-hold-fixed">Which delays may we hold fixed?</h3>
+<p>Call the first outward delay p, the second outward delay u and the return delays q and v in order. The record requires</p>
+<pre><code>p + q = 1
+p + D + v = 5
+4 + u &lt; p + D.</code></pre>
+<p>Subtracting the first equality from the second gives D = 4 + q − v.</p>
+<ul>
+<li>Equal return delays imply D = 4 even with no list of permitted clock rates. They preserve the spacing between B’s two emissions.</li>
+<li>Equal outward delays imply D &gt; 4, since B has to receive the second pulse before it finishes. The restricted list has no such value below five. Under those assumptions the record is impossible.</li>
+<li>If both directions have fixed transit times throughout this exchange, the proposed record is likewise impossible. This would be a problem with the example, and could tell us nothing about whether the durations match.</li>
+</ul>
+<p>Our original examples work because the second outward journey can be shorter. In the four-unit example, the first outward journey takes half a unit and the second an eighth. Both returns take half a unit. In the three-and-a-half-unit example, the first outward journey takes three quarters, the second an eighth, and the returns one quarter and three quarters. The recorded information is identical. These are possible schedules worked out by hand.</p>
+<p><strong>Limit.</strong> This compares overlapping activities. It does not give a comparison across later separate occasions without another condition on what persists between them. It also gives no evidence that Ada has inferred the permitted rates or the source of a pulse.</p>
+
+</section>
+<section class="chapter" id="groups">
+<div class="chapter-nav"><span>Chapter 05</span><a href="#top">Contents ↑</a></div>
+<h2 id="groups--what-can-be-lost-before-the-unit-is-known">What can be lost before the unit is known?</h2>
+<p><a href="#answer">Main answer</a> · Further deduction · No new experiment</p>
+<p>If the unit can change <strong>within</strong> a group of three, forming the common numbers first can already destroy the needed distinction. This is the empty-report case in the first answer. Here I hold the unit constant throughout each group. I change only what may occur <strong>between</strong> two groups.</p>
+<h3 id="groups--the-question-and-the-grants">The question and the grants</h3>
+<p>Use the same fifteen local pairs as before. Each of two nonoverlapping groups consists of three examples. Every combination of the examples is allowed, and every listed pair can occur at each permitted tick length. Each group reports the local ages common to all its examples. An age is a whole number of local ticks. The reader must indicate whether the reports share a <strong>duration</strong>, even if their numbers differ.</p>
+<p>Each tick throughout the first group lasts two units of the investigator’s time. The first sender commits to one message based on its own report alone. It has no indication of which second report or clock will follow. The recipient gets that first message, the entire second report and the exact conversion between tick lengths. No earlier records, other signals or timing clues can contribute. We grant that conversion to isolate what it could still recover. No origin for the conversion is explained here.</p>
+<h3 id="groups--why-the-answer-changes-one-distinction-at-a-time">Why the answer changes one distinction at a time</h3>
+<p>There are 23 possible first reports. They are empty, seven single ages from two through eight, and the fifteen possible pairs. One always comes with four. Nine always comes with six. Each middle age can occur alone because it can have two different companions. Repeat one of those two examples to fill three places.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Possible duration of a later tick</th>
+<th style="text-align: right;">First messages required</th>
+<th>Which older counts can still be omitted?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Two units only</td>
+<td style="text-align: right;">21</td>
+<td>Both one and nine</td>
+</tr>
+<tr class="even">
+<td>One or two units</td>
+<td style="text-align: right;">22</td>
+<td>Nine alone</td>
+</tr>
+<tr class="odd">
+<td>One, two or three units</td>
+<td style="text-align: right;">23</td>
+<td>Neither</td>
+</tr>
+</tbody>
+</table>
+</div><p>The counts give distinct possible values of the first message. They do not count clocks, bits or sensors.</p>
+<p><strong>First take equal units.</strong> If one could contribute a match, four also matches. The same applies to nine and six. Omitting one and nine merges the pair one and four with four alone, and the pair six and nine with six alone. The 21 remaining sets are pairwise distinguishable. Given any two, pick a middle age that belongs to just one. A later report of that age alone at the same rate requires opposite answers. This is the earlier result for independent triples.</p>
+<p><strong>Now allow a later tick lasting one unit.</strong> A first report containing one and four has durations two and eight. A first report containing four alone has duration eight. Give both the later report two alone. It lasts two units. Only the first comparison should register a match. The old message merging them would be identical. The pair six and nine can still be combined with six alone. Nine first ticks last eighteen units. At one unit per tick even the largest later age is only nine. At equal rates the old argument still applies. Dropping nine therefore suffices. The earlier 21 distinctions plus this new separation require 22.</p>
+<p><strong>Finally allow a later tick lasting three units.</strong> Give a later six alone, lasting eighteen units. It distinguishes the earlier pair six and nine from six alone. The earlier separations still apply. No two of the 23 first reports can now share a message. Passing the whole first set suffices.</p>
+<p>In each lower bound the later report and the conversion are identical in the two histories requiring different answers. Only what the first message kept can separate them. An activity could instead retain the first report elsewhere or learn the future rate earlier. That is a different access condition.</p>
+<p>The original 21 remains correct under its original conditions. A new ability to compare different units can make an earlier loss consequential. Even perfect information about the units, arriving at the end, cannot distinguish two records that were made identical earlier.</p>
+
+</section>
+<section class="chapter" id="memory">
+<div class="chapter-nav"><span>Chapter 06</span><a href="#top">Contents ↑</a></div>
+<h2 id="memory--why-a-yes-or-no-comparison-can-need-a-detailed-past">Why a yes-or-no comparison can need a detailed past</h2>
+<p><a href="#answer">Main answer</a> · <a href="#groups">Different clocks in different groups</a> · Earlier memory argument</p>
+<p>These hand deductions concern what must remain distinguishable at a specified moment. The amounts depend on what may later arrive. They are separate bounds for different tasks.</p>
+<h3 id="memory--even-two-fixed-target-counts-can-require-many-earlier-distinctions">Even two fixed target counts can require many earlier distinctions</h3>
+<p>Fix a recurring reference of duration H. A tick has the same length within any one episode, both for the target and for that episode’s reference. Keep the target counts at four and two. Let the earlier reference last 2k ticks. Let the later one last j ticks. The two indices can independently take any integer value from one through N.</p>
+<p>Each earlier tick lasts H/(2k) and each later tick lasts H/j. So the two targets last 2H/k and 2H/j. They are equal precisely when k = j.</p>
+<p>Consider what has to survive after the first episode if there is no other route to its contents. If two different earlier values k and k′ leave the same state, let j equal k in both continuations. The future input is identical. Only the first comparison should indicate a match. Thus N different states are necessary. Keeping k suffices. This is the memory argument in <em>Computational Semantics</em>, Part XVI, derivation 15.</p>
+<p>With unbounded positive integer choices there is no fixed finite bound. The argument does not presume that a real counter has unbounded range. It shows why the range of a sensor and what later comparisons are permitted have to be stated together.</p>
+<h3 id="memory--the-earlier-lamp-can-lose-a-distinction-even-when-every-report-contains-something">The earlier lamp can lose a distinction even when every report contains something</h3>
+<p>Take Y = (6,4), W = (5,4), and X either (4,2) or (4,3). Give the sequence <strong>Y, Y, X, Y, Y, W</strong>. Only in X do ticks last two units. Everywhere else they last one.</p>
+<p>Every complete window of three reports the same common number, four, in both histories. Even preserving the entire sequence of those reports and all the tick lengths does not separate them. The penultimate window is X, Y, Y. Its common duration is four in one history and six in the other. The last window Y, Y, W has common duration four in both. A lamp that checks for an overlapping duration must light only in the first history.</p>
+<p>The histories are distinguishable if the original opening gaps remain accessible. This example concerns exactly which summary was given to a later use. It leaves the original comparison of numbers intact.</p>
+<h3 id="memory--a-stronger-bound-when-every-conversion-comes-late">A stronger bound when every conversion comes late</h3>
+<p>Suppose each of three examples independently has one of the fifteen local pairs. The local pairs arrive before any conversion information. Once a summary has been made, the later reader gets that summary and the relative lengths of the three ticks. <strong>Every positive rational pair of ratios can follow every triple.</strong> No other route to the original pairs remains. The reader has to indicate whether there is any duration common to the three.</p>
+<p>Under these assumptions <strong>3,366 distinct summaries are necessary and sufficient for the 3,375 possible ordered triples</strong>. The difference from the earlier 21-message result comes from what is being compared, which unit can change, and when the conversion arrives.</p>
+<h4 id="memory--why">Why</h4>
+<p>Write X, Y and Z for the three pairs of counts and a, b and c for the three tick lengths. An age x from X matches ages y from Y and z from Z when ax = by = cz. The later ratios b/a and c/a must then equal x/y and x/z. Thus the complete set of later conversions requiring a match for this triple is</p>
+<pre><code>S = { (x/y, x/z) for x in X, y in Y, z in Z }.</code></pre>
+<p>Two different such sets can be separated by a pair of ratios belonging to one and absent from the other. Retaining the set would suffice. Only finitely many conversions can give a match. All other conversions give the same negative answer for every triple. It remains to count the different sets without assuming that every different triple requires one.</p>
+<p>For a pair X, write w(X) for its larger member divided by its smaller. In S call the coordinates u and v. Take the largest value divided by the smallest for each quantity below, over all members of S.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Largest divided by smallest</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>u = x/y</td>
+<td>P = w(X) × w(Y)</td>
+</tr>
+<tr class="even">
+<td>v = x/z</td>
+<td>Q = w(X) × w(Z)</td>
+</tr>
+<tr class="odd">
+<td>v/u = y/z</td>
+<td>R = w(Y) × w(Z)</td>
+</tr>
+</tbody>
+</table>
+</div><p>The extrema are attained because the three choices in the definition of S are independent. We can recover w(X) as the positive square root of P × Q / R. The other two widths follow in the same way. Also min(u) × w(Y) = min(X) / min(Y), and min(v) × w(Z) = min(X) / min(Z). These ratios and widths recover all six numbers up to multiplying every one by a single common positive factor. Such multiplication leaves S unchanged.</p>
+<p>Only three pairs of listed examples have equal widths. The possible enlargements are</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Smaller pair</th>
+<th>Larger pair</th>
+<th style="text-align: right;">Common multiplier</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4 and 2</td>
+<td>6 and 3</td>
+<td style="text-align: right;">3/2</td>
+</tr>
+<tr class="even">
+<td>6 and 4</td>
+<td>9 and 6</td>
+<td style="text-align: right;">3/2</td>
+</tr>
+<tr class="odd">
+<td>4 and 3</td>
+<td>8 and 6</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+</div><p>To check completeness, a pair is (s + d, s) with a gap d of one, two or three and 4 − d ≤ s ≤ 6. The same multiplier must enlarge the gap. For a gap of one to become two only s = 3 fits both ranges. One to three is impossible. For two to become three only even s from two through four fit. This gives just the rows above.</p>
+<p>Each of the three positions has two choices for an enlargement by 3/2. That gives eight triples with an enlarged counterpart. Just one triple can be doubled. No width occurs three times, so no class has a third triple. The number of different sets is therefore 15³ − 8 − 1 = 3,366.</p>
+<p>The same bound already holds with <strong>independent integer tick lengths from one through 81</strong>. For any distinguishing pair (x/y, x/z) take the tick lengths to be yz, xz and xy. Each is a positive integer no larger than 81. Their ratios are exactly the ones required. This is sufficient, with no claim that 81 is the smallest range.</p>
+<p>This counts distinguishable states at the handover, with a reader able to apply the supplied rule. The argument does not require Ada to write out sets of ratios, nor does it determine the storage needed at every earlier moment. A restricted range of conversions, a continuing connection to the earlier registers or earlier access to a conversion can change the bound.</p>
+
+</section>
+<section class="chapter" id="first">
+<div class="chapter-nav"><span>Chapter 07</span><a href="#top">Contents ↑</a></div>
+<h2 id="first--can-ada-compare-two-durations-without-a-common-clock">Can Ada compare two durations without a common clock?</h2>
+<p>28 December 2026 · First answer, revision 1 · No clock experiment</p>
+<p>Question left by the lamp · Which differences reach another process? · The last shared example</p>
+<p><strong>I think she can, under specifiable conditions.</strong> One way is for both clocks to register the same stretch of activity. Another is for the order in which two activities affect one another to exclude every duration relation except one. I expect the more interesting difficulty to be whether the relation established on one occasion still applies on another, and what survives long enough to use it.</p>
+<h3 id="first--which-comparison">Which comparison?</h3>
+<p>A clock counts repetitions of a local process. I can ask whether two counts agree, whether the intervals lasted equally long, or whether the readings concerned the same occurrence. Two different occurrences can last equally long. Two clocks can count differently during one occurrence. A comparison of duration alone cannot identify a sender.</p>
+<p>I use the time in a toy construction to define actual duration. No operation in Ada can read that time. Assume positive tick lengths, complete counts, exact endpoints and no rounding for the numerical argument. Shifting the zero on a clock leaves every elapsed count unchanged. Changing its rate can change every comparison below.</p>
+<p>The recipient starts in a specified condition. Count everything capable of affecting it, including when it is called, anything it has retained, the timing of deliveries and any process that continues to change while it waits. In the examples where I say that it receives only records, it has no additional way to measure the gaps.</p>
+<h3 id="first--what-the-counts-can-settle">What the counts can settle</h3>
+<p>Four ticks here and four there can represent four units each, or four and eight. The recipient can receive exactly the same two numbers. A necessary condition for an always correct comparison is that <strong>every permitted history giving the same available record gives the same answer</strong>. Otherwise the same deterministic operation in the same state would have to respond differently to what is identical for it. For a finite set of records one could supply a table when this condition holds. This is the identification argument of Computational Semantics, Part VII. It says nothing about the origin of a suitable operation.</p>
+<p>More precisely, suppose the first and second counts are positive numbers of ticks m and n. Let a and b be the durations of their respective ticks, constant during each measured interval. The durations match precisely when b divided by a is m divided by n. Ask which values of b divided by a remain possible given the whole record and all the actual constraints.</p>
+<ul>
+<li>Only that value remains. Equality follows.</li>
+<li>That value is excluded. Inequality follows, even if several rates remain possible.</li>
+<li>That value and others remain. The record leaves the comparison open.</li>
+</ul>
+<p>Consider four ticks against one. If the second tick could last either one or two first ticks, the first interval must be longer. An exact conversion is unnecessary for that distinction.</p>
+<h3 id="first--how-might-an-ordinary-event-help">How might an ordinary event help?</h3>
+<p>Suppose two local counters run while a single contact is closed. The same closing and reopening start and stop both counts, or delays on each route are equal at its two ends. One counts six, the other three. The second tick took twice as long during this event. Four first ticks can now be compared with two second ticks. They represent equal durations if that relative scale holds for the two target intervals. Neither the absolute duration of the contact nor the setting of either clock is required.</p>
+<p>The contact need never last that long again. A repeated event of fixed duration is a different provision from one event received in common. With strictly separate episodes and no overlap or retained connection, the first construction may be unavailable. Repeated references whose durations stand in a known relation provide another route.</p>
+<p>An operation could store the two reference counts and compare the first target count times the second reference count with the second target count times the first reference count. In the example both products are twelve. The designer supplied the start and stop conditions, the means of retaining the counts and this comparison. The shared event supplies a relation between the counts. Agreement alone does not show that the two receivers registered the same event.</p>
+<p>If the second clock changes after the common contact, identical records can accompany different durations. Keep the reference counts six and three and the target counts four and two. Let the first tick last one unit throughout. The second tick lasts two units at the reference and either two or four at its target. The targets last four and four or four and eight. The second clock can recover before another common contact. Even two agreeing checks, one before and one after, can miss what happened in between.</p>
+<h3 id="first--can-a-relation-arise-without-counting-the-same-interval">Can a relation arise without counting the same interval?</h3>
+<p>The working manuscript, Part XVI, derivation 16, lines 1904–1942, already answers part of this. The desk sends a letter. An activity in the other office begins after that letter arrives and ends before the return letter reaches the desk. The activity lasted less time than the entire round trip. The order of effects settles this strict inequality without synchronising clocks. Applying the bound to a later occasion requires that the relevant conditions persist.</p>
+<p>Here is a stronger conditional case I propose. It uses two local mechanisms and positive travel times. A and B denote the two mechanisms. An A tick lasts one unit in our description. B takes two of its own ticks to complete an activity. The recipient registers the following order and local marks, without the travel times.</p>
+<ol type="1">
+<li>At A’s zero a signal leaves. Its arrival starts B. B immediately sends a reply which reaches A at tick one.</li>
+<li>At tick four A sends another signal. B registers it before the end of its two ticks.</li>
+<li>B sends an end signal at that end. It reaches A at tick five.</li>
+</ol>
+<p>B began after A’s zero and before its one. B finished after A’s four and before its five. Thus B lasted <strong>more than three and less than five</strong> A ticks. If each B tick lasts exactly one, two or three A ticks and is unchanged during the activity, the only possible duration is four. Its duration therefore equals the first four A ticks. No label saying the durations match travelled between the mechanisms.</p>
+<p>Where did equality come from? The order and the restricted alternatives together. Allow a B tick of one and three quarters as well. Here are two possible histories on paper.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Event, in A units visible to the investigator</th>
+<th style="text-align: right;">First history</th>
+<th style="text-align: right;">Second history</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>B starts</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.75</td>
+</tr>
+<tr class="even">
+<td>First reply reaches A</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>B completes one tick</td>
+<td style="text-align: right;">2.5</td>
+<td style="text-align: right;">2.5</td>
+</tr>
+<tr class="even">
+<td>A sends again</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td>B receives this signal</td>
+<td style="text-align: right;">4.125</td>
+<td style="text-align: right;">4.125</td>
+</tr>
+<tr class="even">
+<td>B finishes</td>
+<td style="text-align: right;">4.5</td>
+<td style="text-align: right;">4.25</td>
+</tr>
+<tr class="odd">
+<td>End signal reaches A</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+</div><p>All four journeys take positive time. B only records the arrival between its first and second ticks, with no measurement of the fraction of a tick. Nothing at either end measures the travel times separately. The same delivered marks and order now allow B durations of four and three and a half. This is an argument about possible histories. It is not a run. This exchange compares overlapping activities. For separate later targets it supplies a calibration only if the relative scale carries over.</p>
+<h3 id="first--a-difficulty-upstream-of-the-clocks">A difficulty upstream of the clocks</h3>
+<p>Our earlier lamp used ages already found to be common to three examples. In a changed construction allow each example its own clock. Suppose each first-example tick lasts two units and the remaining ticks one unit. Give the first example the pair 5 and 2 in one history and 5 and 3 in another. Give both histories 6 and 4, then 7 and 4. These are permitted local pairs from the previous study.</p>
+<p>If we first retain only the common <strong>numbers</strong>, both histories leave an empty report. Now disclose all the clock rates. Is there a duration common to all three examples?</p>
+<p>In the first history the first pair lasted ten and four units. Four occurs throughout. In the other it lasted ten and six. Neither occurs throughout. The very same empty report and the very same later clock information require different answers. This assumes a fresh reader of that summary with no other access to the examples. The old experiments did not vary their units.</p>
+<p><strong>My prediction is that there are two separate ways this can fail.</strong> The relation between the units may be missing. Or an earlier operation may already have discarded what a perfectly good relation would have allowed a later operation to compare.</p>
+<h3 id="first--what-belongs-to-ada">What belongs to Ada?</h3>
+<p>The model might register individual contacts and ticks, distinguish an arrival before a closure, and use that distinction together with a retained count from another episode. This gives possible roles to sensing, observing and perceptual organisation. No explanatory question has to occur in any of them. The proposed operations have not yet run. We chose the contacts and possible rates and made the deductions.</p>
+<p>An alleged counterexample must keep the same access. An accessible transit time, a continuously running process or an earlier report could distinguish histories I have called identical. If the claimed histories cannot occur under the actual timing and delivery rules, the corresponding argument fails. If the reference conditions hold and the proposed products nevertheless misclassify durations, the proposed sufficient condition needs correction. If the original individual registrations can still matter after the empty report, their loss has not been demonstrated for that recipient.</p>
+<p>Before writing a harness I would settle whether the recipient gets individual counts with their conditions of measurement or only the already combined report. That difference can determine whether any later comparison of the clocks will help.</p>
+
+</section>
+<section class="chapter" id="audit">
+<div class="chapter-nav"><span>Chapter 08</span><a href="#top">Contents ↑</a></div>
+<h2 id="audit--which-durations-must-remain-comparable">Which durations must remain comparable?</h2>
+<p>28 December 2026 · Corrections, limits and a check on timing</p>
+<p><a href="#answer">Revised answer</a> · <a href="#first">First answer</a> · Original proposal</p>
+<p><strong>The initial answer survives with a qualification that changes the proposed comparison.</strong> Clocks can keep the same relation to one another while both lose their relation to an earlier measurement. Checking the two clocks against one another again, even during the target activity, could miss the change altogether.</p>
+<h3 id="audit--the-two-target-ticks">The two target ticks</h3>
+<p>The first answer referred to a relative scale holding over two target intervals. It had the correct equation for the two target ticks. Its wording could also suggest checking the ratio of two clocks at the same time. Change the two tick lengths from one and two to two and four only for the second target. Both counts can stay four and two throughout. The durations change from four and four to four and eight. This defeats the simultaneous reading. The <a href="#transfer">revised condition</a> specifies which measurements must stay related.</p>
+<p><strong>Association and rate are separate requirements.</strong> With both clocks stable, swapping which clock supplied the two unlabelled counts can change four and four into eight and two. A permanent connection from one counter to its own register would supply a useful association. It would leave its origin unexplained. In the initial example one retained age belongs to an opening which did not send the reading.</p>
+<p><strong>Could the signal histories occur?</strong> I subtracted the two receipt times. Equal delays on the two returns fix B’s duration at four. Equal outward delays instead require more than four. No duration on the restricted list is then possible. With variable positive journeys the open interval from three to five is exact. These qualifications restrict the <a href="#signals">signal example</a>. They leave the simpler containment argument in the manuscript intact.</p>
+<p>The original had two empty reports. These <a href="#memory--the-earlier-lamp-can-lose-a-distinction-even-when-every-report-contains-something">six examples</a> keep every complete local report at four. By hand, the last two duration reports are four followed by four, or six followed by four. The same later reader of the local reports and rates cannot distinguish them.</p>
+<p><strong>Two limits on what must survive.</strong> With the two target counts fixed, N possible earlier reference settings can already require N different states. In a different comparison of three examples, sufficiently varied conversions arriving late force 3,366 states for 3,375 triples. I checked the first limit by holding the continuation fixed. For the second I recovered the ratios of the larger to the smaller ages from the three ranges in the proposed set, and checked which of the fifteen pairs admit a common enlargement. Just nine pairs of triples can merge. <a href="#memory">Proof and assumptions</a></p>
+<p>When a tick stays constant throughout each group, the old 21 possible first messages become 22, then 23, as later clocks can expose first one and then nine. The reader gets the entire second report. This is a <a href="#groups">different comparison</a> from the one with conversions inside a group.</p>
+<h3 id="audit--further-conditions-on-the-comparisons">Further conditions on the comparisons</h3>
+<ul>
+<li>The first counts themselves can disappear. With a reference of eight, counts of four and eight at length one, or two and four at length two, can leave the same half. A later comparison with two and four at length two always matches. Separate lists of possible ratios would incorrectly allow a mismatch. The <a href="#transfer--what-if-only-the-proportion-survives">corrected test</a> keeps the two ratios from each history together.</li>
+<li>The assumption of uniform tick length must cover the fifth tick as well. The <a href="#signals">six-unit schedule</a> shows what can happen if that tick stretches.</li>
+<li>Only finitely many conversions can give a positive answer. Integer tick lengths up to 81 already suffice for the stronger bound. Products yz, xz and xy are permitted and recover exactly the desired pair of ratios. <a href="#memory--a-stronger-bound-when-every-conversion-comes-late">Exact result</a></li>
+</ul>
+<p>A signal travelling out and back offers one possible ordinary reference. Its use is a proposal. We have yet to establish that Ada has the contacts, that the reference persists, or that the relation reaches a subsequent activity. Nothing here shows how Ada could criticise her own way of comparing intervals.</p>
+<h3 id="audit--could-a-late-answer-still-guide-an-earlier-act">Could a late answer still guide an earlier act?</h3>
+<p>The <a href="#timing">timing argument</a> asks when the result could reach the operation it is supposed to guide.</p>
+<p>The demands first differ at the earlier required pulse. No local influence distinguishes the cases before tick three, and under a one-tick delay none can affect an act before tick four. I checked that the two available waiting times after return are k − 3 and 2 × (k − 3), where k is the earlier duration divided by four. This gives the limits twelve and sixteen for the two conventions. Simply echoing the reply succeeds when the earlier duration was twelve and an immediate response is possible. Changing only that duration to sixteen separates the two accounts. This is why the twelve-unit success alone would say so little about use of the earlier record. No experiment was performed.</p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main></body></html>

@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-30nK4C5ePr6K7TKSxRReNEPXhzuMe8n2Z45e9MKlIpM='; base-uri 'none'; form-action 'none'">
+<title>Can Ada tell two counts match without receiving either number? · Fable Inquiry</title>
+<style>*{box-sizing:border-box}
+:root{--page:#f8f7f2;--paper:#fffefa;--ink:#122f32;--muted:#4a6265;--light:#d4ddda;--green:#086758;--mint:#e1f2e9;--copper:#994729;--peach:#fae9dc;--font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--book:Georgia,"Times New Roman",serif}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.63 var(--font);-webkit-font-smoothing:antialiased}
+header,main,footer,.strip>div{max-width:50rem;margin:auto;padding:0 1.8rem}
+.strip{background:var(--ink);color:#fff;font-size:.83rem}
+.strip>div,footer,nav,.action,.key,.scale{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.strip>div{padding-top:.9rem;padding-bottom:.9rem}.strip strong{font-size:1rem;letter-spacing:.035em}
+.strip span{color:#bcdad6;flex:auto}
+header{padding-top:3.7rem;padding-bottom:1.4rem}
+.eyebrow,.num,.label{color:var(--green);text-transform:uppercase;letter-spacing:.125em;font-weight:750;font-size:.74rem;line-height:1.5}
+.eyebrow{margin-top:0}
+h1,h2,h3{font-family:var(--book);font-weight:400;letter-spacing:-.036em;line-height:1.11}
+h1{font-size:clamp(2.75rem,7vw,4.35rem);margin:.5rem 0 1rem}
+.lead{font-family:var(--book);font-size:clamp(1.31rem,3vw,1.62rem);line-height:1.38;max-width:44rem;letter-spacing:-.011em}
+p{margin:1rem 0}b,strong{font-weight:690}
+.verdict{color:var(--green);padding:0 0 .15rem}
+nav{justify-content:flex-start;flex-wrap:wrap;gap:.6rem 1.4rem;padding-top:.7rem}
+nav a,footer{font-size:.89rem;font-weight:620}a{color:var(--green);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+section{padding-top:2.4rem;padding-bottom:2.7rem;border-top:1px solid #bbc9c4}
+.num{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem}
+.num:after{content:"";display:block;width:2.2rem;height:2px;background:var(--green)}
+h2{font-size:clamp(2rem,4.6vw,2.8rem);margin:.4rem 0 1.1rem}
+h3{font-size:1.7rem;margin:1.5rem 0 .5rem}
+h4{font-size:1.1rem;margin:1.8rem 0 .4rem}
+.panel{background:var(--paper);border:1px solid var(--light);border-radius:1.2rem;padding:1.55rem;margin:1.55rem 0;color:var(--ink);font-size:1rem;box-shadow:0 6px 24px #142f2e06}
+.ruler{margin:1.15rem .2rem 1.4rem;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:auto auto auto auto;text-align:center;font-variant-numeric:tabular-nums}
+.mark{font-size:.82rem;line-height:1.3}
+.mark b{font-size:1.3rem;font-weight:630;border-radius:50%;display:grid;place-items:center;margin:.35rem auto .6rem;background:var(--ink);color:white;width:2.45rem;height:2.45rem}
+.m0{grid-column:1}.m1{grid-column:2;color:var(--green)}.m1 b{background:var(--green)}.m6{grid-column:7;color:var(--copper)}.m6 b{background:var(--copper)}
+.scale{grid-column:1/-1;gap:0;position:relative}
+.scale:before{content:"";position:absolute;top:.3rem;left:7.14%;right:7.14%;border-top:1px solid #89a09a}
+.scale span{width:14.285%;font-size:.8rem;color:var(--muted);font-weight:650;z-index:1}
+.scale span:before{content:"";width:.54rem;height:.54rem;border-radius:50%;display:block;margin:0 auto .15rem;background:var(--muted)}
+.measure{grid-column:1/-1;margin:.35rem 7.14% 0;font-size:.86rem;padding:.22rem 0;font-weight:630;line-height:1.4;background:#ecf0ef;border-left:2px solid;border-right:2px solid}
+.measure.five{margin-left:21.428%;color:var(--green);background:var(--mint)}
+fieldset{padding:0;border:0;margin:1.05rem 0;min-width:0}
+legend,.selectlabel{font-size:.93rem;font-weight:650;display:block;padding:0 0 .42rem}
+.choices,.displays{display:grid;grid-template-columns:1fr 1fr;gap:.58rem}
+.choices input{position:absolute;opacity:0;width:1px;height:1px}
+button,.choices span,select{font:610 .92rem/1.35 var(--font);cursor:pointer;min-height:2.85rem;color:var(--ink);border:1px solid #a0b6b0;background:var(--paper);border-radius:.62rem;text-align:center;padding:.6rem .65rem}
+.choices span{display:flex;align-items:center;justify-content:center;height:100%}
+.choices input:checked+span,.events button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+select{text-align:left;width:100%;font-weight:550;padding-right:1rem;text-overflow:ellipsis}
+:focus-visible,.choices input:focus-visible+span{outline:3px solid #c75f24;outline-offset:3px}
+button:disabled{opacity:.48;cursor:default}
+button:not(:disabled):hover,.choices span:hover{box-shadow:0 0 0 1.7px var(--green)}
+output,.note{display:block;font-size:.96rem;border-left:.22rem solid var(--green);padding:.75rem .95rem;background:var(--mint);line-height:1.55}
+.note{background:none;color:var(--muted);margin-top:1.5rem}
+.events{display:grid;grid-template-columns:repeat(6,1fr);gap:.35rem;margin:1.5rem 0 .8rem}
+.events button{padding:.45rem 0;font-size:.9rem;display:grid;gap:.14rem;place-content:center}
+.events small{font-size:.73rem;font-weight:500}
+.small{color:var(--muted);font-size:.9rem}
+.displays{margin:.75rem 0}
+.displays>div{border:1px solid var(--light);border-radius:.86rem;padding:.8rem;background:#f4f7f4}
+.displays .off{background:#f1f0eb}
+.displays b,.displays small,.displays strong{display:block}
+.displays b{font-size:.88rem}
+.displays small{font-size:.85rem;color:var(--muted);line-height:1.45}
+.displays strong{font-family:var(--book);font-size:1.75rem;font-weight:400;color:var(--green);line-height:1.25;margin:.38rem 0}
+.displays .off strong{color:var(--copper)}
+.action{margin-top:1rem;gap:.48rem;flex-wrap:wrap}
+.action button{padding:.5rem .9rem}
+.action .quiet{border:0;color:var(--muted)}
+.action button:last-child{background:var(--ink);color:white;border-color:var(--ink)}
+.key{justify-content:flex-start;gap:.5rem;margin:.9rem 0;font-size:.78rem;color:var(--muted)}
+.key span{padding:.25rem .38rem;border-radius:.3rem}
+.under{background:var(--mint);color:var(--green)}.dim{color:#637471;border:1px dashed #b0bdb7}
+.history{margin:1.3rem 0 .6rem}
+.histrow{display:grid;grid-template-columns:repeat(7,1fr);gap:.35rem;margin:.4rem 0}
+.histrow span{border-radius:.48rem;background:#f0f1ed;font-size:1rem;display:flex;justify-content:center;align-items:center;flex-direction:column;font-variant-numeric:tabular-nums;line-height:1.45;padding:.28rem}
+.histrow .under{background:var(--mint);box-shadow:inset 0 -3px var(--green)}
+.histrow .dim{background:transparent}
+.histrow span:last-child.under{background:var(--peach);color:var(--copper);box-shadow:inset 0 -3px var(--copper)}
+.history p{margin:.34rem 0;font-size:.9rem}.history em{font-style:normal;color:var(--green);font-weight:675}
+#future{margin:1rem 0}
+.conclusion{margin-top:1.7rem;background:var(--ink);color:white;padding:1.4rem 1.65rem;border-radius:.95rem}
+.conclusion h3{margin:0}.conclusion p{margin-bottom:0}
+details{margin:.55rem 0;border:1px solid var(--light);padding:.1rem 1rem;background:var(--paper);border-radius:.65rem;overflow-wrap:anywhere}
+summary{font-weight:650;padding:.72rem 0;cursor:pointer;line-height:1.5}
+details[open]{padding-bottom:.6rem}
+details[open] summary{border-bottom:1px solid var(--light);margin-bottom:1rem}
+details h3{font:680 1rem/1.4 var(--font);letter-spacing:0}
+details h4{font:640 1.06rem/1.4 var(--font)}
+details p,details li{font-size:.98rem}
+details ul,details ol{padding-left:1.3rem}
+.wrap,pre{max-width:100%;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.4}
+th,td{text-align:left;padding:.6rem;border-bottom:1px solid var(--light);vertical-align:top}
+thead{background:#eef2f0}
+pre{font-size:.81rem;line-height:1.45;padding:.85rem;background:#eef2f0}
+footer{padding-top:1.45rem;padding-bottom:3rem;border-top:1px solid var(--light);font-weight:480;color:var(--muted)}
+@media(max-width:620px){
+body{font-size:16px}
+header,main,footer,.strip>div{padding-left:1.1rem;padding-right:1.1rem}
+.strip span{display:none}
+header{padding-top:2.2rem}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+section{padding:2rem 0}
+.panel{padding:1rem;margin:1.2rem -.15rem}
+.mark{font-size:.71rem}.m1{transform:translateX(.16rem)}.ruler{margin-left:0;margin-right:0}.mark b{width:2.1rem;height:2.1rem}
+.events{gap:.23rem}.events button{font-size:.82rem}.events small{font-size:.65rem}
+.displays>div{padding:.6rem}.displays b,.displays small{font-size:.78rem}.displays strong{font-size:1.45rem}
+button,.choices span,select,.action button{font-size:.84rem;padding:.48rem}
+.choices,.displays{gap:.42rem}
+.key{font-size:.69rem;gap:.25rem}
+.histrow{gap:.22rem}.histrow span{font-size:.9rem}
+details{padding-left:.72rem;padding-right:.72rem}
+footer{display:block}footer span{display:block;font-size:.8rem;margin-top:.5rem}
+th,td{padding:.45rem;font-size:.8rem}
+.conclusion{padding:1.15rem}
+}
+@media print{nav,.action,.events,.strip,fieldset,select,.selectlabel{display:none}
+body{background:white;font-size:11pt}.panel,details{break-inside:avoid}header{padding-top:0}section{padding-top:1rem}.conclusion{background:white;color:black;border:1px solid}
+}
+.mrow{display:grid;grid-template-columns:1.24fr 1fr 1fr 1fr;gap:.45rem;align-items:center;text-align:center;margin-top:.5rem;font-size:.94rem;font-variant-numeric:tabular-nums}
+.mrow b{text-align:left;font-size:.9rem}.mrow>span{padding:.4rem .2rem;background:#f1f3ef;border-radius:.45rem}
+.mrow span:nth-child(n+3){background:var(--mint)}.mrow:nth-child(2)>span{font-size:.8rem;color:var(--muted);background:none;padding:.35rem 0 0}
+.moments .small{margin-bottom:0}.selects{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1rem 0}.presets{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.presets button{border-radius:2rem;font-size:.8rem;min-height:2.2rem;background:#f2f5f0;padding:.47rem .79rem}
+.presets button[aria-pressed=true]{color:var(--green);border-color:var(--green);background:var(--mint)}
+.sparks{padding:1rem 0;border-top:1px solid var(--light);margin-top:.65rem;font-variant-numeric:tabular-nums}
+.sparks+.sparks{margin-top:.15rem}.sparkname{display:flex;align-items:center;justify-content:space-between}.sparkname>span{font-weight:660;font-size:.91rem;padding:.26rem .65rem;border-radius:1.5rem;background:#eee;font-variant-numeric:tabular-nums}
+.sparkname>span.on{color:#144638;background:#e0f1c7}
+.sparkname>span:before{content:"";display:inline-block;vertical-align:middle;width:.66rem;height:.66rem;background:#7f8d89;border-radius:50%;margin-right:.44rem}
+.sparkname>span.on:before{background:#8bb023;box-shadow:0 0 0 2px #b8d96b}
+.sparkline{display:grid;grid-template-columns:4.8rem repeat(9,1fr);align-items:center;line-height:1.25;font-size:.85rem;gap:.4rem;text-align:center;margin-top:.45rem}
+.sparkline span:first-child{text-align:left;color:var(--muted)}.sparkline em{font-style:normal;color:var(--muted)}
+.sparkline i{background:#ebefeb;color:#64736d;border-radius:.28rem;min-height:1.73rem;display:grid;place-items:center;font-size:.82rem;font-style:normal}
+.sparkline .lit{background:var(--green);color:white}.sparkline .lit.recent{background:var(--copper)}#lamphint{margin:0 0 .68rem}
+.split{background:#eeeae0;border-radius:1rem;padding:1.45rem;margin-bottom:2.2rem;border:none}
+@media(max-width:620px){
+.mrow{gap:.3rem;font-size:.9rem}.mrow b{font-size:.76rem}
+.presets{gap:.4rem;display:grid;grid-template-columns:1fr 1fr}
+.presets button{font-size:.78rem;padding:.4rem;min-height:2.65rem}
+.sparkline{grid-template-columns:3.5rem repeat(9,1fr);gap:.16rem;font-size:.77rem}
+.sparkline i{font-size:.68rem;min-height:1.46rem}
+.sparkname>span{font-size:.79rem}.selects{gap:.45rem}.selects .selectlabel{font-size:.85rem}
+}
+.stripthree,.seg3,.pairbox{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+.stripthree{margin:.5rem 0 .3rem}
+.stripthree span,.pairbox span{border-radius:.5rem;display:block;text-align:center;background:#f0f1ec;line-height:1.35;font-size:1.04rem;font-weight:650;padding:.55rem .2rem;font-variant-numeric:tabular-nums}
+.introstrip{margin:1.1rem 0}
+.introstrip span{font:500 1.25rem/1.35 var(--font);background:white;border:1px solid var(--light)}
+.introstrip b{display:inline-block;background:var(--mint);color:var(--green);padding:.2rem .45rem;border-radius:.36rem}
+.stripthree span.same3{color:#064f49;background:var(--mint);box-shadow:inset 0 -3px 0 var(--green)}
+.stripthree small{display:block;font-size:.7rem;font-weight:500;letter-spacing:.01em;opacity:.96}
+.seg3{margin:.7rem 0 1rem}
+.seg3 button{min-height:2.4rem;padding:.5rem}
+.seg3 button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.legend3,.smallcap{font-size:.9rem;line-height:1.45}.legend3{color:var(--green);font-weight:610;margin:0 0 .83rem}
+.smallcap{font-weight:680;margin-top:.55rem}
+#going>div{border-top:1px solid var(--light);margin-top:.85rem;padding-top:.3rem}
+#going .small,#startout,#inspect .small{line-height:1.4;margin:.45rem 0 .6rem;font-size:.86rem}
+#skip-panel output,#inspect output{margin-bottom:0}
+#skip-panel output.warn,#inspect output.warn{color:#693016;border-color:var(--copper);background:var(--peach)}
+#inspect .label{margin-bottom:1rem}
+#inspect p{line-height:1.5}
+#inspect .selects{margin:.9rem 0 .65rem}
+.out3{font-size:.91rem;line-height:1.52;margin:.6rem 0 .3rem}
+.out3 strong{color:var(--green)}
+.out3.different strong{color:var(--copper)}
+.pairbox{margin:1rem 0}.pairbox span{font-size:.92rem}
+@media(max-width:520px){.stripthree span{font-size:.96rem}.stripthree small{font-size:.65rem}.out3{font-size:.85rem}.stripthree,.seg3{gap:.28rem}#inspect select{padding-right:.3rem}}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><div class="strip"><div><strong>Fable Inquiry</strong> <span>Computational Semantics</span><time datetime="2026-12-28">28 Dec 2026</time></div></div>
+<header id="top">
+<p class="eyebrow">Perception &nbsp; / &nbsp; Three connected studies</p>
+<h1>Can Ada tell two counts match without receiving either number?</h1>
+<p class="lead">Two reports each give the number of ticks since an opening. We withhold the numbers from a later activity. In some circumstances it can still tell whether they match.</p>
+<p class="verdict"><b>What changes when the two reports lose their last shared example?</b></p>
+<nav class="book" aria-label="Contents"><ol>
+<li><a href="#shared">Try it</a></li>
+<li><a href="#allpairs">All cases</a></li>
+<li><a href="#contact">Earlier studies</a></li>
+<li><a href="#read">What changed when the last shared example expired?</a></li>
+<li><a href="#review">Which false match can we predict before choosing a particular mechanism?</a></li>
+</ol></nav></header>
+<main>
+<noscript><p>The controls require JavaScript. You can read the full study below.</p></noscript>
+<section id="basis">
+<div class="num">Study three &nbsp; / &nbsp; 01</div>
+<h2>What is an age here?</h2>
+<p>Two openings occur. A delayed reading arrives. If the first opening was four ticks ago and the second three ticks ago, the example is <b>4, 3</b>.</p>
+<p>A report contains the ages common to the last three examples. For these three, <b>only three</b> occurs throughout.</p>
+<div class="stripthree introstrip" aria-label="Examples four and three, four and three, five and three"><span>4, <b>3</b></span><span>4, <b>3</b></span><span>5, <b>3</b></span></div>
+<p>The apparatus permits fifteen pairs. Each contains <b>at least one of four, five and six</b>. Three and seven, for instance, can never occur together in a single example.</p>
+<details><summary>See all fifteen pairs</summary><div class="pairbox" id="alphabet"></div><p>An age of one can occur only with four. An age of nine can occur only with six. This matters for the longer intervals below.</p></details>
+</section>
+<section id="shared"><div class="num">Study three &nbsp; / &nbsp; 02</div>
+<h2>Let an example drop out</h2>
+<p>We give a later activity a message that says <b>one age outside four, five and six</b>. Call that message <b>outside</b>. The activity receives no indication of which outside age it is.</p>
+<p>Its lamp should light if the two reports have any age in common. Start with the same three examples. Compare two different continuations. The apparatus keeps registering new examples even when the later activity misses a report.</p>
+<div class="panel" id="skip-panel">
+<div class="label">Reports missed between receipts</div>
+<div role="group" aria-label="Missed reports" class="seg3" id="skips"><button type="button" data-gap="0">None</button><button type="button" data-gap="1" aria-pressed="true">One</button><button type="button" data-gap="2">Two</button></div>
+<div aria-live="polite">
+<div class="legend3" id="retained"></div>
+<div class="smallcap">First three in both histories</div>
+<div class="stripthree" id="original-three"></div>
+<div class="small" id="startout"></div>
+<div id="going"></div>
+<output id="judgement"></output>
+</div></div>
+<p>When there is a shared example, both reported ages have to occur in it. A single example cannot contain two different outside ages. So if the messages both say “outside”, the ages must match.</p>
+<p>With two missed reports there is no shared example left. In one history the two ages are three and three. In the other they are three and seven. A lamp comparing the same two “outside” messages lights in both.</p>
+<p class="note">The display shows you the original pairs, the ages and the two different histories. The automatic comparison gets only the two messages in its own history. It cannot see the discrepancy we can see.</p>
+</section>
+<section id="allpairs"><div class="num">Study three &nbsp; / &nbsp; 03</div>
+<h2>Which differences must reach the lamp?</h2>
+<p>While a shared example remains, six possible messages suffice. They distinguish an empty report, a double, four alone, five alone, six alone and a single outside age. An empty report means the lamp stays off. A double contains both members of the shared example. It must overlap any nonempty other report. For two singles the lamp compares their messages.</p>
+<p>Once the last shared example drops out, the lamp can require <b>21</b> distinct messages. That count is specific to these fifteen pairs and this one use.</p>
+<div class="panel" id="inspect">
+<div class="label">Explore every permitted comparison</div>
+<label class="selectlabel" for="lag">Unseen additions between the two receipts</label>
+<select id="lag"><option value="0">None · two shared examples</option><option value="1">One · one shared example</option><option selected value="2">Two · no shared examples</option></select>
+<div class="selects"><div><label class="selectlabel" for="fst">First report</label><select id="fst"></select></div><div><label class="selectlabel" for="snd">Second report</label><select id="snd"></select></div></div>
+<div aria-live="polite"><div class="small" id="howmany"></div><div id="showpair"></div></div>
+</div>
+<p>Why do six messages have to remain distinct? Choose the six possible first reports <b>empty, three, four, five, six, and the double four with six</b>. For every two of these there is an identical later report requiring opposite answers. A first message that loses the distinction leaves the receiver unable to give both answers correctly.</p>
+<p>For example, take three alone or four alone, then give three alone in either case. Both reports have a single age and both omit five. The lamp has to light only in the first case.</p>
+<h3>Which false match is forced?</h3>
+<p>Another six-message rule could group two with six, three with seven and four with eight, leaving five alone. It would keep two and seven separate. <b>Every</b> exact six-message rule for the short comparison still has to merge three and seven. Here is why.</p>
+<p>Seven must be distinguished from empty, four, five, six and the double four with six. With six possible messages and no other signal, the only message left for seven alone is the one for three alone. An unchanged comparison that matches seven with seven must also match three with seven once separate triples permit them.</p>
+<p>A seventh message can prevent this particular false match. A reader that can retrieve earlier contacts, change its operation or decline to compare has different possibilities.</p>
+<div class="conclusion"><h3>What this tells us</h3><p>To ask what must be preserved, specify which later comparison is to be possible and what will still be available then. A distinction a present activity can safely leave out may be essential to a later one.</p><p>We chose the rule and the permitted pairs. The comparison never had to discover why it worked, detect a failure or explain what happened.</p></div>
+</section>
+<section class="split"><div class="num">The earlier question</div><h2>Why did we give the lamp all the ages?</h2><p>The earlier study asked whether a difference could still affect a later activity after the original process had lost it. Giving the lamp every common age was one way to test that. Here are those cases, followed by the investigation that gave us the two histories.</p><nav><a href="#lamps">Study two · The lamps</a><a href="#one">Study one · The timers</a></nav></section>
+<section id="contact"><div class="num">Study two &nbsp; / &nbsp; 01</div>
+<h2>What is left of the past?</h2>
+<p>Two openings occur, then one delayed reading arrives. An example gives the time since each opening. A pair such as <b>6 and 5</b> means the first opening was six ticks ago and the second was five ticks ago.</p>
+<p>We gave Ada a rule. Keep the ages present in each of the latest three examples. One ongoing comparison can run only when the age five is still available.</p>
+<div class="panel moments"><div class="label">Three examples before the new reading</div>
+<div class="mrow"><span></span><span>Oldest</span><span>Middle</span><span>Latest</span></div>
+<div class="mrow"><b>History 1</b><span>6, 5</span><span>6, 4</span><span>5, 4</span></div>
+<div class="mrow"><b>History 2</b><span>6, 4</span><span>6, 5</span><span>5, 4</span></div>
+<p class="small">Nothing is common to all three in either history. The old comparison is silent in both.</p></div>
+<p>Each new example replaces the oldest. Look only at the middle and latest examples. In the first history they share <b>four</b>. In the second they share <b>five</b>. So the same new example can have different consequences.</p>
+<p>One more example after that and even the middle one is gone. Now the two processes hold exactly the same three examples.</p>
+</section>
+<section id="lamps"><div class="num">Study two &nbsp; / &nbsp; 02</div>
+<h2>Can a difference outlast its source?</h2>
+<p>We gave a second activity a report of <b>every common age</b>. It registers a mark at that tick. A lamp lights when there is a mark at the same tick on two successive occasions.</p>
+<p>Start with the readings below. Both old comparisons stay silent. Can the lamps differ?</p>
+<div class="panel" id="lightpanel"><div class="label">Two additions, the same in both histories</div>
+<div class="selects"><div><label class="selectlabel" for="inputT">First addition</label><select id="inputT"></select></div><div><label class="selectlabel" for="inputU">Second addition</label><select id="inputU"></select></div></div>
+<label for="action" class="selectlabel">Which use of the saved marks?</label>
+<select id="action"><option value="ordinary">Compare marks at the same tick</option><option value="swap">Exchange the saved rows</option><option value="coarse">Count any mark in each row</option><option value="blank">Blank the saved marks</option><option value="miss">Withhold the earlier frame</option><option value="restore">Restore the original rows</option></select>
+<div class="presets" role="group" aria-label="Example settings"><button data-preset="46,45" type="button">Two silences</button><button data-preset="45,46" type="button">Different ticks</button><button data-preset="45,45" type="button">Both light</button><button data-preset="68,45" type="button">No trace</button></div>
+<div aria-live="polite">
+<div id="oldlamp" class="small"></div>
+<div class="sparks" id="lamp1"></div><div class="sparks" id="lamp2"></div>
+<div id="lamphint" class="small"></div><output id="difference"></output>
+</div>
+</div>
+<p><b>Try “Different ticks”.</b> Both histories now have one mark in each row. Only one lamp lights. Select “Count any mark in each row” and both light. Which relation the activity uses matters.</p>
+<p><b>Try “Both light”.</b> The two answers agree. Blank the saved marks. Both lamps go out. We would have missed the contribution of the earlier marks if we had only looked for a difference in the answers.</p>
+<p class="note">The display includes both histories so we can compare them. Within each run the later activity gets its own marks. It has no direct access to the other history, the true sender or either new pair of ages.</p>
+</section>
+<section id="result"><div class="num">Study two &nbsp; / &nbsp; 03</div>
+<h2>What did we learn?</h2>
+<p>There are fifteen distinct pairs of ages in this apparatus. For these two histories, six possible first additions made the old comparison differ. Five more exposed the difference only in the report of common ages. Four exposed it in neither.</p>
+<p>If the recipient misses the differing report, no later identical sequence of new readings can recover that difference through either of these two reports. The two earlier arrangements have become identical. The new activity can still use what it registered while they differed.</p>
+<div class="conclusion"><h3>Four different claims</h3>
+<p>A difference was registered. It could still affect perception. It reached another activity. That activity used it later.</p>
+<p>Each claim requires its own check. None establishes that Ada knew which event caused the reading, or found a mistake.</p></div>
+</section>
+<section class="split"><div class="eyebrow">Study one &nbsp; / &nbsp; The earlier experiment</div><h2>Five ticks still passed.</h2><p class="lead">How did the old comparison depend on five in the first place? Why could it stop even if the original pairing was correct?</p></section>
+<section id="one">
+<div class="num">01</div>
+<h2>What came in?</h2>
+<p>Two openings occur one tick apart. The first registers 0, the second 1. Another 1 arrives later. Only one opening sent it. The apparatus conceals which one.</p>
+<div class="panel">
+<div class="label">What Ada receives</div>
+<div class="ruler">
+<div class="mark m0">First<br><b>0</b></div><div class="mark m1">Second<br><b>1</b></div><div class="mark m6">Arrival<br><b>1</b></div>
+<div class="scale"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+<div class="measure six">6 ticks since the first</div><div class="measure five">5 ticks since the second</div>
+</div>
+<fieldset><legend>Change which opening actually sent the delayed 1</legend>
+<div class="choices"><label><input type="radio" name="sender" value="I" checked><span>Second opening</span></label><label><input type="radio" name="sender" value="J"><span>First opening</span></label></div></fieldset>
+<output id="hidden"></output>
+</div>
+<p>At the arrival, the receiver automatically sends a pulse. Its return time gives us a way to group examples. This time can vary independently of the journey just completed.</p>
+<p>Suppose in one group the earlier examples gave ages <b>5 and 4</b>, then <b>6 and 5</b>. Only five occurs in both. We gave Ada a rule to use that common age. Here it picks the second opening. Comparing its 1 with the delayed 1 gives <b>1</b> for equal. A separate timer uses the measured five ticks.</p>
+</section>
+<section id="two">
+<div class="num">02</div>
+<h2>Which comparison stops?</h2>
+<p>Give two activities the same start. Both have already delivered 1 and both timers have fired at five. One used a pulse that returned in four ticks. The other used a pulse that returned in five.</p>
+<div class="panel" id="interruption">
+<div class="label">A new example in the four-tick return group</div>
+<fieldset><legend>Which comparison used that group?</legend>
+<div class="choices"><label><input type="radio" name="slot" value="45" checked><span>First comparison</span></label><label><input type="radio" name="slot" value="54"><span>Second comparison</span></label></div></fieldset>
+<label class="selectlabel" for="rule">What does the activity do on each cycle?</label>
+<select id="rule"><option value="depend">Check the age used by the old pair</option><option value="fresh">Form a fresh pair from the readings</option><option value="any">Accept any remaining age</option><option value="copy">Keep a copy of the old answer</option><option value="delete">Delete the pair on encountering loss</option><option value="global">Stop both if either loses its age</option><option value="keep">Keep both old pairs in use</option></select>
+<fieldset><legend>Which examples count?</legend><div class="choices"><label><input type="radio" name="mem" value="three" checked><span>Last three</span></label><label><input type="radio" name="mem" value="all"><span>All so far</span></label></div></fieldset>
+<div id="events" class="events" role="group" aria-label="Cycle after each new pair of observed ages"></div>
+<div id="cyclebox" aria-live="polite">
+<div id="steptext" class="small"></div>
+<div class="displays"><div id="slot0"></div><div id="slot1"></div></div>
+<output id="because"></output></div>
+<div class="action"><button id="back" type="button">← Previous</button><button id="reset" class="quiet" type="button">Reset</button><button id="next" type="button">Next →</button></div>
+</div>
+<p>At step 2 the remaining age is six under the last-three rule. Try each of the first three operations. Keeping the old pairing suspended gives <b>silence</b>. A fresh pair gives <b>0</b>. Accepting any remaining age gives <b>1</b>. The incoming readings agree across the three versions.</p>
+<p class="note">Each step here includes a cycle. If an activity never runs during a conflict, the version that deletes a pair can miss it. The original deliveries remain in the record.</p>
+</section>
+<section id="three">
+<div class="num">03</div>
+<h2>Can all the earlier answers agree?</h2>
+<p>Use the last three examples in one group. These two histories contain the same examples in different orders. Each column is one more example. The two numbers in a column are the ages of the openings when the delayed reading arrived.</p>
+<div class="panel" id="past">
+<div class="label">What each old pairing can still do</div>
+<div class="key"><span>Earlier examples</span><span class="under">Latest three</span><span class="dim">Yet to arrive</span></div>
+<div id="hist0" class="history"></div><div id="hist1" class="history"></div>
+<div class="action"><button id="earlier" type="button">← Back</button><button id="same" type="button">Add the same reading →</button></div>
+<output id="future" aria-live="polite"></output>
+<details><summary>See the earlier answers side by side</summary>
+<div class="wrap"><table><thead><tr><th>After</th><th>Common age<br>History 1</th><th>Common age<br>History 2</th><th>First comparison<br>History 1 / 2</th></tr></thead><tbody id="old"></tbody></table></div>
+<p>Up to the final addition both histories also have the same second comparison and timers. The earlier spacing of two openings differs in two episodes. The raw contacts are distinguishable.</p></details>
+</div>
+<div class="conclusion"><h3>What this tells us</h3><p>A process can be sensitive to a difference that appears in none of its answers so far. It may need that difference when the next reading arrives. For this particular activity, it can retain just how many consecutive examples contained five, counting up to three.</p><p>The designer supplied that rule. Ada formed and used the particular pairings. We compared them with what really happened. The experiment gives Ada no question to answer and no criticism to make.</p></div>
+</section>
+
+<section class="chapter" id="read">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="read--what-changed-when-the-last-shared-example-expired">What changed when the last shared example expired?</h2>
+<p>28 December 2026 · Computational Semantics and Fable Inquiry</p>
+<p><a href="#top">Try the three studies</a> · <a href="#review">Which false match is forced?</a> · Prediction · Proof and records · Previous two histories · Reports</p>
+<p><strong>Can a receiver tell that the same age occurred twice without being told which age occurred?</strong></p>
+<p>In this construction it sometimes can. Whether the comparison is still possible depends on what the two occasions have in common.</p>
+<h3 id="read--what-ada-was-given">What Ada was given</h3>
+<p>Two openings occur, then a delayed reading arrives. At its arrival the openings might have been four and two ticks ago. Call that pair <strong>4, 2</strong>. It is one example. Each new example replaces the oldest of the three still in use.</p>
+<p>An age is reported if it occurs in each of the last three examples. There are fifteen possible pairs. In this apparatus <strong>every pair contains at least one of four, five and six.</strong> Consequently a single example can never contain both two and seven.</p>
+<p>We supplied a lamp that lights if the reports on two specified occasions have any age in common. We then withheld the detailed reports from the lamp. Each sender sees just the current common ages and conveys a message. The lamp starts without any earlier history and gets only the two messages. The question of what has to reach the lamp is ours. Ada asks no question.</p>
+<h3 id="read--an-age-can-remain-unnamed">An age can remain unnamed</h3>
+<p>Give the first three examples <strong>4, 2</strong> then <strong>4, 2</strong> then <strong>5, 2</strong>. The common age is two. The first message says only that one age outside four, five and six occurred.</p>
+<p>Make the next two examples <strong>5, 2</strong> and <strong>4, 2</strong>. At the later occasion the active three are <strong>5, 2</strong> then <strong>5, 2</strong> then <strong>4, 2</strong>. The later message is the same. The two groups of three still share one example, <strong>5, 2</strong>.</p>
+<p>Could the later unnamed single age have been seven? It would have to occur in that shared example alongside the earlier two. No permitted example contains both. The same argument holds for any two different ages outside four, five and six. Thus <strong>two such single ages must be the same while even one example is shared</strong>. A receiver can give the right comparison without receiving the particular number. The proof is ours. The receiver implements the supplied comparison.</p>
+<p>Now let three new examples arrive. The last shared example has been replaced.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>First three examples</th>
+<th>Next three examples</th>
+<th>Actual ages compared</th>
+<th>What the two messages say</th>
+<th>Required result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4,2 · 4,2 · 5,2</td>
+<td>4,2 · 4,2 · 5,2</td>
+<td>Two and two</td>
+<td>One outside, one outside</td>
+<td>On</td>
+</tr>
+<tr class="even">
+<td>4,2 · 4,2 · 5,2</td>
+<td>7,4 · 7,4 · 7,5</td>
+<td>Two and seven</td>
+<td>One outside, one outside</td>
+<td>Off</td>
+</tr>
+</tbody>
+</table>
+</div><p>The same messages, under the same conditions of access, require opposite answers. The short comparison would light the lamp in both. It remains internally consistent. A condition which made it appropriate has ceased to hold.</p>
+<p><a href="#review">The proof</a> separates the particular choice above from a forced consequence. A different six-message construction can keep two and seven separate. Three and seven must share a message in every such construction. An unchanged comparator with the same access will indicate a match for those two single ages after expiry. The interactive page uses this stronger case.</p>
+<h3 id="read--exactly-which-distinctions-does-this-use-require">Exactly which distinctions does this use require?</h3>
+<p>The rule takes the following six messages when the two reports still have an example in common.</p>
+<ul>
+<li>No age.</li>
+<li>Two ages.</li>
+<li>Four alone.</li>
+<li>Five alone.</li>
+<li>Six alone.</li>
+<li>A single age outside those three.</li>
+</ul>
+<p>If either report is empty, the lamp stays off. If either contains two ages and the other is nonempty, the lamp lights. The double must be the whole shared example, so every age in the other report belongs to it. For two single ages, light the lamp if the messages agree.</p>
+<p>This shows that six suffice. Why could there be no rule with only five? Take the six first reports <strong>empty, three alone, four alone, five alone, six alone, and four together with six</strong>. For any two, we can arrange the <em>same</em> second report requiring opposite outcomes. Any first message that merges those two makes the required comparison impossible. The actual histories cover all fifteen such comparisons both with and without one missed occasion. This argument leaves freedom about how the required distinctions are expressed.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Unseen additions between receipts</th>
+<th style="text-align: right;">Examples shared by the two windows</th>
+<th style="text-align: right;">Message values needed per receipt</th>
+<th style="text-align: right;">Additional values if told whether five is present</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>None</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>One</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td>Two or more</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">14</td>
+</tr>
+</tbody>
+</table>
+</div><p>The counts concern <strong>different possible messages</strong> in the indicated arrangement. One signal capable of taking six values can do the work of the first row. They give no required number of organs, no score and no objective for Ada.</p>
+<p>Why 21? There are 23 possible detailed reports. An age of one occurs only with four, and nine only with six. No report can include either without its companion. Dropping one and nine therefore preserves every overlap comparison, leaving 21 distinct possibilities. For any two remaining possibilities, pick an age in one and absent from the other. That age can occur by itself as the next report once no example is shared. The answers must then differ. Complete argument and the extra signal about five</p>
+<h3 id="read--why-the-earlier-two-histories-would-have-misled-us">Why the earlier two histories would have misled us</h3>
+<p>In the earlier study, after the additions both reports were confined to four and five. Suppose the old comparison says whether five is present. One further distinction, whether there is <strong>exactly one</strong> age, then determines which of the four possible sets was received. The rule works for all 648 ordinary lamp outcomes in the earlier table.</p>
+<p>That distinction fails even with consecutive receipts in the wider family. Consider <strong>5,3 · 4,3 · 4,3 · 5,3</strong>. The successive reports are three alone and three alone. Change just the first pair to <strong>4,1</strong>. Now they are four alone and three alone. Each time the received count is one, and five is absent. Only the first comparison should light the lamp. Enlarging the family of earlier experiences changes what must be conveyed.</p>
+<h3 id="read--what-this-changes-in-the-semantics">What this changes in the Semantics</h3>
+<p>There is a difference between <em>which properties of the two occasions the investigator can distinguish</em>, <em>which distinctions the automatic use must preserve</em>, and <em>what the recipient actually gets</em>. A common constraint can allow two occurrences to be compared even when the recipient never learns which age occurred. When the constraint expires, the same report can conceal the very difference that now matters.</p>
+<p>This places a condition on any proposal to pass perceptual conclusions on to an explainer. Specify which later distinctions might be needed, when they could be needed, and what will still be accessible then. A record adequate for a continuing activity can have discarded what a subsequent reconstruction requires. If the interval until the next receipt is unknown and might span three additions, the first report already has to allow for that possibility under this access rule. Discovering the gap later cannot restore a distinction already lost.</p>
+<p>We supplied the pair family, the three-example window, the two occasions, the meaning of a tick, the possible messages and the use to be made of them. The senders produced specific messages from particular registrations. The reader used those messages. We constructed the rival histories and the proofs. They do not establish that Ada represents a shared example, grasps the argument, detects its failure or originates an explanation. Those are different demands.</p>
+
+</section>
+<section class="chapter" id="review">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="review--which-false-match-can-we-predict-before-choosing-a-particular-mechanism">Which false match can we predict before choosing a particular mechanism?</h2>
+<p>28 December 2026 · Consequences of a six-message limit</p>
+<p><a href="#read">Study</a> · Follow-up before the calculation · Results</p>
+<p><strong>The example with two and seven was a property of our chosen rule. Three and seven give a stronger result.</strong> The difference matters for the question about illusions. There are false matches that tell us which particular grouping was used. There is also a false match that every construction in a specified family will make.</p>
+<h3 id="review--the-conditions">The conditions</h3>
+<p>A sender receives just the ages common to the latest three examples. Its message has six possible values. The recipient starts with no earlier record and has no independent signal for five, the gap, the age numbers or the inputs. It must say whether two such sets have a member in common, for every history in which the two sets still draw on at least one shared example. The answer is definite. Each sender uses only its own report. The two mappings can differ. The constructions below use the same mapping twice.</p>
+<p>Now allow enough additions to remove the last shared example. Retain the same senders and the same decision rule. The task still requires comparing the two endpoint reports. The original restriction on their joint occurrence has gone.</p>
+<h3 id="review--why-every-such-receiver-will-indicate-a-match-for-three-and-seven">Why every such receiver will indicate a match for three and seven</h3>
+<ol type="1">
+<li>Six first reports already need separate messages. They are empty, three alone, four alone, five alone, six alone and the double four with six. For any two, some identical possible later report requires opposite answers. Proof and actual cases</li>
+<li>Which message could seven alone use? It cannot use the one for empty. A later seven would require opposite answers. It cannot use the one for four, five or six. Each can occur alongside seven in an allowed example. A later seven can separate it from each of those singles.</li>
+<li>It cannot use the message for the double four with six. A later four can follow either. Only the double shares that four.</li>
+<li>The only message left is the one for three. Thus the first sender must make those two reports alike. Reverse the order of examples and the same reasoning applies at the other end.</li>
+<li>The short comparison of seven with seven must indicate a match. Substituting three for the first seven changes no message. When separate triples permit an actual three followed by seven, the unchanged receiver must still indicate a match. The two reports share no age.</li>
+</ol>
+<p>For a concrete history, give <strong>4,3 · 4,3 · 5,3</strong>, then <strong>7,4 · 7,4 · 7,5</strong> and compare the endpoints. Compare this with replacing the first triple by <strong>7,4 · 7,4 · 7,5</strong>. Even if the second sender disclosed everything about its own set, it could not repair the loss from a first sender that had already merged three and seven.</p>
+<p>This is a conditional prediction. It was derived after the earlier observations. It was specified before the new check. It is not a claim of a blind original prediction about the earlier runs. A seventh message can separate three and seven while retaining the required short answers. It still leaves other long comparisons unresolved. A recipient given another access route, a changed operation or the option to decline is outside this conclusion. A shared example means one occurrence used in both groups of three. Repeated values in otherwise separate triples do not restore the guarantee.</p>
+<h3 id="review--what-can-vary">What can vary?</h3>
+<p>Name the four singleton messages after the ages three, four, five and six. These four must be distinct. Empty and the double four with six each require a message distinct from every single age. Two can share with three or six. Eight can share with three or four. Seven must share with three. All four combinations of these choices work. This statement concerns the singles and leaves freedom for some doubles.</p>
+<p>Here are two working constructions. The first groups two, three, seven and eight together. The second first drops one and nine, whose obligatory companions preserve overlap, then groups two with six, three with seven and four with eight. Five stands alone. Each uses the same rule for an empty report, a remaining double or two single messages.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Ages after expiry</th>
+<th>First construction</th>
+<th>Second construction</th>
+<th>Actual overlap</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Two and seven</td>
+<td>Match</td>
+<td>Different</td>
+<td>None</td>
+</tr>
+<tr class="even">
+<td>Two and six</td>
+<td>Different</td>
+<td>Match</td>
+<td>None</td>
+</tr>
+<tr class="odd">
+<td>Three and seven</td>
+<td>Match</td>
+<td>Match</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+</div><p>Both constructions agree on every comparison while a shared example remains. The two reversals would let an investigator distinguish them after expiry. The third row follows from the constraint on <em>all</em> these six-value constructions. The recipient receives no signal that a false match occurred.</p>
+<p>Changing only the decision rule cannot resolve every ambiguity after expiry. With the first construction, 10 ordered pairs of received messages each admit opposite answers. With the second, 12 do. Neither construction has any such ambiguity while an example is shared. To check the counts, group all pairs of possible reports by the two messages received and look for both overlap and non-overlap in the same group.</p>
+<h3 id="review--what-does-the-old-signal-contribute">What does the old signal contribute?</h3>
+<p>There is a difference between the number of values required on an additional channel and the number distinguishable on the two channels together. Keep the yes or no signal about five readable. When the windows share an example, at least five different messages are required when five is absent and at least two when it is present. Five alone and five with four require opposite outcomes against four. Thus the two signals together distinguish at least seven situations. The added channel can reuse labels across the two conditions, so five values suffice on it. After reading them the recipient can retain just the six distinctions its comparison requires if it is allowed to forget the separate answer about five. For independent triples the analogous counts are fourteen additional, twenty-one joint and twenty-one retained. This concerns a recipient that has to make this comparison with no further access.</p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main><script>const records={"45/all/depend/0":["5","L","L","1","1","5","5"],"45/all/depend/1":["-","-","L","-","1","5","5"],"45/all/depend/2":["-","-","L","-","1","5","5"],"45/all/depend/3":["-","-","L","-","1","5","5"],"45/all/depend/4":["-","-","L","-","1","5","5"],"45/all/depend/5":["-","-","L","-","1","5","5"],"45/all/keep/0":["5","L","L","1","1","5","5"],"45/all/keep/1":["-","L","L","1","1","5","5"],"45/all/keep/2":["-","L","L","1","1","5","5"],"45/all/keep/3":["-","L","L","1","1","5","5"],"45/all/keep/4":["-","L","L","1","1","5","5"],"45/all/keep/5":["-","L","L","1","1","5","5"],"45/all/global/0":["5","L","L","1","1","5","5"],"45/all/global/1":["-","-","-","-","-","5","5"],"45/all/global/2":["-","-","-","-","-","5","5"],"45/all/global/3":["-","-","-","-","-","5","5"],"45/all/global/4":["-","-","-","-","-","5","5"],"45/all/global/5":["-","-","-","-","-","5","5"],"45/all/any/0":["5","L","L","1","1","5","5"],"45/all/any/1":["-","-","L","-","1","5","5"],"45/all/any/2":["-","-","L","-","1","5","5"],"45/all/any/3":["-","-","L","-","1","5","5"],"45/all/any/4":["-","-","L","-","1","5","5"],"45/all/any/5":["-","-","L","-","1","5","5"],"45/all/fresh/0":["5","L","L","1","1","5","5"],"45/all/fresh/1":["-","-","L","-","1","5","5"],"45/all/fresh/2":["-","-","L","-","1","5","5"],"45/all/fresh/3":["-","-","L","-","1","5","5"],"45/all/fresh/4":["-","-","L","-","1","5","5"],"45/all/fresh/5":["-","-","L","-","1","5","5"],"45/all/delete/0":["5","L","L","1","1","5","5"],"45/all/delete/1":["-","-","L","-","1","5","5"],"45/all/delete/2":["-","-","L","-","1","5","5"],"45/all/delete/3":["-","-","L","-","1","5","5"],"45/all/delete/4":["-","-","L","-","1","5","5"],"45/all/delete/5":["-","-","L","-","1","5","5"],"45/all/copy/0":["5","L","L","1","1","5","5"],"45/all/copy/1":["-","-","L","1","1","5","5"],"45/all/copy/2":["-","-","L","1","1","5","5"],"45/all/copy/3":["-","-","L","1","1","5","5"],"45/all/copy/4":["-","-","L","1","1","5","5"],"45/all/copy/5":["-","-","L","1","1","5","5"],"45/three/depend/0":["5","L","L","1","1","5","5"],"45/three/depend/1":["-","-","L","-","1","5","5"],"45/three/depend/2":["6","-","L","-","1","5","5"],"45/three/depend/3":["4","-","L","-","1","5","5"],"45/three/depend/4":["-","-","L","-","1","5","5"],"45/three/depend/5":["5","L","L","1","1","5","5"],"45/three/keep/0":["5","L","L","1","1","5","5"],"45/three/keep/1":["-","L","L","1","1","5","5"],"45/three/keep/2":["6","L","L","1","1","5","5"],"45/three/keep/3":["4","L","L","1","1","5","5"],"45/three/keep/4":["-","L","L","1","1","5","5"],"45/three/keep/5":["5","L","L","1","1","5","5"],"45/three/global/0":["5","L","L","1","1","5","5"],"45/three/global/1":["-","-","-","-","-","5","5"],"45/three/global/2":["6","-","-","-","-","5","5"],"45/three/global/3":["4","-","-","-","-","5","5"],"45/three/global/4":["-","-","-","-","-","5","5"],"45/three/global/5":["5","L","L","1","1","5","5"],"45/three/any/0":["5","L","L","1","1","5","5"],"45/three/any/1":["-","-","L","-","1","5","5"],"45/three/any/2":["6","L","L","1","1","5","5"],"45/three/any/3":["4","L","L","1","1","5","5"],"45/three/any/4":["-","-","L","-","1","5","5"],"45/three/any/5":["5","L","L","1","1","5","5"],"45/three/fresh/0":["5","L","L","1","1","5","5"],"45/three/fresh/1":["-","-","L","-","1","5","5"],"45/three/fresh/2":["6","E","L","0","1","5","5"],"45/three/fresh/3":["4","-","L","-","1","5","5"],"45/three/fresh/4":["-","-","L","-","1","5","5"],"45/three/fresh/5":["5","L","L","1","1","5","5"],"45/three/delete/0":["5","L","L","1","1","5","5"],"45/three/delete/1":["-","-","L","-","1","5","5"],"45/three/delete/2":["6","-","L","-","1","5","5"],"45/three/delete/3":["4","-","L","-","1","5","5"],"45/three/delete/4":["-","-","L","-","1","5","5"],"45/three/delete/5":["5","-","L","-","1","5","5"],"45/three/copy/0":["5","L","L","1","1","5","5"],"45/three/copy/1":["-","-","L","1","1","5","5"],"45/three/copy/2":["6","-","L","1","1","5","5"],"45/three/copy/3":["4","-","L","1","1","5","5"],"45/three/copy/4":["-","-","L","1","1","5","5"],"45/three/copy/5":["5","L","L","1","1","5","5"],"54/all/depend/0":["5","L","L","1","1","5","5"],"54/all/depend/1":["-","L","-","1","-","5","5"],"54/all/depend/2":["-","L","-","1","-","5","5"],"54/all/depend/3":["-","L","-","1","-","5","5"],"54/all/depend/4":["-","L","-","1","-","5","5"],"54/all/depend/5":["-","L","-","1","-","5","5"],"54/all/keep/0":["5","L","L","1","1","5","5"],"54/all/keep/1":["-","L","L","1","1","5","5"],"54/all/keep/2":["-","L","L","1","1","5","5"],"54/all/keep/3":["-","L","L","1","1","5","5"],"54/all/keep/4":["-","L","L","1","1","5","5"],"54/all/keep/5":["-","L","L","1","1","5","5"],"54/all/global/0":["5","L","L","1","1","5","5"],"54/all/global/1":["-","-","-","-","-","5","5"],"54/all/global/2":["-","-","-","-","-","5","5"],"54/all/global/3":["-","-","-","-","-","5","5"],"54/all/global/4":["-","-","-","-","-","5","5"],"54/all/global/5":["-","-","-","-","-","5","5"],"54/all/any/0":["5","L","L","1","1","5","5"],"54/all/any/1":["-","L","-","1","-","5","5"],"54/all/any/2":["-","L","-","1","-","5","5"],"54/all/any/3":["-","L","-","1","-","5","5"],"54/all/any/4":["-","L","-","1","-","5","5"],"54/all/any/5":["-","L","-","1","-","5","5"],"54/all/fresh/0":["5","L","L","1","1","5","5"],"54/all/fresh/1":["-","L","-","1","-","5","5"],"54/all/fresh/2":["-","L","-","1","-","5","5"],"54/all/fresh/3":["-","L","-","1","-","5","5"],"54/all/fresh/4":["-","L","-","1","-","5","5"],"54/all/fresh/5":["-","L","-","1","-","5","5"],"54/all/delete/0":["5","L","L","1","1","5","5"],"54/all/delete/1":["-","L","-","1","-","5","5"],"54/all/delete/2":["-","L","-","1","-","5","5"],"54/all/delete/3":["-","L","-","1","-","5","5"],"54/all/delete/4":["-","L","-","1","-","5","5"],"54/all/delete/5":["-","L","-","1","-","5","5"],"54/all/copy/0":["5","L","L","1","1","5","5"],"54/all/copy/1":["-","L","-","1","1","5","5"],"54/all/copy/2":["-","L","-","1","1","5","5"],"54/all/copy/3":["-","L","-","1","1","5","5"],"54/all/copy/4":["-","L","-","1","1","5","5"],"54/all/copy/5":["-","L","-","1","1","5","5"],"54/three/depend/0":["5","L","L","1","1","5","5"],"54/three/depend/1":["-","L","-","1","-","5","5"],"54/three/depend/2":["6","L","-","1","-","5","5"],"54/three/depend/3":["4","L","-","1","-","5","5"],"54/three/depend/4":["-","L","-","1","-","5","5"],"54/three/depend/5":["5","L","L","1","1","5","5"],"54/three/keep/0":["5","L","L","1","1","5","5"],"54/three/keep/1":["-","L","L","1","1","5","5"],"54/three/keep/2":["6","L","L","1","1","5","5"],"54/three/keep/3":["4","L","L","1","1","5","5"],"54/three/keep/4":["-","L","L","1","1","5","5"],"54/three/keep/5":["5","L","L","1","1","5","5"],"54/three/global/0":["5","L","L","1","1","5","5"],"54/three/global/1":["-","-","-","-","-","5","5"],"54/three/global/2":["6","-","-","-","-","5","5"],"54/three/global/3":["4","-","-","-","-","5","5"],"54/three/global/4":["-","-","-","-","-","5","5"],"54/three/global/5":["5","L","L","1","1","5","5"],"54/three/any/0":["5","L","L","1","1","5","5"],"54/three/any/1":["-","L","-","1","-","5","5"],"54/three/any/2":["6","L","L","1","1","5","5"],"54/three/any/3":["4","L","L","1","1","5","5"],"54/three/any/4":["-","L","-","1","-","5","5"],"54/three/any/5":["5","L","L","1","1","5","5"],"54/three/fresh/0":["5","L","L","1","1","5","5"],"54/three/fresh/1":["-","L","-","1","-","5","5"],"54/three/fresh/2":["6","L","E","1","0","5","5"],"54/three/fresh/3":["4","L","-","1","-","5","5"],"54/three/fresh/4":["-","L","-","1","-","5","5"],"54/three/fresh/5":["5","L","L","1","1","5","5"],"54/three/delete/0":["5","L","L","1","1","5","5"],"54/three/delete/1":["-","L","-","1","-","5","5"],"54/three/delete/2":["6","L","-","1","-","5","5"],"54/three/delete/3":["4","L","-","1","-","5","5"],"54/three/delete/4":["-","L","-","1","-","5","5"],"54/three/delete/5":["5","L","-","1","-","5","5"],"54/three/copy/0":["5","L","L","1","1","5","5"],"54/three/copy/1":["-","L","-","1","1","5","5"],"54/three/copy/2":["6","L","-","1","1","5","5"],"54/three/copy/3":["4","L","-","1","1","5","5"],"54/three/copy/4":["-","L","-","1","1","5","5"],"54/three/copy/5":["5","L","L","1","1","5","5"]};
+"use strict";
+const byId = (id) => document.getElementById(id);
+const value = (field) => document.querySelector('input[name="'+field+'"]:checked').value;
+let cycle=1;
+const observed=["First use","6 and 4","6 and 4","5 and 4","6 and 5","5 and 4"];
+function setRadio(name,v){document.querySelector('input[name="'+name+'"][value="'+v+'"]').checked=true}
+function sender(){
+ const earlier=value("sender")==="J";
+ byId("hidden").textContent=earlier?
+ "The delayed 1 travelled for six ticks. The first opening sent it. Ada still uses the second opening. This time the pairing is wrong.":
+ "The delayed 1 travelled for five ticks. The second opening sent it. Ada uses the second opening. This time the pairing is correct.";
+}
+function renderCycle(){
+ const order=value("slot"), mem=value("mem"), rule=byId("rule").value;
+ const row=records[[order,mem,rule,cycle].join("/")];
+ const [common,a,b,x,y,t1,t2]=row;
+ const selected=order.indexOf("4");
+ const through=[a,b], deposits=[x,y], ticks=[t1,t2];
+ byId("steptext").textContent=(cycle===0?"Before any change. ":"Step "+cycle+". The new ages are "+observed[cycle]+". ")+(common==="-"?"No age remains in common in this group.":"Only "+common+" remains in common in this group.");
+ for(let k=0;k<2;k++){
+   const label=k===0?"First":"Second";
+   const result=deposits[k], via=through[k];
+   const source=via==="L"?"Second opening":via==="E"?"First opening":result==="-"?"No comparison":"Copied answer";
+   const output=result==="-"?"Silent":"Delivers "+result;
+   const area=byId("slot"+k);
+   area.className=result==="-"?"off":"";
+   area.innerHTML="<b>"+label+" comparison</b><small>Return in "+order[k]+" ticks</small><strong>"+output+"</strong><small>"+source+"<br>Timer fires at "+ticks[k]+"</small>";
+ }
+ const alive=through[selected], result=deposits[selected];
+ let why="";
+ if(cycle===0) why="Both use the second opening. Both already delivered 1 before any further example.";
+ else if(rule==="global" && alive==="-") why="One group lost five. This rule stops both comparisons, even the one whose group still admits five.";
+ else if(alive==="-" && result!=="-") why="The comparison stopped. A saved copy of its earlier answer still reaches the destination.";
+ else if(alive==="E") why="Six belongs to the first opening. Its 0 and the delayed 1 differ. A fresh comparison delivers 0.";
+ else if(alive==="L" && common!=="5") why=rule==="keep"?"The activity keeps using the second opening without consulting its current group.":"An age remains available. The activity repeats the old pairing even though its age, five, has disappeared.";
+ else if(alive==="L") why="Five is available. The second opening supplies 1 and the delayed value is 1.";
+ else if(rule==="delete") why="The activity encountered a loss of five. It removed the pairing and cannot restart it on its own.";
+ else if(rule==="fresh") why="No available age matches either of the two old openings. A fresh comparison cannot be formed.";
+ else if(rule==="any") why="No common age remains. Even the rule that accepts any available age falls silent.";
+ else why="The old pair needs five in its own group. It is absent. The five ticks already measured still determine the timer.";
+ byId("because").textContent=why;
+ byId("back").disabled=cycle===0;byId("next").disabled=cycle===5;
+ [...byId("events").children].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===cycle)));
+}
+observed.forEach((v,i)=>{
+ const b=document.createElement("button");
+ b.type="button";b.innerHTML="<small>"+(i?"Step "+i:"Use")+"</small>"+(i?v.replace(" and ",", "):"Start");
+ b.setAttribute("aria-label",i?"Step "+i+", ages "+v:"Initial use");
+ b.addEventListener("click",()=>{cycle=i;renderCycle()});
+ byId("events").appendChild(b);
+});
+document.querySelectorAll('input[name="slot"], input[name="mem"], #rule').forEach(n=>n.addEventListener("change",renderCycle));
+document.querySelectorAll('input[name="sender"]').forEach(n=>n.addEventListener("change",sender));
+byId("back").onclick=()=>{cycle=Math.max(0,cycle-1);renderCycle()};
+byId("next").onclick=()=>{cycle=Math.min(5,cycle+1);renderCycle()};
+byId("reset").onclick=()=>{cycle=1;setRadio("slot","45");setRadio("mem","three");byId("rule").value="depend";renderCycle()};
+let n=6;
+const pairs={A:[5,4],B:[6,5],C:[6,4]}, histories=["ABCBCAA","ABCCBAA"];
+function at(h,num){
+ const recent=[...h.slice(Math.max(0,num-3),num)];
+ const ages=pairs[recent[0]].filter(x=>recent.every(letter=>pairs[letter].includes(x)));
+ let streak=0;for(let i=num-1;i>=0 && streak<3 && pairs[h[i]].includes(5);i--)streak++;
+ return [ages.length?ages.join(", "):"None",ages.includes(5)?"1":"Silent",streak];
+}
+function historyPanel(){
+ histories.forEach((h,i)=>{
+   const v=at(h,n);
+   const chips=[...h].map((row,j)=>{
+    const style=j>=n?"dim":j>=n-3?"under":"";
+    const x=pairs[row];
+    return '<span class="'+style+'" aria-label="Ages '+x[0]+' and '+x[1]+'"><b>'+x[0]+'</b><b>'+x[1]+'</b></span>';
+   }).join("");
+   byId("hist"+i).innerHTML="<b>History "+(i+1)+'</b><div class="histrow">'+chips+'</div><p>Common age <b>'+v[0]+'</b> &nbsp;·&nbsp; Consecutive fives <b>'+v[2]+'</b><br>Old comparison <em>'+(v[1]==="1"?"delivers 1":"stays silent")+"</em></p>";
+ });
+ byId("earlier").disabled=n===2;
+ byId("same").textContent=n===7?"Return to before the last addition":n===6?"Add 5 and 4 →":"Add next example →";
+ byId("future").textContent=n===6?"The preceding common ages and answers have agreed throughout. One history ends in a single example containing five. The other ends in two. Add the same example to both.":n===7?"Only the second history now has three consecutive examples containing five. That old pairing acts again. The first history has four in common, so its old pairing stays silent.":n===2?"Both histories start with five in common. The old comparisons have already run.":"The old pairing is silent in both. Keep the earlier spacing in view as you move forward.";
+ let table="";
+ for(let i=2;i<=7;i++){
+  const [a,b]=histories.map(h=>at(h,i));
+  table+="<tr><td>"+(i===2?"First use":"Addition "+(i-2))+"</td><td>"+a[0]+"</td><td>"+b[0]+"</td><td>"+a[1]+" / "+b[1]+"</td></tr>";
+ }
+ byId("old").innerHTML=table;
+}
+byId("earlier").onclick=()=>{n=Math.max(2,n-1);historyPanel()};
+byId("same").onclick=()=>{n=n===7?6:n+1;historyPanel()};
+function reveal(){
+ const target=byId(location.hash.slice(1));
+ if(target && target.tagName==="DETAILS"){target.open=true;target.scrollIntoView({block:"start"})}
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",()=>{
+ const target=byId(a.getAttribute("href").slice(1));if(target && target.tagName==="DETAILS"){target.open=true;}
+}));
+window.addEventListener("hashchange",reveal);
+sender();renderCycle();historyPanel();reveal();
+
+const lamps={"34":{"34":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"45":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"56":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"35":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"57":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"25":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"58":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"45":{"34":["...*.....","....*....","...*.....","1","0","1","1","0","1","0","0","?","?","1","0"],"45":["...*.....","....*....","...**....","1","1","1","1","1","1","0","0","?","?","1","1"],"56":["...*.....","....*....","....*....","0","1","1","1","1","0","0","0","?","?","0","1"],"67":["...*.....","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":["...*.....","....*....","...*.....","1","0","1","1","0","1","0","0","?","?","1","0"],"35":["...*.....","....*....","....*....","0","1","1","1","1","0","0","0","?","?","0","1"],"46":["...*.....","....*....","...*.....","1","0","1","1","0","1","0","0","?","?","1","0"],"57":["...*.....","....*....","....*....","0","1","1","1","1","0","0","0","?","?","0","1"],"68":["...*.....","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":["...*.....","....*....","...*.....","1","0","1","1","0","1","0","0","?","?","1","0"],"25":["...*.....","....*....","....*....","0","1","1","1","1","0","0","0","?","?","0","1"],"36":["...*.....","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":["...*.....","....*....","...*.....","1","0","1","1","0","1","0","0","?","?","1","0"],"58":["...*.....","....*....","....*....","0","1","1","1","1","0","0","0","?","?","0","1"],"69":["...*.....","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"56":{"34":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"56":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"67":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"46":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"68":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"36":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"69":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"67":{"34":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"56":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"24":{"34":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"45":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"56":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"35":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"57":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"25":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"58":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"35":{"34":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"56":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"67":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"46":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"68":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"36":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"69":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"46":{"34":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"45":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"56":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"35":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"57":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"25":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"58":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"57":{"34":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"56":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"67":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"46":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"68":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"36":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"69":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"68":{"34":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"56":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"14":{"34":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"45":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"56":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"35":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"57":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"25":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"58":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"25":{"34":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"56":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"67":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"46":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"68":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"36":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"69":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"36":{"34":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"56":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"47":{"34":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"45":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"56":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"35":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"57":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"25":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":["...*.....",".........","...*.....","1","0","1","0","0","1","0","0","?","?","1","0"],"58":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":["...*.....",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"58":{"34":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"56":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"67":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"46":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"68":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"36":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........","....*....","....*....","0","1","0","1","1","0","0","0","?","?","0","1"],"69":[".........","....*....",".........","0","0","0","0","0","0","0","0","?","?","0","0"]},"69":{"34":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"45":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"56":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"67":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"24":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"35":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"46":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"57":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"68":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"14":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"25":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"36":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"47":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"58":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"],"69":[".........",".........",".........","0","0","0","0","0","0","0","0","?","?","0","0"]}};
+const allPairs=Object.keys(lamps);
+const selT=byId("inputT"), selU=byId("inputU"), method=byId("action");
+function lit(p,x){
+ const index=x==="coarse"?5:x==="swap"?7:x==="blank"?9:x==="miss"?11:x==="restore"?13:3;
+ return [p[index],p[index+1]];
+}
+function spark(title,row,recent){
+ const msg=row==="?"?"Frame unavailable":"Marks at "+([...row].map((c,k)=>c==="*"?k+1:0).filter(Boolean).join(" and ")||"no ticks");
+ const cells=row==="?"?"?".repeat(9):row;
+ return '<div class="sparkline" aria-label="'+title+'. '+msg+'"><span>'+title+'</span>'+[...cells].map(c=>'<i class="'+(c==="*"?"lit":"")+(recent?" recent":"")+'">'+(c==="*"?"●":c==="?"?"?":"")+"</i>").join("")+'</div>';
+}
+function lamp(){
+ const first=selT.value, next=selU.value, treatment=method.value;
+ const state=lamps[first][next], answer=lit(state,treatment);
+ const saved=state.slice(0,2), now=state[2];
+ const earlierDiff=first.includes("5");
+ const current=now[4]==="*"?"both deliver 1":"both are silent";
+ byId("oldlamp").textContent="Old comparisons after the first addition — "+(earlierDiff?"silent in history 1 and 1 in history 2":"both are silent")+". After the second, "+current+".";
+ const swap=treatment==="swap";
+ if(swap)saved.reverse();
+ if(treatment==="blank")saved.fill(".........");
+ if(treatment==="miss")saved.fill("?");
+ for(let i=0;i<2;i++){
+  const light=answer[i];
+  const result=light==="?"?"No comparison":light==="1"?"Lamp on":"Lamp off";
+  byId("lamp"+(i+1)).innerHTML='<div class="sparkname"><b>History '+(i+1)+'</b><span class="'+(light==="1"?"on":"off")+'">'+result+'</span></div><div class="sparkline"><span>Tick</span>'+[1,2,3,4,5,6,7,8,9].map(k=>'<em>'+k+'</em>').join("")+'</div>'+spark('Saved',saved[i],false)+spark('New',now,true);
+ }
+ byId("lamphint").textContent=({swap:"Only the saved rows are exchanged.",coarse:"Here the lamp needs a mark in each row, at any tick.",blank:"Saved marks are cleared. An empty frame remains.",miss:"The receiver never got the earlier frame.",restore:"The original saved rows are back."})[treatment]||"A lamp lights when two marks line up at the same tick.";
+ let note="";
+ if(answer[0]==="?")note="No earlier frame is available. No comparison can run. An absent frame differs from an empty one.";
+ else if(treatment==="blank")note="Both lamps go out or stay off. There is no saved mark to repeat.";
+ else if(answer[0]!==answer[1])note="The new marks are identical. The saved rows make the difference. "+(swap?"Exchanging them reverses which lamp lights.":earlierDiff?"A different old comparison was also visible after the first addition.":"The old comparisons gave identical results throughout.");
+ else if(answer[0]==="1")note=treatment==="coarse"?"Each history has some mark in both rows. Tick positions are ignored.":"Both lamps light. Blank the saved marks to check whether the earlier rows still mattered.";
+ else if(saved[0]!==saved[1])note="The earlier marks differ. With this new row neither lamp lights. Keeping a distinction and using it to make different responses are separate matters.";
+ else note="Neither history received a mark after the first addition. Even perfect storage of these reports could not separate them.";
+ byId("difference").textContent=note;
+ document.querySelectorAll("[data-preset]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.preset===first+","+next && treatment==="ordinary")));
+}
+function preset(v){
+ const [t,u]=v.split(",");selT.value=t;selU.value=u;method.value="ordinary";lamp()
+}
+for(const selector of [selT,selU]){
+ for(const pair of allPairs.sort((u,v)=>+u[1]-v[1]||+u[0]-v[0]))selector.add(new Option(pair[1]+" and "+pair[0],pair))
+}
+for(const select of [selT,selU,method])select.onchange=lamp;
+for(const button of document.querySelectorAll("[data-preset]"))button.onclick=()=>preset(button.dataset.preset);
+preset("46,45");
+
+const cases3=[{"-":{"-":[0,0,0,"25 14 14 25"],"14":[0,0,0,"25 14 14 14"],"2":[0,0,0,"35 24 24 25"],"24":[0,0,0,"35 24 24 24"],"25":[0,0,0,"14 25 25 25"],"3":[0,0,0,"25 34 34 35"],"34":[0,0,0,"25 34 34 34"],"35":[0,0,0,"14 35 35 35"],"36":[0,0,0,"14 36 36 36"],"4":[0,0,0,"25 14 14 24"],"45":[0,0,0,"36 45 45 45"],"46":[0,0,0,"25 46 46 46"],"47":[0,0,0,"25 47 47 47"],"5":[0,0,0,"14 25 25 35"],"56":[0,0,0,"14 56 56 56"],"57":[0,0,0,"14 57 57 57"],"58":[0,0,0,"14 58 58 58"],"6":[0,0,0,"14 36 36 46"],"67":[0,0,0,"14 67 67 67"],"68":[0,0,0,"14 68 68 68"],"69":[0,0,0,"14 69 69 69"],"7":[0,0,0,"25 47 47 57"],"8":[0,0,0,"14 58 58 68"]},"14":{"-":[0,0,0,"14 14 14 25"],"14":[1,1,1,"14 14 14 14"],"4":[1,1,1,"14 14 14 24"]},"2":{"-":[0,0,0,"25 24 24 35"],"2":[1,1,1,"25 24 24 25"],"24":[1,1,1,"25 24 24 24"],"25":[1,1,1,"24 25 25 25"],"4":[0,0,0,"25 24 24 14"],"5":[0,0,0,"24 25 25 35"]},"24":{"-":[0,0,0,"24 24 24 35"],"2":[1,1,1,"24 24 24 25"],"24":[1,1,1,"24 24 24 24"],"4":[1,1,1,"24 24 24 14"]},"25":{"-":[0,0,0,"25 25 25 14"],"2":[1,1,1,"25 25 25 24"],"25":[1,1,1,"25 25 25 25"],"5":[1,1,1,"25 25 25 35"]},"3":{"-":[0,0,0,"35 34 34 25"],"3":[1,1,1,"35 34 34 35"],"34":[1,1,1,"35 34 34 34"],"35":[1,1,1,"34 35 35 35"],"36":[1,1,1,"34 36 36 36"],"4":[0,0,0,"35 34 34 14"],"5":[0,0,0,"34 35 35 25"],"6":[0,0,0,"34 36 36 46"]},"34":{"-":[0,0,0,"34 34 34 25"],"3":[1,1,1,"34 34 34 35"],"34":[1,1,1,"34 34 34 34"],"4":[1,1,1,"34 34 34 14"]},"35":{"-":[0,0,0,"35 35 35 14"],"3":[1,1,1,"35 35 35 34"],"35":[1,1,1,"35 35 35 35"],"5":[1,1,1,"35 35 35 25"]},"36":{"-":[0,0,0,"36 36 36 14"],"3":[1,1,1,"36 36 36 34"],"36":[1,1,1,"36 36 36 36"],"6":[1,1,1,"36 36 36 46"]},"4":{"-":[0,0,0,"24 14 14 25"],"14":[1,1,1,"24 14 14 14"],"2":[0,0,0,"14 24 24 25"],"24":[1,1,1,"14 24 24 24"],"3":[0,0,0,"14 34 34 35"],"34":[1,1,1,"14 34 34 34"],"4":[1,1,1,"24 14 14 24"],"45":[1,1,1,"14 45 45 45"],"46":[1,1,1,"14 46 46 46"],"47":[1,1,1,"14 47 47 47"],"5":[0,0,0,"14 45 45 25"],"6":[0,0,0,"14 46 46 36"],"7":[0,0,0,"14 47 47 57"]},"45":{"-":[0,0,0,"45 45 45 36"],"4":[1,1,1,"45 45 45 14"],"45":[1,1,1,"45 45 45 45"],"5":[1,1,1,"45 45 45 25"]},"46":{"-":[0,0,0,"46 46 46 25"],"4":[1,1,1,"46 46 46 14"],"46":[1,1,1,"46 46 46 46"],"6":[1,1,1,"46 46 46 36"]},"47":{"-":[0,0,0,"47 47 47 25"],"4":[1,1,1,"47 47 47 14"],"47":[1,1,1,"47 47 47 47"],"7":[1,1,1,"47 47 47 57"]},"5":{"-":[0,0,0,"35 25 25 14"],"2":[0,0,0,"35 25 25 24"],"25":[1,1,1,"35 25 25 25"],"3":[0,0,0,"25 35 35 34"],"35":[1,1,1,"25 35 35 35"],"4":[0,0,0,"25 45 45 14"],"45":[1,1,1,"25 45 45 45"],"5":[1,1,1,"35 25 25 35"],"56":[1,1,1,"25 56 56 56"],"57":[1,1,1,"25 57 57 57"],"58":[1,1,1,"25 58 58 58"],"6":[0,0,0,"25 56 56 36"],"7":[0,0,0,"25 57 57 47"],"8":[0,0,0,"25 58 58 68"]},"56":{"-":[0,0,0,"56 56 56 14"],"5":[1,1,1,"56 56 56 25"],"56":[1,1,1,"56 56 56 56"],"6":[1,1,1,"56 56 56 36"]},"57":{"-":[0,0,0,"57 57 57 14"],"5":[1,1,1,"57 57 57 25"],"57":[1,1,1,"57 57 57 57"],"7":[1,1,1,"57 57 57 47"]},"58":{"-":[0,0,0,"58 58 58 14"],"5":[1,1,1,"58 58 58 25"],"58":[1,1,1,"58 58 58 58"],"8":[1,1,1,"58 58 58 68"]},"6":{"-":[0,0,0,"46 36 36 14"],"3":[0,0,0,"46 36 36 34"],"36":[1,1,1,"46 36 36 36"],"4":[0,0,0,"36 46 46 14"],"46":[1,1,1,"36 46 46 46"],"5":[0,0,0,"36 56 56 25"],"56":[1,1,1,"36 56 56 56"],"6":[1,1,1,"46 36 36 46"],"67":[1,1,1,"36 67 67 67"],"68":[1,1,1,"36 68 68 68"],"69":[1,1,1,"36 69 69 69"],"7":[0,0,0,"36 67 67 47"],"8":[0,0,0,"36 68 68 58"]},"67":{"-":[0,0,0,"67 67 67 14"],"6":[1,1,1,"67 67 67 36"],"67":[1,1,1,"67 67 67 67"],"7":[1,1,1,"67 67 67 47"]},"68":{"-":[0,0,0,"68 68 68 14"],"6":[1,1,1,"68 68 68 36"],"68":[1,1,1,"68 68 68 68"],"8":[1,1,1,"68 68 68 58"]},"69":{"-":[0,0,0,"69 69 69 14"],"6":[1,1,1,"69 69 69 36"],"69":[1,1,1,"69 69 69 69"]},"7":{"-":[0,0,0,"57 47 47 25"],"4":[0,0,0,"57 47 47 14"],"47":[1,1,1,"57 47 47 47"],"5":[0,0,0,"47 57 57 25"],"57":[1,1,1,"47 57 57 57"],"6":[0,0,0,"47 67 67 36"],"67":[1,1,1,"47 67 67 67"],"7":[1,1,1,"57 47 47 57"]},"8":{"-":[0,0,0,"68 58 58 14"],"5":[0,0,0,"68 58 58 25"],"58":[1,1,1,"68 58 58 58"],"6":[0,0,0,"58 68 68 36"],"68":[1,1,1,"58 68 68 68"],"8":[1,1,1,"68 58 58 68"]}},{"-":{"-":[0,0,0,"14 25 14 14 25"],"14":[0,0,0,"14 25 14 14 14"],"2":[0,0,0,"14 25 24 24 25"],"24":[0,0,0,"14 25 24 24 24"],"25":[0,0,0,"14 14 25 25 25"],"3":[0,0,0,"14 25 34 34 35"],"34":[0,0,0,"14 25 34 34 34"],"35":[0,0,0,"14 14 35 35 35"],"36":[0,0,0,"14 14 36 36 36"],"4":[0,0,0,"14 25 14 14 24"],"45":[0,0,0,"14 25 45 45 45"],"46":[0,0,0,"14 25 46 46 46"],"47":[0,0,0,"14 25 47 47 47"],"5":[0,0,0,"14 14 25 25 35"],"56":[0,0,0,"14 14 56 56 56"],"57":[0,0,0,"14 14 57 57 57"],"58":[0,0,0,"14 14 58 58 58"],"6":[0,0,0,"14 14 36 36 46"],"67":[0,0,0,"14 14 67 67 67"],"68":[0,0,0,"14 14 68 68 68"],"69":[0,0,0,"14 14 69 69 69"],"7":[0,0,0,"14 25 47 47 57"],"8":[0,0,0,"14 14 58 58 68"]},"14":{"-":[0,0,0,"14 14 14 14 25"],"14":[1,1,1,"14 14 14 14 14"],"4":[1,1,1,"14 14 14 14 24"]},"2":{"-":[0,0,0,"24 25 24 14 25"],"2":[1,1,1,"24 25 24 24 25"],"24":[1,1,1,"24 25 24 24 24"],"25":[1,1,1,"24 24 25 25 25"],"4":[0,0,0,"24 25 24 14 14"],"5":[0,0,0,"24 24 25 25 35"]},"24":{"-":[0,0,0,"24 24 24 14 25"],"2":[1,1,1,"24 24 24 24 25"],"24":[1,1,1,"24 24 24 24 24"],"4":[1,1,1,"24 24 24 14 14"]},"25":{"-":[0,0,0,"25 25 25 14 14"],"2":[1,1,1,"25 25 25 24 24"],"25":[1,1,1,"25 25 25 25 25"],"5":[1,1,1,"25 25 25 25 35"]},"3":{"-":[0,0,0,"34 35 34 14 25"],"3":[1,1,1,"34 35 34 34 35"],"34":[1,1,1,"34 35 34 34 34"],"35":[1,1,1,"34 34 35 35 35"],"36":[1,1,1,"34 34 36 36 36"],"4":[0,0,0,"34 35 34 14 14"],"5":[0,0,0,"34 34 35 25 25"],"6":[0,0,0,"34 34 36 36 46"]},"34":{"-":[0,0,0,"34 34 34 14 25"],"3":[1,1,1,"34 34 34 34 35"],"34":[1,1,1,"34 34 34 34 34"],"4":[1,1,1,"34 34 34 14 14"]},"35":{"-":[0,0,0,"35 35 35 14 14"],"3":[1,1,1,"35 35 35 34 34"],"35":[1,1,1,"35 35 35 35 35"],"5":[1,1,1,"35 35 35 25 25"]},"36":{"-":[0,0,0,"36 36 36 14 14"],"3":[1,1,1,"36 36 36 34 34"],"36":[1,1,1,"36 36 36 36 36"],"6":[1,1,1,"36 36 36 36 46"]},"4":{"-":[0,0,0,"14 24 14 14 25"],"14":[1,1,1,"14 24 14 14 14"],"2":[0,0,0,"14 14 24 24 25"],"24":[1,1,1,"14 14 24 24 24"],"3":[0,0,0,"14 14 34 34 35"],"34":[1,1,1,"14 14 34 34 34"],"4":[1,1,1,"14 24 14 14 24"],"45":[1,1,1,"14 14 45 45 45"],"46":[1,1,1,"14 14 46 46 46"],"47":[1,1,1,"14 14 47 47 47"],"5":[0,0,0,"14 14 45 25 25"],"6":[0,0,0,"14 14 46 36 36"],"7":[0,0,0,"14 14 47 47 57"]},"45":{"-":[0,0,0,"45 45 45 14 25"],"4":[1,1,1,"45 45 45 14 14"],"45":[1,1,1,"45 45 45 45 45"],"5":[1,1,1,"45 45 45 25 25"]},"46":{"-":[0,0,0,"46 46 46 14 25"],"4":[1,1,1,"46 46 46 14 14"],"46":[1,1,1,"46 46 46 46 46"],"6":[1,1,1,"46 46 46 36 36"]},"47":{"-":[0,0,0,"47 47 47 14 25"],"4":[1,1,1,"47 47 47 14 14"],"47":[1,1,1,"47 47 47 47 47"],"7":[1,1,1,"47 47 47 47 57"]},"5":{"-":[0,0,0,"25 35 25 14 14"],"2":[0,0,0,"25 35 25 24 24"],"25":[1,1,1,"25 35 25 25 25"],"3":[0,0,0,"25 25 35 34 34"],"35":[1,1,1,"25 25 35 35 35"],"4":[0,0,0,"25 25 45 14 14"],"45":[1,1,1,"25 25 45 45 45"],"5":[1,1,1,"25 35 25 25 35"],"56":[1,1,1,"25 25 56 56 56"],"57":[1,1,1,"25 25 57 57 57"],"58":[1,1,1,"25 25 58 58 58"],"6":[0,0,0,"25 25 56 36 36"],"7":[0,0,0,"25 25 57 47 47"],"8":[0,0,0,"25 25 58 58 68"]},"56":{"-":[0,0,0,"56 56 56 14 14"],"5":[1,1,1,"56 56 56 25 25"],"56":[1,1,1,"56 56 56 56 56"],"6":[1,1,1,"56 56 56 36 36"]},"57":{"-":[0,0,0,"57 57 57 14 14"],"5":[1,1,1,"57 57 57 25 25"],"57":[1,1,1,"57 57 57 57 57"],"7":[1,1,1,"57 57 57 47 47"]},"58":{"-":[0,0,0,"58 58 58 14 14"],"5":[1,1,1,"58 58 58 25 25"],"58":[1,1,1,"58 58 58 58 58"],"8":[1,1,1,"58 58 58 58 68"]},"6":{"-":[0,0,0,"36 46 36 14 14"],"3":[0,0,0,"36 46 36 34 34"],"36":[1,1,1,"36 46 36 36 36"],"4":[0,0,0,"36 36 46 14 14"],"46":[1,1,1,"36 36 46 46 46"],"5":[0,0,0,"36 36 56 25 25"],"56":[1,1,1,"36 36 56 56 56"],"6":[1,1,1,"36 46 36 36 46"],"67":[1,1,1,"36 36 67 67 67"],"68":[1,1,1,"36 36 68 68 68"],"69":[1,1,1,"36 36 69 69 69"],"7":[0,0,0,"36 36 67 47 47"],"8":[0,0,0,"36 36 68 58 58"]},"67":{"-":[0,0,0,"67 67 67 14 14"],"6":[1,1,1,"67 67 67 36 36"],"67":[1,1,1,"67 67 67 67 67"],"7":[1,1,1,"67 67 67 47 47"]},"68":{"-":[0,0,0,"68 68 68 14 14"],"6":[1,1,1,"68 68 68 36 36"],"68":[1,1,1,"68 68 68 68 68"],"8":[1,1,1,"68 68 68 58 58"]},"69":{"-":[0,0,0,"69 69 69 14 14"],"6":[1,1,1,"69 69 69 36 36"],"69":[1,1,1,"69 69 69 69 69"]},"7":{"-":[0,0,0,"47 57 47 14 25"],"4":[0,0,0,"47 57 47 14 14"],"47":[1,1,1,"47 57 47 47 47"],"5":[0,0,0,"47 47 57 25 25"],"57":[1,1,1,"47 47 57 57 57"],"6":[0,0,0,"47 47 67 36 36"],"67":[1,1,1,"47 47 67 67 67"],"7":[1,1,1,"47 57 47 47 57"]},"8":{"-":[0,0,0,"58 68 58 14 14"],"5":[0,0,0,"58 68 58 25 25"],"58":[1,1,1,"58 68 58 58 58"],"6":[0,0,0,"58 58 68 36 36"],"68":[1,1,1,"58 58 68 68 68"],"8":[1,1,1,"58 68 58 58 68"]}},{"-":{"-":[0,0,0,"14 14 25 14 14 25"],"14":[0,0,0,"14 14 25 14 14 14"],"2":[0,0,0,"14 14 25 24 24 25"],"24":[0,0,0,"14 14 25 24 24 24"],"25":[0,0,0,"14 14 25 25 25 25"],"3":[0,0,0,"14 14 25 34 34 35"],"34":[0,0,0,"14 14 25 34 34 34"],"35":[0,0,0,"14 14 25 35 35 35"],"36":[0,0,0,"14 14 25 36 36 36"],"4":[0,0,0,"14 14 25 14 14 24"],"45":[0,0,0,"14 14 25 45 45 45"],"46":[0,0,0,"14 14 25 46 46 46"],"47":[0,0,0,"14 14 25 47 47 47"],"5":[0,0,0,"14 14 25 25 25 35"],"56":[0,0,0,"14 14 25 56 56 56"],"57":[0,0,0,"14 14 25 57 57 57"],"58":[0,0,0,"14 14 25 58 58 58"],"6":[0,0,0,"14 14 25 36 36 46"],"67":[0,0,0,"14 14 25 67 67 67"],"68":[0,0,0,"14 14 25 68 68 68"],"69":[0,0,0,"14 14 25 69 69 69"],"7":[0,0,0,"14 14 25 47 47 57"],"8":[0,0,0,"14 14 25 58 58 68"]},"14":{"-":[0,0,0,"14 14 14 14 14 25"],"14":[1,1,1,"14 14 14 14 14 14"],"2":[0,1,0,"14 14 14 24 24 25"],"24":[1,1,1,"14 14 14 24 24 24"],"25":[0,1,0,"14 14 14 25 25 25"],"3":[0,1,0,"14 14 14 34 34 35"],"34":[1,1,1,"14 14 14 34 34 34"],"35":[0,1,0,"14 14 14 35 35 35"],"36":[0,1,0,"14 14 14 36 36 36"],"4":[1,1,1,"14 14 14 14 14 24"],"45":[1,1,1,"14 14 14 45 45 45"],"46":[1,1,1,"14 14 14 46 46 46"],"47":[1,1,1,"14 14 14 47 47 47"],"5":[0,1,0,"14 14 14 25 25 35"],"56":[0,1,0,"14 14 14 56 56 56"],"57":[0,1,0,"14 14 14 57 57 57"],"58":[0,1,0,"14 14 14 58 58 58"],"6":[0,1,0,"14 14 14 36 36 46"],"67":[0,1,0,"14 14 14 67 67 67"],"68":[0,1,0,"14 14 14 68 68 68"],"69":[0,1,0,"14 14 14 69 69 69"],"7":[0,1,0,"14 14 14 47 47 57"],"8":[0,1,0,"14 14 14 58 58 68"]},"2":{"-":[0,0,0,"24 24 25 14 14 25"],"14":[0,1,0,"24 24 25 14 14 14"],"2":[1,1,1,"24 24 25 24 24 25"],"24":[1,1,1,"24 24 25 24 24 24"],"25":[1,1,1,"24 24 25 25 25 25"],"3":[0,1,0,"24 24 25 34 34 35"],"34":[0,1,0,"24 24 25 34 34 34"],"35":[0,1,0,"24 24 25 35 35 35"],"36":[0,1,0,"24 24 25 36 36 36"],"4":[0,0,0,"24 24 25 14 14 24"],"45":[0,1,0,"24 24 25 45 45 45"],"46":[0,1,0,"24 24 25 46 46 46"],"47":[0,1,0,"24 24 25 47 47 47"],"5":[0,0,0,"24 24 25 25 25 35"],"56":[0,1,0,"24 24 25 56 56 56"],"57":[0,1,0,"24 24 25 57 57 57"],"58":[0,1,0,"24 24 25 58 58 58"],"6":[0,0,0,"24 24 25 36 36 46"],"67":[0,1,0,"24 24 25 67 67 67"],"68":[0,1,0,"24 24 25 68 68 68"],"69":[0,1,0,"24 24 25 69 69 69"],"7":[0,1,0,"24 24 25 47 47 57"],"8":[0,1,0,"24 24 25 58 58 68"]},"24":{"-":[0,0,0,"24 24 24 14 14 25"],"14":[1,1,1,"24 24 24 14 14 14"],"2":[1,1,1,"24 24 24 24 24 25"],"24":[1,1,1,"24 24 24 24 24 24"],"25":[1,1,1,"24 24 24 25 25 25"],"3":[0,1,0,"24 24 24 34 34 35"],"34":[1,1,1,"24 24 24 34 34 34"],"35":[0,1,0,"24 24 24 35 35 35"],"36":[0,1,0,"24 24 24 36 36 36"],"4":[1,1,1,"24 24 24 14 14 24"],"45":[1,1,1,"24 24 24 45 45 45"],"46":[1,1,1,"24 24 24 46 46 46"],"47":[1,1,1,"24 24 24 47 47 47"],"5":[0,1,0,"24 24 24 25 25 35"],"56":[0,1,0,"24 24 24 56 56 56"],"57":[0,1,0,"24 24 24 57 57 57"],"58":[0,1,0,"24 24 24 58 58 58"],"6":[0,1,0,"24 24 24 36 36 46"],"67":[0,1,0,"24 24 24 67 67 67"],"68":[0,1,0,"24 24 24 68 68 68"],"69":[0,1,0,"24 24 24 69 69 69"],"7":[0,1,0,"24 24 24 47 47 57"],"8":[0,1,0,"24 24 24 58 58 68"]},"25":{"-":[0,0,0,"25 25 25 14 14 25"],"14":[0,1,0,"25 25 25 14 14 14"],"2":[1,1,1,"25 25 25 24 24 25"],"24":[1,1,1,"25 25 25 24 24 24"],"25":[1,1,1,"25 25 25 25 25 25"],"3":[0,1,0,"25 25 25 34 34 35"],"34":[0,1,0,"25 25 25 34 34 34"],"35":[1,1,1,"25 25 25 35 35 35"],"36":[0,1,0,"25 25 25 36 36 36"],"4":[0,1,0,"25 25 25 14 14 24"],"45":[1,1,1,"25 25 25 45 45 45"],"46":[0,1,0,"25 25 25 46 46 46"],"47":[0,1,0,"25 25 25 47 47 47"],"5":[1,1,1,"25 25 25 25 25 35"],"56":[1,1,1,"25 25 25 56 56 56"],"57":[1,1,1,"25 25 25 57 57 57"],"58":[1,1,1,"25 25 25 58 58 58"],"6":[0,1,0,"25 25 25 36 36 46"],"67":[0,1,0,"25 25 25 67 67 67"],"68":[0,1,0,"25 25 25 68 68 68"],"69":[0,1,0,"25 25 25 69 69 69"],"7":[0,1,0,"25 25 25 47 47 57"],"8":[0,1,0,"25 25 25 58 58 68"]},"3":{"-":[0,0,0,"34 34 35 14 14 25"],"14":[0,1,0,"34 34 35 14 14 14"],"2":[0,1,0,"34 34 35 24 24 25"],"24":[0,1,0,"34 34 35 24 24 24"],"25":[0,1,0,"34 34 35 25 25 25"],"3":[1,1,1,"34 34 35 34 34 35"],"34":[1,1,1,"34 34 35 34 34 34"],"35":[1,1,1,"34 34 35 35 35 35"],"36":[1,1,1,"34 34 35 36 36 36"],"4":[0,0,0,"34 34 35 14 14 24"],"45":[0,1,0,"34 34 35 45 45 45"],"46":[0,1,0,"34 34 35 46 46 46"],"47":[0,1,0,"34 34 35 47 47 47"],"5":[0,0,0,"34 34 35 25 25 35"],"56":[0,1,0,"34 34 35 56 56 56"],"57":[0,1,0,"34 34 35 57 57 57"],"58":[0,1,0,"34 34 35 58 58 58"],"6":[0,0,0,"34 34 35 36 36 46"],"67":[0,1,0,"34 34 35 67 67 67"],"68":[0,1,0,"34 34 35 68 68 68"],"69":[0,1,0,"34 34 35 69 69 69"],"7":[0,1,0,"34 34 35 47 47 57"],"8":[0,1,0,"34 34 35 58 58 68"]},"34":{"-":[0,0,0,"34 34 34 14 14 25"],"14":[1,1,1,"34 34 34 14 14 14"],"2":[0,1,0,"34 34 34 24 24 25"],"24":[1,1,1,"34 34 34 24 24 24"],"25":[0,1,0,"34 34 34 25 25 25"],"3":[1,1,1,"34 34 34 34 34 35"],"34":[1,1,1,"34 34 34 34 34 34"],"35":[1,1,1,"34 34 34 35 35 35"],"36":[1,1,1,"34 34 34 36 36 36"],"4":[1,1,1,"34 34 34 14 14 24"],"45":[1,1,1,"34 34 34 45 45 45"],"46":[1,1,1,"34 34 34 46 46 46"],"47":[1,1,1,"34 34 34 47 47 47"],"5":[0,1,0,"34 34 34 25 25 35"],"56":[0,1,0,"34 34 34 56 56 56"],"57":[0,1,0,"34 34 34 57 57 57"],"58":[0,1,0,"34 34 34 58 58 58"],"6":[0,1,0,"34 34 34 36 36 46"],"67":[0,1,0,"34 34 34 67 67 67"],"68":[0,1,0,"34 34 34 68 68 68"],"69":[0,1,0,"34 34 34 69 69 69"],"7":[0,1,0,"34 34 34 47 47 57"],"8":[0,1,0,"34 34 34 58 58 68"]},"35":{"-":[0,0,0,"35 35 35 14 14 25"],"14":[0,1,0,"35 35 35 14 14 14"],"2":[0,1,0,"35 35 35 24 24 25"],"24":[0,1,0,"35 35 35 24 24 24"],"25":[1,1,1,"35 35 35 25 25 25"],"3":[1,1,1,"35 35 35 34 34 35"],"34":[1,1,1,"35 35 35 34 34 34"],"35":[1,1,1,"35 35 35 35 35 35"],"36":[1,1,1,"35 35 35 36 36 36"],"4":[0,1,0,"35 35 35 14 14 24"],"45":[1,1,1,"35 35 35 45 45 45"],"46":[0,1,0,"35 35 35 46 46 46"],"47":[0,1,0,"35 35 35 47 47 47"],"5":[1,1,1,"35 35 35 25 25 35"],"56":[1,1,1,"35 35 35 56 56 56"],"57":[1,1,1,"35 35 35 57 57 57"],"58":[1,1,1,"35 35 35 58 58 58"],"6":[0,1,0,"35 35 35 36 36 46"],"67":[0,1,0,"35 35 35 67 67 67"],"68":[0,1,0,"35 35 35 68 68 68"],"69":[0,1,0,"35 35 35 69 69 69"],"7":[0,1,0,"35 35 35 47 47 57"],"8":[0,1,0,"35 35 35 58 58 68"]},"36":{"-":[0,0,0,"36 36 36 14 14 25"],"14":[0,1,0,"36 36 36 14 14 14"],"2":[0,1,0,"36 36 36 24 24 25"],"24":[0,1,0,"36 36 36 24 24 24"],"25":[0,1,0,"36 36 36 25 25 25"],"3":[1,1,1,"36 36 36 34 34 35"],"34":[1,1,1,"36 36 36 34 34 34"],"35":[1,1,1,"36 36 36 35 35 35"],"36":[1,1,1,"36 36 36 36 36 36"],"4":[0,1,0,"36 36 36 14 14 24"],"45":[0,1,0,"36 36 36 45 45 45"],"46":[1,1,1,"36 36 36 46 46 46"],"47":[0,1,0,"36 36 36 47 47 47"],"5":[0,1,0,"36 36 36 25 25 35"],"56":[1,1,1,"36 36 36 56 56 56"],"57":[0,1,0,"36 36 36 57 57 57"],"58":[0,1,0,"36 36 36 58 58 58"],"6":[1,1,1,"36 36 36 36 36 46"],"67":[1,1,1,"36 36 36 67 67 67"],"68":[1,1,1,"36 36 36 68 68 68"],"69":[1,1,1,"36 36 36 69 69 69"],"7":[0,1,0,"36 36 36 47 47 57"],"8":[0,1,0,"36 36 36 58 58 68"]},"4":{"-":[0,0,0,"14 14 24 14 14 25"],"14":[1,1,1,"14 14 24 14 14 14"],"2":[0,0,0,"14 14 24 24 24 25"],"24":[1,1,1,"14 14 24 24 24 24"],"25":[0,1,0,"14 14 24 25 25 25"],"3":[0,0,0,"14 14 24 34 34 35"],"34":[1,1,1,"14 14 24 34 34 34"],"35":[0,1,0,"14 14 24 35 35 35"],"36":[0,1,0,"14 14 24 36 36 36"],"4":[1,1,1,"14 14 24 14 14 24"],"45":[1,1,1,"14 14 24 45 45 45"],"46":[1,1,1,"14 14 24 46 46 46"],"47":[1,1,1,"14 14 24 47 47 47"],"5":[0,0,0,"14 14 24 25 25 35"],"56":[0,1,0,"14 14 24 56 56 56"],"57":[0,1,0,"14 14 24 57 57 57"],"58":[0,1,0,"14 14 24 58 58 58"],"6":[0,0,0,"14 14 24 36 36 46"],"67":[0,1,0,"14 14 24 67 67 67"],"68":[0,1,0,"14 14 24 68 68 68"],"69":[0,1,0,"14 14 24 69 69 69"],"7":[0,0,0,"14 14 24 47 47 57"],"8":[0,0,0,"14 14 24 58 58 68"]},"45":{"-":[0,0,0,"45 45 45 14 14 25"],"14":[1,1,1,"45 45 45 14 14 14"],"2":[0,1,0,"45 45 45 24 24 25"],"24":[1,1,1,"45 45 45 24 24 24"],"25":[1,1,1,"45 45 45 25 25 25"],"3":[0,1,0,"45 45 45 34 34 35"],"34":[1,1,1,"45 45 45 34 34 34"],"35":[1,1,1,"45 45 45 35 35 35"],"36":[0,1,0,"45 45 45 36 36 36"],"4":[1,1,1,"45 45 45 14 14 24"],"45":[1,1,1,"45 45 45 45 45 45"],"46":[1,1,1,"45 45 45 46 46 46"],"47":[1,1,1,"45 45 45 47 47 47"],"5":[1,1,1,"45 45 45 25 25 35"],"56":[1,1,1,"45 45 45 56 56 56"],"57":[1,1,1,"45 45 45 57 57 57"],"58":[1,1,1,"45 45 45 58 58 58"],"6":[0,1,0,"45 45 45 36 36 46"],"67":[0,1,0,"45 45 45 67 67 67"],"68":[0,1,0,"45 45 45 68 68 68"],"69":[0,1,0,"45 45 45 69 69 69"],"7":[0,1,0,"45 45 45 47 47 57"],"8":[0,1,0,"45 45 45 58 58 68"]},"46":{"-":[0,0,0,"46 46 46 14 14 25"],"14":[1,1,1,"46 46 46 14 14 14"],"2":[0,1,0,"46 46 46 24 24 25"],"24":[1,1,1,"46 46 46 24 24 24"],"25":[0,1,0,"46 46 46 25 25 25"],"3":[0,1,0,"46 46 46 34 34 35"],"34":[1,1,1,"46 46 46 34 34 34"],"35":[0,1,0,"46 46 46 35 35 35"],"36":[1,1,1,"46 46 46 36 36 36"],"4":[1,1,1,"46 46 46 14 14 24"],"45":[1,1,1,"46 46 46 45 45 45"],"46":[1,1,1,"46 46 46 46 46 46"],"47":[1,1,1,"46 46 46 47 47 47"],"5":[0,1,0,"46 46 46 25 25 35"],"56":[1,1,1,"46 46 46 56 56 56"],"57":[0,1,0,"46 46 46 57 57 57"],"58":[0,1,0,"46 46 46 58 58 58"],"6":[1,1,1,"46 46 46 36 36 46"],"67":[1,1,1,"46 46 46 67 67 67"],"68":[1,1,1,"46 46 46 68 68 68"],"69":[1,1,1,"46 46 46 69 69 69"],"7":[0,1,0,"46 46 46 47 47 57"],"8":[0,1,0,"46 46 46 58 58 68"]},"47":{"-":[0,0,0,"47 47 47 14 14 25"],"14":[1,1,1,"47 47 47 14 14 14"],"2":[0,1,0,"47 47 47 24 24 25"],"24":[1,1,1,"47 47 47 24 24 24"],"25":[0,1,0,"47 47 47 25 25 25"],"3":[0,1,0,"47 47 47 34 34 35"],"34":[1,1,1,"47 47 47 34 34 34"],"35":[0,1,0,"47 47 47 35 35 35"],"36":[0,1,0,"47 47 47 36 36 36"],"4":[1,1,1,"47 47 47 14 14 24"],"45":[1,1,1,"47 47 47 45 45 45"],"46":[1,1,1,"47 47 47 46 46 46"],"47":[1,1,1,"47 47 47 47 47 47"],"5":[0,1,0,"47 47 47 25 25 35"],"56":[0,1,0,"47 47 47 56 56 56"],"57":[1,1,1,"47 47 47 57 57 57"],"58":[0,1,0,"47 47 47 58 58 58"],"6":[0,1,0,"47 47 47 36 36 46"],"67":[1,1,1,"47 47 47 67 67 67"],"68":[0,1,0,"47 47 47 68 68 68"],"69":[0,1,0,"47 47 47 69 69 69"],"7":[1,1,1,"47 47 47 47 47 57"],"8":[0,1,0,"47 47 47 58 58 68"]},"5":{"-":[0,0,0,"25 25 35 14 14 25"],"14":[0,1,0,"25 25 35 14 14 14"],"2":[0,0,0,"25 25 35 24 24 25"],"24":[0,1,0,"25 25 35 24 24 24"],"25":[1,1,1,"25 25 35 25 25 25"],"3":[0,0,0,"25 25 35 34 34 35"],"34":[0,1,0,"25 25 35 34 34 34"],"35":[1,1,1,"25 25 35 35 35 35"],"36":[0,1,0,"25 25 35 36 36 36"],"4":[0,0,0,"25 25 35 14 14 24"],"45":[1,1,1,"25 25 35 45 45 45"],"46":[0,1,0,"25 25 35 46 46 46"],"47":[0,1,0,"25 25 35 47 47 47"],"5":[1,1,1,"25 25 35 25 25 35"],"56":[1,1,1,"25 25 35 56 56 56"],"57":[1,1,1,"25 25 35 57 57 57"],"58":[1,1,1,"25 25 35 58 58 58"],"6":[0,0,0,"25 25 35 36 36 46"],"67":[0,1,0,"25 25 35 67 67 67"],"68":[0,1,0,"25 25 35 68 68 68"],"69":[0,1,0,"25 25 35 69 69 69"],"7":[0,0,0,"25 25 35 47 47 57"],"8":[0,0,0,"25 25 35 58 58 68"]},"56":{"-":[0,0,0,"56 56 56 14 14 25"],"14":[0,1,0,"56 56 56 14 14 14"],"2":[0,1,0,"56 56 56 24 24 25"],"24":[0,1,0,"56 56 56 24 24 24"],"25":[1,1,1,"56 56 56 25 25 25"],"3":[0,1,0,"56 56 56 34 34 35"],"34":[0,1,0,"56 56 56 34 34 34"],"35":[1,1,1,"56 56 56 35 35 35"],"36":[1,1,1,"56 56 56 36 36 36"],"4":[0,1,0,"56 56 56 14 14 24"],"45":[1,1,1,"56 56 56 45 45 45"],"46":[1,1,1,"56 56 56 46 46 46"],"47":[0,1,0,"56 56 56 47 47 47"],"5":[1,1,1,"56 56 56 25 25 35"],"56":[1,1,1,"56 56 56 56 56 56"],"57":[1,1,1,"56 56 56 57 57 57"],"58":[1,1,1,"56 56 56 58 58 58"],"6":[1,1,1,"56 56 56 36 36 46"],"67":[1,1,1,"56 56 56 67 67 67"],"68":[1,1,1,"56 56 56 68 68 68"],"69":[1,1,1,"56 56 56 69 69 69"],"7":[0,1,0,"56 56 56 47 47 57"],"8":[0,1,0,"56 56 56 58 58 68"]},"57":{"-":[0,0,0,"57 57 57 14 14 25"],"14":[0,1,0,"57 57 57 14 14 14"],"2":[0,1,0,"57 57 57 24 24 25"],"24":[0,1,0,"57 57 57 24 24 24"],"25":[1,1,1,"57 57 57 25 25 25"],"3":[0,1,0,"57 57 57 34 34 35"],"34":[0,1,0,"57 57 57 34 34 34"],"35":[1,1,1,"57 57 57 35 35 35"],"36":[0,1,0,"57 57 57 36 36 36"],"4":[0,1,0,"57 57 57 14 14 24"],"45":[1,1,1,"57 57 57 45 45 45"],"46":[0,1,0,"57 57 57 46 46 46"],"47":[1,1,1,"57 57 57 47 47 47"],"5":[1,1,1,"57 57 57 25 25 35"],"56":[1,1,1,"57 57 57 56 56 56"],"57":[1,1,1,"57 57 57 57 57 57"],"58":[1,1,1,"57 57 57 58 58 58"],"6":[0,1,0,"57 57 57 36 36 46"],"67":[1,1,1,"57 57 57 67 67 67"],"68":[0,1,0,"57 57 57 68 68 68"],"69":[0,1,0,"57 57 57 69 69 69"],"7":[1,1,1,"57 57 57 47 47 57"],"8":[0,1,0,"57 57 57 58 58 68"]},"58":{"-":[0,0,0,"58 58 58 14 14 25"],"14":[0,1,0,"58 58 58 14 14 14"],"2":[0,1,0,"58 58 58 24 24 25"],"24":[0,1,0,"58 58 58 24 24 24"],"25":[1,1,1,"58 58 58 25 25 25"],"3":[0,1,0,"58 58 58 34 34 35"],"34":[0,1,0,"58 58 58 34 34 34"],"35":[1,1,1,"58 58 58 35 35 35"],"36":[0,1,0,"58 58 58 36 36 36"],"4":[0,1,0,"58 58 58 14 14 24"],"45":[1,1,1,"58 58 58 45 45 45"],"46":[0,1,0,"58 58 58 46 46 46"],"47":[0,1,0,"58 58 58 47 47 47"],"5":[1,1,1,"58 58 58 25 25 35"],"56":[1,1,1,"58 58 58 56 56 56"],"57":[1,1,1,"58 58 58 57 57 57"],"58":[1,1,1,"58 58 58 58 58 58"],"6":[0,1,0,"58 58 58 36 36 46"],"67":[0,1,0,"58 58 58 67 67 67"],"68":[1,1,1,"58 58 58 68 68 68"],"69":[0,1,0,"58 58 58 69 69 69"],"7":[0,1,0,"58 58 58 47 47 57"],"8":[1,1,1,"58 58 58 58 58 68"]},"6":{"-":[0,0,0,"36 36 46 14 14 25"],"14":[0,1,0,"36 36 46 14 14 14"],"2":[0,0,0,"36 36 46 24 24 25"],"24":[0,1,0,"36 36 46 24 24 24"],"25":[0,1,0,"36 36 46 25 25 25"],"3":[0,0,0,"36 36 46 34 34 35"],"34":[0,1,0,"36 36 46 34 34 34"],"35":[0,1,0,"36 36 46 35 35 35"],"36":[1,1,1,"36 36 46 36 36 36"],"4":[0,0,0,"36 36 46 14 14 24"],"45":[0,1,0,"36 36 46 45 45 45"],"46":[1,1,1,"36 36 46 46 46 46"],"47":[0,1,0,"36 36 46 47 47 47"],"5":[0,0,0,"36 36 46 25 25 35"],"56":[1,1,1,"36 36 46 56 56 56"],"57":[0,1,0,"36 36 46 57 57 57"],"58":[0,1,0,"36 36 46 58 58 58"],"6":[1,1,1,"36 36 46 36 36 46"],"67":[1,1,1,"36 36 46 67 67 67"],"68":[1,1,1,"36 36 46 68 68 68"],"69":[1,1,1,"36 36 46 69 69 69"],"7":[0,0,0,"36 36 46 47 47 57"],"8":[0,0,0,"36 36 46 58 58 68"]},"67":{"-":[0,0,0,"67 67 67 14 14 25"],"14":[0,1,0,"67 67 67 14 14 14"],"2":[0,1,0,"67 67 67 24 24 25"],"24":[0,1,0,"67 67 67 24 24 24"],"25":[0,1,0,"67 67 67 25 25 25"],"3":[0,1,0,"67 67 67 34 34 35"],"34":[0,1,0,"67 67 67 34 34 34"],"35":[0,1,0,"67 67 67 35 35 35"],"36":[1,1,1,"67 67 67 36 36 36"],"4":[0,1,0,"67 67 67 14 14 24"],"45":[0,1,0,"67 67 67 45 45 45"],"46":[1,1,1,"67 67 67 46 46 46"],"47":[1,1,1,"67 67 67 47 47 47"],"5":[0,1,0,"67 67 67 25 25 35"],"56":[1,1,1,"67 67 67 56 56 56"],"57":[1,1,1,"67 67 67 57 57 57"],"58":[0,1,0,"67 67 67 58 58 58"],"6":[1,1,1,"67 67 67 36 36 46"],"67":[1,1,1,"67 67 67 67 67 67"],"68":[1,1,1,"67 67 67 68 68 68"],"69":[1,1,1,"67 67 67 69 69 69"],"7":[1,1,1,"67 67 67 47 47 57"],"8":[0,1,0,"67 67 67 58 58 68"]},"68":{"-":[0,0,0,"68 68 68 14 14 25"],"14":[0,1,0,"68 68 68 14 14 14"],"2":[0,1,0,"68 68 68 24 24 25"],"24":[0,1,0,"68 68 68 24 24 24"],"25":[0,1,0,"68 68 68 25 25 25"],"3":[0,1,0,"68 68 68 34 34 35"],"34":[0,1,0,"68 68 68 34 34 34"],"35":[0,1,0,"68 68 68 35 35 35"],"36":[1,1,1,"68 68 68 36 36 36"],"4":[0,1,0,"68 68 68 14 14 24"],"45":[0,1,0,"68 68 68 45 45 45"],"46":[1,1,1,"68 68 68 46 46 46"],"47":[0,1,0,"68 68 68 47 47 47"],"5":[0,1,0,"68 68 68 25 25 35"],"56":[1,1,1,"68 68 68 56 56 56"],"57":[0,1,0,"68 68 68 57 57 57"],"58":[1,1,1,"68 68 68 58 58 58"],"6":[1,1,1,"68 68 68 36 36 46"],"67":[1,1,1,"68 68 68 67 67 67"],"68":[1,1,1,"68 68 68 68 68 68"],"69":[1,1,1,"68 68 68 69 69 69"],"7":[0,1,0,"68 68 68 47 47 57"],"8":[1,1,1,"68 68 68 58 58 68"]},"69":{"-":[0,0,0,"69 69 69 14 14 25"],"14":[0,1,0,"69 69 69 14 14 14"],"2":[0,1,0,"69 69 69 24 24 25"],"24":[0,1,0,"69 69 69 24 24 24"],"25":[0,1,0,"69 69 69 25 25 25"],"3":[0,1,0,"69 69 69 34 34 35"],"34":[0,1,0,"69 69 69 34 34 34"],"35":[0,1,0,"69 69 69 35 35 35"],"36":[1,1,1,"69 69 69 36 36 36"],"4":[0,1,0,"69 69 69 14 14 24"],"45":[0,1,0,"69 69 69 45 45 45"],"46":[1,1,1,"69 69 69 46 46 46"],"47":[0,1,0,"69 69 69 47 47 47"],"5":[0,1,0,"69 69 69 25 25 35"],"56":[1,1,1,"69 69 69 56 56 56"],"57":[0,1,0,"69 69 69 57 57 57"],"58":[0,1,0,"69 69 69 58 58 58"],"6":[1,1,1,"69 69 69 36 36 46"],"67":[1,1,1,"69 69 69 67 67 67"],"68":[1,1,1,"69 69 69 68 68 68"],"69":[1,1,1,"69 69 69 69 69 69"],"7":[0,1,0,"69 69 69 47 47 57"],"8":[0,1,0,"69 69 69 58 58 68"]},"7":{"-":[0,0,0,"47 47 57 14 14 25"],"14":[0,1,0,"47 47 57 14 14 14"],"2":[0,1,0,"47 47 57 24 24 25"],"24":[0,1,0,"47 47 57 24 24 24"],"25":[0,1,0,"47 47 57 25 25 25"],"3":[0,1,0,"47 47 57 34 34 35"],"34":[0,1,0,"47 47 57 34 34 34"],"35":[0,1,0,"47 47 57 35 35 35"],"36":[0,1,0,"47 47 57 36 36 36"],"4":[0,0,0,"47 47 57 14 14 24"],"45":[0,1,0,"47 47 57 45 45 45"],"46":[0,1,0,"47 47 57 46 46 46"],"47":[1,1,1,"47 47 57 47 47 47"],"5":[0,0,0,"47 47 57 25 25 35"],"56":[0,1,0,"47 47 57 56 56 56"],"57":[1,1,1,"47 47 57 57 57 57"],"58":[0,1,0,"47 47 57 58 58 58"],"6":[0,0,0,"47 47 57 36 36 46"],"67":[1,1,1,"47 47 57 67 67 67"],"68":[0,1,0,"47 47 57 68 68 68"],"69":[0,1,0,"47 47 57 69 69 69"],"7":[1,1,1,"47 47 57 47 47 57"],"8":[0,1,0,"47 47 57 58 58 68"]},"8":{"-":[0,0,0,"58 58 68 14 14 25"],"14":[0,1,0,"58 58 68 14 14 14"],"2":[0,1,0,"58 58 68 24 24 25"],"24":[0,1,0,"58 58 68 24 24 24"],"25":[0,1,0,"58 58 68 25 25 25"],"3":[0,1,0,"58 58 68 34 34 35"],"34":[0,1,0,"58 58 68 34 34 34"],"35":[0,1,0,"58 58 68 35 35 35"],"36":[0,1,0,"58 58 68 36 36 36"],"4":[0,0,0,"58 58 68 14 14 24"],"45":[0,1,0,"58 58 68 45 45 45"],"46":[0,1,0,"58 58 68 46 46 46"],"47":[0,1,0,"58 58 68 47 47 47"],"5":[0,0,0,"58 58 68 25 25 35"],"56":[0,1,0,"58 58 68 56 56 56"],"57":[0,1,0,"58 58 68 57 57 57"],"58":[1,1,1,"58 58 68 58 58 58"],"6":[0,0,0,"58 58 68 36 36 46"],"67":[0,1,0,"58 58 68 67 67 67"],"68":[1,1,1,"58 58 68 68 68 68"],"69":[0,1,0,"58 58 68 69 69 69"],"7":[0,1,0,"58 58 68 47 47 57"],"8":[1,1,1,"58 58 68 58 58 68"]}}];
+(()=>{
+ const $=id=>document.getElementById(id);
+ const full=Object.keys(cases3[2]).sort((a,b)=>a==='-'?-1:b==='-'?1:a.length-b.length||a.localeCompare(b));
+ const words=s=>s==='-'?'empty':s.split('').reverse().join(' and ');
+ const display=s=>s.split('').reverse().join(', ');
+ const name=s=>s==='-'?'empty':s.length===2?'double':'456'.includes(s)?s+' alone':'outside';
+ const same=(s,t)=>s!=='-'&&[...s].some(a=>t.includes(a));
+ const common=v=>[...v[0]].filter(a=>v.every(p=>p.includes(a))).join('')||'-';
+ const val=n=>n?'on':'off';
+ const age=s=>s==='-'?'No common age':'Common '+(s.length===2?'ages ':'age ')+words(s);
+ const tiles=(t,start,lag)=>t.map((p,i)=>{
+   const pos=start+i+1, shared=pos>=lag+2&&pos<=3;
+   return '<span class="'+(shared?'same3':'')+'"><small>Example '+pos+'</small>'+display(p)+'</span>'
+ }).join('');
+ $('alphabet').innerHTML=full.filter(p=>p.length===2).sort((a,b)=>Number(a[1])-Number(b[1])||Number(a[0])-Number(b[0])).map(p=>'<span>'+display(p)+'</span>').join('');
+ const inputs=['34','34','35'];
+ function draw(gap){
+   document.querySelectorAll('#skips button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.gap)===gap?'true':'false'));
+   $('retained').textContent=['Two shared examples are underlined.','One shared example is underlined.','The two reports share no examples.'][gap];
+   $('original-three').innerHTML=tiles(inputs,0,gap);
+   $('startout').textContent='Common age 3. The message is “outside”.';
+   $('going').innerHTML=[['35','34','35'],['47','47','57']].map((extra,i)=>{
+     const after=[...inputs,...extra.slice(0,gap+1)].slice(-3);
+     const r=common(after);
+     const [e,short]=cases3[gap]['3'][r];
+     if(same('3',r)!==Boolean(e))throw Error('Case mismatch');
+     return '<div><div class="smallcap">History '+(i+1)+' · Later three</div><div class="stripthree">'+tiles(after,gap+1,gap)+'</div>'+
+       '<div class="small">'+age(r)+'. The message is “'+name(r)+'”.</div>'+
+       '<div class="out3 '+(e===short?'':'different')+'">Lamp <strong>'+val(short)+'</strong> · Actual ages '+(e?'match':r==='-'?'have no overlap':'differ')+'</div></div>'
+   }).join('');
+   $('judgement').className=gap===2?'warn':'';
+   $('judgement').textContent=[
+    'The two messages in history 1 say “outside”. History 2 now reports no common age. Only the first lamp lights.',
+    'One example still belongs to both reports. The same rule still distinguishes these histories. Now miss two reports.',
+    'The two messages say “outside” in both histories. Both lamps light, even though three and seven differ in history 2.'
+   ][gap];
+ }
+ $('skips').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>draw(Number(b.dataset.gap))));
+ draw(1);
+ function options(select,items,chosen){
+   select.replaceChildren(...items.map(k=>new Option(k==='-'?'Empty':words(k),k)));
+   if(items.includes(chosen))select.value=chosen;
+ }
+ function pairRender(){
+   const g=Number($('lag').value), a=$('fst').value, b=$('snd').value;
+   const [expected,short,long,history]=cases3[g][a][b], seq=history.split(' ');
+   const row1=seq.slice(0,3), row2=seq.slice(-3);
+   if(common(row1)!==a||common(row2)!==b) throw Error('Witness mismatch');
+   const matches=short===expected;
+   $('howmany').textContent=Object.keys(cases3[g][a]).length+' of the 23 second reports can follow this first report at this separation.';
+   $('showpair').innerHTML='<div class="smallcap">One possible history · First three</div><div class="stripthree">'+tiles(row1,0,g)+'</div>'+
+    '<div class="smallcap">Later three</div><div class="stripthree">'+tiles(row2,g+1,g)+'</div>'+
+    '<p class="small">Messages under the six-value rule · '+name(a)+' then '+name(b)+'</p>'+
+    '<output class="'+(matches?'':'warn')+'"><b>Six-message lamp '+val(short)+' · 21-message lamp '+val(long)+'</b><br>'+
+    (expected?'The reports share an age.':'The reports share no age.')+(matches?' Both comparisons give the required answer.':' The short comparison lights without a shared age.')+'</output>';
+ }
+ function updateOptions(){
+   const group=cases3[Number($('lag').value)][$('fst').value], k=$('snd').value;
+   const valid=full.filter(x=>group[x]!==undefined);
+   options($('snd'),valid,valid.includes(k)?k:$('fst').value);
+   pairRender();
+ }
+ options($('fst'),full,'3');options($('snd'),full,'7');
+ $('fst').onchange=updateOptions;$('snd').onchange=pairRender;$('lag').onchange=updateOptions;updateOptions();
+})();
+
+</script></body></html>

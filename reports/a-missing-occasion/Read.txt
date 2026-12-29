@@ -1,0 +1,1097 @@
+COMPUTATIONAL SEMANTICS   /   FABLE INQUIRY
+
+Was there another occasion?
+
+1.  Was there another occasion?
+2.  What makes another pulse possible?
+3.  Can a pulse matter if neither path sends it on?
+4.  When no message arrives
+5.  What two senses can add
+6.  What would make a report missing?
+7.  What does an existing receiver actually use?
+8.  Could something simpler give the same answers?
+9.  What arrives with the end of a record?
+10. What I would change in the theory
+11. How to check the argument
+12. What can disappear before the operation returns?
+
+CHAPTER 01
+
+Was there another occasion?
+
+Computational Semantics and Fable Inquiry · Third inquiry in the perception programme · 29
+December 2026
+
+Illustrated PDF · Compare the histories offline · Plain text · Corrections and limits
+
+A second pulse · Two further paths · An omitted call · Two senses · Where did it go? · The
+old receiver · Other explanations · The bounds · Consequences · Evidence
+
+Suppose Ada receives light, dark, light. Now suppose she receives light twice. We draw an
+empty space between the two readings and ask what she makes of the gap.
+
+What put the space there for Ada?
+
+If we alone divided the record into three parts, we gave ourselves a third place. She may
+have received just two reports. Even calling the second history “light, missing, light”
+takes for granted that there was something due in between.
+
+An answer I hadn't expected
+
+An old detector of ours gives a pulse on a high reading. Once it has done that, it cannot
+give another until a sufficiently low reading has changed it. The low reading produces no
+pulse. On the next high, that earlier change is what allows a second pulse.
+
+So the detector can use a break without sending a report of the break. A recipient of just
+the two pulses could, if it knew how this detector worked, deduce that a low reading had
+occurred. Those are two different achievements. We traced the first. We have no evidence
+of the second in that recipient.
+
+Following a pulse into two further paths gave another surprise. An extra pulse can alter
+both without either passing it on. When the same next pulse reaches both, the earlier
+expenditure prevents a response that would otherwise have occurred. We can say exactly
+when for the circuit and inputs examined.
+
+Another study already goes further. Recovery at one contact changes which earlier rows Ada
+uses in a forecast. We had assigned two readings to the same row for her. She can exclude
+an earlier arrangement because of what is in that row even though she cannot tell whether
+the readings ever held together outside.
+
+What can two senses add?
+
+One reports active, quiet, active. The other reports quiet, active, quiet. Suppose each
+samples the same changing condition accurately and in order. They can look at different
+times.
+
+Either report alone requires at least two changes. Together they require at least three
+changes. Nothing need have failed to arrive. If instead both were meant to report on every
+common occasion, those same records require missing reports. We can sometimes settle a
+comparison without knowing which reports were lost.
+
+I looked for a previously specified recipient that does this work. The closest one uses
+pairs. It can briefly combine readings from different positions and erase that joint
+result before the operation returns. In another example, after three occasions the
+surviving state would still let us recover the delivered readings if the calls completed.
+After four it can be identical even when the comparison must be yes in one history and no
+in the other. No later calculation given only that state and the returned joint responses
+can recover this difference.
+
+Where that leaves us. We have one concrete explanation of how an interruption matters to
+the next registration. We also have a way of establishing a minimum sequence of changes
+without putting a calendar of occasions into either sense. We have yet to find, among the
+receivers examined, one that uses that joint restriction to organise a subsequent
+observation under unmarked loss.
+
+This is an analysis of existing procedures, selected saved records and new deductions by
+hand. No new experiment or replay was run. The questions are ours. All the operations
+attributed to the devices are automatic.
+
+CHAPTER 02
+
+What makes another pulse possible?
+
+Take one contact in the earlier wire study. At first it is ready. A reading of at least 5
+while ready makes it pulse and leaves it unable to pulse. A reading of 3 or less makes it
+ready again. Everything in between leaves readiness alone. A call with no sample does too.
+
+Suppose the contact has just pulsed. Read 7 again and again. It never pulses. Read 4 and
+then 7. Still nothing. Read 3 and then 7. Now there is a pulse.
+
+The device needs only its present readiness to make this distinction. It keeps no date of
+the low reading. It cannot tell whether there was one such reading or twenty. With an
+uninterrupted device and no other way to restore readiness, between any two pulses there
+must have been a sampled level of 3 or less. At least one such sample since the last pulse
+also suffices for readiness before the next high. Replacing the device or independently
+restoring readiness would break the first inference.
+
+The old record gives a more exact test
+
+Here are the last four sampled levels in two cases of the saved comparison, at sampling
+offset 2. Both contacts under comparison have just pulsed at the first number in the
+table. The two middle levels in the second row are rounded.
+
+  What happened on the wire   High   Next   Next   Last   Pulse at last
+  --------------------------- ------ ------ ------ ------ ---------------
+  Wrote a dark value          7.29   0      0      7.29   Yes
+  The write failed            7.29   4.78   3.14   7.29   No
+
+Up to the last input, the pulses agree. A separate recorder that puts its dividing line at
+5 even has identical states throughout that part. Yet the first contact has already
+recovered and the second has not. In the saved controls the examiner exchanged just their
+readiness before the final input. The last pulses exchanged places. Giving each a 3 before
+that input makes both pulse.
+
+At offset 3 the failed write leaves a sampled level of about 2.82 before the last high.
+Both pulse. This is a useful limit on the account. A write failure can leave a voltage. A
+voltage can be low enough for one operation and too high for another. Saying “the write
+failed” leaves out precisely what determined the later act.
+
+Whose occasion was it?
+
+The investigator supplied the sampling times, the wire, the thresholds and the change in
+readiness. The sampled levels actually put the contact into one condition or the other
+before the final high. That condition participated in generating the pulse. In the
+comparison the examiner collected the outputs of the two kinds of recorder. We have no
+downstream machine there making our deduction from the pulses.
+
+The low level was sampled. It gives a zero pulse result at that step. A listener given
+every step would receive that zero. A listener given positive pulses alone would receive
+no separate message then. Even for the first listener, both 3 and 4 can give zero. The
+later high can expose a difference the immediate output concealed.
+
+The contact cannot by itself tell whether a lamp went out, a path was covered or a circuit
+recovered. The shutter example has a lamp on for three successive positions and a path
+closed at the middle one. A lamp that goes out in the middle behind an open path gives
+exactly the same five contact values, 0 1 0 1 0. Removing the middle sample hides even the
+interruption in the sampled line.
+
+There is a distinction here between the recurrence of a response, a change at a contact
+and a change in the thing we say it is sensing. Which one is at issue determines what
+could refute the explanation.
+
+Two further paths · Start
+
+CHAPTER 03
+
+Can a pulse matter if neither path sends it on?
+
+There is a further connection in the earlier wire materials. I followed it because the
+first comparison stops at the detector. This is a deduction about the existing circuit
+called Near. The five inputs and the spacing below are our own contrasts. There is no
+claim that the earlier study ran them.
+
+Take one detector with the same thresholds of 5 and 3. A pulse reaches two paths. Each
+draws on a supply that takes time to recover. Both spend some of it even when they fail to
+send a current. With one detector they start with equal supplies and always spend equal
+amounts, regardless of success. One can also retain some voltage from an unsuccessful
+attempt. The other clears it. Use the existing setting AK with a fresh circuit and equally
+spaced steps of one quarter of the circuit's time unit.
+
+  What we give the detector   Pulses it makes   Current on first path   Current on second
+  --------------------------- ----------------- ----------------------- -------------------
+  7 3 7 3 7                   1 0 1 0 1         1 0 0 0 0               1 0 0 0 0
+  7 4 7 3 7                   1 0 0 0 1         1 0 0 0 1               1 0 0 0 1
+
+Follow the middle 7. In the first history the preceding 3 has restored readiness. The
+pulse draws on both paths. Neither has recovered enough to transmit. In the second history
+the 4 left the contact unable to pulse. Neither path is called on to spend anything at
+that instant.
+
+Now give both the last 3 and 7. The detector pulses in both histories. Only the paths that
+escaped the earlier expenditure send a current. Both outgoing histories agreed up to this
+last step. The last level and the last detector pulse agree too.
+
+Disable the sample at step 2 instead of giving 4, while still allowing the step to take
+place. The result is the second row again. The state of this circuit agrees from step 2
+onwards for 4 and for the disabled sample. No common continuation can tell them apart
+through this circuit.
+
+What does this buy us?
+
+A difference can have done work at a contact, already affected two further processes, and
+still have no distinguishing effect in their outgoing currents so far. Here the first path
+even retains some voltage that the second lacks. The second path shows that this
+particular later difference can occur without the residual voltage.
+
+The examiner can see both the detector pulses and the currents in the return from Near. An
+observer of just the currents has a narrower view. Nothing in this derivation connects a
+new listener to them or gives either path a judgement that a report went missing. The
+circuit controls whether another signal goes forward. We still have to explain how a later
+process assigns it to a particular earlier occurrence.
+
+When exactly can the middle pulse stay hidden?
+
+This calculation is optional. Use the mathematical rules of the device with exact real
+numbers. The values in the table above are inputs. The numbers below are the internal
+drives that have to reach 0.48 to send current.
+
+Let p be the time between steps. Let t = 2p be the interval from one 7 to the next and x =
+exp(-t). During t the part still missing from a full supply is multiplied by x. A pulse
+spends 0.7 of the recovered supply. The first pulse sends a current and leaves 0.3 in each
+path.
+
+-   At the middle 7, if called, the available drive is u = 0.7 - 0.49x. Both paths stay
+    silent precisely if x exceeds 22/49.
+-   With no middle pulse the final drive is w = 0.7 - 0.49x². Both send a current if x² is
+    at most 22/49.
+-   A silent middle pulse spends u. This lowers the final drive from fresh supply by
+    0.7ux. The second path then has v = w - 0.7ux. The first has v + u × 0.01^t, since
+    part of the voltage remains. The caret denotes a power. At a quarter unit between
+    steps the final drives are about 0.349 and 0.389, against 0.520 without that middle
+    pulse.
+
+Could the retained voltage make the first path send a current anyway? In the silent range
+it cannot. Since 0.01^t is at most x⁴, its final drive is bounded above by
+
+0.7 - 0.49x - 0.147x² + (0.7 - 0.49x)x⁴.
+
+This falls as x increases from 22/49 to 1. Its derivative is -0.49 - 0.294x + x³(2.8 -
+2.45x). The positive term reaches its maximum at x = 6/7, where it is less than 0.45. Even
+at 22/49 the bound is below 0.471. The second path has still less drive.
+
+Combining the first two conditions, the invisible middle pulse changes both final currents
+exactly when p is at least ln(49/22) divided by 4 and less than ln(49/22) divided by 2.
+This is roughly 0.20 to 0.40 in these units. At shorter spacings neither history gives a
+final current. At longer ones the middle pulse is already visible. Equality at the lower
+endpoint counts because reaching threshold sends current. The upper endpoint is excluded
+for the same reason. The stored numerical operations use finite precision, so the endpoint
+statement concerns the equations.
+
+Do the two paths ever part company?
+
+Yes. Continue the first row at quarter steps with 3 7 3 3 3 7. The first two added levels
+produce another pulse that goes no further. On the last 7 only the path retaining voltage
+sends current.
+
+For a hand check, after each pulse with fresh release J the remaining supply is 3J/7. At
+step 7, the new release is about 0.3389. The first path has about 0.3778 including
+residual voltage. Neither fires. Four steps later, one time unit has elapsed. The new
+release on both is 0.7 - (0.7 - 0.3J) × exp(-1) for J equal to that step 7 release. It
+lies between 0.4798 and 0.4799. The second path falls short of 0.48. The first adds about
+0.00378 from its earlier voltage and crosses the threshold. For the close comparison use
+0.606530 to 0.606531 for exp(-1/2) and 0.367879 to 0.367880 for exp(-1), for instance by
+bounding the alternating exponential series. The equal supplies make the role of retained
+voltage visible here.
+
+Has a pickup ever supplied Ada directly?
+
+Yes, in a separate comparison of X and Y. In the circuit above we followed two currents.
+Here the examiner sends the detector's last pulse bit, including a zero, straight to a
+waiting position in a specified row. No current from Near goes to this worker.
+
+Eight supplied opening rows have X, Y and Z alike. The worker then makes three further
+sets of registrations. In the middle one she receives X followed by Y and makes a forecast
+for Z. In the last she receives X and Z and makes a forecast for Y. These forecasts are
+automatic consequences of the supplied rules. The following three histories are the first
+three cases in the saved timing record.
+
+  Outside X and Y during the middle job   Entered X, Y   Last forecast for Y   Outside final Y
+  --------------------------------------- -------------- --------------------- -----------------
+  Both stay at 1                          1, 1           Open                  0
+  Both switch from 1 to 0                 1, 0           1                     0
+  Stay at 1 and 0 respectively            1, 0           1                     1
+
+The first and second cases isolate an effect
+
+Only the middle Y reply differs among the inputs reaching the worker. Its detector samples
+6.561, 0, 4, 6.561 in the first case. In the second, the zero is replaced by about 4.305.
+Only zero restores readiness here. The same last voltage gives a pulse in the first case
+and none in the second. Both replies are delivered.
+
+Before Y arrives, earlier rows 2, 3, 6 and 7 all contribute 1 to the forecast for Z,
+counting rows from zero. In the first case these rows still enter afterwards along with Y.
+In the second, the 0 on Y conflicts with all four rows and excludes them. Only Y
+contributes, giving 0. So recovery at a contact can change which earlier rows contribute.
+In the first case Y by itself would have given 1 too. Actual inclusion and necessity for
+the outcome come apart.
+
+The last job gives a stronger control. X now gives 0 and Z gives 1 in both cases. Where
+the middle entries agreed, X and Z both contribute to the forecast for Y, leaving it open.
+Where they differed, X is barred and Z alone supplies 1. Restore just the permission for X
+to supply Y on a copy after the last replies. The contrary 0 reappears and the forecast
+opens again.
+
+The worker rebuilds these permissions from the entered facts on each addition. What
+persists is the earlier entry. We need not suppose that a particular permission decision
+made during the middle job was stored and transmitted unchanged.
+
+The second and third cases isolate a limit
+
+The examiner takes X early and Y late. Both cases give the same delivered readings and
+worker states after each job, including the forecast of 1. In the second case the outside
+conditions for X and Y agree at each of the four work frames. In the third they differ at
+each. This opposition concerns neither the opening rows nor every sampled voltage. Both
+selected contacts can finish at 6.561.
+
+Even retaining every one of those replies cannot tell the worker whether the conditions
+disagreed at one time. The second and third cases have the same sampling schedule. For the
+distinct question of recovering the schedule from the replies, compare cases three and
+seven. X was taken early in both. Y was taken late in one and early in the other. Every
+input to the worker agrees. The procedure already treats the two replies as entries of the
+same job. It shows how a contact can alter which earlier contributions enter a forecast
+given that grouping. It supplies no account of how the two arrived in the same group to
+begin with.
+
+When no message arrives · Start
+
+CHAPTER 04
+
+When no message arrives
+
+The twelve-step study already asked how a missed sample could be identified. What the
+original design supplied was a schedule for the apparatus. We need to follow the
+consequences separately into the detector and into its recorder.
+
+A delivery can matter even when it repeats a zero
+
+A detector holds a mark if there has been a flash since it was cleared. Read it and clear
+it at steps 4 and 12. Vary what happens at 8. Its recorder takes a step only on delivery.
+It starts low and counts deliveries. On a change it writes the distance in deliveries and
+how long the old level lasted.
+
+Let the only flash be at 9. Read the three cases in messages.csv, lines 9 to 15.
+
+  At step 8                    Deliveries   Distance at the rise   Previous low lasted
+  ---------------------------- ------------ ---------------------- ---------------------
+  Take a reading and lose it   0 1          2                      1 delivery
+  Take a reading and send it   0 0 1        3                      2 deliveries
+  Send a copy of the first     0 0 1        3                      2 deliveries
+
+No change row was written at 8. But the delivered zero advanced both counts. The next
+change used them. Copying the first zero has exactly the same effect here. The recorder
+distinguishes a further delivery without distinguishing whether it came from a further
+exposure. It need never read the finished rows back.
+
+A reading can occur and leave no usable difference
+
+Put the only flash at 5 instead. Compare taking a reading at 8 and losing it with clearing
+the mark at 8 without taking the slower reading. The direct lever responds to the mark in
+both cases. Both leave the recorder untouched. Both leave the detector with the same
+lever, an empty store and the same phase.
+
+Look at the saved states. Immediately after 8 one difference remains in the detector. Its
+output is 1 in the first case and empty in the second. The examiner can see that. The next
+update overwrites this field before consulting it. After 9 even this difference is gone.
+Starting with either state after 8, every common continuation through these connections
+gives the same subsequent responses. The same argument works if the lost reading was zero.
+
+A different comparison matters. Suppose the mark is left alone at 8. Then the last reading
+is high if there was a flash in either the middle or the last block. Clear it at 8 and
+only the last block contributes. Thus the last reading exposes the clearing precisely when
+the middle block contained a flash and the last one did not. An effect of clearing cannot
+establish that somebody read what was cleared.
+
+An entry can exist without changing what is permitted
+
+In series 19 the recipient has two ways of grouping some earlier marks. A further contact
+concerns the sequence r r v. Omitting the call leaves its list of returns empty. Calling
+it with a mark for no value adds a return. Both groupings remain available either way.
+
+Deliver zero through the open, ordinary connection. It clashes with a prediction of 1 and
+excludes one grouping. Deliver the same zero with the connection barred from removing a
+grouping and both survive. The procedure registers the occurrence before applying this
+restriction. The address of the attempted contact is supplied even for the empty return.
+
+Can a wait end without a message?
+
+In the older circuit called Far, each tick still takes place when no positive current
+arrives. Set its wait to two ticks. An incoming 1 starts the wait. Two ticks of zero
+current complete it and release 1. Change just the last zero to 1 and the result is 2. The
+circuit also releases 2 if both units arrived together at the beginning. It caps the
+accumulated current at 2. In the 1 0 1 and 2 0 0 histories, just before the final step it
+has 1 and 2 waiting. Give both a final zero and the difference matters. With the stated
+endings each releases 2 and finishes with the same state. The earlier distinction can be
+lost at completion.
+
+This follows from the specified operation. It is separate from the saved wire comparison.
+Suppress the tick calls themselves after the first 1 and the wait never advances in that
+description. Neither a missing pulse nor a completed wait establishes that some particular
+report was due.
+
+The limit. If a process changes only on receipt, insert an outside interval that changes
+neither its state nor anything it will receive, including any timing cues. The next call
+then has the same state and input. Repeat the argument at every later call. Unlimited
+calculation on that history cannot distinguish the insertion. A continuing process can
+instead run down or recover during the interval. Then the premise fails. A zero input, an
+explicit failure, an unchanged input and no call are four different provisions that can
+happen to agree in a particular use.
+
+Two senses · Start
+
+CHAPTER 05
+
+What two senses can add
+
+Suppose there is just one condition at a place. It can be active or quiet. Each contact
+samples it truthfully at instants of its own, preserving its own order. We have no dates,
+common starting signal, shared sampling rhythm, limit on delay or count of losses. We do
+know they concern the same changing condition.
+
+  Contact   First reading   Second   Third
+  --------- --------------- -------- --------
+  A         Active          Quiet    Active
+  B         Quiet           Active   Quiet
+
+The columns give the order within each contact. Reading down a column as if the two
+readings had occurred together would assume the very correspondence at issue.
+
+At least three changes
+
+A alone needs three successive stretches of unlike activity. So does B. Suppose there were
+exactly three altogether. Each contact would have to visit every stretch in order. The
+first stretch would have to be active for A and quiet for B. That contradicts our
+assumption.
+
+Four will do. Take active, quiet, active, quiet. A can sample the first three, B the last
+three. They need never sample at the same instant. Reverse the starting condition and
+interchange which three each visits. Everything received stays the same. Both orders are
+possible. Many further changes could have gone unsampled.
+
+Every report that was due could have arrived. Ask each contact for just the three samples
+it gave. The extra change follows from the joint order of observed differences. It
+supplies no missing delivery, no count of individuals and no evidence that any recipient
+formed a representation of four stretches.
+
+One sense or any number
+
+For this one binary condition the argument generalises. Within each ordered record put
+consecutive repeats together. Three successive active readings could have come during one
+active stretch. Count the groups that remain in each record.
+
+Take the largest count. When it is positive, the minimum number of stretches needed is
+that count, with just one exception. Add one if two of the longest records start
+differently after grouping.
+
+Why? A longest record forces at least that many stretches. With exactly that many it must
+start on the first. Two opposing starts are then impossible. For sufficiency, alternate
+from the required start, choosing either start when we have added a stretch. Each shorter
+record can start on the first or second stretch and still fit. There is room to sample
+repeatedly inside any stretch. All-empty records require no witnessed stretch.
+
+Thus two reports of active separated only by space on our page force no break. A third
+reading on another sense can matter if its place between them is independently secured.
+The two triples above force a further change even though no such place was handed out. If
+A already had four alternating groups and B only three, either initial value for B could
+be accommodated. For a fixed B it is its starting value that determines which of the first
+two stretches works in this construction.
+
+Which assumption carried the conclusion?
+
+If B reverses active and quiet, one history of three stretches suffices. If the contacts
+concern different conditions, each could have its own three. If A reports the presence of
+a flash anywhere in a time span, a positive need not describe the state at its delivery.
+We must establish what each reading is sensitive to before applying the argument.
+
+There is a useful weaker assumption for this example. Suppose both sample a single varying
+magnitude at fixed thresholds, possibly different, with higher levels registering active.
+Could three stretches of constant magnitude work? Each would have to be sampled by both.
+On one stretch A would be active alone and on another B would be active alone. Fixed
+thresholds in the same direction forbid that reversal. Four constant levels in succession,
+alternating above both thresholds and below both, suffice when both extremes are
+available.
+
+This last conclusion concerns changes of the magnitude. It need not give three crossings
+of either threshold. With A's threshold lower, try a level between the thresholds, then
+below both, then above both, then between them. A reads active, quiet, active on the first
+three. B reads quiet, active, quiet on the last three. Each threshold is crossed only
+twice. Nor does a count of stretches tell us that any two readings were simultaneous.
+
+Where did it go? · Start
+
+CHAPTER 06
+
+What would make a report missing?
+
+Keep the two triples. Change one provision. On every common occasion both contacts are
+supposed to produce one report. They share an origin. Delivery preserves order within each
+contact, with no copies. A lost report leaves no mark. We know neither contact's total
+number of opportunities. We have just granted that the same occasions exist for both.
+
+Even before the two lists are closed, their first delivered activities disagree. Had both
+first reports arrived, they would agree. A mere delay could leave one list shorter, but a
+later report cannot pass an earlier one on that contact. So at least one report has
+already been lost under these rules. This conclusion cannot distinguish loss in transit
+from a failure to sample if we allow that too.
+
+Conversely, if every position reached on both lists agrees in activity, delay alone can
+explain the two prefixes. Take the longer as the common activity so far and delay the
+other contact's remaining reports. The same test works for any number of contacts sharing
+that start and activity. Without a common start even the first disagreement could be an
+offset.
+
+Does it matter which one was lost?
+
+Now take a closed record. Any undelivered report has been lost. Allow each contact at most
+one loss. Neither is promised complete. Let 0 mean quiet, 2 active at a lower level and 3
+active at a higher one. The two positive levels can vary independently across the
+contacts.
+
+A receives 2 0 3. B receives 0 3 0. Was A also high on the occasion of B's 3? This is the
+comparison fixed in the earlier programme. We are asking it of the record.
+
+Three occasions cannot suffice. Four is the most allowed since each received three. So
+each lost exactly one. Here are both possibilities. A dash is a loss placed by us in a
+possible history. Neither contact receives a dash.
+
+  History   Contact   1   2   3   4
+  --------- --------- --- --- --- ---
+  I         A         2   0   3   -
+  I         B         -   0   3   0
+  II        A         -   2   0   3
+  II        B         0   3   0   -
+
+Their first reports cannot occupy the same place. One must start at place 2. That contact
+has spent its only loss. The other must report at place 1. Since their last activities
+also disagree, it must miss place 4. This proves the list is complete.
+
+B's 3 meets the last A in I and the first A in II. Change only the positive levels of A
+and the same two placements remain possible.
+
+  A receives   B receives   A high in I   A high in II   Settled result
+  ------------ ------------ ------------- -------------- ----------------
+  3 0 3        0 3 0        Yes           Yes            Yes
+  2 0 3        0 3 0        Yes           No             Open
+  2 0 2        0 3 0        No            No             No
+
+A fixed comparison can therefore be settled with neither a complete reference nor the
+location of either loss. No assignment of a likelihood to the alternatives is involved.
+
+One genuine disagreement changes the answer
+
+Take the first row. Allow a single occasion on which the contacts differ in activity.
+Three occasions still fail, since they would disagree three times. But consider four with
+full A values 3 2 0 3 and full B values 0 3 0 3. Lose A's second report and B's fourth.
+Only the first activities disagree. The received records are unchanged. B's 3 actually met
+a 2.
+
+The need for four occasions survives. The definite comparison does not. A recipient
+enforcing exact agreement could carry a false attachment into its next operation without
+ever encountering an internal conflict. Whether that counts as its mistake about an
+occasion depends on what the operation concerns.
+
+The old receiver · Start
+
+CHAPTER 07
+
+What does an existing receiver actually use?
+
+We kept the programme's original conditions. A is complete. B loses exactly one report
+without a mark. Their activities agree. Both orders and the common boundaries are
+available. The comparison is whether A exceeded 2 on the occasion of a particular B
+reading of 3. A recipient should have an independently specified use, including some
+consequence of conflict or uncertainty. Adding a new outlet tailored to these examples
+would evade the problem.
+
+The closest case
+
+The paired receiver already has an ordinary use. At one address it holds the first value
+until the other arrives. A delivered zero occupies a place. A vacant place waits. On
+completion it compares each positive value with its own earlier mean and registers whether
+both are below. A reading with no earlier contributions cannot be below. A first positive
+at one address can be below if it inherits earlier amounts from other addresses.
+
+The old work supplies complete non-overlapping pairs at each address. In its saved records
+the order of arrival across addresses matters. Keep the orders within A and B fixed.
+Completing changes at addresses 3, 1, 0, 2 gives no joint fall. Completing them at 1, 3,
+0, 2 gives a joint fall at 2. In the latter case each value of 2 meets two inherited
+contributions totalling 5. It falls below 2.5 even though the address was empty. Leaving
+arrival order out of a diagram would hide an influence.
+
+For the following deductions use the ordinary combining rule, with its replacement option
+off. Start with one blank address. Present A (quality 0) then B (quality 1) in turn,
+ending with the spare A. This fixes the interleaving for comparison. The receiver has no
+ordinary end signal to resolve a waiting value. We are asking what its written operations
+would do outside the old guarantee. These are hand deductions. The old study did not run
+these loss cases.
+
+  A     B    Required by the programme   Receiver with checks enabled
+  ----- ---- --------------------------- ------------------------------
+  203   03   Yes                         First pair fails
+  330   30   Yes                         Second pair fails
+  320   30   Open                        Second pair fails
+  220   30   No                          Second pair fails
+  203   00   Conflict                    First pair fails
+  000   00   Nothing to compare          Last A waits
+
+Here each digit is one reading. A failed check interrupts execution. It supplies no
+ordinary act of resolving conflict. Changing the interleaving cannot correct these
+mismatches. A second arrival to an already occupied place also fails a check. Otherwise
+completed pairs are always by delivered rank. Even with correct pairing, a B value of 3
+cannot be below an earlier mean of values at most 3. Its ordinary use is genuinely
+different.
+
+Every local check can pass
+
+Give A 3 2 3 and deliver B 3 2. On the second pair the receiver records two falls. The
+last A waits. There are two revealing possible outside histories.
+
+-   Full B was 3 2 2. Lose the last reading. The two falls did occur together on occasion
+    2.
+-   Full B was 3 3 2. Lose the first. At 2, A fell while B was unchanged. At 3, B fell
+    while A rose above its earlier mean of 2.5. There was no joint fall.
+
+Allow enough delay for identical arrivals. The local act is real. What it says about an
+outside occasion depends on a relation the original study supplied.
+
+There is a reason this can escape detection. Under the original one-loss law, if any
+complete assignment works and the first k pairs agree in activity by rank, some assignment
+preserves all k pairs. If the loss was put among them, move it to position k + 1. The
+first k activities still match by hypothesis and the rest still match as before. So a
+passed sequence can be possible throughout and false of the actual history.
+
+Exactly when can a distinction disappear?
+
+The original question has three occasions. At this known length, whenever the calls finish
+successfully, the full ending state still determines both delivered records. We can
+reconstruct them as follows. Each contact has had two updates. Its positive readings
+contributed to a count and a sum. A final zero moves a live amount to the separate store.
+A later positive can take it back.
+
+-   With no positive contribution both readings were zero. With just one, the sum gives
+    its value. It is in the separate store if the positive came first, in the local store
+    if it came last.
+-   With two positives, a sum of 4 or 6 fixes both. For 5 the last sign distinguishes 23
+    from 32. The spare A still waits in its place.
+
+This uses the alphabet 0, 2, 3. Shorter successful records need at most one completed pair
+and a spare A. The failures in the table concern the procedure and its missing use. They
+do not show that the materials for later reconstruction were erased.
+
+Four occasions suffice to lose a settled answer. Keep B = 230. Compare A = 2300 with A =
+3200. The missing B must be at position 3 or 4, so B's 3 goes with A's second value. One
+answer is yes, the other no. After two pairs A's sign distinguishes the orders. B has
+risen in both. The third pair of zeros transfers each count of 2 and total of 5 into its
+separate store and replaces both signs with quiet. The same A zero waits. Every joint
+indication has been false.
+
+A reader given only the whole ending state and all those joint indications has lost the
+answer. A reader given the earlier separate signs could still distinguish the histories.
+With this start, alphabet, ordinary rule and one loss, four is the first length that
+permits this failure.
+
+Can the same thing happen with no quiet reading?
+
+Yes. Fix the B record and one particular 3 in it. Compare two A records.
+
+  A             B           Possible A partners of the first 3 in B   A also high
+  ------------- ----------- ----------------------------------------- -------------
+  2 3 3 2 2 2   2 3 3 3 2   Second or third, both 3                   Yes
+  3 2 2 3 2 2   2 3 3 3 2   Second or third, both 2                   No
+
+All readings are active. Every loss position works. B's first 3 is its second delivery.
+With exactly one loss it must pair with A's second or third delivery.
+
+Trace all five completed pairs. The first gives no joint fall. B rises above its previous
+mean on pairs 2, 3 and 4, masking any difference in A's sign. Both fall on pair 5. At that
+point A has count 5 and total 12, B count 5 and total 13. The stores for released amounts
+are empty, both signs are below and the joint indication is on. The same final 2 waits on
+A. This exhausts the continuing state in the procedure. The joint indications returned
+after every single arrival agree too. Even the sign of a joint fall halfway through each
+pair agrees, since B has never been below before the last update.
+
+No later use of that entire state and those joint indications alone can give both correct
+answers. Give the same future inputs and the states continue to agree. The earlier
+separate signs did differ. An earlier user of those signs, or a reader with the raw
+records, escapes this argument. Why six? For all-positive records of length at least
+three, the waiting A fixes the last value. The last completed A sign and total fix the
+penultimate one. A fall ends in 2, a rise in 3 and an equal sign requires constant values.
+Every loss position is possible. Opposite settled answers at the same B position require
+two A entries to change from 3 to 2. Equal totals require two others to change from 2 to
+3. All four must precede the two fixed endings. Thus six is the first length for this
+stronger failure with a fixed B, only 2s and 3s, and opposite settled answers. Losing the
+distinction between open and settled happens earlier. Try A = 3222 or 2322 with B = 232.
+The partners of B's 3 are both 2 in the first and 3 or 2 in the second. The completed
+totals are 7 and 7 in both histories. Each ends with two falls and a waiting 2. Before
+then B has never fallen, so the joint responses agree throughout.
+
+Other explanations · Start
+
+CHAPTER 08
+
+Could something simpler give the same answers?
+
+Try the existing distinction itself
+
+One objection to the preceding argument is fair. We asked a receiver that compares levels
+with earlier means to preserve information for a different comparison. So keep its
+ordinary distinction and give it B readings 3 2 3 2. The first fall in that record is at
+its second reading. Could that fall have coincided with a fall in A?
+
+  A receives   A on its second   A on its third   Coincidence possible
+  ------------ ----------------- ---------------- ----------------------
+  3 3 2 2 2    Equal             Below            Yes
+  2 3 3 2 2    Above             Above            No
+
+As before, the second B can meet the second or third A. In the first row lose the second
+report of a full B record 3 3 2 3 2. The delivered 2 then coincides with A's third
+reading. It is below even when both earlier B values are counted. In the other row neither
+A candidate falls.
+
+A joint result overwritten in one update
+
+Watch the two steps inside a completed pair. Every delivery returns a state to the caller.
+But completing a pair first updates A alone and computes the joint response. Only then
+does it update B and compute the joint response again.
+
+  Point in the calculation       A = 33222       A = 23322
+  ------------------------------ --------------- ---------------
+  After pair 2                   No joint fall   No joint fall
+  Inside pair 3, after A alone   Joint fall      No joint fall
+  After pair 3                   No joint fall   No joint fall
+  After pair 4                   Joint fall      Joint fall
+
+B's second sign is still below when A's third sign comes in. Only in the first history is
+A below then. The operation tests A first. In the first history it goes on to consult B.
+In the second, A alone is enough for a negative outcome and the joint test stops there.
+Next B's 3 exceeds 2.5 in both. This second update replaces the joint indication here
+without consulting the previous value. The bit that differed was actually formed. No
+operation is shown using it to guide a subsequent comparison.
+
+After pair 3 the separate A signs still differ. The full states here merge at pair 4.
+After the last arrival both totals are 10, both counts 4, both last signs below, no
+released amounts and the same final A value of 2 waiting. Every joint indication returned
+to the caller after an arrival agrees. The caller restricted to those indications and the
+ending state cannot recover the intervening difference.
+
+Can the whole distinction vanish inside the very update that produced it? Hold A = 33222
+fixed and compare B = 3232 with B = 2332. In both, A's second reading was equal to its
+first. On the third pair its 2 is below. The previous B sign was below in the first and
+above in the second. Only the first forms the temporary joint fall. On return, both totals
+are 8, both counts 3, A is below and B above. The slots and released stores are empty.
+Even the full state now agrees. Every joint result returned to the caller so far agrees
+too.
+
+Did it consider both possible partners?
+
+For an all-active record with one loss, take a B reading that has a successor. Its two
+possible partners are the A of the same rank and the next A. The joint result on
+completing that rank gives the conjunction of the first A sign being below and this B sign
+being below. The temporary result inside the next pair gives that conjunction for the
+second A sign and the same B sign. As before, a negative A test can end the calculation
+early. These two results together suffice for an examiner to tell if a joint fall of the
+delivered signs is possible. This need not be the sign computed over every outside value.
+The spare A never gets such an update.
+
+Here is a reason to resist crediting the receiver with recognising the alternatives. Keep
+the first three pairs of the first history unchanged and finish with A = 33200, B = 3230.
+The very same intermediate joint fall occurs. But now the missing B must be at 4 or 5. B's
+second reading can meet only A's second, which was equal. Already on arrival of A's fourth
+value, a zero, that combination is excluded. Pairing B's second reading with A's third
+would require the already delivered third B, a 3, to go with that zero.
+
+The difference already formed at pair 3 is a candidate combination. The receiver computes
+it even where later evidence would rule it out. There is no later check of that
+combination in this procedure. A process that kept alternatives provisionally could make
+it too. We have to trace what becomes of it.
+
+Try an existing reader that does allow alternatives
+
+Series 28 compares two already distinguished exposures. The examiner supplies complete
+calibration across the allowed switch settings. Before the second exposure, the register
+retains possible pairs of pieces with the later readings each could give. A later reader
+can apply another bit to the earlier member. In cases 8 and 48 take the ordinary, precise
+list. For clarity write the two hidden bits as the earlier B and the later A. After the
+first 00 all four bit pairs remain possible. For example, take pieces 1 and 2 with the
+common switch at zero. The hidden bits are 11. The first hidden 1 is masked and the second
+exposure would give 01. The actual second 00 now excludes that possibility.
+
+-   With one common switch the possibilities are 00, 01 and 10. A delayed earlier B of 1
+    leaves 10. The contents differ.
+-   With separate switches 11 is possible too. That same 1 leaves 10 and 11. The result is
+    open.
+
+The visible initial readings are zeros in both cases. The common switch can hide a 1 on
+either side but cannot hide both. The reader uses the relation that was kept. In this
+coding the comparison occupies position 83 counting from zero. This position depends on
+the coding. Giving the first reader the enlarged list also leaves it open.
+
+That is a closer match to the use of alternatives. But the additional bit enters a place
+already designated for the earlier B. The rule for admitting a delayed bit says nothing
+about how that place was found. A missing argument still comes with a call to the reader.
+These are separate constructions. Joining their abilities in our description would grant a
+connection we have yet to find.
+
+Now give a late reader the raw orders
+
+Under the programme's original one-loss conditions, all the required final comparisons
+admit a quite different explanation.
+
+Read B from the beginning. For each reading take the earliest still available A agreeing
+in activity and continue forwards from there. Failure to finish B means conflict. If this
+succeeds and there is no B value of 3, there is nothing to compare.
+
+For a particular B value of 3 start again twice. On one pass require its A partner to be
+3. On the other require 2. Keep the successful answers. For A = 320 and B = 30 the first
+pass can take 3 then 0. The second can take 2 then 0. Both are possible.
+
+Why can an early choice never spoil a valid pass? In any successful arrangement its first
+partner is at least as late as the earliest acceptable one. Taking the earlier one leaves
+every later partner in that arrangement available. Repeat the argument. Each successful
+pass itself gives a possible arrangement. The lengths leave exactly one A unused. Separate
+answers to different comparisons need not all be attainable together.
+
+No competing assignments have to be kept as the deliveries arrive. The reader needs the
+records, the order and the matching rule. The same procedure would work if B were
+intentionally sampled on a subset of A's occasions. Even perfect final comparisons need
+not depend on distinguishing a failed delivery from a sample that was never due.
+
+The bounds · Start
+
+CHAPTER 09
+
+What arrives with the end of a record?
+
+Return to A giving 2 0 3 and B giving 0 3 0. Add a final 0 to A. Keep the limit of one
+loss per contact. Does the extra 0 settle that B's 3 went with A's 3?
+
+Before closure, no. Here are two possibilities. An asterisk means still on the way.
+
+  History   Contact   1   2   3   4    5
+  --------- --------- --- --- --- ---- ----
+  I         A         2   0   3   0
+  I         B         -   0   3   0
+  II        A         -   2   0   3    0
+  II        B         0   3   0   2*   0*
+
+The delivered records agree. With unrestricted delay they can even arrive in the same
+order across contacts. In I the answer is yes. In II it is no. The last two B reports in
+II can arrive later in order.
+
+At a trustworthy close, yes. If no further reports for the period can arrive, B's three
+and its one allowed loss limit the total to four. A must be complete. B misses the first
+place, since it starts quiet. Its high goes with the 3. Time passing with no known limit
+on delay cannot supply this conclusion. A signal that sampling stopped while messages can
+still be travelling cannot supply it either.
+
+The general bound for two contacts
+
+Here is a short way to check the reasoning on longer records. Assume the same joint
+opportunities and exact agreement on activity. Let the two received lengths be m and n.
+Find the greatest number L of readings that can be paired in order without reuse, agreeing
+on activity. This is the length of a longest common subsequence after replacing both
+positive levels by “active”.
+
+The fewest common occasions required is m + n - L.
+
+Count each delivery once. Each pair that can share an occasion saves one place. No more
+than L pairs can share. Conversely, take L such pairs. Put the unmatched readings between
+them one at a time in their own order, filling in a lost compatible partner for each. That
+produces a history with exactly the stated number.
+
+At a closed record, with at most p and q losses on the respective contacts, the most
+occasions allowed is the smaller of m + p and n + q. If it is below the minimum, the
+promises conflict. Otherwise every whole number in the interval works. Add occasions lost
+on both contacts until the desired length is reached. This assumes no further law about
+spacing or whether both can fail together.
+
+With no limits on loss there is no finite upper bound. The minimum number of lost reports
+at closure is m + n - 2L. In our opposing triples L is 2. Four occasions and two losses
+are the minima. Quiet and active may each occur more than once. Sharing a stretch of
+unchanging activity is weaker than sharing a single opportunity to report.
+
+How much was already lost before the end?
+
+Without a loss limit and with arbitrary delay, try each pair of starting portions of
+lengths i and j for which i = m or j = n. Allow empty portions. Find the common length L
+for just those portions. The smallest i + j - 2L over these choices is the minimum number
+of permanently missing reports already forced.
+
+To see necessity when both have delivered, stop in the outside history at the earlier of
+the two occasions that produced their respective last received reports. One record has
+contributed its entire received portion. On both contacts, any undelivered report up to
+that place would have to precede, or occupy the place of, a report already received. It
+cannot be pending. Apply the preceding count there.
+
+For sufficiency, realise the best pair of portions by the earlier construction. Any
+remaining readings belong to just one contact. Put them afterwards and let all their
+partners be pending in order. If either received list is empty, the minimum is zero by the
+same construction. For the opposing triples one loss already suffices with a partner still
+due at the end. A reliable close raises the minimum to two. These are deductions available
+to an investigator with both records.
+
+Consequences · Start
+
+CHAPTER 10
+
+What I would change in the theory
+
+I would stop giving “occasion” one job. An occurrence of sampling, another exercise of an
+operation and a place in the history of what was sampled can come apart. The earlier
+account already distinguished calling for a reading, taking it, delivering it, entering it
+and using it. The addition here concerns what permits a fresh application, and what that
+application can concern.
+
+Three things to explain
+
+Sensing. What differences can reach the system? In the wire case a middle voltage of 3 and
+one of 4 can have the same immediate output and different consequences for the next high.
+A description of a sense by its immediate outputs alone can miss a sensitivity. We have to
+include how contact changes subsequent sensitivity.
+
+Observing. What distinction is actually applied this time? A high can exercise the pulse
+operation again only after readiness has returned. A copy can advance the count used to
+measure a low. Neither act needs to classify a sample as missing. The act of producing a
+pulse is established. Calling it an observation that the lamp returned goes well beyond
+that result.
+
+Perceiving. Which contributions are organised as concerning one occurrence or a continuing
+thing? Our candidate is a restriction that determines which earlier and later effects may
+enter an application together. Taking the next available pair is one very simple
+organisation. It can go wrong under loss. Preserving more than one possible pairing is a
+stronger proposal. The two-light work traces shared use under a supplied movement rule. We
+have no equivalent trace under the missing-delivery conditions here.
+
+A caution comes from the temporary joint fall. The joint response briefly combines signs
+from different positions. For certain records, we can read that as trying the alternative
+partner. That interpretation would have to explain what uses the result, and what happens
+when a later zero excludes the partner. The next update simply overwrites it.
+
+These are questions for us. One automatic process could fill several roles. In particular
+a change in a sense can do part of the work of separating occasions. An output can also be
+suppressed because a previous contact used up a supply. Treating suppression itself as the
+separation of two occasions would be premature. No inference about the number of senses,
+words for objects, explanatory thought or a faculty that judges its own mistakes follows.
+
+A stronger claim we can rule out
+
+Consider the claim that a device cannot start responding again after a break unless it can
+still distinguish having recovered from being ready all along. The contact refutes that
+claim for its next pulse. Readiness can change without preserving the low value or its
+date. An initially ready contact and one that has recovered can be in exactly the same
+state. The next high acts on that state. It cannot distinguish those pasts.
+
+If “register a break” means any physical effect of an intervening low, the detector does
+register it. That weaker formulation leaves open the very issue we need to explain. The
+Semantics suggests following an effect to the process that uses it. The exchange of
+readiness and the overwritten detector output put that suggestion to work in opposite
+directions.
+
+A settled comparison also cannot show that Ada distinguished a failed delivery from a
+sample that was never due. The late reader supplies a counterexample. Neither result
+settles when a recipient's activity concerns the actual outside source. The earlier
+problem of attribution remains in force.
+
+What I would investigate next
+
+I first thought we still needed a case where recovery at a contact determines which
+earlier contributions a comparison uses. The first two X and Y cases already provide one.
+The four earlier rows and the final permission to use X give two different effects. The
+stronger question is now narrower.
+
+What makes two readings count together for a later operation when their places have not
+already been assigned together?
+
+In the X and Y study we supplied one row for a job. A change at a contact can alter which
+rows remain applicable within that arrangement. A difference between two times can even
+exclude a relation that holds at each time separately. In the comparison of cases three
+and seven the recipient had no way to recover the time of Y from the replies it got. In
+the paired study, completing the next pair can produce a temporary combination with the
+previous reading. It disappears before a later zero could exclude it.
+
+I would look for an existing recipient with two earlier occurrences and a later effect
+that can enter an operation with either of them. Identify that operation independently of
+our proposed answer.
+
+1.  Hold the relevant values and their order fixed. Name an accessible difference in how
+    the contacts occurred that could alter where the effect is entered or applied.
+    Exchanging a finished entry by hand tests the use of that grouping. It leaves its
+    origin unexplained.
+2.  Separate a change in grouping from a change in which values are available, a supplied
+    address or a count. If every accessible effect agrees under both outside histories,
+    identify the missing information and stop. If the assignment changes, locate the first
+    operation that depends on it.
+3.  If an independent later reconstruction actually supplies the entire act without using
+    earlier organisation, withdraw the claim of early participation in that act. Merely
+    showing that a reconstruction could have agreed leaves participation open. To call an
+    assignment mistaken about an outside occasion we still need an independent account of
+    what the act concerns.
+
+This is a proposed reading of existing work. I would keep the clock experiment on hold.
+Until rival accounts of an actual operation disagree under an attainable change, a new
+demonstration could simply instantiate our own answer.
+
+Evidence · Start
+
+CHAPTER 11
+
+How to check the argument
+
+The starting revision was ba20604 in Semantics-Philosophy-Constructs. This inquiry follows
+the third problem and the second inquiry's return point. The original five comparisons,
+the example of crossing complete positions, and the limits of a marked omission are prior
+work. The shared-activity argument without a complete contact, the lost-report bounds, the
+new paired histories and the late matching proof are deductions here. They are not new
+observations by a machine.
+
+Records to have open
+
+Line numbers count from 1. Read compressed records as text after decompression. An index
+within a record counts from 0 where specified.
+
+-   A second pulse. In stream.py read 12 to 30 for the two thresholds, 33 to 62 for a
+    separate possible route and 81 to 104 for the circuit with a wait. wire.py 25 to 44
+    and 86 to 109 show what the examiner compares and exchanges. wire.json 230 to 257 and
+    288 to 314 give the levels. Read 449 to 590 for the exchange. The two sample schedules
+    are different. The later 7.29 comparison holds the final input fixed within offset 2.
+-   A further circuit. In the same wire directory inspect stream.py 33 to 62, line.py 35
+    to 36, spikes.py 11 to 73 and match.py 7 to 25. In the separate X and Y comparison
+    follow original/source/wire.py 76 to 90, timed_comparison.py 21 to 35 and 52 to 124,
+    original/source/stream.py 12 to 30, original/source/candidate.py 33 to 46, 76 to 78,
+    102 to 125, 140 to 167, 197 to 205 and 216 to 221. In timed_comparison.json compare
+    the worker inputs at lines 8 and 1591, contributions at 725 to 850 and 2308 to 2406,
+    final results at 1291 to 1318 and 2796 to 2887, and pickup traces at 1507, 3005
+    and 4478. The matched histories are at 49650 to 49662. For the separate timing
+    comparison check 3089 to 3108 and 4423 to 4426 against 9336 to 9355 and 10670 to
+    10673.
+-   A missing call. The old plan 49 to 80 anticipated the recorder result. In sense.py
+    read 8 to 40 and 103 to 132, then study.py 21 to 89 and 185 to 201. In messages.csv
+    read 9 to 22. In traces.json compare 6171 to 6229 with 7345 to 7403. observations.json
+    270 to 289 separates lamp and path.
+-   Withholding and marking. In series 19 compare passage_tests.py 15 to 32 with
+    passage.py 31 to 59. In the conditions look at the final states beginning at lines
+    11707, 12468, 12691 and 12958. Compare both the list of occurrences and the
+    alternatives left.
+-   The ordinary joint response. The plan 9 to 25 states the guarantee. Follow paired.py
+    10 to 37 into together.py 9 to 19, serial.py 11 to 23 and receiving.py 30 to 37.
+    common.py 86 to 105 includes the examiner's check. common.json 20 to 95 and 11424 to
+    11501 give the two completion orders. At 426 to 465 a zero waits. At 12354 to 12490
+    look for the two counts of 2, totals of 5, then below on both. The original warning
+    already showed that an incorrect pairing can pass.
+-   An earlier place already supplied. In series 28 read sample.py 15 to 73 and 101 to
+    149, one_more.py 37 to 54 and plans/31-sample.txt. Compare records/28-cases.json 123
+    to 243 and 494 to 622. Lines 9 and 49 of records/28-received.jsonl.gz and
+    records/28-acts.jsonl.gz distinguish the ordinary list from the enlarged one. In
+    records/28-calibration.jsonl.gz line 1, pieces 1 and 2 can give 00 then 01. In
+    records/28-answers.jsonl.gz lines 9 and 49 the second string at position 83 gives 0
+    and ? respectively. See plans/32-columns.txt. Under a different coding, row 112
+    required columns 6 and 3 instead of 5 and 3.
+
+Limits of the search
+
+We followed candidates from the study index, including possible earlier restrictions and
+ordinary uses. This is a bounded examination of these constructions. It cannot establish
+that no independent recipient exists elsewhere. The two contacts in the new proofs, the
+joint recorder, the pulse circuit, the X and Y worker and the earlier-exposure reader do
+not form a single installed machine.
+
+The working Computational Semantics informed the questions. In the retained working text,
+lines 826 to 828 distinguish the blocking of an influence, 921 to 937 distinguish recovery
+and use, 1355 to 1358 identify whose operations count and 1497 to 1501 address incomplete
+descriptions. These passages supply no result about the particular devices. The
+alternating-stretch proof needs only order. The delivery proof adds common opportunities.
+The claims about the devices depend on what the cited operations actually do.
+
+Return to the question · Theory and programme
+
+CHAPTER 12
+
+What can disappear before the operation returns?
+
+A completed operation can conceal an intermediate result. A second question is whether the
+ending state still permits recovery of that result. The answers depend on which signals
+are available and when.
+
+Four limits on the argument
+
+1.  Inside a single operation. The two inner updates can form a joint fall and overwrite
+    it before the caller receives a reply. Sometimes the separate signs still distinguish
+    the cases. In another pair of histories even the full states merge during the update.
+    The test can finish after inspecting A alone. A newly occupied address can inherit
+    earlier contributions.
+2.  When can the distinction be lost? In the one-loss comparison with the specified blank
+    start and ordinary rule, successful completion after three occasions still permits
+    reconstruction of the delivered records. Four occasions suffice for opposite settled
+    answers with the same ending state and returned joint signs. With fixed B and only 2s
+    and 3s, the earliest such case takes six occasions. In the separate shared-switch
+    case, it is the second 00 that excludes hidden pair 11.
+3.  Where does a pulse go? In Near, the timing and physical paths affect whether a pulse
+    produces a current. In the separate X and Y construction the detector sends its last
+    bit directly to a designated row. The first two cases already show that recovery at
+    the contact can change which earlier rows contribute. Restoring permission for X
+    changes the forecast again.
+4.  What remains unexplained? In cases two and three the sampling schedule is fixed and
+    the replies agree, yet simultaneous disagreement differs. In cases three and seven the
+    same replies can hide a change of sampling schedule. The construction supplies the
+    grouping into rows. How the two readings come to belong to one group remains open.
+
+Start · Next question

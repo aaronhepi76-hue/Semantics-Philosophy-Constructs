@@ -1,0 +1,14 @@
+{
+  "id": "opening-reported",
+  "parents": [
+    "opening-reviewed"
+  ],
+  "action": "tell",
+  "note": "The result about application, the open status of a false report, the audit decision and the proposed shared-use question were communicated.",
+  "focus": "one-selection",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "whose-error"
+  ]
+}

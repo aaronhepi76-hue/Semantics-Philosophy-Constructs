@@ -1,0 +1,34 @@
+{
+  "id": "timing-checked",
+  "parents": [
+    "clock-act"
+  ],
+  "action": "review",
+  "note": "Checked the identical early records and the two remaining waits after the replies. A correct answer later cannot repair a missing earlier pulse. The study of alignment remains a proposal and now includes a check against simply echoing the return.",
+  "focus": "alignment",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "timely-use",
+    "checked": [
+      "alignment",
+      "between-occasions",
+      "interval-answer",
+      "timely-use"
+    ],
+    "retained": [
+      "alignment"
+    ],
+    "affected": [
+      "alignment",
+      "between-occasions",
+      "forced-grouping",
+      "interval-answer",
+      "reader-needs",
+      "shared-example",
+      "timely-use",
+      "transmission"
+    ]
+  }
+}

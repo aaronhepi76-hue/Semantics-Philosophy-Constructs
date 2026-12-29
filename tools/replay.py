@@ -19,6 +19,13 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'audit-contrast': rows('verify'),
+    'one-or-two': rows('orders', 'patterns', 'reconstruct', 'uses', 'checked', 'timing', 'wide',
+                       'repairs', 'table'),
+    'unpaired-pulses': [*rows('outside', 'compare', 'sweep', 'orders', 'resets', 'distinguish'),
+                     ('recheck.py', 'checked.txt')],
+    'count-together': [*rows('operands', 'fields', 'links', 'rings'),
+                       ('verify.py', 'checked.txt')],
     'sensor-limits': [('check.py', 'Results.json')],
     'two-exposures': [('verify.py', None), ('run.py', None)],
     'regrouping': [('replay.py', None)],
@@ -84,6 +91,17 @@ JOBS = {
     'what-changed': [('verify.py', None)],
     'receipt-logic': [*rows('cases'), ('audit.py', 'pairs.csv'),
                       ('light_controls.py', 'light-controls.csv')],
+    'shared-example': [('repeat.py', 'checked.txt'), ('classes.py', 'classes.txt'),
+                       ('audit_replay.py', None)],
+    'one-path': [('cut.py', None), ('one_path.py', None), ('copies.py', None),
+                ('reconstruct.py', 'check.txt'), ('second_act.py', None),
+                ('boundaries.py', 'boundaries.txt'), ('audit_replay.py', None)],
+    'after-use': [('prepare.py', None), ('follow.py', None),
+                  ('counts.py', 'counts.txt'), ('order.py', 'order.txt'),
+                  ('examine.py', 'examination.txt'), ('independent.py', 'independent.txt'),
+                  ('qualify.py', 'qualifications.txt'), ('bridge.py', 'bridge.txt'),
+                  ('audit_replay.py', None)],
+    'creative-audit': [('repeat.py ../../inputs', None)],
 }
 
 
@@ -91,6 +109,42 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
+        if name == 'one-or-two':
+            # Pinned prior relay and contrast. The new circuit checks both identities.
+            for item in ('unpaired-pulses/evidence/relay.py', 'continuity/evidence/receiving.py'):
+                target = directory.parent / item
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(STUDIES / item, target)
+        if name == 'unpaired-pulses':
+            # Only the numerical contrast is shared with the earlier receiver.
+            source = Path('continuity/evidence/receiving.py')
+            target = directory.parent / source
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(STUDIES / source, target)
+        if name == 'count-together':
+            # The old receiver is an input, kept at its published paths.
+            # operands.py checks these five source identities before import.
+            files = ('circle.py', 'course.py', 'listener.py',
+                     'prior/receiving.py', 'prior/turning.py')
+            for item in files:
+                source = Path('what-changed') / 'evidence' / item
+                target = directory.parent / source
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(STUDIES / source, target)
+        if name == 'creative-audit':
+            # Stage only the data files named in the audit. No earlier programs run here.
+            inventory = directory / 'evidence' / 'inputs.sha256'
+            for row in inventory.read_text(encoding='utf8').splitlines():
+                rel = Path(row.split('  ', 1)[1])
+                source = STUDIES.parent / rel
+                if (rel.is_absolute() or '..' in rel.parts or len(rel.parts) < 4
+                        or rel.parts[0] != 'experiments' or rel.parts[2] != 'evidence'
+                        or rel.suffix not in {'.csv', '.json', '.jsonl', '.gz'}
+                        or not source.resolve().is_relative_to(STUDIES.resolve())):
+                    raise ValueError(f'Unexpected audit input {rel}')
+                target = directory.parent / 'inputs' / rel
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source, target)
         if name == 'illusion':
             # The historical comparison reads only the four pinned Series 24 records.
             records = Path('connected/evidence/records')

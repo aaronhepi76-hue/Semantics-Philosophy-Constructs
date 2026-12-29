@@ -1,0 +1,122 @@
+# Hard to Vary upgrade notes
+
+**Never record a subagent trace.** No transcripts, raw replies, prompts, identities, reasoning steps, tool histories or copies of them elsewhere. No explanations of why anything was caught or missed.
+
+After each audit, add only verified differences on the same material. **Caught** means only the side using Hard to Vary reported the finding. **Missed** means only the unaided side reported it. Omit shared, uncertain and duplicate findings. Keep later revisions separate. Keep this file out of reviewer materials.
+
+Study names refer to folders under `reports/`. The source for the 1.1a entries below is the collection at `79d5721`. The first two tables compare one assisted reading with two unaided readings.
+
+## 1.1a · First readings
+
+| Study | Result | Case and checked finding |
+| --- | --- | --- |
+| `after-use` | Caught | Change the shared timer from 5 to 6 with only 6 admitted. The suspended pairing resumes. Separate fields leave it silent. |
+| `after-use` | Missed | Update a different group. Runs of two and three examples containing 5 remain distinguishable in the original group. |
+| `passage` | Missed | Two ages per example, window of three. Reports `{7}, empty, {4}` fix the newest pair in the first window at `{7,4}` even with later inputs hidden. |
+| `passage` | Missed | Reports `empty, empty, {2}`. Two known additions of `{5,2}` force the earlier pair `{4,2}`. Hidden additions also allow `{5,2}`. |
+| `shared-example` | Caught | After expiry, 10 joint message pairs in the first construction and 12 in the second permit opposite answers. Before expiry both counts are zero. |
+| `shared-example` | Missed | All four admissible groupings of single ages with six messages merge 3 and 7. The unchanged receiver falsely matches them after expiry. |
+| `about-an-opening` | Caught | With durations `6,4,4`, exchanging outputs can give `L,E,L`. No single duration rule can give that sequence on those inputs. |
+| `about-an-opening` | Missed | Swap addresses in rows 2 and 4 to preserve Y pairings, or 3 and 4 to preserve X pairings. Row 4 fails in both cases. |
+| `a-missing-occasion` | Caught | One blank address, one B loss, values 0, 2, 3. Successful calls preserve both lists through length three. At four, B = 230 with A = 2300 or 3200 gives identical ending states and joint reports but opposite settled answers. |
+| `a-missing-occasion` | Missed | At empty address 2, each incoming 2 inherits two contributions totalling 5. Both first local readings fall below 2.5. |
+| `a-missing-occasion` | Missed | Series 28, common switch. All four hidden pairs survive the first 00. The second 00 excludes 11. |
+| `a-missing-occasion` | Missed | Series 28. Late reconstruction reproduces the answer despite earlier filtering. The exclusive use of a later route remains unestablished. |
+
+## 1.1a · Later readings of revised material
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `one-selection` · 2 | Missed | Display nine updates the history before forming the joint visit mark. Display ten pairs marks before merging histories. |
+| `one-selection` · 2 | Missed | Matching replies by position still requires keeping every prediction at each position. One expression can carry several predictions. |
+| `a-missing-occasion` · 2 | Caught | Pair 3 with B = 3232. A = 33222 reaches the previous B sign. A = 23322 ends the test on A alone. |
+| `a-missing-occasion` · 2 | Missed | A = 33222, B = 3232 or 2332. Only the first forms a temporary joint fall. The full states already agree on return from pair 3. |
+| `a-missing-occasion` · 3 | Missed | X and Y, cases 1 and 2. Recovery changes whether earlier rows 2, 3, 6 and 7 contribute to the forecast for Z. The grouping is supplied. |
+
+## 1.1a · Separate comparisons with two assisted readings and one unaided
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `comparable-intervals` · 1 | Caught | Double both tick lengths only during the second target. The simultaneous ratio and counts stay fixed. Durations change from (4, 4) to (4, 8). |
+| `comparable-intervals` · 1 | Caught | Swap the clock assignments of unlabelled counts (4, 2) at fixed rates. Durations change from (4, 4) to (8, 2). |
+| `comparable-intervals` · 1 | Caught | Variable positive delays allow any duration strictly between 3 and 5. Among 2, 4 and 6, equal return delays force 4 and equal outward delays permit none. |
+| `comparable-intervals` · 1 | Caught | Every local report gives 4. Identical disclosed rates still permit final duration reports (4, 4) or (6, 4) and opposite lamp responses. |
+| `comparable-intervals` · 1 | Missed | Fixed target counts 4 and 2. Independent reference counts 2k and j, with k and j from 1 to N, require N earlier states. |
+| `comparable-intervals` · 1 | Missed | With all positive rational conversion pairs available late, 3,375 triples require exactly 3,366 summaries. |
+| `comparable-intervals` · 2 | Caught | Stretch only the fifth tick from one unit to three. The same received marks permit a duration of six. |
+| `comparable-intervals` · 2 | Missed | Integer tick lengths from 1 through 81 already force the 3,366 bound. |
+| `perception-agenda` · 1 | Caught | Changing available strengths after preparation while holding the prepared answer fixed separates fresh calculation from exclusive reuse. |
+| `perception-agenda` · 1 | Missed | With movement eligibility fixed by positions and one earlier tuple per local update, identical local lists stay identical on common continuations. Joint reports can differ. |
+| `perception-agenda` · 2 | Caught | Series 28, case 8. The no-sample and sampled expressions belong to separate calls. The first never feeds the second. |
+| `perception-agenda` · 3 | Caught | For 0030, 2230 and 0032, agreement on common feasible continuations is nontransitive. Input 00320 separates the outer two. |
+| `perception-agenda` · 4 | Caught | Second stream finishes first, one loss and one permitted disagreement. Even a guaranteed feasible final comparison needs at least n−2 messages for n ≥ 4. |
+| `perception-agenda` · 4 | Caught | With no high reading, an empty list can mean either no applicable comparison or no compatible history. |
+| `perception-agenda` · 4 | Caught | One waiting reading. Immediate answers, feasible final answers and final conflict detection each require two messages. |
+| `perception-agenda` · 4 | Missed | Before the first stream starts, immediate answers or final conflict detection already require at least 2^(n−3) messages with one permitted disagreement. |
+| `perception-agenda` · 5 | Caught | In 0378 and 0697, reversed calibration selects the first opening and unrestricted calibration selects both. Literal duration equality fails across preparations. |
+| `perception-agenda` · 6 | Caught | Fixed received history and calibration, hidden properties free. Selected openings exhaust possible sources under the measured relation. The actual source can still be excluded. |
+| `perception-agenda` · 7 | Caught | Coverage of the actual duration pair keeps the true reference eligible while allowing both references to survive. |
+| `perception-agenda` · 7 | Missed | Case 0589. All nine pairs give two copies of the same expression. Equal calibration gives one. Keeping only distinct expressions loses this difference. |
+
+## 1.1a · Further ordinary comparisons
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `count-together` · 16a5a96 | Missed | A switch on the middle position passes the original contrast. Keep 034 then 025. Changing the finish from 014 to 013 forces 5 in place of 0 while both sums covering 0 stay fixed. |
+| `count-together` · 16a5a96 | Missed | 12 to 12. Either site permits either sign. Taking separate lists together adds two impossible joint answers. |
+| `count-together` · 16a5a96 | Missed | 014 to 014. One possible predecessor at 4, two actual comparisons at 4, one distinct answer there. |
+| `count-together` · 16a5a96 | Missed | Return–Exchange–Exchange and three Exchanges with uniform 2. Identical complete states before the final 25. Lowering just opening 2 changes the input at final 2 in only the first history. |
+| `count-together` · results 3badefa | Missed | At place 4 just before the equal states, Return–Exchange–Exchange reports new and three Exchanges report again. A recipient keeping that report can still distinguish them. |
+| `before-a-row` · 957637f | Missed | The four rows admit a shortcut using AB and DC only. Change BR to RB in the upper row. Actual wait, shortcut above. |
+| `before-a-row` · 957637f | Missed | Fixed end wires require four distinct internal neighbours for opposite forced orders. Six switches suffice. |
+| `before-a-row` · e7b535e | Caught | All four direction pairs fit the line in either receipt order. With LA BR RD CL, AB and DC each fit separately but close a cycle together. |
+| `before-a-row` · e7b535e | Caught | Interchange the emissions of L1 and R3 in the ordinary case. Both schedules pass with the same rises and receipts. |
+| `before-a-row` · e7b535e | Missed | Edit source[0] from 1 to 3 before the first hop. Carry still sends 1. Edit the live emitting cell instead and it sends 3. |
+| `one-or-two` · question db46af8 | Missed | With LM, MR and RL the settled relay inhibits both amounts. Removing the assumed junction leaves RL independently usable. |
+| `one-or-two` · 16e2f70 | Missed | Succession with X₂ → L. Applications [1,1] and [1,2] fail while R need not precede L. Checking only the outer ends misses [1,2]. |
+| `one-or-two` · 16e2f70 | Missed | Nine cumulative tests of one permission that can only switch off give at most ten patterns. The 512 use nine alternative continuations. |
+| `one-or-two` · results 13747cb | Caught | Hold only copy 3. The joint read is empty. Doubling the first input still gives above. |
+| `one-or-two` · results 13747cb | Caught | Access edits in checked.py stored origins. Rereading the actual operands under each edit reproduces the numerical table. |
+| `one-or-two` · results 13747cb | Missed | With Y₂ → X₁ fixed, only Y₁ → X₃ gives 8 strict orders, only Y₃ → X₁ gives 17. Text had them exchanged. |
+| `one-or-two` · results 13747cb | Missed | Ordinary marks and two singles match all 128 joint outcomes. Holding N → X₁ only in the extra monitor separates the two. |
+| `one-or-two` · results 13747cb | Missed | Retain the A → B mark, remove its gate before the later pair. The block fails to form. |
+| `one-or-two` · retention 45e004d | Missed | Four connections, R → L and X₃ → Y₃. Succession of {1,2,4} fails while every pair works. |
+| `one-or-two` · 2962875 follow-up | Caught | D A B C and B C D A fit the same reports. Which condition holds in one order differs from which uses the reports still allow. |
+| `one-or-two` · 2962875 follow-up | Missed | Y → A₂ → B₃ → X blocks closing. Succession can survive without R reaching L. |
+| `one-or-two` · 2962875 follow-up | Missed | One fixed later pair misses the other eight locations. For any two distinct earlier sets some pair separates them. |
+| `one-or-two` · 2962875 follow-up | Missed | The shortcut omitted X → Y between distinct pairs too. Keeping X → Y catches X₁ → Y₃ and X₃ → Y₁. |
+
+## 1.1a · Review of the proposed comparison
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `audit-potential` · c0aa537 follow-up | Caught | The later card is attested for slips alone. Attributing both registers to it in both the old unaided and new assisted readings gives opposite vetoes against the old trio and old assisted reading. |
+
+## 1.1a · Four paired exercises
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| Ties · 6a1daf2 | Missed | 4,4,12 and 4,5,11. Same total and dots. Even following the prescribed cutting order, two packets versus one. |
+| Poems · 6a1daf2 | Caught | Bishop alone allows BG after replacing A. The six March younger classes together force DG. |
+| Poems · 6a1daf2 | Missed | Relax uniformity for March older alone. Reuse CH at Alder and BF elsewhere. Three distinct plates suffice. |
+| Tiles · 6a1daf2 | Missed | Of 65 totals triples, 52 fix both registers, 6 vary only the slip, 1 only equality and 6 both. |
+| Boat · 6a1daf2 | Missed | Without clearing a selection, two morning choices could persist into the repeat with an early handover. |
+
+## 1.1b-test · Four paired exercises
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| Ties · 6a1daf2 | Caught | 1,8,12 versus 2,7,12. Even total, dots and longest agree. Maxima two and one. Taking six from eight first rules out two. |
+| Ties · 6a1daf2 | Missed | 7,7,8. Total 22 and dots 2,2,2 force two. Prescribed order gives one. |
+| Ties · 6a1daf2 | Missed | With marks 4,6,8,10,12 dropping 8 merges 6,6,8 with 6,7,7. Dropping 12 merges 4,4,12 with 4,5,11. |
+| Poems · 6a1daf2 | Missed | Allow separate March older sheets. CH at Alder and BF elsewhere reuse the existing three plates. |
+| Tiles · 6a1daf2 | Missed | Of 65 totals triples, 52 fix both registers, 6 vary only the slip, 1 only equality and 6 both. |
+| Boat · 6a1daf2 | Missed | Without clearing a selection, two morning choices could persist into the repeat with an early handover. |
+
+## 1.1a · Reviewing a comparison of workflows
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `workflow-review` · cf0d6fa | Missed | Two adequate and one deficient commitment in each period. Pairing like outcomes gives three ties. Swapping two matches produces a gain and a reversal. |
+| `workflow-review` · 53678e8 | Missed | The study sheet could be completed without testing a shortcut on identical available information. |
+| `workflow-review` · 53678e8 | Caught | Sending STUDY.md alone still linked directly to EXAMPLE.md with the worked answer. |

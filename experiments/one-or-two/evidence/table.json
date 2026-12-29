@@ -1,0 +1,355 @@
+{
+  "backgrounds": [
+    {
+      "accepted": 128,
+      "all_subsets": 8,
+      "inconsistent": 0,
+      "rules": {
+        "close": {
+          "allowed": 378,
+          "checked": 1024,
+          "pair_test_misses": 1
+        },
+        "pulse": {
+          "allowed": 1024,
+          "checked": 1024,
+          "pair_test_misses": 0
+        },
+        "share": {
+          "allowed": 378,
+          "checked": 1024,
+          "pair_test_misses": 1
+        }
+      },
+      "sharing_shortcut_misses": 0
+    },
+    {
+      "accepted": 553,
+      "all_subsets": 16,
+      "inconsistent": 95,
+      "rules": {
+        "close": {
+          "allowed": 2921,
+          "checked": 8848,
+          "pair_test_misses": 0
+        },
+        "pulse": {
+          "allowed": 8848,
+          "checked": 8848,
+          "pair_test_misses": 0
+        },
+        "share": {
+          "allowed": 1424,
+          "checked": 8848,
+          "pair_test_misses": 0
+        }
+      },
+      "sharing_shortcut_misses": 0
+    }
+  ],
+  "controls": {
+    "pulse": [
+      {
+        "all_pairs": true,
+        "extra": [
+          [
+            "R",
+            "L"
+          ]
+        ],
+        "k": 3,
+        "minimal_failure": [
+          1,
+          2,
+          3
+        ],
+        "omitting_identity": true,
+        "rows": [
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "all_pairs": true,
+        "extra": [
+          [
+            "R",
+            "L"
+          ]
+        ],
+        "k": 4,
+        "minimal_failure": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitting_identity": true,
+        "rows": [
+          2,
+          4,
+          8,
+          1
+        ]
+      },
+      {
+        "all_pairs": true,
+        "extra": [
+          [
+            "R",
+            "L"
+          ],
+          [
+            "X3",
+            "Y3"
+          ]
+        ],
+        "k": 4,
+        "minimal_failure": [
+          1,
+          2,
+          4
+        ],
+        "omitting_identity": true,
+        "rows": [
+          2,
+          12,
+          8,
+          1
+        ]
+      }
+    ],
+    "share_13": [
+      {
+        "actual": true,
+        "extra": [
+          [
+            "X3",
+            "X1"
+          ]
+        ],
+        "rows": {
+          "close": [
+            2,
+            5,
+            0
+          ],
+          "pulse": [
+            2,
+            4,
+            0
+          ],
+          "share": [
+            2,
+            5,
+            1
+          ],
+          "shortcut": [
+            2,
+            5,
+            0
+          ]
+        },
+        "share_stretches": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "shortcut": true
+      },
+      {
+        "actual": false,
+        "extra": [
+          [
+            "X3",
+            "X1"
+          ],
+          [
+            "Y1",
+            "Y3"
+          ]
+        ],
+        "rows": {
+          "close": [
+            2,
+            5,
+            0
+          ],
+          "pulse": [
+            2,
+            4,
+            0
+          ],
+          "share": [
+            6,
+            5,
+            1
+          ],
+          "shortcut": [
+            2,
+            5,
+            0
+          ]
+        },
+        "share_stretches": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "shortcut": true
+      },
+      {
+        "actual": false,
+        "extra": [
+          [
+            "X1",
+            "Y3"
+          ],
+          [
+            "X3",
+            "Y1"
+          ]
+        ],
+        "rows": {
+          "close": [
+            2,
+            6,
+            0
+          ],
+          "pulse": [
+            2,
+            6,
+            0
+          ],
+          "share": [
+            6,
+            7,
+            3
+          ],
+          "shortcut": [
+            2,
+            6,
+            0
+          ]
+        },
+        "share_stretches": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "shortcut": true
+      }
+    ]
+  },
+  "later": {
+    "candidate_tables": {
+      "close": [
+        [
+          0
+        ]
+      ],
+      "pulse": [
+        [
+          0
+        ]
+      ],
+      "share": [
+        [
+          0
+        ]
+      ]
+    },
+    "conflicting_rejected": true,
+    "full_relations": 512,
+    "insertions_compared": 30984,
+    "later_patterns": {
+      "close": 512,
+      "pulse": 512,
+      "share": 512
+    },
+    "new_paths": [
+      [
+        "A1",
+        "B1"
+      ],
+      [
+        "A1",
+        "B2"
+      ],
+      [
+        "A1",
+        "B3"
+      ],
+      [
+        "A2",
+        "B1"
+      ],
+      [
+        "A2",
+        "B2"
+      ],
+      [
+        "A2",
+        "B3"
+      ],
+      [
+        "A3",
+        "B1"
+      ],
+      [
+        "A3",
+        "B2"
+      ],
+      [
+        "A3",
+        "B3"
+      ]
+    ],
+    "redundant_unchanged": true
+  },
+  "odd_pairs": [
+    {
+      "checked": 36,
+      "k": 5,
+      "odd_indices": 3,
+      "odd_pair_patterns": 2,
+      "uninterrupted_patterns": 1,
+      "variable_arrows": 1
+    },
+    {
+      "checked": 272,
+      "k": 7,
+      "odd_indices": 4,
+      "odd_pair_patterns": 8,
+      "uninterrupted_patterns": 1,
+      "variable_arrows": 3
+    },
+    {
+      "checked": 3520,
+      "k": 9,
+      "odd_indices": 5,
+      "odd_pair_patterns": 64,
+      "uninterrupted_patterns": 1,
+      "variable_arrows": 6
+    },
+    {
+      "checked": 82944,
+      "k": 11,
+      "odd_indices": 6,
+      "odd_pair_patterns": 1024,
+      "uninterrupted_patterns": 1,
+      "variable_arrows": 10
+    }
+  ],
+  "row_bit": "column j is bit j-1 counted from right"
+}

@@ -1,0 +1,236 @@
+{
+  "arrivals": [
+    [
+      "level",
+      1,
+      1
+    ],
+    [
+      "level",
+      2,
+      3
+    ],
+    [
+      "edge",
+      "L",
+      "X1"
+    ],
+    [
+      "edge",
+      "Y1",
+      "X2"
+    ],
+    [
+      "edge",
+      "Y2",
+      "R"
+    ],
+    [
+      "edge",
+      "Y2",
+      "N"
+    ],
+    [
+      "edge",
+      "N",
+      "X1"
+    ]
+  ],
+  "schedules": {
+    "two_orders": [
+      {
+        "after_each": true,
+        "final": {
+          "above and below": 5040
+        }
+      },
+      {
+        "after_each": false,
+        "final": {
+          "above and below": 5040
+        }
+      }
+    ],
+    "obstruction_first": {
+      "1": {
+        "origins": [
+          1
+        ],
+        "read": [
+          [
+            1
+          ],
+          1,
+          1,
+          "above"
+        ]
+      },
+      "2": {
+        "origins": [
+          2
+        ],
+        "read": [
+          [
+            3
+          ],
+          1,
+          3,
+          "below"
+        ]
+      }
+    }
+  },
+  "arbitrary": {
+    "distinct_states_by_depth": [
+      1,
+      7,
+      26,
+      67,
+      133,
+      218,
+      309,
+      391,
+      450,
+      474,
+      459,
+      410,
+      337,
+      253,
+      172,
+      105,
+      56,
+      24,
+      7,
+      1
+    ],
+    "histories_by_depth": [
+      1,
+      7,
+      47,
+      304,
+      1893,
+      11333,
+      65173,
+      359800,
+      1906520,
+      9686559,
+      47070320,
+      217677560,
+      950496650,
+      3876432123,
+      14540162140,
+      49053196836,
+      143894715384,
+      347429506872,
+      619386443424,
+      619386443424
+    ],
+    "complete_orders": 619386443424,
+    "independent_count": {
+      "primary": 1902386,
+      "other": 12,
+      "placements": 27132,
+      "total": 619386443424
+    },
+    "terminal_states": 1,
+    "all_states": 3900,
+    "after_all_receipts_by_state": {
+      "at entrance / above": 32,
+      "at entrance / below": 48,
+      "at entrance / empty": 96,
+      "at entrance / equal": 16,
+      "blocked / below": 64,
+      "blocked / empty": 128,
+      "not there / above": 64,
+      "not there / below": 96,
+      "not there / empty": 192,
+      "not there / equal": 32
+    },
+    "examples": {
+      "not there and equal": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      },
+      "blocked and below": {
+        "1": {
+          "origins": [],
+          "read": [
+            [],
+            0,
+            0,
+            "empty"
+          ]
+        },
+        "2": {
+          "origins": [
+            2
+          ],
+          "read": [
+            [
+              3
+            ],
+            1,
+            3,
+            "below"
+          ]
+        }
+      },
+      "at entrance and equal": {
+        "1": {
+          "origins": [
+            1
+          ],
+          "read": [
+            [
+              1
+            ],
+            1,
+            1,
+            "above"
+          ]
+        },
+        "2": {
+          "origins": [
+            1,
+            2
+          ],
+          "read": [
+            [
+              1,
+              3
+            ],
+            2,
+            4,
+            "equal"
+          ]
+        }
+      }
+    }
+  }
+}

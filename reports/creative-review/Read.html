@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-e59cJeaVs8XZ/clC3Jwjs9K/K24GfgN8gxq9icut4oY='; base-uri 'none'; form-action 'none'">
+<title>What did the question require? · Fable Inquiry</title>
+<style>:root{--ink:#122e34;--soft:#43595d;--accent:#006459;--clay:#973e25;--paper:#fcfbf6;--tint:#e3f1eb;--hair:#c6d1c9;--serif:Georgia,'Liberation Serif',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.57 var(--serif);overflow-wrap:anywhere}header{background:var(--ink);color:#fcfbf6;padding:44px 0 31px}main,header>div,footer{width:min(850px,91%);margin:auto}header p{max-width:680px;color:#e5e7dc;font-size:1.16em;margin:14px 0 15px}h1{font:normal clamp(2.5rem,6.4vw,4.25rem)/1.03 var(--serif);max-width:710px;margin:21px 0;letter-spacing:-.03em}.tag,.kicker,.control,nav,footer,summary,.links{font-family:var(--sans)}.tag,.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:700}.tag{color:#98e5ce}.kicker{color:var(--clay);margin:0 0 12px}nav{padding-top:15px;display:flex;gap:7px 19px;flex-wrap:wrap;border-top:1px solid #4f686b;margin:21px 0 0;font-size:15px}nav a{color:#e0f6e7}
+h2,h3,h4{line-height:1.2;color:var(--ink);text-wrap:balance}h2{font-size:1.78em;font-weight:normal;letter-spacing:-.02em;margin:36px 0 14px}h3{font:650 1.15em/1.33 var(--sans);margin-top:28px}h4{font:650 1em var(--sans)}p,ul,ol{margin:0 0 1em}li{margin:5px 0}section{border-bottom:1px solid var(--hair);padding:37px 0}section>h2:first-of-type{margin-top:0}section>p,section>ul,section>ol{max-width:720px}a{color:var(--accent);text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible+span,summary:focus-visible{outline:3px solid #c06c0c;outline-offset:3px}code,pre{font: .87em ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:14px;background:#edf1eb;line-height:1.45}
+table{border-collapse:collapse;font:16px/1.46 var(--sans);text-align:left;width:100%;margin:19px 0 27px;overflow-wrap:normal}th,td{border-bottom:1px solid var(--hair);vertical-align:top;padding:11px 12px 11px 6px}th{font-size:.92em;color:var(--accent);border-top:1.5px solid var(--accent)}td:first-child{font-weight:550}tbody tr:nth-child(even){background:#f2f4ed}.wrap{overflow-x:auto;margin:0 0 1rem}.wrap table{margin:0}details{padding:14px 0;border-top:1px solid var(--hair)}details:last-of-type{border-bottom:1px solid var(--hair)}summary{cursor:pointer;font-weight:600;font-size:16px;line-height:1.4;color:var(--accent)}details[open] summary{margin-bottom:15px}details p,details li{font-size:.94em}details h3,details h4{font-size:1.05em}blockquote{border-left:3px solid var(--clay);margin:1em 0;padding:1px 1em}blockquote p{margin:6px 0}
+.interactive{margin:25px 0 28px;background:#f1f4ed;padding:24px;border:1px solid var(--hair);border-radius:8px}.interactive h3{margin:0 0 6px;font-size:1.1em}.control{font-size:16px;line-height:1.4}.control p{font-size:15px;margin:10px 0 0;color:var(--soft)}fieldset{border:0;padding:0;margin:19px 0;display:flex;flex-wrap:wrap;gap:8px}legend{font-weight:650;padding:0 0 7px}label{position:relative;cursor:pointer}label input{opacity:0;position:absolute;width:1px;height:1px}label span{display:block;padding:9px 13px;border-radius:6px;background:#fff;border:1px solid #9eafa9;font-size:15px;font-weight:550}input:checked+span{background:var(--accent);color:white;border-color:var(--accent)}.twoup{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.side{padding:16px;background:var(--paper);border:1px solid var(--hair);border-radius:5px}.side b{font:700 14px var(--sans);color:var(--soft)}.result{padding:13px 0 6px;border-top:1px solid var(--hair);margin-top:11px;font:normal 23px var(--serif)}.hit{color:var(--accent)}.miss{color:var(--clay)}.dim{color:var(--soft)}.line{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:9px 0}.line span{white-space:nowrap;font-variant-numeric:tabular-nums}.skip{text-decoration:line-through;text-decoration-thickness:2px;color:#63716b}.note{min-height:3.25em;margin:1rem 0 0}.links{font-size:15px;color:var(--soft);margin-top:26px}footer{font-size:14px;padding:24px 0 50px}footer p{max-width:730px}small{font-family:var(--sans);color:var(--soft)}
+@media(max-width:630px){body{font-size:18px}header{padding:28px 0 22px}header p{font-size:1.04em}section{padding:29px 0}h2{font-size:1.55em}h3{font-size:1.09em}table{font-size:14px;overflow-wrap:anywhere}td,th{padding:9px 5px}.interactive{padding:14px 12px}.twoup{grid-template-columns:1fr;gap:9px}.side{padding:12px}.result{font-size:21px;margin-top:5px;padding:9px 0 0}.line{margin:6px 0}.control{font-size:15px}label span{padding:9px 10px;font-size:14px}li{margin:6px 0}ul,ol{padding-left:1.35rem}nav{font-size:14px}details p,details li{font-size:1em}.note{min-height:0}}
+@media print{body{font-size:11.5pt;background:white}header{background:white;color:var(--ink);padding:8px 0}header p,.tag{color:var(--ink)}h1{font-size:31pt}nav,.interactive,footer,details:not([open]){display:none}tr,th,blockquote{break-inside:avoid}section{padding:12px 0}h2,h3,h4{break-after:avoid}table{font-size:10pt}.wrap{overflow:visible}a{color:inherit}}
+.interactive h2{margin:0 0 .5em;font-size:1.4em}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><header id="top"><div><div class="tag">Computational Semantics &nbsp; / &nbsp; 28 December 2026</div><h1>What did the question require?</h1><p>Two histories leave the same age in common. What happens if we set one earlier example aside?</p><nav class="book" aria-label="Contents"><ol>
+<li><a href="#try">Try both histories</a></li>
+<li><a href="#research">What did the question require?</a></li>
+<li><a href="#method">What does a comparison establish?</a></li>
+</ol></nav></div></header>
+<main>
+<noscript><p>The controls require JavaScript. You can read the full study below.</p></noscript>
+<div class="interactive" id="try" hidden>
+<h2>Try both histories</h2>
+<div class="control">
+<p>Each number counts ticks back from delivery. The earlier opening has the greater age. The real sender is shown only to you.</p>
+<fieldset><legend>Which test delivery?</legend>
+<label><input name="probe" type="radio" value="65"><span>6 and 5 ticks</span></label>
+<label><input name="probe" type="radio" value="76" checked><span>7 and 6 ticks</span></label>
+</fieldset>
+<fieldset><legend>Which earlier examples count?</legend>
+<label><input type="radio" name="omit" value="0" checked><span>Both</span></label>
+<label><input type="radio" name="omit" value="1"><span>Set the first aside</span></label>
+<label><input type="radio" name="omit" value="2"><span>Set the second aside</span></label>
+</fieldset>
+<div aria-live="polite" aria-atomic="true">
+<div id="sender"></div>
+<div class="twoup" id="pair"></div>
+<div class="note" id="interpret"></div>
+</div>
+</div>
+</div>
+
+<section class="chapter" id="research">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="research--what-did-the-question-require">What did the question require?</h2>
+<p>28 December 2026 · Computational Semantics and Fable Inquiry</p>
+<p><a href="#top">Read offline and try the two histories</a> · Reports · <a href="#method">What the method can establish</a> · Plans, records and replay</p>
+<p><strong>Two records can agree about everything Ada can do with them now and disagree about what she could do if one earlier observation ceased to count.</strong> We can show exactly where this happens. We also found a way to retain the missing distinction for one kind of reconsideration without keeping every earlier example.</p>
+<p>The earlier results survived the comparisons below. The new results follow from changing one demand at a time. The investigator supplied those changes.</p>
+<h3 id="research--take-the-same-example-away">Take the same example away</h3>
+<p>In the late-reading study, two openings occur before a reading arrives. At its arrival, the age of an opening is the time elapsed since it occurred. The first might be seven ticks old and the second six. The recipient registers the ages. She lacks direct access to which opening released the reading.</p>
+<p>In one construction, for a fixed return pulse, Ada keeps only ages present in every earlier example. If an age matches a later opening, the corresponding record can enter the next activity. We gave her that operation. The ages in the table below are calculated from the actual recorded times.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Earlier examples</th>
+<th>History A</th>
+<th>History B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First example</td>
+<td>4 and 5</td>
+<td>4 and 5</td>
+</tr>
+<tr class="even">
+<td>Second example</td>
+<td>5 and 6</td>
+<td>5 and 7</td>
+</tr>
+<tr class="odd">
+<td>Age in both</td>
+<td>5</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+</div><p>Give both histories a delivery at which the first opening is six ticks old and the second is five. The second record is used in both. In this particular test, the earlier opening actually released the reading. The resulting use is wrong in both. <strong>A common age can differ from the time this reading travelled.</strong></p>
+<p>Now try a separate delivery with ages seven and six. Neither fits five. There is no attachment in either history.</p>
+<p>Suppose we set aside the first example and reconsider the second delivery. In A the remaining ages are five and six. Six fits the <strong>second</strong> opening. In B the remaining ages are five and seven. Seven fits the <strong>first</strong> opening. The real source for this delivery is the second in both histories. The reconsidered answers differ even though the physical event is unchanged.</p>
+<p>This is a calculation with the existing records. We can check it by looking up a repeated copy of the surviving example, because intersecting a set with itself leaves it unchanged. The six lines of evidence refer to the original table. The two tests are separate probes of the same earlier record. No withdrawal occurred inside the original machine.</p>
+<h4 id="research--why-no-further-example-could-have-recovered-this-difference">Why no further example could have recovered this difference</h4>
+<p>If the record now contains only five, adding another example can preserve five or leave the record empty. The same new input has the same effect on both histories. Repeat this argument after every further example. No length of that process can recover the difference between the two second examples. An empty intersection also stays empty for that pulse.</p>
+<p>There is an important limit in the other direction. Setting an earlier example aside <strong>cannot remove five</strong>. An age present in every example is still present in those that remain. Taking an example away can restore alternatives. For example, the recipient might retain the fact that five ticks elapsed while ceasing to use that fact to identify a sender. Forgetting one observation does not do that job by itself.</p>
+<h4 id="research--how-much-must-survive">How much must survive?</h4>
+<p>Keep the 18 allowed later probes. Require the exact set of matching openings each time. Every relevant age appears on a probe, and we can tell which opening was selected. Different sets of ages therefore have different possible consequences.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What the examiner may require from the same two earlier examples</th>
+<th style="text-align: right;">Distinguishable answer patterns</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All ordinary probes</td>
+<td style="text-align: right;">23</td>
+</tr>
+<tr class="even">
+<td>Also, any probe with the first example set aside</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr class="odd">
+<td>Also, any probe with either specified example set aside</td>
+<td style="text-align: right;">225</td>
+</tr>
+</tbody>
+</table>
+</div><p>There are 15 distinct earlier age pairs. An intersection is empty, one of seven possible single ages, or one of those 15 pairs. That gives 23. If either example may be omitted, the two requests reveal each original pair separately, in order. That gives 15 × 15. The intermediate case keeps the second pair and the ordinary intersection. For each second pair the intersection may be empty, the whole pair or a shared endpoint. There are 28 occurrences of endpoints also found in other pairs. That gives 30 + 28.</p>
+<p>These are distinctions between required answers. They are lower bounds on what an exact reader without other help must distinguish, under these demands. A table of replies shows sufficiency if any such table is permitted. The calculation says nothing about how the reader acquired its operations or which storage form it must use.</p>
+<h3 id="research--what-the-earlier-work-lets-us-simplify">What the earlier work lets us simplify</h3>
+<p>The earlier proposal for corrections already recorded which arrivals exclude a possibility. Narrow the demand to omitting at most one example named by the examiner. Start each comparison from the same original history.</p>
+<p>For each relevant age, what would a later request have to know?</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Earlier examples that ruled it out</th>
+<th>What to retain</th>
+<th>When the age is admitted</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>None</td>
+<td>It is present throughout</td>
+<td>Always</td>
+</tr>
+<tr class="even">
+<td>Exactly one</td>
+<td>Which example it was</td>
+<td>When that example is omitted</td>
+</tr>
+<tr class="odd">
+<td>At least two</td>
+<td>More than one</td>
+<td>Never under this demand</td>
+</tr>
+</tbody>
+</table>
+</div><p>The names of further exclusions can be forgotten here. One omission cannot remove two. Conversely, asking the ordinary question and each permitted single omission recovers precisely those distinctions when every age is testable.</p>
+<p>We checked every ordered triple of the 15 distinct pairs. There were 3,375 triples. For ordinary probes there were 23 different sets of answers. Permitting one named omission gave <strong>303</strong>. Permitting two gave <strong>3,375</strong>. These are new finite checks on a specified continuation. They do not license successive unrecorded deletions.</p>
+<p>Try the three pairs {1,4}, {2,5}, {3,6} and their reverse. No age occurs twice. A single omission leaves nothing common in either order. Omitting the first two together leaves {3,6} in one history and {1,4} in the other. The shorter record has discarded exactly what this new request needs.</p>
+<h3 id="research--how-changing-the-demand-changes-the-result">How changing the demand changes the result</h3>
+<h4 id="research--can-she-tell-that-agreement-was-never-broken">Can she tell that agreement was never broken?</h4>
+<p>Start with a known mark. Suppose an opportunity to read the next mark occurred, but its contents were missed. It might have been blank, a match or a difference. Now suppose two such opportunities were missed. In either case we cannot say whether the last mark agreed. We also cannot say whether agreement was unbroken.</p>
+<p>Now we learn that the last mark agreed. With one missed opportunity, agreement cannot have been broken and restored. With two it could have been. Storing “open” separately for the two answers erases the distinction.</p>
+<p>The original monitor already kept the combinations. The new check shows when that work matters. With four opportunities and any number of visible misses, preserving the full combinations takes seven distinguishable records if the original mark is known throughout, compared with six for the two separate answers. If the original mark is supplied only at the end, the counts are fourteen and eleven. We count the different answers a record must allow before that mark is supplied. With at most one miss the difference disappears.</p>
+<p>Even these figures can overstate a narrower job. If all we ask is whether agreement was unbroken given a final match, including a separate result when a final match was impossible, four replies suffice with a known mark. If another offer can still arrive, five distinguishable conditions are needed.</p>
+<h4 id="research--how-many-wrong-attachments-were-forced">How many wrong attachments were forced?</h4>
+<p>The earlier study counted 6,720 single attachments to the wrong opening in 93,312 deliberately constructed histories. It established that being right on one particular history forced a mistake on its indistinguishable partner.</p>
+<p>Consider a further demand. When a history has a constant journey time across all three episodes, require the correct single attachment if all constant histories with the same visible signals agree about the source. Allow the recipient to leave other cases unsettled. The examiner admits journeys of four, five or six ticks.</p>
+<p>Under that demand, <strong>5,760 wrong attachments are unavoidable</strong> for a fixed rule working from those signals alone. In 11,520 histories a single choice is compulsory even though each visible sequence permits opposite actual sources equally often. Half must be wrong. If no single answer were ever required, a rule that always declined would avoid every false single attachment.</p>
+<p>A rival given the duration range can suspend on the other 960 wrong attachments. That range was withheld from the earlier recipient. A second rival can make 49,920 further correct attachments whenever no constant history fits and the last delivery alone has just one physically possible source. So two procedures can make exactly the same number of forced mistakes and still leave different cases unsettled. Neither is credited to Ada. The numbers are consequences of a constructed family and a new obligation. They estimate no frequency in the world.</p>
+<h4 id="research--can-a-truthful-reading-require-more-to-be-remembered">Can a truthful reading require more to be remembered?</h4>
+<p>In a study of two occasions, a reader needs to know which pairs of unseen properties remain possible. A later reading may help only if it concerns the right occasion. Suppose one property is already known to be zero on the later occasion. A delayed zero could simply repeat that observation. A delayed one must come from the earlier occasion. The two values do different work.</p>
+<p>We considered all 15 nonempty collections of possible binary pairs and asked what must survive for every permitted comparison. With no later sample, eleven different records suffice. A guaranteed reading from the earlier occasion reduces this to nine. A guaranteed reading from either occasion, with the source unnamed, requires thirteen. Every case can still receive a zero that reveals nothing, so the original distinctions are needed. A one can expose a new difference. If a truthful notice can also name an earlier zero, all fifteen distinctions become necessary.</p>
+<p>That difference between thirteen and fifteen disappears on the five collections realised by the switches. Both versions require five there. The two specific calibration rounds in the later proposal need only two for this comparison. The larger result cannot be transferred without checking what the arrangement permits.</p>
+<h3 id="research--what-survives-in-the-theory">What survives in the theory</h3>
+<p>Sensing limits the differences that can enter. An observation can register a difference on an occasion. Perceptual organisation can make some combinations available for further activity and exclude others. These are still working roles. The comparisons do not establish that every architecture has three distinct parts, or that every registration is already a judgement.</p>
+<p>The practical question is what a later explainer might need. A common age can serve ordinary matching. A record of what ruled an age out can serve another operation. The ability to stop relying on a match while keeping the age is a third matter. No assumption about where an explanatory question originates is needed to tell these capacities apart.</p>
+<p><strong>The next comparison should keep the observation intact.</strong> Let the earlier match enter an activity. Change the condition under which the age was used as travel time. Check separately whether the elapsed interval remains usable, whether the old attachment continues to affect the activity, and whether an unrelated use survives. Before building it, identify who or what determines which dependence to suspend. Supplying that decision would permit a study of its consequences while leaving its origin open.</p>
+<p><a href="#method">What the method can establish</a> · Inspect and reproduce the comparisons</p>
+
+</section>
+<section class="chapter" id="method">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="method--what-does-a-comparison-establish">What does a comparison establish?</h2>
+<p>28 December 2026 · Method note</p>
+<p><a href="#research">Main result</a> · Records and checks · Edition guide</p>
+<h3 id="method--the-answer-key-can-be-wrong">The answer key can be wrong</h3>
+<p>A passenger loses a ticket through a hole in a borrowed coat. A practice exercise substitutes a deep pocket for a torn one. Its key assumes there is now no hole. Can a deep pocket have a hole?</p>
+<p>Depth concerns how far the pocket extends. A tear concerns its condition. There is no rule in the story that excludes their coexistence. An explicit sentence saying the pocket had no hole throughout the journey would create a real contradiction. Simply describing it as deep leaves room for the later discovery.</p>
+<p>The original exercise also asked about a loss of preparation or payoff. A reader could reasonably prefer the earlier warning given by a tear. The example settles the logical point about depth. It leaves the literary effect open.</p>
+<p>A disputed answer key is also a poor basis for discarding other observations. A shared label need not identify a single reader. An unsound exclusion rule by itself does not show that the reported outcomes would change.</p>
+<h4 id="method--forewarning-and-discovery">Forewarning and discovery</h4>
+<p>A comparison can draw attention to the risk of a loss that someone reading the story for the first time might only discover later. Reading either version first also gives away the ending of the other.</p>
+<p>Instead of changing the pocket again, change <strong>the hole</strong> to <strong>a hole</strong> at the moment of discovery. The first wording can suggest that the reader has already been told about the damage. The second gives the writer a way to introduce it there. If the writer wants forewarning, the earlier tear is useful. If the writer wants the danger discovered at the same moment as the passenger discovers it, the other version is worth trying. The proposed second edit has yet to be compared.</p>
+<p>A description of suspense cannot establish that anyone experienced it. For a claim about spontaneous anticipation, stop a fresh reader before the inspector appears and show only one version, without mentioning the pocket.</p>
+<h3 id="method--questions-from-computational-semantics">Questions from Computational Semantics</h3>
+<p>The working manuscript and Fable editions suggest several different questions.</p>
+<p><strong>What explains the result?</strong> Give the parts and show how they produce this difference or keep the answer fixed. A key can supply the very premise we thought we had discovered. Conversely a supplied rule can have consequences its designer failed to notice. The consequence remains available for criticism.</p>
+<p><strong>What has to stay?</strong> Try compensating elsewhere. A successful explanation must preserve the dependencies it claims, including shared demands. If one version meets the first demand and another meets the second, we still owe a version that can do both.</p>
+<p><strong>What was created?</strong> The manuscript conjectures that an elementary act of explanatory creativity makes a connection newly available and puts that very connection to work in an attempt to understand, question or explain. Changing a problem, supplying an objection or devising a way to investigate can do that work. An idea can be creative and false. A correct reply can repeat an instruction. An artist can make something without having an account of how it works. The wider claim about every kind of creativity remains open.</p>
+<p><strong>Where did the change come from?</strong> A successful act can suggest a new demand before anything has failed. A test can reveal what an earlier rule permits without explaining the origin of the rule. For an attribution, identify the participant, prior usable equivalents and the actual contribution made and consulted before the relevant decision. A later explanation may alter future work. It cannot cause an earlier decision.</p>
+<p>An explanation written afterwards can reconstruct a convincing sequence that never occurred. Look for a record of what was available and what was used before the decision.</p>
+<h3 id="method--checks-on-the-comparison">Checks on the comparison</h3>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What could go wrong</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A writer can name a change without ever making it.</td>
+<td>Put the replacement, derivation or test on the page. A proposal can still be useful without a reader.</td>
+</tr>
+<tr class="even">
+<td>A predicted outcome can match while its predicted reason or location fails.</td>
+<td>Preserve the forecast and check each consequential part, including the missed part.</td>
+</tr>
+<tr class="odd">
+<td>A wording rule can reject a sound reply and accept an unsupported assertion.</td>
+<td>Check files and versions mechanically. Examine the reasons separately.</td>
+</tr>
+<tr class="even">
+<td>Versions can differ in both their wording and the questions put to the reader.</td>
+<td>Do not attribute a change in the replies to wording alone.</td>
+</tr>
+<tr class="odd">
+<td>A successful test can be confused with a universal requirement.</td>
+<td>Check an actual smaller family, an alternative with the same permissions and the weakest demand that still matters.</td>
+</tr>
+</tbody>
+</table>
+</div><p>The earlier plan for corrections already recorded the sources of exclusions. <a href="#research--what-the-earlier-work-lets-us-simplify">The narrower calculation</a> identifies what can be discarded when only one named example can be omitted. A terminal answer and an ability to continue may require different distinctions. Two procedures can incur the same forced mistakes and still differ on when they leave the answer open.</p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main><script>const find = s => document.querySelector(s);
+const root = find('#try');
+function show(){
+ const skip = Number(find('[name="omit"]:checked').value);
+ const at = Array.from(find('[name="probe"]:checked').value, Number);
+ const real = at.indexOf(6);
+ find('#sender').textContent='Actual sender in both histories: the '+(real===0?'first':'second')+' opening. The journey took six ticks.';
+ const results=[];
+ find('#pair').innerHTML = [[[4,5],[5,6]],[[4,5],[5,7]]].map((history,i) => {
+   const kept=history.filter((v,k) => k+1 !== skip);
+   const ages=kept[0].filter(a=>kept.every(r=>r.includes(a)));
+   const used=at.map((a,j)=>ages.includes(a)?j:-1).filter(j=>j>=0);
+   const key=used.join('');
+   results.push(key);
+   const text={'':'Neither opening','0':'First opening','1':'Second opening','01':'Both openings'}[key];
+   const flag=used.length===1 ? (used[0]===real ? 'hit':'miss') : 'dim';
+   const why=used.length===1 ? (used[0]===real?'Actual sender':'Other opening') : (used.length===2?'Two possibilities':'No matching age');
+   return '<div class="side"><b>HISTORY '+('AB'[i])+'</b>'+history.map((pair,k)=>'<div class="line '+(k+1===skip?'skip':'')+'">'+(k===0?'First':'Second')+' example<span>'+pair.join(' and ')+'</span></div>').join('')+'<div class="line">Kept<span>'+ages.join(' and ')+'</span></div><div class="result '+flag+'">'+text+'</div><span class="'+flag+'">'+why+'</span></div>';
+ }).join('');
+ const note = skip===1 ? (at[0]===7?'The same instruction and the same delivery give opposite attachments. The common age alone had lost the distinction.':'Removing an example can bring back a second possibility. Five still fits in both histories.') : skip===2?'The two histories have the same first example. Keeping it alone cannot separate them.':'Both histories keep five. Set the first example aside to see what this record leaves out.';
+ find('#interpret').textContent=note;
+}
+root.hidden=false; root.addEventListener('change',show); show();
+</script></body></html>

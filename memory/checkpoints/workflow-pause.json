@@ -1,0 +1,36 @@
+{
+  "id": "workflow-pause",
+  "parents": [
+    "potential-reported"
+  ],
+  "action": "pause",
+  "note": "Evaluate the last half-day of practice before any further perception investigation.",
+  "focus": "workflow-check",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "workflow-check": {
+      "title": "Does challenging the question and proposed tests sooner change what they can decide?",
+      "why": "Evaluate the last half-day of practice before any further perception investigation.",
+      "state": "active",
+      "last": "The audit trial ended without changing 1.1a. The retrospective question and comparison have been examined.",
+      "next": "Check the early and late decisions against the recorded machinery. If the change earns a limited recommendation, prepare an independent portable workflow and the active audit edition.",
+      "test": "An older sufficient proposal, a defect surviving use, or a shifted matching rule limits the comparison.",
+      "depends": [
+        "theory-first",
+        "audit-check-boundary",
+        "audit-rule"
+      ],
+      "refs": [
+        "agenda/workflow-review.md",
+        "reports/workflow-review/test.md"
+      ]
+    }
+  },
+  "told": []
+}

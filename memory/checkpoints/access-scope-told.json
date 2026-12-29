@@ -1,0 +1,14 @@
+{
+  "id": "access-scope-told",
+  "parents": [
+    "access-scope-read"
+  ],
+  "action": "tell",
+  "note": "Explained that a saved visit report could distinguish the histories if later made available, however long the delay.",
+  "focus": "before-a-row",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "future-access"
+  ]
+}

@@ -2,15 +2,67 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
-## Can a reading survive withdrawal of its use?
+## How does a connection first become available?
 
-**Proposed return.** The [shutter proposal](receipt.md) already asked whether a recipient can withdraw one use of a reading and retain another. Its [examiner calculation](../experiments/receipt-logic/README.md) grants a shared marker. In a different setting the [new recipient](../experiments/late-reading/README.md) has now formed a connection from measured intervals. Five ticks really elapsed since a particular opening even when the delayed value travelled for six. This gives the old question a case with a different starting point.
+**Proposed for review.** In [the latest study](../reports/one-or-two/README.md) the designer gave Ada a fixed set of possible connections. A further operation could use any selection of them without a special monitor for each group. That result [already follows for this class](../reports/one-or-two/retaining.md). Asking again whether each new selection requires its own circuit would duplicate it.
 
-Start from the two [matched histories](../experiments/late-reading/evidence/pairs/witness.csv), rows 2 and 15. The extra contact in the completed tests came **before** the later use. This time let the combination enter an ongoing activity first. Only then open twice at a different spacing. A new example can leave no common duration. The conflict by itself does not tell us which earlier use, if any, was wrong.
+First distinguish three cases. A fixed route opens. A new relation is made between previously available contents. A new kind of relation becomes usable. Find which distinction, if any, actually matters to an ongoing comparison. Examine [the earlier circle](../reports/count-together/argument.md) and [the new device](../reports/one-or-two/mechanism.md) before adding work. A fixed general rule could form particular connections in practice. A prearranged list might give identical answers. Specify what changes in the recipient and what access could separate those accounts. If the distinction exists only in the investigator’s description, revise the question. No trial is specified.
 
-Compare a copy that retains only the set of common ages with one that retains the openings contributing each age and distinguishes a measured interval from a use of that interval. Take away the original displays. Arrange one later operation that still needs the interval itself, one that uses the proposed attachment and one unrelated control. Check which acts continue, which are suspended, and whether an independent restoration can reinstate the affected use. Retain a case in which a constant duration of five actually obtained earlier. A general reset, fresh access to every display or an examiner signal naming the wrong source would defeat the intended distinction.
+## What could distinguish one enduring switch from two?
 
-This remains a proposal. Specify the two histories, the means of restoration and the predicted acts before running it. Automatic handling of a conflict does not require the recipient to diagnose a mistake or originate a question. The earlier investigation of criticism stays separate.
+**Reviewed and narrowed.** The [review](../reports/one-or-two/question.md) shows that the two passive wires alone allow exactly the same finite reports in both arrangements under the previous rules. One switch that drops can defeat the inferred order. Two switches with the right restriction can preserve it. What matters to a particular use can come apart from counting the switches. Reopen the question of identity if there is a use that specifically depends on the difference, a criterion for it and access capable of separating the alternatives.
+
+[Plan and falsifying conditions](one-or-two.md) · [Result and corrections](../reports/one-or-two/results.md) · [What actually passed](../reports/before-a-row/results.md) · [Earlier plan](before-a-row.md)
+
+## What makes two readings count together?
+
+**Completed between displays under specified rules.** [The new study](../reports/count-together/README.md) holds both earlier candidates fixed. A third contact can change which one has to enter the new comparison. [An earlier sound example](../reports/count-together/argument.md) already showed how a timing pattern can do this without an address. [Initial argument and amended checks](count-together.md) · [Results](../reports/count-together/results.md)
+
+[The separate-arrival study](../reports/before-a-row/README.md) now answers this under a different set of conditions. The [order-only limit](../reports/count-together/argument.md) still applies when reports have no such persistent common condition.
+
+## What difference does a missing reading make?
+
+**Third inquiry completed on existing material.** [Was there another occasion?](../reports/a-missing-occasion/README.md) separates [renewal](../reports/a-missing-occasion/renewal.md), [expenditure](../reports/a-missing-occasion/inside.md) and [loss](../reports/a-missing-occasion/pairing.md). The [original comparison](../reports/perception-agenda/programme.md#3-risk-the-missing-reading-account-on-an-independently-described-recipient) has no independently matched recipient among those examined. The nearest one can [form an intermediate combination and discard it](../reports/a-missing-occasion/rivals.md). Reopen the exact problem if a candidate already handles unmarked loss, ordinarily uses both streams and can distinguish disagreement from conflict. The clock and colour proposals remain unrun.
+
+## Which earlier contribution did two activities share?
+
+**Second inquiry completed.** [Can Ada use the same past twice?](../reports/one-selection/README.md) traces one accepted assignment through two later registrations. The [other cases](../reports/one-selection/other-uses.md) distinguish using a saved age, keeping a mark with its continuation and sending an expression whose reply may come too late to matter. [Equal reports can conceal different futures and the converse can also hold](../reports/one-selection/survival.md). The [colour and strength comparison](whose-past.md) remains a separate proposal.
+
+The conclusion about the [subject of a reading](../reports/about-an-opening/README.md) stands. The procedure uses an address. Whether it reported the actual sender remains open. These are separate questions.
+
+## Which observations belong to one occasion?
+
+**First inquiry completed.** [The proposed theory](../reports/perception-agenda/README.md) distinguishes the difference a contact can supply, the application a recipient makes of it and the organisation of possible subjects and relations. The [programme](../reports/perception-agenda/programme.md#the-work-to-do-next-in-order) starts with two interpretations of the same practice. Which part of its history made the opening that released a reading the subject of an observation? Use the existing records first. Specify the rival, the scope, what could go wrong with each explanation and when the material cannot discriminate.
+
+[Limits on a waiting record](../reports/perception-agenda/waiting.md) · [What a later use can reveal](../reports/perception-agenda/timing.md) · [Review and corrections](../reports/perception-agenda/review.md)
+
+## What would make the intervals comparable?
+
+**Deferred.** Return when a specified perceptual use depends on comparing durations across occasions and changing the reference could separate the surviving accounts.
+
+[The answer before experimentation](../reports/comparable-intervals/README.md) qualifies the [first answer](../reports/comparable-intervals/first-answer.md). Checking two clocks against one another even during both activities can miss a change affecting both. The deferred comparison holds the counts fixed and changes both clocks together. Vary the travel time of a separate signal independently. Identify which contact, if any, separates the two histories. Keep association with the right reference separate from stability of the reference. [What the readers found](../reports/comparable-intervals/audit.md) · [What could be lost earlier](../reports/comparable-intervals/retention.md)
+
+### Starting point
+
+A later activity [used a mark after the original distinction had disappeared](../reports/passage/README.md). We supplied its comparison of corresponding ticks. Keep a four in each episode and vary the length of a tick. What in the activity can make equal local counts stand for equal durations? Can the relation fail without affecting anything the recipient receives? [Proposed comparison](before-alignment.md)
+
+## When does a later use need more information?
+
+[The new comparison](../reports/shared-example/README.md) holds the local tick correspondence fixed. When the two reports still draw on one common example, a comparison is possible with six message values per receipt. Once the last shared example drops out, the required number becomes 21. A particular false match, [three with seven](../reports/shared-example/review.md), is forced if a six-value rule for the short case is used unchanged and receives no other signal. This refines the earlier question about a later use. The proposed comparison of the clocks remains distinct.
+
+[Original predictions](before-shared-example.md) · [Try three studies offline](../reports/shared-example/Read.html) · [Proof and cases](../experiments/shared-example/README.md)
+
+## What reached the next activity?
+
+Two histories gave the same earlier comparisons. In [the one continuation that actually occurred](../reports/passage/README.md), the next contact determined which recipient, if any, received a difference. A further contact removed the distinction from the original process. Exchanging only the marks already saved by a second activity exchanged which lamp lit. [The review](../reports/passage/review.md) separates this dependence from identifying which history occurred.
+
+[Predictions](before-passage.md) · [Try both studies offline](../reports/passage/Read.html) · [Evidence and replay](../experiments/one-path/README.md)
+
+## Which use stopped?
+
+The [after-use study](../reports/after-use/README.md) answered the timing version of the earlier withdrawal proposal. The measured interval remained active when one pairing stopped. The same conflict could stop a correct or an incorrect use. An activity could also [miss the conflict](../reports/after-use/review.md) entirely. The original [separately marked shutter proposal](receipt.md) remains a different construction.
+
+[First plan](before-after-use.md) · [Matched histories](../experiments/after-use/evidence/order.txt) · [Study evidence](../experiments/after-use/README.md) · [The fixed-window argument](../reports/after-use/limits.md)
 
 ## Completed timing comparison
 

@@ -1,0 +1,26 @@
+{
+  "id": "workflow-reviewed",
+  "parents": [
+    "workflow-pause"
+  ],
+  "action": "review",
+  "note": "Checked the revised verdict, the first-use comparisons and practical limits of the kit. No change to the next research question.",
+  "focus": "workflow-check",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "workflow-scope",
+    "checked": [
+      "workflow-comparison",
+      "workflow-scope"
+    ],
+    "retained": [],
+    "affected": [
+      "workflow-comparison",
+      "workflow-scope"
+    ]
+  }
+}

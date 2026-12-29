@@ -1,0 +1,219 @@
+{
+  "plan": "agenda/one-or-two.md revision 3 at a708c31",
+  "key": "+ rise, = same change, - drop, ! release, > passage. A-B goes from A through B.",
+  "one_history_bits": "shared, closing, succession, L before R in this history",
+  "two_history_bits": "shared, closing, succession, each in order [1,1] [2,2] [1,2]",
+  "two_count_bits": "possible separately on [1,1] [2,2] [1,2] in the same background",
+  "one": {
+    "sites": [
+      "L",
+      "X",
+      "Y",
+      "R",
+      "N"
+    ],
+    "primary": [
+      "L-X",
+      "Y-R"
+    ],
+    "primary_event_orders_by_joined_pairs": {
+      "0": 630,
+      "1": 8
+    },
+    "distinct_rise_orders_including_joins": 34,
+    "backgrounds": 6561,
+    "consistent": 2656,
+    "inconsistent": 3905,
+    "comparisons_on_consistent_backgrounds": 21248,
+    "disagreements": 0,
+    "by_requirement": {
+      "shared": {
+        "impossible": 2304,
+        "optional": 352,
+        "forced": 0
+      },
+      "closing": {
+        "impossible": 1888,
+        "optional": 352,
+        "forced": 416
+      },
+      "succession": {
+        "impossible": 416,
+        "optional": 1824,
+        "forced": 416
+      },
+      "L_before_R": {
+        "impossible": 416,
+        "optional": 352,
+        "forced": 1888
+      }
+    },
+    "witnesses_by_extra_reports_then_history_bits": {
+      "none": {
+        "0011": "+L +Y +N !L-X >L-X +X !Y-R >Y-R +R",
+        "0001": "+L +Y +N !L-X !Y-R >L-X +X >Y-R +R",
+        "0111": "+L +N !L-X >L-X +X +Y !Y-R >Y-R +R",
+        "0000": "+Y +N !Y-R >Y-R +R +L !L-X >L-X +X",
+        "1111": "+L +N !L-X >L-X +X=Y !Y-R >Y-R +R"
+      },
+      "N-Y X-N": {
+        "0111": "+L !L-X >L-X +X !X-N >X-N +N !N-Y >N-Y +Y !Y-R >Y-R +R"
+      },
+      "N-X Y-N": {
+        "0011": "+L +Y !Y-N >Y-N +N !N-X >N-X !L-X >L-X +X !Y-R >Y-R +R",
+        "0001": "+L +Y !Y-N >Y-N +N !N-X >N-X !L-X !Y-R >L-X +X >Y-R +R",
+        "0000": "+Y !Y-N >Y-N +N !N-X >N-X !Y-R >Y-R +R +L !L-X >L-X +X"
+      },
+      "L-R": {
+        "0011": "+L !L-R >L-R +Y +N !L-X >L-X +X !Y-R >Y-R +R",
+        "0001": "+L !L-R >L-R +Y +N !L-X !Y-R >L-X +X >Y-R +R",
+        "0111": "+L !L-R >L-R +N !L-X >L-X +X +Y !Y-R >Y-R +R",
+        "1111": "+L !L-R >L-R +N !L-X >L-X +X=Y !Y-R >Y-R +R"
+      },
+      "R-L": {
+        "0000": "+Y +N !Y-R >Y-R +R !R-L >R-L +L !L-X >L-X +X"
+      }
+    }
+  },
+  "two": {
+    "sites": [
+      "L",
+      "X1",
+      "Y1",
+      "X2",
+      "Y2",
+      "R"
+    ],
+    "primary": [
+      "L-X1",
+      "Y1-X2",
+      "Y2-R"
+    ],
+    "primary_event_orders_by_joined_pairs": {
+      "00": 34650,
+      "01": 330,
+      "10": 330,
+      "11": 1
+    },
+    "distinct_rise_orders_including_joins": 111,
+    "backgrounds": 531441,
+    "consistent": 96832,
+    "inconsistent": 434609,
+    "comparisons_on_consistent_backgrounds": 871488,
+    "disagreements": 0,
+    "by_requirement": {
+      "shared": {
+        "111": 1024,
+        "100": 10036,
+        "000": 75532,
+        "110": 204,
+        "010": 10036
+      },
+      "closing": {
+        "111": 4096,
+        "100": 22324,
+        "110": 204,
+        "010": 22324,
+        "000": 47884
+      },
+      "succession": {
+        "111": 62528,
+        "100": 14336,
+        "110": 4608,
+        "010": 14336,
+        "000": 1024
+      }
+    },
+    "witnesses_by_extra_reports_then_history_bits": {
+      "Y2-X1": {
+        "000000111": "+L +Y1 +Y2 !Y2-X1 >Y2-X1 !L-X1 >L-X1 +X1 !Y1-X2 >Y1-X2 +X2 !Y2-R >Y2-R +R",
+        "000000100": "+L +Y1 +Y2 !Y2-X1 >Y2-X1 !L-X1 >L-X1 +X1 !Y1-X2 !Y2-R >Y1-X2 +X2 >Y2-R +R",
+        "000000010": "+L +Y1 +Y2 !Y2-X1 >Y2-X1 !L-X1 !Y1-X2 >L-X1 +X1 >Y1-X2 +X2 !Y2-R >Y2-R +R",
+        "000000000": "+L +Y1 +Y2 !Y2-X1 >Y2-X1 !L-X1 !Y1-X2 >L-X1 +X1 !Y2-R >Y1-X2 +X2 >Y2-R +R",
+        "000010111": "+L +Y1 !L-X1 >L-X1 !Y1-X2 >Y1-X2 +X2 +Y2 !Y2-X1 >Y2-X1 +X1 !Y2-R >Y2-R +R",
+        "000010010": "+L +Y1 !L-X1 !Y1-X2 >L-X1 >Y1-X2 +X2 +Y2 !Y2-X1 >Y2-X1 +X1 !Y2-R >Y2-R +R",
+        "000100111": "+L +Y2 !Y2-X1 >Y2-X1 !L-X1 >L-X1 +X1 +Y1 !Y1-X2 >Y1-X2 +X2 !Y2-R >Y2-R +R",
+        "000100100": "+L +Y2 !Y2-X1 >Y2-X1 !L-X1 >L-X1 +X1 +Y1 !Y1-X2 !Y2-R >Y1-X2 +X2 >Y2-R +R",
+        "010010111": "+L +Y1 !L-X1 >L-X1 !Y1-X2 >Y1-X2 +X2=Y2 !Y2-X1 >Y2-X1 +X1 !Y2-R >Y2-R +R",
+        "010010010": "+L +Y1 !L-X1 !Y1-X2 >L-X1 >Y1-X2 +X2=Y2 !Y2-X1 >Y2-X1 +X1 !Y2-R >Y2-R +R",
+        "100100111": "+L +Y2 !Y2-X1 >Y2-X1 !L-X1 >L-X1 +X1=Y1 !Y1-X2 >Y1-X2 +X2 !Y2-R >Y2-R +R",
+        "100100100": "+L +Y2 !Y2-X1 >Y2-X1 !L-X1 >L-X1 +X1=Y1 !Y1-X2 !Y2-R >Y1-X2 +X2 >Y2-R +R"
+      },
+      "R-L": {
+        "000000010": "+Y1 +Y2 !Y1-X2 >Y1-X2 +X2 !Y2-R >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1",
+        "000000000": "+Y1 +Y2 !Y1-X2 !Y2-R >Y1-X2 +X2 >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1",
+        "000000100": "+Y1 +Y2 !Y2-R >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1 !Y1-X2 >Y1-X2 +X2",
+        "000010010": "+Y1 !Y1-X2 >Y1-X2 +X2 +Y2 !Y2-R >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1",
+        "000100100": "+Y2 !Y2-R >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1 +Y1 !Y1-X2 >Y1-X2 +X2",
+        "010010010": "+Y1 !Y1-X2 >Y1-X2 +X2=Y2 !Y2-R >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1",
+        "100100100": "+Y2 !Y2-R >Y2-R +R !R-L >R-L +L !L-X1 >L-X1 +X1=Y1 !Y1-X2 >Y1-X2 +X2"
+      },
+      "X2-L": {
+        "000000010": "+Y1 +Y2 !Y1-X2 >Y1-X2 +X2 !X2-L >X2-L +L !L-X1 >L-X1 +X1 !Y2-R >Y2-R +R",
+        "000000000": "+Y1 +Y2 !Y1-X2 !Y2-R >Y1-X2 +X2 !X2-L >X2-L +L !L-X1 >L-X1 +X1 >Y2-R +R",
+        "000010010": "+Y1 !Y1-X2 >Y1-X2 +X2 !X2-L >X2-L +L +Y2 !L-X1 >L-X1 +X1 !Y2-R >Y2-R +R",
+        "010010010": "+Y1 !Y1-X2 >Y1-X2 +X2=Y2 !X2-L >X2-L +L !L-X1 >L-X1 +X1 !Y2-R >Y2-R +R"
+      }
+    }
+  },
+  "fixed_ends_with_L_to_R": {
+    "incoming_passes_before_outgoing_release": "+L !L-R >L-R +Y +N !L-X >L-X +X !Y-R >Y-R +R",
+    "overlap": "+L !L-R >L-R +Y +N !L-X !Y-R >L-X +X >Y-R +R",
+    "outgoing_passes_before_incoming_release": "+L !L-R >L-R +Y +N !Y-R >Y-R !L-X >L-X +X +R"
+  },
+  "matched_direction_records": {
+    "ordinary": {
+      "actions": "+L !L-X >L-X +X=Y !Y-R >Y-R +R",
+      "directions_delivered": [
+        "L-X",
+        "Y-R"
+      ]
+    },
+    "two_under_common_control": {
+      "actions": "+L !L-X >L-X +X=Y !Y-R >Y-R +R",
+      "directions_delivered": [
+        "L-X",
+        "Y-R"
+      ]
+    },
+    "separate": {
+      "actions": "+L !L-X >L-X +X +Y !Y-R >Y-R +R",
+      "directions_delivered": [
+        "L-X",
+        "Y-R"
+      ]
+    },
+    "split_with_return": {
+      "actions": "+Y !Y-R >Y-R +R !R-L >R-L +L !L-X >L-X +X",
+      "directions_delivered": [
+        "L-X",
+        "Y-R",
+        "R-L"
+      ]
+    },
+    "drop_with_return": {
+      "actions": "+X=Y !Y-R >Y-R +R !R-L >R-L +L -X=Y !L-X >L-X +X=Y",
+      "directions_delivered": [
+        "L-X",
+        "Y-R",
+        "R-L"
+      ]
+    },
+    "reversed_inlet_with_return": {
+      "actions": "+X=Y !Y-R >Y-R +R !R-L >R-L !X-L >X-L +L",
+      "directions_delivered": [
+        "L-X",
+        "Y-R",
+        "R-L"
+      ]
+    }
+  },
+  "scope": [
+    "Every free unordered pair has one direction or neither. All primary reports are present.",
+    "Only proposed pairs may share rises. Other rises and all pulse events are distinct.",
+    "Extra pulses can be inserted between rises. Delivery can be delayed arbitrarily.",
+    "The matched records compare directions alone. The common control supplies the same change.",
+    "Drop and reversed wiring are separate exceptions to persistence and faithful inlets.",
+    "No receiver operations, deadlines, repeated reports or longer chains tested here."
+  ]
+}

@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<title>What was the reading about? · Fable Inquiry</title>
+<style>
+:root{--bg:#fdfcf8;--text:#162e3c;--fore:#425966;--accent:#00675e;--line:#c2d5d3;--pale:#eef5f1;--label:#934024;--panel:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:1.14rem/1.63 Georgia,"Noto Serif",serif;overflow-wrap:anywhere}
+main,header,nav{margin:auto;width:min(44rem,90vw)}
+header{padding:3.2rem 0 1.7rem}
+h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw + 1em,3.4rem);letter-spacing:-.036em;margin:1.15rem 0 1.2rem}
+h2{font-size:clamp(1.65rem,3vw + .4em,2.35rem);letter-spacing:-.022em;margin:1rem 0}
+h3{font-size:1.38rem;color:var(--accent);margin:1.9rem 0 .7rem}
+h4{font-size:1.15rem}
+p{margin:.8rem 0 1.05rem}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:1px}
+a:hover,a:focus{color:var(--label)}
+nav,.meta,.top,.small,table,figcaption,summary,aside,footer{font:1rem/1.5 system-ui,sans-serif}
+.meta{font-size:.81rem;letter-spacing:.115em;color:var(--label);text-transform:uppercase;font-weight:700}
+.top{display:flex;justify-content:space-between;gap:.7rem;align-items:baseline}
+.top a{font-size:.9rem;white-space:nowrap}
+nav{border-block:1px solid var(--line);padding:1.1em 0 1.4em}
+nav ol{display:grid;grid-template-columns:1fr 1fr;gap:.45rem 2rem;list-style:none;padding:0;margin:0}
+nav li a{display:block;text-decoration:none;padding:.52rem .2rem;border-bottom:1px solid var(--line)}
+nav span{display:inline-block;min-width:2.2rem;font-size:.82em;color:var(--fore);font-variant-numeric:tabular-nums}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+section:target{border-top:3px solid var(--accent)}
+:target{scroll-margin-top:1rem}
+li{margin:.35rem 0}
+ul,ol{padding-left:1.6em}
+aside,blockquote,pre{background:var(--pale);border-left:3px solid var(--accent);padding:1em 1.2em;margin:1.4rem 0}
+blockquote p{margin:0}
+code{font: .88em/1.55 ui-monospace,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font-size:1rem}
+.scroll{overflow-x:auto;margin:1.4rem 0;border:1px solid var(--line);border-radius:.25rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:20rem;background:var(--panel);overflow-wrap:normal}
+table th,td{text-align:left;padding:.6rem .75rem;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#183749;color:#fff}
+tr:nth-child(even){background:var(--pale)}
+tr:last-child td{border-bottom:0}
+small,.small{color:var(--fore);font-size:.94rem}
+footer{padding:2rem 0 5rem}
+@media(max-width:650px){nav ol{grid-template-columns:1fr;gap:0}header{padding-top:1.7rem}body{font-size:1.07rem}nav li a{padding:.45em .1em}section{padding:1.6em 0}.scroll{margin:1em 0}td,th{font-size:.88rem}th,td{padding:.53rem}h3{font-size:1.26rem}.meta{font-size:.74rem}}
+@media(prefers-color-scheme:dark){:root{--bg:#111f26;--text:#e8f0ee;--fore:#b8ccca;--accent:#81dac7;--line:#3e575f;--pale:#1c3339;--panel:#14272e;--label:#ffbb94}}
+@media print{*{color:#111!important;background:white!important}body{font-size:11pt}main,header,nav{width:100%}section{break-before:page}h2,h3,h4{break-after:avoid}.scroll{overflow:visible}table{font-size:9pt}tr{break-inside:avoid}.top a,footer{display:none}}
+
+.desc{max-width:36em;font-family:system-ui,sans-serif;font-size:1.15rem;line-height:1.5}
+em{font-style:italic}
+.path{font-family:ui-monospace,monospace;font-size:.91rem}
+a.ref{font: .91em/1.2 system-ui,sans-serif}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--label)}
+details{margin:1.2rem 0}summary{font-weight:bold;color:var(--accent);cursor:pointer}
+h3{border-top:1px solid var(--line);padding-top:1.1rem}
+.journey td{text-align:center;min-width:3.5em;font-variant-numeric:tabular-nums}
+.journey td:first-child{text-align:left}
+.aids{display:flex;justify-content:space-between;gap:1em;font: .9rem/1.45 system-ui,sans-serif}
+small{display:block;font-size:.95rem}
+pre{padding:.85em 1em}
+.grid{white-space:pre;overflow-x:auto}
+.sequence{display:grid;grid-template-columns:repeat(4,1fr);padding:0;list-style:none;font:1rem/1.45 system-ui,sans-serif;gap:.55rem}
+.sequence li{border-top:3px solid var(--accent);background:var(--pale);padding:.9rem .2rem;text-align:center;margin:0}
+.sequence li b{display:block;color:var(--accent);margin-bottom:.28rem}
+details.history{border:1px solid var(--line);padding:.7rem 1rem;border-left:3px solid var(--label)}
+.history+details.history{border-left-color:var(--accent)}
+.history summary{font-weight:650;padding:.35rem 0}
+.history p:last-child{margin-bottom:.55rem}
+@media(max-width:570px){.sequence{grid-template-columns:1fr 1fr} .top{align-items:start}}
+sup{font-size:.69em;vertical-align:super;line-height:0}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><header id="top"><div class="meta">Fable Inquiry &nbsp; / &nbsp; 29 December 2026</div>
+<h1>What was the reading about?</h1>
+<p class="desc">A delayed reading came from the first opening. Ada used the second record. What would make this a mistake for Ada?</p>
+<small>Existing records and new deductions. No new experiment was run.</small>
+</header><nav class="book" aria-label="Contents"><ol>
+<li><a href="#one-example">Compare two openings</a></li>
+<li><a href="#start">What was the reading about?</a></li>
+<li><a href="#cases">What changed hands?</a></li>
+<li><a href="#history">What was the operation made to do?</a></li>
+<li><a href="#ground">Where the Semantics helps, and where I would press it</a></li>
+<li><a href="#catches">How could a source begin to matter?</a></li>
+<li><a href="#pair">Can a complete history leave the subject unsettled?</a></li>
+<li><a href="#decision">Whose error, and in what respect?</a></li>
+<li><a href="#sources">How to check the argument</a></li>
+<li><a href="#review">What the objections changed</a></li>
+</ol></nav>
+<main>
+<section id="one-example">
+<div class="top"><div class="meta">Two openings &nbsp; / &nbsp; One arrival</div><a href="#top">Contents ↑</a></div>
+<h2>Which opening sent the reading?</h2>
+<p>One item has properties <b>01</b>. The other has properties <b>11</b>. The first digit arrives immediately. The second travels from just one of the two openings. Both can send a 1.</p>
+<div class="meta">What Ada receives</div>
+<ol class="sequence"><li><b>Tick 0</b>First value 0</li><li><b>Tick 2</b>Next value 1</li><li><b>Tick 6</b>Delayed 1</li><li><b>Tick 10</b>Pulse returns</li></ol>
+<p>Ada sends the pulse as soon as the delayed 1 arrives. It returns four ticks later. At delivery the first record was six ticks old and the second was four. Reusing an earlier relation of equal durations gives <strong>the second record</strong>.</p>
+<p>Keep those signals and the two items fixed. Open either saved case to see where the 1 came from.</p>
+<details class="history" open><summary>0805 · The first opening sent it</summary><p>The reading left at tick 0 and travelled for six ticks. The later pulse took only four. Ada used the 1 from the second record with the delayed 1 from the first opening.</p><p><strong>The properties of the sender were 01.</strong> The properties used were 11.</p></details>
+<details class="history"><summary>0811 · The second opening sent it</summary><p>The reading left at tick 2 and travelled for four ticks. The pulse also took four. Ada used the 1 from the second record with the delayed 1 from the second opening.</p><p><strong>The properties of the sender were 11.</strong> The properties used were 11.</p></details>
+<p>Even the silent intervals agree. The first difference above is available to us through the outside record.</p>
+<div class="aids"><a href="#start">Read the argument</a><a href="#cases">See the four cases →</a></div>
+</section>
+
+<section class="chapter" id="start">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="start--what-was-the-reading-about">What was the reading about?</h2>
+<p>Computational Semantics and Fable Inquiry · 29 December 2026 · A theory note on the two openings</p>
+<p>PDF · <a href="#top">Offline reader</a> · Text · <a href="#cases">Read in sequence</a> · <a href="#history">Preparation</a> · <a href="#ground">The manuscript</a> · <a href="#catches">A possible origin</a> · <a href="#pair">A counterexample</a> · <a href="#decision">What changes</a> · <a href="#sources">Sources</a> · <a href="#review">Corrections and limits</a></p>
+<h3 id="start--the-difficulty">The difficulty</h3>
+<p>In case 0805 the first opening sent a delayed reading. Applying the earlier table of equal durations, Ada used it with her second record. She put together 11. The item at the first opening was 01. I’ll call the index that directs the next operation to a particular record its <strong>address</strong>.</p>
+<p><strong>What did Ada get wrong?</strong></p>
+<p>Suppose her operation was meant to pass on every record that met a timing condition. Only the second met it. Her operation did exactly what it was meant to do.</p>
+<p>Now suppose we establish that her operation really did concern the source. It might still have been meant to indicate <strong>which openings could have sent the reading if a previously measured relation still held</strong>. It could do that perfectly when the relation failed.</p>
+<p>The second address would give a false answer to <em>which opening sent this reading?</em> We still have to show that it gave any answer to that particular question.</p>
+<h3 id="start--my-answer">My answer</h3>
+<p><strong>An automatic distinction can acquire a particular use through its history, without the recipient first having to explain anything.</strong> We can specify a physical process that keeps one way of routing a signal because it reaches the source.</p>
+<p>I think there is a step missing even before we get to judgement. We need to explain <strong>what each use commits the recipient to, if anything</strong>. A direction to use a record and a report of origin have different conditions of success. The same operation could do both.</p>
+<p>The <a href="#cases">saved cases</a> establish which record Ada used. The <a href="#history">preparation</a> establishes that the source mattered to the investigation from the beginning. It leaves open whether this particular operation was responsible for identifying the actual source when timing misled it.</p>
+<p>Our prediction of a combination across occasions stands. I would qualify the further claim that we demonstrated a perceptual illusion for Ada.</p>
+<p>This is a reading of existing records and an argument on paper. No new experiment or replay ran.</p>
+
+</section>
+<section class="chapter" id="cases">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="cases--what-changed-hands">What changed hands?</h2>
+<p><a href="#start">Opening question</a> · <a href="#history">Two explanations</a> · <a href="#sources">Check the record</a></p>
+<h3 id="cases--keep-even-the-two-items-fixed">Keep even the two items fixed</h3>
+<p>Each item has two properties. Write <strong>01</strong> for an item with first property 0 and second property 1. At each of two openings the first property reaches Ada immediately. Just one opening sends its second property down a path. We can inspect the shutter that let it through. Ada cannot.</p>
+<p>Take items <strong>01</strong> and <strong>11</strong>. The first opening occurs at tick 0 and the second at tick 2. Either can send a 1 that arrives at tick 6. From the first it takes six ticks. From the second it takes four. The journey over, Ada sends a pulse. The duration of this new trip can differ from the old one.</p>
+<p>On arrival of the delayed 1, the two records are six and four ticks old. Their ages are held there. Use the earlier table in which journeys of four, five and six ticks were each followed by an equally long pulse. So a pulse of four admits the second record and a pulse of six admits the first.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Saved case</th>
+<th>Opening that sent the 1</th>
+<th>Pulse in ticks</th>
+<th>Record used</th>
+<th>Values joined</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0805</td>
+<td>First</td>
+<td>4</td>
+<td>Second</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>0811</td>
+<td>Second</td>
+<td>4</td>
+<td>Second</td>
+<td>11</td>
+</tr>
+<tr class="odd">
+<td>0809</td>
+<td>First</td>
+<td>6</td>
+<td>First</td>
+<td>01</td>
+</tr>
+<tr class="even">
+<td>0815</td>
+<td>Second</td>
+<td>6</td>
+<td>First</td>
+<td>01</td>
+</tr>
+</tbody>
+</table>
+</div><p>Read the first two rows. The path length changes with the source to preserve delivery. Every input, including the silent intervals, and the outgoing pulse agree. There is no way to recover which opening sent the 1 from those signals alone. Read the first and third rows. The source stays fixed and only the new journey changes. A different earlier record enters the act.</p>
+<p>It would be too strong to conclude that the source can never affect the address. Compare 0793 with 0811. Keep both journeys at four ticks. Switching the shutter delays delivery by two ticks. The address moves from first to second. The source can matter through time even though time can mislead.</p>
+<h3 id="cases--which-operation-used-which-difference">Which operation used which difference?</h3>
+<p>There are two separate routes into the expression in 0805.</p>
+<ol type="1">
+<li>Change just the second property of the <strong>first</strong> item. What arrives changes. Altering the second item's second property leaves it alone.</li>
+<li>Once the address is made, change just the <strong>second</strong> immediate value in the copy used for composition. The expression changes. Altering the first value there leaves it alone.</li>
+</ol>
+<p>In 0805 with the equal table, changing the first item's delayed property turns 11 into 10. Changing the second copied immediate value turns 11 into 01. Both changes leave the address fixed.</p>
+<p>The recipient passes the address and delayed value to a procedure with a copy of both immediate values. It reads the indicated entry. The procedure has no access to durations, the shutter or the earlier table. An exchange of addresses alone changes the expression here. In a separate comparison the investigator disconnects the pulse on a different copy. That copy's two addresses never enter the completed act.</p>
+<p>So we can locate the two contributions before evaluation. A later reconstruction from the timing log could reproduce the expression. The recorded procedure gives us a reason to reject that reconstruction as an account of <strong>this composition</strong>. We still have only one such use. There is no demonstration here of one early arrangement doing work for two independent subsequent activities.</p>
+<h3 id="cases--what-survived-in-the-result">What survived in the result?</h3>
+<p>Repeat the comparison on the page with <strong>01</strong> at both openings. In order, the four saved cases are 0589, 0595, 0593 and 0599. The columns for source, pulse and record used stay exactly as above. <strong>Every expression is now the same</strong>, asking for the equality of 0 and 1.</p>
+<ul>
+<li>In 0589 and 0595 the address stays fixed while the source changes.</li>
+<li>In 0589 and 0593 the source stays fixed while the address changes. Editing the second immediate value changes the expression only in 0589. Editing the first changes it only in 0593.</li>
+</ul>
+<p>The expression alone cannot even tell us which address was used. In 0589 with the equal table the wrong address by our standard still gives the correct pair for the sender. In 0805 it gives the other item's pair. In the original example 0697, with items 01 and 10, the same combination 11 describes neither item. The equality of 1 with 1 remains true in all uses of that expression. Only the separate examiner evaluates it.</p>
+<h3 id="cases--did-using-a-record-mean-settling-on-it">Did using a record mean settling on it?</h3>
+<p>Keep 0805. The equal table passes the second address. Reversing the earlier pairing of four and six passes the first. Allowing every pair passes both. In that last case the recipient prepares the first expression followed by <strong>exactly the second expression it prepared when the second address stood alone</strong>.</p>
+<p>This follows for every ordinary case. The composer takes each address in turn and uses the same delayed value with the immediate value at that address. Two addresses give the two individual results in order, even when they coincide. An empty list gives no expression.</p>
+<p>The list as a whole distinguishes none, one and two. No individual expression is made differently on account of being the sole survivor. An earlier operation could treat a lone address as decisive. A further operation could exploit the length of the list. The individual expression alone does not establish either use.</p>
+
+</section>
+<section class="chapter" id="history">
+<div class="chapter-nav"><span>Chapter 03</span><a href="#top">Contents ↑</a></div>
+<h2 id="history--what-was-the-operation-made-to-do">What was the operation made to do?</h2>
+<p><a href="#cases">The saved cases</a> · <a href="#ground">The manuscript</a> · <a href="#sources">Sources</a></p>
+<p>Fix one operation throughout. Once the pulse has returned, which addresses does the recipient pass to the composer? Keep its instructions, inputs, history of earlier measurements and subsequent use the same. Change the explanation we give of its preparation.</p>
+<h3 id="history--the-strongest-case-for-the-actual-source">The strongest case for the actual source</h3>
+<p>We began with a problem about pairing two properties of one occasion. Earlier work had supplied a position for an arriving value. Here the designer withheld any label naming the source and arranged for a new measurement to affect which earlier property could enter.</p>
+<p>On this account the source already mattered when the designer chose to time a journey <strong>from a known opening</strong>. The pulse was a means of finding that opening later among two. The addresses had to survive until composition because the further use was to join two properties of the same occurrence. A mistake in locating it would still count even when the values agreed. The plan explicitly anticipated this before any case ran.</p>
+<p>The designer also arranged <strong>in advance</strong> for the true source and the address actually used to reach a separate comparison in distinguishable roles. That decision affected what had to be recorded, right down to retaining two references when their expressions coincided. The later examiner did the comparing. The earlier provision for that comparison could shape what was built. A designer can make a fallible locator while predicting some of its failures.</p>
+<h3 id="history--the-strongest-rival">The strongest rival</h3>
+<p>The designer wanted to find out exactly when reusing a measured relation would put together readings from different occasions. To answer that question, the procedure had to pass every matching record through to composition even when the designer knew the match would be misleading. It had to preserve two matches even if both produced the same expression.</p>
+<p>This also explains why the designer kept the true source and actual addresses available for comparison. The rival accepts that release mattered before construction. It disputes which part of the work was required to get it right.</p>
+<h3 id="history--change-the-same-thing-in-both-accounts">Change the same thing in both accounts</h3>
+<p>In my first argument I changed what the recipient had to do in one account and what the examiner favoured in the other. That comparison fails. Keep the composer fixed. It always reads the entry it is sent. Take a case with one qualifying address.</p>
+<ul>
+<li>Change <strong>only the outside assessment</strong> to favour joining properties from different occasions. The address can stay the same under either account.</li>
+<li>Require <strong>the opposite record to enter composition</strong>, given the same estimate. Both accounts must pass the other address. This holds whether the estimate is conditional or definite. If the composer could invert the address, even that change could occur elsewhere.</li>
+</ul>
+<p>Neither comparison picks a winner.</p>
+<h3 id="history--what-is-known-about-the-history">What is known about the history?</h3>
+<p>The original plan expressly assigns the comparison with the true release to the investigator. It prescribes exact reuse of observed duration pairs, including in misleading cases. A wrong single address when the actual pair <strong>was in the table</strong> would have contradicted the forecast. The predicted wrong addresses outside that condition were part of what the study sought to explain.</p>
+<p>Each earlier example had a fresh register, one opening, item 01 and a pulse. The register measured two intervals. The surrounding procedure kept every distinct measured pair. There was no competing opening in any one of those examples. No proposed way of finding a source was discarded for locating it wrongly.</p>
+<p>In the main study the same completed register for an outside case was consulted separately with each table. The three results therefore compare different supplied tables applied to a common registration. The operation of treating an observed relation as exhaustive was supplied. The actual durations, tables, addresses and expressions still had to be formed. The later examiner could not have selected the earlier addresses.</p>
+<p>So the calibration examples did not keep this way of choosing because it had found the right opening among several. The constructor could still have given it a responsibility to find the sender.</p>
+<p>There is already a modest sense in which the assumption governed Ada. In 0805 under the equal table, the filter excluded the first record as the source of the immediate value. The composer still used the delayed 1 from that first opening. It joined it to the immediate 1 from the second. No further check that the relation held was required before acting. This explains a practical failure with respect to our requirement to join two properties from one opening. The unqualified use of a filter need not turn its output into an unqualified report.</p>
+<h3 id="history--a-third-account-that-complicates-both">A third account that complicates both</h3>
+<p>There is a precise sense in which the operation gets something about sources right.</p>
+<p>Assume that the pair consisting of the original journey and the later pulse belongs to the earlier table. Given what reached the register, <strong>the addresses passed are exactly the possible sources under that assumption</strong>.</p>
+<ul>
+<li>Any possible sender must have an age at delivery equal to the length of the first trip. Its age and the measured pulse must therefore occur together in the table.</li>
+<li>For any record meeting that test, make its opening the sender. Give it the received second property, keep both immediate values, and use its age for the trip. The apparatus allows that history. The delivered signals and pulse stay unchanged.</li>
+</ul>
+<p>This argument ranges over all permitted hidden properties compatible with the readings. It can require changing an unseen property. In 0805 and 0811 even that change is unnecessary. The general result was checked in the earlier study after the acts had been prepared. It can explain a mathematical property of the operation. The later grouping check could not have directed the earlier act. The constructor could still have anticipated the result.</p>
+<p><strong>An identifiable source can still be left out.</strong> In 0733 the ages are six and three. Every allowed original journey takes four, five or six ticks. The first opening is the only possible sender in the whole apparatus. The pulse took four. Under the equal table neither age fits. The procedure passes nothing. So it can lose even a uniquely identifiable source. This is an omission. No wrong single address was issued.</p>
+<h3 id="history--having-to-answer-and-having-to-be-right">Having to answer and having to be right</h3>
+<p>To satisfy a requirement to pass the sole physically possible sender in 0733 under the equal table, the designer would have had to change the operation. But a practice may be allowed to fall silent and still be responsible for every single answer it issues. To examine that commitment, go back to the pair in which it <strong>did</strong> issue an address.</p>
+<p>Consider two demands on this deterministic recipient with the same earlier table.</p>
+<ol type="1">
+<li>Give the single correct address in 0811, where the old relation holds.</li>
+<li>Whenever a single address is given in either 0811 or 0805, it must identify the actual sender.</li>
+</ol>
+<p>The first demands the second address in 0811. The same input forces that address in 0805, where only the first is true. <strong>No such recipient can guarantee both demands.</strong> Withholding a single address throughout that pair could meet the second demand only by giving up the first. This is an application of the original indistinguishability argument. A requirement can still have been given to a device incapable of meeting it.</p>
+<h3 id="history--what-evidence-would-matter">What evidence would matter?</h3>
+<p>Look for an earlier decision about <strong>issuing a single address on just this kind of ambiguous history</strong>. For instance, did the designer suppress a lone match because another source was physically possible, or retain it specifically as a conditional candidate? Did an earlier obligation require treating an intact match to the wrong sender as a failure of the locator itself, with consequences for how that address was prepared or used? Trace the relevant decision to this use. Simply calling it a mistake in the investigator's table would repeat the question.</p>
+<p>The surviving history prescribes what to pass. It leaves the further responsibility and its range open. The range studied, the range of a guarantee and the intended range of a practice can all differ.</p>
+
+</section>
+<section class="chapter" id="ground">
+<div class="chapter-nav"><span>Chapter 04</span><a href="#top">Contents ↑</a></div>
+<h2 id="ground--where-the-semantics-helps-and-where-i-would-press-it">Where the Semantics helps, and where I would press it</h2>
+<p><a href="#history">Preparation</a> · <a href="#catches">A possible origin</a> · <a href="#sources">Passage guide</a></p>
+<h3 id="ground--two-meanings-of-direction">Two meanings of direction</h3>
+<p>In Part II of <em>Computational Semantics</em> the question is which change can bring about which other change. In Part IV it is what a report concerns. A cause of a reading is a candidate for its subject. There can be several such causes.</p>
+<p>At fixed timing a change in the property that travelled can change the registered value. Alter the receiving connection and a different value can be registered even with the property fixed. The shutter, the recording connection and the property all help to determine what gets registered. A full Part II claim also has to check the reverse direction throughout its stated range. Even a successful check would leave the Part IV problem.</p>
+<p>Part IV separates three things worth keeping apart.</p>
+<ul>
+<li>A <strong>carrier</strong> is a particular physical occurrence. Here we can examine a list of addresses at the moment it is passed on.</li>
+<li>The <strong>content</strong> we propose specifies what the distinctions in that list amount to. Which changes to the list or its use would alter that content? Would two entries with equal properties still count as two?</li>
+<li>A <strong>subject</strong> is what the content concerns. The earlier records, the openings at which they were made and the opening that released this value are distinguishable.</li>
+</ul>
+<p>A faithfully transmitted address can send the composer to the second record even though the first opening sent the value. The accuracy of the copy and the accuracy of an attribution of origin are separate comparisons. This is how the manuscript allows a representation to be false.</p>
+<h3 id="ground--does-the-account-assume-a-thinker-who-already-understands">Does the account assume a thinker who already understands?</h3>
+<p>Its condition for representation, called (R), requires one correspondence doing several jobs. A history produced it in this carrier. The carrier preserves the structure of the proposed content under the admitted changes. It expresses the proposed interpretation over the stated range. And the producing history directs it at the proposed subject.</p>
+<p>The last clause takes us back in time. The manuscript offers several histories which can form parts of one larger process.</p>
+<ol type="1">
+<li><strong>Selection.</strong> Actual alternatives are made, encounters occur, and a physical process determines what stays. That dependence can involve agreement with something outside the carrier. The process need never examine the alternatives as ideas.</li>
+<li><strong>Construction.</strong> A maker puts parts together for explanatory use. The relevant differences must be available in their proper roles to another process that could examine the connection or its proposed subject. The automatic recipient can inherit what the maker supplied.</li>
+<li><strong>Application of an earlier procedure.</strong> The manuscript calls this induction. A procedure itself selected or constructed produces a particular result from this carrier's encounters. We owe both histories. Filling in a new address does not establish the invention of a way of addressing.</li>
+</ol>
+<p>Declaring a meaning in our description cannot substitute for any of these histories. A missing history also gives us no grounds to call a match accidental.</p>
+<p>I therefore reject the claim that the definition <strong>necessarily</strong> assumes a recipient already capable of explanation. A history of physical retention can be described without ascribing such a capacity. Construction by an outside thinker can explain a derivative use in Ada while leaving the origin of that thinker's capacity unanswered. Earlier representations relied on in the explanation each need their own grounds. Always assuming a prior interpreter would leave the original question unanswered.</p>
+<h3 id="ground--the-difficulty-i-think-remains">The difficulty I think remains</h3>
+<p>Part IV asks how the history singled out its subject through the use of the correspondence. That is a sensible demand. Taken alone, it gives us the question again. What independent fact shows that one particular agreement mattered, and what did it matter for?</p>
+<p>There are two ways to stop too early.</p>
+<ul>
+<li>Point to the matching of durations. The very same operation can be exact about a conditional possibility and misleading about the actual journey.</li>
+<li>Point to the earlier purpose of studying wrong attachments. That purpose can explain the construction of an operation whose entire job is to apply the timing comparison without exception.</li>
+</ul>
+<p>The manuscript itself asks whether a single selection history could fit incompatible claims about the subject. Its example of two linked pipes leaves open which past history actually occurred. I want to press further. <strong>Could we know the entire mechanism, including what would have happened had its contacts varied independently, and still have no reason to privilege one particular subject?</strong></p>
+<p>First we need a case where what happened in production really can separate two proposed subjects.</p>
+
+</section>
+<section class="chapter" id="catches">
+<div class="chapter-nav"><span>Chapter 05</span><a href="#top">Contents ↑</a></div>
+<h2 id="catches--how-could-a-source-begin-to-matter">How could a source begin to matter?</h2>
+<p><a href="#ground">The question of origin</a> · <a href="#pair">The limit of this argument</a> · <a href="#sources">Sources</a></p>
+<p>This is a construction on paper. <strong>Ada's study had no such connections.</strong> I want to see whether a source could make a difference to which way of responding survives, without anyone comparing reports with the truth.</p>
+<h3 id="catches--two-available-arrangements">Two available arrangements</h3>
+<p>Keep the two openings. Call the first E and the second L. A proposed switch can send current down either of two wires, one leading back to each opening. It has access only to the pulse duration.</p>
+<p>In the example both candidate wirings are physically present. In A a six-tick reading sends current to E and a four-tick reading to L. In B these connections are crossed. The contacts for each switch are separate copies, so neither switch can keep the other in place.</p>
+<p>Each switch has three identical copies of its wiring, one for each of three encounters arranged in parallel. All positions and contacts are held until the last pulse returns. Then all three currents are applied together. A completed circuit on the E side engages one catch holding the whole switch. A completed circuit on the L side engages another. Both catches must engage for the switch to stay in place. One contact on a side suffices. Only surviving wiring can carry current in later uses. No one reads a result or decides which switch to keep.</p>
+<p>Which circuit can be completed? Consider two ways of making the apparatus.</p>
+<ul>
+<li><strong>Release.</strong> The opening that sends the delayed value closes its own contact and leaves it closed. Only a return through that opening conducts.</li>
+<li><strong>Timing.</strong> The pulse timer closes the E contact after six ticks and the L contact after four, whichever opening sent the value.</li>
+</ul>
+<p>Neither switch can read those contacts before routing its current. <strong>The maker supplied a way for a difference outside the switch to affect its survival.</strong> We are asking what this can explain. The origin of the contacts is a separate problem.</p>
+<h3 id="catches--work-through-the-three-encounters">Work through the three encounters</h3>
+<p>The first opening sends by a six-tick path and the second by a four-tick path. Delivery is always at tick six. The pulse normally follows the path just used. A separate connection can instead set its duration to four or six. In encounter 3 it sets four.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Encounter</th>
+<th>Sender</th>
+<th>Pulse</th>
+<th>A uses</th>
+<th>B uses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>E</td>
+<td>6</td>
+<td>E</td>
+<td>L</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>L</td>
+<td>4</td>
+<td>L</td>
+<td>E</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>E</td>
+<td>4</td>
+<td>L</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+</div><p>With the release contacts, A engages both catches at the first two encounters. Its third return fails. B gets only the E catch at the third encounter. A alone stays. Change only the third sender to L and preserve the four-tick pulse. A's third return now succeeds. A alone still stays.</p>
+<p>With the timer contacts, A completes all three circuits. B completes none. Again A alone stays.</p>
+<p>Return to the original table. Exchange just the first two addresses delivered by A before the currents pass, leaving the contacts untouched. The addresses become L, E, L. The totals stay the same. No circuit completes with the release contacts. Only the third completes with the timer contacts. A falls in both. B is unchanged and falls too.</p>
+<p>The exchange establishes a dependence on <strong>how addresses were paired</strong>, beyond the separate totals. It still leaves open which pairing mattered. The original current at the third encounter would already distinguish the two mechanisms.</p>
+<p>There is a restriction on that exchange. The two equal pulses of four would have to receive different addresses. No common rule of duration alone can do this. We changed the addresses <strong>after</strong> the wiring had determined them. Changing the wiring alone cannot realise that comparison.</p>
+<h3 id="catches--change-the-sources-while-preserving-the-signals">Change the sources while preserving the signals</h3>
+<p>Start again from the original table. Exchange the first two senders. Their paths change with them, preserving delivery. Use the independent pulse settings to keep the original readings of six, four and four. Both switches' addresses stay the same. The senders are now L, E, E.</p>
+<ul>
+<li>With the release contacts B completes all three circuits. A completes none. <strong>B alone stays.</strong></li>
+<li>With the timer contacts the change cannot reach either catch through the senders. <strong>A alone stays.</strong></li>
+</ul>
+<p>Here is a second change that leaves both switches free to make their addresses normally. Start again with the original <strong>senders</strong> E, L, E. Set the <strong>pulses</strong> to four, six and four. A produces L, E, L and B produces E, L, E. The release contacts keep B alone. The timer contacts now move with the new pulses and keep A alone. Changing the pulses and exchanging delivered addresses have different consequences even though A gives the same three addresses in both comparisons.</p>
+<p>These are deductions about alternative preparations. To attribute the difference in an actual history we would have to trace the contacts and current. If a hidden support held A in place throughout, the claim that the catches kept it would fail.</p>
+<p>In the first apparatus it matters to the survival of a switch whether its returns reach the openings that sent the readings. In the second it matters whether they reach the contacts closed by the timer. We can explain that difference without putting a question, a belief or a standard of criticism into either switch.</p>
+<h3 id="catches--which-use-could-inherit-that-history">Which use could inherit that history?</h3>
+<p>The three addresses were already made when the currents passed. The catches cannot go back and give the third address a meaning. What happened then was a failed local return and a successful retention of A.</p>
+<p><strong>Now use the surviving wiring again.</strong> Reproduce all three original encounters together and inspect the third. E sends, the pulse takes four ticks, A returns to L. This new address can owe its production to the earlier selection. Had B survived instead, this same new encounter would have given E.</p>
+<p>We can now explain how a difference in past releases could affect the route of a later return even if no switch had judged a sender. We supplied the alternatives. The encounters determined which connection was preserved. For the release apparatus an intact repetition of the missed case is a possible example of false indication within the shaping conditions <strong>if</strong> this use indicates the sender. The history also admits a description wholly in terms of routing current. What made it a report at all?</p>
+<p>The release mechanism gives one reason to take the source seriously. It does so through a continuing connection left by the release. If somebody could independently move that contact, we would have to distinguish the past release from the present conductive path too. These examples separate two specified proposals. They confer no unique meaning on a switch.</p>
+
+</section>
+<section class="chapter" id="pair">
+<div class="chapter-nav"><span>Chapter 06</span><a href="#top">Contents ↑</a></div>
+<h2 id="pair--can-a-complete-history-leave-the-subject-unsettled">Can a complete history leave the subject unsettled?</h2>
+<p><a href="#catches">How a source might matter</a> · <a href="#decision">What changes</a> · <a href="#sources">Sources</a></p>
+<p>Grant a much stronger condition. This time <strong>each individual return must make contact</strong>. We know how every connection works. The competing sources actually come apart during formation. Is this enough to identify which one the switch was supposed to indicate?</p>
+<h3 id="pair--two-independent-senders">Two independent senders</h3>
+<p>Give each encounter two independent devices X and Y. Each can send from its first opening E or its second opening L. A return goes to one side, E or L. On that side there are two paths in parallel. Either sender having used that side is enough to complete the circuit.</p>
+<p>A uses a common connection that gives E whenever at least one E input is active. Otherwise it gives L. B gives the opposite address. These are the two supplied alternatives. The contacts used by the return are separate from the input to the switch.</p>
+<p>Give both arrangements all four encounters at once, with no priority or order among them. Keep an arrangement exactly when each of its four returns completes a circuit.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>X sent from</th>
+<th>Y sent from</th>
+<th>A returns to</th>
+<th>B returns to</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>E</td>
+<td>E</td>
+<td>E</td>
+<td>L</td>
+</tr>
+<tr class="even">
+<td>E</td>
+<td>L</td>
+<td>E</td>
+<td>L</td>
+</tr>
+<tr class="odd">
+<td>L</td>
+<td>E</td>
+<td>E</td>
+<td>L</td>
+</tr>
+<tr class="even">
+<td>L</td>
+<td>L</td>
+<td>L</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+</div><p>A stays. B fails at the first and last rows. The maker gave A a rule that guarantees contact on every allowed pair. Its success tells us nothing about how to invent that rule. A's preference for E on a disagreement is a preference for a <strong>side</strong>. It gives neither device priority.</p>
+<h3 id="pair--does-each-pairing-really-matter">Does each pairing really matter?</h3>
+<p>At the return contacts alone, exchange X's settings in rows two and four, keeping the switches' addresses fixed. In row two both paths are now L. A goes to E and is lost. Restore the table. Exchange Y's settings in rows three and four. In row three both paths are now L. A is lost again.</p>
+<p>This first comparison separates a contact from the sender that normally closes it. We can preserve that physical connection too. Leave both senders and their contacts alone and exchange just the addresses delivered by A in rows two and four. Y is L in both. The counts of every Y and address pairing stay the same. X's pairings change. Row four receives E against two L contacts and A falls. Restore the table and exchange the addresses in rows three and four. Now it is X whose pairings stay the same. Again A falls.</p>
+<p>These are changes <strong>after</strong> A has made its addresses. Let A recompute normally from any changed senders and it will always reach at least one. The exact point of the intervention matters.</p>
+<h3 id="pair--the-obstruction">The obstruction</h3>
+<p>In the second row A is right about X if it reports X, wrong about Y if it reports Y, and wholly adequate if its job is to reach either sender. In the third row the first two verdicts reverse.</p>
+<p>Exchange X and Y throughout the preparation. The two mixed encounters exchange places. Every wire has an equivalent counterpart, every condition for retention is unchanged, and every independent alteration of one path has a corresponding alteration of the other. Assume there is no further asymmetric history or use.</p>
+<p>Suppose those facts singled out X alone as the subject of the surviving kind of switch. Applying the same reasoning after the exchange would single out Y alone on the very same facts. A difference in the names we wrote over the columns cannot decide between those claims.</p>
+<p>This argument concerns a <strong>fixed subject for the practice across encounters</strong>. On an individual disagreement we can locate which path actually conducted. The claim that it concerned whichever path happened to conduct is a different claim. If the subject is defined only by success, nothing can count as a wrong return to it. We would need an independent way of saying which path it was supposed to reach.</p>
+<h3 id="pair--what-has-been-defeated">What has been defeated?</h3>
+<p>A unique survivor, genuine sensitivity to both pairings and a requirement on every return can all hold together without selecting one of the two devices as the exclusive subject. This is stronger than merely having lost the records of selection.</p>
+<p>The known electrical condition is clear. Reaching either available side suffices. The practice might concern that joint condition. It might have more than one application. The example challenges an inference to one exclusive subject. It leaves intact the possibility of representation in the weaker sense allowed by the manuscript.</p>
+<p>An earlier connection giving X a veto, a different subsequent use prepared specifically for X, or a history making the two paths unequal in a relevant way would remove the symmetry. We would then have to examine the particular difference.</p>
+
+</section>
+<section class="chapter" id="decision">
+<div class="chapter-nav"><span>Chapter 07</span><a href="#top">Contents ↑</a></div>
+<h2 id="decision--whose-error-and-in-what-respect">Whose error, and in what respect?</h2>
+<p><a href="#start">Opening question</a> · <a href="#pair">The counterexample</a> · <a href="#sources">Sources</a> · <a href="#review">Corrections and limits</a></p>
+<h3 id="decision--a-proposal-for-the-theory">A proposal for the theory</h3>
+<p>When we claim that an automatic operation mistakes one occasion for another, I would now try to answer four questions separately.</p>
+<ol type="1">
+<li><strong>What did the operation distinguish and actually use?</strong> Locate the record, the time of its production and what changed because another operation used it.</li>
+<li><strong>What fixed the subject of that use?</strong> Trace an earlier difference in construction or retention that depended on fitting this subject. Try to preserve everything that mattered to that history while changing the proposed subject. If we can, qualify the claim to uniqueness.</li>
+<li><strong>What would have counted as getting this use wrong?</strong> There is a difference between directing a return, listing every possibility under a condition, including the true sender somewhere in a list and reporting a single actual sender. Give grounds for ascribing the particular responsibility to this act.</li>
+<li><strong>When did that responsibility apply?</strong> Take the range from the shaping encounters or the earlier preparation. When a procedure is applied to a new history, explain how the two ranges combine. A failure cannot decide its own exemption.</li>
+</ol>
+<p>These are questions for us. I see no need to install them in Ada. I would press the third question in particular. Even if the subject is settled as the sending occasion, a conditional list and an assertion about what happened can be about that very same occasion.</p>
+<p>The manuscript already includes commitments in content. My proposal is a way of challenging a particular interpretation. Give two ways of using the very same list about the same subject, under which the same case would count differently. Which of those uses did the preparation make possible or require?</p>
+<h3 id="decision--apply-that-distinction-to-0805-with-the-equal-table">Apply that distinction to 0805 with the equal table</h3>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Claim</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The operation used the second record.</td>
+<td>Yes. Both the procedure and the separate changes to the copied values locate that use.</td>
+</tr>
+<tr class="even">
+<td>That opening sent the delayed property.</td>
+<td>False. The first opening sent it.</td>
+</tr>
+<tr class="odd">
+<td>Only the second could have sent it if the earlier relation held.</td>
+<td>True on the stated alternatives. In fact the relation failed.</td>
+</tr>
+<tr class="even">
+<td>The arithmetic comparison went wrong.</td>
+<td>No. The examiner correctly found that 1 equals 1. The sender's properties were 0 and 1.</td>
+</tr>
+<tr class="odd">
+<td>Ada made a false report of origin.</td>
+<td>Open. We lack a decisive account of the responsibility and range of that use.</td>
+</tr>
+<tr class="even">
+<td>Ada recognised a mistake.</td>
+<td>No such act appears in this procedure.</td>
+</tr>
+</tbody>
+</table>
+</div><p>If an intact operation was made to identify the actual sender even here, this would be what the manuscript calls a <strong>designed error</strong>. The name means the intact design would fail under its own conditions. It implies no intention to mislead. If its responsibility applied only when the earlier relation held, this is a <strong>limit</strong>. A <strong>malfunction</strong> would require a difference from the original operation that would have got this case right. We have no such finding.</p>
+<h3 id="decision--does-that-leave-us-with-a-passive-switch">Does that leave us with a passive switch?</h3>
+<p>If that means a fixed preference for the latest record regardless of the earlier measurements, we can rule it out. Changing the table reverses the address under the very same current signals. If it means a fixed automatic operation which receives the table as another input, that is precisely how the address is produced. A pulse can also change what an otherwise passive contact receives next.</p>
+<p>A switch could have a history that made agreement with a sender matter. Being automatic would therefore be a poor reason for denying it any subject. The outstanding issue is what was made to depend on that agreement in this practice.</p>
+<h3 id="decision--what-changes-for-sensing-observing-and-perceiving">What changes for sensing, observing and perceiving?</h3>
+<p><strong>Sensing.</strong> State which differences can reach the recipient. In our pair the sender can change while every delivered signal remains fixed. Even perfect sensitivity to these signals leaves that distinction unavailable there.</p>
+<p><strong>Observing.</strong> Locate the registration. Here the recipient holds two ages at delivery and measures the later pulse. We can identify the registered differences without attributing a judgement about the earlier source. This uses the project's weaker sense of registration. It leaves the stronger meaning of primitive judgement open.</p>
+<p><strong>Perceiving.</strong> My working conjecture is that organising which earlier distinctions may apply together can precede any commitment to a single account of what happened. This explains why we should look at the addresses that constrain the next activity. Whether this organisation concerns a particular outside occurrence requires a further history. Calling all routing perception would leave the switch objection unanswered.</p>
+<p>The distinction applies with one input or many. It requires us to say what changes can arrive, how they are registered and which previous contributions enter which later uses. It implies no fixed number or order of modules.</p>
+<h3 id="decision--where-i-would-go-next">Where I would go next</h3>
+<p>Take the second question in the agenda. Does an earlier restriction formed once actually enter two subsequent activities? Begin with the existing two-light procedure. Trace which predecessor enters the comparison of strength with its earlier mean and the indication of a previous visit. Both results could be calculated from one assignment in a single operation. That would still leave us looking for two distinct activities.</p>
+<p>The rival to confront is a fresh choice of predecessor in each activity from the same surviving records. A route from one earlier selection to both would defeat that account for the specified uses. Evidence that the second selection was made afresh without the first would defeat the shared-selection claim. Repeating an address perfectly in two places would decide neither.</p>
+<p>Even a common selection could be distributed to two ordinary switches. What this next step can establish is how much organisation was already available for further work. I would leave the clock comparison aside.</p>
+
+</section>
+<section class="chapter" id="sources">
+<div class="chapter-nav"><span>Chapter 08</span><a href="#top">Contents ↑</a></div>
+<h2 id="sources--how-to-check-the-argument">How to check the argument</h2>
+<p><a href="#start">Opening question</a> · <a href="#cases">Saved cases</a> · <a href="#decision">Consequences</a></p>
+<h3 id="sources--which-manuscript">Which manuscript?</h3>
+<p>I used the working Computational Semantics, 242,257 bytes, identified there by the digest beginning 35e5b024. The two Fable texts have a different history. The manuscript is a source of conjectures. A judgement written into its interpretation remains open to criticism. The text itself is outside this report.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Working text, counting blank lines</th>
+<th>What the argument uses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>II, 170–193 and IV, 289–303</td>
+<td>Direction of an effect, changing a reporting relation, operations over readings without prior persistent objects</td>
+</tr>
+<tr class="even">
+<td>IV, 307–343</td>
+<td>What a map must preserve, histories of selection, construction and induction, and how to fix normal conditions</td>
+</tr>
+<tr class="odd">
+<td>IV, 345–381</td>
+<td>Target, tracking, direction, retention under changed pairings, the linked pipes, condition (R), error and malfunction</td>
+</tr>
+<tr class="even">
+<td>V, 417–439 and VII, 743–759</td>
+<td>Fidelity of parts and whole, identification relative to the admitted possibilities</td>
+</tr>
+<tr class="odd">
+<td>IX, 921–937 and X, 1031–1055</td>
+<td>Use and access, what preparation of a new connection would require</td>
+</tr>
+<tr class="even">
+<td>XIV, 1491–1509, XV, 1527 and 1539</td>
+<td>Incomplete histories, the challenge to direction and the danger of restating the verdict</td>
+</tr>
+<tr class="odd">
+<td>XVI, 1612–1616 and 1674–1680</td>
+<td>Conditional order of the definitions, the assumptions made in the worked example</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="sources--a-small-check-on-the-formal-claim">A small check on the formal claim</h3>
+<p>Take a single stored switch position just before it routes the current in the first paper example. Assume the selected wiring persists into a repeated encounter. Consider only that position, with E and L as possible values. Keep the source contact a separate component outside this description.</p>
+<p>For a candidate content of <em>side to use</em>, take one component with the same alternatives. Allow the ordinary setting and interventions setting either side. There is no background. Give the two components corresponding ordinary values and corresponding settings. Translate each side and each intervention to itself. The whole component is its own counterpart and the side is exposed. In each setting the allowed values agree for the one active part and for the whole. Leaving things unchanged and following one setting by another work the same way on each side. These are the local and whole checks (F1) and (F2) in this very small description.</p>
+<p>The physical connection from the stored position to the return wire gives a reason for that reading of the sides. The checks establish only fidelity for the stipulated description. Both wirings can employ exactly that same correspondence.</p>
+<h3 id="sources--move-back-one-step-to-the-duration">Move back one step to the duration</h3>
+<p>There is a more interesting correspondence whose preservation really does vary. Take the two-position state of the timer just before it drives a retained switch. The proposed content is again the side to use. The duration and side each have two possibilities. Fix their meanings by the duration measured and the actual terminals reached, independently of the sender's identity.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Duration state</th>
+<th>Side under A</th>
+<th>Side under B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Six</td>
+<td>E</td>
+<td>L</td>
+</tr>
+<tr class="even">
+<td>Four</td>
+<td>L</td>
+<td>E</td>
+</tr>
+</tbody>
+</table>
+</div><p>Each wiring implements a different translation. For each separately, translate a setting of the duration to the indicated setting of the side. Use a single active component on each side with no background. The unconstrained pair of alternatives translates to both sides. A forced duration translates to precisely its one side. Setting twice keeps the last setting on either description. This checks the same two fidelity conditions with the ordinary possibilities left open. The wiring is physically active before contact. A change in which switch survives can change which translation is carried out on a later occurrence.</p>
+<p>Now compare <strong>the side of release</strong> with the side given by A. With the pulse on the sending path, E makes a six and L makes a four. Forcing the pulse to four while E sends produces L. The mapping has remained faithful to the side to use while the two sides disagree. This identifies a possible error only under the further interpretation as an indication of the sender.</p>
+<p>The maker supplied both alternatives and both return terminals. Selection can explain preservation of a way of reading the duration in the containing device. It does not explain the origin of the alternatives, make the timer on its own a report of origin, or prove (R) for Ada's list. That claim requires the production, direction and range of the particular correspondence attributed to her.</p>
+<h3 id="sources--order-of-the-earlier-work">Order of the earlier work</h3>
+<p>The starting local revision for this reading was <code>63e4a32</code>. These references identify the order of records in that history. The sequence cannot establish an unrecorded motive or independently date a decision.</p>
+<ol type="1">
+<li>At <code>0c924a6</code> the agenda called for matched histories and a contact that changed a later use. At <code>e836a4d</code> the plan, lines 9–40, 44–52 and 68–76, specified the investigator's question, comparison, assumed reuse and controls.</li>
+<li>At <code>fe08207</code> the apparatus, lines 5–12 and 43–83, and receiver, lines 29–71, specify the causal sequence. The preparation, lines 34–67 and 81–114, shows the shared register, separate uses, disconnected copy and edits. The calibration is in lines 2–10, 20–28 and 38–46 for the ordinary order.</li>
+<li>The grouping prediction at <code>a5015a3</code> followed preparation. The examiner, lines 19–36 and 57–109, and the comparison at <code>615ce6a</code> distinguish arithmetic from source assessment. The later registration check, lines 36–73, at <code>c017813</code> distinguishes a saved copy from one made after a change. See 0589 in the saved check, lines 101–118.</li>
+</ol>
+<h3 id="sources--exact-lines-for-the-saved-cases">Exact lines for the saved cases</h3>
+<p>Read the outside history, signals and prepared uses side by side. The final column below gives the line for the equal table. The next two lines give the reversed and full tables respectively.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Episodes in order</th>
+<th>Outside and signals</th>
+<th>Prepared</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0805, 0811, 0809, 0815</td>
+<td>807, 813, 811, 817</td>
+<td>2417, 2435, 2429, 2447</td>
+</tr>
+<tr class="even">
+<td>0589, 0595, 0593, 0599</td>
+<td>591, 597, 595, 601</td>
+<td>1769, 1787, 1781, 1799</td>
+</tr>
+<tr class="odd">
+<td>0793, 0733, 0697, 0378</td>
+<td>795, 735, 699, 380</td>
+<td>2381, 2201, 2093, 1136</td>
+</tr>
+</tbody>
+</table>
+</div><p>See the grouped histories at lines 1843–1873, 2823–2866 and 3818–3861. The first study already contained these records and the general result on conditional possibilities. Arranging the cases here to hold the items fixed is a retrospective comparison. The earlier waiting-address study had already separated the place of application from origin under different grants.</p>
+<h3 id="sources--scope-and-evidence">Scope and evidence</h3>
+<p>The earlier agenda posed this problem. The two arrangements with catches and the symmetric case are deductions from explicitly supplied conditions. They are neither observed episodes nor claims about a human experience.</p>
+<p>The next comparison concerns the two-light calculation, lines 22–35, with its two operations, lines 11–20. No new experiment, replay or clock study formed part of this reading.</p>
+
+</section>
+<section class="chapter" id="review">
+<div class="chapter-nav"><span>Chapter 09</span><a href="#top">Contents ↑</a></div>
+<h2 id="review--what-the-objections-changed">What the objections changed</h2>
+<p><a href="#start">Opening question</a> · <a href="#sources">Sources</a></p>
+<h3 id="review--three-corrections-that-matter-to-the-result">Three corrections that matter to the result</h3>
+<p><strong>I had changed different things in two explanations.</strong> In one case I changed what the recipient was required to combine. In the other I changed what the investigator counted as a mistake. At a fixed composer the same comparison gives the same consequence in both accounts. A change in outside assessment alone need change neither address. Requiring the complementary record would change both.</p>
+<p>Before the trial the designer provided for the release and the address to reach a separate comparison in their different roles. The whole history cannot be dismissed as an interpretation invented afterwards. That same provision would let a designer study exactly when a reliable timing rule misleads about a release.</p>
+<p><strong>Silence does not settle the issue.</strong> Distinguish a requirement to give an answer from a requirement that every answer given be true. In 0733 the instrument passes neither record. A practice can allow that and still require truthful single answers. I went back to 0805 and 0811. With the stated access, an obligation to give the correct single answer in 0811 and a guarantee of truthful single answers across both are incompatible.</p>
+<p><strong>The timing of selection matters.</strong> The currents which retained a wiring presupposed the three addresses. Only a later address could owe its production to that completed selection. Distinguish the preserved wiring from the code for the two final positions. The revision adds a later encounter and checks both the final position and the reading of the duration that produces it.</p>
+<h3 id="review--which-change-is-possible">Which change is possible?</h3>
+<p>In the sequence six, four, four, a fixed rule of duration alone must return the same address on the two fours. To produce E just once, it must return E on the six. Thus changing the rule alone cannot give L, E, L. That exchange remains possible at the outputs. In the revision I also change the pulses themselves. This makes L, E, L attainable with the original wiring and changes which timer contacts conduct. The original comparison and the alternative have different consequences.</p>
+<p>In the <a href="#pair">two-sender example</a>, keep the senders and their connections fixed. Exchange the addresses delivered by A in rows two and four. Y has the same setting in both, so even the counts of Y paired with each address stay fixed. Row four fails. Restore the addresses and exchange rows three and four to hold the X counts fixed instead. This preserves the physical connection of the senders to the return contacts. Recalculating normally from new senders would never produce that failure.</p>
+<h3 id="review--which-contribution-was-excluded">Which contribution was excluded?</h3>
+<p>The actual sender still contributes to composition. Only its address as a partner was excluded. In 0805 under the equal table the delayed 1 still comes from the first opening. Changing that property turns 11 into 10. Changing the immediate value at the second address turns 11 into 01. The correction preserves the very distinction we set out to explain.</p>
+<p>The final text also specifies the table at issue, restores the original conditions between changes and repeats all three encounters for the later use of the retained wiring. A requirement can be assigned and missed. Only satisfying it would have forced a different use in 0733.</p>
+<p>These are deductions from the <a href="#sources">specified cases and apparatus</a>. No new experiment or replay was run.</p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main></body></html>

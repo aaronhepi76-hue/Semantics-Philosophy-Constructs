@@ -1,0 +1,37 @@
+{
+  "id": "redesign-start",
+  "parents": [
+    "withdrawal-scope"
+  ],
+  "action": "pause",
+  "note": "Review the older skill against the current accounts of explanation and creation. Test its use by three fresh auditors and check the evidence independently.",
+  "focus": "creative-review",
+  "returns": [
+    "shutter"
+  ],
+  "updates": {
+    "shutter": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "creative-review": {
+      "title": "Rebuild and try the creative investigation skill",
+      "why": "Review the older skill against the current accounts of explanation and creation. Test its use by three fresh auditors and check the evidence independently.",
+      "state": "active",
+      "last": "The older pack, its trial reports and the three Semantics editions have been located.",
+      "next": "Compare the versions and record a design and trial plan before dispatching auditors.",
+      "test": "A procedure that supplies the conclusion, confuses a record with its use or requires agreement for acceptance fails the intended test.",
+      "depends": [
+        "logic",
+        "refute",
+        "credit",
+        "circularity"
+      ],
+      "refs": [
+        "reports/semantics-audit.md",
+        "sources/coordination/README.md"
+      ]
+    }
+  },
+  "told": []
+}

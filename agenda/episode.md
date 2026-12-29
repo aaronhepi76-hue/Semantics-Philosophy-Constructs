@@ -15,6 +15,17 @@ Use this as a blank research record. Begin with the claim about this episode. Wo
 - **Predictions** — Which result would contradict each account under its assumptions? Could one result contradict several or all of them? Which assumption about the test could fail?
 - **Open result** — Specify what could remain undecided, what would count against the claim and which prior use should remain intact.
 
+## Could the setup already settle the claim?
+
+Before running a case, write down the following. Revisit the answers when interpreting the result.
+
+1. **What are we explaining?** Distinguish how a connection first becomes available, how a supplied operation forms one particular connection, and what a later use of it does.
+2. **Where might the answer already be supplied?** Inspect earlier examples, event boundaries, labels, pairings, rules and the examiner's test. Describe them without using the name of the ability being investigated.
+3. **What could come out differently?** Keep the stated provisions fixed. Could a procedure lacking the proposed ability still pass? Could the claim fail even if every operation worked as specified? Give a separating case or state the limit.
+4. **What can the investigation establish?** Flag a restatement of the rule as such. A deduction can still reveal an unexpected consequence. A replay can check that the procedure implements it. If the claim concerns how the rule arose, identify what remains for the recipient to construct and which later use would expose the difference.
+
+In the [timing example](before-pairing.md), a rule to retain common ages must keep 5 from the sets {4, 5} and {5, 6}. The [matched histories](../experiments/late-reading/evidence/pairs/witness.csv) show why that matters. The same ages occur when the journeys lasted 5 and 5 or 4 and 6. A common age alone cannot identify a common travel time. See the [scope correction](../memory/changes.md#pairing-scope).
+
 ## Three separate entries for each claim
 
 Copy this table for each episode. An empty cell means there is no evidence recorded there yet. Add the event or file needed to check each entry. Do not fill a missing part of the learner's history from hindsight.

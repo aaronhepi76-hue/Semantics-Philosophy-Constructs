@@ -1,0 +1,3 @@
+### Could a different rule make up for what the rival loses?
+
+When a simpler account fits, fix everything **that rival** can still use at the decision, including its memory. Within the claim, vary what it cannot see. Must it give different answers to cases it cannot distinguish? If any acceptable response will do, check for one acceptable throughout each indistinguishable group. Pairwise agreement can mislead. If an unrestricted table works, give it or the construction. Respect tighter rules. Separate a test outside the claim from a refutation. What could be computed and what was used remain different questions.

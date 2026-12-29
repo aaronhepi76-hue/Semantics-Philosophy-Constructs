@@ -1,0 +1,14 @@
+{
+  "id": "partners-reported",
+  "parents": [
+    "partners-reviewed"
+  ],
+  "action": "tell",
+  "note": "Reported the change of operand with both candidates fixed, why a single change may miss it, the limit on repeated exclusions and the preceding visit report lost at state convergence.",
+  "focus": "before-a-row",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "partners-and-origin"
+  ]
+}

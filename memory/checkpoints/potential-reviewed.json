@@ -1,0 +1,26 @@
+{
+  "id": "potential-reviewed",
+  "parents": [
+    "audit-pause"
+  ],
+  "action": "review",
+  "note": "The finite common-answer test and the first readings support keeping the old edition. No sensory conclusions change.",
+  "focus": "audit-potential",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "audit-check-boundary",
+    "checked": [
+      "audit-check-boundary",
+      "audit-contrast"
+    ],
+    "retained": [],
+    "affected": [
+      "audit-check-boundary",
+      "audit-contrast"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "transmission-reported",
+  "parents": [
+    "transmission-checked"
+  ],
+  "action": "tell",
+  "note": "Reported the lamp reversal with both old comparisons silent and the supplied correspondence between ticks. The next comparison is proposed.",
+  "focus": "alignment",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "transmission"
+  ]
+}

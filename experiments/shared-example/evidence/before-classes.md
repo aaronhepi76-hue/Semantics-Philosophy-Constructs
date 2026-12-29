@@ -1,0 +1,13 @@
+# Are the groups forced?
+
+28 December 2026 · Follow-up on the six-message bound
+
+The lower bound is known. More than one choice of six messages can work. This follow-up asks which mergers are necessary under every such choice. The candidate groupings and the two counts of ambiguous pairs after expiry are already known, so these are verification checks.
+
+Keep the same pair family, source and target reports, access and two gaps with a shared example. Check first reports for which two different required outcomes are possible with an identical second report. These first reports must get different messages no matter how the second mapping is designed. Enumerate all partitions of the seven singles respecting that condition into the six labels fixed by the six separating representatives. Determine which can be completed into actual two-receipt rules, including every empty and double case. A partition surviving the first check but failing the second would defeat an inference from individual separations alone. Check that the anchors have not removed an actual solution.
+
+The working prediction is that only three and seven among single ages must share a message in every six-message first-report scheme, while two and seven need not. This conclusion would be defeated by a complete six-message solution separating three and seven on the first receipt. Try specifically to do so with seven first-report values while still giving an exact overlap comparison. Preserve the difference between a fixed signal being available for free, the number of values on the additional channel and the number of distinguishable pairs of values when the five signal must remain readable. Check whether the latter are seven and 21.
+
+Check the counts of 10 versus 12 ambiguous received pairs after the two sets of three become independent. The numbers alone do not establish a new condition. Try two reversals while changing no lamp rule. When two and seven occur separately, the old categories should incorrectly light the lamp and the alternative ones should leave it off. When two and six occur separately the opposite should happen. Three and seven should still be confused under both. Test whether *any* correct six-value device for the short separation can avoid this last false match if used unchanged, even if its two mappings differ. Preserve the dependence on a fixed rule and lack of side information. If the later comparison can decline, recover more information or change its operation, this argument cannot force that particular act.
+
+The aim is to learn how much specificity is forced by the comparison under these restrictions. The numbers are derived properties of the design. No search or classification by Ada is claimed.

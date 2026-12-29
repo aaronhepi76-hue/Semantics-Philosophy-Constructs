@@ -1,0 +1,9 @@
+Ordinary link entries checked: 5832
+Different single-example age sets: 15
+Possible ages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+Possible singleton intersections: [2, 3, 4, 5, 6, 7, 8]
+Distinct complete answer patterns (current, also omit first, also omit either): [23, 58, 225]
+Witness. Tuples give (links, line of later.csv including header).
+(1, 2) [4, 5] [5, 6] use, other probe, omit first + other probe (('L', 364), ('-', 367), ('L', 691))
+(1, 10) [4, 5] [5, 7] use, other probe, omit first + other probe (('L', 508), ('-', 511), ('E', 3427))
+Same-pulse additions are closed on these records. The empty intersection stays empty.

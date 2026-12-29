@@ -1,0 +1,13 @@
+# What can a later request recover from two examples?
+
+28 December 2026 · Terms of the first calculation, restated for this edition
+
+The ordinary two-opening rule, all 18 starting schedules and examples of their later uses were known before this count. The new question changes what an examiner can ask of those records.
+
+Take only the fixed two-example, four-tick return, exact clock, 18 by 18 by 18 family in the [previous table](../../late-reading/evidence/pairs/later.csv). Use sets of eligible openings, with E and L kept distinct, exactly as in the archive. Compare the information required for three demands. (i) Answer the ordinary 18 probes. (ii) Answer those and recompute them with just the first example set aside. (iii) Additionally permit just the second example to be set aside. A set-aside instruction is supplied by the examiner here. No question, criticism, deletion or recovery is being attributed to Ada. A repeated example should give the same table as keeping that example alone by idempotence.
+
+Prediction before counting. The current common ages K suffice for (i) on this scope. If any identical K yields different link tables, or two distinct K yield the same table, recheck that claim and range. Expect 15 distinct input age sets, 23 different K (empty, seven singletons and the 15 pairs), a strictly intermediate number of distinguishable records for (ii) and 225 for (iii), provided every relevant age can be exposed by a probe. Equivalence here means giving the complete same set of link answers across the allowed requests. No conclusion about bytes, all physical devices or later explanation.
+
+Proposed witness using zero-based episode identifiers. Compare ordered starts (1,2) with (1,10). Both should retain five. A probe with gap one, early release, six-tick journey should use L for each. A separate allowed probe, gap one, late release, six-tick journey, should get no initial link in either. If the very same example 1 is taken out, this second probe should give L for one and E for the other. A different response at any stage defeats the proposed witness. Check the table for unchanged exposures and compare with the doubled surviving row. Hold fixed the actual new input. A reversal of which use is possible supplies no evidence of which source really acted.
+
+Check also the opposite possibility. With additions alone at the same return, K is sufficient indefinitely and once empty it stays empty. A named example made inactive can only enlarge K. It cannot expel a surviving five. If inspection shows a reset, new operation, another retained input in the claimed path or any contrary link, limit or withdraw this argument. Repeating the table does not establish a history of recovery.

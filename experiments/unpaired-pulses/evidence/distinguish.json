@@ -1,0 +1,1108 @@
+{
+  "active_source": [
+    {
+      "change": "before",
+      "change_to": 3,
+      "first": [
+        3,
+        3
+      ],
+      "kind": "carry",
+      "second": [
+        3,
+        3
+      ],
+      "source": 3,
+      "start": 1,
+      "used": {
+        "amount": 3,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              3
+            ],
+            "below"
+          ]
+        ],
+        "line": 0,
+        "report": "below"
+      }
+    },
+    {
+      "change": "after",
+      "change_to": 3,
+      "first": [
+        1,
+        1
+      ],
+      "kind": "carry",
+      "second": [
+        1,
+        1
+      ],
+      "source": 3,
+      "start": 1,
+      "used": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      }
+    },
+    {
+      "change": "restore",
+      "change_to": 3,
+      "first": [
+        1,
+        1
+      ],
+      "kind": "carry",
+      "second": [
+        1,
+        1
+      ],
+      "source": 1,
+      "start": 1,
+      "used": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      }
+    },
+    {
+      "change": "before",
+      "change_to": 3,
+      "first": [
+        "on",
+        "on"
+      ],
+      "kind": "permission",
+      "second": [
+        "on",
+        3
+      ],
+      "source": 3,
+      "start": 1,
+      "used": {
+        "amount": 3,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              3
+            ],
+            "below"
+          ]
+        ],
+        "line": 0,
+        "report": "below"
+      }
+    },
+    {
+      "change": "after",
+      "change_to": 3,
+      "first": [
+        "on",
+        "on"
+      ],
+      "kind": "permission",
+      "second": [
+        "on",
+        3
+      ],
+      "source": 3,
+      "start": 1,
+      "used": {
+        "amount": 3,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              3
+            ],
+            "below"
+          ]
+        ],
+        "line": 0,
+        "report": "below"
+      }
+    },
+    {
+      "change": "restore",
+      "change_to": 3,
+      "first": [
+        "on",
+        "on"
+      ],
+      "kind": "permission",
+      "second": [
+        "on",
+        1
+      ],
+      "source": 1,
+      "start": 1,
+      "used": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      }
+    },
+    {
+      "change": "before",
+      "change_to": 1,
+      "first": [
+        1,
+        1
+      ],
+      "kind": "carry",
+      "second": [
+        1,
+        1
+      ],
+      "source": 1,
+      "start": 3,
+      "used": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      }
+    },
+    {
+      "change": "after",
+      "change_to": 1,
+      "first": [
+        3,
+        3
+      ],
+      "kind": "carry",
+      "second": [
+        3,
+        3
+      ],
+      "source": 1,
+      "start": 3,
+      "used": {
+        "amount": 3,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              3
+            ],
+            "below"
+          ]
+        ],
+        "line": 0,
+        "report": "below"
+      }
+    },
+    {
+      "change": "restore",
+      "change_to": 1,
+      "first": [
+        3,
+        3
+      ],
+      "kind": "carry",
+      "second": [
+        3,
+        3
+      ],
+      "source": 3,
+      "start": 3,
+      "used": {
+        "amount": 3,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              3
+            ],
+            "below"
+          ]
+        ],
+        "line": 0,
+        "report": "below"
+      }
+    },
+    {
+      "change": "before",
+      "change_to": 1,
+      "first": [
+        "on",
+        "on"
+      ],
+      "kind": "permission",
+      "second": [
+        "on",
+        1
+      ],
+      "source": 1,
+      "start": 3,
+      "used": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      }
+    },
+    {
+      "change": "after",
+      "change_to": 1,
+      "first": [
+        "on",
+        "on"
+      ],
+      "kind": "permission",
+      "second": [
+        "on",
+        1
+      ],
+      "source": 1,
+      "start": 3,
+      "used": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      }
+    },
+    {
+      "change": "restore",
+      "change_to": 1,
+      "first": [
+        "on",
+        "on"
+      ],
+      "kind": "permission",
+      "second": [
+        "on",
+        3
+      ],
+      "source": 3,
+      "start": 3,
+      "used": {
+        "amount": 3,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              3
+            ],
+            "below"
+          ]
+        ],
+        "line": 0,
+        "report": "below"
+      }
+    }
+  ],
+  "all_permission_signals": [
+    {
+      "case": "past_end",
+      "left": 1,
+      "ports": [
+        "LR",
+        "RA"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        0,
+        1,
+        "above"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          "on",
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "past_end",
+      "left": 3,
+      "ports": [
+        "LR",
+        "RA"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        0,
+        3,
+        "below"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "upper",
+      "left": 1,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "AB",
+        "CD"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        0,
+        1,
+        "above"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          "on",
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "upper",
+      "left": 3,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "AB",
+        "CD"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        0,
+        3,
+        "below"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "lower",
+      "left": 1,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "BA",
+        "DC"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        1,
+        3,
+        "below"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            5,
+            4
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "lower",
+      "left": 3,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "BA",
+        "DC"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        1,
+        3,
+        "below"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            5,
+            4
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "neither",
+      "left": 1,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "BA",
+        "CD"
+      ],
+      "received": [
+        "on",
+        "on"
+      ],
+      "result": [
+        null,
+        null,
+        "waiting"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "neither",
+      "left": 3,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "BA",
+        "CD"
+      ],
+      "received": [
+        "on",
+        "on"
+      ],
+      "result": [
+        null,
+        null,
+        "waiting"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "both",
+      "left": 1,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "AB",
+        "DC"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        null,
+        null,
+        "inhibited"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          "on",
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            5,
+            4
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            5,
+            4
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    },
+    {
+      "case": "both",
+      "left": 3,
+      "ports": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "AB",
+        "DC"
+      ],
+      "received": [
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on",
+        "on"
+      ],
+      "result": [
+        null,
+        null,
+        "inhibited"
+      ],
+      "transfers": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            0,
+            5,
+            4
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            5,
+            4
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            4,
+            0
+          ],
+          "on",
+          3
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          "on",
+          "on"
+        ],
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          "on",
+          "on"
+        ]
+      ]
+    }
+  ],
+  "ordered_records": {
+    "earlier_strength_from_right": "+L !LM >LM +M !MR >MR +R !R3 !L1 @L1 @R3 @LM @MR @T2",
+    "middle_stays_down_after_drop": "+M !MR >MR +R -M +L !LM >LM !L1 !R3 @L1 @R3 @LM @MR @T2",
+    "ordinary": "+L !LM >LM +M !MR >MR +R !L1 !R3 @L1 @R3 @LM @MR @T2"
+  },
+  "pair_checks": {
+    "2": {
+      "legal_backgrounds": 3
+    },
+    "3": {
+      "background_and_two_directed_reports": 36,
+      "both_possible": 30,
+      "each_possible": 36,
+      "eligible_directed_queries": 34,
+      "jointly_settle_LR": 1,
+      "jointly_settle_RL": 1,
+      "legal_backgrounds": 25,
+      "mutually_exclusive": 6
+    },
+    "4": {
+      "background_and_two_directed_reports": 4548,
+      "both_possible": 3072,
+      "each_possible": 3492,
+      "eligible_directed_queries": 3552,
+      "jointly_settle_LR": 36,
+      "jointly_settle_RL": 36,
+      "legal_backgrounds": 543,
+      "mutually_exclusive": 420
+    },
+    "5": {
+      "background_and_two_directed_reports": 815220,
+      "both_possible": 473040,
+      "each_possible": 518280,
+      "eligible_directed_queries": 546030,
+      "jointly_settle_LR": 2343,
+      "jointly_settle_RL": 2343,
+      "legal_backgrounds": 29281,
+      "mutually_exclusive": 45240
+    }
+  }
+}

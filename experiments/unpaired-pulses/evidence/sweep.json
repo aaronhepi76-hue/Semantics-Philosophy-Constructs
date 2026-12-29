@@ -1,0 +1,1198 @@
+{
+  "all_small": [
+    {
+      "counts": {
+        "above": 1,
+        "below": 1,
+        "legal": 3,
+        "waiting": 1
+      },
+      "example_unnoticed_conflict": null,
+      "places": 2
+    },
+    {
+      "counts": {
+        "above": 9,
+        "below": 9,
+        "impossible": 2,
+        "injected_inhibited": 2,
+        "legal": 25,
+        "waiting": 7
+      },
+      "example_unnoticed_conflict": null,
+      "places": 3
+    },
+    {
+      "counts": {
+        "above": 207,
+        "below": 207,
+        "impossible": 186,
+        "injected_above": 28,
+        "injected_below": 28,
+        "injected_inhibited": 126,
+        "injected_waiting": 4,
+        "legal": 543,
+        "waiting": 129
+      },
+      "example_unnoticed_conflict": {
+        "answer": [
+          1,
+          3,
+          "below"
+        ],
+        "gates": [
+          [
+            "gate",
+            1,
+            0
+          ],
+          [
+            "gate",
+            2,
+            0
+          ],
+          [
+            "gate",
+            0,
+            3
+          ],
+          [
+            "gate",
+            3,
+            2
+          ]
+        ]
+      },
+      "places": 4
+    },
+    {
+      "counts": {
+        "above": 11649,
+        "below": 11649,
+        "impossible": 29768,
+        "injected_above": 5706,
+        "injected_below": 5706,
+        "injected_inhibited": 17598,
+        "injected_waiting": 758,
+        "legal": 29281,
+        "waiting": 5983
+      },
+      "example_unnoticed_conflict": {
+        "answer": [
+          1,
+          3,
+          "below"
+        ],
+        "gates": [
+          [
+            "gate",
+            1,
+            0
+          ],
+          [
+            "gate",
+            2,
+            0
+          ],
+          [
+            "gate",
+            0,
+            3
+          ],
+          [
+            "gate",
+            3,
+            2
+          ]
+        ]
+      },
+      "places": 5
+    }
+  ],
+  "answer": "origin line, amount, registration",
+  "conflict_first_line": {
+    "0": [
+      [
+        null,
+        null,
+        "waiting"
+      ],
+      [
+        0,
+        1,
+        "above"
+      ],
+      [
+        null,
+        null,
+        "inhibited"
+      ]
+    ],
+    "1": [
+      [
+        null,
+        null,
+        "waiting"
+      ],
+      [
+        1,
+        3,
+        "below"
+      ],
+      [
+        null,
+        null,
+        "inhibited"
+      ]
+    ]
+  },
+  "outer_changes": {
+    "break_lower_of_cycle": {
+      "actual": [
+        0,
+        1,
+        "above"
+      ],
+      "shortcut": [
+        null,
+        null,
+        "inhibited"
+      ],
+      "wires": [
+        "LA",
+        "BR",
+        "RD",
+        "LC",
+        "AB",
+        "DC"
+      ]
+    },
+    "break_upper": {
+      "actual": [
+        null,
+        null,
+        "waiting"
+      ],
+      "shortcut": [
+        0,
+        1,
+        "above"
+      ],
+      "wires": [
+        "LA",
+        "RB",
+        "RD",
+        "CL",
+        "AB",
+        "CD"
+      ]
+    },
+    "break_upper_of_cycle": {
+      "actual": [
+        1,
+        3,
+        "below"
+      ],
+      "shortcut": [
+        null,
+        null,
+        "inhibited"
+      ],
+      "wires": [
+        "LA",
+        "RB",
+        "RD",
+        "CL",
+        "AB",
+        "DC"
+      ]
+    }
+  },
+  "outside": {
+    "first_inlet_reversed": {
+      "actual_rises": "RL",
+      "actual_use": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      },
+      "delivered": "L1 R3 LM MR T2"
+    },
+    "ordinary": {
+      "actual_rises": "LR",
+      "actual_use": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      },
+      "delivered": "L1 R3 LM MR T2"
+    },
+    "reset": {
+      "actual_rises": "RL",
+      "actual_use": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      },
+      "delivered": "L1 R3 LM MR T2"
+    },
+    "split": {
+      "actual_rises": "RL",
+      "actual_use": {
+        "amount": 1,
+        "contrast_calls": [
+          [
+            2,
+            [
+              1,
+              1
+            ],
+            "above"
+          ]
+        ],
+        "line": 0,
+        "report": "above"
+      },
+      "delivered": "L1 R3 LM MR T2"
+    }
+  },
+  "schedules": {
+    "both": {
+      "ordinary_or_injected": {
+        "deliveries": [
+          {
+            "input": [
+              "level",
+              0,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "level",
+              1,
+              3
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              0,
+              2
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  0,
+                  2
+                ],
+                "sent": 1,
+                "stored": 1
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              3,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              1,
+              5
+            ],
+            "transfers": [
+              {
+                "move": [
+                  1,
+                  1,
+                  5
+                ],
+                "sent": 3,
+                "stored": 3
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              4,
+              0
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              2,
+              3
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  2,
+                  3
+                ],
+                "sent": 1,
+                "stored": 1
+              },
+              {
+                "move": [
+                  0,
+                  3,
+                  1
+                ],
+                "sent": 1,
+                "stored": 1
+              },
+              {
+                "move": [
+                  0,
+                  1,
+                  5
+                ],
+                "sent": 1,
+                "stored": 1
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              5,
+              4
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  5,
+                  4
+                ],
+                "sent": 1,
+                "stored": 1
+              },
+              {
+                "move": [
+                  1,
+                  5,
+                  4
+                ],
+                "sent": 3,
+                "stored": 3
+              },
+              {
+                "move": [
+                  1,
+                  4,
+                  0
+                ],
+                "sent": 3,
+                "stored": 3
+              },
+              {
+                "move": [
+                  1,
+                  0,
+                  2
+                ],
+                "sent": 3,
+                "stored": 3
+              },
+              {
+                "move": [
+                  1,
+                  2,
+                  3
+                ],
+                "sent": 3,
+                "stored": 3
+              }
+            ]
+          }
+        ],
+        "later_3": {
+          "amount": null,
+          "contrast_calls": [],
+          "line": null,
+          "report": "inhibited"
+        },
+        "sample_2": {
+          "amount": null,
+          "contrast_calls": [],
+          "line": null,
+          "report": "inhibited"
+        }
+      },
+      "outcomes_over_reorders": {
+        "inhibited": 40320
+      },
+      "wires": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "AB",
+        "DC"
+      ],
+      "with_other_levels": [
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "inhibited"
+          },
+          "levels": [
+            1,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "inhibited"
+          },
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "inhibited"
+          },
+          "levels": [
+            3,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "inhibited"
+          },
+          "levels": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "ordinary_or_injected": {
+        "deliveries": [
+          {
+            "input": [
+              "level",
+              0,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "level",
+              1,
+              3
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              0,
+              2
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  0,
+                  2
+                ],
+                "sent": 1,
+                "stored": 1
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              3,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              1,
+              5
+            ],
+            "transfers": [
+              {
+                "move": [
+                  1,
+                  1,
+                  5
+                ],
+                "sent": 3,
+                "stored": 3
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              4,
+              0
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              3,
+              2
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              5,
+              4
+            ],
+            "transfers": [
+              {
+                "move": [
+                  1,
+                  5,
+                  4
+                ],
+                "sent": 3,
+                "stored": 3
+              },
+              {
+                "move": [
+                  1,
+                  4,
+                  0
+                ],
+                "sent": 3,
+                "stored": 3
+              },
+              {
+                "move": [
+                  1,
+                  0,
+                  2
+                ],
+                "sent": 3,
+                "stored": 3
+              }
+            ]
+          }
+        ],
+        "later_3": {
+          "amount": 3,
+          "contrast_calls": [
+            [
+              3,
+              [
+                1,
+                3
+              ],
+              "equal"
+            ]
+          ],
+          "line": 1,
+          "report": "equal"
+        },
+        "sample_2": {
+          "amount": 3,
+          "contrast_calls": [
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              "below"
+            ]
+          ],
+          "line": 1,
+          "report": "below"
+        }
+      },
+      "outcomes_over_reorders": {
+        "below": 40320
+      },
+      "wires": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "BA",
+        "DC"
+      ],
+      "with_other_levels": [
+        {
+          "actual": {
+            "amount": 1,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  1
+                ],
+                "above"
+              ]
+            ],
+            "line": 1,
+            "report": "above"
+          },
+          "levels": [
+            1,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": 3,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  3
+                ],
+                "below"
+              ]
+            ],
+            "line": 1,
+            "report": "below"
+          },
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "actual": {
+            "amount": 1,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  1
+                ],
+                "above"
+              ]
+            ],
+            "line": 1,
+            "report": "above"
+          },
+          "levels": [
+            3,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": 3,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  3
+                ],
+                "below"
+              ]
+            ],
+            "line": 1,
+            "report": "below"
+          },
+          "levels": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    "neither": {
+      "ordinary_or_injected": {
+        "deliveries": [
+          {
+            "input": [
+              "level",
+              0,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "level",
+              1,
+              3
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              0,
+              2
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  0,
+                  2
+                ],
+                "sent": 1,
+                "stored": 1
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              3,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              1,
+              5
+            ],
+            "transfers": [
+              {
+                "move": [
+                  1,
+                  1,
+                  5
+                ],
+                "sent": 3,
+                "stored": 3
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              4,
+              0
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              3,
+              2
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              4,
+              5
+            ],
+            "transfers": []
+          }
+        ],
+        "later_3": {
+          "amount": null,
+          "contrast_calls": [],
+          "line": null,
+          "report": "waiting"
+        },
+        "sample_2": {
+          "amount": null,
+          "contrast_calls": [],
+          "line": null,
+          "report": "waiting"
+        }
+      },
+      "outcomes_over_reorders": {
+        "waiting": 40320
+      },
+      "wires": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "BA",
+        "CD"
+      ],
+      "with_other_levels": [
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "waiting"
+          },
+          "levels": [
+            1,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "waiting"
+          },
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "waiting"
+          },
+          "levels": [
+            3,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": null,
+            "contrast_calls": [],
+            "line": null,
+            "report": "waiting"
+          },
+          "levels": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "ordinary_or_injected": {
+        "deliveries": [
+          {
+            "input": [
+              "level",
+              0,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "level",
+              1,
+              3
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              0,
+              2
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  0,
+                  2
+                ],
+                "sent": 1,
+                "stored": 1
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              3,
+              1
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              1,
+              5
+            ],
+            "transfers": [
+              {
+                "move": [
+                  1,
+                  1,
+                  5
+                ],
+                "sent": 3,
+                "stored": 3
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              4,
+              0
+            ],
+            "transfers": []
+          },
+          {
+            "input": [
+              "gate",
+              2,
+              3
+            ],
+            "transfers": [
+              {
+                "move": [
+                  0,
+                  2,
+                  3
+                ],
+                "sent": 1,
+                "stored": 1
+              },
+              {
+                "move": [
+                  0,
+                  3,
+                  1
+                ],
+                "sent": 1,
+                "stored": 1
+              },
+              {
+                "move": [
+                  0,
+                  1,
+                  5
+                ],
+                "sent": 1,
+                "stored": 1
+              }
+            ]
+          },
+          {
+            "input": [
+              "gate",
+              4,
+              5
+            ],
+            "transfers": []
+          }
+        ],
+        "later_3": {
+          "amount": 1,
+          "contrast_calls": [
+            [
+              3,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          ],
+          "line": 0,
+          "report": "above"
+        },
+        "sample_2": {
+          "amount": 1,
+          "contrast_calls": [
+            [
+              2,
+              [
+                1,
+                1
+              ],
+              "above"
+            ]
+          ],
+          "line": 0,
+          "report": "above"
+        }
+      },
+      "outcomes_over_reorders": {
+        "above": 40320
+      },
+      "wires": [
+        "LA",
+        "BR",
+        "RD",
+        "CL",
+        "AB",
+        "CD"
+      ],
+      "with_other_levels": [
+        {
+          "actual": {
+            "amount": 1,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  1
+                ],
+                "above"
+              ]
+            ],
+            "line": 0,
+            "report": "above"
+          },
+          "levels": [
+            1,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": 1,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  1
+                ],
+                "above"
+              ]
+            ],
+            "line": 0,
+            "report": "above"
+          },
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "actual": {
+            "amount": 3,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  3
+                ],
+                "below"
+              ]
+            ],
+            "line": 0,
+            "report": "below"
+          },
+          "levels": [
+            3,
+            1
+          ]
+        },
+        {
+          "actual": {
+            "amount": 3,
+            "contrast_calls": [
+              [
+                2,
+                [
+                  1,
+                  3
+                ],
+                "below"
+              ]
+            ],
+            "line": 0,
+            "report": "below"
+          },
+          "levels": [
+            3,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "six": {
+    "all_64": {
+      "above": 13,
+      "below": 13,
+      "injected": 2,
+      "waiting": 36
+    },
+    "forced_opposite_pairs_fixed_outer": {
+      "2": 2
+    },
+    "shortcut_misses_on_legal": {
+      "above": 6,
+      "below": 6,
+      "waiting": 27
+    }
+  },
+  "terminal_numbers": "LRABCD"
+}

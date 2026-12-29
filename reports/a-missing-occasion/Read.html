@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Was there another occasion? · Fable Inquiry</title>
+<style>
+:root{--bg:#fdfcf8;--text:#162e3c;--fore:#425966;--accent:#00675e;--line:#c2d5d3;--pale:#eef5f1;--label:#934024;--panel:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:1.14rem/1.63 Georgia,"Noto Serif",serif;overflow-wrap:anywhere}
+main,header,nav{margin:auto;width:min(44rem,90vw)}
+header{padding:3.2rem 0 1.7rem}
+h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(2rem,4vw + 1em,3.4rem);letter-spacing:-.036em;margin:1.15rem 0 1.2rem}
+h2{font-size:clamp(1.65rem,3vw + .4em,2.35rem);letter-spacing:-.022em;margin:1rem 0}
+h3{font-size:1.38rem;color:var(--accent);margin:1.9rem 0 .7rem}
+h4{font-size:1.15rem}
+p{margin:.8rem 0 1.05rem}
+a{color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:1px}
+a:hover,a:focus{color:var(--label)}
+nav,.meta,.top,.small,table,figcaption,summary,aside,footer{font:1rem/1.5 system-ui,sans-serif}
+.meta{font-size:.81rem;letter-spacing:.115em;color:var(--label);text-transform:uppercase;font-weight:700}
+.top{display:flex;justify-content:space-between;gap:.7rem;align-items:baseline}
+.top a{font-size:.9rem;white-space:nowrap}
+nav{border-block:1px solid var(--line);padding:1.1em 0 1.4em}
+nav ol{display:grid;grid-template-columns:1fr 1fr;gap:.45rem 2rem;list-style:none;padding:0;margin:0}
+nav li a{display:block;text-decoration:none;padding:.52rem .2rem;border-bottom:1px solid var(--line)}
+nav span{display:inline-block;min-width:2.2rem;font-size:.82em;color:var(--fore);font-variant-numeric:tabular-nums}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+section:target{border-top:3px solid var(--accent)}
+:target{scroll-margin-top:1rem}
+li{margin:.35rem 0}
+ul,ol{padding-left:1.6em}
+aside,blockquote,pre{background:var(--pale);border-left:3px solid var(--accent);padding:1em 1.2em;margin:1.4rem 0}
+blockquote p{margin:0}
+code{font: .88em/1.55 ui-monospace,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;font-size:1rem}
+.scroll{overflow-x:auto;margin:1.4rem 0;border:1px solid var(--line);border-radius:.25rem}
+table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:20rem;background:var(--panel);overflow-wrap:normal}
+table th,td{text-align:left;padding:.6rem .75rem;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#183749;color:#fff}
+tr:nth-child(even){background:var(--pale)}
+tr:last-child td{border-bottom:0}
+small,.small{color:var(--fore);font-size:.94rem}
+footer{padding:2rem 0 5rem}
+@media(max-width:650px){nav ol{grid-template-columns:1fr;gap:0}header{padding-top:1.7rem}body{font-size:1.07rem}nav li a{padding:.45em .1em}section{padding:1.6em 0}.scroll{margin:1em 0}td,th{font-size:.88rem}th,td{padding:.53rem}h3{font-size:1.26rem}.meta{font-size:.74rem}}
+@media(prefers-color-scheme:dark){:root{--bg:#111f26;--text:#e8f0ee;--fore:#b8ccca;--accent:#81dac7;--line:#3e575f;--pale:#1c3339;--panel:#14272e;--label:#ffbb94}}
+@media print{*{color:#111!important;background:white!important}body{font-size:11pt}main,header,nav{width:100%}section{break-before:page}h2,h3,h4{break-after:avoid}.scroll{overflow:visible}table{font-size:9pt}tr{break-inside:avoid}.top a,footer{display:none}}
+
+.desc{max-width:36em;font-family:system-ui,sans-serif;font-size:1.15rem;line-height:1.5}
+em{font-style:italic}
+.path{font-family:ui-monospace,monospace;font-size:.91rem}
+a.ref{font: .91em/1.2 system-ui,sans-serif}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--label)}
+details{margin:1.2rem 0}summary{font-weight:bold;color:var(--accent);cursor:pointer}
+h3{border-top:1px solid var(--line);padding-top:1.1rem}
+.journey td{text-align:center;min-width:3.5em;font-variant-numeric:tabular-nums}
+.journey td:first-child{text-align:left}
+.aids{display:flex;justify-content:space-between;gap:1em;font: .9rem/1.45 system-ui,sans-serif}
+small{display:block;font-size:.95rem}
+pre{padding:.85em 1em}
+.grid{white-space:pre;overflow-x:auto}
+.sequence{display:grid;grid-template-columns:repeat(4,1fr);padding:0;list-style:none;font:1rem/1.45 system-ui,sans-serif;gap:.55rem}
+.sequence li{border-top:3px solid var(--accent);background:var(--pale);padding:.9rem .2rem;text-align:center;margin:0}
+.sequence li b{display:block;color:var(--accent);margin-bottom:.28rem}
+details.history{border:1px solid var(--line);padding:.7rem 1rem;border-left:3px solid var(--label)}
+.history+details.history{border-left-color:var(--accent)}
+.history summary{font-weight:650;padding:.35rem 0}
+.history p:last-child{margin-bottom:.55rem}
+@media(max-width:570px){.sequence{grid-template-columns:1fr 1fr} .top{align-items:start}}
+
+.cases{font-family:system-ui,sans-serif}
+.survey{border:1px solid var(--line);border-top:.25em solid var(--accent);padding:.8em 1.25em .6em;background:var(--panel);margin:1.6em 0;font:1rem/1.45 system-ui,sans-serif}
+.survey p{margin:.6rem 0 .9rem}
+.survey input[type=radio]{position:absolute;opacity:0;width:1em;height:1em}
+.survey label{display:inline-block;cursor:pointer;margin-right:.5em;border:1.5px solid var(--accent);padding:.55rem 1.25rem;border-radius:.35em;font-weight:650}
+.survey input:focus-visible+label{outline:2px solid var(--label);outline-offset:3px}
+.survey input:checked+label{background:var(--accent);color:var(--bg)}
+.survey .prom{display:block;font-weight:650;margin:1em 0 .4em}
+.survey .answers{margin:1.2em 0 .75em}
+.survey .answers>div{display:none}
+.survey .answers b{color:var(--accent)}
+.survey .answers p:first-child{background:var(--pale);padding:.75em 1em;}
+.align{display:grid;grid-template-columns:1.4fr repeat(4,1fr);font-size:1rem;align-items:center;justify-items:stretch;gap:.18rem;text-align:center;margin:.8em 0 .4em;font-variant-numeric:tabular-nums}
+.align span,.align strong,.align i{background:var(--pale);padding:.5em 0}
+.align .pos{color:var(--fore);font-size:.87em;background:transparent;padding:.25em 0}
+.align .key{font-weight:700;background:transparent;color:var(--text)}
+.align strong{color:var(--bg);background:var(--accent)}
+.align.two strong{background:var(--label)}
+.align i{font-size:.9em;color:var(--fore)}
+.survey .answers p.linecase{font-size:.95em;margin:.25rem 0 1.35rem;color:var(--fore)}
+@media(max-width:420px){.survey{padding:.65em .7em .3em}}
+@media print{.survey{display:none}}
+#s2:checked ~ #z2:checked ~ .answers .s2z2{display:block}
+#s2:checked ~ #z3:checked ~ .answers .s2z3{display:block}
+#s3:checked ~ #z2:checked ~ .answers .s3z2{display:block}
+#s3:checked ~ #z3:checked ~ .answers .s3z3{display:block}
+
+sup{font-size:.69em;vertical-align:super;line-height:0}
+
+body{overflow-wrap:anywhere}
+.chapter{line-height:1.62}
+.chapter h2,.chapter h3,.chapter h4{line-height:1.22;text-wrap:balance}
+.chapter h2{margin:.75rem 0 1.3rem}
+.chapter h3,.chapter h4{margin:1.6em 0 .65em}
+.chapter pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.chapter code{font-size:.9em}
+.chapter li+li{margin-top:.48em}
+.chapter .table-box{overflow-x:auto;margin:1.1rem 0;max-width:100%}
+.chapter table{width:100%;margin:0;overflow-wrap:normal}
+.chapter td,.chapter th{min-width:4.2rem;overflow-wrap:anywhere}
+.chapter tr{break-inside:avoid}
+.chapter-nav{font:600 .83rem/1.5 system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.chapter-nav span{letter-spacing:.09em;text-transform:uppercase}
+.chapter-nav a{white-space:nowrap}
+nav.book{display:block}
+nav.book ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;gap:.45rem 1.5rem;align-items:start}
+nav.book li{margin:0}
+nav.book li a{line-height:1.35}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+:target{scroll-margin-top:1rem}
+@media(max-width:640px){nav.book ol{grid-template-columns:1fr}.chapter td,.chapter th{padding:.45rem}}
+@media print{nav.book,.chapter-nav{display:none}.chapter .table-box{overflow:visible}.chapter td,.chapter th{min-width:0;font-size:8.5pt}}
+</style></head>
+<body><header id="top"><div class="meta">Fable Inquiry &nbsp; / &nbsp; 29 December 2026</div>
+<h1>Was there another occasion?</h1>
+<p class="desc">A contact can use a break without sending a report of it. What can Ada tell from the readings that reach her?</p>
+<small>Existing records and new deductions. No new experiment was run.</small>
+</header><nav class="book" aria-label="Contents"><ol>
+<li><a href="#three-cases">Three saved cases</a></li>
+<li><a href="#one-example">Compare two histories</a></li>
+<li><a href="#start">Was there another occasion?</a></li>
+<li><a href="#renewal">What makes another pulse possible?</a></li>
+<li><a href="#inside">Can a pulse matter if neither path sends it on?</a></li>
+<li><a href="#delivery">When no message arrives</a></li>
+<li><a href="#stretches">What two senses can add</a></li>
+<li><a href="#pairing">What would make a report missing?</a></li>
+<li><a href="#recipient">What does an existing receiver actually use?</a></li>
+<li><a href="#rivals">Could something simpler give the same answers?</a></li>
+<li><a href="#bounds">What arrives with the end of a record?</a></li>
+<li><a href="#decision">What I would change in the theory</a></li>
+<li><a href="#sources">How to check the argument</a></li>
+<li><a href="#review">What can disappear before the operation returns?</a></li>
+</ol></nav>
+<main>
+<section id="three-cases"><div class="top"><div class="meta">Three saved cases</div><a href="#top">Contents ↑</a></div>
+<h2>What can Ada do with the readings?</h2>
+<p>Suppose X and Y can each be on or off. In the study the investigator takes X early and Y late, then enters both replies in one row. Here is what reaches Ada on the middle job.</p>
+<details class="history" open><summary>1 &nbsp; X on, Y on</summary><p>Both were on throughout this job. A sufficiently low sample let Y respond to the last high. Four earlier rows still contribute to the next forecast.</p><p>On the final job X indicates off and Z indicates on. Both can supply Y. The forecast for Y stays open.</p></details>
+<details class="history"><summary>2 &nbsp; X on, Y off. They changed together.</summary><p>X and Y both switched off between the two readings. The second sample on Y was too high to restore readiness. On the last high it gave no pulse. The delivered zero eliminates all four earlier rows from the immediate forecast for Z.</p><p>On the final job the old disagreement bars X from supplying Y. Z alone indicates on. The outside Y is off.</p></details>
+<details class="history"><summary>3 &nbsp; X on, Y off. They stayed different.</summary><p>X was on and Y was off during the middle job. Ada receives exactly what she received in case 2. All her recorded states at the ends of the jobs agree. Her last forecast is again on. This time the outside Y is on.</p></details>
+<p><b>Compare 1 with 2.</b> Recovery makes a difference to what Ada uses later. <b>Compare 2 with 3.</b> Even a perfect memory of the delivered replies would leave open whether X and Y ever differed at the same time during the middle job.</p><a href="#inside">Read how the contact works</a></section>
+
+<section id="one-example" class="cases"><div class="top"><div class="meta">Compare two histories</div><a href="#top">Contents ↑</a></div><h2>Was A high when B was high?</h2>
+<p>A reports three times. Its middle reading is 0. B reports 0 3 0. A zero means quiet, a 2 or 3 means active. Only 3 is high.</p>
+<p>Suppose they were due to report together and always agree on activity. Each can miss at most one delivery. We know that no further deliveries are coming.</p>
+<div class="survey" role="group" aria-label="Choose the first and last delivered levels on A">
+<span class="prom">First reading on A</span>
+<input id="s2" name="first" type="radio" checked><label for="s2">2</label>
+<input id="s3" name="first" type="radio"><label for="s3">3</label>
+<span class="prom">Last reading on A</span>
+<input id="z2" name="last" type="radio"><label for="z2">2</label>
+<input id="z3" name="last" type="radio" checked><label for="z3">3</label>
+<div class="answers" aria-live="polite"><div class="s2z3"><p><b>Open.</b> A reports 2 0 3. B reports 0 3 0. Follow the highlighted pair in each history.</p><div class="align one"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><span>2</span><span>0</span><strong>3</strong><i>lost</i><span class="key">B</span><i>lost</i><span>0</span><strong>3</strong><span>0</span></div><p class="linecase">History I · Yes. B’s 3 meets A’s 3 at occasion 3.</p><div class="align two"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><i>lost</i><strong>2</strong><span>0</span><span>3</span><span class="key">B</span><span>0</span><strong>3</strong><span>0</span><i>lost</i></div><p class="linecase">History II · No. B’s 3 meets A’s 2 at occasion 2.</p><p>The two histories give different answers. Neither contact reports where it lost a reading.</p></div><div class="s2z2"><p><b>No.</b> A reports 2 0 2. B reports 0 3 0. Follow the highlighted pair in each history.</p><div class="align one"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><span>2</span><span>0</span><strong>2</strong><i>lost</i><span class="key">B</span><i>lost</i><span>0</span><strong>3</strong><span>0</span></div><p class="linecase">History I · No. B’s 3 meets A’s 2 at occasion 3.</p><div class="align two"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><i>lost</i><strong>2</strong><span>0</span><span>2</span><span class="key">B</span><span>0</span><strong>3</strong><span>0</span><i>lost</i></div><p class="linecase">History II · No. B’s 3 meets A’s 2 at occasion 2.</p><p>The answer is the same in both possible histories. Neither contact reports where it lost a reading.</p></div><div class="s3z2"><p><b>Open.</b> A reports 3 0 2. B reports 0 3 0. Follow the highlighted pair in each history.</p><div class="align one"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><span>3</span><span>0</span><strong>2</strong><i>lost</i><span class="key">B</span><i>lost</i><span>0</span><strong>3</strong><span>0</span></div><p class="linecase">History I · No. B’s 3 meets A’s 2 at occasion 3.</p><div class="align two"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><i>lost</i><strong>3</strong><span>0</span><span>2</span><span class="key">B</span><span>0</span><strong>3</strong><span>0</span><i>lost</i></div><p class="linecase">History II · Yes. B’s 3 meets A’s 3 at occasion 2.</p><p>The two histories give different answers. Neither contact reports where it lost a reading.</p></div><div class="s3z3"><p><b>Yes.</b> A reports 3 0 3. B reports 0 3 0. Follow the highlighted pair in each history.</p><div class="align one"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><span>3</span><span>0</span><strong>3</strong><i>lost</i><span class="key">B</span><i>lost</i><span>0</span><strong>3</strong><span>0</span></div><p class="linecase">History I · Yes. B’s 3 meets A’s 3 at occasion 3.</p><div class="align two"><span class="pos">Occasion</span><span class="pos">1</span><span class="pos">2</span><span class="pos">3</span><span class="pos">4</span><span class="key">A</span><i>lost</i><strong>3</strong><span>0</span><span>3</span><span class="key">B</span><span>0</span><strong>3</strong><span>0</span><i>lost</i></div><p class="linecase">History II · Yes. B’s 3 meets A’s 3 at occasion 2.</p><p>The answer is the same in both possible histories. Neither contact reports where it lost a reading.</p></div></div></div><small>Four hand-worked cases. The word “lost” marks a placement in our reconstruction. It never arrives as a message.</small>
+<details class="history"><summary>Why only two histories?</summary><p>Three occasions cannot explain the disagreement in the first readings. Five would require two losses apiece. With four, whichever contact starts second has used its only loss. The contacts also end differently, so the other one must miss the last occasion.</p></details>
+<details class="history"><summary>What if they sampled at different times?</summary><p>Both triples together still require at least three changes of one shared condition. All six reports could have arrived as intended. Nothing would require them to be paired at all.</p></details><a href="#pairing">Read the argument</a></section>
+
+<section class="chapter" id="start">
+<div class="chapter-nav"><span>Chapter 01</span><a href="#top">Contents ↑</a></div>
+<h2 id="start--was-there-another-occasion">Was there another occasion?</h2>
+<p>Computational Semantics and Fable Inquiry · Third inquiry in the perception programme · 29 December 2026</p>
+<p>Illustrated PDF · <a href="#top">Compare the histories offline</a> · Plain text · <a href="#review">Corrections and limits</a></p>
+<p><a href="#renewal">A second pulse</a> · <a href="#inside">Two further paths</a> · <a href="#delivery">An omitted call</a> · <a href="#stretches">Two senses</a> · <a href="#pairing">Where did it go?</a> · <a href="#recipient">The old receiver</a> · <a href="#rivals">Other explanations</a> · <a href="#bounds">The bounds</a> · <a href="#decision">Consequences</a> · <a href="#sources">Evidence</a></p>
+<p>Suppose Ada receives light, dark, light. Now suppose she receives light twice. We draw an empty space between the two readings and ask what she makes of the gap.</p>
+<p><strong>What put the space there for Ada?</strong></p>
+<p>If we alone divided the record into three parts, we gave ourselves a third place. She may have received just two reports. Even calling the second history “light, missing, light” takes for granted that there was something due in between.</p>
+<h3 id="start--an-answer-i-hadnt-expected">An answer I hadn't expected</h3>
+<p>An old detector of ours gives a pulse on a high reading. Once it has done that, it cannot give another until a sufficiently low reading has changed it. The low reading produces no pulse. On the next high, that earlier change is what allows a second pulse.</p>
+<p>So the detector can <strong>use a break without sending a report of the break</strong>. A recipient of just the two pulses could, if it knew how this detector worked, deduce that a low reading had occurred. Those are two different achievements. We traced the first. We have no evidence of the second in that recipient.</p>
+<p>Following a pulse into two further paths gave another surprise. An extra pulse can alter both without either passing it on. When the same next pulse reaches both, <strong>the earlier expenditure prevents a response that would otherwise have occurred</strong>. We can say exactly when for the circuit and inputs examined.</p>
+<p>Another study already goes further. Recovery at one contact changes which earlier rows Ada uses in a forecast. We had assigned two readings to the same row for her. She can exclude an earlier arrangement because of what is in that row even though she cannot tell whether the readings ever held together outside.</p>
+<h3 id="start--what-can-two-senses-add">What can two senses add?</h3>
+<p>One reports active, quiet, active. The other reports quiet, active, quiet. Suppose each samples the same changing condition accurately and in order. They can look at different times.</p>
+<p>Either report alone requires at least two changes. Together they require <strong>at least three changes</strong>. Nothing need have failed to arrive. If instead both were meant to report on every common occasion, those same records require missing reports. We can sometimes settle a comparison without knowing which reports were lost.</p>
+<p>I looked for a previously specified recipient that does this work. The closest one uses pairs. It can briefly combine readings from different positions and erase that joint result before the operation returns. In another example, after three occasions the surviving state would still let us recover the delivered readings if the calls completed. After four it can be identical even when the comparison must be yes in one history and no in the other. No later calculation given only that state and the returned joint responses can recover this difference.</p>
+<p><strong>Where that leaves us.</strong> We have one concrete explanation of how an interruption matters to the next registration. We also have a way of establishing a minimum sequence of changes without putting a calendar of occasions into either sense. We have yet to find, among the receivers examined, one that uses that joint restriction to organise a subsequent observation under unmarked loss.</p>
+<p>This is an analysis of existing procedures, selected saved records and new deductions by hand. No new experiment or replay was run. The questions are ours. All the operations attributed to the devices are automatic.</p>
+
+</section>
+<section class="chapter" id="renewal">
+<div class="chapter-nav"><span>Chapter 02</span><a href="#top">Contents ↑</a></div>
+<h2 id="renewal--what-makes-another-pulse-possible">What makes another pulse possible?</h2>
+<p>Take one contact in the earlier wire study. At first it is ready. A reading of at least 5 while ready makes it pulse and leaves it unable to pulse. A reading of 3 or less makes it ready again. Everything in between leaves readiness alone. A call with no sample does too.</p>
+<p>Suppose the contact has just pulsed. Read 7 again and again. It never pulses. Read 4 and then 7. Still nothing. Read 3 and then 7. Now there is a pulse.</p>
+<p>The device needs only its present readiness to make this distinction. It keeps no date of the low reading. It cannot tell whether there was one such reading or twenty. With an uninterrupted device and no other way to restore readiness, <strong>between any two pulses there must have been a sampled level of 3 or less</strong>. At least one such sample since the last pulse also suffices for readiness before the next high. Replacing the device or independently restoring readiness would break the first inference.</p>
+<h3 id="renewal--the-old-record-gives-a-more-exact-test">The old record gives a more exact test</h3>
+<p>Here are the last four sampled levels in two cases of the saved comparison, at sampling offset 2. Both contacts under comparison have just pulsed at the first number in the table. The two middle levels in the second row are rounded.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What happened on the wire</th>
+<th>High</th>
+<th>Next</th>
+<th>Next</th>
+<th>Last</th>
+<th>Pulse at last</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wrote a dark value</td>
+<td>7.29</td>
+<td>0</td>
+<td>0</td>
+<td>7.29</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>The write failed</td>
+<td>7.29</td>
+<td>4.78</td>
+<td>3.14</td>
+<td>7.29</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+</div><p>Up to the last input, the pulses agree. A separate recorder that puts its dividing line at 5 even has identical states throughout that part. Yet the first contact has already recovered and the second has not. In the saved controls the examiner exchanged just their readiness before the final input. The last pulses exchanged places. Giving each a 3 before that input makes both pulse.</p>
+<p>At offset 3 the failed write leaves a sampled level of about 2.82 before the last high. Both pulse. This is a useful limit on the account. A write failure can leave a voltage. A voltage can be low enough for one operation and too high for another. Saying “the write failed” leaves out precisely what determined the later act.</p>
+<h3 id="renewal--whose-occasion-was-it">Whose occasion was it?</h3>
+<p>The investigator supplied the sampling times, the wire, the thresholds and the change in readiness. The sampled levels actually put the contact into one condition or the other before the final high. That condition participated in generating the pulse. In the comparison the examiner collected the outputs of the two kinds of recorder. We have no downstream machine there making our deduction from the pulses.</p>
+<p>The low level <strong>was sampled</strong>. It gives a zero pulse result at that step. A listener given every step would receive that zero. A listener given positive pulses alone would receive no separate message then. Even for the first listener, both 3 and 4 can give zero. The later high can expose a difference the immediate output concealed.</p>
+<p>The contact cannot by itself tell whether a lamp went out, a path was covered or a circuit recovered. The shutter example has a lamp on for three successive positions and a path closed at the middle one. A lamp that goes out in the middle behind an open path gives exactly the same five contact values, 0 1 0 1 0. Removing the middle sample hides even the interruption in the sampled line.</p>
+<p>There is a distinction here between the recurrence of a response, a change at a contact and a change in the thing we say it is sensing. Which one is at issue determines what could refute the explanation.</p>
+<p><a href="#inside">Two further paths</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="inside">
+<div class="chapter-nav"><span>Chapter 03</span><a href="#top">Contents ↑</a></div>
+<h2 id="inside--can-a-pulse-matter-if-neither-path-sends-it-on">Can a pulse matter if neither path sends it on?</h2>
+<p>There is a further connection in the earlier wire materials. I followed it because the first comparison stops at the detector. This is a deduction about the existing circuit called Near. The five inputs and the spacing below are our own contrasts. There is no claim that the earlier study ran them.</p>
+<p>Take one detector with the same thresholds of 5 and 3. A pulse reaches <strong>two paths</strong>. Each draws on a supply that takes time to recover. Both spend some of it even when they fail to send a current. With one detector they start with equal supplies and always spend equal amounts, regardless of success. One can also retain some voltage from an unsuccessful attempt. The other clears it. Use the existing setting AK with a fresh circuit and equally spaced steps of one quarter of the circuit's time unit.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>What we give the detector</th>
+<th>Pulses it makes</th>
+<th>Current on first path</th>
+<th>Current on second</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7 3 7 3 7</td>
+<td>1 0 1 0 1</td>
+<td>1 0 0 0 0</td>
+<td>1 0 0 0 0</td>
+</tr>
+<tr class="even">
+<td>7 4 7 3 7</td>
+<td>1 0 0 0 1</td>
+<td>1 0 0 0 1</td>
+<td>1 0 0 0 1</td>
+</tr>
+</tbody>
+</table>
+</div><p>Follow the middle 7. In the first history the preceding 3 has restored readiness. The pulse draws on both paths. Neither has recovered enough to transmit. In the second history the 4 left the contact unable to pulse. Neither path is called on to spend anything at that instant.</p>
+<p>Now give both the last 3 and 7. The detector pulses in both histories. <strong>Only the paths that escaped the earlier expenditure send a current.</strong> Both outgoing histories agreed up to this last step. The last level and the last detector pulse agree too.</p>
+<p>Disable the sample at step 2 instead of giving 4, while still allowing the step to take place. The result is the second row again. The state of this circuit agrees from step 2 onwards for 4 and for the disabled sample. No common continuation can tell them apart through this circuit.</p>
+<h3 id="inside--what-does-this-buy-us">What does this buy us?</h3>
+<p>A difference can have done work at a contact, already affected two further processes, and still have no distinguishing effect in their outgoing currents so far. Here the first path even retains some voltage that the second lacks. The second path shows that this particular later difference can occur without the residual voltage.</p>
+<p>The examiner can see both the detector pulses and the currents in the return from Near. An observer of just the currents has a narrower view. Nothing in this derivation connects a new listener to them or gives either path a judgement that a report went missing. The circuit controls whether another signal goes forward. We still have to explain how a later process assigns it to a particular earlier occurrence.</p>
+<h3 id="inside--when-exactly-can-the-middle-pulse-stay-hidden">When exactly can the middle pulse stay hidden?</h3>
+<p>This calculation is optional. Use the mathematical rules of the device with exact real numbers. The values in the table above are inputs. The numbers below are the internal drives that have to reach <strong>0.48</strong> to send current.</p>
+<p>Let p be the time between steps. Let t = 2p be the interval from one 7 to the next and x = exp(-t). During t the part still missing from a full supply is multiplied by x. A pulse spends 0.7 of the recovered supply. The first pulse sends a current and leaves 0.3 in each path.</p>
+<ul>
+<li>At the middle 7, if called, the available drive is <strong>u = 0.7 - 0.49x</strong>. Both paths stay silent precisely if x exceeds 22/49.</li>
+<li>With no middle pulse the final drive is <strong>w = 0.7 - 0.49x²</strong>. Both send a current if x² is at most 22/49.</li>
+<li>A silent middle pulse spends u. This lowers the final drive from fresh supply by 0.7ux. The second path then has <strong>v = w - 0.7ux</strong>. The first has <strong>v + u × 0.01^t</strong>, since part of the voltage remains. The caret denotes a power. At a quarter unit between steps the final drives are about 0.349 and 0.389, against 0.520 without that middle pulse.</li>
+</ul>
+<p>Could the retained voltage make the first path send a current anyway? In the silent range it cannot. Since 0.01^t is at most x⁴, its final drive is bounded above by</p>
+<p><strong>0.7 - 0.49x - 0.147x² + (0.7 - 0.49x)x⁴.</strong></p>
+<p>This falls as x increases from 22/49 to 1. Its derivative is -0.49 - 0.294x + x³(2.8 - 2.45x). The positive term reaches its maximum at x = 6/7, where it is less than 0.45. Even at 22/49 the bound is below 0.471. The second path has still less drive.</p>
+<p>Combining the first two conditions, the invisible middle pulse changes both final currents exactly when <strong>p is at least ln(49/22) divided by 4 and less than ln(49/22) divided by 2</strong>. This is roughly 0.20 to 0.40 in these units. At shorter spacings neither history gives a final current. At longer ones the middle pulse is already visible. Equality at the lower endpoint counts because reaching threshold sends current. The upper endpoint is excluded for the same reason. The stored numerical operations use finite precision, so the endpoint statement concerns the equations.</p>
+<h3 id="inside--do-the-two-paths-ever-part-company">Do the two paths ever part company?</h3>
+<p>Yes. Continue the first row at quarter steps with <strong>3 7 3 3 3 7</strong>. The first two added levels produce another pulse that goes no further. On the last 7 only the path retaining voltage sends current.</p>
+<p>For a hand check, after each pulse with fresh release J the remaining supply is 3J/7. At step 7, the new release is about 0.3389. The first path has about 0.3778 including residual voltage. Neither fires. Four steps later, one time unit has elapsed. The new release on both is 0.7 - (0.7 - 0.3J) × exp(-1) for J equal to that step 7 release. It lies between 0.4798 and 0.4799. The second path falls short of 0.48. The first adds about 0.00378 from its earlier voltage and crosses the threshold. For the close comparison use 0.606530 to 0.606531 for exp(-1/2) and 0.367879 to 0.367880 for exp(-1), for instance by bounding the alternating exponential series. The equal supplies make the role of retained voltage visible here.</p>
+<h3 id="inside--has-a-pickup-ever-supplied-ada-directly">Has a pickup ever supplied Ada directly?</h3>
+<p>Yes, in a <strong>separate</strong> comparison of X and Y. In the circuit above we followed two currents. Here the examiner sends the detector's last pulse bit, including a zero, straight to a waiting position in a specified row. No current from Near goes to this worker.</p>
+<p>Eight supplied opening rows have X, Y and Z alike. The worker then makes three further sets of registrations. In the middle one she receives X followed by Y and makes a forecast for Z. In the last she receives X and Z and makes a forecast for Y. These forecasts are automatic consequences of the supplied rules. The following three histories are the first three cases in the saved timing record.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Outside X and Y during the middle job</th>
+<th>Entered X, Y</th>
+<th>Last forecast for Y</th>
+<th>Outside final Y</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Both stay at 1</td>
+<td>1, 1</td>
+<td>Open</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>Both switch from 1 to 0</td>
+<td>1, 0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>Stay at 1 and 0 respectively</td>
+<td>1, 0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="inside--the-first-and-second-cases-isolate-an-effect">The first and second cases isolate an effect</h3>
+<p>Only the middle Y reply differs among the inputs reaching the worker. Its detector samples <strong>6.561, 0, 4, 6.561</strong> in the first case. In the second, the zero is replaced by about <strong>4.305</strong>. Only zero restores readiness here. The same last voltage gives a pulse in the first case and none in the second. Both replies are delivered.</p>
+<p>Before Y arrives, earlier rows 2, 3, 6 and 7 all contribute 1 to the forecast for Z, counting rows from zero. In the first case these rows still enter afterwards along with Y. In the second, the 0 on Y conflicts with all four rows and excludes them. Only Y contributes, giving 0. So recovery at a contact <strong>can change which earlier rows contribute</strong>. In the first case Y by itself would have given 1 too. Actual inclusion and necessity for the outcome come apart.</p>
+<p>The last job gives a stronger control. X now gives 0 and Z gives 1 in both cases. Where the middle entries agreed, X and Z both contribute to the forecast for Y, leaving it open. Where they differed, X is barred and Z alone supplies 1. Restore just the permission for X to supply Y on a copy after the last replies. The contrary 0 reappears and the forecast opens again.</p>
+<p>The worker rebuilds these permissions from the entered facts on each addition. What persists is the earlier entry. We need not suppose that a particular permission decision made during the middle job was stored and transmitted unchanged.</p>
+<h3 id="inside--the-second-and-third-cases-isolate-a-limit">The second and third cases isolate a limit</h3>
+<p>The examiner takes X early and Y late. Both cases give the same delivered readings and worker states after each job, including the forecast of 1. In the second case the <strong>outside conditions</strong> for X and Y agree at each of the four work frames. In the third they differ at each. This opposition concerns neither the opening rows nor every sampled voltage. Both selected contacts can finish at 6.561.</p>
+<p>Even retaining every one of those replies cannot tell the worker whether the conditions disagreed at one time. The second and third cases have the same sampling schedule. For the distinct question of recovering the schedule from the replies, compare cases three and seven. X was taken early in both. Y was taken late in one and early in the other. Every input to the worker agrees. The procedure already treats the two replies as entries of the same job. It shows how a contact can alter which earlier contributions enter a forecast <strong>given that grouping</strong>. It supplies no account of how the two arrived in the same group to begin with.</p>
+<p><a href="#delivery">When no message arrives</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="delivery">
+<div class="chapter-nav"><span>Chapter 04</span><a href="#top">Contents ↑</a></div>
+<h2 id="delivery--when-no-message-arrives">When no message arrives</h2>
+<p>The twelve-step study already asked how a missed sample could be identified. What the original design supplied was a schedule for the apparatus. We need to follow the consequences separately into the detector and into its recorder.</p>
+<h3 id="delivery--a-delivery-can-matter-even-when-it-repeats-a-zero">A delivery can matter even when it repeats a zero</h3>
+<p>A detector holds a mark if there has been a flash since it was cleared. Read it and clear it at steps 4 and 12. Vary what happens at 8. Its recorder takes a step only on delivery. It starts low and counts deliveries. On a change it writes the distance in deliveries and how long the old level lasted.</p>
+<p>Let the only flash be at 9. Read the three cases in messages.csv, lines 9 to 15.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>At step 8</th>
+<th>Deliveries</th>
+<th>Distance at the rise</th>
+<th>Previous low lasted</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Take a reading and lose it</td>
+<td>0 1</td>
+<td>2</td>
+<td>1 delivery</td>
+</tr>
+<tr class="even">
+<td>Take a reading and send it</td>
+<td>0 0 1</td>
+<td>3</td>
+<td>2 deliveries</td>
+</tr>
+<tr class="odd">
+<td>Send a copy of the first</td>
+<td>0 0 1</td>
+<td>3</td>
+<td>2 deliveries</td>
+</tr>
+</tbody>
+</table>
+</div><p>No change row was written at 8. But the delivered zero advanced both counts. The next change used them. Copying the first zero has exactly the same effect here. The recorder distinguishes a further delivery without distinguishing whether it came from a further exposure. It need never read the finished rows back.</p>
+<h3 id="delivery--a-reading-can-occur-and-leave-no-usable-difference">A reading can occur and leave no usable difference</h3>
+<p>Put the only flash at 5 instead. Compare taking a reading at 8 and losing it with clearing the mark at 8 without taking the slower reading. The direct lever responds to the mark in both cases. Both leave the recorder untouched. Both leave the detector with the same lever, an empty store and the same phase.</p>
+<p>Look at the saved states. Immediately after 8 one difference remains in the detector. Its output is 1 in the first case and empty in the second. The examiner can see that. The next update overwrites this field before consulting it. After 9 even this difference is gone. Starting with either state after 8, every common continuation through these connections gives the same subsequent responses. The same argument works if the lost reading was zero.</p>
+<p>A different comparison matters. Suppose the mark is left alone at 8. Then the last reading is high if there was a flash in <strong>either</strong> the middle or the last block. Clear it at 8 and only the last block contributes. Thus the last reading exposes the clearing precisely when the middle block contained a flash and the last one did not. An effect of clearing cannot establish that somebody read what was cleared.</p>
+<h3 id="delivery--an-entry-can-exist-without-changing-what-is-permitted">An entry can exist without changing what is permitted</h3>
+<p>In series 19 the recipient has two ways of grouping some earlier marks. A further contact concerns the sequence r r v. Omitting the call leaves its list of returns empty. Calling it with a mark for no value adds a return. Both groupings remain available either way.</p>
+<p>Deliver zero through the open, ordinary connection. It clashes with a prediction of 1 and excludes one grouping. Deliver the same zero with the connection barred from removing a grouping and both survive. The procedure registers the occurrence before applying this restriction. The address of the attempted contact is supplied even for the empty return.</p>
+<h3 id="delivery--can-a-wait-end-without-a-message">Can a wait end without a message?</h3>
+<p>In the older circuit called Far, each tick still takes place when no positive current arrives. Set its wait to two ticks. An incoming 1 starts the wait. Two ticks of zero current complete it and release 1. Change just the last zero to 1 and the result is 2. The circuit also releases 2 if both units arrived together at the beginning. It caps the accumulated current at 2. In the 1 0 1 and 2 0 0 histories, just before the final step it has 1 and 2 waiting. Give both a final zero and the difference matters. With the stated endings each releases 2 and finishes with the same state. The earlier distinction can be lost at completion.</p>
+<p>This follows from the specified operation. It is separate from the saved wire comparison. Suppress the tick calls themselves after the first 1 and the wait never advances in that description. Neither a missing pulse nor a completed wait establishes that some particular report was due.</p>
+<p><strong>The limit.</strong> If a process changes only on receipt, insert an outside interval that changes neither its state nor anything it will receive, including any timing cues. The next call then has the same state and input. Repeat the argument at every later call. Unlimited calculation on that history cannot distinguish the insertion. A continuing process can instead run down or recover during the interval. Then the premise fails. A zero input, an explicit failure, an unchanged input and no call are four different provisions that can happen to agree in a particular use.</p>
+<p><a href="#stretches">Two senses</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="stretches">
+<div class="chapter-nav"><span>Chapter 05</span><a href="#top">Contents ↑</a></div>
+<h2 id="stretches--what-two-senses-can-add">What two senses can add</h2>
+<p>Suppose there is just one condition at a place. It can be active or quiet. Each contact samples it truthfully at instants of its own, preserving its own order. We have no dates, common starting signal, shared sampling rhythm, limit on delay or count of losses. We do know they concern the same changing condition.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Contact</th>
+<th>First reading</th>
+<th>Second</th>
+<th>Third</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Active</td>
+<td>Quiet</td>
+<td>Active</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Quiet</td>
+<td>Active</td>
+<td>Quiet</td>
+</tr>
+</tbody>
+</table>
+</div><p>The columns give the order <strong>within each contact</strong>. Reading down a column as if the two readings had occurred together would assume the very correspondence at issue.</p>
+<h3 id="stretches--at-least-three-changes">At least three changes</h3>
+<p>A alone needs three successive stretches of unlike activity. So does B. Suppose there were exactly three altogether. Each contact would have to visit every stretch in order. The first stretch would have to be active for A and quiet for B. That contradicts our assumption.</p>
+<p>Four will do. Take active, quiet, active, quiet. A can sample the first three, B the last three. They need never sample at the same instant. Reverse the starting condition and interchange which three each visits. Everything received stays the same. Both orders are possible. Many further changes could have gone unsampled.</p>
+<p><strong>Every report that was due could have arrived.</strong> Ask each contact for just the three samples it gave. The extra change follows from the joint order of observed differences. It supplies no missing delivery, no count of individuals and no evidence that any recipient formed a representation of four stretches.</p>
+<h3 id="stretches--one-sense-or-any-number">One sense or any number</h3>
+<p>For this one binary condition the argument generalises. Within each ordered record put consecutive repeats together. Three successive active readings could have come during one active stretch. Count the groups that remain in each record.</p>
+<p>Take the largest count. When it is positive, the minimum number of stretches needed is that count, with just one exception. <strong>Add one if two of the longest records start differently after grouping.</strong></p>
+<p>Why? A longest record forces at least that many stretches. With exactly that many it must start on the first. Two opposing starts are then impossible. For sufficiency, alternate from the required start, choosing either start when we have added a stretch. Each shorter record can start on the first or second stretch and still fit. There is room to sample repeatedly inside any stretch. All-empty records require no witnessed stretch.</p>
+<p>Thus two reports of active separated only by space on our page force no break. A third reading on another sense can matter if its place between them is independently secured. The two triples above force a further change even though no such place was handed out. If A already had four alternating groups and B only three, either initial value for B could be accommodated. For a fixed B it is its starting value that determines which of the first two stretches works in this construction.</p>
+<h3 id="stretches--which-assumption-carried-the-conclusion">Which assumption carried the conclusion?</h3>
+<p>If B reverses active and quiet, one history of three stretches suffices. If the contacts concern different conditions, each could have its own three. If A reports the presence of a flash anywhere in a time span, a positive need not describe the state at its delivery. We must establish what each reading is sensitive to before applying the argument.</p>
+<p>There is a useful weaker assumption for this example. Suppose both sample a single varying magnitude at fixed thresholds, possibly different, with higher levels registering active. Could three stretches of <strong>constant magnitude</strong> work? Each would have to be sampled by both. On one stretch A would be active alone and on another B would be active alone. Fixed thresholds in the same direction forbid that reversal. Four constant levels in succession, alternating above both thresholds and below both, suffice when both extremes are available.</p>
+<p>This last conclusion concerns changes of the magnitude. It need not give three crossings of either threshold. With A's threshold lower, try a level between the thresholds, then below both, then above both, then between them. A reads active, quiet, active on the first three. B reads quiet, active, quiet on the last three. Each threshold is crossed only twice. Nor does a count of stretches tell us that any two readings were simultaneous.</p>
+<p><a href="#pairing">Where did it go?</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="pairing">
+<div class="chapter-nav"><span>Chapter 06</span><a href="#top">Contents ↑</a></div>
+<h2 id="pairing--what-would-make-a-report-missing">What would make a report missing?</h2>
+<p>Keep the two triples. Change one provision. On every common occasion both contacts are supposed to produce one report. They share an origin. Delivery preserves order within each contact, with no copies. A lost report leaves no mark. We know neither contact's total number of opportunities. We have just granted that <strong>the same occasions exist for both</strong>.</p>
+<p>Even before the two lists are closed, their first delivered activities disagree. Had both first reports arrived, they would agree. A mere delay could leave one list shorter, but a later report cannot pass an earlier one on that contact. So at least one report has already been lost under these rules. This conclusion cannot distinguish loss in transit from a failure to sample if we allow that too.</p>
+<p>Conversely, if every position reached on both lists agrees in activity, delay alone can explain the two prefixes. Take the longer as the common activity so far and delay the other contact's remaining reports. The same test works for any number of contacts sharing that start and activity. Without a common start even the first disagreement could be an offset.</p>
+<h3 id="pairing--does-it-matter-which-one-was-lost">Does it matter which one was lost?</h3>
+<p>Now take a closed record. Any undelivered report has been lost. Allow each contact <strong>at most one</strong> loss. Neither is promised complete. Let 0 mean quiet, 2 active at a lower level and 3 active at a higher one. The two positive levels can vary independently across the contacts.</p>
+<p>A receives <strong>2 0 3</strong>. B receives <strong>0 3 0</strong>. Was A also high on the occasion of B's 3? This is the comparison fixed in the earlier programme. We are asking it of the record.</p>
+<p>Three occasions cannot suffice. Four is the most allowed since each received three. So each lost exactly one. Here are both possibilities. A dash is a loss placed by us in a possible history. Neither contact receives a dash.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th>Contact</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I</td>
+<td>A</td>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+<td>-</td>
+</tr>
+<tr class="even">
+<td>I</td>
+<td>B</td>
+<td>-</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>II</td>
+<td>A</td>
+<td>-</td>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>II</td>
+<td>B</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+</div><p>Their first reports cannot occupy the same place. One must start at place 2. That contact has spent its only loss. The other must report at place 1. Since their last activities also disagree, it must miss place 4. This proves the list is complete.</p>
+<p>B's 3 meets the last A in I and the first A in II. Change only the positive levels of A and the <strong>same two placements</strong> remain possible.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>A receives</th>
+<th>B receives</th>
+<th>A high in I</th>
+<th>A high in II</th>
+<th>Settled result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3 0 3</td>
+<td>0 3 0</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>2 0 3</td>
+<td>0 3 0</td>
+<td>Yes</td>
+<td>No</td>
+<td>Open</td>
+</tr>
+<tr class="odd">
+<td>2 0 2</td>
+<td>0 3 0</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+</div><p>A fixed comparison can therefore be settled with neither a complete reference nor the location of either loss. No assignment of a likelihood to the alternatives is involved.</p>
+<h3 id="pairing--one-genuine-disagreement-changes-the-answer">One genuine disagreement changes the answer</h3>
+<p>Take the first row. Allow a single occasion on which the contacts differ in activity. Three occasions still fail, since they would disagree three times. But consider four with full A values <strong>3 2 0 3</strong> and full B values <strong>0 3 0 3</strong>. Lose A's second report and B's fourth. Only the first activities disagree. The received records are unchanged. B's 3 actually met a 2.</p>
+<p>The need for four occasions survives. The definite comparison does not. A recipient enforcing exact agreement could carry a false attachment into its next operation without ever encountering an internal conflict. Whether that counts as its mistake about an occasion depends on what the operation concerns.</p>
+<p><a href="#recipient">The old receiver</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="recipient">
+<div class="chapter-nav"><span>Chapter 07</span><a href="#top">Contents ↑</a></div>
+<h2 id="recipient--what-does-an-existing-receiver-actually-use">What does an existing receiver actually use?</h2>
+<p>We kept the programme's original conditions. A is complete. B loses exactly one report without a mark. Their activities agree. Both orders and the common boundaries are available. The comparison is whether A exceeded 2 on the occasion of a particular B reading of 3. A recipient should have an independently specified use, including some consequence of conflict or uncertainty. Adding a new outlet tailored to these examples would evade the problem.</p>
+<h3 id="recipient--the-closest-case">The closest case</h3>
+<p>The paired receiver already has an ordinary use. At one address it holds the first value until the other arrives. A delivered zero occupies a place. A vacant place waits. On completion it compares each positive value with its own earlier mean and registers whether <strong>both are below</strong>. A reading with no earlier contributions cannot be below. A first positive at one address <strong>can</strong> be below if it inherits earlier amounts from other addresses.</p>
+<p>The old work supplies complete non-overlapping pairs at each address. In its saved records the order of arrival across addresses matters. Keep the orders within A and B fixed. Completing changes at addresses 3, 1, 0, 2 gives no joint fall. Completing them at 1, 3, 0, 2 gives a joint fall at 2. In the latter case each value of 2 meets two inherited contributions totalling 5. It falls below 2.5 even though the address was empty. Leaving arrival order out of a diagram would hide an influence.</p>
+<p>For the following deductions use the ordinary combining rule, with its replacement option off. Start with one blank address. Present A (quality 0) then B (quality 1) in turn, ending with the spare A. This fixes the interleaving for comparison. The receiver has no ordinary end signal to resolve a waiting value. We are asking what its written operations would do outside the old guarantee. These are hand deductions. The old study did not run these loss cases.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>A</th>
+<th>B</th>
+<th>Required by the programme</th>
+<th>Receiver with checks enabled</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>203</td>
+<td>03</td>
+<td>Yes</td>
+<td>First pair fails</td>
+</tr>
+<tr class="even">
+<td>330</td>
+<td>30</td>
+<td>Yes</td>
+<td>Second pair fails</td>
+</tr>
+<tr class="odd">
+<td>320</td>
+<td>30</td>
+<td>Open</td>
+<td>Second pair fails</td>
+</tr>
+<tr class="even">
+<td>220</td>
+<td>30</td>
+<td>No</td>
+<td>Second pair fails</td>
+</tr>
+<tr class="odd">
+<td>203</td>
+<td>00</td>
+<td>Conflict</td>
+<td>First pair fails</td>
+</tr>
+<tr class="even">
+<td>000</td>
+<td>00</td>
+<td>Nothing to compare</td>
+<td>Last A waits</td>
+</tr>
+</tbody>
+</table>
+</div><p>Here each digit is one reading. A failed check interrupts execution. It supplies no ordinary act of resolving conflict. Changing the interleaving cannot correct these mismatches. A second arrival to an already occupied place also fails a check. Otherwise completed pairs are always by delivered rank. Even with correct pairing, a B value of 3 cannot be below an earlier mean of values at most 3. Its ordinary use is genuinely different.</p>
+<h3 id="recipient--every-local-check-can-pass">Every local check can pass</h3>
+<p>Give A <strong>3 2 3</strong> and deliver B <strong>3 2</strong>. On the second pair the receiver records two falls. The last A waits. There are two revealing possible outside histories.</p>
+<ul>
+<li>Full B was <strong>3 2 2</strong>. Lose the last reading. The two falls did occur together on occasion 2.</li>
+<li>Full B was <strong>3 3 2</strong>. Lose the first. At 2, A fell while B was unchanged. At 3, B fell while A rose above its earlier mean of 2.5. There was no joint fall.</li>
+</ul>
+<p>Allow enough delay for identical arrivals. The local act is real. What it says about an outside occasion depends on a relation the original study supplied.</p>
+<p>There is a reason this can escape detection. Under the original one-loss law, if any complete assignment works and the first k pairs agree in activity by rank, <strong>some assignment preserves all k pairs</strong>. If the loss was put among them, move it to position k + 1. The first k activities still match by hypothesis and the rest still match as before. So a passed sequence can be possible throughout and false of the actual history.</p>
+<h3 id="recipient--exactly-when-can-a-distinction-disappear">Exactly when can a distinction disappear?</h3>
+<p>The original question has three occasions. <strong>At this known length, whenever the calls finish successfully, the full ending state still determines both delivered records.</strong> We can reconstruct them as follows. Each contact has had two updates. Its positive readings contributed to a count and a sum. A final zero moves a live amount to the separate store. A later positive can take it back.</p>
+<ul>
+<li>With no positive contribution both readings were zero. With just one, the sum gives its value. It is in the separate store if the positive came first, in the local store if it came last.</li>
+<li>With two positives, a sum of 4 or 6 fixes both. For 5 the last sign distinguishes 23 from 32. The spare A still waits in its place.</li>
+</ul>
+<p>This uses the alphabet 0, 2, 3. Shorter successful records need at most one completed pair and a spare A. The failures in the table concern the procedure and its missing use. They do not show that the materials for later reconstruction were erased.</p>
+<p><strong>Four occasions suffice to lose a settled answer.</strong> Keep B = 230. Compare A = 2300 with A = 3200. The missing B must be at position 3 or 4, so B's 3 goes with A's second value. One answer is yes, the other no. After two pairs A's sign distinguishes the orders. B has risen in both. The third pair of zeros transfers each count of 2 and total of 5 into its separate store and replaces both signs with quiet. The same A zero waits. Every joint indication has been false.</p>
+<p>A reader given only the whole ending state and all those joint indications has lost the answer. A reader given the earlier separate signs could still distinguish the histories. With this start, alphabet, ordinary rule and one loss, four is the first length that permits this failure.</p>
+<h3 id="recipient--can-the-same-thing-happen-with-no-quiet-reading">Can the same thing happen with no quiet reading?</h3>
+<p>Yes. Fix the B record and one particular 3 in it. Compare two A records.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>A</th>
+<th>B</th>
+<th>Possible A partners of the first 3 in B</th>
+<th>A also high</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2 3 3 2 2 2</td>
+<td>2 3 3 3 2</td>
+<td>Second or third, both 3</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>3 2 2 3 2 2</td>
+<td>2 3 3 3 2</td>
+<td>Second or third, both 2</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+</div><p>All readings are active. Every loss position works. B's first 3 is its second delivery. With exactly one loss it must pair with A's second or third delivery.</p>
+<p>Trace all five completed pairs. The first gives no joint fall. B rises above its previous mean on pairs 2, 3 and 4, masking any difference in A's sign. Both fall on pair 5. At that point A has count 5 and total 12, B count 5 and total 13. The stores for released amounts are empty, both signs are below and the joint indication is on. The same final 2 waits on A. This exhausts the continuing state in the procedure. The joint indications returned after every single arrival agree too. Even the sign of a joint fall halfway through each pair agrees, since B has never been below before the last update.</p>
+<p><strong>No later use of that entire state and those joint indications alone can give both correct answers.</strong> Give the same future inputs and the states continue to agree. The earlier separate signs did differ. An earlier user of those signs, or a reader with the raw records, escapes this argument. Why six? For all-positive records of length at least three, the waiting A fixes the last value. The last completed A sign and total fix the penultimate one. A fall ends in 2, a rise in 3 and an equal sign requires constant values. Every loss position is possible. Opposite settled answers at the same B position require <strong>two</strong> A entries to change from 3 to 2. Equal totals require two others to change from 2 to 3. All four must precede the two fixed endings. Thus six is the first length for this stronger failure with a fixed B, only 2s and 3s, and opposite settled answers. Losing the distinction between open and settled happens earlier. Try A = 3222 or 2322 with B = 232. The partners of B's 3 are both 2 in the first and 3 or 2 in the second. The completed totals are 7 and 7 in both histories. Each ends with two falls and a waiting 2. Before then B has never fallen, so the joint responses agree throughout.</p>
+<p><a href="#rivals">Other explanations</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="rivals">
+<div class="chapter-nav"><span>Chapter 08</span><a href="#top">Contents ↑</a></div>
+<h2 id="rivals--could-something-simpler-give-the-same-answers">Could something simpler give the same answers?</h2>
+<h3 id="rivals--try-the-existing-distinction-itself">Try the existing distinction itself</h3>
+<p>One objection to the preceding argument is fair. We asked a receiver that compares levels with earlier means to preserve information for a different comparison. So keep its ordinary distinction and give it B readings <strong>3 2 3 2</strong>. The first fall in that record is at its second reading. Could that fall have coincided with a fall in A?</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>A receives</th>
+<th>A on its second</th>
+<th>A on its third</th>
+<th>Coincidence possible</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3 3 2 2 2</td>
+<td>Equal</td>
+<td>Below</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>2 3 3 2 2</td>
+<td>Above</td>
+<td>Above</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+</div><p>As before, the second B can meet the second or third A. In the first row lose the second report of a full B record 3 3 2 3 2. The delivered 2 then coincides with A's third reading. It is below even when both earlier B values are counted. In the other row neither A candidate falls.</p>
+<h3 id="rivals--a-joint-result-overwritten-in-one-update">A joint result overwritten in one update</h3>
+<p>Watch the two steps inside a completed pair. Every delivery returns a state to the caller. But completing a pair first updates A alone and computes the joint response. Only then does it update B and compute the joint response again.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Point in the calculation</th>
+<th>A = 33222</th>
+<th>A = 23322</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>After pair 2</td>
+<td>No joint fall</td>
+<td>No joint fall</td>
+</tr>
+<tr class="even">
+<td>Inside pair 3, after A alone</td>
+<td>Joint fall</td>
+<td>No joint fall</td>
+</tr>
+<tr class="odd">
+<td>After pair 3</td>
+<td>No joint fall</td>
+<td>No joint fall</td>
+</tr>
+<tr class="even">
+<td>After pair 4</td>
+<td>Joint fall</td>
+<td>Joint fall</td>
+</tr>
+</tbody>
+</table>
+</div><p>B's second sign is still below when A's third sign comes in. Only in the first history is A below then. The operation tests A first. In the first history it goes on to consult B. In the second, A alone is enough for a negative outcome and the joint test stops there. Next B's 3 exceeds 2.5 in both. This second update replaces the joint indication here without consulting the previous value. The bit that differed was actually formed. No operation is shown using it to guide a subsequent comparison.</p>
+<p>After pair 3 the <strong>separate A signs</strong> still differ. The full states here merge at pair 4. After the last arrival both totals are 10, both counts 4, both last signs below, no released amounts and the same final A value of 2 waiting. Every joint indication <strong>returned to the caller after an arrival</strong> agrees. The caller restricted to those indications and the ending state cannot recover the intervening difference.</p>
+<p>Can the whole distinction vanish inside the very update that produced it? Hold A = 33222 fixed and compare B = 3232 with B = 2332. In both, A's second reading was equal to its first. On the third pair its 2 is below. The previous B sign was below in the first and above in the second. Only the first forms the temporary joint fall. On return, both totals are 8, both counts 3, A is below and B above. The slots and released stores are empty. Even the full state now agrees. Every joint result returned to the caller so far agrees too.</p>
+<h3 id="rivals--did-it-consider-both-possible-partners">Did it consider both possible partners?</h3>
+<p>For an all-active record with one loss, take a B reading that has a successor. Its two possible partners are the A of the same rank and the next A. The joint result on completing that rank gives the conjunction of the first A sign being below and this B sign being below. The temporary result inside the next pair gives that conjunction for the second A sign and the same B sign. As before, a negative A test can end the calculation early. These two results together suffice for an examiner to tell if a joint fall of the <strong>delivered signs</strong> is possible. This need not be the sign computed over every outside value. The spare A never gets such an update.</p>
+<p>Here is a reason to resist crediting the receiver with recognising the alternatives. Keep the first three pairs of the first history unchanged and finish with A = <strong>33200</strong>, B = <strong>3230</strong>. The very same intermediate joint fall occurs. But now the missing B must be at 4 or 5. B's second reading can meet only A's second, which was equal. Already on arrival of A's fourth value, a zero, that combination is excluded. Pairing B's second reading with A's third would require the already delivered third B, a 3, to go with that zero.</p>
+<p>The difference already formed at pair 3 is a candidate combination. The receiver computes it even where later evidence would rule it out. There is no later check of that combination in this procedure. A process that kept alternatives provisionally could make it too. We have to trace what becomes of it.</p>
+<h3 id="rivals--try-an-existing-reader-that-does-allow-alternatives">Try an existing reader that does allow alternatives</h3>
+<p>Series 28 compares two already distinguished exposures. The examiner supplies complete calibration across the allowed switch settings. Before the second exposure, the register retains possible pairs of pieces <strong>with the later readings each could give</strong>. A later reader can apply another bit to the earlier member. In cases 8 and 48 take the ordinary, precise list. For clarity write the two hidden bits as the earlier B and the later A. After the first 00 all four bit pairs remain possible. For example, take pieces 1 and 2 with the common switch at zero. The hidden bits are 11. The first hidden 1 is masked and the second exposure would give 01. The actual second 00 now excludes that possibility.</p>
+<ul>
+<li>With one common switch the possibilities are 00, 01 and 10. A delayed earlier B of 1 leaves 10. The contents differ.</li>
+<li>With separate switches 11 is possible too. That same 1 leaves 10 and 11. The result is open.</li>
+</ul>
+<p>The visible initial readings are zeros in both cases. The common switch can hide a 1 on either side but cannot hide both. The reader uses the relation that was kept. In this coding the comparison occupies position 83 counting from zero. This position depends on the coding. Giving the first reader the enlarged list also leaves it open.</p>
+<p>That is a closer match to the use of alternatives. But the additional bit enters a place <strong>already designated for the earlier B</strong>. The rule for admitting a delayed bit says nothing about how that place was found. A missing argument still comes with a call to the reader. These are separate constructions. Joining their abilities in our description would grant a connection we have yet to find.</p>
+<h3 id="rivals--now-give-a-late-reader-the-raw-orders">Now give a late reader the raw orders</h3>
+<p>Under the programme's original one-loss conditions, all the required final comparisons admit a quite different explanation.</p>
+<p>Read B from the beginning. For each reading take the earliest still available A agreeing in activity and continue forwards from there. Failure to finish B means conflict. If this succeeds and there is no B value of 3, there is nothing to compare.</p>
+<p>For a particular B value of 3 start again twice. On one pass require its A partner to be 3. On the other require 2. Keep the successful answers. For A = 320 and B = 30 the first pass can take 3 then 0. The second can take 2 then 0. Both are possible.</p>
+<p>Why can an early choice never spoil a valid pass? In any successful arrangement its first partner is at least as late as the earliest acceptable one. Taking the earlier one leaves every later partner in that arrangement available. Repeat the argument. Each successful pass itself gives a possible arrangement. The lengths leave exactly one A unused. Separate answers to different comparisons need not all be attainable together.</p>
+<p>No competing assignments have to be kept as the deliveries arrive. The reader needs the records, the order and the matching rule. The same procedure would work if B were intentionally sampled on a subset of A's occasions. <strong>Even perfect final comparisons need not depend on distinguishing a failed delivery from a sample that was never due.</strong></p>
+<p><a href="#bounds">The bounds</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="bounds">
+<div class="chapter-nav"><span>Chapter 09</span><a href="#top">Contents ↑</a></div>
+<h2 id="bounds--what-arrives-with-the-end-of-a-record">What arrives with the end of a record?</h2>
+<p>Return to A giving <strong>2 0 3</strong> and B giving <strong>0 3 0</strong>. Add a final 0 to A. Keep the limit of one loss per contact. Does the extra 0 settle that B's 3 went with A's 3?</p>
+<p><strong>Before closure, no.</strong> Here are two possibilities. An asterisk means still on the way.</p>
+<div class="table-box" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th>Contact</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I</td>
+<td>A</td>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>I</td>
+<td>B</td>
+<td>-</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>II</td>
+<td>A</td>
+<td>-</td>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>II</td>
+<td>B</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>2*</td>
+<td>0*</td>
+</tr>
+</tbody>
+</table>
+</div><p>The delivered records agree. With unrestricted delay they can even arrive in the same order across contacts. In I the answer is yes. In II it is no. The last two B reports in II can arrive later in order.</p>
+<p><strong>At a trustworthy close, yes.</strong> If no further reports for the period can arrive, B's three and its one allowed loss limit the total to four. A must be complete. B misses the first place, since it starts quiet. Its high goes with the 3. Time passing with no known limit on delay cannot supply this conclusion. A signal that sampling stopped while messages can still be travelling cannot supply it either.</p>
+<h3 id="bounds--the-general-bound-for-two-contacts">The general bound for two contacts</h3>
+<p>Here is a short way to check the reasoning on longer records. Assume the same joint opportunities and exact agreement on activity. Let the two received lengths be m and n. Find the greatest number L of readings that can be paired in order without reuse, agreeing on activity. This is the length of a longest common subsequence after replacing both positive levels by “active”.</p>
+<p><strong>The fewest common occasions required is m + n - L.</strong></p>
+<p>Count each delivery once. Each pair that can share an occasion saves one place. No more than L pairs can share. Conversely, take L such pairs. Put the unmatched readings between them one at a time in their own order, filling in a lost compatible partner for each. That produces a history with exactly the stated number.</p>
+<p>At a closed record, with at most p and q losses on the respective contacts, the most occasions allowed is the smaller of <strong>m + p</strong> and <strong>n + q</strong>. If it is below the minimum, the promises conflict. Otherwise every whole number in the interval works. Add occasions lost on both contacts until the desired length is reached. This assumes no further law about spacing or whether both can fail together.</p>
+<p>With no limits on loss there is no finite upper bound. The minimum number of lost reports at closure is <strong>m + n - 2L</strong>. In our opposing triples L is 2. Four occasions and two losses are the minima. Quiet and active may each occur more than once. Sharing a stretch of unchanging activity is weaker than sharing a single opportunity to report.</p>
+<h3 id="bounds--how-much-was-already-lost-before-the-end">How much was already lost before the end?</h3>
+<p>Without a loss limit and with arbitrary delay, try each pair of starting portions of lengths i and j for which <strong>i = m or j = n</strong>. Allow empty portions. Find the common length L for just those portions. The smallest <strong>i + j - 2L</strong> over these choices is the minimum number of permanently missing reports already forced.</p>
+<p>To see necessity when both have delivered, stop in the outside history at the earlier of the two occasions that produced their respective last received reports. One record has contributed its entire received portion. On both contacts, any undelivered report up to that place would have to precede, or occupy the place of, a report already received. It cannot be pending. Apply the preceding count there.</p>
+<p>For sufficiency, realise the best pair of portions by the earlier construction. Any remaining readings belong to just one contact. Put them afterwards and let all their partners be pending in order. If either received list is empty, the minimum is zero by the same construction. For the opposing triples one loss already suffices with a partner still due at the end. A reliable close raises the minimum to two. These are deductions available to an investigator with both records.</p>
+<p><a href="#decision">Consequences</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="decision">
+<div class="chapter-nav"><span>Chapter 10</span><a href="#top">Contents ↑</a></div>
+<h2 id="decision--what-i-would-change-in-the-theory">What I would change in the theory</h2>
+<p>I would stop giving “occasion” one job. An occurrence of sampling, another exercise of an operation and a place in the history of what was sampled can come apart. The earlier account already distinguished calling for a reading, taking it, delivering it, entering it and using it. The addition here concerns <strong>what permits a fresh application, and what that application can concern</strong>.</p>
+<h3 id="decision--three-things-to-explain">Three things to explain</h3>
+<p><strong>Sensing.</strong> What differences can reach the system? In the wire case a middle voltage of 3 and one of 4 can have the same immediate output and different consequences for the next high. A description of a sense by its immediate outputs alone can miss a sensitivity. We have to include how contact changes subsequent sensitivity.</p>
+<p><strong>Observing.</strong> What distinction is actually applied this time? A high can exercise the pulse operation again only after readiness has returned. A copy can advance the count used to measure a low. Neither act needs to classify a sample as missing. The act of producing a pulse is established. Calling it an observation <em>that the lamp returned</em> goes well beyond that result.</p>
+<p><strong>Perceiving.</strong> Which contributions are organised as concerning one occurrence or a continuing thing? Our candidate is a restriction that determines which earlier and later effects may enter an application together. Taking the next available pair is one very simple organisation. It can go wrong under loss. Preserving more than one possible pairing is a stronger proposal. The two-light work traces shared use under a supplied movement rule. We have no equivalent trace under the missing-delivery conditions here.</p>
+<p>A caution comes from the temporary joint fall. The joint response briefly combines signs from different positions. For certain records, we can read that as trying the alternative partner. That interpretation would have to explain what uses the result, and what happens when a later zero excludes the partner. The next update simply overwrites it.</p>
+<p>These are questions for us. One automatic process could fill several roles. In particular a change in a sense can do part of the work of separating occasions. An output can also be suppressed because a previous contact used up a supply. Treating suppression itself as the separation of two occasions would be premature. No inference about the number of senses, words for objects, explanatory thought or a faculty that judges its own mistakes follows.</p>
+<h3 id="decision--a-stronger-claim-we-can-rule-out">A stronger claim we can rule out</h3>
+<p>Consider the claim that a device cannot start responding again after a break unless it can still distinguish <strong>having recovered from being ready all along</strong>. The contact refutes that claim for its next pulse. Readiness can change without preserving the low value or its date. An initially ready contact and one that has recovered can be in exactly the same state. The next high acts on that state. It cannot distinguish those pasts.</p>
+<p>If “register a break” means any physical effect of an intervening low, the detector does register it. That weaker formulation leaves open the very issue we need to explain. The Semantics suggests following an effect to the process that uses it. The exchange of readiness and the overwritten detector output put that suggestion to work in opposite directions.</p>
+<p>A settled comparison also cannot show that Ada distinguished a failed delivery from a sample that was never due. The late reader supplies a counterexample. Neither result settles when a recipient's activity concerns the actual outside source. The earlier problem of attribution remains in force.</p>
+<h3 id="decision--what-i-would-investigate-next">What I would investigate next</h3>
+<p>I first thought we still needed a case where recovery at a contact determines which earlier contributions a comparison uses. The first two X and Y cases already provide one. The four earlier rows and the final permission to use X give two different effects. The stronger question is now narrower.</p>
+<p><strong>What makes two readings count together for a later operation when their places have not already been assigned together?</strong></p>
+<p>In the X and Y study we supplied one row for a job. A change at a contact can alter which rows remain applicable within that arrangement. A difference between two times can even exclude a relation that holds at each time separately. In the comparison of cases three and seven the recipient had no way to recover the time of Y from the replies it got. In the paired study, completing the next pair can produce a temporary combination with the previous reading. It disappears before a later zero could exclude it.</p>
+<p>I would look for an existing recipient with two earlier occurrences and a later effect that can enter an operation with either of them. Identify that operation independently of our proposed answer.</p>
+<ol type="1">
+<li>Hold the relevant values and their order fixed. Name an accessible difference in how the contacts occurred that could alter <strong>where the effect is entered or applied</strong>. Exchanging a finished entry by hand tests the use of that grouping. It leaves its origin unexplained.</li>
+<li>Separate a change in grouping from a change in which values are available, a supplied address or a count. If every accessible effect agrees under both outside histories, identify the missing information and stop. If the assignment changes, locate the first operation that depends on it.</li>
+<li>If an independent later reconstruction actually supplies the entire act without using earlier organisation, withdraw the claim of early participation in that act. Merely showing that a reconstruction could have agreed leaves participation open. To call an assignment mistaken about an outside occasion we still need an independent account of what the act concerns.</li>
+</ol>
+<p>This is a proposed reading of existing work. I would keep the clock experiment on hold. Until rival accounts of an actual operation disagree under an attainable change, a new demonstration could simply instantiate our own answer.</p>
+<p><a href="#sources">Evidence</a> · <a href="#start">Start</a></p>
+
+</section>
+<section class="chapter" id="sources">
+<div class="chapter-nav"><span>Chapter 11</span><a href="#top">Contents ↑</a></div>
+<h2 id="sources--how-to-check-the-argument">How to check the argument</h2>
+<p>The starting revision was <strong>ba20604</strong> in Semantics-Philosophy-Constructs. This inquiry follows the third problem and the second inquiry's return point. The original five comparisons, the example of crossing complete positions, and the limits of a marked omission are prior work. The shared-activity argument without a complete contact, the lost-report bounds, the new paired histories and the late matching proof are deductions here. They are not new observations by a machine.</p>
+<h3 id="sources--records-to-have-open">Records to have open</h3>
+<p>Line numbers count from 1. Read compressed records as text after decompression. An index within a record counts from 0 where specified.</p>
+<ul>
+<li><strong>A second pulse.</strong> In stream.py read 12 to 30 for the two thresholds, 33 to 62 for a separate possible route and 81 to 104 for the circuit with a wait. wire.py 25 to 44 and 86 to 109 show what the examiner compares and exchanges. wire.json 230 to 257 and 288 to 314 give the levels. Read 449 to 590 for the exchange. The two sample schedules are different. The later 7.29 comparison holds the final input fixed within offset 2.</li>
+<li><strong>A further circuit.</strong> In the same wire directory inspect stream.py 33 to 62, line.py 35 to 36, spikes.py 11 to 73 and match.py 7 to 25. In the separate X and Y comparison follow original/source/wire.py 76 to 90, timed_comparison.py 21 to 35 and 52 to 124, original/source/stream.py 12 to 30, original/source/candidate.py 33 to 46, 76 to 78, 102 to 125, 140 to 167, 197 to 205 and 216 to 221. In timed_comparison.json compare the worker inputs at lines 8 and 1591, contributions at 725 to 850 and 2308 to 2406, final results at 1291 to 1318 and 2796 to 2887, and pickup traces at 1507, 3005 and 4478. The matched histories are at 49650 to 49662. For the separate timing comparison check 3089 to 3108 and 4423 to 4426 against 9336 to 9355 and 10670 to 10673.</li>
+<li><strong>A missing call.</strong> The old plan 49 to 80 anticipated the recorder result. In sense.py read 8 to 40 and 103 to 132, then study.py 21 to 89 and 185 to 201. In messages.csv read 9 to 22. In traces.json compare 6171 to 6229 with 7345 to 7403. observations.json 270 to 289 separates lamp and path.</li>
+<li><strong>Withholding and marking.</strong> In series 19 compare passage_tests.py 15 to 32 with passage.py 31 to 59. In the conditions look at the final states beginning at lines 11707, 12468, 12691 and 12958. Compare both the list of occurrences and the alternatives left.</li>
+<li><strong>The ordinary joint response.</strong> The plan 9 to 25 states the guarantee. Follow paired.py 10 to 37 into together.py 9 to 19, serial.py 11 to 23 and receiving.py 30 to 37. common.py 86 to 105 includes the examiner's check. common.json 20 to 95 and 11424 to 11501 give the two completion orders. At 426 to 465 a zero waits. At 12354 to 12490 look for the two counts of 2, totals of 5, then below on both. The original warning already showed that an incorrect pairing can pass.</li>
+<li><strong>An earlier place already supplied.</strong> In series 28 read sample.py 15 to 73 and 101 to 149, one_more.py 37 to 54 and plans/31-sample.txt. Compare records/28-cases.json 123 to 243 and 494 to 622. Lines 9 and 49 of records/28-received.jsonl.gz and records/28-acts.jsonl.gz distinguish the ordinary list from the enlarged one. In records/28-calibration.jsonl.gz line 1, pieces 1 and 2 can give 00 then 01. In records/28-answers.jsonl.gz lines 9 and 49 the second string at position 83 gives 0 and ? respectively. See plans/32-columns.txt. Under a different coding, row 112 required columns 6 and 3 instead of 5 and 3.</li>
+</ul>
+<h3 id="sources--limits-of-the-search">Limits of the search</h3>
+<p>We followed candidates from the study index, including possible earlier restrictions and ordinary uses. This is a bounded examination of these constructions. It cannot establish that no independent recipient exists elsewhere. The two contacts in the new proofs, the joint recorder, the pulse circuit, the X and Y worker and the earlier-exposure reader do not form a single installed machine.</p>
+<p>The working Computational Semantics informed the questions. In the retained working text, lines 826 to 828 distinguish the blocking of an influence, 921 to 937 distinguish recovery and use, 1355 to 1358 identify whose operations count and 1497 to 1501 address incomplete descriptions. These passages supply no result about the particular devices. The alternating-stretch proof needs only order. The delivery proof adds common opportunities. The claims about the devices depend on what the cited operations actually do.</p>
+<p><a href="#start">Return to the question</a> · Theory and programme</p>
+
+</section>
+<section class="chapter" id="review">
+<div class="chapter-nav"><span>Chapter 12</span><a href="#top">Contents ↑</a></div>
+<h2 id="review--what-can-disappear-before-the-operation-returns">What can disappear before the operation returns?</h2>
+<p>A completed operation can conceal an intermediate result. A second question is whether the ending state still permits recovery of that result. The answers depend on which signals are available and when.</p>
+<h3 id="review--four-limits-on-the-argument">Four limits on the argument</h3>
+<ol type="1">
+<li><strong>Inside a single operation.</strong> The <a href="#rivals">two inner updates</a> can form a joint fall and overwrite it before the caller receives a reply. Sometimes the separate signs still distinguish the cases. In another pair of histories even the full states merge during the update. The test can finish after inspecting A alone. A newly occupied address can inherit earlier contributions.</li>
+<li><strong>When can the distinction be lost?</strong> In the <a href="#recipient">one-loss comparison</a> with the specified blank start and ordinary rule, successful completion after three occasions still permits reconstruction of the delivered records. Four occasions suffice for opposite settled answers with the same ending state and returned joint signs. With fixed B and only 2s and 3s, the earliest such case takes six occasions. In the separate <a href="#rivals">shared-switch case</a>, it is the second 00 that excludes hidden pair 11.</li>
+<li><strong>Where does a pulse go?</strong> In <a href="#inside">Near</a>, the timing and physical paths affect whether a pulse produces a current. In the separate X and Y construction the detector sends its last bit directly to a designated row. The first two cases already show that recovery at the contact can change which earlier rows contribute. Restoring permission for X changes the forecast again.</li>
+<li><strong>What remains unexplained?</strong> In cases two and three the sampling schedule is fixed and the replies agree, yet simultaneous disagreement differs. In cases three and seven the same replies can hide a change of sampling schedule. The construction supplies the grouping into rows. <a href="#decision">How the two readings come to belong to one group</a> remains open.</li>
+</ol>
+<p><a href="#start">Start</a> · <a href="#decision">Next question</a></p>
+
+</section>
+<footer><a href="#top">Back to contents ↑</a></footer>
+</main></body></html>

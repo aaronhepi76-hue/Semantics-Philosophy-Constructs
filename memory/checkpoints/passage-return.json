@@ -1,0 +1,38 @@
+{
+  "id": "passage-return",
+  "parents": [
+    "passage-start"
+  ],
+  "action": "advance",
+  "note": "The study one-path tested the passage of an earlier distinction and a use of it after the lower process lost it. Leave correspondence between the clocks as a separate proposal.",
+  "focus": "alignment",
+  "returns": [],
+  "updates": {
+    "passage": {
+      "state": "done",
+      "last": "The next contact and the recipient’s access determined which difference was transmitted. A later activity used a surviving mark. The study one-path separates this result from identifying a hidden past.",
+      "next": "See the one-path study. The proposed next comparison examines our grant of corresponding ticks."
+    },
+    "alignment": {
+      "title": "What would make measured intervals comparable?",
+      "state": "proposed",
+      "why": "We supplied corresponding positions for the new use of two marks. The same count of local ticks can represent different durations.",
+      "last": "The later lamp used equal positions. Changing only a clock’s zero leaves elapsed counts unchanged. Changing the length of a tick can preserve a count while changing duration.",
+      "next": "First check what each local count measures and what the recipient can receive, including implicit timing. Vary a reference event and clock rates separately. Predict indistinguishable cases before running a new comparison.",
+      "test": "If a reference or its label already specifies the correct relation, the experiment cannot explain its origin. A difference revealed by the delivery schedule also defeats a claim of identical access.",
+      "depends": [
+        "one-path",
+        "after-use",
+        "automatic",
+        "contents",
+        "circularity"
+      ],
+      "refs": [
+        "agenda/before-alignment.md",
+        "reports/passage/README.md",
+        "experiments/one-path/evidence/lamp.csv"
+      ]
+    }
+  },
+  "told": []
+}

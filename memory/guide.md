@@ -6,6 +6,7 @@ A useful handover answers four things. **What were we trying to find out? What h
 
 | What just happened? | What to do |
 | --- | --- |
+| A Hard to Vary comparison finished | Add only checked differences to [the upgrade notes](hard-to-vary-upgrades.md). Never record a subagent trace or explanations of why something was caught or missed. |
 | An interruption ended | Read the saved step and any new qualification. Go back one level with `resume`. |
 | An old plan looks familiar | Look it up with `find`. Read the actual result and the grants of both procedures before deciding whether to repeat it. |
 | A clarification changed our reading | Use `impact`, record what survives, then `review`. Use `resolve` for each remaining reason to stop. |

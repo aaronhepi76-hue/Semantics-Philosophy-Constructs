@@ -1,0 +1,19 @@
+{
+  "id": "withdrawal-scope",
+  "parents": [
+    "assumption-return"
+  ],
+  "action": "save",
+  "note": "Check whether the design itself already specifies which use must stop. If it does, restrict the claim to what follows from that instruction.",
+  "focus": "shutter",
+  "returns": [],
+  "updates": {
+    "shutter": {
+      "last": "A change of spacing before use can remove a common age. It leaves the earlier source unsettled. The proposed change after use remains untested.",
+      "next": "First state what would determine which use to suspend and who supplies it. Write the two histories. Let the joint use enter an activity before changing the spacing. Deny fresh access to the displays. Predict which use stops, which interval remains available and what would restore the use.",
+      "reason": "Check whether the design itself already specifies which use must stop. If it does, restrict the claim to what follows from that instruction.",
+      "hold": []
+    }
+  },
+  "told": []
+}

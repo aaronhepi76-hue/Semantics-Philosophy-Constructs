@@ -1,0 +1,14 @@
+{
+  "id": "workflow-reported",
+  "parents": [
+    "workflow-return"
+  ],
+  "action": "tell",
+  "note": "The initial historical comparison was withdrawn. What changed in the two proposals and in the dated record is identified.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "workflow-scope"
+  ]
+}
