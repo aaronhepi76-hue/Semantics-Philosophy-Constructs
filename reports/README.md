@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**How can a sense that missed both contacts determine which one Ada uses?**](incomplete-inlets/README.md) · [No complete sequence](../papers/without-a-complete-inlet.md) · [The movement](../experiments/incomplete-inlets/README.md)
+
 [**When one sense can use another's past**](shared-reversals/README.md) · [First delivery or first access?](../papers/when-sampling-begins.md) · [Working recipient](../experiments/shared-reversals/README.md)
 
 [**What did another reading need from the past?**](continuing-source/README.md) · [Exact result](../papers/what-another-reading-needs.md) · [How to keep the combinations](../papers/a-table-instead-of-the-list.md)

@@ -109,6 +109,7 @@ JOBS = {
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
     'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route', 'access'),
+    'incomplete-inlets': rows('acts', 'arrivals', 'compare', 'blocks', 'survive'),
     'shared-reversals': rows('transfer', 'compare', 'counts', 'scale'),
     'ongoing-lines': rows('oracle', 'verify_matching', 'compare', 'links', 'distinguish', 'bursts'),
     'movement-words': rows('delivery', 'digits', 'forward'),
@@ -120,7 +121,7 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
-        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts'):
+        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts', 'incomplete-inlets'):
             source = Path('one-machine/evidence/host.py')
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,3680 @@
+{
+  "controls": {
+    "common_value_action": 17,
+    "impossible_link": {
+      "entries": [],
+      "missing": false,
+      "status": "conflict"
+    },
+    "path_without_a_reference": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "same_position_link": {
+      "entries": [
+        1,
+        2
+      ],
+      "missing": false,
+      "status": "open"
+    }
+  },
+  "interventions": {
+    "cases": {
+      "change_total": {
+        "before": [
+          {
+            "after": "1",
+            "before": "1",
+            "incoming": [
+              "total",
+              "8"
+            ],
+            "part": "offset",
+            "send": null,
+            "symbol": "7",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 28,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "phase": "out",
+          "position": 28,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "28"
+              ],
+              "symbol": "8",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 28",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "28"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 28",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "28"
+              ],
+              "symbol": "28",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            28,
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "28",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "exchange": {
+        "before": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "1"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "2",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 17,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "phase": "out",
+          "position": 17,
+          "reference": 1,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 1",
+                "out"
+              ],
+              "symbol": "1",
+              "to": [
+                "slot 1",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 1",
+              "send": [
+                "out",
+                "10"
+              ],
+              "symbol": "10",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "10"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "17"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 17",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "17"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 17",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "17"
+              ],
+              "symbol": "17",
+              "to": null
+            }
+          ],
+          "value": 10
+        },
+        "returning": {
+          "contact": true,
+          "destination": 10,
+          "path": [
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10
+          ],
+          "phase": "back",
+          "position": 10,
+          "reference": 1,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 1",
+                "back"
+              ],
+              "symbol": "1",
+              "to": [
+                "slot 1",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 1",
+              "send": [
+                "back",
+                "10"
+              ],
+              "symbol": "10",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 10",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "10"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "17",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 10",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "10"
+              ],
+              "symbol": "10",
+              "to": null
+            }
+          ],
+          "value": 10
+        }
+      },
+      "exchange_between": {
+        "before": [],
+        "between": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "1"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "2",
+            "to": null
+          }
+        ],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 10,
+          "path": [
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14,
+            13,
+            12,
+            11,
+            10
+          ],
+          "phase": "back",
+          "position": 10,
+          "reference": 1,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 1",
+                "back"
+              ],
+              "symbol": "1",
+              "to": [
+                "slot 1",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 1",
+              "send": [
+                "back",
+                "10"
+              ],
+              "symbol": "10",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 10",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "10"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "27",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 10",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "10"
+              ],
+              "symbol": "10",
+              "to": null
+            }
+          ],
+          "value": 10
+        }
+      },
+      "reroute": {
+        "before": [],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 17,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "phase": "out",
+          "position": 17,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 17",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "17"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 17",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "17"
+              ],
+              "symbol": "17",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "17",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "restore": {
+        "before": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "1"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "2",
+            "to": null
+          },
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "2"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "1",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "27",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "restore_total": {
+        "before": [
+          {
+            "after": "1",
+            "before": "1",
+            "incoming": [
+              "total",
+              "8"
+            ],
+            "part": "offset",
+            "send": null,
+            "symbol": "7",
+            "to": null
+          },
+          {
+            "after": "1",
+            "before": "1",
+            "incoming": [
+              "total",
+              "7"
+            ],
+            "part": "offset",
+            "send": null,
+            "symbol": "8",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "27",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "suppress": {
+        "before": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "none"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "2",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": false,
+          "destination": null,
+          "path": [],
+          "phase": "out",
+          "position": 0,
+          "reference": null,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "hold",
+                "out"
+              ],
+              "symbol": "none",
+              "to": [
+                "motor",
+                "hold"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "hold",
+                "out"
+              ],
+              "part": "motor",
+              "send": [
+                "held",
+                "0"
+              ],
+              "symbol": "0",
+              "to": null
+            }
+          ],
+          "value": null
+        },
+        "returning": {
+          "contact": false,
+          "destination": null,
+          "path": [],
+          "phase": "back",
+          "position": 0,
+          "reference": null,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "hold",
+                "back"
+              ],
+              "symbol": "none",
+              "to": [
+                "motor",
+                "hold"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "hold",
+                "back"
+              ],
+              "part": "motor",
+              "send": [
+                "held",
+                "0"
+              ],
+              "symbol": "0",
+              "to": null
+            }
+          ],
+          "value": null
+        }
+      },
+      "suppress_return": {
+        "before": [],
+        "between": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "none"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "2",
+            "to": null
+          }
+        ],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": false,
+          "destination": null,
+          "path": [],
+          "phase": "back",
+          "position": 27,
+          "reference": null,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "hold",
+                "back"
+              ],
+              "symbol": "none",
+              "to": [
+                "motor",
+                "hold"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "hold",
+                "back"
+              ],
+              "part": "motor",
+              "send": [
+                "held",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": null
+        }
+      },
+      "suppress_then_restore": {
+        "before": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "none"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "2",
+            "to": null
+          }
+        ],
+        "between": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "bind",
+              "2"
+            ],
+            "part": "reference",
+            "send": null,
+            "symbol": "none",
+            "to": null
+          }
+        ],
+        "outward": {
+          "contact": false,
+          "destination": null,
+          "path": [],
+          "phase": "out",
+          "position": 0,
+          "reference": null,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "hold",
+                "out"
+              ],
+              "symbol": "none",
+              "to": [
+                "motor",
+                "hold"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "hold",
+                "out"
+              ],
+              "part": "motor",
+              "send": [
+                "held",
+                "0"
+              ],
+              "symbol": "0",
+              "to": null
+            }
+          ],
+          "value": null
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "unchanged": {
+        "before": [],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "27",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "write_between": {
+        "before": [],
+        "between": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "store",
+              "19"
+            ],
+            "part": "slot 2",
+            "send": null,
+            "symbol": "20",
+            "to": null
+          }
+        ],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 19,
+          "path": [
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20,
+            19
+          ],
+          "phase": "back",
+          "position": 19,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "19"
+              ],
+              "symbol": "19",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 19",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "19"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "27",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 19",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "19"
+              ],
+              "symbol": "19",
+              "to": null
+            }
+          ],
+          "value": 19
+        }
+      },
+      "write_other": {
+        "before": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "store",
+              "11"
+            ],
+            "part": "slot 1",
+            "send": null,
+            "symbol": "10",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 27,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "phase": "out",
+          "position": 27,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "20"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "27"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 27",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "27"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 27",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "27"
+              ],
+              "symbol": "27",
+              "to": null
+            }
+          ],
+          "value": 20
+        },
+        "returning": {
+          "contact": true,
+          "destination": 20,
+          "path": [
+            27,
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20
+          ],
+          "phase": "back",
+          "position": 20,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "20"
+              ],
+              "symbol": "20",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 20",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "20"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "27",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 20",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "20"
+              ],
+              "symbol": "20",
+              "to": null
+            }
+          ],
+          "value": 20
+        }
+      },
+      "write_selected": {
+        "before": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "store",
+              "19"
+            ],
+            "part": "slot 2",
+            "send": null,
+            "symbol": "20",
+            "to": null
+          }
+        ],
+        "between": [],
+        "outward": {
+          "contact": true,
+          "destination": 26,
+          "path": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "phase": "out",
+          "position": 26,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "out"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "out"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "out"
+              ],
+              "part": "slot 2",
+              "send": [
+                "out",
+                "19"
+              ],
+              "symbol": "19",
+              "to": [
+                "offset",
+                "coordinate"
+              ]
+            },
+            {
+              "after": "1",
+              "before": "1",
+              "incoming": [
+                "coordinate",
+                "19"
+              ],
+              "part": "offset",
+              "send": [
+                "seek",
+                "26"
+              ],
+              "symbol": "7",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 26",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "26"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "0",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 26",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "26"
+              ],
+              "symbol": "26",
+              "to": null
+            }
+          ],
+          "value": 19
+        },
+        "returning": {
+          "contact": true,
+          "destination": 19,
+          "path": [
+            26,
+            25,
+            24,
+            23,
+            22,
+            21,
+            20,
+            19
+          ],
+          "phase": "back",
+          "position": 19,
+          "reference": 2,
+          "route": [
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "release",
+                "back"
+              ],
+              "part": "reference",
+              "send": [
+                "slot 2",
+                "back"
+              ],
+              "symbol": "2",
+              "to": [
+                "slot 2",
+                "read"
+              ]
+            },
+            {
+              "after": "ready",
+              "before": "ready",
+              "incoming": [
+                "read",
+                "back"
+              ],
+              "part": "slot 2",
+              "send": [
+                "back",
+                "19"
+              ],
+              "symbol": "19",
+              "to": [
+                "motor",
+                "seek"
+              ]
+            },
+            {
+              "after": "seek 19",
+              "before": "ready",
+              "incoming": [
+                "seek",
+                "19"
+              ],
+              "part": "motor",
+              "send": null,
+              "symbol": "26",
+              "to": null
+            },
+            {
+              "after": "ready",
+              "before": "seek 19",
+              "incoming": null,
+              "part": "motor",
+              "send": [
+                "contact",
+                "19"
+              ],
+              "symbol": "19",
+              "to": null
+            }
+          ],
+          "value": 19
+        }
+      }
+    },
+    "packet": [
+      [
+        10,
+        20
+      ],
+      1,
+      7,
+      2
+    ]
+  },
+  "ordinary": [
+    {
+      "actual_entry": 2,
+      "cap": 5,
+      "case": "second",
+      "destinations": [
+        27,
+        20
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "link": {
+        "entries": [
+          2
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "1+1"
+      ],
+      "source": "abcac",
+      "terms": [
+        "2+1",
+        "3-1",
+        "3-1"
+      ],
+      "words": [
+        "please",
+        "add",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "first",
+      "destinations": [
+        17,
+        10
+      ],
+      "evaluations": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "link": {
+        "entries": [
+          1
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "same_value_terms": [
+        "1+1",
+        "1+1",
+        "5-2"
+      ],
+      "source": "cacba",
+      "terms": [
+        "3-1",
+        "3-1",
+        "2+1"
+      ],
+      "words": [
+        "please",
+        "add",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "other_B",
+      "destinations": [
+        17,
+        10
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        1
+      ],
+      "link": {
+        "entries": [
+          1
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "1+1"
+      ],
+      "source": "abacc",
+      "terms": [
+        "2+1",
+        "3-1",
+        "3-1"
+      ],
+      "words": [
+        "add",
+        "it",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "eight",
+      "destinations": [
+        18,
+        10
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        8,
+        1
+      ],
+      "link": {
+        "entries": [
+          1
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "5-2"
+      ],
+      "source": "abcba",
+      "terms": [
+        "2+1",
+        "3-1",
+        "2+1"
+      ],
+      "words": [
+        "add",
+        "it",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "other_A",
+      "destinations": [
+        null,
+        null
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ],
+      "link": {
+        "entries": [
+          1,
+          2
+        ],
+        "missing": false,
+        "status": "open"
+      },
+      "mask": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "1+1"
+      ],
+      "source": "bcaca",
+      "terms": [
+        "2+1",
+        "3-1",
+        "3-1"
+      ],
+      "words": [
+        "please",
+        "add",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "open",
+      "destinations": [
+        null,
+        null
+      ],
+      "evaluations": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ],
+      "link": {
+        "entries": [
+          1,
+          2
+        ],
+        "missing": false,
+        "status": "open"
+      },
+      "mask": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "same_value_terms": [
+        "1+1",
+        "5-2",
+        "1+1"
+      ],
+      "source": "cabac",
+      "terms": [
+        "3-1",
+        "2+1",
+        "3-1"
+      ],
+      "words": [
+        "please",
+        "add",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 2,
+      "cap": 5,
+      "case": "second",
+      "destinations": [
+        13,
+        20
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        -1,
+        7,
+        2
+      ],
+      "link": {
+        "entries": [
+          2
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "1+1"
+      ],
+      "source": "abcac",
+      "terms": [
+        "2+1",
+        "3-1",
+        "3-1"
+      ],
+      "words": [
+        "please",
+        "subtract",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "first",
+      "destinations": [
+        3,
+        10
+      ],
+      "evaluations": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        -1,
+        7,
+        1
+      ],
+      "link": {
+        "entries": [
+          1
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "same_value_terms": [
+        "1+1",
+        "1+1",
+        "5-2"
+      ],
+      "source": "cacba",
+      "terms": [
+        "3-1",
+        "3-1",
+        "2+1"
+      ],
+      "words": [
+        "please",
+        "subtract",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": null,
+      "cap": 6,
+      "case": "separate",
+      "destinations": [
+        null,
+        null
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        null
+      ],
+      "link": {
+        "entries": [
+          1,
+          2
+        ],
+        "missing": true,
+        "status": "open"
+      },
+      "mask": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "1+1"
+      ],
+      "source": "abacac",
+      "terms": [
+        "2+1",
+        "3-1",
+        "3-1"
+      ],
+      "words": [
+        "please",
+        "add",
+        "now"
+      ]
+    },
+    {
+      "actual_entry": 1,
+      "cap": 5,
+      "case": "copy",
+      "destinations": [
+        27,
+        20
+      ],
+      "evaluations": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "handover": [
+        [
+          10,
+          20
+        ],
+        1,
+        7,
+        2
+      ],
+      "link": {
+        "entries": [
+          2
+        ],
+        "missing": false,
+        "status": "fixed"
+      },
+      "mask": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          5,
+          5
+        ]
+      ],
+      "same_value_terms": [
+        "5-2",
+        "1+1",
+        "1+1"
+      ],
+      "source": "cabac",
+      "terms": [
+        "2+1",
+        "3-1",
+        "3-1"
+      ],
+      "words": [
+        "please",
+        "add",
+        "now"
+      ]
+    }
+  ],
+  "supplied_values_for_more_slots": [
+    {
+      "blind": "ccb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 2,
+      "slot": 1
+    },
+    {
+      "blind": "bcc",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 2,
+      "slot": 2
+    },
+    {
+      "blind": "ccbb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 3,
+      "slot": 1
+    },
+    {
+      "blind": "bccb",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 3,
+      "slot": 2
+    },
+    {
+      "blind": "bbcc",
+      "destinations": [
+        16,
+        9
+      ],
+      "entries": 3,
+      "slot": 3
+    },
+    {
+      "blind": "ccbbb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 4,
+      "slot": 1
+    },
+    {
+      "blind": "bccbb",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 4,
+      "slot": 2
+    },
+    {
+      "blind": "bbccb",
+      "destinations": [
+        16,
+        9
+      ],
+      "entries": 4,
+      "slot": 3
+    },
+    {
+      "blind": "bbbcc",
+      "destinations": [
+        19,
+        12
+      ],
+      "entries": 4,
+      "slot": 4
+    },
+    {
+      "blind": "ccbbbb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 5,
+      "slot": 1
+    },
+    {
+      "blind": "bccbbb",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 5,
+      "slot": 2
+    },
+    {
+      "blind": "bbccbb",
+      "destinations": [
+        16,
+        9
+      ],
+      "entries": 5,
+      "slot": 3
+    },
+    {
+      "blind": "bbbccb",
+      "destinations": [
+        19,
+        12
+      ],
+      "entries": 5,
+      "slot": 4
+    },
+    {
+      "blind": "bbbbcc",
+      "destinations": [
+        22,
+        15
+      ],
+      "entries": 5,
+      "slot": 5
+    },
+    {
+      "blind": "ccbbbbb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 6,
+      "slot": 1
+    },
+    {
+      "blind": "bccbbbb",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 6,
+      "slot": 2
+    },
+    {
+      "blind": "bbccbbb",
+      "destinations": [
+        16,
+        9
+      ],
+      "entries": 6,
+      "slot": 3
+    },
+    {
+      "blind": "bbbccbb",
+      "destinations": [
+        19,
+        12
+      ],
+      "entries": 6,
+      "slot": 4
+    },
+    {
+      "blind": "bbbbccb",
+      "destinations": [
+        22,
+        15
+      ],
+      "entries": 6,
+      "slot": 5
+    },
+    {
+      "blind": "bbbbbcc",
+      "destinations": [
+        25,
+        18
+      ],
+      "entries": 6,
+      "slot": 6
+    },
+    {
+      "blind": "ccbbbbbb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 7,
+      "slot": 1
+    },
+    {
+      "blind": "bccbbbbb",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 7,
+      "slot": 2
+    },
+    {
+      "blind": "bbccbbbb",
+      "destinations": [
+        16,
+        9
+      ],
+      "entries": 7,
+      "slot": 3
+    },
+    {
+      "blind": "bbbccbbb",
+      "destinations": [
+        19,
+        12
+      ],
+      "entries": 7,
+      "slot": 4
+    },
+    {
+      "blind": "bbbbccbb",
+      "destinations": [
+        22,
+        15
+      ],
+      "entries": 7,
+      "slot": 5
+    },
+    {
+      "blind": "bbbbbccb",
+      "destinations": [
+        25,
+        18
+      ],
+      "entries": 7,
+      "slot": 6
+    },
+    {
+      "blind": "bbbbbbcc",
+      "destinations": [
+        28,
+        21
+      ],
+      "entries": 7,
+      "slot": 7
+    },
+    {
+      "blind": "ccbbbbbbb",
+      "destinations": [
+        10,
+        3
+      ],
+      "entries": 8,
+      "slot": 1
+    },
+    {
+      "blind": "bccbbbbbb",
+      "destinations": [
+        13,
+        6
+      ],
+      "entries": 8,
+      "slot": 2
+    },
+    {
+      "blind": "bbccbbbbb",
+      "destinations": [
+        16,
+        9
+      ],
+      "entries": 8,
+      "slot": 3
+    },
+    {
+      "blind": "bbbccbbbb",
+      "destinations": [
+        19,
+        12
+      ],
+      "entries": 8,
+      "slot": 4
+    },
+    {
+      "blind": "bbbbccbbb",
+      "destinations": [
+        22,
+        15
+      ],
+      "entries": 8,
+      "slot": 5
+    },
+    {
+      "blind": "bbbbbccbb",
+      "destinations": [
+        25,
+        18
+      ],
+      "entries": 8,
+      "slot": 6
+    },
+    {
+      "blind": "bbbbbbccb",
+      "destinations": [
+        28,
+        21
+      ],
+      "entries": 8,
+      "slot": 7
+    },
+    {
+      "blind": "bbbbbbbcc",
+      "destinations": [
+        31,
+        24
+      ],
+      "entries": 8,
+      "slot": 8
+    }
+  ]
+}

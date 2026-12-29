@@ -1,0 +1,101 @@
+{
+  "grants": {
+    "local_words": [
+      "aba",
+      "cac",
+      "bcc"
+    ],
+    "one_based_positions": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        3,
+        5,
+        5
+      ]
+    ],
+    "positions_in_A": [
+      "a",
+      "b",
+      "a"
+    ],
+    "repeated_source": "cabac",
+    "strict": [
+      3
+    ],
+    "with_one_more_event": [
+      1,
+      3,
+      "none"
+    ],
+    "with_repeats": [
+      1,
+      3
+    ]
+  },
+  "sweeps": [
+    {
+      "alphabet": "ab",
+      "cap": 0,
+      "conflicts": 3374,
+      "records": 3375
+    },
+    {
+      "alphabet": "ab",
+      "cap": 1,
+      "conflicts": 3360,
+      "fixed_partner": 24,
+      "no_partner": 24,
+      "records": 3375
+    },
+    {
+      "alphabet": "ab",
+      "cap": 2,
+      "conflicts": 3236,
+      "fixed_partner": 396,
+      "has_partner_but_open": 36,
+      "may_lack_partner": 108,
+      "no_partner": 396,
+      "records": 3375
+    },
+    {
+      "alphabet": "ab",
+      "cap": 3,
+      "conflicts": 2376,
+      "fixed_partner": 3756,
+      "has_partner_but_open": 732,
+      "may_lack_partner": 2472,
+      "no_partner": 3612,
+      "records": 3375
+    },
+    {
+      "alphabet": "ab",
+      "cap": 4,
+      "conflicts": 804,
+      "fixed_partner": 4356,
+      "has_partner_but_open": 2664,
+      "may_lack_partner": 16296,
+      "no_partner": 9792,
+      "records": 3375
+    },
+    {
+      "alphabet": "abc",
+      "cap": 5,
+      "conflicts": 13134,
+      "fixed_partner": 71208,
+      "has_partner_but_open": 36540,
+      "may_lack_partner": 364356,
+      "no_partner": 282888,
+      "records": 64000
+    }
+  ],
+  "varied_words": 40
+}

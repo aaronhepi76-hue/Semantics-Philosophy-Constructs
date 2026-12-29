@@ -1,0 +1,148 @@
+{
+  "disjoint": [
+    {
+      "K": 5,
+      "additional_event_allows_no_partner": 2,
+      "candidates": 2,
+      "deletions_permitted": 0,
+      "distinct_records": 2,
+      "selection_lost_on_single_deletion": 6,
+      "trials": 2
+    },
+    {
+      "K": 7,
+      "additional_event_allows_no_partner": 3,
+      "candidates": 3,
+      "deletions_permitted": 0,
+      "distinct_records": 3,
+      "selection_lost_on_single_deletion": 12,
+      "trials": 3
+    },
+    {
+      "K": 9,
+      "additional_event_allows_no_partner": 4,
+      "candidates": 4,
+      "deletions_permitted": 0,
+      "distinct_records": 4,
+      "selection_lost_on_single_deletion": 20,
+      "trials": 4
+    },
+    {
+      "K": 11,
+      "additional_event_allows_no_partner": 5,
+      "candidates": 5,
+      "deletions_permitted": 0,
+      "distinct_records": 5,
+      "selection_lost_on_single_deletion": 30,
+      "trials": 5
+    },
+    {
+      "K": 13,
+      "additional_event_allows_no_partner": 6,
+      "candidates": 6,
+      "deletions_permitted": 0,
+      "distinct_records": 6,
+      "selection_lost_on_single_deletion": 42,
+      "trials": 6
+    },
+    {
+      "K": 15,
+      "additional_event_allows_no_partner": 7,
+      "candidates": 7,
+      "deletions_permitted": 0,
+      "distinct_records": 7,
+      "selection_lost_on_single_deletion": 56,
+      "trials": 7
+    },
+    {
+      "K": 17,
+      "additional_event_allows_no_partner": 8,
+      "candidates": 8,
+      "deletions_permitted": 0,
+      "distinct_records": 8,
+      "selection_lost_on_single_deletion": 72,
+      "trials": 8
+    },
+    {
+      "K": 8,
+      "additional_event_allows_no_partner": 2,
+      "candidates": 2,
+      "deletions_permitted": 1,
+      "distinct_records": 6,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 14
+    },
+    {
+      "K": 11,
+      "additional_event_allows_no_partner": 3,
+      "candidates": 3,
+      "deletions_permitted": 1,
+      "distinct_records": 10,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 27
+    },
+    {
+      "K": 14,
+      "additional_event_allows_no_partner": 4,
+      "candidates": 4,
+      "deletions_permitted": 1,
+      "distinct_records": 14,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 44
+    },
+    {
+      "K": 17,
+      "additional_event_allows_no_partner": 5,
+      "candidates": 5,
+      "deletions_permitted": 1,
+      "distinct_records": 18,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 65
+    },
+    {
+      "K": 11,
+      "additional_event_allows_no_partner": 2,
+      "candidates": 2,
+      "deletions_permitted": 2,
+      "distinct_records": 12,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 92
+    },
+    {
+      "K": 15,
+      "additional_event_allows_no_partner": 3,
+      "candidates": 3,
+      "deletions_permitted": 2,
+      "distinct_records": 22,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 237
+    },
+    {
+      "K": 19,
+      "additional_event_allows_no_partner": 4,
+      "candidates": 4,
+      "deletions_permitted": 2,
+      "distinct_records": 32,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 484
+    },
+    {
+      "K": 23,
+      "additional_event_allows_no_partner": 5,
+      "candidates": 5,
+      "deletions_permitted": 2,
+      "distinct_records": 42,
+      "selection_lost_on_single_deletion": 0,
+      "trials": 860
+    }
+  ],
+  "extra_shared_mark": {
+    "K": 49,
+    "additional_event_allows_no_partner": 16,
+    "candidates": 16,
+    "deletions_permitted": 1,
+    "distinct_records": 336,
+    "selection_lost_on_single_deletion": 0,
+    "trials": 544
+  }
+}

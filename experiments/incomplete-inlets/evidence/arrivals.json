@@ -1,0 +1,261 @@
+{
+  "all_orders": {
+    "first": {
+      "deliveries_total": 1680,
+      "destinations": [
+        17,
+        10
+      ],
+      "first_fixed": {
+        "9": 1680
+      },
+      "rank": 1,
+      "some_partner_before_fixed": 1120
+    },
+    "second": {
+      "deliveries_total": 1680,
+      "destinations": [
+        27,
+        20
+      ],
+      "first_fixed": {
+        "8": 560,
+        "9": 1120
+      },
+      "rank": 2,
+      "some_partner_before_fixed": 560
+    }
+  },
+  "contrast": [
+    {
+      "destinations": [
+        27,
+        20
+      ],
+      "order": "AAABBBCCC",
+      "packet": {
+        "positions": [
+          10,
+          20
+        ],
+        "reference": 2,
+        "sign": 1,
+        "total": 7
+      },
+      "stages": [
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": false,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": false,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": false,
+          "status": "open"
+        },
+        {
+          "entries": [
+            2
+          ],
+          "missing": false,
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "destinations": [
+        27,
+        20
+      ],
+      "order": "AAABBCCBC",
+      "packet": {
+        "positions": [
+          10,
+          20
+        ],
+        "reference": 2,
+        "sign": 1,
+        "total": 7
+      },
+      "stages": [
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": false,
+          "status": "open"
+        },
+        {
+          "entries": [
+            2
+          ],
+          "missing": false,
+          "status": "fixed"
+        }
+      ]
+    },
+    {
+      "destinations": [
+        27,
+        20
+      ],
+      "order": "AAABBCCCB",
+      "packet": {
+        "positions": [
+          10,
+          20
+        ],
+        "reference": 2,
+        "sign": 1,
+        "total": 7
+      },
+      "stages": [
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [],
+          "missing": false,
+          "status": "pending"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            1,
+            2
+          ],
+          "missing": true,
+          "status": "open"
+        },
+        {
+          "entries": [
+            2
+          ],
+          "missing": false,
+          "status": "fixed"
+        },
+        {
+          "entries": [
+            2
+          ],
+          "missing": false,
+          "status": "fixed"
+        }
+      ]
+    }
+  ]
+}

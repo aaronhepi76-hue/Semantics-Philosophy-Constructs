@@ -2,6 +2,14 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What if every record is partial?
+
+[Question](no-shared-sequence.md) · [Plans](no-shared-sequence-test.md) · [Consequences for an act](../reports/incomplete-inlets/README.md) · [Tests](../experiments/incomplete-inlets/README.md)
+
+## What does it change if two parts share a cause?
+
+[Question](shared-reversals.md) · [Plans](shared-reversals-test.md) · [New and silent senses](../reports/shared-reversals/README.md)
+
 ## What has to stay available when the contacts continue?
 
 [Question and two early answers](the-source-continues.md) · [Tests and corrected interventions](the-source-continues-test.md) · [What changed](../reports/continuing-source/README.md) · [Experiment](../experiments/ongoing-lines/README.md)

@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**How can a sense that missed both contacts matter?**](incomplete-inlets/README.md) · [Try a different return](incomplete-inlets/evidence/demo.py) · [Read the transfers](incomplete-inlets/evidence/acts.json)
+
 [**Can a sense use another's past?**](shared-reversals/README.md) · [Try the two starting times](shared-reversals/evidence/demo.py) · [The transfers](shared-reversals/evidence/transfer.json)
 
 [**What can another reading change?**](ongoing-lines/README.md) · [Try the continuing table](ongoing-lines/evidence/demo.py) · [The forty-line case](ongoing-lines/evidence/bursts.json)
