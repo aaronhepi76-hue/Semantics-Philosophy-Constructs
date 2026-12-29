@@ -6,6 +6,8 @@
 
 [Question and decision](many-senses.md). Keep the earlier preparation fixed and let a new contact or use arrive afterwards. Identify what it could do with the existing record and which connections it actually uses.
 
+[Predictions on physical contact, arithmetic and a name](later-module.md) · [A prediction that failed](unused-place.md) · [Subsequent diagnosis](../reports/many-senses/unnamed.md)
+
 ## What can a later contact settle about a returning individual?
 
 [Question review](enduring.md) · [Predictions and competing accounts](enduring-test.md) · [What the receiver used](../reports/enduring/README.md) · [Joint limits on later settlement](../reports/enduring/argument.md)

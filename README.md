@@ -14,6 +14,8 @@ The question is how the earlier readings came to count as readings of **the thin
 
 ## Continue from the latest studies
 
+[**A place for a name that has not been heard**](reports/many-senses/README.md) · [The missing connection](reports/many-senses/unnamed.md) · [The checks and their replay](experiments/later-module/README.md)
+
 [**Could it have been the same individual?**](reports/enduring/README.md) · [When could a future contact settle it?](reports/enduring/argument.md) · [Experiments](experiments/enduring/README.md)
 
 [**How to test a research explanation**](workflow/START-HERE.md) · [Is the process working better?](workflow/REVIEW.md) · [Comparison with earlier decisions](reports/workflow-review/README.md) · [One study sheet](workflow/STUDY.md)

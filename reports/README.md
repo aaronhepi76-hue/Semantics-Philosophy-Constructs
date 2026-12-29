@@ -6,6 +6,8 @@
 
 [**Does the earlier challenge change the research?**](workflow-review/README.md) Compare decisions before and after the change. [Portable workflow](../workflow/START-HERE.md) · [Short review](../workflow/REVIEW.md)
 
+[**A place for a name that has not been heard**](many-senses/README.md) · [The older record](many-senses/earlier.md) · [Words and arithmetic](many-senses/cups.md) · [What the old operation could do](many-senses/unnamed.md)
+
 [**Could it have been the same individual?**](enduring/README.md) A third reading can settle which two earlier grades to compare. Some relations could be settled separately and never together. [General proof](enduring/argument.md) · [Checks](../experiments/enduring/README.md)
 
 [**Can the parts still work when the whole fails?**](one-or-two/README.md) Two short applications can survive the failure of the longer one. [Why the question changed](one-or-two/question.md) · [How much must survive](one-or-two/retaining.md) · [What actually happened](one-or-two/results.md) · [Illustrated report](one-or-two/Read.pdf) · [Interactive reading copy](one-or-two/Read.html)

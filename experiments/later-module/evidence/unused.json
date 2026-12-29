@@ -1,0 +1,573 @@
+{
+  "families": {
+    "1": {
+      "conflict": 1,
+      "directed": 1,
+      "open": 0
+    },
+    "2": {
+      "conflict": 1,
+      "directed": 2,
+      "open": 1
+    },
+    "3": {
+      "conflict": 1,
+      "directed": 9,
+      "open": 54
+    },
+    "4": {
+      "conflict": 1,
+      "directed": 85,
+      "open": 216
+    }
+  },
+  "prior_access": {
+    "access": [
+      "right",
+      "gold"
+    ],
+    "claims_ker_then_bim_on_copies": [
+      "conflict",
+      [
+        "right",
+        "gold"
+      ]
+    ],
+    "earlier": {
+      "earlier": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "names": [
+        "Bim",
+        "Ker"
+      ],
+      "ready": {
+        "Bim": "middle",
+        "Ker": "left"
+      },
+      "status": {
+        "Bim": "directed",
+        "Ker": "directed"
+      },
+      "worlds": [
+        {
+          "counts": [
+            2,
+            1
+          ],
+          "placement": [
+            1,
+            2,
+            3
+          ],
+          "sites": [
+            "middle",
+            "left"
+          ]
+        }
+      ]
+    },
+    "following": {
+      "earlier": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "names": [
+        "Bim",
+        "Ker",
+        "Dax"
+      ],
+      "ready": {
+        "Bim": "middle",
+        "Dax": "right",
+        "Ker": "left"
+      },
+      "status": {
+        "Bim": "directed",
+        "Dax": "directed",
+        "Ker": "directed"
+      },
+      "worlds": [
+        {
+          "counts": [
+            2,
+            1,
+            3
+          ],
+          "placement": [
+            1,
+            2,
+            3
+          ],
+          "sites": [
+            "middle",
+            "left",
+            "right"
+          ]
+        }
+      ]
+    },
+    "look": "unknown",
+    "reader": [
+      "right",
+      "gold"
+    ]
+  },
+  "quotations": [
+    {
+      "following": [
+        [
+          "right",
+          "gold"
+        ],
+        "unknown"
+      ],
+      "initial": "unknown"
+    },
+    {
+      "following": [
+        "open",
+        [
+          "right",
+          "gold"
+        ]
+      ],
+      "initial": "open"
+    }
+  ],
+  "totals": {
+    "five": {
+      "access": [
+        "left",
+        "blue"
+      ],
+      "earlier": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "right"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "edited_delivery": [
+        "left",
+        "blue"
+      ],
+      "following": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker",
+          "Dax"
+        ],
+        "ready": {
+          "Dax": "left"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              2,
+              3,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "right",
+              "left"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "grey": [
+        [
+          "left",
+          "grey"
+        ],
+        [
+          "left",
+          "grey"
+        ],
+        [
+          "left",
+          "grey"
+        ]
+      ],
+      "occupied": [
+        1,
+        2
+      ],
+      "reader": [
+        "left",
+        "blue"
+      ],
+      "third_receipt_suspended": [
+        "left",
+        "blue"
+      ]
+    },
+    "four": {
+      "access": [
+        "middle",
+        "green"
+      ],
+      "earlier": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "right"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "left"
+            ]
+          }
+        ]
+      },
+      "edited_delivery": [
+        "left",
+        "blue"
+      ],
+      "following": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker",
+          "Dax"
+        ],
+        "ready": {
+          "Dax": "middle"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              3,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "right",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              3,
+              1,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "right",
+              "left",
+              "middle"
+            ]
+          }
+        ]
+      },
+      "grey": [
+        [
+          "middle",
+          "grey"
+        ],
+        [
+          "left",
+          "grey"
+        ],
+        [
+          "middle",
+          "grey"
+        ]
+      ],
+      "occupied": [
+        0,
+        2
+      ],
+      "reader": [
+        "middle",
+        "green"
+      ],
+      "third_receipt_suspended": "open"
+    },
+    "three": {
+      "access": [
+        "right",
+        "gold"
+      ],
+      "earlier": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker"
+        ],
+        "ready": {},
+        "status": {
+          "Bim": "open",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              1
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left"
+            ]
+          }
+        ]
+      },
+      "edited_delivery": [
+        "left",
+        "blue"
+      ],
+      "following": {
+        "earlier": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "names": [
+          "Bim",
+          "Ker",
+          "Dax"
+        ],
+        "ready": {
+          "Dax": "right"
+        },
+        "status": {
+          "Bim": "open",
+          "Dax": "directed",
+          "Ker": "open"
+        },
+        "worlds": [
+          {
+            "counts": [
+              1,
+              2,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "left",
+              "middle",
+              "right"
+            ]
+          },
+          {
+            "counts": [
+              2,
+              1,
+              3
+            ],
+            "placement": [
+              1,
+              2,
+              3
+            ],
+            "sites": [
+              "middle",
+              "left",
+              "right"
+            ]
+          }
+        ]
+      },
+      "grey": [
+        [
+          "right",
+          "grey"
+        ],
+        [
+          "left",
+          "grey"
+        ],
+        [
+          "right",
+          "grey"
+        ]
+      ],
+      "occupied": [
+        0,
+        1
+      ],
+      "reader": [
+        "right",
+        "gold"
+      ],
+      "third_receipt_suspended": "open"
+    }
+  }
+}
