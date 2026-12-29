@@ -42,7 +42,7 @@ For test number t, each module uses the t-th partition belonging to its record. 
 
 ### Why any split fails the first test
 
-At the reference past the first test agrees in effect with the simultaneous split test. The two spare signals from the main proof require one more different row than the divided group can give. Therefore every active old module lies within a new module if the replacement passes.
+At the reference past the first test agrees in effect with the simultaneous split test. At the cut through the old group M, the two spare signals from the main proof require more rows than the new module N can give. The bound exceeded is d(N). For example, when the effect is both individual bits, d(M) for the whole pair is four. The three rows needed across a split exceed the new side's two. Therefore every active old module lies within a new module if the replacement passes.
 
 ### Why every old record must be distinguishable there
 

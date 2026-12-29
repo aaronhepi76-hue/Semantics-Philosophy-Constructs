@@ -175,3 +175,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Across continuations](../papers/two-continuations.md) and [sharp limits](../papers/how-small-can-the-difference-be.md) at 4c20abf. With the full state withheld until after acting, L and RL separate in the four-state example. With only two marks any failure along a path has an adjacent witness. One 1.1a comparison.
 
 [What should survive a change of parts?](../agenda/before-an-unknown-use.md) at 5f81986. Existence and the case-by-case decision were settled. The live question is a structural condition. Comparing two given preparations is distinct from installing the second from the old records. One 1.1a comparison.
+
+[Where the earlier reading has to remain](../papers/where-a-reading-has-to-remain.md) and the two companion results at ebe5e0c. The split exceeds the new group's capacity. Reaching a minimum final storage count can require losing access to the broadcast. A selector with two separate contributors distinguishes a particular replacement from one with a common reader. One 1.1a comparison.

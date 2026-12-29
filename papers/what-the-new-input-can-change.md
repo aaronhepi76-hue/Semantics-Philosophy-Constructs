@@ -23,6 +23,12 @@ Such a table can be reproduced exactly when it can be obtained by selecting rows
 
 Thus a general necessity across arbitrarily many possible pasts and records is equivalent to the failure of the indicated small comparisons for every relevant cut. To check a **given** recipient with additional restrictions, do not silently grant it the pooled outside reader. The finite [test of local actions](acting-together.md#any-number-of-processes-any-finite-act) remains available.
 
+### A pooled comparison can give the wrong answer for a particular replacement
+
+Take three binary settings i, j and k. The effect is j when i is low and k otherwise. Give i two possible fresh signals, j and k three each. Originally the three sites are separate and i has an earlier bit x. Move x to both j and k. If j and k can act together, they can provide any two-bit list. Leaving i to indicate its own fresh signal then suffices for every old effect, since the other two together know x and their own two signals.
+
+Keep all three sites separate instead. Use two possible signals at j and k as ordinary bits. The old rule could let the fresh signal at j through if i's fresh signal equals x, and k's otherwise. Now fix i's signal. Its setting is the same in both pasts. On one of them the old rule requires the other site's private signal. Vary that signal alone. The selected site has no access to the difference, so the new effect cannot follow it. The positive pooled comparison answered whether **some** replacement could retain the ability. It did not give it to this replacement.
+
 ## When there are at least as many signals as effective settings
 
 Suppose qᵢ ≥ dᵢ everywhere. We can use one ordinary signal for every setting. At site i imagine fixing *all other settings*. As the setting at i varies we get one column of effects. Write Cᵢ for the set of these columns, each a function on Aᵢ. Although there can be many other sites, this is just one finite list.

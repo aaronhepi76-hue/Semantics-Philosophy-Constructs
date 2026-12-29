@@ -259,3 +259,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Study · revision | Result | Smallest case |
 | --- | --- | --- |
 | Replacing parts · 5f81986 | Missed | The old part keeps x. The proposed new part has (x,z) for independent z. Every use survives. No operation on x alone installs the new record. |
+| Replacing parts · ebe5e0c | Missed | A two-bit effect has four rows on the old pair. Three rows exceed the replacement side's two, never the old four. |
