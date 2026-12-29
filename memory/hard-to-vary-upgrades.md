@@ -120,3 +120,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `workflow-review` · cf0d6fa | Missed | Two adequate and one deficient commitment in each period. Pairing like outcomes gives three ties. Swapping two matches produces a gain and a reversal. |
 | `workflow-review` · 53678e8 | Missed | The study sheet could be completed without testing a shortcut on identical available information. |
 | `workflow-review` · 53678e8 | Caught | Sending STUDY.md alone still linked directly to EXAMPLE.md with the worked answer. |
+
+## 1.1a · When one individual returns
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `enduring` · b0c4412 | Caught | One permission per later contact plus reconstruction gives both reversals and selective omission without a saved source endpoint. |
+| `enduring` · b0c4412 | Caught | Four successive A to B departures require four starters. No allocation through K = 3 measures that number. |

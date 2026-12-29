@@ -73,3 +73,13 @@ Use a separate examiner that follows labelled bodies, initially in all permitted
 - Repeat the named separations with original and restored controls. Ordinary matches cannot establish which organisation is implemented. Keep the counterexample under changed access separate from refutations within scope.
 
 Stop if the central claim fails and no permitted distinction remains, or if a general boundary on later settlement survives together with a demonstrated automatic use and a concrete limit on its interpretation. Do not proceed straight to how the apparatus might learn its assumptions.
+
+## Revision 2 before construction
+
+Two controls in the original proposal at b0c4412 need strengthening. The mathematical predictions stand.
+
+**Follow a saved endpoint.** A recipient could hold one permission for each later contact, and at release reconstruct the source from the history and read both shared grades. It would pass both the grade alteration and the single interruption. For **5 4 3 7 6 8** use capacity 8. Keep all grades, the earlier record of presentations, pending destinations and permissions fixed. Immediately before contact 6, reconnect only the earlier endpoint in the comparison (2,3) to the record of contact 1. Do not change the physical history. The two operand grades for the comparison ending at 3 should become **2 and 2**, equality. The other comparisons should still give decrease and increase. A history reader with permissions and no selected source at this point must still give an increase at 3. Inspect references before the change and at actual use. Restore the original connection and check recovery. Reconnection is an intervention on stored organisation. It is outside ordinary presentations.
+
+**Check the numerical demand even on a contradiction.** Independently enumerate partitions of the contact positions into bodies, allowing up to as many bodies as contacts. Each body must start at its first departure state. Its required later state must follow from its own last presentation. Compute the least total and the separate least starting numbers from these physical histories, check their joint attainability, then impose each K. Four consecutive A to B contacts must require four starters even though every K up to three rejects them. Retain the separate two-body enumeration of all future continuations.
+
+The experiment can demonstrate a transfer of earlier grades under a supplied conservation rule. No intervention here asks the recipient to represent a proposition about identity. An additional receiver might classify difference and uncertainty separately. They must stay distinct in the examiner's account even though the direct comparison policy can leave both silent.

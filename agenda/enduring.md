@@ -25,3 +25,7 @@ The [earlier ring](../reports/sensing-observing-perceiving/05-individuals.md) al
 Reopen only the gap. Can the earlier contribution be taken up differently in a later activity when an independently traceable individual might have been replaced, even with the place and present quality fixed? Permit the same individual to change quality too. What, if anything, can the contacts do to allow that distinction? Require an actual use and a serious substitution or coupling rival. Determine separately whether the information could settle the outside history and whether the recipient organises anything that follows it. If no such condition exists under the allowed access, expose the limit. We shall not repeat the two wires or count a continuing route alone as an answer.
 
 The proposal about how a connection first becomes available stays open. It may enter this inquiry if the carrier of an earlier contribution has to be determined during the activity. It is not an established prerequisite.
+
+## Scope of the continuing programme
+
+[The proposed explanation](../reports/enduring/argument.md) and [test plan](enduring-test.md) concern a specific kind of contact. Completion of that inquiry is now an intermediate result. The wider question is which account of this layer could hold across diverse agents, including separate or integrated physical, mathematical and language processes. Before claiming universality specify what has to be preserved, what counts as a possible module, what it can exchange with others and what might make the claim false.
