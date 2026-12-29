@@ -77,10 +77,17 @@ def larger():
             for i in range(8):
                 expected = sites[1:] if i >= 4 and kind == "common" else sites
                 assert after[g, str(i)] == set(expected)
+        # The two samples must bracket the first movement. The first
+        # delivery can be delayed until after that movement as well.
+        both_after_first = (extra[1], extra[0], *extra[2:])
+        still_early = whole.combine(base.after(both_after_first))
+        checked = solve(still_early.rows(), 0, common=kind == "common")
+        assert checked == after
         late = whole.after((extra[0], extra[2]))
         delayed = solve(late.rows(), 0, common=kind == "common")
         assert all(delayed[k] == sites_before for k, sites_before in before.items())
-        observed[kind] = dict(after_both_delayed=sum(len(delayed[k]) for k in before),
+        observed[kind] = dict(both_after_first=sum(len(checked[k]) for k in before),
+                              after_both_delayed=sum(len(delayed[k]) for k in before),
                               before=sum(map(len, before.values())),
                               before_rows=len(before),
                               after_old=sum(len(after[k]) for k in before),

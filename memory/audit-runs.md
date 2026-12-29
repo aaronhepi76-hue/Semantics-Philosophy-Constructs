@@ -143,3 +143,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Integration and installation](../agenda/shared-reversals-test.md) at 0ca2bff. Reset access keeps Y open in both cases. The comparison of allocations varies both counts together. Hold the table fixed within each U. The proposed criteria stand. One 1.1a comparison.
 
 [Two starting times](../reports/shared-reversals/README.md) at 0501353. Separate the two reports around the first movement, preserve non-scalar names in saved cases, put zero lengths on unmarked rows in the counting construction and distinguish possible links from entire assignments. One 1.1a comparison.
+
+[Revised two starting times](../reports/shared-reversals/README.md) at 6bfacaf. The samples must straddle the first movement in the reported case. The deliveries need not. Both can follow it before the second movement. Distinguish decoding a saved case from checking it against the original word. One 1.1a comparison.

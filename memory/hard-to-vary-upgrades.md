@@ -207,3 +207,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `continuing-source` · cb4eeb5 | Missed | d=1. W0 P P W1 W0 vs W1 P P W0 W1. W1 Z0 R Z1 gives Z at R vs open with W fixed at P throughout. |
 | `shared-reversals` · 0501353 | Missed | At d=0 delaying both Z reports until after all eight movements leaves 768 old links. Bracketing the first movement leaves 720. |
 | `shared-reversals` · 0501353 | Missed | Common polarity at d=0. X0 Z0 and X0 Z1 have identical link lists. Appending P X1 Z0 gives possible vs conflict. |
+| `shared-reversals` · 6bfacaf | Missed | P0 Z0 Z1 before the rest also leaves 720 links. Only the samples must bracket P0. |
+| `shared-reversals` · 6bfacaf | Caught | Decoding a case with merged names succeeds. The original-word check in extended() rejects that change. |
