@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Can a recipient distinguish its own earlier routes?
+
+[Four stored cases to compare](inside-the-same-movement.md) · [The fixed receiver](../reports/private-kinds/README.md)
+
 ## Where would the next calculation need the earlier reading?
 
 [Before a change of parts](before-an-unknown-use.md) · [A structural condition](../papers/where-a-reading-has-to-remain.md) · [How to check a fixed arrangement](../papers/what-the-new-input-can-change.md)
