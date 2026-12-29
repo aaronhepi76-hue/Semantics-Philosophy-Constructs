@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**Which occurrence, when the senses have no common names?**](private-kinds.md) · [What further senses could distinguish](private-futures.md). When can the third sense change the meaning of a contact as well as its place in order?
+
 [**What can a sense that missed both readings contribute?**](without-a-complete-inlet.md) · [When its own reports can be lost](an-inlet-can-omit-a-report.md). Three incomplete records, any number of possible places, and the event limit.
 
 [**When two senses can be affected by the same cause**](when-two-senses-share-a-cause.md) · [When did the new sense begin sensing?](when-sampling-begins.md). Complete local records can lose a distinction in combination.

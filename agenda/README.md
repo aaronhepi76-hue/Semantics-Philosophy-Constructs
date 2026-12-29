@@ -4,7 +4,7 @@
 
 ## Does a sense need to know how another names things?
 
-[Private names for kinds](private-kinds.md) · [Earlier example with common names](../reports/incomplete-inlets/README.md) · [Which result reaches the movement?](keeping-the-first-connection.md)
+[Private names for kinds](private-kinds.md) · [Test plan](private-kinds-test.md) · [Two and many possible contacts](../papers/private-kinds.md) · [Earlier example with common names](../reports/incomplete-inlets/README.md) · [Which result reaches the movement?](keeping-the-first-connection.md)
 
 ## What if every record is partial?
 

@@ -159,3 +159,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two routes to the same use](../reports/incomplete-inlets/README.md#did-the-earlier-calculation-itself-reach-the-motor) at d37ad7f. The early calculation can supply the transmitted copy which the rail reads twice. The other route recomputes. On the retained route the later calculation can still take place. One 1.1a comparison.
 
 [If kinds are private](../agenda/private-kinds.md) at 854b5b5. Identical patterns can copy any admissible placement. The two old endpoint records cannot work. Hold endpoints fixed to examine the contribution of their surrounding reports. One 1.1a comparison.
+
+[Private names and received arithmetic](../agenda/private-kinds-test.md) at 9991aa0. Separate sampling from loss of a prepared digit. The earlier rail accepts totals only through 9. Change one received amount with parity fixed, one comparison before transfer and one position between releases. The small fixed-setting limit needs joint witnesses. One 1.1a comparison.

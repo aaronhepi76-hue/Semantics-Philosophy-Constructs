@@ -230,3 +230,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | `private-kinds` · 854b5b5 | Caught | B can copy A's xyx placement in every admitted source. No independent C can force the middle of B onto either outer A. |
 | `private-kinds` · 854b5b5 | Missed | xyxx and xxyx suffice under the five-event cap. Split the middle to leave B without any A partner. |
+| `private-kinds` · 9991aa0 | Missed | Remove the second prepared digit. The third return changes parity. A missed sample and loss after preparation differ. |
+| `private-kinds` · 9991aa0 | Missed | Earlier offset table admits 0 through 9. Both 10 and 12 are rejected. |
+| `private-kinds` · 9991aa0 | Missed | Write 11 between releases. Return to 11 after outward 22 differs from return to cached 12. |
