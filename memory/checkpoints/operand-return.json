@@ -1,0 +1,20 @@
+{
+  "id": "operand-return",
+  "parents": [
+    "operand-checked"
+  ],
+  "action": "resume",
+  "note": "A result may have an explicit carrier, be in a relation, or be recomputed from copies. Joined restrictions do not supply an actual procedure.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "make-operand": {
+      "state": "done",
+      "last": "A result may have an explicit carrier, be in a relation, or be recomputed from copies. Joined restrictions do not supply an actual procedure."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

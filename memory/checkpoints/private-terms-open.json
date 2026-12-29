@@ -1,0 +1,45 @@
+{
+  "id": "private-terms-open",
+  "parents": [
+    "operand-return"
+  ],
+  "action": "pause",
+  "note": "Return to a particular connection in the absence of shared names. Separate a mathematical match from a new operation at the receiving part.",
+  "focus": "private-terms",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Distinguish newly used links and the means of adding an operation, then consolidate the automatic layer and its limits."
+    },
+    "private-terms": {
+      "title": "How can a contact in one vocabulary make a new use of another?",
+      "why": "Return to a particular connection in the absence of shared names. Separate a mathematical match from a new operation at the receiving part.",
+      "state": "active",
+      "last": "Known numerical values let a new name reach an old location. A convention could emerge under supplied settings. One can use a relation without a dedicated earlier answer.",
+      "next": "Challenge the question, then test what correspondence is possible through separate activities before attributing a new capacity.",
+      "test": "Mere structural agreement could link two independent devices. A later reconstruction can access the whole history. Examine what actually relates and changes.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "one-machine",
+        "joint-access",
+        "later-module",
+        "connected",
+        "roles",
+        "theory-first",
+        "unlabelled",
+        "operand",
+        "available-as-a-result"
+      ],
+      "refs": [
+        "agenda/without-shared-names.md",
+        "reports/operand/README.md"
+      ]
+    }
+  },
+  "told": []
+}

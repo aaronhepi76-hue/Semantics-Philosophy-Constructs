@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [operand-informed](checkpoints/operand-informed.json)
+Latest recorded in this copy · [private-terms-informed](checkpoints/private-terms-informed.json)
 
-## make-operand
+## private-terms
 
-**When can a result become an input for a later operation?** · active
+**How can a contact in one vocabulary make a new use of another?** · active
 
-The unlabelled contacts became useful under an explicitly supplied mechanism that reported results. We still need to distinguish permitting a relation from enabling a later operation on it.
+Return to a particular connection in the absence of shared names. Separate a mathematical match from a new operation at the receiving part.
 
-**Last checked** — A common convention and an endpoint relation can become available separately. All reporting operations were supplied.
+**Last checked** — Known numerical values let a new name reach an old location. A convention could emerge under supplied settings. One can use a relation without a dedicated earlier answer.
 
-**Next** — Challenge the question about a restricted set of parts. Give conditions, counterexamples and actual uses where decisive.
+**Next** — Challenge the question, then test what correspondence is possible through separate activities before attributing a new capacity.
 
-**What would change this** — A static constraint or an observer combining the old raw values must not count as an actual new signal. Specify what the later use demands.
+**What would change this** — Mere structural agreement could link two independent devices. A later reconstruction can access the whole history. Examine what actually relates and changes.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [unlabelled](studies.md#unlabelled), [without-a-labelled-pair](changes.md#without-a-labelled-pair). [act-on-the-result.md](../agenda/act-on-the-result.md) · [unlabelled](../reports/unlabelled/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [unlabelled](studies.md#unlabelled), [operand](studies.md#operand), [available-as-a-result](changes.md#available-as-a-result). [without-shared-names.md](../agenda/without-shared-names.md) · [operand](../reports/operand/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Reassess what it would mean for a type of connection to become newly available, in light of the actual resources for constructing and using one. |
+| [next-candidate](README.md#next-candidate) | paused | Distinguish newly used links and the means of adding an operation, then consolidate the automatic layer and its limits. |
 
 ## Return history
 
@@ -140,6 +140,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [labels-return](checkpoints/labels-return.json) → [next-candidate](README.md#next-candidate). Separate reports affected selected uses. Checked when a common sense can be settled from open comparisons.
 - [operand-open](checkpoints/operand-open.json) → [make-operand](README.md#make-operand). The unlabelled contacts became useful under an explicitly supplied mechanism that reported results. We still need to distinguish permitting a relation from enabling a later operation on it.
 - [operand-informed](checkpoints/operand-informed.json) → [make-operand](README.md#make-operand). Reported the fixed inlet comparison, the advance use of an endpoint relation and the limits on withdrawal.
+- [operand-checked](checkpoints/operand-checked.json) → [make-operand](README.md#make-operand). Checked the completed constructions and revised navigation. No other outstanding work changes.
+- [operand-return](checkpoints/operand-return.json) → [next-candidate](README.md#next-candidate). A result may have an explicit carrier, be in a relation, or be recomputed from copies. Joined restrictions do not supply an actual procedure.
+- [private-terms-open](checkpoints/private-terms-open.json) → [private-terms](README.md#private-terms). Return to a particular connection in the absence of shared names. Separate a mathematical match from a new operation at the receiving part.
+- [private-terms-informed](checkpoints/private-terms-informed.json) → [private-terms](README.md#private-terms). Reported the copied positions, changing the rule and the difference between an available relation and a prior signal.
 
 ## survey
 
@@ -247,7 +251,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Reassess what it would mean for a type of connection to become newly available, in light of the actual resources for constructing and using one.
+**Next** — Distinguish newly used links and the means of adding an operation, then consolidate the automatic layer and its limits.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -384,5 +388,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · Can the distinction itself enter a further use?. Separate reports affected selected uses. Checked when a common sense can be settled from open comparisons.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first). [a-result-of-its-own.md](../agenda/a-result-of-its-own.md) · [one-machine](../reports/one-machine/README.md)
+
+## make-operand
+
+**Completed** · When can a result become an input for a later operation?. A result may have an explicit carrier, be in a relation, or be recomputed from copies. Joined restrictions do not supply an actual procedure.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [unlabelled](studies.md#unlabelled), [without-a-labelled-pair](changes.md#without-a-labelled-pair). [act-on-the-result.md](../agenda/act-on-the-result.md) · [unlabelled](../reports/unlabelled/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

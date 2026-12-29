@@ -43,6 +43,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Can a later use reach what the old recipient could do?](#available-in-one-use)
 - [What must cross between parts before they can act together?](#joint-access)
 - [A comparison can be used before its signal convention is settled](#without-a-labelled-pair)
+- [A relation in the record need not have been an earlier signal](#available-as-a-result)
 
 ## level
 
@@ -589,5 +590,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The settings, common law family and possible groupings were granted. A pairing-insensitive demand did not test this. Having a relation available as a further report still depends on the operations present. The added navigation links do not revise older records.
 
 Review if these change — [apply-again](README.md#apply-again), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [unlabelled](studies.md#unlabelled), [where-entered](README.md#where-entered). [unlabelled](../reports/unlabelled/README.md) · [which-mark-means-same.md](../papers/which-mark-means-same.md) · [readers.json](../experiments/unlabelled/evidence/readers.json) · [records.json](../experiments/unlabelled/evidence/records.json)
+
+## available-as-a-result
+
+**A relation in the record need not have been an earlier signal** · qualified
+
+**Earlier** — The earlier receiver could apply a correspondence later. The means of reporting a relation and making a further selection were supplied.
+
+**Current reading** — With only unary and binary restrictions on bits, total inputs and exact all-form use, essential old inputs must occur as fixed copies. A third state can change what is possible. Even the same relative record can arise with or without a separate earlier difference message.
+
+**Why** — Two routes to the same stored pair agreed under every test at the outlets. Equalizing an earlier intermediate transfer separated them when the old second entry differed from the reference. An intervening gate could mask this effect.
+
+**Keep** — A stored answer can suffice, including a relation on several positions. The copy requirement concerns particular restricted constructions. The new links leave earlier findings and deferred work intact.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [make-operand](README.md#make-operand), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [operand](studies.md#operand), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [operand](../reports/operand/README.md) · [making-a-relation-available.md](../papers/making-a-relation-available.md) · [what-a-pair-can-carry.md](../papers/what-a-pair-can-carry.md) · [exercise.json](../experiments/operand/evidence/exercise.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

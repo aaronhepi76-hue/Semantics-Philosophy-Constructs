@@ -1,0 +1,16 @@
+{
+  "id": "private-terms-informed",
+  "parents": [
+    "private-terms-open"
+  ],
+  "action": "tell",
+  "note": "Reported the copied positions, changing the rule and the difference between an available relation and a prior signal.",
+  "focus": "private-terms",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [
+    "available-as-a-result"
+  ]
+}

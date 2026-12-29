@@ -43,6 +43,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [What could Ada do with a name she had never met?](#later-module)
 - [How could one part of Ada get a reading made by another?](#one-machine)
 - [Which signal means agreement?](#unlabelled)
+- [What did Ada actually pass on?](#operand)
 
 ### Related plans, texts and earlier cases
 
@@ -581,5 +582,15 @@ ambiguous detector · calibration without prior labels · graph colouring · tri
 Which contacts force a common meaning, which relations may be used before that, and when a particular copy changes an actual later contact. A closing relation can remain open up to the very return that settles the meaning.
 
 Review if these change — [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [unlabelled](../experiments/unlabelled/README.md) · [unlabelled](../reports/unlabelled/README.md) · [which-mark-means-same.md](../papers/which-mark-means-same.md) · [a-result-of-its-own.md](../agenda/a-result-of-its-own.md) · [unlabelled-test.md](../agenda/unlabelled-test.md) · [records.json](../experiments/unlabelled/evidence/records.json) · [readers.json](../experiments/unlabelled/evidence/readers.json) · [damage.json](../experiments/unlabelled/evidence/damage.json)
+
+## operand
+
+**What did Ada actually pass on?**
+
+literal copies · an input of its own · Boolean pair restrictions · forming a comparison · majority operation · relational carrier · idle state · originals or comparison · hidden read in an address · pins and possible replies
+
+Restricted pair conditions force a copy of each essential input. The same stored relation can be made with or without a separate comparison. Replacing a value between earlier components can separate the two where any replacement after storage cannot.
+
+Review if these change — [unlabelled](studies.md#unlabelled), [without-a-labelled-pair](changes.md#without-a-labelled-pair), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [operand](../experiments/operand/README.md) · [operand](../reports/operand/README.md) · [what-a-pair-can-carry.md](../papers/what-a-pair-can-carry.md) · [making-a-relation-available.md](../papers/making-a-relation-available.md) · [act-on-the-result.md](../agenda/act-on-the-result.md) · [act-on-the-result-test.md](../agenda/act-on-the-result-test.md) · [exercise.json](../experiments/operand/evidence/exercise.json) · [copies.json](../experiments/operand/evidence/copies.json) · [idle.json](../experiments/operand/evidence/idle.json) · [vectors.json](../experiments/operand/evidence/vectors.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

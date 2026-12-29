@@ -1635,5 +1635,43 @@
       "experiments/unlabelled/evidence/readers.json",
       "experiments/unlabelled/evidence/damage.json"
     ]
+  },
+  "operand": {
+    "title": "What did Ada actually pass on?",
+    "aliases": [
+      "literal copies",
+      "an input of its own",
+      "Boolean pair restrictions",
+      "forming a comparison",
+      "majority operation",
+      "relational carrier",
+      "idle state",
+      "originals or comparison",
+      "hidden read in an address",
+      "pins and possible replies"
+    ],
+    "comparison": "Restricted pair conditions force a copy of each essential input. The same stored relation can be made with or without a separate comparison. Replacing a value between earlier components can separate the two where any replacement after storage cannot.",
+    "depends": [
+      "unlabelled",
+      "without-a-labelled-pair",
+      "one-machine",
+      "joint-access",
+      "later-module",
+      "connected",
+      "reach",
+      "theory-first"
+    ],
+    "refs": [
+      "experiments/operand/README.md",
+      "reports/operand/README.md",
+      "papers/what-a-pair-can-carry.md",
+      "papers/making-a-relation-available.md",
+      "agenda/act-on-the-result.md",
+      "agenda/act-on-the-result-test.md",
+      "experiments/operand/evidence/exercise.json",
+      "experiments/operand/evidence/copies.json",
+      "experiments/operand/evidence/idle.json",
+      "experiments/operand/evidence/vectors.json"
+    ]
   }
 }
