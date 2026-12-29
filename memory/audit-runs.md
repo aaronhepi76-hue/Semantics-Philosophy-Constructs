@@ -91,3 +91,5 @@ Continuing access at cb6b8d2. Test each switch separately under the same-positio
 [Can the distinction enter another use?](../agenda/a-result-of-its-own.md) at 0162b56. Comparing two binary comparisons is insensitive to the pairing itself. Require access to either particular comparison after a late change and trace the first condition making that possible. One 1.1a comparison.
 
 [Unlabelled returns](../agenda/unlabelled-test.md) at a363fd8. Separate a missing edge from withdrawal. Vary the order of the same comparisons at fixed returns, trace actual use of the surviving candidates and test the local state before the cue. A late reoffering needs a receiver able to register a pending directive. One 1.1a comparison.
+
+Unlabelled comparisons at c78991e. Use one alternative per partition, compare the complemented word at each fixed order and make AC available separately from the convention. One 1.1a follow-up comparison. No distinct verified difference.
