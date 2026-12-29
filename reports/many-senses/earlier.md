@@ -65,3 +65,7 @@ All these inputs now permit only 0. On withdrawing precisely a set W of that siz
 **A record that never arrived.** A new name or rule may reveal a consequence that nobody had considered. When two outside histories are identical in everything now or subsequently accessible through these means, a later computation on that material cannot force different answers. New contacts that separate the outside histories are a different matter.
 
 **An interpretation.** The detector need not register a relation *as a reason*. A later process can build a particular route from a name to an earlier place under supplied conventions. Showing that this route is used leaves the origin of the conventions, the subject ascribed to the route, and the emergence of explanatory criticism open. The next test concerns just the particular route.
+
+## Qualification before construction
+
+The equivalence for possible uses is a mathematical claim. To compute the kept sets, we additionally require finite effectively given old situations and tests, or an equivalent effective means of finding all the minimal sets. A finite interface alone does not make the hidden facts computable. In the cup construction the private alternatives are finite. The suspension labels and the repertoire of old variables were fixed before the late addition. A single permitted operation can neither restore a reading that never arrived nor supply an operation that the recipient cannot perform.
