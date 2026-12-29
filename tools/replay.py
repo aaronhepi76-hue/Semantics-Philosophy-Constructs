@@ -108,7 +108,7 @@ JOBS = {
     'unlabelled': rows('records', 'damage', 'readers'),
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
-    'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route'),
+    'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route', 'access'),
 }
 
 

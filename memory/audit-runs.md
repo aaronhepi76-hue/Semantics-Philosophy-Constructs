@@ -113,3 +113,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Later contacts](../agenda/later-contacts.md) at d412f0e. Points can only filter matches. A fixed place can distinguish two histories with the same matches supported in different ways. A single direction and one point can already test an entire three-place match. One 1.1a comparison.
 
 [Which earlier differences matter](../agenda/later-contacts-test.md) at 0e1c2b0. Numerical entries 456 have the same unique placement for both calculator settings. Use direct tables 556 and 446 with a complete physical table and open word entries to change the effect of one point at a fixed type. One 1.1a comparison.
+
+[Retaining later contacts](../reports/later-contacts/README.md) at d09310a. Four compatible points pertain to old names and old places. Using the late mover exposes a difference after two points, or after three for an old direction. Distinct entries in a blank view can impose inequality. One 1.1a comparison.
