@@ -61,3 +61,5 @@ Follow-up on cba0fae. The corrected comparison separates the question of the out
 The [proof and test plan](../agenda/enduring-test.md) at b0c4412 left two checks too weak. A saved permission followed by reconstruction could mimic the two perturbations. A bounded enumeration that finds no history cannot measure the exact shortage. Reopen those controls. One 1.1a comparison.
 
 Follow-up on 71c06c6. Reconnecting an earlier endpoint changes the inputs while the permission stays fixed. Inspect the record itself because reading a destination twice would also produce equality. The separate unrestricted count includes all four starters. One 1.1a comparison. No additional verified difference.
+
+The [result](../reports/enduring/README.md) at 53ed344 has been checked against its actual operations. One further B after A B A settles neither pair. The two relations can hold together. The count concerns identity pairs, including nonconsecutive visits. The endpoint test uses three vessels. One 1.1a comparison.

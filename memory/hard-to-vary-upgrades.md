@@ -127,3 +127,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | `enduring` · b0c4412 | Caught | One permission per later contact plus reconstruction gives both reversals and selective omission without a saved source endpoint. |
 | `enduring` · b0c4412 | Caught | Four successive A to B departures require four starters. No allocation through K = 3 measures that number. |
+| `enduring` · 53ed344 | Missed | 5 4 3 7 6 8 releases three comparisons with K = 3 and none with the preceding K = 4. |
+| `enduring` · 53ed344 | Missed | A→B, B→B, B→A, A→B. The 246 count includes (1,3) and (3,4). Visit 1 cannot be the compulsory direct predecessor of 3. |
