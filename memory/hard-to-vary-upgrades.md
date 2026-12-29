@@ -196,3 +196,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `next-operations` · b17cab8 | Missed | Choose the row before transfer on three lines. Four messages suffice instead of 64. |
 | `the-source-continues` · 85c8d03 | Caught | W0 P W1 then Q Q R or Q R R. New X0 X1 X0 forces Q versus R at zero allowance. |
 | `the-source-continues` · 85c8d03 | Missed | W0 or W1, P and d+1 alternating samples beginning high. P forced only after W0. |
+| `next-operations` · 131b65e | Missed | 0→∅, 1→0, 2→1. Six messages exceed five for one total map. |
+| `next-operations` · 131b65e | Missed | Eight starts under turn and step left. Four moves give 19 classes, thirteen give 255. |
+| `next-operations` · 131b65e | Missed | Split the copies to {3} and {1,3}. True on the second alone leaves open now and 3 on the next a. |

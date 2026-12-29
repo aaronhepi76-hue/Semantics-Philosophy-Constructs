@@ -48,9 +48,12 @@ If only truthful continuations need be served, conflict versus success can be ir
 
 ## One movement
 
+Return to total deterministic movements and exact position reports for all the numerical bounds that follow, except where a different reporting rule is expressly stated. A single partial movement can already exceed the bound. Send 0 nowhere, 1 to 0 and 2 to 1. On {0,1}, {0,2} and {1,2} the next replies are 0, 1 and open. Together with the three initially distinct singletons this gives six messages on three sites. For the general containment construction each set is indispensable exactly when every complement of a single start occurs as a test region restricted to P. Compare P with that complement, then use the same test on any two sets differing at that start. Three filters each retaining just one site can do this by conflict versus survival alone.
+
+
 At step t, partition the n starts according to where they end up. Once two starts have met they never separate under the same remaining movements. With a single repeated rule these partitions become coarser. Nonempty intersections of their blocks are themselves blocks. If the full set never becomes a single block, count it once more. In ordinary terms retain the **first time and place of agreement**, or the fact that agreement fails throughout the permitted steps.
 
-For a fixed movement put I equal to the number of different blocks of size at least two that appear. Let r be the number of blocks at the horizon, or after the partitions stop changing in the unbounded case. A repeated partition can precede a later merger, so do not stop on the first repetition. Write [condition] for 1 if the condition holds, otherwise 0.
+For a fixed total movement put I equal to the number of different blocks of size at least two that appear. Let r be the number of blocks at the horizon, or after the partitions stop changing in the unbounded case. A repeated partition can precede a later merger, so do not stop on the first repetition. Write [condition] for 1 if the condition holds, otherwise 0.
 
 > Exact number of messages = n + I + [r > 1].  
 > Largest possible at length h = 2n − ceil(n / 2^h) + [n > 2^h].  
