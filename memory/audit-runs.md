@@ -181,3 +181,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Does the rail still have the earlier difference?](../agenda/inside-the-same-movement.md) at b3cfa05. Selection and sealed settle the question about the original transfer. Earlier controls already separate a change later reversed, a changed delivery and the effect of a change on a device with access to only one side. The remaining deduction belongs with the saved rows. One 1.1a comparison.
 
 [General account and machine](../reports/what-can-ada-perceive/README.md) at f17cc48. The entire active group must remain intact, including a site that contributes only a signal. A rail packet and an individual motor delivery have different recipients. Distinguishing four histories requires more than detecting a mismatch on the last transmission. One 1.1a comparison.
+
+[Scope of the attribution checks](../verifier/Plan.md) at 4e007aa. Holding the world and request fixed, changing the answer sought changes full delivery from three to two of thirteen schedules. At T the blank frame is appended to earlier marks. A snapshot does not account for all earlier inputs. One 1.1a comparison.
