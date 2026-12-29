@@ -4,6 +4,12 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+## Which differences can the same agent use?
+
+1. [When do separate readings suffice for one act?](acting-together.md) The smallest obstruction to using readings at different places. A message delivered to the wrong place can leave it intact.
+2. [What survives the first use?](continuing-access.md) When a physical contact carries a message between parts and when the first inspection prevents the second.
+3. [One construction for many possible recipients](a-machine-for-many-senses.md) The scope of an interpreter and the limits on crediting its participants.
+
 ## Later papers and planning notes
 
 | Read in this order | Argument and companion material |

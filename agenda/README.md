@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Can the same parts continue to act together?
+
+[Scope and priority](one-machine.md) · [Predictions and refuting conditions](one-machine-test.md) · [What needs to survive](../papers/continuing-access.md)
+
 ## Can a new sense join a continuing agent?
 
 [Question and decision](many-senses.md). Keep the earlier preparation fixed and let a new contact or use arrive afterwards. Identify what it could do with the existing record and which connections it actually uses.

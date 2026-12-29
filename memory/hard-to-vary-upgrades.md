@@ -148,3 +148,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | `one-machine` · 35df207 | Caught | Two switches with parity xy. Any three of the four input pairs admit local rules. All four do not. |
 | `one-machine` · 35df207 | Missed | Replace xy by x XOR y. Both switches can operate without communication. |
+| `one-machine` · 552d1d7 | Missed | A fixed different, different, both sequence survives scripted words. At x = t = 1 the third *different* selects 0, *both* 1. |
+| `one-machine` · 552d1d7 | Missed | A preparation can complete successfully on one branch and loop on another. Checking only completed ends admits it. |

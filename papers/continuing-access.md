@@ -46,7 +46,7 @@ Look at the complete situations between serial uses. Include the state of all re
 
 1. For fixed t begin with W₀ containing every such situation.
 2. Keep a situation in Wₙ₊₁ when for **every** next admitted demand there is a nonempty family of executions, every maximal execution completes as required, all the side effects are admitted, and every resulting situation is in Wₙ.
-3. All possible ends of the **same** admitted preparation must belong to the resulting set. The very same t must work at all these ends. An empty test or a preparation with no completed realization cannot establish a capability.
+3. All possible ends of the **same** admitted preparation must belong to the resulting set. The very same t must work at all these ends. For an end-to-end claim also require a nonempty family of preparation runs, every maximal one finishing acceptably. A possible endless preparation invalidates such a claim even if every completed preparation succeeds.
 
 This counts fresh demands, not individual steps. A start on which no further demand is admitted has no new obligation. It cannot be used to withdraw a promised demand by failing to accept it. Include edits, delays and interference among the independently fixed challenges. A deadline, the chance of starvation or the ability to refuse a contact is part of that specification.
 
@@ -74,7 +74,7 @@ Knowing x explicitly is not required for every joint act. But suppose the next *
 
 ### With a restricted connection
 
-Now admit arbitrary fresh pairs throughout, including 00 and 11. B may send a bit to A before the joint commitment by spending a nonrenewable opportunity. No information goes the other way except through the chosen site's return to B. For every allowed instruction word beginning with *different* and containing up to K occurrences of *both*, exactly K such opportunities suffice and can be necessary. The worst case includes a first *different* followed by K consecutive *both* acts.
+Now admit arbitrary fresh pairs throughout, including 00 and 11. B may send one bit to A after the current reading arrives and before the joint commitment by spending a nonrenewable opportunity. There is one window per act. The only alternatives seen by A are the sent bit or, if supplied, an explicit indication that the window closed unused. No information goes the other way except through the chosen site's return to B. For every allowed instruction word beginning with *different* and containing up to K occurrences of *both*, exactly K such opportunities suffice and can be necessary. The worst case includes a first *different* followed by K consecutive *both* acts.
 
 Use the two switches directly on *different*. On *both*, let B send its present bit, then set zero. A can set the product. Conversely consider successive fresh pairs with equal values at both sites. With fixed initial y and earlier returns, B has the same history for either x. Before each *both*, the preceding pair can give either fresh bit without giving A any information about it. Even if silence were a free discernible signal, remaining silent on both possible bits would require the impossible four settings. Choose a bit requiring expenditure. It is the same choice for either x because only B decides whether to send and it has no way of separating them on this history. Repeat, choosing the fresh value independently at each preceding pair. This constructs a word needing K transmissions. No claim is made about average use or efficiency.
 
