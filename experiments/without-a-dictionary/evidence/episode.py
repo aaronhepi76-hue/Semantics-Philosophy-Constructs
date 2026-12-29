@@ -159,7 +159,9 @@ class Episode:
         self.last = self.events[n:]
         assert all(e.part not in self.old for e in self.last)
         assert all(self.g.view(k) == v for k, v in self.before.items())
-        assert len(self.changes) == old + int(target is not None)
+        applicable = any(e.to == ("expose", "aim") for e in self.last)
+        self.redirected = target is not None and applicable
+        assert len(self.changes) == old + int(self.redirected)
         out, = [e.send for e in self.last if e.send and not e.to]
         used = [e.incoming[1] for e in self.last if e.part == "expose"]
         assert len(used) == int(out[0] == "contact")

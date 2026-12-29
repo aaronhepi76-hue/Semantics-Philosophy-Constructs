@@ -15,7 +15,7 @@ If Q went back to P, the only stationary place would be R and nothing else would
 
 ## Can a calculation settle it?
 
-There is an assumption without which the calculation does nothing to settle it. The calculator, the words and the movement must be describing the same pattern of successors, allowing a different name for each place. This is a substantial **common provision**. No specific entry has been paired between them. The following is what can follow from that provision.
+An entirely unrelated calculation places no restriction on the movement. In this construction we supply a particular connection. The calculator, the words and the movement describe the same pattern of successors, allowing a different name for each place. This is a substantial **common provision**. No specific entry has been paired between them. The following is what can follow from that provision.
 
 Ada's numerical part writes three expressions, F(4), F(5) and F(6). A separate instrument reads the symbols. It adds a private number, 0 or 1. It raises any answer below 5 to 5 and lowers any answer above 6 to 6. Only the final number returns to the requesting process.
 
@@ -28,6 +28,10 @@ Ada's numerical part writes three expressions, F(4), F(5) and F(6). A separate i
 In the first column two entries stay put. In the second only one does. R already stays where it is. P changes. Consequently **in the first case Q must stay and in the second it must move**. A single different reply from the arithmetic part changes the address of every name.
 
 The receiver never received the private number or the information that these were its only two possible settings. That mattered. In the second case omit the operation on 4. Now 5 goes to 6 and 6 stays put. For a recipient that knows only that there is a stable successor for each argument, it could be that 4 stays put too. Ada's receiver left both placements open. A reader who knew the two possible functions could have selected just one already.
+
+For just these two examples a much weaker requirement gives the very same answers. It suffices for the calculator and the physical law to agree in the **number** of stationary entries. To separate the rules we supplied two other tables directly, outside the two arithmetic settings. With replies 6,6,6 or 5,4,6, there is also just one stationary entry. Counting alone still places X at R. The actual matcher reports conflict in both cases. One has two different entries moving to the same fixed entry. The other exchanges two places. Neither has the chain of two changes into a fixed entry required by the combined physical and word records when there is only one stationary entry.
+
+Disconnecting the numerical reports also left both old matches open. That tests access to the reports. The effect of removing the common-law assumption while retaining the same numerical information is a deduction about which restrictions apply.
 
 ## What the receiver did
 

@@ -202,6 +202,31 @@ def branches():
                 cycle_with_fixed_site=trap.local)
 
 
+def rival():
+    # After the initial study. Equal fixed counts vs the full common structure.
+    placements = {"112": "012", "122": "120"}
+    fixed = lambda law: sum(i == x for i, x in zip(D, law))
+    table = {}
+    for numerical in ("112", "122", "222", "102"):
+        weak, = [p for law, p in placements.items() if fixed(law) == fixed(numerical)]
+        edges = tuple(i+y for i, y in zip(D, numerical))
+        r = Episode("112", 0, terms="", extra=edges)
+        assert options(r.result) == ((weak,) if numerical in placements else ())
+        if numerical not in placements:
+            assert weak == "120"
+            assert r.act("look", "1", target="2") == ("status", "conflict") and not r.redirected
+        word = "".join("456"[int(y)] for y in numerical)
+        table[word] = dict(fixed=fixed(numerical), count_rule=weak, installed=options(r.result))
+    changed = Episode("112", 0, words=("02", "11"))
+    assert options(changed.result) == ("021",)
+    check_contact(changed, "1", "2", "010")
+    opened = Episode("112", 0, terms="46")
+    assert opened.act("look", "1", target="2") == ("status", "open")
+    assert not opened.redirected
+    return dict(counts=table, changed_one_token=changed.local, changed_binding=options(changed.result),
+                attempted_aim_while_open=opened.redirected)
+
+
 def delivery():
     out = {}
     for field in FIELDS:
@@ -271,4 +296,4 @@ def cycles():
 if __name__ == "__main__":
     print(json.dumps(dict(full=streams(), renamings=renamings(),
                           limits=disagreements(), omissions=omissions(), changes=branches(),
-                          writes=delivery(), cyclic=cycles()), sort_keys=True, indent=2))
+                          writes=delivery(), cyclic=cycles(), rival=rival()), sort_keys=True, indent=2))

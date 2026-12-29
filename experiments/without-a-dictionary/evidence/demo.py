@@ -43,7 +43,8 @@ def main():
         target = "2" if i == 1 and a.cut == "aim" else None
         reply = r.act("look", str(i), target=target)
         if reply[0] == "status":
-            print(f"  Look at {name}    {reply[1]}")
+            note = " (no exposure to redirect)" if target is not None and not r.redirected else ""
+            print(f"  Look at {name}    {reply[1]}{note}")
         else:
             print(f"  Look at {name}    {spell(reply[2])}, with reading {reply[1]}")
     for key, label in (("01", "W to X"), ("11", "X to X")):
