@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**Did the same individual return?**](enduring/README.md) Compare [saved connections and changes of source](enduring/evidence/uses.json) with [possible future contacts](enduring/evidence/check_all.json).
+
 [**Can the parts still work when the whole fails?**](one-or-two/README.md) Trace a [blocked use and an intact amount](one-or-two/evidence/uses.json), [early versus settled comparisons](one-or-two/evidence/timing.json) [which future contacts matter](one-or-two/evidence/checked.json) and [what a later selection uses](one-or-two/evidence/table.json).
 
 [**Must the contacts happen together?**](unpaired-pulses/README.md) Compare [passage with receipt](unpaired-pulses/evidence/outside.json), [the transfer of a strength with permission to fetch it](unpaired-pulses/evidence/compare.json) and [what breaks the outside conclusion](unpaired-pulses/evidence/resets.json). The [report](../reports/before-a-row/argument.md) starts from a three-switch example.

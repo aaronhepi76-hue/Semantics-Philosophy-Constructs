@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What can a later contact settle about a returning individual?
+
+[Question review](enduring.md) · [Predictions and competing accounts](enduring-test.md) · [What the receiver used](../reports/enduring/README.md) · [Joint limits on later settlement](../reports/enduring/argument.md)
+
 ## How does a connection first become available?
 
 **Proposed for review.** In [the latest study](../reports/one-or-two/README.md) the designer gave Ada a fixed set of possible connections. A further operation could use any selection of them without a special monitor for each group. That result [already follows for this class](../reports/one-or-two/retaining.md). Asking again whether each new selection requires its own circuit would duplicate it.
