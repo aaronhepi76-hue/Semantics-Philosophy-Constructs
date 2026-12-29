@@ -1,0 +1,197 @@
+{
+  "controls": {
+    "counts_by_physical_report_and_future_copy": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "matches_both_anchors": 1,
+    "matches_each_anchor_alone": 2
+  },
+  "examples": {
+    "Dax_ABC": {
+      "fan": "B",
+      "initial": "BC",
+      "swap": "C"
+    },
+    "WXZ_by_returns": {
+      "556": [
+        "PQR"
+      ],
+      "55?": [
+        "PQR",
+        "QRP"
+      ],
+      "566": [
+        "QRP"
+      ],
+      "56?": [
+        "QRP"
+      ],
+      "5?6": [
+        "PQR",
+        "QRP"
+      ],
+      "?56": [
+        "PQR"
+      ],
+      "?66": [
+        "PQR",
+        "QRP"
+      ]
+    },
+    "if_two_rules_known": {
+      "556": [
+        "PQR"
+      ],
+      "55?": [
+        "PQR"
+      ],
+      "566": [
+        "QRP"
+      ],
+      "56?": [
+        "QRP"
+      ],
+      "5?6": [
+        "PQR",
+        "QRP"
+      ],
+      "?56": [
+        "PQR"
+      ],
+      "?66": [
+        "QRP"
+      ]
+    },
+    "joint_after_cycle": [
+      "PQR",
+      "QRP",
+      "RPQ"
+    ],
+    "joint_before_cycle": [
+      "PQR",
+      "QPR",
+      "QRP",
+      "RPQ",
+      "RQP"
+    ],
+    "reverse_word_cycle": [
+      "PRQ",
+      "QPR",
+      "RQP"
+    ],
+    "two_additions_WXZ": [
+      "PQR",
+      "RQP"
+    ]
+  },
+  "exhaustive": [
+    {
+      "compatible_with_complete_P_or_W": 6,
+      "compatible_with_one_old_type": 8,
+      "n": 1,
+      "pairs_by_changed_returns": {
+        "one_on_complete_C": 0,
+        "one_on_incomplete_C": 0,
+        "two_on_incomplete_C": 0
+      },
+      "pairs_by_renaming_class": {},
+      "pairs_permitting_different_forced_sites": 0,
+      "pairs_times_all_type_sets": 8,
+      "reduced_with_all_individual_options_intact": 0,
+      "tables": 2,
+      "total_tables": 1,
+      "triples": {
+        "new_conflict": 0,
+        "prior_conflict": 0,
+        "reduced": 0,
+        "unchanged": 8
+      },
+      "type_sets_from_one_table": 1,
+      "types": 1,
+      "unchanged_with_complete_C": 4
+    },
+    {
+      "compatible_with_complete_P_or_W": 224,
+      "compatible_with_one_old_type": 280,
+      "n": 2,
+      "pairs_by_changed_returns": {
+        "one_on_complete_C": 0,
+        "one_on_incomplete_C": 0,
+        "two_on_incomplete_C": 0
+      },
+      "pairs_by_renaming_class": {},
+      "pairs_permitting_different_forced_sites": 0,
+      "pairs_times_all_type_sets": 648,
+      "reduced_with_all_individual_options_intact": 0,
+      "tables": 9,
+      "total_tables": 4,
+      "triples": {
+        "new_conflict": 150,
+        "prior_conflict": 162,
+        "reduced": 32,
+        "unchanged": 385
+      },
+      "type_sets_from_one_table": 6,
+      "types": 3,
+      "unchanged_with_complete_C": 114
+    },
+    {
+      "compatible_with_complete_P_or_W": 36036,
+      "compatible_with_one_old_type": 50130,
+      "n": 3,
+      "pairs_by_changed_returns": {
+        "one_on_complete_C": 72,
+        "one_on_incomplete_C": 0,
+        "two_on_incomplete_C": 90
+      },
+      "pairs_by_renaming_class": {
+        "Dax": 18,
+        "reversed_worked": 36,
+        "worked": 36
+      },
+      "pairs_permitting_different_forced_sites": 90,
+      "pairs_times_all_type_sets": 524288,
+      "reduced_with_all_individual_options_intact": 864,
+      "tables": 64,
+      "total_tables": 27,
+      "triples": {
+        "new_conflict": 75884,
+        "prior_conflict": 101248,
+        "reduced": 16632,
+        "unchanged": 68380
+      },
+      "type_sets_from_one_table": 16,
+      "types": 7,
+      "unchanged_with_complete_C": 12472
+    }
+  ],
+  "negative_reports": [
+    {
+      "full_possible_each": 28,
+      "full_tested_each": 36,
+      "identity_possible": [
+        false,
+        true
+      ],
+      "n": 3,
+      "possible_per_deletion": 6
+    },
+    {
+      "full_possible_each": 12528,
+      "full_tested_each": 13824,
+      "identity_possible": [
+        false,
+        true
+      ],
+      "n": 4,
+      "possible_per_deletion": 576
+    }
+  ]
+}

@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**What can a third sense change about the other two?**](without-a-dictionary.md) What common structure permits and why even all smaller groups can lose a fact needed for the whole. [A calculation with a physical consequence](../reports/without-a-dictionary/README.md)
+
 [**When can a relation be used again?**](making-a-relation-available.md) A finite test for construction and a difference between receiving and setting a value. [What can be carried by fitting pairs together?](what-a-pair-can-carry.md) · [Five actual routes](../reports/operand/README.md)
 
 [**Which signal means agreement?**](which-mark-means-same.md) Conditions for arbitrary numbers of marks and comparisons. [What the machine used](../reports/unlabelled/README.md)

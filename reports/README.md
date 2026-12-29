@@ -6,6 +6,8 @@
 
 [**Does the earlier challenge change the research?**](workflow-review/README.md) Compare decisions before and after the change. [Portable workflow](../workflow/START-HERE.md) · [Short review](../workflow/REVIEW.md)
 
+[**How can an arithmetic result change where Ada looks?**](without-a-dictionary/README.md) The movement, the utterance and the returned calculation share no place names. [Working example](../experiments/without-a-dictionary/README.md)
+
 [**What did Ada actually pass on?**](operand/README.md) Two indistinguishable records made in different ways. [What every exact record must copy](../papers/what-a-pair-can-carry.md) · [Try it](../experiments/operand/README.md)
 
 [**Which signal means agreement?**](unlabelled/README.md) Identical signals, opposite meanings. [A guarantee and its limits](../papers/which-mark-means-same.md) · [Run the comparison](../experiments/unlabelled/README.md)

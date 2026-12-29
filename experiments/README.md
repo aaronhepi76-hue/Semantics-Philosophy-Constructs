@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**Can a calculation change where a word leads?**](without-a-dictionary/README.md) Run [the three inputs](without-a-dictionary/evidence/demo.py) or examine [the independent computations](without-a-dictionary/evidence/structures.json).
+
 [**What did the next part receive?**](operand/README.md) Try [five arrangements](operand/evidence/demo.py) and check the [stored entries and their uses](operand/evidence/exercise.json).
 
 [**Can Ada use an unlabelled comparison?**](unlabelled/README.md) Try the [two orders of the same six contacts](unlabelled/evidence/demo.py) or inspect the [local transitions and changes](unlabelled/evidence/readers.json).
