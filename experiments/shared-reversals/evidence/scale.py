@@ -77,7 +77,11 @@ def larger():
             for i in range(8):
                 expected = sites[1:] if i >= 4 and kind == "common" else sites
                 assert after[g, str(i)] == set(expected)
-        observed[kind] = dict(before=sum(map(len, before.values())),
+        late = whole.after((extra[0], extra[2]))
+        delayed = solve(late.rows(), 0, common=kind == "common")
+        assert all(delayed[k] == sites_before for k, sites_before in before.items())
+        observed[kind] = dict(after_both_delayed=sum(len(delayed[k]) for k in before),
+                              before=sum(map(len, before.values())),
                               before_rows=len(before),
                               after_old=sum(len(after[k]) for k in before),
                               new_line=sorted(after["added", "Z"]))

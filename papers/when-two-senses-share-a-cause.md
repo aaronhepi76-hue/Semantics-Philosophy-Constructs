@@ -164,6 +164,10 @@ At a zero row the changes number Lᵢ. Consider only its possible named links wi
 
 ### How to attain it
 
+**Correction after 0501353.** First put βᵢ = 0 on every unmarked row. No previously marked row loses its mark, since no entry increased. A newly marked row has the empty subset available in every permutation and can be assigned that subset whenever yᵢ = 0. Thus all the old tuples still have distinct extensions, at fixed word and for the union. This adjustment can be made at a maximum without reducing it.
+
+The earlier argument missed this step. With two lines, one named site, d = 1, U = 0 and β = (1,2), the word `P X1 Y0 P X0 Y1 P Y0` forces Y at P. X must use an unnamed site. Its only permitted link therefore has c − s = 0 and the measured L for X is 0, even though the proposed construction called for 1. With the adjustment any row confined to unnamed sites has prescribed L = 0. Any marked row has a named link at its prescribed L by the cost and placement argument below.
+
 Take Lᵢ = βᵢ on short rows and Lᵢ = d + p on rows with βᵢ = d + 1. Perform rounds numbered 0 through d + p, each with one operation per control. Use the chosen orders for the first d + 1 rounds. In the last p rounds give each control a turn at being last. For p = 0 no row needs to encode a subset and the earlier independent construction suffices.
 
 On a zero row let the first delivery of run t take place during round t in the gap giving the desired suffix. It may precede or follow the round's entire movement sequence. A long row can form any subset using singleton suffixes on the last p rounds. On a positive row place the first delivery and all Lᵢ + yᵢ changes just before round Lᵢ. Fix all last bits. Every named link now has charge yᵢ and every unnamed one yᵢ + Lᵢ. The cost of a full assignment is U plus the sum of Lᵢ over its unnamed rows. The first inequality ensures an assignment exists and every marked row can use every named site. The remaining allowances, viable links, reserves and final bits are fixed. The sampling argument above realises each history with a lawful assignment. Unmarked rows and unused suffixes may take the empty subset.

@@ -46,7 +46,7 @@ def count(records, d, fixed):
             inputs, ordinary)
 
 
-def expose(d, word, other, installed, line, p, use_unnamed=False):
+def expose(d, word, other, installed, line, p, use_unnamed=False, probes=None):
     """d available on the chosen old assignment. Opposite flags, same counts."""
     kind = "install-common" if installed else "common"
     a, b = [detach(start(d, kind).after(w)) for w in (word, other)]
@@ -119,6 +119,8 @@ def expose(d, word, other, installed, line, p, use_unnamed=False):
         move(spare, n)
         first("B", "witness", opposite, n)
 
+    if probes is not None:
+        probes[line, p] = tuple(later)
     outcomes = [state.after(later).possibilities() for state in (a, b)]
     key = ("B", "witness")
     assert [direction(result, key) for result in outcomes] == [OPEN, ("fixed", spare)]
@@ -142,9 +144,35 @@ def checks():
     b, bb, tb = count(short(True), 0, False)
     assert ta == tb and a["common"] == b["common"] == 36
     assert len(aa.keys() | bb.keys()) == 56
-    return dict(large=result, short=dict(first=a, reverse=b,
+    fixed = [profiles(aa | bb, installed) for installed in (False, True)]
+    return dict(large=result, short=dict(first=a, reverse=b, fixed_probes=fixed,
                 intersection=len(aa.keys() & bb.keys()), union=56,
                 first_order_one_flag=separate(aa, 0, True)))
+
+
+def profiles(inputs, installed):
+    # One and the same six continuations across both movement orders.
+    probes = {}
+    for (r, flags), first in inputs.items():
+        for i in "XYZ":
+            for p in "PQ":
+                other = inputs.get((r, flags | {(i, p)}))
+                if other and (i, p) not in flags and (i, p) not in probes:
+                    expose(0, first, other, installed, i, p, True, probes)
+    assert len(probes) == 6
+    answers = set()
+    for (r, flags), word in inputs.items():
+        state = detach(start(0, "install-common" if installed else "common").after(word))
+        if installed:
+            state = state.install()
+        bits = []
+        for key, later in probes.items():
+            result = direction(state.after(later).possibilities(), ("B", "witness"))
+            assert result == (("fixed", "spare") if key in flags else OPEN)
+            bits.append(result)
+        answers.add(tuple(bits))
+    assert len(answers) == 56
+    return dict(installed=installed, continuations=len(probes), profiles=len(answers))
 
 
 def separate(inputs, d, small):

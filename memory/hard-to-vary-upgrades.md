@@ -205,3 +205,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `the-source-continues` · 7150abf | Missed | d=0. W0 P W1 P X0 vs W0 P W1 X1. W0 exposes a conflict. Q X1 gives a truthful distinction. |
 | `the-source-continues` · 7150abf | Caught | d=1. W0 W1 P vs W0 P W1 changes only the reserve at optional P. |
 | `continuing-source` · cb4eeb5 | Missed | d=1. W0 P P W1 W0 vs W1 P P W0 W1. W1 Z0 R Z1 gives Z at R vs open with W fixed at P throughout. |
+| `shared-reversals` · 0501353 | Missed | At d=0 delaying both Z reports until after all eight movements leaves 768 old links. Bracketing the first movement leaves 720. |
+| `shared-reversals` · 0501353 | Missed | Common polarity at d=0. X0 Z0 and X0 Z1 have identical link lists. Appending P X1 Z0 gives possible vs conflict. |

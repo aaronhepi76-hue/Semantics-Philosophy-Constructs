@@ -628,5 +628,82 @@
       "law": "disjoint",
       "partner": "Z1 P Z0 P Q"
     }
-  ]
+  ],
+  "possible_links_only": {
+    "after": [
+      [
+        [
+          "fixed",
+          "P"
+        ],
+        [
+          "open"
+        ]
+      ],
+      [
+        [
+          "conflict"
+        ],
+        [
+          "conflict"
+        ]
+      ]
+    ],
+    "earlier": [
+      [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          0
+        ]
+      ],
+      [
+        [
+          "read",
+          "A",
+          "X",
+          0
+        ],
+        [
+          "read",
+          "B",
+          "Z",
+          1
+        ]
+      ]
+    ],
+    "early": [
+      [
+        "open"
+      ],
+      [
+        "open"
+      ]
+    ],
+    "later": [
+      [
+        "move",
+        "P"
+      ],
+      [
+        "read",
+        "A",
+        "X",
+        1
+      ],
+      [
+        "read",
+        "B",
+        "Z",
+        0
+      ]
+    ]
+  }
 }

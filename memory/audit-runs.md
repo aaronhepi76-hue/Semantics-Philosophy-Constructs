@@ -141,3 +141,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Sharing a source](../agenda/shared-reversals.md) at 54fd8a5. Distinguish prior samples and prior deliveries. Fix the old control sequence and availability of its counts. Specify whether a common partner suffices and whether revealing a difference requires an impossible record. One 1.1a comparison.
 
 [Integration and installation](../agenda/shared-reversals-test.md) at 0ca2bff. Reset access keeps Y open in both cases. The comparison of allocations varies both counts together. Hold the table fixed within each U. The proposed criteria stand. One 1.1a comparison.
+
+[Two starting times](../reports/shared-reversals/README.md) at 0501353. Separate the two reports around the first movement, preserve non-scalar names in saved cases, put zero lengths on unmarked rows in the counting construction and distinguish possible links from entire assignments. One 1.1a comparison.

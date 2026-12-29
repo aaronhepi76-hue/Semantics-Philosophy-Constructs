@@ -6,8 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import physical
 from physical import forecast
-from receiver import start, Display, Part, Table, direction, OPEN, CONFLICT
-from installed import Installed
+from receiver import start, Display, Part, Table, direction, OPEN
 
 
 def detach(state):
@@ -118,6 +117,20 @@ def sweep(d, alternate=True):
                 difference_from_silent=shifts)
 
 
+def encode_case(word):
+    def field(x):
+        if type(x) is str and any(0xD800 <= ord(ch) <= 0xDFFF for ch in x):
+            return {"code_points": list(map(ord, x))}
+        return x
+    return [[field(x) for x in event] for event in word]
+
+
+def decode_case(case):
+    def field(x):
+        return "".join(map(chr, x["code_points"])) if type(x) is dict else x
+    return tuple(tuple(field(x) for x in event) for event in case["events"])
+
+
 def extended():
     # Cover later lines in the old part, same spelling in separate parts,
     # fresh controls and unregistered sites, shared and distinct causes.
@@ -142,7 +155,10 @@ def extended():
             for kind in ("disjoint", "free", "common", "install-free", "install-common"):
                 result = test(word, d, kind, cut)
                 add(counts, result)
-        details.append(dict(events=word, cut=cut, **counts))
+        case = dict(events=encode_case(word), cut=cut, **counts)
+        saved = json.loads(json.dumps(case))
+        assert decode_case(saved) == word
+        details.append(saved)
     return details
 
 

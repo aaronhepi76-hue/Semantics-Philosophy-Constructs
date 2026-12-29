@@ -151,6 +151,18 @@ def access():
     return records
 
 
+def same_lists():
+    words = tuple(map(parse, ("X0 Z0", "X0 Z1")))
+    later = parse("P X1 Z0")
+    same = [test(w, 0, "common") for w in words]
+    assert same[0] == same[1] == {X: {None}, Z: {None}}
+    results = [test(w + later, 0, "common", len(w)) for w in words]
+    assert results[0] == {X: {"P"}, Z: {"P", None}} and results[1] is None
+    return dict(earlier=words, later=later, early=[OPEN, OPEN],
+                after=[tuple(direction(r, k) for k in (X, Z)) for r in results])
+
+
 if __name__ == "__main__":
-    print(json.dumps(dict(changes_at_use=crossed(), controls=controls(), access=access()),
+    print(json.dumps(dict(changes_at_use=crossed(), controls=controls(), access=access(),
+                          possible_links_only=same_lists()),
                      indent=2, sort_keys=True))
