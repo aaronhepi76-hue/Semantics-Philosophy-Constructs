@@ -223,3 +223,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `incomplete-inlets` · 2c81bbe | Missed | Flip one binary letter. Duplicate record admits the omitted witness. All m × 2^m binary input marks matter to serial reading. |
 | `incomplete-inlets` follow-up · 81ab850 | Caught | Rewriting only on equality passes the edits while replacing the ordinary result on delivery nine. |
 | `incomplete-inlets` follow-up · 81ab850 | Missed | A constant 2 on early determination fits both main order sweeps. aba / ab / bcc requires 1 before the last word. Vary the incoming reference. |
+
+## 1.1a · Private names for kinds
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `private-kinds` · 854b5b5 | Caught | B can copy A's xyx placement in every admitted source. No independent C can force the middle of B onto either outer A. |
+| `private-kinds` · 854b5b5 | Missed | xyxx and xxyx suffice under the five-event cap. Split the middle to leave B without any A partner. |

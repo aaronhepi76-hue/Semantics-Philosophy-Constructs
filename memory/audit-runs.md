@@ -157,3 +157,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which calculation reached the transfer?](../agenda/keeping-the-first-connection.md) at 81ab850. Rewriting on equality can pass the edits. Check actual writes, both early ranks and the first incoming value. After eight an extra c from A preserves agreement, an extra b conflicts with private inputs still ready after the closing word. One 1.1a comparison.
 
 [Two routes to the same use](../reports/incomplete-inlets/README.md#did-the-earlier-calculation-itself-reach-the-motor) at d37ad7f. The early calculation can supply the transmitted copy which the rail reads twice. The other route recomputes. On the retained route the later calculation can still take place. One 1.1a comparison.
+
+[If kinds are private](../agenda/private-kinds.md) at 854b5b5. Identical patterns can copy any admissible placement. The two old endpoint records cannot work. Hold endpoints fixed to examine the contribution of their surrounding reports. One 1.1a comparison.
