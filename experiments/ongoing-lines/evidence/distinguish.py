@@ -46,8 +46,8 @@ def check(a, b, d):
                 responses=[s[ix] for s in expected], sequel=extra)
 
 
-def pairs(d):
-    prefixes = representatives(d)
+def pairs(d, names):
+    prefixes = representatives(d, names)
     tally = Counter()
     examples = {}
     for a, b in combinations(prefixes, 2):
@@ -59,7 +59,7 @@ def pairs(d):
             examples[key] = dict(inputs=list(map(events_text, (a, b))), **info)
     assert sum(tally.values()) == len(prefixes) * (len(prefixes)-1) // 2
     plain = {begin(d, False).after(w) for w in prefixes}
-    return dict(d=d, representatives=len(prefixes), truthful_descriptions=len(plain),
+    return dict(d=d, lines=names, representatives=len(prefixes), truthful_descriptions=len(plain),
                 pairs=sum(tally.values()), by_case=dict(sorted(tally.items())),
                 one_per_case=examples)
 
@@ -86,6 +86,19 @@ def extra_cases():
     return results
 
 
+def spare_regression():
+    for d in range(12):
+        a, b = [tuple(("read", "X", bit ^ (j % 2)) for j in range(d+1))
+                for bit in (0, 1)]
+        assert check(a, b, d)["case"] == "reserve"
+        suffix = (("move", "P"), ("read", "X", 1 ^ (d % 2)))
+        assert [begin(d, False).after(x+suffix).answer("X") for x in (a, b)] == [
+            ("fixed", "P"), ("open",)]
+    return dict(allowances=list(range(12)), counts="d changes", open_alternative=True)
+
+
 if __name__ == "__main__":
-    print(json.dumps(dict(through_four=[pairs(d) for d in range(3)],
+    records = [pairs(d, names) for names in [(), ("X",), ("Y",), ("X", "Y")] for d in range(3)]
+    assert [r["pairs"] for r in records[-3:]] == [780, 1326, 1540]
+    print(json.dumps(dict(through_four=records, single_regression=spare_regression(),
                           additional_both_orders=extra_cases()), separators=(",", ":")))

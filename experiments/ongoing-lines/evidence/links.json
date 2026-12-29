@@ -562,6 +562,100 @@
       ]
     },
     {
+      "d": 1,
+      "field": "last",
+      "inputs": [
+        "W0 P P W1 W0",
+        "W1 P P W0 W1"
+      ],
+      "tables": [
+        [
+          1,
+          [
+            "P"
+          ],
+          [],
+          [
+            [
+              "W",
+              0,
+              [
+                [
+                  "P",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            "P"
+          ],
+          [],
+          [
+            [
+              "W",
+              1,
+              [
+                [
+                  "P",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "change": {
+        "then": "W1 Z0 R Z1",
+        "on": "Z",
+        "replies": [
+          [
+            "fixed",
+            "R"
+          ],
+          [
+            "open"
+          ]
+        ]
+      },
+      "switch_and_restore": [
+        [
+          [
+            "fixed",
+            "R"
+          ],
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "R"
+          ]
+        ],
+        [
+          [
+            "open"
+          ],
+          [
+            "fixed",
+            "R"
+          ],
+          [
+            "open"
+          ]
+        ]
+      ],
+      "control": "W1 Z0 R Z1",
+      "control_line": "W",
+      "unchanged": [
+        "fixed",
+        "P"
+      ]
+    },
+    {
       "d": 0,
       "field": "last",
       "inputs": [

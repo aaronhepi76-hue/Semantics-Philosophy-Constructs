@@ -6,7 +6,17 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import oracle
 from contacts import ALPHABET
-from table import begin
+from table import Table, begin
+
+
+def detached(state):
+    """Examiner cuts old access between events. Fixed d, duty and four fields."""
+    record = json.loads(json.dumps(state.fields()))
+    if record is None:
+        return Table(state.d, state.alarms, None)
+    k, required, free, lines = record
+    return Table(state.d, state.alarms, k, tuple(required), tuple(map(tuple, free)),
+                 tuple((line, bit, tuple(map(tuple, row))) for line, bit, row in lines))
 
 
 def expand(fields):
@@ -70,20 +80,23 @@ def through_five(d):
             minimum = min(minimum, states[False].K, states[True].K)
             legal[h] += 1
         if h < 5:
+            restored = tuple(detached(t) for t in states)
+            assert restored == states and all(t is not r for t, r in zip(states, restored))
+            states = restored
             for e in ALPHABET:
                 stack.append((events + (e,), tuple(t.take(e) for t in states)))
     assert sum(totals) == 9331
-    return dict(d=d, by_length=totals, lawful_by_length=legal,
+    return dict(d=d, transitions_from_decoded_fields_per_service=sum(totals)-1, by_length=totals, lawful_by_length=legal,
                 alarm_states_including_reached_conflict=len(alarm_states),
                 truthful_states_on_lawful_records=len(truth_states), lowest_K=minimum)
 
 
-def representatives(d):
-    """One lawful prefix per alarm description, both lines registered."""
+def representatives(d, names=("X", "Y")):
+    """One lawful prefix per alarm description on the specified line set."""
     cases = {}
-    for h in range(2, 5):
+    for h in range(len(names), 5):
         for word in product(ALPHABET, repeat=h):
-            if {e[1] for e in word if e[0] == "read"} != {"X", "Y"}:
+            if {e[1] for e in word if e[0] == "read"} != set(names):
                 continue
             key = oracle.expected(word, d, True)
             if key is not None and key not in cases:

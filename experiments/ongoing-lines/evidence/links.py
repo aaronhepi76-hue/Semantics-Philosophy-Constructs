@@ -6,7 +6,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from contacts import A, B, parse, events_text
 from table import OPEN, CONFLICT, begin
-from compare import verify
+from compare import verify, detached
 from oracle import placements
 
 
@@ -73,7 +73,7 @@ def snapshots():
     ordinary = parse("P X1")
     contrast = observation(1, (A, B), ordinary, "X", (OPEN, P))
     assert observation(1, (A, B), ordinary, "X", (OPEN, P), False) == contrast
-    swapped = [item.after(ordinary).answer("X") for item in (cut[1], cut[0], cut[1])]
+    swapped = [detached(item).after(ordinary).answer("X") for item in (cut[1], cut[0], cut[1])]
     assert swapped == [P, OPEN, P]
     extended = parse("P P X1 X0")
     forced = observation(1, (A, B), extended, "X", (P, P))
@@ -134,6 +134,8 @@ def main():
                   (P, OPEN), "W0", "W"),
         selective(1, "K", "X0 Y0 P Q X1 Y1 P Q X0 Y0", "X0 Y1 X1 P Q X0 Y0",
                   "Z0 R Z1", "Z", (OPEN, R), "Z0 R Z1", "X"),
+        selective(1, "last", "W0 P P W1 W0", "W1 P P W0 W1", "W1 Z0 R Z1", "Z",
+                  (R, OPEN), "W1 Z0 R Z1", "W"),
         selective(0, "last", "W0 P W1", "W1 P W0", "W0", "W",
                   (CONFLICT, P), "Y0 Q Y1", "Y")]
     print(json.dumps(dict(same_joint=snapshots(), omitted=omitted_fields(),

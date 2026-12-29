@@ -32,7 +32,7 @@ In A, X changed before P or Q operated. In B, Y changed twice before P or Q oper
 | At X | 1 | 0 |
 | At Y | 0 | 1 |
 
-**Operate P. Receive high at X.** In A the change could still have come from P or Q. In B it must have come from P. Both extensions are possible with the same actual wiring. In the working receivers the two directions were open and P. Exchanging the two tables exchanged the replies. [What was stored and used](../../experiments/ongoing-lines/evidence/links.json)
+**Operate P. Receive high at X.** In A the change could still have come from P or Q. In B it must have come from P. Both extensions are possible with the same actual wiring. In the working receivers the two directions were open and P. We rebuilt the two receivers from their stored fields. Each then continued according to the fields it received. [What was stored and used](../../experiments/ongoing-lines/evidence/links.json)
 
 The key comparison is now sharper. Even the **entire list of current arrangements with the remaining allowance on each** would have been inadequate for continuing to receive these very same kinds of contact.
 
@@ -72,7 +72,13 @@ One assignment calculation and one calculation of how connections can be exchang
 * Of 3,646 pairs of distinct alarm descriptions examined, further contacts possible in both histories exposed a difference of direction in 3,638 pairs. The remaining eight needed the alarm. These were pairs of representatives reached on two lines through four events. The claims beyond these cases depend on the proof.
 * The independent-entry construction gave 729 different continuing states on three lines and four controls with one hidden reversal allowed. Actual wiring, samples and each stream considered separately were the same. Current directions were all open. This gives a reason the table itself may have to grow.
 
-Our first proposed intervention confused a single difference in a mathematical description with a single entry in the working device. When P was compulsory, changing one reserve without the corresponding change to the shared number could create a state impossible in any history. We replaced that intervention before running it. The three single-entry comparisons used reachable states. [First plan and corrections](../../agenda/the-source-continues-test.md)
+Our first proposed intervention confused a single difference in a mathematical description with a single entry in the working device. When P was compulsory, changing one reserve without the corresponding change to the shared number could create a state impossible in any history. We replaced that intervention before running it. The single-entry comparisons used reachable states. An additional check showed that with allowance left, even a forced line's last bit can affect the direction for a newly arriving line. [First plan and corrections](../../agenda/the-source-continues-test.md)
+
+### What the first check missed
+
+The first examiner could lose the very distinction it was supposed to find. It treated one unnamed site as enough when only one line was present. Consider X low versus X high. Operate P and receive high at X. With no unreported reversals, the change in the first case forces P. In the second there might be **another** site. The receiver gave both answers correctly. The old examiner failed to construct the separating continuation.
+
+We allowed the examiner an additional fresh alternative, then included the cases with one registered line and with none. The enlarged comparison covered 10,613 pairs. In 10,573 a difference of direction could occur with both records still possible. The remaining 40 required an alarm. [Corrected comparisons](../../experiments/ongoing-lines/evidence/distinguish.json)
 
 ## Why supplying a rule matters
 

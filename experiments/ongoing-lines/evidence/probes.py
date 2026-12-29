@@ -86,9 +86,9 @@ def separate(A, B, d, alarms=False):
     controls = tuple(sorted(controls_a | controls_b))
     used = lines_a | controls_a | controls_b
     fresh = (f"probe{j}" for j in count() if f"probe{j}" not in used)
-    # Any assignment needs at most m unnamed sites. A nearest rival can
-    # preserve its agreements with mu and fit its other unnamed sites here.
-    sites = controls + tuple(islice(fresh, len(lines)))
+    # Up to m unnamed sites for m lines, plus one substitute. Naming a
+    # particular fresh site in a probe must not make it spuriously compulsory.
+    sites = controls + tuple(islice(fresh, len(lines) + 1))
     new, costly, spare = islice(fresh, 3)
     a, b = (_past(events, lines, sites, d) for events in (A, B))
     da, db = a.remaining, b.remaining
