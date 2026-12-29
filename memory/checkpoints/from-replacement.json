@@ -1,0 +1,20 @@
+{
+  "id": "from-replacement",
+  "parents": [
+    "replacement-checked"
+  ],
+  "action": "resume",
+  "note": "The location required for an unknown later use has an exact condition under the stated assumptions. A demonstration in the interpreter is a separate matter.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "before-use": {
+      "state": "done",
+      "last": "The location required for an unknown later use has an exact condition under the stated assumptions. A demonstration in the interpreter is a separate matter."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

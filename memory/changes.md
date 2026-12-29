@@ -54,6 +54,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [The meanings can be private even when two particular reports are connected](#local-agreement)
 - [Rerunning two operations and determining whether they agree](#repeat-and-compare)
 - [All comparisons along a single path can miss a difference across paths](#possible-continuations)
+- [Where does a distinction have to be available if the next use is unknown?](#preserving-uses)
 
 ## level
 
@@ -754,5 +755,19 @@ Review if these change — [paths](README.md#paths). [a-reading-on-each-continua
 **Keep** — A restoring word on classes preserves future reports. This does not imply literal duplication or a comparison carried out by the recipient. A later independent source, another admissible operation or a changed observation range can alter the conclusion.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered), [repeat-and-compare](changes.md#repeat-and-compare), [paths](README.md#paths). [two-continuations.md](../papers/two-continuations.md) · [how-small-can-the-difference-be.md](../papers/how-small-can-the-difference-be.md) · [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md)
+
+## preserving-uses
+
+**Where does a distinction have to be available if the next use is unknown?** · qualified
+
+**Earlier** — A common interpreter can preserve the means of interaction by faithfully carrying out the earlier steps. A single known effect can often be obtained by a different division of labour.
+
+**Current reading** — For all local tables at a single commitment with enough independent private inputs, any replacement preserving all earlier effect functions must keep the sites of each active group together and make its old record recoverable there. Across all preparations, two pasts suffice to examine possible loss of local recovery and one to test a split. A fixed list of entire uses can reveal the loss.
+
+**Why** — Ordinary inputs can exhibit every effect profile across a cut. An additional signal can expose one more required profile than the replacement could supply. If that input is missing the physical rule can sometimes do the work, as in the selector.
+
+**Keep** — The result concerns potential local computations. It does not establish an installation, exercise of an actual capacity, understanding or a universal need to store a particular subject. Simultaneous delivery of decodable earlier records at all required recipients is an additional constraint.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [before-use](README.md#before-use), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [before-an-unknown-use.md](../agenda/before-an-unknown-use.md) · [where-a-reading-has-to-remain.md](../papers/where-a-reading-has-to-remain.md) · [what-the-new-input-can-change.md](../papers/what-the-new-input-can-change.md) · [a-fixed-list-of-uses.md](../papers/a-fixed-list-of-uses.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
