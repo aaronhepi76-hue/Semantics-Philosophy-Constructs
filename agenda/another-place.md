@@ -22,3 +22,9 @@ The [earlier work](../papers/without-a-dictionary.md#three-senses-of-a-new-relat
 A worthwhile result would identify precisely what can count as the same, what can be separated, or what cannot be settled **even though only one familiar place is left**. A working example would have to admit genuinely new local names and additional parts, keep the means of responding distinct from its actual use, and say which pairing or translation was supplied. A strong rival may know everything that has already been delivered. If the general issue is settled by deduction or already covered, do not repeat a study to accumulate examples.
 
 Stay at the automatic level. Tests here belong to the investigation. An unplaced entry need not be a problem for the receiver. No inference to an enduring physical individual follows merely from a formal match.
+
+## Decision after d12d004
+
+P → Q and W → X, distinct locally, can settle W at P and X at Q in a two-place world. One extra position R permits P → Q → R with W at Q. Given W = P the equality of the results follows even with unlimited room. The extra point made a difference. Its own origin remains unexplained.
+
+**First**, settle by proof how far the additional blank part can change the tests, and what removing a fixed inventory does to that result. **Second**, for a working recipient, trace where a common contact came from. Distinguish a supplied correspondence of starting entries, a particular connection registered in an activity, and the subsequent use of a result. Give the rival that recalculates all the information it could retain. Repeating the forced two-arrow inference alone would add little.
