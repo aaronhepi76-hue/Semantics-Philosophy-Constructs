@@ -53,6 +53,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which agreement was still supplied to the incomplete senses?](#private-kind-access)
 - [The meanings can be private even when two particular reports are connected](#local-agreement)
 - [Rerunning two operations and determining whether they agree](#repeat-and-compare)
+- [All comparisons along a single path can miss a difference across paths](#possible-continuations)
 
 ## level
 
@@ -739,5 +740,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — We can require a common start for the comparison being explained. This alone gives the machine no capacity to carry it out.
 
 Review if these change — [paths](README.md#paths). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [private-kinds](../reports/private-kinds/README.md)
+
+## possible-continuations
+
+**All comparisons along a single path can miss a difference across paths** · qualified
+
+**Earlier** — The same arithmetic feedback makes agreements on one stretch insensitive to the initial bit. The general reach of this invariance was open.
+
+**Current reading** — For a finite range of marks, given agreement along each path independently of start, the same holds across continuations exactly when no operation merges states distinguishable by an allowed named report into a single class. Every state may be able to return to every other and the property still fail. With the initial report the smallest separation has five states, twelve if all returns are possible. Without it the minima are three and four.
+
+**Why** — A finite set of continuing distinctions admits reversal by repetition if none merge. A single path showing a maximum number of marks gives the finiteness proof even for an unbounded state space. Each possible first act can also destroy the very difference required to determine the comparison.
+
+**Keep** — A restoring word on classes preserves future reports. This does not imply literal duplication or a comparison carried out by the recipient. A later independent source, another admissible operation or a changed observation range can alter the conclusion.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered), [repeat-and-compare](changes.md#repeat-and-compare), [paths](README.md#paths). [two-continuations.md](../papers/two-continuations.md) · [how-small-can-the-difference-be.md](../papers/how-small-can-the-difference-be.md) · [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -1,0 +1,20 @@
+{
+  "id": "from-paths",
+  "parents": [
+    "paths-checked"
+  ],
+  "action": "resume",
+  "note": "The comparison of continuations is settled under a finite range of readings. Construction of a further sensor is unnecessary for this deduction.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "paths": {
+      "state": "done",
+      "last": "The comparison of continuations is settled under a finite range of readings. Construction of a further sensor is unnecessary for this deduction."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

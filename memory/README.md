@@ -2,23 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [comparison-in-use](checkpoints/comparison-in-use.json)
+Latest recorded in this copy · [paths-explained](checkpoints/paths-explained.json)
 
-## paths
+## next-candidate
 
-**Would the same repetitions persist on two continuations from a common start?** · active
+**How could a connection first become available in an activity?** · proposed
 
-The parity example can lose its initial convention without losing every comparison. A later process could depend on a relation across two continuations from one state.
+The new receiver and the table reader both have a supplied list of possible connections. A new selection can already be used without a dedicated detector. This leaves a question about how a particular connection becomes a candidate at all.
 
-**Last checked** — Patterns on one record require no common vocabulary. A further pair of inlets can require more than one alone. They are not continuations of a copied state.
+**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Write and independently review the deduction about two continuations. Compare five and twelve states, initial access, finite marks, and copies. Resume consolidation afterwards.
+**Next** — Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together.
 
-**What would change this** — An initial mark, the ability to run any sequence, the states that are allowed and the possibility of copying can each change the question.
+**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [private-inlets](studies.md#private-inlets), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [local-agreement](changes.md#local-agreement). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [continuing-access.md](../papers/continuing-access.md) · [private-kinds](../reports/private-kinds/README.md)
-
-**Return in this order** — [next-candidate](README.md#next-candidate)
+Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
 
 ## Before continuing
 
@@ -37,7 +35,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together. |
 
 ## Return history
 
@@ -180,6 +177,9 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [checking-scope](checkpoints/checking-scope.json) → [verifier-scope](README.md#verifier-scope). A separate application asks what the earlier verifier can establish about a supplied test.
 - [from-checking](checkpoints/from-checking.json) → [paths](README.md#paths). The limited comparison was replayed, including a changed record and its restoration. A direct comparison of pairs sufficed. A common selection law need not preserve the selection itself. Separate report supplied privately.
 - [comparison-in-use](checkpoints/comparison-in-use.json) → [paths](README.md#paths). Distinguished determining an agreement from the remedy of copying the starting state. Gave the five-state limit on one use.
+- [paths-checked](checkpoints/paths-checked.json) → [paths](README.md#paths). Checked both conventions for initial access, the minima, the scope of recoverability and the distinct requirement for repeated access. Earlier navigation adds links without changing those older results.
+- [from-paths](checkpoints/from-paths.json) → [next-candidate](README.md#next-candidate). The comparison of continuations is settled under a finite range of readings. Construction of a further sensor is unnecessary for this deduction.
+- [paths-explained](checkpoints/paths-explained.json) → [next-candidate](README.md#next-candidate). Explained how a first operation can lose the distinction needed to compare two possible readings and why being able to reach all states still allows the difference.
 
 ## survey
 
@@ -278,20 +278,6 @@ We supplied corresponding positions for the new use of two marks. The same count
 **What would change this** — If a hidden timer separates the histories, revise the access claim. An operation can be given the correct pairing or a fixed standard. Those grants cannot explain their own origin. A correct pulse at the return alone cannot establish use of an earlier fraction.
 
 Review if these change — [one-path](studies.md#one-path), [after-use](studies.md#after-use), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [circularity](clarifications.md#circularity). [before-alignment.md](../agenda/before-alignment.md) · [passage](../reports/passage/README.md) · [lamp.csv](../experiments/one-path/evidence/lamp.csv) · [comparable-intervals](../reports/comparable-intervals/README.md) · [audit.md](../reports/comparable-intervals/audit.md) · [in-time.md](../reports/comparable-intervals/in-time.md)
-
-## next-candidate
-
-**How could a connection first become available in an activity?** · paused
-
-The new receiver and the table reader both have a supplied list of possible connections. A new selection can already be used without a dedicated detector. This leaves a question about how a particular connection becomes a candidate at all.
-
-**Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
-
-**Next** — Consolidate the limits of automatic capacities and give the working apparatus, demonstrations and report together.
-
-**What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
-
-Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
 
 ## publish
 
@@ -478,6 +464,12 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · Can separate senses relate two occurrences using only local recognition of repetition?. Private mark names now have an exact comparison, finite limits, independent replays and a tested use of arithmetic feedback.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [incomplete-inlets](studies.md#incomplete-inlets), [without-a-dictionary](studies.md#without-a-dictionary), [unlabelled](studies.md#unlabelled), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access). [private-kinds.md](../agenda/private-kinds.md) · [without-a-complete-inlet.md](../papers/without-a-complete-inlet.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md)
+
+## paths
+
+**Completed** · Would the same repetitions persist on two continuations from a common start?. The comparison of continuations is settled under a finite range of readings. Construction of a further sensor is unnecessary for this deduction.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [private-inlets](studies.md#private-inlets), [movement-words](studies.md#movement-words), [one-machine](studies.md#one-machine), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result), [local-agreement](changes.md#local-agreement). [a-reading-on-each-continuation.md](../agenda/a-reading-on-each-continuation.md) · [continuing-access.md](../papers/continuing-access.md) · [private-kinds](../reports/private-kinds/README.md)
 
 ## verifier-scope
 
