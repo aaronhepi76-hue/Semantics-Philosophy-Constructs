@@ -21,6 +21,8 @@ An unequal record or failed assertion stops the run. First check the study folde
 
 **Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures and contact-survey, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
 
+[Check a claim about a receiver](../verifier/README.md) · [Scope and trials](../verifier/Plan.md)
+
 ## Try the apparatus and check the synthesis
 
 [Enter new readings or tables](../machine/README.md). The command `python3 -ISB machine/test_ada.py` checks the file interface, demonstrations and their agreement with earlier saved results. The command `python3 -ISB tools/reading_routes.py` compares [four saved histories](../papers/which-part-could-have-seen.md) and the two-position controls. Neither replaces a replay of the experiments.
