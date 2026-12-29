@@ -1,0 +1,20 @@
+{
+  "id": "labels-return",
+  "parents": [
+    "labels-checked"
+  ],
+  "action": "resume",
+  "note": "Separate reports affected selected uses. Checked when a common sense can be settled from open comparisons.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "apply-again": {
+      "state": "done",
+      "last": "Separate reports affected selected uses. Checked when a common sense can be settled from open comparisons."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

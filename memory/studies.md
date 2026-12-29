@@ -42,6 +42,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Could it have been the same individual?](#enduring)
 - [What could Ada do with a name she had never met?](#later-module)
 - [How could one part of Ada get a reading made by another?](#one-machine)
+- [Which signal means agreement?](#unlabelled)
 
 ### Related plans, texts and earlier cases
 
@@ -570,5 +571,15 @@ distributed comparison · the two switches · representing a recipient · early 
 One physical return and an earlier setting let the second part use the first part’s old mark. Its own input cancels in the saved answer. Exact obstructions to distributed action, limits on continuing service and a machine respecting local access on the stated class.
 
 Review if these change — [later-module](studies.md#later-module), [available-in-one-use](changes.md#available-in-one-use), [connected](studies.md#connected), [one-continuation](changes.md#one-continuation), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [one-machine](../experiments/one-machine/README.md) · [one-machine](../reports/one-machine/README.md) · [interface.md](../reports/one-machine/interface.md) · [acting-together.md](../papers/acting-together.md) · [continuing-access.md](../papers/continuing-access.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [one-machine.md](../agenda/one-machine.md) · [one-machine-test.md](../agenda/one-machine-test.md) · [contacts.json](../experiments/one-machine/evidence/contacts.json) · [local.json](../experiments/one-machine/evidence/local.json)
+
+## unlabelled
+
+**Which signal means agreement?**
+
+ambiguous detector · calibration without prior labels · graph colouring · triangle three kinds · recurring sites · agreement before convention · unlabelled comparison · opposite conventions
+
+Which contacts force a common meaning, which relations may be used before that, and when a particular copy changes an actual later contact. A closing relation can remain open up to the very return that settles the meaning.
+
+Review if these change — [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [unlabelled](../experiments/unlabelled/README.md) · [unlabelled](../reports/unlabelled/README.md) · [which-mark-means-same.md](../papers/which-mark-means-same.md) · [a-result-of-its-own.md](../agenda/a-result-of-its-own.md) · [unlabelled-test.md](../agenda/unlabelled-test.md) · [records.json](../experiments/unlabelled/evidence/records.json) · [readers.json](../experiments/unlabelled/evidence/readers.json) · [damage.json](../experiments/unlabelled/evidence/damage.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

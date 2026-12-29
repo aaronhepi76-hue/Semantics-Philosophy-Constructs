@@ -1,0 +1,16 @@
+{
+  "id": "operand-informed",
+  "parents": [
+    "operand-open"
+  ],
+  "action": "tell",
+  "note": "Reported the fixed inlet comparison, the advance use of an endpoint relation and the limits on withdrawal.",
+  "focus": "make-operand",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {},
+  "told": [
+    "without-a-labelled-pair"
+  ]
+}

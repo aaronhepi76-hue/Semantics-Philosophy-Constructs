@@ -1603,5 +1603,37 @@
       "experiments/one-machine/evidence/contacts.json",
       "experiments/one-machine/evidence/local.json"
     ]
+  },
+  "unlabelled": {
+    "title": "Which signal means agreement?",
+    "aliases": [
+      "ambiguous detector",
+      "calibration without prior labels",
+      "graph colouring",
+      "triangle three kinds",
+      "recurring sites",
+      "agreement before convention",
+      "unlabelled comparison",
+      "opposite conventions"
+    ],
+    "comparison": "Which contacts force a common meaning, which relations may be used before that, and when a particular copy changes an actual later contact. A closing relation can remain open up to the very return that settles the meaning.",
+    "depends": [
+      "one-machine",
+      "joint-access",
+      "later-module",
+      "connected",
+      "reach",
+      "theory-first"
+    ],
+    "refs": [
+      "experiments/unlabelled/README.md",
+      "reports/unlabelled/README.md",
+      "papers/which-mark-means-same.md",
+      "agenda/a-result-of-its-own.md",
+      "agenda/unlabelled-test.md",
+      "experiments/unlabelled/evidence/records.json",
+      "experiments/unlabelled/evidence/readers.json",
+      "experiments/unlabelled/evidence/damage.json"
+    ]
   }
 }

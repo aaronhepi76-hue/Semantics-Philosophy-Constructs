@@ -1,0 +1,44 @@
+{
+  "id": "operand-open",
+  "parents": [
+    "labels-return"
+  ],
+  "action": "pause",
+  "note": "The unlabelled contacts became useful under an explicitly supplied mechanism that reported results. We still need to distinguish permitting a relation from enabling a later operation on it.",
+  "focus": "make-operand",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Reassess what it would mean for a type of connection to become newly available, in light of the actual resources for constructing and using one."
+    },
+    "make-operand": {
+      "title": "When can a result become an input for a later operation?",
+      "why": "The unlabelled contacts became useful under an explicitly supplied mechanism that reported results. We still need to distinguish permitting a relation from enabling a later operation on it.",
+      "state": "active",
+      "last": "A common convention and an endpoint relation can become available separately. All reporting operations were supplied.",
+      "next": "Challenge the question about a restricted set of parts. Give conditions, counterexamples and actual uses where decisive.",
+      "test": "A static constraint or an observer combining the old raw values must not count as an actual new signal. Specify what the later use demands.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "one-machine",
+        "joint-access",
+        "later-module",
+        "connected",
+        "roles",
+        "theory-first",
+        "unlabelled",
+        "without-a-labelled-pair"
+      ],
+      "refs": [
+        "agenda/act-on-the-result.md",
+        "reports/unlabelled/README.md"
+      ]
+    }
+  },
+  "told": []
+}

@@ -95,3 +95,5 @@ Continuing access at cb6b8d2. Test each switch separately under the same-positio
 Unlabelled comparisons at c78991e. Use one alternative per partition, compare the complemented word at each fixed order and make AC available separately from the convention. One 1.1a follow-up comparison. No distinct verified difference.
 
 [Unlabelled activity](../reports/unlabelled/README.md) at ee7706d. The colouring, serial and alteration arguments survive. The first order rows held the relations fixed. Match all the raw bits as well. Separate delivery from consumption and a prefix calculation from readiness to act. With two kinds and the diagram known, withdrawal need not demand a richer record. One 1.1a comparison.
+
+Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and candidate interventions survived. One 1.1a follow-up comparison. No distinct verified difference.

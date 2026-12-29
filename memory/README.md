@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [again-informed](checkpoints/again-informed.json)
+Latest recorded in this copy · [operand-informed](checkpoints/operand-informed.json)
 
-## apply-again
+## make-operand
 
-**Can the distinction itself enter a further use?** · active
+**When can a result become an input for a later operation?** · active
 
-The earlier construction uses a distinction across two switches. A further operation might need the result as something on which to act.
+The unlabelled contacts became useful under an explicitly supplied mechanism that reported results. We still need to distinguish permitting a relation from enabling a later operation on it.
 
-**Last checked** — The current apparatus gives the later process an explicit term and reply. The names, combinations and interpretation were supplied.
+**Last checked** — A common convention and an endpoint relation can become available separately. All reporting operations were supplied.
 
-**Next** — Check whether the new question asks for a meaningful change in actual use. If so derive an explanation and its boundary before another trial.
+**Next** — Challenge the question about a restricted set of parts. Give conditions, counterexamples and actual uses where decisive.
 
-**What would change this** — Do not infer a separate available result from final behavior when raw marks, a lookup or a changed condition could produce that behavior.
+**What would change this** — A static constraint or an observer combining the old raw values must not count as an actual new signal. Specify what the later use demands.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first). [a-result-of-its-own.md](../agenda/a-result-of-its-own.md) · [one-machine](../reports/one-machine/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [unlabelled](studies.md#unlabelled), [without-a-labelled-pair](changes.md#without-a-labelled-pair). [act-on-the-result.md](../agenda/act-on-the-result.md) · [unlabelled](../reports/unlabelled/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | The new use and particular connections have been shown. Check what kind of relation could be newly available to the recipient, with the basic laws and the circumstances of combination kept distinct. |
+| [next-candidate](README.md#next-candidate) | paused | Reassess what it would mean for a type of connection to become newly available, in light of the actual resources for constructing and using one. |
 
 ## Return history
 
@@ -136,6 +136,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [machine-return](checkpoints/machine-return.json) → [next-candidate](README.md#next-candidate). Interacting processes ran through changes and interruptions. Checked exactly when and how the first reference can be used by the later part.
 - [again-open](checkpoints/again-open.json) → [apply-again](README.md#apply-again). The earlier construction uses a distinction across two switches. A further operation might need the result as something on which to act.
 - [again-informed](checkpoints/again-informed.json) → [apply-again](README.md#apply-again). Reported the joint use of private marks, the consequence of reversal and the cancellation of the local contribution.
+- [labels-checked](checkpoints/labels-checked.json) → [apply-again](README.md#apply-again). Checked the unlabelled activity and new navigation links. No earlier records or deferred conditions change.
+- [labels-return](checkpoints/labels-return.json) → [next-candidate](README.md#next-candidate). Separate reports affected selected uses. Checked when a common sense can be settled from open comparisons.
+- [operand-open](checkpoints/operand-open.json) → [make-operand](README.md#make-operand). The unlabelled contacts became useful under an explicitly supplied mechanism that reported results. We still need to distinguish permitting a relation from enabling a later operation on it.
+- [operand-informed](checkpoints/operand-informed.json) → [make-operand](README.md#make-operand). Reported the fixed inlet comparison, the advance use of an endpoint relation and the limits on withdrawal.
 
 ## survey
 
@@ -243,7 +247,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — The new use and particular connections have been shown. Check what kind of relation could be newly available to the recipient, with the basic laws and the circumstances of combination kept distinct.
+**Next** — Reassess what it would mean for a type of connection to become newly available, in light of the actual resources for constructing and using one.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -374,5 +378,11 @@ Review if these change — [reach](clarifications.md#reach), [one-continuation](
 **Completed** · What could make it one continuing capacity?. Interacting processes ran through changes and interruptions. Checked exactly when and how the first reference can be used by the later part.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [later-module](studies.md#later-module), [available-in-one-use](changes.md#available-in-one-use), [connected](studies.md#connected), [one-continuation](changes.md#one-continuation), [theory-first](clarifications.md#theory-first). [one-machine.md](../agenda/one-machine.md) · [unnamed.md](../reports/many-senses/unnamed.md)
+
+## apply-again
+
+**Completed** · Can the distinction itself enter a further use?. Separate reports affected selected uses. Checked when a common sense can be settled from open comparisons.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first). [a-result-of-its-own.md](../agenda/a-result-of-its-own.md) · [one-machine](../reports/one-machine/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

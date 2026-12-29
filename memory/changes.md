@@ -42,6 +42,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Can individually obtainable connections be made available together?](#one-continuation)
 - [Can a later use reach what the old recipient could do?](#available-in-one-use)
 - [What must cross between parts before they can act together?](#joint-access)
+- [A comparison can be used before its signal convention is settled](#without-a-labelled-pair)
 
 ## level
 
@@ -574,5 +575,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The previous static constructions stand. One interpreter covers supplied interacting tape processes but confers no additional observation or authorship on a part. A joint effect alone still need not make the relation available for further use. Agenda links leave the other open work unchanged.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [one-middle](README.md#one-middle), [one-system](README.md#one-system), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [one-machine](../reports/one-machine/README.md) · [acting-together.md](../papers/acting-together.md) · [continuing-access.md](../papers/continuing-access.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [contacts.json](../experiments/one-machine/evidence/contacts.json)
+
+## without-a-labelled-pair
+
+**A comparison can be used before its signal convention is settled** · qualified
+
+**Earlier** — A reference at a known setting could serve a further use. The two-switch construction gave the setting and the meaning of the return.
+
+**Current reading** — Even without that demonstration a fixed law can be settled by the way the contacts overlap. The closing relation can still be open when made. Uniform serial settlement sometimes requires an already forced comparison. A different comparison may direct a later sense while both conventions are open.
+
+**Why** — The same raw signals with the same comparisons in two orders can establish opposite conventions. Separate copies were altered at the three recipients. A three-kind example can also lose different information on the same withdrawal despite coincident summaries.
+
+**Keep** — The settings, common law family and possible groupings were granted. A pairing-insensitive demand did not test this. Having a relation available as a further report still depends on the operations present. The added navigation links do not revise older records.
+
+Review if these change — [apply-again](README.md#apply-again), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [unlabelled](studies.md#unlabelled), [where-entered](README.md#where-entered). [unlabelled](../reports/unlabelled/README.md) · [which-mark-means-same.md](../papers/which-mark-means-same.md) · [readers.json](../experiments/unlabelled/evidence/readers.json) · [records.json](../experiments/unlabelled/evidence/records.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
