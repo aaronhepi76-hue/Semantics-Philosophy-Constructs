@@ -4048,6 +4048,12 @@
         }
       ],
       "selection": "right",
+      "selections": {
+        "ends": "left",
+        "first": "right",
+        "fresh": "left",
+        "second": "right"
+      },
       "word": "001"
     },
     "keep additional": {
@@ -4080,6 +4086,12 @@
           "case0",
           "AC1--",
           "AC0--"
+        ],
+        [
+          "restore at next inlet",
+          "case1",
+          "AC000",
+          "AC100"
         ]
       ],
       "kept": [
@@ -5107,6 +5119,1077 @@
         }
       ],
       "selection": "open",
+      "selections": {
+        "ends": "left",
+        "first": "open",
+        "fresh": "open",
+        "second": "open"
+      },
+      "word": "001"
+    },
+    "open ends": {
+      "before": {
+        "ends": [
+          "open",
+          {},
+          []
+        ],
+        "first": [
+          "ready:right",
+          {},
+          []
+        ],
+        "fresh": [
+          "ready:1",
+          {},
+          []
+        ],
+        "second": [
+          "ready:right",
+          {},
+          []
+        ]
+      },
+      "candidates": 10,
+      "edits": [
+        [
+          "one alternative",
+          "case9",
+          "AC110",
+          "AC010"
+        ]
+      ],
+      "kept": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          "1"
+        ]
+      ],
+      "order": [
+        "AB",
+        "BC",
+        "AC"
+      ],
+      "output": [
+        "contact",
+        "1"
+      ],
+      "prefixes": [
+        "??",
+        "??",
+        "1?"
+      ],
+      "rows": [
+        {
+          "after": "old0",
+          "before": "start",
+          "incoming": [
+            "trigger",
+            "begin"
+          ],
+          "part": "cycle",
+          "send": [
+            "aim",
+            "UV"
+          ],
+          "symbol": "",
+          "to": [
+            "meter",
+            "aim"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "aim",
+            "UV"
+          ],
+          "part": "meter",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "contact"
+          ]
+        },
+        {
+          "after": "again0",
+          "before": "old0",
+          "incoming": [
+            "contact",
+            "0"
+          ],
+          "part": "cycle",
+          "send": [
+            "first",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "first",
+            "old"
+          ]
+        },
+        {
+          "after": "old1",
+          "before": "again0",
+          "incoming": null,
+          "part": "cycle",
+          "send": [
+            "aim",
+            "WX"
+          ],
+          "symbol": "",
+          "to": [
+            "meter",
+            "aim"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "aim",
+            "WX"
+          ],
+          "part": "meter",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "contact"
+          ]
+        },
+        {
+          "after": "again1",
+          "before": "old1",
+          "incoming": [
+            "contact",
+            "0"
+          ],
+          "part": "cycle",
+          "send": [
+            "second",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "second",
+            "old"
+          ]
+        },
+        {
+          "after": "seen1",
+          "before": "again1",
+          "incoming": null,
+          "part": "cycle",
+          "send": [
+            "aim",
+            "AB"
+          ],
+          "symbol": "",
+          "to": [
+            "meter",
+            "aim"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "aim",
+            "AB"
+          ],
+          "part": "meter",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "contact"
+          ]
+        },
+        {
+          "after": "wait1",
+          "before": "seen1",
+          "incoming": [
+            "contact",
+            "0"
+          ],
+          "part": "cycle",
+          "send": [
+            "evidence",
+            "AB0--"
+          ],
+          "symbol": "",
+          "to": [
+            "case0",
+            "in"
+          ]
+        },
+        {
+          "after": "keep:0",
+          "before": "start",
+          "incoming": [
+            "old",
+            "0"
+          ],
+          "part": "first",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "keep:0",
+          "before": "start",
+          "incoming": [
+            "old",
+            "0"
+          ],
+          "part": "second",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB0--"
+          ],
+          "part": "case0",
+          "send": [
+            "out",
+            "AB000"
+          ],
+          "symbol": "",
+          "to": [
+            "case1",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB000"
+          ],
+          "part": "case1",
+          "send": [
+            "out",
+            "AB000"
+          ],
+          "symbol": "",
+          "to": [
+            "case2",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB000"
+          ],
+          "part": "case2",
+          "send": [
+            "out",
+            "AB00?"
+          ],
+          "symbol": "",
+          "to": [
+            "case3",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB00?"
+          ],
+          "part": "case3",
+          "send": [
+            "out",
+            "AB00?"
+          ],
+          "symbol": "",
+          "to": [
+            "case4",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB00?"
+          ],
+          "part": "case4",
+          "send": [
+            "out",
+            "AB00?"
+          ],
+          "symbol": "",
+          "to": [
+            "case5",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB00?"
+          ],
+          "part": "case5",
+          "send": [
+            "out",
+            "AB0??"
+          ],
+          "symbol": "",
+          "to": [
+            "case6",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB0??"
+          ],
+          "part": "case6",
+          "send": [
+            "out",
+            "AB0??"
+          ],
+          "symbol": "",
+          "to": [
+            "case7",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB0??"
+          ],
+          "part": "case7",
+          "send": [
+            "out",
+            "AB0??"
+          ],
+          "symbol": "",
+          "to": [
+            "case8",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB0??"
+          ],
+          "part": "case8",
+          "send": [
+            "out",
+            "AB0??"
+          ],
+          "symbol": "",
+          "to": [
+            "case9",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AB0??"
+          ],
+          "part": "case9",
+          "send": [
+            "out",
+            "??"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "summary"
+          ]
+        },
+        {
+          "after": "seen2",
+          "before": "wait1",
+          "incoming": [
+            "summary",
+            "??"
+          ],
+          "part": "cycle",
+          "send": [
+            "aim",
+            "BC"
+          ],
+          "symbol": "",
+          "to": [
+            "meter",
+            "aim"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "aim",
+            "BC"
+          ],
+          "part": "meter",
+          "send": [
+            "return",
+            "0"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "contact"
+          ]
+        },
+        {
+          "after": "wait2",
+          "before": "seen2",
+          "incoming": [
+            "contact",
+            "0"
+          ],
+          "part": "cycle",
+          "send": [
+            "evidence",
+            "BC0--"
+          ],
+          "symbol": "",
+          "to": [
+            "case0",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "BC0--"
+          ],
+          "part": "case0",
+          "send": [
+            "out",
+            "BC000"
+          ],
+          "symbol": "",
+          "to": [
+            "case1",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "BC000"
+          ],
+          "part": "case1",
+          "send": [
+            "out",
+            "BC000"
+          ],
+          "symbol": "",
+          "to": [
+            "case2",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "BC000"
+          ],
+          "part": "case2",
+          "send": [
+            "out",
+            "BC000"
+          ],
+          "symbol": "",
+          "to": [
+            "case3",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "BC000"
+          ],
+          "part": "case3",
+          "send": [
+            "out",
+            "BC000"
+          ],
+          "symbol": "",
+          "to": [
+            "case4",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "BC000"
+          ],
+          "part": "case4",
+          "send": [
+            "out",
+            "BC000"
+          ],
+          "symbol": "",
+          "to": [
+            "case5",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "BC000"
+          ],
+          "part": "case5",
+          "send": [
+            "out",
+            "BC0?0"
+          ],
+          "symbol": "",
+          "to": [
+            "case6",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "BC0?0"
+          ],
+          "part": "case6",
+          "send": [
+            "out",
+            "BC0?0"
+          ],
+          "symbol": "",
+          "to": [
+            "case7",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "BC0?0"
+          ],
+          "part": "case7",
+          "send": [
+            "out",
+            "BC0?0"
+          ],
+          "symbol": "",
+          "to": [
+            "case8",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "BC0?0"
+          ],
+          "part": "case8",
+          "send": [
+            "out",
+            "BC0?0"
+          ],
+          "symbol": "",
+          "to": [
+            "case9",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "BC0?0"
+          ],
+          "part": "case9",
+          "send": [
+            "out",
+            "??"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "summary"
+          ]
+        },
+        {
+          "after": "seen3",
+          "before": "wait2",
+          "incoming": [
+            "summary",
+            "??"
+          ],
+          "part": "cycle",
+          "send": [
+            "aim",
+            "AC"
+          ],
+          "symbol": "",
+          "to": [
+            "meter",
+            "aim"
+          ]
+        },
+        {
+          "after": "start",
+          "before": "start",
+          "incoming": [
+            "aim",
+            "AC"
+          ],
+          "part": "meter",
+          "send": [
+            "return",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "contact"
+          ]
+        },
+        {
+          "after": "wait3",
+          "before": "seen3",
+          "incoming": [
+            "contact",
+            "1"
+          ],
+          "part": "cycle",
+          "send": [
+            "evidence",
+            "AC1--"
+          ],
+          "symbol": "",
+          "to": [
+            "case0",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AC1--"
+          ],
+          "part": "case0",
+          "send": [
+            "out",
+            "AC1--"
+          ],
+          "symbol": "",
+          "to": [
+            "case1",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC1--"
+          ],
+          "part": "case1",
+          "send": [
+            "out",
+            "AC1--"
+          ],
+          "symbol": "",
+          "to": [
+            "case2",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC1--"
+          ],
+          "part": "case2",
+          "send": [
+            "out",
+            "AC1--"
+          ],
+          "symbol": "",
+          "to": [
+            "case3",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC1--"
+          ],
+          "part": "case3",
+          "send": [
+            "out",
+            "AC1--"
+          ],
+          "symbol": "",
+          "to": [
+            "case4",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC1--"
+          ],
+          "part": "case4",
+          "send": [
+            "out",
+            "AC1--"
+          ],
+          "symbol": "",
+          "to": [
+            "case5",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AC1--"
+          ],
+          "part": "case5",
+          "send": [
+            "out",
+            "AC110"
+          ],
+          "symbol": "",
+          "to": [
+            "case6",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC110"
+          ],
+          "part": "case6",
+          "send": [
+            "out",
+            "AC110"
+          ],
+          "symbol": "",
+          "to": [
+            "case7",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC110"
+          ],
+          "part": "case7",
+          "send": [
+            "out",
+            "AC110"
+          ],
+          "symbol": "",
+          "to": [
+            "case8",
+            "in"
+          ]
+        },
+        {
+          "after": "excluded",
+          "before": "excluded",
+          "incoming": [
+            "in",
+            "AC110"
+          ],
+          "part": "case8",
+          "send": [
+            "out",
+            "AC110"
+          ],
+          "symbol": "",
+          "to": [
+            "case9",
+            "in"
+          ]
+        },
+        {
+          "after": "possible",
+          "before": "possible",
+          "incoming": [
+            "in",
+            "AC010"
+          ],
+          "part": "case9",
+          "send": [
+            "out",
+            "1?"
+          ],
+          "symbol": "",
+          "to": [
+            "cycle",
+            "summary"
+          ]
+        },
+        {
+          "after": "send:1",
+          "before": "wait3",
+          "incoming": [
+            "summary",
+            "1?"
+          ],
+          "part": "cycle",
+          "send": [
+            "ends",
+            "?"
+          ],
+          "symbol": "",
+          "to": [
+            "ends",
+            "relation"
+          ]
+        },
+        {
+          "after": "again:1",
+          "before": "send:1",
+          "incoming": null,
+          "part": "cycle",
+          "send": [
+            "to1",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "first",
+            "law"
+          ]
+        },
+        {
+          "after": "third:1",
+          "before": "again:1",
+          "incoming": null,
+          "part": "cycle",
+          "send": [
+            "to2",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "second",
+            "law"
+          ]
+        },
+        {
+          "after": "finished",
+          "before": "third:1",
+          "incoming": null,
+          "part": "cycle",
+          "send": [
+            "to3",
+            "1"
+          ],
+          "symbol": "",
+          "to": [
+            "fresh",
+            "law"
+          ]
+        },
+        {
+          "after": "ready:right",
+          "before": "keep:0",
+          "incoming": [
+            "law",
+            "1"
+          ],
+          "part": "first",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "ready:right",
+          "before": "keep:0",
+          "incoming": [
+            "law",
+            "1"
+          ],
+          "part": "second",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "ready:1",
+          "before": "start",
+          "incoming": [
+            "law",
+            "1"
+          ],
+          "part": "fresh",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "open",
+          "before": "start",
+          "incoming": [
+            "relation",
+            "?"
+          ],
+          "part": "ends",
+          "send": null,
+          "symbol": "",
+          "to": null
+        },
+        {
+          "after": "done",
+          "before": "start",
+          "incoming": [
+            "directive",
+            "first"
+          ],
+          "part": "directive",
+          "send": [
+            "first",
+            "use"
+          ],
+          "symbol": "",
+          "to": [
+            "first",
+            "cue"
+          ]
+        },
+        {
+          "after": "done",
+          "before": "ready:right",
+          "incoming": [
+            "cue",
+            "use"
+          ],
+          "part": "first",
+          "send": [
+            "move",
+            "right"
+          ],
+          "symbol": "",
+          "to": [
+            "look",
+            "move"
+          ]
+        },
+        {
+          "after": "right",
+          "before": "start",
+          "incoming": [
+            "move",
+            "right"
+          ],
+          "part": "look",
+          "send": [
+            "contact",
+            "1"
+          ],
+          "symbol": "",
+          "to": null
+        }
+      ],
+      "selection": "right",
+      "selections": {
+        "ends": "open",
+        "first": "right",
+        "fresh": "left",
+        "second": "right"
+      },
       "word": "001"
     },
     "suppress survivor": {
@@ -5139,6 +6222,12 @@
           "case5",
           "AC1--",
           "AC0--"
+        ],
+        [
+          "restore at next inlet",
+          "case6",
+          "AC0--",
+          "AC1--"
         ]
       ],
       "kept": [],
@@ -6149,6 +7238,12 @@
         }
       ],
       "selection": "conflict",
+      "selections": {
+        "ends": "conflict",
+        "first": "conflict",
+        "fresh": "conflict",
+        "second": "conflict"
+      },
       "word": "001"
     }
   },
@@ -9873,6 +10968,21 @@
             false,
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "000011",
+              "opening": "right"
+            },
+            "fresh": {
+              "inlet": "0000111",
+              "opening": "left"
+            },
+            "second": {
+              "inlet": "000011",
+              "opening": "right"
+            }
+          },
+          "inlet": "1100110",
           "law": "1",
           "opening": "right",
           "stages": [
@@ -9893,6 +11003,21 @@
             false,
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "001100",
+              "opening": "left"
+            },
+            "fresh": {
+              "inlet": "0011001",
+              "opening": "right"
+            },
+            "second": {
+              "inlet": "001100",
+              "opening": "left"
+            }
+          },
+          "inlet": "0011001",
           "law": "0",
           "opening": "right",
           "stages": [
@@ -9922,6 +11047,21 @@
           "final_pair_possible": [
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "000011",
+              "opening": "left"
+            },
+            "fresh": {
+              "inlet": "0000111",
+              "opening": "right"
+            },
+            "second": {
+              "inlet": "000011",
+              "opening": "left"
+            }
+          },
+          "inlet": "0000111",
           "law": "0",
           "opening": "right",
           "stages": [
@@ -9941,6 +11081,21 @@
           "final_pair_possible": [
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "001100",
+              "opening": "right"
+            },
+            "fresh": {
+              "inlet": "0011001",
+              "opening": "left"
+            },
+            "second": {
+              "inlet": "001100",
+              "opening": "right"
+            }
+          },
+          "inlet": "1111000",
           "law": "1",
           "opening": "right",
           "stages": [
@@ -9971,6 +11126,21 @@
             false,
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "00001110",
+              "opening": "left"
+            },
+            "fresh": {
+              "inlet": "000011101",
+              "opening": "right"
+            },
+            "second": {
+              "inlet": "00001110",
+              "opening": "left"
+            }
+          },
+          "inlet": "000011101",
           "law": "0",
           "opening": "right",
           "stages": [
@@ -9995,6 +11165,21 @@
             false,
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "00110001",
+              "opening": "right"
+            },
+            "fresh": {
+              "inlet": "001100011",
+              "opening": "left"
+            },
+            "second": {
+              "inlet": "00110001",
+              "opening": "right"
+            }
+          },
+          "inlet": "111100010",
           "law": "1",
           "opening": "right",
           "stages": [
@@ -10031,6 +11216,21 @@
             false,
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "00001110",
+              "opening": "right"
+            },
+            "fresh": {
+              "inlet": "000011101",
+              "opening": "left"
+            },
+            "second": {
+              "inlet": "00001110",
+              "opening": "right"
+            }
+          },
+          "inlet": "110011100",
           "law": "1",
           "opening": "right",
           "stages": [
@@ -10055,6 +11255,21 @@
             false,
             true
           ],
+          "fixed_signals": {
+            "first": {
+              "inlet": "00110001",
+              "opening": "left"
+            },
+            "fresh": {
+              "inlet": "001100011",
+              "opening": "right"
+            },
+            "second": {
+              "inlet": "00110001",
+              "opening": "left"
+            }
+          },
+          "inlet": "001100011",
           "law": "0",
           "opening": "right",
           "stages": [

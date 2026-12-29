@@ -347,6 +347,48 @@ def orders():
     return out
 
 
+def withdraw_known():
+    """The reduced graph and original summaries are all the rule may read."""
+    count = Counter()
+
+    def summary(row):
+        return (laws(row), prospect(row, "AC")[0])
+
+    for sites in ("ABC", "ABCD", "ABCDE"):
+        edges = pairs(sites)
+        subs = {}
+        for mask in product((0, 1), repeat=len(edges)):
+            kept = tuple(e for e, bit in zip(edges, mask) if bit)
+            subs[kept] = records(sites, 2, kept)
+        for full, table in subs.items():
+            for mask in product((0, 1), repeat=len(full)):
+                kept = tuple(e for e, bit in zip(full, mask) if bit)
+                two_sides = colourable(2, frozenset(), frozenset(kept))
+                reach = {"A": 0}
+                for _ in sites:
+                    for a, b in kept:
+                        if a in reach and b not in reach:
+                            reach[b] = 1 - reach[a]
+                        if b in reach and a not in reach:
+                            reach[a] = 1 - reach[b]
+                fixed = "C" in reach and (not two_sides or reach["C"] == 0)
+                for word, row in table.items():
+                    p, ac = summary(row)
+                    rule = ("01" if two_sides else p, ac if fixed else "open")
+                    reduced = "".join(x for x, bit in zip(word, mask) if bit)
+                    assert rule == summary(subs[kept][reduced])
+                    count[sites] += 1
+    example = {}
+    order = ("AB", "BC", "CA", "BD", "DA")
+    for word in ("01111", "01100"):
+        original = summary(read("ABCD", 3, order, word))
+        later = summary(read("ABCD", 3, order[:2] + order[3:], word[:2] + word[3:]))
+        assert original == ("0", "different")
+        assert later == ("0" if word == "01111" else "01", "different")
+        example[word] = dict(before=original, after=later)
+    return dict(binary_valid_reductions=count, q3_order=order, withdraw_CA=example)
+
+
 def main():
     for q in (2, 3):
         assert laws(read("", q, (), "")) == BITS
@@ -360,6 +402,7 @@ def main():
         scope="One prefix per subset and word. Next pairs include every repeat and every unused pair.",
         simple=simple, additional_families=extra, examples=paths_and_cycles(),
         binary_triangle=binary_triangle(), DE_after_AB_BC_with_or_without_CA=independent_pair(),
+        withdrawal=withdraw_known(),
         orders=orders()), indent=2, sort_keys=True))
 
 

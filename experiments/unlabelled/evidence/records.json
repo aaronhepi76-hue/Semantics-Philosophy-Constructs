@@ -683,5 +683,41 @@
       "sites": "ABCD",
       "words": 729
     }
-  ]
+  ],
+  "withdrawal": {
+    "binary_valid_reductions": {
+      "ABC": 125,
+      "ABCD": 9097,
+      "ABCDE": 1743737
+    },
+    "q3_order": [
+      "AB",
+      "BC",
+      "CA",
+      "BD",
+      "DA"
+    ],
+    "withdraw_CA": {
+      "01100": {
+        "after": [
+          "01",
+          "different"
+        ],
+        "before": [
+          "0",
+          "different"
+        ]
+      },
+      "01111": {
+        "after": [
+          "0",
+          "different"
+        ],
+        "before": [
+          "0",
+          "different"
+        ]
+      }
+    }
+  }
 }

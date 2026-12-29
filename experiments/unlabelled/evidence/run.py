@@ -35,7 +35,7 @@ class Run:
         assert all(not g.view(k)[2] for k in g.names)
         assert len(self.steps) == len(self.order)
         assert (self.held is None) == (hold is None)
-        assert len(self.edits) == sum(arg is not None for arg in
+        assert sum(e[0] != "restore at next inlet" for e in self.edits) == sum(arg is not None for arg in
                                       (substitute, flip_contact, one_case, change, hold))
         self.before = {who: g.view(who) for who in LATE}
         self.pre_count = len(self.events)
@@ -70,7 +70,9 @@ class Run:
                 # Restore the forwarded bit on the next inlet. Preserve the
                 # altered alternative's contribution to the two sets.
                 value = e.send[1]
-                self._replace(*e.to, value, value[:2] + altered + value[3:])
+                restored = value[:2] + altered + value[3:]
+                self._replace(*e.to, value, restored)
+                self.edits.append(("restore at next inlet", e.to[0], value, restored))
             if who == "cycle":
                 if e.before.startswith("seen"):
                     self.index += 1

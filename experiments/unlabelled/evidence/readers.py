@@ -177,11 +177,27 @@ def order_changes():
             for key in r.candidates:
                 seen = [e.incoming[1][:3] for e in r.events if e.part == key]
                 assert seen == [pair + bit for pair, bit in zip(r.order, w)]
+            # Hold all independent raw bits fixed too. Unlike the first control,
+            # the outside relations now differ for opposite conventions.
+            separate = "".join(str(int(x) ^ int(law)) for x in "001")
+            matched = {}
+            for name in ("fresh", "first", "second"):
+                fixed = ordinary(order, q, w, law, marks, separate, "01", name)
+                inlet = fixed.received("cycle", "contact")
+                assert inlet == "00" + w + ("1" if name == "fresh" else "")
+                matched[name] = dict(inlet=inlet, opening=fixed.engine.view("look")[0])
+            assert r.engine.view("look")[0] == "right"
             record[w] = dict(values=marks, final_pair_possible=sorted(relations),
-                             law=law, stages=r.steps, opening=r.engine.view("look")[0])
+                             law=law, stages=r.steps, opening=r.engine.view("look")[0],
+                             inlet=r.received("cycle", "contact"), fixed_signals=matched)
         values = list(record.values())
         assert values[0]["values"] == values[1]["values"]
         result.append(dict(order=order, cases=record))
+    for a, b in ((result[0], result[1]), (result[2], result[3])):
+        for w in a["cases"]:
+            for who in ("fresh", "first", "second"):
+                x, y = (v["cases"][w]["fixed_signals"][who] for v in (a, b))
+                assert x["inlet"] == y["inlet"] and x["opening"] != y["opening"]
     return result
 
 
@@ -212,7 +228,8 @@ def isolate():
     records = {}
     for title, change, law in (("intact", None, "1"),
                                ("suppress survivor", (3, (0, 1, 0), "1"), "-"),
-                               ("keep additional", (3, (0, 0, 0), "0"), "?")):
+                               ("keep additional", (3, (0, 0, 0), "0"), "?"),
+                               ("open ends", (3, (0, 1, 2), "1"), "1")):
         for selection in LATE:
             run = Run(TRI, 3, {"A": 0, "B": 1, "C": 0}, "1", "110", one_case=change)
             assert run.word() == "001" and run.steps[-1][0] == law
@@ -221,13 +238,26 @@ def isolate():
             assert all(e.incoming[1][2] == ("0" if change and run.candidates[e.part]
                                            == change[1:] else "1") for e in last)
             assert all(run.received(who, "law") == law for who in LATE[:3])
-            endpoints = "left" if law != "-" else "conflict"
+            if change and run.edits[0][1] == last[-1].part:
+                # The last element sends no bit onwards. Only the summary travels.
+                assert len(run.edits) == 1 and len(last[-1].send[1]) == 2
+            elif change:
+                assert len(run.edits) == 2
+                label, part, before, after = run.edits[1]
+                assert label == "restore at next inlet" and before[2] == "0" and after[2] == "1"
+                assert next(e for e in last if e.to[0] == part).send == ("out", before)
+                assert next(e for e in last if e.part == part).incoming == ("in", after)
+            ac = "?" if title == "open ends" else ("0" if law != "-" else "-")
+            assert run.steps[-1] == law + ac
+            endpoints = relation(ac)
             outcome = (endpoints if selection == "ends" else
                        relation("110"[LATE.index(selection)] if law == "1" else law))
             assert run.select(selection) == outcome
             complete(run, outcome, "01")
             if selection == "first":
                 records[title] = run.describe(detail=True)
+                records[title]["selections"] = {}
+            records[title]["selections"][selection] = outcome
     return records
 
 
