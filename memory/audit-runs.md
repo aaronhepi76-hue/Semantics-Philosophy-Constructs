@@ -111,3 +111,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Three presentations](../reports/without-a-dictionary/README.md) at 9405865. Equality of the number of fixed entries suffices for the primary pair. Separate it from the actual rule on 666 and 546. Register the single-token change and a request to change an absent exposure. Disconnecting the signal is not a test of changing the law. One 1.1a comparison.
 
 [Later contacts](../agenda/later-contacts.md) at d412f0e. Points can only filter matches. A fixed place can distinguish two histories with the same matches supported in different ways. A single direction and one point can already test an entire three-place match. One 1.1a comparison.
+
+[Which earlier differences matter](../agenda/later-contacts-test.md) at 0e1c2b0. Numerical entries 456 have the same unique placement for both calculator settings. Use direct tables 556 and 446 with a complete physical table and open word entries to change the effect of one point at a fixed type. One 1.1a comparison.
