@@ -46,6 +46,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A relation in the record need not have been an earlier signal](#available-as-a-result)
 - [An added return can change the destination without naming a single old place](#possible-alignments)
 - [Which earlier differences can change a later act?](#remaining-contacts)
+- [What an unseen position contributes to forming and passing on a link](#unseen-starts)
 
 ## level
 
@@ -634,5 +635,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The bounds survive on the stated old vocabulary. Automatically responding to a withdrawal does not supply the criticism that motivated one. The new construction assumed each view lists all places.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [late-access](README.md#late-access), [later-contacts](studies.md#later-contacts), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [later-contacts](../reports/later-contacts/README.md) · [after-the-sources-close.md](../papers/after-the-sources-close.md) · [what-a-later-sense-can-use.md](../papers/what-a-later-sense-can-use.md) · [access.json](../experiments/later-contacts/evidence/access.json)
+
+## unseen-starts
+
+**What an unseen position contributes to forming and passing on a link** · qualified
+
+**Earlier** — The prior construction allowed later parts, but all occupied a known complete set under different names. The earlier wires had a supplied list of possible contacts.
+
+**Current reading** — A line can be left one familiar option plus elsewhere before changing. Its change removes that last possibility under an exclusive cause restriction. Interleaving the same two streams can force different addresses. With a shared allowance the per-line options can lose a joint difference.
+
+**Why** — A single hidden change can force a control first met late. If every familiar start reaches D, just the possibility of another site can still change the visit. The distinct histories in the memory bound leave every current address open.
+
+**Keep** — Earlier inventory bounds remain conditional on their coverage. This gives a way to form particular entries in a fixed procedure, not the origin of that rule or an identification of an enduring object. The new names, movement law and parsers have supplied meanings.
+
+Review if these change — [another-place](README.md#another-place), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [new-switch](studies.md#new-switch), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [another-place](../reports/another-place/README.md) · [which-switch-could-have-moved.md](../papers/which-switch-could-have-moved.md) · [room-for-another-place.md](../papers/room-for-another-place.md) · [available.json](../experiments/new-switch/evidence/available.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

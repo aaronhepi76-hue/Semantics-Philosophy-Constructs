@@ -46,6 +46,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [What did Ada actually pass on?](#operand)
 - [How can an arithmetic result change where Ada looks?](#without-a-dictionary)
 - [Why keep a report that made no difference?](#later-contacts)
+- [How did the first connection get there?](#new-switch)
 
 ### Related plans, texts and earlier cases
 
@@ -614,5 +615,15 @@ withdraw a view · latent contribution · number of points · depth of local pro
 A continuing recipient can use separate projections after closure. Counting only old points gives sharp bounds that change when late entries can be addressed. With m later parts even identical joint arrangements can require the distinction of 2^m minus one records for withdrawals.
 
 Review if these change — [without-a-dictionary](studies.md#without-a-dictionary), [possible-alignments](changes.md#possible-alignments), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first), [credit](clarifications.md#credit). [later-contacts](../experiments/later-contacts/README.md) · [later-contacts](../reports/later-contacts/README.md) · [after-the-sources-close.md](../papers/after-the-sources-close.md) · [what-a-later-sense-can-use.md](../papers/what-a-later-sense-can-use.md) · [later-contacts.md](../agenda/later-contacts.md) · [later-contacts-test.md](../agenda/later-contacts-test.md) · [access.json](../experiments/later-contacts/evidence/access.json) · [withdraw.json](../experiments/later-contacts/evidence/withdraw.json)
+
+## new-switch
+
+**How did the first connection get there?**
+
+new control · control and reading · unknown site · open universe · spare position · interleaved operations · one hidden reversal · future name · candidates generated · prior shortage · controller and object · first contact · separate streams · completeness of alternatives
+
+Two streams may each agree while their interleaving settles a previously unsupplied address. With m lines at least m(m−1) bits of distinction can be necessary. One extra unknown cause can force a late control. An unseen possibility can defeat even an otherwise unanimous direction.
+
+Review if these change — [later-contacts](studies.md#later-contacts), [remaining-contacts](changes.md#remaining-contacts), [one-or-two](studies.md#one-or-two), [one-machine](studies.md#one-machine), [without-a-dictionary](studies.md#without-a-dictionary), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first), [credit](clarifications.md#credit). [new-switch](../experiments/new-switch/README.md) · [another-place](../reports/another-place/README.md) · [which-switch-could-have-moved.md](../papers/which-switch-could-have-moved.md) · [room-for-another-place.md](../papers/room-for-another-place.md) · [another-place.md](../agenda/another-place.md) · [another-place-test.md](../agenda/another-place-test.md) · [memory_cases.json](../experiments/new-switch/evidence/memory_cases.json) · [available.json](../experiments/new-switch/evidence/available.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

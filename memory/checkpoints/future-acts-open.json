@@ -1,0 +1,44 @@
+{
+  "id": "future-acts-open",
+  "parents": [
+    "switches-return"
+  ],
+  "action": "pause",
+  "note": "The transfer for one use can omit just the difference needed for another. Determine what a repertoire of operations requires.",
+  "focus": "future-acts",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate the automatic layer, the working constructions and their limits of generality."
+    },
+    "future-acts": {
+      "title": "Which differences must reach another part before its next operation is known?",
+      "why": "The transfer for one use can omit just the difference needed for another. Determine what a repertoire of operations requires.",
+      "state": "active",
+      "last": "All surviving starts can lead to D. Their individual status can stay open. A common allowance can lose a joint restriction in separate deliveries.",
+      "next": "Challenge the question. Seek a result about the receiving operations themselves, and check reachability from existing sensory activities.",
+      "test": "An arbitrary answer function or an unreachable set of starting positions could give a spurious necessity result.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "one-machine",
+        "later-module",
+        "roles",
+        "theory-first",
+        "operand",
+        "later-contacts",
+        "new-switch",
+        "unseen-starts"
+      ],
+      "refs": [
+        "agenda/next-operations.md",
+        "reports/another-place/README.md"
+      ]
+    }
+  },
+  "told": []
+}

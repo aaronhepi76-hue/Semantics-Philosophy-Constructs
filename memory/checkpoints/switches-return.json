@@ -1,0 +1,20 @@
+{
+  "id": "switches-return",
+  "parents": [
+    "switches-checked"
+  ],
+  "action": "resume",
+  "note": "A control need not have a preallocated link. Crossing out unseen alternatives uses an explicit premise about causes of change.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "another-place": {
+      "state": "done",
+      "last": "A control need not have a preallocated link. Crossing out unseen alternatives uses an explicit premise about causes of change."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}
