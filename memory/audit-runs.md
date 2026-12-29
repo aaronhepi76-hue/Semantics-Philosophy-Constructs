@@ -147,3 +147,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Revised two starting times](../reports/shared-reversals/README.md) at 6bfacaf. The samples must straddle the first movement in the reported case. The deliveries need not. Both can follow it before the second movement. Distinguish decoding a saved case from checking it against the original word. One 1.1a comparison.
 
 [Incomplete streams](../agenda/no-shared-sequence.md) at 14afd5a. Preserve source order as well as delivery order. Joint opportunities with unmarked omissions remain a rival origin. Separate the third inlet’s effect on a particular association from the consequences available to an examiner. One 1.1a comparison.
+
+[Selection by incomplete inlets](../agenda/no-shared-sequence-test.md) at 3e5c1a5. The shared construction needs 49 events against a disjoint minimum of 50. No promise of grammar completion. Vary a physical value between reads and vary the actual sum at a fixed link. One 1.1a comparison.

@@ -209,3 +209,11 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `shared-reversals` · 0501353 | Missed | Common polarity at d=0. X0 Z0 and X0 Z1 have identical link lists. Appending P X1 Z0 gives possible vs conflict. |
 | `shared-reversals` · 6bfacaf | Missed | P0 Z0 Z1 before the rest also leaves 720 links. Only the samples must bracket P0. |
 | `shared-reversals` · 6bfacaf | Caught | Decoding a case with merged names succeeds. The original-word check in extended() rejects that change. |
+
+## 1.1a · Incomplete inlets
+
+| Study and revision | Result | Case and checked finding |
+| --- | --- | --- |
+| `no-shared-sequence` · 3e5c1a5 | Missed | n=8 and q=1 gives 16+16+9+8=49 against 50. At 66 an extra a fits. |
+| `no-shared-sequence` · 3e5c1a5 | Caught | aba / abc / bcc vs bcb. Same first link. Sums 7 and 8 give 17 vs 18. |
+| `no-shared-sequence` · 3e5c1a5 | Missed | At fixed second reference change 20 to 19 between movements. Expect 27 then 19. Reusing the old value gives 27 then 20. |

@@ -55,4 +55,6 @@ It follows that the number of b events before B's a and the number before its ri
 
 Both A and B read the same in reverse. Reverse the construction for block n + 1 − i to select the a immediately **before** block i. Reversing also preserves the deletion condition. Thus every a can be selected while C never receives any a, and each C has the same counts before deletions.
 
-The saving relative to the disjoint bound is (n − 3)u − n − 1. At n = 8 and one permitted deletion we need 66 events here, against 67 with disjoint surrounding marks. The saving is positive for every larger q at n = 8. This establishes a failure of the extension. It does not determine the least possible cap for arbitrary overlaps.
+The saving relative to the disjoint bound is (n − 3)u − n − 1. At n = 8 and one permitted deletion the shared construction uses 49 events, against the sharp bound of 50 with disjoint surrounding marks. The saving is positive for every larger q at n = 8. This establishes a failure of the extension. It does not determine the least possible cap for arbitrary overlaps.
+
+**Arithmetic correction after 3e5c1a5.** I had printed 66 and 67 in this example. The counts at n = 8 and u = 2 are 16 for a, 16 for b, 9 for x, 8 for y. They add to 49. In the disjoint case the bound is 16 + 17 × 2 = 50. Using 66 for the shared construction would leave room to split the very event whose identity was at issue. The one-event difference survives. The intended test is at 49 with 50 as a control.
