@@ -32,3 +32,11 @@ Thus the remaining relation can be settled by a simpler calculation than recover
 5. For n = 1 to 4, compare the proposed operation with completions of distinct assignments on nonempty families. At n = 4 there are 24 possible old assignments. Use all singleton and two-assignment families and a case with a fixed remaining site and every earlier permutation. At n ≤ 3 check all families. Include the empty family separately. The proof, not the count, covers arbitrary n.
 
 A compulsory mathematical consequence without a previously usable route, followed by its actual use through a new supplied operation, would distinguish the two stages. A fresh claim of acquisition would require knowing how the new consumer itself came to be formed. That is outside this test. A pre-existing third-name operation or an unaccounted-for shortcut to the original receipt would defeat the proposed interpretation.
+
+## Qualification after review, before the follow-up
+
+The comparison concerns **what a directive alone can invoke**. The original assertion operation already assigns distinct sites to additional names whenever a claim is made. In the Bim 2, Ker 1 case, *Dax has one more than Ker* should therefore lead to conflict under the old procedure. *Dax has one more than Bim* should lead to right. Check on separate continuations. The discrepancy does not show an absence of any means of using distinctness.
+
+Test two changes. Supply a reader of the union with the nonempty status, the number of active names, the status of delivery and the distinctness convention. Separately let a bare new directive invoke the **old** operation for introducing a name, adding no restriction on its site beyond the given distinctness. The step connecting directive to operation is supplied. Either should give the remaining site when forced. Only the reader of the delivered union should depend on an edit confined to that delivery. Challenge either result if it consults the prior raw records again. Missing means interruption of this delivery. At n = 1 a valid empty assignment and no assignments have the same empty union. Check them separately.
+
+No change in the previously stated mathematical prediction. Do not treat the remaining-site rule as a discovery made by Ada.

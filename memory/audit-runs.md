@@ -73,3 +73,5 @@ The [wider question](../agenda/many-senses.md) at acf6560 omitted one preparatio
 Revision e45030b distinguishes the original veto. The terms, the numerical reply and the location of a pointing contact can still have different roles. Vary the term with words fixed, include replies beyond a unit step and vary the indicated site. One 1.1a follow-up comparison.
 
 Revision 6487b52 separates the bounded substitutions, the operator and the location of a point. Receiving the same outcome still leaves implementation open. One 1.1a follow-up comparison. No additional verified difference.
+
+[Remaining place](../agenda/unused-place.md), 98d3b44. Check access through a bare directive. The existing assertion operation can already introduce a further name. At one site distinguish conflict from one valid empty assignment. One 1.1a comparison.
