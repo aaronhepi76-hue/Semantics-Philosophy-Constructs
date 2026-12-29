@@ -201,3 +201,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `next-operations` · 131b65e | Missed | Split the copies to {3} and {1,3}. True on the second alone leaves open now and 3 on the next a. |
 | `next-operations` · 3cf73f2 follow-up | Missed | (0,E,1,E) and (0,0,1,1) on 0,1,2,E. Third image 1 is ordinary. {1,E} adds the ninth class. |
 | `next-operations` · 3cf73f2 follow-up | Missed | Opposite rotations, three starts and binary target report. Seven classes in one step without merging sites. |
+| `the-source-continues` · 7150abf | Missed | d=1. X0 Y0 P Q X1 Y1 P Q X0 Y0 vs X0 Y1 X1 P Q X0 Y0. Only K differs. Z0 R Z1 gives open vs R. |
+| `the-source-continues` · 7150abf | Missed | d=0. W0 P W1 P X0 vs W0 P W1 X1. W0 exposes a conflict. Q X1 gives a truthful distinction. |
+| `the-source-continues` · 7150abf | Caught | d=1. W0 W1 P vs W0 P W1 changes only the reserve at optional P. |

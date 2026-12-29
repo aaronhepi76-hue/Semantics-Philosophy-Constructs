@@ -24,3 +24,15 @@ Implement two versions of a new recipient that see only movements and bit arriva
 6. **A size argument on unreachable states.** Build the independent-entry family from actual sampled and delayed reversals with the old emitter. Compare both component streams, true samples and wiring. Check all choices at (m,p,d) = (2,3,0), (2,3,1), (2,4,1), (3,4,1). Expect respectively 4, 9, 81 and 729 different retained descriptions. Every current address should stay open at the cut. Also vary 0 or 1 later operation per control in the (2,3,1) case. Expect 72 states. Include a larger case with many simultaneous possibilities to show the live recipient can advance without enumerating them. Distinguish a count calculated by the examiner from what the recipient actually does. The asymptotic statement depends on the proof.
 
 Separate disagreement in a reference implementation from a counterexample to the law. Preserve failed predictions and changes. If the small cases pass, continue to the boundary of the general claim. These movements concern distinct stable sources under unbounded delay, not the origins of an explanatory judgement.
+
+## Corrections before construction, after 7150abf
+
+In item 1 “old field” is restricted to the viable reserve and last bit in the alarm description. Raw counts can differ freely when their effects are preserved. At d=1 compare W0 P P W1 W0 with W0 P P P P W1 W0 W1 W0. Both have the same required site, last bit, reserve and residual allowance.
+
+In item 2 compare all distinct pairs of the two-registered-line descriptions obtained on records of length through four for each of d=0,1,2. Use the most informative duty first. If the truthful descriptions differ require a witness legal on both sides, even if a much shorter conflict witness exists. If they agree while the alarm descriptions differ, require an alarm-only witness and continue to check the truthful answer on each still-legal side. Check also the challenge W0 P W1 P X0 versus W0 P W1 X1 at d=0. W0 separates by conflict. Q X1 forces X to Q versus leaving it open on lawful records.
+
+In item 3 the proposed one-cell substitution at d=0 cannot occur. W0 P W1 versus W0 P W1 P has alarm values (s,K) = (0,0) versus (1,1). A lone reserve change produces either an infeasible table or a residual above d. Compare these two **whole** records, including the identical truthful states. Use instead the following attainable one-entry changes. Check both directions of the exchange, restoration and an unaffected continuation.
+
+* **Reserve alone.** At d=1, W0 W1 P versus W0 P W1 has P optional, K = 0, reserve at P 1 versus 0. W0 forces P on **both**. The common Y0 Y1 from the original cuts forces Y to P versus open. The difference in remaining allowance on W at P is encoded by this reserve.
+* **K alone.** At d=1, X0 Y0 P Q X1 Y1 P Q X0 Y0 versus X0 Y1 X1 P Q X0 Y0 has all reserves zero and both assignments possible. K is 1 versus 0. Z0 R Z1 gives open versus R on Z.
+* **Last bit alone in alarm service.** At d=0 compare W0 P W1 with W1 P W0. W0 conflicts only in the first. Both truthful records leave W permanently at P.
