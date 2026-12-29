@@ -109,6 +109,7 @@ JOBS = {
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
     'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route', 'access'),
+    'shared-reversals': rows('transfer', 'compare', 'counts', 'scale'),
     'ongoing-lines': rows('oracle', 'verify_matching', 'compare', 'links', 'distinguish', 'bursts'),
     'movement-words': rows('delivery', 'digits', 'forward'),
     'new-switch': rows('blank', 'spare', 'delay', 'verify', 'memory_cases', 'episodes', 'available'),
@@ -124,6 +125,12 @@ def repeat(name, verbose=False):
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(STUDIES / source, target)
+        if name == 'shared-reversals':
+            for filename in ('matching.py', 'table.py'):
+                source = Path('ongoing-lines/evidence') / filename
+                target = directory.parent / source
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(STUDIES / source, target)
         if name in ('movement-words', 'ongoing-lines'):
             needed = ['connections.py', 'switches.py']
             if name == 'movement-words':

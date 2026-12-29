@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**When one sense can use another's past**](shared-reversals/README.md) · [First delivery or first access?](../papers/when-sampling-begins.md) · [Working recipient](../experiments/shared-reversals/README.md)
+
 [**What did another reading need from the past?**](continuing-source/README.md) · [Exact result](../papers/what-another-reading-needs.md) · [How to keep the combinations](../papers/a-table-instead-of-the-list.md)
 
 [**Before the next movement is known**](next-operations/README.md) Why one more means of moving can make every possible start matter. [Proof](../papers/before-the-next-movement.md) · [Working receiver](../experiments/movement-words/README.md)
