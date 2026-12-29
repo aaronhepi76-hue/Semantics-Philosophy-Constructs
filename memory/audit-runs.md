@@ -103,3 +103,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Carriers and later acts](../agenda/act-on-the-result-test.md) at abd5b23. Two ways of producing the relative form give identical reactions to every edit at the stores. Trace and replace the actual intermediate before the store. Count fetches before the final line. Check the inverse address separately. One 1.1a comparison.
 
 [Five ways of passing on a comparison](../reports/operand/README.md) at 62f861c. The mathematical and directed claims survived. Check complete stored words after intermediate edits, since reversing both entries preserves parity. Constant filling concerns all noncopy columns. One 1.1a comparison.
+
+[Without shared names](../agenda/without-shared-names.md) at f00b1ad. A complete compatible third copy can control the act without changing the possible matches. Distinguish a constraint on the destination from a new route to it and from simple inhibition. One 1.1a comparison.

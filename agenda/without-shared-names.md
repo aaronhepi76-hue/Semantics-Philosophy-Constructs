@@ -21,8 +21,16 @@ An operation that the investigator can perform on two complete tables can fail t
 * [Settling a convention](../papers/which-mark-means-same.md) supplied repeated sites and which two were compared. [Keeping a result](../papers/making-a-relation-available.md) showed how having a reply for each fresh input could fall short of being able to compare the ways a process replies. The general [interpreter](../papers/a-machine-for-many-senses.md) leaves the organization of each participant to the designer.
 * A single process may implement all the roles. Separate processes may communicate. The same issue of correspondence should arise in either case. A division into modules ought to have a consequence for access if it is meant to explain a difference.
 
-## What would justify a new investigation?
+## What would a new investigation have to add?
 
 We need an explanation whose scope transcends a particular toy vocabulary. Give the most serious alternative every contact genuinely available to it. Aim to say which common provision can be removed, how the loss reveals itself, and what the receiver itself does with any newly effective connection. Count the conditions supplied in setting, returning, reading and applying a contact.
 
 Distinguish a new connection in a fixed grammar of operations, a newly usable operation for a particular recipient, and an enlargement of the class of possible operations of the original construction. If these differences disappear under the permitted comparisons we should say so. The remit remains automatic differentiation, integration and conflict. A connection that an investigator treats as erroneous need induce no criticism in the receiver.
+
+## Decision after f00b1ad
+
+Pursue the case where changing just the **returned calculation** changes which destinations are possible while the other two records are held fixed. A calculator could also facilitate a lookup or stop an act without changing the possible destination at all. These are separate cases.
+
+A first idea fails for a general reason. Suppose that all three are complete presentations of the same organization, no other cross-links are present and all structure-preserving matches are permitted. Fix any word-to-place match f and any word-to-number match g. The number-to-place match obtained by following the inverse of g and then f is available too. Consequently no compatible third copy can eliminate any of the original word-to-place matches. Opposite placements need not be excluded even if the calculator is indispensable in one actual device. A middle place on a three-entry path can still be fixed while both ends remain open.
+
+What changes when information is incomplete? Keep independent local labels, make explicit what each part can use again, and ask for a distinction which neither supplied common constraints nor a direct two-part rule already provides. Distinguish a **correspondence of roles** from identity of a thing and from a connection with a particular outside device. In a separate comparison withdraw the common constraint itself. Check where any intervention is made before attributing the change to the calculator's content.
