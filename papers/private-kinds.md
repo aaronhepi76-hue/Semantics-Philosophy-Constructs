@@ -49,7 +49,7 @@ The two histories above use the same correspondence for A and B. To keep the ver
 
 We can hold both meanings and counts fixed on C instead. A second seven-event construction below does so. It already settles something about the kind before C arrives. The longer construction works with one convention throughout all actual witnesses while leaving even that agreement open before C.
 
-The surrounding reports also matter. Keep the first C and B. Remove just the first e from A, leaving d a d a e. The history d d a d a e e admits both a events for t. Alternatively keep the original A and C and remove just the last y from B. In the original first history B can now take either a and finish at the final e. Neither test removes the endpoints. Reversing supplies the other cases. These are information comparisons. They do not identify the operations of any particular recipient.
+The surrounding reports also matter. Keep the first C and B. Remove just the first e from A, leaving d a d a e. The history d d a d a e e admits both a events for t. Alternatively keep the original A and C and remove the first of the two y reports from B. In the original first history B can now use positions 1, 2, 3, 7 or 1, 2, 6, 7. Either a works and B still finishes at the original last e. Neither test removes the word or either of the physical reports being compared. Reversing supplies the other cases. These are information comparisons. They do not identify the operations of any particular recipient.
 
 ## Seven again, this time holding the third sense fixed
 

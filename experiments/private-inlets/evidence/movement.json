@@ -143,8 +143,10 @@
     "supplied_to_selection": [
       "none"
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -188,8 +190,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -233,7 +234,7 @@
         ],
         "value": null
       }
-    ]
+    }
   },
   "between": {
     "arithmetic": [
@@ -379,8 +380,21 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": {
+        "after": "ready",
+        "before": "ready",
+        "incoming": [
+          "store",
+          "11"
+        ],
+        "part": "slot 4",
+        "send": null,
+        "symbol": "12",
+        "to": null
+      },
+      "first": {
         "contact": true,
         "destination": 22,
         "path": [
@@ -493,19 +507,7 @@
         ],
         "value": 12
       },
-      {
-        "after": "ready",
-        "before": "ready",
-        "incoming": [
-          "store",
-          "11"
-        ],
-        "part": "slot 4",
-        "send": null,
-        "symbol": "12",
-        "to": null
-      },
-      {
+      "last": {
         "contact": true,
         "destination": 11,
         "path": [
@@ -589,7 +591,7 @@
         ],
         "value": 11
       }
-    ]
+    }
   },
   "conflicting": {
     "arithmetic": [
@@ -733,8 +735,10 @@
       null
     ],
     "supplied_to_selection": [],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -778,8 +782,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -823,7 +826,7 @@
         ],
         "value": null
       }
-    ]
+    }
   },
   "direction": {
     "arithmetic": [
@@ -969,8 +972,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 2,
         "path": [
@@ -1063,8 +1068,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -1147,7 +1151,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "first": {
     "arithmetic": [
@@ -1293,8 +1297,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 22,
         "path": [
@@ -1407,8 +1413,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -1491,7 +1496,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "first_return": {
     "arithmetic": [
@@ -1637,8 +1642,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 24,
         "path": [
@@ -1753,8 +1760,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -1839,7 +1845,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "larger": {
     "arithmetic": [
@@ -1985,8 +1991,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 24,
         "path": [
@@ -2101,8 +2109,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -2187,7 +2194,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "last_return": {
     "arithmetic": [
@@ -2333,8 +2340,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 24,
         "path": [
@@ -2449,8 +2458,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -2535,7 +2543,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "less_context": {
     "arithmetic": [
@@ -2683,8 +2691,10 @@
       5,
       "none"
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -2728,8 +2738,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -2773,7 +2782,7 @@
         ],
         "value": null
       }
-    ]
+    }
   },
   "missing": {
     "arithmetic": [
@@ -2920,8 +2929,10 @@
       4,
       "none"
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -2965,8 +2976,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -3010,7 +3020,7 @@
         ],
         "value": null
       }
-    ]
+    }
   },
   "open": {
     "arithmetic": [
@@ -3157,8 +3167,10 @@
       4,
       7
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -3202,8 +3214,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -3247,7 +3258,7 @@
         ],
         "value": null
       }
-    ]
+    }
   },
   "other_position": {
     "arithmetic": [
@@ -3393,8 +3404,10 @@
     "supplied_to_selection": [
       7
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 28,
         "path": [
@@ -3513,8 +3526,7 @@
         ],
         "value": 18
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 18,
         "path": [
@@ -3597,7 +3609,7 @@
         ],
         "value": 18
       }
-    ]
+    }
   },
   "position": {
     "arithmetic": [
@@ -3743,8 +3755,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 21,
         "path": [
@@ -3856,8 +3870,7 @@
         ],
         "value": 11
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 11,
         "path": [
@@ -3940,7 +3953,27 @@
         ],
         "value": 11
       }
-    ]
+    }
+  },
+  "prefixes": {
+    "first": {
+      "amount_ready": false,
+      "comparison": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "second": {
+      "amount_ready": false,
+      "comparison": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
   },
   "restored": {
     "arithmetic": [
@@ -4086,8 +4119,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 22,
         "path": [
@@ -4200,8 +4235,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -4284,7 +4318,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "reverse_selection": {
     "arithmetic": [
@@ -4430,8 +4464,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 22,
         "path": [
@@ -4544,8 +4580,7 @@
         ],
         "value": 12
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 12,
         "path": [
@@ -4628,7 +4663,7 @@
         ],
         "value": 12
       }
-    ]
+    }
   },
   "same_amount_conflict": {
     "arithmetic": [
@@ -4770,8 +4805,10 @@
       null
     ],
     "supplied_to_selection": [],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -4815,8 +4852,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -4860,7 +4896,7 @@
         ],
         "value": null
       }
-    ]
+    }
   },
   "sealed": {
     "arithmetic": [
@@ -5006,8 +5042,10 @@
     "supplied_to_selection": [
       4
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 28,
         "path": [
@@ -5126,8 +5164,7 @@
         ],
         "value": 18
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 18,
         "path": [
@@ -5210,7 +5247,7 @@
         ],
         "value": 18
       }
-    ]
+    }
   },
   "second": {
     "arithmetic": [
@@ -5356,8 +5393,10 @@
     "supplied_to_selection": [
       7
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 28,
         "path": [
@@ -5476,8 +5515,7 @@
         ],
         "value": 18
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 18,
         "path": [
@@ -5560,7 +5598,7 @@
         ],
         "value": 18
       }
-    ]
+    }
   },
   "selection": {
     "arithmetic": [
@@ -5706,8 +5744,10 @@
     "supplied_to_selection": [
       7
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 28,
         "path": [
@@ -5826,8 +5866,7 @@
         ],
         "value": 18
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 18,
         "path": [
@@ -5910,7 +5949,724 @@
         ],
         "value": 18
       }
-    ]
+    }
+  },
+  "stored": {
+    "arithmetic": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      }
+    ],
+    "case": "first",
+    "destinations": [
+      21,
+      11
+    ],
+    "examiner": {
+      "physical_partner": 4,
+      "registered": {
+        "A": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "B": [
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "C": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ]
+      },
+      "source": "tsttasta",
+      "third_missed_target": true
+    },
+    "order": "separate",
+    "rail_receives": [
+      [
+        3,
+        8,
+        6,
+        12,
+        11,
+        15,
+        18
+      ],
+      1,
+      10,
+      4
+    ],
+    "result": [
+      4
+    ],
+    "sent": [
+      [
+        3,
+        8,
+        6,
+        12,
+        11,
+        15,
+        18
+      ],
+      1,
+      10,
+      4
+    ],
+    "supplied_to_selection": [
+      4
+    ],
+    "use": {
+      "before": {
+        "after": "ready",
+        "before": "ready",
+        "incoming": [
+          "store",
+          "11"
+        ],
+        "part": "slot 4",
+        "send": null,
+        "symbol": "12",
+        "to": null
+      },
+      "between": null,
+      "first": {
+        "contact": true,
+        "destination": 21,
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "phase": "out",
+        "position": 21,
+        "reference": 4,
+        "route": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "release",
+              "out"
+            ],
+            "part": "reference",
+            "send": [
+              "slot 4",
+              "out"
+            ],
+            "symbol": "4",
+            "to": [
+              "slot 4",
+              "read"
+            ]
+          },
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "read",
+              "out"
+            ],
+            "part": "slot 4",
+            "send": [
+              "out",
+              "11"
+            ],
+            "symbol": "11",
+            "to": [
+              "offset",
+              "coordinate"
+            ]
+          },
+          {
+            "after": "1",
+            "before": "1",
+            "incoming": [
+              "coordinate",
+              "11"
+            ],
+            "part": "offset",
+            "send": [
+              "seek",
+              "21"
+            ],
+            "symbol": "10",
+            "to": [
+              "motor",
+              "seek"
+            ]
+          },
+          {
+            "after": "seek 21",
+            "before": "ready",
+            "incoming": [
+              "seek",
+              "21"
+            ],
+            "part": "motor",
+            "send": null,
+            "symbol": "0",
+            "to": null
+          },
+          {
+            "after": "ready",
+            "before": "seek 21",
+            "incoming": null,
+            "part": "motor",
+            "send": [
+              "contact",
+              "21"
+            ],
+            "symbol": "21",
+            "to": null
+          }
+        ],
+        "value": 11
+      },
+      "last": {
+        "contact": true,
+        "destination": 11,
+        "path": [
+          21,
+          20,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "phase": "back",
+        "position": 11,
+        "reference": 4,
+        "route": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "release",
+              "back"
+            ],
+            "part": "reference",
+            "send": [
+              "slot 4",
+              "back"
+            ],
+            "symbol": "4",
+            "to": [
+              "slot 4",
+              "read"
+            ]
+          },
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "read",
+              "back"
+            ],
+            "part": "slot 4",
+            "send": [
+              "back",
+              "11"
+            ],
+            "symbol": "11",
+            "to": [
+              "motor",
+              "seek"
+            ]
+          },
+          {
+            "after": "seek 11",
+            "before": "ready",
+            "incoming": [
+              "seek",
+              "11"
+            ],
+            "part": "motor",
+            "send": null,
+            "symbol": "21",
+            "to": null
+          },
+          {
+            "after": "ready",
+            "before": "seek 11",
+            "incoming": null,
+            "part": "motor",
+            "send": [
+              "contact",
+              "11"
+            ],
+            "symbol": "11",
+            "to": null
+          }
+        ],
+        "value": 11
+      }
+    }
+  },
+  "stored_other": {
+    "arithmetic": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      }
+    ],
+    "case": "second",
+    "destinations": [
+      28,
+      18
+    ],
+    "examiner": {
+      "physical_partner": 7,
+      "registered": {
+        "A": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "B": [
+          2,
+          3,
+          6,
+          7,
+          8
+        ],
+        "C": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          8
+        ]
+      },
+      "source": "tstastat",
+      "third_missed_target": true
+    },
+    "order": "separate",
+    "rail_receives": [
+      [
+        3,
+        8,
+        6,
+        12,
+        11,
+        15,
+        18
+      ],
+      1,
+      10,
+      7
+    ],
+    "result": [
+      7
+    ],
+    "sent": [
+      [
+        3,
+        8,
+        6,
+        12,
+        11,
+        15,
+        18
+      ],
+      1,
+      10,
+      7
+    ],
+    "supplied_to_selection": [
+      7
+    ],
+    "use": {
+      "before": {
+        "after": "ready",
+        "before": "ready",
+        "incoming": [
+          "store",
+          "11"
+        ],
+        "part": "slot 4",
+        "send": null,
+        "symbol": "12",
+        "to": null
+      },
+      "between": null,
+      "first": {
+        "contact": true,
+        "destination": 28,
+        "path": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "phase": "out",
+        "position": 28,
+        "reference": 7,
+        "route": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "release",
+              "out"
+            ],
+            "part": "reference",
+            "send": [
+              "slot 7",
+              "out"
+            ],
+            "symbol": "7",
+            "to": [
+              "slot 7",
+              "read"
+            ]
+          },
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "read",
+              "out"
+            ],
+            "part": "slot 7",
+            "send": [
+              "out",
+              "18"
+            ],
+            "symbol": "18",
+            "to": [
+              "offset",
+              "coordinate"
+            ]
+          },
+          {
+            "after": "1",
+            "before": "1",
+            "incoming": [
+              "coordinate",
+              "18"
+            ],
+            "part": "offset",
+            "send": [
+              "seek",
+              "28"
+            ],
+            "symbol": "10",
+            "to": [
+              "motor",
+              "seek"
+            ]
+          },
+          {
+            "after": "seek 28",
+            "before": "ready",
+            "incoming": [
+              "seek",
+              "28"
+            ],
+            "part": "motor",
+            "send": null,
+            "symbol": "0",
+            "to": null
+          },
+          {
+            "after": "ready",
+            "before": "seek 28",
+            "incoming": null,
+            "part": "motor",
+            "send": [
+              "contact",
+              "28"
+            ],
+            "symbol": "28",
+            "to": null
+          }
+        ],
+        "value": 18
+      },
+      "last": {
+        "contact": true,
+        "destination": 18,
+        "path": [
+          28,
+          27,
+          26,
+          25,
+          24,
+          23,
+          22,
+          21,
+          20,
+          19,
+          18
+        ],
+        "phase": "back",
+        "position": 18,
+        "reference": 7,
+        "route": [
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "release",
+              "back"
+            ],
+            "part": "reference",
+            "send": [
+              "slot 7",
+              "back"
+            ],
+            "symbol": "7",
+            "to": [
+              "slot 7",
+              "read"
+            ]
+          },
+          {
+            "after": "ready",
+            "before": "ready",
+            "incoming": [
+              "read",
+              "back"
+            ],
+            "part": "slot 7",
+            "send": [
+              "back",
+              "18"
+            ],
+            "symbol": "18",
+            "to": [
+              "motor",
+              "seek"
+            ]
+          },
+          {
+            "after": "seek 18",
+            "before": "ready",
+            "incoming": [
+              "seek",
+              "18"
+            ],
+            "part": "motor",
+            "send": null,
+            "symbol": "28",
+            "to": null
+          },
+          {
+            "after": "ready",
+            "before": "seek 18",
+            "incoming": null,
+            "part": "motor",
+            "send": [
+              "contact",
+              "18"
+            ],
+            "symbol": "18",
+            "to": null
+          }
+        ],
+        "value": 18
+      }
+    }
   },
   "two_returns": {
     "arithmetic": [
@@ -6056,8 +6812,10 @@
     "supplied_to_selection": [
       7
     ],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": true,
         "destination": 28,
         "path": [
@@ -6176,8 +6934,7 @@
         ],
         "value": 18
       },
-      null,
-      {
+      "last": {
         "contact": true,
         "destination": 18,
         "path": [
@@ -6260,7 +7017,7 @@
         ],
         "value": 18
       }
-    ]
+    }
   },
   "without_feedback": {
     "arithmetic": [
@@ -6398,8 +7155,10 @@
       null
     ],
     "supplied_to_selection": [],
-    "use": [
-      {
+    "use": {
+      "before": null,
+      "between": null,
+      "first": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -6443,8 +7202,7 @@
         ],
         "value": null
       },
-      null,
-      {
+      "last": {
         "contact": false,
         "destination": null,
         "path": [],
@@ -6488,6 +7246,6 @@
         ],
         "value": null
       }
-    ]
+    }
   }
 }

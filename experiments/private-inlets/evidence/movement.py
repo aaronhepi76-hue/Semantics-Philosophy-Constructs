@@ -11,8 +11,9 @@ def show(values):
     return sorted(x+1 for x in values if x is not None) + (["none"] if None in values else [])
 
 
-def move(packet, between=None):
+def move(packet, before=None, between=None):
     rail = start(packet)
+    write = None if before is None else rail.store(*before)
     first = rail.move("out")
     edit = None if between is None else rail.store(*between)
     last = rail.move("back")
@@ -26,11 +27,11 @@ def move(packet, between=None):
             assert cell["incoming"] == ["read", phase["phase"]]
             assert cell["part"] == "slot " + str(selected)
             assert cell["symbol"] == str(phase["value"])
-    return (first["destination"], last["destination"]), (first, edit, last)
+    return (first["destination"], last["destination"]), dict(before=write, first=first, between=edit, last=last)
 
 
 def run(case="first", *, direction="up", larger=False, fourth=12, mode="separate",
-        changes=None, connected=True, offered=None, bind=None, between=None):
+        changes=None, connected=True, offered=None, bind=None, before=None, between=None):
     deliveries = sequence(ordinary(case, direction, larger, fourth), mode)
     state = Machine(8)
     operations = []
@@ -48,8 +49,8 @@ def run(case="first", *, direction="up", larger=False, fourth=12, mode="separate
     if bind is not None:
         received[3] = bind
     del state
-    destinations, path = move(json.dumps(received), between)
-    if changes is None and connected and offered is bind is between is None:
+    destinations, path = move(json.dumps(received), before, between)
+    if changes is None and connected and offered is bind is before is between is None:
         assert integrated(deliveries) == destinations
     # Source and old inputs for these comparisons remain with the examiner.
     actual = truth(case)
@@ -67,6 +68,8 @@ def verify():
         ("direction", dict(direction="down"), (2, 12)),
         ("position", dict(fourth=11), (21, 11)),
         ("other_position", dict(case="second", fourth=11), (28, 18)),
+        ("stored", dict(before=(4, 11)), (21, 11)),
+        ("stored_other", dict(case="second", before=(4, 11)), (28, 18)),
         ("between", dict(between=(4, 11)), (22, 11)),
         ("sealed", dict(bind=7), (28, 18)),
         ("selection", dict(offered={6}), (28, 18)),
@@ -96,6 +99,11 @@ def verify():
         for order in ("reverse", "alternate"):
             control = run(case["case"], mode=order)
             assert dict(control, order=case["order"]) == case
+    for original, changed in ((a, results["stored"]), (b, results["stored_other"])):
+        for key in ("examiner", "arithmetic", "sent", "rail_receives"):
+            assert original[key] == changed[key]
+        assert changed["use"]["before"]["incoming"] == ["store", "11"]
+        assert changed["use"]["before"]["part"] == "slot 4"
     assert results["restored"] == a
     assert {4, 5} <= set(results["less_context"]["result"])
     assert results["selection"]["sent"] == b["sent"]
@@ -126,5 +134,23 @@ def verify():
     return results
 
 
+def prefix():
+    cuts = {}
+    for case in ("first", "second"):
+        module = Machine(8)
+        for item in sequence(ordinary(case))[:-1]:
+            module.take(*item)
+        assert module.arithmetic.count == 5
+        result = module.calculate()
+        assert result == {3, 4, 5, 6}
+        try:
+            module.operands()
+        except ValueError:
+            cuts[case] = dict(comparison=show(result), amount_ready=False)
+        else:
+            raise AssertionError("unexpected motor transfer on a partial private operand")
+    return cuts
+
+
 if __name__ == "__main__":
-    print(json.dumps(verify(), indent=2, sort_keys=True))
+    print(json.dumps(dict(verify(), prefixes=prefix()), indent=2, sort_keys=True))

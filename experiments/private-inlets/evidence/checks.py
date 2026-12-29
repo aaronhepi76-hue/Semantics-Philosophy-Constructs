@@ -83,6 +83,8 @@ def examples():
             (("dadeae", "xxtyy", "vvuuu"), 2, 7, {4}),
             (("dadae", "xxtyy", "uuuvv"), 2, 7, {1, 3}),
             (("dadeae", "xxty", "uuuvv"), 2, 7, {1, 4}),
+            (("daeae", "xxtyy", "vvuuu"), 2, 7, {1, 3}),
+            (("dadeae", "xtyy", "vvuuu"), 1, 7, {1, 4}),
             (("daeead", "xxtyy", "uuvvu"), 2, 7, {1}),
             (("daeead", "xxtyy", "uvvuu"), 2, 7, {4}),
             (("tstasta", "pqqwq"), 3, 8, {3, 5, 6}),

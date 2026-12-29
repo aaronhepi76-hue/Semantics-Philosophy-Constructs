@@ -235,3 +235,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | `private-kinds` · 9991aa0 | Missed | Write 11 between releases. Return to 11 after outward 22 differs from return to cached 12. |
 | `private-kinds` · e9ae97a | Caught | Choose 7 if offered 7 or parities 1 and 4 differ. First exchange passes. Offering 4 on second path separates. |
 | `private-kinds` · e9ae97a | Missed | 211222 has same sum, counts and parities 1 and 4 as 212212. Two s before second t require conflict. |
+| `private-kinds` · ce1563a | Missed | The position control changed the incoming strip. Write 11 in slot 4 after transfer. The same packet now gives 21 then 11, or 28 then 18 with slot 7 selected. |
+| `private-kinds` · ce1563a | Missed | Reverse context cases absent. daeae / xxtyy / vvuuu allows 2,3,4 or absence. dadeae / xtyy / vvuuu allows 2,3,5. |

@@ -163,3 +163,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Private names and received arithmetic](../agenda/private-kinds-test.md) at 9991aa0. Separate sampling from loss of a prepared digit. The earlier rail accepts totals only through 9. Change one received amount with parity fixed, one comparison before transfer and one position between releases. The small fixed-setting limit needs joint witnesses. One 1.1a comparison.
 
 [Revised arithmetic input](../agenda/private-kinds-test.md) at e9ae97a. Both odd samples alone use digits 1 and 0. Keep both directions of substitution into the packet path. The arithmetic inlet actually registers two kinds. Use the general comparison independently of the bounded motor for larger families. One 1.1a comparison.
+
+[Seven and eight events](../reports/private-kinds/README.md) at ce1563a. Added writes to the stored entry before both movements, preserving the earlier change of exposure. With five returns the comparison is available but transfer still awaits its private amount. Both directions of the context deletions now have explicit checks. One 1.1a comparison.

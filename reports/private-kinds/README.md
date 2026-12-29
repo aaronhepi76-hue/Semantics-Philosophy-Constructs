@@ -45,6 +45,10 @@ At the transfer it supplied entry 4 in the first case and 7 in the second. The m
 
 The [record of the movements](../../experiments/private-inlets/evidence/movement.json) includes the earlier calculation, what reached the selection, the packet, and the actual values read. The simple integrated calculation shares the same comparison. It computes the ordinary destinations without the physical motor. This agreement cannot decide which arrangement was used.
 
+There are two timing qualifications. The first implementation at 161b577 changed the light at the fourth position before reception where the plan also required a change to the stored entry. We kept those cases and added the two missing writes after transfer, with identical earlier exposures and packets. Writing 11 at entry 4 on the first case gave 21 then 11. On the second it still gave 28 then 18. Changing the light could in principle have changed other things about the intake.
+
+Also, a comparison can be made on a delivered prefix while the movement requires a complete private amount and a recognised instruction. With all the light and word reports but just the first five arithmetic deliveries on either path, the comparison still admitted entries 4, 5, 6 and 7. The motor packet could not be made at that point.
+
 ## Can the operation be entirely symbolic?
 
 Look at just the [arithmetic process](../../experiments/private-inlets/evidence/recipient.py). It has no input for a spatial position. In the first case the external numerals and the expressions it makes are as follows.
@@ -71,7 +75,7 @@ Omitting the second sample and losing its message can both deprive the recipient
 
 ## Two general results
 
-**How many events?** For the specified two alternatives, seven events are necessary and sufficient if the meanings in the two actual histories may differ. Eight are necessary and sufficient to hold the settings and counts fixed and change only the order on C. The [finite proof and qualifications](limits.md) state the exact question. For r alternatives, between 2r + 1 and 2r + 5 suffice as lower and upper bounds on the least allowance. The [construction for every r](../../papers/private-kinds.md#any-number-of-candidates-with-fixed-settings) holds the settings and counts fixed. At ten events the particular link can be settled while the meaning of a further word remains undecided between two received marks.
+**How many events?** For the specified two alternatives, seven events are necessary and sufficient if the meanings in the two actual histories may differ. Eight are necessary and sufficient to hold the settings and counts fixed and change only the order on C. The [finite proof and qualifications](limits.md) state the exact question. For r alternatives at least 2r + 1 events are needed and 2r + 5 suffice. The [construction for every r](../../papers/private-kinds.md#any-number-of-candidates-with-fixed-settings) holds the settings and counts fixed. At ten events the particular link can be settled while the meaning of a further word remains undecided between two received marks.
 
 **What is worth keeping?** Two earlier records can give exactly the same possibilities on receipt of **any one** further incomplete inlet. Give two more and the possibilities can differ, even if both additions are accurate and both whole histories possible. See [the four-event example](../../papers/private-futures.md#a-difference-only-two-further-inlets-can-expose) and [the actual transfers](../../experiments/private-inlets/evidence/probes.json). A list adequate for every next report in isolation can fail when two reports have to fit the same past.
 
