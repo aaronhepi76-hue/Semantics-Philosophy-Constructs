@@ -75,3 +75,5 @@ Revision e45030b distinguishes the original veto. The terms, the numerical reply
 Revision 6487b52 separates the bounded substitutions, the operator and the location of a point. Receiving the same outcome still leaves implementation open. One 1.1a follow-up comparison. No additional verified difference.
 
 [Remaining place](../agenda/unused-place.md), 98d3b44. Check access through a bare directive. The existing assertion operation can already introduce a further name. At one site distinguish conflict from one valid empty assignment. One 1.1a comparison.
+
+Revision 71cb7a2. Check the use following an assertion, which is initially accepted as a constraint even when the result is conflict. Limit the additional operation claim to the directive. One 1.1a follow-up comparison. No additional verified difference.
