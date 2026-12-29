@@ -1,0 +1,535 @@
+{
+  "cases": [
+    {
+      "cap": 5,
+      "designated": 2,
+      "possible": [
+        1,
+        2,
+        3,
+        "none"
+      ],
+      "records": [
+        "aba",
+        "cac",
+        "bcc"
+      ]
+    },
+    {
+      "cap": 5,
+      "designated": 2,
+      "possible": [
+        1,
+        2,
+        3,
+        "none"
+      ],
+      "records": [
+        "aba",
+        "cac",
+        "ccb"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        2,
+        3,
+        4,
+        5,
+        "none"
+      ],
+      "records": [
+        "dadeae",
+        "xxtyy"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        2
+      ],
+      "records": [
+        "dadeae",
+        "xxtyy",
+        "uuuvv"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        5
+      ],
+      "records": [
+        "dadeae",
+        "xxtyy",
+        "vvuuu"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        2,
+        3,
+        4,
+        "none"
+      ],
+      "records": [
+        "dadae",
+        "xxtyy",
+        "uuuvv"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        2,
+        4,
+        5
+      ],
+      "records": [
+        "dadeae",
+        "xxty",
+        "uuuvv"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        2
+      ],
+      "records": [
+        "daeead",
+        "xxtyy",
+        "uuvvu"
+      ]
+    },
+    {
+      "cap": 7,
+      "designated": 3,
+      "possible": [
+        5
+      ],
+      "records": [
+        "daeead",
+        "xxtyy",
+        "uvvuu"
+      ]
+    },
+    {
+      "cap": 8,
+      "designated": 4,
+      "possible": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "records": [
+        "tstasta",
+        "pqqwq"
+      ]
+    },
+    {
+      "cap": 8,
+      "designated": 4,
+      "possible": [
+        4
+      ],
+      "records": [
+        "tstasta",
+        "pqqwq",
+        "vuvvuv"
+      ]
+    },
+    {
+      "cap": 8,
+      "designated": 4,
+      "possible": [
+        7
+      ],
+      "records": [
+        "tstasta",
+        "pqqwq",
+        "vuvuvv"
+      ]
+    },
+    {
+      "cap": 10,
+      "designated": 4,
+      "partner_of_last_report": [
+        8,
+        9
+      ],
+      "possible": [
+        4
+      ],
+      "records": [
+        "tstastalm",
+        "pqqwqz",
+        "vuvvuvik"
+      ]
+    },
+    {
+      "cap": 10,
+      "designated": 4,
+      "partner_of_last_report": [
+        8,
+        9
+      ],
+      "possible": [
+        7
+      ],
+      "records": [
+        "tstastalm",
+        "pqqwqz",
+        "vuvuvvik"
+      ]
+    }
+  ],
+  "coverage": {
+    "other": 855,
+    "triples": [
+      {
+        "cap": 0,
+        "cases": 1620,
+        "counts": {
+          "conflict": 1620
+        }
+      },
+      {
+        "cap": 1,
+        "cases": 1620,
+        "counts": {
+          "absent": 2,
+          "conflict": 1616,
+          "fixed": 2
+        }
+      },
+      {
+        "cap": 2,
+        "cases": 1620,
+        "counts": {
+          "absent": 16,
+          "conflict": 1570,
+          "fixed": 12,
+          "possible_absence": 16,
+          "several_required_one": 6
+        }
+      },
+      {
+        "cap": 3,
+        "cases": 1620,
+        "counts": {
+          "absent": 127,
+          "conflict": 1042,
+          "fixed": 159,
+          "possible_absence": 226,
+          "several_required_one": 66
+        }
+      },
+      {
+        "cap": 4,
+        "cases": 1620,
+        "counts": {
+          "absent": 218,
+          "conflict": 148,
+          "fixed": 83,
+          "possible_absence": 1090,
+          "several_required_one": 81
+        }
+      },
+      {
+        "cap": 5,
+        "cases": 1620,
+        "counts": {
+          "absent": 183,
+          "fixed": 3,
+          "possible_absence": 1423,
+          "several_required_one": 11
+        }
+      }
+    ]
+  },
+  "family": [
+    {
+      "after": [
+        4,
+        6
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        "none"
+      ],
+      "cap": 9,
+      "changed_contexts_allow_another_rank": 4,
+      "entries": 2,
+      "larger_permit_absence": 2,
+      "smaller_conflicts": 2
+    },
+    {
+      "after": [
+        4,
+        6,
+        8
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        "none"
+      ],
+      "cap": 11,
+      "changed_contexts_allow_another_rank": 6,
+      "entries": 3,
+      "larger_permit_absence": 3,
+      "smaller_conflicts": 3
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        "none"
+      ],
+      "cap": 13,
+      "changed_contexts_allow_another_rank": 8,
+      "entries": 4,
+      "larger_permit_absence": 4,
+      "smaller_conflicts": 4
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        "none"
+      ],
+      "cap": 15,
+      "changed_contexts_allow_another_rank": 10,
+      "entries": 5,
+      "larger_permit_absence": 5,
+      "smaller_conflicts": 5
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        "none"
+      ],
+      "cap": 17,
+      "changed_contexts_allow_another_rank": 12,
+      "entries": 6,
+      "larger_permit_absence": 6,
+      "smaller_conflicts": 6
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        "none"
+      ],
+      "cap": 19,
+      "changed_contexts_allow_another_rank": 14,
+      "entries": 7,
+      "larger_permit_absence": 7,
+      "smaller_conflicts": 7
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        "none"
+      ],
+      "cap": 21,
+      "changed_contexts_allow_another_rank": 16,
+      "entries": 8,
+      "larger_permit_absence": 8,
+      "smaller_conflicts": 8
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        "none"
+      ],
+      "cap": 23,
+      "changed_contexts_allow_another_rank": 18,
+      "entries": 9,
+      "larger_permit_absence": 9,
+      "smaller_conflicts": 9
+    },
+    {
+      "after": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ],
+      "before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        "none"
+      ],
+      "cap": 25,
+      "changed_contexts_allow_another_rank": 20,
+      "entries": 10,
+      "larger_permit_absence": 10,
+      "smaller_conflicts": 10
+    }
+  ],
+  "renaming": [
+    {
+      "reference": 2,
+      "renamed": 72,
+      "third": "uuuvv"
+    },
+    {
+      "reference": 5,
+      "renamed": 72,
+      "third": "vvuuu"
+    }
+  ]
+}

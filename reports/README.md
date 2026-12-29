@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**Can the senses connect a light and a word without a common vocabulary?**](private-kinds/README.md) · [Why the minimum changes](private-kinds/limits.md) · [Try it](../experiments/private-kinds/README.md)
+
 [**How can a sense that missed both contacts determine which one Ada uses?**](incomplete-inlets/README.md) · [No complete sequence](../papers/without-a-complete-inlet.md) · [The movement](../experiments/incomplete-inlets/README.md)
 
 [**When one sense can use another's past**](shared-reversals/README.md) · [First delivery or first access?](../papers/when-sampling-begins.md) · [Working recipient](../experiments/shared-reversals/README.md)

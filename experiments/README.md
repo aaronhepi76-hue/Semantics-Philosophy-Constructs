@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**Which occurrence without common marks?**](private-kinds/README.md) · [Use the receiver](private-kinds/evidence/demo.py) · [Change the calculation](private-kinds/evidence/movement.json)
+
 [**How can a sense that missed both contacts matter?**](incomplete-inlets/README.md) · [Try a different return](incomplete-inlets/evidence/demo.py) · [Read the transfers](incomplete-inlets/evidence/acts.json)
 
 [**Can a sense use another's past?**](shared-reversals/README.md) · [Try the two starting times](shared-reversals/evidence/demo.py) · [The transfers](shared-reversals/evidence/transfer.json)

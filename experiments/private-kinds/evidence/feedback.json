@@ -1,0 +1,630 @@
+{
+  "first": {
+    "correct_parities_after_deletion": 128,
+    "original": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      }
+    ],
+    "reversed_parities_after_deletion": 64,
+    "sampled_by_size": {
+      "0": 1,
+      "1": 6,
+      "2": 15,
+      "3": 20,
+      "4": 15,
+      "5": 6,
+      "6": 1
+    },
+    "second_lost": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          2,
+          3
+        ],
+        "external": "n(2)",
+        "mark": "odd",
+        "received": [
+          2,
+          3
+        ],
+        "term": "2+1"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      }
+    ],
+    "second_not_sampled": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      }
+    ]
+  },
+  "isolated": {
+    "changed_return": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      }
+    ],
+    "changed_without_feedback": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      }
+    ],
+    "digits": [
+      "n(2)",
+      "n(1)",
+      "n(1)",
+      "n(2)",
+      "n(1)",
+      "n(1)"
+    ],
+    "no_feedback": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      }
+    ]
+  },
+  "second": {
+    "correct_parities_after_deletion": 128,
+    "original": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      }
+    ],
+    "reversed_parities_after_deletion": 64,
+    "sampled_by_size": {
+      "0": 1,
+      "1": 6,
+      "2": 15,
+      "3": 20,
+      "4": 15,
+      "5": 6,
+      "6": 1
+    },
+    "second_lost": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          2,
+          3
+        ],
+        "external": "n(2)",
+        "mark": "odd",
+        "received": [
+          2,
+          3
+        ],
+        "term": "2+1"
+      }
+    ],
+    "second_not_sampled": [
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      },
+      {
+        "emitted": [
+          1
+        ],
+        "external": "n(1)",
+        "mark": "odd",
+        "received": [
+          1
+        ],
+        "term": "1+0"
+      },
+      {
+        "emitted": [
+          1,
+          2
+        ],
+        "external": "n(1)",
+        "mark": "even",
+        "received": [
+          1,
+          2
+        ],
+        "term": "1+1"
+      },
+      {
+        "emitted": [
+          2
+        ],
+        "external": "n(2)",
+        "mark": "even",
+        "received": [
+          2
+        ],
+        "term": "2+0"
+      }
+    ]
+  }
+}
