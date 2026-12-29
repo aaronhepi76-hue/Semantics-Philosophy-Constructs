@@ -38,6 +38,11 @@ tr.even{background:#f0f4ee}
 code{display:block;font:.88em/1.45 monospace;color:#475b59;overflow-wrap:anywhere;margin-top:.36em}
 @media(max-width:520px){
 body{font-size:1.08rem}td,th{font-size:.77rem;padding:.45rem .34rem;overflow-wrap:anywhere;hyphens:auto}
+#p9 table,#p9 tbody,#p9 thead{display:block}
+#p9 tr{display:grid;grid-template-columns:1fr 1.4fr .75fr .75fr}
+#p9 th:first-child{display:none}
+#p9 td:first-child{grid-column:1/-1;background:#e7efeb;font-weight:600}
+#p9 td:not(:first-child),#p9 th{text-align:center;padding:.55rem .13rem}
 h3{font-size:1.35em}nav{font-size:.95rem;padding:1rem}.series{font-size:.67rem}.date{font-size:.82rem}
 }
 @media print{
@@ -198,7 +203,8 @@ th{color:#153b35;background:#eef4ef}section{border:0;padding:0;margin-top:1.9em}
 </ol>
 <p>Two possible source histories are <strong>t s t t a s t a</strong> and <strong>t s t a s t a t</strong>. In these examples the arithmetic sense encountered neither a. It nevertheless determines which a the direction goes with. The order of its results constrains the positions of the other events. It does not send either possible position.</p>
 <h3 id="what-was-made-before-movement">What was made before movement?</h3>
-<p>The integrator calculated which contacts could go together. Its procedure considers the possible histories directly. The preceding short deduction is ours. The motor received the seven positions 3, 8, 6, 12, 11, 15, 18 together with a positive direction, an amount of ten and <strong>entry 4 or entry 7</strong>, before either movement began.</p>
+<p>The integrator calculated which contacts could go together. Its procedure considers the possible histories directly. The preceding short deduction is ours. Before either movement the <strong>rail assembly</strong> received seven positions 3, 8, 6, 12, 11, 15, 18, a positive direction, an amount of ten and <strong>entry 4 or entry 7</strong>. They went to different places. One cell held each position, the offset part took the direction and amount, and the reference register took the entry.</p>
+<p>The <strong>motor</strong> received none of that packet. In the first case it was told to seek 22 after the first release, then 12 after the second. The following table describes what the assembly did.</p>
 <div class="table"><table>
 <thead>
 <tr class="header">
@@ -262,12 +268,13 @@ th{color:#153b35;background:#eef4ef}section{border:0;padding:0;margin-top:1.9em}
 <li>On 10 the second part sees a different input. It must still agree with the unchanged first part.</li>
 </ul>
 <p>So both settings are forced to agree on 11 too. The required act has become impossible. The whole machine still has x and y. Give one part a timely message or change the shutter's physical rule and the impossibility can disappear.</p>
-<p>There is a <a href="#s29" id="r29">general result for any finite number of parts<sup>29</sup></a>. Consider one act, a fixed way of combining settings into an effect and independent new private signals, with every combination possible after every past. The sites controlled together can act jointly. There is no further communication. Allow every local rule of the available inputs. Ignore settings that are indistinguishable in every combination, and sites that cannot affect the outcome.</p>
-<p>Suppose each active site can receive at least one more distinct new signal than it has distinguishable settings. A replacement preserves <strong>every</strong> available earlier use exactly when both conditions hold.</p>
+<p>There is a <a href="#s29" id="r29">general result for any finite number of parts<sup>29</sup></a>. Consider one act, a fixed way of combining settings into an effect and independent new private signals, with every combination possible after every past. The sites controlled together can act jointly. There is no further communication. Allow every local rule of the available inputs. Count two settings at one site as equivalent if exchanging them makes no difference for any combination of settings elsewhere. Call an old group active if at least one site in it can affect the outcome through its setting.</p>
+<p>Suppose each site can receive at least one more distinct new signal than it has distinguishable settings. A replacement preserves <strong>every</strong> available earlier use exactly when both conditions hold.</p>
 <ol type="1">
-<li>The active sites formerly controlled together stay together in some new part. Different groups may merge.</li>
+<li>All the sites in each active old group stay together within a single new part. Different groups may merge.</li>
 <li>That part's retained record determines the old group's record.</li>
 </ol>
+<p>Why the <strong>whole</strong> group? Imagine that only A's setting controls the result. B has just one setting and receives a high or a low signal. When A and B work together, A can copy B's signal. Split them without communication and A cannot do that. B's setting was irrelevant. Its sensitivity mattered.</p>
 <p>Why can a spare signal matter? Ordinary signals can already call for every setting. A spare can require an additional pattern of effects depending on the past or on a signal elsewhere in the old group. A replacement that severed the necessary access can run out of distinct ways to respond. With fewer signals the physical rule can sometimes do the work. The <a href="#s30" id="r30">limits and counterexamples<sup>30</sup></a> matter.</p>
 <p>This describes which effects remain possible with an appropriate fixed rule for each use. Installing the required records, having a single procedure that can manage successive uses and tracing the actual dependence in one run are further problems. A broadcast still readable by a part counts as accessible information even if it extracted only one bit from it.</p>
 <a class="back" href="#topics">Contents ↑</a></section><section id="p7"><h2><small>07</small> Can more experience always settle the matter?</h2><p>Consider a hidden state and two operations, L and R. The state names are visible only to us.</p>
@@ -411,7 +418,8 @@ th{color:#153b35;background:#eef4ef}section{border:0;padding:0;margin-top:1.9em}
 </tbody>
 </table></div>
 <p>The last two cases have the same external source and the same calculation. In both, entry 7 is used in place of the correct 4. Only in the last was a different reference sent to the rail from the one that arrived. The rail was built from the delivered packet. Nothing in it distinguishes those cases. Even a copy of the calculation would be insufficient.</p>
-<p>Restrict a proposed reader to the three earlier columns of numbers. If it has to choose the places to read in advance, all three are necessary. Each neighbouring pair agrees everywhere except at one of them. If those places remain accessible, inspect the calculation first. A 7 leaves the first two rows, so read the digit. A 4 leaves the last two, so read what was sent. Two readings suffice. In either case four different final records can be kept with two bits. This is our deduction for a reader promised just those four cases. The motor has no such promise or access.</p>
+<p>On the promise of <strong>just these four cases</strong>, the sent entry alone settles whether it changed on the way to the rail. The fourth digit alone identifies the physical history here. Neither test works in general.</p>
+<p>Now change the requirement. <strong>Which of the four rows occurred?</strong> Restrict a proposed reader to the digit, calculated entry and sent entry. If it has to choose the places to read in advance, all three are necessary. Each neighbouring pair agrees everywhere except at one of them. If those places remain accessible, inspect the calculation first. A 7 leaves the first two rows, so read the digit. A 4 leaves the last two, so read what was sent. Two readings suffice. In either case four different final records can be kept with two bits. This is our deduction for a reader promised just those four cases. The motor has no such promise or access.</p>
 <p><strong>The practical consequence is to preserve access before closing a route.</strong> A later part can need what was sent, what arrived, or what was actually used. A record of one does not generally replace the others. The <a href="#s40" id="r40">previous withdrawal cases<sup>40</sup></a> also show how a contribution can matter when its arrival changed no immediate answer.</p>
 <p>For a prototype that will later examine its own activity, I would allow a further part to receive selected ordinary signals at the time they occur. The first difficulty is to establish which departures and arrivals could concern the same transmission when several overlap. Supplying ready-paired records would assume that answer. Before adding a new study, compare the permitted order, loss and delay with the <a href="#s41" id="r41">earlier delivery results<sup>41</sup></a>. A change of vocabulary alone would add nothing.</p>
 <p>Whether such a dependence becomes the subject of an explanation or a criticism belongs to a further inquiry. We can build and examine the means of access without attributing that next achievement to this layer.</p>

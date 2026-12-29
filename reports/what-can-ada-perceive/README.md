@@ -143,7 +143,9 @@ Two possible source histories are **t s t t a s t a** and **t s t a s t a t**. I
 
 ### What was made before movement?
 
-The integrator calculated which contacts could go together. Its procedure considers the possible histories directly. The preceding short deduction is ours. The motor received the seven positions 3, 8, 6, 12, 11, 15, 18 together with a positive direction, an amount of ten and **entry 4 or entry 7**, before either movement began.
+The integrator calculated which contacts could go together. Its procedure considers the possible histories directly. The preceding short deduction is ours. Before either movement the **rail assembly** received seven positions 3, 8, 6, 12, 11, 15, 18, a positive direction, an amount of ten and **entry 4 or entry 7**. They went to different places. One cell held each position, the offset part took the direction and amount, and the reference register took the entry.
+
+The **motor** received none of that packet. In the first case it was told to seek 22 after the first release, then 12 after the second. The following table describes what the assembly did.
 
 | Case | First release | Second release |
 | --- | --- | --- |
@@ -215,12 +217,14 @@ Move the memory of x to the second part. Leave y at the first. Each must set its
 
 So both settings are forced to agree on 11 too. The required act has become impossible. The whole machine still has x and y. Give one part a timely message or change the shutter's physical rule and the impossibility can disappear.
 
-There is a [general result for any finite number of parts](../../papers/where-a-reading-has-to-remain.md). Consider one act, a fixed way of combining settings into an effect and independent new private signals, with every combination possible after every past. The sites controlled together can act jointly. There is no further communication. Allow every local rule of the available inputs. Ignore settings that are indistinguishable in every combination, and sites that cannot affect the outcome.
+There is a [general result for any finite number of parts](../../papers/where-a-reading-has-to-remain.md). Consider one act, a fixed way of combining settings into an effect and independent new private signals, with every combination possible after every past. The sites controlled together can act jointly. There is no further communication. Allow every local rule of the available inputs. Count two settings at one site as equivalent if exchanging them makes no difference for any combination of settings elsewhere. Call an old group active if at least one site in it can affect the outcome through its setting.
 
-Suppose each active site can receive at least one more distinct new signal than it has distinguishable settings. A replacement preserves **every** available earlier use exactly when both conditions hold.
+Suppose each site can receive at least one more distinct new signal than it has distinguishable settings. A replacement preserves **every** available earlier use exactly when both conditions hold.
 
-1. The active sites formerly controlled together stay together in some new part. Different groups may merge.
+1. All the sites in each active old group stay together within a single new part. Different groups may merge.
 2. That part's retained record determines the old group's record.
+
+Why the **whole** group? Imagine that only A's setting controls the result. B has just one setting and receives a high or a low signal. When A and B work together, A can copy B's signal. Split them without communication and A cannot do that. B's setting was irrelevant. Its sensitivity mattered.
 
 Why can a spare signal matter? Ordinary signals can already call for every setting. A spare can require an additional pattern of effects depending on the past or on a signal elsewhere in the old group. A replacement that severed the necessary access can run out of distinct ways to respond. With fewer signals the physical rule can sometimes do the work. The [limits and counterexamples](../../papers/what-the-new-input-can-change.md) matter.
 
@@ -304,7 +308,9 @@ I had proposed finding out whether the moving parts could tell that a reference 
 
 The last two cases have the same external source and the same calculation. In both, entry 7 is used in place of the correct 4. Only in the last was a different reference sent to the rail from the one that arrived. The rail was built from the delivered packet. Nothing in it distinguishes those cases. Even a copy of the calculation would be insufficient.
 
-Restrict a proposed reader to the three earlier columns of numbers. If it has to choose the places to read in advance, all three are necessary. Each neighbouring pair agrees everywhere except at one of them. If those places remain accessible, inspect the calculation first. A 7 leaves the first two rows, so read the digit. A 4 leaves the last two, so read what was sent. Two readings suffice. In either case four different final records can be kept with two bits. This is our deduction for a reader promised just those four cases. The motor has no such promise or access.
+On the promise of **just these four cases**, the sent entry alone settles whether it changed on the way to the rail. The fourth digit alone identifies the physical history here. Neither test works in general.
+
+Now change the requirement. **Which of the four rows occurred?** Restrict a proposed reader to the digit, calculated entry and sent entry. If it has to choose the places to read in advance, all three are necessary. Each neighbouring pair agrees everywhere except at one of them. If those places remain accessible, inspect the calculation first. A 7 leaves the first two rows, so read the digit. A 4 leaves the last two, so read what was sent. Two readings suffice. In either case four different final records can be kept with two bits. This is our deduction for a reader promised just those four cases. The motor has no such promise or access.
 
 **The practical consequence is to preserve access before closing a route.** A later part can need what was sent, what arrived, or what was actually used. A record of one does not generally replace the others. The [previous withdrawal cases](../later-contacts/README.md) also show how a contribution can matter when its arrival changed no immediate answer.
 

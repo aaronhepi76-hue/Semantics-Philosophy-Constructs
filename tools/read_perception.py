@@ -153,6 +153,11 @@ tr.even{background:#f0f4ee}
 code{display:block;font:.88em/1.45 monospace;color:#475b59;overflow-wrap:anywhere;margin-top:.36em}
 @media(max-width:520px){
 body{font-size:1.08rem}td,th{font-size:.77rem;padding:.45rem .34rem;overflow-wrap:anywhere;hyphens:auto}
+#p9 table,#p9 tbody,#p9 thead{display:block}
+#p9 tr{display:grid;grid-template-columns:1fr 1.4fr .75fr .75fr}
+#p9 th:first-child{display:none}
+#p9 td:first-child{grid-column:1/-1;background:#e7efeb;font-weight:600}
+#p9 td:not(:first-child),#p9 th{text-align:center;padding:.55rem .13rem}
 h3{font-size:1.35em}nav{font-size:.95rem;padding:1rem}.series{font-size:.67rem}.date{font-size:.82rem}
 }
 @media print{

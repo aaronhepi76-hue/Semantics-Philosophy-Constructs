@@ -118,16 +118,19 @@ def rail(stream, inspect):
 
     receiver = Machine(8)
     stage = "take"
-    motor = None
+    assembly = None
     for line, item in source(stream):
         try:
             action, *args = item.split()
             if action in ("out", "back"):
                 require(not args and stage == action, "expected " + stage)
-                result = motor.move(action)
+                result = assembly.move(action)
                 if inspect:
-                    observed("release", {k: result[k] for k in
-                             ("phase", "reference", "value", "destination", "contact")})
+                    read = {k: result[k] for k in
+                            ("phase", "reference", "value", "destination", "contact")}
+                    read["motor_input"], = [e["incoming"] for e in result["route"]
+                                            if e["part"] == "motor" and e["incoming"]]
+                    observed("release", read)
                 target = result["destination"]
                 print(action, "held" if target is None else target, flush=True)
                 stage = "back" if action == "out" else "end of file"
@@ -144,7 +147,7 @@ def rail(stream, inspect):
                                               missing_allowed=None in partners, conflict=not partners))
                     observed("sent", json.loads(sent))
                 # Only the packet reaches the moving parts.
-                motor = start(sent)
+                assembly = start(sent)
                 del receiver, partners, private, sent
                 stage = "out"
                 continue

@@ -61,11 +61,22 @@ class Rail(Reading):
                     entries=[v for v in old['result'] if v != 'none'],
                     missing_allowed='none' in old['result'], conflict=False)])
                 self.assertEqual(log(inspected, 'release'), [
-                    {key: old['use'][when][key] for key in
-                     ('phase', 'reference', 'value', 'destination', 'contact')}
+                    dict({key: old['use'][when][key] for key in
+                          ('phase', 'reference', 'value', 'destination', 'contact')},
+                         motor_input=next(e['incoming'] for e in old['use'][when]['route']
+                                          if e['part'] == 'motor' and e['incoming']))
                     for when in ('first', 'last')])
                 labels = [line.split()[0] for line in inspected.stderr.splitlines()]
                 self.assertEqual(labels, ['calculation'] * 6 + ['possible', 'sent', 'release', 'release'])
+
+    def test_motor_access(self):
+        a = sample('second')
+        b = a.replace('0'*12+'6'+'0'*19, '0'*11+'6'+'0'*20)
+        self.assertNotEqual(a, b)
+        r, s = [self.successful('rail', '-', '--inspect', stream=t) for t in (a, b)]
+        self.assertNotEqual(log(r, 'sent'), log(s, 'sent'))
+        self.assertEqual(log(r, 'release'), log(s, 'release'))
+        self.assertEqual([e['motor_input'] for e in log(s, 'release')], [['seek', '28'], ['seek', '18']])
 
     def test_no_common_order_required(self):
         for name in ['first', 'second']:
