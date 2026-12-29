@@ -45,6 +45,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Which signal means agreement?](#unlabelled)
 - [What did Ada actually pass on?](#operand)
 - [How can an arithmetic result change where Ada looks?](#without-a-dictionary)
+- [Why keep a report that made no difference?](#later-contacts)
 
 ### Related plans, texts and earlier cases
 
@@ -603,5 +604,15 @@ matching names and places · common type · motor and words · no shared names �
 A third presentation can eliminate whole common types but cannot split the support within one type under independent placements. A single changed return changed installed addresses. The two physical comparisons can disagree separately.
 
 Review if these change — [operand](studies.md#operand), [available-as-a-result](changes.md#available-as-a-result), [unlabelled](studies.md#unlabelled), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first). [without-a-dictionary](../experiments/without-a-dictionary/README.md) · [without-a-dictionary](../reports/without-a-dictionary/README.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md) · [without-shared-names.md](../agenda/without-shared-names.md) · [without-shared-names-test.md](../agenda/without-shared-names-test.md) · [acting.json](../experiments/without-a-dictionary/evidence/acting.json) · [structures.json](../experiments/without-a-dictionary/evidence/structures.json)
+
+## later-contacts
+
+**Why keep a report that made no difference?**
+
+withdraw a view · latent contribution · number of points · depth of local projections · common compatible tests · install and withdraw · blank view · how many live points · without old sources
+
+A continuing recipient can use separate projections after closure. Counting only old points gives sharp bounds that change when late entries can be addressed. With m later parts even identical joint arrangements can require the distinction of 2^m minus one records for withdrawals.
+
+Review if these change — [without-a-dictionary](studies.md#without-a-dictionary), [possible-alignments](changes.md#possible-alignments), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [connected](studies.md#connected), [reach](clarifications.md#reach), [theory-first](clarifications.md#theory-first), [credit](clarifications.md#credit). [later-contacts](../experiments/later-contacts/README.md) · [later-contacts](../reports/later-contacts/README.md) · [after-the-sources-close.md](../papers/after-the-sources-close.md) · [what-a-later-sense-can-use.md](../papers/what-a-later-sense-can-use.md) · [later-contacts.md](../agenda/later-contacts.md) · [later-contacts-test.md](../agenda/later-contacts-test.md) · [access.json](../experiments/later-contacts/evidence/access.json) · [withdraw.json](../experiments/later-contacts/evidence/withdraw.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

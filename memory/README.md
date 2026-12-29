@@ -2,21 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [late-access-informed](checkpoints/late-access-informed.json)
+Latest recorded in this copy · [another-place-informed](checkpoints/another-place-informed.json)
 
-## late-access
+## another-place
 
-**What must survive when a sense joins later?** · active
+**What if there is room for another place?** · active
 
-Separate an unrestricted mathematical test of a correspondence from a change for a part that acts on only one name at a time.
+A blank view can matter if its distinct positions are reachable. The earlier work gave an exhaustive domain to every local contact.
 
-**Last checked** — The common types supporting each whole mapping suffice if later tests are rich enough. Access to old sources and a test of the entire mapping are stronger grants than some recipients have.
+**Last checked** — Identical old acts do not settle what changed. Two points to a blank view made a difference with compatible inputs.
 
-**Next** — Challenge the question, then examine the information needed by an acting part under changing access to later contacts.
+**Next** — Separate the provision of distinct entries from the provision that the current list is complete. Test whether a new connection can be formed when future entries are unknown.
 
-**What would change this** — If the restricted demands are already equivalent to the old ones in every case, or if closed sources cannot support the required changes, revise the scope.
+**What would change this** — If the proposed connection is only an external interpretation, an already supplied point, or a known result with a bigger fixed list, change course.
 
-Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [without-a-dictionary](studies.md#without-a-dictionary), [operand](studies.md#operand), [possible-alignments](changes.md#possible-alignments). [later-contacts.md](../agenda/later-contacts.md) · [without-a-dictionary](../reports/without-a-dictionary/README.md)
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [later-module](studies.md#later-module), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [without-a-dictionary](studies.md#without-a-dictionary), [later-contacts](studies.md#later-contacts), [remaining-contacts](changes.md#remaining-contacts). [another-place.md](../agenda/another-place.md) · [later-contacts](../reports/later-contacts/README.md)
 
 **Return in this order** — [next-candidate](README.md#next-candidate)
 
@@ -37,7 +37,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [distributed](README.md#distributed) | superseded | Use [single-window](README.md#single-window). The proposed concurrency test requires twelve simultaneous direct workers in a single window. |
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
-| [next-candidate](README.md#next-candidate) | paused | Consolidate the automatic layer, an actual machine, the interpretation and the limits of generality. |
+| [next-candidate](README.md#next-candidate) | paused | Consolidate the automatic layer, what remains provided, an actual machine, and the limits of generality. |
 
 ## Return history
 
@@ -148,6 +148,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [places-return](checkpoints/places-return.json) → [next-candidate](README.md#next-candidate). Independent placements can act jointly by restricting the common type. We supplied the kind of connection and the means of using it.
 - [late-access-open](checkpoints/late-access-open.json) → [late-access](README.md#late-access). Separate an unrestricted mathematical test of a correspondence from a change for a part that acts on only one name at a time.
 - [late-access-informed](checkpoints/late-access-informed.json) → [late-access](README.md#late-access). Reported what sharing a law permits, the weaker count that also fits the two main cases and the limits of that count.
+- [later-checked](checkpoints/later-checked.json) → [late-access](README.md#late-access). Verified both scopes of the comparisons and the new study. Other outstanding work remains independent.
+- [later-return](checkpoints/later-return.json) → [next-candidate](README.md#next-candidate). Partial access can still reveal a complete arrangement. Particular histories must be retained for later withdrawals even if present directions agree.
+- [another-place-open](checkpoints/another-place-open.json) → [another-place](README.md#another-place). A blank view can matter if its distinct positions are reachable. The earlier work gave an exhaustive domain to every local contact.
+- [another-place-informed](checkpoints/another-place-informed.json) → [another-place](README.md#another-place). Reported the necessity under withdrawals, the scope correction to the simultaneous point count and the effect of a blank part.
 
 ## survey
 
@@ -255,7 +259,7 @@ The new receiver and the table reader both have a supplied list of possible conn
 
 **Last checked** — Read reports/one-or-two/Read.html and Read.pdf pages 3–5 and 8–11. A further use can fail while all ordinary comparisons survive. The table answers a later selection and needs different information for later reports. The new reader was built separately.
 
-**Next** — Consolidate the automatic layer, an actual machine, the interpretation and the limits of generality.
+**Next** — Consolidate the automatic layer, what remains provided, an actual machine, and the limits of generality.
 
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
@@ -404,5 +408,11 @@ Review if these change — [reach](clarifications.md#reach), [next-candidate](RE
 **Completed** · How can a contact in one vocabulary make a new use of another?. Independent placements can act jointly by restricting the common type. We supplied the kind of connection and the means of using it.
 
 Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [unlabelled](studies.md#unlabelled), [operand](studies.md#operand), [available-as-a-result](changes.md#available-as-a-result). [without-shared-names.md](../agenda/without-shared-names.md) · [operand](../reports/operand/README.md)
+
+## late-access
+
+**Completed** · What must survive when a sense joins later?. Partial access can still reveal a complete arrangement. Particular histories must be retained for later withdrawals even if present directions agree.
+
+Review if these change — [reach](clarifications.md#reach), [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [joint-access](changes.md#joint-access), [later-module](studies.md#later-module), [connected](studies.md#connected), [roles](clarifications.md#roles), [theory-first](clarifications.md#theory-first), [without-a-dictionary](studies.md#without-a-dictionary), [operand](studies.md#operand), [possible-alignments](changes.md#possible-alignments). [later-contacts.md](../agenda/later-contacts.md) · [without-a-dictionary](../reports/without-a-dictionary/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

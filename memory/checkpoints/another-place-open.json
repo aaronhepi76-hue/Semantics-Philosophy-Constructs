@@ -1,0 +1,43 @@
+{
+  "id": "another-place-open",
+  "parents": [
+    "later-return"
+  ],
+  "action": "pause",
+  "note": "A blank view can matter if its distinct positions are reachable. The earlier work gave an exhaustive domain to every local contact.",
+  "focus": "another-place",
+  "returns": [
+    "next-candidate"
+  ],
+  "updates": {
+    "next-candidate": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Consolidate the automatic layer, what remains provided, an actual machine, and the limits of generality."
+    },
+    "another-place": {
+      "title": "What if there is room for another place?",
+      "why": "A blank view can matter if its distinct positions are reachable. The earlier work gave an exhaustive domain to every local contact.",
+      "state": "active",
+      "last": "Identical old acts do not settle what changed. Two points to a blank view made a difference with compatible inputs.",
+      "next": "Separate the provision of distinct entries from the provision that the current list is complete. Test whether a new connection can be formed when future entries are unknown.",
+      "test": "If the proposed connection is only an external interpretation, an already supplied point, or a known result with a bigger fixed list, change course.",
+      "depends": [
+        "reach",
+        "next-candidate",
+        "one-machine",
+        "later-module",
+        "roles",
+        "theory-first",
+        "without-a-dictionary",
+        "later-contacts",
+        "remaining-contacts"
+      ],
+      "refs": [
+        "agenda/another-place.md",
+        "reports/later-contacts/README.md"
+      ]
+    }
+  },
+  "told": []
+}

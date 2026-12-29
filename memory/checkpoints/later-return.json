@@ -1,0 +1,20 @@
+{
+  "id": "later-return",
+  "parents": [
+    "later-checked"
+  ],
+  "action": "resume",
+  "note": "Partial access can still reveal a complete arrangement. Particular histories must be retained for later withdrawals even if present directions agree.",
+  "focus": "next-candidate",
+  "returns": [],
+  "updates": {
+    "late-access": {
+      "state": "done",
+      "last": "Partial access can still reveal a complete arrangement. Particular histories must be retained for later withdrawals even if present directions agree."
+    },
+    "next-candidate": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

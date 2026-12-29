@@ -45,6 +45,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A comparison can be used before its signal convention is settled](#without-a-labelled-pair)
 - [A relation in the record need not have been an earlier signal](#available-as-a-result)
 - [An added return can change the destination without naming a single old place](#possible-alignments)
+- [Which earlier differences can change a later act?](#remaining-contacts)
 
 ## level
 
@@ -619,5 +620,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The earlier constructions of explicit links and the distinction between possibility and a usable result remain. No unique meaning or physical identity follows from structural agreement.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [private-terms](README.md#private-terms), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered), [without-a-dictionary](studies.md#without-a-dictionary). [without-a-dictionary](../reports/without-a-dictionary/README.md) · [without-a-dictionary.md](../papers/without-a-dictionary.md) · [acting.json](../experiments/without-a-dictionary/evidence/acting.json)
+
+## remaining-contacts
+
+**Which earlier differences can change a later act?** · qualified
+
+**Earlier** — Adding an independent presentation can eliminate whole types. What matters for later use depended on potentially very rich tests of a record.
+
+**Current reading** — Restricted points and single directions expose different amounts. A receiver keeps local information for later combinations. Even one joint arrangement can require many different retained states under selective withdrawals. The old-pair counts cease to apply when later entries are themselves reachable.
+
+**Why** — With six places four simultaneous compatible old points can be necessary. A direction using a late name distinguishes the same pair after two. Distinct entries in a blank view permit a new inequality. Removing the same parts can expose earlier differences while current complete matches agree.
+
+**Keep** — The bounds survive on the stated old vocabulary. Automatically responding to a withdrawal does not supply the criticism that motivated one. The new construction assumed each view lists all places.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [late-access](README.md#late-access), [later-contacts](studies.md#later-contacts), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [later-contacts](../reports/later-contacts/README.md) · [after-the-sources-close.md](../papers/after-the-sources-close.md) · [what-a-later-sense-can-use.md](../papers/what-a-later-sense-can-use.md) · [access.json](../experiments/later-contacts/evidence/access.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
