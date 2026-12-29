@@ -4,7 +4,7 @@
 
 ## When a new sense arrives after the old ones close
 
-[Scope and decision](later-contacts.md) · [What a single act can expose](../papers/after-the-sources-close.md) · [Construction and limits](../papers/what-a-later-sense-can-use.md) · [Refutations and controls](later-contacts-test.md)
+[Scope and decision](later-contacts.md) · [What a single act can expose](../papers/after-the-sources-close.md) · [Construction and limits](../papers/what-a-later-sense-can-use.md) · [Refutations and controls](later-contacts-test.md) · [What happened](../reports/later-contacts/README.md)
 
 ## Can a third sense change how two others are related?
 

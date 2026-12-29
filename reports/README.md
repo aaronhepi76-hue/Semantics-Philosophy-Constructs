@@ -4,6 +4,8 @@
 
 ## From a reading to a later use
 
+[**Why keep a report that made no difference?**](later-contacts/README.md) · [Try the continuing receiver](../experiments/later-contacts/README.md)
+
 [**Does the earlier challenge change the research?**](workflow-review/README.md) Compare decisions before and after the change. [Portable workflow](../workflow/START-HERE.md) · [Short review](../workflow/REVIEW.md)
 
 [**How can an arithmetic result change where Ada looks?**](without-a-dictionary/README.md) The movement, the utterance and the returned calculation share no place names. [Working example](../experiments/without-a-dictionary/README.md)

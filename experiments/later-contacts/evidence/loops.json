@@ -1,0 +1,124 @@
+{
+  "loops": [
+    {
+      "n": 3,
+      "before_each": 6,
+      "full": 4,
+      "dropped": 6,
+      "tests": 34,
+      "reverse_only": 6,
+      "conflicts": 9,
+      "common_differences": 4,
+      "first_conflict": 1,
+      "first_difference": 1,
+      "first_common_difference": 1
+    },
+    {
+      "n": 4,
+      "before_each": 24,
+      "full": 20,
+      "dropped": 24,
+      "tests": 209,
+      "reverse_only": 38,
+      "conflicts": 24,
+      "common_differences": 16,
+      "first_conflict": 2,
+      "first_difference": 2,
+      "first_common_difference": 2
+    },
+    {
+      "n": 5,
+      "before_each": 120,
+      "full": 108,
+      "dropped": 120,
+      "tests": 1546,
+      "reverse_only": 258,
+      "conflicts": 98,
+      "common_differences": 72,
+      "first_conflict": 2,
+      "first_difference": 2,
+      "first_common_difference": 3
+    },
+    {
+      "n": 6,
+      "before_each": 720,
+      "full": 684,
+      "dropped": 720,
+      "tests": 13327,
+      "reverse_only": 1815,
+      "conflicts": 372,
+      "common_differences": 324,
+      "first_conflict": 3,
+      "first_difference": 3,
+      "first_common_difference": 4,
+      "witnesses": [
+        {
+          "points": {
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "name": 3,
+          "full": "conflict",
+          "dropped": 3
+        },
+        {
+          "points": {
+            "1": 1,
+            "2": 2,
+            "4": 4,
+            "5": 5
+          },
+          "name": 3,
+          "full": 6,
+          "dropped": "open"
+        },
+        {
+          "points": {
+            "4": 1
+          },
+          "name": 3,
+          "full": "open",
+          "dropped": "open"
+        }
+      ]
+    }
+  ],
+  "leaves": {
+    "centre": 9,
+    "matches_each": 576,
+    "comparisons": [
+      {
+        "left": "1234",
+        "right": "1256",
+        "common_tests": 882,
+        "differences": 0,
+        "single_points_invalidating_one": 32
+      },
+      {
+        "left": "1256",
+        "right": "1237",
+        "common_tests": 882,
+        "differences": 0,
+        "single_points_invalidating_one": 32
+      },
+      {
+        "left": "1234",
+        "right": "1237",
+        "common_tests": 10658,
+        "differences": 5856,
+        "single_points_invalidating_one": 16,
+        "witness": {
+          "points": {
+            "1": 1,
+            "2": 2,
+            "3": 3
+          },
+          "name": 4,
+          "left": 4,
+          "right": "open"
+        }
+      }
+    ]
+  }
+}

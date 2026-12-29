@@ -108,6 +108,7 @@ JOBS = {
     'unlabelled': rows('records', 'damage', 'readers'),
     'operand': rows('copies', 'idle', 'vectors', 'exercise'),
     'without-a-dictionary': rows('structures', 'acting'),
+    'later-contacts': rows('bounds', 'loops', 'checking', 'withdraw', 'route'),
 }
 
 
@@ -115,11 +116,17 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
-        if name in ('unlabelled', 'operand', 'without-a-dictionary'):
+        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts'):
             source = Path('one-machine/evidence/host.py')
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(STUDIES / source, target)
+        if name == 'later-contacts':
+            for filename in ('parts.py', 'contacts.py'):
+                source = Path('without-a-dictionary/evidence') / filename
+                target = directory.parent / source
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(STUDIES / source, target)
         if name == 'one-or-two':
             # Pinned prior relay and contrast. The new circuit checks both identities.
             for item in ('unpaired-pulses/evidence/relay.py', 'continuity/evidence/receiving.py'):

@@ -1,0 +1,119 @@
+{
+  "arbitrary": [
+    {
+      "n": 1,
+      "points": 0,
+      "sets_recovered": 2
+    },
+    {
+      "n": 2,
+      "points": 0,
+      "sets_recovered": 4
+    },
+    {
+      "n": 3,
+      "points": 1,
+      "sets_recovered": 64
+    }
+  ],
+  "parity": [
+    {
+      "n": 3,
+      "core": 3,
+      "matches_each": 3,
+      "point_sets": 10,
+      "differing_sets": 9,
+      "first_difference": 1,
+      "witness": "0->0 gives 1->1 (even), 1->2 (odd)"
+    },
+    {
+      "n": 4,
+      "core": 4,
+      "matches_each": 12,
+      "point_sets": 89,
+      "differing_sets": 72,
+      "first_difference": 2,
+      "witness": "0->0, 1->1 gives 2->2 (even), 2->3 (odd)"
+    },
+    {
+      "n": 5,
+      "core": 5,
+      "matches_each": 60,
+      "point_sets": 826,
+      "differing_sets": 600,
+      "first_difference": 3,
+      "witness": "0->0, 1->1, 2->2 gives 3->3 (even), 3->4 (odd)"
+    },
+    {
+      "n": 6,
+      "core": 6,
+      "matches_each": 360,
+      "point_sets": 8287,
+      "differing_sets": 5400,
+      "first_difference": 4,
+      "witness": "0->0, 1->1, 2->2, 3->3 gives 4->4 (even), 4->5 (odd)"
+    }
+  ],
+  "partial_movements": [
+    {
+      "n": 1,
+      "points": 0,
+      "pairs_recovered": 4,
+      "distinct_sets": 1
+    },
+    {
+      "n": 2,
+      "points": 0,
+      "pairs_recovered": 81,
+      "distinct_sets": 4
+    },
+    {
+      "n": 3,
+      "points": 1,
+      "pairs_recovered": 4096,
+      "distinct_sets": 64
+    }
+  ],
+  "orientations": [
+    {
+      "arity": 1,
+      "n": 3,
+      "core": 3,
+      "matches_each": 3,
+      "point_sets": 10,
+      "differing_sets": 9,
+      "first_difference": 1,
+      "witness": "0->0 gives 1->1 (even), 1->2 (odd)"
+    },
+    {
+      "arity": 1,
+      "n": 5,
+      "core": 3,
+      "matches_each": 6,
+      "point_sets": 26,
+      "differing_sets": 9,
+      "first_difference": 1,
+      "witness": "0->0 gives 1->1 (even), 1->2 (odd)"
+    },
+    {
+      "arity": 2,
+      "n": 4,
+      "core": 4,
+      "matches_each": 12,
+      "point_sets": 89,
+      "differing_sets": 72,
+      "first_difference": 2,
+      "witness": "0->0, 1->1 gives 2->2 (even), 2->3 (odd)"
+    },
+    {
+      "arity": 2,
+      "n": 6,
+      "core": 4,
+      "matches_each": 24,
+      "point_sets": 487,
+      "differing_sets": 72,
+      "first_difference": 2,
+      "witness": "0->0, 1->1 gives 2->2 (even), 2->3 (odd)"
+    }
+  ]
+}

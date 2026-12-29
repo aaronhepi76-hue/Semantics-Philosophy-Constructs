@@ -1,0 +1,262 @@
+{
+  "paths": [
+    {
+      "first": 0,
+      "withdraw_first": false,
+      "acts": [
+        [
+          "open",
+          "open",
+          "open"
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          "conflict",
+          "conflict",
+          "conflict"
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          "open",
+          "open",
+          "open"
+        ]
+      ]
+    },
+    {
+      "first": 0,
+      "withdraw_first": true,
+      "acts": [
+        [
+          "open",
+          "open",
+          "open"
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          "conflict",
+          "conflict",
+          "conflict"
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          "open",
+          "open",
+          "open"
+        ]
+      ]
+    },
+    {
+      "first": 1,
+      "withdraw_first": false,
+      "acts": [
+        [
+          "open",
+          "open",
+          "open"
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          "conflict",
+          "conflict",
+          "conflict"
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          "open",
+          "open",
+          "open"
+        ]
+      ]
+    },
+    {
+      "first": 1,
+      "withdraw_first": true,
+      "acts": [
+        [
+          "open",
+          "open",
+          "open"
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          "conflict",
+          "conflict",
+          "conflict"
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          "open",
+          "open",
+          "open"
+        ]
+      ]
+    }
+  ],
+  "cases": 32,
+  "equal_reading": 16,
+  "examples": [
+    {
+      "setting": 0,
+      "colours": "010",
+      "before": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "altered": [
+        [
+          0,
+          "0"
+        ],
+        [
+          2,
+          "0"
+        ]
+      ],
+      "late_direction": 1,
+      "withheld_X": [
+        [
+          0,
+          "0"
+        ],
+        [
+          "absent",
+          null
+        ]
+      ],
+      "restored": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "update_held": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "update_installed": [
+        [
+          "open",
+          null
+        ],
+        [
+          "open",
+          null
+        ]
+      ]
+    },
+    {
+      "setting": 0,
+      "colours": "011",
+      "before": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "altered": [
+        [
+          0,
+          "0"
+        ],
+        [
+          2,
+          "1"
+        ]
+      ],
+      "late_direction": 1,
+      "withheld_X": [
+        [
+          0,
+          "0"
+        ],
+        [
+          "absent",
+          null
+        ]
+      ],
+      "restored": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "update_held": [
+        [
+          0,
+          "0"
+        ],
+        [
+          1,
+          "1"
+        ]
+      ],
+      "update_installed": [
+        [
+          "open",
+          null
+        ],
+        [
+          "open",
+          null
+        ]
+      ]
+    }
+  ]
+}

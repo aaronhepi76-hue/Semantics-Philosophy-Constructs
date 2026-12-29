@@ -1,0 +1,80 @@
+[
+  {
+    "later_parts": 1,
+    "histories": 2,
+    "pairs_separated": 1,
+    "even_with_equal_totals": 0,
+    "different_retained_nonempty": 1,
+    "joint_arrangements_nonempty": 1,
+    "comparisons": 6,
+    "cells": 32
+  },
+  {
+    "later_parts": 2,
+    "histories": 4,
+    "pairs_separated": 6,
+    "even_with_equal_totals": 1,
+    "different_retained_nonempty": 3,
+    "joint_arrangements_nonempty": 1,
+    "comparisons": 24,
+    "cells": 256,
+    "responses_keeping_just_one": {
+      "00": [
+        "open",
+        "open"
+      ],
+      "01": [
+        "open",
+        "P"
+      ],
+      "10": [
+        "P",
+        "open"
+      ],
+      "11": [
+        "P",
+        "P"
+      ]
+    }
+  },
+  {
+    "later_parts": 3,
+    "histories": 8,
+    "pairs_separated": 28,
+    "even_with_equal_totals": 6,
+    "different_retained_nonempty": 7,
+    "joint_arrangements_nonempty": 1,
+    "comparisons": 88,
+    "cells": 1504
+  },
+  {
+    "later_parts": 4,
+    "histories": 16,
+    "pairs_separated": 120,
+    "even_with_equal_totals": 27,
+    "different_retained_nonempty": 15,
+    "joint_arrangements_nonempty": 1,
+    "comparisons": 288,
+    "cells": 7104
+  },
+  {
+    "later_parts": 5,
+    "histories": 32,
+    "pairs_separated": 496,
+    "even_with_equal_totals": 110,
+    "different_retained_nonempty": 31,
+    "joint_arrangements_nonempty": 1,
+    "comparisons": 864,
+    "cells": 28928
+  },
+  {
+    "later_parts": 6,
+    "histories": 64,
+    "pairs_separated": 2016,
+    "even_with_equal_totals": 430,
+    "different_retained_nonempty": 63,
+    "joint_arrangements_nonempty": 1,
+    "comparisons": 2432,
+    "cells": 105984
+  }
+]

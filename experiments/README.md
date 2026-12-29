@@ -6,6 +6,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## From a reading to its later use
 
+[**Why keep a report that changed nothing?**](later-contacts/README.md) [Try an arrival, a point, or a withdrawal](later-contacts/evidence/demo.py) · [What must survive](../papers/what-a-later-sense-can-use.md)
+
 [**Can a calculation change where a word leads?**](without-a-dictionary/README.md) Run [the three inputs](without-a-dictionary/evidence/demo.py) or examine [the independent computations](without-a-dictionary/evidence/structures.json).
 
 [**What did the next part receive?**](operand/README.md) Try [five arrangements](operand/evidence/demo.py) and check the [stored entries and their uses](operand/evidence/exercise.json).

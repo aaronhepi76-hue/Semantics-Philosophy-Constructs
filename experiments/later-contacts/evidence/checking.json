@@ -1,0 +1,136 @@
+{
+  "exhaustive": {
+    "cases": 4096,
+    "one_direction": {
+      "open": 35,
+      "0": 161,
+      "1": 161,
+      "conflict": 3739
+    },
+    "comparisons": 17408,
+    "cells": 66560
+  },
+  "mixtures": [
+    {
+      "n": 1,
+      "arities": [],
+      "max_points": 2,
+      "depth": 0,
+      "types": 1,
+      "comparisons": 10,
+      "cells": 30
+    },
+    {
+      "n": 2,
+      "arities": [],
+      "max_points": 3,
+      "depth": 0,
+      "types": 1,
+      "comparisons": 13,
+      "cells": 96
+    },
+    {
+      "n": 3,
+      "arities": [
+        0
+      ],
+      "max_points": 2,
+      "depth": 1,
+      "types": 1,
+      "comparisons": 10,
+      "cells": 90
+    },
+    {
+      "n": 2,
+      "arities": [
+        0,
+        1,
+        2
+      ],
+      "max_points": 3,
+      "depth": 1,
+      "types": 64,
+      "comparisons": 832,
+      "cells": 6144
+    },
+    {
+      "n": 3,
+      "arities": [
+        1
+      ],
+      "max_points": 1,
+      "depth": 2,
+      "types": 7,
+      "comparisons": 63,
+      "cells": 504
+    },
+    {
+      "n": 4,
+      "arities": [
+        1
+      ],
+      "max_points": 3,
+      "depth": 2,
+      "types": 19,
+      "comparisons": 247,
+      "cells": 3648
+    }
+  ],
+  "orientation": [
+    {
+      "arity": 1,
+      "types_admitted": 1,
+      "identical_at": 1,
+      "distinct_at": 2,
+      "points": 1,
+      "final": [
+        1,
+        2
+      ]
+    },
+    {
+      "arity": 2,
+      "types_admitted": 1,
+      "identical_at": 2,
+      "distinct_at": 3,
+      "points": 2,
+      "final": [
+        2,
+        3
+      ]
+    }
+  ],
+  "within_type": {
+    "responses": {
+      "112": 0,
+      "002": 1
+    },
+    "comparisons": 12
+  },
+  "crossings": {
+    "n": 6,
+    "depth": 2,
+    "common_type_supplied": true,
+    "point_indices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "outcomes_at_2": [
+      [
+        "open",
+        "open",
+        "open",
+        5
+      ],
+      [
+        "open",
+        "open",
+        "open",
+        "open"
+      ]
+    ]
+  },
+  "rejected": 10
+}
