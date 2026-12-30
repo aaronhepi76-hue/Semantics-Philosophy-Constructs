@@ -491,3 +491,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Transfer · a38094b | Missed | B=X=S and r_A=0. K successes only at A versus only elsewhere force opposite signs of unbounded size on A. A single fixed binary response cannot encode zero and change on interception in both. |
 | History recorder · 972e66f | Missed | Opportunities 10, receipts 11 versus 01. Every omission answer agrees. Only receipt membership after the last zero is needed for single omissions. |
 | Delayed use · c32bed6 | Missed | S, ?A, J?S, S, V?A, V?A, J?S then SJ, (JC)^(m−1), S, S?J. Two marked reads suffice for delayed substitution alone. |
+| Actual route · 0f19cbe | Caught | m=3. One A receipt, no activities. Remove S at K in an earlier IV. J changes from −1/3 to −4/3 and stays quiet. |
+| Actual route · 0f19cbe | Missed | The first J read has the same predecessor S, but every successful omission differs earlier at S. |
+| Actual route · 0f19cbe | Missed | One A receipt, no activities. Omit the last J repair on the intact copy. A later empty cycle permits J's first response. |
+| Actual route · 0f19cbe | Missed | m=3, one empty cycle. Without the final completion K's input on S rises by 36. A later empty cycle permits K's first response. |
