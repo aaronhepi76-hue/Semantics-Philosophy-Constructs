@@ -331,3 +331,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which arrival · eec8673 | Caught | 0101, orders 1324 and 2314. Anonymous 0 then 1 from places 1,3 versus 3,1. Opposite values at 3. All unrestricted distinct-place disclosure sequences see only the common counts. |
 | Which arrival · eec8673 | Caught | Earlier two-sample proposal. A stable known second zero and reports 0,1 can settle the first report even with reuse. Unrun. |
 | Which arrival · eec8673 | Missed | In order 1324 alone, an anonymous 0 at 1 or 2 changes the addressed job at 3. |
+| Anonymous reports proposal · 2d0e0be | Caught | At entry a = p suffices for possible settlement under arbitrary advancing intervals. Append U − a copies of [a+1,U]. |

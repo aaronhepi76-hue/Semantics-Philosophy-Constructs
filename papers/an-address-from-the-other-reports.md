@@ -14,7 +14,7 @@ Return to the [eight earlier arrivals](a-grouping-made-before-use.md). Of the fo
 2. They use up both zeros for A's kind. A must have a one.
 3. So the first zero belongs to **B**. It is still impossible to tell which of the last two belonged to C.
 
-Change only the last two readings to ones. They exhaust the ones for A's kind. Now the first zero belongs to **A**. Change them to 0 and 1. Both possibilities remain. None of the reports places itself by its own timing. In the first case, B could already be identified on receipt 3 **if** the second zero were then inevitable. It is not. A second return from C or D might never come. At the third receipt both assignments of the first two still fit.
+Change only the last two readings to ones. They exhaust the ones for A's kind. Now the first zero belongs to **A**. Change them to 0 and 1. Both possibilities remain. None of the reports places itself by its own timing. At receipt 3 a second return from C or D need never come. Both assignments of the first two still fit.
 
 Here is the entire local preparation.
 

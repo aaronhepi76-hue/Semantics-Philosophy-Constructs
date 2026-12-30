@@ -16,7 +16,7 @@ After the second, the first could still belong to B. The third changes this. The
 
 This is possible on one local count. Record the earlier contacts at 0, 2, 3. Permit delays from 4 through 7 inclusive. Receive at 6, 8, 9. Move the middle receipt to 7. It can now concern A as well. Both A,B,C and B,A,C in receipt order fit. The external origin may stay A in both trials.
 
-There is a stronger claim. Under the conditions below, when an initially ambiguous report comes in, **there is already only one place that could ever become its sole remaining address**. A device can calculate this place when the report arrives. It would be a mistake to use it as settled then. It may even be the wrong place.
+There is a stronger claim. Under the conditions below, when an initially ambiguous report comes in, **there is already at most one place that could ever become its sole remaining address**. A device can calculate this place when the report arrives. It would be a mistake to use it as settled then. It may even be the wrong place. For AB, AB neither report can ever be placed individually. Their places can always be exchanged.
 
 ## What is given?
 
@@ -63,6 +63,17 @@ Here is an exact rule for delaying use, requiring neither the later lists in adv
 These reports s through k need the whole interval from a + 1 through Uₖ. Thus they settle the old report at a. Conversely, if bₜ falls to a, some s > t has Lₛ = a + 1 and qₛ = Lₛ. Expanding q shows that Uₖ − (k − s) = Lₛ for some k ≥ s. This gives precisely the equality above. A previous later report with the same left end would have to fit in that very interval as well, which is impossible. It suffices to watch the first such s. A skip past a + 1 before encountering it rules out any later resolution under the same law. When an input conflicts, report conflict separately. There is no assignment left.
 
 So a receiver for this particular job can maintain the most recent forward equality, the current p and count, and for each report its a, its first s if any and whether release is possible. Its measure of delay belongs to the **supplied** sense. The earlier place and the change that makes it usable can be formed at distinct stages of processing. How they affect another operation is an additional question.
+
+## Could any later record settle it?
+
+**There is a single feasible continuation that eliminates every current possibility that any continuation could ever eliminate.** Here allow arbitrary further advancing intervals, or the stated physical delay law with unrestricted omissions, distinct integer early ticks, one return per tick and no further restriction on eligible future ticks. Keep n fixed. In particular, allow lists with just one place. This is a statement about possible inputs to a receiver. It gives Ada no means to procure them.
+
+Stop at any feasible prefix of m ≥ 1 reports. Cut every current list off just after place pₘ. The assignments left by this cut are exactly the assignments that remain possible under **every** feasible continuation.
+
+1. Take any feasible continuation and sort a witness for the whole record. The first m in this sorted witness cannot end before pₘ. All future reports therefore use places above pₘ. Replace the entire prefix by **any** assignment that fits the cut. Leave the future as it was. This proves survival, including for an unsorted earlier assignment.
+2. Conversely append one report for each i from pₘ + 1 through n with list [i,n]. This is a permitted sequence of advancing ends. In the physical case append them instead at each of those places' last legal ticks. They occur strictly after the current tick since place pₘ is still in range and early ticks are distinct. Each new report can use its own place, and no place earlier than that. The prefix p witnesses feasibility. The new reports between them have to take **all** places above pₘ. If there are no such places, the empty continuation suffices.
+
+At the instant a report t arrives, the cut is just after pₜ. The permanently possible places for this report then run exactly from aₜ to pₜ. The proof of attainment above uses nothing higher on that prefix. **It can ever become settled if and only if aₜ = pₜ** under these permissions. A future in which this happens need never occur. If other observations later become available, if earlier records can still be added or if only some future timings are allowed, the claim requires fresh examination. In particular a newly supplied observation might distinguish even two assignments that survive this cut.
 
 ## Keeping the target, clock and report count the same
 
