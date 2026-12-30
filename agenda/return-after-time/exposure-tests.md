@@ -1,0 +1,8 @@
+# Checks on the length of an exposure
+
+30 December 2026 · Additions after review of [the one-exposure proposal](one-probe.md) at cd7a9d5. The interval calculation preceded that review. The new pulse tests are prospective.
+
+* Try the individual two-contact test over the entire family t∈(0,1] except the point of exact equality, capping the factor at 1. For all four sites the initial signs should remain independent of t, so one contact still cannot do it.
+* Check the three-contact common test and small deviations in its gap factor. For a single gap in a fixed three-contact test, the only decisive contrast should be B on C or its complement. A forced group can shift it by −2, −1/2, 0 or +1. The cue just before the final read restricts that last update to 0, −2 or 1. Cancelling the common value at t₀ should force the shift −2, then the gap, then +1. Verify all feasible pulse sets and gap positions.
+* Even on the first open interval alone try to defeat a single two-contact test at t=23/50 and 473/1000. Enumerate all sixteen possible common first pulse sets. Give the second contact access to any intermediate site. At each fixed t, partition possible preceding retention factors by every second-response zero. Check both boundaries and open cells. Test the two fixed factors 1000/1279 and 500/643, each followed by ABC and ?B. The menu should cover that entire first interval. It cannot cover a punctured neighbourhood of t₀. A menu means separate fresh copies, not successive tests on one changed state.
+* The four ordinary boundaries should be exposed by SB=−3/2, BA=1, BA=1 and CS=2. Check a physical separating sequence at each. A zero must agree with another zero to preserve both sign tests.
