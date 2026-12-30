@@ -30,7 +30,7 @@
 
 [Prior signal study](reading-a-use/comparisons.md) · [What a substitution misses](reading-a-use/shorter.md) · [A real omission](reading-a-use/actual.md) · [Without a separate relay](reading-a-use/small-actual.md) · [Results](../reports/reading-a-use/README.md)
 
-[Placing the waits](return-after-time/question.md) · [Strict comparison under examination](return-after-time/strict.md) · [Minimum before comparing the waits](return-after-time/minimum.md) · [Exact and observable equality](return-after-time/robust.md) · [Challenges](return-after-time/tests.md)
+[Placing the waits](return-after-time/question.md) · [Strict comparison under examination](return-after-time/strict.md) · [Minimum before comparing the waits](return-after-time/minimum.md) · [Exact and observable equality](return-after-time/robust.md) · [Challenges](return-after-time/tests.md) · [Follow-up ranges](return-after-time/stability.md) · [One common exposure](return-after-time/one-probe.md) · [Further tests](return-after-time/exposure-tests.md) · [Report](../reports/return-after-time/README.md)
 
 ## From an earlier response to its later uses
 

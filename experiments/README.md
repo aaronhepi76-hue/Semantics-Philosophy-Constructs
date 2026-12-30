@@ -8,6 +8,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## What does one more square change?
 
+[The separate comparison on the changing field](wait-placement/README.md) · [Reorder the waits](../reports/return-after-time/Waits.html) · [When further contacts can tell](../papers/where-the-waits-fall.md)
+
 [Joint releases after seeing two pictures](joint-releases/README.md) · [Change the active signals](../reports/visible-catalogues/Together.html) · [The smallest additional record](../papers/when-all-the-single-answers-agree.md)
 
 [Can one reading force a direction?](field-of-view/README.md) · [Two uses of one result](../reports/field-of-view/Which-way.html) · [When endpoints suffice](../papers/how-much-of-the-picture.md)

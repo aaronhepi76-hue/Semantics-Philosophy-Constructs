@@ -1,0 +1,406 @@
+{
+  "alphabet": [
+    "1/5",
+    "1/4",
+    "3/10",
+    "1/3",
+    "10/21",
+    "1/2",
+    "2/3",
+    "3/4",
+    "10/11",
+    "1"
+  ],
+  "entries": [
+    "AB",
+    "AC",
+    "AS",
+    "BC",
+    "BS",
+    "CS"
+  ],
+  "examples": {
+    "different_earlier_pulses": {
+      "K": [
+        4,
+        5
+      ],
+      "R": [
+        3,
+        5
+      ],
+      "lists": [
+        "2/5 1 5/7 7/9 9/10 10/11 11/20",
+        "4/5 1 1 1 5/34 17/20 1"
+      ],
+      "opposite": true,
+      "same_intact_pulses": false,
+      "sums": [
+        "47/20",
+        "1",
+        "1/2"
+      ],
+      "table": [
+        "13/5",
+        "5/2",
+        "49/10",
+        "18/5",
+        "43/10",
+        "1/10"
+      ],
+      "ties": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "late": {
+      "K": [
+        7,
+        8
+      ],
+      "R": [
+        7,
+        7
+      ],
+      "lists": [
+        "1 1 1 1 1 1 1/5 3/10 1 10/11",
+        "1 1 1 1 1 1 3/10 1/5 10/11 1"
+      ],
+      "opposite": true,
+      "same_intact_pulses": true,
+      "sums": [
+        "133/55",
+        "10/11",
+        "18/55"
+      ],
+      "table": [
+        "281/110",
+        "5/2",
+        "272/55",
+        "381/110",
+        "251/55",
+        "3/55"
+      ],
+      "ties": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "no_crossing": {
+      "K": [
+        null,
+        null
+      ],
+      "R": [
+        null,
+        null
+      ],
+      "lists": [
+        "1 1/2 1",
+        "2/3 1 3/4"
+      ],
+      "opposite": false,
+      "same_intact_pulses": true,
+      "sums": [
+        "3/2",
+        "0",
+        "3/2"
+      ],
+      "table": [
+        "11/4",
+        "9/4",
+        "4",
+        "11/4",
+        "2",
+        "1/2"
+      ],
+      "ties": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "strict": {
+      "K": [
+        1,
+        2
+      ],
+      "R": [
+        1,
+        1
+      ],
+      "lists": [
+        "1/5 3/10 1/2 10/21",
+        "3/10 1/5 10/21 1/2"
+      ],
+      "opposite": true,
+      "same_intact_pulses": true,
+      "sums": [
+        "11/14",
+        "5/21",
+        "0"
+      ],
+      "table": [
+        "23/28",
+        "113/140",
+        "8/5",
+        "89/84",
+        "111/70",
+        "1/70"
+      ],
+      "ties": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "two_vs_three": {
+      "K": [
+        1,
+        2
+      ],
+      "R": [
+        1,
+        1
+      ],
+      "lists": [
+        "1/5 1 1 3/4",
+        "3/10 2/3 3/4 1"
+      ],
+      "opposite": true,
+      "same_intact_pulses": true,
+      "sums": [
+        "9/4",
+        "3/4",
+        "0"
+      ],
+      "table": [
+        "21/8",
+        "99/40",
+        "24/5",
+        "27/8",
+        "93/20",
+        "3/20"
+      ],
+      "ties": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "unity": {
+      "K": [
+        1,
+        2
+      ],
+      "R": [
+        1,
+        1
+      ],
+      "lists": [
+        "1/5 3/10 1 10/11",
+        "3/10 1/5 10/11 1"
+      ],
+      "opposite": true,
+      "same_intact_pulses": true,
+      "sums": [
+        "23/11",
+        "10/11",
+        "0"
+      ],
+      "table": [
+        "49/22",
+        "239/110",
+        "236/55",
+        "69/22",
+        "233/55",
+        "3/55"
+      ],
+      "ties": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "lengths": [
+    {
+      "equal_product": {},
+      "lists": 10,
+      "lists_with_ties": {
+        "intact": 1,
+        "missed": 1
+      },
+      "n": 1,
+      "permutations": {}
+    },
+    {
+      "equal_product": {
+        "opposite": 15,
+        "pairs": 77,
+        "same_pulses": 45,
+        "same_pulses_opposite": 5
+      },
+      "lists": 100,
+      "lists_with_ties": {
+        "intact": 13,
+        "missed": 14
+      },
+      "n": 2,
+      "permutations": {
+        "opposite": 9,
+        "pairs": 45,
+        "same_pulses": 24,
+        "same_pulses_opposite": 2
+      }
+    },
+    {
+      "equal_product": {
+        "equal_state": 11,
+        "opposite": 1841,
+        "pairs": 4635,
+        "same_pulses": 2105,
+        "same_pulses_equal_state": 11,
+        "same_pulses_opposite": 548
+      },
+      "lists": 1000,
+      "lists_with_ties": {
+        "intact": 138,
+        "missed": 153
+      },
+      "n": 3,
+      "permutations": {
+        "equal_state": 3,
+        "opposite": 764,
+        "pairs": 2070,
+        "same_pulses": 950,
+        "same_pulses_equal_state": 3,
+        "same_pulses_opposite": 198
+      }
+    },
+    {
+      "equal_product": {
+        "equal_state": 183,
+        "opposite": 118784,
+        "pairs": 257655,
+        "reductions_2_3": 1,
+        "reductions_2_4": 2,
+        "reductions_3_3": 1,
+        "reductions_3_4": 1,
+        "reductions_4_4": 2,
+        "same_pulses": 99419,
+        "same_pulses_equal_state": 183,
+        "same_pulses_equal_state_opposite": 7,
+        "same_pulses_opposite": 33844,
+        "tie_free_opposite_at_reunion": 7
+      },
+      "lists": 10000,
+      "lists_with_ties": {
+        "intact": 1396,
+        "missed": 1564
+      },
+      "n": 4,
+      "permutations": {
+        "equal_state": 50,
+        "opposite": 35504,
+        "pairs": 82935,
+        "reductions_3_3": 1,
+        "reductions_4_4": 1,
+        "same_pulses": 33734,
+        "same_pulses_equal_state": 50,
+        "same_pulses_equal_state_opposite": 2,
+        "same_pulses_opposite": 9397,
+        "tie_free_opposite_at_reunion": 2
+      }
+    }
+  ],
+  "long_alphabet": [
+    "1/5",
+    "3/10",
+    "10/11",
+    "1"
+  ],
+  "longer": {
+    "equal_product": {
+      "delayed_intact_opposite_at_reunion": 11,
+      "equal_state": 52,
+      "opposite": 93115,
+      "pairs": 191520,
+      "reductions_3_3": 4,
+      "reductions_4_4": 13,
+      "reductions_5_5": 13,
+      "same_pulses": 72260,
+      "same_pulses_equal_state": 52,
+      "same_pulses_equal_state_opposite": 30,
+      "same_pulses_opposite": 28636,
+      "tie_free_opposite_at_reunion": 30
+    },
+    "lists": 4096,
+    "lists_with_ties": {
+      "intact": 0,
+      "missed": 0
+    },
+    "n": 6,
+    "permutations": {
+      "delayed_intact_opposite_at_reunion": 11,
+      "equal_state": 52,
+      "opposite": 93115,
+      "pairs": 191520,
+      "reductions_3_3": 4,
+      "reductions_4_4": 13,
+      "reductions_5_5": 13,
+      "same_pulses": 72260,
+      "same_pulses_equal_state": 52,
+      "same_pulses_equal_state_opposite": 30,
+      "same_pulses_opposite": 28636,
+      "tie_free_opposite_at_reunion": 30
+    }
+  },
+  "scope": "Distinct unordered pairs. Permutations are included in equal_product. Missing counts are zero.",
+  "sums": [
+    "all",
+    "b positive",
+    "g silent"
+  ],
+  "tail_after_round_N_plus_1": [
+    "1/5",
+    "1",
+    "2/3"
+  ],
+  "ties": [
+    "intact",
+    "only A reached"
+  ]
+}

@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What did the early pulse change?**](reports/return-after-time/README.md) · [Block one delivery](reports/return-after-time/Waits.html) · [Identical states and different effects](papers/where-the-waits-fall.md) · [Replay](experiments/wait-placement/README.md)
+
 [**Can the same lights move together?**](reports/visible-catalogues/README.md) · [Try three](reports/visible-catalogues/Together.html) · [How much information is missing?](papers/when-all-the-single-answers-agree.md) · [Exchange the record](experiments/joint-releases/README.md)
 
 [**Which way did the light go?**](reports/field-of-view/README.md) · [Change one reading](reports/field-of-view/Which-way.html) · [Size and distance proofs](papers/how-much-of-the-picture.md) · [Exclusions and uses](experiments/field-of-view/README.md)

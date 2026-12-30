@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**Where the waits fall**](where-the-waits-fall.md) · [The causal comparison](../reports/return-after-time/README.md) · [Replays](../experiments/wait-placement/README.md)
+
 [**When all the single answers agree**](when-all-the-single-answers-agree.md) · [Three movements](../reports/visible-catalogues/README.md) · [A joint release](../experiments/joint-releases/README.md)
 
 [**How much of a picture could one movement depend on?**](how-much-of-the-picture.md) · [What the receiver uses](../reports/field-of-view/README.md) · [All sizes and the limits on grouping](../experiments/field-of-view/README.md)

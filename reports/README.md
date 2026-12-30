@@ -1,5 +1,7 @@
 # Research reports
 
+[**What did the early pulse change?**](return-after-time/README.md) · 30 December · [Four sites and one delivery](return-after-time/Waits.html) · [When waiting makes a difference](../papers/where-the-waits-fall.md)
+
 [**Can the same lights move together?**](visible-catalogues/README.md) · 30 December · [Interactive example](visible-catalogues/Together.html) · [What the individual list leaves out](../papers/when-all-the-single-answers-agree.md)
 
 [**Which way did the light go?**](field-of-view/README.md) · 30 December · [Interactive reader](field-of-view/Which-way.html) · [What size and shape change](../papers/how-much-of-the-picture.md)

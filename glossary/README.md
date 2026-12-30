@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Effect of an earlier delivery.** Whether a later response would differ if that particular delivery had been withheld. Two [identical present states](../reports/return-after-time/README.md) can have different answers to this historical comparison. The answer needs its own means of reaching a recipient.
+
 **Possible together.** At least one allowed history contains every specified contribution. Each alone can be possible in different histories. In the [two pictures](../reports/visible-catalogues/README.md), even agreement on every pair can miss a restriction on three movements.
 
 **Possible and required movement.** A path may occur in at least one history that fits a picture sequence, or be required in every such history. Require a compatible sequence before making this distinction. Even a required path need not be the only path from its source or into its destination. Several individually possible movements can be impossible together. [Change the two sets separately](../reports/field-of-view/README.md)

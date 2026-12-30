@@ -1,5 +1,9 @@
 # Check the repository
 
+## Does a signal still matter after the waits?
+
+Run `python3 -ISB tools/replay.py wait-placement` for [the five checks](../experiments/wait-placement/README.md). Rebuild the [timing reader](../reports/return-after-time/Waits.html) with `python3 -ISB tools/read_waits.py`. To check its controls against a fresh physical replay, run `python3 -B tools/check_waits.py` with Chromium and Playwright.
+
 ## Can all the lights move together?
 
 Run `python3 -ISB tools/replay.py joint-releases` for [the six original checks and two follow-ups](../experiments/joint-releases/README.md). With Chromium and Playwright, `python3 -B tools/check_together.py` compares every setting of the [two-row reader](../reports/visible-catalogues/Together.html) with the independent physical record.
