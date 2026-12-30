@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**A candidate basis for local operations**](a-basis-for-local-operations.md) · [What has to survive and travel?](which-parts-have-to-communicate.md) · [A grouping made before use](a-grouping-made-before-use.md)
+
 [**Which part could have seen a change in transmission?**](which-part-could-have-seen.md) · [Four saved movements](../experiments/private-inlets/evidence/movement.json) · [Current account](../reports/what-can-ada-perceive/README.md)
 
 [**Where does the earlier reading have to remain?**](where-a-reading-has-to-remain.md) · [Signal range](what-the-new-input-can-change.md) · [How many uses can reveal a loss?](a-fixed-list-of-uses.md). A change of parts before the later activity is known.

@@ -4,7 +4,7 @@
 
 ## Which operations can serve as a general basis?
 
-[Question and scope](candidate-basis.md) · [The earlier possibility](../reports/one-possibility.md)
+[Question and scope](candidate-basis.md) · [Proposed refutations](candidate-basis-test.md) · [The earlier possibility](../reports/one-possibility.md)
 
 ## Can a recipient distinguish its own earlier routes?
 
