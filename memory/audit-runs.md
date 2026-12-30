@@ -227,3 +227,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two Adas, proposed comparisons](../agenda/two-adas-test.md) at d19d74d. One 1.1a comparison. A strict delay and a reset on the high differ. The common low erases the distinction between 10 and 01. A changing reply in the position example need not carry the preceding outward change. The checks now separate these claims.
 
 [Two Adas, revised scope](../agenda/two-adas-test.md) at 0b9c3fb. One 1.1a comparison. The histories, controls and finite scopes hold on the stated grants. The sharp transient example is written with initial zeros throughout.
+
+[Two Adas, first results and separate delivery proposal](../agenda/two-adas-delivery.md) at fa7c48e. One 1.1a comparison. The seven first records replay. The interpreter can exhibit the pulse function while the first apparatus records the actual operand read. Lost and substituted letters can affect different recipients at different times.

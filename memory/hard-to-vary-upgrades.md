@@ -347,3 +347,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two Adas proposal · d19d74d | Caught | 001000000 and 000000100. Vary A’s delivery at seven. B still writes 0 and 1. A common return r at eight gives the same final A = 1−r. |
 | Two Adas proposal · d19d74d | Missed | Consecutive highs. After 10 and 01, one more low gives left in both cases. Use 11 versus 01 for that continuation. |
 | Two Adas proposal · d19d74d | Missed | On reachable 00, 11, 10 the low update at B can use just the opposite of A. Deliver 0 instead of 1 after the mark in 100. The next A read separates the rules. |
+| Separate delivery proposal · fa7c48e | Caught | Drop A’s sixth send after 01101. B’s pulse at seven changes before A’s at eight. Both cannot commit seven before A sends eight. |
