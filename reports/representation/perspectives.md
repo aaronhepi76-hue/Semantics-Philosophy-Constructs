@@ -6,7 +6,7 @@ I read selected passages from six further articles at PubMed Central and one abs
 
 ## If we can read it out, does the system represent it?
 
-[Ritchie, Kaplan and Klein (2019), ``3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6505581/) examine the inference from successfully decoding an experimental variable to a conclusion about neural representation. Even in early vision, a decoder can exploit a signal different from the one used for the activity under investigation. The visual stimulus and the way it is measured matter.
+[Ritchie, Kaplan and Klein (2019), sections 3–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC6505581/) examine the inference from successfully decoding an experimental variable to a conclusion about neural representation. Even in early vision, a decoder can exploit a signal different from the one used for the activity under investigation. The visual stimulus and the way it is measured matter.
 
 The uniform load gives an unusually sharp instance here. An examiner can read off a physical difference **perfectly** in two specified preparations. No sequence of ordinary contacts can make it affect the pulses. The reverse caution matters too. A difference invisible in every test up to a fixed length can still become effective later. Either inference from the success of a short readout is hazardous.
 

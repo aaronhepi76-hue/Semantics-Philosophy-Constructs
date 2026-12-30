@@ -275,3 +275,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Fixed-contact control](../agenda/representation/fixed.md) at b9e0ced. One 1.1a comparison. Exclude the response to the unknown picture. Test identical words against identical states, remove the initial direct increment late and preserve all later updates.
 
 [Five questions and first report](../reports/representation/README.md) at 571a909. One 1.1a comparison. Distinguish deletion from overwrite. Require equality of permitted continuations. Qualify the minimum probe, test the extra installation and distinguish a size counter from the full field.
+
+[Revised report](../reports/representation/README.md) at eee29b5. One 1.1a comparison. Specify the sampling phase and which contacts respect a symmetry. Locate the 2/7 difference on the probe. The column hypothesis preceded the trial. The half-split result already gave a restricted correspondence.

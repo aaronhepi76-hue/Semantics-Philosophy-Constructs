@@ -398,3 +398,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Representation · 571a909 | Missed | The 6t > 9s + 4b size counter survives changing the initial count. Replacing the second xc by xg gives 0000 instead of 1100. |
 | Representation · 571a909 | Missed | With two helpers 12 then 36 yields −10/33. The all-pulse claim requires later dots in different columns. |
 | Representation · 571a909 | Missed | The 78 permutation survives either installation and disagrees on 48 and 57. |
+| Representation · eee29b5 | Caught | After the second response both drives at 1 are −8/3. The gap of 2/7 is elicited by 1,7,8. |
+| Representation · eee29b5 | Missed | Read even positions of 000… and 1010… then restart sampling after one step. The agreement fails. |
+| Representation · eee29b5 | Missed | 12 vs 13 on three blank sites. Intermediate then 2 alone breaks the exchange symmetry, giving −½ vs ½ at 1. |
+| Representation · eee29b5 | Missed | The earlier half-split on 1234 already gives three possible rows at 1 and three response profiles on 2,3,4. |

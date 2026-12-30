@@ -2,7 +2,7 @@
 
 [Main report](README.md) · [Comparison formed by the field](two-pictures.md) · [Plan](../../agenda/representation/images.md) · [Trials](../../experiments/representation/evidence/images.json) · [Independent calculation](../../experiments/representation/evidence/visual_reference.json)
 
-Begin with completely interchangeable sites. Numbering them as a grid does nothing by itself. Swap two sites consistently in every input. All the connections and responses swap with them. A fixed observer seeing just the number that fired cannot recover a shape from a single blank-field exposure. Even a distinguished site cannot tell two pictures apart when an exchange fixing that site and every earlier contact transforms one picture into the other.
+Begin with completely interchangeable sites. Numbering them as a grid does nothing by itself. Swap two sites consistently in every input. All the connections and responses swap with them. A fixed observer seeing just the number that fired cannot recover a shape from a single blank-field exposure. Suppose an exchange fixing a particular site and every earlier contact transforms one picture into the other. Responses at that site must agree **as long as the intervening contacts are fixed by that exchange too**. On three sites, give 12 versus 13, then everyone intermediate. Both fields fall silent. Now give 2 alone in both, then intermediate again. The drive at 1 is −½ versus ½. Giving the same input in both fields can break the symmetry, since exchanging 2 and 3 would move that input.
 
 So where could spatial order come from?
 
