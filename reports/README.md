@@ -1,5 +1,7 @@
 # Research reports
 
+[**What can a moving light tell Ada?**](video/README.md) · 30 December · [Interactive films](video/Watch.html) · [A division, one signal and two dark places](../papers/what-must-travel-with-a-moving-light.md)
+
 [**What can one response make available?**](reading-a-count/README.md) · 30 December · [See all four histories together](reading-a-count/Four.html) · [Proof and limits](../papers/what-one-response-can-distinguish.md)
 
 [**How did one pulse change a later response?**](reading-a-use/README.md) · 30 December · [Step through the four cases](reading-a-use/Follow.html) · [How the explanation changed](reading-a-use/why.md)

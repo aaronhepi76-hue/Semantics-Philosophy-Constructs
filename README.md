@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What can a moving light tell Ada?**](reports/video/README.md) · [Five interactive films](reports/video/Watch.html) · [Timing and overlap](papers/what-must-travel-with-a-moving-light.md) · [Tests](experiments/video/README.md) · [Single-cell Colab study](experiments/video-grid/README.md)
+
 [**What can one response make available?**](reports/reading-a-count/README.md) · [Four histories at once](reports/reading-a-count/Four.html) · [Proof and limits](papers/what-one-response-can-distinguish.md) · [Reproduce](experiments/reading-a-count/README.md)
 
 [**How did one pulse change a later response?**](reports/reading-a-use/README.md) · [Follow all four sites](reports/reading-a-use/Follow.html) · [Derivation](papers/preserving-a-later-use.md) · [Replays](experiments/reading-a-use/README.md)

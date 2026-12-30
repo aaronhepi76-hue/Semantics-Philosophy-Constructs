@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## What does one more square change?
+
+[Boundaries and direction](video/README.md) · [Every class in the four-by-four comparison](video-grid/README.md) · [Single-cell notebook](video-grid/evidence/Ada-video.ipynb) · [What changed](../reports/video/README.md)
+
 ## What can one response distinguish?
 
 [Five comparisons](reading-a-count/README.md) · [Seven contacts](reading-a-count/evidence/seven.json) · [The four histories](../reports/reading-a-count/Four.html)

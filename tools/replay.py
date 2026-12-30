@@ -19,6 +19,9 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'video': rows('bands', 'paths', 'literal', 'contact', 'dark', 'distribution',
+                  'neighbor', 'orbit', 'joint_check'),
+    'video-grid': rows('check_coord', 'gridcheck'),
     'reading-a-count': rows('tables', 'ceiling', 'combine', 'varying', 'seven'),
     'reading-a-use': rows('limits', 'general', 'later', 'consequence', 'independent',
                           'agreement', 'destination', 'tiny', 'all_steps'),

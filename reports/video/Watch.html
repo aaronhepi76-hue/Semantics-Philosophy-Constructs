@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ada · What a moving light can tell us</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f6f0;--ink:#142b30;--muted:#485f60;--thin:#ccd5ce;--teal:#06685c;--mint:#dff0e5;--sand:#f9ebcd;--copper:#93482a;--warm:#ea9a42;--white:#fffefa}
+body{margin:0;font:17px/1.5 system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink)}
+main{max-width:1116px;padding:0 30px 35px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0 15px}
+.brand,.small,.eyebrow{font:700 12px/1.4 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.105em;display:flex;gap:9px;align-items:center}
+header .small{font-weight:500;color:var(--muted);letter-spacing:.045em}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;border-top:1px solid var(--thin);border-bottom:1px solid var(--thin)}
+button{appearance:none;cursor:pointer;background:var(--white);font:inherit;color:inherit;border:1px solid var(--thin);padding:10px 16px;border-radius:7px;min-height:43px;font-size:15px;font-weight:600;line-height:1.3}
+button:hover:enabled{border-color:var(--teal);color:var(--teal);background:var(--mint)}
+button[aria-pressed=true],button[aria-pressed=true]:hover{background:var(--teal);border-color:var(--teal);color:white}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #a34b14;outline-offset:4px}
+button:disabled{opacity:.4;cursor:default}
+nav button{border:0;border-radius:0;font-size:15px;padding:14px 0;background:transparent;color:var(--muted)}
+nav span{font:13px ui-monospace,monospace;margin-right:6px;opacity:.86}
+nav button[aria-pressed=true],nav button[aria-pressed=true]:hover{background:transparent;color:var(--teal);box-shadow:inset 0 -3px 0 var(--teal)}
+h1,h2,h3,p{margin:0}
+h1,h2{font:500 clamp(33px,4vw,53px)/1.09 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:27px}
+.lead{padding:24px 0 15px}.lead p{font-size:18px;max-width:850px;color:var(--muted);margin-top:10px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-bottom:15px}
+.actions>p,.foot{font-size:14px;color:var(--muted)}
+.group{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.key{display:inline-flex;font-size:14px;align-items:center;gap:6px;margin-right:9px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#168474}.dot.a{background:#e1993b}
+.double{display:flex;align-items:center;margin:0 0 16px;gap:23px;padding:16px 20px;background:#eef1eb;border-radius:12px}
+#pick{display:grid;grid-template-columns:repeat(4,42px);gap:4px;background:#19383d;padding:7px;border-radius:9px}
+#pick button{padding:0;min-height:40px;background:#285057;border:2px solid transparent;color:#c7ebdf}
+#pick button[aria-pressed=true]{background:#19383d;border-color:#f8b15f;color:#ffcc8b}
+#pick button:hover{border-color:white}
+@media(max-width:690px){.double{align-items:center;padding:12px;gap:10px;flex-direction:column}}
+.twins,.readout{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+article{border:1px solid var(--thin);background:var(--white);border-radius:13px;padding:17px 19px;min-width:0}
+.kicker{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:22px}
+.eyebrow{color:var(--teal);font-weight:700}
+.kicker small{font-size:14px;color:var(--muted)}
+.strip{display:flex;align-items:center;gap:11px;justify-content:center;margin:13px 0 8px}
+figure{padding:0;margin:0;flex:1;text-align:center;min-width:0}
+figcaption{letter-spacing:.025em;font-size:14px;color:var(--muted);line-height:1.3;margin-bottom:6px}
+svg.field{display:block;margin:0 auto;width:100%;max-width:170px}
+.flow{margin:10px 0 0;color:var(--muted);font-size:15px;min-height:45px}
+.out{display:flex;gap:13px;align-items:center;padding:12px 14px;background:var(--mint);border-radius:9px;margin-top:13px}
+.out.warm{background:var(--sand)}
+.out span{font-size:15px;line-height:1.4}
+.out b{font-weight:650;color:var(--teal);font-size:21px;line-height:1.23;display:block}
+.warm b{color:var(--copper)}
+.out .number{font:500 29px/1.3 Georgia,serif;white-space:nowrap;color:var(--teal)}
+.warm .number{color:var(--copper)}
+.explain{margin:17px 0;border-left:4px solid var(--teal);padding:0 0 0 15px}
+.explain h2{margin-bottom:6px}.explain p{max-width:81ch}
+summary{cursor:pointer;padding:12px 0;font-size:16px;font-weight:650}
+details{border-top:1px solid var(--thin);margin-top:11px}
+details p{margin-bottom:12px;max-width:84ch;color:var(--muted);font-size:16px}
+footer{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--thin);margin-top:12px;padding-top:15px}
+footer #next{color:white;background:var(--ink);border:0}
+footer #next:hover{color:white;background:var(--teal)}
+.pair{display:grid;grid-template-columns:1fr 1fr;margin-top:3px;padding:5px 10px;font-size:15px;border-radius:4px;background:#eef1eb;gap:7px}
+.pair.head{background:none;margin:0 0 1px;color:var(--muted);font-size:13px;padding:2px 10px}
+.pair.sel{background:var(--sand);font-weight:600}.pair.gone{opacity:.64;text-decoration:line-through}
+.pair span{white-space:nowrap}.pair .yes{font-weight:700}
+.reg{display:grid;grid-template-columns:122px auto;gap:21px;align-items:center}
+.tag{display:inline-block;color:var(--teal);background:var(--mint);font-weight:650;font-size:15px;border-radius:4px;padding:1px 6px}
+#answer{font-size:19px;font-weight:600}
+#roundnum{min-width:110px;text-align:center;font-weight:600}
+#distance svg.field{max-width:320px}
+ul{padding-left:21px}li{margin-bottom:7px}ol{padding-left:22px}
+@media(max-width:805px){main{padding:0 18px 24px}header{padding-top:15px}.twins{gap:10px}article{padding:13px}.strip{gap:5px}.reg{grid-template-columns:98px auto;gap:10px}}
+@media(max-width:690px){main{padding:0 14px 24px}header .small{display:none}nav{display:flex;flex-wrap:wrap;gap:0}nav button{flex:1 1 40%}nav button:last-child{flex-basis:95%}nav button{font-size:14px;padding:10px 0}nav span{margin-right:3px}.twins,.readout{grid-template-columns:1fr}.actions{gap:10px}.lead{padding:17px 0 12px}.lead p{font-size:16px}body{font-size:16px}.strip{margin:8px 0}.flow{min-height:0}.out{margin-top:9px}.out b{font-size:20px}.group{gap:5px}.group button{padding:9px 11px;font-size:14px}.pair{font-size:14px}.foot{font-size:13px}.kicker small{font-size:13px}h2{font-size:24px}footer{flex-wrap:wrap}}
+@media(max-width:355px){.group button{padding:8px 9px}.reg{grid-template-columns:82px auto}.pair{font-size:13px}figcaption{font-size:13px}.kicker small{font-size:12px}nav button{font-size:13px}}
+@media print{body{background:white}main{padding:0}.actions,footer,nav{display:none}article{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><svg width="30" height="24" viewBox="0 0 30 24" aria-hidden="true"><g fill="#087469"><circle cx="5" cy="6" r="4"/><circle cx="16" cy="6" r="4"/><circle cx="25" cy="17" r="4"/></g><circle fill="#e09231" cx="5" cy="17" r="4"/></svg> Fable Inquiry &nbsp; / &nbsp; Ada</div><div class="small">Light and movement &nbsp; · &nbsp; 01</div></header>
+<nav aria-label="Five comparisons"></nav>
+<section id="page" aria-label="Current comparison"></section>
+<footer><p class="foot">These comparisons use supplied rules of motion.</p><button type="button" id="next">Continue</button></footer>
+<noscript>This offline reader needs JavaScript for its controls. The accompanying report also describes all four examples in plain text.</noscript>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+let page=0, swapped=false, reading=-1, iteration=0, diag=false;
+const choices=['The boundary','Direction','Overlap','Signal time','Two samples'];
+const bit=(mask,i)=>mask>>i&1;
+function ctrl(id,labels,val){
+ return `<div class="group">`+labels.map(([v,t])=>`<button type="button" data-control="${id}" value="${v}" aria-pressed="${Number(v)==Number(val)}">${t}</button>`).join('')+'</div>';
+}
+function panel(title,body){return `<div class="lead"><h1>${title}</h1><p>${body}</p></div>`}
+function note(title,body){return `<div class="explain"><h2>${title}</h2><p>${body}</p></div>`}
+function more(title,body){return `<details><summary>${title}</summary>${body}</details>`}
+function title(n,caption){return `<div class="kicker"><div class="eyebrow">Film ${n+1}</div><small>${caption}</small></div>`}
+function draw(caption,body,rows=4,alt=''){
+ return `<figure><figcaption>${caption}</figcaption><svg class="field" viewBox="0 0 120 ${rows*28+8}" role="img" aria-label="${alt||caption}"><rect width="120" height="${rows*28+8}" fill="#19383d" rx="7"/>${body}</svg></figure>`;
+}
+function rect(i,color,edge='none'){
+ return `<rect x="${6+28*(i%4)}" y="${6+28*Math.floor(i/4)}" width="24" height="24" rx="4" fill="${color}" stroke="${edge}" stroke-width="2"/>`;
+}
+function txt(i,s,color='#19383d',size=15){
+ return `<text x="${18+28*(i%4)}" y="${18+28*Math.floor(i/4)+size*.342}" font-family="system-ui,sans-serif" font-size="${size}" font-weight="700" text-anchor="middle" fill="${color}">${s}</text>`;
+}
+function field(mask,cap,labels={},border=-1){
+ let b='',rows=[];
+ for(let j=0;j<4;j++){
+   let r='';
+   for(let a=0;a<4;a++){
+    let i=4*j+a,on=bit(mask,i),lbl=labels[i];
+    r+=on?'1':'0';
+    b+=rect(i,lbl==='p'?'#ffbf69':lbl==='q'?'#69dfbf':on?'#fff8df':'#285057',i===border?'#ffb66a':'none');
+    if(lbl)b+=txt(i,lbl);
+   }
+   rows.push(r);
+ }
+ return draw(cap,b,4,cap+' '+rows.join(' '));
+}
+
+function band(rows,cut,highlight,cap){
+ let b='';
+ [...rows.join('')].forEach((s,i)=>{
+  let strong=(i===highlight);
+  b+=rect(i,strong?'#ffbe69':s==='0'?'#285057':s==='1'?'#a9d8c8':s==='2'?'#d3ebce':'#fff7ca');
+  if(s!=='0')b+=txt(i,s);
+ });
+ if(cut)b+=`<path d="M3 ${4+28*cut}h114" stroke="#ffbd61" stroke-width="2" stroke-dasharray="6 3"/>`;
+ return draw(cap,b,3,cap+' '+rows.join(' ')+(cut?' division after row '+cut:''));
+}
+const bandInputs=[
+ [['0100','1030','0001'],['0010','0103','0010'],['0001','2020','0100']],
+ [['0001','1030','0100'],['0010','0103','0010'],['0001','2020','0100']]
+];
+function shifts(a,b){
+ return [-1,1].filter(v=>[0,1,2,3].every(i=>{
+  const x=+a[i],y=+b[(i+v+4)%4];
+  return (!x===!y)&&Math.abs(x-y)<=1;
+ }));
+}
+function divisionOf(frames){
+ const moves=frames[0].map((r,i)=>shifts(r,frames[1][i]));
+ const shares=(a,b)=>a.some(v=>b.includes(v));
+ const cuts=[1,2].filter(c=>c===1?shares(moves[1],moves[2]):shares(moves[0],moves[1]));
+ if(cuts.length!==1)throw Error('No unique division');
+ return cuts[0];
+}
+function bands(){
+ const cuts=bandInputs.map(divisionOf);
+ return panel('Did the light get brighter?', 'Each row shifts one place left or right. A row can turn around. Rows on the same side of one fixed division must move together. A light can change by one level at a time. Follow the highlighted 2 in the last picture. Its row is identical in both films.')+
+ `<div class="actions">${ctrl('swap',[[0,'Use each film’s division'],[1,'Exchange the divisions']],swapped)}<p>Empty squares are dark. The numbers give brightness.</p></div>`+
+ '<div class="twins">'+bandInputs.map((frames,i)=>{
+ const cut=cuts[Number(swapped)!==i?1:0],r=cut===2?0:2;
+ const step=shifts(frames[1][r],frames[2][r])[0],j=2-step;
+ const source=Number(frames[1][1][j]),now=Number(frames[2][1][2]);
+ const rise=now>source;
+ return `<article>${title(i,swapped?'Borrowed division':i?'Lower two rows move together':'Upper two rows move together')}
+ <div class="strip">${band(frames[0],0,null,'First')}${band(frames[1],cut,4+j,'Second')}${band(frames[2],cut,6,'Third')}</div>
+ <p class="flow">${swapped?'With the other film’s division, the':'The'} ${r?'bottom':'top'} two rows move ${step>0?'right':'left'} together. The highlighted 2 is compared with ${source}.</p>
+ <div class="out ${rise?'':'warm'}"><div class="number">${source} → ${now}</div><span><b>${rise?'Brighter':'Dimmer'}</b>The old reading is in the ${j===1?'second':'fourth'} column.</span></div></article>`
+ }).join('')+'</div>'+
+ (swapped?note('Only the stored division changed.', 'Both results have reversed. The altered division conflicts with the first two pictures. This is an intervention on the recipient, never an additional possible history of the same movie. Restore the original divisions to check the reversal.'):
+ note('The first picture still matters.', 'Between the first two pictures the bright 3 in the middle row goes right. In film 1 only the top row moves with it. In film 2 only the bottom row does. By the third picture the middle row could have moved either way on its own. The earlier division determines which comparison takes place.'))+
+ more('What was put into this example?', '<p>There are three rows with four columns. The edges wrap. The designer allowed a single fixed division or no division and supplied the rules of motion and brightness. The receiver worked out which division survived before the third picture arrived. It received no names for objects.</p><p>The dashed line shows the surviving division. Orange shows the two readings used. A second machine can keep the earlier images and work it all out again. Its answer ignores the exchange.</p>');
+}
+const words=['Up left','Up','Up right','Left','Still','Right','Down left','Down','Down right'];
+const dirs=words.map((word,i)=>i===4?word:'<svg viewBox="0 0 20 20" width="1.04em" height="1.04em" style="vertical-align:-.16em" aria-hidden="true"><path d="M2 10H17 M10 3L17 10L10 17" transform="rotate('+([-135,-90,-45,180,0,0,135,90,45][i])+' 10 10)" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg> '+word);
+const joint=[
+ {x:0x02af,m:0x005f,y:0x208f,change:9,z:10,h:[[[2,65],[3,31]],[[0,20],[5,79]]]},
+ {x:0x08af,m:0x005f,y:0x208f,change:11,z:10,h:[[[2,17],[5,79]],[[0,68],[3,31]]]}
+];
+const over=[
+ {x:0x3020,m:0x0b03,y:0xa0f0,change:14,z:8,h:[[[0,0x901],[1,0x302]],[[0,0x901],[7,0x203]]]},
+ {x:0x7020,m:0x0b03,y:0xa0f0,change:14,z:8,h:[[[0,0xb01],[1,0x202]],[[0,0xb01],[1,0x302]],[[0,0xb01],[7,0x202]],[[0,0xb01],[7,0x203]]]}
+];
+function land(i,v,t){
+ let x=(i%4+t*(v%3-1)+16)%4,y=(Math.floor(i/4)+t*(Math.floor(v/3)-1)+16)%4;
+ return 4*y+x;
+}
+function imageAt(h,t){
+ let m=0;
+ for(let [v,a] of h)for(let i=0;i<16;i++)if(bit(a,i))m|=1<<land(i,v,t-1);
+ return m;
+}
+function usable(f,value){return f.h.filter(h=>value===-1 || bit(imageAt(h,3),f.z)===value)}
+function pairs(hist){
+ const s=new Set;
+ for(let h of hist)for(let [u,a] of h)for(let [v,b] of h)if(bit(a,0)&&bit(b,1))s.add(9*u+v);
+ return Array.from(s).sort((a,b)=>a-b);
+}
+function sample(z,state){
+ let b='';
+ for(let i=0;i<16;i++){
+  b+=rect(i,i===z && state===1?'#fff8df':'#285057',i===z?'#ffbf69':'none');
+  if(i!==z)b+=txt(i,'·','#89ac9e',13);
+  else b+=txt(i,state<0?'?':state?'1':'0',state===1?'#19383d':'#fffefa');
+ }
+ return draw('Sample',b,4,'Only the outlined site is checked, '+(state<0?'no sample':state?'lit':'dark'));
+}
+
+function colorKey(){
+ return '<div><span class="key"><i class="dot a"></i>p · first place</span><span class="key"><i class="dot"></i>q · neighbour</span></div>';
+}
+function contactControl(){
+ return ctrl('contact',[[-1,'No sample'],[1,'Light'],[0,'Dark']],reading);
+}
+function films(isOverlap){
+ const family=isOverlap?over:joint;
+ const intro=isOverlap?panel('Could it happen on its own?', 'Look at p and q in the middle picture. The two films allow exactly the same three pairs of directions there. An extra light in the first picture of film 2 makes a difference when the next sample is dark.'):
+ panel('Which way could the neighbour move?', 'A light at p could have moved diagonally up and right, straight left or straight right. At q they are left and right. Those lists are identical in the two films. Now compare which movements can happen together.');
+ const cards=family.map((f,i)=>{
+ const live=usable(f,reading), old=pairs(f.h), active=pairs(live);
+ const paths=Array.from(new Set(active.map(k=>k%9)));
+ let list=old.map(k=>{
+ const on=active.includes(k);
+ return `<div class="pair ${reading<0?'':on?'sel':'gone'}"><span>${dirs[Math.floor(k/9)]}</span><span>${dirs[k%9]}</span></div>`;
+ }).join('');
+ return `<article>${title(i,reading<0?'All possible paths':reading?'With the new light':'With the new dark reading')}
+ <div class="strip">${field(f.x,'First',{},f.change)}${field(f.m,'Middle',{0:'p',1:'q'})}${field(f.y,'Third')}${sample(f.z,reading)}</div>
+ <div class="pair head"><span>Direction at p</span><span>Direction at q</span></div>${list}
+ <div class="out ${paths.length>1?'warm':''}"><span><b>q &nbsp; ${paths.map(v=>dirs[v]).join(' or ')}</b>${paths.length===1?'Only this direction is possible.':'Both directions remain possible.'}</span></div>
+ </article>`;
+ }).join('');
+ let insight;
+ if(isOverlap){
+ insight=reading<0?note('The three rows leave something out.', 'In film 1, whenever up left at p occurs with down at q, there is also a downward movement at p. One square can receive two lights. In film 2, down at q can occur without down at p. Try a dark sample.'):
+ reading?note('The light requires downward movement at p.', 'In both films, whenever p has a downward contribution, q also has one. There can be another contribution at p. Both of the highlighted pairs occur in the same possible history.'):
+ note('Darkness removes an entire possibility.', 'The sample excludes down at p. In film 1 that also excludes down at q. In film 2 a different path can supply the earlier light that would otherwise be missing. Down at q can survive. Simply crossing out the last row in both films would get film 1 wrong.');
+ }else{
+ insight=reading<0?note('The first row is different.', 'If p moved up and right, q had to go left in film 1 and right in film 2. Select Light to see what one more reading can do.'):
+ reading?note('A difference between the films now matters.', 'The sampled square can light only if p has a contribution moving up and right. Reading the row for up right gives just one direction at q. A second path can pass through p at the same time. The two lists alone could never make that distinction.'):
+ note('The other movement at p matters too.', 'The sample excludes up right at p. In film 1, left at q always came with that path, even when p also had a path to the left. In film 2, right at q always came with it. The next example isolates this difficulty.');
+ }
+ return intro+`<div class="actions">${contactControl()}${colorKey()}</div><div class="twins">${cards}</div>`+insight+
+ more('What is a row of this table?', '<p>A row means the two named contributions can occur together. Two rows can describe contributions in the same history. The sample removes every history that would give the wrong reading. A row survives as long as some remaining history permits it.</p><p>In these films the designer allowed up to two distinct constant movements, including staying still. Each component moves at most one square in each direction per picture. Opposite edges join. Bright paths may overlap. No object can cover up another light. Only the outlined square in the fourth view is sampled. A dot means unexamined. The outline in the first view marks where the films differ.</p>')+
+ (isOverlap?more('Which earlier light needed another source?', '<p>Consider the square immediately below p in the third image. Under the pair of motions up left and down, it could be supplied by the downward path from p. Or a path moving up left through the second column of the third row of the middle image could supply it. The latter path starts at the orange outline. It exists only in film 2. That is the particular freedom lost in film 1.</p>'):
+ more('Why does the new light identify up right?', '<p>In the third image the bottom light needs upward movement across the edge. The top row has four lights, of which upward movement can supply at most two. A horizontal movement is also needed. With only two movements allowed, that rules out a competing down-left path. The conclusion uses information from the whole picture and the supplied limit.</p>'));
+}
+
+function distanceLab(){
+ const k=diag?2:4, r=Math.min(iteration,k);
+ let dist=Array(16).fill(null);dist[10]=0;
+ for(let t=1;t<=k;t++){
+   const next=dist.slice();
+   for(let i=0;i<16;i++)if(dist[i]!=null){
+     for(let d of (diag?[0,1,2,3,5,6,7,8]:[1,3,5,7])){
+        const j=land(i,d,1);if(next[j]===null)next[j]=t;
+     }
+   }dist=next;
+ }
+ let body='';
+ for(let i=0;i<16;i++){
+   const hit=dist[i]<=r;
+   body+=rect(i,i===10?'#ffbf69':hit?'#6fdfbc':'#285057',i===0?'#fff8df':'none');
+   body+=txt(i,i===10?'S':i===0?'A':hit?dist[i]:'·',hit?'#19383d':'#fff8df',14);
+ }
+ let ready=r===k;
+ return panel('How soon could the answer change?', 'Take film 1 from the direction example. A signal at S says whether the new sample was light or dark. A mark is associated with q in the middle picture. A should receive a copy if any remaining path from q could carry it there. How long before the signal from S can affect A?')+
+ `<div class="actions">${ctrl('diag',[[0,'Horizontal and vertical'],[1,'Add diagonal links']],diag)}<p>One link per signal step. Opposite edges join.</p></div>
+ <div class="readout">
+ <article id="distance">
+ ${draw('Earliest arrival of a signal from S',body,4,'Signal from S after '+r+' steps. '+(ready?'At A.':'Still travelling.'))}
+ <div class="group" style="justify-content:center;margin-top:15px"><button type="button" id="earlier" ${r===0?'disabled':''} aria-label="One step back">−</button><span id="roundnum">Step ${r} of ${k}</span><button type="button" id="later" ${ready?'disabled':''} aria-label="One step forward">+</button><button type="button" id="reset">Reset</button></div></article>
+ <article><div class="eyebrow">At the outlined destination A</div><h2 style="margin-top:12px">${ready?'The signal has arrived.':'The two signals still look alike here.'}</h2>
+ <p class="flow">The receiving square has already been prepared from the three pictures. The same independent mark is offered in both cases.</p>
+ <div class="out"><span>If S was dark<b>${ready?'Pass the mark':'Waiting'}</b></span></div>
+ <div class="out warm"><span>If S was light<b>${ready?'Keep the gate closed':'Waiting'}</b></span></div>
+ <p class="flow">${ready?'Dark allows movement to the right at q. Three steps from q then reach A. Light requires movement to the left, which reaches a different square.':'Before a difference reaches A, its answer must be the same in both cases. Committing to either response now would be wrong in one of them.'}</p>
+ </article></div>`+
+ note('The time comes from the connections.', 'Along the horizontal and vertical links the sample is two columns and two rows away. Four steps are necessary. With diagonal links it takes two. This counts signal travel after preparation. It does not measure the speed of a moving object.')+
+ more('What have we given the machine?', '<p>A clock for signal steps, a fixed neighbourhood, adequate capacity on each connection and enough earlier time to prepare the responses. A link can pass the source and content of a signal together. An output waits until its deadline. A different camera or an alternative route could change the time.</p><p>The small grid shows the earliest travel of the reading. The q mark is supplied separately at the same time. All movements and outputs are relative to the camera. A mark tracks a possible contribution, without identifying a physical owner.</p>');
+}
+let mode=0, selected=[6,12];
+const groups=[
+ {frames:[[65535,65535,65535],[65527,65535,65535]],example:[6,12]},
+ {frames:[[0xe0e3,0xf0f3,0xf0f3],[0xf0e3,0xf0f3,0xe0f3]],example:[5,13]}
+];
+function outcome(movie,black,white=0){
+ const paths=[];
+ if(white&black)return null;
+ for(let v=0;v<9;v++){
+  let views=[0,0,0,0],mark=0;
+  for(let i=0;i<16;i++){
+   const pos=[-1,0,1,2].map(k=>land(i,v,k));
+   if(movie.some((frame,t)=>!bit(frame,pos[t]))||bit(black,pos[3]))continue;
+   pos.forEach((s,t)=>views[t]|=1<<s);
+   if(i===1)mark=1<<land(i,v,3);
+  }
+  paths.push({views,mark});
+ }
+ let eligible=null;
+ for(let v=0;v<9;v++)for(let w=0;w<v;w++){
+  const a=paths[v],b=paths[w];
+  if(movie.some((frame,t)=>(a.views[t]|b.views[t])!==frame))continue;
+  if(white&~(a.views[3]|b.views[3]))continue;
+  eligible=(eligible??0)|a.mark|b.mark;
+ }
+ return eligible;
+}
+function pairLab(){
+ const {frames,example}=groups[mode];
+ const black=selected.reduce((m,i)=>m|(1<<i),0);
+ const outcomes=frames.map(f=>outcome(f,black));
+ const agree=outcomes[0]===outcomes[1];
+ const usingExample=selected.length===2&&example.every(i=>selected.includes(i));
+ const pick=Array.from({length:16},(_,i)=>{
+  let on=selected.includes(i);
+  return `<button type="button" data-pick="${i}" aria-pressed="${on}" aria-label="Column ${i%4+1}, row ${Math.floor(i/4)+1}">${on?'0':'·'}</button>`;
+ }).join('');
+ return panel('What if two squares go dark together?', 'These two films give exactly the same destinations for a mark at q after every single new reading. Now check two squares in the fourth picture. Both must be dark in the same history.')+
+ `<div class="actions">${ctrl('mode',[[0,'Fewer directions'],[1,'A conflict']],mode)}<p>Choose an example or change the sampled squares below.</p></div>`+
+ `<div class="double"><div class="box"><div id="pick">${pick}</div></div>
+ <div><div class="eyebrow">Fourth picture · ${selected.length} of 2 sampled</div>
+ <p style="margin:6px 0 10px">A zero is a dark sample. A dot is unexamined. Select a zero to remove it. A third selection replaces the first.</p>
+ <div class="group"><button type="button" id="one">First only</button><button type="button" id="two">Second only</button><button type="button" id="example">Restore both</button><button type="button" id="none">Clear</button></div></div></div>`+
+ '<div class="twins">'+frames.map((film,i)=>{
+  const mask=outcomes[i];
+  const n=mask===null?null:mask.toString(2).split('1').length-1;
+  const img=field(film[0],'First')+field(film[1],'Middle',{1:'q'})+field(film[2],'Third');
+  let open='';
+  for(let j=0;j<16;j++)open+=rect(j,mask!==null&&bit(mask,j)?'#69dfbf':'#285057');
+  return `<article>${title(i,'Same sampled squares')}<div class="strip">${img}${draw('Arrivals',open,4,mask===null?'Conflict':n+' destinations')}</div>
+  <div class="out ${n===null?'warm':''}"><span><b>${n===null?'Conflict':n===1?'One destination':n+' destinations'}</b>${n===null?'No history gives all of these readings.':'The green squares can receive the mark.'}</span></div></article>`;
+ }).join('')+'</div>'+
+ note(agree?'The films agree for this selection.':'The two readings together distinguish the films.',
+ usingExample?(mode?'Each dark square in film 2 is possible by itself. One requires the moving lights to go left, the other requires them to go right. A single horizontal movement cannot do both. In film 1 both fit the same movement.':'In film 2 either sample alone still permits all nine directions at q. Together they rule out up left and down right. Film 1 permits both. Use First only and Second only to check.'):(agree?'The result need not change with every pair of samples. Restore both of the example readings to see a difference.':'Separate answers would miss this effect. The readings have to fit one arrangement.'))+
+ more('How to read the green squares', '<p>These are alternative arrival positions in a fifth picture, three steps after the middle picture. They describe a mark given to a contribution at q. No green ink was supplied to the camera.</p><p>The reader checks all choices of up to two velocities. It removes every path that hits a sampled zero or an earlier dark point. A choice must still cover each earlier light. Only then does the reader combine possible destinations from q. This is a fresh calculation in the diagram.</p><p>Out of the 120 pairs of distinct squares, 17 separate the films in the first example. Four do in the second. Single light, single dark and no new reading give the same outputs across each pair of films.</p>');
+}
+
+function render(){
+ $('nav').innerHTML=choices.map((s,i)=>`<button type="button" data-page="${i}" aria-pressed="${i===page}"><span>0${i+1}</span>${s}</button>`).join('');
+ $('header .small').textContent='Light and movement  /  0'+(page+1);
+ $('#page').innerHTML=page===0?bands():page===4?pairLab():page===3?distanceLab():films(page===2);
+ $('#next').textContent=(page===4?'Return to ':'Next · ')+choices[(page+1)%5].toLowerCase()+' →';
+}
+function go(n){
+ page=n;swapped=false;reading=-1;iteration=0;diag=false;render();
+ document.querySelector('[data-page="'+page+'"]').focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+ let b=e.target.closest('button');
+ if(!b||b.disabled)return;
+ if(b.id==='next')return go((page+1)%5);
+ if('page'in b.dataset)return go(+b.dataset.page);
+ const opened=Array.from(document.querySelectorAll('details')).map(e=>e.open);
+ let sel=b.id?'#'+b.id:`[data-control="${b.dataset.control}"][value="${b.value}"]`;
+ if('pick' in b.dataset){
+  const i=Number(b.dataset.pick);
+  selected=selected.includes(i)?selected.filter(s=>s!==i):selected.concat(i).slice(-2);
+  sel='[data-pick="'+i+'"]';
+ }else switch(b.dataset.control||b.id){
+  case 'mode':mode=Number(b.value);selected=groups[mode].example.slice();break;
+  case 'one':selected=groups[mode].example.slice(0,1);break;
+  case 'two':selected=groups[mode].example.slice(1);break;
+  case 'example':selected=groups[mode].example.slice();break;
+  case 'none':selected=[];break;
+  case 'swap':swapped=!!Number(b.value);break;
+  case 'contact':reading=Number(b.value);break;
+  case 'diag':diag=!!Number(b.value);iteration=0;break;
+  case 'later':iteration++;break;
+  case 'earlier':iteration--;break;
+  case 'reset':iteration=0;break;
+  default:return;
+ }
+ render();document.querySelectorAll('details').forEach((d,i)=>d.open=!!opened[i]);
+ if($(sel)?.disabled)sel=iteration===0?'#later':'#earlier';
+ $(sel)?.focus({preventScroll:true});
+});
+render();
+</script>
+</body>
+</html>

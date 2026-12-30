@@ -1,5 +1,13 @@
 # What should we try next?
 
+## What can a moving light tell Ada?
+
+[Initial question](video/question.md) · [Which boundary](video/scope.md) · [Bands](video/bands.md) · [Paths](video/paths.md) · [Different divisions](video/discrimination.md) · [Proposed summary](video/retention.md) · [Hand challenge](video/retention-review.md)
+
+[Counting plan](video/survey.md) · [Direct and forward calculations](video/accounting.md) · [One more square](video/one-more-square.md) · [How the geometry matters](video/square-review.md) · [What absence can reveal](video/after-the-dark.md)
+
+[An unknown contact](video/which-next-contact.md) · [Preparatory record and distance](video/waiting-for-one-sample.md) · [Controls](video/contact-tests.md) · [Two dark sites](video/two-dark-sites.md) · [Results](../reports/video/README.md)
+
 ## What can one site make available?
 
 [Chosen checks](reading-a-count/cases.md) · [A shorter example](reading-a-count/one-each.md) · [Results](../reports/reading-a-count/README.md)
