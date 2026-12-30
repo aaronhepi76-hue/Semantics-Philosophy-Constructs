@@ -451,3 +451,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two receipts · 3ac6667 | Caught | Earlier 19 and 12 histories. Adding 2 to 58o silences j while the second response continues. Removing 2 at j restores its increase with 4. |
 | Two receipts · 3ac6667 | Missed | For 0<s≤1 the orders T 12 13 12 13 T 23 and 12 13 T 23 T 12 13 give 10 and 01. Identical strengths and, after a singleton, identical states. |
 | Intervals · ed59ddf | Missed | Before contraction at three sites, 12 once versus twice separates by forcing 13 then letting 1 respond. |
+| One arrival · 5c224c1 | Caught | Tᵢ=(k+1)(m+1)+(m+1)sᵢ+rᵢ. For k≤m the total modulo m+1 gives rᵢ. |
+| One arrival · 5c224c1 | Caught | One completed A-only versus B-only cycle. Cue S from A and give C high. Numerators −m−1/m and 1−1/m. |
+| One arrival · 5c224c1 | Caught | Six sites. AB alone or AD alone gives 0 or −3/2 in Together and −3/2 or 0 in Apart. Joint exchange reverses the pulse. |
+| One arrival · 5c224c1 | Missed | At m=2 one extra A use before closing leaves one subsequent success after omitting the final S pair. |
+| One arrival · 5c224c1 | Missed | Initial BC half removed, one early K_B. Removing only the new BC half leaves +1/2. Substituting AC alone gives zero. |
