@@ -29,3 +29,9 @@ python3 -B survey.py /path/to/return29.json /path/to/return35.json
 ```
 
 This uses the kit's pinned reader and checks coverage and sums from each block through the later head. It also checks the first complete four- and eight-member rows at checkpoints 2 and 4 and recomputes the 16 first-example labels at the later head. These checks are specific to the original seed and initial save schedule. The files from the running folder and its identifiers remain private. Without those files the arithmetic and CPU study can be checked, but the original return cannot be authenticated independently from the public records. A saved return cannot rule out a competing copy elsewhere.
+
+The same comparison between 35 and 41 is saved in [survey-next.json](survey-next.json). Each interval contains 1,179,648 cases per configuration. Within a row the keys match. At the cutoffs the regular schedule is ten groups into a round, so the sixteen-state comparison begins 32,768 keys earlier than the four-state comparison. Run [arithmetic.py](arithmetic.py) for an offline standard-library check. Its expected final line is “Both intervals, placement panel, receipt distances and substitution counts agree.”
+
+The extra field elsewhere in [quiet.json](quiet.json) lists step, recipient, original and modified sender, original and modified pulse. Changed inheritance lists setting, member, original bit and modified bit. The additional P comparison uses the same history except for changing the **last outside mark** to one in both versions. The receipt at step 17 is still the only investigator substitution in the changed version.
+
+To rebuild the [offline reader](../../../reports/four-adas/One-pulse.html) from the local report and scalar traces, use `python3 -B reader.py > ../../../reports/four-adas/One-pulse.html`. It displays the ordinary store after a step. Other settings can also differ.

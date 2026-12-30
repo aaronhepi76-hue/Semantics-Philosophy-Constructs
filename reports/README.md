@@ -4,6 +4,8 @@
 
 [**What can Ada perceive?**](what-can-ada-perceive/README.md) · 29 December · [Single reading copy](what-can-ada-perceive/Read.html) · [Plain text](what-can-ada-perceive/Read.txt) · [Try it](../machine/README.md). Start here for the current account, its assumptions and the limits of its application to an explainer.
 
+[**What reached the others?**](four-adas/what-reached-the-others.md) · 30 December · [Interactive example](four-adas/One-pulse.html) · [Replays](../experiments/four-adas/return/README.md)
+
 [**When the copies agree**](four-adas/README.md) · 30 December · [Interactive reader](four-adas/Read.html) · [Text](four-adas/Read.txt) · [Transmission and a one-step change](../experiments/four-adas/README.md)
 
 [**What two Adas can remember together**](two-adas/README.md) · [Explore the readings](two-adas/Read.html) · [Text](two-adas/Read.txt) · [How a partner changes a later read](../papers/what-a-partner-can-preserve.md) · [Reproduce the comparison](../experiments/two-adas/README.md)

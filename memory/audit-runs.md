@@ -245,3 +245,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Colab study](../experiments/four-adas/README.md) at 07db89b. One 1.1a comparison. Keep the date and device of a saved interval apart from the latest session. Publish each completed batch as one unit. Label the counts of original settings at the time of the cross.
 
 [When the copies agree](../reports/four-adas/README.md) at df1cf51. One 1.1a comparison. Specify the treatment for case 373 and the timing of the two reversals, separate an available setting from its earlier use and explain that the live totals count merger in one direction.
+
+[What reached the others?](../reports/four-adas/what-reached-the-others.md) at e70000a. One 1.1a comparison. Check recipients and steps, the difference between one act and the whole local state, the ordered examples and the key ranges behind equal denominators. Under zero receipt an outside mark can still alter inheritance.

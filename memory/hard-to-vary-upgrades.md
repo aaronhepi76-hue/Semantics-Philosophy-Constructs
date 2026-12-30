@@ -361,3 +361,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Fresh comparison · 880957f | Missed | Two halves start with 1000 and 1000. Repeat toggle 1000 or rotate the second to 0100. The results are 0000 and 0000 versus 0000 and 1100. Equal toggle counts, unequal final counts. |
 | When the copies agree · df1cf51 | Missed | Family 0, four members, eight ordinary bits held. Keys 66 and 94 at generation 1 give 0110 and 1001. At 4 the same maps give 0101 and 1111. |
 | When the copies agree · df1cf51 | Missed | Key 66, P founder, settings change from 0000/0010 to 0001/0010 on the last update. The ending selector reads the ordinary store produced with the previous settings. |
+| What reached the others? · e70000a | Caught | Checkpoints 29–35. Equal totals of 1,179,648 per group. The first keys are 4,195,328 and 4,162,560 for the four- and sixteen-state rows. |
+| What reached the others? · e70000a | Missed | 14958 P with and without replacement at 17. Set the last outside mark to one. Same pulses and acts as before. The two final response bits at member one now differ. |

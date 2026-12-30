@@ -6,6 +6,8 @@
 
 [**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)
 
+[**What reached the others?**](reports/four-adas/what-reached-the-others.md) · [Replay the pulse](reports/four-adas/One-pulse.html) · [GPU and CPU checks](experiments/four-adas/return/README.md)
+
 [**When the copies agree**](reports/four-adas/README.md) · [Interactive study](reports/four-adas/Read.html) · [One-cell Colab notebook](experiments/four-adas/evidence/Ada-evolving-groups.ipynb) · [Compare a return](experiments/four-adas/README.md)
 
 [**What two Adas can remember together**](reports/two-adas/README.md) · [Change when they connect](reports/two-adas/Read.html) · [Plain text](reports/two-adas/Read.txt) · [Proofs](papers/when-a-return-is-needed.md) · [Evidence and replay](experiments/two-adas/README.md)

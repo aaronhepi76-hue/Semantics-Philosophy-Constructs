@@ -4,6 +4,8 @@
 
 ## What happens if we connect four or more Adas?
 
+[First return and placement](four-adas-return.md) · [One replacement](four-adas-substitution.md) · [Zero receipts](four-adas-quiet.md) · [Findings](../reports/four-adas/what-reached-the-others.md)
+
 [Question](four-adas.md) · [Proposed mechanism](four-adas-test.md) · [Record](four-adas-record.md) · [Breaking one repetition](four-adas-copies.md) · [Fresh comparisons](four-adas-fresh.md) · [Result](../reports/four-adas/README.md)
 
 ## Which operations can serve as a general basis?

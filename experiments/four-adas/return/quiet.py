@@ -62,7 +62,26 @@ def report():
         times=[i for i in range(65)
                if any(u[1:]!=v[1:] for u,v in zip(h.states[i],x.states[i]))]
         changed_inputs=[i+1 for i in range(64) if h.incoming[i][1:]!=x.incoming[i][1:]]
+        others = [[u+1,i+1,1+(i-1-h.states[u].p[i])%8,
+                   1+(i-1-x.states[u].p[i])%8,h.incoming[u][i],x.incoming[u][i]]
+                  for u in range(64) for i in range(1,8)
+                  if h.incoming[u][i]!=x.incoming[u][i]]
+        settings = [[field,i+1,a,b] for field in ('p','r') for i,(a,b) in
+                    enumerate(zip(getattr(h.end,field),getattr(x.end,field))) if a!=b]
+        assert others == ([] if name=='P' else [[u,3,1,1,0,1] for u in (18,19,20)])
+        assert settings == ([] if name=='P' else [['p',3,1,0],['r',1,1,0]])
+        if name=='P':
+            assert not times
+            # A post-review counterexample. Change only the last outside bit.
+            assert h.marks[-1]==0
+            alt=sim.life(64,h.start,marks=h.marks[:-1]+(1,))
+            variant=free(sim,alt,16)
+            for old,new in ((h,alt),(x,variant)):
+                assert old.incoming==new.incoming and old.pulses==new.pulses and old.act==new.act
+            assert alt.end.r[0]!=variant.end.r[0] and h.end[1:]==x.end[1:]
+            result['last_mark_one_P']=dict(original=trace(sim,alt),changed=trace(sim,variant))
         result[name]=dict(original=trace(sim,h),changed=trace(sim,x),
+                          elsewhere=others,changed_inheritance=settings,
                           first_other_state=times[0] if times else None,
                           first_other_delivery=changed_inputs[0] if changed_inputs else None,
                           identical_inheritance=h.end[1:]==x.end[1:])

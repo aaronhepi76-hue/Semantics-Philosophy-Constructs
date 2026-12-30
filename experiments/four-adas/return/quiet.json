@@ -62,6 +62,82 @@
     "7": 29,
     "8": 47
   },
+  "last_mark_one_P": {
+    "original": {
+      "local_start": [
+        3,
+        1,
+        1
+      ],
+      "incoming": "1000011000000000000000000000000000000000000000000000000000000000",
+      "act": 1,
+      "t": 17,
+      "local_before_17": [
+        2,
+        0,
+        1
+      ],
+      "local_after_17": [
+        2,
+        0,
+        1
+      ],
+      "local_final": [
+        2,
+        0,
+        1
+      ],
+      "sender_17": 8,
+      "at_20": [
+        "20002000",
+        "01011100",
+        "11000011"
+      ],
+      "after_20": "10001000",
+      "final": [
+        "20002000",
+        "01011100",
+        "10110100"
+      ]
+    },
+    "changed": {
+      "local_start": [
+        3,
+        1,
+        1
+      ],
+      "incoming": "1000011000000000100000000000000000000000000000000000000000000000",
+      "act": 0,
+      "t": 17,
+      "local_before_17": [
+        2,
+        0,
+        1
+      ],
+      "local_after_17": [
+        0,
+        0,
+        1
+      ],
+      "local_final": [
+        1,
+        0,
+        0
+      ],
+      "sender_17": 8,
+      "at_20": [
+        "10002000",
+        "01011100",
+        "01000011"
+      ],
+      "after_20": "00001000",
+      "final": [
+        "10002000",
+        "01011100",
+        "00110100"
+      ]
+    }
+  },
   "P": {
     "original": {
       "local_start": [
@@ -137,6 +213,8 @@
         "10110100"
       ]
     },
+    "elsewhere": [],
+    "changed_inheritance": [],
     "first_other_state": null,
     "first_other_delivery": null,
     "identical_inheritance": true
@@ -216,6 +294,46 @@
         "01111110"
       ]
     },
+    "elsewhere": [
+      [
+        18,
+        3,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        19,
+        3,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        20,
+        3,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "changed_inheritance": [
+      [
+        "p",
+        3,
+        1,
+        0
+      ],
+      [
+        "r",
+        1,
+        1,
+        0
+      ]
+    ],
     "first_other_state": 18,
     "first_other_delivery": 18,
     "identical_inheritance": false

@@ -1,5 +1,7 @@
 # When the copies agree
 
+[Subsequent checks on the saved survey](return/README.md) · [What reached the others?](../../reports/four-adas/what-reached-the-others.md)
+
 [One-cell Colab notebook](evidence/Ada-evolving-groups.ipynb) · [Identical text to paste](evidence/Ada-evolving-groups.py) · [Step through one example](../../reports/four-adas/When-the-copies-agree.html)
 
 [Question](../../agenda/four-adas.md) · [Mechanism](../../agenda/four-adas-test.md) · [Exact record](../../agenda/four-adas-record.md) · [Reunion](../../agenda/four-adas-copies.md) · [Fresh comparisons](../../agenda/four-adas-fresh.md) · [Bound](../../papers/when-a-fourth-part-matters.md)

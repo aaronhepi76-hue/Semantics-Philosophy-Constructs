@@ -1,5 +1,7 @@
 # When the copies agree
 
+[Subsequent study · What reached the others?](what-reached-the-others.md) · [Step through the receipt](One-pulse.html)
+
 30 December 2026 · [Interactive example](When-the-copies-agree.html) · [One-cell Colab study and checks](../../experiments/four-adas/README.md) · [Proposed comparisons](../../agenda/four-adas-test.md) · [Previous result for two](../two-adas/README.md)
 
 **Can six Adas be in the same internal state without anything going wrong?** Yes. Consider eight Adas in a ring. Each has one of four possible states. Each hears her neighbour. Every outside contact is the same high signal.

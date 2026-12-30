@@ -4,7 +4,7 @@
 
 Suppose I change one pulse reaching a member of a group. She subsequently does something different. Has anything changed for the other members?
 
-In one history, no. All seven continued exactly as before. In a second history the change reached member three on the next step and left a difference in what the group would pass on. In both histories the first member reversed her act. Watching her alone would have missed the difference.
+In one history, no. All seven continued exactly as before. In a second history the change reached member three on the next step and left a difference in what the group would pass on. In both histories the first member reversed her act. Watching only whether her act reversed would have missed the difference.
 
 ## What was supplied
 
@@ -16,7 +16,7 @@ The investigator also made two additional lines by exchanging which founding his
 
 ## Where the large return changed the question
 
-I checked the archive through checkpoint 35. Its 213,975,040 cases include all the cases in checkpoint 29. The difference between the two saves gives 47,185,920 new cases. This interval is convenient because each of its 40 configurations has exactly 1,179,648 cases. Keys are shared across configurations. The counts are paired comparisons, not independent samples of possible minds.
+I checked the archive through checkpoint 35. Its 213,975,040 cases include all the cases in checkpoint 29. The difference between the two saves gives 47,185,920 new cases. This interval is convenient because each of its 40 configurations has exactly 1,179,648 cases. Keys recur across configurations. Each comparison within a row uses the same keys on both sides. The four-state rows cover 4,195,328 through 5,374,975 inclusive. The sixteen-state rows start and end 32,768 keys earlier. Treat the rows as descriptions of those configurations, with no assumption of statistical independence.
 
 For these six comparisons one group repeats a smaller ring exactly. The other has the same size but permits different changes at birth at corresponding positions in its copies. Both also change during life. The columns count the cases where **only one arrangement** gave a split at generation 64.
 
@@ -30,6 +30,8 @@ For these six comparisons one group repeats a smaller ring exactly. The other ha
 | 64 | 16 | 290,525 | 289,496 |
 
 The last two lines matter. In the 32-member comparison the totals differ by only eight. Yet the arrangements disagree on which histories produce different acts in 579,180 cases. In the 64-member comparison even the direction changes relative to the four-state comparison. No universal preference for breaking repetition follows. The larger store also changes the size of the repeating unit, the rules visited and the number of independent positions in the control. No effect of memory alone has been isolated.
+
+I checked another 47,185,920 cases from checkpoint 35 through 41, bringing the total to 261,160,960. In the next 1,179,648 keys for the 32-member, sixteen-state group, only exact copies split in 290,367 and only site-dependent groups split in 289,765. The small difference between totals went the other way. The large disagreement on individual cases remained. [Next interval](../../experiments/four-adas/return/survey-next.json)
 
 This check included all archive links, interval totals and 16 saved example labels. I separately recomputed the first 32,768 cases in each of two configurations on the CPU. All 620 counts for each agreed. No claim is made to have recomputed every GPU case. [Aggregate return](../../experiments/four-adas/return/survey.json)
 
@@ -60,9 +62,19 @@ I predicted that there would be a case with just one. There was none. The minimu
 
 Even if eight deliveries differ, could changing one by itself change the act?
 
-Across the 193 pairs there were 5,125 positions at which their receipts differed. At each such position I substituted the other history's pulse, once in each direction. I then let the whole group carry on. At 688 positions across 177 pairs, the two acts exchanged. Each of the 193 pairs also had a position at which neither act changed.
+Across the 193 pairs there were 5,125 positions at which their receipts differed. At each such position I substituted the other history's pulse, once in each direction. I then let the whole group carry on. The results divide up as follows. A pair can occur on more than one row because it has multiple differing deliveries. Example order is by fewest natural differences, then lowest key, then earliest step.
+
+| Acts switched by the one replacement | Positions | Pairs | First example |
+|---|---:|---:|---|
+| Neither | 2,062 | 193 | 14958 step 4 |
+| Exactly one | 2,375 | 193 | 14958 step 5, P |
+| Both | 688 | 177 | 14958 step 17 |
+
+At least one act changed at 3,063 positions across all 193 pairs.
 
 I repeated this while forcing all later receipts at member one to follow the unmodified host history. Out of 10,250 directional substitutions, 2,787 changed the act only when the group could respond naturally, 334 only when I fixed those later receipts, 964 under both conditions and 6,165 under neither. The two interventions answer different questions.
+
+At 2,366 positions across 188 pairs, at least one direction changed the act only with a freely responding group. The first was 19147 step 15 in Q. At 327 positions across 104 pairs, at least one direction changed it only under fixed later deliveries. The first was 8258 step 8 in Q. These categories overlap.
 
 For instance, in case 8258, at step 8, the first history originally ended with act 0. The substitution changed it to 1 only when I let the later receipts vary. The other history ended with act 1. The reverse substitution changed it to 0 only when I imposed the old later receipts. A test with fixed inputs can therefore miss an effect and can also produce one absent during ordinary interaction. [Individual interventions](../../experiments/four-adas/return/contacts.json)
 
@@ -75,13 +87,17 @@ Take case 14958. The repeated group lost the transmissible difference by generat
 | P original | 0 | 2 | 1 | — |
 | P with the other pulse | 1 | 0 | 0 | No other member changed. All inherited settings end as before. |
 | Q original | 1 | 1 | 0 | — |
-| Q with the other pulse | 0 | 2 | 1 | Member three receives a different pulse at step 18. Inherited settings end differently. |
+| Q with the other pulse | 0 | 2 | 1 | Only member three receives changed pulses from member one, at steps 18, 19 and 20. |
+
+In the modified Q history, member three received one instead of zero at each of those three steps. Her connection setting and member one's response setting both finished at zero instead of one. No other inherited bit differed from unmodified Q.
 
 The remaining 47 receipts at member one are zero in all four lives. With a zero receipt the rule here swaps 0 and 1, and leaves 2 at 2, for either outside mark. So 2 keeps giving act 1 and the other two values keep giving act 0. The first member does not need to retain a copy of each earlier receipt to produce this particular act. A reversed act does not mean the rest of her internal state has been exchanged. [Trace](../../experiments/four-adas/return/quiet.json)
 
-## A property that holds beyond this example
+## Why the same positions can keep emitting one
 
 For the rule in 14958, assume every store is 0, 1 or 2 and no one selects a member storing 2. Then every receipt is zero. On these entries the rule also leaves the connection unchanged. The positions emitting one stay exactly where they are. Even a change in a response setting has no effect on the store under zero input. The same premises hold at the next step. By induction this lasts for **any later sequence of outside marks within the same life**, until a reset or another intervention. In the four lives above the premises hold by the end of step 20.
+
+This guarantee concerns emissions and receipt. It does not fix what will be inherited. As a further check I changed the last outside mark from zero to one in both versions of P. Every pulse emitted and received throughout each life remained the same as before this further change. So did the two final acts. Yet member one's final response setting now differed between the two versions. Under zero receipt the store can ignore the response setting at the same time as another part of the rule changes it.
 
 Which positions could be emitting one under those conditions? No two can be consecutive around the ring, since the next member would have to receive one. Conversely, if none are consecutive, each member has at least one predecessor emitting zero. Select such a predecessor independently at every position. This constructs the required connections. There are 47 such sets in an eight-member ring, including the empty set. This counts possible arrangements under this rule. It says nothing about how many arise from the specified births. [Derivation and check](../../agenda/four-adas-quiet.md)
 
@@ -89,6 +105,6 @@ For instance, set member one to 2, the others to 0 and all response settings to 
 
 ## Consequence for the theory
 
-A past difference can change an act at its recipient, reach another member or survive into the settings passed on. Those are three separate claims. The first does not imply the second or the third. An account of perception has to specify whose subsequent activity is affected, through which actual receipt, and what remains available afterwards. A list of distinct internal states cannot supply those facts.
+A past difference can change an act at its recipient, reach another member or survive into the settings passed on. Those are three separate claims. The first does not imply the second or the third in the comparison just made. The result does not establish that every combination of these three properties is possible. An account of perception has to specify whose subsequent activity is affected, through which actual receipt, and what remains available afterwards. A list of distinct internal states cannot supply those facts.
 
 I supplied the rules, common timing, inheritance, variation and test of an act. The groups produced the particular connections, receipts and subsequent changes during their lives. I located the effective contact and described the rule afterwards. Nothing here shows that a group identified an ancestor, formulated an explanation or criticised a conjecture.
