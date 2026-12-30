@@ -1,0 +1,466 @@
+{
+  "common_table_tests": [
+    {
+      "budget": 1,
+      "fixed_schedule": true,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          2,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          4,
+          1
+        ]
+      },
+      "sites": 2
+    },
+    {
+      "budget": 1,
+      "fixed_schedule": false,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          2,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          4,
+          1
+        ]
+      },
+      "sites": 2
+    },
+    {
+      "budget": 2,
+      "fixed_schedule": true,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 2,
+        "remaining": [
+          3,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          5,
+          1
+        ]
+      },
+      "sites": 2
+    },
+    {
+      "budget": 2,
+      "fixed_schedule": false,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 2,
+        "remaining": [
+          3,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          5,
+          1
+        ]
+      },
+      "sites": 2
+    },
+    {
+      "budget": 1,
+      "fixed_schedule": true,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          2,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          4,
+          1
+        ]
+      },
+      "sites": 3
+    },
+    {
+      "budget": 1,
+      "fixed_schedule": false,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          2,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          4,
+          1
+        ]
+      },
+      "sites": 3
+    },
+    {
+      "budget": 2,
+      "fixed_schedule": true,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 2,
+        "remaining": [
+          3,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          5,
+          1
+        ]
+      },
+      "sites": 3
+    },
+    {
+      "budget": 2,
+      "fixed_schedule": false,
+      "high_lists": {
+        "altered": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "named": 2,
+        "remaining": [
+          3,
+          1
+        ]
+      },
+      "low_times": {
+        "altered": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          1,
+          1
+        ]
+      },
+      "previous_separation": {
+        "altered": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "named": 1,
+        "remaining": [
+          5,
+          1
+        ]
+      },
+      "sites": 3
+    }
+  ],
+  "fixed_schedule": {
+    "distinct_full_states": 100,
+    "histories_with_changes_including_none": 8505,
+    "intact": 729,
+    "keys": 100,
+    "schedules": 1
+  },
+  "fully_received": {
+    "distinct_full_states": 16,
+    "histories_with_changes_including_none": 16038,
+    "intact": 729,
+    "keys": 16,
+    "schedules": 729
+  }
+}

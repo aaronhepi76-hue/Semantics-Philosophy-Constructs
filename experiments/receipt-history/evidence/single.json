@@ -1,0 +1,370 @@
+{
+  "exhaustive": [
+    {
+      "k": 0,
+      "histories": 1,
+      "tables": 1,
+      "fixed_lists": 1,
+      "pairs_equal_intact_and_singles": 0,
+      "pairs_first_common_difference_by_size": [
+        0
+      ],
+      "pairs_compatible": 0,
+      "budgets": [
+        {
+          "p": 0,
+          "arbitrary_queries": 1,
+          "promised_queries": 1,
+          "arbitrary_answers": 1,
+          "all_received_answers": 1,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        }
+      ]
+    },
+    {
+      "k": 1,
+      "histories": 4,
+      "tables": 3,
+      "fixed_lists": 2,
+      "pairs_equal_intact_and_singles": 1,
+      "pairs_first_common_difference_by_size": [
+        1,
+        0
+      ],
+      "pairs_compatible": 1,
+      "budgets": [
+        {
+          "p": 0,
+          "arbitrary_queries": 4,
+          "promised_queries": 4,
+          "arbitrary_answers": 2,
+          "all_received_answers": 2,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        },
+        {
+          "p": 1,
+          "arbitrary_queries": 8,
+          "promised_queries": 6,
+          "arbitrary_answers": 2,
+          "all_received_answers": 2,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "histories": 36,
+      "tables": 6,
+      "fixed_lists": 9,
+      "pairs_equal_intact_and_singles": 37,
+      "pairs_first_common_difference_by_size": [
+        16,
+        0,
+        0
+      ],
+      "pairs_compatible": 38,
+      "budgets": [
+        {
+          "p": 0,
+          "arbitrary_queries": 36,
+          "promised_queries": 36,
+          "arbitrary_answers": 3,
+          "all_received_answers": 3,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        },
+        {
+          "p": 1,
+          "arbitrary_queries": 108,
+          "promised_queries": 72,
+          "arbitrary_answers": 5,
+          "all_received_answers": 4,
+          "largest_at_one_table": 2,
+          "promised_worst_table": 2
+        },
+        {
+          "p": 2,
+          "arbitrary_queries": 144,
+          "promised_queries": 81,
+          "arbitrary_answers": 5,
+          "all_received_answers": 4,
+          "largest_at_one_table": 2,
+          "promised_worst_table": 2
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "histories": 512,
+      "tables": 10,
+      "fixed_lists": 64,
+      "pairs_equal_intact_and_singles": 1422,
+      "pairs_first_common_difference_by_size": [
+        346,
+        2,
+        0,
+        0
+      ],
+      "pairs_compatible": 1444,
+      "budgets": [
+        {
+          "p": 0,
+          "arbitrary_queries": 512,
+          "promised_queries": 512,
+          "arbitrary_answers": 4,
+          "all_received_answers": 4,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        },
+        {
+          "p": 1,
+          "arbitrary_queries": 2048,
+          "promised_queries": 1280,
+          "arbitrary_answers": 13,
+          "all_received_answers": 7,
+          "largest_at_one_table": 5,
+          "promised_worst_table": 3
+        },
+        {
+          "p": 2,
+          "arbitrary_queries": 3584,
+          "promised_queries": 1664,
+          "arbitrary_answers": 14,
+          "all_received_answers": 8,
+          "largest_at_one_table": 5,
+          "promised_worst_table": 3
+        },
+        {
+          "p": 3,
+          "arbitrary_queries": 4096,
+          "promised_queries": 1728,
+          "arbitrary_answers": 14,
+          "all_received_answers": 8,
+          "largest_at_one_table": 5,
+          "promised_worst_table": 3
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "histories": 10000,
+      "tables": 15,
+      "fixed_lists": 625,
+      "pairs_equal_intact_and_singles": 64057,
+      "pairs_first_common_difference_by_size": [
+        10323,
+        62,
+        3,
+        0,
+        0
+      ],
+      "pairs_compatible": 64612,
+      "budgets": [
+        {
+          "p": 0,
+          "arbitrary_queries": 10000,
+          "promised_queries": 10000,
+          "arbitrary_answers": 5,
+          "all_received_answers": 5,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        },
+        {
+          "p": 1,
+          "arbitrary_queries": 50000,
+          "promised_queries": 30000,
+          "arbitrary_answers": 33,
+          "all_received_answers": 11,
+          "largest_at_one_table": 9,
+          "promised_worst_table": 4
+        },
+        {
+          "p": 2,
+          "arbitrary_queries": 110000,
+          "promised_queries": 45000,
+          "arbitrary_answers": 40,
+          "all_received_answers": 15,
+          "largest_at_one_table": 11,
+          "promised_worst_table": 6
+        },
+        {
+          "p": 3,
+          "arbitrary_queries": 150000,
+          "promised_queries": 50000,
+          "arbitrary_answers": 41,
+          "all_received_answers": 16,
+          "largest_at_one_table": 11,
+          "promised_worst_table": 6
+        },
+        {
+          "p": 4,
+          "arbitrary_queries": 160000,
+          "promised_queries": 50625,
+          "arbitrary_answers": 41,
+          "all_received_answers": 16,
+          "largest_at_one_table": 11,
+          "promised_worst_table": 6
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "histories": 248832,
+      "tables": 21,
+      "fixed_lists": 7776,
+      "pairs_equal_intact_and_singles": 3427899,
+      "pairs_first_common_difference_by_size": [
+        408662,
+        1906,
+        101,
+        4,
+        0,
+        0
+      ],
+      "pairs_compatible": 3446223,
+      "budgets": [
+        {
+          "p": 0,
+          "arbitrary_queries": 248832,
+          "promised_queries": 248832,
+          "arbitrary_answers": 6,
+          "all_received_answers": 6,
+          "largest_at_one_table": 1,
+          "promised_worst_table": 1
+        },
+        {
+          "p": 1,
+          "arbitrary_queries": 1492992,
+          "promised_queries": 870912,
+          "arbitrary_answers": 81,
+          "all_received_answers": 16,
+          "largest_at_one_table": 19,
+          "promised_worst_table": 5
+        },
+        {
+          "p": 2,
+          "arbitrary_queries": 3981312,
+          "promised_queries": 1492992,
+          "arbitrary_answers": 112,
+          "all_received_answers": 26,
+          "largest_at_one_table": 26,
+          "promised_worst_table": 10
+        },
+        {
+          "p": 3,
+          "arbitrary_queries": 6469632,
+          "promised_queries": 1804032,
+          "arbitrary_answers": 121,
+          "all_received_answers": 31,
+          "largest_at_one_table": 26,
+          "promised_worst_table": 10
+        },
+        {
+          "p": 4,
+          "arbitrary_queries": 7713792,
+          "promised_queries": 1881792,
+          "arbitrary_answers": 122,
+          "all_received_answers": 32,
+          "largest_at_one_table": 26,
+          "promised_worst_table": 10
+        },
+        {
+          "p": 5,
+          "arbitrary_queries": 7962624,
+          "promised_queries": 1889568,
+          "arbitrary_answers": 122,
+          "all_received_answers": 32,
+          "largest_at_one_table": 26,
+          "promised_worst_table": 10
+        }
+      ]
+    }
+  ],
+  "witnesses": {
+    "orders": [
+      {
+        "d": 1,
+        "varying_first_d": [
+          1,
+          0
+        ],
+        "fixed_all_common": [
+          0,
+          1
+        ],
+        "fixed_position_d": [
+          0,
+          1
+        ]
+      },
+      {
+        "d": 2,
+        "varying_first_d": [
+          1,
+          0
+        ],
+        "fixed_all_common": [
+          0,
+          1
+        ],
+        "fixed_position_d": [
+          1,
+          2
+        ]
+      },
+      {
+        "d": 3,
+        "varying_first_d": [
+          1,
+          0
+        ],
+        "fixed_all_common": [
+          0,
+          1
+        ],
+        "fixed_position_d": [
+          2,
+          3
+        ]
+      },
+      {
+        "d": 4,
+        "varying_first_d": [
+          1,
+          0
+        ],
+        "fixed_all_common": [
+          0,
+          1
+        ],
+        "fixed_position_d": [
+          3,
+          4
+        ]
+      }
+    ],
+    "two_receipts_remaining": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "incompatible_pairs_of_three_by_k": {
+      "2": [
+        [
+          1,
+          2
+        ]
+      ],
+      "3": [
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  }
+}

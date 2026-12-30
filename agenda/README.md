@@ -1,5 +1,11 @@
 # What should we try next?
 
+## From an earlier response to its later uses
+
+[What the past contributes](receipt-history/question.md) · [Test conditions](receipt-history/checks.md) · [When the table arrives](receipt-history/late-table.md) · [One shared recorder](receipt-history/many-records.md) · [Outcome](../reports/receipt-history/README.md)
+
+[Can another site use the pulse?](reading-a-use/question.md) · [Untouched connections](reading-a-use/no-change.md) · [Preserved later activity](reading-a-use/transfer.md) · [Refutations](reading-a-use/refute.md) · [Interpretive limits](reading-a-use/limits.md) · [The effect of moving the waits](return-after-time/scope.md)
+
 ## Can an earlier delivery keep alternating between mattering and not mattering?
 
 [Question](returning-use/question.md) · [A general limit](returning-use/boundary.md) · [Proposed refutations](returning-use/refutations.md) · [Changes to the controls](returning-use/amendments.md) · [Protecting a dependence](returning-use/protection.md) · [Every receipt subset](returning-use/every-receipt.md) · [A joint effect](returning-use/joint-effect.md) · [Report](../reports/returning-use/README.md)

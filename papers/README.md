@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**What a history recorder needs**](what-a-history-recorder-needs.md) · [Changing the past](../reports/receipt-history/README.md) · [One recorder for several recipients](../agenda/receipt-history/many-records.md)
+
 [**When can the effect of a single arrival return?**](when-an-effect-returns.md) · [Experiments](../experiments/returning-use/README.md) · [What must stay fixed?](../agenda/returning-use/control-limits.md)
 
 [**What can change independently after one signal?**](one-signal-two-uses.md) · [**How many different pasts must the recipient retain?**](what-the-recipients-retain.md) · [Examples](../reports/two-receipts/README.md)

@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## Which earlier deliveries still contribute?
+
+[Experiment guide](receipt-history/README.md) · [The full contact records](receipt-history/evidence/literal.json) · [The two restricted forms of a step](receipt-history/evidence/steps.json) · [Report](../reports/receipt-history/README.md)
+
 ## Can one delivery keep affecting two responses differently?
 
 [Experiment guide](returning-use/README.md) · [Patterns](returning-use/evidence/period.json) · [Changing senders](returning-use/evidence/changed.json) · [Report](../reports/returning-use/README.md)

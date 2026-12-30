@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which earlier signals made a difference? · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#196483;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.track{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin:7px 0 20px}
+.track span{display:flex;align-items:center;justify-content:center;gap:6px;background:#f1f1ea;border:1px solid #d4d9cd;border-radius:6px;font:13px var(--mono);min-height:42px}
+.track .hit{background:var(--pop);color:white;border-color:var(--pop)}
+.track.brief{grid-template-columns:repeat(5,minmax(0,1fr))}
+#both td,#both th{font-size:14px;padding:10px 6px;min-width:3em}
+#both .tablewrap{margin:1.1rem 0 1.5rem}
+.track span:after{content:"–";font-weight:600}
+.track .hit:after{content:"●";color:#bcf7ee;font-size:12px}
+#contrast .track .hit{background:var(--rust);border-color:var(--rust)}
+#contrast .track .hit:after{color:#ffd5ab}
+.band{font-size:15px;font-weight:620;line-height:1.35}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:16px 0 5px}
+.facts div{padding:16px 15px;border:1px solid var(--hair);border-radius:10px;text-align:left}
+.facts div b{display:block;line-height:1.2;margin-top:.5rem;font:26px var(--ser)}
+.facts span{font-size:13px;line-height:1.3}
+#interactive .caption{background:#f1f1ea}#interactive .caption p{font-size:15px}
+#compare{width:min(100%,43em);margin:6px 0 0}
+.gap{border-top:1px solid var(--hair);margin-top:12px}
+@media(max-width:720px){
+header{padding:14px 0}nav{gap:12px}nav a:first-child{display:none}
+.toc{grid-template-columns:1fr}.eyebrow{margin-top:2.2rem;font-size:10.5px;letter-spacing:.025em}
+.wrap,.setting,.caption{padding:16px}.lab{border-radius:12px}.track{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.track span{min-height:31px;font-size:12px;gap:4px}.facts{gap:5px}.facts div{padding:10px 7px;line-height:1.1}.facts div b{font-size:21px}.facts span{font-size:12px}
+article{margin:2.25rem 0}.chapter{font-size:11px}.lab h2{font-size:1.68rem}.wrap p{font-size:15px}
+button,select{font-size:14px;padding:7px 11px}label select{margin:6px 0 0}
+}
+@media print{
+#interactive,nav,header,#files~details{display:none}
+main,footer{width:100%}body{font-size:11pt}h1{font-size:30pt}h2{font-size:22pt}h3{font-size:16pt}
+article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}td,th{font-size:9pt;padding:5px;min-width:0;color:#102b36;background:#fff}a{color:inherit}
+}
+
+#timeline{display:grid;grid-template-columns:minmax(90px,1fr) repeat(var(--size),minmax(0,1fr));gap:8px;align-items:stretch}
+#timeline>span,#timeline>button{display:flex;justify-content:center;align-items:center;flex-direction:column;line-height:1.4;font-size:14px;min-height:52px;overflow-wrap:anywhere;padding:5px}
+#timeline>span.side{font-weight:620;font-size:15px;align-items:flex-start;padding-left:0}
+#timeline .in{background:#d7eee6;color:#10584f;border:1px solid #afcbc1;border-radius:6px}
+#timeline .lost{background:#f9e2cc;color:#973c1b;border:1px solid #dcac8d;border-radius:6px}
+#timeline .empty{background:#f2f2eb;color:#59706c;border-radius:6px}
+#timeline small{text-align:center;font-size:12px}
+#timeline button{font-weight:630}.buttons .reset{margin-left:auto}.facts div.same{background:#e7f2eb}.facts div.changed{background:#f9e5d1}
+#strengths{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-bottom:15px}
+#strengths span{font-size:14px;text-align:center;border-radius:6px;padding:9px;background:#edf0e9}
+#strengths b{display:block;font-family:var(--mono);font-size:14px}
+#timeline .side{text-wrap:wrap}#limit{width:100%;text-align:left}.wrap h2{max-width:29ch}
+@media(max-width:720px){
+#timeline{grid-template-columns:minmax(57px,1.3fr) repeat(var(--size),minmax(0,1fr));gap:3px}
+#timeline>span,#timeline>button{font-size:12px;padding:3px;min-height:41px}
+#timeline>span.side{font-size:12px}#timeline small{font-size:10px}
+#timeline .side{min-width:0}#strengths{grid-template-columns:repeat(3,minmax(0,1fr))}
+.buttons .reset{margin:0}.facts div b{font-size:19px}
+}
+</style></head>
+<body id="start"><header><a href="#start">Fable Inquiry</a><nav><a href="#try">Examples</a><a href="#contents">Contents</a><a href="#files">Records</a></nav></header>
+<main>
+<div class="eyebrow">Sensing and perception &nbsp; / &nbsp; 30 December 2026</div>
+<h1>Which earlier signals made a difference?</h1>
+<p class="lead">Two histories leave Ada with exactly the same connections and pulses. If the middle signal had never arrived, would her next response have been the same in both?</p>
+<div id="interactive">
+<section class="lab" id="try">
+<div class="wrap"><div class="kicker">01 &nbsp; / &nbsp; One recipient in two histories</div>
+<h2>Withhold an earlier signal</h2>
+<p>In the opening example the recipient has <strong>one opportunity</strong> in the middle. Start by pressing the middle cycle to remove its delivery from both. The coloured cells show what arrived and whether the recipient responded.</p>
+<div id="timeline"></div>
+<div class="buttons"><button id="reset">Leave all intact</button><button id="remove">Show the first difference</button></div>
+</div>
+<div class="wrap gap" aria-live="polite">
+<p><b>Without more arrivals, how many times can A respond?</b></p>
+<div class="facts"><div><span>History 1</span><b id="left"></b></div>
+<div><span>History 2</span><b id="right"></b></div><div id="same"><span>Full state</span><b id="equal"></b></div></div>
+<p id="consequence"></p>
+<details><summary>Inspect all six strengths</summary><p>Each pair shows the first and second histories at the end of these cycles.</p>
+<div id="strengths"></div><p id="last"></p></details>
+</div>
+<div class="setting"><label for="mode">Keep fixed <select id="mode"><option value="1">The opportunity</option><option value="0">The arrivals</option></select></label>
+<label for="depth">On shared receipts <select id="depth"><option value="1">1 omission</option><option value="2">2 omissions</option><option value="3">3 omissions</option><option value="4">4 omissions</option></select></label></div>
+<div class="setting"><label for="legal"><input type="checkbox" id="legal" checked> Only allow deliveries present in both histories</label><p id="limit"></p></div>
+<div class="caption"><p>Each setting gives a pair that agrees after any smaller number of omissions of shared receipts. If an empty position may be named, a smaller change can sometimes separate the histories. The two original states always agree. <a href="#effects">Why this happens</a></p></div>
+</section>
+<section class="lab" id="records">
+<div class="wrap"><div class="kicker">02 &nbsp; / &nbsp; What the examiner must retain</div>
+<h2>What does the question itself supply?</h2>
+<p>Look at just one recipient. The record has to be prepared before you know what will be withheld. There is no extra copy of the original table here.</p>
+<div class="controls"><label for="length">Cycles &nbsp; <output for="length" id="k"></output><input type="range" id="length" min="1" max="5" value="5"></label>
+<label for="budget">Maximum omissions &nbsp; <output for="budget" id="p"></output><input type="range" id="budget" min="0" max="5" value="1"></label></div>
+<div class="facts"><div><span>Future uses only</span><b id="ordinary"></b></div>
+<div><span>Actual receipts only</span><b id="promised"></b></div>
+<div><span>Any position</span><b id="arbitrary"></b></div></div>
+<p id="comparison" aria-live="polite"></p></div>
+<div class="caption"><p>The numbers count how many different values the record must be able to take. The field does none of this accounting. <a href="#when">When a copy of the table helps</a></p></div>
+</section>
+</div><section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>07</b><span>Plans and corrections</span></a>
+<a href="#files"><b>08</b><span>Programs and records</span></a></div>
+<p class="caption">This reader works offline. The examples use results from the study. Earlier studies are named for reference in the repository.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main><footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+
+const el=id=>document.getElementById(id);
+let mask=0;
+const current=()=>data.examples[2*(Number(el('depth').value)-1)+Number(el('mode').value)];
+const targetSet=()=>current()[el('legal').checked?'first_actual':'first_arbitrary'][1];
+function draw(){
+ const example=current(), [one,two]=example.trials[mask], words=example.receipts, k=words[0].length;
+ const slots=[...Array(k).keys()], allow=el('legal').checked;
+ let head='<span class="side">Cycle</span>';
+ for(const j of slots){
+  const yes=mask>>j&1, disabled=allow&&words.some(w=>w[j]==='0');
+  head+='<button aria-label="Withhold at cycle '+(j+1)+'" data-place="'+j+'" aria-pressed="'+!!yes+'" '+(disabled?'disabled':'')+'>'+(j+1)+'<small>'+(disabled?'—':yes?'Undo':'Omit')+'</small></button>';
+ }
+ for(let a=0;a<2;a++){
+  head+='<span class="side">History '+(a+1)+'</span>';
+  for(const j of slots){
+   const received=words[a][j]==='1', kept=received&&!(mask>>j&1), answer=example.trials[mask][a][1][j];
+   head+='<span class="'+(kept?'in':received?'lost':'empty')+'">'+(kept?'Yes':received?'Out':'–')+'<small>'+(answer===null?'':answer?'Fires':'Quiet')+'</small></span>';
+  }
+ }
+ el('timeline').style.setProperty('--size',k);
+ el('timeline').innerHTML=head;
+ el('timeline').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+  const j=btn.dataset.place;mask^=1<<j;draw();document.querySelector('[data-place="'+j+'"]').focus({preventScroll:true});
+ });
+ el('left').textContent=one[0];el('right').textContent=two[0];
+ const same=one[3]===two[3]&&one[2].join(',')===two[2].join(',');
+ el('same').className=same?'same':'changed';
+ el('equal').textContent=same?'Same':'Different';
+ el('consequence').textContent=!mask?'At the end, even the six strengths and last pulses agree. Anything later supplied equally to both will get identical ordinary responses.':
+  one[0]!==two[0]?'Give each copy '+(Math.min(one[0],two[0])+1)+' more '+(Math.min(one[0],two[0])?'opportunities':'opportunity')+' without new arrivals. Only history '+(one[0]>two[0]?1:2)+' responds at the last one.':
+  same?'Both full states still agree. A different omission may separate them.':'They can respond equally often in this activity. At least one strength differs, so other contacts can still tell them apart.';
+ el('strengths').innerHTML=data.keys.map((key,j)=>'<span>'+key.split('').join('–')+'<b>'+one[2][j]+' · '+two[2][j]+'</b></span>').join('');
+ el('last').textContent='Last pulses in history 1 — '+one[3]+'. History 2 — '+two[3]+'.';
+ const m=targetSet().length;
+ el('limit').textContent='The fewest omissions that separate the remaining uses under this condition is '+m+'. Yes means received. Out means withheld. A dash means no original receipt.';
+}
+el('reset').onclick=()=>{mask=0;draw()};
+el('remove').onclick=()=>{mask=targetSet().reduce((s,k)=>s|(1<<(k-1)),0);draw()};
+['depth','mode','legal'].forEach(k=>el(k).onchange=()=>{mask=0;draw()});
+function counts(){
+ const k=Number(el('length').value);el('budget').max=k;
+ const p=Math.min(k,Number(el('budget').value));el('budget').value=p;
+ const item=data.counts[k].budgets[p];el('k').value=k;el('p').value=p;
+ el('ordinary').textContent=k+1;el('arbitrary').textContent=item.arbitrary_answers;el('promised').textContent=item.all_received_answers;
+ el('comparison').textContent=p?'The middle record only has to answer when a delivery actually occurred. The last must also allow a request at an empty position. Both start with the same '+data.counts[k].histories.toLocaleString('en-US')+' possible input histories in this check.':'With no removals, just the remaining count suffices in all three cases.';
+}
+el('length').oninput=el('budget').oninput=counts;
+draw();counts();
+function target(){
+ const id=decodeURIComponent(location.hash.substring(1));
+ if(!id)return;
+ const a=el(id),d=a&&a.closest('details');
+ if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+window.addEventListener('hashchange',target);target();
+</script>
+</body></html>

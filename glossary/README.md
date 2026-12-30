@@ -8,6 +8,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Record of a contribution.** The ability to respond again can survive while the history needed to predict the effect of changing an earlier receipt is absent. Specify [what the recorder receives](../reports/receipt-history/access.md) before comparing the memory requirements.
+
+**A member and a site.** In the ring each member keeps its own memory and two settings. In the separate experiment four sites belong to one arrangement and each pair shares one changing strength. [See both constructions](../reports/ada-parts/README.md).
+
 **Returning dependence.** Withhold just one earlier delivery on a copy. Compare the same later opportunity within each repetition. A difference, subsequent agreement and a renewed difference show that an effect returned. Just seeing a [response return](../reports/returning-use/distinction.md) cannot establish this.
 
 **Dependence on an earlier delivery.** At a specified opportunity, compare the ordinary response with what happens when just that delivery was withheld and all other contacts retained. The response and this dependence can [change separately](../reports/two-receipts/contribution.md). The comparison belongs to the examiner.

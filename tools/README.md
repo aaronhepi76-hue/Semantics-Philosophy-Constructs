@@ -1,5 +1,9 @@
 # Check the repository
 
+## What if an earlier delivery had been missed?
+
+Run `python3 -ISB tools/replay.py receipt-history` for [the five checks](../experiments/receipt-history/README.md). Rebuild [the offline comparisons](../reports/receipt-history/Read.html) and plain text with `python3 -B tools/read_receipt_history.py`, Pandoc and lxml.
+
 ## How does one member affect another?
 
 Run `python3 -ISB tools/draw_adas.py` to rebuild [the three diagrams](../reports/ada-parts/README.md) and the interactive comparison of all eight members.

@@ -1,0 +1,813 @@
+Which earlier signals made a difference?
+
+30 December 2026 · Interactive comparison · Plain text · Mathematical account · Five reproducible checks
+
+Two pasts can leave Ada exactly the same, yet the same earlier delivery can matter in only one of them. We have a short example in which even the times when Ada is given an opportunity to respond are identical.
+
+Suppose A receives a signal twice. At the end she can respond once more. We want to know whether the signal in the middle was essential to this remaining response. We have to keep the two possible histories separate long enough to do the comparison.
+
+  When it happened                         First history             Second history
+  ---------------------------------------- ------------------------- -------------------------
+  First cycle                              A receives                A receives nothing
+  Middle cycle                             A receives and responds   A receives and responds
+  Last cycle                               A receives nothing        A receives
+  Next opportunity without more arrivals   A responds                A responds
+
+At the end of the last cycle even the six actual connections agree. So do the most recent pulses. Any later contact sequence given equally to these two arrangements must get the same response, no matter how long we continue. That conclusion is stronger than agreement on the one row shown.
+
+Now repeat both from the beginning. Withhold just the middle arrival on each copy.
+
+-   In the first history A can still respond in the middle because of the first arrival. Nothing remains for the next opportunity.
+-   In the second history A stays quiet in the middle. The last arrival allows her to respond at the next opportunity.
+
+The original middle arrival made a difference to the later response in the first history alone. This does not mean the first A used a particular labelled signal in the middle. Nothing in the construction chooses which receipt to spend. There is a precise answer about what would change without a corresponding allocation of individual receipts inside A.
+
+Why this changes the investigation
+
+When we say “Ada kept what mattered”, we have to finish the sentence.
+
+1.  Enough to respond again. In this particular family of activities, one number for each recipient suffices to predict every future pulse. The ordinary connections carry these differences. A separate counter has no role in the mechanism.
+2.  Enough to identify what an earlier change would do. Even the complete present arrangement can lack the distinction an investigator would need. An extra record has to be made before the two pasts become identical, or supplied later from another source.
+3.  Enough to reveal which sites were active together. In other histories all remaining opportunities can be exhausted while some grouping still affects a different activity. There is a sharp limit to how much the connections preserve.
+
+The machine needs none of our extra records merely to do what it has been doing. This work separates a condition for continuing to act from a condition for later inquiry into the effects of past events. It leaves open which such records an explainer ought to make, how they could be created inside an agent, and whether new experiences would supply fresh distinctions.
+
+What we could establish
+
+-   The smallest useful record depends on what the investigator is allowed to name. A guarantee that an arrival really occurred changes the growth of the required record.
+-   When the investigator sees the connections matters. Getting the complete table at the end can be too late to make the record any smaller in its order of growth. The proof covers any fixed number of recipients and allows a single recorder to mix their information.
+-   Two different groups with the same effect give a direct limit on reconstruction. At three recipients it takes six cycles to lose even which groups occurred, ignoring their order. With six recipients it can take just four.
+-   The mathematical argument and the checks separate general results from finite replays.
+
+The designer supplied the sites, the pulse and strength rules, and the complete activities. The histories produced particular pulses and strengths before we compared anything. The analyst specified the interventions, mathematical counts, permitted queries and proofs. None of the fields had an internal question or criterion of success.
+
+What can the investigator safely forget?
+
+The ordinary activity is a supplied sequence of contacts in which a recipient gives a set of pulses together or remains quiet on all of them. A successful activity uses one of the remaining possibilities for doing that again. A receipt adds one such possibility. A failed opportunity uses none.
+
+The count can be calculated from the strengths. If there were two left, another arrived and an opportunity occurred, two would remain. We can use this rule to analyse the earlier example even though the receiver is updating connections and reacting to pulses.
+
+One omission
+
+Follow an original history and a copy missing just one signal. Until the first time the original count reaches zero after that delivery there is one less on the copy. Once the original reaches zero both are at zero, and from there on the remaining counts agree. A delivery used up immediately may therefore affect its own cycle while having no effect on subsequent complete activities.
+
+If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, the record must also tell whether a delivery actually occurred there. That can demand an exact record of many positions.
+
+  Five cycles at one recipient                                 Record values needed with no table
+  ---------------------------------------------------------- ------------------------------------
+  Predict further complete activities with no past changes                                      6
+  Allow up to one omission of an actual delivery                                               16
+  Allow up to one named position, even if empty                                                81
+  Allow any number of actual deliveries to be omitted                                          32
+  Allow any set of named positions, even empty ones                                           122
+
+These numbers count alternative records. Four binary digits can name 16 alternatives. It takes seven binary digits to name 81.
+
+Removing two or more together
+
+Give A three arrivals. In one history she has one opportunity on cycle two. In the other she has it on cycle three. She uses it in either case. Two further uses remain. Every single omission leaves one use in either history.
+
+Remove the first two together. The earlier opportunity passes in silence. The later opportunity consumes the third arrival. There is one use left in the first history and none in the second. No set of answers to just the single omissions would have told us that in these histories.
+
+This example changes the timing of the opportunity. In the analysis of fixed opportunities, single omissions at arbitrary positions and the ordinary answer settle every larger omission. But if the investigator can name only receipts common to the histories, an effect can first appear on two, three or any specified number of omissions, even with the opportunities fixed. The legal questions matter to the comparison.
+
+For p omissions of actual receipts, keep the first time the original count rises to one and never falls below it again within this history, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The proof shows both why this list suffices and why it cannot always be shortened to fewer alternative records.
+
+If the single change has no remaining effect on this activity, an effect on a different activity can still be present. Only equality of the full original states in the opening example justifies the conclusion there for every ordinary continuation.
+
+Seeing the final arrangement can come too late
+
+Suppose the investigator can be handed a perfect copy of all the connections. When is that most helpful?
+
+In the one-omission example we need to follow what remains and the first arrival since the last zero. If the current count is always available, it tells us when to forget the earlier first arrival. If the count will only be supplied at the end, the previous decisions about what to forget have already been made.
+
+One could object that an investigator might find a clever way of storing the two pieces of information together. That is why describing a particular recorder would have been insufficient. The argument for a shared recorder allows it to mix the records of all the recipients in any way it likes.
+
+What has to be remembered while the process runs?
+
+Suppose the investigator sees which signals arrived and when there was an opportunity to respond. Actual responses and the current strengths are hidden until the end. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.
+
+  ------------------------------------------------------------------------------------------------------------
+  Access to the table                 Growth of the number of internal alternatives required of the recorder
+  ----------------------------------- ------------------------------------------------------------------------
+  At every cycle                      Proportional in order to k raised to mp
+
+  Only when the question is asked     Proportional in order to k raised to m(p+1)
+
+  Never                               Proportional in order to k raised to m(p+1)
+  ------------------------------------------------------------------------------------------------------------
+
+This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. The corresponding number of binary digits grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.
+
+Why a clever combined record still has a limit
+
+Imagine that two histories requiring different records are allowed to leave the recorder in the same condition because the different tables will later identify them. Now give the recorder the very same further inputs on those histories. It cannot split its condition again until the table arrives.
+
+There is a continuation that keeps an early difference important in the history with more remaining uses, but makes the other history depend on a freely placed new arrival. To see why the combined record has to carry both, compare two different earlier arrangements that end at the same high count. Then compare two placements of the new arrival that end at the same low count. The table distinguishes high from low. It does not distinguish the histories within either of those pairs. The proof for one recipient counts the possibilities left. The general proof retains both comparisons through each added recipient. A single common budget of removals is enough.
+
+The result applies in the worst case even when everyone receives every time and the opportunities vary. There also exists a single timetable of opportunities, fixed in advance across all the histories in the second construction, on which this much memory is required while only the receipts vary. We checked that both constructions use ordinary contacts. Two simple timetables give a very different result. If there are no opportunities at all or every recipient always has an immediate opportunity, the terminal table alone suffices for requests about actual receipts.
+
+Who got to see what?
+
+For one possible removal, the recorder would need very little additional help to recognise a return to zero. The automatic field already allows an isolated response that makes zero distinguishable from positive just before the end of the cycle. The proof above does not give this response to the recorder. A further question concerns what another site in Ada can actually do with that response.
+
+Which groups disappear from the record?
+
+Whenever several sites fire together, each pair gains strength. Can the same final collection of pair strengths be produced by genuinely different groups?
+
+With just two recipients and their common partner C, the connection between the two recipients tells us how many times they jointly received. We know the contribution from the other prescribed contacts. We can account for that first. Then the connections to C tell us how many times each received alone. The order can still disappear.
+
+A group of three
+
+Let A, B and D be three recipients. At every receipt C also fires. Offer one complete activity to every recipient each cycle so no remaining uses accumulate.
+
+  Six cycles in one history         Six in the other
+  --------------------------------- ------------------
+  A, B and D together three times   A and B twice
+  A alone once                      A and D twice
+  B alone once                      B and D twice
+  D alone once
+
+Each recipient was involved four times in either history. On one side A and B joined each other on three occasions, gaining one third each time. On the other they joined twice, gaining one half each time. Both produce one full unit. The same holds for A with D and B with D. Each connection to C gains two units. The additional contributions to the table from the subsequent activities also agree.
+
+Each history finishes with exactly the same state. One included three joint arrivals of all the recipients. The other included none. Even that difference is lost from this arrangement unless some other record was made while the histories differed.
+
+How many cycles does the loss take?
+
+Count differences in which groups occurred and how often, ignoring order. Two recipients never lose this information at known length. With three through five recipients the earliest loss requires six cycles. With six or more it takes only four. The proof uses the pair table and the four and five recipient restriction. An independent calculation compared 459,459 unordered lists at small sizes.
+
+This cannot be inferred just from the ordinary responses afterwards. With one activity per recipient every cycle all counts return to zero. Under further complete cycles those different tables give the same responses. Yet the number of distinct tables possible at that point grows as a power of the number of cycles. At fixed m recipients the exponent is m(m+1)/2. A different set of contacts can expose each of these differences.
+
+There is a useful qualification in the other direction. Equal contributions from the groups alone need not produce the same complete state. In a comparison with six recipients we gave just one opportunity at a particular recipient in the first cycle. It succeeded in one history alone. One remaining use in one history and two in the other were visible on the common continuation. The investigator must include what happened after the groups formed.
+
+What a history recorder needs
+
+30 December 2026 · The question · The ordinary field · Contact records · Replay guide
+
+Give A a delivery on each of two cycles. Offer A one opportunity to respond, either in the first cycle or in the second. The other recipients get neither deliveries nor opportunities. In both histories A takes the opportunity and can respond once more. Even the complete table of connections and the last pulses agree.
+
+Now withhold the first delivery in each history. Keep each opportunity where it was. In the first history the opportunity passes in silence and the second delivery remains available. In the second history A uses the second delivery at once.
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Cycle of the opportunity   Counts after cycles 1 and 2   Counts with the first delivery withheld   Next opportunity without a new delivery on the altered history
+  -------------------------- ----------------------------- ----------------------------------------- ----------------------------------------------------------------
+  First                      0, 1                          0, 1                                      A responds
+
+  Second                     1, 1                          0, 0                                      A is silent
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+No observation starting from the common intact state can tell these two answers apart. A recorder that will have to answer the question later must have kept a distinction while the histories still differed. How many distinctions does it need? An important part of the answer depends on whether the question itself guarantees that a delivery occurred.
+
+What the field does
+
+Use the positive complete cycles with a sender S, a partner C and m ≥ 2 recipients. The state consists of the previous pulse set and symmetric pair strengths Q. A group of b ≥ 2 sites firing together adds 1/(b−1) to each pair within it. Forced high and low contacts respectively produce a pulse and silence. At the intermediate contacts used here the previous pulse is from a single other site j. Site i fires just when its row total Tᵢ exceeds (m+1)Qᵢⱼ. With no pulse reaching it the intermediate site is silent.
+
+Unmentioned sites are low at each contact. Start from blank. Force S with all recipients once, then all recipients alone m times, then give a blank contact. At a cycle boundary write
+
+dᵢ = Tᵢ − (m+1)QᵢS and rᵢ = dᵢ − (m−1/m).
+
+Initially rᵢ = 0. A cycle begins by forcing C, then giving S an intermediate contact. S fires. On the next contact C is high and a chosen subset of recipients is intermediate. All others are low. Each intermediate recipient has positive dᵢ and fires. A recipient missing the pulse of S locally would instead be silent, just as with a low contact. Let uᵢ be one for an actual receipt and zero otherwise. Each participant gains one in dᵢ since C is present and S is absent. Force each pair Si once, subtracting m from the corresponding dᵢ. Its value is now
+
+rᵢ + uᵢ − 1/m.
+
+An opportunity at i consists of m successive tests, each preceded by forcing S alone. At each test i is intermediate. Its high partner is C for the first m−1 tests and S for the last. If the first test succeeds, each of the first m−1 responses adds one to dᵢ and the last subtracts m. Together they lower dᵢ by one. If the first test fails, all are silent at i and dᵢ stays put. Other recipients' d values are unchanged. Any finite list of complete opportunities can be supplied. Close by forcing all recipients together m times, then SC. This restores m to each dᵢ. The sender's corresponding difference on C starts at one, gains m from the forced pairs and one per success, then loses m at SC. Hence S keeps firing when cued.
+
+For a single recipient suppress the site index. With aₜ opportunities in cycle t the boundary rule and the number of successes are therefore
+
+r₀ = 0,    rₜ = max(0, rₜ₋₁ + uₜ − aₜ),    successes = min(aₜ, rₜ₋₁ + uₜ).
+
+The successes come first. In the second row of the opening comparison the first test in cycle two uses a difference of 2−1/m on the intact history and 1−1/m on the altered one. Both give a response. The lost delivery shows up at the next opportunity. The count is a way of describing how the connections change and affect later pulses. The field has no operation assigning a success to a named delivery.
+
+After k cycles a common further cycle with no receipts and k opportunities per site reveals every count in the labelled pulses. Equal count vectors give identical pulses on every subsequent sequence of complete cycles by the same calculation. Each coordinate can independently run from 0 to k by postponing all opportunities. Thus (k+1)ᵐ values suffice and are necessary for ordinary prediction in this family. Other contact sequences may expose more of Q.
+
+What the examiner asks
+
+The examiner knows k, the site names and the cycle positions. A recorder reads the receipt bits and the numbers of opportunities. Its summary must be ready before the examiner selects up to p site and cycle positions, possibly none. On a copy, set the selected bits to zero, keep all other supplied contacts fixed and allow every consequent change. The requested answers are the labelled pulses on any common sequence of complete cycles after cycle k. The revealing cycle makes this equivalent to reporting the altered boundary counts. Earlier pulses need never be reported.
+
+Initially the summary is all the decoder gets about the past. We count the fewest different summary values, or labels, that suffice at a given k. Two conditions on requests give different minima.
+
+-   Promised receipts. Every named delivery occurred. A common label is impossible if a request legal for both histories separates them. The decoder has no duty on an illegal request.
+-   Arbitrary positions. Every request within budget is legal. Withholding an absent delivery leaves it absent. With no earlier opportunities, even single requests can now disclose the entire receipt pattern.
+
+With one cycle a request leaves each unselected count intact and each selected count zero. Thus the opening two cycles are shortest for equal intact states with different answers under either condition. The equality of their tables follows because every forced pair change, both receipts, and the changes from one successful activity occur in each. The last pulses are SC.
+
+How much of a loss survives?
+
+For a set D of named cycles at one recipient put bₜ = 1 if t is in D and uₜ = 1, and zero otherwise. Let eₜ be the intact count minus the altered count. Subtracting the two recurrences gives
+
+e₀ = 0,    eₜ = min(rₜ, eₜ₋₁ + bₜ).
+
+Define the floor hₜ to be the least intact count from boundary t through boundary k, inclusive. The floors increase weakly from zero to r = rₖ. Each rise is by one and occurs at a receipt, since hₜ₋₁ = min(rₜ₋₁, hₜ) and hₜ ≤ rₜ ≤ rₜ₋₁ + uₜ.
+
+To find the final loss, start at zero and visit the named actual receipts in order. At each such t add one, limited above by hₜ. Indeed, expanding the recurrence gives the minimum over 0 ≤ s ≤ k of
+
+rₛ + number of named actual receipts strictly after s.
+
+Replacing rₛ by hₛ never increases the expression at s. A boundary at or after s attaining hₛ has at most as many named receipts left, so the overall minimum stays the same. With increasing floors there is no need to revisit the cap between named receipts. No loss exceeds p, so every floor may also be capped at p.
+
+In particular a single omission lowers r precisely at the actual receipts strictly after the last zero count. Call their set W. If r is positive, the first member of W is the first rise of h. If r is zero, no collection of omissions changes the count. This concerns all future complete cycles. For the next opportunity alone, two available units can make either single omission ineffective while the double omission stops the response.
+
+Even perfect agreement on all smaller omissions can leave a new difference at order d ≥ 1. Give A d+1 consecutive receipts and one opportunity in cycle d or d+1. Under fewer than d omissions both opportunities still succeed. Omit the first d receipts. Only the later opportunity succeeds, leaving counts one and zero respectively. At one site this is shortest, since in d cycles omitting d positions leaves nothing.
+
+With the same opportunity schedule and requests at arbitrary positions, the intact and single answers already settle all omissions. They give W. When W is nonempty, the count just before its first member is zero even under omissions. From there W gives the receipts and the common schedule gives the updates. A promise of actual receipts changes the comparison. For example, with one opportunity in cycle two, receipt patterns 110 and 011 give the same intact table. Omitting the receipt in cycle two, common to both, leaves zero and one. Higher orders and the sharp lengths · Tests through d = 4
+
+Exact sizes without a table
+
+Take 0 ≤ p ≤ k for one recipient and put q = min(p,r). Write cⱼ for the position where h rises to j. Use C(n,j) for a binomial coefficient, zero outside 0 ≤ j ≤ n.
+
+Promised receipts
+
+Keep r and the first q rise positions. At a legally named position the number of listed rises so far is the capped floor. The list can be any q positions among the first k−r+q, leaving room for the last r−q rises. All choices are possible with every receipt present. Offer one opportunity on every cycle except the listed positions and the last r−q cycles. The resulting count never decreases.
+
+Different r are separated by the empty request. At equal r suppose the lists first differ at entry j. Name the first j positions from the list with the earlier entry. On these all-received histories the request is legal for both. One loses j units and the other at most j−1. Summing C(k−r+q,q) over r gives the exact minimum
+
+P(k,p) = ∑_{r=0}^{p−1} C(k,r) + C(k+1,p+1).
+
+The last term sums C(k−r+p,p) for p ≤ r ≤ k. The lower bound uses a family with a common legal domain. In general, agreement on shared legal requests can fail to be transitive. The history with a receipt only in cycle two and no opportunities agrees with either opening history wherever both permit the request. The opening histories disagree with one another.
+
+Arbitrary positions
+
+For p ≥ 1 keep r, W and the rises through level q. A zero count needs a single label. Otherwise W gives the first rise. For fixed W of size w and 1 ≤ r ≤ w the remaining q−1 rises have
+
+C(w−1−(r−q), q−1)
+
+choices. Reserve the last r−q members of W for the unlisted rises. Receive just on W and offer one opportunity at each receipt without a rise. This realises every choice. The intact and single answers reveal r and W. The same first differing entry test separates different lists on a common W.
+
+For fixed w the terms with r < p sum to the first p−1 coefficients C(w−1,j) starting at j = 0. The terms with r ≥ p sum to C(w,p). Expanding the latter by Pascal's identity gives
+
+N(k,p) = 1 + ∑_{w=1}^k C(k,w) ∑_{j=0}^p C(w−1,j).
+
+  Budget at one recipient   Promised P     Arbitrary N
+  ------------------------- -------------- ---------------
+  None                      k+1            k+1
+  One, k ≥ 1                1 + k(k+1)/2   1 + k·2^(k−1)
+  All                       2ᵏ             (3ᵏ+1)/2
+
+For all omissions the first rise on a nonempty W is compulsory and each remaining member may be a rise or not. This gives the last entry by summing C(k,w)·2^(w−1) and adding the empty case.
+
+The records can be updated after each cycle. The new count caps every earlier floor. Drop the rises above that count and append a new rise if the count increased to a level at most p. When W is needed, clear it at zero and otherwise add the current position on receipt. The time index is supplied. The one-site calculation checks every budget through k = 5. At k = 5 one omission needs 16 promised labels or 81 arbitrary-position labels.
+
+For m recipients the exact minima are P(k,p)ᵐ and N(k,p)ᵐ, capping p at k. Every combination of the lower-bound histories is possible. Any differing coordinate can be tested using the entire budget there, so a common total budget gives the same minima as separate budgets.
+
+If the domain must also be reported
+
+There is a third count. At fixed k allow all omissions and include the legal domain in the answer. For one site write U for the actual receipt positions and L for all floor rises. The domain identifies U through its singletons. Given U, the answers identify L. The intact answer gives its size, and the first differing entry test works because both lists lie in U. Conversely U and L determine every answer by the floor calculation.
+
+Every L ⊆ U occurs. Receive on U and offer exactly one opportunity at each member of U outside L, with none elsewhere. Each position can be absent, received without a rise, or received with a rise. The sites can be chosen independently. Hence the exact number of distinct domains together with their answers is 3^(mk). A promised decoder can reuse labels across domains. With arbitrary positions the domain is fixed and a receipt before the last zero can disappear from the answers.
+
+What an intact table supplies
+
+At fixed k the number of successes at i is sᵢ = QᵢS − 1/m − k, by counting the forced and successful Si increments. The table also gives rᵢ, hence the total receipts nᵢ = sᵢ + rᵢ. Subtract the preparation, forced changes and the increments of one on Si and m−1 on iC for each success. The remaining table G is the sum of contributions E(V) of the simultaneous receipt subsets V. For nonempty V put 1/|V| on every pair of sites in V ∪ {C}, zero elsewhere. Empty V contributes zero.
+
+Each recipient row of G sums to nᵢ. Thus G and the count vector determine the complete state at fixed k, since the last pulses are prescribed. In particular the records counted by 3^(mk) determine their intact table. Summing their numbers over tables counts each exactly once. The two-recipient contact calculation gives 1, 9, 81 and 729 through k = 3. At k = 3 the 729 records are spread across 125 states.
+
+Suppose the encoder can inspect the whole history and the decoder is given the intact table. Only the largest number of extra labels needed at one table matters. With promised receipts this is exactly
+
+Mᵐ,    M = C(k, min(p, ⌊k/2⌋)).
+
+Indeed the list count C(k−r+q,q) is largest at r = min(p,⌊k/2⌋). Give every site every receipt and fix this r at each. Every list combination is then possible at the same table. If the table is available throughout, the recorder can decode the old conditional label using the old counts and encode the updated list with the new counts.
+
+For arbitrary positions a table can restrict which W sets coexist. For example, at two sites each with one receipt and count one in two cycles, G says whether the receipts were together. Only two of the four position pairs remain at either table. In general retain each tuple of W sets that can be completed to G by earlier receipts, allowing unrestricted placement at zero-count sites. For p ≥ 1 multiply the rise choices above over the positive sites and sum over feasible tuples, once per tuple. The exact completion rule works because early receipts can be consumed immediately and later rises can then be chosen independently.
+
+The difference between requests can be seen at a single table. Take k = 3, two recipients receiving together twice, both ending at one. The two cycles of joint receipt are 12, 13 or 23. At each site dropping the later receipt loses one. Dropping the earlier one may or may not. For any positive budget there are 12 answers including domains, nine possible pairs of first rises, 11 arbitrary-position answers and just seven necessary promised labels.
+
+The four choices on 12 and the three on 23 where at least one earlier loss is zero are pairwise separable. Within one pair of cycles test the earlier receipt at a site where losses differ. Across 12 and 23 test position 2 at a site with zero earlier loss on 23. Give each choice on 13 the matching 12 label. The remaining 23 choice loses one at either receipt at both sites and can join the label for that choice on 12 and 13. For arbitrary positions only the two cases on 13 and 23 with both earlier losses zero coincide. Details of the different grants
+
+Even a free table leaves exponentially many arbitrary-position answers. With one varying site, n receipts, final count one and p = 1, choose w members of W among the last k−n+w positions. The first n−w cycles can hold the other receipts. Summing C(k−n+w,w) for w = 1 through n gives C(k+1,n)−1, exponential for central n.
+
+For fixed m put d = m(m+1)/2, the number of entries of G on unordered pairs. The joint bounds give the following orders for the largest number of arbitrary-position answers at one table as k grows.
+
+  Requests        Order of the maximum
+  --------------- -----------------------
+  Fixed p ≥ 1     2^(mk) k^(m(p−1)−d/2)
+  All omissions   3^(mk) k^(−(d+m)/2)
+
+The powers of k reflect two effects. For fixed p the first rise is given by W, leaving up to p−1 more rise positions per site. A prescribed sum G restricts the simultaneous receipt patterns in d independent directions. With all omissions, recording each member of W with or without a rise also gives the count vector as m further sums. The proof bounds how many words can share these sums, including the possible contributions from receipts before each W starts. The constants may depend on m and on the fixed budget.
+
+When the table arrives too late to help with updates
+
+Fix m ≥ 2 and p ≥ 1, and let the known horizon K grow. A deterministic recorder sees only the current receipt bits and opportunity counts, with the cycle index free. It sees neither successes nor the field during updates. The intact terminal table is supplied for answering requests about at most p actual receipts in total. Width is the largest number of possible recorder states at any one boundary. Transition costs are outside this count.
+
+The required width is of order K^(m(p+1)). Keeping the P records gives the upper bound. Seeing the table throughout would give order K^(mp). The larger bound holds even under either of two separate restrictions.
+
+1.  Everyone receives every cycle. Zero opportunities increase a site's count by one, one preserves it and two lower it by one down to a minimum of zero.
+2.  One schedule of opportunities is fixed in advance for the entire comparison. Each recipient in turn gets two cycles with an opportunity only on the second. Only that recipient may receive. Receipt words 11, 01 and 00 implement the same three changes. One step for everyone costs 2m cycles.
+
+In the second construction the second position of both 11 and 01 is an actual receipt. A request there can test a rise without being told which of these two steps occurred. Equal counts give equal tables in the first construction. In the second one also keeps the total number of singleton receipts at each site equal in the comparisons.
+
+The one-site proof explains why a count can cost an extra factor even if the decoder will be given it. Prepare many counts R with any p early rise positions L. At a common R different lists must remain separate. If histories of different counts are merged, give both the same decreases, taking the higher to p and, with counts spaced by p, the lower to zero. Preserve except for one later rise at a freely chosen T. The higher histories still distinguish L. The lower histories distinguish T by a single omission. Compare higher with higher at equal tables, and lower with lower at equal tables. The two members of a merged pair can have different tables.
+
+The joint proof for both restrictions allows one recorder to mix information from every site. At each stage keep families of histories, all members of a given family in the same recorder state. Each family has a designated history. The designated histories have equal intact tables and zero counts at the unprocessed sites. Any two families have witnesses, one from each, with equal tables and an earlier request separating them. Start with just the initial history.
+
+Extend each family by every combination of preparations on the remaining sites, preserving all processed counts. In 2n steps per preparation take R among the positive multiples of p through n and L among the p-subsets of the first n steps. Increase on L and the last R−p steps and preserve otherwise. There are D = ⌊n/p⌋ C(n,p) choices per site. At a fixed vector of prepared counts, differing lists on designated histories or an earlier separating request on witnesses force different states.
+
+Within any one state at most one such extension can attain the minimum on every remaining coordinate. If at least half do so, the width already has the required order. Otherwise some site exceeds a smaller companion in the same state on a fixed fraction of the extensions. Keep the old family and L at that site. For each retained choice fix one such pair. Only the selected site needs to be higher. Apply identical inputs within that pair for another 2n steps. In the first n steps lower the selected count R to p and the other unprocessed counts by the amounts prepared on the higher extension. In the last n steps choose the time T of one increase at the selected site. Fill all unused steps with preservations.
+
+The two extensions together now form one family for each choice of T. Use the higher extension for the designated history. Its remaining unprocessed counts are zero again. Under the fixed schedule each increase uses two receipts, each preservation one and each decrease none. Over the 4n steps the designated totals added are 4n+p+1 at the selected site and 4n at the other unprocessed sites, independent of the prepared counts. Earlier witnesses of equal tables keep equal tables on the higher extensions, since any initial count x on an unprocessed site simply has p+1 or zero added to it. Different lists use the higher histories. Different T at a fixed list and old family use the same lower companion, so their totals agree too.
+
+Each stage thus retains a constant fraction of D choices for one more site, since n possible times replace at most ⌊n/p⌋ counts. At most m stages fit with n = ⌊(K−1)/(8m²)⌋, leaving a final common cycle. This proves the order even if the table reaches the final update. Constants may depend on m and p. The contact checks test both translations and the equal-table comparisons. The lower bound is a deduction about all deterministic recorders.
+
+The second restriction asserts existence of a difficult fixed schedule at each horizon. With no opportunities the decoder can subtract the numbers of promised omissions from the terminal counts. With one opportunity per site per cycle every count stays zero. Both schedules need just one recorder value. So does p = 0 with a terminal table.
+
+How much of the grouping survives?
+
+Give every recipient one opportunity every cycle. Even after any omissions the complete-cycle future is the same from all these zero counts. Yet G can vary. It takes order kᵈ values at fixed m. Each entry lies on a fixed rational grid between zero and k. The singleton and pair contributions give d independent directions, since each pair has its own recipient edge and each singleton its own edge to C. Vary their multiplicities with total at most k and fill with empty groups. This gives at least C(k+d,d) different tables.
+
+At known k, when can two different multisets of receipt groups first give the same G?
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------
+  Recipients              First length            Reason or example
+  ----------------------- ----------------------- --------------------------------------------------------------------------------------------------
+  2                       Never                   Twice G on the recipient pair counts joint receipts. Row totals then give both singleton counts.
+
+  3, 4 or 5               6                       Three copies of 123 and one each of 1, 2, 3 give the same G as two copies each of 12, 13, 23.
+
+  6 or more               4                       The triples 123, 145, 246, 356 and 124, 135, 236, 456 have the same pair frequencies.
+  --------------------------------------------------------------------------------------------------------------------------------------------------
+
+For the lower bound put the entries GᵢC on the diagonal of the recipient matrix and use Gᵢⱼ off the diagonal. Its trace counts nonempty groups. A site occurring once reveals its whole group by its positive row entries. Subtract and repeat. With at most three groups remaining and all participants occurring at least twice, each participant is in every group or misses just one. Among sites missing one, two miss the same group precisely when the sum of their diagonal entries minus twice their mutual entry vanishes. Each group contributes its reciprocal size if it contains exactly one of them, zero otherwise. This recovers the groups up to order.
+
+For three recipients the six independent singleton and pair contributions leave just the displayed relation involving the triple, whose singleton coefficients force integral multiples. The five-site argument excludes lengths four and five also at four or five sites. The enumeration checks all 376,992 multisets of length five at five sites. General proof and examples
+
+Equal G still requires equal counts to give equal states. Keep the written orders of the four triples and offer just site 3 one opportunity in cycle one. It receives then only in the first history. On a common continuation without receipts it responds once versus twice. The actual pulses expose the difference.
+
+The field forms and uses its strengths in the course of the supplied activity. The recorder gets a clock, site identities, receipt bits and opportunities. The investigator supplies the alternatives, the request and the revealing continuation. What the calculation establishes is how much must survive for that later investigation. It leaves open how a recipient could itself come to ask about a particular earlier delivery.
+
+Which earlier receipts still matter?
+
+Question · Scope · Planned checks · Report
+
+A receives on cycles 1 and 2 in one history and on 2 and 3 in another. Offer A one activity on cycle 2. B stays idle. Both histories end in the same field state. Withhold A's cycle 2 receipt on both copies. In the first, the activity uses what remains from cycle 1. In the second, it fails and the cycle 3 receipt remains. Without new receipts the next opportunity at A gives silence and a response respectively. See the second entry of separations in the contact record.
+
+What the examiner gets
+
+After k positive complete cycles, the examiner names up to p earlier deliveries to withhold. Keep all other contacts fixed. At each recipient start at zero and update the count by r ← max(0, r + u − a) for receipt bit u and a opportunities. A further cycle without receipts and with k opportunities per site reveals every remaining count. The count argument extends equality of counts to equality of labelled pulses on every future of complete cycles.
+
+Prepare the summary before the request. Arbitrary positions include absent deliveries, where withholding changes nothing. Under the promise of actual receipts, only requests legal on both histories can separate them. Distinguish a summary used alone, one updated with the current table available throughout, and one decoded with the terminal table first supplied at the end. Only the investigator names positions, makes copies and compares outcomes.
+
+Replay
+
+From the repository root use Python 3.11 or later with assertions enabled.
+
+    python3 -ISB tools/replay.py receipt-history
+
+The runner prints Passed  receipt-history if all five programs on a temporary copy reproduce their JSON byte for byte. A failed assertion or changed record stops the run.
+
+What each comparison tests
+
+One varying recipient · Program · Record
+
+For k from 0 through 5, exhaust receipt strings, 0 through k opportunities per cycle and budgets 0 through k. The 259,385 histories give 28,359,725 arbitrary and 8,379,137 promised queries, counting repeats across budgets. At each position take the minimum count from there through the end. Compare replay from zero with summaries tracking the count and the first rises of this minimum. Arbitrary omissions also require the receipts after the last zero when the budget is positive. One wrong legal answer defeats sufficiency. The size checks include histories with every receipt present.
+
+Two recipients · Program · Record
+
+Cross the local histories independently for k from 0 through 3 with the same opportunity limits. Compare budgets from zero to twice k, both in total and per site. At k = 3 and p = 1 the 7 and 16 requests give the same distinctions. Check which effective receipt positions can coexist at each table. Group histories so no common legal request separates members of a group. At three cycles with two joint receipts and one count left at each site, joint_twice gives seven mutually conflicting cases and seven groups covering twelve partial answer patterns. A conflict within a group would defeat that assignment of labels.
+
+Ordinary contacts · Plan · Program · Record
+
+Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with joint.py. At k = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.
+
+Simultaneous receipts · Pairings · Four and five recipients · Program · Record
+
+Compare sums G of pair increases from receipts alone. The 459,459 multisets include empty groups and span lengths 0–6 for two and three recipients and 0–5 for four and five. Fractional addition checks each group's integer encoding and each collision. The sole collision occurs at three recipients and length six. An earlier one would defeat the proposed minimum. The contact program checks this example at three through five recipients and a four-cycle example at six. One opportunity per site per cycle gives equal states within each pair. Offering only site 3 one early activity in the six-recipient example leaves one versus two there despite equal G.
+
+Steps in the recorder proof · Argument · Plan · Program · Record
+
+Cross increases, holds and decreases over three steps at two sites. Each construction has 729 intact histories. In each of the first construction's three cycles every site receives and gets zero, one or two opportunities. The second construction fixes one twelve-cycle schedule with at most one recipient per cycle. Omitting zero through two selected actual receipts gives 16,038 and 8,505 cases respectively. Check intact states at equal counts, also fixing receipt totals in the second construction. Read altered counts from pulses. Another 24 pairs at two and three sites with budgets one and two require equal intact states and different altered answers.
+
+The three arithmetic programs calculate separately. The contact check collects the pulse results before calling joint.py for the comparison. The two contact programs share field.py and bench.py, identical to the earlier study's copies. The step tests reuse literal.py. The growth estimates and lower bounds for arbitrary recorders rest on the hand arguments.
+
+What would we have to remember to tell which earlier arrivals still matter?
+
+30 December 2026 · Opened by the delayed activity comparison. The identical repetitions question remains in progress.
+
+The ordinary field can reach the very same state in two histories. If we change one earlier delivery, their later responses can now differ. The distinction is unavailable to the field in the original histories. It matters to an examiner asking which earlier signals had a particular effect. Do we need a complete log of the past to say which?
+
+The intended comparison
+
+Use the positive complete cycles in the earlier paper, starting with all counts zero and any m≥2 recipients. The number k of cycles is known. At the boundary we may either leave the past alone or go back and withhold just one specified delivery to one specified recipient on one named cycle. If the recipient was already low, this has no effect. Hold all other supplied contacts fixed and let every downstream effect of the change occur. Compare every further sequence of complete cycles, recording their labelled pulses. A replacement for an examiner has no external record of the earlier contacts. It must give the correct records under all the alternatives. The field never receives the examiner's request.
+
+There are several possible questions which might be getting confused here.
+
+-   What could be predicted from the current state with the past unaltered?
+-   What would the same future contacts produce if one earlier delivery had been withheld?
+-   Which earlier delivery produced an identifiable later response? Does the second question even answer that?
+-   When a response is unchanged after withholding any one delivery, could two or more deliveries still have contributed jointly?
+
+The first is already answered for this family. Ask whether the second isolates a useful further distinction, and what scope to give the third and fourth. The histories are only of interest here insofar as they lead to a difference in subsequent activity. We are not asking an examiner to reproduce the pulses emitted in the past or to recall the missing signal itself.
+
+Limits on the claim
+
+An indistinguishable pair of states with different answers on altered pasts would defeat a proposal that a current-state description alone suffices. A single fixed shorter description giving correct answers on all alternatives would defeat a claim that a log is indispensable. Check whether an apparent lower bound merely names deliveries by using a position supplied by the examiner. Keep a statement about the amount of information in an answer separate from the memory or transitions the field uses to produce its ordinary behaviour.
+
+No trial is proposed until the question, the candidate explanation, and ways of defeating it have been reviewed.
+
+Distinguish a receipt from a claim about its consequences
+
+After review of the question at 07f06ec. The two-cycle example already disposes of sufficiency of the field state for altered histories. The number of independent requirements under different grants remains to explain.
+
+Use the ordinary positive complete cycles of that paper. Positions are named by an examiner. For each recipient and each cycle t, a supplied receipt indicator uₜ is 0 or 1 and a supplied number of opportunities aₜ is a nonnegative integer. Every actual ordinary response and increase precedes any analysis. The boundary count follows rₜ=max(0,rₜ₋₁+uₜ−aₜ) from zero. A diagnostic copy may replace specified u by zero. No other contact is changed. Subsequent complete cycles have no additional omissions. We ask for their labelled pulse histories, starting after a known cycle k.
+
+Which problem?
+
+Compare exact summaries made before any query, with no access afterwards to the present table or earlier contacts. The summaries have to serve every choice of query. Consider at most p omissions in total (possibly none), with p from zero through k for the one-recipient comparison. Two variants need separate answers.
+
+1.  Any positions may be named. Asking to omit something already absent leaves it absent.
+2.  Only actual receipts can be named. Correctness is required on legal queries. For two different pasts a shared summary is impossible if a common legal query and a common future separate them.
+
+Count the number of summary values at a given k necessary and sufficient, with transitions if claiming an online summary. For multiple recipients allow independent receipt subsets per cycle and any lists of complete opportunities. Specify the effect of using one common total budget p rather than p per site. Keep distinct the problem with a present table provided at no cost. Offering no activities until the end makes occurrence itself recoverable in the first variant, however irrelevant to the stated interest in contributions.
+
+Hand checks the explanation must accommodate
+
+-   For one omission a one-unit difference persists precisely until the intact count next reaches zero. A missed contribution which has died out in the count can still be detectable in the table by other means.
+-   With a single A opportunity in cycle two, the A receipts 110 and 011 give the same full final field. Withhold the actual second receipt. With 100 the activity in cycle two consumes the first receipt. With 001 it fails and a count remains at the end. This example keeps the same opportunities.
+-   With A receiving in all three cycles, move a single activity from cycle two to three. Both leave two counts and the same field. Every single deletion leaves one. Remove the first two deliveries and the counts become one and zero respectively. Two cycles cannot give this ambiguity because removing both then leaves zero.
+-   If all single omissions leave every future unaffected, the zero vector is necessary in this family. Any positive count has a receipt after the last zero whose omission lowers it. If all counts are zero, joint omissions cannot lower any below zero. For a particular next activity alone, two unspent receipts already let each single omission be ineffective while a double omission stops the activity.
+
+These checks bear on a replacement for the examiner. Repeating the entire contact log would suffice. It would say little about which information is necessary, whether a compact current field contains it, or whether the field ever determines what it depended on. Work out predictions and ways they could fail before any calculations by machine.
+
+Which earlier receipts could still change a later activity?
+
+30 December 2026 · Hand theory after scope · Before trials
+
+Compare a history with omissions only in its first k complete cycles. The examiner selects the site and positions after a summary has been made. Everything is held as specified in the scope. First no current field is available to this examiner, and no record of what was delivered separately. The response sought is the entire record of labelled pulses on any common future of complete cycles. The earlier count proof supplies the field-level calculation.
+
+What actually survives an omission?
+
+Focus on one recipient, with receipt uₜ, number of complete opportunities aₜ and boundary count rₜ from zero. Let D be a set of named positions and compare the count after withholding at those positions. Let eₜ be the intact count minus the altered count. Then
+
+e₀=0,    eₜ = min(rₜ, eₜ₋₁ + uₜ [t belongs to D]).
+
+This follows by subtracting the two nonnegative-part recurrences. It applies also when a whole run of prior differences is cancelled by an activity with no receipt. Define the floor at t as the least intact count at any boundary from t through k inclusive,
+
+hₜ = min(rₜ,…,rₖ).
+
+These numbers are nondecreasing from h₀=0 to r=rₖ. Each increase is one and occurs on an actual receipt. Indeed hₜ₋₁=min(rₜ₋₁,hₜ), and if this is less than hₜ then hₜ≤rₜ≤rₜ₋₁+uₜ.
+
+Name actual receipts in D in order. Start a loss counter at zero. At each named receipt t increase the counter by one, capping it at hₜ. The final loss is eₖ. To see this, the recurrence unrolls to the least of
+
+rₛ + number of named actual receipts strictly after s,    0≤s≤k.
+
+Replacing rₛ by hₛ does not alter this least value. A later minimising boundary for hₛ can have no more named receipts following it than s does. With these increasing floors no intervening position without a named receipt need be checked. With at most p deletions, capping the floors at p makes no difference.
+
+A common new cycle with no new receipts and k opportunities for each recipient discloses every altered final count, through the actual pulses. Conversely, equal altered counts suffice for equal future pulses in this family. These two facts allow both lower and upper bounds. No count in this argument is an intention or a question of the field.
+
+One missing delivery
+
+A single receipt survives as an influence on those future records exactly if its position comes after the last zero count. Call the actual receipt positions strictly after the last zero W. When the original count r is zero W is empty. For r>0 the first member of W is exactly where h rises to one. Omitting any one member leaves r−1, irrespective of which was omitted. A zero erases every previous difference from these counts, though other uses of the table can still be different.
+
+Thus with arbitrary named positions, one can effectively ask whether a receipt occurred at a given position in W. This is a substantial demand even if the only visible output is a later pulse. With only actual receipts named, remembering the first position of W suffices in addition to the final count. The difference between those two grants will determine much of the answer.
+
+Promised actual receipts
+
+Fix k≥0 and 0≤p≤k, put q=min(r,p), and record r and the q positions cⱼ where h first reaches j for 1≤j≤q. That is enough. At any legally named t the capped floor is just the number of recorded positions through t. Equivalently the loss is the minimum of q and all the quantities j−1 plus the number of named positions at or after cⱼ. For q=0 the loss is zero.
+
+For each r, the cⱼ form any q-element subset of the first k−r+q positions. There must be room for r−q further rises. All choices can be realised with every receipt present by increasing the count on just the listed positions and the last r−q positions, offering one complete activity on all other cycles. Thus even if the examiner has no obligation on illegal queries, these histories share a common legal domain. Two different lists at fixed r, with cⱼ smaller in one, separate by naming its c₁ through cⱼ. That loses j in one and at most j−1 in the other. Different r separate with no omissions.
+
+The exact number of needed summary values per recipient is therefore
+
+P(k,p) = sum of C(k,r) for 0≤r<p, plus C(k+1,p+1).
+
+Here C(n,j) denotes a binomial coefficient, zero for j<0 or j>n. The last term sums C(k−r+p,p) for r≥p. Thus P(k,0)=k+1, P(k,1)=1+k(k+1)/2 for k≥1, and P(k,k)=2ᵏ.
+
+This is an exact minimum alphabet size. Compatibility of arbitrary pairs of histories on common legal queries need not be transitive. At two cycles, both receipts present and opportunities 01 or 10 give different answers on omitting the first. Receipts 01 with neither opportunity are compatible with both on their common legal queries. All three give one in the unaltered case. We do not claim a unique partition by compatibility.
+
+Arbitrary named positions
+
+Assume p≥1. Store r and W. If W is nonempty of size w, store also the rises to levels 2 through q. The first is fixed by the first member of W. Only members of W need be processed. Necessity follows because the unaltered count and single deletions reveal r and W. Distinct rise lists with the same W are separated by the earlier reach argument. Every such list is realised with just the receipts W, one opportunity at each receipt without a rise and none elsewhere. Put the unrecorded last r−q rises at the end within W.
+
+For 1≤r≤w the number of lists on that W is C(w−1−(r−q),q−1). The r−q places reserved for unrecorded rises cannot be used by the recorded ones. For r<p these terms sum to the sum of C(w−1,j) for j from 0 through p−2. For r≥p they sum to C(w,p). Combining by Pascal's identity gives the exact number per recipient
+
+N(k,p) = 1 + sum over 1≤w≤k of C(k,w) times the sum over 0≤j≤p of C(w−1,j).
+
+For p=0 store just r, giving k+1. For one omission the number is 1+k·2ᵏ⁻¹ for k≥1. For arbitrary omissions it is (3ᵏ+1)/2, since all choices of rises on W except the forced first one are free. Neither formula counts contact logs. With no opportunities, single-position omissions already disclose the entire receipt pattern. That consequence of the examiner's chosen convention must stay explicit.
+
+Updating and combining
+
+When the new r is known, every old floor becomes the lesser of its former value and that new count. Drop any rise above it. If the count increases, append the current position when the new count is at most p. Clear W when the new count is zero. Otherwise append the current position to W if there was a receipt. This uses only the summary, the new receipt and opportunity count, and the current cycle number supplied by the examiner. It operates for a fixed p even before k reaches p, with the effective budget then limited by the number of elapsed cycles. These are numbers of boundary summary values. They do not count the space to perform an update or the cost of reading a query.
+
+For m recipients with independent subsets and lists, take the m-th power of the one-site answer, with p capped at k. All combinations are realisable since the receipt subset is arbitrary and successful complete activities never affect another recipient's count. One separating query can use its entire budget at one site. This also proves the result for a common total budget instead of a budget per recipient. This reasoning does not automatically survive supplying the current table for free.
+
+A separation at each order
+
+For any d≥1 give one site d+1 consecutive receipts and one activity in cycle d versus d+1. All other recipients are low at receipt and have no activities. The final tables and counts agree. With at most d−1 omissions, each history still makes its one successful activity and ends at d minus the number of omissions. Remove the first d receipts and the earlier opportunity fails, leaving one from the last cycle, while the later one succeeds and leaves zero. Shorter histories cannot exhibit such a new distinction at d in one recipient, since dropping every receipt makes zero under either history.
+
+Even with the same opportunities, give the first d−1 receipts in both, followed by 110 versus 011, and give just one activity on the middle of those last three cycles. On actual receipts common to both, every deletion of fewer than d has the same final effect. Remove all d common receipts and the final count is zero in the first history and one in the other. The common legal query qualification matters here.
+
+A new kind of effect at each order does not imply that the field can examine a single one of these alternatives. The field is responding to whatever input actually occurs. It never allocates any particular complete use to an earlier receipt by name.
+
+When the examiner can also see the current table
+
+Follow-up when the table is supplied only at the end
+
+30 December 2026 · Question and scope · Without the table
+
+For each possible end table, how many additional summary values could be needed? The examiner knows k and m. No pulse or table in an earlier cycle is supplied after the summary was made. Initially take the encoding question at the final boundary, allowing full access to the history while preparing this encoding. Distinguish updating with a current table always available from receiving a table only upon the final query.
+
+What is already present?
+
+For a recipient i, the boundary count rᵢ comes from the table. The number sᵢ of successful activities is QᵢS−1/m−k. There is one forced Si increase per cycle, and one per successful activity at i. Thus the total number nᵢ of actual receipts is rᵢ+sᵢ. Other gains due to successful activities are sᵢ(m−1) at iC. These relations follow from the complete cycle.
+
+Subtract the supplied preparation, fixed changes and the changes due to these successes. What remains on the pairs of the recipients together with C is a table G. Each receipt subset U≠∅ has contributed 1/|U| on every pair of C and U and zero elsewhere. Empty receipt contributes zero. Write this contribution as E(U). Thus G is the sum of these E over the history. Its recipient row totals are nᵢ. Last pulses are the prescribed SC at the end of a nonempty run. At fixed k, equality of G and r is equivalent to equality of full final states. Crucially, G can restrict what combinations of individual receipt positions are simultaneously possible.
+
+Queries limited to actual receipts
+
+Since r is available, at each site we need only the list of q=min(p,r) positions at which the capped floors rise. For a specific r the number of possible lists is at most C(k−r+q,q). Across r this is largest for r=min(p,⌊k/2⌋). Write M for that maximum, C(k,min(p,⌊k/2⌋)). It is 1 if no deletions can be named.
+
+In the worst case Mᵐ values are necessary and sufficient. To see necessity, allow everyone to receive on every cycle. At each site independently choose the indicated number of cycles for the count to rise. Give one activity at all other cycles. The same final field is obtained for every combination, since both G and r agree. All named positions are legal, and the earlier separating queries apply. An upper bound is obtained by numbering lists conditional on the counts. A common total budget suffices to separate the histories.
+
+Here and below the number of values required means the largest number needed at any one table. Labels may be reused at other tables. With the old and new current tables always available, a conditional label can be decoded before the update, the list updated and the result encoded again at the new table. This establishes an information bound at boundaries. It does not specify how a human or Ada would make these encodings.
+
+Arbitrary named positions
+
+With just one varying recipient and all other receipts absent, take its fixed totals n and r, p≥1, r≥1. Put q=min(p,r). When w actual receipts remain after the last zero there must be room for n−w earlier receipts before the first of these w. Thus the exact number of additional summary values at this table is
+
+sum for r≤w≤n of C(k−n+w,w) C(w−r+q−1,q−1).
+
+The first factor chooses the positions W, skipping the first n−w cycles. The second chooses the positions where the capped floor increases after its first rise, leaving room for r−q uncapped increases later. Realise the n−w early receipts by consuming them immediately, then choose rises on W as in the construction. All of these histories have the same G and r. Different W or rise lists are separated by the same deletions as before. If r=0 or p=0 a single value suffices.
+
+For p=1 the greatest number at fixed n≥1 is attained at r=1. Summing gives C(k+1,n)−1. The overall maximum for k≥1 is C(k+1,⌊(k+1)/2⌋)−1. The one-position requirement can still cost exponentially many labels even after providing the complete present field.
+
+The joint restriction
+
+For fixed G and r with several recipients and nonzero p, choose sets Wᵢ of sizes wᵢ≥rᵢ for every positive count. With count zero use only the empty Wᵢ. Retain a tuple of these sets if and only if they can be completed to a simultaneous receipt history giving G. A completion adds exactly nᵢ−wᵢ receipts strictly before the first position of Wᵢ, with no restriction on positions for a zero count. This condition is about possible pasts. Nothing in the current field performs that test.
+
+For each such tuple multiply C(wᵢ−rᵢ+qᵢ−1,qᵢ−1) over the positive counts, using qᵢ=min(p,rᵢ). Sum these products over the retained tuples. This is the exact number of summary values needed at that table. Each completion admits every choice of the rise lists, by choosing successful activities independently. Completions are not counted separately, since differences before the last zero have no effect on any of the queries. With tables always available a conditional label can again be updated via the sets and lists.
+
+For instance let two sites each receive once in two cycles and let each still have count one. Each alone admits two positions. But G already says whether they were together. On either specified table only two position pairs work, instead of four. So raising the one-site fixed-table answer to a power need not be exact for arbitrary named positions.
+
+How many different tables can survive when every count is zero?
+
+30 December 2026 · Companion hand result to the present table comparison
+
+Fix m≥2 and the positive complete cycles. Give each recipient one opportunity every cycle. All counts are zero at each boundary. Nevertheless, which recipients responded together leaves pair strengths. With k cycles let G be the sum of the receipt increases E(U) on pairs in the set of all recipients and the common C. In these histories the final table and G determine each other at known k. Every difference in G occurs between histories with identical further responses throughout the complete-cycle family.
+
+Size of the surviving record
+
+There are d=m(m+1)/2 pairs. Put L equal to the least common multiple of 1 through m. Each coordinate lies on the grid 0,1/L,…,k, so there are at most (Lk+1)ᵈ tables. For each singleton receipt, E is a unit on that recipient's link to C. For each receipt with two members there is exactly one recipient pair with value 1/2, distinct for each pair. Hence these d vectors are independent. Choose their nonnegative multiplicities summing to at most k, filling unused cycles with empty receipt. This gives at least C(k+d,d) distinct tables. In particular the number grows as kᵈ up to constants depending only on m. This is a count of ordinary physical distinctions. A single value suffices for replacements predicting just the future complete cycles at zero counts.
+
+A sharper consequence of the earlier one-site result needs careful interpretation. At each fixed k the S to C connection is independent of all receipt choices. Thus a nonzero difference in final tables cannot be a constant shift on every pair. These states are reached from blank by ordinary low, intermediate and high contacts. With independent future levels at all sites, for each pair of distinct tables there is an ordinary continuation separating the responses at any one specified site. This is an examiner's choice of contacts for that pair. It supplies no procedure at the site for recovering a table and no single procedure promised to recover all the distinctions at once.
+
+What is actually lost?
+
+At two recipients the counts of the three nonempty receipt groups are recoverable. Twice the entry AB of G gives the count of AB receipts. Subtract their contributions to AC and BC to get the numbers of A alone and B alone. With k fixed the number of empty cycles follows. Order can still be lost.
+
+At three recipients write the recipient labels as 1,2,3. The vectors obey
+
+3E(123)+E(1)+E(2)+E(3) = 2E(12)+2E(13)+2E(23).
+
+Both sides have a unit on every recipient pair and two on each link to C. Three triples and each singleton once are indistinguishable in the final field from each pair twice. The group sizes and who was active together have changed, despite equality of the complete state. The lost distinction cannot reappear from the state alone.
+
+This is the shortest change to the multiset of receipts at m=3. The six singleton and pair vectors are independent in dimension six, so every relation including the seventh nonempty vector is a multiple of this one. Its singleton coefficients are one, forcing integral multiples for differences of integer counts. Each side requires at least six cycles. The two equal sides have the same length, hence adding the empty receipt to the alphabet creates no shorter case at fixed k. This argument does not settle the first ambiguity at larger m.
+
+A lower bound independent of recipient count
+
+Use G to form an m by m matrix H with the same recipient pair entries and with Hᵢᵢ equal to GᵢC. Every nonempty receipt U adds its binary column v times its transpose divided by |U|. Thus the trace counts the nonempty groups, and summing row i gives the number of times i took part. Equal histories with different numbers of empty cycles are impossible at known k.
+
+For at most three nonempty groups the multiset is determined regardless of m. If some site participates once, find every member of that one group by the positive entries in its row. Subtract the contribution of the group and repeat. Ignore sites with zero participations. With at most two groups remaining and all positive participations at least two the groups are identical. With three, every participating site is either in all of them or misses exactly one. Two sites missing one group each miss the same group precisely when Hᵢᵢ+Hⱼⱼ−2Hᵢⱼ=0. This expression is a sum of the squared differences of their membership indicators, each divided by the corresponding group size. The classes of sites missing the same group specify the omitted sites in each group up to order. Fill with all-participating groups if fewer than three classes occur.
+
+For at least six recipients, the four triples 123,145,246,356 and the four triples 124,135,236,456 have identical pair frequencies. Each recipient takes part twice and each listed pair occurs once on either side. Thus four cycles already suffice, and the lower bound is attained. This is an example of the classical Pasch configuration trade on triples. Thus even when all group sizes are known, G can lose this distinction. Here all final counts agree because we offer one activity per site per cycle. Changing the opportunities can separate the counts even at the same G. This argument leaves m=4 and m=5 to examine separately.
+
+How much can seeing the complete table save?
+
+Hand prediction for the examiner with a table supplied free · Table dimension · 30 December 2026
+
+This argument concerns unrestricted named positions, fixed m≥2, k growing. Ask for the largest number of genuinely different answer patterns among histories with one and the same ordinary end table. Let d=m(m+1)/2. For a fixed bound p≥1 on omissions, I expect the answer to be of order
+
+2^(mk) k^[m(p−1)−d/2].
+
+For arbitrary omissions, equivalent here to p≥k at each site, I expect instead order
+
+3^(mk) k^[−(d+m)/2].
+
+“Of order” means upper and lower bounds by positive constant multiples for all sufficiently large k, with m and in the first result p fixed. A common budget of k also allows separation at any one site. No uniform estimate as p or m grows with k is proposed. The probabilities in the proofs count words. They are not a model of how an environment produces contacts.
+
+A counting fact
+
+Let each of k independent letters be uniformly drawn from a fixed finite alphabet. Give each letter a vector on a fixed rational grid in D dimensions. Suppose these vectors affinely span D dimensions. The greatest proportion of words with any specified vector sum is of order k^(−D/2).
+
+For the upper bound, select D+1 letters with affinely independent vectors. Reveal the positions holding one of these letters and the identities of all other letters. Except for an exponentially small fraction of words, a positive fraction of positions remain to be filled. This follows from the binomial lower tail, or is immediate when all the letters were selected. The required sum and number of positions specify at most one vector of multiplicities of the selected letters. The largest multinomial mass on l uniform draws from D+1 letters occurs at counts differing by at most one, by exchanging a unit between unequal counts. Stirling's formula bounds it by a constant times l^(−D/2). The discarded fraction is smaller.
+
+For the lower bound each coordinate sum has variance at most a constant times k. Chebyshev's inequality and the union bound place a fixed positive proportion of words in a box of side a sufficiently large constant times √k around their expected sum. This box contains at most a constant times k^(D/2) grid points. One sum must occur at least as often as required.
+
+Fixed positive budget
+
+Apply the counting fact to the 2ᵐ possible subsets and G. The empty, singleton and pair subsets give the required independent letters. For a lower bound keep histories in which all nᵢ≥k/4. The excluded fraction tends to zero by the binomial count on each site. The same box argument gives at least a constant times 2^(mk) k^(−d/2) histories with one common G among the retained ones. Set all rᵢ=p and make every receipt belong to Wᵢ. For each recipient independently choose the remaining p−1 rises in C(nᵢ−1,p−1) ways. This supplies order k^[m(p−1)] further distinctions while holding the whole final table fixed.
+
+For the upper bound, there are at most k^[m(p−1)] ways to choose rises beyond the first for each tuple of W. A site with zero final count requires no W and lowers the exponential base of the number of such tuples, so consider positive counts at every site. Write L for the largest number of positions before a first member of Wᵢ. One recipient has no members in positions 1,…,L. Thus the prefixes of W have at most m·2^(mL−L) choices. Even though there can be many completions of the unknown earlier receipts, the prefix sum of G can have only order (L+1)^d possible grid values. Beyond L every receipt is a member of its W. At fixed final G, the remaining sum is prescribed for each possible prefix sum. For L≤k/2 the counting fact bounds the number of suffixes by a constant times 2^[m(k−L)] k^(−d/2) per sum. Summing is harmless since the series with terms 2^(−L)(L+1)^d converges. For L>k/2 even the unrestricted remaining positions give only an exponentially small proportion, by the missing initial positions of one W. This proves the fixed-budget order.
+
+All omissions
+
+At every position and site use three letters for the answer record. Zero denotes no membership in W, one membership without a rise, two membership with a rise. The first nonzero at each site must be a two. The number of twos equals the final count. For the counting fact a simultaneous letter has vector (E(U),v), where U is the set with nonzero letters and v is the binary vector indicating the twos. Here D=d+m. Zero and the letters with ones at a singleton or a pair give d independent directions for the first component. Substituting a two for the one at each singleton supplies the remaining m.
+
+For a lower bound require all twos at the first step. Every remaining letter sequence now works. Realise it with only the indicated receipts, making one activity at each one and none at each two. The first step costs only a constant factor for fixed m. Apply the counting fact for the remaining k−1 letters to find a common (G,r). All these answer records are distinct.
+
+For an upper bound treat zero-count sites as before. For the other sites use the same L as for the binary case. There are at most m·3^(mL−L) possible initial segments. The number of possible completions in terms of their prefix vector sums is at most a constant times (L+1)^(d+m). Beyond L the nonzero letters are exactly the receipts, and the remaining twos must supply the rest of r. The counting fact applied to the suffix, with the ternary alphabet, now gives the claimed upper bound by the convergent sum with terms 3^(−L)(L+1)^(d+m).
+
+The free table can therefore remove a polynomial factor from the worst-case number of answer records, yet an exponential number can share the same table. This is a statement about an examiner who must answer a large class of different requests, including changes to positions that might have been empty. It is not a lower bound on the resources of a field acting only on current input. A condition promising actual receipts changes the bases of comparison.
+
+How to refute the proposed history descriptions
+
+After the question at 07f06ec and the revised scope at d4ece0e. Hand proposals only, prior to trials.
+
+-   Exact records with no table. An equal proposed record giving different final counts under any common admissible removal would defeat sufficiency. Different records that cannot be separated in the arbitrary-position case or two claimed all-received witnesses that cannot be separated in the promised case would defeat the counting argument. Do not treat sharing a legal answer as transitive in other cases.
+-   Current table also available. At a fixed terminal field, verify which position histories can actually coexist with that table. A failed completion defeats an asserted lower bound. A legal family larger than the bound defeats the upper bound. A claim about a terminal encoding must be distinguished from processing a stream with access to its table only at the end.
+-   Table size and large k. Inspect the independence of singleton and pair vectors, and the use of unrecorded prefixes in the upper bounds. These are proof claims. A numerical fit to a short sequence could not check their exponents.
+
+Smallest comparisons
+
+1.  Recalculate the hand examples using the literal ordinary field. Duplicate the earlier local intervention with ordinary low contacts where appropriate. On both copies all later contacts must follow the original schedule. Run a common revealing continuation after the change, recording actual labelled pulses. In particular check equal full states on the unaltered histories. A difference in their unaltered future under identical contacts would contradict the full-state account.
+2.  At one recipient for k through at least five, list histories with a binary receipt each cycle and all opportunities from zero through k. Larger numbers in a cycle cannot consume more even after omissions. Compare actual count recurrence for every deletion set with the floor calculation after online updates. Earlier opportunities given to an empty recipient are not actual successes. Include k and p equal to zero. Classify all queries by their actual answers and check against the closed forms, using an independent construction of lower-bound families. Exhaust positions and eligible deletion sets of each size, rather than random histories.
+3.  At two recipients use at least three cycles. Independently interleave receipt and opportunity histories, group by the full table, and compare the possible answer counts at one table with the formula using joint completions. Include matching tables from different orders and exploit the distinction between a common budget and separate budgets. Also try a larger fixed set of receipts giving only legal queries.
+4.  Check the fixed-list example of each order through at least d=4 against actual field responses when a further cycle offers enough activities. With all future counts zero, see whether G still distinguishes simultaneous receipt histories. Compare same G with genuinely different multisets. For m=3 test all multisets through six cycles. At m=4,5 determine by exact exhaustion of the missing small lengths (four and five) whether a shorter trade exists. The three-recipient example embeds at either size. Check the six-recipient four-triple example as well. The length four lower bound is independent of the number of sites. Preserve any shorter collision for direct examination.
+5.  For a proposed classification keep at least one independent direct calculation. Distinguish replaying the terminal counts from using the field contacts, and either computation from the proof. Look for reuse of the quantity being tested as an input to the comparison. A loss from the counts alone never proves loss for all possible future contacts.
+
+No results here would establish a question or an attribution by the recipient. The investigator defines the family of changed histories and can compute its answer. The automatic field changes only in actual activity.
+
+Additional comparison with every short two-recipient field history.
+
+When a legal question already tells us part of the past
+
+30 December 2026 · After review of the proposed checks at 735a648. Add these distinctions before any trials.
+
+With the opportunities fixed
+
+Suppose two histories give the same intact future and the same future for each single omission at arbitrary positions, with the same opportunities throughout the earlier history. They agree for all sets of omissions. At each site the intact count r and the set W follow from the intact and single answers. When W is empty no omission can leave a positive count. Otherwise immediately before the first member of W the intact count is zero. It is still zero under omissions. From then on W supplies the entire receipt history and the common opportunities give the rest of the calculation.
+
+Consequently in the fixed-opportunities, d+2 example a single deletion of the first noncommon receipt already gives a difference for unrestricted positions. Check this as well as the first separation at d on common actual receipts. That d+2 length is sharp for the latter. If at least d positions are common and k≤d+1, there is at most one differing position. One history has an extra receipt there. If the intact outputs agree, at some point from the extra receipt on the higher count must have reached zero, since only at zero can that initial one-unit advantage disappear. Removing any common receipts preserves the zero and the later counts agree. This argument compares future pulses after the boundary, not the earlier activity.
+
+Different meanings of a size at one table
+
+At just one varying site, take histories with receipts and opportunities respectively (110,100), (110,010), (011,001). All give two receipts, one success and final count one, hence identical complete tables when other recipients never receive. The first two disagree on omitting the first receipt, but both agree with the last on all common legal queries. Their exact minimum is two labels.
+
+With two recipients, k=3, r=(1,1), G=2E(AB), each receives on the same two cycles. Allow any positive budget p. In the histories at this one table there are
+
+-   12 records if the legal domains count as information,
+-   9 pairs of first-rise positions,
+-   7 labels necessary and sufficient if only actual receipt omissions can be requested.
+
+Indeed the off-diagonal entry forces two joint receipts. Their support is 12, 13 or 23. On any one support each site either loses its last count on omitting the earlier receipt or does not. All four bit pairs are possible. Omitting the later receipt always loses the count. Both possible positions of the first rise at each site can be independently realised on each support, so the union gives every pair of positions in {1,2,3}. Within a support the four bit pairs separate. The four on 12 also separate from each of the three on 23 whose pair differs from 11, by omitting the common second position at a single site. Seven labels are therefore required. Give the four on 13 the 12 labels with matching bit pairs. The 23 history with pair 11 can share any of those four labels, since its only overlaps with 12 or 13 are at their later receipt. Retain three further labels for the other 23 histories. This also works for multiple omissions. With count one the loss occurs as soon as any effective receipt is omitted.
+
+A larger number of legal histories alone does not defeat the previous worst-case bound. One must establish the number of labels actually needed, for instance by pairwise separation on common legal requests. Check these cases independently. Test the unrestricted formulas with independent histories from the start rather than drawing just the promised examples.
+
+Equal groups and subsequent activity
+
+The Pasch trade makes G equal regardless of the opportunities. It makes full states equal only when the final counts also agree, as they do with one activity per site per cycle. As a negative control keep the two written orders of triples and offer only site 3 a single activity in the first cycle. Site 3 receives on 1 and 4 versus 2 and 3, so its counts will be one and two. Check a common revealing continuation. For the first possible multiset ambiguity at four and five recipients we now have a proof prediction of six.
+
+Four and five recipients before the small-length check
+
+30 December 2026 · Hand argument subsequent to 735a648 · Previous bound
+
+Prediction. With four or five recipients the shortest ambiguity of the receipt multiset is still at six cycles. So the entire first-length sequence starting at two recipients should be never, six, six, six, then four from six recipients onward.
+
+It suffices to treat five, since a fifth inactive recipient can be appended to an equality of G at four. Suppose there are two different multisets of at most five groups with equal G at the same k. Empty groups cancel by the trace argument. Cancel identical groups. Use signed integer differences z for the remaining multiplicities. Each side has length at most five, so the sum of absolute values is at most ten.
+
+The coefficient of the five-member set is divisible by five. In a pair entry it is the only term whose denominator contains five. A nonzero coefficient would require all five groups on one side to be full, forcing the same by the row totals on the other side. Thus it vanishes.
+
+-   For each pair, the sum of the coefficients of triples containing it is divisible by three, as only triples have that denominator. Index the triples by their complementary pairs. The three labels on the edges of each triangle now sum to zero modulo three. For two fixed vertices a,b, the three differences ac−bc at the other vertices c sum in pairs to zero, by subtracting triangle equations. Consequently all three differences are zero. All edge labels are congruent. If nonzero modulo three, all ten triples would need to occur once with the same sign, which is impossible. So write the coefficients as 3b_T.
+-   Likewise at each pair the sum of coefficients of four-member sets containing it is even, by multiplying through by four after replacing triple coefficients. Index the four-member sets by their omitted vertex. Every sum of three of these five coefficients is even, forcing all even. Write them as 2q_i.
+
+Write B and Q for the sums of b and q. The remaining signed pair coefficient at i,j must be −2 sum(b_T for T containing i,j) − sum(q_l for l outside i,j). The singleton coefficient at i must be sum(b_T for T containing i) + sum(q_l for l different from i). These follow from the pair and diagonal equations of H. The sums over the pairs and over the singletons are −6(B+Q) and 3B+4Q. If every pair coefficient vanishes, every q is even by reducing the pair equation modulo two and using the same three-out-of-five argument.
+
+Write |b| and |q| for the sums of absolute values. Thus the total number of uncancelled occurrences on both sides is at least
+
+3|b| + 2|q| + 6|B+Q| + |3B+4Q|.
+
+No side can contain two positive triple units. There are just three cases up to sign.
+
+1.  No triples. If Q is nonzero the lower bound is at least twelve. Otherwise the singleton coefficients are −q_i and the pair coefficients q_i+q_j. For |q|≥4 the singleton and quadruple terms alone give twelve. For |q|=2 one +1 and one −1 give six nonzero pair terms, again twelve. With q zero there was no difference.
+2.  One positive triple unit. Here B=1. Unless Q=−1 the lower bound is at least twelve (Q≥0 or Q≤−2). For Q=−1 the bound is 4+2|q|. If |q|≥3 and the total at most ten, every pair term must vanish, impossible since Q is odd. Otherwise there is one negative quadruple unit. Its six pairs contribute +1 each and the triple's three pairs contribute −2 each. Their combined absolute sum is at least six even at maximum overlap. Together with three triples, two quadruples and at least one singleton this again requires twelve.
+3.  Opposite triple units. Now B=0. A nonzero Q is excluded by the bound. For |q|≥2 at most ten occurrences require exactly one positive and one negative quadruple unit and every pair term zero, again impossible. With q zero the distinct triples share at most one pair. The pair terms alone therefore contribute at least eight on top of the six triples.
+
+This contradicts the limit of ten in every case. The six-cycle construction on three sites still works with extra inactive recipients. The planned exhaustive check can test this prediction independently using ordinary integer sums of the group contributions. A shorter collision at four or five recipients would directly refute this argument.
+
+Check the effects using the field throughout
+
+30 December 2026 · Following the first arithmetic tests of the predictions at 93822c8. These tests are additional. They address the possibility that a correct description of the abstract counts could be misapplied to the contact sequence.
+
+Keep the same positive family, contact order A before B for the two-recipient check. Expand the literal field test from the hand cases to all the two-site contact lists already checked by arithmetic through length three. At each receipt compare giving a low contact with intercepting the pulse locally. Check every ending by offering a fixed continuation of no receipts and k activities per site. Use the full field as the key for reusing identical calculations. Retain each distinct end table reached, and the actual pulse counts on that continuation. Compare the complete relation of table, receipt support and possible future outcomes after each past omission with the arithmetic construction. Identical histories after an omission need not have separate computations.
+
+The arithmetic test predicts 125 final states at k=3. For the specific table with two receipts each both together and one successful activity each, it predicts seven promised labels, with twelve partial answer patterns. A missing or extra table, one different labelled response, nonuniform responses during an activity, disagreement between low and intercepted versions, or disagreement in a support or omission result at a common table would refute some part of this translation. Counting possible histories and checking a few examples alone would not exclude these discrepancies. This is an independent translation check of the field, not a new prediction for the size formulas.
+
+When the table is shown only after the history
+
+30 December 2026 · Additional hand theory after the table comparison and initial checks. No new experiment yet.
+
+The table at the end can help answer a question about the past. It does not follow that an examiner, reading one cycle at a time, can get by with just the additional information counted at the end. The examiner may need to know the current counts during the preceding activity.
+
+Access conditions
+
+Consider one varying recipient, all others always absent. Use positive complete cycles. Known cycle position and horizon K. After each cycle a deterministic recorder gets just the receipt bit and the number of complete opportunities. It cannot consult the table, successful responses or a separate copy of the history during these updates. Only at K does it see the entire terminal field and a legal request to withhold at most p actual receipts. It must predict all subsequent labelled pulses of complete cycles after the withholding. Width means the greatest number of distinct recorder states at any one boundary, with the time index provided free. This is a mathematical replacement for an investigator.
+
+For each fixed p≥1 I obtain a sharp order of growth. This recorder needs order K^(p+1) states, even on histories with every receipt present. The bound with the table at every boundary was of order K^p. Providing the terminal table only at the end therefore does not save even one power of K compared with never providing it. The terminal table is still valuable to a decoder. The distinction is access during construction. For p=0 the terminal table by itself suffices and one recorder value always works.
+
+Proof
+
+The no-table construction supplies the upper bound. To see why the lost factor cannot in general be recovered, take K=3n+1 at first, n≥p. Use the first 2n positions for preparation. Every cycle has a receipt. Realise any count r between p and n and any p-element list L of rise positions in the first n cycles. Use one opportunity everywhere except on L and the last r−p positions, giving none there. Every count path is nondecreasing. The table at fixed time on these all-received histories depends only on the count. The different lists at the same r cannot be put in one recorder state. A suffix with one opportunity at every step preserves both lists and the same table. There is a common legal request separating the lists.
+
+There are H=C(n,p) lists. Classify a list as shared above if, for some r, its prepared history is in the same recorder state as a prepared history of a smaller count, possibly with a different list.
+
+-   If at least H/2 lists never occur above a smaller count this way, the recorder at time 2n already needs at least (H/2)(n−p+1) states. Each such prepared history must realise a minimum count in its recorder state and cannot share with another minimum of different list.
+-   Otherwise choose one shared state and a pair of histories for each of at least H/2 lists L. Let R be the larger count, r the smaller. Give both histories in each pair a single common cycle with one receipt and R−p+1 opportunities. Now their counts are p and h=max(0,p−(R−r)). The high history still has list L. The low history has h<p surviving rises. Choose a common h for at least H/(2p) of the chosen pairs. The cycle used to reach these counts may have differed between pairs. It was the same within each pair.
+-   Give n further all-received cycles. Give one opportunity at each except on one freely chosen position T. At T give none. The resulting counts are p+1 and h+1. On the high history the recorded first p rises are still L. On the low history the last rise, number h+1, is T. The two histories within each pair necessarily have the same recorder state since the earlier merger and common inputs. Compare these paired states across all choices of (L,T). Different L require different states, by the two high histories, which at the end have a common table. For the same L, two different T require different states by the two low histories, which likewise have a common table. Thus at least nH/(2p) states are needed at the end.
+
+This establishes the lower bound at one of the two boundaries. For arbitrary K use n=floor((K−1)/3) and fill the remaining positions with receipts and one opportunity each. Distinctions on the same count persist. The constants need not be uniform in p. No argument relied on a recorder reporting or storing its current count as a separate variable.
+
+What might defeat this argument?
+
+Look for a failure of the common terminal table at a separating step, a query using more than p actual positions, a hidden assumption that different counts alone must be stored separately or a way the recorder could distinguish the two members of a merged pair. The counting argument requires only deterministic updating without other inputs. If a record of every actual response is available, the histories in a merged pair can have different inputs during the supposedly common suffix. If the recorder is supplied with the count on each step, the smaller upper bound already applies. These are changes to the problem.
+
+The low and high calculations within a merged pair can end at different tables. The need for different recorder states is deduced using two high histories or two low histories. Confusing those comparisons makes the argument look circular. Extension to a growing budget or multiple recipients needs separate reasoning. No conclusion about the unaided field follows.
+
+After checking the last transition
+
+At cb40f33 the table was given to the decoder after the recorder's last update. To allow its arrival even on the final update, choose n=floor((K−2)/3) and reserve at least one final cycle with one receipt and one opportunity. Count states before this last cycle. All separating comparisons still have the same terminal table and final update inputs. This repairs the timing ambiguity without changing the order.
+
+One useful extension on fully received prefixes is immediate. With t cycles complete and at least one left, preserve the count and rise list at one selected recipient by offering one activity there on the next receipt. Offer t+1 at all the others. This clears them regardless of their previous counts. Give everyone a receipt and one opportunity in any remaining padding. Thus even with other counts different, two prefixes with an equal count and different first min(p,r) rise lists at the selected site cannot share a recorder state. Their final tables would agree and one common omission request would separate them.
+
+See several recipients for the additional argument needed to count states when more than one site varies.
+
+Can a shared recorder dispense with separate histories?
+
+30 December 2026 · Theory after the late table argument. No new trials. The issue here is how an investigator could answer questions about an alteration of the past. Ada performs no such investigation.
+
+Let m≥2 and p≥1 be fixed. As in the one-site proof, K is known. At each complete cycle the investigator gets the current receipt bits and opportunities. Only at the terminal boundary is the ordinary field supplied. Requests can name at most p actual receipts in total, even across all the recipients. A deterministic recorder reading in order needs width of order
+
+K^[m(p+1)].
+
+The upper bound follows from keeping the m ordinary lists and counts without seeing any table. The difficulty is proving the lower bound for a recorder that can mix information from different sites. For instance, count pairs (2,1) and (1,2) are unordered. We cannot assume every pair merged in a state has a larger member in all coordinates.
+
+Either of two restrictions alone still gives the lower bound.
+
+1.  Every recipient receives every time. Vary only the number of opportunities, allowing zero, one or two per recipient per cycle.
+2.  Fix all the opportunities in advance, identically on every history. At most one recipient can receive per cycle. Vary only the receipts.
+
+These are two different sets of histories. If both the receipts and opportunities are supplied in advance, this problem disappears.
+
+A common construction
+
+Use steps which can increase a count by one, preserve it, or lower it by one with zero as the lower limit. In the first construction these are one cycle with a receipt and respectively zero, one or two opportunities. All recipients take the step in parallel. Keep the within-cycle order of opportunities by recipient fixed.
+
+In the second construction, fix an order of recipients and give each a turn of two successive cycles. One step takes 2m cycles. All other recipients are low with no offered activities on that turn. The recipient has no opportunity on its first cycle and one on its second. Give the following receipts.
+
+  Step       First   Second   New count from x
+  ---------- ------- -------- ------------------
+  Increase   1       1        x+1
+  Preserve   0       1        x
+  Lower      0       0        max(0,x−1)
+
+With an increase or preservation the second receipt is actual on either choice. Call that position the selected position of the step. In the first construction use the single receipt. Any omission used below names only selected positions in stretches containing increases and preservations. At such a position the count after the turn is exactly the new count. Omitting the selected receipt reduces it by one, stopping at zero. Subsequent decreases act on the reduced count in the ordinary way.
+
+For equal-length histories the full table in the first construction agrees whenever the counts agree, since everyone received throughout. In the second construction it agrees whenever both the counts and the total receipts per recipient agree. Each contribution to G is from a singleton. See what the table contains.
+
+What must be kept apart?
+
+Start with count zero. In 2n steps prepare a count R chosen among the multiples of p from p to n. Choose a p-element set L from the first n steps and increase on those steps. Increase also on the last R−p steps. Preserve otherwise. There are
+
+H = C(n,p) choices of L, q = floor(n/p) choices of R and D = Hq choices in all.
+
+At the same R, two different L can be separated by a request at this recipient. At the first differing entry j name the selected positions on the first j increases from the list with the earlier entry. Both histories allow this query. One loses j units. On the other the count at that last selected position had reached only j−1, so at most j−1 units are lost. Later increases and preservations preserve the difference. The same argument works if we first lower the unaltered count from R to p and then add a further rise. The first p rises still suffice to separate the lists. Even after j deletions, R−j is at least R−p, so none of those differences is lost in lowering.
+
+One more observation will be useful. After the preparation lower a count R exactly R−p times, filling the rest of n steps with preservations. Its new value is p. Any smaller prepared count on the same input is now zero, since the counts were p apart or more. Give another n steps with a single increase at a freely chosen time T, preserving everywhere else. The two counts become p+1 and 1. On the former the first p rises still reveal L under the earlier tests. On the latter the single surviving rise can be located exactly. Given two choices of T, withhold the selected receipt on the earlier of them. There is a loss of one versus zero.
+
+A lower bound without assuming a separate recorder for each recipient
+
+Allow at most m stages, each of 4n steps. Reserve one final untouched cycle. The following families and labels are mathematical devices used in the proof. A family consists of several possible histories that currently leave the recorder in one and the same state. Each family has one designated history. With j recipients already processed we will have at least a constant times D^j labels for such families, with the following properties.
+
+-   On each designated history all unprocessed counts are zero and the intact full table is common to all the designated histories.
+-   Between any two distinct labels one can choose a history from each family with equal intact full tables, for which a common request at one already processed recipient gives different altered counts there. The two witnesses need not be the designated histories. After the request the recorder is required to answer from its stored state and the intact table, without access to the altered table.
+
+The second property implies different recorder states. To see this at any intermediate stage, finish by preserving all counts, then expose the altered counts with sufficiently many opportunities. Equal intact tables stay equal. When restricting future activities as well, use repeated decreases. In the first construction the extra success disappears earlier at the smaller count. In the second the repeated pairs 00 do the same. We use the original contract allowing any complete future. Padding at the end may also be neutral complete cycles with no delivery or opportunity, common to all, outside the repeated steps.
+
+Start with one label and the blank history after preparation. For the induction suppose there are A labels and d=m−j recipients still unprocessed. Extend each family by every one of the D^d tuples of preparations on these recipients. Processed recipients always preserve. In each extension the inputs are identical for every history of that family. This gives M=A D^d records at one boundary, each in one recorder state. Index each by its old label and preparation tuple.
+
+At a fixed vector of the prepared counts R no two different records can share a state. If the old labels differ use their equal-table witnesses. On unprocessed sites these witnesses can have nonzero counts. Preparing from such a count x still adds exactly R. In the second construction the preparation uses exactly 2n+R receipts per site, independent of L. Thus equal counts and tables survive and the old separating query still works. If the old label is the same but a list differs, use the designated histories and the test of the first differing entry. In either case the recorder would have to distinguish the records.
+
+In a recorder state at most one record can attain all d coordinate minima for that state. If at least half the records do this, the width is already at least M/2. Otherwise some single unprocessed coordinate i occurs above a smaller count in the same state on at least M/(2d) records. Project those higher records onto the pair old label and L at i. There are at least AH/(2d) such pairs, since each pair has at most q D^(d−1) preimages.
+
+Choose one higher record and one lower companion in that same state for each surviving pair. The lower companion need only be lower at i. Use a common suffix within the pair, determined by the higher record. In n steps lower i exactly Rᵢ−p times and every other unprocessed site l exactly Rₗ times. Fill with preservations. In n further steps give i the one rise T and preserve everywhere else. Use the same suffix on every history represented by these two records. Different pairs may get different suffixes. Make a new label from the old label, L at i and T. Its family includes both extensions and is in one state. Its designated history is the higher extension of the old designated history.
+
+Check the two required properties.
+
+-   At i the designated count is now p+1 and at all still unprocessed sites it is zero. In the second construction the full stage contributes 4n+p+1 receipts at i and 4n at each other unprocessed site. The dependence on R cancels. These totals are common across higher extensions. The designated tables therefore agree.
+-   If the old labels differ, use the old witnesses on the two higher extensions. At an unprocessed site with starting count x each such extension changes x to x+p+1 at i or x elsewhere. None hits the lower limit prematurely. The equal tables therefore remain equal, and the old query separates. For the same old label but different L use the designated histories on the two higher extensions. For the same old label and L but different T, use the same chosen lower companion's designated history in the two extensions. At i it was reduced to zero and the T test works. The other sites are identical across these two lower extensions. All receipt totals also agree within this comparison. No claim of equal tables between the higher and lower companions is needed.
+
+There are at least AHn/(2d) new labels, at least AD/(2d). This proves the induction. Either an earlier boundary already required the claimed width, or after m stages at least D^m/(2^m m!) distinct states are required. Each early stopping bound is at least that large as well. Take n=floor((K−1)/(8m²)) for both constructions. The unused cycles can be filled with common neutral inputs. Since D has order K^(p+1) at fixed m,p, the result follows.
+
+Limits
+
+The second construction fixes the complete schedule. Reserving neutral padding in the first can be done entirely with actual receipts and one opportunity per recipient, including the final reserved cycle. Counts are only used for analysis. The recorder does not get the actual number of successes or the count at any intermediate stage. Neither model has a second source of history. We count states at a boundary with cycle index free, without a cost for computing a transition. The constant in the bound can depend strongly on m and p. The argument gives neither an exact minimum width nor a uniform asymptotic formula for growing m or p.
+
+An assumption that every pair of histories in the same state has identical tables would make the argument considerably easier and invalid. Conversely, letting a device consult the table throughout the activity reduces the sufficient number of extra states to order K^(mp). That is a genuine change in the information available to the investigator.
+
+Which fixed schedules?
+
+After the check at 1692f83 the scope of the second claim should be explicit. There exists one schedule for each horizon, identical on all the histories being compared, even disclosed in advance. This gives a worst-case lower bound over schedules. Two other fixed schedules require just one recorder value. If there is never an opportunity, the terminal counts minus the number of promised omissions at each site suffice. If each recipient always gets one opportunity, every count stays zero even under omissions. In either case the assumed terminal table remains available and we require answers only on legal requests. Nothing forces large records on each individual schedule.
+
+A contact check for the two restricted histories
+
+30 December 2026 · After the proof at 1692f83 and its scope correction at 855b446, before implementing the translations. The lower bound is a hand argument. This test is directed at the assumption that both forms of a step can be translated into the ordinary field without giving away the address of an effective receipt.
+
+Use two recipients for the exhaustive comparison, with the three step types crossed independently over three steps. Check both constructions. Test all subsets of up to two selected positions where both address and actual receipt exist, including the empty choice. Use the unchanged field. Read the remaining counts by actual pulses on the common continuation. Also inspect the ordinary complete states at fixed length and counts, conditioning in the second construction on equal numbers of receipts per recipient. A differing pulse count, final table or selected receipt where the proof requires agreement would refute that step. Check the two distinct comparisons after a merger for p=1 and 2 at two and three sites, giving the old histories unequal earlier counts on a remaining site where relevant.
+
+In the first translation every site receives on every cycle of an intact history, with zero, one or two opportunities. In the second the whole schedule must stay the same across all histories. Confirm that a legal withholding in the second cycle of a rise or a preservation on one site never changes another site's altered count. A future of ordinary complete cycles must expose the stated differences. The selected positions are labels in these checks. No procedure to ask for them is available to the field. No finite table of these examples tests every possible way an investigator might encode information.
