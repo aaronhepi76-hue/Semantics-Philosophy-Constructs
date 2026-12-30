@@ -30,3 +30,7 @@ This selects inconvenient allowed histories. It says nothing about whether some 
 * On arbitrary vectors, exactly functions of some finite coordinatewise truncation are available to the **external interpreter** of a finite pulse record. For sufficiency read the finite set of thresholds for each count using separately compensated fixed contacts. The rule assigning an answer to those pulse records remains external.
 * In particular unrestricted equality of two counts fails uniformly at this access, even if any finite combination of pulses can be interpreted after the fact. Compare (B,B) and (B,B+1) and vary no other count. Equality of the entire ordinary field is a different issue.
 * A designation of some internal J response actually depending on two counts was already possible. The proof above does not by itself say which multivariate predicates a single internal response can supply.
+
+## A boundary of the restriction
+
+If L counts contacts **through the designated read**, the bound is attained for L≥2. Force SJ for L−1 steps, then give J its intermediate contact alone. J sees S from the last pair and ignores itself. The threshold is `r_J≥m(L−1)+1` at this read. The preceding pair contacts were fixed and their increments can be equalised later. Including that completion in the L-step budget would be a different claim. L=1 alone may still be affected by the previous pulse set.

@@ -16,15 +16,19 @@ Apply the finite scalar construction at J to the integers 0,…,N(R+1)−1. Give
 
 ## Complete the remaining increases without measuring them
 
-First return the combined integer z_J to r_J by the same finite construction, with e=0. Its SJ count is common. Its JC count varies by `r_J−(Nr_J+u)`. Together with the first expansion the residual variable part on JC is −u. This is a difference relative to a fixed planned total, never a negative physical gain. One cannot simply discard u, because the variable iJ writes also remain.
+Suppose we tried to return the combined integer z_J to r_J by the same finite construction, with e=0. Its SJ count is common. Its JC count varies by `r_J−(Nr_J+u)`. Together with the first expansion the residual variable part on JC is −u. This is a difference relative to a fixed planned total, never a negative physical gain. One cannot simply discard u, because the variable iJ writes also remain.
 
-**A necessary correction to that approach.** Instead of returning z_J directly to r_J, use the final assignment `Nr_J+u ↦ r_J+u`. This cancels the variable JC increases exactly, apart from fixed totals. Merging different labels at this point is allowed. The separate zᵢ have not been merged. Correct each known uniform shift of the others. After that, all that remains variable in the added strengths is the separate iJ counts wᵢtᵢ.
+Use the final assignment `Nr_J+u ↦ r_J+u`. This cancels the variable JC increases exactly, apart from fixed totals. Merging different labels at this point is allowed. The separate zᵢ have not been merged. Correct each known uniform shift of the others. After that, all that remains variable in the added strengths is the separate iJ counts wᵢtᵢ.
 
 Process one i at a time. A cue Wᵢ consisting of every site except i and S gives the opposite input at i. Use `Wᵢ, J?i` to increase iJ by one exactly on the lower side of a threshold. For h=0,…,Lᵢ−1 in **increasing** order, use wᵢ repetitions with translated thresholds
 
 `h + wᵢh + k,    k=0,…,wᵢ−1.`
 
-Before repetition k at this h, an initial rᵢ≤h has current zᵢ=rᵢ+wᵢh+k and responds. For rᵢ>h its value is at least `h+1+wᵢ(h+1)`, so it cannot respond. Reverse each threshold translation. Wᵢ touches all other recipients, including J, in a fixed way. Correct known offsets at the next i before processing it, or cancel them after each block. A fixed correction via Si and iC at the chosen site has no effect on J. Thus each iJ has gained exactly wᵢLᵢ independent of the initial history. Now the whole set of group counts is fixed. Equalise the gains and give the original forced restart.
+Before repetition k at this h, an initial rᵢ≤h has current zᵢ=rᵢ+wᵢh+k and responds. For rᵢ>h its value is at least `h+1+wᵢ(h+1)`, so it cannot respond. Reverse each threshold translation. Wᵢ touches all other recipients, including J, in a fixed way. Correct known offsets at the next i before processing it, or cancel them after each block. A fixed correction via Si and iC at the chosen site has no effect on J. The two-site group iJ has occurred exactly wᵢLᵢ times independent of the initial history. The strength on the physical pair also contains the contribution from every Wⱼ for j distinct from i and J. The total gain there before completion is therefore
+
+`wᵢLᵢ + (sum over j other than i,J of wⱼLⱼ)/(m−1).`
+
+At m=3, L_A=L_B=1, w_A=1, w_B=2, AJ gains two in total, including one from the AJ group alone. This corrects the gain description at 783625d. All groups contributing increases now have fixed counts. Singletons need not. Equalise the gains and give the original forced restart.
 
 ## Claim and its limits
 

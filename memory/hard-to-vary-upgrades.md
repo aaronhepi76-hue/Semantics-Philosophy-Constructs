@@ -496,3 +496,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Actual route · 0f19cbe | Missed | One A receipt, no activities. Omit the last J repair on the intact copy. A later empty cycle permits J's first response. |
 | Actual route · 0f19cbe | Missed | m=3, one empty cycle. Without the final completion K's input on S rises by 36. A later empty cycle permits K's first response. |
 | Destination as relay · 40936f5 | Missed | Remove all marked A receipts at S. Then u=v=1−P. J gives x on every history, still with restoration. |
+| Functions of counts · 783625d | Caught | m=3, weights 1 and 2. Two complement cues for B each add ½ to AJ. The AJ pair gains 2 although the two-site AJ group occurs once. |
+| Functions of counts · 783625d | Missed | z=0 versus 1. Two S, C?J followed by S, S?J can change how often C fires alone. Only contributing group counts are fixed after compensation. |
+| Functions of counts · 783625d | Missed | Equality to 1 is constant strictly above 1. Starting the tail at 1 would identify 1 and 2. |
+| Functions of counts · 783625d | Missed | In S, J?A the AJ increase comes before possible A delivery at J. Intercept S at A or the joint gain to isolate this path. |

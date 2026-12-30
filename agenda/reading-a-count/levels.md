@@ -30,7 +30,7 @@ A change to the integer by f(z)−z does not specify the separate SJ and JC gain
 
 `H+e(z),  m(H+e(z))+f(z)−z`
 
-for one sufficiently large common integer H. All other groups occur fixed numbers of times.
+for one sufficiently large common integer H. Every other contributing group of size at least two has a fixed number of occurrences. Lone pulses can vary.
 
 First compile the preceding finite procedure. For each possible initial z calculate its number h(z) of SJ increases there. The JC count must already be `mh(z)+f(z)−z`. **Before** this procedure we will add varying numbers of units, each unit comprising one SJ and m JC. Each returns the integer to its original value.
 
@@ -45,6 +45,6 @@ For each adjacent pair consider the difference between the required adjustments 
 
 Set f(z)=z and e(z)=0. Now all pair gains have known multiplicities, including the contributions from W. Equalise them by [the fixed completion](../reading-a-use/transfer.md#removing-all-later-effects-on-ordinary-pulses). The usual forced restart makes every later pulse agree with omission of the sequence.
 
-If a requested binary function is constant above some R, use the finite list 0 through R, with R representing the upper tail. Keep it last at all times. When its requested bit is one, place the other ones above the zeros. When its bit is zero, place the ones below the zeros and use `W, ?J` instead of `S, ?J`. Count the extra W as a known gain. There is no exchange involving the final label and no distinction inside that tail. On each conditional step every higher input follows the same branch as R and retains its initial distance from R. This includes the threshold padding. The same proof then restores all histories with unbounded initial counts. For a constant predicate use a cut putting R and its whole tail on the same side.
+If a requested binary function is constant from R onwards, including R itself, use the finite list 0 through R, with R representing the upper tail. Keep it last at all times. When its requested bit is one, place the other ones above the zeros. When its bit is zero, place the ones below the zeros and use `W, ?J` instead of `S, ?J`. Count the extra W as a known gain. There is no exchange involving the final label and no distinction inside that tail. On each conditional step every higher input follows the same branch as R and retains its initial distance from R. This includes the threshold padding. The same proof then restores all histories with unbounded initial counts. For a constant predicate use a cut putting R and its whole tail on the same side.
 
 The supplied ordering, threshold schedule, target function and read position belong to the designer. Only the actual pulses and changes to connections are made on a history. None of the enumerated alternatives needs to have been seen by the field.
