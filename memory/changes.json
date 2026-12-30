@@ -2225,5 +2225,39 @@
       "stage",
       "where-entered"
     ]
+  },
+  "signal-route": {
+    "title": "Which signal did the later response actually use?",
+    "kind": "qualified",
+    "before": "A difference recoverable in the second site’s responses, an actual transmission affecting one of them and a later response depending on that site might appear sufficient to demonstrate the entire route.",
+    "now": "The two effects can involve different pulses. In one arrangement removing every actual A arrival in the marked positions can leave J unchanged even when substituting the opposite series reverses it. For a causal claim follow the same intervention all the way to J. A four-site construction can satisfy this stronger requirement under stated conditions.",
+    "why": "The pulse affected at S can be erased before it makes an increase. In the later construction either JC or SJ carries the change to the same subsequent cue. At some positions the joint increase is sufficient even though J need not receive the earlier S pulse. The opening AJ change also contributes. Compare with omission of the whole activity before claiming preservation.",
+    "survives": "Threshold decomposition and the general proof of preserved responses after a uniform addition and a forced restart still hold. The supplied timing, specified initial count and chosen comparisons are substantive conditions. No origin of the procedure or intended explanation is ascribed to the field.",
+    "refs": [
+      "reports/reading-a-use/README.md",
+      "reports/reading-a-use/why.md",
+      "papers/preserving-a-later-use.md",
+      "experiments/reading-a-use/evidence/tiny.json",
+      "agenda/reading-a-count/scope.md"
+    ],
+    "depends": [
+      "attachment",
+      "before-a-row",
+      "conditional-combinations",
+      "count-responses",
+      "duration-link",
+      "interval-influence",
+      "missing-reading",
+      "next-candidate",
+      "one-middle",
+      "partners-and-origin",
+      "passage-and-use",
+      "priority",
+      "reading-a-use",
+      "roles",
+      "shutter",
+      "stage",
+      "where-entered"
+    ]
   }
 }

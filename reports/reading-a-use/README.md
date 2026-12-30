@@ -39,7 +39,7 @@ We supplied the sequence that makes this possible. Nothing here shows that the f
 
 There is an argument for any number of recipients from two upwards, including the example with four sites in total. It requires J to have **no use left** when we insert the contacts. It can have had a long history. In 1,828 of the 2,412 eligible short histories J had already responded successfully at least once.
 
-For the four-site case there are four ways the signal can matter. The example above is the third row. Here the sign at S describes what a pulse from A alone would do there. The numbers count the eligible histories of one to three complete cycles.
+For the four-site case there are four ways the signal can matter. The example above is the third row. Here the sign at S describes what a pulse from A alone would do there. The table covers one to three complete cycles with at most one opportunity per recipient per cycle, A before J when both have one. Of the 4,368 histories enumerated, 2,412 had zero uses left at J. The general argument also allows repeated opportunities and different orders.
 
 | A has a use left | A alone could activate S | Delivery missed at | Connection changed | Histories |
 | --- | --- | ---: | --- | ---: |
@@ -50,4 +50,10 @@ For the four-site case there are four ways the signal can matter. The example ab
 
 In every row, removing the indicated delivery reverses J at step 22. The other actual marked delivery can be lost with no such effect. A fixed rule blocking all four marked positions also reverses J. Two of the four positions have no A pulse in the first place. The rule therefore needs no access to the history.
 
+A reversal still lets a reader tell the same two conditions apart by interpreting the pulse the other way round. A particular later activity can nevertheless depend on getting the usual response.
+
 The direct opening contributions from A to J matter too. In those 954 histories, removing just one opening AJ increase prevents the later reversal even though J can still copy the pulse from S on step 15. The case concerns the combined work of the earlier preparation and the later route through S. [What the comparisons exclude](why.md) explains why that qualification matters.
+
+## What happens if J has one use left?
+
+Let A and J each receive once with no opportunity to use it. Apply the same 66 contacts, with all deliveries intact. J now fires at step 22 despite A having a use left. JC gains seven and the other five pairs gain eight. Give both this field and the field without the insertion the same restart. At contact 11 of the next test cycle, C and J fire together without the insertion. With it, only C fires. Here we have changed a subsequent activity as well as giving the wrong response at 22. This case defeats the extension of these particular 66 contacts to all starting counts.

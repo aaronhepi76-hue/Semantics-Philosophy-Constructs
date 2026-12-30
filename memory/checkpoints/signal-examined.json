@@ -1,0 +1,52 @@
+{
+  "id": "signal-examined",
+  "parents": [
+    "after-past"
+  ],
+  "action": "advance",
+  "note": "In two of four cases, a correct substituted record and two genuine separate effects left no causal chain from the removed signal to the later response. The new arrangement supplies that chain. Keep its count restriction visible.",
+  "focus": "count-responses",
+  "returns": [],
+  "updates": {
+    "signal-preservation": {
+      "state": "done",
+      "last": "A missed A delivery can reverse a later J response and still leave every ordinary use intact after forced restart. In four sites some effects travel through a changed intermediate J response, others through simultaneous firing. A direct AJ preparation is important as well.",
+      "next": "Use reading-a-use for the four fixed histories, agreement of connections before pulses, and why a substitution and a withdrawal differ. Zero remaining uses at J is a real restriction on the 66 contacts. Try an unknown bounded count."
+    },
+    "count-responses": {
+      "state": "active",
+      "title": "Which distinctions can a single intermediate response supply about unknown counts?",
+      "why": "At zero remaining uses J can reverse its later response after one missed delivery. A single use left can defeat that particular arrangement. A series of thresholds already supplies finite records for a later reader. A claim about one response must be tested there.",
+      "last": "The arguments for changing the order of possible counts, an upper tail, a bounded destination and an unknown bounded count have been reviewed. Corrected bookkeeping for gains on larger groups is in combine.md.",
+      "next": "Construct the fixed contact lists for finite sets and an upper tail. Compare actual labelled responses with the predicted ones on different histories and verify all gains. Check the first nontrivial unknown bound against a failed constant offset.",
+      "test": "Different answers on histories with equal counts, a variable total on a single pair after completion, an unnoticed adaptive choice or a read coming only from an external interpretation would defeat the corresponding claim.",
+      "depends": [
+        "reading-a-use",
+        "receipt-history",
+        "representation",
+        "automatic",
+        "logic"
+      ],
+      "refs": [
+        "agenda/reading-a-count/question.md",
+        "agenda/reading-a-count/scope.md",
+        "agenda/reading-a-count/levels.md",
+        "agenda/reading-a-count/ceilings.md",
+        "agenda/reading-a-count/combine.md",
+        "agenda/reading-a-count/unknown.md",
+        "agenda/reading-a-count/checks.md"
+      ]
+    },
+    "interval-influence": {
+      "state": "deferred",
+      "last": "A strict four-gap reunion and temporary and unequal-state controls are proposed at dbfa8f2. The prior question audit stands. No new interval trials have been run.",
+      "next": "After the bounded recipient study audit the proposed recurrence, minimality, strict signs and complete intact reunion. Require ordinary contact reconstruction before attributing a continuing effect to where a wait was placed.",
+      "refs": [
+        "agenda/return-after-time/question.md",
+        "agenda/return-after-time/scope.md",
+        "agenda/return-after-time/strict.md"
+      ]
+    }
+  },
+  "told": []
+}

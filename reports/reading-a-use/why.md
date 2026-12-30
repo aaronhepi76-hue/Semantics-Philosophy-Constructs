@@ -34,6 +34,12 @@ In the [new arrangement](../../agenda/reading-a-use/small-actual.md) S can also 
 
 There is also a version with a [separate site carrying the signal](../../agenda/reading-a-use/actual.md). It requires at least five sites in total. It helped distinguish the destination's own early responses from the final response. Neither arrangement establishes that the designer's particular timing is necessary.
 
+## Could an earlier pair of pulses already give the later answer?
+
+Yes, for the intact histories. Look at J at 8 and 15. If it fired at either of them, it fires at 22. In the cases with the effective omission at 11 or 18 those earlier responses stay the same. The increase on SJ changes and the rule based on those two earlier responses fails. This gives us a way to reject an account which predicts every intact answer.
+
+There is also a limit to what the opening comparison shows. In the 954 cases with an effective omission at 14, the two inputs are −½ and +½. Removing one opening AJ increase makes them −1½ and −½. Only the copy with the omission changes its response. We can say the opening gain contributed to the reversal. We cannot conclude that this particular gain was required for the ordinary answer.
+
 ## How long can an effect remain unavailable?
 
 In a separate case the two copies differed by one increase on SJ. After a common pulse, no sequence of the next 63 ordinary contacts, even contacts chosen with full knowledge of the state, could give a different response. Each nontrivial input capable of giving the first difference was at least 125½ away from zero and could move by at most two per step.

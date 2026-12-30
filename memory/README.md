@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-past](checkpoints/after-past.json)
+Latest recorded in this copy · [after-signal](checkpoints/after-signal.json)
 
-## signal-preservation
+## count-responses
 
-**Can one site affect another while preserving every later ordinary response?** · active
+**Which distinctions can a single intermediate response supply about unknown counts?** · active
 
-An outside recorder can inspect a pulse. The more interesting question is whether that pulse reaches another part of the field and can have an effect there. Exact strengths and all later pulse activity are distinct demands.
+At zero remaining uses J can reverse its later response after one missed delivery. A single use left can defeat that particular arrangement. A series of thresholds already supplies finite records for a later reader. A claim about one response must be tested there.
 
-**Last decision** — An ability ascribed by an examiner still has to reach a separate site before we can speak of transmission.
+**Last decision** — Keep the supply of a rule distinct from one physical response to an unknown count and from an outside record of several pulses.
 
-**Last checked** — The exact history replays agree, including the individual opportunity schedules. The new signal construction has a four-position hand proof, a one-position obstruction and a required forced restart.
+**Last checked** — The direct and separate implementations agree across 2,412 histories at four sites and all 528 displayed rows. A candidate classification with a varying count at the later recipient has been checked by argument.
 
-**Next** — Test the limits of direct signal transfer in the argument, distinguish a full substitution from withholding just one actual pulse, then commit the comparison plan and obtain an independent review before new trials. Resume interval placement after that result.
+**Next** — Test scalar operations, finite combinations, capped counts and single omissions with unknown bounds. Keep the strict interval comparison as the next separate return.
 
-**What would change this** — One legal initial state with ambiguous readings or without a causal A arrival defeats the corresponding guarantee. A later different ordinary pulse after common forced resumption defeats preservation.
+**What would change this** — Different answers on histories with equal counts, a variable total on a single pair after completion, an unnoticed adaptive choice or a read coming only from an external interpretation would defeat the corresponding claim.
 
-Review if these change — [receipt-history](studies.md#receipt-history), [two-uses](studies.md#two-uses), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-use/question.md) · [scope.md](../agenda/reading-a-use/scope.md) · [no-change.md](../agenda/reading-a-use/no-change.md) · [transfer.md](../agenda/reading-a-use/transfer.md) · [refute.md](../agenda/reading-a-use/refute.md) · [limits.md](../agenda/reading-a-use/limits.md)
+Review if these change — [reading-a-use](studies.md#reading-a-use), [receipt-history](studies.md#receipt-history), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-count/question.md) · [scope.md](../agenda/reading-a-count/scope.md) · [levels.md](../agenda/reading-a-count/levels.md) · [ceilings.md](../agenda/reading-a-count/ceilings.md) · [combine.md](../agenda/reading-a-count/combine.md) · [unknown.md](../agenda/reading-a-count/unknown.md) · [checks.md](../agenda/reading-a-count/checks.md)
 
 ## Before continuing
 
@@ -40,7 +40,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
-| [interval-influence](README.md#interval-influence) | deferred | Resume after settling the causal use of the signal. Derive the recurrence, equal-state conditions and strict comparisons before testing any schedules. |
+| [interval-influence](README.md#interval-influence) | deferred | After the bounded recipient study audit the proposed recurrence, minimality, strict signs and complete intact reunion. Require ordinary contact reconstruction before attributing a continuing effect to where a wait was placed. |
 
 ## Return history
 
@@ -274,6 +274,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-past](checkpoints/check-past.json) → [signal-preservation](README.md#signal-preservation). The recorder extends the existing count argument. The added diagrams trace distinct constructions. Index changes do not change the claims or waiting conditions for the other investigations.
 - [past-explained](checkpoints/past-explained.json) → [signal-preservation](README.md#signal-preservation). Explained why exactly equal intact strengths permit different dependence on a middle signal, and why access to the whole response log must be excluded from the terminal grant.
 - [after-past](checkpoints/after-past.json) → [signal-preservation](README.md#signal-preservation). An ability ascribed by an examiner still has to reach a separate site before we can speak of transmission.
+- [signal-examined](checkpoints/signal-examined.json) → [count-responses](README.md#count-responses). In two of four cases, a correct substituted record and two genuine separate effects left no causal chain from the removed signal to the later response. The new arrangement supplies that chain. Keep its count restriction visible.
+- [check-signal](checkpoints/check-signal.json) → [count-responses](README.md#count-responses). The substitution finding narrows the kind of test required. Earlier agreement and the held studies are unaffected by this additional case. The new classification and timing proposal have distinct dependencies.
+- [signal-explained](checkpoints/signal-explained.json) → [count-responses](README.md#count-responses). Described where the omitted arrival affects J, why an opposite series can mislead and why earlier direct preparation matters even though a later connection carries the difference.
+- [after-signal](checkpoints/after-signal.json) → [count-responses](README.md#count-responses). Keep the supply of a rule distinct from one physical response to an unknown count and from an outside record of several pulses.
 
 ## survey
 
@@ -425,13 +429,13 @@ Review if these change — [four-adas](studies.md#four-adas), [after-reunion](ch
 
 A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.
 
-**Last checked** — The question and the stronger interval comparison have been reviewed. A proportional reduction is a supplied rule. The earlier general gap study stands.
+**Last checked** — A strict four-gap reunion and temporary and unequal-state controls are proposed at dbfa8f2. The prior question audit stands. No new interval trials have been run.
 
-**Next** — Resume after settling the causal use of the signal. Derive the recurrence, equal-state conditions and strict comparisons before testing any schedules.
+**Next** — After the bounded recipient study audit the proposed recurrence, minimality, strict signs and complete intact reunion. Require ordinary contact reconstruction before attributing a continuing effect to where a wait was placed.
 
 **What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
 
-Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md)
+Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md) · [strict.md](../agenda/return-after-time/strict.md)
 
 ## publish
 
@@ -726,5 +730,11 @@ Review if these change — [two-uses](studies.md#two-uses), [automatic-suppressi
 **Completed** · How much must the examiner keep to trace a later response to an earlier delivery?. The complete final arrangement can agree while a common earlier omission gives different remaining uses. The alternatives needed by a shared recorder depend on the allowed requests and access to the field during updates. All contact histories were also checked against predictions with the opportunity schedule fixed.
 
 Review if these change — [two-uses](studies.md#two-uses), [returning-use](studies.md#returning-use). [question.md](../agenda/receipt-history/question.md) · [checks.md](../agenda/receipt-history/checks.md) · [different-grants.md](../agenda/receipt-history/different-grants.md) · [literal.md](../agenda/receipt-history/literal.md)
+
+## signal-preservation
+
+**Completed** · Can one site affect another while preserving every later ordinary response?. A missed A delivery can reverse a later J response and still leave every ordinary use intact after forced restart. In four sites some effects travel through a changed intermediate J response, others through simultaneous firing. A direct AJ preparation is important as well.
+
+Review if these change — [receipt-history](studies.md#receipt-history), [two-uses](studies.md#two-uses), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-use/question.md) · [scope.md](../agenda/reading-a-use/scope.md) · [no-change.md](../agenda/reading-a-use/no-change.md) · [transfer.md](../agenda/reading-a-use/transfer.md) · [refute.md](../agenda/reading-a-use/refute.md) · [limits.md](../agenda/reading-a-use/limits.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

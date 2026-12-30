@@ -75,6 +75,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A returning response can hide lost influence, and a continuing response can outlast its cause](#distinct-return)
 - [Which parts of Ada change when she responds?](#one-network)
 - [What has to be kept to trace a past effect?](#examiner-access)
+- [Which signal did the later response actually use?](#signal-route)
 
 ## level
 
@@ -1069,5 +1070,19 @@ Review if these change — [returning-use](studies.md#returning-use). [Inside-on
 **Keep** — The proof for all ordinary continuations of identical full states and the earlier count result for complete cycles stand. The investigator supplies the record, intervention and labels. Whether an actual transmission can be used while preserving subsequent responses is separate.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [four-adas](studies.md#four-adas), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [past-omission](README.md#past-omission), [priority](changes.md#priority), [receipt-history](studies.md#receipt-history), [roles](clarifications.md#roles), [shutter](README.md#shutter), [signal-preservation](README.md#signal-preservation), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [receipt-history](../reports/receipt-history/README.md) · [what-a-history-recorder-needs.md](../papers/what-a-history-recorder-needs.md) · [literal.json](../experiments/receipt-history/evidence/literal.json) · [scope.md](../agenda/reading-a-use/scope.md) · [ada-parts](../reports/ada-parts/README.md)
+
+## signal-route
+
+**Which signal did the later response actually use?** · qualified
+
+**Earlier** — A difference recoverable in the second site’s responses, an actual transmission affecting one of them and a later response depending on that site might appear sufficient to demonstrate the entire route.
+
+**Current reading** — The two effects can involve different pulses. In one arrangement removing every actual A arrival in the marked positions can leave J unchanged even when substituting the opposite series reverses it. For a causal claim follow the same intervention all the way to J. A four-site construction can satisfy this stronger requirement under stated conditions.
+
+**Why** — The pulse affected at S can be erased before it makes an increase. In the later construction either JC or SJ carries the change to the same subsequent cue. At some positions the joint increase is sufficient even though J need not receive the earlier S pulse. The opening AJ change also contributes. Compare with omission of the whole activity before claiming preservation.
+
+**Keep** — Threshold decomposition and the general proof of preserved responses after a uniform addition and a forced restart still hold. The supplied timing, specified initial count and chosen comparisons are substantive conditions. No origin of the procedure or intended explanation is ascribed to the field.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [count-responses](README.md#count-responses), [duration-link](changes.md#duration-link), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reading-a-use](studies.md#reading-a-use), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [reading-a-use](../reports/reading-a-use/README.md) · [why.md](../reports/reading-a-use/why.md) · [preserving-a-later-use.md](../papers/preserving-a-later-use.md) · [tiny.json](../experiments/reading-a-use/evidence/tiny.json) · [scope.md](../agenda/reading-a-count/scope.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

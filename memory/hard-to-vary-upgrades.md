@@ -500,3 +500,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Functions of counts · 783625d | Missed | z=0 versus 1. Two S, C?J followed by S, S?J can change how often C fires alone. Only contributing group counts are fixed after compensation. |
 | Functions of counts · 783625d | Missed | Equality to 1 is constant strictly above 1. Starting the tail at 1 would identify 1 and 2. |
 | Functions of counts · 783625d | Missed | In S, J?A the AJ increase comes before possible A delivery at J. Intercept S at A or the joint gain to isolate this path. |
+| One pulse · d33e76c | Caught | x=1, P=0. One fewer opening AJ gain moves (−½,+½) to (−1½,−½). Only the altered reply changes. |
+| One pulse · d33e76c | Missed | AJ/−, r_J=1. JC gains seven. Contact 11 of the first later cycle loses J. |
+| One pulse · d33e76c | Missed | x=P=0. At 25 C alone, at 27 S alone. Neither step changes a connection. |

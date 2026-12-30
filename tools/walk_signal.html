@@ -132,7 +132,7 @@ footer{flex-direction:column}
 </details>
 <details><summary>Why continue after the two copies agree?</summary>
 <p>The last steps also preserve the earlier activity of a third comparison, in which all 66 contacts were omitted. By step 66 every pair has gained eight. On the original forced restart this common increase cancels from every input calculation. From then on all three arrangements give identical ordinary pulses for any common continuation. The third comparison still has different absolute strengths.</p>
-<p>With one earlier use left at J, these particular 66 contacts can fail to give the intended response. For example, if A and J both receive once and neither has used it, J fires at step 22 despite A having a use left. How much the designer must supply matters.</p>
+<p>With one earlier use left at J, these particular 66 contacts can fail to give the intended response. For example, if A and J both receive once and neither has used it, J fires at step 22 despite A having a use left. The JC connection gains seven while every other pair gains eight. At contact 11 of the next test cycle, J stays quiet where it would have fired without the insertion.</p>
 </details>
 </main>
 <footer><strong>Computational Semantics</strong><span>Offline reader · 4 histories · 528 checked rows</span></footer>
@@ -208,8 +208,15 @@ function explain(h,left,right) {
   'The preceding pulse difference has gone. The two fields still differ on '+h.pair+'. See how J responds at step 22.'];
  if(n===13 && now===14)return ['Three neighbours fire',
   'J and C are forced high. A also fires. This creates the three pulses S would receive at the next contact.'];
- if(n===25||n===27)return ['The later repair',
-  'The designer gave J two further opportunities. A pulse at this step changes the connections again. These steps can remove the remaining difference.'];
+ if(n===25||n===27){
+  const first=left.gain2.some(Boolean), second=right.gain2.some(Boolean), pair=n===25?'JC':'SJ';
+  if(!first&&!second)return ['J stays quiet in both copies',
+   'Only '+(n===25?'C':'S')+' fires. The two copies already agree. No connection changes at this step.'];
+  if(first&&second)return ['The same increase in both copies',
+   'J fires with '+(n===25?'C':'S')+' in both copies. Each gains one on '+pair+'. Their strengths already agreed before this step.'];
+  return ['A further change to '+pair,
+   'Only the '+(first?'first':'second')+' copy gains one on '+pair+'. Check the strengths below to see what still differs.'];
+ }
  if(n<=4)return ['The opening contribution',
   'S is given a pulse twice. Each time, A can respond alongside J. This can change AJ before any signal is withheld.'];
  if(n>=39)return ['Matching all later uses',
@@ -248,7 +255,7 @@ function start(){
  const h=select();
  n=h.cut;
  el('explain').textContent=(h.x?'A has one use left.':'A has no use left.')+' J has none. Begin at step '+h.cut+' or move back to see how they got here.';
- const steps=[[h.cut,'Missed pulse'],[h.pair==='SJ'?21:h.gain_contact,h.pair==='SJ'?'Same cue':'Joint firing'],[22,'J responds'],[h.Q_equal_again===22?25:h.Q_equal_again,h.Q_equal_again===22?'Repair':'Same strengths'],[h.state_equal_again,'Same state'],[66,'Completion']];
+ const steps=[[h.cut,'Missed pulse'],[h.pair==='SJ'?21:h.gain_contact,h.pair==='SJ'?'Same cue':'Joint firing'],[22,'J responds'],[h.Q_equal_again===22?25:h.Q_equal_again,h.Q_equal_again===22?'Later test':'Same strengths'],[h.state_equal_again,'Same state'],[66,'Completion']];
  steps.sort((a,b)=>a[0]-b[0]);
  el('jumps').innerHTML=steps.map(([i,s])=>`<button value="${i}" aria-pressed="false"><b>${String(i).padStart(2,'0')}</b>${s}</button>`).join('');
  draw();
