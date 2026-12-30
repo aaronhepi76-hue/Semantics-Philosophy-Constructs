@@ -23,6 +23,8 @@ Consider just two recipients A and B. Give A alone the first receipt. Give B one
 
 `(3/2,3/2,0,5/2,1,0)` and `(5/2,3/2,0,5/2,2,0)`.
 
-The counts at A are one and zero. On a singleton input only the positivity of A on S differs. On A, the numerators at S, B and C are respectively (−3/2,−7/2,−2) and (−7/2,−7/2,−1). All are silent. Every insertion that leaves strengths exactly unchanged has at most one pulse at each new step, since all joint changes are positive. Thus the response at A cannot have a consequence at a second site in this pair. The two histories used different opportunity lists. Test for the same limitation even on matched schedules.
+The counts at A are one and zero. On a singleton input only the positivity of A on S differs. On A, the numerators at S, B and C are respectively (−3/2,−7/2,−2) and (−7/2,−7/2,−4). All are silent. Every insertion that leaves strengths exactly unchanged has at most one pulse at each new step, since all joint changes are positive. Thus the response at A cannot have a consequence at a second site in this pair. The two histories used different opportunity lists. Test for the same limitation even on matched schedules.
+
+Arithmetic correction to 1f7ec26. In the second table C has just the one strength to A, of size two. Its numerator is 2−3·2=−4. The earlier value −1 was wrong. The sign and the obstruction survive.
 
 For the weaker condition [the existing theorem](../../papers/what-one-site-can-reveal.md) makes a common increase on every pair harmless after replacement of the last pulse. The proof still has to give a fixed sequence of contacts that accomplishes the transfer without knowing the earlier strengths or the response in advance.
