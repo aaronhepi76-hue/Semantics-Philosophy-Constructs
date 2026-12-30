@@ -261,3 +261,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What order must survive?](../reports/sensing-reorganised/order.md) at 1ad36ee. One 1.1a comparison. Give move parity in the summary as in the proof. An open path also needs the initial and latest stationary positions for this computation. Compare the states after the final update. A common excursion neutralises access to the previous frame.
 
 [Questions about representation](../agenda/representation/questions.md) at b828e08. One 1.1a comparison. Separate differences available by contact from those exposed only by editing the machine. Declare the source of spatial relations, the recipient and the criterion of acquisition.
+
+[Representation plans](../agenda/representation/repairs.md) at 8aee811. One 1.1a comparison. Retain the failed half-link example and singleton correction. Separate prior access from later acquisition, an endpoint from its admission schedule and selection at one position from transfer to another.

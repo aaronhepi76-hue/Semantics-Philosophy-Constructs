@@ -1,0 +1,27 @@
+# Changes after review and before trials
+
+Revision 8aee811 remains [the starting plan](theory.md). Use the amendments here where they differ. All the following are deductions by inspection or by hand. No new programs or trials yet.
+
+## Correct two mistakes
+
+1. I wrongly treated the half link and the unit link as equivalent in [access C](access.md). On three sites force 13, then 2 alone, then give 1 intermediate. Its drive (1−Q₁₂)/2 is ¼ versus zero. The proposed ceiling rule already predicts the difference. Keep the failed pair. Compare ½ with ¾ instead. With either sign, the nonzero row contrasts are in the same open interval between adjacent integers. This theorem concerns ordinary inputs **following** an edit. If arbitrary absolute settings can be used again, any unequal link can be exposed. Set every other link of its row to a common number strictly between the two values, then probe from the other end.
+2. In [images B](images.md) the queried site's own contribution from the cue is 1 only when at least two dots appeared. For a singleton the drive there ties. This leaves the binary prediction intact. At d = 3, at most six sites respond visually. At six hits all three columns are doubled. At d = 4 or 5 any extra responses are confined to singly occupied columns. Their example tops can join from t = 6, cued sites from 7 and other sites from 9. With 2d−t singletons this gives at most five visual responses in either case. None reaches the necessary M > 17/2. One occupied column gives M = 12 with e at least 1. Two give M = 9 and exactly e = 0 passes. Treat the all-picture test as an attempt to catch mistaken deductions or implementation. Check the intermediate masks too. With only one spare a single example column should give a tie at o, with none a pulse.
+
+## The same final answer can conceal different admissions
+
+In [growth A](growth.md) the borrowed drive is the drive **at the second decision after g alone**, reused only at the third decision. The early probes and actual admissions matter. The following rivals deserve distinct treatment.
+
+* The always-first-two gate applied to bc, ac, b, a should give g as well as a,b. A fixed gate scheduled by sizes can reproduce all ordinary admissions. Admit the first two and also the third exactly when the first two are doubles. Compare three initial xc frames in H, where the actual third decision should open and this schedule fails.
+* A different device always admits exactly twice. Admit the first and second, except that if both are doubles admit the first and third instead. Predict identical terminal pulses to the unedited field on all 24 orders. With final mean 2/5 at a and b, either responds exactly when its singleton missed x. This condition is preserved. Probe immediately after bc, ac as well as observing x at the second block. Only the rival should then give a on the probe. A terminal match alone would not establish the number of admissions.
+
+## Separate an old difference from acquisition
+
+In [growth B](growth.md) even the first pair collections distinguish 3 and 11 at site 1. Use that case for survival after balancing. For a new discrimination also probe **3,6,7,9,11** and its transpose. After the first collection both drives tie at 5·3/15−1. After balancing the threshold is 56/21 and the sums over this cue are 58/21 in R and 55/21 in C. Check the first appearance at each prefix ending with a square or an intermediate frame. Without either intermediate write both histories should end identical. Check all 2¹⁵ cues excluding 1 on the first collections and final tables, using the exact row comparison because these cues leave row 1 unchanged. Report the least size separating R from C only at the end of those two comparisons. A smaller one would defeat the suggested minimum of five. This minimum concerns that site, those two times and those particular tests.
+
+## A selection that cannot settle the transfer
+
+In [the installation](use.md) both response comparisons in a block agree on whether a trip occurs. A relay consulting only the first would match every survivor over the scheduled grid. Test a reference (1,1) in block one, at 01, with later equal voltages. A should trip only on the second encounter in that block and B on the first. Overwrite the second sampled voltage alone before the relay in the baseline A and restore it. Check the actual latch states. Trace a wrong address with a matching voltage in the second block. In the first scheduled grid both survivors are possible if all voltages are equal within their respective pairs. Neither can survive two unequal blocks with opposite schedules.
+
+Add a candidate A′ with positions 8 and 9 exchanged during the 64-frame exposure only. Every original installation picture and survivor status should agree with A. A′ should instead treat 78 as A treats 79. Admit it alongside A and show what survives. Under a new installation replace the first 45 in the unequal block by 78 and keep the reference contact unchanged. The disposition which was previously invisible is now exposed. This checks whether the installed use required that transfer.
+
+No identification of the fresh test as a historical error follows. The severed contacts are absent in later operation. The broader comparison would need its own commitment or independent coupling. The indistinguishability of identical surviving states under common continuation already follows from the working text at lines 357–359. The new issue is what the earlier physical differences could and could not single out.

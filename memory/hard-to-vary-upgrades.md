@@ -376,3 +376,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Sensing reorganised · 85ce290 | Missed | Two things, one move per step, same endpoint pair. Moves minus total cyclic three-frame occupancies is odd exactly on exchange. |
 | Sensing reorganised · 85ce290 | Missed | 12 24 14 34 13 23 12 13 14 12 versus 12 24 12 14 34 14 13 23 13 12. Equal adjacent site-pair totals, opposite assignments. |
 | Order and assignment · 1ad36ee | Missed | 12 13 23 24 versus 12 13 34 24. Same length, first move, last pair, zero three-frame totals. From 1 the endpoints are 2 and 4. |
+| Representation plans · 8aee811 | Caught | Exchange 8 and 9 only in exposure. Both preparations survive every original installation together but give opposite responses to 78. |
+| Representation plans · 8aee811 | Missed | 3,11 already separates R/C at 1 before further writes. 3,6,7,9,11 ties there first and ends with sums 58/21 and 55/21 against 56/21. |
+| Representation plans · 8aee811 | Missed | Two initial xc frames give the size-based admission schedule on all orders. Three in H open its unscheduled third gate. |
+| Representation plans · 8aee811 | Missed | Set all other links of a row to a value between the disputed loads. A singleton at the other end separates any unequal link with repeatable absolute edits. |
