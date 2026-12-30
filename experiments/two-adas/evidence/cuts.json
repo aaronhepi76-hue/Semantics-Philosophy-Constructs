@@ -1,0 +1,455 @@
+{
+  "adjacent": {
+    "earliest_equal_length": {
+      "both_required": {
+        "immediate": [
+          {
+            "A_now": "10",
+            "linked": [
+              "11",
+              "00"
+            ],
+            "pasts": [
+              "01",
+              "10"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "10"
+            ],
+            "pasts": [
+              "10",
+              "11"
+            ],
+            "solo": "11"
+          }
+        ],
+        "needs_links": [
+          {
+            "A_after_cut_suffix": "11",
+            "A_after_linked_suffix": "01",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "01",
+              "11"
+            ],
+            "solo": "11"
+          }
+        ]
+      }
+    },
+    "repeated_layer": {
+      "length": 3,
+      "repeats": 2
+    },
+    "separating_marks": {
+      "00 vs 10": {
+        "cut": "",
+        "intact": ""
+      },
+      "00 vs 11": {
+        "cut": "",
+        "intact": ""
+      },
+      "10 vs 11": {
+        "cut": null,
+        "intact": "0"
+      }
+    },
+    "shortest_past_by_solo_then_linked": {
+      "00": {
+        "00": ""
+      },
+      "11": {
+        "00": "10",
+        "10": "11",
+        "11": "1"
+      }
+    }
+  },
+  "guide": [
+    "Each state lists A then B. Each A pulse string lists the two pasts in order.",
+    "Separating marks precede the next fresh read. Empty means immediate. Null means none.",
+    "Cut or intact refers to the links during the common marks. The fresh read is private.",
+    "The need_high cases require a high among the common marks before that read.",
+    "The position layer also tracks prior marking for the examiner.",
+    "Unmarked rows show actual uses only. An empty list means no qualifying pair."
+  ],
+  "levels": {
+    "left": 0,
+    "right": 1
+  },
+  "position": {
+    "earliest_equal_length": {
+      "both_required": {
+        "immediate": [
+          {
+            "A_now": "10",
+            "linked": [
+              "11",
+              "00"
+            ],
+            "pasts": [
+              "001",
+              "100"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "10",
+            "linked": [
+              "11",
+              "00"
+            ],
+            "pasts": [
+              "011",
+              "100"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "100",
+              "101"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "100",
+              "111"
+            ],
+            "solo": "11"
+          }
+        ],
+        "needs_links": [
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "01",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "10",
+              "11"
+            ],
+            "pasts": [
+              "0010",
+              "1000"
+            ],
+            "solo": "00"
+          },
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "01",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "10",
+              "11"
+            ],
+            "pasts": [
+              "0110",
+              "1000"
+            ],
+            "solo": "00"
+          },
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "1000",
+              "1010"
+            ],
+            "solo": "00"
+          },
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "1000",
+              "1110"
+            ],
+            "solo": "00"
+          }
+        ]
+      },
+      "both_unmarked": {
+        "immediate": [],
+        "needs_links": []
+      },
+      "one_unmarked": {
+        "immediate": [
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "000",
+              "001"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "000",
+              "011"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "000",
+              "101"
+            ],
+            "solo": "11"
+          },
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "000",
+              "111"
+            ],
+            "solo": "11"
+          }
+        ],
+        "needs_links": [
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "0000",
+              "0010"
+            ],
+            "solo": "00"
+          },
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "0000",
+              "0110"
+            ],
+            "solo": "00"
+          },
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "0000",
+              "1010"
+            ],
+            "solo": "00"
+          },
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "0",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "0000",
+              "1110"
+            ],
+            "solo": "00"
+          }
+        ]
+      }
+    },
+    "repeated_layer": {
+      "length": 12,
+      "repeats": 6
+    },
+    "separating_marks": {
+      "00 vs 10": {
+        "cut": "",
+        "cut_need_high": null,
+        "intact": "",
+        "intact_need_high": null
+      },
+      "00 vs 11": {
+        "cut": "",
+        "cut_need_high": null,
+        "intact": "",
+        "intact_need_high": null
+      },
+      "10 vs 11": {
+        "cut": null,
+        "cut_need_high": null,
+        "intact": "0",
+        "intact_need_high": null
+      }
+    },
+    "shortest_marked_past_by_solo_then_linked": {
+      "00": {
+        "00": "100000",
+        "10": "10",
+        "11": "1000"
+      },
+      "11": {
+        "00": "100",
+        "10": "10000",
+        "11": "1"
+      }
+    },
+    "shortest_past_by_solo_then_linked": {
+      "00": {
+        "00": "",
+        "10": "00",
+        "11": "0000"
+      },
+      "11": {
+        "00": "000",
+        "10": "00000",
+        "11": "0"
+      }
+    }
+  },
+  "runs": {
+    "earliest_equal_length": {
+      "both_required": {
+        "immediate": [
+          {
+            "A_now": "01",
+            "linked": [
+              "00",
+              "11"
+            ],
+            "pasts": [
+              "00",
+              "11"
+            ],
+            "solo": "00"
+          }
+        ],
+        "needs_links": [
+          {
+            "A_after_cut_suffix": "00",
+            "A_after_linked_suffix": "10",
+            "A_now": "11",
+            "common_marks": "1",
+            "linked": [
+              "11",
+              "10"
+            ],
+            "pasts": [
+              "01",
+              "10"
+            ],
+            "solo": "11"
+          }
+        ]
+      }
+    },
+    "repeated_layer": {
+      "length": 5,
+      "repeats": 4
+    },
+    "separating_marks": {
+      "00 vs 01": {
+        "cut": null,
+        "intact": "0"
+      },
+      "00 vs 10": {
+        "cut": "",
+        "intact": ""
+      },
+      "00 vs 11": {
+        "cut": "",
+        "intact": ""
+      },
+      "01 vs 10": {
+        "cut": "",
+        "intact": ""
+      },
+      "01 vs 11": {
+        "cut": "",
+        "intact": ""
+      },
+      "10 vs 11": {
+        "cut": null,
+        "intact": "1"
+      }
+    },
+    "shortest_past_by_solo_then_linked": {
+      "00": {
+        "00": "",
+        "01": "101",
+        "10": "110",
+        "11": "11"
+      },
+      "11": {
+        "01": "1101",
+        "10": "10",
+        "11": "1"
+      }
+    }
+  }
+}

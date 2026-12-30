@@ -1,0 +1,294 @@
+{
+  "adjacent": {
+    "tables": [
+      "01110001",
+      "01110000"
+    ],
+    "different_row": 7,
+    "reachable": [
+      {
+        "first": "",
+        "condition": "clear",
+        "stores": "00",
+        "required": 0,
+        "after_0_1": [
+          [
+            "00",
+            "clear"
+          ],
+          [
+            "11",
+            "single"
+          ]
+        ]
+      },
+      {
+        "first": "1",
+        "condition": "single",
+        "stores": "11",
+        "required": 1,
+        "after_0_1": [
+          [
+            "00",
+            "clear"
+          ],
+          [
+            "10",
+            "double"
+          ]
+        ]
+      },
+      {
+        "first": "11",
+        "condition": "double",
+        "stores": "10",
+        "required": 1,
+        "after_0_1": [
+          [
+            "10",
+            "double"
+          ],
+          [
+            "10",
+            "double"
+          ]
+        ]
+      }
+    ],
+    "contacts_by_priority": 24,
+    "direct": {
+      "max_length": 9,
+      "words_including_empty": 1023,
+      "constrained_at_the_end": 1023,
+      "unspecified": 0
+    },
+    "sequential_A_first": {
+      "word": "10",
+      "earlier_rule": "00",
+      "wrong_rule": "10",
+      "required": 0
+    },
+    "sequential_B_first": {
+      "word": "1",
+      "earlier_rule": "11",
+      "wrong_rule": "01",
+      "required": 1
+    }
+  },
+  "position": {
+    "tables": [
+      "11010111",
+      "11010101"
+    ],
+    "different_row": 6,
+    "reachable": [
+      {
+        "first": "",
+        "condition": "before a mark",
+        "stores": "00",
+        "required": null,
+        "after_0_1": [
+          [
+            "11",
+            "before a mark"
+          ],
+          [
+            "11",
+            "distance 1"
+          ]
+        ]
+      },
+      {
+        "first": "0",
+        "condition": "before a mark",
+        "stores": "11",
+        "required": null,
+        "after_0_1": [
+          [
+            "10",
+            "before a mark"
+          ],
+          [
+            "11",
+            "distance 1"
+          ]
+        ]
+      },
+      {
+        "first": "1",
+        "condition": "distance 1",
+        "stores": "11",
+        "required": 1,
+        "after_0_1": [
+          [
+            "10",
+            "distance 2"
+          ],
+          [
+            "11",
+            "distance 1"
+          ]
+        ]
+      },
+      {
+        "first": "00",
+        "condition": "before a mark",
+        "stores": "10",
+        "required": null,
+        "after_0_1": [
+          [
+            "00",
+            "before a mark"
+          ],
+          [
+            "11",
+            "distance 1"
+          ]
+        ]
+      },
+      {
+        "first": "10",
+        "condition": "distance 2",
+        "stores": "10",
+        "required": 1,
+        "after_0_1": [
+          [
+            "00",
+            "distance 0"
+          ],
+          [
+            "11",
+            "distance 1"
+          ]
+        ]
+      },
+      {
+        "first": "100",
+        "condition": "distance 0",
+        "stores": "00",
+        "required": 0,
+        "after_0_1": [
+          [
+            "11",
+            "distance 1"
+          ],
+          [
+            "11",
+            "distance 1"
+          ]
+        ]
+      }
+    ],
+    "contacts_by_priority": 48,
+    "direct": {
+      "max_length": 9,
+      "words_including_empty": 1023,
+      "constrained_at_the_end": 1013,
+      "unspecified": 10
+    },
+    "sequential_A_first": {
+      "word": "1000",
+      "earlier_rule": "11",
+      "wrong_rule": "00",
+      "required": 1
+    },
+    "sequential_B_first": {
+      "word": "10",
+      "earlier_rule": "10",
+      "wrong_rule": "00",
+      "required": 1
+    }
+  },
+  "runs": {
+    "tables": [
+      "01101111",
+      "01101101"
+    ],
+    "different_row": 6,
+    "reachable": [
+      {
+        "first": "",
+        "condition": "before a high",
+        "stores": "00",
+        "required": 0,
+        "after_0_1": [
+          [
+            "00",
+            "before a high"
+          ],
+          [
+            "11",
+            "even lows"
+          ]
+        ]
+      },
+      {
+        "first": "1",
+        "condition": "even lows",
+        "stores": "11",
+        "required": 1,
+        "after_0_1": [
+          [
+            "10",
+            "odd lows even tail"
+          ],
+          [
+            "11",
+            "even lows"
+          ]
+        ]
+      },
+      {
+        "first": "10",
+        "condition": "odd lows even tail",
+        "stores": "10",
+        "required": 1,
+        "after_0_1": [
+          [
+            "11",
+            "even lows"
+          ],
+          [
+            "01",
+            "odd lows odd tail"
+          ]
+        ]
+      },
+      {
+        "first": "101",
+        "condition": "odd lows odd tail",
+        "stores": "01",
+        "required": 0,
+        "after_0_1": [
+          [
+            "11",
+            "even lows"
+          ],
+          [
+            "10",
+            "odd lows even tail"
+          ]
+        ]
+      }
+    ],
+    "contacts_by_priority": 32,
+    "direct": {
+      "max_length": 9,
+      "words_including_empty": 1023,
+      "constrained_at_the_end": 1023,
+      "unspecified": 0
+    },
+    "sequential_A_first": {
+      "word": "10101",
+      "earlier_rule": "11",
+      "wrong_rule": "01",
+      "required": 1
+    },
+    "sequential_B_first": {
+      "word": "101",
+      "earlier_rule": "01",
+      "wrong_rule": "11",
+      "required": 0
+    }
+  }
+}

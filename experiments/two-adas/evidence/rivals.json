@@ -1,0 +1,518 @@
+{
+  "adjacent": {
+    "one_way_joint": {
+      "edges": 10,
+      "failures": [],
+      "products": 5,
+      "unconstrained": 0
+    },
+    "one_way_private": {
+      "edges": 10,
+      "failures": [
+        {
+          "got": 0,
+          "need": 1,
+          "past": "1",
+          "state": [
+            0,
+            1
+          ]
+        }
+      ],
+      "products": 5,
+      "unconstrained": 0
+    },
+    "one_way_private_after_low": {
+      "edges": 10,
+      "failures": [],
+      "products": 5,
+      "unconstrained": 3
+    },
+    "solo_3": {
+      "edges": 10,
+      "failures": [],
+      "products": 5,
+      "unconstrained": 0
+    },
+    "strict_delay_changed_A": {
+      "edges": 12,
+      "failures": [],
+      "products": 6,
+      "unconstrained": 0
+    }
+  },
+  "position": {
+    "delivery_100": {
+      "opposite": {
+        "changed": {
+          "after_1": [
+            1,
+            1
+          ],
+          "after_10": [
+            1,
+            1
+          ],
+          "after_100": [
+            1,
+            0
+          ],
+          "disconnected_A": "R",
+          "pulse_on_01": 1,
+          "returned_to_A": 1,
+          "sent_to_B": 0
+        },
+        "ordinary": {
+          "after_1": [
+            1,
+            1
+          ],
+          "after_10": [
+            1,
+            0
+          ],
+          "after_100": [
+            0,
+            0
+          ],
+          "disconnected_A": "L",
+          "pulse_on_01": 0,
+          "returned_to_A": 0,
+          "sent_to_B": 1
+        },
+        "restored": {
+          "after_1": [
+            1,
+            1
+          ],
+          "after_10": [
+            1,
+            0
+          ],
+          "after_100": [
+            0,
+            0
+          ],
+          "disconnected_A": "L",
+          "pulse_on_01": 0,
+          "returned_to_A": 0,
+          "sent_to_B": 1
+        }
+      },
+      "original": {
+        "changed": {
+          "after_1": [
+            1,
+            1
+          ],
+          "after_10": [
+            1,
+            0
+          ],
+          "after_100": [
+            0,
+            0
+          ],
+          "disconnected_A": "L",
+          "pulse_on_01": 0,
+          "returned_to_A": 0,
+          "sent_to_B": 0
+        },
+        "ordinary": {
+          "after_1": [
+            1,
+            1
+          ],
+          "after_10": [
+            1,
+            0
+          ],
+          "after_100": [
+            0,
+            0
+          ],
+          "disconnected_A": "L",
+          "pulse_on_01": 0,
+          "returned_to_A": 0,
+          "sent_to_B": 1
+        },
+        "restored": {
+          "after_1": [
+            1,
+            1
+          ],
+          "after_10": [
+            1,
+            0
+          ],
+          "after_100": [
+            0,
+            0
+          ],
+          "disconnected_A": "L",
+          "pulse_on_01": 0,
+          "returned_to_A": 0,
+          "sent_to_B": 1
+        }
+      }
+    },
+    "opposite": {
+      "edges": 12,
+      "failures": [],
+      "products": 6,
+      "unconstrained": 3
+    },
+    "ordinary_maps": {
+      "opposite": {
+        "00": {
+          "0": "11",
+          "1": "11"
+        },
+        "10": {
+          "0": "00",
+          "1": "11"
+        },
+        "11": {
+          "0": "10",
+          "1": "11"
+        }
+      },
+      "original": {
+        "00": {
+          "0": "11",
+          "1": "11"
+        },
+        "10": {
+          "0": "00",
+          "1": "11"
+        },
+        "11": {
+          "0": "10",
+          "1": "11"
+        }
+      }
+    },
+    "original": {
+      "edges": 12,
+      "failures": [],
+      "products": 6,
+      "unconstrained": 3
+    },
+    "outside": {
+      "missed": {
+        "advances": [
+          1,
+          0,
+          1
+        ],
+        "contacts": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "record": [
+          {
+            "A": 0,
+            "old": [
+              0,
+              0
+            ],
+            "physical_route": null,
+            "place": 0,
+            "pulse": 0,
+            "reference": null
+          },
+          {
+            "A": 1,
+            "old": [
+              1,
+              1
+            ],
+            "physical_route": 1,
+            "place": 1,
+            "pulse": 1,
+            "reference": 0
+          },
+          {
+            "A": 1,
+            "old": [
+              1,
+              0
+            ],
+            "physical_route": 1,
+            "place": 1,
+            "pulse": 1,
+            "reference": 0
+          },
+          {
+            "A": 0,
+            "old": [
+              0,
+              0
+            ],
+            "physical_route": 1,
+            "place": 2,
+            "pulse": 0,
+            "reference": 0
+          }
+        ]
+      },
+      "ordinary": {
+        "advances": [
+          1,
+          1,
+          1
+        ],
+        "contacts": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "record": [
+          {
+            "A": 0,
+            "old": [
+              0,
+              0
+            ],
+            "physical_route": null,
+            "place": 0,
+            "pulse": 0,
+            "reference": null
+          },
+          {
+            "A": 1,
+            "old": [
+              1,
+              1
+            ],
+            "physical_route": 1,
+            "place": 1,
+            "pulse": 1,
+            "reference": 0
+          },
+          {
+            "A": 1,
+            "old": [
+              1,
+              0
+            ],
+            "physical_route": 1,
+            "place": 2,
+            "pulse": 1,
+            "reference": 0
+          },
+          {
+            "A": 0,
+            "old": [
+              0,
+              0
+            ],
+            "physical_route": 0,
+            "place": 0,
+            "pulse": 0,
+            "reference": 0
+          }
+        ]
+      },
+      "restored": {
+        "advances": [
+          1,
+          1,
+          1
+        ],
+        "contacts": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "record": [
+          {
+            "A": 0,
+            "old": [
+              0,
+              0
+            ],
+            "physical_route": null,
+            "place": 0,
+            "pulse": 0,
+            "reference": null
+          },
+          {
+            "A": 1,
+            "old": [
+              1,
+              1
+            ],
+            "physical_route": 1,
+            "place": 1,
+            "pulse": 1,
+            "reference": 0
+          },
+          {
+            "A": 1,
+            "old": [
+              1,
+              0
+            ],
+            "physical_route": 1,
+            "place": 2,
+            "pulse": 1,
+            "reference": 0
+          },
+          {
+            "A": 0,
+            "old": [
+              0,
+              0
+            ],
+            "physical_route": 0,
+            "place": 0,
+            "pulse": 0,
+            "reference": 0
+          }
+        ]
+      }
+    },
+    "resettable_delay": {
+      "edges": 14,
+      "failures": [],
+      "products": 7,
+      "unconstrained": 4
+    },
+    "solo_3": {
+      "edges": 12,
+      "failures": [],
+      "products": 6,
+      "unconstrained": 3
+    },
+    "strict_delays_by_read_code": {
+      "00": {
+        "first_failure": {
+          "1": 256
+        },
+        "matching_through_10_and_11": {},
+        "tables": 256,
+        "then_failing": {}
+      },
+      "01": {
+        "first_failure": {
+          "001": 8,
+          "01": 32,
+          "010": 4,
+          "1": 128,
+          "10": 48,
+          "100": 12,
+          "101": 4,
+          "11": 16,
+          "110": 4
+        },
+        "matching_through_10_and_11": {
+          "11 / 11": 32
+        },
+        "tables": 256,
+        "then_failing": {
+          "100": 16,
+          "110": 16
+        }
+      },
+      "10": {
+        "first_failure": {
+          "01": 32,
+          "1": 128,
+          "10": 32,
+          "100": 64
+        },
+        "matching_through_10_and_11": {
+          "00 / 00": 64
+        },
+        "tables": 256,
+        "then_failing": {
+          "100": 64
+        }
+      },
+      "11": {
+        "first_failure": {
+          "100": 256
+        },
+        "matching_through_10_and_11": {
+          "00 / 00": 64,
+          "01 / 01": 32,
+          "01 / 11": 32,
+          "10 / 00": 64,
+          "11 / 01": 32,
+          "11 / 11": 32
+        },
+        "tables": 256,
+        "then_failing": {
+          "100": 256
+        }
+      }
+    }
+  },
+  "runs": {
+    "one_way_A3_B2": {
+      "edges": 10,
+      "failures": [],
+      "products": 5,
+      "unconstrained": 0
+    },
+    "solo_4": {
+      "edges": 10,
+      "failures": [],
+      "products": 5,
+      "unconstrained": 0
+    }
+  }
+}

@@ -1,0 +1,7718 @@
+{
+  "comparisons": {
+    "adjacent": {
+      "words": [
+        "100110",
+        "101010"
+      ],
+      "modes": {
+        "both": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "apart": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          }
+        ],
+        "AtoB": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          }
+        ],
+        "BtoA": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          }
+        ],
+        "AA": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "BB": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "BA": [
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          }
+        ]
+      }
+    },
+    "position": {
+      "words": [
+        "001000000",
+        "000000100"
+      ],
+      "modes": {
+        "both": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "11"
+            }
+          }
+        ],
+        "apart": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "AtoB": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "BtoA": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  3,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  3,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "10"
+            }
+          }
+        ],
+        "AA": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "BB": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "BA": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "11"
+            }
+          }
+        ]
+      }
+    },
+    "runs": {
+      "words": [
+        "0011101",
+        "0110101",
+        "1100101",
+        "0101101"
+      ],
+      "modes": {
+        "both": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          }
+        ],
+        "apart": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  2,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "00",
+                "row": [
+                  3,
+                  3
+                ],
+                "after": "00"
+              }
+            ],
+            "cut": "00",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "00",
+              "fetched": "LL",
+              "pulse": "00",
+              "incoming": "00",
+              "row": [
+                0,
+                0
+              ],
+              "after": "00"
+            }
+          }
+        ],
+        "AtoB": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  1,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  0,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  1,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  0,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  0,
+                  2
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  1,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  2,
+                  6
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "00",
+                "row": [
+                  1,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "01",
+                "row": [
+                  3,
+                  7
+                ],
+                "after": "01"
+              }
+            ],
+            "cut": "01",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "01",
+              "fetched": "LR",
+              "pulse": "01",
+              "incoming": "00",
+              "row": [
+                0,
+                2
+              ],
+              "after": "01"
+            }
+          }
+        ],
+        "BtoA": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  3,
+                  1
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  3,
+                  1
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  2,
+                  0
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  3,
+                  1
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  6,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "00",
+                "row": [
+                  3,
+                  1
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "10",
+                "row": [
+                  7,
+                  3
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          }
+        ],
+        "AA": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          }
+        ],
+        "BB": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          }
+        ],
+        "BA": [
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  2,
+                  4
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "10"
+              }
+            ],
+            "cut": "10",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "10",
+              "fetched": "RL",
+              "pulse": "10",
+              "incoming": "00",
+              "row": [
+                2,
+                0
+              ],
+              "after": "10"
+            }
+          },
+          {
+            "steps": [
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  0,
+                  0
+                ],
+                "after": "00"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "00",
+                "fetched": "LL",
+                "pulse": "00",
+                "incoming": "00",
+                "row": [
+                  1,
+                  1
+                ],
+                "after": "11"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  6,
+                  6
+                ],
+                "after": "01"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  5,
+                  3
+                ],
+                "after": "10"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "10",
+                "fetched": "RL",
+                "pulse": "10",
+                "incoming": "01",
+                "row": [
+                  3,
+                  5
+                ],
+                "after": "01"
+              },
+              {
+                "x": 0,
+                "levels": "01",
+                "old": "01",
+                "fetched": "LR",
+                "pulse": "01",
+                "incoming": "10",
+                "row": [
+                  4,
+                  2
+                ],
+                "after": "11"
+              },
+              {
+                "x": 1,
+                "levels": "01",
+                "old": "11",
+                "fetched": "RR",
+                "pulse": "11",
+                "incoming": "11",
+                "row": [
+                  7,
+                  7
+                ],
+                "after": "11"
+              }
+            ],
+            "cut": "11",
+            "fresh": {
+              "x": 0,
+              "levels": "01",
+              "old": "11",
+              "fetched": "RR",
+              "pulse": "11",
+              "incoming": "00",
+              "row": [
+                2,
+                2
+              ],
+              "after": "11"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "first_linked_step": {
+    "1": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          }
+        ],
+        "cut": "00",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            0,
+            0
+          ],
+          "after": "00"
+        }
+      }
+    ],
+    "2": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          }
+        ],
+        "cut": "00",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            0,
+            0
+          ],
+          "after": "00"
+        }
+      }
+    ],
+    "3": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              3,
+              5
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      }
+    ],
+    "4": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              3,
+              5
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          }
+        ],
+        "cut": "00",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            0,
+            0
+          ],
+          "after": "00"
+        }
+      }
+    ],
+    "5": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              7,
+              7
+            ],
+            "after": "10"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "01",
+            "row": [
+              2,
+              4
+            ],
+            "after": "10"
+          }
+        ],
+        "cut": "10",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "00",
+          "row": [
+            2,
+            0
+          ],
+          "after": "10"
+        }
+      }
+    ],
+    "6": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          }
+        ],
+        "cut": "00",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            0,
+            0
+          ],
+          "after": "00"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "11",
+            "row": [
+              6,
+              6
+            ],
+            "after": "00"
+          }
+        ],
+        "cut": "00",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            0,
+            0
+          ],
+          "after": "00"
+        }
+      }
+    ],
+    "7": [
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          }
+        ],
+        "cut": "11",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "11",
+          "fetched": "RR",
+          "pulse": "11",
+          "incoming": "00",
+          "row": [
+            2,
+            2
+          ],
+          "after": "11"
+        }
+      },
+      {
+        "steps": [
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              1,
+              1
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          {
+            "x": 1,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              3,
+              3
+            ],
+            "after": "11"
+          },
+          {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          }
+        ],
+        "cut": "11",
+        "fresh": {
+          "x": 0,
+          "levels": "01",
+          "old": "11",
+          "fetched": "RR",
+          "pulse": "11",
+          "incoming": "00",
+          "row": [
+            2,
+            2
+          ],
+          "after": "11"
+        }
+      }
+    ]
+  }
+}

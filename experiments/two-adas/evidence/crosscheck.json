@@ -1,0 +1,494 @@
+{
+  "adjacent": {
+    "solo_and_linked": 16,
+    "references": 1023,
+    "actual_cuts": [
+      {
+        "words": [
+          "01",
+          "10"
+        ],
+        "after": [
+          "11",
+          "00"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "1",
+          "0"
+        ],
+        "cut_early": [
+          "1",
+          "0"
+        ]
+      },
+      {
+        "words": [
+          "10",
+          "11"
+        ],
+        "after": [
+          "00",
+          "10"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "words": [
+          "01",
+          "11"
+        ],
+        "after": [
+          "11",
+          "10"
+        ],
+        "extra": "0",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "1",
+          "1"
+        ]
+      }
+    ]
+  },
+  "position": {
+    "solo_and_linked": 16,
+    "references": 1023,
+    "actual_cuts": [
+      {
+        "words": [
+          "001",
+          "100"
+        ],
+        "after": [
+          "11",
+          "00"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "1",
+          "0"
+        ],
+        "cut_early": [
+          "1",
+          "0"
+        ]
+      },
+      {
+        "words": [
+          "011",
+          "100"
+        ],
+        "after": [
+          "11",
+          "00"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "1",
+          "0"
+        ],
+        "cut_early": [
+          "1",
+          "0"
+        ]
+      },
+      {
+        "words": [
+          "100",
+          "101"
+        ],
+        "after": [
+          "00",
+          "11"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "words": [
+          "100",
+          "111"
+        ],
+        "after": [
+          "00",
+          "11"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "words": [
+          "0010",
+          "1000"
+        ],
+        "after": [
+          "10",
+          "11"
+        ],
+        "extra": "0",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "words": [
+          "0110",
+          "1000"
+        ],
+        "after": [
+          "10",
+          "11"
+        ],
+        "extra": "0",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "words": [
+          "1000",
+          "1010"
+        ],
+        "after": [
+          "11",
+          "10"
+        ],
+        "extra": "0",
+        "stayed_linked": [
+          "1",
+          "0"
+        ],
+        "cut_early": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "words": [
+          "1000",
+          "1110"
+        ],
+        "after": [
+          "11",
+          "10"
+        ],
+        "extra": "0",
+        "stayed_linked": [
+          "1",
+          "0"
+        ],
+        "cut_early": [
+          "0",
+          "0"
+        ]
+      }
+    ]
+  },
+  "runs": {
+    "solo_and_linked": 16,
+    "references": 1023,
+    "actual_cuts": [
+      {
+        "words": [
+          "00",
+          "11"
+        ],
+        "after": [
+          "00",
+          "11"
+        ],
+        "extra": "",
+        "stayed_linked": [
+          "0",
+          "1"
+        ],
+        "cut_early": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "words": [
+          "01",
+          "10"
+        ],
+        "after": [
+          "11",
+          "10"
+        ],
+        "extra": "1",
+        "stayed_linked": [
+          "1",
+          "0"
+        ],
+        "cut_early": [
+          "0",
+          "0"
+        ]
+      }
+    ]
+  },
+  "changed_delivery": [
+    {
+      "edit": null,
+      "contacts": [
+        {
+          "x": 1,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            1,
+            1
+          ],
+          "after": "11"
+        },
+        {
+          "x": 0,
+          "levels": "01",
+          "old": "11",
+          "fetched": "RR",
+          "pulse": "11",
+          "incoming": "11",
+          "row": [
+            6,
+            6
+          ],
+          "after": "10"
+        },
+        {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "01",
+          "row": [
+            2,
+            4
+          ],
+          "after": "00"
+        }
+      ],
+      "read": {
+        "x": 1,
+        "levels": "01",
+        "old": "00",
+        "fetched": "LL",
+        "pulse": "00",
+        "incoming": "00",
+        "row": [
+          1,
+          1
+        ],
+        "after": "11"
+      },
+      "other": {
+        "after_1": [
+          1,
+          1
+        ],
+        "sent_to_B": 1,
+        "after_10": [
+          1,
+          0
+        ],
+        "returned_to_A": 0,
+        "after_100": [
+          0,
+          0
+        ],
+        "disconnected_A": "L",
+        "pulse_on_01": 0
+      }
+    },
+    {
+      "edit": 0,
+      "contacts": [
+        {
+          "x": 1,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            1,
+            1
+          ],
+          "after": "11"
+        },
+        {
+          "x": 0,
+          "levels": "01",
+          "old": "11",
+          "fetched": "RR",
+          "pulse": "11",
+          "incoming": "10",
+          "row": [
+            6,
+            2
+          ],
+          "after": "10"
+        },
+        {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "01",
+          "row": [
+            2,
+            4
+          ],
+          "after": "00"
+        }
+      ],
+      "read": {
+        "x": 1,
+        "levels": "01",
+        "old": "00",
+        "fetched": "LL",
+        "pulse": "00",
+        "incoming": "00",
+        "row": [
+          1,
+          1
+        ],
+        "after": "11"
+      },
+      "other": {
+        "after_1": [
+          1,
+          1
+        ],
+        "sent_to_B": 0,
+        "after_10": [
+          1,
+          1
+        ],
+        "returned_to_A": 1,
+        "after_100": [
+          1,
+          0
+        ],
+        "disconnected_A": "R",
+        "pulse_on_01": 1
+      }
+    },
+    {
+      "edit": 1,
+      "contacts": [
+        {
+          "x": 1,
+          "levels": "01",
+          "old": "00",
+          "fetched": "LL",
+          "pulse": "00",
+          "incoming": "00",
+          "row": [
+            1,
+            1
+          ],
+          "after": "11"
+        },
+        {
+          "x": 0,
+          "levels": "01",
+          "old": "11",
+          "fetched": "RR",
+          "pulse": "11",
+          "incoming": "11",
+          "row": [
+            6,
+            6
+          ],
+          "after": "10"
+        },
+        {
+          "x": 0,
+          "levels": "01",
+          "old": "10",
+          "fetched": "RL",
+          "pulse": "10",
+          "incoming": "01",
+          "row": [
+            2,
+            4
+          ],
+          "after": "00"
+        }
+      ],
+      "read": {
+        "x": 1,
+        "levels": "01",
+        "old": "00",
+        "fetched": "LL",
+        "pulse": "00",
+        "incoming": "00",
+        "row": [
+          1,
+          1
+        ],
+        "after": "11"
+      },
+      "other": {
+        "after_1": [
+          1,
+          1
+        ],
+        "sent_to_B": 1,
+        "after_10": [
+          1,
+          0
+        ],
+        "returned_to_A": 0,
+        "after_100": [
+          0,
+          0
+        ],
+        "disconnected_A": "L",
+        "pulse_on_01": 0
+      }
+    }
+  ]
+}

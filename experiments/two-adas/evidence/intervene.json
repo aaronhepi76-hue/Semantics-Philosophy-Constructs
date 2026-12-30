@@ -1,0 +1,2506 @@
+{
+  "adjacent": [
+    {
+      "word": "100110",
+      "outward_at": 5,
+      "baseline": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 0,
+        "then": "10",
+        "cut": "10",
+        "on_return": "RL",
+        "after_cut": "RL"
+      },
+      "conditions": [
+        {
+          "put_out": null,
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        }
+      ],
+      "restore_return_alone": {
+        "start": "11",
+        "out": 0,
+        "via": "11",
+        "back": 0,
+        "then": "10",
+        "cut": "10",
+        "on_return": "RR",
+        "after_cut": "RL"
+      }
+    },
+    {
+      "word": "101010",
+      "outward_at": 5,
+      "baseline": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 1,
+        "then": "00",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      },
+      "conditions": [
+        {
+          "put_out": null,
+          "put_back": null,
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 0,
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 1,
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": "invert",
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": null,
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 0,
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 1,
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RR",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": "invert",
+          "observed": {
+            "start": "00",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RR",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": null,
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 0,
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 1,
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": "invert",
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": null,
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 0,
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "10",
+            "cut": "10",
+            "on_return": "RL",
+            "after_cut": "RL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 1,
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": "invert",
+          "observed": {
+            "start": "00",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "00",
+            "cut": "00",
+            "on_return": "RL",
+            "after_cut": "LL"
+          }
+        }
+      ],
+      "restore_return_alone": {
+        "start": "00",
+        "out": 1,
+        "via": "10",
+        "back": 1,
+        "then": "00",
+        "cut": "00",
+        "on_return": "RL",
+        "after_cut": "LL"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "word": "0011101",
+      "outward_at": 6,
+      "baseline": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 0,
+        "then": "01",
+        "cut": "01",
+        "on_return": "RL",
+        "after_cut": "LR"
+      },
+      "conditions": [
+        {
+          "put_out": null,
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": null,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 0,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 1,
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": "invert",
+          "observed": {
+            "start": "11",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        }
+      ],
+      "restore_return_alone": {
+        "start": "11",
+        "out": 0,
+        "via": "11",
+        "back": 0,
+        "then": "01",
+        "cut": "01",
+        "on_return": "RR",
+        "after_cut": "LR"
+      }
+    },
+    {
+      "word": "0110101",
+      "outward_at": 6,
+      "baseline": {
+        "start": "01",
+        "out": 0,
+        "via": "11",
+        "back": 1,
+        "then": "11",
+        "cut": "11",
+        "on_return": "RR",
+        "after_cut": "RR"
+      },
+      "conditions": [
+        {
+          "put_out": null,
+          "put_back": null,
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 0,
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": 1,
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": null,
+          "put_back": "invert",
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": null,
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 0,
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": 1,
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RR",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 0,
+          "put_back": "invert",
+          "observed": {
+            "start": "01",
+            "out": 0,
+            "via": "11",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RR",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": null,
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 0,
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": 1,
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": 1,
+          "put_back": "invert",
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": null,
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 0,
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 0,
+            "then": "01",
+            "cut": "01",
+            "on_return": "RL",
+            "after_cut": "LR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": 1,
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        },
+        {
+          "put_out": "invert",
+          "put_back": "invert",
+          "observed": {
+            "start": "01",
+            "out": 1,
+            "via": "10",
+            "back": 1,
+            "then": "11",
+            "cut": "11",
+            "on_return": "RL",
+            "after_cut": "RR"
+          }
+        }
+      ],
+      "restore_return_alone": {
+        "start": "01",
+        "out": 1,
+        "via": "10",
+        "back": 1,
+        "then": "11",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    }
+  ],
+  "position": [
+    {
+      "word": "001000000",
+      "put_out": null,
+      "put_back": null,
+      "observed": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": null,
+      "put_back": 0,
+      "observed": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": null,
+      "put_back": 1,
+      "observed": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RL",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": 0,
+      "put_back": null,
+      "observed": {
+        "start": "11",
+        "out": 0,
+        "via": "10",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": 0,
+      "put_back": 0,
+      "observed": {
+        "start": "11",
+        "out": 0,
+        "via": "10",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": 0,
+      "put_back": 1,
+      "observed": {
+        "start": "11",
+        "out": 0,
+        "via": "10",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RL",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": 1,
+      "put_back": null,
+      "observed": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": 1,
+      "put_back": 0,
+      "observed": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RL",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "001000000",
+      "put_out": 1,
+      "put_back": 1,
+      "observed": {
+        "start": "11",
+        "out": 1,
+        "via": "10",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RL",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": null,
+      "put_back": null,
+      "observed": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": null,
+      "put_back": 0,
+      "observed": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RR",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": null,
+      "put_back": 1,
+      "observed": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": 0,
+      "put_back": null,
+      "observed": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": 0,
+      "put_back": 0,
+      "observed": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RR",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": 0,
+      "put_back": 1,
+      "observed": {
+        "start": "00",
+        "out": 0,
+        "via": "11",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": 1,
+      "put_back": null,
+      "observed": {
+        "start": "00",
+        "out": 1,
+        "via": "11",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": 1,
+      "put_back": 0,
+      "observed": {
+        "start": "00",
+        "out": 1,
+        "via": "11",
+        "back": 0,
+        "then": "00",
+        "cut": "11",
+        "on_return": "RR",
+        "after_cut": "RR"
+      }
+    },
+    {
+      "word": "000000100",
+      "put_out": 1,
+      "put_back": 1,
+      "observed": {
+        "start": "00",
+        "out": 1,
+        "via": "11",
+        "back": 1,
+        "then": "10",
+        "cut": "00",
+        "on_return": "RR",
+        "after_cut": "LL"
+      }
+    }
+  ],
+  "previous_B": [
+    {
+      "start": "11",
+      "out": 1,
+      "via": "10",
+      "back": 0,
+      "then": "01",
+      "cut": "01",
+      "on_return": "RL",
+      "after_cut": "LR"
+    },
+    {
+      "start": "01",
+      "out": 0,
+      "via": "11",
+      "back": 1,
+      "then": "11",
+      "cut": "11",
+      "on_return": "RR",
+      "after_cut": "RR"
+    },
+    {
+      "start": "11",
+      "out": 1,
+      "via": "10",
+      "back": 0,
+      "then": "01",
+      "cut": "01",
+      "on_return": "RL",
+      "after_cut": "LR"
+    },
+    {
+      "start": "10",
+      "out": 1,
+      "via": "11",
+      "back": 1,
+      "then": "11",
+      "cut": "11",
+      "on_return": "RR",
+      "after_cut": "RR"
+    }
+  ],
+  "private_read": [
+    {
+      "job": "adjacent",
+      "word": "100110",
+      "cut": "10",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "adjacent",
+      "word": "101010",
+      "cut": "00",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "position",
+      "word": "001000000",
+      "cut": "11",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "00"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "10"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "position",
+      "word": "000000100",
+      "cut": "00",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "00",
+            "fetched": "LL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              0
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "10",
+            "fetched": "RL",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              0
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "0011101",
+      "cut": "01",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "0110101",
+      "cut": "11",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "1100101",
+      "cut": "01",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "0101101",
+      "cut": "11",
+      "counts": {
+        "trials": 32,
+        "different_pulse": 8,
+        "different_branch_same_pulse": 8
+      },
+      "comparisons": [
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "00",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "01",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "01",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "00",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "10",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "10",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 0
+        },
+        {
+          "after_flip": 0,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "11",
+            "fetched": "RR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              2,
+              2
+            ],
+            "after": "11"
+          },
+          "with_raw_log": 1
+        },
+        {
+          "after_flip": 1,
+          "evidence": {
+            "x": 0,
+            "levels": "11",
+            "old": "01",
+            "fetched": "LR",
+            "pulse": "11",
+            "incoming": "00",
+            "row": [
+              0,
+              2
+            ],
+            "after": "01"
+          },
+          "with_raw_log": 1
+        }
+      ]
+    }
+  ]
+}

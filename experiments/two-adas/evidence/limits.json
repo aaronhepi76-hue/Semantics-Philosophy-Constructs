@@ -1,0 +1,413 @@
+{
+  "one_row": {
+    "adjacent": {
+      "first_wrong_past_counts": {
+        "10": 32,
+        "100": 2,
+        "101": 1,
+        "11": 16,
+        "110": 9,
+        "1100": 2,
+        "1110": 1
+      },
+      "partner_high_solutions": [
+        {
+          "A": "0001",
+          "B": "0000",
+          "reachable_product": 3
+        }
+      ],
+      "partner_low": "0111",
+      "private_A": 1,
+      "tested": 64
+    },
+    "position": {
+      "first_wrong_past_counts": {
+        "0001": 1,
+        "0010": 1,
+        "01": 32,
+        "010": 4,
+        "10": 16,
+        "100": 8,
+        "10000": 1
+      },
+      "partner_high_solutions": [
+        {
+          "A": "0111",
+          "B": "0101",
+          "reachable_product": 6
+        }
+      ],
+      "partner_low": "1101",
+      "private_A": 1,
+      "tested": 64
+    },
+    "runs": {
+      "first_wrong_past_counts": {
+        "10": 32,
+        "1001": 2,
+        "101": 12,
+        "1010": 1,
+        "11": 16
+      },
+      "partner_high_solutions": [
+        {
+          "A": "1111",
+          "B": "1101",
+          "reachable_product": 4
+        }
+      ],
+      "partner_low": "0110",
+      "private_A": 1,
+      "tested": 64
+    }
+  },
+  "position_strict_delay": {
+    "pasts": [
+      "1",
+      "10",
+      "11",
+      "100",
+      "110"
+    ],
+    "read_A": {
+      "00": {
+        "A_rules": 256,
+        "first_failure_counts": {
+          "1": 256
+        },
+        "full_A_solutions": [],
+        "pairs_after_10_and_11": {},
+        "through_1": 0,
+        "through_100_and_110": 0,
+        "through_10_and_11": 0
+      },
+      "01": {
+        "A_rules": 256,
+        "first_failure_counts": {
+          "1": 128,
+          "10": 64,
+          "100": 16,
+          "11": 32,
+          "110": 16
+        },
+        "full_A_solutions": [],
+        "pairs_after_10_and_11": {
+          "11/11": 32
+        },
+        "through_1": 128,
+        "through_100_and_110": 0,
+        "through_10_and_11": 32
+      },
+      "10": {
+        "A_rules": 256,
+        "first_failure_counts": {
+          "1": 128,
+          "10": 64,
+          "100": 64
+        },
+        "full_A_solutions": [],
+        "pairs_after_10_and_11": {
+          "00/00": 64
+        },
+        "through_1": 128,
+        "through_100_and_110": 0,
+        "through_10_and_11": 64
+      },
+      "11": {
+        "A_rules": 256,
+        "first_failure_counts": {
+          "100": 256
+        },
+        "full_A_solutions": [],
+        "pairs_after_10_and_11": {
+          "00/00": 64,
+          "01/01": 32,
+          "01/11": 32,
+          "10/00": 64,
+          "11/01": 32,
+          "11/11": 32
+        },
+        "through_1": 256,
+        "through_100_and_110": 0,
+        "through_10_and_11": 256
+      }
+    },
+    "required": "11101"
+  },
+  "runs_codings": {
+    "class_order_by_past": [
+      "000",
+      "011",
+      "110",
+      "101"
+    ],
+    "compatible_triples": [],
+    "distinguishing_suffixes": {
+      "000/011": "",
+      "000/101": "0",
+      "000/110": "",
+      "011/101": "",
+      "011/110": "1",
+      "110/101": ""
+    },
+    "division_triples_checked": 27,
+    "divisions": {
+      "0011": [
+        [
+          "0101"
+        ],
+        [
+          "0011"
+        ]
+      ],
+      "0101": [
+        [],
+        []
+      ],
+      "0110": [
+        [],
+        []
+      ]
+    },
+    "fits_both_marks": [],
+    "single_mark_fits": {
+      "0": 256,
+      "1": 256
+    },
+    "single_mark_source_target_checks_per_mark": 2304,
+    "successive_coding_pairs": 576,
+    "target_from_low_high_sources": {
+      "A<-AA": 576,
+      "A<-AB": 576,
+      "A<-BA": 576,
+      "A<-BB": 576,
+      "B<-AA": 576,
+      "B<-AB": 576,
+      "B<-BA": 576,
+      "B<-BB": 576
+    },
+    "unary_maps": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ]
+  },
+  "scope": {
+    "conflict_length": "Least bound on past length ruling out every joint reader for that design.",
+    "cut": "After each past, before the next mark. Position free if no past high.",
+    "initial": "00",
+    "joint": "Some fixed reader of both bits at the cut. Dash means free.",
+    "levels": [
+      0,
+      1
+    ],
+    "maps": "Low then high, each lists successors of 00 01 10 11 as 0 1 2 3.",
+    "one_row": "Both keep the absent rule on a low partner. One row differs on a high partner.",
+    "private_A": "A directs the act. Strict delay also tests other fixed readers of A.",
+    "rows": "Local rows use own bit then mark, in order 00 01 10 11.",
+    "runs": "A division is a bit column in class order. Its two lists give next columns on low and high.",
+    "sources": "A<-AB tests writing A from old A on low and old B on high, with any unary map per mark.",
+    "strict_delay": "B always copies old A. Reader digits give the route for A low then high.",
+    "upstream": "This store sees itself and the mark. The other sees both old bits and the mark."
+  },
+  "upstream": {
+    "A": {
+      "F2_F6_differences": [],
+      "F2_F6_state_checks": 256,
+      "jobs": {
+        "adjacent": {
+          "first_conflict_length_counts": {
+            "1": 1792,
+            "2": 1752,
+            "3": 518,
+            "4": 28,
+            "5": 2
+          },
+          "first_wrong_length_counts": {
+            "1": 3072,
+            "2": 768,
+            "3": 256
+          },
+          "joint": 4,
+          "joint_solutions": [
+            {
+              "maps": [
+                "0101",
+                "2311"
+              ],
+              "reader": "0111"
+            },
+            {
+              "maps": [
+                "0101",
+                "2333"
+              ],
+              "reader": "0111"
+            },
+            {
+              "maps": [
+                "0110",
+                "3211"
+              ],
+              "reader": "0111"
+            },
+            {
+              "maps": [
+                "0110",
+                "3222"
+              ],
+              "reader": "0111"
+            }
+          ],
+          "private_A": 0,
+          "private_solutions": [],
+          "tested": 4096
+        },
+        "position": {
+          "first_conflict_length_counts": {
+            "3": 3844,
+            "4": 130,
+            "5": 114,
+            "6": 8
+          },
+          "first_wrong_length_counts": {
+            "1": 2048,
+            "2": 1536,
+            "3": 512
+          },
+          "joint": 0,
+          "joint_solutions": [],
+          "private_A": 0,
+          "private_solutions": [],
+          "tested": 4096
+        },
+        "runs": {
+          "first_conflict_length_counts": {
+            "1": 1792,
+            "2": 1760,
+            "3": 522,
+            "4": 22
+          },
+          "first_wrong_length_counts": {
+            "1": 3072,
+            "2": 768,
+            "3": 256
+          },
+          "joint": 0,
+          "joint_solutions": [],
+          "private_A": 0,
+          "private_solutions": [],
+          "tested": 4096
+        }
+      },
+      "one_mark_maps": 64,
+      "position_pasts": [
+        "001000000",
+        "000000100"
+      ],
+      "position_pasts_merged": 4096
+    },
+    "B": {
+      "F2_F6_differences": [],
+      "F2_F6_state_checks": 256,
+      "jobs": {
+        "adjacent": {
+          "first_conflict_length_counts": {
+            "1": 1792,
+            "2": 1752,
+            "3": 518,
+            "4": 28,
+            "5": 2
+          },
+          "first_wrong_length_counts": {
+            "1": 3072,
+            "2": 864,
+            "3": 155,
+            "4": 5
+          },
+          "joint": 4,
+          "joint_solutions": [
+            {
+              "maps": [
+                "0022",
+                "1232"
+              ],
+              "reader": "0111"
+            },
+            {
+              "maps": [
+                "0022",
+                "1333"
+              ],
+              "reader": "0111"
+            },
+            {
+              "maps": [
+                "0220",
+                "3212"
+              ],
+              "reader": "0111"
+            },
+            {
+              "maps": [
+                "0220",
+                "3111"
+              ],
+              "reader": "0111"
+            }
+          ],
+          "private_A": 0,
+          "private_solutions": [],
+          "tested": 4096
+        },
+        "position": {
+          "first_conflict_length_counts": {
+            "3": 3844,
+            "4": 130,
+            "5": 114,
+            "6": 8
+          },
+          "first_wrong_length_counts": {
+            "1": 2048,
+            "2": 1664,
+            "3": 360,
+            "4": 12,
+            "5": 12
+          },
+          "joint": 0,
+          "joint_solutions": [],
+          "private_A": 0,
+          "private_solutions": [],
+          "tested": 4096
+        },
+        "runs": {
+          "first_conflict_length_counts": {
+            "1": 1792,
+            "2": 1760,
+            "3": 522,
+            "4": 22
+          },
+          "first_wrong_length_counts": {
+            "1": 3072,
+            "2": 864,
+            "3": 153,
+            "4": 7
+          },
+          "joint": 0,
+          "joint_solutions": [],
+          "private_A": 0,
+          "private_solutions": [],
+          "tested": 4096
+        }
+      },
+      "one_mark_maps": 64,
+      "position_pasts": [
+        "001000000",
+        "000000100"
+      ],
+      "position_pasts_merged": 4096
+    }
+  }
+}
