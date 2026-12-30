@@ -469,3 +469,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two uses · f4edb1a | Missed | Single half deletion leaves two nonintegral totals, unreachable from blank. |
 | Two uses · f4edb1a | Missed | Blocked S reported [1/2,0]. Effective input was zero. |
 | Receipt history · 07f06ec | Missed | Same opportunities 010 at A. Receipts 110 versus 011 agree in final state. Withhold the second in both and the counts become zero versus one. |
+| Returning influence · b83af69 | Caught | Six-read exchange. Fixed totals require equal AC and BS changes. At this point B has gained only BS since preparation. |
+| Returning influence · b83af69 | Caught | B missed in five sites. Second final S input +1 despite B quiet, against zero on intact. |
+| Returning influence · b83af69 | Missed | At the second five-site read remove C or D from DSC. DS gives 4 and SC gives −2. |
+| Returning influence · b83af69 | Missed | After block one replace BS and AC by AB and CS. Same totals and x=−1/2, but z=−2 and no B return. |
+| Returning influence · b83af69 | Missed | Move the last high C to the B response in the six-read block. Same totals, next (x,y)=(5/2,0) instead of (1,3/2). |
