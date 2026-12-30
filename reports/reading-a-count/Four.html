@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When does J fire? · Four histories of one Ada</title>
+<style>
+:root{--bg:#f9f7ef;--ink:#133238;--ink2:#39565b;--line:#bdcbc6;--leaf:#006455;--rust:#a74321;--wave:#deeee6}
+*{box-sizing:border-box}
+html{font:17px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body{margin:0} main,header,footer{width:min(990px,94%);margin:auto}
+header,footer,.between{display:flex;justify-content:space-between;align-items:center;gap:.7em;flex-wrap:wrap}
+header{border-bottom:1px solid var(--ink);padding:1.15rem 0 .75rem}
+footer{margin-top:2em;padding:.75em 0 1.8em;border-top:1px solid var(--line);font-size:.86rem}
+.small,header span{letter-spacing:.07em;text-transform:uppercase;font:700 .76rem/1.5 ui-monospace,monospace}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5.7vw,3.9rem);margin:.34em 0 .16em}
+h2{font-size:clamp(1.56rem,3.7vw,2.2rem);margin:.17em 0 .25em}
+h3{font-size:1.07rem}
+p{max-width:72ch}
+#jump,.panel,.data{display:grid;gap:.55rem}
+#jump{grid-template-columns:repeat(4,1fr);margin-top:1.1rem}
+button,input{font:inherit;accent-color:var(--leaf);cursor:pointer;min-width:0}
+button{padding:.55rem .68rem;border-radius:5px;border:1px solid #74918c;color:var(--ink);background:#fffef7;font-size:.9rem;font-weight:670;min-height:44px}
+button:hover:enabled{background:var(--wave)}
+button[aria-pressed=true],button[aria-pressed=true]:hover{color:white;background:var(--ink)}
+button:disabled{opacity:.46;cursor:default}
+:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.controls{display:grid;grid-template-columns:auto minmax(1em,1fr) auto auto;align-items:center;gap:.8em;padding:.7rem 0}
+input{width:100%;min-height:38px}
+#pos{font-variant-numeric:tabular-nums;min-width:3.25em}
+.stage{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:1em 0}
+#rule{color:var(--ink2);font-size:.94rem;margin-top:.45em}
+.panel{grid-template-columns:repeat(4,minmax(0,1fr));margin:.8em 0 1.1em}
+article{border:1px solid var(--line);background:#fffffa;padding:.92em;border-radius:6px}
+article.yes{border:1px solid var(--leaf);background:var(--wave)}
+.sites{display:flex;justify-content:space-between;gap:.2em;margin:.7em 0}
+.sites span{display:grid;place-items:center;width:1.94em;max-width:24%;aspect-ratio:1/1;border-radius:50%;font-weight:700;color:#466367;border:1px solid #94aca6}
+.sites span.on{background:var(--ink);color:white;border-color:var(--ink)}
+.sites span.on.test{background:var(--rust);color:white;border-color:var(--rust)}
+.sites span.test{border-color:var(--rust);color:var(--rust)}
+.description,article p,.note{font-size:.9rem;color:var(--ink2)}
+#legend{margin-bottom:1em}
+.result{font-size:1.04rem;font-weight:720}
+article p{padding-top:.2em}
+#detail{padding:1.12em 0;border-top:1px solid var(--line)}
+.data{grid-template-columns:1fr 1fr;margin-top:1rem;gap:1rem}
+#choose{display:flex;gap:.32em;flex-wrap:wrap;margin:.5rem 0}
+#choose button{flex:1;padding:.4em}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-variant-numeric:tabular-nums;font-size:.9rem}
+td,th{text-align:center;padding:.35em 0;border-bottom:1px solid var(--line)}
+th{font-weight:660}
+.calc{background:#efece2;padding:1rem;border-radius:5px}
+#math{font-variant-numeric:tabular-nums;font-size:1.08rem;line-height:1.5;margin:.4em 0;font-weight:640}
+details{border-top:1px solid var(--line);padding:.75rem 0}
+summary{font-weight:650;cursor:pointer}
+details p{margin-top:.55em}
+@media(max-width:790px){
+.panel{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sites{justify-content:flex-start;gap:.4em}
+.data{grid-template-columns:1fr}
+}
+@media(max-width:550px){
+html{font-size:16px}
+header span{font-size:.68rem}
+#jump{grid-template-columns:repeat(2,1fr)}
+article{padding:.66em}
+h3{font-size:1rem}
+.controls{gap:.42em}
+.sites{gap:.24em}
+button{padding:.38rem .53rem}
+#choose button{font-size:.82rem}
+}
+@media(max-width:365px){article{padding:.5em}.sites{font-size:.89rem;gap:.15em}.panel{gap:.35rem}.controls button{font-size:.82rem}.result{font-size:.94rem}}
+</style>
+</head>
+<body>
+<header><strong>Fable Inquiry</strong><span>One field · Four sites</span></header>
+<main>
+<h1>When does J fire?</h1>
+<p>Follow four histories of one Ada. A and J each start with either one use left or none. A use is the ability to respond once more in the ordinary activity without another delivery. All four histories receive the same 17 contacts.</p>
+<noscript>At step 4, J responds when at least one site has a use. At step 7, J responds when exactly one does. Each of the six connections has gained two by step 17. The interactive steps require JavaScript.</noscript>
+<div id="jump" aria-label="Key contacts">
+<button value="2">2 · A meets J</button><button value="4">4 · At least one</button><button value="7">7 · Exactly one</button><button value="17">17 · What survives</button>
+</div>
+<div class="controls"><button id="prev">Back</button><input id="bar" aria-label="Go to contact" type="range" min="1" max="17" value="7"><strong id="pos"></strong><button id="next">Next</button></div>
+<section class="stage" aria-live="polite">
+<div class="small" id="stage"></div><h2 id="title"></h2><p id="text"></p><p id="rule"></p>
+</section>
+<div id="cards" class="panel"></div>
+<p class="description" id="legend">Filled circles show who fired. An orange outline marks a site responding to its input. The remaining sites were held active or quiet. Each pair firing together gains one here.</p>
+<section id="detail">
+<h2>What changed on the connections?</h2>
+<div class="data">
+<div>
+<h3>Choose one history</h3>
+<div id="choose"><button value="0">Neither</button><button value="1">J only</button><button value="2">A only</button><button value="3">Both</button></div>
+<p class="note" id="when"></p>
+<table><thead><tr><th>SA</th><th>SJ</th><th>SC</th><th>AJ</th><th>AC</th><th>JC</th></tr></thead><tbody><tr id="numbers"></tr></tbody></table>
+</div>
+<div class="calc"><h3 id="action"></h3><p id="math"></p><p id="because"></p></div>
+</div>
+</section>
+<details><summary>How do incoming pulses affect a site?</summary>
+<p>Each site is connected to the other three. For one incoming pulse, add the strengths of the other two connections and subtract twice the strength of the connection that carried the pulse. Add the results if several pulses arrive. When the site can respond, a positive total makes it fire. Zero leaves it quiet.</p>
+<p>For example, when A and C send to J together, the total is twice SJ minus AJ minus JC. This is the negative of the input from S alone. Strengths used in a response are the ones present just before that response.</p></details>
+<details><summary>Did J use the answer to do something else?</summary>
+<p>At step 4 J can fire alongside S. That changes the strength between them. At 7 J is alone if it fires. No connection changes. The next contact forces S and A to fire. Forcing the opposite reply at 7 leaves every later state unchanged in this sequence.</p>
+<p>All the contacts were supplied in advance. The sites have no list of histories or labels for the responses. A later observer can describe what each response distinguishes.</p></details>
+<details><summary>Why do the old uses return?</summary>
+<p>By the end, all six connections have increased by two. Those equal increases cancel in every input calculation. The usual restart sets the same active sites as in a copy that skipped the 17 contacts. From then on the responses agree for any common ordinary continuation. If J started with two uses, this procedure could lose both.</p></details>
+</main>
+<footer><strong>Four histories · 68 recorded steps</strong><span>Works offline · 30 December 2026</span></footer>
+<script>
+const histories=[{"a":0,"r":0,"steps":[{"a":0,"active":"S","changes":{},"high":"S","j":0,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","0","0"],"seen":"","step":1},{"a":0,"active":"J","changes":{},"high":"J","j":0,"mid":"A","numerator":"-1/2","pairs":["3/2","3/2","0","5/2","0","0"],"seen":"S","step":2},{"a":0,"active":"S","changes":{},"high":"S","j":0,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","0","0"],"seen":"","step":3},{"a":0,"active":"S","changes":{},"high":"S","j":0,"mid":"J","numerator":"-1/2","pairs":["3/2","3/2","0","5/2","0","0"],"seen":"S","step":4},{"a":0,"active":"JC","changes":{"JC":"1"},"high":"JC","j":1,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","0","1"],"seen":"","step":5},{"a":1,"active":"AC","changes":{"AC":"1"},"high":"AC","j":1,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","1","1"],"seen":"","step":6},{"a":1,"active":"","changes":{},"high":"","j":1,"mid":"J","numerator":"-1/2","pairs":["3/2","3/2","0","5/2","1","1"],"seen":"AC","step":7},{"a":-1,"active":"SA","changes":{"SA":"1"},"high":"SA","j":1,"mid":"","numerator":"","pairs":["5/2","3/2","0","5/2","1","1"],"seen":"","step":8},{"a":0,"active":"AC","changes":{"AC":"1"},"high":"AC","j":1,"mid":"","numerator":"","pairs":["5/2","3/2","0","5/2","2","1"],"seen":"","step":9},{"a":0,"active":"JC","changes":{"JC":"1"},"high":"JC","j":2,"mid":"","numerator":"","pairs":["5/2","3/2","0","5/2","2","2"],"seen":"","step":10},{"a":1,"active":"AJ","changes":{"AJ":"1"},"high":"J","j":3,"mid":"A","numerator":"1/2","pairs":["5/2","3/2","0","7/2","2","2"],"seen":"JC","step":11},{"a":1,"active":"SJ","changes":{"SJ":"1"},"high":"SJ","j":1,"mid":"","numerator":"","pairs":["5/2","5/2","0","7/2","2","2"],"seen":"","step":12},{"a":1,"active":"SJ","changes":{"SJ":"1"},"high":"S","j":-1,"mid":"J","numerator":"1/2","pairs":["5/2","7/2","0","7/2","2","2"],"seen":"S","step":13},{"a":2,"active":"AJ","changes":{"AJ":"1"},"high":"AJ","j":0,"mid":"","numerator":"","pairs":["5/2","7/2","0","9/2","2","2"],"seen":"","step":14},{"a":0,"active":"SA","changes":{"SA":"1"},"high":"AS","j":0,"mid":"","numerator":"","pairs":["7/2","7/2","0","9/2","2","2"],"seen":"","step":15},{"a":0,"active":"SC","changes":{"SC":"1"},"high":"CS","j":0,"mid":"","numerator":"","pairs":["7/2","7/2","1","9/2","2","2"],"seen":"","step":16},{"a":0,"active":"SC","changes":{"SC":"1"},"high":"CS","j":0,"mid":"","numerator":"","pairs":["7/2","7/2","2","9/2","2","2"],"seen":"","step":17}]},{"a":0,"r":1,"steps":[{"a":0,"active":"S","changes":{},"high":"S","j":1,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","0","1"],"seen":"","step":1},{"a":0,"active":"J","changes":{},"high":"J","j":1,"mid":"A","numerator":"-1/2","pairs":["3/2","3/2","0","5/2","0","1"],"seen":"S","step":2},{"a":0,"active":"S","changes":{},"high":"S","j":1,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","0","1"],"seen":"","step":3},{"a":0,"active":"SJ","changes":{"SJ":"1"},"high":"S","j":-1,"mid":"J","numerator":"1/2","pairs":["3/2","5/2","0","5/2","0","1"],"seen":"S","step":4},{"a":0,"active":"JC","changes":{"JC":"1"},"high":"JC","j":0,"mid":"","numerator":"","pairs":["3/2","5/2","0","5/2","0","2"],"seen":"","step":5},{"a":1,"active":"AC","changes":{"AC":"1"},"high":"AC","j":0,"mid":"","numerator":"","pairs":["3/2","5/2","0","5/2","1","2"],"seen":"","step":6},{"a":1,"active":"J","changes":{},"high":"","j":0,"mid":"J","numerator":"1/2","pairs":["3/2","5/2","0","5/2","1","2"],"seen":"AC","step":7},{"a":-1,"active":"SA","changes":{"SA":"1"},"high":"SA","j":0,"mid":"","numerator":"","pairs":["5/2","5/2","0","5/2","1","2"],"seen":"","step":8},{"a":0,"active":"AC","changes":{"AC":"1"},"high":"AC","j":0,"mid":"","numerator":"","pairs":["5/2","5/2","0","5/2","2","2"],"seen":"","step":9},{"a":0,"active":"JC","changes":{"JC":"1"},"high":"JC","j":1,"mid":"","numerator":"","pairs":["5/2","5/2","0","5/2","2","3"],"seen":"","step":10},{"a":1,"active":"AJ","changes":{"AJ":"1"},"high":"J","j":2,"mid":"A","numerator":"1/2","pairs":["5/2","5/2","0","7/2","2","3"],"seen":"JC","step":11},{"a":1,"active":"SJ","changes":{"SJ":"1"},"high":"SJ","j":0,"mid":"","numerator":"","pairs":["5/2","7/2","0","7/2","2","3"],"seen":"","step":12},{"a":1,"active":"S","changes":{},"high":"S","j":0,"mid":"J","numerator":"-1/2","pairs":["5/2","7/2","0","7/2","2","3"],"seen":"S","step":13},{"a":2,"active":"AJ","changes":{"AJ":"1"},"high":"AJ","j":1,"mid":"","numerator":"","pairs":["5/2","7/2","0","9/2","2","3"],"seen":"","step":14},{"a":0,"active":"SA","changes":{"SA":"1"},"high":"AS","j":1,"mid":"","numerator":"","pairs":["7/2","7/2","0","9/2","2","3"],"seen":"","step":15},{"a":0,"active":"SC","changes":{"SC":"1"},"high":"CS","j":1,"mid":"","numerator":"","pairs":["7/2","7/2","1","9/2","2","3"],"seen":"","step":16},{"a":0,"active":"SC","changes":{"SC":"1"},"high":"CS","j":1,"mid":"","numerator":"","pairs":["7/2","7/2","2","9/2","2","3"],"seen":"","step":17}]},{"a":1,"r":0,"steps":[{"a":1,"active":"S","changes":{},"high":"S","j":0,"mid":"","numerator":"","pairs":["3/2","3/2","0","5/2","1","0"],"seen":"","step":1},{"a":2,"active":"AJ","changes":{"AJ":"1"},"high":"J","j":1,"mid":"A","numerator":"1/2","pairs":["3/2","3/2","0","7/2","1","0"],"seen":"S","step":2},{"a":2,"active":"S","changes":{},"high":"S","j":1,"mid":"","numerator":"","pairs":["3/2","3/2","0","7/2","1","0"],"seen":"","step":3},{"a":2,"active":"SJ","changes":{"SJ":"1"},"high":"S","j":-1,"mid":"J","numerator":"1/2","pairs":["3/2","5/2","0","7/2","1","0"],"seen":"S","step":4},{"a":2,"active":"JC","changes":{"JC":"1"},"high":"JC","j":0,"mid":"","numerator":"","pairs":["3/2","5/2","0","7/2","1","1"],"seen":"","step":5},{"a":3,"active":"AC","changes":{"AC":"1"},"high":"AC","j":0,"mid":"","numerator":"","pairs":["3/2","5/2","0","7/2","2","1"],"seen":"","step":6},{"a":3,"active":"J","changes":{},"high":"","j":0,"mid":"J","numerator":"1/2","pairs":["3/2","5/2","0","7/2","2","1"],"seen":"AC","step":7},{"a":1,"active":"SA","changes":{"SA":"1"},"high":"SA","j":0,"mid":"","numerator":"","pairs":["5/2","5/2","0","7/2","2","1"],"seen":"","step":8},{"a":2,"active":"AC","changes":{"AC":"1"},"high":"AC","j":0,"mid":"","numerator":"","pairs":["5/2","5/2","0","7/2","3","1"],"seen":"","step":9},{"a":2,"active":"JC","changes":{"JC":"1"},"high":"JC","j":1,"mid":"","numerator":"","pairs":["5/2","5/2","0","7/2","3","2"],"seen":"","step":10},{"a":2,"active":"J","changes":{},"high":"J","j":1,"mid":"A","numerator":"-3/2","pairs":["5/2","5/2","0","7/2","3","2"],"seen":"JC","step":11},{"a":2,"active":"SJ","changes":{"SJ":"1"},"high":"SJ","j":-1,"mid":"","numerator":"","pairs":["5/2","7/2","0","7/2","3","2"],"seen":"","step":12},{"a":2,"active":"S","changes":{},"high":"S","j":-1,"mid":"J","numerator":"-3/2","pairs":["5/2","7/2","0","7/2","3","2"],"seen":"S","step":13},{"a":3,"active":"AJ","changes":{"AJ":"1"},"high":"AJ","j":0,"mid":"","numerator":"","pairs":["5/2","7/2","0","9/2","3","2"],"seen":"","step":14},{"a":1,"active":"SA","changes":{"SA":"1"},"high":"AS","j":0,"mid":"","numerator":"","pairs":["7/2","7/2","0","9/2","3","2"],"seen":"","step":15},{"a":1,"active":"SC","changes":{"SC":"1"},"high":"CS","j":0,"mid":"","numerator":"","pairs":["7/2","7/2","1","9/2","3","2"],"seen":"","step":16},{"a":1,"active":"SC","changes":{"SC":"1"},"high":"CS","j":0,"mid":"","numerator":"","pairs":["7/2","7/2","2","9/2","3","2"],"seen":"","step":17}]},{"a":1,"r":1,"steps":[{"a":1,"active":"S","changes":{},"high":"S","j":1,"mid":"","numerator":"","pairs":["3/2","3/2","0","3","1/2","1/2"],"seen":"","step":1},{"a":2,"active":"AJ","changes":{"AJ":"1"},"high":"J","j":2,"mid":"A","numerator":"1/2","pairs":["3/2","3/2","0","4","1/2","1/2"],"seen":"S","step":2},{"a":2,"active":"S","changes":{},"high":"S","j":2,"mid":"","numerator":"","pairs":["3/2","3/2","0","4","1/2","1/2"],"seen":"","step":3},{"a":2,"active":"SJ","changes":{"SJ":"1"},"high":"S","j":0,"mid":"J","numerator":"3/2","pairs":["3/2","5/2","0","4","1/2","1/2"],"seen":"S","step":4},{"a":2,"active":"JC","changes":{"JC":"1"},"high":"JC","j":1,"mid":"","numerator":"","pairs":["3/2","5/2","0","4","1/2","3/2"],"seen":"","step":5},{"a":3,"active":"AC","changes":{"AC":"1"},"high":"AC","j":1,"mid":"","numerator":"","pairs":["3/2","5/2","0","4","3/2","3/2"],"seen":"","step":6},{"a":3,"active":"","changes":{},"high":"","j":1,"mid":"J","numerator":"-1/2","pairs":["3/2","5/2","0","4","3/2","3/2"],"seen":"AC","step":7},{"a":1,"active":"SA","changes":{"SA":"1"},"high":"SA","j":1,"mid":"","numerator":"","pairs":["5/2","5/2","0","4","3/2","3/2"],"seen":"","step":8},{"a":2,"active":"AC","changes":{"AC":"1"},"high":"AC","j":1,"mid":"","numerator":"","pairs":["5/2","5/2","0","4","5/2","3/2"],"seen":"","step":9},{"a":2,"active":"JC","changes":{"JC":"1"},"high":"JC","j":2,"mid":"","numerator":"","pairs":["5/2","5/2","0","4","5/2","5/2"],"seen":"","step":10},{"a":2,"active":"J","changes":{},"high":"J","j":2,"mid":"A","numerator":"-3/2","pairs":["5/2","5/2","0","4","5/2","5/2"],"seen":"JC","step":11},{"a":2,"active":"SJ","changes":{"SJ":"1"},"high":"SJ","j":0,"mid":"","numerator":"","pairs":["5/2","7/2","0","4","5/2","5/2"],"seen":"","step":12},{"a":2,"active":"S","changes":{},"high":"S","j":0,"mid":"J","numerator":"-1/2","pairs":["5/2","7/2","0","4","5/2","5/2"],"seen":"S","step":13},{"a":3,"active":"AJ","changes":{"AJ":"1"},"high":"AJ","j":1,"mid":"","numerator":"","pairs":["5/2","7/2","0","5","5/2","5/2"],"seen":"","step":14},{"a":1,"active":"SA","changes":{"SA":"1"},"high":"AS","j":1,"mid":"","numerator":"","pairs":["7/2","7/2","0","5","5/2","5/2"],"seen":"","step":15},{"a":1,"active":"SC","changes":{"SC":"1"},"high":"CS","j":1,"mid":"","numerator":"","pairs":["7/2","7/2","1","5","5/2","5/2"],"seen":"","step":16},{"a":1,"active":"SC","changes":{"SC":"1"},"high":"CS","j":1,"mid":"","numerator":"","pairs":["7/2","7/2","2","5","5/2","5/2"],"seen":"","step":17}]}];
+const byId=id=>document.getElementById(id), names=['Neither','J only','A only','Both'], sites=['S','A','J','C'];
+const pairs=['SA','SJ','SC','AJ','AC','JC'];
+let n=7, focusRow=2;
+function value(v){
+ const [a,b]=v.split('/').map(Number);return a/(b||1);
+}
+function display(t){
+ const x=typeof t==='number'?t:value(t);
+ const r=Math.abs(x);
+ return (x<0?'−':'')+(r%1===0?String(r):(Math.floor(r)||'')+'½');
+}
+function join(s){return s.split('').join(' and ')||'nobody'}
+
+const stories=[
+['S sends the same signal','Only S fires. Every copy has the same active site. The earlier deliveries can still have left different strengths.'],
+['A can add one to AJ','J is held active. When A responds to S, the two fire together. This adds one to the strength connecting A and J.'],
+['S fires on its own again','The four copies have the same active site again. J can still be affected by whether A fired at step 2.'],
+['J responds if at least one has a use','Follow the two cases with A active at step 2. That response now matters even where J started with no use. When J fires alongside S their connection also changes.'],
+['J and C fire together','Every copy gains one on JC. This shifts the input at J in all four cases by the same amount.'],
+['A and C send together','A and C are now active in every history. These are the two pulses that J will receive next.'],
+['J fires if exactly one has a use','All four copies receive A and C together. The strengths left by the earlier activity produce the difference. Compare this response with step 4, when the last case still made J fire.'],
+['The pulse at 7 goes no further','S and A are forced. J had fired alone or stayed quiet. Reversing that one response makes no difference to the state now.'],
+['A and C fire together','This increase on AC prepares A to respond to a different pair of signals.'],
+['J and C send to A','Again the same sites are active in all four histories. A now receives the two neighbours other than S.'],
+['The other histories gain on AJ','A fires alongside J here only if it stayed quiet at step 2. Every copy now has a single new increase on AJ.'],
+['S and J fire together','Both are held active. J receives the pulse from S on the next step. Its own pulse has no effect on that input.'],
+['J completes the increases on SJ','J responds only where it did not respond at step 4. In that case it adds the missing increase. SJ has now gained two in every history.'],
+['A and J fire together','This adds the second increase to AJ in all four copies.'],
+['A and S fire together','The shared connection now has the same total increase as the other pairs, apart from SC.'],
+['One more pair remains','The connection between S and C gains its first unit.'],
+['Every connection has gained two','The strengths can still differ between histories. Compare each copy to its own starting point. All six increases cancel from the input calculation after the ordinary restart.']
+];
+function node(t,text,c){let e=document.createElement(t);e.textContent=text;if(c)e.className=c;return e}
+function draw(){
+ const key=histories[0].steps[n-1];
+ byId('stage').textContent='Step '+n+' of 17';
+ byId('pos').textContent=n+' / 17';
+ byId('bar').value=n;
+ byId('next').disabled=n===17;byId('prev').disabled=n===1;
+ for(let b of byId('jump').children)b.setAttribute('aria-pressed',Number(b.value)===n);
+ [byId('title').textContent,byId('text').textContent]=stories[n-1];
+ byId('rule').textContent=key.mid?(key.high?key.high+' is held active. ':'')+key.mid+' responds if its input is positive. The remaining sites stay quiet.':'All four sites are fixed at this step.';
+ const cards=byId('cards');cards.replaceChildren();
+ histories.forEach((h,k)=>{
+  const r=h.steps[n-1], responds=r.mid&&r.active.includes(r.mid);
+  const card=document.createElement('article');
+  card.className=responds?'yes':'';
+  const row=node('div','','sites');
+  for(let t of sites)row.append(node('span',t,(r.active.includes(t)?'on ':'')+(t===r.mid?'test':'')));
+  row.setAttribute('aria-label','Active sites. '+join(r.active)+'.');
+  const outcome=r.mid?r.mid+(responds?' fires':' stays quiet'):'Fixed pulses';
+  card.append(node('h3',names[k]),node('p','Initially A = '+h.a+'  ·  J = '+h.r),row,node('div',outcome,'result'));
+  if(r.mid)card.append(node('p',r.mid+' input '+display(r.numerator)));
+  const text=Object.entries(r.changes).map(([a,b])=>a+' gains '+display(b)).join(', ');
+  card.append(node('p',text||'No increase'));cards.append(card);
+ });
+ for(let b of byId('choose').children)b.setAttribute('aria-pressed',Number(b.value)===focusRow);
+ const steps=histories[focusRow].steps,r=steps[n-1],before=n===1?r.pairs:steps[n-2].pairs;
+ const data=byId('numbers');data.replaceChildren();
+ r.pairs.forEach((v,k)=>{
+  const c=node('td',display(v));if(v!==before[k]){c.style.background='var(--wave)';c.style.fontWeight='bold'}data.append(c)
+ });
+ byId('when').textContent='Strengths just after step '+n+'.';
+ byId('action').textContent=r.mid?'Input at '+r.mid+' before it responds':'Fixed contact';
+ if(r.mid){
+  const i=r.mid,sources=sites.filter(t=>t!==i);
+  const get=t=>before[pairs.findIndex(pair=>pair.includes(i)&&pair.includes(t))];
+  const seen=sources.filter(t=>r.seen.includes(t)),other=sources.filter(t=>!r.seen.includes(t));
+  const first=other.map(t=>display(get(t))).join(' + '),second=seen.map(t=>display(get(t))).join(' − ');
+  byId('math').textContent=(seen.length===1?first+' − 2 × '+second:'2 × '+first+' − '+second)+' = '+display(r.numerator);
+  byId('because').textContent=i+' receives '+join(r.seen)+'. '+(r.active.includes(i)?'Its input is positive so it fires.':'Its input is below zero so it stays quiet.')+' These strengths were present at the end of step '+(n-1)+'.';
+ }else{
+  byId('math').textContent=join(r.active)+(r.active.length>1?' fire.':' fires.');
+  byId('because').textContent=r.active.length>1?'This pair gains one. Other connections are unchanged.':'No other site fires with it. All strengths remain unchanged.';
+ }
+}
+byId('bar').oninput=e=>{n=Number(e.target.value);draw()};
+byId('prev').onclick=()=>{if(n>1){n--;draw()}};
+byId('next').onclick=()=>{if(n<17){n++;draw()}};
+byId('jump').onclick=e=>{if(e.target.tagName==='BUTTON'){n=Number(e.target.value);draw()}};
+byId('choose').onclick=e=>{if(e.target.tagName==='BUTTON'){focusRow=Number(e.target.value);draw()}};
+draw();
+</script>
+</body>
+</html>

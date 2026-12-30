@@ -19,6 +19,7 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'reading-a-count': rows('tables', 'ceiling', 'combine', 'varying', 'seven'),
     'reading-a-use': rows('limits', 'general', 'later', 'consequence', 'independent',
                           'agreement', 'destination', 'tiny', 'all_steps'),
     'receipt-history': rows('single', 'joint', 'multisets', 'literal', 'steps'),

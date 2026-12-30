@@ -1,5 +1,7 @@
 # Research reports
 
+[**What can one response make available?**](reading-a-count/README.md) · 30 December · [See all four histories together](reading-a-count/Four.html) · [Proof and limits](../papers/what-one-response-can-distinguish.md)
+
 [**How did one pulse change a later response?**](reading-a-use/README.md) · 30 December · [Step through the four cases](reading-a-use/Follow.html) · [How the explanation changed](reading-a-use/why.md)
 
 [**What makes up one Ada?**](ada-parts/README.md) · 30 December · [Three diagrams and a replay of eight members](ada-parts/One-pulse-between-Adas.html)

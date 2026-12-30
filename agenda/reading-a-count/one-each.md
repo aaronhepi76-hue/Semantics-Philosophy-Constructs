@@ -21,3 +21,7 @@ The first removal of AJ is a diagnostic action. At x=1,r=0 expect J to go from q
 At m=3 give all recipients a receipt and give J a complete opportunity. Now x=1,r=0. At contact 9 the numerator from the preceding complement should be 1/3. Remove the fresh A delivery **there** and expect a silent tie. This changes only an isolated response before forced replacement. Keep this separate from the forced negative control on contact 3. At r=2 both conditional blocks should execute and lose J two uses, including the case x=1 where the pulse at the read happens to agree with exclusive-or on positivity.
 
 With the redundant cue included there are 6m+2 contacts before completion. Add 2(m−2) contacts to complete the two large groups and then (m+2)(m²−m−1) pair contacts. Expect m³+m²+5m−4 contacts in all and gain 2m−2 on each pair. All statements above are made before trials on the short construction.
+
+## Where the seventh pulse stops
+
+The pulse at the designated read has no companion. The next contact is forced. Therefore forcing that pulse present or absent alone should leave the state identical from the next contact on. The per-history check below adds that comparison. The pulse earlier at which J and S can co-fire is different in kind. Its joint gain can change the read. A theory of perception requiring further use cannot take the isolated read as sufficient evidence of that further use.

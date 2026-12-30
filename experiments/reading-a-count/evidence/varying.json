@@ -1,0 +1,1954 @@
+[
+  {
+    "R": 1,
+    "bits": "00110011",
+    "conditions": [
+      {
+        "P": 0,
+        "initial": [
+          [
+            "",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 0,
+        "short_count": 1250,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": -1,
+            "input": "-17/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": -1,
+            "input": "-17/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 1,
+        "short_count": 764,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 3,
+            "input": "-5/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 3,
+            "input": "-5/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ]
+        ],
+        "location": "I",
+        "r": 0,
+        "short_count": 84,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 0,
+            "input": "-11/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 0,
+            "input": "-11/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            ""
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ]
+        ],
+        "location": "I",
+        "r": 1,
+        "short_count": 24,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 4,
+            "input": "-1/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 4,
+            "input": "-1/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "A",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 0,
+        "short_count": 954,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 0,
+            "input": "-11/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 0,
+            "input": "-11/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "AB",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 1,
+        "short_count": 604,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 4,
+            "input": "-1/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 4,
+            "input": "-1/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "AB",
+            "B"
+          ]
+        ],
+        "location": "II",
+        "r": 0,
+        "short_count": 124,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 0,
+            "input": "-11/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 2,
+            "input": "5/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 0,
+            "input": "-11/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 2,
+            "input": "5/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            ""
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "AB",
+            "B"
+          ]
+        ],
+        "location": "II",
+        "r": 1,
+        "short_count": 36,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 4,
+            "input": "-1/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 6,
+            "input": "17/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 4,
+            "input": "-1/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 6,
+            "input": "17/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      }
+    ],
+    "contacts": 1365,
+    "gain": 192,
+    "labels": [
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "letters": {
+      "I": 13,
+      "II": 17,
+      "III": 20,
+      "IV": 24
+    },
+    "m": 2,
+    "outside": [
+      {
+        "change": {
+          "A": "0",
+          "C": "0",
+          "S": "0"
+        },
+        "observed": 1,
+        "r": 2,
+        "wanted": 1,
+        "x": 0
+      },
+      {
+        "change": {
+          "A": "0",
+          "C": "-1",
+          "S": "0"
+        },
+        "observed": 1,
+        "r": 2,
+        "wanted": 0,
+        "x": 1
+      }
+    ],
+    "read": 396,
+    "separate": 16,
+    "sites": "SABC"
+  },
+  {
+    "R": 1,
+    "bits": "00110011",
+    "conditions": [
+      {
+        "P": 0,
+        "initial": [
+          [
+            "",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 1,
+            "input": "5/3",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 1,
+            "input": "5/3",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": -2,
+            "input": "-31/3",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": -2,
+            "input": "-31/3",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 7,
+            "input": "23/3",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 7,
+            "input": "23/3",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 4,
+            "input": "-7/3",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 4,
+            "input": "-7/3",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "location": "I",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 1,
+            "input": "5/3",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 0,
+            "input": "-19/3",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 1,
+            "input": "5/3",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 0,
+            "input": "-19/3",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "I",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 7,
+            "input": "23/3",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 6,
+            "input": "-1/3",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 7,
+            "input": "23/3",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 6,
+            "input": "-1/3",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "A",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 0,
+            "input": "-19/3",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 0,
+            "input": "-19/3",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 1,
+            "input": "5/3",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 1,
+            "input": "5/3",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "A",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 6,
+            "input": "-1/3",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 6,
+            "input": "-1/3",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 7,
+            "input": "23/3",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 7,
+            "input": "23/3",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "A",
+            ""
+          ]
+        ],
+        "location": "II",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 0,
+            "input": "-19/3",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 3,
+            "input": "11/3",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 0,
+            "input": "-19/3",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 3,
+            "input": "11/3",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "A",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "II",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 6,
+            "input": "-1/3",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 9,
+            "input": "35/3",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 6,
+            "input": "-1/3",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 9,
+            "input": "35/3",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      }
+    ],
+    "contacts": 3815,
+    "gain": 367,
+    "labels": [
+      -2,
+      0,
+      1,
+      3,
+      4,
+      6,
+      7,
+      9
+    ],
+    "letters": {
+      "I": 19,
+      "II": 23,
+      "III": 26,
+      "IV": 30
+    },
+    "m": 3,
+    "outside": [
+      {
+        "change": {
+          "A": "0",
+          "C": "0",
+          "S": "0"
+        },
+        "observed": 1,
+        "r": 2,
+        "wanted": 1,
+        "x": 0
+      },
+      {
+        "change": {
+          "A": "0",
+          "C": "-1",
+          "S": "0"
+        },
+        "observed": 1,
+        "r": 2,
+        "wanted": 0,
+        "x": 1
+      }
+    ],
+    "read": 523,
+    "separate": 2,
+    "sites": "SABDC"
+  },
+  {
+    "R": 2,
+    "bits": "001100110011",
+    "conditions": [
+      {
+        "P": 0,
+        "initial": [
+          [
+            "",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": -1,
+            "input": "-29/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": -1,
+            "input": "-29/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 3,
+            "input": "-17/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 3,
+            "input": "-17/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "IV",
+        "r": 2,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0010",
+            "encoded": 9,
+            "input": "23/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0010",
+            "encoded": 9,
+            "input": "23/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 7,
+            "input": "-5/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 7,
+            "input": "-5/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "location": "I",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 0,
+            "input": "-23/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 0,
+            "input": "-23/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "I",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 4,
+            "input": "-11/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 4,
+            "input": "-11/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "I",
+        "r": 2,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "1000",
+            "encoded": 9,
+            "input": "23/2",
+            "omit": [],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 8,
+            "input": "-1/2",
+            "omit": [
+              "I"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "1000",
+            "encoded": 9,
+            "input": "23/2",
+            "omit": [
+              "IV"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 1
+          },
+          {
+            "S": "0000",
+            "encoded": 8,
+            "input": "-1/2",
+            "omit": [
+              "I",
+              "IV"
+            ],
+            "pulse": 0,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 0
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "A",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 0,
+            "input": "-23/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 0,
+            "input": "-23/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 1,
+            "input": "1/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "A",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 4,
+            "input": "-11/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 4,
+            "input": "-11/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 5,
+            "input": "11/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 0,
+        "initial": [
+          [
+            "A",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "III",
+        "r": 2,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0001",
+            "encoded": 8,
+            "input": "-1/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0001",
+            "encoded": 8,
+            "input": "-1/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0011",
+            "encoded": 9,
+            "input": "23/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "S": "0011",
+            "encoded": 9,
+            "input": "23/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 1,
+            "v": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "A",
+            ""
+          ]
+        ],
+        "location": "II",
+        "r": 0,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 0,
+            "input": "-23/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 2,
+            "input": "5/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 0,
+            "input": "-23/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 2,
+            "input": "5/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "A",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "II",
+        "r": 1,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 4,
+            "input": "-11/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 6,
+            "input": "17/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 4,
+            "input": "-11/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 6,
+            "input": "17/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      },
+      {
+        "P": 1,
+        "initial": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ],
+          [
+            "A",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ],
+          [
+            "B",
+            ""
+          ]
+        ],
+        "location": "II",
+        "r": 2,
+        "short_count": null,
+        "trials": [
+          {
+            "S": "0100",
+            "encoded": 8,
+            "input": "-1/2",
+            "omit": [],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 10,
+            "input": "29/2",
+            "omit": [
+              "II"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "S": "0100",
+            "encoded": 8,
+            "input": "-1/2",
+            "omit": [
+              "III"
+            ],
+            "pulse": 0,
+            "u": 1,
+            "v": 0
+          },
+          {
+            "S": "0000",
+            "encoded": 10,
+            "input": "29/2",
+            "omit": [
+              "II",
+              "III"
+            ],
+            "pulse": 1,
+            "u": 0,
+            "v": 0
+          }
+        ],
+        "x": 1
+      }
+    ],
+    "contacts": 4197,
+    "gain": 595,
+    "labels": [
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "letters": {
+      "I": 33,
+      "II": 37,
+      "III": 40,
+      "IV": 44
+    },
+    "m": 2,
+    "outside": [
+      {
+        "change": {
+          "A": "0",
+          "C": "0",
+          "S": "0"
+        },
+        "observed": 1,
+        "r": 3,
+        "wanted": 1,
+        "x": 0
+      },
+      {
+        "change": {
+          "A": "0",
+          "C": "-1",
+          "S": "0"
+        },
+        "observed": 1,
+        "r": 3,
+        "wanted": 0,
+        "x": 1
+      }
+    ],
+    "read": 1278,
+    "separate": 2,
+    "sites": "SABC"
+  }
+]

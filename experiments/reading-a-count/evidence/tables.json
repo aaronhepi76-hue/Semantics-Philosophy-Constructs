@@ -1,0 +1,1201 @@
+{
+  "S_and_W": [
+    [
+      2,
+      0,
+      "-1/2",
+      "1/2"
+    ],
+    [
+      2,
+      1,
+      "1/2",
+      "-1/2"
+    ],
+    [
+      3,
+      0,
+      "-1/3",
+      "1/3"
+    ],
+    [
+      3,
+      1,
+      "2/3",
+      "-2/3"
+    ],
+    [
+      5,
+      0,
+      "-1/5",
+      "1/5"
+    ],
+    [
+      5,
+      1,
+      "4/5",
+      "-4/5"
+    ]
+  ],
+  "fields": 520,
+  "ordinary": [
+    {
+      "m": 2,
+      "tests": [
+        {
+          "H": 2,
+          "W": 0,
+          "answers": "0000",
+          "bits": "0000",
+          "contacts": 26,
+          "fields": 8,
+          "gain": 4,
+          "read": 5,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 1,
+          "answers": "000000",
+          "bits": "0000",
+          "contacts": 13,
+          "fields": 12,
+          "gain": 2,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "0001",
+          "bits": "0001",
+          "contacts": 14,
+          "fields": 8,
+          "gain": 2,
+          "read": 3,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "000111",
+          "bits": "0001",
+          "contacts": 14,
+          "fields": 12,
+          "gain": 2,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 11,
+          "W": 9,
+          "answers": "0010",
+          "bits": "0010",
+          "contacts": 154,
+          "fields": 8,
+          "gain": 22,
+          "read": 40,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 21,
+          "W": 28,
+          "answers": "001000",
+          "bits": "0010",
+          "contacts": 308,
+          "fields": 12,
+          "gain": 42,
+          "read": 112,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "0011",
+          "bits": "0011",
+          "contacts": 14,
+          "fields": 8,
+          "gain": 2,
+          "read": 4,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "001111",
+          "bits": "0011",
+          "contacts": 14,
+          "fields": 12,
+          "gain": 2,
+          "read": 4,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 21,
+          "W": 27,
+          "answers": "0100",
+          "bits": "0100",
+          "contacts": 310,
+          "fields": 8,
+          "gain": 42,
+          "read": 109,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 11,
+          "W": 10,
+          "answers": "010000",
+          "bits": "0100",
+          "contacts": 152,
+          "fields": 12,
+          "gain": 22,
+          "read": 46,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 10,
+          "W": 12,
+          "answers": "0101",
+          "bits": "0101",
+          "contacts": 146,
+          "fields": 8,
+          "gain": 20,
+          "read": 43,
+          "separate": 4,
+          "tail": false
+        },
+        {
+          "H": 10,
+          "W": 12,
+          "answers": "010111",
+          "bits": "0101",
+          "contacts": 146,
+          "fields": 12,
+          "gain": 20,
+          "read": 43,
+          "separate": 6,
+          "tail": true
+        },
+        {
+          "H": 21,
+          "W": 21,
+          "answers": "0110",
+          "bits": "0110",
+          "contacts": 310,
+          "fields": 8,
+          "gain": 42,
+          "read": 95,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 23,
+          "W": 22,
+          "answers": "011000",
+          "bits": "0110",
+          "contacts": 326,
+          "fields": 12,
+          "gain": 46,
+          "read": 96,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 0,
+          "W": 0,
+          "answers": "0111",
+          "bits": "0111",
+          "contacts": 2,
+          "fields": 8,
+          "gain": 0,
+          "read": 2,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 0,
+          "W": 0,
+          "answers": "011111",
+          "bits": "0111",
+          "contacts": 2,
+          "fields": 12,
+          "gain": 0,
+          "read": 2,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 33,
+          "W": 30,
+          "answers": "1000",
+          "bits": "1000",
+          "contacts": 473,
+          "fields": 8,
+          "gain": 66,
+          "read": 147,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 0,
+          "W": 1,
+          "answers": "100000",
+          "bits": "1000",
+          "contacts": 7,
+          "fields": 12,
+          "gain": 1,
+          "read": 2,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 23,
+          "W": 21,
+          "answers": "1001",
+          "bits": "1001",
+          "contacts": 327,
+          "fields": 8,
+          "gain": 46,
+          "read": 96,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 23,
+          "W": 21,
+          "answers": "100111",
+          "bits": "1001",
+          "contacts": 327,
+          "fields": 12,
+          "gain": 46,
+          "read": 96,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 31,
+          "W": 24,
+          "answers": "1010",
+          "bits": "1010",
+          "contacts": 443,
+          "fields": 8,
+          "gain": 62,
+          "read": 121,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 10,
+          "W": 13,
+          "answers": "101000",
+          "bits": "1010",
+          "contacts": 145,
+          "fields": 12,
+          "gain": 20,
+          "read": 43,
+          "separate": 1,
+          "tail": true
+        },
+        {
+          "H": 11,
+          "W": 9,
+          "answers": "1011",
+          "bits": "1011",
+          "contacts": 153,
+          "fields": 8,
+          "gain": 22,
+          "read": 46,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 11,
+          "W": 9,
+          "answers": "101111",
+          "bits": "1011",
+          "contacts": 153,
+          "fields": 12,
+          "gain": 22,
+          "read": 46,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 44,
+          "W": 54,
+          "answers": "1100",
+          "bits": "1100",
+          "contacts": 659,
+          "fields": 8,
+          "gain": 88,
+          "read": 235,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 1,
+          "answers": "110000",
+          "bits": "1100",
+          "contacts": 13,
+          "fields": 12,
+          "gain": 2,
+          "read": 4,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 21,
+          "W": 27,
+          "answers": "1101",
+          "bits": "1101",
+          "contacts": 309,
+          "fields": 8,
+          "gain": 42,
+          "read": 112,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 21,
+          "W": 27,
+          "answers": "110111",
+          "bits": "1101",
+          "contacts": 309,
+          "fields": 12,
+          "gain": 42,
+          "read": 112,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 29,
+          "W": 30,
+          "answers": "1110",
+          "bits": "1110",
+          "contacts": 437,
+          "fields": 8,
+          "gain": 58,
+          "read": 149,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 1,
+          "answers": "111000",
+          "bits": "1110",
+          "contacts": 13,
+          "fields": 12,
+          "gain": 2,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "1111",
+          "bits": "1111",
+          "contacts": 14,
+          "fields": 8,
+          "gain": 2,
+          "read": 3,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "111111",
+          "bits": "1111",
+          "contacts": 14,
+          "fields": 12,
+          "gain": 2,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        }
+      ]
+    },
+    {
+      "m": 3,
+      "tests": [
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "0000",
+          "bits": "0000",
+          "contacts": 32,
+          "fields": 8,
+          "gain": 3,
+          "read": 3,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 1,
+          "answers": "000000",
+          "bits": "0000",
+          "contacts": 30,
+          "fields": 12,
+          "gain": 3,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 14,
+          "W": 24,
+          "answers": "0101",
+          "bits": "0101",
+          "contacts": 446,
+          "fields": 8,
+          "gain": 42,
+          "read": 74,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 14,
+          "W": 24,
+          "answers": "010111",
+          "bits": "0101",
+          "contacts": 446,
+          "fields": 12,
+          "gain": 42,
+          "read": 74,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 24,
+          "W": 32,
+          "answers": "0110",
+          "bits": "0110",
+          "contacts": 778,
+          "fields": 8,
+          "gain": 72,
+          "read": 134,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 27,
+          "W": 33,
+          "answers": "011000",
+          "bits": "0110",
+          "contacts": 854,
+          "fields": 12,
+          "gain": 81,
+          "read": 136,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 35,
+          "W": 36,
+          "answers": "1010",
+          "bits": "1010",
+          "contacts": 1124,
+          "fields": 8,
+          "gain": 105,
+          "read": 176,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 14,
+          "W": 25,
+          "answers": "101000",
+          "bits": "1010",
+          "contacts": 444,
+          "fields": 12,
+          "gain": 42,
+          "read": 74,
+          "separate": 1,
+          "tail": true
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "1111",
+          "bits": "1111",
+          "contacts": 32,
+          "fields": 8,
+          "gain": 3,
+          "read": 3,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "111111",
+          "bits": "1111",
+          "contacts": 32,
+          "fields": 12,
+          "gain": 3,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        }
+      ]
+    },
+    {
+      "m": 5,
+      "tests": [
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "0000",
+          "bits": "0000",
+          "contacts": 107,
+          "fields": 8,
+          "gain": 5,
+          "read": 5,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 1,
+          "answers": "000000",
+          "bits": "0000",
+          "contacts": 100,
+          "fields": 12,
+          "gain": 5,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 14,
+          "W": 36,
+          "answers": "0101",
+          "bits": "0101",
+          "contacts": 1328,
+          "fields": 8,
+          "gain": 70,
+          "read": 112,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 14,
+          "W": 36,
+          "answers": "010111",
+          "bits": "0101",
+          "contacts": 1328,
+          "fields": 12,
+          "gain": 70,
+          "read": 112,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 24,
+          "W": 48,
+          "answers": "0110",
+          "bits": "0110",
+          "contacts": 2362,
+          "fields": 8,
+          "gain": 120,
+          "read": 200,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 27,
+          "W": 49,
+          "answers": "011000",
+          "bits": "0110",
+          "contacts": 2654,
+          "fields": 12,
+          "gain": 135,
+          "read": 204,
+          "separate": 0,
+          "tail": true
+        },
+        {
+          "H": 35,
+          "W": 54,
+          "answers": "1010",
+          "bits": "1010",
+          "contacts": 3509,
+          "fields": 8,
+          "gain": 175,
+          "read": 262,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 14,
+          "W": 37,
+          "answers": "101000",
+          "bits": "1010",
+          "contacts": 1321,
+          "fields": 12,
+          "gain": 70,
+          "read": 112,
+          "separate": 1,
+          "tail": true
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "1111",
+          "bits": "1111",
+          "contacts": 107,
+          "fields": 8,
+          "gain": 5,
+          "read": 3,
+          "separate": 0,
+          "tail": false
+        },
+        {
+          "H": 1,
+          "W": 0,
+          "answers": "111111",
+          "bits": "1111",
+          "contacts": 107,
+          "fields": 12,
+          "gain": 5,
+          "read": 3,
+          "separate": 0,
+          "tail": true
+        }
+      ]
+    }
+  ],
+  "separate": 13,
+  "translated_control": [
+    {
+      "H": 44,
+      "SJ_JC": [
+        [
+          42,
+          84
+        ],
+        [
+          44,
+          88
+        ],
+        [
+          47,
+          94
+        ],
+        [
+          43,
+          86
+        ],
+        [
+          46,
+          92
+        ]
+      ],
+      "W": 39,
+      "answer": "01010",
+      "contacts": 283,
+      "end": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 2
+    },
+    {
+      "H": 64,
+      "SJ_JC": [
+        [
+          62,
+          134
+        ],
+        [
+          64,
+          131
+        ],
+        [
+          67,
+          134
+        ],
+        [
+          63,
+          123
+        ],
+        [
+          66,
+          122
+        ]
+      ],
+      "W": 57,
+      "answer": "01010",
+      "contacts": 454,
+      "end": [
+        7,
+        2,
+        0,
+        -1,
+        -3
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 2
+    },
+    {
+      "H": 58,
+      "SJ_JC": [
+        [
+          56,
+          118
+        ],
+        [
+          58,
+          116
+        ],
+        [
+          61,
+          126
+        ],
+        [
+          57,
+          112
+        ],
+        [
+          60,
+          115
+        ]
+      ],
+      "W": 42,
+      "answer": "01010",
+      "contacts": 332,
+      "end": [
+        3,
+        -1,
+        4,
+        0,
+        2
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 2
+    },
+    {
+      "H": 49,
+      "SJ_JC": [
+        [
+          47,
+          99
+        ],
+        [
+          49,
+          99
+        ],
+        [
+          52,
+          106
+        ],
+        [
+          48,
+          94
+        ],
+        [
+          51,
+          97
+        ]
+      ],
+      "W": 42,
+      "answer": "01010",
+      "contacts": 296,
+      "end": [
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 2
+    },
+    {
+      "H": 45,
+      "SJ_JC": [
+        [
+          43,
+          129
+        ],
+        [
+          45,
+          135
+        ],
+        [
+          48,
+          144
+        ],
+        [
+          44,
+          132
+        ],
+        [
+          47,
+          141
+        ]
+      ],
+      "W": 60,
+      "answer": "01010",
+      "contacts": 410,
+      "end": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 3
+    },
+    {
+      "H": 62,
+      "SJ_JC": [
+        [
+          60,
+          190
+        ],
+        [
+          62,
+          189
+        ],
+        [
+          65,
+          195
+        ],
+        [
+          61,
+          180
+        ],
+        [
+          64,
+          182
+        ]
+      ],
+      "W": 76,
+      "answer": "01010",
+      "contacts": 592,
+      "end": [
+        7,
+        2,
+        0,
+        -1,
+        -3
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 3
+    },
+    {
+      "H": 57,
+      "SJ_JC": [
+        [
+          55,
+          171
+        ],
+        [
+          57,
+          171
+        ],
+        [
+          60,
+          184
+        ],
+        [
+          56,
+          166
+        ],
+        [
+          59,
+          172
+        ]
+      ],
+      "W": 52,
+      "answer": "01010",
+      "contacts": 444,
+      "end": [
+        3,
+        -1,
+        4,
+        0,
+        2
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 3
+    },
+    {
+      "H": 52,
+      "SJ_JC": [
+        [
+          50,
+          155
+        ],
+        [
+          52,
+          157
+        ],
+        [
+          55,
+          167
+        ],
+        [
+          51,
+          151
+        ],
+        [
+          54,
+          157
+        ]
+      ],
+      "W": 64,
+      "answer": "01010",
+      "contacts": 439,
+      "end": [
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 3
+    },
+    {
+      "H": 45,
+      "SJ_JC": [
+        [
+          43,
+          215
+        ],
+        [
+          45,
+          225
+        ],
+        [
+          48,
+          240
+        ],
+        [
+          44,
+          220
+        ],
+        [
+          47,
+          235
+        ]
+      ],
+      "W": 90,
+      "answer": "01010",
+      "contacts": 610,
+      "end": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 5
+    },
+    {
+      "H": 62,
+      "SJ_JC": [
+        [
+          60,
+          310
+        ],
+        [
+          62,
+          313
+        ],
+        [
+          65,
+          325
+        ],
+        [
+          61,
+          302
+        ],
+        [
+          64,
+          310
+        ]
+      ],
+      "W": 114,
+      "answer": "01010",
+      "contacts": 880,
+      "end": [
+        7,
+        2,
+        0,
+        -1,
+        -3
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 5
+    },
+    {
+      "H": 58,
+      "SJ_JC": [
+        [
+          56,
+          286
+        ],
+        [
+          58,
+          290
+        ],
+        [
+          61,
+          309
+        ],
+        [
+          57,
+          283
+        ],
+        [
+          60,
+          295
+        ]
+      ],
+      "W": 78,
+      "answer": "01010",
+      "contacts": 668,
+      "end": [
+        3,
+        -1,
+        4,
+        0,
+        2
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 5
+    },
+    {
+      "H": 51,
+      "SJ_JC": [
+        [
+          49,
+          250
+        ],
+        [
+          51,
+          256
+        ],
+        [
+          54,
+          272
+        ],
+        [
+          50,
+          248
+        ],
+        [
+          53,
+          260
+        ]
+      ],
+      "W": 84,
+      "answer": "01010",
+      "contacts": 623,
+      "end": [
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "labels": [
+        -3,
+        -1,
+        0,
+        2,
+        7
+      ],
+      "m": 5
+    }
+  ]
+}

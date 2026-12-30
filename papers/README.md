@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**What one response can distinguish**](what-one-response-can-distinguish.md) · [One site and the other recipients](../reports/reading-a-count/README.md) · [Replays](../experiments/reading-a-count/README.md)
+
 [**Using a delivered signal while preserving all subsequent responses**](preserving-a-later-use.md) · [Four-site case](../reports/reading-a-use/README.md) · [Checks](../experiments/reading-a-use/README.md)
 
 [**What a history recorder needs**](what-a-history-recorder-needs.md) · [Changing the past](../reports/receipt-history/README.md) · [One recorder for several recipients](../agenda/receipt-history/many-records.md)

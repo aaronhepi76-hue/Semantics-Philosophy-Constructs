@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## What can one response distinguish?
+
+[Five comparisons](reading-a-count/README.md) · [Seven contacts](reading-a-count/evidence/seven.json) · [The four histories](../reports/reading-a-count/Four.html)
+
 ## Can we use a signal without losing an earlier ability?
 
 [Nine replays](reading-a-use/README.md) · [All displayed histories](reading-a-use/evidence/tiny.json) · [Follow them](../reports/reading-a-use/Follow.html)

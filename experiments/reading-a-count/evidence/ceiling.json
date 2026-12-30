@@ -1,0 +1,536 @@
+{
+  "equality": "(B,B,0,...) and (B,B+1,0,...)",
+  "mixed": "(0,B,B-1,...) and (0,B+17,B-1,...)",
+  "sizes": [
+    {
+      "C_from_A_short_and_full": [
+        0,
+        1
+      ],
+      "empty_cycles_per_block": 4,
+      "m": 2,
+      "one_contact": {
+        "contacts_over_pairs": 162,
+        "coordinates": 2,
+        "exposed": [
+          0,
+          1
+        ],
+        "hidden": [
+          0,
+          0
+        ],
+        "other_counts_one": {
+          "A_inputs_after_SA": [
+            "-1/2",
+            "1/2"
+          ],
+          "A_inputs_after_SB": [
+            "-58",
+            "-56"
+          ]
+        }
+      },
+      "proper_inputs": 24,
+      "pulse_masks": 16,
+      "recipients": "AB",
+      "single_step_bound": 2,
+      "trials": [
+        {
+          "B": 1,
+          "L": 1,
+          "distinct_shifts_by_subset_size": [
+            1,
+            1
+          ],
+          "equality": {
+            "blocks": 2,
+            "cycles": 14,
+            "last": "SB",
+            "minimum_other": "1/2",
+            "minimum_unequal": "1/2"
+          },
+          "maximum_shift": 0,
+          "mixed": {
+            "blocks": 3,
+            "cycles": 34,
+            "last": "SB",
+            "minimum_other": "3/2",
+            "minimum_unequal": "1/2"
+          }
+        },
+        {
+          "B": 3,
+          "L": 2,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "0",
+              "1"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/2",
+              "1/2"
+            ],
+            "extra_first": "SBA"
+          },
+          "distinct_shifts_by_subset_size": [
+            4,
+            4
+          ],
+          "equality": {
+            "blocks": 4,
+            "complete_words": 6561,
+            "cycles": 28,
+            "last": "SB",
+            "minimum_other": "5/2",
+            "minimum_unequal": "5/2"
+          },
+          "maximum_shift": 2,
+          "mixed": {
+            "blocks": 4,
+            "complete_words": 6561,
+            "cycles": 41,
+            "last": "SB",
+            "minimum_other": "5/2",
+            "minimum_unequal": "5/2"
+          }
+        },
+        {
+          "B": 11,
+          "L": 6,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "0",
+              "1"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/2",
+              "1/2"
+            ],
+            "extra_first": "SBA"
+          },
+          "distinct_shifts_by_subset_size": [
+            27,
+            27
+          ],
+          "equality": {
+            "blocks": 12,
+            "cycles": 84,
+            "last": "SB",
+            "minimum_other": "21/2",
+            "minimum_unequal": "21/2"
+          },
+          "maximum_shift": 10,
+          "mixed": {
+            "blocks": 12,
+            "cycles": 89,
+            "last": "SB",
+            "minimum_other": "21/2",
+            "minimum_unequal": "21/2"
+          }
+        }
+      ]
+    },
+    {
+      "C_from_A_short_and_full": [
+        0,
+        1
+      ],
+      "empty_cycles_per_block": 9,
+      "m": 3,
+      "one_contact": {
+        "contacts_over_pairs": 729,
+        "coordinates": 3,
+        "exposed": [
+          0,
+          1
+        ],
+        "hidden": [
+          0,
+          0
+        ],
+        "other_counts_one": {
+          "A_inputs_after_SA": [
+            "-1/3",
+            "2/3"
+          ],
+          "A_inputs_after_SB": [
+            "-266/3",
+            "-260/3"
+          ]
+        }
+      },
+      "proper_inputs": 70,
+      "pulse_masks": 32,
+      "recipients": "ABD",
+      "single_step_bound": 3,
+      "trials": [
+        {
+          "B": 1,
+          "L": 1,
+          "distinct_shifts_by_subset_size": [
+            1,
+            1,
+            1
+          ],
+          "equality": {
+            "blocks": 2,
+            "cycles": 24,
+            "last": "SD",
+            "minimum_other": "2/3",
+            "minimum_unequal": "2/3"
+          },
+          "maximum_shift": 0,
+          "mixed": {
+            "blocks": 3,
+            "cycles": 49,
+            "last": "SD",
+            "minimum_other": "5/3",
+            "minimum_unequal": "2/3"
+          }
+        },
+        {
+          "B": 4,
+          "L": 2,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "-1/3",
+              "2/3"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/3",
+              "2/3"
+            ],
+            "extra_first": "SBA"
+          },
+          "distinct_shifts_by_subset_size": [
+            5,
+            5,
+            5
+          ],
+          "equality": {
+            "blocks": 5,
+            "complete_words": 59049,
+            "cycles": 60,
+            "last": "SD",
+            "minimum_other": "11/3",
+            "minimum_unequal": "11/3"
+          },
+          "maximum_shift": 3,
+          "mixed": {
+            "blocks": 5,
+            "complete_words": 59049,
+            "cycles": 75,
+            "last": "SD",
+            "minimum_other": "11/3",
+            "minimum_unequal": "11/3"
+          }
+        },
+        {
+          "B": 16,
+          "L": 6,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "-1/3",
+              "2/3"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/3",
+              "2/3"
+            ],
+            "extra_first": "SBA"
+          },
+          "distinct_shifts_by_subset_size": [
+            48,
+            29,
+            48
+          ],
+          "equality": {
+            "blocks": 17,
+            "cycles": 204,
+            "last": "SD",
+            "minimum_other": "47/3",
+            "minimum_unequal": "47/3"
+          },
+          "maximum_shift": 15,
+          "mixed": {
+            "blocks": 17,
+            "cycles": 219,
+            "last": "SD",
+            "minimum_other": "47/3",
+            "minimum_unequal": "47/3"
+          }
+        }
+      ]
+    },
+    {
+      "C_from_A_short_and_full": [
+        0,
+        1
+      ],
+      "empty_cycles_per_block": 16,
+      "m": 4,
+      "one_contact": {
+        "contacts_over_pairs": 2916,
+        "coordinates": 4,
+        "exposed": [
+          0,
+          1
+        ],
+        "hidden": [
+          0,
+          0
+        ],
+        "other_counts_one": {
+          "A_inputs_after_SA": [
+            "-1/4",
+            "3/4"
+          ],
+          "A_inputs_after_SB": [
+            "-893/6",
+            "-881/6"
+          ]
+        }
+      },
+      "proper_inputs": 180,
+      "pulse_masks": 64,
+      "recipients": "ABDE",
+      "single_step_bound": 4,
+      "trials": [
+        {
+          "B": 1,
+          "L": 1,
+          "distinct_shifts_by_subset_size": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "equality": {
+            "blocks": 2,
+            "cycles": 38,
+            "last": "SE",
+            "minimum_other": "3/4",
+            "minimum_unequal": "3/4"
+          },
+          "maximum_shift": 0,
+          "mixed": {
+            "blocks": 3,
+            "cycles": 70,
+            "last": "SE",
+            "minimum_other": "7/4",
+            "minimum_unequal": "3/4"
+          }
+        },
+        {
+          "B": 5,
+          "L": 2,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "-3/4",
+              "1/4"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/4",
+              "3/4"
+            ],
+            "extra_first": "SBA"
+          },
+          "distinct_shifts_by_subset_size": [
+            6,
+            7,
+            7,
+            6
+          ],
+          "equality": {
+            "blocks": 8,
+            "cycles": 148,
+            "last": "SE",
+            "minimum_other": "5",
+            "minimum_unequal": "19/4"
+          },
+          "maximum_shift": 4,
+          "mixed": {
+            "blocks": 6,
+            "cycles": 133,
+            "last": "SE",
+            "minimum_other": "19/4",
+            "minimum_unequal": "19/4"
+          }
+        },
+        {
+          "B": 21,
+          "L": 6,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "-3/4",
+              "1/4"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/4",
+              "3/4"
+            ],
+            "extra_first": "SBA"
+          },
+          "distinct_shifts_by_subset_size": [
+            126,
+            142,
+            142,
+            126
+          ],
+          "equality": {
+            "blocks": 40,
+            "cycles": 724,
+            "last": "SE",
+            "minimum_other": "21",
+            "minimum_unequal": "83/4"
+          },
+          "maximum_shift": 20,
+          "mixed": {
+            "blocks": 22,
+            "cycles": 453,
+            "last": "SE",
+            "minimum_other": "83/4",
+            "minimum_unequal": "83/4"
+          }
+        }
+      ]
+    },
+    {
+      "C_from_A_short_and_full": [
+        0,
+        1
+      ],
+      "empty_cycles_per_block": 25,
+      "m": 5,
+      "one_contact": {
+        "contacts_over_pairs": 10935,
+        "coordinates": 5,
+        "exposed": [
+          0,
+          1
+        ],
+        "hidden": [
+          0,
+          0
+        ],
+        "other_counts_one": {
+          "A_inputs_after_SA": [
+            "-1/5",
+            "4/5"
+          ],
+          "A_inputs_after_SB": [
+            "-1202/5",
+            "-1192/5"
+          ]
+        }
+      },
+      "proper_inputs": 434,
+      "pulse_masks": 128,
+      "recipients": "ABDEF",
+      "single_step_bound": 5,
+      "trials": [
+        {
+          "B": 1,
+          "L": 1,
+          "distinct_shifts_by_subset_size": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "equality": {
+            "blocks": 2,
+            "cycles": 56,
+            "last": "SF",
+            "minimum_other": "4/5",
+            "minimum_unequal": "4/5"
+          },
+          "maximum_shift": 0,
+          "mixed": {
+            "blocks": 3,
+            "cycles": 97,
+            "last": "SF",
+            "minimum_other": "9/5",
+            "minimum_unequal": "4/5"
+          }
+        },
+        {
+          "B": 6,
+          "L": 2,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "-1/5",
+              "4/5"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/5",
+              "4/5"
+            ],
+            "extra_first": "SBAD"
+          },
+          "distinct_shifts_by_subset_size": [
+            7,
+            8,
+            9,
+            8,
+            7
+          ],
+          "equality": {
+            "blocks": 16,
+            "cycles": 430,
+            "last": "SF",
+            "minimum_other": "6",
+            "minimum_unequal": "29/5"
+          },
+          "maximum_shift": 5,
+          "mixed": {
+            "blocks": 7,
+            "cycles": 221,
+            "last": "SF",
+            "minimum_other": "29/5",
+            "minimum_unequal": "29/5"
+          }
+        },
+        {
+          "B": 26,
+          "L": 6,
+          "boundary": {
+            "at_cap_and_next_one_step_later": [
+              "-1/5",
+              "4/5"
+            ],
+            "at_cap_minus_one_and_cap": [
+              "-1/5",
+              "4/5"
+            ],
+            "extra_first": "SBAD"
+          },
+          "distinct_shifts_by_subset_size": [
+            142,
+            188,
+            203,
+            188,
+            142
+          ],
+          "equality": {
+            "blocks": 76,
+            "cycles": 2030,
+            "last": "SF",
+            "minimum_other": "26",
+            "minimum_unequal": "129/5"
+          },
+          "maximum_shift": 25,
+          "mixed": {
+            "blocks": 27,
+            "cycles": 821,
+            "last": "SF",
+            "minimum_other": "129/5",
+            "minimum_unequal": "129/5"
+          }
+        }
+      ]
+    }
+  ]
+}

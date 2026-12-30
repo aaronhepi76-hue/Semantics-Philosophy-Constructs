@@ -503,3 +503,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One pulse · d33e76c | Caught | x=1, P=0. One fewer opening AJ gain moves (−½,+½) to (−1½,−½). Only the altered reply changes. |
 | One pulse · d33e76c | Missed | AJ/−, r_J=1. JC gains seven. Contact 11 of the first later cycle loses J. |
 | One pulse · d33e76c | Missed | x=P=0. At 25 C alone, at 27 S alone. Neither step changes a connection. |
+| Seven contacts · 133807d | Missed | x=1, r=0. Suppress the opening AJ gain. After completion A has one fewer use, J one extra. |

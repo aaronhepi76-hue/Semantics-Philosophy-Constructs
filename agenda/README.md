@@ -2,6 +2,8 @@
 
 ## What can one site make available?
 
+[Chosen checks](reading-a-count/cases.md) · [A shorter example](reading-a-count/one-each.md) · [Results](../reports/reading-a-count/README.md)
+
 [The proposed distinctions](reading-a-count/question.md) · [Narrowed question](reading-a-count/scope.md) · [One recipient](reading-a-count/levels.md) · [Uniform limit](reading-a-count/ceilings.md) · [Combining counts](reading-a-count/combine.md) · [Actual removal](reading-a-count/unknown.md) · [Proposed refutations](reading-a-count/checks.md)
 
 [Prior signal study](reading-a-use/comparisons.md) · [What a substitution misses](reading-a-use/shorter.md) · [A real omission](reading-a-use/actual.md) · [Without a separate relay](reading-a-use/small-actual.md) · [Results](../reports/reading-a-use/README.md)

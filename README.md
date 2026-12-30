@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What can one response make available?**](reports/reading-a-count/README.md) · [Four histories at once](reports/reading-a-count/Four.html) · [Proof and limits](papers/what-one-response-can-distinguish.md) · [Reproduce](experiments/reading-a-count/README.md)
+
 [**How did one pulse change a later response?**](reports/reading-a-use/README.md) · [Follow all four sites](reports/reading-a-use/Follow.html) · [Derivation](papers/preserving-a-later-use.md) · [Replays](experiments/reading-a-use/README.md)
 
 [**What makes up one Ada?**](reports/ada-parts/README.md) · [One member](reports/ada-parts/One-member.svg) · [How a pulse travels](reports/ada-parts/A-pulse.svg) · [The separate four-site network](reports/ada-parts/Four-sites.svg) · [Step through both histories](reports/ada-parts/One-pulse-between-Adas.html)
