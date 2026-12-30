@@ -255,3 +255,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Uniform continuation](../agenda/sensing-reorganised/continuation.md) at 41574be. One 1.1a comparison. A return during a common stimulus could reflect the total activity at each position. Separate this from the particular pairs affected. A different rule for groups of five and six can match the silent rows. Read the already active rows as well.
 
 [Must there be a partition?](../agenda/sensing-reorganised/limit.md) at e4dbb18. One 1.1a comparison. Giving site 4 a pulse can reveal which previous history occurred even if the second pair's increment is dispensable for this response. Test removal and restoration with another recipient. A sharp bound for a lone pulse need not apply to simultaneous probes.
+
+[Sensing reorganised](../reports/sensing-reorganised/README.md) at 85ce290. One 1.1a comparison. Give the precise time at which blank sensitivity can first yield an effect. A final assignment can be reconstructed from counts of three successive occupancies in the proposed two-occupant case. Even the matrix of adjacent individual coincidences can lose the required order.

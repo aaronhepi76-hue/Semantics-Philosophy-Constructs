@@ -371,3 +371,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Uniform continuation · 41574be | Caught | Replace weights at five and six by 1/20 and 0. The eight-site prepared loads lose 70 uniformly. A previously active site on the three side of a fresh 3 + 2 gives 4/35 versus −8/35. |
 | Uniform continuation · 41574be | Missed | At the return the first site has one less row increment. In group 1234 force 12 then 34 versus 13 then 24, pulse 1. Same row totals, responses 34 versus 24. |
 | Partition limit · e4dbb18 | Missed | Two trades, strong 27. At site 1 the drive drops from 1/10 to zero. The 28-occurrence bound covers singletons. |
+| Sensing reorganised · 85ce290 | Caught | From blank every first subset gives no intermediate response. With a further common 3, the first 12 versus 2 gives 12 versus silence. |
+| Sensing reorganised · 85ce290 | Caught | Count sites ever occupied three consecutive frames. One versus two in X/Y, one versus four in the repeated control. Append 23,12 to both originals. Both now give two. |
+| Sensing reorganised · 85ce290 | Missed | Two things, one move per step, same endpoint pair. Moves minus total cyclic three-frame occupancies is odd exactly on exchange. |
+| Sensing reorganised · 85ce290 | Missed | 12 24 14 34 13 23 12 13 14 12 versus 12 24 12 14 34 14 13 23 13 12. Equal adjacent site-pair totals, opposite assignments. |
