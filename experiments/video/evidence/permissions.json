@@ -1,0 +1,176 @@
+{
+  "starts": {
+    "02af": {
+      "add_at_q": [
+        1,
+        0
+      ],
+      "allowed_at_q_three": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "allowed_at_q_two": [
+        [
+          -1,
+          0
+        ]
+      ],
+      "identical_views": [
+        "02af",
+        "005f",
+        "208f",
+        "144f",
+        "02af"
+      ],
+      "possible_given_X": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "two": {
+        "L": "001f",
+        "N": "0041"
+      },
+      "visible_rays_MY": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ]
+    },
+    "08af": {
+      "add_at_q": [
+        -1,
+        0
+      ],
+      "allowed_at_q_three": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "allowed_at_q_two": [
+        [
+          1,
+          0
+        ]
+      ],
+      "identical_views": [
+        "08af",
+        "005f",
+        "208f",
+        "441f",
+        "08af"
+      ],
+      "possible_given_X": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "two": {
+        "N": "0011",
+        "R": "004f"
+      },
+      "visible_rays_MY": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ]
+    }
+  },
+  "viability": [
+    {
+      "active": true,
+      "mark_paths": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "provisional_F": 15,
+      "provisional_T": 15,
+      "three_views": "000f"
+    },
+    {
+      "active": false,
+      "mark_paths": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "provisional_F": 15,
+      "provisional_T": 15,
+      "three_views": "001f"
+    }
+  ]
+}

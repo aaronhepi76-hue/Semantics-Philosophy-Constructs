@@ -528,3 +528,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Waiting for one sample · 824817f | Missed | ffff or fff7 followed by ffff twice. Same single outputs. Dark 1040 leaves 7077 or 6037. |
 | Waiting for one sample · 824817f | Missed | e0e3 f0f3 f0f3 versus f0e3 f0f3 e0f3. Same single outputs. Dark 2020 leaves 0002 or conflict. |
 
+| Moving light · a782f9d | Caught | Two separate bands each require right. A rule requiring opposite shifts defeats separate nonempty intersections. |
+| Moving light · a782f9d | Missed | Three 000f or three 001f. Left and right case gives the same provisional T,F and q paths. Only the second has an uncovered light. |
+

@@ -4,7 +4,7 @@
 
 **A boundary earns its place in this account when changing it changes which earlier reading enters a later comparison.** This is one specific contribution a boundary can make. A line between different colours need never have that effect. Two equally bright places may need to be separated.
 
-Here is the most direct case. The same light reading is an increase in one film and a decrease in the other. Everything in the last two pictures is identical. The difference in the first picture has already altered which rows the receiver keeps together.
+Here is the most direct case. The same brightness reading is an increase in one film and a decrease in the other. Everything in the last two pictures is identical. The difference in the first picture has already altered which rows the receiver keeps together.
 
 ## 1. Establishing a division
 
@@ -56,7 +56,11 @@ At p the same three directions are possible in the two films. At q the same two 
 
 In the [direction comparison](Watch.html) turn on a new reading. For these particular pictures, a light there requires an up-right contribution at p. By then the receiver has already constructed the table. The new input activates just that row for this use. The recipient sends a mark from q to opposite destinations in the two films. The previous observation and the new one have changed what can happen elsewhere.
 
-The link between the sample and that up-right path is important. Another path can reach the sampled square through a lit point. It is excluded by the rest of the image and the supplied two-movement limit. Allow a third movement and [the interpretation can fail](../../experiments/video/evidence/contact.json). One isolated detector cannot get the same result by ignoring the rest of the picture.
+Two steps in this argument need different information. Looking only at the middle and third pictures, a down-left path also appears able to supply the new light. The rest of those pictures and the motion limit exclude it. If we keep the first picture too, the down-left path would have had to start in a dark square. The first picture alone supplies that particular exclusion.
+
+What [changes with a third permitted movement](../../experiments/video/evidence/permissions.json) is the conclusion at q. We added a rightward contribution at q in film 1 and a leftward one in film 2. All five pictures remained identical to their originals. Both directions were now possible in each. The first implementation of the broken-law check also changed the first picture. We have separated those two changes.
+
+The Direction and Overlap displays illustrate the result by filtering the complete possibilities saved for those examples. The [receiver's own calculation](../../experiments/video/evidence/contact.py) forms the relation from the pictures. The receiver needs only the up-right row when the contact is positive. The reader highlights every pair remaining in a possible history.
 
 For the two examples a single switch is enough. A comparison of the two marked destinations alone cannot establish that a machine kept the full table. Across a wider set of movies a candidate record of all earlier movement choices, both local lists, all local counts and every neighbouring sharing class **provably fails**. The [four-by-four comparison](../../experiments/video-grid/README.md) found 25,034 occasions for disagreement even after both updated local lists agreed. The counting unit is an earlier class with one last picture. Classes can contain more than two films.
 

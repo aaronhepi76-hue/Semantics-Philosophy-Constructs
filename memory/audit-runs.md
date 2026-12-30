@@ -388,3 +388,6 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 
 [When several contacts arrive](../agenda/video/two-dark-sites.md) at 824817f. One 1.1a comparison. On this grid three complete exposures force the missing two-site exclusions within a velocity case. Keep those cases distinct. The final single-contact answers lose distinctions under double darkness. Both a new conflict and a change with legal continuations occur.
 
+
+[What can a moving light tell Ada](../reports/video/README.md) at a782f9d. One 1.1a comparison. On unchanged images the first picture also excludes down-left at p. A third velocity changes q. Label the display's use of complete histories. Bands need independent simultaneous choices. A failed velocity case must stay excluded before using the cycle rule.
+

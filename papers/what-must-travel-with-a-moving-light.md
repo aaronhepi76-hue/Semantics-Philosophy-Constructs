@@ -8,7 +8,7 @@ A receiver may have to keep track of both the possible continuations of a path a
 
 ## 1. A division which can be used
 
-Consider any linearly ordered collection of rows with a specified family of possible fixed divisions into bands. At transition t let S(i,t) contain all allowed shifts of row i. Suppose an allowable shift is wholly determined by the observed pair of rows, all rows in a band must share it, and there are no constraints between successive shifts besides the observed intermediate picture and the fixed division.
+Consider any linearly ordered collection of rows with a specified family of possible fixed divisions into bands. At transition t let S(i,t) contain all allowed shifts of row i. Suppose an allowable shift is wholly determined by the observed pair of rows, all rows in a band must share it, the simultaneous choices of different bands are independent, and there are no constraints between successive shifts besides the observed intermediate picture and the fixed division.
 
 **Proposition 1.** A division remains possible exactly when, at every transition, the intersection of the shift sets over each of its bands is nonempty.
 
@@ -30,7 +30,7 @@ For a lit site x let L(x) be its location-labelled set of possible velocities ov
 
 Choose a site excluding each velocity. To realise the bound start with every site except h lit, followed by a full picture. Any two distinct displacements cover the whole picture from the first. At the later site h+v the only missing possibility is v. The sites h+V therefore fail together and every proper subset can share a displacement. For three possibilities every pair can have a common motion without the three being able to do so together. This is about a single common velocity, not general joint satisfiability.
 
-The full map of the L(x), including their positions at r and the known exposure offsets, reproduces the whole movie. Its union of x+(t−r)v over x and v in L(x) gives I(t). Every path listed there meets a light at t. Every earlier light lies on some complete path through a reference position. Thus a storage failure for two lists, or for every site's count and all neighbouring division classes, is consistent with sufficiency of the full map. Neither result assigns a recovery algorithm to a device.
+For a compatible movie, the full map of the L(x), including their positions at r and the known exposure offsets, reproduces the whole movie. Its union of x+(t−r)v over x and v in L(x) gives I(t). Every path listed there meets a light at t. Every earlier light lies on some complete path through a reference position. Thus a storage failure for two lists, or for every site's count and all neighbouring division classes, is consistent with sufficiency of the full map. Neither result assigns a recovery algorithm to a device.
 
 ## 3. Presence versus absence
 
@@ -38,7 +38,7 @@ Let R(p,q) be all pairs (v,w) such that some compatible history has a contributi
 
 If a sample instead excludes v at p, projecting the other rows can include spurious alternatives. An occurrence of a different motion at p can coexist with v. When p is always occupied by exactly one contribution, projecting the other rows is valid. There are other circumstances where the whole R allows a different rule to handle absence, such as the [reflection example](../agenda/video/square-review.md).
 
-Here is a stronger failure. With bit index 4y+x and time-1 targets (0,0),(1,0), use X=3020 or 7020, M=0b03, Y=a0f0 in hexadecimal. Write W for (−1,−1), U for (0,−1), D for (0,1). Both R are {WU, WD, DD}. The time-3 location (0,2) reads light exactly when D is present at p. The first film permits only U at q under darkness. The second permits U and D. Both admit either reading. No function of M,Y,R and that sample, including any clever deletion rule, suffices on these two films. Adding information about (1,2) in M can restore the distinction. [Complete assignments](../experiments/video/evidence/dark.json)
+Here is a stronger failure. With bit index 4y+x and time-1 targets (0,0),(1,0), use X=3020 or 7020, M=0b03, Y=a0f0 in hexadecimal. Write W for (−1,−1), U for (0,−1), D for (0,1). Both R are {WU, WD, DD}. The time-3 location (0,2) reads light exactly when D is present at p. The first film permits only U at q under darkness. The second permits U and D. Both admit either reading. No function of M,Y,R and that sample, including any clever deletion rule, suffices on these two films. Adding permission for the up-left path through (1,2) in M can restore the distinction. The brightness reading itself is identical. [Complete assignments](../experiments/video/evidence/dark.json)
 
 This is a conditional information requirement. A different sensor, a different deadline or a different downstream use can remove it. The labelled output at time 3 is the same because both vertical paths coincide there. Later, ordinary lights alone do not show the distinct delivery. Time 4 repeats X and both possible destinations of the mark are already bright in X.
 
@@ -58,7 +58,7 @@ For viable H, if arbitrary **individual path removals** can be presented, the mi
 
 ### 4.1 One new picture
 
-Each remaining path a has one location f(a) in the next picture. Define T as the image of A under f, C(e) as the image of B(e), and F as the set of z for which some C(e)={z}. A case is possible under bright samples P and dark samples D in that picture precisely when
+Start with **each previously viable H**. A failed case stays excluded even if its provisional T and F look like those of a viable case. [A checked pair](../experiments/video/evidence/permissions.json) has identical provisional T,F and mark paths, but an uncovered earlier light in just one case. Each remaining path a has one location f(a) in the next picture. Define T as the image of A under f, C(e) as the image of B(e), and F as the set of z for which some C(e)={z}. A case is possible under bright samples P and dark samples D in that picture precisely when
 
 1. P is contained in T outside D.
 2. No C(e) is contained in D.
@@ -69,7 +69,7 @@ For arbitrary D, inclusion-minimal C(e) are exactly the minimal destructive dark
 
 ### 4.2 Two velocities can require no further stored information
 
-**Proposition 3.** Suppose H permits any paths at either of two distinct velocities v,w on a finite product of cyclic grids. Put Δ=w−v. Write d for the first positive integer with dΔ=0. Suppose at least the last d−1 pictures before the new picture were completely observed. Then T,F, the two velocities and the eligible marked paths suffice for **all** simultaneous samples of the new picture. A case fails on darkness exactly when a forced site is dark or two different dark sites in T outside F lie on the same cycle under addition of Δ. With at least d immediately preceding complete pictures T=F.
+**Proposition 3.** Suppose H is viable after all earlier observations and permits any paths at either of two distinct velocities v,w on a finite product of cyclic grids. Put Δ=w−v. Write d for the first positive integer with dΔ=0. Suppose at least the last d−1 pictures before the new picture were completely observed. Then T,F, the two velocities and the eligible marked paths suffice for **all** simultaneous samples of the new picture. A case fails on darkness exactly when a forced site is dark or two different dark sites in T outside F lie on the same cycle under addition of Δ. With at least d immediately preceding complete pictures T=F.
 
 *Proof.* The only possible suppliers of any old light k steps back have destinations x and x+kΔ for suitable x, both on one cycle. There may be just one supplier, or both may land at the same site. Such sites belong to F. This proves that a destructive dark set must have one of the stated forms.
 
