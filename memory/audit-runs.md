@@ -195,3 +195,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Blood trial](../tools/blood/README.md) at 641798f. One 1.1a comparison. The fourth display contributes no new distinction here and each display uses only fifteen labels. The selected and answer labels coincide. Additional checks vary each bit independently and break the recovery condition outside the archive. The original counts stand.
 
 [What would count as a basis?](../agenda/candidate-basis.md) at aebea8c. One 1.1a comparison. A general interpreter and a three-domain calculation already exist within specified limits. Combining separate devices would answer a weaker question. The proposed light response cannot count as another use by a recipient.
+
+[Preparation and access](../agenda/candidate-basis-test.md) at 04848fb. One 1.1a comparison. A selectable destination defeats the original single-successor wording. The corrected restriction fixes the possible successor across executions. Truthful revelations, externally asserted pins, held delivery and a missing route are separated. The rival keeps actual signals.

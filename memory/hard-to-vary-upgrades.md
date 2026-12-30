@@ -301,3 +301,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | Candidate basis · aebea8c | Missed | Two physical places and m separately withdrawable parts can require 2^m states. |
 | Candidate basis · aebea8c | Missed | Omit the reply for 4. Two placements for the receiver and one for the examiner with two known settings. |
+
+## 1.1a · Preparation and access
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Preparation and access · 04848fb | Missed | Equality, one pin, one send. Reopening a wire after loss leaves the other display unchanged. Releasing a held message updates it. |
+| Preparation and access · 04848fb | Missed | Hold the connection pattern fixed. Exchanging the rival’s saved signals 0101 and 0110 should change the next use at place 3. |
