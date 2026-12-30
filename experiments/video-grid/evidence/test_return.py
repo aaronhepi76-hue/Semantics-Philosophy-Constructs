@@ -3,7 +3,7 @@
 This does not need Drive or a GPU. It tests resumption, not device execution.
 """
 from pathlib import Path
-import io, json, ast, contextlib, runpy, tempfile, sys
+import io, json, ast, contextlib, runpy, tempfile, sys, warnings
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
 from build import notebook
@@ -41,6 +41,39 @@ def main(folder):
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
+        # Interruption after the journal commit and before the live snapshot.
+        other = tmp/"interrupt"
+        store = api["VideoStore"](other,identity,lambda p: api['accept_movie'](p,fixture),{})
+        store.commit(records[:1])
+        with warnings.catch_warnings(record=True) as notices:
+            warnings.simplefilter('always')
+            assert read(other)['journal']['pieces']==1 and len(notices)==1
+            one = store.snapshot(api["video_live"](store.pieces,"running",{}))
+            store.commit(records[1:2])
+            assert read(other)['journal']['pieces']==2 and len(notices)==2
+            for key in ('legend','count','image','piece','meaning'):
+                doc = json.loads(json.dumps(one))
+                if key=='legend':
+                    doc['direction_ids'][2]='down'
+                if key=='count':
+                    doc['covered']['events']['joint_only']=-1
+                if key=='image':
+                    doc['covered']['first']['joint_only'][2]+=65536
+                    doc['earliest']['joint_only']['Y']='1208f'
+                if key=='piece':
+                    doc['final_piece_of_this_snapshot']=api['account']([])
+                if key=='meaning':
+                    doc['meanings']['opposite']='anything goes'
+                live = other/'Ada-video-live.json'
+                live.write_text(json.dumps(doc))
+                try:
+                    read(live)
+                except ValueError:
+                    pass
+                else:
+                    raise AssertionError("Accepted damaged "+key)
+                assert read(other)['covered']==api["account"](records[:2])
+            assert len(notices)==7
         job = Engine()
         journal = tmp/"one"
         def run(target=journal):

@@ -3,7 +3,7 @@ import ast, hashlib, json
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 NAME = "Ada-video"
-MODULES = ("coord", "account", "ledger", "device", "run_video")
+MODULES = ("coord", "account", "ledger", "device", "meaning", "run_video")
 INTRO = '''#@title What did the first two images leave available? · Ada · 4 × 4 films
 # Select a GPU and run this single cell. Approve the Drive mount to save.
 # Finite study. It ends when all 16,384 middle images have been checked.

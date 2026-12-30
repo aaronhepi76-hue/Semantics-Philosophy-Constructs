@@ -432,10 +432,7 @@ class MovieGPU:
         return movie_rows(start, legal, groups, xs, cp.asnumpy(hits), cp.asnumpy(low))
 
 
-# run_video
-"""One exact direct comparison, independent of the earlier evolving-groups run."""
-from pathlib import Path
-import re, time
+# meaning
 
 INTERPRETATION = {
     "any": "At least one earlier movie works with this new image.",
@@ -471,9 +468,11 @@ def unpack_case(k, example):
 
 
 def video_live(pieces, status, evidence):
-    total = account(pieces)
+    return describe_video(account(pieces), account(pieces[-1:]), status, evidence)
+
+
+def describe_video(total, recent, status, evidence):
     examples = {k: unpack_case(k,v) for k,v in total['first'].items()}
-    recent = account(pieces[-1:])
     return dict(status=status, checked=evidence, covered=total,
                 final_piece_of_this_snapshot=recent, meanings=INTERPRETATION,
                 count_unit="One earlier summary class of size at least two, with one possible third image. Events overlap.",
@@ -481,6 +480,13 @@ def video_live(pieces, status, evidence):
                 reading="X then M then Y. Hex, bit 4*y+x. Each pair gives the direction at p then q. Empty means illegal.",
                 earliest=examples,
                 caution="Cumulative, ordered by middle mask. Do not add snapshots or estimate prevalence in ordinary films.")
+
+
+# run_video
+"""One exact direct comparison, independent of the earlier evolving-groups run."""
+from pathlib import Path
+import re, time
+
 
 
 def show_video(info):
@@ -1193,7 +1199,7 @@ VIDEO_CPU = {
   }
 }
 
-VIDEO_ID = 'e15a2dc0e342d6834d11e6cdae158f9ec667ff747ec0a86d7f22fc26f52e0592'
+VIDEO_ID = '07a98b4f059a0612537848b243c96f797f8920d5a4ec9fe7c329d0cbd61c220c'
 
 if __name__ == "__main__":
     VIDEO_RETURN = video_colab(VIDEO_CUDA, VIDEO_CPU, VIDEO_ID, RUN_NAME, CHECKPOINT_SECONDS)

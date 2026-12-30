@@ -22,11 +22,11 @@ python3 -ISB read_video.py /path/to/Ada-video-live.json
 python3 -ISB read_video.py /path/to/downloaded-run
 ```
 
-A lone snapshot cannot check the chain. The reader tests its examples and, at completion, the full totals. Do not add overlapping snapshots. Mask order has no statistical interpretation.
+A lone snapshot cannot check the chain. The reader verifies the counts for the exact prefix and latest piece against [CPU comparisons saved by length](evidence/snapshot_checks.json), reruns the first examples and checks their labels. With a directory it checks every part first, reports all committed pieces and warns if the live file is missing, stale or damaged. Device details, elapsed time and reported progress through calibration are descriptive. These checks do not certify how the files were produced. Do not add overlapping snapshots. Mask order has no statistical interpretation.
 
 ## What the counts mean
 
-The survey is done by an investigator. There is no reward, success criterion for a learner or choice by Ada. The direct device pass covers 1,073,741,824 ordered pairs of images and 1,400,342,380,544 positions for comparing a non-singleton class with a last image. A CPU construction enumerates only attainable candidates for that last position, then checks actual coverage. Singletons cannot contain disagreeing pairs. It found 376,379,106 legal prefixes. Of these, 49,987,052 belong to 21,367,529 classes with at least two members. The largest class has 30 members.
+The survey is done by an investigator. There is no reward, success criterion for a learner or choice by Ada. The direct device pass is specified to cover 1,073,741,824 ordered pairs of images and 1,400,342,380,544 positions for comparing a non-singleton class with a last image. A CPU construction enumerates subsets within necessary bounds on the landing sites, then checks actual coverage. For instance 008c is a candidate for X=002b and M=005f with left and right allowed, but it fails full coverage. Singletons cannot contain disagreeing pairs. It found 376,379,106 legal prefixes. Of these, 49,987,052 belong to 21,367,529 classes with at least two members. The largest class has 30 members.
 
 Count a class with a given third image once for each row it satisfies. The rows overlap. They do not count hidden histories, distinct object identities or frequencies in natural films.
 
@@ -47,7 +47,7 @@ The GPU forms a three-word record for every X. An index selects candidates. Equa
 
 A viable velocity set can use *all* complete paths in that set simultaneously, since visible overlaps are allowed. A pair of different motions is possible in a specified order if the pair occurs in some order and each motion appears on its assigned site's list. The first condition supplies a viable common velocity set. The two site conditions supply those particular paths to the maximal masks for that set. Diagonal pairs are encoded separately. This explains the compact exact comparison in [engine.cu](evidence/engine.cu). The CPU [forward calculation](evidence/forward.cpp) keeps nine explicit rows of ordered pairs. Its shared two-view function limits independence. The [coordinate reference](evidence/coord.py) reconstructs paths independently using sets of coordinates.
 
-The notebook compares each piece with a SHA-256 digest over all the ordered class memberships, per-middle counts, size histograms, least event positions and selected complete classes. The CPU answers are for checking. They contribute no flags to the device counts. The first 146 checks use the coordinate reference. The following three layouts repeat a complete piece before the survey to compare the arithmetic. The external investigator uses the quickest of those layouts for the same exact calculation. No calibration trial adds to the count. A disagreement stops the run.
+The notebook compares each piece with a SHA-256 digest over the ordered memberships of all repeated classes, per-middle counts, size histograms, least event positions and selected complete classes. For singleton classes only their count is checked. The CPU answers are for checking. They contribute no flags to the device counts. The first 146 checks use the coordinate reference. The following three layouts repeat a complete piece before the survey to compare the arithmetic. The external investigator uses the quickest of those layouts for the same exact calculation. No calibration trial adds to the count. A disagreement stops the run.
 
 
 ## Reproduction
@@ -69,6 +69,7 @@ done
 "$work/host" prefix 0 16384 "$work/grid.bin"
 "$work/forward" "$work/grid.bin" 0 16384 "$work/full.txt" 128
 python3 -ISB host_records.py "$work" --forward-only | cmp - fixture.json
+python3 -ISB host_records.py "$work" --forward-only --snapshots | cmp - snapshot_checks.json
 python3 -B test_return.py "$work"
 "$work/direct" "$work/grid.bin" 0 16384 "$work/direct.txt"
 python3 -ISB host_records.py "$work" | cmp - fixture.json

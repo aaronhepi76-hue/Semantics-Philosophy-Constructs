@@ -47,13 +47,20 @@ def from_host(grid, lines, direct=None):
         assert not direct.readline()
 
 
-def build(folder, second=True):
+def snapshot_digests(pieces):
+    return [movie_digest([account(pieces[:n]),account(pieces[max(0,n-1):n])])
+            for n in range(len(pieces)+1)]
+
+
+def build(folder, second=True, snapshots=False):
     with (folder/"grid.bin").open('rb') as grid, (folder/"full.txt").open() as lines:
         if second:
             with (folder/'direct.txt').open() as direct:
                 pieces = list(from_host(grid, lines, direct))
         else:
             pieces = list(from_host(grid, lines))
+    if snapshots:
+        return snapshot_digests(pieces)
     with (folder/'full.txt').open() as f:
         calls = films = 0
         for line in f:
@@ -65,5 +72,5 @@ def build(folder, second=True):
 
 
 if __name__ == "__main__":
-    print(json.dumps(build(Path(sys.argv[1]), "--forward-only" not in sys.argv),
+    print(json.dumps(build(Path(sys.argv[1]), "--forward-only" not in sys.argv, "--snapshots" in sys.argv),
                      indent=2, sort_keys=True))
