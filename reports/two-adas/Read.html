@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What two Adas can remember together · Fable Inquiry</title><style>
+:root{--paper:#fcfbf7;--ink:#192e34;--leaf:#006455;--line:#c3d4d0;--pale:#e6f1ec}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:19px/1.62 Georgia,serif}
+main{max-width:48rem;padding:clamp(15px,4vw,35px);margin:auto}
+header{border-top:4px solid var(--leaf);padding-top:1.4rem}h1,h2,h3{line-height:1.14;text-wrap:balance}
+h1{letter-spacing:-.04em;font-size:clamp(2.45rem,7vw,4.25rem);margin:.43em 0}
+h2{font-size:clamp(1.6rem,4vw,2.15rem);margin:1.8em 0 .58em;letter-spacing:-.017em}
+h3{margin-top:2em}li{margin:.65em 0}ul,ol{padding-left:1.4em}
+.overline{font:700 .78rem/1.4 system-ui,sans-serif;color:var(--leaf);text-transform:uppercase;letter-spacing:.115em}
+a{color:var(--leaf);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:#943415}sup{font:600 .64em system-ui;color:var(--leaf)}
+summary{cursor:pointer;color:var(--leaf);font:600 1rem system-ui}details nav{margin-top:.8rem}
+nav,.buttons{display:flex;gap:.45rem;flex-wrap:wrap}
+button,nav a{padding:.48rem .8rem;background:var(--paper);border:1px solid #8baaa2;border-radius:7px;
+font:600 .89rem/1.4 system-ui,sans-serif;text-decoration:none;color:var(--leaf);cursor:pointer}
+nav a:hover,button:hover{background:var(--pale)}
+button[aria-pressed=true]{background:var(--leaf);color:white;border-color:var(--leaf)}
+:focus-visible{outline:3px solid #ac5520;outline-offset:3px}
+p{margin:1em 0}.up,.aside{font: .95rem/1.5 system-ui;color:#435861}
+.up{border-top:1px solid var(--line);padding:.65em 0 1.3em;margin-top:3em}
+.lab{margin-top:2rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+padding:clamp(12px,3vw,26px);font:1rem/1.55 system-ui}
+.lab h2,.title{margin-top:.45em}.lab h2{font:700 1.65rem/1.2 Georgia,serif}
+#grid,.scroll,pre{overflow-x:auto;max-width:100%}
+#grid{margin:1.2em 0}
+table{width:100%;border-collapse:collapse;font:1rem/1.42 system-ui,sans-serif}
+th,td{padding:.7em;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--pale);color:#134439}
+#grid td,#grid th{text-align:center;padding:.5rem .18rem;font-variant-numeric:tabular-nums;vertical-align:middle}
+#grid th:first-child{text-align:left;width:18%;padding-left:.5em}
+#grid td.diff{background:#ffe2ac;color:#613800;font-weight:750}
+#grid .signals td{color:#455e64;background:#f3f7f6}
+#grid select{font:inherit;border:1px solid #91aaa7;background:white;color:#103d36;min-height:2.15rem;border-radius:6px}
+#result{color:#00493e;font-weight:630}
+pre,code{font: .84rem/1.5 ui-monospace,monospace}pre{background:var(--pale);padding:1em}
+#sources code{display:block;overflow-wrap:anywhere}#sources li:target{background:#ffe2ac}
+article{overflow-wrap:anywhere}
+@media(max-width:540px){body{font-size:17px}th,td{padding:.42em;font-size:.89rem}
+#grid td,#grid th{padding:.42rem 1px;font-size:.81rem}#grid select{width:1.85rem}
+.lab{margin-inline:-8px;padding:12px}.lab .aside{font-size:.86rem}
+nav a,button{padding:.5rem .6rem}.scroll table{min-width:305px}}
+@media(max-width:355px){
+#grid{margin-left:-7px;margin-right:-7px;max-width:none}
+#grid th:first-child{padding-left:.20em;width:15%}
+#grid select{width:1.68rem;min-height:2.45rem;padding:0;appearance:none;
+-webkit-appearance:none;text-align:center;text-align-last:center;font-size:1rem;border-bottom:3px solid #65978d}
+#grid td,#grid th{padding:.42rem 1px;font-size:.78rem}}
+@media print{.lab,.up,nav{display:none}article{break-before:page}
+a{color:inherit;text-decoration:none}body{font-size:11pt}main{max-width:none}h2,h3{break-after:avoid}tr{break-inside:avoid}}
+
+header nav {margin:1.1rem 0}
+header>nav a:first-child,#next {background:var(--leaf);border-color:var(--leaf);color:white}
+header nav a {padding:.62em .85em}
+article h4 {margin-top:2em;font-size:1.08em}
+.lab .settings {display:grid;grid-template-columns:1.32fr 1.2fr 1fr;gap:12px}
+.lab .settings.duo,.compare {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:586px){.lab .settings:has(#startBox[hidden]) {grid-template-columns:1fr 1fr}}
+.lab label {color:#33534d;font-size:.85rem;font-weight:650;min-width:0}
+.lab select {display:block;min-width:0;width:100%;background:#fbfcfa;color:var(--ink);font:500 .95rem system-ui;border:1px solid #94aca5;border-radius:7px;padding:.55rem .4rem;margin-top:4px;min-height:42px}
+.lab button {min-height:42px}
+.lab button:disabled,#next:disabled {color:#586a66;background:#f7f9f8;border-color:#d5dfdc;cursor:default}
+.stepper,.buttons {display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.stepper {margin:1.2rem 0 .28rem}
+.stepper button {padding:.18rem 1rem;font-size:1.35rem;line-height:1.3;min-width:48px}
+#which {font-size:1rem;font-weight:670;text-align:center}
+#scrub {width:100%;margin:.15rem 0 .7rem;accent-color:var(--leaf);cursor:pointer;min-height:28px}
+.compare {gap:20px}
+.runname {color:#4a605f;font-weight:650;text-align:center;font-size:.85rem}
+.strip {display:flex;justify-content:center;min-height:32px;gap:2px;margin:.35rem 0 .75rem}
+.strip span {background:#edf2f0;color:#263a3a;display:flex;align-items:center;justify-content:center;width:1.92rem;font:650 1rem ui-monospace,monospace;border-radius:4px}
+.strip .future {color:#526362;background:#f7f9f8}
+.strip .current {color:white;background:#004f48}
+.run table {font-variant-numeric:tabular-nums;table-layout:fixed}
+.run td,.run th,.mediation th,.mediation td {text-align:center;vertical-align:middle;padding:.47rem .1rem}
+.run thead th:first-child,.run tbody th {width:43%;text-align:left;padding-left:.52rem}
+.run tbody th {font-weight:500;background:#f1f6f3;color:#3b5b54}
+.run .changed {background:#ffe2ac;color:#693800;font-weight:740;border-bottom:2px solid #ad600d}
+#answer,#outcome {margin-top:1.15rem;background:#ecf5f0;border-left:3px solid var(--leaf);padding:.82rem .95rem}
+#outcome,#result {font-weight:680;color:#01493f}
+#explain {font-size:.95rem;margin-top:.2rem}
+.lab .buttons {justify-content:flex-start;margin:1rem 0 0}
+.lab .buttons a {font-size:.89rem;margin-left:auto}
+.mediation {margin-top:1rem}
+.mediation tbody th {font:650 1.04em ui-monospace,monospace;background:#f2f7f5}
+.mediation strong {display:inline-block;color:var(--leaf);font-size:1.2em}
+@media(max-width:585px){
+ .lab .settings {grid-template-columns:1fr 1fr;gap:9px}
+ .lab #startBox {grid-column:1/-1;display:flex;align-items:center;gap:.6rem}
+ .lab #startBox[hidden] {display:none}
+ .lab #startBox select {width:auto;flex:1;margin:0}
+ .lab select {font-size:.88rem}
+ .compare {gap:10px}
+ .run th,.run td {font-size:.86rem}
+ .run thead th:first-child,.run tbody th {padding-left:.17rem}
+ .strip {min-height:27px;gap:1px}
+ .strip span {font-size:.85rem}
+ .lab .buttons a {margin-left:0}
+ #answer,#outcome {padding:.66rem .75rem}
+}
+@media(max-width:410px){
+ .lab .settings:not(.duo) label:first-child {grid-column:1/-1}
+ .lab #startBox {grid-column:auto;display:block}
+ .lab #startBox select {width:100%;margin-top:4px}
+ .run th,.run td {font-size:.78rem;padding:.48rem .04rem}
+ .run thead th:first-child,.run tbody th {width:43%;padding-left:.12rem}
+ .lab .settings.duo {grid-template-columns:1fr}
+ .lab button {font-size:.87rem}
+ .stepper button {font-size:1.23rem}
+}
+@media(max-width:345px){
+ .compare {gap:6px}
+ .run th,.run td {font-size:.73rem}
+ #try select {font-size:.8rem}
+ .run thead th:first-child,.run tbody th {width:40%}
+ .lab .settings #startBox select,.lab .settings #mode {font-size:.8rem}
+ .mediation th,.mediation td{font-size:.8rem}
+}
+@media(max-width:305px){.compare,.lab .settings {grid-template-columns:1fr}.run th,.run td {font-size:.88rem}}
+@media print {header nav, header details {display:none}}
+header details {margin:.6rem 0}
+.chapters {font:500 .96rem/1.38 system-ui}
+h2[id],article,.lab {scroll-margin-top:.6rem}
+</style></head>
+<body><main><header id="contents">
+<div class="overline">Fable Inquiry &nbsp; / &nbsp; 30 December 2026</div>
+<h1>What two Adas can remember together</h1>
+<p>Each can lose the same distinction working alone. A partner can change what survives while the readings are still arriving.</p>
+<nav aria-label="Start"><a href="#report">Read the report</a><a href="#try">Follow the switches</a><a href="#flip">Change a message</a></nav>
+<details><summary>Topics in the report</summary><ol class="chapters"><li><a href="#part1">Where was the difference?</a></li><li><a href="#part2">How could such a small change do that?</a></li><li><a href="#part3">Did A actually use what B sent back?</a></li><li><a href="#part4">Would it help to connect them sooner?</a></li><li><a href="#part5">Are they simply remembering more?</a></li><li><a href="#part6">A difference that no one-way pair can preserve</a></li><li><a href="#part7">Can the second Ada be doing more than sending a copy back?</a></li><li><a href="#part8">Did the first apparatus supply the occasion for a reply?</a></li><li><a href="#part9">What does this change for our theory?</a></li></ol></details>
+<details><summary>Proofs, records and predictions</summary><nav><a href="#report">Report</a><a href="#survive">What survives</a><a href="#return">When a return is needed</a><a href="#records">Experiments</a><a href="#question">Question</a><a href="#plans">Predictions</a><a href="#later">Separate delivery</a><a href="#sources">Sources</a></nav></details></header>
+<noscript><style>header a[href="#try"],header a[href="#flip"]{display:none}</style><p>The full report and proofs below need no JavaScript. Open this file in a browser with JavaScript for the two interactive comparisons.</p></noscript>
+<section id="try" class="lab" aria-labelledby="compareTitle" hidden>
+  <div class="overline">01 &nbsp; / &nbsp; Follow the stored difference</div>
+  <h2 id="compareTitle">Where is it now?</h2>
+  <p>In each run the two Adas get the same marks. Each has one switch. High (1) directs the next read right. Low (0) directs it left.</p>
+  <div class="settings">
+    <label>Rule pair<select id="job">
+      <option value="adjacent">Successive highs</option><option value="position">Return after three</option><option value="runs">Through B and back</option>
+    </select></label>
+    <label>Connection<select id="mode">
+      <option value="both">Both ways</option><option value="apart">Apart</option>
+      <option value="AtoB">A to B only</option><option value="BtoA">B to A only</option>
+      <option value="AA">Two copies of A</option><option value="BB">Two copies of B</option>
+    </select></label>
+    <label id="startBox">Connect at<select id="join">
+      <option value="1">Contact 1</option><option value="2">Contact 2</option>
+      <option value="3">Contact 3</option><option value="4">Contact 4</option>
+      <option value="5">Contact 5</option><option value="6">Contact 6</option>
+      <option value="7">After six</option>
+    </select></label>
+  </div>
+  <div class="stepper"><button type="button" id="prev" aria-label="Previous contact">←</button>
+    <output id="which" for="scrub"></output>
+    <button type="button" id="next" aria-label="Next contact">→</button>
+  </div>
+  <input id="scrub" aria-label="Contact, including final disconnected read" type="range" min="1" max="7" value="5">
+  <div class="compare" id="traces"></div>
+  <div id="answer" aria-live="polite" aria-atomic="true"><div id="result"></div><div id="explain"></div></div>
+  <p class="aside" id="key"></p>
+  <div class="buttons"><button type="button" id="begin">Start over</button><button type="button" id="atcut">See the final read</button><a id="why" href="#part2">Why it happens ↓</a></div>
+</section>
+<section class="lab" id="flip" hidden aria-labelledby="flipTitle">
+  <div class="overline">02 &nbsp; / &nbsp; Change a delivered level</div>
+  <h2 id="flipTitle">Did the return make a difference?</h2>
+  <p>Use the first pair, connected from the start. Change one message just before the other Ada receives it. A reversal exchanges 0 and 1. Try reversing both messages in turn.</p>
+  <div class="settings duo">
+    <label>A to B at five<select id="send"></select></label>
+    <label>B to A at six<select id="reply"></select></label>
+  </div>
+  <div class="mediation">
+    <table><thead><tr><th>History</th><th>B gets<br>at five</th><th>A gets<br>at six</th><th>A’s next<br>pulse</th></tr></thead><tbody id="effects"></tbody></table>
+  </div>
+  <div id="outcome" aria-live="polite"></div>
+  <p class="aside">These records come from the separate programs in section 8. The fresh levels are 0 on the left and 1 on the right. A pulse of 1 is high. “Undo” changes a waiting letter and changes it back before the recipient takes it.</p>
+  <div class="buttons"><button type="button" id="reset">Restore both</button><a href="#records">Find the records ↓</a></div>
+</section>
+<script>
+(() => {
+  "use strict";
+  const data={"adjacent":{"words":["100110","101010"],"modes":{"both":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"apart":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}]],"AtoB":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":1,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":1,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":1,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}]],"BtoA":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"10","after":"01","fetched":"RR","pulse":"11"},{"x":0,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":1,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":1,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":0,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":0,"old":"01","incoming":"00","after":"01","fetched":"LR","pulse":"01"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"10","after":"01","fetched":"RR","pulse":"11"},{"x":1,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":0,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":1,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":0,"old":"01","incoming":"10","after":"01","fetched":"LR","pulse":"01"},{"x":0,"old":"01","incoming":"00","after":"01","fetched":"LR","pulse":"01"}]],"AA":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"BB":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]]}},"position":{"words":["001000000","000000100"],"modes":{"both":[[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"01","after":"11","fetched":"RL","pulse":"10"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"00","fetched":"RL","pulse":"10"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"00","fetched":"RL","pulse":"10"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"00","fetched":"RL","pulse":"10"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"00","fetched":"RL","pulse":"10"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"00","fetched":"RL","pulse":"10"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"}]],"apart":[[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}]],"AtoB":[[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"01","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}]],"BtoA":[[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"00","after":"11","fetched":"RL","pulse":"10"},{"x":0,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"10","after":"00","fetched":"LR","pulse":"01"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"00","after":"10","fetched":"LR","pulse":"01"}],[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"10","after":"00","fetched":"LR","pulse":"01"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"00","after":"11","fetched":"RL","pulse":"10"},{"x":0,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"00","after":"10","fetched":"LR","pulse":"01"}]],"AA":[[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}]],"BB":[[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"}]]}},"runs":{"words":["0011101","0110101"],"modes":{"both":[[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"01","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"00","after":"01","fetched":"LR","pulse":"01"}],[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"01","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"10","after":"11","fetched":"LR","pulse":"01"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}]],"apart":[[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}],[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"AtoB":[[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"01","after":"01","fetched":"RR","pulse":"11"},{"x":1,"old":"01","incoming":"00","after":"10","fetched":"LR","pulse":"01"},{"x":0,"old":"10","incoming":"01","after":"11","fetched":"RL","pulse":"10"},{"x":1,"old":"11","incoming":"01","after":"01","fetched":"RR","pulse":"11"},{"x":0,"old":"01","incoming":"00","after":"01","fetched":"LR","pulse":"01"}],[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"01","after":"01","fetched":"RR","pulse":"11"},{"x":0,"old":"01","incoming":"00","after":"01","fetched":"LR","pulse":"01"},{"x":1,"old":"01","incoming":"00","after":"10","fetched":"LR","pulse":"01"},{"x":0,"old":"10","incoming":"01","after":"11","fetched":"RL","pulse":"10"},{"x":1,"old":"11","incoming":"01","after":"01","fetched":"RR","pulse":"11"},{"x":0,"old":"01","incoming":"00","after":"01","fetched":"LR","pulse":"01"}]],"BtoA":[[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"00","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"10","after":"11","fetched":"LR","pulse":"01"},{"x":1,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"},{"x":1,"old":"10","incoming":"00","after":"01","fetched":"RL","pulse":"10"},{"x":0,"old":"01","incoming":"10","after":"11","fetched":"LR","pulse":"01"},{"x":1,"old":"11","incoming":"10","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}]],"AA":[[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}]],"BB":[[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}],[{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}]]}},"join":{"1":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"2":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"3":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":1,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}]],"4":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":1,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"5":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"11","after":"10","fetched":"RR","pulse":"11"},{"x":0,"old":"10","incoming":"01","after":"10","fetched":"RL","pulse":"10"},{"x":0,"old":"10","incoming":"00","after":"10","fetched":"RL","pulse":"10"}]],"6":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"11","after":"00","fetched":"RR","pulse":"11"},{"x":0,"old":"00","incoming":"00","after":"00","fetched":"LL","pulse":"00"}]],"7":[[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}],[{"x":1,"old":"00","incoming":"00","after":"11","fetched":"LL","pulse":"00"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":1,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"},{"x":0,"old":"11","incoming":"00","after":"11","fetched":"RR","pulse":"11"}]]},"change":{"100110":[{"edit_out":null,"edit_return":null,"at_B":"1","via":"10","at_A":"0","cut":"10","next_pulse":"10"},{"edit_out":null,"edit_return":"0","at_B":"1","via":"10","at_A":"00","cut":"10","next_pulse":"10"},{"edit_out":null,"edit_return":"1","at_B":"1","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":null,"edit_return":"flip","at_B":"1","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":null,"edit_return":"restore","at_B":"1","via":"10","at_A":"010","cut":"10","next_pulse":"10"},{"edit_out":"0","edit_return":null,"at_B":"10","via":"11","at_A":"1","cut":"00","next_pulse":"00"},{"edit_out":"0","edit_return":"0","at_B":"10","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"0","edit_return":"1","at_B":"10","via":"11","at_A":"11","cut":"00","next_pulse":"00"},{"edit_out":"0","edit_return":"flip","at_B":"10","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"0","edit_return":"restore","at_B":"10","via":"11","at_A":"101","cut":"00","next_pulse":"00"},{"edit_out":"1","edit_return":null,"at_B":"11","via":"10","at_A":"0","cut":"10","next_pulse":"10"},{"edit_out":"1","edit_return":"0","at_B":"11","via":"10","at_A":"00","cut":"10","next_pulse":"10"},{"edit_out":"1","edit_return":"1","at_B":"11","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"1","edit_return":"flip","at_B":"11","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"1","edit_return":"restore","at_B":"11","via":"10","at_A":"010","cut":"10","next_pulse":"10"},{"edit_out":"flip","edit_return":null,"at_B":"10","via":"11","at_A":"1","cut":"00","next_pulse":"00"},{"edit_out":"flip","edit_return":"0","at_B":"10","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"flip","edit_return":"1","at_B":"10","via":"11","at_A":"11","cut":"00","next_pulse":"00"},{"edit_out":"flip","edit_return":"flip","at_B":"10","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"flip","edit_return":"restore","at_B":"10","via":"11","at_A":"101","cut":"00","next_pulse":"00"},{"edit_out":"restore","edit_return":null,"at_B":"101","via":"10","at_A":"0","cut":"10","next_pulse":"10"},{"edit_out":"restore","edit_return":"0","at_B":"101","via":"10","at_A":"00","cut":"10","next_pulse":"10"},{"edit_out":"restore","edit_return":"1","at_B":"101","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"restore","edit_return":"flip","at_B":"101","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"restore","edit_return":"restore","at_B":"101","via":"10","at_A":"010","cut":"10","next_pulse":"10"}],"101010":[{"edit_out":null,"edit_return":null,"at_B":"0","via":"11","at_A":"1","cut":"00","next_pulse":"00"},{"edit_out":null,"edit_return":"0","at_B":"0","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":null,"edit_return":"1","at_B":"0","via":"11","at_A":"11","cut":"00","next_pulse":"00"},{"edit_out":null,"edit_return":"flip","at_B":"0","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":null,"edit_return":"restore","at_B":"0","via":"11","at_A":"101","cut":"00","next_pulse":"00"},{"edit_out":"0","edit_return":null,"at_B":"00","via":"11","at_A":"1","cut":"00","next_pulse":"00"},{"edit_out":"0","edit_return":"0","at_B":"00","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"0","edit_return":"1","at_B":"00","via":"11","at_A":"11","cut":"00","next_pulse":"00"},{"edit_out":"0","edit_return":"flip","at_B":"00","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"0","edit_return":"restore","at_B":"00","via":"11","at_A":"101","cut":"00","next_pulse":"00"},{"edit_out":"1","edit_return":null,"at_B":"01","via":"10","at_A":"0","cut":"10","next_pulse":"10"},{"edit_out":"1","edit_return":"0","at_B":"01","via":"10","at_A":"00","cut":"10","next_pulse":"10"},{"edit_out":"1","edit_return":"1","at_B":"01","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"1","edit_return":"flip","at_B":"01","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"1","edit_return":"restore","at_B":"01","via":"10","at_A":"010","cut":"10","next_pulse":"10"},{"edit_out":"flip","edit_return":null,"at_B":"01","via":"10","at_A":"0","cut":"10","next_pulse":"10"},{"edit_out":"flip","edit_return":"0","at_B":"01","via":"10","at_A":"00","cut":"10","next_pulse":"10"},{"edit_out":"flip","edit_return":"1","at_B":"01","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"flip","edit_return":"flip","at_B":"01","via":"10","at_A":"01","cut":"00","next_pulse":"00"},{"edit_out":"flip","edit_return":"restore","at_B":"01","via":"10","at_A":"010","cut":"10","next_pulse":"10"},{"edit_out":"restore","edit_return":null,"at_B":"010","via":"11","at_A":"1","cut":"00","next_pulse":"00"},{"edit_out":"restore","edit_return":"0","at_B":"010","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"restore","edit_return":"1","at_B":"010","via":"11","at_A":"11","cut":"00","next_pulse":"00"},{"edit_out":"restore","edit_return":"flip","at_B":"010","via":"11","at_A":"10","cut":"10","next_pulse":"10"},{"edit_out":"restore","edit_return":"restore","at_B":"010","via":"11","at_A":"101","cut":"00","next_pulse":"00"}]}};
+  const el=id=>document.getElementById(id);
+  const job=el("job"), mode=el("mode"), join=el("join"), scrub=el("scrub");
+  const names={AA:["A₁","A₂"],BB:["B₁","B₂"]};
+  const dir=x=>x==="R" ? "Right" : "Left";
+  function draw(){
+    const j=job.value, m=mode.value, group=data[j], n=group.words[0].length;
+    const timed=j==="adjacent" && m==="both";
+    el("startBox").hidden=!timed;
+    el("why").href=j==="runs"?"#part7":j==="position"?"#part6":timed && join.value!=="1"?"#part4":"#part2";
+    const rows=timed?data.join[join.value]:group.modes[m];
+    const i=Number(scrub.value)-1, last=i===n;
+    const entries=rows.map(row=>row[i]);
+    const active=!last && m!=="apart" && (!timed || i+1>=Number(join.value));
+    const who=names[m]||["A","B"];
+    el("which").textContent=last?"Disconnected read":"Contact "+(i+1)+" of "+n;
+    scrub.setAttribute("aria-valuetext",el("which").textContent);
+    el("prev").disabled=i===0;
+    el("next").disabled=el("atcut").disabled=last;
+    const key=last?"fetched":"after";
+    const diff=[0,1].map(u=>entries[0][key][u]!==entries[1][key][u]);
+    el("traces").innerHTML=entries.map((e,k)=>{
+      const strip=[...group.words[k]].map((x,r)=>'<span class="'+(i===r?"current":r>i?"future":"")+'">'+x+'</span>').join("");
+      function line(label,values,id,focus){
+        const cells=[0,1].map(u=>'<td class="'+(focus && diff[u]?"changed":"")+'">'+values[u]+'</td>').join("");
+        return '<tr data-row="'+id+'"><th scope="row">'+label+'</th>'+cells+'</tr>';
+      }
+      const rows=line("Before",e.old,"old",false)+(last?
+        line("Read",Array.from(e.fetched,dir),"fetched",true)+line("Pulse",e.pulse,"pulse",false):
+        line("Partner",e.incoming,"incoming",false)+line("After",e.after,"after",true));
+      return '<div class="run"><div class="runname">'+(k?"Second":"First")+' history</div><div class="strip" aria-label="Marks '+group.words[k]+'">'+strip+'</div>'+
+        '<table aria-label="'+group.words[k]+'"><thead><tr><th scope="col">Switch</th><th scope="col">'+who[0]+'</th><th scope="col">'+who[1]+'</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+    }).join("");
+    const which=who.filter((s,index)=>diff[index]);
+    let msg=which.length===2?"Both switch settings differ.":which.length===1?"Only "+which[0]+" differs.":"Both switch settings match across histories.";
+    let note="The two copies of the outside mark agree within each history.";
+    if(last) {
+      msg=who[0]+" reads "+dir(entries[0].fetched[0]).toLowerCase()+" after the first history and "+dir(entries[1].fetched[0]).toLowerCase()+" after the second.";
+      note=diff[0]?"The first recipient can still use the difference after disconnection.":diff[1]?"The difference reaches the second recipient only.":"The same private readings follow both histories.";
+    } else if(!active) {
+      note="Both incoming lines are held low. The switches follow their isolated rules.";
+    } else if(timed && join.value==="3" && i===2) {
+      note="After 10 alone, both switches were high. In the second history, the new high is treated as a second successive high.";
+    } else if(timed && join.value==="3" && i>=3) {
+      note="The second history contained no successive highs. Connecting at three has already set its permanent response.";
+    } else if(m==="both" && (j==="runs" || (timed && Number(join.value)<=2)) && i===n-2){
+      note="A now has the same setting in both runs. Advance once to see what B sends back.";
+    } else if(m==="both" && (j==="runs" || (timed && Number(join.value)<=2)) && i===n-1){
+      note="A began this contact in the same condition both times. B’s return differed. Advance once more to cut the wires.";
+    } else if(timed && Number(join.value)<=2){
+      note=["The first high raises both switches. Each will receive a high from the other on contact two.",
+            "A low follows the high. Each receives the partner’s high, and both switches clear.",
+            "The second history has a high where the first has a low. Only the second pair rises.",
+            "Now the first pair rises and the second clears. Each A will pass its old setting to B at five."][i];
+    } else if(j==="position" && m==="both"){
+      note="A high resets both switches. Each low advances the linked pair through a repeating sequence of three settings.";
+    } else if(m==="AA" || m==="BB"){
+      note="The two copies within each run start alike and stay alike.";
+    } else if(m==="AtoB" || m==="BtoA"){
+      note="Only "+(m==="AtoB"?"B gets A’s":"A gets B’s")+" old setting. The other incoming line stays low.";
+    }
+    el("result").textContent=msg;
+    el("explain").textContent=note;
+    el("key").textContent=last?"Both wires are off. The fresh mark is 0, the left value 0 and the right value 1. The private read precedes any new update.":"Dark green marks the current input. The partner row shows the level received from the other switch, or 0 when disconnected. Amber marks the difference that remains.";
+  }
+  function seek(t){scrub.value=String(t);draw()}
+  job.onchange=()=>{const n=data[job.value].words[0].length;scrub.max=n+1;mode.value="both";join.value="1";seek(n-1)};
+  mode.onchange=()=>{join.value="1";draw()};
+  join.onchange=draw;
+  scrub.oninput=draw;
+  el("prev").onclick=()=>seek(Number(scrub.value)-1);
+  el("next").onclick=()=>seek(Number(scrub.value)+1);
+  el("begin").onclick=()=>seek(1);
+  el("atcut").onclick=()=>seek(scrub.max);
+  const choices=[["","Keep"],["flip","Reverse"],["0","Set to 0"],["1","Set to 1"],["restore","Reverse and undo"]];
+  function outcomes(){
+    const out=el("send").value||null, back=el("reply").value||null;
+    const levels=[];
+    el("effects").innerHTML=data.adjacent.words.map(w=>{
+      const r=data.change[w].find(x=>x.edit_out===out && x.edit_return===back);
+      const a=r.next_pulse[0];
+      levels.push(a);
+      return '<tr><th scope="row">'+w+'</th><td>'+r.at_B.slice(-1)+'</td><td>'+r.at_A.slice(-1)+'</td><td><strong>'+a+'</strong></td></tr>';
+    }).join("");
+    el("outcome").textContent=levels.join("")==="10"?"The original difference is present.":levels.join("")==="01"?"The two pulse levels have exchanged places.":"Both histories give the same pulse at A.";
+  }
+  for(const id of ["send","reply"]){
+    for(const [value,label] of choices)el(id).add(new Option(label,value));
+    el(id).onchange=outcomes;
+  }
+  el("reset").onclick=()=>{el("send").value=el("reply").value="";outcomes()};
+  draw();outcomes();
+  el("try").hidden=el("flip").hidden=false;
+})();
+</script>
+
+<article id="report"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Report</div><p><strong>Can a partner change what survives from exactly the same experience?</strong></p>
+<p>Computational Semantics and Fable Inquiry · 30 December 2026</p>
+<p><a href="#question">Question</a> · <a href="#plans">Predictions</a> · <a href="#records">Evidence</a></p>
+<p><strong>Yes. We could disconnect the two Adas and one of them could still act on a difference that both would have lost if they had been alone.</strong></p>
+<p>There is a qualification that changes how I understand that answer. Giving each Ada a partner after the experience was over would have been too late. A partner changed what the other Ada did with a reading <strong>at the time it arrived</strong>.</p>
+<h2 id="part1">1. Where was the difference?</h2>
+<p>Start with two very small recipients, A and B. Each has a switch that can stay high or low. Each can operate alone indefinitely. We are studying the automatic part of perceiving. Neither can explain a rule, learn it or criticise it.</p>
+<p>On each occasion three readings arrive together. One is a high or a low. There is also a fresh value on the left and another on the right. Each Ada's switch directs one of the values into a further activity. Low directs the left. High directs the right. A high value on the selected side produces a pulse. The switch then changes in preparation for the next occasion.</p>
+<p>We give both Adas precisely the same readings in the same order. There are two histories to compare. Write 1 for a high and 0 for a low.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th>First</th>
+<th>Second</th>
+<th>Third</th>
+<th>Fourth</th>
+<th>Fifth</th>
+<th>Sixth</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Successive highs</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td><strong>1</strong></td>
+<td><strong>1</strong></td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>Separated</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both have three highs. Only the first has two successive highs. The left value is always 0 and the right always 1 in this comparison.</p>
+<p><strong>Alone.</strong> Each remembers whether there has ever been a high. All four solitary runs go high on the first contact and stay there. Even if an examiner kept the entire sequence of their switch settings, both histories would look the same. An examiner who kept the original readings could of course tell them apart.</p>
+<p><strong>Together.</strong> Each receives the level of the other's switch as it was before the new reading. This is the only addition. We give neither recipient the earlier sequence, a count nor a report of whether two highs occurred together.</p>
+<p>Here are the <a href="#ref1">actual switch settings</a><sup>1</sup> at three moments. The first digit is A, the second B.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Successive highs</th>
+<th>Separated</th>
+<th>Which switch differs?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>After four readings</td>
+<td>11</td>
+<td>00</td>
+<td>Both</td>
+</tr>
+<tr class="even">
+<td>After five</td>
+<td>10</td>
+<td>11</td>
+<td>B alone</td>
+</tr>
+<tr class="odd">
+<td>After six</td>
+<td>10</td>
+<td>00</td>
+<td>A alone</td>
+</tr>
+</tbody>
+</table></div>
+<p>Disconnect them. Give them the same fresh values. A read <strong>right</strong> in the first history and <strong>left</strong> in the second. B read left in both. We also varied the two fresh values separately. With equal values the pulses agreed even though A still read different sides.</p>
+<p>The difference that mattered to A was entirely absent from her own store one contact before the separation.</p>
+<h2 id="part2">2. How could such a small change do that?</h2>
+<p>When the partner is low or absent, either Ada keeps a high or takes a new high. When the partner is high, B clears its switch. A does the same with <strong>one exception</strong>. If its own switch is already high and the incoming mark is also high, A stays high.</p>
+<p>The exception cannot occur in solitary operation. Removing the difference by coupling two copies of A or two copies of B made the later uses agree across the two histories. So did removing either direction of communication from the start.</p>
+<p>The rule explains more than the two examples. From two low switches, a high raises both. A following low clears both. But a second high leaves A high and clears B. From then on A stays high because B is low. B stays low because A is high. In that arrangement every later low leaves the effect of the earlier adjacent highs intact.</p>
+<p>So after a low the level in A tells us exactly whether two successive highs have ever occurred. Immediately after a high it has a second possible meaning. It can be a temporary response to that high alone. We need B to distinguish these cases before the next low.</p>
+<p><a href="#survive">Proof for every sequence</a> · <a href="#ref2">Earliest equal-length contrasts</a><sup>2</sup></p>
+<h2 id="part3">3. Did A actually use what B sent back?</h2>
+<p>At the fifth contact A sent its previous high in the first history and its previous low in the second. B registered the opposite level in each case. That was the level B sent back at six. A was high in both by then. The incoming return determined whether A stayed high or fell.</p>
+<p>We changed a delivered level without changing the outside sequence.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>What changed</th>
+<th>A's later reading in the first history</th>
+<th>A's later reading in the second</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nothing</td>
+<td>Right</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>Reverse only the level reaching B at five</td>
+<td>Left</td>
+<td>Right</td>
+</tr>
+<tr class="odd">
+<td>Reverse only the level reaching A at six</td>
+<td>Left</td>
+<td>Right</td>
+</tr>
+<tr class="even">
+<td>Reverse both in succession</td>
+<td>Right</td>
+<td>Left</td>
+</tr>
+</tbody>
+</table></div>
+<p>We then changed A's outward message and restored B's original reply before A received it. That removed the effect on A's later reading. Fixing the reply to one common level made A act alike on both histories.</p>
+<p>An examiner with a complete log could compute the same ordinary answers at the last moment. Keeping that log unchanged while altering A's stored bit after disconnection moved the actual read. The calculation from the unchanged log kept its original answer. The evidence for use comes from these interventions and the recording of the operand accessed.</p>
+<p><a href="#ref3">Delivered levels and actual reads</a><sup>3</sup> · <a href="#ref4">Receiver</a><sup>4</sup></p>
+<h2 id="part4">4. Would it help to connect them sooner?</h2>
+<p>Sometimes it made this particular discrimination disappear.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>First contact with both links</th>
+<th>A after the first history</th>
+<th>A after the second</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 or 2</td>
+<td>Right</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>Right</td>
+<td>Right</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>Right</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>Right</td>
+<td>Right</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>Left</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>Only after all six</td>
+<td>Right</td>
+<td>Right</td>
+</tr>
+</tbody>
+</table></div>
+<p>Why three? After 1 then 0, both recipients working alone have retained the high. Their switches are 11. With both linked from the beginning they would have been 00. On connection at three, the second history supplies a high. The ordinary linked response to 11 and a high leaves the permanent arrangement 10. The high at one and the high at three were separated. The apparatus acts as if they were successive.</p>
+<p>This is a concrete way of producing the kind of misperception we discussed earlier. The same physical setting of the switches can have different origins. The new interaction treats a setting formed under one condition exactly as it would treat that setting formed under another. No process here registers the failure of that assumption.</p>
+<p>Starting at four happens to separate these two histories. It cannot work generally. Just 10 and 01 leave both isolated switches high, yet require different immediate directions. Put any number of leading lows before these two endings. Once both memories agree and no other difference can reach them, no later connection can let them distinguish which ending occurred.</p>
+<h2 id="part5">5. Are they simply remembering more?</h2>
+<p>Consider three very short histories in the first apparatus.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Earlier readings</th>
+<th>Both stores when apart</th>
+<th>Both stores when linked</th>
+<th>A's next read if previously linked</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>00</td>
+<td>00</td>
+<td>00</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>11</td>
+<td>00</td>
+<td>Left</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>11</td>
+<td>10</td>
+<td>Right</td>
+</tr>
+</tbody>
+</table></div>
+<p>Take the first two rows. Each Ada could have told them apart on its own. Now neither can. Take the last two. Neither could have told them apart on its own. Now A can.</p>
+<p><strong>The interaction changed which distinctions survived.</strong> In one direction it preserved a difference. In the other it erased one. This follows directly from the rules. Counting how many states a machine has would miss the change.</p>
+<p>A further comparison separates two meanings of “together”. After 01 and 11 the linked pair is at 11 and 10. Only B differs. Cut the wires now. No identical future contacts can ever make A's acts differ. Leave the wires for just one more low. B's difference reaches A. Disconnect them and A's next read differs. A distinction can be present in the pair and still be unavailable for a particular use.</p>
+<h3>What would be enough to replace them?</h3>
+<p>A single receiver with <strong>three</strong> possible settings can distinguish the three situations in section 2. A single switch has only two. Even an ingenious replacement rule cannot give the full sequence of required acts with that one switch. An extra low distinguishes a provisional high from a permanent one. Their immediate acts already distinguish both from the low state.</p>
+<p>A redesigned partner that simply returns A's previous switch setting can also suffice if we change A's rule. And a redesigned one-way connection works if we need A's answer only after a low, or if the last act can use both switches. The original two-way transmission had a real effect. There are other ways of getting the same ordinary answers.</p>
+<p>I wanted to know whether we could remove these alternatives without giving the Adas any new sensory access. That is why we considered two further pairs. <strong>Each pair has its own fixed rules. No pair learned or changed from one job to another.</strong></p>
+<p><a href="#ref5">Ways of replacing the pair</a><sup>5</sup> · <a href="#ref6">The complete two-switch comparisons</a><sup>6</sup></p>
+<h2 id="part6">6. A difference that no one-way pair can preserve</h2>
+<p>Consider a surface with three positions. It advances one step on every contact. A high marks the position now present. When that position comes round again, take the left value. At the other positions take the right. A later high renews the reference after the read. This gives a reason for the distinction independent of the switches we use to make it. We supplied the three-position law and represented the contacts with symbols.</p>
+<p>Here are two histories. Both have eight lows and a single high.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Past</th>
+<th>Lows before the high</th>
+<th>Lows after it</th>
+<th>Linked pair at the end</th>
+<th>A next</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>001000000</td>
+<td>2</td>
+<td>6</td>
+<td>11</td>
+<td>Right</td>
+</tr>
+<tr class="even">
+<td>000000100</td>
+<td>6</td>
+<td>2</td>
+<td>00</td>
+<td>Left</td>
+</tr>
+</tbody>
+</table></div>
+<p>The high puts this pair at 11. Each low takes it one step along the repeating sequence 11, 10, 00, 11. After two lows the next contact will be the third since the mark. After six the next contact will be the seventh. This explains both acts.</p>
+<p>Now give someone the freedom to redesign <strong>both</strong> switches. Each can use the current readings and its own previous setting. One may also use the other’s previous setting. The direction is fixed. Can they separate these same histories?</p>
+<p>On repeated lows the first switch can settle or alternate. Take two steps at a time. The second switch then repeatedly encounters the same rule on its own two settings, once the first has settled into its pattern. A closer look gives a precise result. <strong>From any starting pair, two lows and six lows leave exactly the same settings.</strong> Exchanging the lengths on either side of the high therefore changes nothing available at the end. Even an examiner with both final switches cannot recover which history occurred.</p>
+<p>We proved this and checked every such two-switch rule, 4,096 for each direction with the offered levels fixed. We also found by deduction that even two copies of one rule with <em>different initial settings</em> fail this comparison if each receives the other's old bit in the same way.</p>
+<p>There is a wider result. Take <strong>any finite number</strong> of switches ordered so that each can depend on itself and earlier switches only. Keep the update rules fixed, the outside values constant after the mark and the connections free of uncounted memory. Each additional switch can keep the eventual period of the preceding switches or double it. Starting from one, that gives 1, 2, 4, 8 and so on. None can sustain a pulse every third step, or the complementary pattern needed here. A longer chain can remember a particular finite example. The result concerns continuing indefinitely. The <a href="#return">proof</a> also gives a pair of finite histories for each proposed size.</p>
+<p>The limit is specific to the permitted organisation of memory. One three-state device can do this. An external three-step rhythm would supply the relevant difference directly.</p>
+<p>Two cautions arose in the actual comparisons.</p>
+<ul>
+<li>On these histories changing A's seventh transmission had no effect on what B subsequently returned. Changing the return could affect A. A response to a return on its own would have been poor evidence that this particular earlier message mattered.</li>
+<li>We let the surface miss an advance without changing any of the readings. The same response could now be wrong about the physical position. The Adas had no independent access to that advance. An account of how they use the mark leaves the accuracy of its physical interpretation conditional.</li>
+</ul>
+<p><a href="#ref7">Altered delivery</a><sup>7</sup> · <a href="#ref8">Missed advance and rival rules</a><sup>8</sup></p>
+<h2 id="part7">7. Can the second Ada be doing more than sending a copy back?</h2>
+<p>The third pair makes the transfer particularly clear. Begin with 00111 or 01101. Continue both with a low, then a high.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>First past</th>
+<th>Second past</th>
+<th>Where does the difference remain?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>After five</td>
+<td>11</td>
+<td>01</td>
+<td>A only</td>
+</tr>
+<tr class="even">
+<td>After the common low</td>
+<td>10</td>
+<td>11</td>
+<td>B only</td>
+</tr>
+<tr class="odd">
+<td>After the common high</td>
+<td>01</td>
+<td>11</td>
+<td>A only</td>
+</tr>
+<tr class="even">
+<td>Next read after disconnection</td>
+<td>Left</td>
+<td>Right</td>
+<td>A acts on it</td>
+</tr>
+</tbody>
+</table></div>
+<p>When they worked apart, both switches were high at the end of either five-contact past. Joining then could not produce this result. In the linked pair the first difference passed through B. We changed the outward delivery and the return separately. Restoring the original reply removed the effect of altering A's outward message on A's later act.</p>
+<p>There is a further control. After 01011 the pair has reached 10. Compare this with 11 after 00111. A sends exactly the same high on the next contact. B is in a different condition when that high arrives. Its return is different. A's later act changes. <strong>What B had retained mattered to what it did with A's message.</strong></p>
+<p>The rule is less familiar. Until a high occurs take the left. Thereafter consider how many lows have occurred since the first high and how many consecutive highs end the sequence. When both counts are odd take the left, otherwise the right. The two switches implement this without storing the counts. We arrived at this description by examining a candidate mechanism. We cannot use its fit as independent evidence of why an agent might acquire such an operation.</p>
+<p>For this whole sequence of acts, four situations have to be kept distinct. Two switches have exactly four joint settings. We can therefore ask whether <em>any</em> way of assigning the four situations to the four settings would let either new switch setting be calculated from only one old switch and the current mark. There are just three ways a switch can divide four situations into two pairs. Each leads to incompatible demands. This holds even if the current mark can determine which one old switch is consulted. We also checked all 4,608 combinations of earlier and later assignments, target switch and choice of an old switch for each mark.</p>
+<p>With only those two bits of lasting memory, each update needs both earlier bits somewhere in its calculation across the full range of inputs. This says nothing about which particular part performs that calculation. A four-state solo device suffices. Additional memory permits a one-way construction too.</p>
+<p><a href="#return">The four necessary situations</a> · <a href="#ref9">Changes to the transmitted levels</a><sup>9</sup> · <a href="#ref10">All assignments</a><sup>10</sup></p>
+<h2 id="part8">8. Did the first apparatus supply the occasion for a reply?</h2>
+<p>Yes. It let each Ada receive the other's <strong>old</strong> setting on the same contact. Merely evaluating one rule first made no difference. Allowing the second to see a newly written bit could change A's very next use. Even the first high in the first apparatus could leave 01 in place of 11.</p>
+<p>We therefore <a href="#later">specified a further comparison</a>. We ran two separate programs in the <a href="#ref11">earlier Ada interpreter</a><sup>11</sup>. Each gets its own copy of the outside readings in order. Each sends one old bit per contact. Either the message or the outside readings can arrive first. A can be reading the next contact while B has yet to finish the previous one. No shared clock tells them which message to use.</p>
+<p>On all eight principal histories we checked every permitted order of outside offers and successful program steps. We checked each emitted level before combining cases with exactly the same future. The levels and completed memories agreed throughout with the first implementation. Intervening on actual waiting messages also reproduced the effects in sections 3 and 7.</p>
+<p>We supplied an important relation. Each incoming message is delivered exactly once and in order. B's sixth message from A is consequently the one A sent on its sixth outside contact. Neither has to work out that correspondence. The programs have temporary storage during receipt and there can be two waiting messages. The one-bit description applies to each program after both have finished and all messages have been consumed. The interpreter uses the whole incoming triple to look up a pulse. Only the first implementation separately records which operand was fetched.</p>
+<h3>Remove one transmission</h3>
+<p>Use the third pair. Suppress just A's sixth transmission and let A continue. A sends its seventh bit. B uses it while finishing its <strong>sixth</strong> contact. No signal says the earlier transmission went missing. Give both the same full sequence of eight contacts, ending in 010 after each of the five-contact pasts.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>First five marks</th>
+<th>First substitute used by B</th>
+<th>When does the received value first differ?</th>
+<th>First changed pulse</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>00111</td>
+<td>Seventh for sixth</td>
+<td>B's seventh contact</td>
+<td>None through eight</td>
+</tr>
+<tr class="even">
+<td>01101</td>
+<td>Seventh for sixth</td>
+<td>B's sixth contact</td>
+<td>B at seven, then A at eight</td>
+</tr>
+</tbody>
+</table></div>
+<p>For 00111 the substitute at six had exactly the expected value. At seven it had the wrong value. I initially expected that second change to affect B's eighth pulse as well. That extra expectation failed in the first check. With B low and a high arriving, either message raises B. The incoming value changed and the next act stayed the same.</p>
+<p>For 01101 the substitute at six changed B's stored bit. Its pulse at seven changed. Its changed return reached A, which gave a low pulse at eight where it would have given a high one. Restoring the transmission on a fresh run restored the original acts. We attempted the same sequence of steps with and without the missing transmission. At seven, B took the peer message first with reliable delivery and the outside reading first after loss. Either local order gives the same update for the same inputs. A different machine might retain the order. These examples do not establish which losses could be detected generally. In both runs with loss B is still waiting to finish its eighth contact. In neither run is there a moment with both finished at seven and ready for eight.</p>
+<p>This separates three events. A recipient can use a message from a different occasion. The <strong>value</strong> it takes can change later. The <strong>act</strong> can change later still, or never change during the period examined. A pulse record alone can miss the first two.</p>
+<p><a href="#ref12">All progress orders</a><sup>12</sup> · <a href="#ref13">Actual deliveries, interventions and the outstanding contact</a><sup>13</sup></p>
+<h2 id="part9">9. What does this change for our theory?</h2>
+<p>We have been asking what has to survive sensing for a distinction to become available later. There is a question to add. <strong>Available to whom, and with which other processes already active while that experience was occurring?</strong></p>
+<p>Suppose we describe a part by recording everything it can do on its own, over every possible outside history. We might reasonably conclude that A and B can replace each other. They agree on all those histories. In our comparisons the one local difference occurs only when a partner sends a high. Substituting a copy can change the outcome of the entire arrangement.</p>
+<p>This matters for building Ada out of parts. A list of what each part detects in isolation need not tell us which differences the assembled machine can preserve. A part can affect what another part retains before either has any later use for it. We would have to describe the effect of possible incoming activity from other parts too. Two recipients that really do agree in every transmitted level and act under every permitted incoming sequence can replace each other under this wiring. A first discrepancy would require an earlier difference somewhere.</p>
+<h3>Which contributions can we actually attribute?</h3>
+<ul>
+<li><strong>Supplied.</strong> We selected the bounded inputs, the grouping into contacts, the initial settings, the local rules, the translation from switch to read, the wires and their delivery conditions. The ability to respond differently to a partner was built in.</li>
+<li><strong>Formed and used during the activity.</strong> The recipients took particular readings, changed private settings, passed levels to one another and used the results when fresh values arrived. The particular settings depended on the history. The first apparatus continued to use them when the connection was gone.</li>
+<li><strong>Put into words afterwards or derived separately.</strong> We described successive highs, positions, counts, alternatives, mistakes and the limits of possible redesigns. The mathematical descriptions do not show that an Ada represented those descriptions, discovered a rule or recognised a mistake.</li>
+</ul>
+<p>Within our earlier distinction, sensing gave access to the readings. The automatic registrations let particular differences have further effects. Their continuing organisation altered what could be taken up on later contacts. These functions can be connected in both directions. The result gives us a reason to study that interaction without assigning a question or a justification to a perceptual process. It does not by itself settle the boundary between observation and perception, or whether the whole arrangement should count as one individual or two.</p>
+<p>A connection can preserve a difference that arrived. If the whole outside sequence was identical across two circumstances and no other difference reaches the system, the same deterministic pair cannot tell which circumstance occurred. If two actual pasts have already left <em>everything accessible</em> the same, connecting the recipients at that point cannot recover the past either. An independent later disclosure can change that conclusion.</p>
+<h3>Where I would go next</h3>
+<p>Return to <a href="#ref14">the earlier problem of order between inlets</a><sup>14</sup>. The new result gives us a reason to sharpen it. Which difference must get from one process to another <strong>before</strong> an incoming reading is used, if mere order of arrival no longer identifies the relevant earlier contact?</p>
+<p>We now have a case in which the message comes from the wrong contact, its value agrees and ordinary activity continues. We can start by asking whether any difference available to the recipient at that point could have made it react differently. Establish that limit before designing a response to loss. We have not established that these receivers can discover or criticise their own assumptions.</p>
+<p><a href="#records">Research record and guide to reproduction</a> · <a href="#survive">General comparison for any number of recipients</a></p>
+</article><article id="survive"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">What survives</div><h2 class="title">What a partner can change about the same past</h2><p>30 December 2026 · <a href="#question">The question</a> · <a href="#ref15">Earlier condition on retention</a><sup>15</sup> · <a href="#ref16">Communication and a later act</a><sup>16</sup></p>
+<h3>One question with three answers</h3>
+<p>If two different outside circumstances give exactly the same whole sequence of readings, can connecting two recipients of that sequence tell them which circumstance occurred? <strong>No</strong> in the deterministic setting here. Give them the same initial conditions, no other access and the same processing and delivery opportunities. Induct on each step. A message produced inside the pair cannot be the first effect of a difference that never reached either of them.</p>
+<p>If two <strong>different</strong> sequences left both recipients in the same respective conditions, can we now join them and recover which sequence occurred? <strong>No</strong>, with no earlier effect left in transit, in a display, in the environment they can consult or anywhere else available to them. The argument starts at the join. A later independent disclosure could supply the difference again.</p>
+<p>Suppose instead they can affect one another <strong>during</strong> those sequences. Can a distinction that both lose in isolation affect a later act by one of them, even after disconnection? <strong>Yes</strong>, as a mathematical construction. The two stores below hold one bit apiece. Their ordinary isolated behaviour agrees throughout every input stream. An experiment can examine whether a particular realization actually uses the proposed path.</p>
+<p>An unrestricted single machine can simulate both and their communications. A proof of what these two can do together cannot prove that two individuals are indispensable for perceiving something.</p>
+<h3>A general way to recognize the difference</h3>
+<p>Choose the time at which access to the past ends. For every permitted past write down two things.</p>
+<ol type="1">
+<li>What would remain available if all recipients ran <strong>separately</strong>. Include their complete usable states. Imagine granting a later reader the entire collection.</li>
+<li>What the connected construction would do after that time for every allowed common continuation. Name the act, recipient and whether the links stay.</li>
+</ol>
+<p>Assume fixed deterministic machines, a common menu of continuations and no other earlier differences available. An unrestricted reader of the first record, with access to the same future, can reproduce the second behaviour exactly <strong>if and only if</strong> any two pasts that give the same first record agree on all those later acts. Necessity follows by identical inputs. For sufficiency, for each attainable record pick one past giving it and continue from the corresponding connected state. Any representative gives the required acts. This is a sufficiency of information. If the finite table of attainable records and representatives is given, this selection is effective. The proof gives no actual recipient permission to consult the collection.</p>
+<p>Here is an effective test with no arbitrary time limit. Assume an explicit finite set of input letters, finite deterministic machines that complete every step, and all finite pasts and continuations allowed, as in our first apparatus. Follow the reachable triples of the two solo states and the connected state under every common outside letter. Group them by the first two states. Compare the connected states within each group by giving them the same further letter, checking the act and continuing from their successor pair. If no unequal act occurs before every reachable pair has been processed, no continuation separates them. The rule after the cut can include removing both wires. Store any scheduling phase that can affect a step. This extends to any finite number of recipients.</p>
+<p>Restrictions on pasts and on the common continuations can also be handled if supplied by finite transition tables. Track the permission state alongside the machine states in each search. Select only allowed pasts at the cut, and only steps on permitted continuations afterwards. Do not give the examiner's permission state to the reader. If a step could be the beginning of a longer permitted continuation, a discrepancy on it matters even when the step cannot end one. For a finite table we can find such states by working back from all allowed endings.</p>
+<p>A correction after review of c62cb26 concerns the difference between checking one proposed history and searching all permissible histories. Finite recipients by themselves are insufficient for the latter. In the successive-high example below, permit any number k of leading lows alone or followed by one high. Permit those k lows followed by 10 as well just when a given calculation has stopped within k steps. This is a terminating test on each past. Leave every continuation available. If the calculation never stops, the two isolated settings determine the connected ones. If it stops by k, compare k lows followed by 10 with k+1 lows followed by 1. Both isolated records are 11. The connected states are 00 and 11 and A's immediate acts can differ. A uniform procedure for this comparison given only arbitrary terminating membership tests would thus decide whether any calculation stops. The information criterion still applies. No such restriction was used in the trials.</p>
+<p>One disagreement within a group refutes reproduction by <strong>any</strong> such reader. A distinction might be present only across the two connected stores. It might reach one of them. It might also reach an act which actually uses it. None of this establishes that the partner needed a particular operation.</p>
+<h3>What counts as one of these Adas?</h3>
+<p>Here each Ada is a minimal continuing perceptual receiver. Each has its own registration, memory, use and outlet. Each can run for any number of contacts on its own. We provide no language, learner, independent interests or capacity for criticism. Calling them A and B fixes where we look for a contribution. It does not decide where one individual ends and another begins.</p>
+<p>Every outside contact supplies the same three levels to both recipients, even when they work apart.</p>
+<ul>
+<li>A mark x, high or low, written 1 or 0. Low is a delivered reading. Silence causes no step.</li>
+<li>A fresh value on the left and another on the right. These can vary independently of each other and of every mark.</li>
+</ul>
+<p>The old private bit directs <strong>one</strong> of the current values to the receiver's pulse outlet, left for 0 and right for 1. The selected value controls whether a pulse occurs. Neither the branch nor the pulse is stored or fed back. The act has no access to the peer. It occurs on every contact.</p>
+<p>Independently of this act each recipient registers the current mark, its old bit and, when connected, the other's old bit. An unconnected inlet reads 0. Both updates take effect before the next contact. The connections just expose the old levels. They have no private state, buffering across steps, comparison or timing code. There is a common succession of contacts and a supplied rule for when old levels are sampled. No receiver gets an index, age or position in a cycle. A missed mark, a different delivery order or access to a new instead of an old bit changes the problem.</p>
+<p>All bits start low. We use different pairs of rules for different jobs. Within each pair only one row of the two local tables differs. Nothing selects between jobs for Ada.</p>
+<h3>A first use. Has there been an uninterrupted pair of highs?</h3>
+<p>Use the right reading while the last mark was high. Keep that route available through later lows if two successive highs have occurred at any time. Start on the left. Just after a low, which route is required depends exactly on whether two highs ever occurred in succession. The distinction concerns adjacency in the delivered stream, even if the sensor could have missed an outside interruption.</p>
+<p>Here s is the recipient's own old bit. Neither receiver gets the required answer.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Other bit</th>
+<th>A writes</th>
+<th>B writes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0 or absent</td>
+<td>1 if s or x is high</td>
+<td>1 if s or x is high</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>1 if s and x are high</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>The only disagreement is when both old bits and the mark are high. Alone, each retains whether a high has ever arrived. In the connected case the only reachable pairs, written A first, are as follows.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Past</th>
+<th>Pair now</th>
+<th>Low next</th>
+<th>High next</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No adjacent highs, last low or empty</td>
+<td>00</td>
+<td>00</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>No adjacent highs, last high</td>
+<td>11</td>
+<td>00</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>Adjacent highs have occurred</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p>The descriptions hold initially. Each column preserves them, which proves the requirement for every finite history. The two recipients can each store two states, and together they use three of their four possible combinations.</p>
+<h4>The very same loss in both</h4>
+<p>Give each either <strong>1 0 0 1 1 0</strong> or <strong>1 0 1 0 1 0</strong>. There are three highs and three lows in each. All isolated stores become high at the first contact and stay there. Even an entire record of their isolated stored bits agrees. A recording of the marks themselves would of course distinguish the histories. We withhold such a record from later operations.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>After contact</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 0 0 1 1 0</td>
+<td>11</td>
+<td>00</td>
+<td>00</td>
+<td>11</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>1 0 1 0 1 0</td>
+<td>11</td>
+<td>00</td>
+<td>11</td>
+<td>00</td>
+<td>11</td>
+<td>00</td>
+</tr>
+</tbody>
+</table></div>
+<p>At contact five A passes 1 in the first case and 0 in the second. B receives a high in both. Here B's new bit is the opposite of A's old bit, whatever B had stored. A itself becomes high in both. At six the only surviving difference is arriving from B. In the first case A stays high. In the second it falls. B becomes low in both. Cut the wires. Give both recipients the same new readings. A should take the right reading after the first history and the left after the second.</p>
+<p>The two histories also agree at each stage of either fixed one-way pair across the two histories. With A alone driving B, after the first two marks the pair is 10 and remains there. With B alone driving A it is 01 and remains there. Two copies of A and two copies of B each end at 00 on both histories. This comparison depends on equal starts, symmetric wiring for copies and simultaneous access to old values.</p>
+<h4>How much is owed to two-way contact?</h4>
+<p>Three conditions are required even for a redesigned single device. The first condition above needs the opposite current route from the other two. The second and third require different routes after a further low. Three conditions also suffice by that table. One solo bit cannot meet the requirement, though it could easily distinguish the two displayed strings under another rule.</p>
+<p>Give a redesigned one-way pair one bit each. Require that at <strong>any</strong> boundary A can act by its own bit alone on the fresh values, even if both links are removed then. A cannot be the isolated upstream unit. Suppose B is upstream. In the second and third conditions A is high in both, so B must use different bits to tell these conditions apart. Every occurrence of each therefore has its particular B bit. A high takes both conditions to the third, forcing B's independent update on a high to take both old bits to that one bit. But a high from the first condition has to produce the second, a contradiction. This uses the whole routing requirement, including the provisional act after one high.</p>
+<p>Make either of two changes and the conclusion changes.</p>
+<ol type="1">
+<li>Let B keep the last mark. Let A keep whether a high has ever arrived when B was already high. If the act may read <strong>both</strong> bits, taking right when either is high works with one-way contact alone. If only the uses after a low matter, A alone already suffices for the final read in this design.</li>
+<li>Keep the private act but let a simple delay send A's previous bit back. With old bits a and b, set B's new bit to a and A's to “high now or both old bits high”. This works. Until two consecutive highs, A is the latest mark and B the preceding one. Two successive highs make both bits high permanently.</li>
+</ol>
+<p>The original return can have a causal role even though a delay with a different rule at A could do the job. The delay still counts as storage. A claim that each unit <strong>must</strong> use both old bits requires a stronger example.</p>
+<p><a href="#return">Two stronger limits and their proofs</a></p>
+<h3>Further deductions after the trials</h3>
+<p>These are consequences of the rules, added after <a href="#ref17">the saved executions</a><sup>17</sup>. They were not separate predictions.</p>
+<p><strong>The gain has a converse here.</strong> Compare 00 with 10. Apart the stores end at 00 and 11. Together they end at 00 and 00. Now compare 10 with 11. Apart both end at 11. Together they end at 00 and 10. At the next private act use left 0, right 1. In the first comparison only the isolated A distinguishes the pasts. In the second only the connected A does. Neither record reproduces the other for all pasts. If a later contact disclosed the original marks again the premise about available records would change.</p>
+<p><strong>A different rule is unnecessary for some gains.</strong> Take two copies of B. After 10 together they end at 00, after 01 at 11. Both pasts leave each isolated B high. In effect the linked copies are two instances of one binary memory with a changed update. This is why we also require a job which a single bit with an arbitrary new rule cannot meet. With equal starts, identical rules, identical outside inputs and symmetric access to one another's old bit, equality persists at every step. Replacing both stores by one and feeding its old value to both arguments preserves all their acts. The two-copy system can still behave differently from either isolated receiver, which has 0 on its second argument.</p>
+<p>A related test works for many recipients. Group together units with the same initial state, local rule, outside contacts and ordered list of <strong>source groups</strong> supplying their inputs. Require this to hold for all permitted outside histories in the comparison, with transmission of old values and no further memory. Write down any proposed grouping and check those conditions. By induction all members of each group stay equal. One representative per group reproduces all their acts. Distinct roles can arise from different connections even when the local rules agree. Failure to meet this sufficient condition does not prove that every resulting state is used.</p>
+<p><strong>What if all possible interactions were indistinguishable too?</strong> Imagine replacing a recipient by another that sends exactly the same messages and acts after every allowed input history, including every possible sequence of incoming partner levels. With the same outside history, fixed initial preparation and stepwise old-value wiring, the replacements agree by induction. There could be no first different output. Interchangeability in isolation tests only histories with the absent input. Our two recipients agree on all of those. The one different entry lies outside that set.</p>
+</article><article id="return"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">When a return is needed</div><h2 class="title">When can a return do something a one-way connection cannot?</h2><p>30 December 2026 · <a href="#survive">Shared definitions and first example</a> · <a href="#question">The question</a></p>
+<p>In both examples each recipient gets the same mark and fresh left and right levels on each contact. Its private old bit alone directs one of those levels to its pulse outlet. A zero directs the left. Independently the two recipients update from the old bits and the mark. Unless specified the rules are fixed. A missing partner supplies a zero. Each starts at zero. We examine A's act. The paired descriptions below are ours. Neither machine can read a pair of states at its pulse outlet.</p>
+<h3>1. Has the same position come round again?</h3>
+<p>Imagine a surface presenting three positions in turn. It advances exactly one step per reading. There are no names on the positions. A high marks the currently presented position for future reference, replacing any earlier reference. At each subsequent contact use the left value if this is the marked position again and the right one otherwise. If this contact is also high, use the <strong>previous</strong> reference before marking the present position. Before the first mark either use is acceptable.</p>
+<p>The mathematically required left uses occur 3, 6, 9, … steps after the most recent earlier high. The length three is a designer's premise. This is a possible physical interpretation of an input law. We work entirely with symbolic readings.</p>
+<p>On a high both write 1. On a low A writes 1 when the two old bits agree. B writes 1 when both old bits are low. Otherwise each writes 0. These two rules differ only on a low with both stores high. With an absent partner each always toggles on low and sets on high.</p>
+<p>A high puts the pair at 11. Consecutive lows take it through</p>
+<pre><code>11 → 10 → 00 → 11 → …</code></pre>
+<p>A's own bit is low precisely after 2, 5, 8, … such lows. The <strong>next</strong> use is therefore left at exactly the required contacts. This proves the law across arbitrary renewals. We can replace B by a delay <strong>that also clears on a mark</strong>, given a different rule at A. On a mark write 10. On lows let A write 0 just when both were high and let B copy A. Then 10 → 11 → 01 → 10 gives the same required A bits. A central device with three states also suffices. It needs three, since any two phases make different demands within the next three steps.</p>
+<h4>What a strict delay cannot do</h4>
+<p>If B must copy the old A bit even on high, histories 10 and 11 have to leave the same pair 11. A has to be high just after the first mark and after either possible second step. B has copied the first high. One more low now requires opposite next acts. The reading after 100 is at the marked place. The reading after 110 is not. This defeats even an arbitrary fixed recoding of A alone. The reset above is essential to that particular rival.</p>
+<p>There is also a simpler rival to the original mechanism. On <strong>every</strong> ordinarily reachable pair 00, 11, 10, B could write the opposite of A on a low, and 1 on a high, ignoring its own bit. The missing state 01 makes this tempting reading of the mechanism testable. In state 11, deliver a 0 in place of A's outgoing 1 to B for one low. The specified B writes 0 while the rival writes 1. With normal links on the next low, A should receive the difference. The edited input at B need not describe the actual outside situation.</p>
+<h4>How far could a one-way explanation go?</h4>
+<p>Allow any finite number n ≥ 1 of independently updated binary stores. Each can be influenced by itself and earlier stores in a fixed ordering, directly or indirectly. The stores may use different, arbitrary fixed rules. The external input, including <strong>both fresh levels</strong>, repeats one fixed block. There is no other source of variation. If the schedule has phases they must repeat with that block or count towards the state. Wires carry no information from one block to another except through the counted bits. A final reader may examine the entire state.</p>
+<p><strong>The eventual period in blocks is a power of two.</strong> Composing steps for one block retains the same order of dependence. Suppose the first few bits have settled into a cycle of length p after t blocks. Follow the next bit once every p blocks. From a fixed phase it sees the same function of one bit every time. That function is constant, identity or reversal. A constant makes the extended record periodic within p more blocks. Identity or reversal requires no additional settling and preserves or doubles the period. Start with p = 1 and t = 0 for the empty collection.</p>
+<p>More precisely, if the period after n bits is 2^k, then t ≤ (n−k)2^k. At most n−k additions could have increased t, each by at most the final period. Consequently t ≤ 2^(n−1), since j ≤ 2^(j−1) for positive integers j. The value 0 for j = 0 is harmless. To reach the first bound, count with k bits through their 2^k states. Start at zero. Whenever the counter wraps, shift a one into a chain of n−k bits initially all low. Faster counter bits come first in the order. For k = 0 shift at every step. The last initial low disappears after exactly (n−k)2^k blocks.</p>
+<p>Thus <strong>no fixed finite collection of such one-way binary stores</strong> can keep giving A's required act forever, even with an unrestricted final reading of the stores. After a mark give only lows, constantly offering 0 on the left and 1 on the right. The required pulses have least period three. Any period of the whole state must also be a period of the later pulses. No power of two is a multiple of three. A changing clock input, a counter of three with its own internal feedback or a change of permitted storage alters the result.</p>
+<h4>A finite pair that defeats <em>every</em> two-bit one-way redesign</h4>
+<p>Write F for the effect of a low with fixed levels. With two bits any ordered construction satisfies F² = F⁶ as maps, since the transient lasts at most two steps and the eventual period divides four. Therefore these pasts leave <strong>the same complete state</strong> in every such construction. The levels are constant throughout.</p>
+<pre><code>00 1 000000
+000000 1 00</code></pre>
+<p>The two possible runs of lows have identical effects on either side of the mark, whatever the high does. In our reciprocal pair the final states are 11 and 00. Disconnect both and offer a new left zero and right one. A's pulse differs. This is stronger than a failure of the particular cut wires.</p>
+<p>There is such a pair for every n ≥ 1. Put m = 2^(n−1) and exchange runs of m and m + 2^n lows on either side of a single high. Both run lengths reach the periodic part in any n-bit ordered construction and differ by a multiple of its period. The second length equals 3m. In the reciprocal device it leaves 11. The first leaves either 10 or 00. If A's bit agrees after these histories, append one low before disconnection. The states 10 and 11 then become 00 and 10. This separates the next act. The histories here depend on n. A long enough chain can store the entirety of any <strong>fixed</strong> finite input.</p>
+<h4>Where must a cycle be?</h4>
+<p>Group the stores that can affect one another through directed paths. Order these groups from earlier to later influence. Consider only those with paths to the act. Measure least eventual periods <strong>in whole input blocks</strong>, at a fixed phase within each. A three-contact input could itself supply a three-contact output rhythm. A group of s binary stores, sampled once per settled period of all earlier groups, follows one deterministic map on at most 2^s states. Its eventual cycle multiplies that earlier period by a factor at most 2^s. Thus a prime divisor r of the least eventual period of the act requires a group in this past with 2^s ≥ r. No particular last reader need lie in the group. With arbitrary rules and full access within a group that many states suffice for a cycle of length r. Single-store self-dependence is allowed throughout. This is a statement about the counted realization, not a new principle of perception.</p>
+<h3>2. Could the partner always be a delay?</h3>
+<p>If we change A's rule, the first example permits a strict delay. The second permits a delay that clears on a high. The following construction distinguishes two recipients that each need information about <strong>both</strong> old states from a device that only copies a signal back, even with an arbitrary rule at the other end.</p>
+<p>Here the local mechanism suggested the description of the job. We give that origin explicitly. This is a mathematical example of what is possible. It provides no independent evidence that a learner would encounter or invent such a job.</p>
+<h4>A distinction in the order of contacts</h4>
+<p>Use the left value until a high has occurred. After the first high, two counts describe the past.</p>
+<ul>
+<li>How many low readings have occurred since the first high?</li>
+<li>How many highs come consecutively at the very end, possibly none?</li>
+</ul>
+<p>When <strong>both counts are odd</strong>, direct the next left value. Otherwise direct the right. Neither Ada receives a count. The distinction is operational even when the selected values happen to coincide. An outside requirement could prescribe just the pulse for every permitted pair of levels. Levels 0 and 1 expose the full route.</p>
+<p>With an absent or low partner both rules retain the old bit on a low and reverse it on a high. When the partner is high A sets its bit high. B does the same except when its own bit is already high and the new mark is low. B then clears it. Again the two local tables differ on a single row and the isolated recipients cannot be told apart by any isolated stream.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Meaning after receipt</th>
+<th>Pair</th>
+<th>Low next</th>
+<th>High next</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>No high yet</td>
+<td>00</td>
+<td>00</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>Even low count after first high</td>
+<td>11</td>
+<td>10</td>
+<td>11</td>
+</tr>
+<tr class="odd">
+<td>Odd low count, even final run</td>
+<td>10</td>
+<td>11</td>
+<td>01</td>
+</tr>
+<tr class="even">
+<td>Odd low count, odd final run</td>
+<td>01</td>
+<td>11</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p>Apply the two rules to get each column. A low ends a run and, after the first high, reverses the parity of the low count. A high changes the parity of the run, which affects the act only in the odd low condition. Thus the four descriptions are preserved. A's old bit directs exactly the required act for any next contact.</p>
+<h4>One contribution travels out and comes back</h4>
+<p>These four histories all have three highs. The third and fourth rows control for copying a fixed input and for ignoring B's own state.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>First five</th>
+<th>Pair there</th>
+<th>After another 0</th>
+<th>Then another 1</th>
+<th>A at next contact</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>00111</td>
+<td>11</td>
+<td>10</td>
+<td>01</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>01101</td>
+<td>01</td>
+<td>11</td>
+<td>11</td>
+<td>Right</td>
+</tr>
+<tr class="odd">
+<td>11001</td>
+<td>11</td>
+<td>10</td>
+<td>01</td>
+<td>Left</td>
+</tr>
+<tr class="even">
+<td>01011</td>
+<td>10</td>
+<td>11</td>
+<td>11</td>
+<td>Right</td>
+</tr>
+</tbody>
+</table></div>
+<p>At the first cut the two isolated bits are both 1 for all four rows. The two identical pairs should each be 11 and the two one-way cases individually constant across these pasts. Joining the isolated machines then is too late.</p>
+<p>In the first two rows the difference is entirely in A, then entirely in B, then entirely in A again. On the common low, let d be the value arriving from A. B's own old bit is 1. The pair becomes (1, 1−d). On the common high let r be the value arriving back from B. The pair becomes (r,1), whatever d was. Normally r = 1−d. Fixing that return should make the earlier transmission irrelevant to the next use. The fourth history holds A's first contribution at 1 but changes B's old state. The return now changes. The different positions in rows one and two are 2 and 4. In rows two and three they are 1 and 3. No recoding of a single fixed earlier input position can serve both distinctions.</p>
+<h4>What can be proved about every implementation of this job?</h4>
+<p>The four conditions are necessary. They can occur at the same length three after 000, 011, 110, 101, respectively. At every greater length we can insert leading lows. Different A bits already require different acts on appropriate fresh values. For 00 versus 01 give a further low, then a distinguishing pair of values. For 10 versus 11 give a high, then the distinguishing values. In each case the first differing act follows from the table. We can hold the offered levels fixed at left 0 and right 1 throughout.</p>
+<p>Any pair of binary stores without other persistent state must therefore encode these four conditions bijectively at every length from three on. Each old bit groups the four conditions into two pairs. A successor bit does the same at the next length. Suppose we could calculate one successor from just one old bit and the present mark. For that mark the two members of each old pair have to go to states that agree on the successor bit.</p>
+<p>There are only three ways to divide four states into two pairs.</p>
+<ol type="1">
+<li>Group by the first column of bits in the table, {00,01} and {10,11}. On a low the two images are {00,11} and {11,10}. The common 11 would force three states into one new pair.</li>
+<li>Group by the second bit, {00,10} and {01,11}. On a low the same two images result.</li>
+<li>Group {00,11} and {01,10}. A low requires 00 and 10 together at the next length. A high requires 10 and 01 together there. These requirements are incompatible.</li>
+</ol>
+<p>Even selecting which old bit to use by the incoming mark alone fails. On a high either of the first two groupings forces 11 together with 10 and 01. Only the third grouping remains possible for either mark, and its two requirements contradict each other. The coding at the next length cannot depend on the preceding mark unless the necessary dependence is itself stored or made available.</p>
+<p>So <strong>each successor must depend on both previous stores over the allowed inputs</strong>. This excludes a one-way pair and an echo, even one allowed to transform an old signal according to the current mark. It concerns the dependence of the whole update. A physical box might receive a combination made elsewhere. The proof cannot locate a particular gate. For a fixed length, access to the length alone does not help here. The argument already applies to the transitions from lengths three to four and to distinguishing continuations through length six.</p>
+<p>A single four-state receiver still suffices. With extra memory even one-way communication suffices. Let an upstream flag remember if a high has ever occurred. A has three conditions for the last three rows. Start A in the last, directing left. Before the flag is set it holds there on lows and moves to the second row at the first high. Thereafter A can use the last three rows alone.</p>
+<p>This is a finite example of testing whether a transition can be divided between memories. In general, when all the available bit patterns are needed, try each assignment of the required conditions to them. A proposed set of inputs to a bit suffices exactly when any two conditions agreeing on those inputs give the same next value of that bit for the same fresh contact. Apply the same check to the act. The condition is necessary by equality of arguments and sufficient by filling in the corresponding local tables. If there are spare patterns, more than one pattern may realize a condition. Requiring a single assignment per condition can then be too restrictive.</p>
+<h3>Further deduction about equal rules and unequal starts</h3>
+<p>After the trials I considered whether two <strong>identical</strong> binary recipients in the position example might only need different initial bits. Keep reciprocal old-value wiring, equal outside inputs, no other state and the same local rule at both ends. Let F be the effect of the repeated low at the fixed levels. Exchanging the two bits before applying F has exactly the same effect as exchanging them afterwards.</p>
+<p>The equal pairs 00 and 11 must therefore remain within that set. On those two states any map enters a period of one or two within one step. For the two unequal pairs 01 and 10 there are only two cases. Both enter the equal set at the first step, or their images are distinct unequal pairs and F permutes the two. From <strong>any</strong> initial pair, therefore, F² = F⁶. This holds even for equal rules designed expressly for this comparison.</p>
+<p>It follows that the two nine-contact position histories also defeat every such identical pair, however it was initialized in common across the two histories. Recall that each low run is either two or six. The two runs can exchange places around any fixed high update. In this wiring at least one local entry must differ, and the example needs only one. An asymmetric wire, an extra stage of memory, receiving the new level instead of the old or an outside indication of phase changes the problem.</p>
+</article><article id="records"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Experiments</div><h2 class="title">Two Adas given the very same readings</h2><p>30 December 2026 · <a href="#report">Report</a> · <a href="#question">Question</a> · <a href="#plans">Predictions</a> · <a href="#later">Separate delivery</a></p>
+<h3>Start with one read</h3>
+<p>Open <a href="#ref18">the saved contacts</a><sup>18</sup> at <code>comparisons → adjacent → modes → both</code>. The two entries give 100110 and 101010. In each, inspect the fifth and sixth entries of <code>steps</code>. After five the stores are 10 and 11. A is high in both. B's level reaches A on the next mark, a low. With the links then cut the <code>fresh</code> records show RL and LL. A fetched the right operand in the first history and the left in the second. Compare <code>apart</code>, <code>AtoB</code>, <code>BtoA</code>, <code>AA</code> and <code>BB</code>. None of those preparations separates the two histories at the final cut.</p>
+<p>The first letter or digit in each pair is A's, the second B's. The letters in <code>fetched</code> are indexes actually accessed. Pulse digits are values, including 0 when no pulse occurs. In <code>incoming</code> the first digit is what A receives from B. A missing connection supplies 0. The two outside levels can vary independently. The principal histories use 0 on the left and 1 on the right.</p>
+<p>The <a href="#survive">first argument</a> defines the comparison for any number of recipients. The <a href="#return">second argument</a> sets out what a redesign could accomplish. The chronological order was question at 8c1e0d4, strengthened comparison at c9b2762, rules and predictions at d19d74d with amendments through 83f1db8, first records at 6e5e7a0, further proposal at fa7c48e with scope at 40a1fed, then separate delivery at b4675dc. The later deductions on gains and losses and on unequal starts are labelled in the papers. The third job arose from a candidate mechanism. It was described before execution, after working out the transitions.</p>
+<h3>What the first recipients could do</h3>
+<p><a href="#ref19">Receiver and wiring</a><sup>19</sup>. Each has its private bit and a fixed table. The row number, starting at zero, reads the three binary digits <strong>incoming partner, own state, current mark</strong> in that order. The pulse operation reads an outside level by the old private bit before the update. Only the examiner gets row numbers and the record of operand access. The construction assumes contact boundaries and the old levels on the two wires.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Procedure</th>
+<th>Record</th>
+<th>What could have gone wrong?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#ref20">Read the laws from the history</a><sup>20</sup></td>
+<td><a href="#ref21">All three requirements</a><sup>21</sup></td>
+<td>A wrong required read, dependence on fresh levels in the update or a change from reversing evaluation order with both old bits held. Includes deliberate violations using a newly written bit.</td>
+</tr>
+<tr class="even">
+<td><a href="#ref22">Compare wiring and joining times</a><sup>22</sup></td>
+<td><a href="#ref23">The eight histories</a><sup>23</sup></td>
+<td>Either isolated record, a single permanent direction or a pair of identical copies could already separate the named pasts. The change of starting time could leave the result invariant.</td>
+</tr>
+<tr class="odd">
+<td><a href="#ref24">Change a delivery or an operand</a><sup>24</sup></td>
+<td><a href="#ref25">Uses and returns</a><sup>25</sup></td>
+<td>An apparently effective outward message could still matter through another path with the return fixed. A pulse could agree with a recomputation while ignoring A's switch.</td>
+</tr>
+<tr class="even">
+<td><a href="#ref26">Search alternative tables</a><sup>26</sup></td>
+<td><a href="#ref27">Exact counts</a><sup>27</sup></td>
+<td>One-way solutions, a second permitted one-row solution or a coding allowing either update to depend on a single old store would narrow the corresponding claims.</td>
+</tr>
+<tr class="odd">
+<td><a href="#ref28">Construct replacements</a><sup>28</sup></td>
+<td><a href="#ref29">Positive controls and failures</a><sup>29</sup></td>
+<td>A simple delay or extra memory can suffice in some cases. An unobserved break in the position law can leave the recipient unchanged.</td>
+</tr>
+<tr class="even">
+<td><a href="#ref30">Compare complete states and continuations</a><sup>30</sup></td>
+<td><a href="#ref31">Earliest separations</a><sup>31</sup></td>
+<td>B may retain a difference after a cut without A being able to use it. Empty suffix means immediately. A null suffix means no continuation of that type separates the acts.</td>
+</tr>
+<tr class="odd">
+<td><a href="#ref32">Compare independent descriptions</a><sup>32</sup></td>
+<td><a href="#ref33">Rules, short cases and altered delivery</a><sup>33</sup></td>
+<td>A handwritten table or description could disagree with the actual receiver. This check connects the independent calculations back to that receiver.</td>
+</tr>
+</tbody>
+</table></div>
+<p>All 1,023 mark strings up to length nine, including the empty one, were checked per job. Before a first position mark there are ten unrestricted final reads in this set. The examiner also followed all reachable pairs of reference condition and receiver state until no new pair occurred. There were 3, 6 and 4 respectively. The eight possible next outside triples at each were checked in both orders. Extending beyond a finite horizon requires the stated reference conditions to be preserved by the transitions. The papers give that argument.</p>
+<p>For each job only one of 64 ordered pairs met the private reading requirement under the fixed absent response and one differing entry when the partner was high. Varying the permitted response or the task changes that question. None of the 4,096 one-way two-bit designs per direction met the whole private requirement in any of the three jobs. Four per direction met the first one with a joint reader. None met the other two that way. The examiner performed these searches. Neither receiver could inspect a rival.</p>
+<h3>Separate progress through the earlier interpreter</h3>
+<p><a href="#ref34">Compiled tables</a><sup>34</sup> use <a href="#ref35">the unmodified interpreter</a><sup>35</sup>. Its file digest appears in <a href="#ref36">the delivery record</a><sup>36</sup>. It is the only earlier executable dependency. Each program has 80 rows on 30 control states. R0 and R1 are the two resting states. The other 28 are temporary. A contact uses four successful steps. The one tape cell stays blank. There can be two letters queued. Across each pair just one commit row differs. A literal pulse is issued by a row reading the full outside triple. The row tests establish the pulse function, without establishing a separate indexed read inside the interpreter.</p>
+<p><a href="#ref37">Delivery procedure</a><sup>37</sup> · <a href="#ref38">Complete record</a><sup>38</sup>. Each individual program was checked on 64 combinations of old bit, partner bit, triple and local order. Every row was used. At drained cuts all eight fresh offers were tested with each delivery order and ordinary operation apart. For the first two histories of the first and third jobs, each of five ways of handling the outward letter was crossed with five treatments of the incoming return, in two local orders. For each target the string records the unaltered value followed by replacements before consumption. A restoration such as 101 is one letter changed twice. Null means no change.</p>
+<p>The loss comparison is under <code>loss</code>. In each case the order of offers and attempted steps from contact six is fixed across reliable, lost and restored runs. Each <code>received</code> entry lists the contact at the recipient, contact at the sender and actual level. Only the examiner records the numbers. One extra expectation in the first run check was false. After 00111 we expected a different eighth B pulse once a wrong level had arrived on its seventh contact. With that particular previous B and mark, either level sets B high. The first wrong source, the first changed value and the first changed act are distinct in the record. B is still waiting at the end of both loss cases.</p>
+<p><a href="#ref39">All progress orders</a><sup>39</sup> · <a href="#ref40">Counts and completed states</a><sup>40</sup>. For each named word at fixed outside levels, allow either recipient to advance whenever enabled and either next outside offer as soon as its recipient has committed the preceding one. Offers append letters. There are no intervening edits, losses or idle steps. Each finite path on a word of length n has 2n offers and 8n successful steps. Each node contains the two positions in the outside streams, both step counts, controls, full ordered queues and visible tape contents. Constant blank cells and fixed wiring are checked by the construction. The examiner checks each pulse, delivery and committed bit on the way. Equal nodes have the same available future. The number of ways of reaching a node is passed to each legal successor and added at merges. This represents all the paths without executing a separate copy of every path. The eight graphs together had 2,406 nodes and 3,868 edges. Each ended at a single drained state for its word. This covers only the specified scheduling rules. The argument for other lengths is in the <a href="#later">delivery proposal</a>.</p>
+<h3>Reproduce the records</h3>
+<p>From the root of the research package, with Python 3.11 or newer and assertions enabled, run</p>
+<pre><code>python3 -ISB tools/replay.py two-adas</code></pre>
+<p>This works on temporary copies offline. It runs the nine procedures linked above and compares each output byte for byte with the matching JSON file. <a href="#ref41">Inventory</a><sup>41</sup> · <a href="#ref42">All experiments</a><sup>42</sup></p>
+</article><article id="question"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Question</div><h2 class="title">Can a partner change what Ada can distinguish?</h2><p>30 December 2026 · Question for examination · Earlier work at 8d1b3bc</p>
+<p>Two independently functioning recipients have the same access to an outside sequence. They differ slightly in what they do with it. If we let them affect one another, can they make a distinction together that neither could have made alone?</p>
+<h3>Why ask now?</h3>
+<p>In <a href="#ref43">the shared switches</a><sup>43</sup> a difference irrelevant to the whole specified future of one part could matter once another reported from the same past. Those parts had different histories of contact. The <a href="#ref44">shutter and arithmetic process</a><sup>44</sup> exchanged effects within one apparatus. Its three ways of reading a reply were tested separately. In <a href="#ref45">the last study</a><sup>45</sup> different recipients received the same early signals, and a relay passed settled places and bits from one to the other. Only the first got the later reports. Its partner failed to use some consequences of the messages it did receive.</p>
+<p>The proposed change removes that difference in access to the world. If allowing a partner changes which part of a common past can matter to a later activity, a description of what one recipient needs to preserve in isolation may omit something essential when building a larger machine. The other live proposal concerns what must pass between inlets for an earlier exclusion to survive. The present question could clarify what it even means to say that two recipients have the same information.</p>
+<h3>Proposed reading and grounds for rejecting it</h3>
+<p>For each outside history, give both recipients the same actual outside readings in the same order, whether alone or together. Allow internal effects from a partner as an addition. Each must operate in isolation. Compare those particular machines, under unchanged local rules, at a specified later use. State exactly what is different inside them. Ask whether the contribution reaches an actual operation, and whether a return from the second to the first matters. The activity is automatic. An outside account of the answer is no instruction to either recipient.</p>
+<p>It would count against this direction if the earlier results already decide it, if the answer follows simply from giving a comparison to the examiner, if a difference in access or a rule of communication supplies the very distinction to be explained, or if no observable consequence separates the proposed capacities. No theory or experiment is selected at this stage.</p>
+<h3>After examining the question</h3>
+<p>The broad existence claim is too easy. On 00 and 10 let each part normally retain only the last bit. A can send a fixed pulse. A constant acknowledgement from B can prevent A's second write. The final operation now uses the first bit. Removing either link spoils that result. Nothing about the outside history had to pass through B. In a different example let A keep the first bit and B keep the second. Neither alone can always tell whether the bits match. Yet no two different histories give the same pair of records. An examiner combining their records could already tell.</p>
+<p>Here is a stronger warning. Even a comparison with isolated and both one-way arrangements can be passed by a small supplied calculation. Start two counters at zero. On each common bit x, A adds x and subtracts B's previous count. B adds 1−x and subtracts A's previous count. Count modulo three and use zero for an absent wire. After 1000 or 0001, separate operation and either one-way connection leave (1,0). Reciprocal operation leaves (1,0) or (0,1). One further zero gives (1,0) or (2,2) in the reciprocal pair. A later gate can use the difference. This does not establish that either of the two local rules was needed or that a general capacity limit has been overcome.</p>
+<p>There is also an impossibility. If two histories have already left both recipients in the very same complete states, there are no remaining differences anywhere accessible and the future supplies none, wiring them together now cannot separate the histories. The first update has identical inputs, so the next does too. This argument concerns a particular time of joining. It places no such restriction on changes to the way the recipients register the past while it is happening.</p>
+<h4>The stronger question</h4>
+<p>Can two continuing machines, even if interchangeable throughout ordinary isolated activity, register <strong>the same pair of histories</strong> differently by interacting during receipt? Require a later act by a named recipient. Look for a case where every solo future from the earlier point would agree, joining only then is too late, coupling identical copies or keeping just one direction fails, and a specific difference passes out and back to affect that act. Ask what a redesigned recipient or a different connection could still manage. We should be able to give a reason for the distinction independently of the behaviour we obtain.</p>
+<p>Identical access concerns incoming contacts from the outside. Requiring identical <em>total</em> inputs in the presence and absence of messages would preclude the intended comparison. Tell the receivers neither what history they are in nor how well they have done. Hold processing opportunities, relative delivery and initial conditions fixed. Count any pending message or schedule that can vary with the past as a potential store. A clocked example would owe an explicit debt to the clock.</p>
+<p>This is a question about the minimum difference in rules that can change <strong>what is retained as experience arrives</strong>. It has no logical priority over <a href="#ref46">the question of relative order</a><sup>46</sup>. The latter remains open. We study the effect of a partner first, with the contact order fixed.</p>
+</article><article id="plans"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Predictions</div><h2 class="title">Two Adas with the same outside readings</h2><p>30 December 2026 · <a href="#question">Question and earlier examples</a> · <a href="#survive">First argument</a> · <a href="#return">Further arguments</a></p>
+<h3>What is at stake?</h3>
+<p>Hold constant what the two recipients can sense from outside. Can the way they affect one another <strong>during receipt</strong> allow one of them to use a difference which would be lost even from both complete isolated states? What part depends on having two directions of influence, and what part needs a partner with its own changing condition?</p>
+<p>This is an existence and implementation study. We have already examined a relay with different exposure to the late reports, a shutter with a separate arithmetic operation and switches with different sampling opportunities. The two-bit tables and the small cases below have been worked out by hand. The last task was described after examining a candidate transition. We make no discovery claim from fitting that task. Neither a new receiver nor a table search in this study has run at this stage.</p>
+<h4>What we give</h4>
+<p>Build three <strong>separate pairs</strong>. Each member of a pair is a complete small receiver that can conduct the same kind of ongoing operation alone. Each gets one bit of persistent state, initially zero, and one fixed rule. All case labels, past strings, external position, reference calculations, clocks and logs belong to the examiner. The same receiver never chooses between pairs or gets a task label as an input.</p>
+<p>Give both the identical mark, left level and right level at each step, whatever the wiring. Supply each recipient a line carrying the other's old bit, zero when absent. Use one simultaneous update per delivered contact. No comparison, scheduling decision, remembered value between contacts or other computation on either wire. No access to the newly written partner bit. No step on silence. Swap evaluation priority to check for leakage. In a separate violation control let one update see the other's new state.</p>
+<p>At every contact the recipient's own old bit directs either the left or the right value into a pulse line. The pulse reports the selected level. The local read must occur, including when the levels coincide. Have the examiner record which operand was actually fetched, its value, the pulse, both old stores, the deliveries made and used for updates, and both successor bits. Ensure that no record, pulse, pending operand or case label can feed a later step. For a post-disconnection use, remove both links <strong>before</strong> offering the same fresh triple. Vary the levels independently, including equality. Vary the new mark too. Alter a private bit, an operand, and a delivery separately. Retain ordinary cases and restore each changed case on a fresh copy.</p>
+<h4>What would defeat the interpretation?</h4>
+<ul>
+<li>If a complete isolated state, delayed letter, readable clock or persistent resource suffices to distinguish the two pasts at the specified cut, the claim of common loss falls for that pair. Comparing two failed outputs would have been insufficient.</li>
+<li>If the split occurs only in an examiner's calculation or only with the two stores available together at the last read, the claim about A's use fails. If a different new mark or a direct change to B at the final cut affects which side A reads, the specified route is wrong. A second program that keeps the whole input and recomputes an ordinary answer is allowed as an outside rival. Its access must be disclosed. It should resist a change only to A's installed bit.</li>
+<li>If the return can be fixed to the same value on the named contact with the earlier difference still reaching the act there, account for another path. If restoring a return cannot remove the effect of the altered outward transmission, the proposed two-link explanation of that use fails. Interventions are imposed by the examiner, never additional evidence about the outside history.</li>
+<li>If different recipients receive different world contacts or a different number of processing steps in the ordinary comparison, the trial does not test the claim. If both directions merely provide an enabling condition, a varying signal may still play no role. Compare fixed high and fixed low substitutions. Under a faithful alternative implementation a three- or four-state solo can give exactly the ordinary answers. The question is about the two restricted machines, with consequences for how we describe their operations.</li>
+<li>If any legal history contradicts the claimed external law, disown the universal statement until the derivation and implementation agree. Include mismatches and their earliest cause. A violation of an explicit grant is a limit on application. Agreement alone says nothing about how likely such an architecture is.</li>
+</ul>
+<h3>1. Consecutive highs</h3>
+<p>Use the rules in the <a href="#survive">first argument</a>. After a low, A's next route must indicate whether consecutive highs have ever occurred. Immediately after a high it should be right. The principal pasts are 100110 and 101010. Give either past to each recipient. The isolated stores and each of the two fixed one-way pairs agree across the two pasts throughout. Two copies of either rule end at 00. The mixed reciprocal pair ends at 10 and 00. Swapping identities with their rules should move the use to the other named box.</p>
+<p>On step five put d on A's outgoing wire. The states then should be (1,1−d). On step six put r on the return wire. End at (1−r,0). Ordinarily r = 1−d. Cross both levels on both histories. Swap the genuine outward values, the genuine returns, or both by <strong>inverting each current delivery</strong>. Either inversion alone exchanges the act, two restore it. A restoration which writes the old returned value is also required. Stopping a wire means low, which can coincide with the ordinary value. Record this separately from inversion.</p>
+<p><strong>When can they join?</strong> Enable both links starting with contact j. Cut them after six. Here 7 means they had no effect before the final use.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>j</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>100110</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>00</td>
+<td>11</td>
+</tr>
+<tr class="even">
+<td>101010</td>
+<td>00</td>
+<td>00</td>
+<td>10</td>
+<td>00</td>
+<td>10</td>
+<td>00</td>
+<td>11</td>
+</tr>
+</tbody>
+</table></div>
+<p>At three the two isolated units have both latched high after 10. Their common 11 is a valid state with the wrong history for that state. At four the particular examples can separate again. No join from three onward can guarantee the complete law with the given isolated preparation. After 10 and 01 the isolated states coincide. For later joins, place this contrast after leading lows so it ends just before joining. Compare the immediate act on a fresh pair of levels. A further low before the comparison would erase this particular difference. To distinguish responses after another low use 11 and 01 instead. Check the ordinary two readings when joined by contact two. A recovery on the principal histories cannot support a general late-joining claim.</p>
+<p>Exact rivals. A one-way redesign stores the last mark in B and whether a double high has occurred in A. Allow a read of both or restrict to uses after lows. A delay returning A's old bit with a changed A rule provides the whole law with a private read. Keep these positive controls.</p>
+<h3>2. A return to the same position</h3>
+<p>Use the mark and three-position rule in <a href="#return">the second argument</a>. Compare 001000000 and 000000100. After 11 on the mark, A and B should pass through 10, 00 and back to 11 under lows. The histories should leave 11 versus 00. Both identical pairings and every two-bit one-way mechanism in the argument should merge them. After cutting the links A should take the right then the left respectively. Also compare two marks at different times, arbitrary renewals and every phase. A missed advance in the outside system, leaving exactly the same readings, should change which physical position is present without changing A's act. If the response changes under this manipulation alone, it has an extra input.</p>
+<p>Check F² = F⁶ as maps on all four states for <strong>every</strong> one-step ordered two-bit map, with both orders. The 4 choices of a unary update and 16 of a two-bit update allow 64 descriptions per order. If even one contradicts the identity, the finite obstruction requires repair. Check the three-state and resettable delay realizations under the stipulated first-mark convention. Require a failure for any strict delay whose B copies A unconditionally. Use 100 and 110, with their earlier prefixes checked too. Test the second ordinary rival which writes the opposite of A on each low. Let B receive 0 instead of 1 just after the mark on 100. Predict 10 versus 11 after that low and 00 versus 10 after the next. A should use opposite routes at the next disconnected contact. The extension to arbitrarily many stores follows from the argument.</p>
+<h3>3. A partner that must use its own past</h3>
+<p>Use the second construction in <a href="#return">the same argument</a>. All four earlier strings 00111, 01101, 11001, 01011 should leave the same isolated preparations as one another, and each of the two fixed one-way and two identical reciprocal alternatives should also merge them. In the mixed pair they leave 11, 01, 11, 10. Append 01. Predict 01, 11, 01, 11. Disconnect before a fresh contact.</p>
+<p>In the first two rows only A, only B and only A respectively should hold the distinguishing bit at the three boundaries. Set the delivered outward bit at six to d and the return at seven to r. Expect (1,1−d), then (r,1). With the ordinary return r = 1−d. Check the same crossed substitutions, restorations and the unaffected B read after disconnection as in the first case. B’s read on the intervening return step can change. In the fourth row the same A bit as the first meets a different B bit. B must return a different value. This further control bears on an echo. The general exclusion of echoing is a claim about the entire operation under the stated two-bit limit.</p>
+<h3>4. Independent examinations</h3>
+<ol type="1">
+<li>Have an independent examiner compute the three requirements directly from the outside records. Compare against the receivers at every prefix of every binary string through at least length nine. Keep early unconstrained uses before the first position mark separate. Check the product of reachable states against the finite specifications to closure. Include both possible execution priorities and confirm that an explicitly wrong priority rule can make a difference. Exercise both pulse levels. These calculations test the implementation of deductions, not a system acquiring its rules.</li>
+<li>Examine the classes of complete isolated and connected states. Can a difference be present in the pair yet absent at A after cutting the links? Look for the earliest pasts with the same pair of isolated states and differing immediate uses, and the earliest difference still requiring further linked activity. Use the named act, not just a comparison of state names. Distinguish the first opportunity from the stronger balanced cases already given.</li>
+<li>Independently vary the local rows. With the disconnected response fixed and a single disagreement when connected, check all 64 ordered pairs per job. Each side has four free entries and the second rule must differ from the first at exactly one of these. For the full consecutive-high requirement I expect the given ordered pair to be unique. From 00 a high gives 11. Another high must give 10. The alternative 11 could never secure the opening. Hence this disagreement uses up the only different row. A low from 11 must give 00. From 10 either mark must preserve 10. These transitions fix the remaining entries. Check for alternatives in the other jobs without presuming uniqueness.</li>
+<li>Check all 4,096 one-way two-bit descriptions in each orientation on each binary job with constant offered levels. Compare by reachable joint states. Count separately whether the private A bit gives the job and whether some free read of the resulting two bits could serve at a cut. An unrestricted read should allow the one-way consecutive-high alternative, while neither type should meet the other two full requirements. In the last task, independently check all 24 possible codings of four states and all three two-pair divisions, including different codings at successive lengths. A valid coding that needs only one old bit for either update would refute that lower bound.</li>
+<li>Verify the scope of the conclusions. The supplied contact boundaries, synchrony, fresh levels, act and single different rule are grants. An intervention identifies a particular path here. A general obstruction requires its proof. The assignment of a physical meaning to a signal remains conditional. No claim about evolving rules, justified belief, creative explanation or how many minds are present is tested here.</li>
+</ol>
+<h3>Amendments to d19d74d before construction</h3>
+<p>The earlier text called a resettable delay a delay, suggested one extra low for a contrast it would erase, and could be read as holding B's act fixed on the return step. The corrected controls above concern the first <strong>disconnected</strong> read. Two other limits matter.</p>
+<ul>
+<li>A changing return does not by itself identify the earlier contribution. On the two position histories, after six steps we have 11 and 00. Either substitution on the outward wire at seven should still leave 10 and 11 respectively. If the return at eight is set to r in both, expect (r,0) and then A = 1−r in both. The two position histories test a structural necessity. Use the first and third jobs for the specified outward-and-back transfers.</li>
+<li>For the position job, count periods in blocks. In the ordinary pair B's low update agrees with simply reversing A's bit on all reachable pairs. The altered delivery after 1 above discriminates implementations. Check the unaltered comparison and restoration too. In the first job an ordinary delay can give the same final A route. In the third job check whether all four possible one-bit transformations of A alone, or even selection of one old input by the mark, could suffice when recoding states.</li>
+</ul>
+<p>We have no new outcome at this revision. The cases were derived directly from the definitions.</p>
+</article><article id="later"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Separate delivery</div><h2 class="title">Would the distinction survive separate operation?</h2><p>30 December 2026 · After the <a href="#ref47">first trials</a><sup>47</sup> at 6e5e7a0 · <a href="#ref48">Earlier apparatus</a><sup>48</sup></p>
+<p>The first implementation samples both old levels in one outside operation. Changing which receiver computes first has no effect with that convention. With one receiver seeing a newly written value instead, <a href="#ref49">short histories already fail</a><sup>49</sup>. Could we realize the successful comparison with separately progressing programs, continuing to accept the same sequence on each inlet? What was supplied by the original way of sampling?</p>
+<h3>Independent programs, ordered contacts</h3>
+<p>Use the project's unchanged <a href="#ref50">finite table interpreter</a><sup>50</sup>. Give each program the same kind of private, continuing role. It gets the outside triple (mark, left, right) through its own inlet. It sends a pulse level on a separate outlet. The only connection between participants is a direct transmission of one old bit each way per outside contact. The act takes place before the new bit is written. No time, index, end signal, category, examiner comparison, shared transition or other memory is visible. Compile the local rules once. All cases of the same job use the same two tables. Factor the final update so only a single local table entry differs between them. Use fixed blank tape, no movement.</p>
+<p>For each contact each local program makes four successful interpreter steps.</p>
+<ul>
+<li>If the outside triple is consumed first, send the selected level to the pulse outlet, send the old bit to the peer, consume the incoming old bit, then commit the new bit.</li>
+<li>If a peer bit is consumed first, hold it, consume the outside triple and send the pulse level, send the old bit, then commit.</li>
+</ul>
+<p>Either the incoming bit or the outside triple can be queued first. A receiver may be offered its next triple when it has committed the previous one. It can already have accepted its partner's bit for this new contact. A new offer does not depend on the partner having finished. At most one outside triple for a given recipient is outstanding. A receiver waiting to complete one contact is never offered the next one early. The external records are in the same order on the two inlets. Each recipient sees its own readings. A single ordered inbox per participant and one reliable transmission per contact are grants. To remove a wire, supply the absent level 0 once per contact on the corresponding inlet instead. The standalone programs must need no other recipient.</p>
+<p>Transient control states and queues store information during a contact. Count them. Only at a boundary with both recipients finished and no letter pending is one retained bit per receiver a complete description. This implementation cannot be put into a one-bit lower bound at arbitrary intermediate times.</p>
+<h3>Why I expect agreement</h3>
+<p>Each participant sends its old bit before it needs a peer response to complete that contact. Its j-th peer bit therefore comes from the partner's j-th send, given reliable ordered delivery. Each gets the old state for the same position in its own outside stream. Induction on positions gives the same local result as in the first apparatus. For progress consider the first still unfinished position. If only one side is unfinished the peer has already sent. Otherwise each can take its external contact and send, including when the partner's message arrived first. This assumes eventual external supply and fair processing. Nothing requires simultaneous receipt, globally matched opening of the two local steps or a shared clock. The supplied order still makes correspondence possible.</p>
+<h3>Ways this could fail</h3>
+<ol type="1">
+<li>Follow both possible local orders, all reachable update rows and all offered levels. Compare the actual pulse level, received letters, private condition and ability to continue. Check every ordering of progress and outside supply for each of the eight principal histories with left 0 and right 1. The examiner can merge identical configurations only with the same unoffered suffixes, local progress, controls, tape and complete ordered inboxes. Check each pulse <strong>before</strong> discarding its record. One wrong act, wrong delivery, leftover letter at completion or a premature halt refutes the account under these grants. Include schedules in which a participant has begun the next contact before its partner has committed this one.</li>
+<li>At a common completed boundary none of the previous inputs or deliveries may remain on tape, in an inbox or in the control except the one bit per recipient. Disconnect both ways and compare the next private pulse for all fresh levels. Compare with the two programs that operated apart from the start. Repeat the first and third job's outward and return changes <strong>on the actual letter in the inbox</strong>, in both delivery orders. Restore the old letter before consumption as a control. If a change is present only in the examiner's record it cannot count.</li>
+<li>Remove reliability on purpose. Use the first two pasts 00111 and 01101 of the final job, followed by 01. Suppress only A's sixth transmission. With no later contact B should wait. Now let A continue on the seventh contact before insisting both finish the sixth. Its old bit is now 1 in both histories. B can take this as the missing sixth bit, commit 0 and send that 0 when its seventh outside contact comes. I predict A will now hold 0 after seven in both, and use the left level on contact eight, which is wrong for the second history. Give both recipients the same eight outside contacts. An outstanding letter or wait at the end can be visible to the examiner. This is <strong>not</strong> a successful complete schedule. Check the first altered delivery at B, the route taken at A and the effect of restoring reliability on a fresh execution. No conclusion about diagnosis follows.</li>
+</ol>
+<p>The first local calculations are known. This is a test of delivery and continuing activity, prompted by the dependence on old-level sampling. It does not investigate how a learner discovers the protocol or turns a malfunction into a criticism.</p>
+<h3>Scope after examining the proposal at fa7c48e</h3>
+<p>Initialize with one blank cell. A replacement zero for an absent wire is supplied once in the corresponding local contact, after the preceding commit. During the connected runs two peer letters can wait together. Each transmission requires its own outside contact, so the two recipients cannot <strong>both</strong> consume the peer letter first for one position. Check each possible recipient separately. Change only the next actual peer letter at the head of the queue before consumption.</p>
+<p>The interpreter operates by looking up a whole row, including the entire outside triple. If the peer came first its bit can also be present in the control. Check that the emitted level always equals the level specified by the old private bit, even as the other entries vary. The interpreter cannot establish a separate operand fetch when the levels agree. The indexed read in the first apparatus remains the evidence for that.</p>
+<p>For the loss comparison the sixth peer letter consumed at B should be from A's seventh contact in both runs. Its level should first disagree with the ordinary one on B's <strong>seventh</strong> receipt after 00111 and its <strong>sixth</strong> after 01101. In the latter case expect B's seventh pulse to change before A's eighth. B cannot finish seven until A has already sent on eight. Treat neither run with loss as having a joint completed boundary at seven. Use a low on eight and levels 0 and 1 throughout.</p>
+</article>
+<article id="sources"><p class="up"><a href="#contents">Contents ↑</a></p>
+<h2>Where to find the sources</h2><p>Paths start at the root of the research package. An arrow returns to the referring chapter.</p>
+<ol><li id="ref1"><a href="#report">actual switch settings ↑</a><code>experiments/two-adas/evidence/histories.json</code></li><li id="ref2"><a href="#report">Earliest equal-length contrasts ↑</a><code>experiments/two-adas/evidence/cuts.json</code></li><li id="ref3"><a href="#report">Delivered levels and actual reads ↑</a><code>experiments/two-adas/evidence/intervene.json</code></li><li id="ref4"><a href="#report">Receiver ↑</a><code>experiments/two-adas/evidence/receivers.py</code></li><li id="ref5"><a href="#report">Ways of replacing the pair ↑</a><code>experiments/two-adas/evidence/rivals.json</code></li><li id="ref6"><a href="#report">The complete two-switch comparisons ↑</a><code>experiments/two-adas/evidence/limits.json</code></li><li id="ref7"><a href="#report">Altered delivery ↑</a><code>experiments/two-adas/evidence/intervene.json</code></li><li id="ref8"><a href="#report">Missed advance and rival rules ↑</a><code>experiments/two-adas/evidence/rivals.json</code></li><li id="ref9"><a href="#report">Changes to the transmitted levels ↑</a><code>experiments/two-adas/evidence/intervene.json</code></li><li id="ref10"><a href="#report">All assignments ↑</a><code>experiments/two-adas/evidence/limits.json</code></li><li id="ref11"><a href="#report">earlier Ada interpreter ↑</a><code>experiments/one-machine/evidence/host.py</code></li><li id="ref12"><a href="#report">All progress orders ↑</a><code>experiments/two-adas/evidence/schedules.json</code></li><li id="ref13"><a href="#report">Actual deliveries, interventions and the outstanding contact ↑</a><code>experiments/two-adas/evidence/delivery.json</code></li><li id="ref14"><a href="#report">the earlier problem of order between inlets ↑</a><code>reports/which-arrival/README.md</code></li><li id="ref15"><a href="#survive">Earlier condition on retention ↑</a><code>papers/what-must-survive.md</code></li><li id="ref16"><a href="#survive">Communication and a later act ↑</a><code>papers/acting-together.md</code></li><li id="ref17"><a href="#survive">the saved executions ↑</a><code>experiments/two-adas/evidence/histories.json</code></li><li id="ref18"><a href="#records">the saved contacts ↑</a><code>experiments/two-adas/evidence/histories.json</code></li><li id="ref19"><a href="#records">Receiver and wiring ↑</a><code>experiments/two-adas/evidence/receivers.py</code></li><li id="ref20"><a href="#records">Read the laws from the history ↑</a><code>experiments/two-adas/evidence/examine.py</code></li><li id="ref21"><a href="#records">All three requirements ↑</a><code>experiments/two-adas/evidence/examine.json</code></li><li id="ref22"><a href="#records">Compare wiring and joining times ↑</a><code>experiments/two-adas/evidence/histories.py</code></li><li id="ref23"><a href="#records">The eight histories ↑</a><code>experiments/two-adas/evidence/histories.json</code></li><li id="ref24"><a href="#records">Change a delivery or an operand ↑</a><code>experiments/two-adas/evidence/intervene.py</code></li><li id="ref25"><a href="#records">Uses and returns ↑</a><code>experiments/two-adas/evidence/intervene.json</code></li><li id="ref26"><a href="#records">Search alternative tables ↑</a><code>experiments/two-adas/evidence/limits.py</code></li><li id="ref27"><a href="#records">Exact counts ↑</a><code>experiments/two-adas/evidence/limits.json</code></li><li id="ref28"><a href="#records">Construct replacements ↑</a><code>experiments/two-adas/evidence/rivals.py</code></li><li id="ref29"><a href="#records">Positive controls and failures ↑</a><code>experiments/two-adas/evidence/rivals.json</code></li><li id="ref30"><a href="#records">Compare complete states and continuations ↑</a><code>experiments/two-adas/evidence/cuts.py</code></li><li id="ref31"><a href="#records">Earliest separations ↑</a><code>experiments/two-adas/evidence/cuts.json</code></li><li id="ref32"><a href="#records">Compare independent descriptions ↑</a><code>experiments/two-adas/evidence/crosscheck.py</code></li><li id="ref33"><a href="#records">Rules, short cases and altered delivery ↑</a><code>experiments/two-adas/evidence/crosscheck.json</code></li><li id="ref34"><a href="#records">Compiled tables ↑</a><code>experiments/two-adas/evidence/programs.py</code></li><li id="ref35"><a href="#records">the unmodified interpreter ↑</a><code>experiments/one-machine/evidence/host.py</code></li><li id="ref36"><a href="#records">the delivery record ↑</a><code>experiments/two-adas/evidence/delivery.json</code></li><li id="ref37"><a href="#records">Delivery procedure ↑</a><code>experiments/two-adas/evidence/delivery.py</code></li><li id="ref38"><a href="#records">Complete record ↑</a><code>experiments/two-adas/evidence/delivery.json</code></li><li id="ref39"><a href="#records">All progress orders ↑</a><code>experiments/two-adas/evidence/schedules.py</code></li><li id="ref40"><a href="#records">Counts and completed states ↑</a><code>experiments/two-adas/evidence/schedules.json</code></li><li id="ref41"><a href="#records">Inventory ↑</a><code>experiments/two-adas/SHA256SUMS</code></li><li id="ref42"><a href="#records">All experiments ↑</a><code>experiments/README.md</code></li><li id="ref43"><a href="#question">the shared switches ↑</a><code>reports/shared-reversals/README.md</code></li><li id="ref44"><a href="#question">shutter and arithmetic process ↑</a><code>reports/one-machine/README.md</code></li><li id="ref45"><a href="#question">the last study ↑</a><code>reports/which-arrival/README.md</code></li><li id="ref46"><a href="#question">the question of relative order ↑</a><code>reports/which-arrival/README.md</code></li><li id="ref47"><a href="#later">first trials ↑</a><code>experiments/two-adas/evidence/intervene.json</code></li><li id="ref48"><a href="#later">Earlier apparatus ↑</a><code>experiments/one-machine/README.md</code></li><li id="ref49"><a href="#later">short histories already fail ↑</a><code>experiments/two-adas/evidence/examine.json</code></li><li id="ref50"><a href="#later">finite table interpreter ↑</a><code>experiments/one-machine/evidence/host.py</code></li></ol></article></main></body></html>

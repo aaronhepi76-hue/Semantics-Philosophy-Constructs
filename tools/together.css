@@ -1,0 +1,72 @@
+header nav {margin:1.1rem 0}
+header>nav a:first-child,#next {background:var(--leaf);border-color:var(--leaf);color:white}
+header nav a {padding:.62em .85em}
+article h4 {margin-top:2em;font-size:1.08em}
+.lab .settings {display:grid;grid-template-columns:1.32fr 1.2fr 1fr;gap:12px}
+.lab .settings.duo,.compare {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:586px){.lab .settings:has(#startBox[hidden]) {grid-template-columns:1fr 1fr}}
+.lab label {color:#33534d;font-size:.85rem;font-weight:650;min-width:0}
+.lab select {display:block;min-width:0;width:100%;background:#fbfcfa;color:var(--ink);font:500 .95rem system-ui;border:1px solid #94aca5;border-radius:7px;padding:.55rem .4rem;margin-top:4px;min-height:42px}
+.lab button {min-height:42px}
+.lab button:disabled,#next:disabled {color:#586a66;background:#f7f9f8;border-color:#d5dfdc;cursor:default}
+.stepper,.buttons {display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.stepper {margin:1.2rem 0 .28rem}
+.stepper button {padding:.18rem 1rem;font-size:1.35rem;line-height:1.3;min-width:48px}
+#which {font-size:1rem;font-weight:670;text-align:center}
+#scrub {width:100%;margin:.15rem 0 .7rem;accent-color:var(--leaf);cursor:pointer;min-height:28px}
+.compare {gap:20px}
+.runname {color:#4a605f;font-weight:650;text-align:center;font-size:.85rem}
+.strip {display:flex;justify-content:center;min-height:32px;gap:2px;margin:.35rem 0 .75rem}
+.strip span {background:#edf2f0;color:#263a3a;display:flex;align-items:center;justify-content:center;width:1.92rem;font:650 1rem ui-monospace,monospace;border-radius:4px}
+.strip .future {color:#526362;background:#f7f9f8}
+.strip .current {color:white;background:#004f48}
+.run table {font-variant-numeric:tabular-nums;table-layout:fixed}
+.run td,.run th,.mediation th,.mediation td {text-align:center;vertical-align:middle;padding:.47rem .1rem}
+.run thead th:first-child,.run tbody th {width:43%;text-align:left;padding-left:.52rem}
+.run tbody th {font-weight:500;background:#f1f6f3;color:#3b5b54}
+.run .changed {background:#ffe2ac;color:#693800;font-weight:740;border-bottom:2px solid #ad600d}
+#answer,#outcome {margin-top:1.15rem;background:#ecf5f0;border-left:3px solid var(--leaf);padding:.82rem .95rem}
+#outcome,#result {font-weight:680;color:#01493f}
+#explain {font-size:.95rem;margin-top:.2rem}
+.lab .buttons {justify-content:flex-start;margin:1rem 0 0}
+.lab .buttons a {font-size:.89rem;margin-left:auto}
+.mediation {margin-top:1rem}
+.mediation tbody th {font:650 1.04em ui-monospace,monospace;background:#f2f7f5}
+.mediation strong {display:inline-block;color:var(--leaf);font-size:1.2em}
+@media(max-width:585px){
+ .lab .settings {grid-template-columns:1fr 1fr;gap:9px}
+ .lab #startBox {grid-column:1/-1;display:flex;align-items:center;gap:.6rem}
+ .lab #startBox[hidden] {display:none}
+ .lab #startBox select {width:auto;flex:1;margin:0}
+ .lab select {font-size:.88rem}
+ .compare {gap:10px}
+ .run th,.run td {font-size:.86rem}
+ .run thead th:first-child,.run tbody th {padding-left:.17rem}
+ .strip {min-height:27px;gap:1px}
+ .strip span {font-size:.85rem}
+ .lab .buttons a {margin-left:0}
+ #answer,#outcome {padding:.66rem .75rem}
+}
+@media(max-width:410px){
+ .lab .settings:not(.duo) label:first-child {grid-column:1/-1}
+ .lab #startBox {grid-column:auto;display:block}
+ .lab #startBox select {width:100%;margin-top:4px}
+ .run th,.run td {font-size:.78rem;padding:.48rem .04rem}
+ .run thead th:first-child,.run tbody th {width:43%;padding-left:.12rem}
+ .lab .settings.duo {grid-template-columns:1fr}
+ .lab button {font-size:.87rem}
+ .stepper button {font-size:1.23rem}
+}
+@media(max-width:345px){
+ .compare {gap:6px}
+ .run th,.run td {font-size:.73rem}
+ #try select {font-size:.8rem}
+ .run thead th:first-child,.run tbody th {width:40%}
+ .lab .settings #startBox select,.lab .settings #mode {font-size:.8rem}
+ .mediation th,.mediation td{font-size:.8rem}
+}
+@media(max-width:305px){.compare,.lab .settings {grid-template-columns:1fr}.run th,.run td {font-size:.88rem}}
+@media print {header nav, header details {display:none}}
+header details {margin:.6rem 0}
+.chapters {font:500 .96rem/1.38 system-ui}
+h2[id],article,.lab {scroll-margin-top:.6rem}

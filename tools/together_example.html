@@ -1,0 +1,144 @@
+<noscript><style>header a[href="#try"],header a[href="#flip"]{display:none}</style><p>The full report and proofs below need no JavaScript. Open this file in a browser with JavaScript for the two interactive comparisons.</p></noscript>
+<section id="try" class="lab" aria-labelledby="compareTitle" hidden>
+  <div class="overline">01 &nbsp; / &nbsp; Follow the stored difference</div>
+  <h2 id="compareTitle">Where is it now?</h2>
+  <p>In each run the two Adas get the same marks. Each has one switch. High (1) directs the next read right. Low (0) directs it left.</p>
+  <div class="settings">
+    <label>Rule pair<select id="job">
+      <option value="adjacent">Successive highs</option><option value="position">Return after three</option><option value="runs">Through B and back</option>
+    </select></label>
+    <label>Connection<select id="mode">
+      <option value="both">Both ways</option><option value="apart">Apart</option>
+      <option value="AtoB">A to B only</option><option value="BtoA">B to A only</option>
+      <option value="AA">Two copies of A</option><option value="BB">Two copies of B</option>
+    </select></label>
+    <label id="startBox">Connect at<select id="join">
+      <option value="1">Contact 1</option><option value="2">Contact 2</option>
+      <option value="3">Contact 3</option><option value="4">Contact 4</option>
+      <option value="5">Contact 5</option><option value="6">Contact 6</option>
+      <option value="7">After six</option>
+    </select></label>
+  </div>
+  <div class="stepper"><button type="button" id="prev" aria-label="Previous contact">←</button>
+    <output id="which" for="scrub"></output>
+    <button type="button" id="next" aria-label="Next contact">→</button>
+  </div>
+  <input id="scrub" aria-label="Contact, including final disconnected read" type="range" min="1" max="7" value="5">
+  <div class="compare" id="traces"></div>
+  <div id="answer" aria-live="polite" aria-atomic="true"><div id="result"></div><div id="explain"></div></div>
+  <p class="aside" id="key"></p>
+  <div class="buttons"><button type="button" id="begin">Start over</button><button type="button" id="atcut">See the final read</button><a id="why" href="#part2">Why it happens ↓</a></div>
+</section>
+<section class="lab" id="flip" hidden aria-labelledby="flipTitle">
+  <div class="overline">02 &nbsp; / &nbsp; Change a delivered level</div>
+  <h2 id="flipTitle">Did the return make a difference?</h2>
+  <p>Use the first pair, connected from the start. Change one message just before the other Ada receives it. A reversal exchanges 0 and 1. Try reversing both messages in turn.</p>
+  <div class="settings duo">
+    <label>A to B at five<select id="send"></select></label>
+    <label>B to A at six<select id="reply"></select></label>
+  </div>
+  <div class="mediation">
+    <table><thead><tr><th>History</th><th>B gets<br>at five</th><th>A gets<br>at six</th><th>A’s next<br>pulse</th></tr></thead><tbody id="effects"></tbody></table>
+  </div>
+  <div id="outcome" aria-live="polite"></div>
+  <p class="aside">These records come from the separate programs in section 8. The fresh levels are 0 on the left and 1 on the right. A pulse of 1 is high. “Undo” changes a waiting letter and changes it back before the recipient takes it.</p>
+  <div class="buttons"><button type="button" id="reset">Restore both</button><a href="#records">Find the records ↓</a></div>
+</section>
+<script>
+(() => {
+  "use strict";
+  const data=__STEPS__;
+  const el=id=>document.getElementById(id);
+  const job=el("job"), mode=el("mode"), join=el("join"), scrub=el("scrub");
+  const names={AA:["A₁","A₂"],BB:["B₁","B₂"]};
+  const dir=x=>x==="R" ? "Right" : "Left";
+  function draw(){
+    const j=job.value, m=mode.value, group=data[j], n=group.words[0].length;
+    const timed=j==="adjacent" && m==="both";
+    el("startBox").hidden=!timed;
+    el("why").href=j==="runs"?"#part7":j==="position"?"#part6":timed && join.value!=="1"?"#part4":"#part2";
+    const rows=timed?data.join[join.value]:group.modes[m];
+    const i=Number(scrub.value)-1, last=i===n;
+    const entries=rows.map(row=>row[i]);
+    const active=!last && m!=="apart" && (!timed || i+1>=Number(join.value));
+    const who=names[m]||["A","B"];
+    el("which").textContent=last?"Disconnected read":"Contact "+(i+1)+" of "+n;
+    scrub.setAttribute("aria-valuetext",el("which").textContent);
+    el("prev").disabled=i===0;
+    el("next").disabled=el("atcut").disabled=last;
+    const key=last?"fetched":"after";
+    const diff=[0,1].map(u=>entries[0][key][u]!==entries[1][key][u]);
+    el("traces").innerHTML=entries.map((e,k)=>{
+      const strip=[...group.words[k]].map((x,r)=>'<span class="'+(i===r?"current":r>i?"future":"")+'">'+x+'</span>').join("");
+      function line(label,values,id,focus){
+        const cells=[0,1].map(u=>'<td class="'+(focus && diff[u]?"changed":"")+'">'+values[u]+'</td>').join("");
+        return '<tr data-row="'+id+'"><th scope="row">'+label+'</th>'+cells+'</tr>';
+      }
+      const rows=line("Before",e.old,"old",false)+(last?
+        line("Read",Array.from(e.fetched,dir),"fetched",true)+line("Pulse",e.pulse,"pulse",false):
+        line("Partner",e.incoming,"incoming",false)+line("After",e.after,"after",true));
+      return '<div class="run"><div class="runname">'+(k?"Second":"First")+' history</div><div class="strip" aria-label="Marks '+group.words[k]+'">'+strip+'</div>'+
+        '<table aria-label="'+group.words[k]+'"><thead><tr><th scope="col">Switch</th><th scope="col">'+who[0]+'</th><th scope="col">'+who[1]+'</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+    }).join("");
+    const which=who.filter((s,index)=>diff[index]);
+    let msg=which.length===2?"Both switch settings differ.":which.length===1?"Only "+which[0]+" differs.":"Both switch settings match across histories.";
+    let note="The two copies of the outside mark agree within each history.";
+    if(last) {
+      msg=who[0]+" reads "+dir(entries[0].fetched[0]).toLowerCase()+" after the first history and "+dir(entries[1].fetched[0]).toLowerCase()+" after the second.";
+      note=diff[0]?"The first recipient can still use the difference after disconnection.":diff[1]?"The difference reaches the second recipient only.":"The same private readings follow both histories.";
+    } else if(!active) {
+      note="Both incoming lines are held low. The switches follow their isolated rules.";
+    } else if(timed && join.value==="3" && i===2) {
+      note="After 10 alone, both switches were high. In the second history, the new high is treated as a second successive high.";
+    } else if(timed && join.value==="3" && i>=3) {
+      note="The second history contained no successive highs. Connecting at three has already set its permanent response.";
+    } else if(m==="both" && (j==="runs" || (timed && Number(join.value)<=2)) && i===n-2){
+      note="A now has the same setting in both runs. Advance once to see what B sends back.";
+    } else if(m==="both" && (j==="runs" || (timed && Number(join.value)<=2)) && i===n-1){
+      note="A began this contact in the same condition both times. B’s return differed. Advance once more to cut the wires.";
+    } else if(timed && Number(join.value)<=2){
+      note=["The first high raises both switches. Each will receive a high from the other on contact two.",
+            "A low follows the high. Each receives the partner’s high, and both switches clear.",
+            "The second history has a high where the first has a low. Only the second pair rises.",
+            "Now the first pair rises and the second clears. Each A will pass its old setting to B at five."][i];
+    } else if(j==="position" && m==="both"){
+      note="A high resets both switches. Each low advances the linked pair through a repeating sequence of three settings.";
+    } else if(m==="AA" || m==="BB"){
+      note="The two copies within each run start alike and stay alike.";
+    } else if(m==="AtoB" || m==="BtoA"){
+      note="Only "+(m==="AtoB"?"B gets A’s":"A gets B’s")+" old setting. The other incoming line stays low.";
+    }
+    el("result").textContent=msg;
+    el("explain").textContent=note;
+    el("key").textContent=last?"Both wires are off. The fresh mark is 0, the left value 0 and the right value 1. The private read precedes any new update.":"Dark green marks the current input. The partner row shows the level received from the other switch, or 0 when disconnected. Amber marks the difference that remains.";
+  }
+  function seek(t){scrub.value=String(t);draw()}
+  job.onchange=()=>{const n=data[job.value].words[0].length;scrub.max=n+1;mode.value="both";join.value="1";seek(n-1)};
+  mode.onchange=()=>{join.value="1";draw()};
+  join.onchange=draw;
+  scrub.oninput=draw;
+  el("prev").onclick=()=>seek(Number(scrub.value)-1);
+  el("next").onclick=()=>seek(Number(scrub.value)+1);
+  el("begin").onclick=()=>seek(1);
+  el("atcut").onclick=()=>seek(scrub.max);
+  const choices=[["","Keep"],["flip","Reverse"],["0","Set to 0"],["1","Set to 1"],["restore","Reverse and undo"]];
+  function outcomes(){
+    const out=el("send").value||null, back=el("reply").value||null;
+    const levels=[];
+    el("effects").innerHTML=data.adjacent.words.map(w=>{
+      const r=data.change[w].find(x=>x.edit_out===out && x.edit_return===back);
+      const a=r.next_pulse[0];
+      levels.push(a);
+      return '<tr><th scope="row">'+w+'</th><td>'+r.at_B.slice(-1)+'</td><td>'+r.at_A.slice(-1)+'</td><td><strong>'+a+'</strong></td></tr>';
+    }).join("");
+    el("outcome").textContent=levels.join("")==="10"?"The original difference is present.":levels.join("")==="01"?"The two pulse levels have exchanged places.":"Both histories give the same pulse at A.";
+  }
+  for(const id of ["send","reply"]){
+    for(const [value,label] of choices)el(id).add(new Option(label,value));
+    el(id).onchange=outcomes;
+  }
+  el("reset").onclick=()=>{el("send").value=el("reply").value="";outcomes()};
+  draw();outcomes();
+  el("try").hidden=el("flip").hidden=false;
+})();
+</script>

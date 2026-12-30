@@ -83,3 +83,7 @@ The eight numbered chapter files and [reading notes](../reports/sensing-observin
 ## Reading copy for the candidate basis
 
 Run `python3 -ISB tools/read_basis.py` at the repository root with Pandoc 3 to rebuild the [self-contained example and seven texts](../reports/candidate-basis/Read.html) and the [plain report](../reports/candidate-basis/Read.txt). The [example](basis_example.html) needs no network and computes possible values from the supplied counts. The [study](../experiments/contact-basis/README.md) separately tests actual use of a retained connection.
+
+## Follow two Adas
+
+Rebuild the [interactive reader](../reports/two-adas/Read.html) and [plain text](../reports/two-adas/Read.txt) with `python3 -ISB tools/read_together.py` and Pandoc 3. The controls display saved [contact histories](../experiments/two-adas/evidence/histories.json) and [changes to individual messages](../experiments/two-adas/evidence/delivery.json). The report, arguments and research plans can also be read without scripting. Use `python3 -ISB tools/replay.py two-adas` for the nine record comparisons in the [study](../experiments/two-adas/README.md).

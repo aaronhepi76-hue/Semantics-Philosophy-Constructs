@@ -4,6 +4,8 @@
 
 [**What can Ada perceive?**](what-can-ada-perceive/README.md) · 29 December · [Single reading copy](what-can-ada-perceive/Read.html) · [Plain text](what-can-ada-perceive/Read.txt) · [Try it](../machine/README.md). Start here for the current account, its assumptions and the limits of its application to an explainer.
 
+[**What two Adas can remember together**](two-adas/README.md) · [Explore the readings](two-adas/Read.html) · [Text](two-adas/Read.txt) · [How a partner changes a later read](../papers/what-a-partner-can-preserve.md) · [Reproduce the comparison](../experiments/two-adas/README.md)
+
 [**Which earlier arrival?**](which-arrival/README.md) · [Interactive reader](which-arrival/Read.html) · [Plain text](which-arrival/Read.txt) · [Predictions](../agenda/without-an-address.md) · [Four histories and the actual reads](../experiments/anonymous-reports/evidence/order_use.json) · [Replay](../experiments/anonymous-reports/README.md)
 
 [**What does Ada need to keep?**](candidate-basis/README.md) · 30 December · [Try four or eight arrivals](candidate-basis/Read.html) · [Plain text](candidate-basis/Read.txt) · [Which jobs recur?](candidate-basis/evidence.md) · [Working construction](../experiments/contact-basis/README.md) · [Exact limits](../papers/which-parts-have-to-communicate.md). A candidate basis and the difference one further reading can make.

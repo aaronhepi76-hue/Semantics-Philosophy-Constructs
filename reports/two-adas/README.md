@@ -18,9 +18,9 @@ On each occasion three readings arrive together. One is a high or a low. There i
 
 We give both Adas precisely the same readings in the same order. There are two histories to compare. Write 1 for a high and 0 for a low.
 
-| | First | Second | Third | Fourth | Fifth | Sixth |
+| History | First | Second | Third | Fourth | Fifth | Sixth |
 | --- | --- | --- | --- | --- | --- | --- |
-| Together in succession | 1 | 0 | 0 | **1** | **1** | 0 |
+| Successive highs | 1 | 0 | 0 | **1** | **1** | 0 |
 | Separated | 1 | 0 | 1 | 0 | 1 | 0 |
 
 Both have three highs. Only the first has two successive highs. The left value is always 0 and the right always 1 in this comparison.
@@ -31,7 +31,7 @@ Both have three highs. Only the first has two successive highs. The left value i
 
 Here are the [actual switch settings](../../experiments/two-adas/evidence/histories.json) at three moments. The first digit is A, the second B.
 
-| When | Together in succession | Separated | Which switch differs? |
+| When | Successive highs | Separated | Which switch differs? |
 | --- | --- | --- | --- |
 | After four readings | 11 | 00 | Both |
 | After five | 10 | 11 | B alone |
