@@ -59,6 +59,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which facts about a recipient can our records rule out?](#recipient-checks)
 - [Does a surviving relation require a shared assignment in the machine?](#preserved-distinctions)
 - [A report can affect an earlier place before its own origin is known](#report-location)
+- [A partner can change which differences survive receipt](#preserved-together)
 
 ## level
 
@@ -829,5 +830,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The prior addressed calculations stand. A global conflict remains the required effect when the job demands one complete assignment. Neither diagnosis nor an ability to criticise a supplied rule follows. The new clock-free receiver still had access to a common succession of contacts. Which part of that order it needs is a proposal.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [method-limits](README.md#method-limits), [recover-what](README.md#recover-what), [relative-contact](README.md#relative-contact). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [which-parts-have-to-communicate.md](../papers/which-parts-have-to-communicate.md) · [transfer.json](../experiments/anonymous-reports/evidence/transfer.json) · [readout.json](../experiments/anonymous-reports/evidence/readout.json)
+
+## preserved-together
+
+**A partner can change which differences survive receipt** · qualified
+
+**Earlier** — A complete record of the isolated states could seem sufficient for reproducing what any later combination can use. Earlier results allowed different sensory histories, supplied a common order or passed a result to a second receiver.
+
+**Current reading** — With the same outside contacts, influence during receipt can make a difference available to one recipient even after disconnection. It can erase another difference. Reproduction from all the isolated states is possible for an unrestricted reader exactly when no pasts sharing those states yield different later acts on the same allowed continuation. Our finite procedure also requires effective finite specifications of the allowed histories.
+
+**Why** — For 100110 and 101010 both isolated switches remain high after the first mark. In the linked pair B alone holds the difference after five. Changing the returning level changes A's next disconnected read. The converse loss occurs on 00 and 10. A second pair sustains a three-step rhythm that no finite ordered collection of binary stores can sustain after outside conditions become constant. A third pair exhibits A, then B, then A as the only place holding the difference.
+
+**Keep** — The previous results on order and availability stand. Connecting only after all accessible differences disappear cannot recover them without a fresh source. A larger single device could implement these operations. The supplied rules, the correspondence of the contacts and the origins of enquiries still require separate accounts. The earlier question about communication between inlets remains open.
+
+Review if these change — [two-adas](studies.md#two-adas), [with-partner](README.md#with-partner), [relative-contact](README.md#relative-contact), [report-location](changes.md#report-location). [two-adas](../reports/two-adas/README.md) · [what-a-partner-can-preserve.md](../papers/what-a-partner-can-preserve.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md) · [intervene.json](../experiments/two-adas/evidence/intervene.json) · [delivery.json](../experiments/two-adas/evidence/delivery.json) · [schedules.json](../experiments/two-adas/evidence/schedules.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

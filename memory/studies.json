@@ -2104,5 +2104,59 @@
       "experiments/anonymous-reports/evidence/transfer.json",
       "experiments/anonymous-reports/evidence/readout.json"
     ]
+  },
+  "two-adas": {
+    "title": "What two Adas can remember together",
+    "aliases": [
+      "two Adas",
+      "identical sensory access",
+      "two slightly different recipients",
+      "reciprocal influence",
+      "join during receipt",
+      "partner changes memory",
+      "one-way registers",
+      "after disconnection",
+      "ordered binary stores",
+      "A to B to A",
+      "wrong occasion, same level",
+      "successive highs",
+      "100110",
+      "101010",
+      "001000000",
+      "000000100",
+      "00111",
+      "01101",
+      "period three",
+      "copy or reply"
+    ],
+    "comparison": "Three pairs take identical outside contacts. In the first, interaction preserves a distinction lost from both isolated states and removes another. A third pair passes a difference from A to B and back to a later act of A. A return every three steps separates reciprocal from any finite ordered collection of binary stores after the outside inputs become constant. Losing a message can change which transmission is used, which value is received and how a recipient acts at different times.",
+    "depends": [
+      "anonymous-reports",
+      "one-machine",
+      "shared-reversals",
+      "contact-basis",
+      "automatic",
+      "means-and-result",
+      "credit"
+    ],
+    "refs": [
+      "experiments/two-adas/README.md",
+      "reports/two-adas/README.md",
+      "reports/two-adas/Read.html",
+      "papers/what-a-partner-can-preserve.md",
+      "papers/when-a-return-is-needed.md",
+      "agenda/two-adas.md",
+      "agenda/two-adas-test.md",
+      "agenda/two-adas-delivery.md",
+      "experiments/two-adas/evidence/histories.json",
+      "experiments/two-adas/evidence/intervene.json",
+      "experiments/two-adas/evidence/examine.json",
+      "experiments/two-adas/evidence/limits.json",
+      "experiments/two-adas/evidence/rivals.json",
+      "experiments/two-adas/evidence/cuts.json",
+      "experiments/two-adas/evidence/crosscheck.json",
+      "experiments/two-adas/evidence/delivery.json",
+      "experiments/two-adas/evidence/schedules.json"
+    ]
   }
 }

@@ -1762,5 +1762,27 @@
       "experiments/anonymous-reports/evidence/transfer.json",
       "experiments/anonymous-reports/evidence/readout.json"
     ]
+  },
+  "preserved-together": {
+    "title": "A partner can change which differences survive receipt",
+    "kind": "qualified",
+    "before": "A complete record of the isolated states could seem sufficient for reproducing what any later combination can use. Earlier results allowed different sensory histories, supplied a common order or passed a result to a second receiver.",
+    "now": "With the same outside contacts, influence during receipt can make a difference available to one recipient even after disconnection. It can erase another difference. Reproduction from all the isolated states is possible for an unrestricted reader exactly when no pasts sharing those states yield different later acts on the same allowed continuation. Our finite procedure also requires effective finite specifications of the allowed histories.",
+    "why": "For 100110 and 101010 both isolated switches remain high after the first mark. In the linked pair B alone holds the difference after five. Changing the returning level changes A's next disconnected read. The converse loss occurs on 00 and 10. A second pair sustains a three-step rhythm that no finite ordered collection of binary stores can sustain after outside conditions become constant. A third pair exhibits A, then B, then A as the only place holding the difference.",
+    "survives": "The previous results on order and availability stand. Connecting only after all accessible differences disappear cannot recover them without a fresh source. A larger single device could implement these operations. The supplied rules, the correspondence of the contacts and the origins of enquiries still require separate accounts. The earlier question about communication between inlets remains open.",
+    "depends": [
+      "two-adas",
+      "with-partner",
+      "relative-contact",
+      "report-location"
+    ],
+    "refs": [
+      "reports/two-adas/README.md",
+      "papers/what-a-partner-can-preserve.md",
+      "papers/when-a-return-is-needed.md",
+      "experiments/two-adas/evidence/intervene.json",
+      "experiments/two-adas/evidence/delivery.json",
+      "experiments/two-adas/evidence/schedules.json"
+    ]
   }
 }

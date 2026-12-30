@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [ask-together](checkpoints/ask-together.json)
+Latest recorded in this copy · [after-pair](checkpoints/after-pair.json)
 
-## with-partner
+## relative-contact
 
-**Can a partner change what Ada can distinguish when their outside contacts agree?** · active
+**What has to pass between two inlets for the earlier exclusion to survive?** · proposed
 
-The earlier order proposal remains open. First hold the order fixed and examine whether the mutual influence of two continuing recipients can change what they retain.
+Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
 
-**Last checked** — The question at c9b2762 separates a constant enabling return from a history-dependent transfer and gives a condition under which joining is too late.
+**Last decision** — The two-recipient inquiry is complete. Return to the earlier proposal as a proposal. Distinguish which contact a message concerns from the value it carries and from the act that uses it.
 
-**Next** — Derive when the difference of a common past survives only during interaction, which act could use it and what would refute that claim. Examine a rival with the same memory allowance.
+**Last checked** — The saved exclusion in Which earlier arrival? can change a later use. In What two Adas can remember together, losing one transmission could change which contact supplied a message before it changed its value. Reliable delivery in the successful programs already supplied the correspondence.
 
-**What would change this** — A comparison available only to an examiner, a changing delivery schedule or a hidden store could account for a difference. Compare the same pasts at the same use.
+**Next** — Audit the order question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Identify what can cross, what persists, what might arrive later and whether a message can be attached to the wrong contact with the same value. Derive a separating case and a sufficient construction before any new trial.
 
-Review if these change — [anonymous-reports](studies.md#anonymous-reports), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [means-and-result](clarifications.md#means-and-result). [two-adas.md](../agenda/two-adas.md) · [one-machine](../reports/one-machine/README.md) · [shared-reversals](../reports/shared-reversals/README.md)
+**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
-**Return in this order** — [relative-contact](README.md#relative-contact)
+Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
 
 ## Before continuing
 
@@ -38,7 +38,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
-| [relative-contact](README.md#relative-contact) | paused | Audit this question before designing a test. Compare UX11YZ and U1XYZ1 before 0XY11, then UXY111ZW and UX11YZW1 before 0YZ11. Specify what can cross the two inlets and what can still arrive later. Derive an impossibility pair and a sufficient construction before any new trial. |
 
 ## Return history
 
@@ -213,6 +212,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [review-address](checkpoints/review-address.json) → [relative-contact](README.md#relative-contact). Checked the earlier exclusion, live transfers, and the distinct loss at the interface. The follow-up concerns how much of a common order a recipient needs.
 - [after-address](checkpoints/after-address.json) → [relative-contact](README.md#relative-contact). Reported which earlier contribution changed a later read and separated information lost in transmission from information the older recipient failed to use.
 - [ask-together](checkpoints/ask-together.json) → [with-partner](README.md#with-partner). The earlier order proposal remains open. First hold the order fixed and examine whether the mutual influence of two continuing recipients can change what they retain.
+- [review-pair](checkpoints/review-pair.json) → [with-partner](README.md#with-partner). Checked the two-way transfer and the converse loss against the isolated records. Independent progress preserves the effect under ordered delivery. The study leaves the proposed inquiry into minimum order between inlets open.
+- [told-pair](checkpoints/told-pair.json) → [with-partner](README.md#with-partner). Reported how interaction during receipt changes which distinctions remain, the ordered binary memory limit, and the difference between replacing an occasion and changing a level.
+- [completed-pair](checkpoints/completed-pair.json) → [relative-contact](README.md#relative-contact). What two Adas can remember together, report and records at 963a1bf. In the first and third pairs a changed return changed a private act after disconnection. The three-step example excludes every finite one-way ordering of binary stores under fixed outside contacts. The successful separate programs still assumed correspondence by order.
+- [after-pair](checkpoints/after-pair.json) → [relative-contact](README.md#relative-contact). The two-recipient inquiry is complete. Return to the earlier proposal as a proposal. Distinguish which contact a message concerns from the value it carries and from the act that uses it.
 
 ## survey
 
@@ -325,20 +328,6 @@ The switch and private inlet studies supplied examples of forming a particular c
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
 Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
-
-## relative-contact
-
-**What has to pass between two inlets for the earlier exclusion to survive?** · paused
-
-Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
-
-**Last checked** — Read Which earlier arrival? sections 2–4 and the earlier private-inlet cases. With the same continuation the stored exclusion at one place can change the use of a different place.
-
-**Next** — Audit this question before designing a test. Compare UX11YZ and U1XYZ1 before 0XY11, then UXY111ZW and UX11YZW1 before 0YZ11. Specify what can cross the two inlets and what can still arrive later. Derive an impossibility pair and a sufficient construction before any new trial.
-
-**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
-
-Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
 
 ## publish
 
@@ -579,5 +568,11 @@ Review if these change — [contact-basis](studies.md#contact-basis). [contact-b
 **Completed** · What can a conflict disclose about its origin?. A conflict, a candidate repair and a failed assumption are distinct. Stronger checks of a stated mechanism remain useful.
 
 Review if these change — [contact-basis](studies.md#contact-basis), [later-contacts](studies.md#later-contacts). [contact-basis](../experiments/contact-basis/README.md) · [later-contacts](../experiments/later-contacts/README.md) · [which-parts-have-to-communicate.md](../papers/which-parts-have-to-communicate.md)
+
+## with-partner
+
+**Completed** · Can a partner change what Ada can distinguish when their outside contacts agree?. What two Adas can remember together, report and records at 963a1bf. In the first and third pairs a changed return changed a private act after disconnection. The three-step example excludes every finite one-way ordering of binary stores under fixed outside contacts. The successful separate programs still assumed correspondence by order.
+
+Review if these change — [anonymous-reports](studies.md#anonymous-reports), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [means-and-result](clarifications.md#means-and-result). [two-adas.md](../agenda/two-adas.md) · [one-machine](../reports/one-machine/README.md) · [shared-reversals](../reports/shared-reversals/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
