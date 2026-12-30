@@ -376,3 +376,6 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 
 [What survives the second view](../agenda/video/retention-review.md) at 4550c92. One 1.1a comparison. At equal lists a common direction is always possible. Test forced sharing separately. Record the late retrievable amounts, fourth-view survival of a division, the correct stripe aperture time and the hand counterexample to sufficiency even with local direction counts. The argument and challenges preceded enumeration.
 
+
+[What one more square can do](../agenda/video/square-review.md) at 37ab9d0. One 1.1a comparison. Coverage across the image excludes the down-left route. Under these fixed last two views there is a reflection pairing the alternatives. The row-deletion rule can fail even when the relation still suffices. Vary the common images to test the stronger claim. Use whole sites after rotation and separate time 3 from time 4.
+

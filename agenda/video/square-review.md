@@ -4,7 +4,7 @@
 
 ## The sample requires a condition on the whole image
 
-Both up-right via (1,3) **and down-left via (3,1)** can reach (2,2) from p through lit sites. Y has light in row 3. One velocity must go up from row 0 in M. Y has four lights in row 0, of which an upward velocity supplies at most two, from M row 1. Downward motion supplies none there. The other velocity must be horizontal. It supplies (3,1) from x=0 or 2, so is L or R. The upward motion is N, W or straight up. The required origin for (1,3) is respectively p, (2,0) or q. Only N can reach the new sample. Check all memberships. As a broken-law control add a down-left contribution at p to P's W,R account. Its first position is (1,3), making X=28af. This changes X and the bound, preserving M,Y.
+Both up-right via (1,3) **and down-left via (3,1)** can reach (2,2) from p through lit sites. Y has light in row 3. One velocity must go up from row 0 in M. Y has four lights in row 0, of which an upward velocity supplies at most two, from M row 1. Downward motion supplies none there. The other velocity must be horizontal. It supplies (3,1) from x=0 or 2, so is L or R. The upward motion is N, W or straight up. The required origin for (1,3) is respectively p, (2,0) or q. Only N can reach the new sample. Check all memberships. As a broken-law control add a down-left contribution at p to P's W,R account. Its first position is (1,3). The first draft used 28af for P. The corrected value is 02af OR 2000 = 22af. Adding the same path to Q's W,L account gives 28af. This changes X and the bound, preserving M,Y.
 
 ## The deletion rule misses a symmetry
 

@@ -514,3 +514,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Second view · 4550c92 | Missed | 1010, 0101, 1020, 0301. Equal inputs at B1 and B3. Late selection retrieves B3's earlier amount. |
 | Second view · 4550c92 | Missed | Four stripes, right aperture at 3½ sees left from 1. At 4½ sees right from 0. |
 
+| Fourth sample · 37ab9d0 | Missed | q+2L=q+2R. At q+3v the nine velocities give distinct sites. After a quarter turn the column alone misses the left-right separation. |
+| Fourth sample · 37ab9d0 | Missed | A single sign along q−p handles the named movies through every square symmetry. Reverse for dark. |
+
