@@ -20,7 +20,8 @@ def rows(*names):
 # A missing filename means the study has a verifier of its own.
 JOBS = {
     'sharing-and-loss': rows('loss', 'loss_reference', 'joint', 'joint_reference',
-                             'cycles', 'pictures', 'exercise', 'visual_reference'),
+                             'cycles', 'pictures', 'exercise', 'visual_reference',
+                             'continuing', 'continuing_reference'),
     'representation': rows('access', 'access_reference', 'images', 'visual_reference',
                            'growth', 'change_reference', 'installation', 'comparison',
                            'pair_reference', 'profiles', 'outlet', 'returns', 'return_reference',

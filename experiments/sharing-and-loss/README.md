@@ -36,3 +36,11 @@ The question at 208e568 was narrowed at d7ab679. The proposals at edcdbbc cover 
 * In the separated picture exercise the starts are 12, 24 and 13. In the simultaneous exercise they are 12, 15 and 13. K is defined separately in each test. The immediate domain comprises all 27 two-dot pictures on two distinct columns of the visual grid. The out-of-domain check 1hjl was identified during reconstruction. The return of the original recipients after the general repair was left open before trial.
 
 These records concern an exact field under controlled contacts. The GPU survey of evolving groups has different rules and contributes no observations to these tests.
+
+## Does the use itself persist?
+
+The [follow-up question](../../agenda/coexisting-uses/continuing-question.md) at de80be8 follows the actual first runs at 833ceb4. The [repetition predictions](../../agenda/coexisting-uses/continuing-proposal.md) at 3cf9586 and [further controls](../../agenda/coexisting-uses/continuing-controls.md) at 9cad24c precede the follow-up trials. The first independent check of the new 68 substitution found the recipient has a different input from j6. The corrected j7 proposal at efab3be follows that finding and precedes its test. Retain the failed prediction.
+
+[Continuing use](evidence/continuing.py) · [Record](evidence/continuing.json) · [Separate calculation](evidence/continuing_reference.py) · [Record](evidence/continuing_reference.json)
+
+Each row in the main recovery table names the count k of preceding plain exercises. K denotes a new K followed every time by R twice and G twice. 58 denotes H. Values give the number of completed blocks before the comparisons are checked again. Both means all 27 immediate comparisons and the present sender tests. Every stage also includes checks on separate copies taken between contacts. The separate calculation reuses the earlier direct visual reconstruction. It keys the profile checks by the starting picture and row at o. The main program checks additional rows on individual intermediate stages and keys them by the required two columns and row at o. Their totals of cached rows should not be equated.
