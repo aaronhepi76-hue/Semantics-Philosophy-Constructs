@@ -339,3 +339,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Continuing and returning activity](../reports/returning-use/inside.md) at e0ac8ec. One 1.1a comparison. Distinguished the effects of one local delivery on two positions at B from the separate comparison for A. Reviewed whether a retained companion pulse still depends on its original delivery. Corrected the coverage of the independent record.
 
 [Which changes protect a dependence](../agenda/returning-use/control-limits.md) at c423b58. One 1.1a comparison. Strengthened the obstruction to fixed totals alone under common additive changes. Separated this from giving two histories the same contacts. Added a second control for where the total changes.
+
+[One common sequence on four histories](../agenda/returning-use/split.md) at bc08afb. One 1.1a comparison. Distinguished a joint-specific change in the table from joint dependence of selected pulses. Added separate growth controls, a test of a different continuation and two ordinary ways of recovering the original tables.

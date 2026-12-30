@@ -480,3 +480,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Returning influence · e0ac8ec | Missed | Eleven six-read reference histories. Ten full comparisons and twelve B pulses on the eleventh. |
 | Protecting a dependence · c423b58 | Caught | Six-read ordinary change with B missed and A reached. S gains an extra unit in total. |
 | Protecting a dependence · c423b58 | Missed | At steps 5,6,9,10 give ABC, BCS, ACS, AB. Same future responses as the step-9 change with one extra CS. |
+| Joint receipt · bc08afb | Caught | Neither AB at 14 nor BS at 16 gives B2's return in round four. Both gains give round two. |
+| Joint receipt · bc08afb | Missed | Give C at 9 and S at 7. All original tables restored with conditional positions held. |
+| Joint receipt · bc08afb | Missed | C at 8 and C?A at 14. Original tables restored with A's indicator at 14 intact. |
+| Joint receipt · bc08afb | Missed | On joint receipt, follow 8 with AC?S then ?B. Keep versus cancel CS. B reads ½ versus zero. |

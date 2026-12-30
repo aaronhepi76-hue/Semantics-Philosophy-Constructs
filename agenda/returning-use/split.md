@@ -1,0 +1,15 @@
+# Separate the pulse from what its partners change
+
+30 December 2026 · After review of the [four-history design](joint-effect.md) at bc08afb, before running the new comparisons. The two common words predict the same selected responses while only one changes the table solely on joint receipt. Therefore these responses alone cannot require a test of joint receipt.
+
+## Additional refutations
+
+Test the 18-contact proposal with the following ordinary changes on all four histories. Changes refer to step numbers within the replacement round only. Keep the normal continuation.
+
+* At 14 replace `B?A` by `C?A`. A still responds exactly when both received. It now increases AC in place of AB. Consequently B should add BS at 16. The only remaining table difference from the original ten-contact construction should be CS, on the both-reached history. Remove S's opportunity at 8 by making C alone high. With both changes every original table should be recovered. Cross the changes separately.
+* Instead give C alone in place of B alone at step 9. At 10 A's numbers should be −½,1½,−½,1½ in the earlier column order. On both reached A now responds at 10 and stays quiet at 12 and 14. This also leaves only the extra CS. At 7 replace C by S. Then S's read at 8 ties because it excludes itself. Cross 7 and 9. Together these changes should restore all original tables while keeping all conditional opportunities at the same positions. Compare with the changes at 8 and 14. Keeping A's response at 14 need not keep the effect on B.
+* Intercept just the actual pulse to A at 14, or withhold the resulting AB increase after the pulse. The following forced AS should make their entire states identical on both reached. Because the second alteration also restores BS at 16, separate the two contributions. On copies cancel AB and prevent BS by low B at 16. Alternatively retain AB and supply BS at 16 by high B. Expect respectively (−1½,0,3½) and (½,−1,4½). B should become active at the first read in rounds four and two respectively. Cancelling AB alone predicts round three. Restore alterations separately.
+* Keep S's pulse on joint receipt but cancel its gain on CS at step 8. The rest of the given word hides this difference from later responses. On two other copies **replace** the next two contacts by `AC?S, ?B`. S now sees −1 versus +1 with and without the gain. B then sees ½ versus zero. A gain entirely dispensable for the specified future could still affect the same recipient under a different one.
+* After the two proposed words on A alone, also probe with `A, ?C`. C's numbers should be −½ and 1 respectively, ignoring the earlier final pulses. Alternatively `B, ?A` gives A the numbers 1½ and zero. Keep the three-step B comparison too.
+
+Any wrong conditional reading, failure to recover one of the tables on all four histories in the combined controls, or future separation depending on different unflushed previous pulses would contradict the corresponding claim. This is a check of sufficiency in a supplied sequence. It leaves open the origin of such a sequence.
