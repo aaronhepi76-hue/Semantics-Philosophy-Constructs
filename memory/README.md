@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-open-camera](checkpoints/after-open-camera.json)
+Latest recorded in this copy · [after-coverage](checkpoints/after-coverage.json)
 
-## field-coverage
+## visible-catalogues
 
-**Can a change of coverage alone settle a marked direction?** · active
+**What if every earlier source gives the same list?** · active
 
-Ruling out one movement can still leave several alternatives. The third-velocity control is partly a consequence of a two-column sensor. The single-mark and combined tasks can differ.
+A later light supplied entirely from outside can alter combinations while all recorded visible-source pairs agree. The present branches consume only individual possibilities.
 
-**Last decision** — Investigate ordinary coverage with a fixed marked route and separately check shared use. Leave the interval proposal preserved until this step is complete.
+**Last decision** — Resolve the omission discovered in reviewing visible-source lists before returning to the held question about intervals.
 
-**Last checked** — The aggregate bound, open reader, separate history checks, scope repair and the special-gate test are complete. The earlier closed-camera archive is distinct.
+**Last checked** — Exact size, shape and distance arguments, a separate path checker, the controlled uses and the updated reader passed. The catalogue question was reviewed. The waiting argument is proposed only.
 
-**Next** — Use the reviewed coverage question. Fix the law and crop one film. Separate the per-film test, all possible sizes, and any intervention on an actual signal. After the coverage step return to the independent interval and receipt question.
+**Next** — Work from the field-of-view catalogue question. Distinguish possible routes from compatible groupings, try an exact storage bound and test a genuine joint operation. Preserve the stricter timing proposal and the open biological interpretation.
 
-**What would change this** — A demonstration relying on a changed underlying film for the crop, varying the velocities with the field, or exceeding the joint grant in the requests would miss the question.
+**What would change this** — Any hidden difference in the input lists, payloads or law would invalidate the proposed separation. A smaller exact outer record defeats a claimed lower bound.
 
-Review if these change — [open-camera](studies.md#open-camera), [video](studies.md#video), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [width-question.md](../agenda/camera-edges/width-question.md) · [camera-edges](../reports/camera-edges/README.md) · [how-many-readings-can-first-matter.md](../papers/how-many-readings-can-first-matter.md) · [same_film.json](../experiments/open-camera/evidence/same_film.json)
+Review if these change — [field-of-view](studies.md#field-of-view), [open-camera](studies.md#open-camera), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [catalogue-question.md](../agenda/field-of-view/catalogue-question.md) · [how-much-of-the-picture.md](../papers/how-much-of-the-picture.md) · [field-of-view](../reports/field-of-view/README.md) · [uses.py](../experiments/field-of-view/evidence/uses.py)
 
 ## Before continuing
 
@@ -40,7 +40,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
-| [interval-influence](README.md#interval-influence) | deferred | Return separately after the inquiry into boundaries and movement, or if the result turns on duration. Audit the recurrence and strict signs before any trials. Do not conflate the order of sampled input with a physical duration. |
+| [interval-influence](README.md#interval-influence) | deferred | After resolving the visible-source obstruction, audit the recurrence, minimum and strict controls before executing any timing trials. |
 
 ## Return history
 
@@ -290,6 +290,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [edge-checked](checkpoints/edge-checked.json) → [field-coverage](README.md#field-coverage). Only the open view corrects the wording on unsampled space. Preserve the earlier closed-camera results, the independent timing operation and the older tasks with navigation changes only.
 - [edge-explained](checkpoints/edge-explained.json) → [field-coverage](README.md#field-coverage). Reported the six-site failure of a stationary contribution, the shared signal intervention and its counterexample, the consequence of more permissive motion, and the separate roles of coverage and simultaneous contacts.
 - [after-open-camera](checkpoints/after-open-camera.json) → [field-coverage](README.md#field-coverage). Investigate ordinary coverage with a fixed marked route and separately check shared use. Leave the interval proposal preserved until this step is complete.
+- [coverage-compared](checkpoints/coverage-compared.json) → [visible-catalogues](README.md#visible-catalogues). The open-camera study separated a definite direction and a use for it. Its audit changed the follow-up. Check the entire catalogue of visible-source answers before attributing joint use to the two branches. Preserve the timing proof for independent examination.
+- [coverage-checked](checkpoints/coverage-checked.json) → [visible-catalogues](README.md#visible-catalogues). The open-camera movement result is conditional on the law. The earlier reports and their held operations survive navigation updates. The link between contacts and a new operation needs its own comparison.
+- [coverage-explained](checkpoints/coverage-explained.json) → [visible-catalogues](README.md#visible-catalogues). Reported the difference between the two small pictures, the camera-shape exception, the limit of the two uses, the browser and delivery controls, and why a whole earlier-source list can mislead.
+- [after-coverage](checkpoints/after-coverage.json) → [visible-catalogues](README.md#visible-catalogues). Resolve the omission discovered in reviewing visible-source lists before returning to the held question about intervals.
 
 ## survey
 
@@ -441,13 +445,13 @@ Review if these change — [four-adas](studies.md#four-adas), [after-reunion](ch
 
 A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.
 
-**Last checked** — A strict four-gap reunion and temporary and unequal-state controls are proposed at dbfa8f2. The prior question audit stands. No new interval trials have been run.
+**Last checked** — A new hand argument for three genuine reductions and four boundaries is recorded. The new visible-source problem interrupted the return to this study before its theory review.
 
-**Next** — Return separately after the inquiry into boundaries and movement, or if the result turns on duration. Audit the recurrence and strict signs before any trials. Do not conflate the order of sampled input with a physical duration.
+**Next** — After resolving the visible-source obstruction, audit the recurrence, minimum and strict controls before executing any timing trials.
 
 **What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
 
-Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md) · [strict.md](../agenda/return-after-time/strict.md)
+Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md) · [strict.md](../agenda/return-after-time/strict.md) · [minimum.md](../agenda/return-after-time/minimum.md)
 
 ## publish
 
@@ -766,5 +770,11 @@ Review if these change — [reading-a-count](studies.md#reading-a-count), [repre
 **Completed** · Which motion distinctions survive an ordinary edge of the field of view?. Two identical lists of prior movement pairs can leave different divisions and routes after the same new dark contact. The open-camera controls separate an actual gate from a concurrent effect and from an overgeneralised special circuit. Four readings first matter on a two-by-three camera. More generally, the sum over cases is a sharp bound for the stipulated table of final answers.
 
 Review if these change — [video](studies.md#video), [video-grid](studies.md#video-grid), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [a-camera-with-an-edge.md](../agenda/video/a-camera-with-an-edge.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md) · [video](../reports/video/README.md) · [orbit.json](../experiments/video/evidence/orbit.json) · [dark.json](../experiments/video/evidence/dark.json)
+
+## field-coverage
+
+**Completed** · Can a change of coverage alone settle a marked direction?. On the same crop an exchange and rest remain available. One further reading after a common preparation can settle different directions even at arbitrary distances when k<9. Two distinct reads of the shared movement information only need its union.
+
+Review if these change — [open-camera](studies.md#open-camera), [video](studies.md#video), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [width-question.md](../agenda/camera-edges/width-question.md) · [camera-edges](../reports/camera-edges/README.md) · [how-many-readings-can-first-matter.md](../papers/how-many-readings-can-first-matter.md) · [same_film.json](../experiments/open-camera/evidence/same_film.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

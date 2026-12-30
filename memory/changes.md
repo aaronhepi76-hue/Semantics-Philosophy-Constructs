@@ -79,6 +79,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [One reply, its source and a further use](#boundary-after-counts)
 - [What does one more contact reveal about a retained division?](#movement-and-use)
 - [When does an apparently unchanged light require a change of source?](#when-brightness-persists)
+- [Can one further reading settle an actual direction?](#using-a-direction)
 
 ## level
 
@@ -1129,5 +1130,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — All earlier cyclic results retain their assumptions. We have tested fixed law and position grants, the opposed contact cases and the blank exterior controls. Neither a learned law nor use of this machinery in the original four-site network follows. The interval comparison remains separate.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [camera-edges](README.md#camera-edges), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [field-coverage](README.md#field-coverage), [missing-reading](README.md#missing-reading), [movement-and-use](changes.md#movement-and-use), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [open-camera](studies.md#open-camera), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video](studies.md#video), [where-entered](README.md#where-entered). [camera-edges](../reports/camera-edges/README.md) · [open-camera](../experiments/open-camera/README.md) · [reader_control.json](../experiments/open-camera/evidence/reader_control.json) · [how-many-readings-can-first-matter.md](../papers/how-many-readings-can-first-matter.md) · [width-question.md](../agenda/camera-edges/width-question.md)
+
+## using-a-direction
+
+**Can one further reading settle an actual direction?** · qualified
+
+**Earlier** — The earlier open rectangle ruled out staying without establishing where a light must go. A comparison may depend on a separately supplied division.
+
+**Current reading** — Both staying and an exchange fit the same local measurements. A remote reading can force different unique routes for every limit below nine. Two branches read the same stored result, but use only individual possibilities from its union. An entire list of visible-source pair answers can still omit a constraint on combinations.
+
+**Why** — Change only a remote reading and deliver the extra values after settling the movements. Cross the controls jointly, separately and on a recalculating counterpart. A separate one-row counterexample turns on an unreported arrival from outside.
+
+**Keep** — These results use a common bound, positive union, fixed addresses and a supplied calculation. They leave object identity, the acquisition of the law and the earlier four-site arrangement open. The pending interval argument remains a separate matter.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [field-of-view](studies.md#field-of-view), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [visible-catalogues](README.md#visible-catalogues), [where-entered](README.md#where-entered). [field-of-view](../reports/field-of-view/README.md) · [how-much-of-the-picture.md](../papers/how-much-of-the-picture.md) · [uses.json](../experiments/field-of-view/evidence/uses.json) · [distance.json](../experiments/field-of-view/evidence/distance.json) · [catalogue-question.md](../agenda/field-of-view/catalogue-question.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

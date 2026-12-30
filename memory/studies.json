@@ -3223,5 +3223,52 @@
       "reports/camera-edges/Six-squares.html",
       "reports/camera-edges/Six-squares.txt"
     ]
+  },
+  "field-of-view": {
+    "title": "Which way did the light go?",
+    "aliases": [
+      "different unique directions",
+      "shape of an open camera",
+      "the four by six exception",
+      "two uses and one direction",
+      "individual movements and joint requests",
+      "eligibility and necessary paths",
+      "middle row switch"
+    ],
+    "comparison": "Hold a crop of each possible film fixed. Change one remote reading. Exchange the surviving velocity sets across two preparations before any payload. Separately prove the size and distance bounds and try to refute the examples.",
+    "depends": [
+      "open-camera",
+      "video"
+    ],
+    "refs": [
+      "experiments/field-of-view/README.md",
+      "papers/how-much-of-the-picture.md",
+      "experiments/field-of-view/evidence/examiner.cpp",
+      "experiments/field-of-view/evidence/frontier.txt",
+      "tools/check_which_way.py",
+      "experiments/field-of-view/evidence/certificates.json",
+      "experiments/field-of-view/evidence/certificates.py",
+      "experiments/field-of-view/evidence/cover_cnf.py",
+      "experiments/field-of-view/evidence/direct.json",
+      "experiments/field-of-view/evidence/direct.py",
+      "experiments/field-of-view/evidence/distance.json",
+      "experiments/field-of-view/evidence/distance.py",
+      "experiments/field-of-view/evidence/enumerate_films.json",
+      "experiments/field-of-view/evidence/enumerate_films.py",
+      "experiments/field-of-view/evidence/reader.json",
+      "experiments/field-of-view/evidence/reader.py",
+      "experiments/field-of-view/evidence/receiver.py",
+      "experiments/field-of-view/evidence/repeat_frontier.py",
+      "experiments/field-of-view/evidence/uses.json",
+      "experiments/field-of-view/evidence/uses.py",
+      "agenda/field-of-view/classification.md",
+      "agenda/field-of-view/direction.md",
+      "agenda/field-of-view/distance.md",
+      "agenda/field-of-view/scope.md",
+      "agenda/field-of-view/theory.md",
+      "reports/field-of-view/README.md",
+      "reports/field-of-view/Which-way.html",
+      "reports/field-of-view/Which-way.txt"
+    ]
   }
 }
