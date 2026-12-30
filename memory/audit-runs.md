@@ -259,3 +259,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Sensing reorganised](../reports/sensing-reorganised/README.md) at 85ce290. One 1.1a comparison. Give the precise time at which blank sensitivity can first yield an effect. A final assignment can be reconstructed from counts of three successive occupancies in the proposed two-occupant case. Even the matrix of adjacent individual coincidences can lose the required order.
 
 [What order must survive?](../reports/sensing-reorganised/order.md) at 1ad36ee. One 1.1a comparison. Give move parity in the summary as in the proof. An open path also needs the initial and latest stationary positions for this computation. Compare the states after the final update. A common excursion neutralises access to the previous frame.
+
+[Questions about representation](../agenda/representation/questions.md) at b828e08. One 1.1a comparison. Separate differences available by contact from those exposed only by editing the machine. Declare the source of spatial relations, the recipient and the criterion of acquisition.
