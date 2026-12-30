@@ -430,3 +430,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Earlier load · e98c83d | Missed | At k=0 omit just first 4j. Before W, all later blocks give both 4j and j6. After W, all later 258o tie. |
 | Two losses · 0a104ab | Caught | At second late omission after first early, removing j6 leaves a = −1. After two earlier blocks with the second intact the same paired omission leaves a = 0. |
 | Two losses · 0a104ab | Missed | In the intact and early histories the second late omission costs the same 4/12. The next pulse changes only in the former. |
+| Joint routes · dcb822e | Caught | Thirteen sites, 11. Intercept only first A at R. Drive in twelfths 41 to 16, AR retained. In 10 it falls from 5 to −20, preventing AR. |
+| Joint routes · dcb822e | Missed | Thirteen sites after first joint 11. V alone adds AR again. Next U alone gives −1/4. In 10, U alone adds BR. Joint drive becomes 3/12. |
+| Joint routes · dcb822e | Missed | Crossed first final read, intercept X only at R. First response becomes y, next reversal and both single admissions survive. |

@@ -48,3 +48,9 @@ On the 11 history try all four admissions on copies between the stages after the
 Test also using the singles for real, with their own updates, followed immediately by a fresh complete block. For example after one ordinary joint block of 11 use X alone, then try Y alone. Its contribution at R has fallen from ¼ to −½ with the single change and fixed additions. Its fresh arriving contribution should be −¼ and the transmission fail. This would refute arbitrary switching and restrict the claim to preservation on the joint history.
 
 Use at least 20 repetitions and the intervals at which the pulse calculations can change. An identical schedule with one earlier increase withheld that changes neither the immediate signed response nor the later one defeats any claim that this increase explains that particular difference. A counterexample to the swaps, persistence or distinct response should be stated separately.
+
+## Added checks after the pretrial audit
+
+First try 11 admitting **only Y** on the opening block. At its end R has contributions −1/4 and 3/4 from X and Y. On the next block both together should still tie. The X-only read should now tie too. This separates production of joint silence from preservation of both uses.
+
+Also try preventing just the initial X arrival from reaching R on the final read in all four histories. Leave the two forced high contacts in that same frame in place. In 11 Y still supplies 1/4. In 10 R will now be quiet but the next boundary contributions should be 1 and 0. Check that the initial response across histories is y, yet the next exclusive response and both separate uses survive. If they do, that particular first masking effect was unnecessary. Do not attribute the earlier crossed change or the final joint increase to the arrival alone.
