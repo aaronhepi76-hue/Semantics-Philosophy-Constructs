@@ -446,3 +446,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Between contacts · b3e89fc | Caught | One versus two 12s, clear and scale by 1/4. All ordinary future pulses agree despite unequal tables. The 3/4 pair separates after 13. |
 | Between contacts · b3e89fc | Missed | Scaling Q by c and later increments by one gives the same pulses as preserving Q and multiplying each later increment by 1/c. |
 | Between contacts · b3e89fc | Missed | Two 12s versus two 13s, scale by 1/4 then force 13. Site 1 loses the difference on cue 3. Force 12 and cue 3 to restore it. |
+| Intervals and their recipients · 3006226 | Missed | At c≤1/2 omission of the first A increase leaves the second response quiet as before but loses all subsequent first responses under repetition. |
+| Intervals and their recipients · 3006226 | Missed | At C=1/4 a report testing uniformity never distinguishes (√2,√3,0) and (√2+1,√3,0) with one freely placed interior weight. |
