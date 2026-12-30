@@ -1,0 +1,307 @@
+{
+  "round_columns": ["round", "S2", "A3", "B3", "A5", "C7", "B8", "S9", "pulses 1..9 (- silent)"],
+  "gain_by_pulse_set_before_edits": {
+    "D": {},
+    "S": {},
+    "ABC": {"AB": "1/2", "AC": "1/2", "BC": "1/2"},
+    "AS": {"AS": 1},
+    "DS": {"DS": 1},
+    "BC": {"BC": 1},
+    "-": {},
+    "C": {},
+    "CDS": {"CD": "1/2", "CS": "1/2", "DS": "1/2"},
+    "AC": {"AC": 1},
+    "BS": {"BS": 1},
+    "CD": {"CD": 1}
+  },
+  "after_receipt_columns": ["A on D", "C on D", "B on DS", "B on DSC"],
+  "after_receipt": {
+    "AB": [1, 0, 2, -1],
+    "A": [1, 0, 0, -2],
+    "B": [0, 0, 2, -3],
+    "neither": [0, -1, 0, -2],
+    "absent": [0, -2, 0, -2]
+  },
+  "receipt": {
+    "AB": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 1, -2, 0, "D - C D AS D CDS C D"],
+      [3, -4, 0, 0, 3, 0, 4, 10, "D - C D AS D DS BC DS"],
+      [4, -9, 0, 0, 4, 1, -3, 3, "D - C D AS D CDS C DS"],
+      [5, -12, 0, 0, 5, 0, 6, 20, "D - C D AS D DS BC DS"],
+      [6, -17, 0, 0, 6, 1, -4, 7, "D - C D AS D CDS C DS"],
+      [7, -20, 0, 0, 7, 0, 8, 30, "D - C D AS D DS BC DS"],
+      [8, -25, 0, 0, 8, 1, -5, 11, "D - C D AS D CDS C DS"],
+      [9, -28, 0, 0, 9, 0, 10, 40, "D - C D AS D DS BC DS"],
+      [10, -33, 0, 0, 10, 1, -6, 15, "D - C D AS D CDS C DS"],
+      [11, -36, 0, 0, 11, 0, 12, 50, "D - C D AS D DS BC DS"],
+      [12, -41, 0, 0, 12, 1, -7, 19, "D - C D AS D CDS C DS"]
+    ],
+    "A": [
+      [1, 1, 4, 0, 1, 0, 0, -1, "D S AC D AS D DS C D"],
+      [2, -1, 0, 0, 2, 0, 0, 1, "D - C D AS D DS C DS"],
+      [3, -6, 0, 0, 3, 0, 0, 4, "D - C D AS D DS C DS"],
+      [4, -11, 0, 0, 4, 0, 0, 7, "D - C D AS D DS C DS"],
+      [5, -16, 0, 0, 5, 0, 0, 10, "D - C D AS D DS C DS"],
+      [6, -21, 0, 0, 6, 0, 0, 13, "D - C D AS D DS C DS"],
+      [7, -26, 0, 0, 7, 0, 0, 16, "D - C D AS D DS C DS"],
+      [8, -31, 0, 0, 8, 0, 0, 19, "D - C D AS D DS C DS"],
+      [9, -36, 0, 0, 9, 0, 0, 22, "D - C D AS D DS C DS"],
+      [10, -41, 0, 0, 10, 0, 0, 25, "D - C D AS D DS C DS"],
+      [11, -46, 0, 0, 11, 0, 0, 28, "D - C D AS D DS C DS"],
+      [12, -51, 0, 0, 12, 0, 0, 31, "D - C D AS D DS C DS"]
+    ],
+    "B": [
+      [1, 1, 0, 2, 0, 0, 2, 0, "D S BC D S D DS BC D"],
+      [2, -2, 0, 0, 0, 1, -4, -3, "D - C D S D CDS C D"],
+      [3, -3, 0, 0, 0, 0, 4, 2, "D - C D S D DS BC DS"],
+      [4, -9, 0, 0, 0, 1, -5, -2, "D - C D S D CDS C D"],
+      [5, -10, 0, 0, 0, 0, 6, 6, "D - C D S D DS BC DS"],
+      [6, -16, 0, 0, 0, 1, -6, -1, "D - C D S D CDS C D"],
+      [7, -17, 0, 0, 0, 0, 8, 10, "D - C D S D DS BC DS"],
+      [8, -23, 0, 0, 0, 1, -7, 0, "D - C D S D CDS C D"],
+      [9, -24, 0, 0, 0, 0, 10, 14, "D - C D S D DS BC DS"],
+      [10, -30, 0, 0, 0, 1, -8, 1, "D - C D S D CDS C DS"],
+      [11, -34, 0, 0, 0, 0, 12, 20, "D - C D S D DS BC DS"],
+      [12, -40, 0, 0, 0, 1, -9, 3, "D - C D S D CDS C DS"]
+    ],
+    "neither": [
+      [1, 1, 0, 0, 0, -1, 0, -2, "D S C D S D DS C D"],
+      [2, -2, 0, 0, 0, -1, 0, -1, "D - C D S D DS C D"],
+      [3, -5, 0, 0, 0, -1, 0, 0, "D - C D S D DS C D"],
+      [4, -8, 0, 0, 0, -1, 0, 1, "D - C D S D DS C DS"],
+      [5, -14, 0, 0, 0, -1, 0, 3, "D - C D S D DS C DS"],
+      [6, -20, 0, 0, 0, -1, 0, 5, "D - C D S D DS C DS"],
+      [7, -26, 0, 0, 0, -1, 0, 7, "D - C D S D DS C DS"],
+      [8, -32, 0, 0, 0, -1, 0, 9, "D - C D S D DS C DS"],
+      [9, -38, 0, 0, 0, -1, 0, 11, "D - C D S D DS C DS"],
+      [10, -44, 0, 0, 0, -1, 0, 13, "D - C D S D DS C DS"],
+      [11, -50, 0, 0, 0, -1, 0, 15, "D - C D S D DS C DS"],
+      [12, -56, 0, 0, 0, -1, 0, 17, "D - C D S D DS C DS"]
+    ],
+    "absent": [
+      [1, 0, 0, 0, 0, -2, 0, 1, "D - C D S D DS C DS"],
+      [2, -6, 0, 0, 0, -2, 0, 3, "D - C D S D DS C DS"],
+      [3, -12, 0, 0, 0, -2, 0, 5, "D - C D S D DS C DS"],
+      [4, -18, 0, 0, 0, -2, 0, 7, "D - C D S D DS C DS"],
+      [5, -24, 0, 0, 0, -2, 0, 9, "D - C D S D DS C DS"],
+      [6, -30, 0, 0, 0, -2, 0, 11, "D - C D S D DS C DS"],
+      [7, -36, 0, 0, 0, -2, 0, 13, "D - C D S D DS C DS"],
+      [8, -42, 0, 0, 0, -2, 0, 15, "D - C D S D DS C DS"],
+      [9, -48, 0, 0, 0, -2, 0, 17, "D - C D S D DS C DS"],
+      [10, -54, 0, 0, 0, -2, 0, 19, "D - C D S D DS C DS"],
+      [11, -60, 0, 0, 0, -2, 0, 21, "D - C D S D DS C DS"],
+      [12, -66, 0, 0, 0, -2, 0, 23, "D - C D S D DS C DS"]
+    ]
+  },
+  "initial_contact_controls": {
+    "A": {
+      "low_contact": [1, 1, 4, null, 1, 0, 0, -1, "D S AC D AS D DS C D"],
+      "same_states": true,
+      "restored_receipt": true
+    },
+    "B": {
+      "low_contact": [1, 1, null, 2, 0, 0, 2, 0, "D S BC D S D DS BC D"],
+      "same_states": true,
+      "restored_receipt": true
+    },
+    "neither": {
+      "low_contact": [1, 1, null, null, 0, -1, 0, -2, "D S C D S D DS C D"],
+      "same_states": true,
+      "restored_receipt": true
+    }
+  },
+  "B8_cue_columns": ["round", "T_B", "BD", "BS", "BC", "actual", "d", "neighbour", "substitute", "d on same row"],
+  "B8_cues": [
+    [1, 3, 1, 0, "3/2", "DS", 2, 2, "CDS", -1],
+    [2, 4, 1, 0, "5/2", "CDS", -2, 3, "DS", 4],
+    [3, 4, 1, 0, "5/2", "DS", 4, 2, "CDS", -2],
+    [4, 5, 1, 0, "7/2", "CDS", -3, 5, "DS", 6],
+    [5, 5, 1, 0, "7/2", "DS", 6, 4, "CDS", -3],
+    [6, 6, 1, 0, "9/2", "CDS", -4, 7, "DS", 8],
+    [7, 6, 1, 0, "9/2", "DS", 8, 6, "CDS", -4],
+    [8, 7, 1, 0, "11/2", "CDS", -5, 9, "DS", 10],
+    [9, 7, 1, 0, "11/2", "DS", 10, 8, "CDS", -5],
+    [10, 8, 1, 0, "13/2", "CDS", -6, 11, "DS", 12],
+    [11, 8, 1, 0, "13/2", "DS", 12, 10, "CDS", -6],
+    [12, 9, 1, 0, "15/2", "CDS", -7, 11, "DS", 14]
+  ],
+  "S9_columns": ["round", "T_S", "SC", "SB", "input", "S9", "DS gained at 9"],
+  "intact_S9": [[1, 3, 1, 0, "BC", 2, 1], [2, 6, "3/2", 0, "C", 0, 0], [3, 8, "3/2", 0, "BC", 10, 1]],
+  "branch_columns": ["B8 input", "B8", "pulses 8", "BC gained before edit", "S9", "DS gained at 9", "next C7", "next B8"],
+  "round_2_branches": {
+    "AB": ["CDS", -2, "C", 0, 0, 0, 0, 4],
+    "omit_C": ["DS", 4, "BC", 1, 6, 1, 1, -3],
+    "omit_C_cancel_BC": ["DS", 4, "BC", 1, 6, 1, 0, 4],
+    "omit_D": ["CS", -2, "C", 0, 0, 0, 0, 4],
+    "omit_S": ["CD", -6, "C", 0, 0, 0, 0, 4],
+    "low_B": [null, null, "C", 0, 0, 0, 0, 4],
+    "omit_C_low_B": [null, null, "C", 0, 0, 0, 0, 4],
+    "omit_D_low_B": [null, null, "C", 0, 0, 0, 0, 4],
+    "omit_S_low_B": [null, null, "C", 0, 0, 0, 0, 4],
+    "cancel_CD": ["CDS", -2, "C", 0, 0, 0, "3/2", -2],
+    "cancel_SC": ["CDS", -2, "C", 0, "3/2", 1, "-1/2", 4]
+  },
+  "edited_courses": {
+    "cancel_BC": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 0, 2, 8, "D - C D AS D DS BC DS"],
+      [3, -9, 0, 0, 3, 1, -2, 3, "D - C D AS D CDS C DS"],
+      [4, -12, 0, 0, 4, 0, 4, 18, "D - C D AS D DS BC DS"],
+      [5, -17, 0, 0, 5, 1, -3, 7, "D - C D AS D CDS C DS"],
+      [6, -20, 0, 0, 6, 0, 6, 28, "D - C D AS D DS BC DS"],
+      [7, -25, 0, 0, 7, 1, -4, 11, "D - C D AS D CDS C DS"],
+      [8, -28, 0, 0, 8, 0, 8, 38, "D - C D AS D DS BC DS"],
+      [9, -33, 0, 0, 9, 1, -5, 15, "D - C D AS D CDS C DS"],
+      [10, -36, 0, 0, 10, 0, 10, 48, "D - C D AS D DS BC DS"],
+      [11, -41, 0, 0, 11, 1, -6, 19, "D - C D AS D CDS C DS"],
+      [12, -44, 0, 0, 12, 0, 12, 58, "D - C D AS D DS BC DS"]
+    ],
+    "omit_C": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 1, 4, 6, "D - C D AS D CDS BC DS"],
+      [3, -7, 0, 0, 3, 1, -3, 1, "D - C D AS D CDS C DS"],
+      [4, -10, 0, 0, 4, 0, 6, 16, "D - C D AS D DS BC DS"],
+      [5, -15, 0, 0, 5, 1, -4, 5, "D - C D AS D CDS C DS"],
+      [6, -18, 0, 0, 6, 0, 8, 26, "D - C D AS D DS BC DS"],
+      [7, -23, 0, 0, 7, 1, -5, 9, "D - C D AS D CDS C DS"],
+      [8, -26, 0, 0, 8, 0, 10, 36, "D - C D AS D DS BC DS"],
+      [9, -31, 0, 0, 9, 1, -6, 13, "D - C D AS D CDS C DS"],
+      [10, -34, 0, 0, 10, 0, 12, 46, "D - C D AS D DS BC DS"],
+      [11, -39, 0, 0, 11, 1, -7, 17, "D - C D AS D CDS C DS"],
+      [12, -42, 0, 0, 12, 0, 14, 56, "D - C D AS D DS BC DS"]
+    ],
+    "omit_C_cancel_BC": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 1, 4, 6, "D - C D AS D CDS BC DS"],
+      [3, -7, 0, 0, 3, 0, 4, 12, "D - C D AS D DS BC DS"],
+      [4, -12, 0, 0, 4, 1, -3, 4, "D - C D AS D CDS C DS"],
+      [5, -15, 0, 0, 5, 0, 6, 22, "D - C D AS D DS BC DS"],
+      [6, -20, 0, 0, 6, 1, -4, 8, "D - C D AS D CDS C DS"],
+      [7, -23, 0, 0, 7, 0, 8, 32, "D - C D AS D DS BC DS"],
+      [8, -28, 0, 0, 8, 1, -5, 12, "D - C D AS D CDS C DS"],
+      [9, -31, 0, 0, 9, 0, 10, 42, "D - C D AS D DS BC DS"],
+      [10, -36, 0, 0, 10, 1, -6, 16, "D - C D AS D CDS C DS"],
+      [11, -39, 0, 0, 11, 0, 12, 52, "D - C D AS D DS BC DS"],
+      [12, -44, 0, 0, 12, 1, -7, 20, "D - C D AS D CDS C DS"]
+    ],
+    "cancel_CD": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 1, -2, 0, "D - C D AS D CDS C D"],
+      [3, -4, 0, 0, 3, "3/2", -2, 0, "D - C D AS D CDS C D"],
+      [4, -4, 0, 0, 4, "1/2", -2, 0, "D - C D AS D CDS C D"],
+      [5, -4, 0, 0, 5, "-1/2", 4, 14, "D - C D AS D DS BC DS"],
+      [6, -9, 0, 0, 6, "1/2", -3, 3, "D - C D AS D CDS C DS"],
+      [7, -12, 0, 0, 7, "-1/2", 6, 24, "D - C D AS D DS BC DS"],
+      [8, -17, 0, 0, 8, "1/2", -4, 7, "D - C D AS D CDS C DS"],
+      [9, -20, 0, 0, 9, "-1/2", 8, 34, "D - C D AS D DS BC DS"],
+      [10, -25, 0, 0, 10, "1/2", -5, 11, "D - C D AS D CDS C DS"],
+      [11, -28, 0, 0, 11, "-1/2", 10, 44, "D - C D AS D DS BC DS"],
+      [12, -33, 0, 0, 12, "1/2", -6, 15, "D - C D AS D CDS C DS"]
+    ],
+    "cancel_SC": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 1, -2, "3/2", "D - C D AS D CDS C DS"],
+      [3, "-15/2", 0, 0, 3, "-1/2", 4, 13, "D - C D AS D DS BC DS"],
+      [4, "-25/2", 0, 0, 4, "1/2", -3, "11/2", "D - C D AS D CDS C DS"],
+      [5, "-31/2", 0, 0, 5, "-1/2", 6, 23, "D - C D AS D DS BC DS"],
+      [6, "-41/2", 0, 0, 6, "1/2", -4, "19/2", "D - C D AS D CDS C DS"],
+      [7, "-47/2", 0, 0, 7, "-1/2", 8, 33, "D - C D AS D DS BC DS"],
+      [8, "-57/2", 0, 0, 8, "1/2", -5, "27/2", "D - C D AS D CDS C DS"],
+      [9, "-63/2", 0, 0, 9, "-1/2", 10, 43, "D - C D AS D DS BC DS"],
+      [10, "-73/2", 0, 0, 10, "1/2", -6, "35/2", "D - C D AS D CDS C DS"],
+      [11, "-79/2", 0, 0, 11, "-1/2", 12, 53, "D - C D AS D DS BC DS"],
+      [12, "-89/2", 0, 0, 12, "1/2", -7, "43/2", "D - C D AS D CDS C DS"]
+    ],
+    "exchange": [
+      [1, 1, 4, 2, 1, 0, 2, 2, "D S ABC D AS D DS BC DS"],
+      [2, -4, 0, 0, 2, 1, -2, 0, "D - C D AS D CDS C D"],
+      [3, -4, 0, 0, 3, 0, 4, 10, "D - C D AS D DS BC DS"],
+      [4, -5, 0, 0, 4, -3, 2, 12, "D - C D AS D DS BC DS"],
+      [5, -10, 0, 0, 5, -2, 4, 18, "D - C D AS D DS BC DS"],
+      [6, -15, 0, 0, 6, -1, 6, 24, "D - C D AS D DS BC DS"],
+      [7, -20, 0, 0, 7, 0, 8, 30, "D - C D AS D DS BC DS"],
+      [8, -25, 0, 0, 8, 1, -7, 15, "D - C D AS D CDS C DS"],
+      [9, -28, 0, 0, 9, 0, 10, 40, "D - C D AS D DS BC DS"],
+      [10, -33, 0, 0, 10, 1, -8, 19, "D - C D AS D CDS C DS"],
+      [11, -36, 0, 0, 11, 0, 12, 50, "D - C D AS D DS BC DS"],
+      [12, -41, 0, 0, 12, 1, -9, 23, "D - C D AS D CDS C DS"]
+    ]
+  },
+  "ordinary_substitution": [[3, -4, 0, 0, 3, 0, 4, null, "D - C D AS D DS BS CD"], [4, -5, 0, 0, 4, -3, 2, 12, "D - C D AS D DS BC DS"]],
+  "after_round_3_totals_in_ABCDS_order": {
+    "AB": {
+      "table": {
+        "AB": "1/2",
+        "AC": "7/2",
+        "AD": 1,
+        "AS": 3,
+        "BC": "7/2",
+        "BD": 1,
+        "BS": 0,
+        "CD": "5/2",
+        "CS": "3/2",
+        "DS": "9/2"
+      },
+      "totals": [8, 5, 11, 9, 9],
+      "last": "DS",
+      "z": 1,
+      "DS": 6,
+      "DSC": -3
+    },
+    "exchange": {
+      "table": {
+        "AB": "1/2",
+        "AC": "7/2",
+        "AD": 1,
+        "AS": 3,
+        "BC": "5/2",
+        "BD": 1,
+        "BS": 1,
+        "CD": "7/2",
+        "CS": "3/2",
+        "DS": "7/2"
+      },
+      "totals": [8, 5, 11, 9, 9],
+      "last": "DS",
+      "z": -3,
+      "DS": 2,
+      "DSC": -3
+    },
+    "ordinary": {
+      "table": {
+        "AB": "1/2",
+        "AC": "7/2",
+        "AD": 1,
+        "AS": 3,
+        "BC": "5/2",
+        "BD": 1,
+        "BS": 1,
+        "CD": "7/2",
+        "CS": "3/2",
+        "DS": "7/2"
+      },
+      "totals": [8, 5, 11, 9, 9],
+      "last": "CD",
+      "z": -3,
+      "DS": 2,
+      "DSC": -3
+    }
+  },
+  "continuation_columns": ["reference", "round", "step", "all resulting states equal from here"],
+  "continuations": {
+    "restore_BC": ["AB", 2, 7, true],
+    "restore_CD": ["AB", 3, 7, true],
+    "restore_SC": ["AB", 2, 9, true],
+    "omit_C_restore_BC": ["omit_C", 3, 7, true],
+    "undo_exchange": ["AB", 4, 1, true],
+    "ordinary": ["exchange", 4, 1, true],
+    "omit_D": ["AB", 2, 8, true],
+    "omit_S": ["AB", 2, 8, true],
+    "low_B": ["AB", 2, 8, true],
+    "omit_C_low_B": ["AB", 2, 8, true],
+    "omit_D_low_B": ["AB", 2, 8, true],
+    "omit_S_low_B": ["AB", 2, 8, true]
+  },
+  "discrepancies": []
+}
