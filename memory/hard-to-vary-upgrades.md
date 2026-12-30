@@ -344,3 +344,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Direct delivery · 28d946c | Missed | UXY111ZW and UX11YZW1, then 0YZ11. Only C availability differs, 24 versus 28. D versus CD. Every one has multiple possible senders. |
 | Two Adas, question · 8c1e0d4 | Caught | For two bits, retaining one apiece leaves equality open individually with no pair of histories merged by both. |
 | Two Adas, question · 8c1e0d4 | Missed | Counters modulo three, 1000 and 0001. Solo and either one-way give (1,0) twice. Both ways give (1,0) and (0,1). |
+| Two Adas proposal · d19d74d | Caught | 001000000 and 000000100. Vary A’s delivery at seven. B still writes 0 and 1. A common return r at eight gives the same final A = 1−r. |
+| Two Adas proposal · d19d74d | Missed | Consecutive highs. After 10 and 01, one more low gives left in both cases. Use 11 versus 01 for that continuation. |
+| Two Adas proposal · d19d74d | Missed | On reachable 00, 11, 10 the low update at B can use just the opposite of A. Deliver 0 instead of 1 after the mark in 100. The next A read separates the rules. |

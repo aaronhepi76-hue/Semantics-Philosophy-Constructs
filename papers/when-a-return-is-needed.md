@@ -16,7 +16,13 @@ A high puts the pair at 11. Consecutive lows take it through
 
     11 → 10 → 00 → 11 → …
 
-A's own bit is low precisely after 2, 5, 8, … such lows. The **next** use is therefore left at exactly the required contacts. This proves the law across arbitrary renewals. Replacing B by a delayed copy and redesigning A is still possible. On a mark write 10. On lows let A write 0 just when both were high and let B copy A. Then 10 → 11 → 01 → 10 gives the same required A bits. A central device with three states also suffices. It needs three, since any two phases make different demands within the next three steps.
+A's own bit is low precisely after 2, 5, 8, … such lows. The **next** use is therefore left at exactly the required contacts. This proves the law across arbitrary renewals. We can replace B by a delay **that also clears on a mark**, given a different rule at A. On a mark write 10. On lows let A write 0 just when both were high and let B copy A. Then 10 → 11 → 01 → 10 gives the same required A bits. A central device with three states also suffices. It needs three, since any two phases make different demands within the next three steps.
+
+### What a strict delay cannot do
+
+If B must copy the old A bit even on high, histories 10 and 11 have to leave the same pair 11. A has to be high just after the first mark and after either possible second step. B has copied the first high. One more low now requires opposite next acts. The reading after 100 is at the marked place. The reading after 110 is not. This defeats even an arbitrary fixed recoding of A alone. The reset above is essential to that particular rival.
+
+There is also a simpler rival to the original mechanism. On **every** ordinarily reachable pair 00, 11, 10, B could write the opposite of A on a low, and 1 on a high, ignoring its own bit. The missing state 01 makes this tempting reading of the mechanism testable. In state 11, deliver a 0 in place of A's outgoing 1 to B for one low. The specified B writes 0 while the rival writes 1. With normal links on the next low, A should receive the difference. The edited input at B need not describe the actual outside situation.
 
 ### How far could a one-way explanation go?
 
@@ -41,7 +47,7 @@ There is such a pair for every n ≥ 1. Put m = 2^(n−1) and exchange runs of m
 
 ### Where must a cycle be?
 
-Group the stores that can affect one another through directed paths. Order these groups from earlier to later influence. Consider only those with paths to the act. A group of s binary stores, sampled once per settled period of all earlier groups, follows one deterministic map on at most 2^s states. Its eventual cycle multiplies that earlier period by a factor at most 2^s. Thus a prime divisor r of the eventual period of the act requires a group in this past with 2^s ≥ r. No particular last reader need lie in the group. With arbitrary rules and full access within a group that many states suffice for a cycle of length r. Single-store self-dependence is allowed throughout. This is a statement about the counted realization, not a new principle of perception.
+Group the stores that can affect one another through directed paths. Order these groups from earlier to later influence. Consider only those with paths to the act. Measure least eventual periods **in whole input blocks**, at a fixed phase within each. A three-contact input could itself supply a three-contact output rhythm. A group of s binary stores, sampled once per settled period of all earlier groups, follows one deterministic map on at most 2^s states. Its eventual cycle multiplies that earlier period by a factor at most 2^s. Thus a prime divisor r of the least eventual period of the act requires a group in this past with 2^s ≥ r. No particular last reader need lie in the group. With arbitrary rules and full access within a group that many states suffice for a cycle of length r. Single-store self-dependence is allowed throughout. This is a statement about the counted realization, not a new principle of perception.
 
 ## 2. Could the partner always be a delay?
 
