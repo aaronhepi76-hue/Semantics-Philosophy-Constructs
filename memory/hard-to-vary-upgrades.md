@@ -538,3 +538,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Open camera · 65dab2e | Caught | In B, h is forced. The requirement {h,z} for Y(h) disappears on minimisation. |
 | Open camera · 65dab2e | Caught | One past image, R alone. The possible light at (1,0) reads the earlier left bit. |
 | Open camera · 65dab2e | Missed | Project a departing right light to the right site and minimise first. Removing the singleton afterward loses the genuine pair. |
+
+| How many contacts · fd73623 | Missed | In B remove Y(p) only. X(h) stays lit. M(p) now forces z in SR. |
+| How many contacts · fd73623 | Missed | k=2,m=1. Both sites in row 0 and the right site in row 1 form a minimal destructive triple. |

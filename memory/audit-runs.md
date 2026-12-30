@@ -395,3 +395,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Camera edge question](../agenda/video/a-camera-with-an-edge.md) at b5ba16d. One 1.1a comparison. The current common movement is settled by intersection. Test what a **later** contact can change. An uncovered predecessor remains possible and an outside landing can preserve a requirement. Separate a crossing that happens nearby from one the internal result depends on.
 
 [Open camera hand argument](../agenda/camera-edges/theory.md) at 65dab2e. One 1.1a comparison. Specify a change to the forced landing, distinguish the boundary from its causes and check the order of eliminating requirements immune to measurement. Cross-row zeros can be related by a diagonal.
+
+[How many contacts](../agenda/camera-edges/how-many.md) at fd73623. One 1.1a comparison. The mark and exposure must be fixed. Use a finite choice of witnesses. Four dark contacts can be inclusion-minimal across two velocity pairs. With X(h) unchanged, removing Y(p) tests a competing one-bit computation.
