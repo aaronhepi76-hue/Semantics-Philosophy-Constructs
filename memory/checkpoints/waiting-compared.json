@@ -1,0 +1,46 @@
+{
+  "id": "waiting-compared",
+  "parents": [
+    "after-grouping"
+  ],
+  "action": "advance",
+  "note": "Equal intact states need not imply equal effects of an earlier delivery. Return to the visual problem on the changing field. Use two disjoint movements to remove an easy return-to-start explanation.",
+  "focus": "relative-movement",
+  "returns": [],
+  "updates": {
+    "interval-influence": {
+      "state": "done",
+      "last": "The same waits in two orders can leave identical pulses and an identical state but give different effects of omitting an early delivery. Replacing the later activity can reverse which order shows the effect.",
+      "next": "Separate the effects seen on intervened copies from any history detectable by the intact field. Use the common exposure only for the specified varied wait.",
+      "refs": [
+        "reports/return-after-time/README.md",
+        "papers/where-the-waits-fall.md",
+        "experiments/wait-placement/README.md",
+        "agenda/return-after-time/exposure-tests.md"
+      ]
+    },
+    "relative-movement": {
+      "title": "Can the changing field itself use relative direction?",
+      "why": "Reversing a picture pair may change a response without any spatial generality. A common rotation with fixed helpers already rules out a fixed absolute answer in the symmetric preparation.",
+      "state": "active",
+      "last": "The revised question separates direction from position, repetition and a supplied movement law. No new trial yet.",
+      "next": "Find the weakest sufficient reference, seek a separating rival and state what would refute the account before testing. Keep the simultaneous two-row and boundary questions in view.",
+      "test": "A single failure on disjoint unit steps refutes a uniform claim for that construction. If exchanging an alleged carrier or interrupting its only transmission has no effect, its role needs revision.",
+      "depends": [
+        "wait-placement",
+        "video",
+        "automatic",
+        "logic",
+        "representation",
+        "sensing-reorganised"
+      ],
+      "refs": [
+        "agenda/movement-field/question.md",
+        "agenda/movement-field/scope.md",
+        "reports/representation/two-pictures.md",
+        "reports/sensing-reorganised/next.md"
+      ]
+    }
+  },
+  "told": []
+}

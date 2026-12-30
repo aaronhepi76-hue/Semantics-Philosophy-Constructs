@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-grouping](checkpoints/after-grouping.json)
+Latest recorded in this copy · [after-waits](checkpoints/after-waits.json)
 
-## interval-influence
+## relative-movement
 
-**Can the placement of the same intervals change a continuing influence even when the intact arrangements meet again?** · active
+**Can the changing field itself use relative direction?** · active
 
-A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.
+Reversing a picture pair may change a response without any spatial generality. A common rotation with fixed helpers already rules out a fixed absolute answer in the symmetric preparation.
 
-**Last decision** — The grouping comparison is complete. Resume the earlier proposed interval investigation using the stricter controls.
+**Last decision** — Compare movement within the changing field itself under an explicit spatial symmetry.
 
-**Last checked** — Coverage, order and size claims, the record exchange, inert case, all short-strip families and selector changes passed. Timing comparisons are underway on the earlier four-site machine.
+**Last checked** — The interval result, its alternative use and the independent physical construction have passed. The refined movement problem separates a relative direction from return to an earlier place.
 
-**Next** — Recheck the four-boundary example, any common ordinary continuation and the rational rate limit independently. Keep these comparisons separate from the order information needed for the next stage on visual movement.
+**Next** — Use the reviewed disjoint-step scope. Verify static preparation, dihedral symmetry, reliance on a temporal signal and an actual effect after clearing. Keep joint rows and boundaries in view.
 
-**What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
+**What would change this** — A single failure on disjoint unit steps refutes a uniform claim for that construction. If exchanging an alleged carrier or interrupting its only transmission has no effect, its role needs revision.
 
-Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md) · [strict.md](../agenda/return-after-time/strict.md) · [minimum.md](../agenda/return-after-time/minimum.md) · [robust.md](../agenda/return-after-time/robust.md) · [tests.md](../agenda/return-after-time/tests.md)
+Review if these change — [wait-placement](studies.md#wait-placement), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [representation](studies.md#representation), [sensing-reorganised](studies.md#sensing-reorganised). [question.md](../agenda/movement-field/question.md) · [scope.md](../agenda/movement-field/scope.md) · [two-pictures.md](../reports/representation/two-pictures.md) · [next.md](../reports/sensing-reorganised/next.md)
 
 ## Before continuing
 
@@ -297,6 +297,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [joint-checked](checkpoints/joint-checked.json) → [interval-influence](README.md#interval-influence). The visible-route result combines an exact worst-case bound with a separate demonstration of use. The open projection, attachment and timing cases retain their original premises. The camera calculations are independent of the earlier changing field.
 - [joint-explained](checkpoints/joint-explained.json) → [interval-influence](README.md#interval-influence). Explained the three-movement case, the conditional six-place bound and the two devices. Reported all 4,220 representative exchanges and the unused extra record in another picture. Provided the updated reader and report.
 - [after-grouping](checkpoints/after-grouping.json) → [interval-influence](README.md#interval-influence). The grouping comparison is complete. Resume the earlier proposed interval investigation using the stricter controls.
+- [waiting-compared](checkpoints/waiting-compared.json) → [relative-movement](README.md#relative-movement). Equal intact states need not imply equal effects of an earlier delivery. Return to the visual problem on the changing field. Use two disjoint movements to remove an easy return-to-start explanation.
+- [waiting-checked](checkpoints/waiting-checked.json) → [relative-movement](README.md#relative-movement). The timing comparison changes how causal dependence is read. It leaves the earlier task-specific results, analytic limits and held operations in force.
+- [waiting-explained](checkpoints/waiting-explained.json) → [relative-movement](README.md#relative-movement). Reported the intact equality, both directions of the reversal of influence, the difference between retaining and exposing information, timing caveats, and the corrected independent integer check.
+- [after-waits](checkpoints/after-waits.json) → [relative-movement](README.md#relative-movement). Compare movement within the changing field itself under an explicit spatial symmetry.
 
 ## survey
 
@@ -741,6 +745,12 @@ Review if these change — [two-uses](studies.md#two-uses), [returning-use](stud
 **Completed** · Can one site affect another while preserving every later ordinary response?. A missed A delivery can reverse a later J response and still leave every ordinary use intact after forced restart. In four sites some effects travel through a changed intermediate J response, others through simultaneous firing. A direct AJ preparation is important as well.
 
 Review if these change — [receipt-history](studies.md#receipt-history), [two-uses](studies.md#two-uses), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-use/question.md) · [scope.md](../agenda/reading-a-use/scope.md) · [no-change.md](../agenda/reading-a-use/no-change.md) · [transfer.md](../agenda/reading-a-use/transfer.md) · [refute.md](../agenda/reading-a-use/refute.md) · [limits.md](../agenda/reading-a-use/limits.md)
+
+## interval-influence
+
+**Completed** · Can the placement of the same intervals change a continuing influence even when the intact arrangements meet again?. The same waits in two orders can leave identical pulses and an identical state but give different effects of omitting an early delivery. Replacing the later activity can reverse which order shows the effect.
+
+Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [return-after-time](../reports/return-after-time/README.md) · [where-the-waits-fall.md](../papers/where-the-waits-fall.md) · [wait-placement](../experiments/wait-placement/README.md) · [exposure-tests.md](../agenda/return-after-time/exposure-tests.md)
 
 ## count-responses
 

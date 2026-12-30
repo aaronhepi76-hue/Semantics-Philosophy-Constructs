@@ -81,6 +81,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [When does an apparently unchanged light require a change of source?](#when-brightness-persists)
 - [Can one further reading settle an actual direction?](#using-a-direction)
 - [When does the extra record change a joint operation?](#extra-information)
+- [When does a delivery cease to matter?](#effect-after-waiting)
 
 ## level
 
@@ -1159,5 +1160,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The endpoint and visibility results and the two earlier causal uses stand. System-wide emergence, finding the movement law and recognition of a persisting individual were outside these tests. The interval checks on the changing field are separate.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [interval-influence](README.md#interval-influence), [joint-releases](studies.md#joint-releases), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [visible-catalogues](README.md#visible-catalogues), [where-entered](README.md#where-entered). [visible-catalogues](../reports/visible-catalogues/README.md) · [when-all-the-single-answers-agree.md](../papers/when-all-the-single-answers-agree.md) · [joint-releases](../experiments/joint-releases/README.md) · [tests.md](../agenda/return-after-time/tests.md)
+
+## effect-after-waiting
+
+**When does a delivery cease to matter?** · qualified
+
+**Earlier** — One ordinary continuation can lose the difference made by omitting an earlier delivery. Equality of the intact machines could also appear to settle the causal question.
+
+**Current reading** — The same collection of waits can leave the whole intact machine unchanged and reverse which earlier delivery affects a later response. A different later activity can reverse which order reveals the effect. Only the intervened copies can expose these distinct dependencies at exact reunion.
+
+**Why** — The original and interrupted copies can cross different thresholds. Rearranging the waits changes those crossings independently of whether the intact copies coincide.
+
+**Keep** — Identical whole states still agree on every common continuation from that point. The earlier dependence studies and the separate camera law survive. No intact site recovered the order of the waits at the reunion.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [relative-movement](README.md#relative-movement), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [wait-placement](studies.md#wait-placement), [where-entered](README.md#where-entered). [where-the-waits-fall.md](../papers/where-the-waits-fall.md) · [return-after-time](../reports/return-after-time/README.md) · [wait-placement](../experiments/wait-placement/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

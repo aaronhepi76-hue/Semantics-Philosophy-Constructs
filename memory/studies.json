@@ -3321,5 +3321,52 @@
       "reports/visible-catalogues/Together.html",
       "reports/visible-catalogues/Together.txt"
     ]
+  },
+  "wait-placement": {
+    "title": "Can waiting change what an earlier delivery still affects?",
+    "aliases": [
+      "one common exposure",
+      "four-site interval",
+      "timing and influence",
+      "same full state",
+      "which waits",
+      "permanent phase difference"
+    ],
+    "comparison": "The earlier activity showed a returning early response. Keep every intact pulse and the complete state equal after the same waits in a different order. Compare the effect of a delivery on copies and test what future contacts expose in neighbouring cases.",
+    "depends": [
+      "returning-use",
+      "gaps"
+    ],
+    "refs": [
+      "experiments/wait-placement/README.md",
+      "papers/where-the-waits-fall.md",
+      "tools/read_waits.py",
+      "tools/check_waits.py",
+      "experiments/wait-placement/evidence/activity.py",
+      "experiments/wait-placement/evidence/bench.py",
+      "experiments/wait-placement/evidence/clock.json",
+      "experiments/wait-placement/evidence/clock.py",
+      "experiments/wait-placement/evidence/exposure.json",
+      "experiments/wait-placement/evidence/exposure.py",
+      "experiments/wait-placement/evidence/field.py",
+      "experiments/wait-placement/evidence/minima.json",
+      "experiments/wait-placement/evidence/minima.py",
+      "experiments/wait-placement/evidence/physical.json",
+      "experiments/wait-placement/evidence/physical.py",
+      "experiments/wait-placement/evidence/placement.json",
+      "experiments/wait-placement/evidence/placement.py",
+      "agenda/return-after-time/exposure-tests.md",
+      "agenda/return-after-time/minimum.md",
+      "agenda/return-after-time/one-probe.md",
+      "agenda/return-after-time/question.md",
+      "agenda/return-after-time/robust.md",
+      "agenda/return-after-time/scope.md",
+      "agenda/return-after-time/stability.md",
+      "agenda/return-after-time/strict.md",
+      "agenda/return-after-time/tests.md",
+      "reports/return-after-time/README.md",
+      "reports/return-after-time/Waits.html",
+      "reports/return-after-time/Waits.txt"
+    ]
   }
 }

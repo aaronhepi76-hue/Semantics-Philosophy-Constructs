@@ -6,9 +6,11 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
-## What does one more square change?
+## What changes when the same waits fall elsewhere?
 
 [The separate comparison on the changing field](wait-placement/README.md) · [Reorder the waits](../reports/return-after-time/Waits.html) · [When further contacts can tell](../papers/where-the-waits-fall.md)
+
+## What does one more square change?
 
 [Joint releases after seeing two pictures](joint-releases/README.md) · [Change the active signals](../reports/visible-catalogues/Together.html) · [The smallest additional record](../papers/when-all-the-single-answers-agree.md)
 

@@ -1,5 +1,9 @@
 # What should we try next?
 
+## Can a field use relative direction?
+
+[The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md)
+
 ## If every individual route agrees, can the group still differ?
 
 [Question](field-of-view/catalogue-question.md) · [What is retained](visible-catalogues/design.md) · [Predictions](visible-catalogues/bounds.md) · [Joint use](visible-catalogues/use.md) · [Possible defeats](visible-catalogues/tests.md) · [Further checks](visible-catalogues/checks.md) · [Result](../reports/visible-catalogues/README.md)
