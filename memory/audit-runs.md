@@ -197,3 +197,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What would count as a basis?](../agenda/candidate-basis.md) at aebea8c. One 1.1a comparison. A general interpreter and a three-domain calculation already exist within specified limits. Combining separate devices would answer a weaker question. The proposed light response cannot count as another use by a recipient.
 
 [Preparation and access](../agenda/candidate-basis-test.md) at 04848fb. One 1.1a comparison. A selectable destination defeats the original single-successor wording. The corrected restriction fixes the possible successor across executions. Truthful revelations, externally asserted pins, held delivery and a missing route are separated. The rival keeps actual signals.
+
+[One further light reading](../agenda/basis-lights.md) at ff56ecd. One 1.1a comparison. A state corresponds here to a set of joint reports. Fixed visit profiles reproduce a previous partition with 16 unresolved groups each. Check a common initial display, the cross-place visit dependence and the possibility of identical sets arising from different journeys.

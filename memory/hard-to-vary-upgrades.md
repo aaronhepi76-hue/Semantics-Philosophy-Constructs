@@ -308,3 +308,11 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | Preparation and access · 04848fb | Missed | Equality, one pin, one send. Reopening a wire after loss leaves the other display unchanged. Releasing a held message updates it. |
 | Preparation and access · 04848fb | Missed | Hold the connection pattern fixed. Exchanging the rival’s saved signals 0101 and 0110 should change the next use at place 3. |
+
+## 1.1a · One more light reading
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| One more light reading · ff56ecd | Caught | 25 34 34 45 and 2719. Same four initial sets and lower local pair. New at L gives returning versus new at H. |
+| One more light reading · ff56ecd | Missed | 03 03 03 03 and 14 03 03 03. Different journeys, identical singleton report sets. |
+| One more light reading · ff56ecd | Missed | 87 and 1. Same result pinning above at 4, different results pinning below. |
