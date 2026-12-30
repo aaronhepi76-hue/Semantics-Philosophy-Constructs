@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-interval](checkpoints/after-interval.json)
+Latest recorded in this copy · [after-two](checkpoints/after-two.json)
 
-## two-receipts
+## returning-original
 
-**When are two uses of one arrival actually separate?** · active
+**Can the same earlier signal lose and regain influence during identical repetitions?** · active
 
-One sender can act at two opportunities while both change the same strength. Omissions at different times can leave identical final states.
+In two-uses the examiner moved contacts. Some previous apparent returns were changes of response with loss or reversal of the specific dependence.
 
-**Last decision** — The timing conditions are explicit. Now distinguish different performances of one use from separate later effects of the same signal.
+**Last decision** — The earlier questions about identical external repetition and the examiner’s memory now have specific counterexamples.
 
-**Last checked** — Two opportunities have been shown to have different outcomes even while the same edge receives both increases. The first order question follows from the old recurrence. A single missing change can affect later repetition.
+**Last checked** — Completed two-uses, its exact pulse classes, independent comparisons and changed dependence. An apparent previous return in five sites failed under local interception.
 
-**Next** — Work from agenda/two-receipts/priority.md. Derive retention and loss of distinct consequences across actual mixed later activity. Check an earlier effect was already operative before claiming selective change. Audit before trials.
+**Next** — Complete the argument on a returning dependence. Audit the changes and their predicted consequences before experiments. Preserve the separate question about altered histories.
 
-**What would change this** — A later pulse that persists under the removal of its putative cause, loss of either required effect on one permitted continuation or convergence after matching total increases defeats the corresponding claim.
+**What would change this** — An ordinary history that disagrees at a specified read, a reversal disguised as agreement, a return independent of the previous changes, or loss of the other dependence would defeat the corresponding claim.
 
-Review if these change — [gaps](studies.md#gaps), [memory-of-contacts](studies.md#memory-of-contacts), [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [priority.md](../agenda/two-receipts/priority.md) · [question.md](../agenda/two-receipts/question.md) · [continued.md](../reports/gaps/continued.md)
+Review if these change — [two-uses](studies.md#two-uses), [automatic-suppression](studies.md#automatic-suppression), [memory-of-contacts](studies.md#memory-of-contacts), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/returning-use/question.md) · [limits.md](../agenda/returning-use/limits.md) · [question.md](../agenda/receipt-history/question.md)
 
 ## Before continuing
 
@@ -258,6 +258,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-gaps](checkpoints/check-gaps.json) → [two-receipts](README.md#two-receipts). Reviewed changed navigation, the timing proofs, the earlier group and use conditions, the new comparison and its effect on remaining inquiries. The ongoing survey does not establish these timing interventions. Other schedules, relative order, conditions for sensory contact and later criticism retain their separate questions.
 - [gap-explained](checkpoints/gap-explained.json) → [two-receipts](README.md#two-receipts). Reported the common waiting conditions, extra site counterexample and need to separate real receipt from an ability given to the examiner.
 - [after-interval](checkpoints/after-interval.json) → [two-receipts](README.md#two-receipts). The timing conditions are explicit. Now distinguish different performances of one use from separate later effects of the same signal.
+- [two-examined](checkpoints/two-examined.json) → [returning-original](README.md#returning-original). Ordinary pulses, contributions from earlier deliveries and the survival of a shared change came apart. The order of opportunities was still supplied.
+- [check-two](checkpoints/check-two.json) → [returning-original](README.md#returning-original). Reviewed the cross-links and held activities after adding two-uses. The changes qualify the reliance claim. Existing open work addresses other assumptions. The return requires literal local withholding where earlier preparation comparisons were insufficient.
+- [two-explained](checkpoints/two-explained.json) → [returning-original](README.md#returning-original). Reported the 38th-activity qualification, the role of sharing a connection and the distinct after-effect of a missing response. Delivered the interactive and text editions.
+- [after-two](checkpoints/after-two.json) → [returning-original](README.md#returning-original). The earlier questions about identical external repetition and the examiner’s memory now have specific counterexamples.
 
 ## survey
 
@@ -678,5 +682,11 @@ Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [rep
 **Completed** · How much of a history is required for a second use of the same site?. For identical allowed pictures 13 and 15 the first response needs four states with no external clock, the second a growing count. Exact classes and shortest tests are recorded. One recipient responds to three pulses, another is also altered by other activity. In a second picture family the decisive earlier difference can be outside the whole pulse and connection history of j.
 
 Review if these change — [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [theory-first](clarifications.md#theory-first). [memory-question.md](../agenda/automatic-suppression/memory-question.md) · [ordinary-memory.md](../agenda/automatic-suppression/ordinary-memory.md) · [earlier-loss.md](../reports/automatic-suppression/earlier-loss.md) · [time-between.md](../agenda/time-between.md)
+
+## two-receipts
+
+**Completed** · When are two uses of one arrival actually separate?. Two and many recipients can continue using separately variable consequences. The delayed and pairing examples distinguish counts sufficient for specified activities from other consequential changes.
+
+Review if these change — [gaps](studies.md#gaps), [memory-of-contacts](studies.md#memory-of-contacts), [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [priority.md](../agenda/two-receipts/priority.md) · [question.md](../agenda/two-receipts/question.md) · [continued.md](../reports/gaps/continued.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

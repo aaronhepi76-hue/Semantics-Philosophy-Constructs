@@ -468,3 +468,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two uses · f4edb1a | Missed | Neither K early. One K brought forward next gives (2,1/2,0). Two give (3/2,0,−1/2). |
 | Two uses · f4edb1a | Missed | Single half deletion leaves two nonintegral totals, unreachable from blank. |
 | Two uses · f4edb1a | Missed | Blocked S reported [1/2,0]. Effective input was zero. |
+| Receipt history · 07f06ec | Missed | Same opportunities 010 at A. Receipts 110 versus 011 agree in final state. Withhold the second in both and the counts become zero versus one. |

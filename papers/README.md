@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**What can change independently after one signal?**](one-signal-two-uses.md) · [**How many different pasts must the recipient retain?**](what-the-recipients-retain.md) · [Examples](../reports/two-receipts/README.md)
+
 [**Which intervals can matter to a later response?**](which-intervals-can-matter.md) · [**A chosen use after a gap**](a-chosen-use-after-a-gap.md) · [One common contact](../reports/gaps/position.md)
 
 [**How much must remain available for a later response?**](memory-of-two-pulses.md) · [**Counting what one use can still distinguish**](an-exact-memory-bound.md) · [Examples](../reports/memory-of-contacts/README.md). The same site can need four states for one response and arbitrarily many for another. Exact counts for two pictures and a general bound for finite sets of blocks.

@@ -8,6 +8,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Dependence on an earlier delivery.** At a specified opportunity, compare the ordinary response with what happens when just that delivery was withheld and all other contacts retained. The response and this dependence can [change separately](../reports/two-receipts/contribution.md). The comparison belongs to the examiner.
+
+**Unused receipts.** In [one family of complete activities](../reports/two-receipts/postponed.md) a number derived from connection strengths tells how many further uses remain possible without another receipt. It gives neither a list of previous occasions nor a rule assigning each use to one of them.
+
 **Remaining weight.** How much of an increase is still present at a specified later point. Under proportional loss it is the product of all subsequent fractions retained up to that point. Different orders with the same total loss can affect [a use of the earlier history](../reports/gaps/position.md) differently.
 
 **Memory for a particular use.** Specify the permitted pasts and futures, what a replacement receives and the exact responses it must still give. If some common future requires two different responses, the two pasts cannot leave that replacement in the same state. This gives a bound on the information required. It does not locate the changes in the original device. [Two uses of one site](../reports/memory-of-contacts/README.md) · [An earlier sender](../reports/memory-of-contacts/earlier-sender.md)

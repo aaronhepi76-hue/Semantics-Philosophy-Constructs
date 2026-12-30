@@ -329,3 +329,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [When a use goes quiet and returns](../agenda/returning-use/question.md) at be4e7a9. One 1.1a comparison. A contrast between preparations can give an apparent return where an original arrival's effect has reversed and vanished. A repeated word of the old R and K steps cannot restore a lost same-position difference.
 
 [Continued use and changed dependence](../reports/two-receipts/README.md) at f4edb1a. One 1.1a comparison. Corrected the prefix for the temporary tie, the effective input under local interception, the scope of delay and deletion, and the necessity claimed in the pre-trial interruption condition. Equal ordinary end states can still have different dependencies on one earlier delivery.
+
+[What would we have to remember?](../agenda/receipt-history/question.md) at 07f06ec. One 1.1a comparison. The ordinary current-state insufficiency was known. Promising that a delivery occurred changes the question. Expose the cost of recording occurrence separately from the cost of identifying its continued contribution. Removing one and removing several require separate analyses.

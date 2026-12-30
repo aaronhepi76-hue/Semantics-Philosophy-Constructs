@@ -71,6 +71,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [An admission can depend on the other site](#site-and-role)
 - [The amount of memory needed depends on the use](#memory-and-role)
 - [Which intervals can alter use?](#further-interval)
+- [A continuing response can cease to require one earlier arrival](#distinguish-reliance)
 
 ## level
 
@@ -1009,5 +1010,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The ordinary criterion and memory bounds retain their permissions. Suppression of one increase can change later use even on the same arrangement. Two opportunities on one connection can still amount to one consequence.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [gaps](studies.md#gaps), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [two-receipts](README.md#two-receipts), [where-entered](README.md#where-entered). [gaps](../reports/gaps/README.md) · [position.md](../reports/gaps/position.md) · [which-intervals-can-matter.md](../papers/which-intervals-can-matter.md) · [a-chosen-use-after-a-gap.md](../papers/a-chosen-use-after-a-gap.md)
+
+## distinguish-reliance
+
+**A continuing response can cease to require one earlier arrival** · qualified
+
+**Earlier** — Two later uses or two matching outputs could conceal one shared change. The previous timing examples also supplied when an interruption took place.
+
+**Current reading** — Earlier delivery, a particular pair increase, present cue and eventual pulse can vary separately. A further receipt can change what the 37th activity needs when the first changed activity pulses are at 38. The whole present table can fail to identify a past dependence.
+
+**Why** — Move the same contacts across B. Remove the original arrival at B, or undo a half after receipt. Equal totals still allow a further effect of who was active together. Two identical final states yield different results when one earlier delivery is withheld.
+
+**Keep** — The interval results, fixed-contact comparisons, and distinction between the examiner and the sites all survive. The stated count is exact only for the labelled pulses of complete future activities. The opportunities and their meaning remain supplied.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [returning-original](README.md#returning-original), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [two-uses](studies.md#two-uses), [where-entered](README.md#where-entered). [two-receipts](../reports/two-receipts/README.md) · [who.md](../reports/two-receipts/who.md) · [what-the-recipients-retain.md](../papers/what-the-recipients-retain.md) · [one-signal-two-uses.md](../papers/one-signal-two-uses.md) · [two-uses](../experiments/two-uses/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

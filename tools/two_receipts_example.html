@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When does a signal stop mattering? · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#066a63;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.demo{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;border-block:1px solid var(--hair);background:#e4eee8}
+.tile{display:flex;flex-direction:column;gap:9px;min-width:0;padding:22px 28px}
+.tile.inverse{color:var(--white);background:var(--ink)}
+.tile strong{font:400 clamp(1.7rem,3.7vw,3.12rem)/1 var(--ser);display:flex;align-items:center;gap:12px}
+.tile .name{text-transform:none}.tile .number{font:14px var(--mono)}
+.tile strong:before{content:"";width:.42em;height:.42em;border:2px solid currentColor;border-radius:50%;flex:none}
+.tile strong.on:before{background:currentColor}
+.inverse strong{color:var(--sun)}.inverse strong.on{color:var(--mint)}
+[hidden]{display:none!important}
+.call{display:flex;justify-content:space-between;align-items:center;gap:1em;margin-top:20px}
+
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cases .tile{padding:22px 20px;gap:8px}
+.cases strong{font-size:clamp(1.45rem,3.15vw,2.35rem)}
+.compare{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.compare i{color:var(--rust);font:13px var(--mono)}
+.compare b{padding:10px 8px;border:1px solid var(--hair);display:block;background:var(--cool);border-radius:5px;font-size:15px;text-align:center}
+.stack{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin-top:20px}
+.stack span{border:1px solid var(--hair);display:flex;justify-content:center;align-items:center;border-radius:4px;min-height:40px;background:var(--paper);font:14px var(--mono)}
+.stack .yes{color:white;background:var(--pop);border-color:var(--pop)}
+.stack .new{color:#4d280e;background:var(--sun);font-weight:bold;border:2px solid var(--rust)}
+fieldset{margin:0;padding:0;border:0}
+kbd{font:13px var(--mono);padding:3px 6px;border:1px solid var(--hair);border-radius:3px}
+.swatch{border-radius:50%;background:var(--sun);display:inline-block;width:.72em;height:.72em;margin-right:.33em}.swatch.y{background:var(--pop)}.swatch.n{background:var(--paper);border:1px solid var(--sub)}
+.legend{display:flex;flex-wrap:wrap;gap:7px 18px;line-height:1.4;font-size:14px;padding-top:8px}
+.join{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.names{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.names span{display:grid;grid-template-columns:30px 1fr;gap:7px;align-items:center}
+.diagram{display:grid;grid-template-columns:minmax(110px,31%) auto;align-items:center;gap:18px;background:#f0f3ec;border-top:1px solid var(--hair);padding:16px 26px}
+.diagram svg{width:100%;max-height:170px}.diagram line{stroke:var(--pop);stroke-width:4}.diagram circle{stroke:var(--ink);fill:var(--white);stroke-width:1.5}.diagram text{font:bold 15px var(--sans);fill:var(--ink);text-anchor:middle;dominant-baseline:middle}
+.diagram line+line{stroke:var(--rust);stroke-dasharray:5 6}
+.stack .yes,.stack .new{box-shadow:none}
+.diagram .kicker{font-size:11px}.diagram p{margin:.4rem 0;font-size:16px}.diagram b{font:500 22px var(--ser)}
+small{font-size:13px}.readout{font-size:16px}
+@media(max-width:720px){
+header{padding:14px 0}nav{gap:12px}nav a:first-child{display:none}
+.toc{grid-template-columns:1fr}.eyebrow{margin-top:2.2rem;font-size:10.5px;letter-spacing:.025em}
+.wrap,.setting,.caption,.diagram{padding:16px}.lab{border-radius:12px}
+.tile{padding:15px}.tile strong{font-size:1.65rem}.tile strong:before{width:.35em;height:.35em}
+.tile .number{font-size:12px}.stack{gap:4px}.stack span{font-size:12px;min-height:32px}
+.cases{grid-template-columns:1fr}
+.cases .tile{padding:14px 16px;display:grid;align-items:center;grid-template-columns:1fr minmax(94px,auto);gap:3px}
+.cases strong{font-size:1.45rem;grid-area:1 / 2 / 3 / 3;gap:7px}.cases .number{grid-column:1}
+article{margin:2.25rem 0}.chapter{font-size:11px}.lab h2{font-size:1.68rem}
+.wrap p,.diagram p{font-size:15px}button,select{font-size:14px;padding:7px 12px}label select{margin:6px 0 0}
+.diagram{grid-template-columns:105px auto;gap:10px}.diagram b{font-size:19px}
+}
+@media(max-width:375px){
+.tile strong{font-size:1.35rem;gap:6px}.tile{padding:11px}.tile .name,.tile .number{font-size:11px}header>a{font-size:14px}.call{gap:8px}.diagram{grid-template-columns:90px auto;padding:12px}
+}
+@media print{
+#interactive,nav,header,#files~details{display:none}
+main,footer{width:100%}body{font-size:11pt}h1{font-size:30pt}h2{font-size:22pt}h3{font-size:16pt}
+article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}td,th{font-size:9pt;padding:5px;min-width:0;color:#102b36;background:#fff}a{color:inherit}
+}
+</style></head>
+<body id="start"><header><a href="#start">Fable Inquiry</a><nav><a href="#try">Examples</a><a href="#contents">Contents</a><a href="#files">Records</a></nav></header>
+<main>
+<div class="eyebrow">Computational Semantics &nbsp; / &nbsp; <span style="white-space:nowrap">30 December 2026</span></div>
+
+<h1>When does a signal stop mattering?</h1>
+<p class="lead">A and B both respond. A few contacts change places. Both respond again. But one of them can now do it without the signal that made it possible the first time.</p>
+<noscript><p>Read <a href="#contents">the report</a> below. The examples are interactive when scripting is enabled.</p></noscript>
+<div id="interactive" hidden>
+<section class="lab" id="try" aria-labelledby="first-title">
+<div class="wrap">
+<div class="kicker">01 &nbsp; / &nbsp; One earlier signal</div>
+<h2 id="first-title">What does B still need?</h2>
+<p>A signal from S made A and B active alongside C. The connection BC gained a half. Two later contacts make B less responsive to S. Move these contacts after B’s next opportunity, one at a time.</p>
+<div class="buttons" role="group" aria-label="Contacts before the next B opportunity">
+<button data-early="0">Both before</button><button data-early="1">One before</button><button data-early="2">Neither before</button></div>
+</div>
+<div class="demo cases" aria-live="polite">
+<div class="tile"><span class="name">Everything intact</span><strong id="state0"></strong><span class="number" id="input0"></span></div>
+<div class="tile inverse"><span class="name">Undo the BC half</span><strong id="state1"></strong><span class="number" id="input1"></span></div>
+<div class="tile"><span class="name">Withhold S at B</span><strong id="state2"></strong><span class="number" id="input2"></span></div>
+</div>
+<div class="caption"><p id="expect" aria-live="polite"></p><p id="meaning">B responds above zero. The numbers show the input multiplied by three. The other recipient, A, still requires its original delivery in every order.</p><p><a href="#dependence">What still depends on the original signal?</a></p></div>
+</section>
+<section class="lab" id="whenquiet" aria-labelledby="second-title">
+<div class="wrap">
+<div class="kicker">02 &nbsp; / &nbsp; Consequence</div>
+<h2 id="second-title">Can keeping B quiet make its next signal effective?</h2>
+<p>Change which sites were active together just before B had a chance to respond. Each site took part equally often. Later we send a new signal from B to A.</p>
+<label for="arrival">At the original delivery
+<select id="arrival"><option value="no-B">Only A responds</option><option value="drop-B">Both respond, then undo the BC half</option><option value="both">Both respond, no change undone</option><option value="without">No original signal</option></select></label></div>
+<div class="demo" aria-live="polite">
+<div class="tile"><span class="name">BS and AC first</span><span class="number" id="old0"></span><strong id="answer0"></strong><span class="number" id="kept0"></span><span class="readout" id="extra0"></span></div>
+<div class="tile inverse"><span class="name">AS and BC first</span><span class="number" id="old1"></span><strong id="answer1"></strong><span class="number" id="kept1"></span><span class="readout" id="extra1"></span></div>
+</div>
+<div class="caption"><p id="explain" aria-live="polite"></p><p><a href="#consequence">Why three identical silences can lead to different outcomes</a></p></div>
+</section>
+<section class="lab" id="postpone" aria-labelledby="third-title">
+<div class="wrap">
+<div class="kicker">03 &nbsp; / &nbsp; A prediction</div>
+<h2 id="third-title">When would one extra receipt matter?</h2>
+<p>Let A respond to earlier signals without performing its further activity yet. Compare allowing one extra receipt with leaving it out. Both histories now offer A forty complete activities.</p>
+<div class="call"><label for="left">Earlier unused receipts at A</label><output id="count" for="left"></output></div>
+<input type="range" min="0" max="39" value="37" step="1" id="left">
+<div class="legend"><span><i class="swatch y"></i>Happens either way</span><span><i class="swatch"></i>Needs the extra receipt</span><span><i class="swatch n"></i>Neither</span></div>
+<div class="stack" aria-hidden="true" id="forty"></div></div>
+<div class="setting"><b id="which" aria-live="polite"></b><button id="original">Show the trial at 37</button></div>
+<div class="caption"><p>The display uses the proved rule for whole activities. The trial at 37 also ran on the underlying field. Interrupting an activity can change the answer.</p><p><a href="#delay">How a count follows from the connection changes</a></p></div>
+</section>
+<section class="lab" id="who" aria-labelledby="fourth-title">
+<div class="wrap">
+<div class="kicker">04 &nbsp; / &nbsp; What remains</div>
+<h2 id="fourth-title">Every count is zero. Does the pairing still matter?</h2>
+<p>Let A, B, D and E each receive one signal and complete its activity. Two receive together, then the remaining two. Choose A’s companion. Every site participates equally often across these histories.</p>
+<div class="buttons" role="group" aria-label="A’s earlier companion"><button data-comp="0">B with A</button><button data-comp="1">D with A</button><button data-comp="2">E with A</button></div>
+<div class="buttons"><label><input type="checkbox" id="reverse"> Reverse the order of the pairs</label></div>
+</div>
+<div class="diagram">
+<svg viewBox="0 0 150 150" role="img" aria-label="First pair shown as a solid line, second as a dashed line">
+<line id="group0"/><line id="group1"/>
+<circle r="18" cx="22" cy="22"/><text x="22" y="22">A</text>
+<circle r="18" cx="128" cy="22"/><text x="128" y="22">B</text>
+<circle r="18" cx="22" cy="128"/><text x="22" y="128">D</text>
+<circle r="18" cx="128" cy="128"/><text x="128" y="128">E</text>
+</svg>
+<div aria-live="polite"><div class="kicker">Two earlier receipts</div><b id="groups"></b><p id="connection"></p></div>
+</div>
+<div class="wrap">
+<p>During a new activity, send a signal from B to A. When C is active as well, a response by A increases connection AC.</p>
+<div class="buttons"><label><input type="checkbox" id="partner" checked> Allow A to act with C</label></div>
+</div>
+<div class="demo" aria-live="polite">
+<div class="tile"><span class="name">On the extra B signal</span><strong id="fired"></strong><span id="ac" class="readout"></span></div>
+<div class="tile inverse"><span class="name">Next cycle without a new receipt</span><strong id="another"></strong><span class="readout" id="more"></span></div>
+</div><div class="caption"><p id="implication"></p><p><a href="#pairing">What this tells us about representation</a></p></div>
+</section></div>
+
+<section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>10</b><span>Plans and corrections</span></a>
+<a href="#files"><b>11</b><span>Programs and records</span></a></div>
+<p class="caption">This reader works offline. The examples use results from the study. The delay display uses the proved count rule. Earlier studies are named for reference in the repository.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main><footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const show=(id,x)=>el(id).textContent=x;
+const pulse=(id,x,who)=>{
+ show(id,x?who+' fires':'Quiet');
+ el(id).classList.toggle('on',!!x);
+};
+const buttons=key=>Array.from(document.querySelectorAll('[data-'+key+']'));
+const set=(key,v)=>buttons(key).forEach(n=>n.setAttribute('aria-pressed',Number(n.dataset[key])===v?'true':'false'));
+
+const num=x=>{const [n,d]=String(x).split('/').map(Number);return n/(d||1);};
+function early(i){
+ set('early',i);
+ data.timing[i].forEach(([v,b],j)=>{
+  pulse('state'+j,b,'B');show('input'+j,'3 × input = '+num(v));
+ });
+ show('expect',[
+  'B needs the original arrival. Undoing just the half increase on BC is also enough to stop the response.',
+  'B still needs the original arrival. Now undoing that particular half no longer stops the response.',
+  'B responds even if it never received that original signal. Its ordinary response looks exactly as before.'
+ ][i]);
+}
+buttons('early').forEach(t=>t.onclick=()=>early(Number(t.dataset.early)));
+function which(){
+ const key=el('arrival').value;
+ data.earlier[key].forEach(([,b,T,AB,,a,g],i)=>{
+  show('old'+i,'Earlier B '+(b?'responded':'was quiet'));
+  pulse('answer'+i,a,'A');show('kept'+i,'AB '+num(AB)+' • mean '+(num(T)===22?'7⅓':num(T)/3));
+  show('extra'+i,num(g)?'AC gains a half':'No AC increase');
+ });
+ show('explain',{
+ 'no-B':'When B stayed quiet, the connection AB remained below A’s average. The later B signal could then activate A.',
+ 'drop-B':'Compare this with the first setting. B was quiet again in the first order, but the half increase on AB at the start remained. The later B signal is no longer effective.',
+ 'both':'In both orders B responded. AB has risen above A’s average, leaving A quiet.',
+ 'without':'Here the order makes a difference even though neither site received the original signal. The same dependence on the order can have a different history.'
+ }[key]);
+}
+el('arrival').onchange=which;
+function waitcount(){
+ const k=Number(el('left').value);
+ show('count',k);
+ const target=el('forty');
+ target.replaceChildren();
+ for(let j=0;j<40;j++){
+  const s=document.createElement('span');s.textContent=j+1;
+  s.className=j<k?'yes':j===k?'new':'no';target.append(s);
+ }
+ show('which','Only activity '+(k+1)+' changes its pulses when the extra receipt is withheld.');
+}
+el('left').oninput=waitcount;
+el('original').onclick=()=>{el('left').value=37;waitcount();};
+let current=0;
+function together(i){
+ current=i;set('comp',i);
+ const groups=['AB DE','AD BE','AE BD'][i].split(' ');
+ if(el('reverse').checked)groups.reverse();
+ const pair=data.pairs[groups.join(' ')], write=el('partner').checked;
+ const [[T,AB,,a,ac],,[next]]=pair[write?'write':'read'];
+ groups.forEach((g,j)=>Array.from(g).forEach((c,k)=>{
+  const [x,y]={A:[22,22],B:[128,22],D:[22,128],E:[128,128]}[c];
+  el('group'+j).setAttribute('x'+(k+1),x);el('group'+j).setAttribute('y'+(k+1),y);
+ }));
+ show('groups',groups.join(' then '));show('connection','AB is '+num(AB)+' when tested. A’s average is '+(num(T)/5)+'.');
+ pulse('fired',a,'A');show('ac',num(ac)?'AC gains one':'No AC increase');
+ show('another',next?'One use':'No use');el('another').classList.toggle('on',!!next);
+ show('more',next?'A gives four further pulses':'A gives no further pulses');
+ show('implication',!a?'A had acted with B. AB is now above A’s average, so this signal leaves A quiet. Choose a different earlier companion.':!write?'This signal makes a difference to A now. Acting alone, A leaves no new change in the connections.':'Only A has gained an extra use. Its new connection change carries the effect into the next cycle. Reversing the order of the two earlier pairs changes nothing.');
+}
+buttons('comp').forEach(t=>t.onclick=()=>together(Number(t.dataset.comp)));
+for(const key of ['reverse','partner'])el(key).onchange=()=>together(current);
+function target(){
+ const id=decodeURIComponent(location.hash.substring(1));
+ if(!id)return;
+ const a=el(id),d=a&&a.closest('details');
+ if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+early(0);which();waitcount();together(0);el('interactive').hidden=false;
+window.addEventListener('hashchange',target);target();
+</script>
+</body></html>

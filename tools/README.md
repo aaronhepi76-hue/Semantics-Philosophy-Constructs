@@ -1,5 +1,9 @@
 # Check the repository
 
+## Does an earlier signal still matter to both activities?
+
+Run `python3 -ISB tools/replay.py two-uses` to reproduce [twelve comparisons](../experiments/two-uses/README.md). Run `python3 -B tools/read_two_receipts.py` with Pandoc and lxml for the [interactive reader](../reports/two-receipts/Read.html) and text. The delay control uses the proved count rule and checks the trial at 37.
+
 ## What can waiting change?
 
 Run `python3 -ISB tools/replay.py gaps` for the [nine interval comparisons](../experiments/gaps/README.md). Run `python3 -B tools/read_gaps.py` with Pandoc and lxml to rebuild the [offline reader](../reports/gaps/Read.html) and text. The examples compute responses in the field and check the saved records.

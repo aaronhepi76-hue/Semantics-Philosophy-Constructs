@@ -1,5 +1,11 @@
 # What should we try next?
 
+## What allows one use to change while another continues?
+
+[One arrival](two-receipts/one-arrival.md) · [Coupled effects](two-receipts/coupled.md) · [A new use](two-receipts/another-consequence.md) · [Any number of destinations](two-receipts/many-destinations.md) · [What survives](two-receipts/what-remains.md) · [Refutations](two-receipts/refutations.md) · [Scope](two-receipts/amendments.md)
+
+[Can an old influence return under identical repetition?](returning-use/question.md) · [What is already settled](returning-use/limits.md) · [An examiner changing the past](receipt-history/question.md)
+
 ## What can timing change?
 
 [Question](gaps/question.md) · [Possible futures](gaps/intervals.md) · [One test](gaps/fixed.md) · [A given interval](gaps/spacing.md) · [The same recipient](gaps/recipient.md) · [Qualifications](gaps/limits.md)

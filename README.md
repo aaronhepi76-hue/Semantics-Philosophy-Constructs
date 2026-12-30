@@ -4,6 +4,10 @@
 
 ## Start with the current account
 
+[**When does a signal stop mattering?**](reports/two-receipts/README.md) · [Change a contact](reports/two-receipts/Read.html) · [Text](reports/two-receipts/Read.txt) · [Two uses](papers/one-signal-two-uses.md) · [What remains](papers/what-the-recipients-retain.md) · [Experiments](experiments/two-uses/README.md)
+
+The same two responses can continue when only one needs the earlier signal. A receipt can alter what an activity depends on long before changing its pulses. Later, after every counted use is finished, who acted together can still make a new activity possible.
+
 [**Can waiting make an earlier difference matter again?**](reports/gaps/README.md) · [Move one contact](reports/gaps/Read.html) · [Exact conditions](papers/which-intervals-can-matter.md) · [Tests and timing](papers/a-chosen-use-after-a-gap.md) · [Experiments](experiments/gaps/README.md)
 
 The same elapsed duration and same contacts allow different responses when one increase has more time to change. Which differences are still possible depends on which further intervals can occur. Two different accounts of what changes during the wait can give identical pulses.

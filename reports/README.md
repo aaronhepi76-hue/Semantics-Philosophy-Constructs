@@ -1,5 +1,7 @@
 # Research reports
 
+[**When does a signal stop mattering?**](two-receipts/README.md) · 30 December · [Interactive reader](two-receipts/Read.html) · [Text](two-receipts/Read.txt) · [What silence permits](two-receipts/silence.md) · [Later use](two-receipts/postponed.md) · [Pairing](two-receipts/who.md) · [Biological comparisons](two-receipts/neuroscience.md)
+
 [**Can waiting make an earlier difference matter again?**](gaps/README.md) · 30 December · [Interactive reader](gaps/Read.html) · [Plain text](gaps/Read.txt) · [Timing and suppression](gaps/neuroscience.md)
 
 [**How much of the past does one response need?**](memory-of-contacts/README.md) · 30 December · [Interactive reader](memory-of-contacts/Read.html) · [Text](memory-of-contacts/Read.txt) · [What changes during silence](memory-of-contacts/during-silence.md) · [A difference elsewhere](memory-of-contacts/earlier-sender.md) · [Trials](../experiments/memory-of-contacts/README.md)
