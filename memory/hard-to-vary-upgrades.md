@@ -524,3 +524,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Unknown contact · 298f92f | Caught | M=005f, Y=208f. At (0,0) after (2,2), ordered starts 02af, 012f, 0aaf give yes on dark, no / impossible / yes on light. |
 | Unknown contact · 298f92f | Missed | X=3020 or 7020, contact only at (3,0). Both permit up and down on their own legal input. Requiring conflict distinguishes the starts. |
 
+| Unknown contact · 298f92f | Missed | 02ad,0aad with 005f,208f. Identical at site 10. Light at 14 permits site 0 versus sites 0 and 2. |
+| Waiting for one sample · 824817f | Missed | ffff or fff7 followed by ffff twice. Same single outputs. Dark 1040 leaves 7077 or 6037. |
+| Waiting for one sample · 824817f | Missed | e0e3 f0f3 f0f3 versus f0e3 f0f3 e0f3. Same single outputs. Dark 2020 leaves 0002 or conflict. |
+

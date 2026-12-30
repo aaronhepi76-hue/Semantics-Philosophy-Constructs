@@ -385,3 +385,6 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 
 [Unknown next contact](../agenda/video/which-next-contact.md) at 298f92f. One 1.1a comparison. The one-bit rival is sufficient on the two named movies. Decide when the contact address is known, when a possible input is promised, and which locations can receive the mark. Require a whole-site response after stated preparation with an explicit conflict outcome.
 
+
+[When several contacts arrive](../agenda/video/two-dark-sites.md) at 824817f. One 1.1a comparison. On this grid three complete exposures force the missing two-site exclusions within a velocity case. Keep those cases distinct. The final single-contact answers lose distinctions under double darkness. Both a new conflict and a change with legal continuations occur.
+

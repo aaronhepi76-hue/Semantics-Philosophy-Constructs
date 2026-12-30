@@ -1,0 +1,610 @@
+{
+  "conflict": {
+    "counts": {
+      "DD": {
+        "different_conflicts": 4,
+        "single_tests_wrong_0": 4,
+        "single_tests_wrong_1": 4,
+        "tested": 120
+      },
+      "DL": {
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 240
+      },
+      "LL": {
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 120
+      },
+      "blank": {
+        "0002": 1,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 1
+      },
+      "contradiction": {
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 16
+      },
+      "dark": {
+        "0002": 12,
+        "conflict": 4,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 16
+      },
+      "lit": {
+        "0002": 10,
+        "conflict": 6,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 16
+      }
+    },
+    "different_dark_pairs": {
+      "2020": [
+        "0002",
+        "conflict"
+      ],
+      "2080": [
+        "conflict",
+        "0002"
+      ],
+      "8020": [
+        "conflict",
+        "0002"
+      ],
+      "8080": [
+        "0002",
+        "conflict"
+      ]
+    },
+    "examples": {
+      "0000": [
+        {
+          "cases": 2,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            3,
+            5
+          ]
+        },
+        {
+          "cases": 2,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            3,
+            5
+          ]
+        }
+      ],
+      "0020": [
+        {
+          "cases": 1,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            3
+          ]
+        },
+        {
+          "cases": 1,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            3
+          ]
+        }
+      ],
+      "2000": [
+        {
+          "cases": 1,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            3
+          ]
+        },
+        {
+          "cases": 1,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            5
+          ]
+        }
+      ],
+      "2020": [
+        {
+          "cases": 1,
+          "destinations": "0002",
+          "mark_velocities": [
+            4
+          ],
+          "partners": [
+            3
+          ]
+        },
+        {
+          "cases": 0,
+          "destinations": "conflict",
+          "mark_velocities": [],
+          "partners": []
+        }
+      ]
+    },
+    "films": [
+      "e0e3 f0f3 f0f3",
+      "f0e3 f0f3 e0f3"
+    ],
+    "partners_of_mark_velocity": 4,
+    "viable_cases_by_assignment_count_before_contacts": [
+      {
+        "9": 2
+      },
+      {
+        "9": 2
+      }
+    ]
+  },
+  "controls": {
+    "three_velocities": {
+      "H": [
+        4,
+        5,
+        7
+      ],
+      "dark": "0090",
+      "full_X_M_Y": true,
+      "time_3_mask_per_velocity": "ff6f",
+      "viable": true
+    },
+    "two_complete_views": {
+      "F": "0060",
+      "H": [
+        4,
+        5
+      ],
+      "T": "ffff",
+      "actual": "0003",
+      "cycle_prediction": "conflict",
+      "dark": "0090",
+      "observed_M_Y": [
+        "ffff",
+        "ff7f"
+      ]
+    }
+  },
+  "convention": "16-bit hex, bit 4*y+x. Velocity 3*(dy+1)+(dx+1). Mark at (1,0) in M.",
+  "cycles": [
+    {
+      "all_dark_lit_reports": 160,
+      "assignments": 16,
+      "complete_views": 3,
+      "legal_prefixes": 10,
+      "optional_sites": 0,
+      "order": 2,
+      "single_tests_wrong": 0
+    },
+    {
+      "all_dark_lit_reports": 42496,
+      "assignments": 256,
+      "complete_views": 3,
+      "legal_prefixes": 166,
+      "optional_sites": 60,
+      "order": 4,
+      "single_tests_wrong": 81
+    },
+    {
+      "all_dark_lit_reports": 57856,
+      "assignments": 256,
+      "complete_views": 4,
+      "legal_prefixes": 226,
+      "optional_sites": 0,
+      "order": 4,
+      "single_tests_wrong": 0
+    },
+    {
+      "all_dark_lit_reports": 1856,
+      "assignments": 64,
+      "complete_views": 2,
+      "legal_prefixes": 29,
+      "optional_sites": 21,
+      "order": 3,
+      "single_tests_wrong": 19
+    },
+    {
+      "all_dark_lit_reports": 826368,
+      "assignments": 1024,
+      "complete_views": 4,
+      "legal_prefixes": 807,
+      "optional_sites": 155,
+      "order": 5,
+      "single_tests_wrong": 291
+    }
+  ],
+  "destination": {
+    "counts": {
+      "DD": {
+        "different_destinations": 17,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 17,
+        "tested": 120
+      },
+      "DL": {
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 240
+      },
+      "LL": {
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 120
+      },
+      "blank": {
+        "7077": 1,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 1
+      },
+      "contradiction": {
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 16
+      },
+      "dark": {
+        "2027": 1,
+        "5057": 1,
+        "7072": 1,
+        "7075": 1,
+        "7077": 12,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 16
+      },
+      "lit": {
+        "7077": 16,
+        "single_tests_wrong_0": 0,
+        "single_tests_wrong_1": 0,
+        "tested": 16
+      }
+    },
+    "different_dark_pairs": {
+      "0050": [
+        "7077",
+        "2077"
+      ],
+      "00a0": [
+        "7077",
+        "5077"
+      ],
+      "0101": [
+        "7077",
+        "7076"
+      ],
+      "0104": [
+        "7077",
+        "7073"
+      ],
+      "0401": [
+        "7077",
+        "7076"
+      ],
+      "0404": [
+        "7077",
+        "7073"
+      ],
+      "0500": [
+        "7077",
+        "7072"
+      ],
+      "0a00": [
+        "0007",
+        "0005"
+      ],
+      "1010": [
+        "7077",
+        "6067"
+      ],
+      "1040": [
+        "7077",
+        "6037"
+      ],
+      "2020": [
+        "7077",
+        "5057"
+      ],
+      "2080": [
+        "7077",
+        "5077"
+      ],
+      "4010": [
+        "7077",
+        "3067"
+      ],
+      "4040": [
+        "7077",
+        "3037"
+      ],
+      "5000": [
+        "7077",
+        "7027"
+      ],
+      "8020": [
+        "7077",
+        "7057"
+      ],
+      "a000": [
+        "7077",
+        "7057"
+      ]
+    },
+    "examples": {
+      "0000": [
+        {
+          "cases": 36,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "cases": 28,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        }
+      ],
+      "0040": [
+        {
+          "cases": 28,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "cases": 23,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            1,
+            4,
+            7
+          ]
+        }
+      ],
+      "1000": [
+        {
+          "cases": 28,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "cases": 23,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "1040": [
+        {
+          "cases": 20,
+          "destinations": "7077",
+          "mark_velocities": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "partners": [
+            1,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "cases": 12,
+          "destinations": "6037",
+          "mark_velocities": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "partners": []
+        }
+      ]
+    },
+    "films": [
+      "ffff ffff ffff",
+      "fff7 ffff ffff"
+    ],
+    "partners_of_mark_velocity": 8,
+    "viable_cases_by_assignment_count_before_contacts": [
+      {
+        "1500625": 28,
+        "5764801": 8
+      },
+      {
+        "128625": 28
+      }
+    ]
+  },
+  "missing_coverage": {
+    "F": "0000",
+    "H": [
+      4,
+      5
+    ],
+    "T": "ffff",
+    "both_gaps": "0003",
+    "complete": "conflict",
+    "cycle_prediction": "conflict",
+    "dark": "0090",
+    "either_one_gap": "conflict",
+    "eligible": [
+      4,
+      5
+    ],
+    "omit_from_full": [
+      "0010",
+      "0000",
+      "0080"
+    ]
+  },
+  "same_gaps": {
+    "F": "0080",
+    "H": [
+      4,
+      5
+    ],
+    "T": "ffff",
+    "different_dark_pairs": {
+      "0030": [
+        "0003",
+        "conflict"
+      ],
+      "0060": [
+        "conflict",
+        "0003"
+      ]
+    },
+    "eligible": [
+      4,
+      5
+    ],
+    "films": [
+      [
+        "ffdf",
+        "ffbf",
+        "ffcf"
+      ],
+      [
+        "ffbf",
+        "ffbf",
+        "ffcf"
+      ]
+    ],
+    "gaps": [
+      "0000",
+      "0040",
+      "0030"
+    ]
+  }
+}

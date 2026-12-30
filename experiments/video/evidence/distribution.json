@@ -1,0 +1,260 @@
+{
+  "aperture": {
+    "02ad": {
+      "assignments": [{"time_3": "144b", "velocity_and_M_mask": [[2, "0041"], [3, "001e"]]}, {"time_3": "411e", "velocity_and_M_mask": [[0, "0014"], [5, "004b"]]}],
+      "pq": [[2, 3], [5, 5]],
+      "q_velocity": {
+        "10": {
+          "dark": [5],
+          "light": [3]
+        },
+        "14": {
+          "dark": [3],
+          "light": [5]
+        }
+      }
+    },
+    "0aad": {
+      "assignments": [{"time_3": "544b", "velocity_and_M_mask": [[2, "0051"], [3, "001e"]]}, {"time_3": "511e", "velocity_and_M_mask": [[0, "0054"], [5, "004b"]]}],
+      "pq": [[2, 3], [5, 5]],
+      "q_velocity": {
+        "10": {
+          "dark": [5],
+          "light": [3]
+        },
+        "14": {
+          "dark": [],
+          "light": [3, 5]
+        }
+      }
+    }
+  },
+  "by_M": {
+    "0000": {
+      "assignments": 1,
+      "conditions_including_silence": 33,
+      "conflicting_conditions": 16,
+      "legal_X_Y": 1,
+      "overlapping_at_M": 0,
+      "sites_allowing_both_per_film_summed": 0,
+      "viable_cases_across_films": 36
+    },
+    "0001": {
+      "assignments": 45,
+      "conditions_including_silence": 1485,
+      "conflicting_conditions": 720,
+      "legal_X_Y": 45,
+      "overlapping_at_M": 36,
+      "sites_allowing_both_per_film_summed": 0,
+      "viable_cases_across_films": 108
+    },
+    "0003": {
+      "assignments": 261,
+      "conditions_including_silence": 8613,
+      "conflicting_conditions": 4176,
+      "legal_X_Y": 261,
+      "overlapping_at_M": 180,
+      "sites_allowing_both_per_film_summed": 0,
+      "viable_cases_across_films": 324
+    },
+    "000f": {
+      "assignments": 2853,
+      "conditions_including_silence": 37224,
+      "conflicting_conditions": 16808,
+      "legal_X_Y": 1128,
+      "overlapping_at_M": 2340,
+      "sites_allowing_both_per_film_summed": 1240,
+      "viable_cases_across_films": 2352
+    },
+    "005f": {
+      "assignments": 26181,
+      "conditions_including_silence": 420915,
+      "conflicting_conditions": 187280,
+      "fixed_Y": "208f",
+      "legal_X": 12,
+      "legal_X_Y": 12755,
+      "overlapping_at_M": 23940,
+      "rejected_X": 65524,
+      "sites_allowing_both_per_film_summed": 16800,
+      "viable_cases_across_films": 21006
+    },
+    "00ff": {
+      "assignments": 236133,
+      "conditions_including_silence": 3270432,
+      "conflicting_conditions": 1335344,
+      "legal_X_Y": 99104,
+      "overlapping_at_M": 226980,
+      "sites_allowing_both_per_film_summed": 250320,
+      "viable_cases_across_films": 180564
+    },
+    "0b03": {
+      "assignments": 8685,
+      "conditions_including_silence": 176946,
+      "conflicting_conditions": 84741,
+      "fixed_Y": "a0f0",
+      "legal_X": 7,
+      "legal_X_Y": 5362,
+      "overlapping_at_M": 7596,
+      "rejected_X": 65529,
+      "sites_allowing_both_per_film_summed": 1051,
+      "viable_cases_across_films": 6570
+    },
+    "82a3": {
+      "assignments": 26181,
+      "conditions_including_silence": 531663,
+      "conflicting_conditions": 254174,
+      "legal_X_Y": 16111,
+      "overlapping_at_M": 23940,
+      "sites_allowing_both_per_film_summed": 3602,
+      "viable_cases_across_films": 17622
+    },
+    "8421": {
+      "assignments": 2853,
+      "conditions_including_silence": 52008,
+      "conflicting_conditions": 24688,
+      "legal_X_Y": 1576,
+      "overlapping_at_M": 2340,
+      "sites_allowing_both_per_film_summed": 528,
+      "viable_cases_across_films": 2540
+    },
+    "9009": {
+      "assignments": 2853,
+      "conditions_including_silence": 94149,
+      "conflicting_conditions": 45648,
+      "legal_X_Y": 2853,
+      "overlapping_at_M": 2340,
+      "sites_allowing_both_per_film_summed": 0,
+      "viable_cases_across_films": 2916
+    }
+  },
+  "network_table": {
+    "005f,208f": {
+      "012f": {
+        "dark": [[true, []], [true, []], [true, []], [true, []], [true, []], [false, [0, 5]], [false, [0, 5]], [false, [0, 5]], [false, [0, 5]], [true, []], [false, [0, 5]], [false, [0, 5]], [true, []], [false, [0, 5]], [false, [0, 5]], [false, [0, 5]]],
+        "light": [[false, [0, 5]], [false, [0, 5]], [false, [0, 5]], [false, [0, 5]], [false, [0, 5]], [true, []], [true, []], [true, []], [true, []], [false, [0, 5]], [true, []], [true, []], [false, [0, 5]], [true, []], [true, []], [true, []]],
+        "silence": [false, [0, 5]]
+      },
+      "02ad": {
+        "dark": [[false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]]],
+        "light": [[false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []]],
+        "silence": [false, [0, 2]]
+      },
+      "02af": {
+        "dark": [[true, []], [true, []], [true, []], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]]],
+        "light": [[false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []]],
+        "silence": [false, [0, 2]]
+      },
+      "042f": {
+        "dark": [[true, []], [true, []], [true, []], [true, []], [false, [2, 5]], [false, [2, 5]], [true, []], [false, [2, 5]], [false, [2, 5]], [true, []], [false, [2, 5]], [false, [2, 5]], [false, [2, 5]], [false, [2, 5]], [true, []], [false, [2, 5]]],
+        "light": [[false, [2, 5]], [false, [2, 5]], [false, [2, 5]], [false, [2, 5]], [true, []], [true, []], [false, [2, 5]], [true, []], [true, []], [false, [2, 5]], [true, []], [true, []], [true, []], [true, []], [false, [2, 5]], [true, []]],
+        "silence": [false, [2, 5]]
+      },
+      "052b": {
+        "dark": [[true, []], [true, []], [true, []], [false, [5]], [false, [5]], [false, [5]], [true, []], [false, [5]], [false, [5]], [true, []], [false, [5]], [false, [5]], [true, []], [false, [5]], [true, []], [false, [5]]],
+        "light": [[false, [5]], [false, [5]], [false, [5]], [true, []], [true, []], [true, []], [false, [5]], [true, []], [true, []], [false, [5]], [true, []], [true, []], [false, [5]], [true, []], [false, [5]], [true, []]],
+        "silence": [false, [5]]
+      },
+      "052e": {
+        "dark": [[true, []], [true, []], [true, []], [false, [5]], [true, []], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [true, []], [false, [5]], [false, [5]], [true, []], [false, [5]], [true, []], [false, [5]]],
+        "light": [[false, [5]], [false, [5]], [false, [5]], [true, []], [false, [5]], [true, []], [true, []], [true, []], [true, []], [false, [5]], [true, []], [true, []], [false, [5]], [true, []], [false, [5]], [true, []]],
+        "silence": [false, [5]]
+      },
+      "052f": {
+        "dark": [[true, []], [true, []], [true, []], [true, []], [false, [2, 5]], [false, [0, 2, 5]], [false, [0, 5]], [false, [0, 2, 5]], [false, [0, 2, 5]], [true, []], [false, [0, 2, 5]], [false, [0, 2, 5]], [true, []], [false, [0, 2, 5]], [true, []], [false, [0, 2, 5]]],
+        "light": [[false, [0, 2, 5]], [false, [0, 2, 5]], [false, [0, 2, 5]], [false, [0, 2, 5]], [false, [0, 5]], [true, []], [false, [2, 5]], [true, []], [true, []], [false, [0, 2, 5]], [true, []], [true, []], [false, [0, 2, 5]], [true, []], [false, [0, 2, 5]], [true, []]],
+        "silence": [false, [0, 2, 5]]
+      },
+      "08a7": {
+        "dark": [[false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]]],
+        "light": [[false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []]],
+        "silence": [false, [0, 2]]
+      },
+      "08af": {
+        "dark": [[true, []], [true, []], [true, []], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]]],
+        "light": [[false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []]],
+        "silence": [false, [0, 2]]
+      },
+      "0aa7": {
+        "dark": [[false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]]],
+        "light": [[false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []]],
+        "silence": [false, [0, 2]]
+      },
+      "0aad": {
+        "dark": [[false, [0]], [true, []], [false, [2]], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]]],
+        "light": [[false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []]],
+        "silence": [false, [0, 2]]
+      },
+      "0aaf": {
+        "dark": [[true, []], [true, []], [true, []], [true, []], [false, [2]], [false, [0, 2]], [false, [0]], [false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]]],
+        "light": [[false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0, 2]], [false, [0]], [true, []], [false, [2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []], [false, [0, 2]], [true, []]],
+        "silence": [false, [0, 2]]
+      }
+    },
+    "0b03,a0f0": {
+      "3020": {
+        "dark": [[false, [13]], [true, []], [true, []], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5]], [true, []], [true, []], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]]],
+        "light": [[false, [5]], [false, [5, 13]], [false, [5, 13]], [true, []], [true, []], [true, []], [true, []], [true, []], [false, [13]], [false, [5, 13]], [false, [5, 13]], [true, []], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [5, 13]]
+      },
+      "30a0": {
+        "dark": [[false, [13]], [true, []], [true, []], [true, []], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [true, []], [true, []], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [false, [13]]],
+        "light": [[true, []], [false, [13]], [false, [13]], [false, [13]], [true, []], [true, []], [true, []], [true, []], [false, [13]], [false, [13]], [false, [13]], [true, []], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [13]]
+      },
+      "7020": {
+        "dark": [[false, [5, 13]], [true, []], [true, []], [true, []], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [true, []], [true, []], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]]],
+        "light": [[false, [5]], [false, [5, 13]], [false, [5, 13]], [false, [5, 13]], [true, []], [true, []], [true, []], [true, []], [false, [13]], [false, [5, 13]], [false, [5, 13]], [true, []], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [5, 13]]
+      },
+      "70a0": {
+        "dark": [[false, [13]], [true, []], [true, []], [true, []], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [true, []], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [false, [13]], [false, [13]]],
+        "light": [[true, []], [false, [13]], [false, [13]], [false, [13]], [true, []], [true, []], [true, []], [true, []], [false, [13]], [false, [13]], [false, [13]], [true, []], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [13]]
+      },
+      "b020": {
+        "dark": [[true, []], [true, []], [false, [5]], [true, []], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [true, []], [true, []], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [false, [5]]],
+        "light": [[false, [5]], [false, [5]], [false, [5]], [false, [5]], [true, []], [true, []], [true, []], [true, []], [true, []], [false, [5]], [false, [5]], [true, []], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [5]]
+      },
+      "f020": {
+        "dark": [[false, [5]], [true, []], [false, [5]], [true, []], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [true, []], [true, []], [false, [5]], [false, [5]], [false, [5]], [false, [5]], [false, [5]]],
+        "light": [[false, [5]], [false, [5]], [false, [5]], [false, [5]], [true, []], [true, []], [true, []], [true, []], [true, []], [false, [5]], [false, [5]], [true, []], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [5]]
+      },
+      "f0a0": {
+        "dark": [[false, [12, 14]], [true, []], [true, []], [true, []], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]], [true, []], [true, []], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]]],
+        "light": [[true, []], [false, [12, 14]], [false, [12, 14]], [false, [12, 14]], [true, []], [true, []], [true, []], [true, []], [true, []], [true, []], [false, [12, 14]], [false, [12, 14]], [true, []], [true, []], [true, []], [true, []]],
+        "silence": [false, [12, 14]]
+      }
+    }
+  },
+  "scope": "All X,Y induced by assignments at the listed M. Each legal film has 33 conditions, each checked for all 16 mark sites. For the two fixed M,Y all other X were checked for no case.",
+  "sites": "4*y+x, velocities 3*(dy+1)+dx+1. Time 1 is M.",
+  "symmetries": {
+    "conditions_including_repetitions": 33792,
+    "conditions_on_distinct_films": 23232,
+    "distinct_M": 96,
+    "distinct_films": 704,
+    "named_films": 8,
+    "ordered_target_pairs": 64,
+    "transformations_per_named_film": 128
+  },
+  "table_key": "M,Y then X. Mark at site 1. Each response is [conflict, destinations]. The dark and light arrays use site indices.",
+  "totals_before_transformations": {
+    "assignments": 306046,
+    "conditions_including_silence": 4593468,
+    "conflicting_conditions": 1953595,
+    "legal_X_Y": 139196,
+    "overlapping_at_M": 289692,
+    "viable_cases_across_films": 234038
+  },
+  "two_suppliers_one_landing": {
+    "F": "000f",
+    "T": "000f",
+    "X_M_Y": "000f",
+    "assignments_in_case": 49,
+    "case": [3, 5],
+    "q1_dark_at_3_combined": [false, [1]],
+    "q1_dark_at_3_within_case": [true, []]
+  }
+}
