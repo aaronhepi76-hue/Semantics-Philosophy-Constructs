@@ -25,3 +25,15 @@ Start with finite local distinctions, discrete contacts and a specified set of w
 Apply these distinctions to at least one physical, symbolic and numerical use when the evidence permits. Require the same prepared arrangement to cover all continuations named for a job. Distinguish constructing a machine for each job from a machine that can combine its own operations. Identify the missing step if a construction needs an outside designer to choose its next use.
 
 The first result sought is a candidate with disconfirming conditions and a comparison against the existing evidence. A fresh run is warranted only to discriminate remaining alternatives or check a specific construction against a prediction. Nothing here assumes that these abilities suffice for invention, warrant a new order of development or establish a universal explainer.
+
+## What would decide it?
+
+The broad question describes a programme. Here are narrower claims on which it can fail.
+
+1. Can a fixed stock of elementary operations be assembled to reproduce a specified recipient's local steps, including its admitted changes of delivery? A new ready-made procedure for every job would evade this question. Allow more copies and storage with size. Even [two places](../papers/what-a-later-sense-can-use.md#why-an-unchanged-act-can-still-require-a-change-in-memory) can require at least 2^m states for m independently withdrawable contributions. A general basis need not fit in one box of fixed finite size.
+2. When does an unsettled assignment force a recipient to preserve a difference or allow communication between two places? An equally capable replacement that drops it, while meeting **all** the same obligations, defeats a necessity claim. Distinguish the ordinary use of compatible readings from the obligation to signal a conflict elsewhere.
+3. Can one previously prepared apparatus form *which particular occurrences affect each other* from successive contacts, then actually use that arrangement while alternatives remain open? Grant intelligible local contacts and an explicit law. Try to replace the arrangement by separate summaries. Also try a rival that computes everything afresh from an earlier record.
+
+[Movement, words and arithmetic](../reports/without-a-dictionary/README.md) already interact in one machine. Omitting the reply for 4 leaves two placements for this receiver and only one for an examiner who knows the two possible calculator settings. Keep the receiver's admitted distinctions fixed. In [the earlier delivery case](../reports/operand/README.md), two stores both read 11. Setting the delivery to zero leaves one at 11 and the other at 10. Preserving the same final answer is too weak where a change at an intermediate point is allowed.
+
+These questions take us from a construction available to an investigator to a dependence used inside a specified recipient. They leave the origin of purposes, criticisms and new laws open.

@@ -294,3 +294,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Study · revision | Result | Smallest case |
 | --- | --- | --- |
 | Blood trial · 641798f | Caught | Selected and answer codes identical on all 6,441 rows. Reverse the visits with both first signs fixed. Same local pairs, two complete answers. |
+
+## 1.1a · Basis question
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Candidate basis · aebea8c | Missed | Two physical places and m separately withdrawable parts can require 2^m states. |
+| Candidate basis · aebea8c | Missed | Omit the reply for 4. Two placements for the receiver and one for the examiner with two known settings. |
