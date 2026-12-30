@@ -16,7 +16,7 @@ We [repeated the comparison](../../experiments/returning-use/evidence/prior.json
 
 On one history A and R responded together in the first round. On the other they did so in the second. By the end of two rounds **both** had added one unit to AR, two to UA and two to UV. No other pair had gained anything. The last pulses still differed. The first contact of the third round forced U and V together. From that step even the last pulses agreed.
 
-There was an effect, a reversal and then a complete loss. The original preparation mattered. That left open whether this particular delivery mattered again.
+There was an effect, a reversal and then a complete loss. The original preparation comparison left open whether this particular delivery mattered again. Withholding it locally settled that question. It never mattered again after agreement of the complete states.
 
 ## Why it matters for perception
 

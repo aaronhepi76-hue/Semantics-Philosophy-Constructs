@@ -335,3 +335,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Returning influence under repeated contacts](../agenda/returning-use/refutations.md) at b83af69. One 1.1a comparison. Separated equal numbers of arrivals, held the immediate B input fixed while altering its subsequent cue, and distinguished a selective silence from the longer prefix for a complete period. Added ordinary controls alongside diagnostic alterations.
 
 [History summaries and omissions](../agenda/receipt-history/different-grants.md) at 735a648. One 1.1a comparison. Separated the number of legal answer patterns from the number of labels required. Restricted the multiset statement to G without a final-count condition. Added a common-opportunities limit and a six-cycle prediction before trials.
+
+[Continuing and returning activity](../reports/returning-use/inside.md) at e0ac8ec. One 1.1a comparison. Distinguished the effects of one local delivery on two positions at B from the separate comparison for A. Reviewed whether a retained companion pulse still depends on its original delivery. Corrected the coverage of the independent record.

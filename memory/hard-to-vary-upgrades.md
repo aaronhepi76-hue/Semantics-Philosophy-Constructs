@@ -476,3 +476,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Returning influence · b83af69 | Missed | Move the last high C to the B response in the six-read block. Same totals, next (x,y)=(5/2,0) instead of (1,3/2). |
 | History summaries · 735a648 | Caught | At G=2E(AB), r=(1,1), k=3 and promised receipts, 12 partial answers and nine rise pairs need just seven labels. |
 | History summaries · 735a648 | Missed | Four-triple trade with only a first-cycle opportunity at 3. Equal G, counts one and two. |
+| Returning influence · e0ac8ec | Caught | Ordinary six-read variation. B numbers in round two 0 and −½. Both silent thereafter. |
+| Returning influence · e0ac8ec | Missed | Eleven six-read reference histories. Ten full comparisons and twelve B pulses on the eleventh. |

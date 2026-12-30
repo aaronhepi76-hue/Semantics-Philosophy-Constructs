@@ -35,7 +35,7 @@ Thus if the response itself subtracts a fixed h>0, infinitely many 10 with no 01
 
 ## A construction attaining the compensation
 
-From blank give `ABC, SC, A, ?S, S?AB`. The first S response occurs because its connection to A is zero while T_S=1. The two recipients then respond to S, each with T=1 and zero connection to S. Repeat
+From blank give `ABC, SC, A, ?S, S?AB`. The first conditional S response occurs because its connection to A is zero while T_S=1. The two recipients then respond to S, each with T=1 and zero connection to S. Repeat
 
 `C, C?B, C, S?A, BC, SAB, A, S?B, SAB, AC.`
 

@@ -30,6 +30,6 @@ Now let B respond just as before on the altered copy, but remove only the result
 
 Or keep C's pulse and let it reach B. Remove just the new half unit on CD at step 7. B is quiet as before. But now B stays quiet through round four and returns in round five. Removing the half on SC instead leaves B's return at round three. The two increases were made together. They have different consequences.
 
-This is also a caution about attributing a later silence to one earlier event. On a different history B is again quiet in round two but S's signed number at step 9 is **one**. We must say which history we are changing. The [records](../../experiments/returning-use/evidence/changed.json) include restorations and a separate change preserving every site's total.
+This is also a caution about attributing a later silence to one earlier event. With the original delivery withheld only at B, B is again quiet in round two but S's signed number at step 9 is **one**. Even B's numbers when quiet are different, zero on that history and −2 on the intact one. We must say which history we are changing. The [records](../../experiments/returning-use/evidence/changed.json) include restorations and a separate change preserving every site's total.
 
 On the unaltered sequence B continues to alternate. S at step 9 eventually responds every round. A continuing difference at one site need not make the same difference to a further process indefinitely.

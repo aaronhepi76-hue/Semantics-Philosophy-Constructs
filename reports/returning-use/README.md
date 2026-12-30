@@ -15,7 +15,7 @@ We discovered we had a case in which the answer was **no**.
 
 The arrival made the first response possible, prevented the second and made **no difference** to the third. By then even the tables of connections had become identical. [Details](distinction.md)
 
-Here is the new four-site result. S sends once to both A and B. The subsequent ten contacts repeat without change. The first B response in each round is always to the same sender C.
+Here is the new four-site result. S sends once to both A and B. The subsequent ten contacts repeat without change. At its first conditional opportunity in every round B always receives C.
 
 | Whose response we follow | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
