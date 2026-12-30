@@ -22,3 +22,11 @@ If these checks survive, the result is about the relative order that could reach
 ## After the independent review, before execution
 
 Keep conflict in force through every extension and inhibit any previously active route, including on 1X0 and X0X11. The first two principal examples allow a shortcut at release, since the fourth one occurs after five versus six arrivals. Add UXYZ110XY11 against UX11YZ0XY11. Both now have identical contacts from zero onwards and identical counts at release. The first should still permit B and C together as alternatives. The second should require C. Inhibiting just the earlier exclusion in the second should reproduce the open response. This is the comparison that excludes reliance solely on counts at release.
+
+## Further prediction after the three route checks
+
+The first three receivers have now produced B, C and open between B and C. The following prediction was added before running the remaining combined case or the ninety-way comparison.
+
+Fix the two ordered words UXYZXY and 11011 and the presence of four arrivals before the zero. The fourth combination UX11YZ0X11Y should conflict. The first two ones use U and X. The zero must use Y or Z. At the last one, Y and Z have appeared only once each and both are required.
+
+There are 15 possible ways to mix the four letters and two ones before the zero and six ways to mix the last two letters and ones after it. Of the former, nine avoid demanding more ones than arrivals, with each one after sufficiently many arrivals. Two of those nine already need both U and X before Y arrives. Of the six latter orders, one has no repeated kind by the final one. Two have X alone repeated and three have both X and Y repeated. Thus predict 14 cases with B alone, six with C alone, 21 open between them and 49 conflicts including earlier failures. Check the full ninety independently against actual assignments. This finer claim concerns a fixed family. It does not promote a shortcut on the earlier three histories to a general mechanism.
