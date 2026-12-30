@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## What still depends on one signal at two destinations?
+
+[Separate uses and changed dependencies](two-uses/README.md) · [Moved contacts](two-uses/evidence/moving.json) · [Earlier pairing](two-uses/evidence/pairs.json) · [Report](../reports/two-receipts/README.md)
+
 ## Can waiting change what the same activity exposes?
 
 [Intervals and positions](gaps/README.md) · [One continuing recipient](gaps/evidence/uses.json) · [Earlier predictions](../agenda/gaps/intervals.md) · [Report](../reports/gaps/README.md)
