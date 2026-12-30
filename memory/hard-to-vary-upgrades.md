@@ -490,3 +490,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Transfer · a38094b | Caught | One A receipt. Exchange the A success and the B failure. Same strengths. S versus SA gives C input 2 versus −2 before a forced restart. |
 | Transfer · a38094b | Missed | B=X=S and r_A=0. K successes only at A versus only elsewhere force opposite signs of unbounded size on A. A single fixed binary response cannot encode zero and change on interception in both. |
 | History recorder · 972e66f | Missed | Opportunities 10, receipts 11 versus 01. Every omission answer agrees. Only receipt membership after the last zero is needed for single omissions. |
+| Delayed use · c32bed6 | Missed | S, ?A, J?S, S, V?A, V?A, J?S then SJ, (JC)^(m−1), S, S?J. Two marked reads suffice for delayed substitution alone. |
