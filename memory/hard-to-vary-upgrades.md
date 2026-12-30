@@ -380,3 +380,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Representation plans · 8aee811 | Missed | 3,11 already separates R/C at 1 before further writes. 3,6,7,9,11 ties there first and ends with sums 58/21 and 55/21 against 56/21. |
 | Representation plans · 8aee811 | Missed | Two initial xc frames give the size-based admission schedule on all orders. Three in H open its unscheduled third gate. |
 | Representation plans · 8aee811 | Missed | Set all other links of a row to a value between the disputed loads. A singleton at the other end separates any unequal link with repeatable absolute edits. |
+| Reference question · 4112c9c | Caught | Replace 7 by 15 in the five-site cue. The column triple stays. Each half now has two hits and 1 responds after either collection. |
+| Reference question · 4112c9c | Missed | Four sites prepared by rh, ha, hb. Singleton a or b, intermediate, singleton, intermediate. At r a single inhibitory link suffices for exact repetition. |

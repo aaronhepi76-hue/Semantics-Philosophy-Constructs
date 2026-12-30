@@ -263,3 +263,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Questions about representation](../agenda/representation/questions.md) at b828e08. One 1.1a comparison. Separate differences available by contact from those exposed only by editing the machine. Declare the source of spatial relations, the recipient and the criterion of acquisition.
 
 [Representation plans](../agenda/representation/repairs.md) at 8aee811. One 1.1a comparison. Retain the failed half-link example and singleton correction. Separate prior access from later acquisition, an endpoint from its admission schedule and selection at one position from transfer to another.
+
+[Can one response supply a reference?](../agenda/representation/further-question.md) at 4112c9c. One 1.1a comparison. An entire history and a later probe already cross in the sixteen-site case. Exact repetition can be obtained in four sites. Require a single common preparation and variation of the physical exemplars in both slots.
