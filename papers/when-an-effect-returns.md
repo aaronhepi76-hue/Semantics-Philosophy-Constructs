@@ -69,3 +69,29 @@ Here are verified pairs (first block of a certificate, blocks per period). In fi
 | Six reads | 1,3 | 1,3 | 1,1 | 1,1 | 1,1 |
 
 The [certificates](../experiments/returning-use/evidence/period.json) contain the increases and sign calculations. Exact repetition of the **pulses** is compatible with unlimited growth of the connections. Elapsed time, finite capacity and variable environments are separate questions. The construction establishes possibilities and a conditional restriction. It establishes no general inevitability of suppression.
+
+## What a stronger preservation requirement costs
+
+The following is a subsequent result, prompted by review of the first comparisons. Consider the entry to round two in the four-site fixed-sender construction. With H denoting both reached and M only B reached, the sum x_H+z_H+a_M is −½+1−½=0.
+
+Give both tables the **same additive alteration** preserving every total. This sum remains zero. Its change under an arbitrary common alteration is
+
+`(−ΔT_A + ΔT_B − 3ΔT_C + 3ΔT_S)/2`,
+
+since the sum of the three affected connections AB, BC and AC is (T_A+T_B+T_C−T_S)/2. B on H can stay quiet at its first position in every subsequent round exactly if x_H≤0 and z_H≤−½. Otherwise it responds at once or the successive g responses lift x_H into positive territory. Thus keeping those totals and silencing B on H force a_M≥½. Since a_H=a_M+2, A's response no longer needs the original delivery to A. The strength of this result is also its limitation. It concerns a common additive change applied outside the field and the fixed subsequent opportunities.
+
+Under **common contacts** the alteration itself can depend on the earlier history. For i and j denoting A and B originally reached, the gains in the first ordinary round in order AB, AC, AS, BC, BS, CS are (1,1,1+i,1+j,1+j,0). Holding the totals and x fixed on each history requires a difference of the form
+
+`(t,−t,0,0,−t,t).`
+
+Subtract the two formulas for x to obtain equal BC. Keeping the A and S totals and the B and C totals then forces equal AS. The other four entries follow from any one of them and the row sums. Nonnegative gains require 0≤t≤1. Since differences between gains are multiples of ½, t can be just 0, ½ or 1. The entries become x, z−3t and a+3t. A must stay silent when originally missed, forcing t=0 then. B on H must stay silent, requiring t≥½ there. A alone originally reached allows any of the three values. This gives six assignments which satisfy the boundary conditions. Their realisation by common ordinary contacts is a separate requirement.
+
+### Two ways to meet the requirement
+
+For the [eighteen contacts](../agenda/returning-use/joint-effect.md) the first three conditional positions add BS and BC when j=1, and AS when i=1. Before S at 8, T_S=1+[i+j>0]+i+j and CS=1. The number for C therefore reaches positive territory only on H. CS gains ij. At 10 A sees 1+2i−3(1+ij)/2 on B, positive only for A alone. At 12 A receives S and responds precisely when i=0. Thus AC has gained 1−ij. At 14 A responds only for ij=1, increasing AB. B at 16 sees ½−ij and contributes BS only for ij=0. The forced AS, AB and BC complete exactly the changes for t=ij.
+
+For the [eleven contacts](../agenda/returning-use/joint-effect.md#a-less-selective-change-with-fewer-altered-opportunities), the conditional S responses at 6 and 11 occur respectively on i and 1−i, with B responding at 9 precisely on j. The only alteration of the ordinary round's groups, ignoring order, is the substitution of ACS and AB for AC and SAB when i=1. Hence t=i/2.
+
+Both results use fixed sequences after the initial receipt. Both are followed by a forced C. All subsequent conditional pulses follow by the original recurrence. The two constructions disagree in some signed quantities. Neither matches the original signed a on H. Neither requires the field to assign a name to a joint event.
+
+For an equal-length comparison in the longer construction, change the singleton at step 7 to S and the singleton at step 9 to C. S at step 8 always ties. A at 10 now responds on i, and at 12 on 1−i. Thus AC increases once in every history. A at 14 stays silent and B at 16 always responds. The resulting gains are the ordinary ones on **every** history. The last pulses are BC in both long versions. The [further interventions](../reports/returning-use/together.md) separate the changes contributing to B's silence from those needed only to meet the other requirements.

@@ -1,5 +1,7 @@
 # Research reports
 
+[**Can an earlier influence return?**](returning-use/README.md) · 30 December · [Interactive reader](returning-use/Read.html) · [Text](returning-use/Read.txt) · [Fixed senders](returning-use/inside.md) · [Changed senders](returning-use/arrivals.md) · [A protected response](returning-use/protected.md) · [Neuroscience](returning-use/neuroscience.md)
+
 [**When does a signal stop mattering?**](two-receipts/README.md) · 30 December · [Interactive reader](two-receipts/Read.html) · [Text](two-receipts/Read.txt) · [What silence permits](two-receipts/silence.md) · [Later use](two-receipts/postponed.md) · [Pairing](two-receipts/who.md) · [Biological comparisons](two-receipts/neuroscience.md)
 
 [**Can waiting make an earlier difference matter again?**](gaps/README.md) · 30 December · [Interactive reader](gaps/Read.html) · [Plain text](gaps/Read.txt) · [Timing and suppression](gaps/neuroscience.md)

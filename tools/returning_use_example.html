@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Can an earlier influence return? · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#196483;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.track{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin:7px 0 20px}
+.track span{display:flex;align-items:center;justify-content:center;gap:6px;background:#f1f1ea;border:1px solid #d4d9cd;border-radius:6px;font:13px var(--mono);min-height:42px}
+.track .hit{background:var(--pop);color:white;border-color:var(--pop)}
+.track.brief{grid-template-columns:repeat(5,minmax(0,1fr))}
+#both td,#both th{font-size:14px;padding:10px 6px;min-width:3em}
+#both .tablewrap{margin:1.1rem 0 1.5rem}
+.track span:after{content:"–";font-weight:600}
+.track .hit:after{content:"●";color:#bcf7ee;font-size:12px}
+#contrast .track .hit{background:var(--rust);border-color:var(--rust)}
+#contrast .track .hit:after{color:#ffd5ab}
+.band{font-size:15px;font-weight:620;line-height:1.35}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:16px 0 5px}
+.facts div{padding:16px 15px;border:1px solid var(--hair);border-radius:10px;text-align:left}
+.facts div b{display:block;line-height:1.2;margin-top:.5rem;font:26px var(--ser)}
+.facts span{font-size:13px;line-height:1.3}
+#interactive .caption{background:#f1f1ea}#interactive .caption p{font-size:15px}
+#compare{width:min(100%,43em);margin:6px 0 0}
+.gap{border-top:1px solid var(--hair);margin-top:12px}
+@media(max-width:720px){
+header{padding:14px 0}nav{gap:12px}nav a:first-child{display:none}
+.toc{grid-template-columns:1fr}.eyebrow{margin-top:2.2rem;font-size:10.5px;letter-spacing:.025em}
+.wrap,.setting,.caption{padding:16px}.lab{border-radius:12px}.track{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.track span{min-height:31px;font-size:12px;gap:4px}.facts{gap:5px}.facts div{padding:10px 7px;line-height:1.1}.facts div b{font-size:21px}.facts span{font-size:12px}
+article{margin:2.25rem 0}.chapter{font-size:11px}.lab h2{font-size:1.68rem}.wrap p{font-size:15px}
+button,select{font-size:14px;padding:7px 11px}label select{margin:6px 0 0}
+}
+@media print{
+#interactive,nav,header,#files~details{display:none}
+main,footer{width:100%}body{font-size:11pt}h1{font-size:30pt}h2{font-size:22pt}h3{font-size:16pt}
+article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}td,th{font-size:9pt;padding:5px;min-width:0;color:#102b36;background:#fff}a{color:inherit}
+}
+</style></head>
+<body id="start"><header><a href="#start">Fable Inquiry</a><nav><a href="#try">Examples</a><a href="#contents">Contents</a><a href="#files">Records</a></nav></header>
+<main>
+<div class="eyebrow">Sensing and perception &nbsp; / &nbsp; 30 December 2026</div>
+<h1>Can an earlier influence return?</h1>
+<p class="lead">A and B receive one signal from S. The very same contacts repeat. Why does one response keep depending on the signal while the other loses that dependence and gets it back?</p>
+<noscript><p><a href="#contents">Read the report</a> below. The examples are interactive with scripting enabled.</p></noscript>
+<div id="interactive" hidden>
+<section id="try" class="lab"><div class="wrap"><div class="kicker">01 &nbsp; / &nbsp; Follow one original pulse</div>
+<h2>What changes if it never arrives?</h2>
+<p>Each numbered place is one round. A filled cell with a dot means a response. A dash means silence. Compare each recipient with a copy on which only that recipient missed the original signal.</p>
+<div class="buttons" aria-label="Construction"><button data-example="same">Same senders</button><button data-example="change">Changing senders</button><button data-example="number">Six opportunities</button></div></div>
+<div class="setting"><div id="which"></div></div>
+<div class="wrap" id="contrast"></div>
+<div class="caption"><p id="summary"></p></div>
+</section>
+<section class="lab" id="use"><div class="wrap"><div class="kicker">02 &nbsp; / &nbsp; What made it return?</div>
+<h2>Change one part of the process</h2>
+<p>Start with both recipients reached. Compare the recorded history with one deliberate change on a copy. Use the round selector to check what the change did later.</p>
+<label for="compare">Change on the copy</label><br><select id="compare"></select></div>
+<div class="wrap gap" id="together"></div>
+<div class="setting"><label for="round">Round <output id="selected" for="round">2</output></label><input id="round" type="range" step="1" min="1" max="12" value="2"></div>
+<div class="wrap" aria-live="polite"><p id="roundTitle"></p><div class="facts">
+<div><span>Ordinary input</span><b id="intact"></b></div><div><span>Altered input</span><b id="changed"></b></div><div><span>Response on copy</span><b id="result"></b></div>
+</div><p><small>Inputs have been multiplied by the number of possible partners. Above zero means a response. Zero means silence.</small></p></div>
+<div class="caption"><p id="explain"></p></div></section>
+<section class="lab" id="both"><div class="wrap">
+<div class="kicker">03 &nbsp; / &nbsp; Joint receipt</div>
+<h2>Does B need both indications?</h2>
+<p>Two sites respond exactly when both recipients had received S. Let A keep its response but change its partner. Compare that with removing the opportunity at S. The same ten contacts repeat afterwards.</p>
+<div class="buttons" aria-label="Original recipients"><button data-receipt="AB">Both</button><button data-receipt="A">A only</button><button data-receipt="B">B only</button><button data-receipt="none">Neither</button></div></div>
+<div class="setting"><label for="control">Transition on the copy</label>
+<select id="control"><option value="C at 14">Change A’s partner from B to C</option><option value="C at 8">Leave S quiet at step 8</option>
+<option value="C at 8 and 14">Make both changes</option>
+<option value="S at 7 and C at 9">Change the senders at 7 and 9</option>
+</select></div>
+<div class="wrap" aria-live="polite">
+<p id="totals"></p>
+<div class="tablewrap"><table><thead><tr><th>Opportunity</th><th>Original</th><th>Copy</th></tr></thead>
+<tbody id="decisive"></tbody></table></div>
+<div id="outcome"></div><p id="protect"></p>
+</div><div class="caption"><p>Both versions use eighteen contacts. The table describes two conditional pulses and the later activity which can restore B’s response to C. <a href="#pairing">Read the explanation</a>.</p></div>
+</section></div>
+<section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>11</b><span>Plans and corrections</span></a>
+<a href="#files"><b>12</b><span>Programs and records</span></a></div>
+<p class="caption">This reader works offline. The examples use results from the study. Earlier studies are named for reference in the repository.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main><footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const show=(id,x)=>el(id).textContent=x;
+const names={
+ same:['B','2B',0,'B receives C at step 2. A receives C at step 4.','B responds to C every other round. Another response at B still depends on the original arrival every round.'],
+ change:['B','8B',5,'B receives a group at step 8. A receives D at step 5.','B responds on exactly the same rounds as in the first example. Here C joins the senders on alternate rounds and prevents B responding.'],
+ number:['A','2A',0,'Follow A at its first of six opportunities, and B at step 23.','The first response at A occurs twice and misses once. At each of six opportunities a single number for C determines what A does.']
+};
+const options={
+ same:[
+ ['exchange BS AC','Exchange BS and AC for AB and CS after round 1','Check round 2. B receives the very same input in both histories. At step 8 its input from A differs. On the altered copy the later response that would have restored the earlier one never comes.'],
+ ['remove BC','Undo the first increase to BC at step 2','The pulse still occurred. It was the increase to BC that prevented the next response in round 2.'],
+ ['remove BS','Undo the increase to BS at step 8 of round 1','B now needs one more round before it can respond to C again.'],
+ ['withhold A in round two','Intercept A at B in round 2, step 8','The next response to C moves to round 4. Compare removing the earlier increase to BS. The two altered histories differ in round 2 but agree after step 9.'],
+ ['restore BC before g','Undo BC and put it back before step 8','Restoring this increase before the later opportunity restores the ordinary course.']],
+ change:[
+ ['withhold C','Withhold C at B in round 2, step 8','Without C, B responds. Now S also responds at the next step and B is quiet in round 3.'],
+ ['withhold D','Withhold D at B in round 2, step 8','Two signals reach B, just as when C is withheld. This pair leaves B quiet.'],
+ ['withhold S','Withhold S at B in round 2, step 8','D and C together give a more negative number. The same silence can conceal a different input.'],
+ ['withhold C then remove BC','Withhold C, then undo only the new increase to BC','The altered pulse still reaches S. This time B also responds in round 3.'],
+ ['remove CD half','Undo the half unit on CD in round 2, step 7','B is still quiet in round 2. Removing that half unit delays B’s return until round 5.'],
+ ['remove SC half','Undo the half unit on SC in round 2, step 7','Removing the other half has a different consequence. B returns in round 3.'],
+ ['move BC SD','Exchange BC and SD for BS and CD after round 3','Every total is unchanged at the exchange. B is next quiet in round 8 and returns in round 9.']],
+ number:[
+ ['remove first AS','Undo AS at A’s first opportunity in round 1','A’s first response never returns under these contacts.'],
+ ['remove second AS at first read','Undo AS at A’s first opportunity in round 2','A misses its third opportunity that round. Now the first response in round 3 returns.'],
+ ['remove third round AS at fourth read','Undo AS at A’s fourth opportunity in round 3','The silence at the first position continues through round 4.'],
+ ['restore AS before second read','Undo the first AS, then restore it before the next read','After restoration the original sequence is recovered.']]
+};
+let current;
+function track(parent,title,bits,offset=1){
+ const name=document.createElement('div');name.className='band';name.textContent=title;
+ const band=document.createElement('div');band.className='track'+(bits.length<6?' brief':'');
+ Array.from(bits,(b,i)=>{const node=document.createElement('span');node.textContent=i+offset;
+ node.setAttribute('aria-label','Round '+(i+offset)+(b==='1'?', response':', quiet'));
+ if(b==='1')node.className='hit';band.append(node)});
+ parent.append(name,band);
+}
+
+function compare(){
+ const [who,key,col]=names[current],i=Number(el('round').value)-1;
+ const [edit,,explanation]=options[current][el('compare').selectedIndex];
+ const variants=data[current].cases, left=variants.ordinary,right=variants[edit];
+ const host=el('together');host.replaceChildren();
+ track(host,who+' under the original conditions',left[0][key]);
+ track(host,who+' on the altered copy',right[0][key]);
+ show('selected',i+1);
+ show('roundTitle',who+' at step '+key.slice(0,-1)+' in round '+(i+1));
+ show('intact',left[1][i][col]);show('changed',right[1][i][col]);
+ show('result',right[0][key][i]==='1'?'Active':'Quiet');show('explain',explanation);
+}
+function example(choice){
+ current=choice;
+ for(const b of document.querySelectorAll('[data-example]'))b.setAttribute('aria-pressed',String(b.dataset.example===choice));
+ const [who,,,desc,why]=names[current],partner=who==='A'?'B':'A',main=data[current].main;
+ show('which',desc);show('summary',why);
+ const host=el('contrast');host.replaceChildren();
+ for(const [p,q,j] of [[who,partner,0],[partner,who,1]]){
+  track(host,p+' after both received S',main.both[j]);
+  track(host,p+' when only '+q+' received S',main['only '+q][j]);
+ }
+ el('compare').replaceChildren(...options[current].map(([value,label])=>new Option(label,value)));
+ el('round').value='2';compare();
+}
+for(const b of document.querySelectorAll('[data-example]'))b.onclick=()=>example(b.dataset.example);
+el('round').oninput=compare;el('compare').onchange=compare;
+example('same');el('interactive').hidden=false;
+let receipt='AB';
+function collective(which){
+ receipt=which;
+ for(const b of document.querySelectorAll('[data-receipt]'))b.setAttribute('aria-pressed',String(b.dataset.receipt===which));
+ const set=data.joint[which], a=set.joint, b=set[el('control').value], tg=el('decisive');
+ const word=v=>v===null?'Held low':v?'Active':'Quiet';
+ tg.replaceChildren();
+ for(const [n,k] of [['S at 8','S8'],['A at 14','A14'],['B at 16','B16']]){
+   const tr=document.createElement('tr');
+   for(const content of [n,word(a[k]),word(b[k])]){
+     const td=document.createElement('td');td.textContent=content;tr.append(td);
+   }
+   tg.append(tr);
+ }
+ const changed=['A','B','C','S'].filter((_,j)=>a.totals[j]!==b.totals[j]);
+ const edges=['AB','AC','AS','BC','BS','CS'].filter((_,j)=>a.values[j]!==b.values[j]);
+ const same=changed.length?'Totals differ at '+changed.join(' and ')+'.':'All four totals agree.';
+ const diff=edges.length?'The differing connections are '+edges.join(', ')+'.':'All six connections agree.';
+ show('totals',same+' '+diff);
+ const dst=el('outcome');dst.replaceChildren();
+ track(dst,'B at its first opportunity, rounds 2 to 6',a.B2.join(''),2);
+ track(dst,'B at the same opportunity on the copy',b.B2.join(''),2);
+ show('protect','A stays '+(b.A4[0]?'active':'quiet')+' at its later opportunity in both. '+(which.includes('A')?'A originally received S.':'A originally missed S.'));
+}
+for(const b of document.querySelectorAll('[data-receipt]'))b.onclick=()=>collective(b.dataset.receipt);
+el('control').onchange=()=>collective(receipt);
+collective(receipt);
+function target(){
+ const id=decodeURIComponent(location.hash.substring(1));
+ if(!id)return;
+ const a=el(id),d=a&&a.closest('details');
+ if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+window.addEventListener('hashchange',target);target();
+</script>
+</body></html>

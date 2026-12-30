@@ -1,5 +1,9 @@
 # Check the repository
 
+## Does one original delivery still matter?
+
+Run `python3 -ISB tools/replay.py returning-use` for [fifteen replays](../experiments/returning-use/README.md). Run `python3 -B tools/read_returning_use.py` with Pandoc and lxml for the [interactive reader](../reports/returning-use/Read.html) and text. Compare both original recipients, three mechanisms and two indicators of joint receipt.
+
 ## Does an earlier signal still matter to both activities?
 
 Run `python3 -ISB tools/replay.py two-uses` to reproduce [twelve comparisons](../experiments/two-uses/README.md). Run `python3 -B tools/read_two_receipts.py` with Pandoc and lxml for the [interactive reader](../reports/two-receipts/Read.html) and text. The delay control uses the proved count rule and checks the trial at 37.

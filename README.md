@@ -4,6 +4,10 @@
 
 ## Start with the current account
 
+[**Can an earlier influence return?**](reports/returning-use/README.md) · [Interactive comparisons](reports/returning-use/Read.html) · [Plain text](reports/returning-use/Read.txt) · [Why the pattern continues](papers/when-an-effect-returns.md) · [Experiments](experiments/returning-use/README.md)
+
+One delivery at B can affect a response every time, yet affect another response only every other time. Two different mechanisms give the same selected pattern. Keeping a response going can conceal that it no longer needs the original delivery.
+
 [**When does a signal stop mattering?**](reports/two-receipts/README.md) · [Change a contact](reports/two-receipts/Read.html) · [Text](reports/two-receipts/Read.txt) · [Two uses](papers/one-signal-two-uses.md) · [What remains](papers/what-the-recipients-retain.md) · [Experiments](experiments/two-uses/README.md)
 
 The same two responses can continue when only one needs the earlier signal. A receipt can alter what an activity depends on long before changing its pulses. Later, after every counted use is finished, who acted together can still make a new activity possible.

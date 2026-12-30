@@ -1,0 +1,903 @@
+Can a signal stop mattering and then matter again?
+
+30 December 2026 · Interactive version · Plain text · Proof · Experiments
+
+Yes. Even if the same external contacts keep repeating. An earlier signal can continue to affect one response every time. Its effect on another can disappear, return, disappear and return indefinitely. We found two distinct explanations for the same observed sequence.
+
+Imagine keeping a record of when B responds. There is a response on the first occasion, silence on the second and another response on the third. Has the effect of the original signal returned?
+
+We discovered we had a case in which the answer was no.
+
+  What we changed                                    First   Second   Third
+  -------------------------------------------------- ------- -------- -------
+  Nothing                                            Yes     No       Yes
+  Withheld just the first arrival at the recipient   No      Yes      Yes
+
+The arrival made the first response possible, prevented the second and made no difference to the third. By then even the tables of connections had become identical. Details
+
+Here is the new four-site result. S sends once to both A and B. The subsequent ten contacts repeat without change. At its first conditional opportunity in every round B always receives C.
+
+  ---------------------------------------------------------------------------------------------------------------
+  Whose response we follow                      1          2          3          4          5          6
+  --------------------------------------------- ---------- ---------- ---------- ---------- ---------- ----------
+  B                                             Yes        No         Yes        No         Yes        No
+
+  B if the original arrival at B was withheld   No         No         No         No         No         No
+
+  A                                             Yes        Yes        Yes        Yes        Yes        Yes
+
+  A if the original arrival at A was withheld   No         No         No         No         No         No
+  ---------------------------------------------------------------------------------------------------------------
+
+So on the second round there is no difference at that particular B response. There is still a difference later in the very same round. B also responds to A. That response changes what C can do to B next time. This is how an earlier signal can be ineffective for one use now and still contribute to the renewal of that use.
+
+What counts as preserving a use?
+
+We also caught a mistake we could have made in one of our controls. A kept firing, but had stopped needing the original signal. When we required the dependence itself to survive, we found a precise restriction and a way to meet the stronger demand using ordinary contacts.
+
+The strongest comparison gives the same opportunities over eighteen steps to four possible histories. It preserves every site's total in every history. It changes which connections survive only when both originally received S. Two sites each indicate joint receipt perfectly. Only one of their increases affects B in the repeated activity. A different continuation allows the other one to affect B in just two contacts.
+
+Which part of the arrangement is responsible?
+
+1.  The recipient changes. B's own response to C makes a further response to C harder. B's later response to A makes it easier. Both processes increase connections. Nothing decays.
+2.  The senders change. In a second construction B has exactly the same connections when it stays quiet as when it responds again. Which signals come in differs. The same selected response history has a different explanation.
+3.  One number changes. A third construction needs only one varying number to account for all six conditional responses of one recipient during each repeated sequence. Several of those responses change. There is a general restriction if just one response can change.
+
+These statements apply to uses defined by particular contacts. The first arrival is withheld only on comparison copies. Ada was given the sites, changes of connection, response rule and sequence of opportunities. On the intact history she produced the later differences by her own ordinary activity. She was given no instruction to remember the first arrival, to protect A, to alternate B or to explain either. The design deliberately makes these patterns possible. It gives no estimate of how often they arise in other circumstances.
+
+The neuroscience helps distinguish a change in a recipient, a change in the input it receives, and a change in what an observer reports seeing. The proof explains why we can say “indefinitely” from a finite check. No assumption about biological inhibition or elapsed time enters that proof.
+
+Three meanings of a return
+
+Does the recipient respond? We can tell on the ordinary history.
+
+Does that response depend on a particular arrival? We need a comparison. Start from the same state, withhold only that arrival at that site, then allow everything that follows from this change. Give both histories the same subsequent contacts. If the responses differ, the earlier arrival makes a difference there. A response prevented by the arrival matters just as much to this enquiry as one made possible by it.
+
+Can that arrival ever make a difference again? Agreement now is insufficient. Even permanent agreement at the chosen response can coexist with disagreement at another. Equal complete states on the two histories are decisive for this deterministic field. They rule out every later difference under common future contacts, provided no further information from outside distinguishes the histories.
+
+The second comparison does not identify every contributor. Two arrivals might replace one another so that withholding either alone has no effect. The question of withholding several needs a separate analysis.
+
+A correction to our earlier reading
+
+An earlier five-site example compared two preparations called 10 and 00. The recipient R responded in rounds one and three of 10 and stayed quiet throughout 00. That observation stands. It says what the two preparations do.
+
+We repeated the comparison starting twice from 10. Only the first delivery from A to R was withheld on one copy. R then missed the first response but made the second. Here is why the distinction disappeared.
+
+On one history A and R responded together in the first round. On the other they did so in the second. By the end of two rounds both had added one unit to AR, two to UA and two to UV. No other pair had gained anything. The last pulses still differed. The first contact of the third round forced U and V together. From that step even the last pulses agreed.
+
+There was an effect, a reversal and then a complete loss. The original preparation comparison left open whether this particular delivery mattered again. Withholding it locally settled that question. It never mattered again after agreement of the complete states.
+
+Why it matters for perception
+
+Repeatedly observing the same outcome leaves several explanations open. Even demonstrating that an earlier event has a later effect leaves open how it gets there. The next two constructions preserve the selected comparisons while changing which part of the process carries the change.
+
+A response in the original history can change another part of the arrangement. We can test that consequence by withholding the response or its resulting change. It would take independent evidence to say that Ada herself identifies the original arrival or knows what depended on it.
+
+A response can undo a condition of its own repetition
+
+Four sites suffice. The same rule applies to all. When contact is high a site fires. When low it stays quiet. At an intermediate contact a single other sender makes it fire precisely when their shared connection is below the average of its connections to all the other sites. A tie gives silence. Only the earlier pulse can supply this input.
+
+After all responses have occurred, sites active together strengthen their mutual connections. If just two are active they add one unit to their shared connection. If three are active each pair gains a half. Each participant therefore gains one unit in total whenever it participates with anyone else.
+
+Follow one intact history
+
+S has sent a pulse to A and B. Both responded. The ten subsequent contacts repeat in the same order. B gets two conditional opportunities in each round. At the first it receives C. At the second it receives A. When B responds to C it acts alongside C. When it responds to A it acts alongside S.
+
+We can follow B using two numbers. For each of its senders take the sum of all B's connections and subtract three times the connection to that sender. Positive means that sender alone can elicit a response from B.
+
+  --------------------------------------------------------------------------------------------------
+  Round          Number for C at step 2 Does B respond?     Number for A at step 8 Does B respond?
+  ------------ ------------------------ ----------------- ------------------------ -----------------
+  1                                  +½ Yes                                     +½ Yes
+
+  2                                  −½ No                                     +1½ Yes
+
+  3                                  +½ Yes                                    +3½ Yes
+
+  4                                  −½ No                                     +4½ Yes
+  --------------------------------------------------------------------------------------------------
+
+When B joins C, its total rises by one and BC rises by one. Its number for C therefore falls by two. When B joins S its total rises by one and BC is unchanged. Its number for C therefore rises by one. The other fixed contributions to this number cancel over the round.
+
+The first round begins at +½ and ends at −½. During the second the fall by two is absent. The increase of one then suffices to bring the number back to +½. The silence changes what can happen next. B's later response to A remains possible and is essential to this particular return.
+
+A's own response to C is different. When A responds it joins S, which makes it easier for A to respond to C again. Withhold the original arrival at A and this response remains absent. Withhold only the original arrival at B and A remains active. B then stays quiet at both opportunities.
+
+What if another process were keeping time?
+
+Keeping the number and timing of opportunities fixed, we obtained these results.
+
+-   Let B respond the first time, then cancel just the increase to BC. Silence moves from round two to round three. Restoring that increase before B's next conditional response restores the ordinary history.
+-   Cancel the first increase to BS at step 8. B's return moves from round three to round four. Withholding A at step 8 in round two has the same later consequence, by a different route. The two altered states become identical after step 9 of round two.
+-   At the end of round one replace a unit each on BS and AC by a unit each on AB and CS. This preserves every site's total, every previous pulse and the exact input from C to B. B is still quiet at the first opportunity in the second round. But the number for A at the second opportunity has changed from +1½ to −1½. Now B stays quiet at both opportunities indefinitely under this continuation. A's selected response continues.
+
+That last alteration was made by the examiner. A second comparison changes just two high contacts in round one. That reaches the same altered table through ordinary activity. Its pulses differ during the change. The next forced C makes the entire states of the two altered versions identical.
+
+A count of repetitions, all the totals and even the exact current input at the silent use can jointly miss what will allow that use to return. This does not rule out a different machine using a counter. It locates an extra difference that matters in this one.
+
+What if B itself has not changed?
+
+Take five sites. Every round has the same nine contacts, even the first round. S has an opportunity to send the original signal to A and B in every round. In fact S only sends at that position in round one.
+
+Consider B at step 8 in rounds two and three. On both occasions the sum of all its connections is four. Its connections to D, S and C respectively are 1, 0 and 2½. With five sites, the contribution of a sender is the sum minus four times its connection to B. Add the contributions of the senders actually present. B fires if the result is positive.
+
+  What reaches B                Sum Response
+  ---------------- ---------------- ----------
+  D, S, C            0 + 4 − 6 = −2 Quiet
+  D, S                   0 + 4 = +4 Active
+  S, C                   4 − 6 = −2 Quiet
+  D, C                   0 − 6 = −6 Quiet
+
+The first row occurs in round two. The second occurs in round three. All of B's own connections are identical on the two occasions. We also obtained each two-sender case in round two by preventing one delivery on a copy. Two arrivals can have opposite effects depending on which two arrive.
+
+Where the difference began
+
+B's first response at step 8 paired it with C. This strengthened BC. That is enough to let C respond to D at step 7 in round two. C then joins S and D, strengthening CD. This matters twice.
+
+-   C's pulse reaches B and prevents B responding. At step 9, S would have responded had B fired. Instead S now stays quiet. The change to SD which would have followed is absent.
+-   The increase in CD helps prevent a response by C to D. C's signed number for D drops from one to zero after the joint increase. So next time, C stays quiet at step 7, D and S reach B without C, and B responds again.
+
+The present high contact at C during step 8 should be kept distinct from the earlier pulse from step 7 which B receives. C can accompany B even when C has sent no pulse to B.
+
+Pulling the consequences apart
+
+Withhold only C's delivery to B in round two. B responds and S's number at step 9 goes from zero to six. This time SD gains a unit. B also strengthens BC again. The silence at B moves to round three.
+
+Now let B respond just as before on the altered copy, but remove only the resulting increase to BC. The immediate consequence at S still occurs. B also responds in round three. This distinguishes the effect of the pulse on S from the effect of the accompanying change on C.
+
+Or keep C's pulse and let it reach B. Remove just the new half unit on CD at step 7. B is quiet as before. But now B stays quiet through round four and returns in round five. Removing the half on SC instead leaves B's return at round three. The two increases were made together. They have different consequences.
+
+This is also a caution about attributing a later silence to one earlier event. With the original delivery withheld only at B, B is again quiet in round two but S's signed number at step 9 is one. Even B's numbers when quiet are different, zero on that history and −2 on the intact one. We must say which history we are changing. The records include restorations and a separate change preserving every site's total.
+
+On the unaltered sequence B continues to alternate. S at step 9 eventually responds every round. A continuing difference at one site need not make the same difference to a further process indefinitely.
+
+Is a second varying number necessary?
+
+Our first construction needed to track B's responses to two different signals. The second changed which signals reached B. Both might suggest that a use can return only if several different inputs are involved.
+
+We can get a return using just one changing quantity at the recipient. Give it several opportunities to respond to the same sender. The response at one opportunity changes what a later one does.
+
+We prepared four sites as before. This time watch A responding to C. At each of six places during a round it receives C alone. The high contacts around these places differ. A can therefore participate with different partners. Those contacts are supplied in full and recur identically every round.
+
+A's number for C at the start of the round suffices to calculate A's responses throughout. Read one row at a time from left to right. Positive means A responds.
+
+  ---------------------------------------------------------------------------------------------------------------
+  Round                                      First    Second     Third    Fourth     Fifth     Sixth   Next first
+  -------------------------------------- --------- --------- --------- --------- --------- --------- ------------
+  1                                              ½         1         0         3        2½        1½            1
+
+  2                                              1        1½         ½        1½         1         0            0
+
+  3                                              0        −½       −2½         ½         0         1            ½
+
+  Original arrival missed, every round          −½        −1        −3         0       −1½        −½           −½
+  ---------------------------------------------------------------------------------------------------------------
+
+Start a fourth round. Its first number is back to ½. The same sequence now follows. So A's first response is present twice, absent once and repeats. If A missed the original signal, the first response remains absent. Meanwhile B retains its own dependence on that original signal at every repetition.
+
+One change can make silence arrive earlier or later
+
+Each of these checks kept the response itself and cancelled one resulting increase on AS.
+
+-   After the first A response in round one, this takes A to the number at which it would have started had it never received the original arrival, by the end of the round. Its first response never returns under this sequence.
+-   After the first A response in round two, this keeps A quiet at the third opportunity in the same round. The first opportunity in round three now has ½ in place of zero, so A responds.
+-   After the fourth A opportunity in round three, this leaves A quiet at the first opportunity of the following round too. It returns in round five.
+
+An edit to individual connections is a diagnostic operation by the examiner. One attempted redistribution by thirds preserves the totals but cannot be produced by this field from blank. We included a separate change to ordinary contacts, preserving all row totals and the immediate conditional responses of round one. That variation changed later inputs at both recipients.
+
+The number sufficient for this calculation describes just these opportunities. Neither that number nor the repeating rows describe everything left in the field. The other connections can continue growing. And the restriction on one changing response still holds. Here several responses change.
+
+When a response survives but its dependence does not
+
+We had an apparent case of selective preservation. We could stop B's return, match every site's total and keep A responding. That last observation was insufficient. Had A responded for the same reason?
+
+The overlooked comparison
+
+Repeat the late exchange on a copy on which A never received the original signal. Normally A is then silent and its number for C starts the next round at −½. After the exchange its number is +2½. It responds, just as A now does with its original delivery, where the number is +4½. Both continue indefinitely. The activity survived, but the difference made by this particular delivery to A disappeared.
+
+In the six-read example an ordinary variation loses the other dependence in the opposite way. Now B is silent from round two whether it received or missed the original signal. Its numbers are zero and −½. The total-preserving intervention on the intact history also changes one total when B missed the original delivery.
+
+So we tried to understand the apparent cost of stopping B. Was it a property of these examples or forced by what we required?
+
+When the loss is forced
+
+Suppose we apply exactly the same redistribution of connections to two histories. In both, B originally received S. In just one of them A also received S. Preserve every site's total relative to its original history. Keep the normal repeating contacts from round two onward.
+
+In this arrangement there is a constraint between three numbers. Take B's numbers for C and A on the history where both received. Take A's number for C on the history where A missed. At entry to round two their sum is zero.
+
+  --------------------------------------------------------------------------------------------------------------
+  Quantity                                Ordinary value Requirement for the proposed change
+  ------------------------- ---------------------------- -------------------------------------------------------
+  B for C, both reached                               −½ At most zero to keep B quiet
+
+  B for A, both reached                                1 At most −½ so B's other response cannot bring it back
+
+  A for C, only B reached                             −½ At most zero if A still needs its original signal
+  --------------------------------------------------------------------------------------------------------------
+
+The redistribution cannot change this sum. The three numbers needed would have a strictly negative sum. Hence in this comparison the three demands cannot be met together. The calculation handles changes that move even B's first number.
+
+What if just one total can change?
+
+At step 9 of the first round, let A and B be active together as usual, but leave S quiet. Make no other change. S loses one unit from its total and everyone else keeps theirs. This is the smallest possible change at S under the requirements above.
+
+Now A's selected input and dependence on its original delivery remain exactly as before. B's first response stops returning if both originally received. But if only B originally received, B still responds on alternate rounds. There is now a second consequence of the original delivery at A. It prevents a later response at B. The change of contacts has made a pre-existing difference in B's connections affect its responses.
+
+This protection has a limit. Holding the examiner's intervention fixed and removing A's actual response at step 4 leaves B's subsequent numbers unchanged. What matters to B here is who was active at the original receipt. A's continuing response at step 4 is dispensable for this effect.
+
+And the total lost at S need not be the cause. A further ordinary change keeps S's total and raises C's by one. Every later conditional input and response still agrees with the preceding comparison. The difference lies on CS, which neither A nor B reads in these later rounds.
+
+When identical contacts change different connections
+
+There is a second way around the restriction. We can give both histories exactly the same contacts yet let their own differences determine which connections change.
+
+We first tried two ways of doing this. Both gave precisely the desired responses in histories where B received. They even made the same tables as one another in each of the four histories. But both failed an additional requirement. When B missed the original delivery, they increased B's and S's totals by one each and made B active at step 2 in round two. The apparent selectivity depended on which cases we examined.
+
+The 32 records and independent comparison show these losses. This led us to ask for a construction that respects all four original histories.
+
+Two sites tell us the same thing. Does Ada use both?
+
+We asked for one set of contacts which could alter B's later activity when both A and B originally received the pulse, while leaving the arrangement unchanged in all three other cases. The examiner could not choose a different set of contacts depending on who received the pulse.
+
+In this comparison the first round has 18 contacts. We changed two of them between versions. Each change moved a single high contact from one site to another. Both versions give every conditional opportunity in exactly the same place. Both end with the same active sites. They match every site's total in every one of the four histories, relative to the corresponding history in the other version. B receives exactly the same input at its first opportunity in round two.
+
+The two versions differ in their final connections only if both originally received the pulse.
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  Original delivery       A at its later opportunity in both versions   B at its first opportunity in successive rounds, starting at round two
+  ----------------------- --------------------------------------------- ------------------------------------------------------------------------
+  Neither                 Always quiet                                  Always quiet in both
+
+  A alone                 Always active                                 Always quiet in both
+
+  B alone                 Always quiet                                  Quiet, active, quiet, active, continuing in both
+
+  Both                    Always active                                 Quiet, active, quiet, active in one version. Always quiet in the other
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+
+The repeated ten contacts after the transition are identical throughout. The shorter original first round also gives the left pattern of B activity. We included the two equally long versions so the change could not be explained by allowing more time or more conditional opportunities in one version.
+
+Two exact indicators
+
+Follow the version that stops B on joint receipt. Two particular conditional responses stood out.
+
+  Opportunity in the transition   Neither   A alone   B alone   Both
+  ------------------------------- --------- --------- --------- --------
+  S at 8                          Quiet     Quiet     Quiet     Active
+  A at 14                         Quiet     Quiet     Quiet     Active
+
+An observer watching either response could tell perfectly whether both originally received. But consider what happens immediately after each response.
+
+S joins C. Their shared connection gains one. We let the pulse happen, then cancelled just that gain. Every subsequent response on these contacts was unchanged. The next step forced B and replaced the last pulses. The remaining conditional contacts were at A and B. Neither uses the connection between S and C to calculate its own response.
+
+A joins B. Their shared connection gains one. Again we let the pulse happen, then cancelled just that gain. This time B responded at step 16 and joined S there. On resuming the ordinary repetitions, B responded to A in round two and to C in round three. Its return was restored.
+
+There is an ordinary way to see why. At step 14 keep the condition under which A responds. Change only which site is active alongside it. Let C accompany A instead of B. A still indicates joint receipt perfectly. But AC now increases instead of AB, and B's response returns. The accurate indication alone could never have told us what the arrangement would do with it.
+
+What changed at B?
+
+Two changes interact. A new unit on AB reduces B's later response to A. It also prevents a response at 16 that would have added a unit to BS. We separated them on copies, including forcing a response where necessary.
+
+  --------------------------------------------------------------------------------
+  Increase on AB at 14    Increase on BS at 16    When B next responds to C
+  ----------------------- ----------------------- --------------------------------
+  Yes                     No                      Never on the repeated contacts
+
+  No                      Yes                     Round 3
+
+  No                      No                      Round 4
+
+  Yes                     Yes                     Round 2
+  --------------------------------------------------------------------------------
+
+The first row is the original joint case in this version. The remaining rows are altered histories. Forcing both increases gives the earliest return. The same AB increase appears in the first and last rows. Which other event accompanies it matters.
+
+Could the unused change matter to B after all?
+
+Yes. Start immediately after S has responded at 8 on the joint history. On one copy keep the gain on CS. On the other copy cancel only that gain. Now change the continuation, identically for both copies.
+
+1.  Make A and C active and allow S to respond. With the gain, S receives a signed number of −1 and stays quiet. Without it the number is +1 and S responds.
+2.  Allow B to respond. With A and C as senders B has +½ and responds. With A, C and S it has zero and stays quiet.
+
+One contact could not have distinguished these two copies at B. B had the same connections and the same incoming pulses on both. Two contacts suffice. The earlier CS gain can affect B without being part of B's own row. Its absence of influence on the repeated activity was real and specific to that activity.
+
+Does the final pattern require a response to joint receipt?
+
+The evidence does not require the transition to single out just the joint case. A different sequence of eleven contacts changes the table whenever A originally received, whether or not B did. It gives precisely the same selected activity from round two onward. It exploits an earlier difference between B's connections when A received and when A did not. Even when the selected responses agree, the underlying arrangements can differ. With A alone originally reached, force A once and allow C to respond. The eighteen-contact arrangement gives silence. The eleven-contact arrangement gives a pulse.
+
+We supplied the occasions, the possible partners and the very specific rule for connection growth. The field itself produced the indications and used changes to particular connections before the later responses. We subsequently identified one pattern as “both received”. We have no demonstration that Ada herself represents that fact as a proposition, or that she decided to protect a use.
+
+Predictions · Additional controls · Exact records
+
+What does suppression accomplish in a brain?
+
+The answer depends on what is suppressed, where, and what can still be done afterwards. Consider the difference between losing an association altogether, temporarily preventing it from interfering, and changing the timing of a response that still conveys some of the same information.
+
+The earlier review covered evidence on remembering competing associations in humans and learning a reversal in mice. In the mouse work the advantage of losing an earlier association was especially revealing when the new association contradicted it. In the new field examples we can ask a more limited question. Can a difference in one activity disappear and return while a second difference persists? The following research suggests controls and rival accounts for answering that question.
+
+1. A suppressed response need not identify the part of the brain responsible
+
+In hearing, a preceding sound can reduce the response to a following sound. Where did the effect arise?
+
+-   Wehr and Zador, 2005 https://doi.org/10.1016/j.neuron.2005.06.009 measured excitatory and inhibitory inputs in rat auditory cortex. Direct inhibitory effects typically ended within about 50 to 100 milliseconds, while responses could remain reduced for hundreds of milliseconds. The duration of that inhibition alone did not explain the full loss of responsiveness.
+-   Bayazitov and colleagues, 2013 https://pmc.ncbi.nlm.nih.gov/articles/PMC3841456/ related a reduction in cortical response to a change in firing at an earlier stage. A thalamic cell can send a burst in response to the first stimulus and only a single spike in response to the second. Their manipulations of a calcium channel implicated that switch under the conditions studied.
+-   Xiong and colleagues, 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7390390/ compared responses to two tones in anaesthetised mice. They distinguished an early interval of complete suppression in the thalamus from later intervals where responses had partly returned. They discuss contributions from both incoming activity and cortical circuits. Timing alone does not uniquely assign the source.
+
+That distinction matters in Ada. We have one case in which the same input from C encounters changed connections at B, and a second where an unchanged B encounters different senders. The two biological mechanisms above concern temporal and cellular processes absent from Ada. The shared point is that we need to examine what reaches the recipient.
+
+2. Suppressing one response can preserve a distinction between sounds
+
+Natan and colleagues, 2015 https://doi.org/10.7554/eLife.09868 compared responses in primary auditory cortex to the same tones when frequent or rare. Reducing the action of one class of inhibitory cell increased responses to both. Reducing another increased responses especially to the frequent tone. An inhibitory influence can therefore contribute to a difference between responses, including by lowering one of them.
+
+Phillips, Schreiner and Hasenstaub, 2017 https://pmc.ncbi.nlm.nih.gov/articles/PMC5714710/, figures 2–4, varied the frequency of a preceding tone in awake mice. Inactivating somatostatin-positive cells reduced suppression overall. Inactivating parvalbumin-positive cells strengthened it and changed which frequencies had that effect. Their model examined how different short-term changes in input to these cell types could account for this. The repeated-tone and tone-pair experiments differ. An effect in one does not specify the sign of the effect in the other.
+
+There is no general inference from “less inhibition” to “less suppression”. Nor does a greater contrast in neural firing by itself demonstrate a benefit in the animal's behaviour.
+
+3. A timing pattern and the distinction conveyed can come apart
+
+Brandon and colleagues, 2013 https://doi.org/10.1038/nn.3383 reported populations of rat head-direction cells tending to fire on alternating cycles of a brain rhythm called theta. After a manipulation of the medial septum, head-direction information remained, while the tendency to skip cycles and the spatial periodicity of grid cells disappeared. The intervention changes several things. It does not establish that losing the alternation alone caused the loss of grid spacing.
+
+Dillingham and colleagues, 2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC11055652/ examined rat mammillary bodies, another part of the memory system. Roughly 30% of cells whose firing followed theta showed marked cycle skipping. Individual recordings include changes between skipping and other patterns. Hasselmo, 2014 https://doi.org/10.1098/rstb.2012.0523 modelled how a cell's tendency to respond at particular frequencies and to fire after inhibition subsides could contribute to spatial periodicity. Climer and colleagues, 2015 https://doi.org/10.1002/hipo.22383 explain why the firing rate, sampling time and cycle skipping itself can affect whether an analysis detects a rhythm.
+
+Alternation in those recordings is statistical. Ada's repeating responses here follow exactly from an imposed repeated sequence and the particular changes to her connections. No rhythmic brain input, spatial preference or firing after the release of inhibition was modelled. The common question worth retaining is which other distinction survives when the timing changes.
+
+4. A change in what a person sees needs a separate account
+
+Give a different incompatible picture to each eye and a person can report alternation between appearances even while the pictures remain in place. Kovács and colleagues, 1996 https://pmc.ncbi.nlm.nih.gov/articles/PMC26435/ went further. They distributed parts of each coherent picture between the eyes. People could still report coherent alternatives. Simply selecting one eye's entire input at a time misses this result.
+
+Kang and Blake, 2010 https://pmc.ncbi.nlm.nih.gov/articles/PMC2811269/ temporarily removed one competing stimulus during rivalry. The longer the person continued to see the other stimulus during that interval, the shorter its subsequent dominance tended to be after the competitor returned. The authors also discuss variability in the timing of the changes.
+
+Vattikuti and colleagues, 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4854419/ studied ambiguous apparent motion under intermittent presentation. Their model showed how mutual inhibition and weak background activity could preserve a difference through interruptions, while a reduction of responsiveness with use could contribute to later changes. Darki and Rankin, 2020 https://pmc.ncbi.nlm.nih.gov/articles/PMC7295892/ show how periodically driven rivalry models can exhibit several distinct kinds of alternation. These are candidate mechanisms. The same visible pattern can have several origins even within an explicit model.
+
+Our test records which site responds. It has no evidence that Ada sees either of two coherent alternatives. A closer comparison would have to specify which properties stay organised together while the response changes, then show a further use of that organisation.
+
+What to carry into the next comparison
+
+Ulanovsky and colleagues, 2004 https://doi.org/10.1523/JNEUROSCI.1905-04.2004 found effects of recent and longer histories over multiple timescales in cat auditory cortex. The current field has no autonomous change while simply waiting. The separate interval work introduced a time-dependent change. The next decisive extension would hold actual responses and their order fixed up to a chosen point, vary the gaps alone, and test which effects of a single original delivery remain. If scaling the sizes of later increases without any waiting produces the same responses, timing alone still fails to identify a mechanism.
+
+Sources were checked against available article texts or indexed abstracts. For Wehr and Zador, Natan, Brandon, Hasselmo, Climer and Ulanovsky the comparisons above are restricted to the reported abstracts. None of these experiments directly tests the counterfactual dependence of Ada's responses.
+
+When can the effect of a single arrival return?
+
+30 December 2026 · Report · Arguments before trials · Evidence
+
+Claim and domain
+
+One delivery of a pulse at two recipients in the ordinary field can have a continuing effect at one and an intermittently recurring effect at the other, under indefinitely repeated identical external contacts. The intermittent effect can be one-directional. It can occur with a fixed set of incoming signals. There is a restriction if only a single response varies in each repetition.
+
+Use the ordinary rule with n≥2 sites, previous pulses and nonnegative symmetric connections Q initially zero. Put Tᵢ equal to the row sum. For the set P of previous pulses excluding i, write
+
+dᵢ(P) = |P| Tᵢ − (n−1) sum of Qᵢⱼ over j in P.
+
+At intermediate contact a positive value alone elicits a response. High always elicits a response and low never does. All responses are calculated before any change. A responding group of size g≥2 adds 1/(g−1) to each pair in that group. Other connections do not change. Below, C?B means high at C, intermediate at B and low elsewhere. Nothing in this notation presents a question to the field.
+
+Contrast one history with a copy missing one delivery of a conditional sender's pulse at a specified recipient. Keep all external contacts identical. For the same site and position in each repeated block, 10 denotes a response only with the original delivery, 01 the reverse. Both are effects on that response. Write agreement for either 00 or 11. Call the effect one-directional if only one of 10 and 01 occurs. Compare the companion response against its own missing delivery.
+
+Obstruction for any number of sites
+
+Suppose the incoming set for the specified response is fixed and, between consecutive occurrences of it, every contribution to its signed number is fixed except the increment that depends on whether this response occurred. More precisely assume
+
+x next = x + b + c [x>0]
+
+with the same constants b and c across both histories and all rounds, x being the signed number just before the response. Fixed incoming signals and a block in which only this one response can vary suffice for this form. The increases for every other step are fixed, and the two possible increases for this step are fixed. The signed number is linear in the connections.
+
+Under these assumptions one-directional effects separated by agreement cannot recur infinitely often.
+
+-   For c≥0 the map is increasing, so each history is monotone from its first step under this map. Start at a 10. To reach 00 the higher number must have fallen and can never become positive again. To reach 11 the lower must have risen and can never return to silence. Order is preserved.
+-   For c<0 write h=−c. Before the next opportunity the difference of the two numbers is Δ₀−h(N₁₀−N₀₁), with Δ₀ the initial difference and N the counts to date. A 10 requires this expression strictly positive. In the absence of a 01 there can be at most max(0,⌈Δ₀/h⌉) such responses. Exchange the histories for the opposite direction. In particular infinitely many of either orientation require infinitely many of the other.
+
+More generally allow the remaining displacement b to differ between histories and rounds. A further 10 requires
+
+Δ₀ + sum of (bₜ − b′ₜ) > h(N₁₀−N₀₁).
+
+Thus if the response itself subtracts a fixed h>0, infinitely many 10 with no 01 require an unbounded cumulative difference in the other displacements. There need be no unbounded instantaneous difference at the chosen read. A different incoming set at that read falls outside this inference.
+
+A construction attaining the compensation
+
+From blank give ABC, SC, A, ?S, S?AB. The first conditional S response occurs because its connection to A is zero while T_S=1. The two recipients then respond to S, each with T=1 and zero connection to S. Repeat
+
+C, C?B, C, S?A, BC, SAB, A, S?B, SAB, AC.
+
+Let x,z be B's numbers for C,A respectively and a be A's number for C at entry. Put b=[x>0], u=[a>0] and g=[z+b+½>0], the three conditional responses in chronological order. Adding the pair increments gives
+
+x next=x−2b+g,   z next=z+b+g,   a next=a+u.
+
+For example, the forced BC and two forced SAB steps contribute −2+1+1=0 to x. To z these give 1−½−½=0, with only the first two of those terms before g. For a the forced SAB twice and AC contribute 1+1−2=0. The full derivation also covers the two singly reached histories.
+
+When both receive, (x,z,a) starts at (½,−1,½). Thus g=1 immediately, then z≥1 ensures g=1 forever. The two possible x are ½ and −½ in alternation. When only A receives the triple starts at (−½,−½,½), so b=g=0 forever. Every two rounds the extra two g responses exactly make up for the one extra b reducing x by two. The difference of the two x values stays bounded. A has positive a forever if reached and −½ forever if missed. Thus its own dependence persists.
+
+This calculation explains why exchanging BS and AC for AB and CS after round one matters. x stays at −½, but z falls from 1 to −2. Now both b and g remain zero. This conclusion applies to the prescribed future. It says nothing about recovery on other contacts.
+
+Two independent qualifications
+
+-   In the five-site field, the original delivery opportunity is itself repeated. The sender at that opportunity becomes silent after the first round. With B reached the conditional C response is c=[z>0] for z=C's number for D. The B response is b=1−c, since B's number for DS is permanently positive and that for DSC permanently negative. Now z next=z−c+b from z=0. This changes B's senders every round. When B missed the original delivery, z starts nonpositive and B's number for DS is zero. Both responses stay silent. The two selected effects have the same pattern as above.
+-   The six reads use just one changing number for one recipient's entire set of responses. Its successive initial values ½,1,0,½ give the repeating first response 110. With the original delivery missing, −½ returns to itself. This involves several varying responses within the block. The obstruction counts variable contributions to the displacement, not dimensions of a description.
+
+Why a finite check can settle an infinite repetition
+
+For each proposed repeating pattern check the entire prefix and one period, including every conditional position. Let M be the total increase of the table during that period. Its first contact here is forced, so its input pulse set is immaterial. For every intermediate position with incoming P the signed number after another copy of the period would be its previous value plus dᵢ(P) evaluated on M. Require a nonnegative increment for every positive value and a nonpositive increment for every zero or negative value.
+
+These tests suffice. By induction through the next copy each preceding pulse set after the first step agrees, every required sign remains valid and each increase recurs. At the next period boundary the table has gained M again. Iterating proves the result. Conversely a slope of the opposite sign eventually violates the assumed full pattern. This converse concerns the proposed complete pattern. Some selected responses can repeat even while others change.
+
+Here are verified pairs (first block of a certificate, blocks per period). In five sites certificates start after the first possible interception even where no interception was made. They need not mark earliest beginnings of repetition of a selected response.
+
+  ---------------------------------------------------------------------------------------------------
+  Construction             Both reached   Only A      Only B      Neither     Initial sender silent
+  ------------------------ -------------- ----------- ----------- ----------- -----------------------
+  Fixed incoming signals   1,2            1,1         1,2         1,1         1,1
+
+  Changing senders         3,2            2,1         9,2         4,1         2,1
+
+  Six reads                1,3            1,3         1,1         1,1         1,1
+  ---------------------------------------------------------------------------------------------------
+
+The certificates contain the increases and sign calculations. Exact repetition of the pulses is compatible with unlimited growth of the connections. Elapsed time, finite capacity and variable environments are separate questions. The construction establishes possibilities and a conditional restriction. It establishes no general inevitability of suppression.
+
+What a stronger preservation requirement costs
+
+The following is a subsequent result, prompted by review of the first comparisons. Consider the entry to round two in the four-site fixed-sender construction. With H denoting both reached and M only B reached, the sum x_H+z_H+a_M is −½+1−½=0.
+
+Give both tables the same additive alteration preserving every total. This sum remains zero. Its change under an arbitrary common alteration is
+
+(−ΔT_A + ΔT_B − 3ΔT_C + 3ΔT_S)/2,
+
+since the sum of the three affected connections AB, BC and AC is (T_A+T_B+T_C−T_S)/2. B on H can stay quiet at its first position in every subsequent round exactly if x_H≤0 and z_H≤−½. Otherwise it responds at once or the successive g responses lift x_H into positive territory. Thus keeping those totals and silencing B on H force a_M≥½. Since a_H=a_M+2, A's response no longer needs the original delivery to A. The strength of this result is also its limitation. It concerns a common additive change applied outside the field and the fixed subsequent opportunities.
+
+Under common contacts the alteration itself can depend on the earlier history. For i and j denoting A and B originally reached, the gains in the first ordinary round in order AB, AC, AS, BC, BS, CS are (1,1,1+i,1+j,1+j,0). Holding the totals and x fixed on each history requires a difference of the form
+
+(t,−t,0,0,−t,t).
+
+Subtract the two formulas for x to obtain equal BC. Keeping the A and S totals and the B and C totals then forces equal AS. The other four entries follow from any one of them and the row sums. Nonnegative gains require 0≤t≤1. Since differences between gains are multiples of ½, t can be just 0, ½ or 1. The entries become x, z−3t and a+3t. A must stay silent when originally missed, forcing t=0 then. B on H must stay silent, requiring t≥½ there. A alone originally reached allows any of the three values. This gives six assignments which satisfy the boundary conditions. Their realisation by common ordinary contacts is a separate requirement.
+
+Two ways to meet the requirement
+
+For the eighteen contacts the first three conditional positions add BS and BC when j=1, and AS when i=1. Before S at 8, T_S=1+[i+j>0]+i+j and CS=1. The number for C therefore reaches positive territory only on H. CS gains ij. At 10 A sees 1+2i−3(1+ij)/2 on B, positive only for A alone. At 12 A receives S and responds precisely when i=0. Thus AC has gained 1−ij. At 14 A responds only for ij=1, increasing AB. B at 16 sees ½−ij and contributes BS only for ij=0. The forced AS, AB and BC complete exactly the changes for t=ij.
+
+For the eleven contacts, the conditional S responses at 6 and 11 occur respectively on i and 1−i, with B responding at 9 precisely on j. The only alteration of the ordinary round's groups, ignoring order, is the substitution of ACS and AB for AC and SAB when i=1. Hence t=i/2.
+
+Both results use fixed sequences after the initial receipt. Both are followed by a forced C. All subsequent conditional pulses follow by the original recurrence. The two constructions disagree in some signed quantities. Neither matches the original signed a on H. Neither requires the field to assign a name to a joint event.
+
+For an equal-length comparison in the longer construction, change the singleton at step 7 to S and the singleton at step 9 to C. S at step 8 always ties. A at 10 now responds on i, and at 12 on 1−i. Thus AC increases once in every history. A at 14 stays silent and B at 16 always responds. The resulting gains are the ordinary ones on every history. The last pulses are BC in both long versions. The further interventions separate the changes contributing to B's silence from those needed only to meet the other requirements.
+
+A single delivery during recurring activity
+
+30 December 2026 · Question · Prior checks · Amended before trials · Report · Proof
+
+Run from the repository root with python3 -ISB tools/replay.py returning-use. Python 3.11 or later. No network, external data, goals or training. Saved results are JSON. Exact fractions use text. The input to an intermediate site is reported multiplied by the number of its possible partners. High and low contacts force the result.
+
+New checks during review
+
+The additional question arose after the first nine replays. We checked both the initial controls and the later four-history proposal and its additional checks after separate reviews.
+
+-   Companion activity · program. Test the ordinary substitutions on all four receipt histories. Two provisional constructions failed to preserve B when B originally missed. The different first-round pulse sets can be followed in the records. Independent calculation · reference · comparison · 32 tables and 1,548 readings.
+-   Matching every history · program. Compare the original word, two replacements and six ordinary changes. Examine removing one pulse or cancelling its increase, restoring it, changing its partner, and changing the continuation. The period claims use the additional signed inequalities. The independent implementation and records include three controls without a conditional initial pulse. The comparison matched 36 tables and 680 conditional readings on ordinary schedules, 136 diagnostic readings and two further responses where one calculation withheld a signal and the other prevented firing after measuring the input. Those two inputs are intentionally not equated. The comparison also checks six short probes and four numbers on changed continuations.
+
+What ran
+
+The existing field and bench supply the ordinary calculation and at-site interventions. Activity lists contacts, computes intermediate inputs separately and checks signs and every connection change. Diagnostic comparisons preserve the pulses that occurred before each modification. The alternatives include holding one original delivery back at A or B while leaving the sender and every other delivery alone. Ordinary low contact was checked separately at that initial receipt.
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Record                                Check
+  ------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Old example · program                 Compare an entire preparation with a single intercepted arrival at R. Identify the step at which both ordinary states become identical.
+
+  Complete patterns · program           Three constructions, five initial conditions each, 21 rounds. Compare every conditional input with the predictions. Each repeating pattern is checked by its total gains and all signed changes per period, then against subsequent recorded rounds.
+
+  Same senders · program                Move the first silence and the return separately. Exchange two pairs while preserving totals, then reproduce the altered table by ordinary variations.
+
+  Changing senders · program            Intercept each of three deliveries. Keep the pulse and remove one consequence. Compare matched totals, restorations and a change in the original high contacts.
+
+  One number · program                  Move or prevent return by cancelling one increase. Include an unreachable change by thirds and a different ordinary comparison.
+
+  Same sender reference · program       Independent rational calculation. Eleven histories with three readings per round.
+
+  Changing sender reference · program   Eleven histories with seven readings per round and further altered cases.
+
+  One number reference · program        Eleven histories, ten compared in full with seven readings per round and one more compared on twelve B responses.
+
+  Comparison · program                  Over the first twelve rounds in the shared histories compare 396, 924 and 840 conditional readings and pulse results respectively, plus separate checks on altered contacts.
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The first drafts of the theory, the boundary and the pretrial amendments preceded the replays. An intact case losing its selected effect after the proposed prefix, an altered case giving the wrong input even with a correct pulse, or a wrong slope anywhere in a proposed full period could count against the respective claims. The comparison concerns two recipients among four or five sites. It never withholds the initial arrival again on a primary history.
+
+The programs use the prescribed contacts. Redistributing connections on a copy is an examiner's intervention. Identical pulses at selected positions do not imply equality of whole histories. Recurring pulses do not establish recurring tables or a biological rhythm. The finite replays do not on their own establish continuing recurrence.
+
+What determines when a use goes quiet and returns?
+
+30 December 2026 · Opening question after one arrival and the checks at 5deb2a8. This is the question about where suppression originates, left open by the earlier work.
+
+Why ask this now?
+
+The ordinary field can already change when the contacts repeat. In the earlier sender example a site became active and kept another quiet. In the two-route comparison a different conjunction of senders mattered after a first joint use. And by moving the contacts we can get a contribution to be effective, then ineffective, then effective again. A newly effective later contact can depend on an earlier suppression. But in that comparison the examiner moved the contacts.
+
+Do these already settle what we ought to ask? Or can one and the same recurring external activity allow the actual dependence on an earlier signal at one destination to disappear and return, with a consequential effect in between, while the same earlier signal remains effective in another activity?
+
+Proposed limits
+
+Use only the ordinary share field after an ordinary reachable preparation. All high, intermediate and low contacts and the order of opportunities are supplied. There is no new operation in elapsed time. Compare a primary history and matched diagnostic histories on one unbroken sequence each. From the receipt onwards the external block of contacts at a given position is identical on each repetition. The block must not just be a longer combined sequence with three different opportunities labelled as repetitions. Observe the same positions. No later external edit should select the particular repetition of suppression or release.
+
+Require that some part of the arrangement acquired an influence from the original signal before it affected any later responses. Distinguish a temporary loss of a response from a temporary loss of a dependence. Compare with a case in which a site merely continues to fire regardless of the original signal. An outside examiner's ability to recover the earlier distinction is insufficient. Name what actually used it before and after. Check whether the other activity retains a specified cause at every exercise.
+
+If suppressing a competitor is what matters, identify a consequential arrival or change which is usually present, absent at the relevant time and present again, or the corresponding change in its influence. Removing a pulse after it fired and preventing its associated increase before use need not have the same result. Do not infer an internal mechanism solely from the fact that an R or K instruction in an earlier schedule was repeated.
+
+What might this fail to establish?
+
+The first interruption may already be predictable from how many extra opportunities we supply, or from a single starting threshold unrelated to the two prior uses. A fixed return after a fixed number of repetitions might require no change of state in the part we claim controls it. The omitted cue comparison already reveals a temporary loss after an external omission, and the count argument permits a new activity to exhaust what it made available. A declaration that something went quiet and something else happened could miss all these distinctions. The construct may simply count or apply an imposed rule. Keep that possibility visible.
+
+Before theorising, decide how strong a claim is worth pursuing, which of these proposed conditions actually discriminate, and whether the history about who responded together is more relevant. The roles of external timing, internal history and the preservation of a contribution should remain separate.
+
+A returning response and a returning dependence
+
+After review of the opening question at be4e7a9, before proposing another field. The return of a specific contribution has priority. The related problem of which joint histories a table can retain is also open beyond these examples.
+
+A return we have to reject
+
+In the five-site context example the third contact at R in preparation 10 gives 101 over three repetitions. In preparation 00 it gives 000. But use 10 in both and withhold just the first A signal at R on one history. In the first two repetitions the intact and interrupted responses are 10 and 01. The A response at the final contact still occurs the second time when the earlier AR increase was lost. Its input on U at that time is 10/4−2=1/2. Thus each history gains two UV, two UA and one AR and no other rises. At the next forced UV the full states agree. From then on all responses coincide. This gives 101 against 011. A reversed effect followed by complete loss about that arrival would be misread as a return if we looked only at the preparation contrast.
+
+Two existing families cannot give the required result
+
+-   For any repeated word consisting just of the four-site R and K procedures, take the signed numerator at a given site just before a specified read in the word. Its return to that position consists of a composition of translations and the increasing function d ↦ d + [d>0]. The other recipient's read adds one whether it fires or not. Therefore the same increasing map F applies every time to either starting value. Each sequence of iterates is monotone, since the order between the first two terms is preserved thereafter. The higher and lower histories keep their order. To go from respectively positive and silent to two silences the higher must have fallen, so can never rise to positive again. For two positives the lower must have risen and can never fall to silent again. Neither coincidence permits a return.
+-   In the complete count cycles, an isolated extra receipt for one site adds one to its count. Equal subsequent receipts and calls cannot enlarge the count difference. At the first complete activity with different results only the greater count loses one. The count difference disappears. The corresponding sender remains positive in both. Within this family there is no new effect of that missing receipt at a subsequent complete activity. This is not a claim about all uses of the whole table.
+
+What to distinguish next
+
+Compare the ordinary history with an otherwise identical one in which one delivery at the original receipt was locally withheld. After that point give exactly the same recurring contacts. Use the same named opportunity within each repetition. Treat 10 and 01 as opposite effects and 00 and 11 as agreement. For a return look for a difference, agreement, then renewed difference on the same pair of histories. Identify which earlier steps make this possible. A second consequence must still depend on the original signal at its own place on the continuing histories, checked against its own interception.
+
+Prefer a loss and return actually visible on the intact path as well. If a dependence changes only on a diagnostic alternative, say so. Identify a further ordinary effect of the suppressed or newly effective contribution on an actual history. Test whether varying a prior exercise, cancelling a change after the pulses have occurred and restoring that change while preserving the number of opportunities can shift when the effect returns. Is an independent timer sufficient? Which counts have been matched? A count resulting from exercise is itself a possible mechanism. An outside demand for a particular competitor or for no count in any description would prejudge the answer.
+
+A separate remaining question
+
+At three recipients with all having one activity per cycle, three receipts with all three together plus each singly once give the same final state as two occurrences of each pair. Each recipient participates four times, each pair gains one at receipt and each recipient's link to the high partner gains two there. All other changes depend on equal totals. This hand equality at six cycles shows that even some changes in who took part together disappear. It deserves a general treatment after determining the role of the recurring activity.
+
+What else must vary for a dependence to return?
+
+30 December 2026 · Argument before trials · Question and rejected examples · Rule and notation
+
+In the ordinary field every connection can only grow. Yet at an intermediate contact the response can switch from present to absent when the connection to the sender crosses the rising row average.
+
+Write 10 for a pulse in the intact history and silence in the one with just the original delivery withheld at B. Write 01 for the reverse effect. Both are dependence. At 00 and 11 this particular delivery has no effect on this particular response in this comparison. A and B receive the same conditional S simultaneously on the intact history. Only its delivery at the named destination can differ at the original intervention. After that step the outside sequence recurs without any intervention in either history.
+
+What a single variable response cannot do
+
+Take the same position in identical repeated blocks on two histories. Suppose its incoming set is always the same, and the only variation in the entire pulse sequence of the block across either history or repetition is whether this one site pulses at that position. Companions at the response are therefore fixed. More generally, it is enough that every contribution to its signed input between corresponding positions is fixed except for a fixed additional amount when that pulse occurs.
+
+Let x be the signed input there, multiplied by any fixed positive constant. Then
+
+x next = x + b + c [x>0].
+
+Indeed all other changes to the table, and the difference between the increases for a pulse and for silence with its fixed companions, are constant. The input on the fixed cue is linear. This is a restriction on what actually happens. There may be any number of sites and steps.
+
+-   If c≥0 the return map preserves order. On a single history each iteration continues in the direction of the first change. For 10 to become 00, the initially positive input must fall, so it cannot rise to positive again. To become 11, the initially silent input must rise and cannot fall to silence again. A reversal is excluded by order preservation.
+-   If c<0, write h=−c. After n occurrences the difference between the two inputs is Δ₀−h(N₁₀−N₀₁), where Δ₀ is the original signed difference and the two counts cover those n occurrences. A new 10 requires that expression to be strictly positive. In particular if 01 never occurs then N₁₀≤max(0,ceil(Δ₀/h)). Infinitely many 10 require infinitely many 01. Since 01 requires a negative difference, the excess of either count over the other stays bounded.
+
+Thus a return of a one-directional effect infinitely often with intervening agreement is impossible here. For b=1 and c=−2, starting at 1 and −3 in this scalar rule gives 10,00,10,00 then 11 and permanent agreement of the two orbits. A short return is not excluded in general. These numbers illustrate the return map. We make no claim that they are the two states produced by an intercepted pulse in the field.
+
+The cost of a continuing difference
+
+Keep the cue fixed and allow other effects on the signed input. Let bₜ and b′ₜ be the two remaining displacements on round t once a common effect −h of the monitored pulse is accounted for, h>0. Before a further 10,
+
+Δ₀ + sum of (bₜ−b′ₜ) > h(N₁₀−N₀₁).
+
+Consequently infinitely many 10 with no 01 need unbounded cumulative compensation in this comparison. This does not require unbounded instantaneous input or an extra mechanism called a compensator. One ordinary further pulse per block may suffice. The bound says nothing about a comparison in which the incoming set changes.
+
+What a finite calculation could establish
+
+When proposing a complete recurring pulse pattern of any period, include the last incoming set or force the first step. For the first copy of the proposed period, check every intermediate input and the resulting increases. Compute the increase M over that entire period. At a prescribed intermediate contact with incoming set P the signed input changes at each recurrence of the period by Dᵢ(P,M). Check that the set entering the next period agrees or is immaterial at the forced first step, and every required positive sign has nonnegative slope, every required silence nonpositive slope. Induction proves the full pattern. Conversely, a wrong slope must eventually contradict the proposed pattern. This is the earlier sign test applied to the actual period, allowing a separately checked prefix. For a claim only about a selected response, intermediate activity might keep varying. Failure of one proposed full pattern need not defeat the weaker claim.
+
+The recipient changes while its cue stays the same
+
+30 December 2026 · Construction before trials · Problem · Boundary
+
+Use the four-site preparation exactly. From blank give ABC, SC, A, ?S, S?AB. The first S response is conditional. In its absence test also the preparation replacing SC by a blank. At the last step S is made high as A and B respond to the previous S. Compare the intact history and three local controls at this one arrival. Withhold at A only, at B only or at both. No later local withholding occurs on those histories. For each also compare giving the withheld sites low contact then, without blocking the signal.
+
+Repeat the following ten contacts without end.
+
+C, C?B, C, S?A, BC, SAB, A, S?B, SAB, AC
+
+Observe B at step 2, A at 4 and B again at 8. Each read has a singleton forced cue and receives the same cue on every repetition on every history. At step 2 B's response strengthens BC, so it can make the next response to C less effective. At 8 the other B response strengthens BS, which makes C more effective at B.
+
+Derivation
+
+Put x=d_B(C), z=d_B(A), a=d_A(C) at entry to the block, where dᵢ(v)=Tᵢ−3Qᵢᵥ is three times the input from v.
+
+  Who received        x      z      a
+  -------------- ------ ------ ------
+  A and B           1/2     −1    1/2
+  A only           −1/2   −1/2    1/2
+  B only            1/2    1/2   −1/2
+  Neither          −1/2   −1/2   −1/2
+
+Write b=[x>0] and u=[a>0]. At the later B read the input numerator on A is z+b+1/2. The earlier BC increase contributed b to z and the forced BC and SAB contributed 1−1/2. The A response increased AS when present, leaving both B inputs unchanged. Write g=[z+b+1/2>0]. The two forced SAB and one BC have zero net effect on x and z together. The two forced SAB and AC have zero net effect on a. Consequently
+
+x next = x−2b+g,    z next = z+b+g,    a next = a+u.
+
+With both reached, g=1 at the first read on A since −1+1+1/2>0. Thereafter z≥1, so g stays one. With only B reached it stays one for the same sign reason. With B missed, both b and g stay zero since x is negative and g ties. Thus B at step 2 has a returning effect 10,00,10,00,… under its local interception. Its second response at 8 always distinguishes these two original histories. A at 4 gives 10 on every round under its own interception. It remains active under B's interception.
+
+The compensating difference in the inequality is exactly one per block, since g occurs only on the history with B reached. There is no assertion that the entire effect on B disappears at the quiet position. Another identifiable consequence continues to operate in the same block.
+
+What should shift the interruption?
+
+-   In the intact history, preserve the first observed B pulse but cancel the associated BC increase. The first g now fails. The next block starts x=1/2, z=−1. The interruption moves from the second to the third. Restore BC before the further read to restore the ordinary timing. Withhold the first C pulse only at the recipient instead. This removes both the response and its change. The subsequent forced C masks the difference in previous pulses between these two interventions.
+-   Keep both B pulses of the first round, but cancel the first conditional BS increase at 8. The successive block starts are −3/2, −1/2 and 1/2, delaying return to round four. Compare withholding the cue A at B just at step 8 in the second block instead. Then x is −1/2 at entry to both blocks two and three. B returns at four either way. In both histories one BS gain is missing and the other one occurs. The forced SAB in block two replaces the previous pulses. The two altered states should now agree completely despite the different interventions.
+-   On a separate copy after the first step 4, replace the conditional BC and AS increases by BS and AC. All pulses and all row totals so far match. The first g is unaltered, since AB and T_B are unaltered, but x in the next block is 5/2. This exchange also changes A's future input and cannot be used to claim that A is preserved under every examiner's alteration. Undo the exchange before the next block. A time signal or total participation alone could not give both answers at the same position.
+-   For a matched ordinary pair of histories, at the first observed B contact change the high companion C to S and at the A contact S to C in that block only. The conditional reads have exactly their old singleton cues. The proposed exchange is made by the field itself. This changes the examiner's contacts on an explanatory control. It is not the primary test of identical repetitions.
+
+Even here a counter can describe the ordinary pattern. The stronger test is whether the actual earlier response and the specific allocation of the gains help set its timing. It would be wrong to infer time perception or chosen regulation from a successful construction.
+
+An earlier response brings a suppressing signal into the next repetition
+
+30 December 2026 · Alternative before trials · Same cue · Question
+
+Consider S,A,B,C,D. The field and the pulse rule are unchanged. The five-site numerator for an incoming set X excluding i is
+
+dᵢ(X) = |X| Tᵢ − 4 sum of Qᵢⱼ over j in X.
+
+Prepare from blank by forcing BC, BD, AC, AC, AC, AD, SC, CD, CD. Now repeat the entire block from the very first delivery, with no change of contacts.
+
+D, ?S, C?AB, D, S?A, D, DS?C, C?B, D?S
+
+We compare with withholding at a destination only on step 3 of block one. In a separate preparation replace SC with a blank. The primary histories have no further interventions. Observe A at 5 and B at 8. There is also a possible C response at 7 and an S consequence at 9.
+
+Why no second initial delivery occurs
+
+At the very first step 2 the S numerator on D is 1, using the SC gain. The A and B numerators on S at 3 are 4 and 2. Before the first receipt d_A(D)=d_B(DS)=0. Participation in that receipt raises the first by one for A or the second by two for B.
+
+At 5 A on D makes AS if present, increasing its own d_A(D) by one. No subsequent contact in this block can alter that number. The S numerator on D gains at most one here. At 7 it falls by three with C quiet and one with C present, and any SD gain at 9 further reduces it by three. In the first block C is quiet at 7, as proved below. Thus from then on S is silent at 2. Step 3 forces C alone from then on. Consequently A's later read on D continues to distinguish the two deliveries to A indefinitely. With no SC in preparation the first S read ties, both recipients stay quiet and the same absence of subsequent sending at 2 follows.
+
+The changing cue
+
+Just after the original receipt z=d_C(D) is zero if either recipient joined C and −1 if neither joined. It starts at 7−4×2=−1 before the receipt and a nontrivial group adds one. Nothing else changes z before step 7. There c=[z>0]. Thus in the first block c=0.
+
+When C responds at 7 it joins DS, gaining one in total and a half on CD. That subtracts one from z. With C quiet the pair DS makes no change to z. At 8 C is forced high in either case. B reads the previous DS or DSC. Just after B received the original delivery, d_B(DS)=2 and d_B(DSC)=−1 if A also received, −3 otherwise. Every BC increase at 8 adds two to the former and subtracts one from the latter. Neither number can cross its threshold under these changes. The new presence of C among the senders, by itself, prevents the response. When B responds, BC adds one to z. Write b for B's response.
+
+B reached → b=1−c,    z next=z−c+b.
+
+From zero this gives z=0,1,0,1,… . Without B's initial receipt d_B(DS)=0. Then neither C nor B becomes active at its conditional position and z stays nonpositive. B at 8 gives 10,00,10,00,… under local interception of its first receipt. A gives 10 indefinitely under its own interception. The result holds also with the other recipient either reached or missed.
+
+A further consequence of the silence
+
+On the intact path at 9 the S numerator on the preceding set CB or C in the first three repetitions is respectively 2,0,10. The totals then are 3,6,8, the SC strengths 1,3/2,3/2, and SB is zero. Thus SD gains at step 9 in the first and third only of those repetitions. At the second step 8, withhold just the C arrival locally at B. Then B responds, S at 9 has numerator 6 and SD now increases. In later blocks S can respond whether B fires or not, since its total keeps growing and SC grows by only 1/2 every other block. Hence the same continued difference at B need not permanently determine this further effect.
+
+The first three selected responses at B and the continuing A dependence agree with the four-site predictions. The surrounding activities and contacts differ. This is a claim of ambiguity of those selected observations. The complete records distinguish the constructions.
+
+Predictions to distinguish the causes
+
+-   Cancel only BC after B fired at 8 of the first block. Preserve every pulse. S still responds at 9, but z stays zero. The next B at 8 should fire. Its sequence is now 1101… . Restore that increase before the second 7 and the ordinary sequence should return. This C calculation is upstream of a different B input in the next block.
+-   Keep the second C response at 7. Withhold C only at B at 8. B's normal new BC increase leaves z=1, so C should respond and B be quiet at the third block instead of the second. Retain the newly enabled B pulse while undoing only its new BC gain. S should still respond at the second 9 but B should return at the third 8. Prevent B's response directly as a separate comparison.
+-   Instead of blocking delivery from C, keep it and remove just the CD half acquired at the second 7. The same 8 still receives DSC and B is quiet. But z now falls by one and then rises by 3/2 from the edit. At steps 7 of blocks 3,4,5 expect 3/2,1/2,−1/2, so B stays quiet in blocks 2 through 4 and returns in 5. Restore the half separately. Removing just the SC half has a different effect on C's next input. It lowers z by a further half, still allowing B to return in block 3. It also changes S at 9.
+-   A copy can preserve every prior pulse and every participation total. After the third block move its last unit increases on BC and SD to BS and CD. This lowers z from 1 to −3. The B numerators on DS and DSC are now 2 and −3. The first S read on D is still negative. Expect B's next suppression at 8 of block eight and return at 8 of block nine. This is an examiner's diagnostic change. Alternatively generate the same table by changing the last two contacts of block three only to S?B, CD. Then the high contacts and actual pulse order differ. The next forced D should remove this difference in the active set. Verify the same allocation and continuation in these two controls.
+
+No calculation requires a fixed class of permanently inhibitory senders. C is high in the same step as B when B increases BC. C also supplies the additional signal which can prevent B responding at that position in the next round. The comparison concerns the two roles in distinct steps.
+
+A single varying number at a recipient can also suffice
+
+30 December 2026 · Alternative before trials · Restriction on responses
+
+The four-site argument used two different inputs to B. The five-site argument changes which senders arrive. Is either property required? Here one input from the same sender is used at six distinct positions. The corresponding block-entrance number can give a different course. The repeated external opportunities are more elaborate, which is a substantial provision.
+
+Use the same four-site preparation ABC, SC, A, ?S, S?AB. For convenience exchange the roles, now watching A at the first of its six reads and B at its sole read. Repeat the entire contact sequence as one block. Each read has its own immediately preceding singleton C. The sequences on the separate lines are parts of the same block.
+
+    C S?A   ACS C S?A   AC C C?A   AS AS AS C S?A
+    ACS ACS ACS C C?A   AS C CS?A   C S?B
+
+At A use only x=T_A−3Q_AC. For AS, AC and ACS the displacements are +1,−2 and −1/2 respectively. At the last A read a failure gives CS and zero displacement. Nothing at the last B read changes x. At B use y=T_B−3Q_BC. It gains one when B responds to C and otherwise remains unchanged. It begins at 1/2 or −1/2 according to B's original receipt. Therefore B keeps its own original dependence.
+
+  ---------------------------------------------------------------------------------------------
+    First A input numerator     Second      Third     Fourth      Fifth      Sixth   Next first
+  ------------------------- ---------- ---------- ---------- ---------- ---------- ------------
+                        1/2          1          0          3        5/2        3/2            1
+
+                          1        3/2        1/2        3/2          1          0            0
+
+                          0       −1/2       −5/2        1/2          0          1          1/2
+
+                       −1/2         −1         −3          0       −3/2       −1/2         −1/2
+  ---------------------------------------------------------------------------------------------
+
+Thus A at the first position repeats 110 while the copy missing its original delivery gives 000. This does not contradict the one-position obstruction. Several responses conditional on that one number vary in different ways.
+
+Predictions on copies
+
+1.  Cancel just the first AS increase after A's first response in the second block. At the third read A should see −1/2 and stay quiet. Block three should now begin at 1/2 instead of zero. An exact tie there would contradict the predicted input even though it gives the same response.
+2.  Cancel the fourth AS response's increase in block three. Its sixth read should tie and the next first input should remain zero. Compare that result with cancelling the first AS increase after the very first response of block one. In the latter case the second read ties, the third sees −2, and x closes at −1/2. The first read should stay quiet indefinitely. In each case preserve the pulses of the contested step, then restore the increase on a separate control.
+3.  After the first read of block two, move 1/3 from AS to AC and another 1/3 from BC to BS. This preserves all row totals, lowers x by one and raises y by one. It should give the same A prediction as case 1. From blank, every four-site connection is an integer multiple of 1/2 or 1/3 added across groups. In particular, the all-four group would add a third to every pair together. The difference between any two entries must be a half-integer. This edit takes the table outside the ordinary reachable states and is an examiner's calculation only.
+
+A scalar explanation here is precise for the specified contacts. Other cues might require different information. A machine solving all problems of suppression with one number is not the proposed conclusion.
+
+What would count against the proposed returns?
+
+30 December 2026 · Before trials · Problem · What failed earlier
+
+The same specified response should alternate in its dependence on one original arrival with no reversal, indefinitely. The other response must continue to depend on the common original signal at its own recipient. We also predict a distinct three-round pattern. Exact outcomes are in same cue, changed cue and one number. Test each prior to attributing a return. The general boundary is a claim about an entire family, including the comparison between the two histories. A scalar case with varying secondary responses does not refute it.
+
+What we grant
+
+Use the exact ordinary field from two uses. Gains are rational, with no rounding, upper bound or decay. Positions and levels of every external contact are supplied. There is no detector of time. Initial preparation comes from blank ordinary steps. Intercept only one original delivery at one destination for each primary causal comparison. Also run both misses, negative sender, and the contact-level equivalents. Check that a local withholding has the effect of a low intensity. Reinstatement from the same prior state must recover the unedited course.
+
+Precompute expected read numerators, not just pulses, by the derivations. Separately compute every field step without passing any predicted pulse, phase, opportunity count or expected use to the transition rule. Observe on two complete unbroken histories, never by restarting the later repetitions. Diagnostic alterations branch on copies only. A different sign, a tie in place of a strictly negative input, agreement of the ordinary states where a different future is claimed or a different increase at one of the named steps defeats the corresponding prediction.
+
+Decisive checks
+
+1.  Compare all four receipt patterns and absent sender. Read a common position for at least twelve repetitions. A new external contact, a fresh initial delivery recreating the contrast or either 01 in place of 00 would defeat the claim of return from a single receipt as specified. Check all pulses and all increases in a proposed repeating period, after a finite prefix where needed. Verify the recurrence of their signs by an exact slope calculation. If this fails, withdraw the unrestricted conclusion for that period, even if the visible response still matches through twelve. An independent computation from the unmodified rule should check decisive histories and the first edited effects.
+2.  The ordinary B response sequence alone in the first two constructions does not identify where suppression occurred. In the same-cue case compare the actual incoming C at the quiet and active positions, and the row at B. In the changed-cue case compare DS with DSC using the actual B row on that step. Remove only C locally. Also give the incoming set from a neighbouring repetition on a copy. Verify that each cue would produce its assigned sign in both B rows. An effect from B's own changing row on those signs alone would undermine this account.
+3.  Carry out the cancellation, present-signal, exchange and restoration comparisons in the three plans. Keep the original pulse where an increase is removed. Record the effect on the next participant and named later increase. Check timing even when all row totals and previous pulses are held fixed. Compare a change made using ordinary contacts where possible. If the actual opportunities suffice to set an independent count that predicts the same answers even after the relevant changes are delayed or removed, the claim about the influence of those changes has failed.
+4.  Directly test the rejected earlier case against local interception. Preserve the preparation. Check for equality of the entire field at the very next forced step after the second interruption opportunity. This is a check on the interpretation of a pre-existing example.
+
+Scope
+
+We do not need the sites to suppress every use of the original arrival at once. We are asking about a particular use, and we expect other consequences to persist while that use is quiet. Any ordinary sequence of contacts could in principle be listed in a record. The issue is whether the proposed recurrent calculation, derived from previous contacts and responsive to earlier activity on both normal and edited histories, actually determines the observed course. A short counter could implement some of the same behaviour in a different device. No claim about the uniqueness of the physical implementation, the necessity of these site counts, the wanted outcome of suppression or the origin of the opportunities is offered.
+
+Earlier effects and equal numbers of arrivals
+
+30 December 2026 · After review of b83af69 and before trials. The following specifies the controls more exactly. Keep all primary histories as stated.
+
+The same incoming set
+
+After the first four-site block the intact and B-intercepted histories have x=−1/2 but z=1 and −1/2. B will be quiet at position 2 in either case. That single x cannot identify the next later input or predict return.
+
+For a stronger control on the intact history after block one, exchange the conditional BS unit at 8 and the forced AC unit at 10 for AB and CS. Keep the actual pulses. At entry to block two every total and x are identical to the ordinary intact case. But z falls from 1 to −2. Therefore b=0 on both and g now sees −3/2 instead of 3/2. On the altered copy both of B's responses will be silent indefinitely. A's use remains active. Undo the exchange. An ordinary control can make these very same changes with the original cue at each read. Change just 8 and 10 to A?B, CS in the first block. Verify agreement of tables, and of complete states after the next forced C. This tests a second potential cause of the return while holding fixed even the input that previously let B fire.
+
+When several signals arrive
+
+Local interception and low contact are equivalent for the initial singleton delivery. This must not be applied to withdrawing one contribution among several. In the five-site design the preparation without SC has z=−2 at the first gate. The value −1 with neither reached assumes the positive preparation. The receipt opportunity itself is repeated only in this five-site example. The four-site examples repeat the subsequent contacts exactly.
+
+In block two at position 8, B's row has T_B=4, BD=1, BS=0 and BC=5/2. The three arriving sites DSC leave B quiet. Withhold C alone to give DS and obtain +4. Withhold D alone to give SC and obtain −2. These are two equally numerous sets with different effects. B given low is silent either way. In the intact history this same row is present at the third read at 8. The change of senders suffices for the change of sign. Also compare removing just S. The present contribution of a site means its contribution in this particular set.
+
+At 9 in the second block S has numerator zero with B quiet. A different earlier preparation history, withholding S originally at B alone, gives +1 there despite B again being quiet. Attribution requires a matched prior history. With only B originally reached the S inputs at 9 on the even repetitions 2 through 10 are −3,−2,−1,0,1. The eventual whole pattern needs a longer initial history than the selected B response. Check rounds 9 and 10 and a repeat of both as a possible full two-round certificate in that case. Search for a valid short prefix separately per case, always testing all signs. State the chosen prefix with the result.
+
+The six reads of one recipient
+
+On the three-round comparison the altered input of −1/2 is at A's third read in block two. It would yield the same silence as a tie but a different measured input. The first input of block three is +1/2 on that copy. The other cancelled AS effect in block three is at A's fourth intermediate read.
+
+The proposed third-unit exchange in block two is strictly diagnostic even apart from the grid of reachable differences. At fixed four totals an increase in AC requires an equal increase in BS, by adding the changes in the A,C row sums and subtracting those in B,S. From the same preparation B has only gained BS by this position. At that total it cannot acquire more there. Applying the diagnostic exchange also to a B-missed history could remove B's continuing dependence, since y would rise from −1/2 to +1/2.
+
+There is a different comparison within ordinary contacts. Replace the last C, CS?A, C, S?B of block one with C, S?A, C, CS?B on an intact history. All conditional outcomes and final row totals match. A's entry x for block two is 5/2 instead of 1 and B's y is zero instead of 3/2. Expect the sixth A input in block two to be 3/2 instead of zero and the next block's first input one instead of zero. This also changes B. Use it as a separate test of what row totals leave out.
+
+Does stopping a return cost the other dependence?
+
+30 December 2026 · New question from reviewing e0ac8ec, after the first tests. Original alterations · Recurrences
+
+The exchange at the end of round one left A firing. This does not tell us whether A still depends on the original arrival at A. A comparison on both ordinary histories is needed. Does the missing dependence follow from that particular exchange, or from the things we held fixed? We have a direct hand check on the existing control and an additional proposal before any new trials.
+
+The original exchange and its limitation
+
+At entry to round two with B originally reached, the ordinary triples (x,z,a) are (−½,1,1½) with A reached and (−½,2½,−½) with A missed. Subtract one from BS and AC, add one to AB and CS. The new a values are 4½ and 2½. A is active on both histories indefinitely. With B reached the ordinary alternative A?B, CS at 8 and 10 makes the same change on either history. Check the ordinary six-read variation as well. B's inputs on C in round two should become 0 and −½ with and without its receipt. Both should remain silent. These are checks of which claims survive the earlier controls.
+
+In fact apply any common additive alteration to the two four-site tables at this boundary that preserves all four totals and x. Keeping x and T_B fixes BC. Fixed row totals force AS fixed too. Write t for the change in AB. The remaining changes have to be +t to CS and −t to AC and BS. Thus z changes by −3t and a by +3t. In the both-reached history x=−½. To keep B at step 2 quiet forever we need g=0 at step 8 of round two, since g=1 would give x next=+½. This is equivalent to 1−3t+½≤0, or t≥½. Conversely if g=0, x and z both stand still. But t≥½ puts even the A-missed value of a at least at one. Therefore every such common alteration stopping B's return destroys A's original dependence, while preserving its activity. This is a conditional impossibility. Common changes in contact do not in general imply common additive changes in the two tables.
+
+A smaller change with one total freed
+
+What if we allow just S's total to differ? Leave the original delivery and step 8 alone. In the first round only force AB at step 9 instead of SAB. At step 10 give the usual AC. Then repeat the prescribed ten contacts unchanged. This is an ordinary variation of a single high contact. It introduces no diagnostic changes to connections. Test all four originally reached subsets, and the unaltered step 9 as a restoration.
+
+Predictions before running the variation follow.
+
+-   Removing S at that one high contact leaves A and B still active there. The two halves on AS and BS are absent and AB gains an extra half. Only S loses one in total. At the end of round one, x and a are exactly unchanged and z is lower by 1½ in every case. The first step 10 is forced.
+-   If both originally received, B will stay quiet indefinitely at steps 2 and 8 after round one. In particular the second g input is exactly zero. If A alone received, B also remains quiet. At A, a and u keep their original dependence under this substitution for every original receipt subset.
+-   If only B originally received, z entering the second round is still one. B should continue alternating at step 2 and responding at step 8. With neither reached both are silent. Thus on the altered schedule a difference due to receiving at A should become visible in B's later activity even though B received in both cases. Check the sign of this new influence, the rounds on which it occurs and whether the difference is present in the unaltered schedule. Matching totals across the two original receipt histories is a separate question.
+
+A repeated difference in A's signed inputs between the two schedules, a return at B when both received, failure of that return when only B received, or a disagreement of the computed pulse patterns and complete-period inequalities would defeat the corresponding claim. The calculation concerns the precise contacts above. It does not assert that a change to S is the sole way to protect an existing dependence.
+
+Do not count these new consequences as predictions of e0ac8ec. Check the reasoning and controls first.
+
+What has to match when the same contacts affect different histories?
+
+30 December 2026 · After review of the protection question at c423b58. These are hand deductions before the new comparisons. The original construction and its initial comparisons are unchanged.
+
+Stronger obstruction
+
+Take H for both reached and M for B alone. In round two at entry x_H+z_H+a_M = −½+1−½=0. For any same additive change on the two tables, even if x changes,
+
+Δ(x_H+z_H+a_M) = (−ΔT_A+ΔT_B−3ΔT_C+3ΔT_S)/2.
+
+Indeed the three edges subtracted in these numbers are AB, BC and AC, and twice their sum is T_A+T_B+T_C−T_S. B's permanent silence at step 2 from round two on H requires x_H≤0 and z_H≤−½. A larger z_H makes g active and it keeps raising x_H until that response returns. Conversely these two inequalities give b=g=0 indefinitely.
+
+Thus with every total fixed we must have a_M≥½, even if x_H is allowed to change. Since a_H=a_M+2 under the common change, both give a pulse at A. To keep A dependent, a_M must be nonpositive. If only S's total can differ, its change must therefore be at most −⅓, and actual totals change by integers. A decrease of at least one is required. If x is also held, the bound is −⅔. Holding a as well requires at least one even for fractional changes. The step 9 proposal attains all three integer bounds.
+
+In the case with x held, put s=ΔT_S and t=ΔAB. Then Δz=−3t, Δa=3t+3s/2. For s=−1 we need ½≤t≤⅔. On ordinary reachable tables with BC unchanged, t is a multiple of ½, since the only changes by thirds affect every link identically. Thus t=½. This explains why the B-only history still has positive g while H does not. The difference between H and M was already present in the signed numbers at B's second read. H receives half a unit more on AB and half a unit less on BS at the original receipt. The change of contacts makes the earlier difference affect whether B fires. The ordinary numbers at that read differ by 1½ even before the change. A's response at step 4 adds only AS. At step 7 A is forced. With these contacts the new effect at B need not be mediated by that continuing response at A.
+
+Three additional controls
+
+-   To test whether losing a unit at S itself accounts for the change, replace first-round steps 5,6,9,10 by ABC, BCS, ACS, AB. The first two groups still add ½ to z in total. Compared with the step-9 proposal the four groups add just one extra CS. Only C gains one relative to the original totals. Check every receipt subset. All later conditional inputs and pulses should agree with the step-9 proposal after the next forced C. This is a separate change of contacts.
+-   For common contacts that do not add the same changes, use AC?S, A?BS, BS at 6,8,10 only. From H and M at 6 S sees BC with 1½ and −2. At 8 S sees A with −2 and 2. The three groups should therefore be ACS, AB, BS versus AC, ABS, BS. Relative to the usual histories the two changes are t=½ and t=0. Each preserves every total and x on its own history. A's dependence survives and B stops on H. This adds conditional responses and may change B on the controls that originally missed B. Examine them explicitly.
+-   A different common first round C C?B C BS?A SAB SAB A ?B BC AC?S makes S receive BC at the last step on H and M with inputs 1 and −2. Its two tables should show the same two changes. Examine all four histories and state where the match breaks. Changes to B's step-8 activity in round one are allowed in this comparison.
+
+Also examine the two missed controls on the earlier ordinary substitutions. The six-read change puts an extra unit on S in total when A received but B missed. The late exchange via A?B, CS at 8,10 moves one total from A to S when B missed. Claims of equal totals must specify which histories were compared.
+
+Tests against this account. Compare every conditional input after round one to the exact recurrence. Check full pattern slopes for all histories, after the initial changes. Compare totals and tables separately to the original for each receipt combination. Check the outcome at B with and without blocking A at step 4. A failure of a claimed matched table, a changed conditional response in a claimed match or a dependence with the wrong direction would contradict the corresponding new prediction. None of these alternatives places a comparison, memory label or desideratum in the field.
+
+Can the common contact comparison respect every original receipt?
+
+30 December 2026 · Follow-on problem from the comparison at 900f3ae.
+
+Two proposed constructions can keep all four totals and the exact first B input at the next round, when B originally received. The comparison also needs the histories in which B missed the original delivery. Otherwise what appeared to be a preserved capacity could require a special choice of the case against which to compare it.
+
+Keep the field and initial receipt of the same-sender construction. May one finite common sequence of high, low and intermediate contacts, with no intervention on the subsequent pulses or connections, do the following in place of round one?
+
+-   On each of the four receipt subsets, match the ordinary final row totals and B's first signed input x at entry to round two. Use the same unchanged repeated block from round two onward, which begins with a forced C.
+-   Preserve A's response at step 4 from round two onward exactly according to whether A initially received, independently of B. Keep both B conditional responses absent from round two onward when B missed.
+-   With B reached and A also reached, keep B silent at 2 and 8 from round two onward. With B reached and A missed, retain the ordinary alternation at B2 and the continuing response at B8. This would expose the original joint allocation while keeping the separate dependence at A. Identify precisely which opportunities changed in the transition.
+
+The equal totals apply separately to each history relative to its own ordinary table. They need not agree between different receipt subsets. Distinguish matching conditional activity and matching every signed value. A single common additive table change cannot do the above. A common sequence of contacts might. Review this question and attempt hand constructions or an obstruction before proposing a machine search. An impossibility due only to an assumed constant change, or a construction that relies on choosing contacts after seeing the receipt, would miss the point.
+
+Can the field change one pairing only when both originally received?
+
+30 December 2026 · Hand theory for the complete comparison. No run on the following proposed sequences. The earlier comparisons with two histories did fail to match all four. They added one to B and S if B originally missed.
+
+What tables are even possible?
+
+Write i,j for the bits recording which of A,B originally received the conditional pulse, solely in the examiner's description. Using the original first round, the gains in pair order (AB,AC,AS,BC,BS,CS) are
+
+(1, 1, 1+i, 1+j, 1+j, 0).
+
+This follows by adding the forced pairs and groups, the conditional AS if A received and the conditional BC and BS if B received. A substitute preserving the totals and x at the start of round two must have gains
+
+(1+t, 1−t, 1+i, 1+j, 1+j−t, t).
+
+The fixed BC and all row sums force precisely these changes. Since only increases are permitted, 0≤t≤1 by CS and AC. Since BC gains an integer, all gains are half-integral. Contributions of size one third from groups of all four affect every pair identically, so the difference between any two gains is a multiple of ½. Thus t is 0, ½ or 1.
+
+Every ordinary first round ends at x=−½. A reached gives a=1½, missed gives a=−½. For B reached, z is 1 if A also reached and 2½ otherwise. B missed gives z=−½. Any change adds 3t to a and subtracts 3t from z. The recurring part demands
+
+-   t=0 when A missed, or its later response would occur,
+-   t=½ or 1 when both received, or B's later response would return,
+-   any of the three t when A alone received.
+
+These are precisely six candidate assignments of t to the four histories. The equations characterise boundary tables giving the stipulated behaviour. Realisation by one common finite sequence on all histories is a further requirement. Matching the later signed number at A on both-reached histories is impossible here, since it would require t=0.
+
+A selective change
+
+Prepare and receive as usual. Replace the entire first round by the following 18 contacts, then repeat the original block forever from round two.
+
+C S?B C C?B C S?A C C?S B C?A S C?A C B?A AS S?B AB BC
+
+Here are signed numbers calculated by hand before each response in that round.
+
+  Step     Neither   A alone   B alone   Both
+  ------ --------- --------- --------- ------
+  2 B           −½        −½         ½      ½
+  4 B           −½        −½        1½     1½
+  6 A           −½         ½        −½      ½
+  8 S           −2         0         0      1
+  10 A          −½        1½        −½      0
+  12 A           1        −2         1    −1½
+  14 A         −2½        −½       −2½     1½
+  16 B           ½         ½         ½     −½
+
+The first three responses add BS and BC according to j, then AS according to i. S now responds to C only when both received, since its number is its total minus three and its total is 1 plus one for either original recipient being active plus i+j. Step 8 adds CS just in that case. The next two opportunities add AC precisely once unless both received. Step 14 adds AB only for both. With AS as the cue at 16, B's number is the negative of its number for C. The new AB gain turns this positive response off just in that case. The remaining contacts are forced. In all the gains should have t=ij.
+
+So only on the both-reached history do the connections differ from the original comparison. The different final pulse set BC is replaced by the next forced C. The ordinary word ends in AC. Test the tables at the boundary and full states after this forced first step separately. Observe the later conditional pulses and every signed number. In particular the changed triple should be (−½,−2,4½). Ties at 8 and 10 matter.
+
+A less selective change with fewer altered opportunities
+
+Replace round one instead by
+
+C C?B C S?A BC AC?S SAB A S?B A AB?S
+
+In the four columns as above, step 6 S receives BC with −1,3,−2,1½. It responds exactly on A's two histories. The step 9 B reads 0,0,2,½. Finally S at 11 sees A with ½,−4,2½,−1½. The two groups at 6 and 11 are AC and SAB if A missed, ACS and AB if A received. Other gains agree. This gives t=i/2. Thus both alternatives meet the same selected behaviour in round two and beyond. Only the first should leave the table of the A-only case unchanged. It should also be possible to expose such a difference on an alternative ordinary continuation. The two constructions differ in their first-round contacts and this time also their lengths.
+
+What would tell against this?
+
+Compute each pulse from ordinary contacts alone, with the blank preparation, four original local interceptions and their low-contact equivalents. No lookup of i,j or t may enter the later contacts. A wrong sign or signed value, incorrect gain, changed total or x in any one history, a false full-state match on a changed history, or later loss of the protected dependence defeats the corresponding prediction. Show the recurring effects by induction on the original word. Attempt ordinary contacts exposing the otherwise silent difference between constructions. A claimed causal role for one conditional activity should survive cancelling the response and cancelling only its ensuing gain as separate tests. Audit these predictions before running.
+
+What if a perfect indicator of joint receipt does nothing to B?
+
+In the 18 contacts, S's extra response at 8 occurs exactly for both reached. Yet step 9 forces B. CS is the only extra increase at 8. Every later conditional read of this block and the subsequent ordinary repetitions is at A or B. CS contributes to neither row. Therefore omitting this one pulse or retaining the pulse but suppressing just its gain should change no subsequent response on these contacts, even though C and S now have one fewer participation reflected in their totals (after a diagnostic cancellation the actual pulses remain). Compare an undo and a restoration separately.
+
+At 14 instead, suppress A's pulse or only the new AB gain on the both-reached history. The next AS is forced. B should see +½ instead of −½ at 16, replacing the missing unit of AB by BS. At the next round x is still −½, z becomes 1, and a falls from 4½ to 3½. B should respond again at step 8 of round two and step 2 of round three. A should remain active. This would separate a site accurately indicating the original pairing from another change which actually makes the later difference. Distinguish forced replacement of a pulse from deletion of every consequence of firing.
+
+To expose the difference between the two proposals when A alone received, x at B is −½ and z is −½ versus −2. Force BC once on both, then A alone, then B alone at intermediate contact. The BC adds one to z. The two numbers are now ½ and −1, so B should respond only after the first proposal. Here the examiner changes the continuation.
+
+Separate the pulse from what its partners change
+
+30 December 2026 · After review of the four-history design at bc08afb, before running the new comparisons. The two common words predict the same selected responses while only one changes the table solely on joint receipt. Therefore these responses alone cannot require a test of joint receipt.
+
+Additional refutations
+
+Test the 18-contact proposal with the following ordinary changes on all four histories. Changes refer to step numbers within the replacement round only. Keep the normal continuation.
+
+-   At 14 replace B?A by C?A. A still responds exactly when both received. It now increases AC in place of AB. Consequently B should add BS at 16. The only remaining table difference from the original ten-contact construction should be CS, on the both-reached history. Remove S's opportunity at 8 by making C alone high. With both changes every original table should be recovered. Cross the changes separately.
+-   Instead give C alone in place of B alone at step 9. At 10 A's numbers should be −½,1½,−½,1½ in the earlier column order. On both reached A now responds at 10 and stays quiet at 12 and 14. This also leaves only the extra CS. At 7 replace C by S. Then S's read at 8 ties because it excludes itself. Cross 7 and 9. Together these changes should restore all original tables while keeping all conditional opportunities at the same positions. Compare with the changes at 8 and 14. Keeping A's response at 14 need not keep the effect on B.
+-   Intercept just the actual pulse to A at 14, or withhold the resulting AB increase after the pulse. The following forced AS should make their entire states identical on both reached. Because the second alteration also restores BS at 16, separate the two contributions. On copies cancel AB and prevent BS by low B at 16. Alternatively retain AB and supply BS at 16 by high B. Expect respectively (−1½,0,3½) and (½,−1,4½). B should become active at the first read in rounds four and two respectively. Cancelling AB alone predicts round three. Restore alterations separately.
+-   Keep S's pulse on joint receipt but cancel its gain on CS at step 8. The rest of the given word hides this difference from later responses. On two other copies replace the next two contacts by AC?S, ?B. S now sees −1 versus +1 with and without the gain. B then sees ½ versus zero. A gain entirely dispensable for the specified future could still affect the same recipient under a different one.
+-   After the two proposed words on A alone, also probe with A, ?C. C's numbers should be −½ and 1 respectively, ignoring the earlier final pulses. Alternatively B, ?A gives A the numbers 1½ and zero. Keep the three-step B comparison too.
+
+Any wrong conditional reading, failure to recover one of the tables on all four histories in the combined controls, or future separation depending on different unflushed previous pulses would contradict the corresponding claim. This is a check of sufficiency in a supplied sequence. It leaves open the origin of such a sequence.

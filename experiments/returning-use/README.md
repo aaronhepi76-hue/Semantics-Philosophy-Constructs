@@ -4,6 +4,13 @@
 
 Run from the repository root with `python3 -ISB tools/replay.py returning-use`. Python 3.11 or later. No network, external data, goals or training. Saved results are JSON. Exact fractions use text. The input to an intermediate site is reported multiplied by the number of its possible partners. High and low contacts force the result.
 
+## New checks during review
+
+The [additional question](../../agenda/returning-use/protection.md) arose after the first nine replays. We checked both the [initial controls](../../agenda/returning-use/control-limits.md) and the later [four-history proposal](../../agenda/returning-use/joint-effect.md) and its [additional checks](../../agenda/returning-use/split.md) after separate reviews.
+
+* [Companion activity](evidence/companion.json) · [program](evidence/companion.py). Test the ordinary substitutions on all four receipt histories. Two provisional constructions failed to preserve B when B originally missed. The different first-round pulse sets can be followed in the records. [Independent calculation](evidence/companion_reference.py) · [reference](evidence/companion_reference.json) · [comparison](evidence/companion_check.py) · [32 tables and 1,548 readings](evidence/companion_check.json).
+* [Matching every history](evidence/subsets.json) · [program](evidence/subsets.py). Compare the original word, two replacements and six ordinary changes. Examine removing one pulse or cancelling its increase, restoring it, changing its partner, and changing the continuation. The period claims use the additional signed inequalities. The [independent implementation](evidence/subsets_reference.py) and [records](evidence/subsets_reference.json) include three controls without a conditional initial pulse. The [comparison](evidence/subsets_check.py) matched [36 tables and 680 conditional readings](evidence/subsets_check.json) on ordinary schedules, 136 diagnostic readings and two further responses where one calculation withheld a signal and the other prevented firing after measuring the input. Those two inputs are intentionally not equated. The comparison also checks six short probes and four numbers on changed continuations.
+
 ## What ran
 
 The existing [field](evidence/field.py) and [bench](evidence/bench.py) supply the ordinary calculation and at-site interventions. [Activity](evidence/activity.py) lists contacts, computes intermediate inputs separately and checks signs and every connection change. [Diagnostic comparisons](evidence/diagnosis.py) preserve the pulses that occurred before each modification. The alternatives include holding one original delivery back at A or B while leaving the sender and every other delivery alone. Ordinary low contact was checked separately at that initial receipt.

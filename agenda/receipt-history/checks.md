@@ -15,3 +15,5 @@ After [the question](question.md) at 07f06ec and [the revised scope](scope.md) a
 5. For a proposed classification keep at least one independent direct calculation. Distinguish replaying the terminal counts from using the field contacts, and either computation from the proof. Look for reuse of the quantity being tested as an input to the comparison. A loss from the counts alone never proves loss for all possible future contacts.
 
 No results here would establish a question or an attribution by the recipient. The investigator defines the family of changed histories and can compute its answer. The automatic field changes only in actual activity.
+
+[Additional comparison with every short two-recipient field history](literal.md).

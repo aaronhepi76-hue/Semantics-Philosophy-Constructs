@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**When can the effect of a single arrival return?**](when-an-effect-returns.md) · [Experiments](../experiments/returning-use/README.md) · [What must stay fixed?](../agenda/returning-use/control-limits.md)
+
 [**What can change independently after one signal?**](one-signal-two-uses.md) · [**How many different pasts must the recipient retain?**](what-the-recipients-retain.md) · [Examples](../reports/two-receipts/README.md)
 
 [**Which intervals can matter to a later response?**](which-intervals-can-matter.md) · [**A chosen use after a gap**](a-chosen-use-after-a-gap.md) · [One common contact](../reports/gaps/position.md)

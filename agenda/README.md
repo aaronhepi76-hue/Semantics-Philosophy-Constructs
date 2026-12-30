@@ -1,5 +1,9 @@
 # What should we try next?
 
+## Can an earlier delivery keep alternating between mattering and not mattering?
+
+[Question](returning-use/question.md) · [A general limit](returning-use/boundary.md) · [Proposed refutations](returning-use/refutations.md) · [Changes to the controls](returning-use/amendments.md) · [Protecting a dependence](returning-use/protection.md) · [Every receipt subset](returning-use/every-receipt.md) · [A joint effect](returning-use/joint-effect.md) · [Report](../reports/returning-use/README.md)
+
 ## What allows one use to change while another continues?
 
 [One arrival](two-receipts/one-arrival.md) · [Coupled effects](two-receipts/coupled.md) · [A new use](two-receipts/another-consequence.md) · [Any number of destinations](two-receipts/many-destinations.md) · [What survives](two-receipts/what-remains.md) · [Refutations](two-receipts/refutations.md) · [Scope](two-receipts/amendments.md)

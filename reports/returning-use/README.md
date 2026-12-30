@@ -26,6 +26,12 @@ Here is the new four-site result. S sends once to both A and B. The subsequent t
 
 So on the second round there is **no difference at that particular B response**. There is still a difference later in the very same round. B also responds to A. That response changes what C can do to B next time. This is how an earlier signal can be ineffective for one use now and still contribute to the renewal of that use.
 
+## What counts as preserving a use?
+
+We also caught a mistake we could have made in one of our controls. A kept firing, but had stopped needing the original signal. When we required the dependence itself to survive, we found a [precise restriction](protected.md) and a way to meet the stronger demand using ordinary contacts.
+
+The strongest comparison gives the [same opportunities over eighteen steps](together.md) to four possible histories. It preserves every site's total in every history. It changes which connections survive only when both originally received S. Two sites each indicate joint receipt perfectly. Only one of their increases affects B in the repeated activity. A different continuation allows the other one to affect B in just two contacts.
+
 ## Which part of the arrangement is responsible?
 
 1. [The recipient changes](inside.md). B's own response to C makes a further response to C harder. B's later response to A makes it easier. Both processes increase connections. Nothing decays.

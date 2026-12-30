@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Returning dependence.** Withhold just one earlier delivery on a copy. Compare the same later opportunity within each repetition. A difference, subsequent agreement and a renewed difference show that an effect returned. Just seeing a [response return](../reports/returning-use/distinction.md) cannot establish this.
+
 **Dependence on an earlier delivery.** At a specified opportunity, compare the ordinary response with what happens when just that delivery was withheld and all other contacts retained. The response and this dependence can [change separately](../reports/two-receipts/contribution.md). The comparison belongs to the examiner.
 
 **Unused receipts.** In [one family of complete activities](../reports/two-receipts/postponed.md) a number derived from connection strengths tells how many further uses remain possible without another receipt. It gives neither a list of previous occasions nor a rule assigning each use to one of them.
