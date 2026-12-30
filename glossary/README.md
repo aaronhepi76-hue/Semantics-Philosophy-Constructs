@@ -8,6 +8,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Preserving a use.** Always say what has to remain the same and when. An arrangement can return the same response while ceasing to need a signal. It can retain a distinction without making that distinction available at a particular place. [Three different conditions of recovery](../reports/coexisting-uses/continuing.md) and [what intervening activity is allowed](../reports/coexisting-uses/scope.md) make this precise.
+
+**Suppression.** Specify which contribution is reduced, where, compared with what and with what subsequent effect. Preventing a pulse, preventing its arrival after it has already changed a connection and blocking a read from an intact store have different consequences. See [a precise comparison](../reports/coexisting-uses/five.md) and [evidence from nervous systems](../reports/coexisting-uses/suppression.md).
+
 **Constraint.** [Two contacts can constrain what happened or constrain each other](../reports/before-a-row/two-meanings.md). In the first case, taking them together rules out a history each alone still allows. In the second, given the background, either may occur but they cannot both occur. Ask separately whether one contact changed how the recipient could use the other.
 
 [Read the three roles in a single example](../reports/count-together/README.md). When a later comparison uses an earlier total, ask separately which readings contributed to it and whether their origins are still distinguishable. A restriction can keep additional applications out even when it never triggers the surviving one.

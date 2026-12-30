@@ -422,3 +422,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Repaired uses · 3ba4423 | Caught | B, three H blocks then picture 12. Site 2 at 1/60. Suppress its input to j and −2/3 becomes 1. Repeat 12 and omit only the earlier direct 12 increase. The interference returns. |
 | Repaired uses · 3ba4423 | Missed | Shared increase on 2o from 236o. Totals 1/3, 1/3, 2/3. Only the increase was identical. |
 | Repaired uses · 3ba4423 | Missed | Three sites. Two 12s scaled once by 1/4 versus 3/4. After 13, 1 on 3 separates. Half-integral row contrasts prevent a tie on every ordinary continuation. |
+| Interference question · 83dd8ca | Caught | B after three H and one 12 substitution. On 58o, 4 fires without 2. The originally specified 2 dependence at 4 is lost on that input. |

@@ -66,6 +66,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Identical pulse totals can conceal different relations](#change-and-company)
 - [The next comparison need not exhaust the distinction still present](#later-uses)
 - [Keep a proposed second use distinct from recovery by an examiner](#two-actual-uses)
+- [A response can continue on a new basis](#signal-and-response)
 
 ## level
 
@@ -934,5 +935,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Both directions are proposals. The five findings and the earlier order examples stand. No experiment has yet addressed this combination of uses.
 
 Review if these change — [coexisting-uses](README.md#coexisting-uses), [later-uses](changes.md#later-uses), [relative-contact](README.md#relative-contact). [representation](../reports/representation/README.md) · [return.md](../reports/representation/return.md) · [order.md](../reports/sensing-reorganised/order.md)
+
+## signal-and-response
+
+**A response can continue on a new basis** · qualified
+
+**Earlier** — The immediate profile, its use by another process and the conditions of continuing receipt were not yet separated in the shared arrangement.
+
+**Current reading** — A signal becomes unnecessary on repetition 17. The original 27 responses, dependence at the next exercise and dependence between exercises recover separately. An identical addition can enable both tests even when total strengths differ. In H the profile at o can survive a lost transmission at j.
+
+**Why** — Shared writes change what a recipient can respond to without a present pulse. Shared prior activity and the pattern of admission determine where an increase goes. A positive current difference and necessity for the next response are different claims.
+
+**Keep** — The earlier picture, order, origin, passage and grouping results stand. The agenda and glossary add navigation and qualifications only. The movement and alignment questions, definitions of inference and criticism, two separate surveys, colour and later timing work keep their own grants.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [own-interference](README.md#own-interference), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [sharing-and-loss](studies.md#sharing-and-loss), [shutter](README.md#shutter), [stage](clarifications.md#stage), [time-between](README.md#time-between), [where-entered](README.md#where-entered). [coexisting-uses](../reports/coexisting-uses/README.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [pictures.md](../reports/coexisting-uses/pictures.md) · [protecting-one-use.md](../papers/protecting-one-use.md) · [question.md](../agenda/automatic-suppression/question.md) · [time-between.md](../agenda/time-between.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

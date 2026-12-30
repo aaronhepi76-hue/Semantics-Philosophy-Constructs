@@ -4,6 +4,10 @@
 
 ## Start with the current account
 
+[**What lets one use change while another continues?**](reports/coexisting-uses/README.md) · [Try repetitions 16 and 17](reports/coexisting-uses/Read.html) · [Suppression in brains and models](reports/coexisting-uses/suppression.md) · [The proof for a fixed operation](papers/protecting-one-use.md)
+
+Two continuing activities can depend on the same arrangement. One can change its sensitivity while the other continues. Even an unchanged response can conceal a change in what produces it. We can restore the original comparison, its dependence on a current signal and its availability between exercises at three different times.
+
 [**What does the arrangement represent?**](reports/representation/README.md) · [Try the three comparisons offline](reports/representation/Read.html) · [Plain text](reports/representation/Read.txt) · [What one site can reveal](papers/what-one-site-can-reveal.md) · [Experiments and replay](experiments/representation/README.md)
 
 [**What changed when the same sites fired together?**](reports/sensing-reorganised/README.md) · [Offline reader](reports/sensing-reorganised/Read.html) · [Plain text](reports/sensing-reorganised/Read.txt) · [Neuroscience](reports/sensing-reorganised/literature.md) · [Field checks](experiments/sensing-reorganised/README.md) · [Next question](reports/sensing-reorganised/next.md)

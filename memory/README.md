@@ -2,21 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-five-questions](checkpoints/after-five-questions.json)
+Latest recorded in this copy · [after-sharing](checkpoints/after-sharing.json)
 
-## coexisting-uses
+## own-interference
 
-**Can one use change while a second use of the same past remains available?** · proposed
+**When can interfering activity itself allow another contribution to have an effect?** · active
 
-A single outlet can expose more distinctions later, yet the examiner alone interprets that record. This leaves open how two operations in the same changing arrangement could keep using different aspects of the same earlier encounter.
+The examiner can interrupt a competing input. A change made by the interfering activity itself is a different proposed explanation. The destination may lose information even when earlier responses remain available.
 
-**Last checked** — The field compared occupied columns of disjoint pictures. Forty-three immediate profiles and 506 starting states were separated. A common later change can reveal or conceal a contrast on a fixed test. The earlier half-split, shared selection, withdrawal, local preservation and different continuations already resolve weaker versions.
+**Last decision** — The next claim requires an actual physical difference available to the recipient. Mere repetition and naming the two cases separately do not supply it.
 
-**Next** — Audit this proposal against preserving-uses, shutter, colour, one-selection and possible-continuations. Name two actual recipients or operations. Derive what must remain accessible to a location-sensitive use when the conditions for column comparison change. Try to refute the claim before proposing a trial. Keep the movement problem separate in relative-contact.
+**Last checked** — Admitting a silent sender makes no difference. Immediate positive uses on a quiet common background cannot produce joint suppression while preserving both separate transmissions. In the altered picture case restoring a present competitor would misattribute its disappearance to its own activity. The cue also writes.
 
-**What would change this** — A difference accessible only through the examiner’s key does not exhibit the second use. Separate intact use, reconstruction and restoration with an added input. If the earlier theorems already decide the question under identical conditions, close it as a duplicate.
+**Next** — Derive a case in which the joint activity itself makes a distinction that reaches the recipient in time. Separate the effect of a direct cue from the earlier interfering response. Derive a law for the 27-picture test at the recipient. Specify refutations and audit before trials.
 
-Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [later-uses](changes.md#later-uses), [representation](studies.md#representation), [preserving-uses](changes.md#preserving-uses), [shutter](README.md#shutter), [colour](README.md#colour), [one-selection](README.md#one-selection), [possible-continuations](changes.md#possible-continuations). [representation](../reports/representation/README.md) · [return.md](../reports/representation/return.md) · [where-a-reading-has-to-remain.md](../papers/where-a-reading-has-to-remain.md) · [two-continuations.md](../papers/two-continuations.md)
+**What would change this** — The old dependence must survive on the changed state for the preservation claim. If removing only the contact write matters and the responsive write does not, the proposed cause of relief fails. No response can condition on a silent opportunity which has no effect anywhere.
+
+Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [representation](studies.md#representation), [one-or-two](studies.md#one-or-two), [theory-first](clarifications.md#theory-first). [question.md](../agenda/automatic-suppression/question.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [suppression.md](../reports/coexisting-uses/suppression.md)
 
 ## Before continuing
 
@@ -38,6 +40,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
+| [time-between](README.md#time-between) | deferred | Return after identifying the causes of interference under unchanged contact timing. Audit the comparison in agenda/time-between.md. Vary the interval independently of number, order, write and maintenance of earlier pulses. |
 
 ## Return history
 
@@ -238,6 +241,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [coexisting-uses-proposed](checkpoints/coexisting-uses-proposed.json) → [coexisting-uses](README.md#coexisting-uses). Give the new proposal its own question and keep the exact relative-order comparison separate. Neither experiment has been run.
 - [review-coexisting-uses](checkpoints/review-coexisting-uses.json) → [coexisting-uses](README.md#coexisting-uses). Checked the preceding half-split, local preservation, withdrawal, shared selection and continuation accounts. The present question concerns two actual uses with one changing. Test for overlap before commissioning another study.
 - [after-five-questions](checkpoints/after-five-questions.json) → [coexisting-uses](README.md#coexisting-uses). Proposed examining one changing and one continuing use. Keep the earlier relative-order and movement problem separate.
+- [two-uses-established](checkpoints/two-uses-established.json) → [own-interference](README.md#own-interference). The shared arrangement supports two consequences. A correct response can survive the loss of a dependence. Take up interference at the point of use. Keep the elapsed interval and relative order as distinct inquiries.
+- [uses-checked](checkpoints/uses-checked.json) → [own-interference](README.md#own-interference). Reviewed the added agenda and glossary entries, the new sharing study and both follow-ups. Navigation edits leave earlier stage, selection, arrival and time conditions unchanged. The timing and movement proposals remain separate. Neither survey uses this field. The new question tests actual interference at a named recipient without attributing the examiner's demands to Ada.
+- [shared-correction-given](checkpoints/shared-correction-given.json) → [own-interference](README.md#own-interference). Reported the distinction between a current response and the signal it requires, the shared increase and the total, the additional comparison lost at j, and the continuing timing question.
+- [after-sharing](checkpoints/after-sharing.json) → [own-interference](README.md#own-interference). The next claim requires an actual physical difference available to the recipient. Mere repetition and naming the two cases separately do not supply it.
 
 ## survey
 
@@ -382,6 +389,20 @@ The new survey concerns repeated groups, variation at birth and changes during a
 **What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
 
 Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
+
+## time-between
+
+**What difference can elapsed time make without a new contact?** · deferred
+
+Time-dependent recovery is already relevant in other devices. The picture field has no autonomous change during a gap. A result based on its ordinary reachable states can fail after a single proportional decrease.
+
+**Last checked** — On three sites one reduction creates two states whose half-integer row contrasts cannot be brought to a tie under ordinary additions. Both are distinguishable on a named cue. This is a hand deduction only.
+
+**Next** — Return after identifying the causes of interference under unchanged contact timing. Audit the comparison in agenda/time-between.md. Vary the interval independently of number, order, write and maintenance of earlier pulses.
+
+**What would change this** — An immediate shift in sign after strictly positive common scaling alone would contradict the proposed rule. A changed comparison after a new joint write need not. Separate one gap, repeated gaps, decay and recovery.
+
+Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [another-occasion](studies.md#another-occasion), [logic](clarifications.md#logic). [time-between.md](../agenda/time-between.md) · [time.md](../reports/coexisting-uses/time.md) · [protecting-one-use.md](../papers/protecting-one-use.md)
 
 ## publish
 
@@ -634,5 +655,11 @@ Review if these change — [anonymous-reports](studies.md#anonymous-reports), [s
 **Completed** · Can increasing both the number of recipients and their memory reveal an unrequested capacity?. When the copies agree at 054967d. Temporary disagreement can change activity after reunion. The eight-member placement comparison can preserve or remove a distinction across generations. The local study and Colab cell are complete, with a live return still to check. The earlier proposal about order stays open.
 
 Review if these change — [two-adas](studies.md#two-adas), [preserved-together](changes.md#preserved-together), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [four-adas.md](../agenda/four-adas.md) · [two-adas](../reports/two-adas/README.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md)
+
+## coexisting-uses
+
+**Completed** · Can one use change while a second use of the same past remains available?. See sharing-and-loss. An old influence can be suppressed at a recipient, a joint increment can change what a route transmits, and the actual previous distinction can survive in pulses or a different connection. Recovery of a response, its current dependence and its persistence between exercises have different conditions. The fixed-test result requires ordinary reachable states.
+
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [later-uses](changes.md#later-uses), [representation](studies.md#representation), [preserving-uses](changes.md#preserving-uses), [shutter](README.md#shutter), [colour](README.md#colour), [one-selection](README.md#one-selection), [possible-continuations](changes.md#possible-continuations). [representation](../reports/representation/README.md) · [return.md](../reports/representation/return.md) · [where-a-reading-has-to-remain.md](../papers/where-a-reading-has-to-remain.md) · [two-continuations.md](../papers/two-continuations.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

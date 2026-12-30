@@ -1,5 +1,11 @@
 # What should we try next?
 
+## What can change while another use continues?
+
+[Question and previous answers](coexisting-uses/questions.md) · [Conjectures](coexisting-uses/theory.md) · [Withholding a contribution](coexisting-uses/loss.md) · [Pictures](coexisting-uses/pictures.md) · [Joint constraints](coexisting-uses/joint.md) · [Repeated exercise](coexisting-uses/exercise.md) · [Controls](coexisting-uses/repairs.md) · [Continuing](coexisting-uses/continuing-question.md) · [Predictions](coexisting-uses/continuing-proposal.md) · [Failed comparison](coexisting-uses/continuing-controls.md) · [Protection](coexisting-uses/scope-question.md) · [Fixed test](coexisting-uses/scope-prediction.md)
+
+[Results](../reports/coexisting-uses/README.md) · [Earlier work on time](../reports/coexisting-uses/time.md) · [Vary elapsed time independently](time-between.md). [Can the interfering activity itself make a different contribution effective?](automatic-suppression/question.md) Separate effects on a sender, a third participant and a receiver.
+
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
 ## What could the arrangement itself represent?

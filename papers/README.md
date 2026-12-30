@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**When is a particular use protected?**](protecting-one-use.md) · [How to read the two results](../reports/coexisting-uses/scope.md) · [Evidence](../experiments/sharing-and-loss/README.md). In a particular field, one conditional opportunity to write can make a difference accessible to a fixed nonconstant operation after suitable prescribed contacts.
+
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
 [**What one site can reveal**](what-one-site-can-reveal.md) · [Five questions about representation](../reports/representation/README.md) · [Tests of the proofs](../experiments/representation/README.md)
