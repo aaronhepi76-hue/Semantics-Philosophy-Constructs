@@ -474,3 +474,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Returning influence · b83af69 | Missed | At the second five-site read remove C or D from DSC. DS gives 4 and SC gives −2. |
 | Returning influence · b83af69 | Missed | After block one replace BS and AC by AB and CS. Same totals and x=−1/2, but z=−2 and no B return. |
 | Returning influence · b83af69 | Missed | Move the last high C to the B response in the six-read block. Same totals, next (x,y)=(5/2,0) instead of (1,3/2). |
+| History summaries · 735a648 | Caught | At G=2E(AB), r=(1,1), k=3 and promised receipts, 12 partial answers and nine rise pairs need just seven labels. |
+| History summaries · 735a648 | Missed | Four-triple trade with only a first-cycle opportunity at 3. Equal G, counts one and two. |
