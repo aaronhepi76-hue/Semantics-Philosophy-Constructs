@@ -347,3 +347,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [An effect after different waits](../agenda/return-after-time/scope.md) at adc52d8. One 1.1a comparison. The ordinary example depends on the first reduction and its position. Require the same intervals, complete agreement of the intact state at a later point and strict opposite signs at the step that separates the changed histories.
 
 [When the table arrives](../agenda/receipt-history/late-table.md) at cb40f33. One 1.1a comparison. The fixed positive budget proof survives. Leave a neutral cycle before giving the terminal table. Multiplication of one-recipient lower bounds needs a separate argument. A common budget permits a separation at just one recipient.
+
+[A shared recorder](../agenda/receipt-history/many-records.md) at 1692f83. One 1.1a comparison. The induction preserves equal full tables on the histories used to separate labels. The lower bound uses one fixed schedule for each length. With no opportunities or one for each site in every cycle the terminal table already suffices under the promise.
