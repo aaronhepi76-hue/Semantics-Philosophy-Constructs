@@ -8,7 +8,7 @@ The count can be calculated from the strengths. If there were two left, another 
 
 Follow an original history and a copy missing just one signal. Until the first time the original count reaches zero after that delivery there is one less on the copy. Once the original reaches zero both are at zero, and from there on the remaining counts agree. A delivery used up immediately may therefore affect its own cycle while having no effect on subsequent complete activities.
 
-If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, the record must also tell whether a delivery actually occurred there. That can demand an exact record of many positions.
+If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, we need to identify exactly which positions **after the last zero** contained a delivery. Whether a delivery occurred earlier can be immaterial. For example, give A one opportunity on the first cycle and none in the second. Deliver on both cycles or only on the second. Removing the first delivery leaves one remaining use in both histories. Only removing the second can reduce that count.
 
 | Five cycles at one recipient | Record values needed with no table |
 | --- | ---: |
@@ -28,6 +28,6 @@ Remove the first two together. The earlier opportunity passes in silence. The la
 
 This example changes the timing of the opportunity. In the [analysis of fixed opportunities](../../agenda/receipt-history/different-grants.md), single omissions at **arbitrary** positions and the ordinary answer settle every larger omission. But if the investigator can name only receipts common to the histories, an effect can first appear on two, three or any specified number of omissions, even with the opportunities fixed. The legal questions matter to the comparison.
 
-For p omissions of actual receipts, keep the first time the original count rises to one and never falls below it again **within this history**, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The [proof](../../agenda/receipt-history/omissions.md) shows both why this list suffices and why it cannot always be shortened to fewer alternative records.
+For up to p omissions of actual receipts, keep **the final count** and a short list. Record the first time the original count rises to one and never falls below it again **within this history**, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The [proof](../../agenda/receipt-history/omissions.md) shows why the count and this list suffice and gives a matching lower bound. To see why the count matters, take p=2. Deliver on all three cycles. Give no opportunities, or give just one at the end. Both lists start with cycles 1 and 2. Withhold those two deliveries. The remaining counts are one and zero respectively.
 
 If the single change has no remaining effect on this activity, an effect on a different activity can still be present. Only equality of the **full** original states in the opening example justifies the conclusion there for every ordinary continuation.

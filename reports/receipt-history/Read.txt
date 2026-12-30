@@ -51,7 +51,7 @@ One omission
 
 Follow an original history and a copy missing just one signal. Until the first time the original count reaches zero after that delivery there is one less on the copy. Once the original reaches zero both are at zero, and from there on the remaining counts agree. A delivery used up immediately may therefore affect its own cycle while having no effect on subsequent complete activities.
 
-If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, the record must also tell whether a delivery actually occurred there. That can demand an exact record of many positions.
+If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, we need to identify exactly which positions after the last zero contained a delivery. Whether a delivery occurred earlier can be immaterial. For example, give A one opportunity on the first cycle and none in the second. Deliver on both cycles or only on the second. Removing the first delivery leaves one remaining use in both histories. Only removing the second can reduce that count.
 
   Five cycles at one recipient                                 Record values needed with no table
   ---------------------------------------------------------- ------------------------------------
@@ -71,7 +71,7 @@ Remove the first two together. The earlier opportunity passes in silence. The la
 
 This example changes the timing of the opportunity. In the analysis of fixed opportunities, single omissions at arbitrary positions and the ordinary answer settle every larger omission. But if the investigator can name only receipts common to the histories, an effect can first appear on two, three or any specified number of omissions, even with the opportunities fixed. The legal questions matter to the comparison.
 
-For p omissions of actual receipts, keep the first time the original count rises to one and never falls below it again within this history, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The proof shows both why this list suffices and why it cannot always be shortened to fewer alternative records.
+For up to p omissions of actual receipts, keep the final count and a short list. Record the first time the original count rises to one and never falls below it again within this history, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The proof shows why the count and this list suffice and gives a matching lower bound. To see why the count matters, take p=2. Deliver on all three cycles. Give no opportunities, or give just one at the end. Both lists start with cycles 1 and 2. Withhold those two deliveries. The remaining counts are one and zero respectively.
 
 If the single change has no remaining effect on this activity, an effect on a different activity can still be present. Only equality of the full original states in the opening example justifies the conclusion there for every ordinary continuation.
 
@@ -85,7 +85,7 @@ One could object that an investigator might find a clever way of storing the two
 
 What has to be remembered while the process runs?
 
-Suppose the investigator sees which signals arrived and when there was an opportunity to respond. Actual responses and the current strengths are hidden until the end. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.
+Suppose the investigator sees which signals arrived and when there was an opportunity to respond. The investigator never gets a log of the responses. In the middle row of the table, only the final strengths and last pulses are supplied at the end. In the first row the field is available at each cycle boundary. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.
 
   ------------------------------------------------------------------------------------------------------------
   Access to the table                 Growth of the number of internal alternatives required of the recorder
@@ -97,7 +97,7 @@ Suppose the investigator sees which signals arrived and when there was an opport
   Never                               Proportional in order to k raised to m(p+1)
   ------------------------------------------------------------------------------------------------------------
 
-This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. The corresponding number of binary digits grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.
+This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. If a separate log of successes were supplied at the end, an investigator who knew that every delivery arrived could reconstruct every earlier count by subtracting the cumulative successes from the number of cycles. The lower bound on that family would then fail. The corresponding number of binary digits grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.
 
 Why a clever combined record still has a limit
 
@@ -365,7 +365,7 @@ Cross the local histories independently for k from 0 through 3 with the same opp
 
 Ordinary contacts · Plan · Program · Record
 
-Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with joint.py. At k = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.
+Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with joint.py. As a further check, keep every schedule distinct and compare the table, actual per-cycle successes and both lists of omission answers on each individual history. At k = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.
 
 Simultaneous receipts · Pairings · Four and five recipients · Program · Record
 
@@ -688,6 +688,10 @@ Check the effects using the field throughout
 Keep the same positive family, contact order A before B for the two-recipient check. Expand the literal field test from the hand cases to all the two-site contact lists already checked by arithmetic through length three. At each receipt compare giving a low contact with intercepting the pulse locally. Check every ending by offering a fixed continuation of no receipts and k activities per site. Use the full field as the key for reusing identical calculations. Retain each distinct end table reached, and the actual pulse counts on that continuation. Compare the complete relation of table, receipt support and possible future outcomes after each past omission with the arithmetic construction. Identical histories after an omission need not have separate computations.
 
 The arithmetic test predicts 125 final states at k=3. For the specific table with two receipts each both together and one successful activity each, it predicts seven promised labels, with twelve partial answer patterns. A missing or extra table, one different labelled response, nonuniform responses during an activity, disagreement between low and intercepted versions, or disagreement in a support or omission result at a common table would refute some part of this translation. Counting possible histories and checking a few examples alone would not exclude these discrepancies. This is an independent translation check of the field, not a new prediction for the size formulas.
+
+Separate histories with different opportunities
+
+After the grouped replay at 972e66f, keep the original test. A permutation of the opportunity schedules might leave the observed sets unchanged. Also check all histories indexed by the actual opportunity schedule and receipt pair before combining them. Compare the full table, actual numbers of successes at each cycle and both lists of future responses after omissions. Use the observed records before constructing the predictions. A single mismatch at a particular schedule would defeat agreement even if the original sets agreed. No new contact or answer rule is introduced.
 
 When the table is shown only after the history
 

@@ -32,7 +32,7 @@ Cross the local histories independently for *k* from 0 through 3 with the same o
 
 **Ordinary contacts** · [Plan](../../agenda/receipt-history/literal.md) · [Program](evidence/literal.py) · [Record](evidence/literal.json)
 
-Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with `joint.py`. At *k* = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.
+Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with `joint.py`. As a further check, keep every schedule distinct and compare the table, actual per-cycle successes and both lists of omission answers on each individual history. At *k* = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.
 
 **Simultaneous receipts** · [Pairings](../../agenda/receipt-history/pairings.md) · [Four and five recipients](../../agenda/receipt-history/five.md) · [Program](evidence/multisets.py) · [Record](evidence/multisets.json)
 

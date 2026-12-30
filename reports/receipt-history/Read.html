@@ -231,7 +231,7 @@ article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}t
 <p>The count can be calculated from the strengths. If there were two left, another arrived and an opportunity occurred, two would remain. We can use this rule to analyse the earlier example even though the receiver is updating connections and reacting to pulses.</p>
 <h3 id="effects-one-omission">One omission</h3>
 <p>Follow an original history and a copy missing just one signal. Until the first time the original count reaches zero after that delivery there is one less on the copy. Once the original reaches zero both are at zero, and from there on the remaining counts agree. A delivery used up immediately may therefore affect its own cycle while having no effect on subsequent complete activities.</p>
-<p>If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, the record must also tell whether a delivery actually occurred there. That can demand an exact record of many positions.</p>
+<p>If the investigator will name an actual delivery, we need just the final count and the first arrival after the last zero. All actual deliveries from there on have the effect. If any position can be named, we need to identify exactly which positions <strong>after the last zero</strong> contained a delivery. Whether a delivery occurred earlier can be immaterial. For example, give A one opportunity on the first cycle and none in the second. Deliver on both cycles or only on the second. Removing the first delivery leaves one remaining use in both histories. Only removing the second can reduce that count.</p>
 <div class="tablewrap" tabindex="0"><table>
 <thead>
 <tr class="header">
@@ -267,7 +267,7 @@ article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}t
 <p>Give A three arrivals. In one history she has one opportunity on cycle two. In the other she has it on cycle three. She uses it in either case. Two further uses remain. Every <strong>single</strong> omission leaves one use in either history.</p>
 <p>Remove the first two together. The earlier opportunity passes in silence. The later opportunity consumes the third arrival. There is one use left in the first history and none in the second. No set of answers to just the single omissions would have told us that in these histories.</p>
 <p>This example changes the timing of the opportunity. In the <a href="#plan-different-grants">analysis of fixed opportunities</a>, single omissions at <strong>arbitrary</strong> positions and the ordinary answer settle every larger omission. But if the investigator can name only receipts common to the histories, an effect can first appear on two, three or any specified number of omissions, even with the opportunities fixed. The legal questions matter to the comparison.</p>
-<p>For p omissions of actual receipts, keep the first time the original count rises to one and never falls below it again <strong>within this history</strong>, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The <a href="#plan-omissions">proof</a> shows both why this list suffices and why it cannot always be shortened to fewer alternative records.</p>
+<p>For up to p omissions of actual receipts, keep <strong>the final count</strong> and a short list. Record the first time the original count rises to one and never falls below it again <strong>within this history</strong>, the first time this holds for two, and so on up to p or the final count, whichever is smaller. The <a href="#plan-omissions">proof</a> shows why the count and this list suffice and gives a matching lower bound. To see why the count matters, take p=2. Deliver on all three cycles. Give no opportunities, or give just one at the end. Both lists start with cycles 1 and 2. Withhold those two deliveries. The remaining counts are one and zero respectively.</p>
 <p>If the single change has no remaining effect on this activity, an effect on a different activity can still be present. Only equality of the <strong>full</strong> original states in the opening example justifies the conclusion there for every ordinary continuation.</p>
 </article>
 <article id="when"><div class="chapter"><span>Fable inquiry   /   03</span><a href="#contents">Contents ↑</a></div><h2 id="when-seeing-the-final-arrangement-can-come-too-late">Seeing the final arrangement can come too late</h2>
@@ -275,7 +275,7 @@ article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}t
 <p>In the <a href="#effects">one-omission example</a> we need to follow what remains and the first arrival since the last zero. If the current count is always available, it tells us when to forget the earlier first arrival. If the count will only be supplied at the end, the previous decisions about what to forget have already been made.</p>
 <p>One could object that an investigator might find a clever way of storing the two pieces of information together. That is why describing a particular recorder would have been insufficient. The <a href="#plan-many-records">argument for a shared recorder</a> allows it to mix the records of <strong>all</strong> the recipients in any way it likes.</p>
 <h3 id="when-what-has-to-be-remembered-while-the-process-runs">What has to be remembered while the process runs?</h3>
-<p>Suppose the investigator sees which signals arrived and when there was an opportunity to respond. Actual responses and the current strengths are hidden until the end. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.</p>
+<p>Suppose the investigator sees which signals arrived and when there was an opportunity to respond. The investigator never gets a log of the responses. In the middle row of the table, only the final strengths and last pulses are supplied at the end. In the first row the field is available at each cycle boundary. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.</p>
 <div class="tablewrap" tabindex="0"><table>
 
 <thead>
@@ -299,7 +299,7 @@ article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}t
 </tr>
 </tbody>
 </table>
-</div><p>This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. The corresponding number of <strong>binary digits</strong> grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.</p>
+</div><p>This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. If a separate log of successes were supplied at the end, an investigator who knew that every delivery arrived could reconstruct every earlier count by subtracting the cumulative successes from the number of cycles. The lower bound on that family would then fail. The corresponding number of <strong>binary digits</strong> grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.</p>
 <h3 id="when-why-a-clever-combined-record-still-has-a-limit">Why a clever combined record still has a limit</h3>
 <p>Imagine that two histories requiring different records are allowed to leave the recorder in the same condition because the different tables will later identify them. Now give the recorder the very same further inputs on those histories. It cannot split its condition again until the table arrives.</p>
 <p>There is a continuation that keeps an early difference important in the history with more remaining uses, but makes the other history depend on a freely placed <strong>new</strong> arrival. To see why the combined record has to carry both, compare two different earlier arrangements that end at the same high count. Then compare two placements of the new arrival that end at the same low count. The table distinguishes high from low. It does not distinguish the histories within either of those pairs. The <a href="#plan-late-table">proof for one recipient</a> counts the possibilities left. The <a href="#plan-many-records">general proof</a> retains both comparisons through each added recipient. A single common budget of removals is enough.</p>
@@ -545,7 +545,7 @@ article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}t
 <p><strong>Two recipients</strong> · <a href="#file-joint-py">Program</a> · <a href="#file-joint-json">Record</a></p>
 <p>Cross the local histories independently for <em>k</em> from 0 through 3 with the same opportunity limits. Compare budgets from zero to twice <em>k</em>, both in total and per site. At <em>k</em> = 3 and <em>p</em> = 1 the 7 and 16 requests give the same distinctions. Check which effective receipt positions can coexist at each table. Group histories so no common legal request separates members of a group. At three cycles with two joint receipts and one count left at each site, <code>joint_twice</code> gives seven mutually conflicting cases and seven groups covering twelve partial answer patterns. A conflict within a group would defeat that assignment of labels.</p>
 <p><strong>Ordinary contacts</strong> · <a href="#plan-literal">Plan</a> · <a href="#file-literal-py">Program</a> · <a href="#file-literal-json">Record</a></p>
-<p>Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with <code>joint.py</code>. At <em>k</em> = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.</p>
+<p>Run the same 263,457 histories with A's opportunities before B's. Reusing altered histories covers 16,798,017 history and omission pairs. Low contacts must agree with local interception. Responses within an activity must agree. Compare the resulting sets of tables, receipt positions and omission answers with <code>joint.py</code>. As a further check, keep every schedule distinct and compare the table, actual per-cycle successes and both lists of omission answers on each individual history. At <em>k</em> = 3 there are 125 tables and 729 combinations across them. Eight further pairs first differ on one through four common actual omissions. In the four pairs with fixed opportunities, one arbitrary position always suffices.</p>
 <p><strong>Simultaneous receipts</strong> · <a href="#plan-pairings">Pairings</a> · <a href="#plan-five">Four and five recipients</a> · <a href="#file-multisets-py">Program</a> · <a href="#file-multisets-json">Record</a></p>
 <p>Compare sums <em>G</em> of pair increases from receipts alone. The 459,459 multisets include empty groups and span lengths 0–6 for two and three recipients and 0–5 for four and five. Fractional addition checks each group's integer encoding and each collision. The sole collision occurs at three recipients and length six. An earlier one would defeat the proposed minimum. The contact program checks this example at three through five recipients and a four-cycle example at six. One opportunity per site per cycle gives equal states within each pair. Offering only site 3 one early activity in the six-recipient example leaves one versus two there despite equal <em>G</em>.</p>
 <p><strong>Steps in the recorder proof</strong> · <a href="#plan-many-records">Argument</a> · <a href="#plan-steps">Plan</a> · <a href="#file-steps-py">Program</a> · <a href="#file-steps-json">Record</a></p>
@@ -743,6 +743,8 @@ article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}t
 <p>30 December 2026 · Following the first arithmetic tests of the <a href="#plan-checks">predictions</a> at 93822c8. These tests are additional. They address the possibility that a correct description of the abstract counts could be misapplied to the contact sequence.</p>
 <p>Keep the same positive family, contact order A before B for the two-recipient check. Expand the literal field test from the hand cases to all the two-site contact lists already checked by arithmetic through length three. At each receipt compare giving a low contact with intercepting the pulse locally. Check every ending by offering a fixed continuation of no receipts and k activities per site. Use the full field as the key for reusing identical calculations. Retain each distinct end table reached, and the actual pulse counts on that continuation. Compare the complete relation of table, receipt support and possible future outcomes after each past omission with the arithmetic construction. Identical histories after an omission need not have separate computations.</p>
 <p>The arithmetic test predicts 125 final states at k=3. For the specific table with two receipts each both together and one successful activity each, it predicts seven promised labels, with twelve partial answer patterns. A missing or extra table, one different labelled response, nonuniform responses during an activity, disagreement between low and intercepted versions, or disagreement in a support or omission result at a common table would refute some part of this translation. Counting possible histories and checking a few examples alone would not exclude these discrepancies. This is an independent translation check of the field, not a new prediction for the size formulas.</p>
+<h3 id="plan-literal-separate-histories-with-different-opportunities">Separate histories with different opportunities</h3>
+<p>After the grouped replay at 972e66f, keep the original test. A permutation of the opportunity schedules might leave the observed sets unchanged. Also check all histories indexed by the actual opportunity schedule and receipt pair before combining them. Compare the full table, actual numbers of successes at each cycle and both lists of future responses after omissions. Use the observed records before constructing the predictions. A single mismatch at a particular schedule would defeat agreement even if the original sets agreed. No new contact or answer rule is introduced.</p>
 </article></details>
 <details><summary>When the table is shown only after the history</summary><article id="plan-late-table"><h2 id="plan-late-table-when-the-table-is-shown-only-after-the-history">When the table is shown only after the history</h2>
 <p>30 December 2026 · Additional hand theory after <a href="#plan-current-table">the table comparison</a> and initial checks. No new experiment yet.</p>
@@ -1965,24 +1967,28 @@ if __name__ == &#x27;__main__&#x27;:
     &quot;0&quot;: {
       &quot;distinct_support_answer_pairs_by_table&quot;: 1,
       &quot;histories&quot;: 1,
+      &quot;matched_by_opportunity_schedule&quot;: 1,
       &quot;paired_histories_including_omissions&quot;: 1,
       &quot;tables&quot;: 1
     },
     &quot;1&quot;: {
       &quot;distinct_support_answer_pairs_by_table&quot;: 9,
       &quot;histories&quot;: 16,
+      &quot;matched_by_opportunity_schedule&quot;: 16,
       &quot;paired_histories_including_omissions&quot;: 64,
       &quot;tables&quot;: 9
     },
     &quot;2&quot;: {
       &quot;distinct_support_answer_pairs_by_table&quot;: 81,
       &quot;histories&quot;: 1296,
+      &quot;matched_by_opportunity_schedule&quot;: 1296,
       &quot;paired_histories_including_omissions&quot;: 20736,
       &quot;tables&quot;: 40
     },
     &quot;3&quot;: {
       &quot;distinct_support_answer_pairs_by_table&quot;: 729,
       &quot;histories&quot;: 262144,
+      &quot;matched_by_opportunity_schedule&quot;: 262144,
       &quot;paired_histories_including_omissions&quot;: 16777216,
       &quot;tables&quot;: 125
     }
@@ -2405,15 +2411,18 @@ def both(k):
     offers = list(product(range(k+1), repeat=2))
     groups = defaultdict(set)
     cases = 0
+    ordered = []
     subsets = [[&#x27;A&#x27;*((a&gt;&gt;i)&amp;1) + &#x27;B&#x27;*((b&gt;&gt;i)&amp;1) for i in range(k)]
                for a,b in pairs]
     for activity in product(offers, repeat=k):
         states = []
         for word in subsets:
             state = prepare(2)
+            replies = []
             for arc, offer in zip(word, activity, strict=True):
-                state = cycle(state, arc, offer)[0]
-            states.append((compact(state), reveal(state, k)))
+                state, responses = cycle(state, arc, offer)
+                replies.append(tuple(map(sum, responses)))
+            states.append((compact(state), reveal(state, k), tuple(replies)))
         cases += len(states)
         for a,b in pairs:
             index = (a &lt;&lt; k)+b
@@ -2423,15 +2432,29 @@ def both(k):
             # cannot change its replies. Check on every paired support.
             assert states[index][1] == (states[a &lt;&lt; k][1][0], states[b][1][1])
             groups[states[index][0]].add((a, b, left, right))
+            ordered.append((activity, a, b, states[index][0], states[index][2], left, right))
     # Obtain the predictions only after all ordinary contact histories ran.
     import joint
     reference, predicted = joint.groups(k)
     table = {key: {(x.receipts, y.receipts, x.answers, y.answers) for x,y in records}
              for key,records in reference.items()}
     assert predicted == cases and groups == table
+    # A set indexed by terminal state alone could hide a permutation of
+    # schedules. Also compare each observed history on its actual schedule.
+    @lru_cache(None)
+    def arithmetic(mask, opportunities):
+        return joint.replay(k, mask, opportunities)
+
+    assert len(ordered) == cases
+    for activity, a, b, observed, pulses, left, right in ordered:
+        ra = arithmetic(a, tuple(i for i, j in activity))
+        rb = arithmetic(b, tuple(j for i, j in activity))
+        assert joint.full_table(k, ra, rb) == observed
+        assert pulses == tuple(zip(ra[1], rb[1], strict=True))
+        assert left == ra[0].answers and right == rb[0].answers
     if k == 3:
         assert len(groups) == 125
-    return dict(histories=cases, tables=len(groups),
+    return dict(histories=cases, matched_by_opportunity_schedule=len(ordered), tables=len(groups),
                 paired_histories_including_omissions=cases*len(pairs),
                 distinct_support_answer_pairs_by_table=sum(map(len, groups.values())))
 
@@ -4197,13 +4220,13 @@ if __name__ == &#x27;__main__&#x27;:
               common_table_tests=[separate(m, p, fixed)
                                   for m, p, fixed in product((2, 3), (1, 2), (True, False))]))
 </pre></details>
-<details id="file-SHA256SUMS"><summary>SHA256SUMS</summary><pre>c830cfc34878adfb87dc8c4e5a1dbdded9e06b0ac4d8be368f480788f8013d13  README.md
+<details id="file-SHA256SUMS"><summary>SHA256SUMS</summary><pre>3909ae37839f9e9914ad541dc92524ec539613072e5f78386d8f82b0d6f2e1e1  README.md
 55709f4a84b5305b98ca4cc3a7f28d37424c461d72bbf4e7bfaa2acf21974d4c  evidence/bench.py
 4c9d3f4a820e2920faa4c6844801444b610be995d02dfc2907a813b0866204ee  evidence/field.py
 7931d05c29322bd92b4639b59cd249d6b303c1c252cf6f9e7fb34e1a73e9ca5b  evidence/joint.json
 e0197cd63c291631514ae9f4ad5c8f16fa9136fc7fe8c70b093e7199a34463c5  evidence/joint.py
-45f989e71adf6dff1f7fdb9401b1984a4e2a2e1d3eb7c380161de1046d511429  evidence/literal.json
-c520f90831bc511443105f7882ef2147f147f0b5d2403901211749cfab8aa5b8  evidence/literal.py
+e6740366041f4916769c8b47a0befa3033931cb994a33f4ac3769e859057c83c  evidence/literal.json
+e1c4b1dd9c53d3b38b785bc6157aa3f611d6c918f750e9ea836c6d27ad64647c  evidence/literal.py
 f45723901490a2762bb887c742551f2115d39b3499689b559edeca8a12264aa2  evidence/multisets.json
 b53100b6bc617cfb664bae74f614260afb9544018ed62c19d3ace396e7963e3c  evidence/multisets.py
 032875a8eb39880b4299b7d7f8588d7fb974ea35a464f5e3a59b24f521e21061  evidence/single.json

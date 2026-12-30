@@ -74,6 +74,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A continuing response can cease to require one earlier arrival](#distinguish-reliance)
 - [A returning response can hide lost influence, and a continuing response can outlast its cause](#distinct-return)
 - [Which parts of Ada change when she responds?](#one-network)
+- [What has to be kept to trace a past effect?](#examiner-access)
 
 ## level
 
@@ -1054,5 +1055,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The response and intervention checks are unchanged. No new level of interpretation, machinery for asking questions, or rule revision was demonstrated. The outside observer can keep a separate record.
 
 Review if these change — [returning-use](studies.md#returning-use). [Inside-one-Ada.html](../reports/returning-use/Inside-one-Ada.html) · [inside_one_ada.py](../tools/inside_one_ada.py) · [activity.py](../experiments/returning-use/evidence/activity.py) · [four-adas](../experiments/four-adas/README.md)
+
+## examiner-access
+
+**What has to be kept to trace a past effect?** · qualified
+
+**Earlier** — A remaining count at each recipient suffices to describe ordinary complete activities. It might have seemed that inspecting the complete present connections should at least let us trace which of the earlier deliveries made a difference.
+
+**Current reading** — Keeping enough to respond again need not keep enough to reconstruct the effect of an earlier omission. At the same final table and pulse set, withholding the very same earlier receipt can change the remaining count in only one history. State how and when the recorder can see the field, which positions an investigator may name and whether the final count is available.
+
+**Why** — Ordinary connections combine gains across cycles. Moving a receipt from before an opportunity to after it can preserve every intact final strength, yet change whether the opportunity still succeeds on an altered copy. A shared record with access only to the final table can need as many alternatives in growth order as one with no table.
+
+**Keep** — The proof for all ordinary continuations of identical full states and the earlier count result for complete cycles stand. The investigator supplies the record, intervention and labels. Whether an actual transmission can be used while preserving subsequent responses is separate.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [four-adas](studies.md#four-adas), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [past-omission](README.md#past-omission), [priority](changes.md#priority), [receipt-history](studies.md#receipt-history), [roles](clarifications.md#roles), [shutter](README.md#shutter), [signal-preservation](README.md#signal-preservation), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [receipt-history](../reports/receipt-history/README.md) · [what-a-history-recorder-needs.md](../papers/what-a-history-recorder-needs.md) · [literal.json](../experiments/receipt-history/evidence/literal.json) · [scope.md](../agenda/reading-a-use/scope.md) · [ada-parts](../reports/ada-parts/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

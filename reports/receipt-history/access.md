@@ -8,7 +8,7 @@ One could object that an investigator might find a clever way of storing the two
 
 ## What has to be remembered while the process runs?
 
-Suppose the investigator sees which signals arrived and when there was an opportunity to respond. Actual responses and the current strengths are hidden until the end. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.
+Suppose the investigator sees which signals arrived and when there was an opportunity to respond. The investigator never gets a log of the responses. In the middle row of the table, only the final strengths and last pulses are supplied at the end. In the first row the field is available at each cycle boundary. The investigator has to be ready for any request after k cycles that withholds up to p actual deliveries. The investigator knows the cycle number. Fix the number m of recipients and the positive limit p.
 
 | Access to the table | Growth of the number of internal alternatives required of the recorder |
 | --- | --- |
@@ -16,7 +16,7 @@ Suppose the investigator sees which signals arrived and when there was an opport
 | Only when the question is asked | Proportional in order to k raised to m(p+1) |
 | Never | Proportional in order to k raised to m(p+1) |
 
-This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. The corresponding number of **binary digits** grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.
+This describes how the required number of alternatives grows as k increases. It leaves out constant factors, the temporary work of calculating an update, and any cost of maintaining the table itself. If a separate log of successes were supplied at the end, an investigator who knew that every delivery arrived could reconstruct every earlier count by subtracting the cumulative successes from the number of cycles. The lower bound on that family would then fail. The corresponding number of **binary digits** grows only as a multiple of the logarithm of k. At two recipients and one removal, the first count of alternatives grows roughly as the square of k. The other two grow as its fourth power.
 
 ## Why a clever combined record still has a limit
 

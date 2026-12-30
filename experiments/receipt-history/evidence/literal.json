@@ -321,24 +321,28 @@
     "0": {
       "distinct_support_answer_pairs_by_table": 1,
       "histories": 1,
+      "matched_by_opportunity_schedule": 1,
       "paired_histories_including_omissions": 1,
       "tables": 1
     },
     "1": {
       "distinct_support_answer_pairs_by_table": 9,
       "histories": 16,
+      "matched_by_opportunity_schedule": 16,
       "paired_histories_including_omissions": 64,
       "tables": 9
     },
     "2": {
       "distinct_support_answer_pairs_by_table": 81,
       "histories": 1296,
+      "matched_by_opportunity_schedule": 1296,
       "paired_histories_including_omissions": 20736,
       "tables": 40
     },
     "3": {
       "distinct_support_answer_pairs_by_table": 729,
       "histories": 262144,
+      "matched_by_opportunity_schedule": 262144,
       "paired_histories_including_omissions": 16777216,
       "tables": 125
     }

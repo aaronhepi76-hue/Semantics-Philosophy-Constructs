@@ -1,0 +1,59 @@
+{
+  "id": "past-examined",
+  "parents": [
+    "after-one-network"
+  ],
+  "action": "advance",
+  "note": "An investigator who might later remove a delivery needs a different record from the one the ordinary field uses. A named signal and an actual arrival at a second site can also differ. Preserve the follow-up on intervals.",
+  "focus": "signal-preservation",
+  "returns": [],
+  "updates": {
+    "past-omission": {
+      "state": "done",
+      "last": "The complete final arrangement can agree while a common earlier omission gives different remaining uses. The alternatives needed by a shared recorder depend on the allowed requests and access to the field during updates. All contact histories were also checked against predictions with the opportunity schedule fixed.",
+      "next": "See receipt-history for actual versus arbitrary requests, terminal access and loss of joint receipt information. Keep the existence of a historical answer separate from its availability to another process."
+    },
+    "signal-preservation": {
+      "title": "Can one site affect another while preserving every later ordinary response?",
+      "why": "An outside recorder can inspect a pulse. The more interesting question is whether that pulse reaches another part of the field and can have an effect there. Exact strengths and all later pulse activity are distinct demands.",
+      "state": "active",
+      "last": "A family defeats unchanged strengths. A four-position construction with a uniform total gain has survived a first argument review. A single cut changes a response but need not produce an opposite valid sequence. No new trial is recorded.",
+      "next": "Work out what the second site and a third can do before the forced replacement. Separate removing an actual arrival from substituting an entire series. Record decisive contrasts and audit the derivations before replay.",
+      "test": "One legal initial state with ambiguous readings or without a causal A arrival defeats the corresponding guarantee. A later different ordinary pulse after common forced resumption defeats preservation.",
+      "depends": [
+        "receipt-history",
+        "two-uses",
+        "representation",
+        "automatic",
+        "logic"
+      ],
+      "refs": [
+        "agenda/reading-a-use/question.md",
+        "agenda/reading-a-use/scope.md",
+        "agenda/reading-a-use/no-change.md",
+        "agenda/reading-a-use/transfer.md",
+        "agenda/reading-a-use/refute.md",
+        "agenda/reading-a-use/limits.md"
+      ]
+    },
+    "interval-influence": {
+      "title": "Can the placement of the same intervals change a continuing influence even when the intact arrangements meet again?",
+      "why": "A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.",
+      "state": "deferred",
+      "last": "The question and the stronger interval comparison have been reviewed. A proportional reduction is a supplied rule. The earlier general gap study stands.",
+      "next": "Resume after settling the causal use of the signal. Derive the recurrence, equal-state conditions and strict comparisons before testing any schedules.",
+      "test": "A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.",
+      "depends": [
+        "returning-use",
+        "gaps",
+        "automatic",
+        "logic"
+      ],
+      "refs": [
+        "agenda/return-after-time/question.md",
+        "agenda/return-after-time/scope.md"
+      ]
+    }
+  },
+  "told": []
+}

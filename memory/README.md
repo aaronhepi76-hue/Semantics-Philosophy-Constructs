@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-one-network](checkpoints/after-one-network.json)
+Latest recorded in this copy · [after-past](checkpoints/after-past.json)
 
-## past-omission
+## signal-preservation
 
-**How much must the examiner keep to trace a later response to an earlier delivery?** · active
+**Can one site affect another while preserving every later ordinary response?** · active
 
-The complete field can become identical after different histories with different answers to a question about changing the past. Answering such questions may be much more demanding than carrying out the ordinary activity.
+An outside recorder can inspect a pulse. The more interesting question is whether that pulse reaches another part of the field and can have an effect there. Exact strengths and all later pulse activity are distinct demands.
 
-**Last decision** — A diagram of one ordinary history makes the distinction between the field and the separate recorder explicit.
+**Last decision** — An ability ascribed by an examiner still has to reach a separate site before we can speak of transmission.
 
-**Last checked** — The short checks of omitted receipts and the one-site recorder bound have been reviewed. The original repeating experiment was replayed unchanged.
+**Last checked** — The exact history replays agree, including the individual opportunity schedules. The new signal construction has a four-position hand proof, a one-position obstruction and a required forced restart.
 
-**Next** — Check the several-recipient width with only terminal access to the table, integrate the omitted receipt findings and then resume the effect of waiting.
+**Next** — Test the limits of direct signal transfer in the argument, distinguish a full substitution from withholding just one actual pulse, then commit the comparison plan and obtain an independent review before new trials. Resume interval placement after that result.
 
-**What would change this** — An answer missed by equal summaries, an infeasible common table, an unaccounted conditional label or a shorter ambiguity would defeat the corresponding claim.
+**What would change this** — One legal initial state with ambiguous readings or without a causal A arrival defeats the corresponding guarantee. A later different ordinary pulse after common forced resumption defeats preservation.
 
-Review if these change — [two-uses](studies.md#two-uses), [returning-use](studies.md#returning-use). [question.md](../agenda/receipt-history/question.md) · [checks.md](../agenda/receipt-history/checks.md) · [different-grants.md](../agenda/receipt-history/different-grants.md) · [literal.md](../agenda/receipt-history/literal.md)
+Review if these change — [receipt-history](studies.md#receipt-history), [two-uses](studies.md#two-uses), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-use/question.md) · [scope.md](../agenda/reading-a-use/scope.md) · [no-change.md](../agenda/reading-a-use/no-change.md) · [transfer.md](../agenda/reading-a-use/transfer.md) · [refute.md](../agenda/reading-a-use/refute.md) · [limits.md](../agenda/reading-a-use/limits.md)
 
 ## Before continuing
 
@@ -40,6 +40,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
+| [interval-influence](README.md#interval-influence) | deferred | Resume after settling the causal use of the signal. Derive the recurrence, equal-state conditions and strict comparisons before testing any schedules. |
 
 ## Return history
 
@@ -269,6 +270,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-one-network](checkpoints/check-one-network.json) → [past-omission](README.md#past-omission). Replayed all 35 contacts from zero in one ordinary network and checked the six responses against the original study. The new diagram changes no trial.
 - [one-network-told](checkpoints/one-network-told.json) → [past-omission](README.md#past-omission). Explained the four sites, the two separate moments of response and increase, and the difference from the groups in Colab.
 - [after-one-network](checkpoints/after-one-network.json) → [past-omission](README.md#past-omission). A diagram of one ordinary history makes the distinction between the field and the separate recorder explicit.
+- [past-examined](checkpoints/past-examined.json) → [signal-preservation](README.md#signal-preservation). An investigator who might later remove a delivery needs a different record from the one the ordinary field uses. A named signal and an actual arrival at a second site can also differ. Preserve the follow-up on intervals.
+- [check-past](checkpoints/check-past.json) → [signal-preservation](README.md#signal-preservation). The recorder extends the existing count argument. The added diagrams trace distinct constructions. Index changes do not change the claims or waiting conditions for the other investigations.
+- [past-explained](checkpoints/past-explained.json) → [signal-preservation](README.md#signal-preservation). Explained why exactly equal intact strengths permit different dependence on a middle signal, and why access to the whole response log must be excluded from the terminal grant.
+- [after-past](checkpoints/after-past.json) → [signal-preservation](README.md#signal-preservation). An ability ascribed by an examiner still has to reach a separate site before we can speak of transmission.
 
 ## survey
 
@@ -413,6 +418,20 @@ The new survey concerns repeated groups, variation at birth and changes during a
 **What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
 
 Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
+
+## interval-influence
+
+**Can the placement of the same intervals change a continuing influence even when the intact arrangements meet again?** · deferred
+
+A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.
+
+**Last checked** — The question and the stronger interval comparison have been reviewed. A proportional reduction is a supplied rule. The earlier general gap study stands.
+
+**Next** — Resume after settling the causal use of the signal. Derive the recurrence, equal-state conditions and strict comparisons before testing any schedules.
+
+**What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
+
+Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md)
 
 ## publish
 
@@ -701,5 +720,11 @@ Review if these change — [gaps](studies.md#gaps), [memory-of-contacts](studies
 **Completed** · Can the same earlier signal lose and regain influence during identical repetitions?. Checked three constructions, the single-response obstruction and the cost of common changes. Distinguished an indication of joint receipt from what its effects contribute under two continuations.
 
 Review if these change — [two-uses](studies.md#two-uses), [automatic-suppression](studies.md#automatic-suppression), [memory-of-contacts](studies.md#memory-of-contacts), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/returning-use/question.md) · [limits.md](../agenda/returning-use/limits.md) · [question.md](../agenda/receipt-history/question.md)
+
+## past-omission
+
+**Completed** · How much must the examiner keep to trace a later response to an earlier delivery?. The complete final arrangement can agree while a common earlier omission gives different remaining uses. The alternatives needed by a shared recorder depend on the allowed requests and access to the field during updates. All contact histories were also checked against predictions with the opportunity schedule fixed.
+
+Review if these change — [two-uses](studies.md#two-uses), [returning-use](studies.md#returning-use). [question.md](../agenda/receipt-history/question.md) · [checks.md](../agenda/receipt-history/checks.md) · [different-grants.md](../agenda/receipt-history/different-grants.md) · [literal.md](../agenda/receipt-history/literal.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

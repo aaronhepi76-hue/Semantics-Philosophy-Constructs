@@ -79,15 +79,18 @@ def both(k):
     offers = list(product(range(k+1), repeat=2))
     groups = defaultdict(set)
     cases = 0
+    ordered = []
     subsets = [['A'*((a>>i)&1) + 'B'*((b>>i)&1) for i in range(k)]
                for a,b in pairs]
     for activity in product(offers, repeat=k):
         states = []
         for word in subsets:
             state = prepare(2)
+            replies = []
             for arc, offer in zip(word, activity, strict=True):
-                state = cycle(state, arc, offer)[0]
-            states.append((compact(state), reveal(state, k)))
+                state, responses = cycle(state, arc, offer)
+                replies.append(tuple(map(sum, responses)))
+            states.append((compact(state), reveal(state, k), tuple(replies)))
         cases += len(states)
         for a,b in pairs:
             index = (a << k)+b
@@ -97,15 +100,29 @@ def both(k):
             # cannot change its replies. Check on every paired support.
             assert states[index][1] == (states[a << k][1][0], states[b][1][1])
             groups[states[index][0]].add((a, b, left, right))
+            ordered.append((activity, a, b, states[index][0], states[index][2], left, right))
     # Obtain the predictions only after all ordinary contact histories ran.
     import joint
     reference, predicted = joint.groups(k)
     table = {key: {(x.receipts, y.receipts, x.answers, y.answers) for x,y in records}
              for key,records in reference.items()}
     assert predicted == cases and groups == table
+    # A set indexed by terminal state alone could hide a permutation of
+    # schedules. Also compare each observed history on its actual schedule.
+    @lru_cache(None)
+    def arithmetic(mask, opportunities):
+        return joint.replay(k, mask, opportunities)
+
+    assert len(ordered) == cases
+    for activity, a, b, observed, pulses, left, right in ordered:
+        ra = arithmetic(a, tuple(i for i, j in activity))
+        rb = arithmetic(b, tuple(j for i, j in activity))
+        assert joint.full_table(k, ra, rb) == observed
+        assert pulses == tuple(zip(ra[1], rb[1], strict=True))
+        assert left == ra[0].answers and right == rb[0].answers
     if k == 3:
         assert len(groups) == 125
-    return dict(histories=cases, tables=len(groups),
+    return dict(histories=cases, matched_by_opportunity_schedule=len(ordered), tables=len(groups),
                 paired_histories_including_omissions=cases*len(pairs),
                 distinct_support_answer_pairs_by_table=sum(map(len, groups.values())))
 
