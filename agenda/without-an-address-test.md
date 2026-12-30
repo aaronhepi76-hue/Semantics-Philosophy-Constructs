@@ -69,3 +69,5 @@ All initial predictions about the listed feasible cases stand. The new checks co
 * Within the prepared enumeration, inspect a still simpler consequence. Two receipts in CD alone, 00 or 11 or 01, should leave both assignments of receipt origins possible at every common stage. G should respectively allow only 1, only 0 or both. These cases concern an interface carrying even the full possibilities for origins, with the bits withheld.
 
 These checks record the boundary of the claims. Timing, computed places and actual use must be inspected separately.
+
+On the final review the derivations survived. In the implementation recompute the implications of shortening the lists. Merely clipping old answers would leave AB at 6 after the later list BC at 8 is cut back to B. Include a common activation with a second live comparison. Tick 23 after 13,14,17,19,20 adds F alone. Disturbing the use of C must spare F. No settled use can distinguish retaining p instead of a on all ordinary releases since those agree wherever a release occurs.

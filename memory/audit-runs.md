@@ -207,3 +207,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Proposed anonymous reports](../agenda/without-an-address-test.md) at 2d0e0be. One 1.1a comparison. A sole address might never be attainable. Recalculation at settlement survives a test only at activation. Equal timed streams of settled addresses are required for the stronger claim about the lost use.
 
 [Revised anonymous reports](../agenda/without-an-address-test.md) at 89d6bbc. One 1.1a comparison. The physical cut depends on the last processed tick. A raw endpoint and an earlier calculated place must be separated. The restricted timed histories agree.
+
+[Scoped expiry and transfer checks](../agenda/without-an-address-test.md) at 022bfe8. One 1.1a comparison. No material change to the explanation. Recompute after the cut and include another active comparison in the timing control.
