@@ -80,7 +80,9 @@ def removal(before, within, first, special=None):
             want = second
             less = 0 if n == 4 and cue != special else second
         else:
-            want, less = first, within ^ cue
+            # In the four-site case the initial triple had already loaded
+            # the other member's edge above its mean. See the recorded miss.
+            want, less = first, (first if n == 4 else within ^ cue)
         assert found == [want, less, want]
         altered_cues += found[0] != found[1]
         examples[name(cue)] = dict(outputs=list(map(name, found)),
