@@ -3270,5 +3270,56 @@
       "reports/field-of-view/Which-way.html",
       "reports/field-of-view/Which-way.txt"
     ]
+  },
+  "joint-releases": {
+    "title": "Which movements can a receiver release together?",
+    "aliases": [
+      "joint paths",
+      "later lights visible only from outside",
+      "visible-source table",
+      "six extra binary places",
+      "all possible pairs",
+      "joint release"
+    ],
+    "comparison": "The field-of-view branches consumed individual possibilities. Grant those possibilities for every visible source. Bound what further record is necessary for arbitrary simultaneous releases, and exchange that record alone.",
+    "depends": [
+      "field-of-view",
+      "open-camera"
+    ],
+    "refs": [
+      "experiments/joint-releases/README.md",
+      "papers/when-all-the-single-answers-agree.md",
+      "tools/check_together.py",
+      "experiments/joint-releases/evidence/all_small.json",
+      "experiments/joint-releases/evidence/all_small.py",
+      "experiments/joint-releases/evidence/alternate.json",
+      "experiments/joint-releases/evidence/alternate.py",
+      "experiments/joint-releases/evidence/families.json",
+      "experiments/joint-releases/evidence/families.py",
+      "agenda/visible-catalogues/extension.md",
+      "experiments/joint-releases/evidence/class_controls.json",
+      "experiments/joint-releases/evidence/class_controls.py",
+      "experiments/joint-releases/evidence/classes.py",
+      "experiments/joint-releases/evidence/direct.py",
+      "experiments/joint-releases/evidence/geometry.json",
+      "experiments/joint-releases/evidence/geometry.py",
+      "experiments/joint-releases/evidence/local.json",
+      "experiments/joint-releases/evidence/local.py",
+      "experiments/joint-releases/evidence/physical.json",
+      "experiments/joint-releases/evidence/physical.py",
+      "experiments/joint-releases/evidence/reader.json",
+      "experiments/joint-releases/evidence/reader.py",
+      "experiments/joint-releases/evidence/receiver.py",
+      "experiments/joint-releases/evidence/store.py",
+      "experiments/joint-releases/evidence/uses.py",
+      "agenda/visible-catalogues/bounds.md",
+      "agenda/visible-catalogues/checks.md",
+      "agenda/visible-catalogues/design.md",
+      "agenda/visible-catalogues/tests.md",
+      "agenda/visible-catalogues/use.md",
+      "reports/visible-catalogues/README.md",
+      "reports/visible-catalogues/Together.html",
+      "reports/visible-catalogues/Together.txt"
+    ]
   }
 }

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-coverage](checkpoints/after-coverage.json)
+Latest recorded in this copy · [after-grouping](checkpoints/after-grouping.json)
 
-## visible-catalogues
+## interval-influence
 
-**What if every earlier source gives the same list?** · active
+**Can the placement of the same intervals change a continuing influence even when the intact arrangements meet again?** · active
 
-A later light supplied entirely from outside can alter combinations while all recorded visible-source pairs agree. The present branches consume only individual possibilities.
+A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.
 
-**Last decision** — Resolve the omission discovered in reviewing visible-source lists before returning to the held question about intervals.
+**Last decision** — The grouping comparison is complete. Resume the earlier proposed interval investigation using the stricter controls.
 
-**Last checked** — Exact size, shape and distance arguments, a separate path checker, the controlled uses and the updated reader passed. The catalogue question was reviewed. The waiting argument is proposed only.
+**Last checked** — Coverage, order and size claims, the record exchange, inert case, all short-strip families and selector changes passed. Timing comparisons are underway on the earlier four-site machine.
 
-**Next** — Work from the field-of-view catalogue question. Distinguish possible routes from compatible groupings, try an exact storage bound and test a genuine joint operation. Preserve the stricter timing proposal and the open biological interpretation.
+**Next** — Recheck the four-boundary example, any common ordinary continuation and the rational rate limit independently. Keep these comparisons separate from the order information needed for the next stage on visual movement.
 
-**What would change this** — Any hidden difference in the input lists, payloads or law would invalidate the proposed separation. A smaller exact outer record defeats a claimed lower bound.
+**What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
 
-Review if these change — [field-of-view](studies.md#field-of-view), [open-camera](studies.md#open-camera), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [catalogue-question.md](../agenda/field-of-view/catalogue-question.md) · [how-much-of-the-picture.md](../papers/how-much-of-the-picture.md) · [field-of-view](../reports/field-of-view/README.md) · [uses.py](../experiments/field-of-view/evidence/uses.py)
+Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md) · [strict.md](../agenda/return-after-time/strict.md) · [minimum.md](../agenda/return-after-time/minimum.md) · [robust.md](../agenda/return-after-time/robust.md) · [tests.md](../agenda/return-after-time/tests.md)
 
 ## Before continuing
 
@@ -40,7 +40,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
-| [interval-influence](README.md#interval-influence) | deferred | After resolving the visible-source obstruction, audit the recurrence, minimum and strict controls before executing any timing trials. |
 
 ## Return history
 
@@ -294,6 +293,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [coverage-checked](checkpoints/coverage-checked.json) → [visible-catalogues](README.md#visible-catalogues). The open-camera movement result is conditional on the law. The earlier reports and their held operations survive navigation updates. The link between contacts and a new operation needs its own comparison.
 - [coverage-explained](checkpoints/coverage-explained.json) → [visible-catalogues](README.md#visible-catalogues). Reported the difference between the two small pictures, the camera-shape exception, the limit of the two uses, the browser and delivery controls, and why a whole earlier-source list can mislead.
 - [after-coverage](checkpoints/after-coverage.json) → [visible-catalogues](README.md#visible-catalogues). Resolve the omission discovered in reviewing visible-source lists before returning to the held question about intervals.
+- [joint-compared](checkpoints/joint-compared.json) → [interval-influence](README.md#interval-influence). The joint release comparison goes beyond the earlier separate uses. An exact extra record can matter on one field while varying freely on another. Resume the interval case at its reviewed hand predictions.
+- [joint-checked](checkpoints/joint-checked.json) → [interval-influence](README.md#interval-influence). The visible-route result combines an exact worst-case bound with a separate demonstration of use. The open projection, attachment and timing cases retain their original premises. The camera calculations are independent of the earlier changing field.
+- [joint-explained](checkpoints/joint-explained.json) → [interval-influence](README.md#interval-influence). Explained the three-movement case, the conditional six-place bound and the two devices. Reported all 4,220 representative exchanges and the unused extra record in another picture. Provided the updated reader and report.
+- [after-grouping](checkpoints/after-grouping.json) → [interval-influence](README.md#interval-influence). The grouping comparison is complete. Resume the earlier proposed interval investigation using the stricter controls.
 
 ## survey
 
@@ -438,20 +441,6 @@ The new survey concerns repeated groups, variation at birth and changes during a
 **What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
 
 Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
-
-## interval-influence
-
-**Can the placement of the same intervals change a continuing influence even when the intact arrangements meet again?** · deferred
-
-A result about changing an effect while waiting is weaker when only one selected pulse agrees. Require agreement in the whole original process.
-
-**Last checked** — A new hand argument for three genuine reductions and four boundaries is recorded. The new visible-source problem interrupted the return to this study before its theory review.
-
-**Next** — After resolving the visible-source obstruction, audit the recurrence, minimum and strict controls before executing any timing trials.
-
-**What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
-
-Review if these change — [returning-use](studies.md#returning-use), [gaps](studies.md#gaps), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/return-after-time/question.md) · [scope.md](../agenda/return-after-time/scope.md) · [strict.md](../agenda/return-after-time/strict.md) · [minimum.md](../agenda/return-after-time/minimum.md)
 
 ## publish
 
@@ -776,5 +765,11 @@ Review if these change — [video](studies.md#video), [video-grid](studies.md#vi
 **Completed** · Can a change of coverage alone settle a marked direction?. On the same crop an exchange and rest remain available. One further reading after a common preparation can settle different directions even at arbitrary distances when k<9. Two distinct reads of the shared movement information only need its union.
 
 Review if these change — [open-camera](studies.md#open-camera), [video](studies.md#video), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [width-question.md](../agenda/camera-edges/width-question.md) · [camera-edges](../reports/camera-edges/README.md) · [how-many-readings-can-first-matter.md](../papers/how-many-readings-can-first-matter.md) · [same_film.json](../experiments/open-camera/evidence/same_film.json)
+
+## visible-catalogues
+
+**Completed** · What if every earlier source gives the same list?. The order and storage bounds are proved. At an unchanged list the receiver used the extra information. On another list all 47 words were interchangeable.
+
+Review if these change — [field-of-view](studies.md#field-of-view), [open-camera](studies.md#open-camera), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [visible-catalogues](../reports/visible-catalogues/README.md) · [when-all-the-single-answers-agree.md](../papers/when-all-the-single-answers-agree.md) · [joint-releases](../experiments/joint-releases/README.md) · [extension.md](../agenda/visible-catalogues/extension.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -80,6 +80,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What does one more contact reveal about a retained division?](#movement-and-use)
 - [When does an apparently unchanged light require a change of source?](#when-brightness-persists)
 - [Can one further reading settle an actual direction?](#using-a-direction)
+- [When does the extra record change a joint operation?](#extra-information)
 
 ## level
 
@@ -1144,5 +1145,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — These results use a common bound, positive union, fixed addresses and a supplied calculation. They leave object identity, the acquisition of the law and the earlier four-site arrangement open. The pending interval argument remains a separate matter.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [field-of-view](studies.md#field-of-view), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [visible-catalogues](README.md#visible-catalogues), [where-entered](README.md#where-entered). [field-of-view](../reports/field-of-view/README.md) · [how-much-of-the-picture.md](../papers/how-much-of-the-picture.md) · [uses.json](../experiments/field-of-view/evidence/uses.json) · [distance.json](../experiments/field-of-view/evidence/distance.json) · [catalogue-question.md](../agenda/field-of-view/catalogue-question.md)
+
+## extra-information
+
+**When does the extra record change a joint operation?** · qualified
+
+**Earlier** — Each possible direction had already been used on its own. Having the complete list could appear sufficient to carry several signals at once.
+
+**Current reading** — Grant the list of individually possible routes from visible earlier sources. The worst extra storage for exact group permission is six binary places under the shared nine-movement law. One joint use follows the record where earlier separate uses agree. On a different field all 47 words give exactly one full result.
+
+**Why** — Later lights with no possible measured supplier can constrain which movements may coexist, and their repeated side or corner demands need only be met once. Other required paths can already meet every one of those demands.
+
+**Keep** — The endpoint and visibility results and the two earlier causal uses stand. System-wide emergence, finding the movement law and recognition of a persisting individual were outside these tests. The interval checks on the changing field are separate.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [interval-influence](README.md#interval-influence), [joint-releases](studies.md#joint-releases), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [visible-catalogues](README.md#visible-catalogues), [where-entered](README.md#where-entered). [visible-catalogues](../reports/visible-catalogues/README.md) · [when-all-the-single-answers-agree.md](../papers/when-all-the-single-answers-agree.md) · [joint-releases](../experiments/joint-releases/README.md) · [tests.md](../agenda/return-after-time/tests.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
