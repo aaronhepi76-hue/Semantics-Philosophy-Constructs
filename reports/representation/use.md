@@ -30,7 +30,11 @@ Return to the original installation. Give 78 with values 0 and 1. Both surviving
 
 There is a definite historical fact here. The fit to the voltage designated by a particular circuit affected which use remained possible. Yet an address disagreement in the second block could pass unnoticed. The history of voltage agreement does not by itself assign responsibility for getting the address right, much less for any use wherever the dots move.
 
-Try a third candidate A′. Only during its very first exposure exchange positions 8 and 9. It survives alongside A. With every original installation schedule A′ lives or dies with A. Yet on 78 it passes 0 where A passes 1. Use 78 in place of the very first 45 while the terminals carry different voltages. Now only A survives.
+Try a third candidate A′. Exchange positions 8 and 9 throughout its 64 initial preparation frames. Leave the later example, installation and fresh pictures unchanged. It survives alongside A. With every original installation schedule A′ lives or dies with A. Yet on 78 it passes 0 where A passes 1. Use 78 in place of the very first 45 while the terminals carry different voltages. Now only A of those three candidates survives.
+
+But consider A″, prepared by exchanging 7 and 8 throughout the same 64 frames. It still follows A through **both** installations. They agree on fresh 45, 46, 78 and 79. Yet on fresh 48 or 57 A selects the right terminal and A″ the left. If the first unequal-voltage picture is changed to 48, the relay rejects A″. Including 78 could separate A from A′ and still leave the effect of a diagonal undecided.
+
+One more caution emerged in checking that example. I first extended the agreement on fresh 45 to the third installation as well. It failed. To A″ the two positions 4 and 8 now lie in a single prepared column. Both 2 and 3 fire in response. The load on 23 increases and a subsequent 45 now gives silence. Restoring just that link restores the pulse. The installation has both tested and changed a candidate. [Scope check](../../experiments/representation/evidence/scope.json)
 
 That is why a history of selection can be revealing while leaving two questions apart. Which relation affected what stayed? Which applications of the surviving arrangement did that relation distinguish? A history can decide the first while leaving an application of interest completely untested.
 

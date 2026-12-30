@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from bench import State, all_middle, emit, frame, label
+from bench import State, all_middle, emit, frame, label, value
 from comparison import O, generate, prepared
 from protocol import MASKS, profile
 
@@ -38,6 +38,39 @@ def replay(s, pictures, mode='ordinary'):
         word.append(y.pulses >> O & 1)
         s = y if mode == 'ordinary' else State(y.pulses, cue.loads)
     return bytes(word)
+
+
+def presence(base, first_mask):
+    # A forced picture discards previous pulses, but those pulses are still
+    # part of the field until that frame. Test both sides of the overwrite.
+    all_sites = (1 << len(base.loads)) - 1
+    off = [frame(frame(base, p, law='fixed'), medium=all_sites, law='fixed')
+           for p in range(512)]
+    late = [generate(base, p, 'late') for p in range(512)]
+
+    def counts(states, law):
+        return dict(states=len(set(states)), tables=len({s.loads for s in states}),
+                    forced=len({frame(s, first_mask, law=law) for s in states}))
+
+    stay = counts(off, 'fixed')
+    subtract = counts(late, 'share')
+    assert stay == dict(states=152, tables=1, forced=1)
+    assert subtract == dict(states=44, tables=43, forced=43)
+    signs = defaultdict(int)
+    for s in off:
+        signs[frame(s, medium=all_sites, law='fixed').pulses] += 1
+    assert len(signs) == 4
+    direct = [value(s, O) for s in off[:2]]
+    assert direct == ['0', '1/2']
+    assert late[0].loads == late[7].loads and [late[p].pulses for p in (0, 7)] == [0, 1 << O]
+    contact = [frame(late[p], 1 << O, 1) for p in (0, 7)]
+    assert [s.pulses for s in contact] == [1 << O, (1 << O) + 1]
+    via = [value(frame(s, 1), O) for s in contact]
+    assert via == ['1/12', '-5/6']
+    return dict(first_forced_picture=label(first_mask), all_off=stay,
+                all_off_next_positive_masks=dict(signs),
+                all_off_blank_or_1_drive=direct, late=subtract,
+                late_blank_or_123_drive_after_o_with_1_medium_then_1=via)
 
 
 def measurement(starts, pictures, exact, controls=False):
@@ -74,6 +107,7 @@ def measurement(starts, pictures, exact, controls=False):
         assert generate(base, 3, 'late') == generate(base, 17, 'late')
         assert len(frozen) == 43 and len(late) == 43
         result['words_late_deletion_frozen_no_writes'] = [len(late), len(frozen), 1]
+        result['before_and_after_overwrite'] = presence(base, pictures[0])
     return result
 
 

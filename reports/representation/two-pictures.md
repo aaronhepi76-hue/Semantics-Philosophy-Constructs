@@ -53,7 +53,7 @@ Remove the direct increment of 12 early and both 1 and 2 join the response. The 
 
 Substitute the response to any of the 27 other or identical pictures, keeping the direct trace. The answer follows the substituted response. Exchange just the connections of o left by the response and the answer follows them as well. In each version 8,748 of 19,683 ordered triples change their result. Restoring the original contribution restores the result. These are interventions by an examiner. The original 729 comparisons used no such help.
 
-Exchange sites 5 and 6 only in the 64 early frames. The preferences for 45 and 46 after 12 exchange. The preferences for 78 and 79 stay put. Replace sharing in those frames with equal increments per pair and the discrimination disappears. Take away one of the three helpers and its exposures. The same group responds to the first two dots, yet every two-dot query now passes. The necessary tie has become 4/11 minus 1/3, which is positive. Both the relation and the receiving conditions matter.
+Exchange sites 5 and 6 only in the 64 early frames. The preferences for 45 and 46 after 12 exchange. The preferences for 78 and 79 stay put. Replace sharing in those frames with equal increments per pair and the discrimination disappears. Take away one of the three helpers and its exposures. The same group responds to the first two dots, yet every two-dot query **spanning two columns** now passes. A tie from one dot in the formerly empty column has become 4/11 minus 1/3, which is positive. Put both dots there, for instance 36 after 12, and the drive is −10/33. Both the relation and the receiving conditions matter.
 
 ## The limit of the equality reading
 

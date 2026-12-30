@@ -56,7 +56,24 @@ We then found **one fixed sequence of 330 pictures** that works for every initia
 | Keep the initial state intact but omit the increments of later intermediate responses | 43 |
 | Omit every increment after preparation, including the first picture and response | 1 |
 
-The two rows giving 43 have different explanations. In one the observer has removed a physical difference that could have returned. In the other it is still there but the means by which it could return to o is disabled. The response sequences need not be identical across these two controls. In the last case even the initial record is gone. The field responds at o on each later nonempty mask.
+The two rows giving 43 have different explanations. In one the observer has removed a physical difference that could have returned. In the other it is still there but the means by which it could return to o is disabled. The response sequences need not be identical across these two controls. With every write disabled, the field responds at o on each later nonempty picture.
+
+### What gets lost, and when?
+
+The first account described the last control as having lost the initial record. That went too far. Until another frame arrives there are **two** places to look, the connections and the sites that have just pulsed.
+
+| Control | Different full states after the unknown picture and its response | Different tables | States after forcing the first further picture, 267 |
+| --- | ---: | ---: | ---: |
+| Remove the first direct increment late | 44 | 43 | 43 |
+| Disable all writes after preparation | 152 | 1 | 1 |
+
+Give either a blank or a dot at 1 with writes disabled. Immediately following the first response, an extra intermediate contact at o gives zero versus ½. Across all 512 starts there are four possible sets of sites with positive drive at this point. These give exactly four different possible futures if we can vary all contacts and watch all sites with writes disabled. An all-intermediate contact separates the four. Equal signs of positivity give identical responses on every next contact, after which the states coincide.
+
+With late subtraction, blank and 123 leave identical tables but different previous pulses. Force o high, set 1 intermediate and the rest low. Only after 123 do 1 and o pulse together. Now force 1 alone. The next intermediate drive at o is 1/12 after blank and −5/6 after 123.
+
+Both variations break the picture schedule on purpose. The scheduled next picture forces every site high or low regardless of its previous pulses. Equal tables then give identical states. **The next contact can destroy the distinction the examiner hoped to find.** [Before and after the overwrite](../../experiments/representation/evidence/fixed.json)
+
+### Does the order matter?
 
 There is a further result about order. Use **all 511 nonempty pictures once each**. Order them first by number of dots and then by their binary numbers. The result is 502 words. Three passes in that order still give 502. Rearrange them *only within groups of the same number of dots*. The very same collection gives 506. Thus even the sequence of numbers of lit sites, added to the inventory of every image, is insufficient to predict which differences will become visible at the outlet.
 

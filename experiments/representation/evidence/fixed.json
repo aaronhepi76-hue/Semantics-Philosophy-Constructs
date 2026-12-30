@@ -37,6 +37,33 @@
     "words": 502
   },
   "fixed": {
+    "before_and_after_overwrite": {
+      "all_off": {
+        "forced": 1,
+        "states": 152,
+        "tables": 1
+      },
+      "all_off_blank_or_1_drive": [
+        "0",
+        "1/2"
+      ],
+      "all_off_next_positive_masks": {
+        "0": 1,
+        "1023": 285,
+        "7679": 28,
+        "8191": 198
+      },
+      "first_forced_picture": "267",
+      "late": {
+        "forced": 43,
+        "states": 44,
+        "tables": 43
+      },
+      "late_blank_or_123_drive_after_o_with_1_medium_then_1": [
+        "1/12",
+        "-5/6"
+      ]
+    },
     "distinct_masks": 119,
     "first_prefix_reaching_last_count": 330,
     "length": 330,

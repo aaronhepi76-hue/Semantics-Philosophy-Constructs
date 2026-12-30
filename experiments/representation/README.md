@@ -12,13 +12,14 @@ Use Python 3.11 or later with assertions enabled. Only the standard library is r
 python3 -ISB tools/replay.py representation
 ```
 
-The runner works on a temporary copy and compares the 18 outputs byte for byte. Any listed Python procedure can also be run directly from its evidence directory, for example `python3 -ISB comparison.py`. Each prints its corresponding JSON. [bench.py](evidence/bench.py) contains examiner operations. [field.py](evidence/field.py) is a byte-identical copy of [the earlier field](../sensing-reorganised/evidence/field.py) at acf64ad, SHA-256 `4c9d3f4a820e2920faa4c6844801444b610be995d02dfc2907a813b0866204ee`. The ordinary law is `share`. Other laws are explicit controls. [Checksums](SHA256SUMS)
+The runner works on a temporary copy and compares the 19 outputs byte for byte. Any listed Python procedure can also be run directly from its evidence directory, for example `python3 -ISB comparison.py`. Each prints its corresponding JSON. [bench.py](evidence/bench.py) contains examiner operations. [field.py](evidence/field.py) is a byte-identical copy of [the earlier field](../sensing-reorganised/evidence/field.py) at acf64ad, SHA-256 `4c9d3f4a820e2920faa4c6844801444b610be995d02dfc2907a813b0866204ee`. The ordinary law is `share`. Other laws are explicit controls. [Checksums](SHA256SUMS)
 
 ## Plans before trials
 
 1. [Question audit and revision](../../agenda/representation/questions.md) at b828e08 and b36243d. The [theory](../../agenda/representation/theory.md), [access](../../agenda/representation/access.md), [pictures](../../agenda/representation/images.md), [change](../../agenda/representation/growth.md) and [use](../../agenda/representation/use.md) were set out at 8aee811. [Review repairs](../../agenda/representation/repairs.md) at fb490b6 precede the first run at a9b6f89.
 2. [The further question](../../agenda/representation/further-question.md), [two-picture predictions](../../agenda/representation/comparison.md) at 4501277 and their correction at 3867731 precede b394b6c. The [second reading](../../agenda/representation/profiles.md) at 8530f23 was informed by the counts already seen.
 3. [The return question](../../agenda/representation/return-question.md) and [single-outlet predictions](../../agenda/representation/return.md) at c70e959, amended at 3424ec3, precede c81fb59. [Fixed-contact test](../../agenda/representation/fixed.md) at b9e0ced, amended at a185417. The selected lists were frozen at c8339cd and 164dda8 before their independent replays.
+4. [Overwrite correction](../../agenda/representation/fixed.md) at 02f7568 and [scope checks](../../agenda/representation/scope.md) at 537f31d follow the first account at 571a909. The overwrite check extends the fixed record. It uses the same picture schedules.
 
 ## What each comparison can defeat
 
@@ -34,6 +35,7 @@ The runner works on a temporary copy and compares the 18 outputs byte for byte. 
 | One outlet with picture contacts only | [Procedure](evidence/returns.py) · [Record](evidence/returns.json) | [Event reconstruction](evidence/return_reference.py) · [Results](evidence/return_reference.json) |
 | Identification of one unknown changing copy | [Examiner's construction](evidence/protocol.py) · [Tree](evidence/protocol.json) | [Replay](evidence/identity_reference.py) · [Results](evidence/identity_reference.json) |
 | No adaptive choice of later pictures | [Earlier attempts](evidence/fixed_search.py) · [Failures](evidence/fixed_search.json) · [Masks](evidence/sequence.json) · [Replay](evidence/fixed.py) · [Record](evidence/fixed.json) | [Separate replay](evidence/fixed_reference.py) · [Results](evidence/fixed_reference.json) |
+| Probe including the receiving site, common extra contacts, size rival and a further installation | [Procedure](evidence/scope.py) · [Record](evidence/scope.json) | [Drives](../../reports/representation/change.md) · [Use](../../reports/representation/use.md) |
 
 The independent calculations use different routes through the same specified mathematics. They cover the comparisons named here. The fixed replay reuses preparation and presentation from the independent tree replay. The single-outlet procedure reuses the original field. A fresh reconstruction is not claimed for every control.
 

@@ -392,3 +392,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Fixed-contact control · b9e0ced | Caught | X separates AB from CD. Y distinguishes A,B but merges C,D and Z the converse. Adaptive identification works and every fixed order fails. |
 | Fixed-contact control · b9e0ced | Missed | Treating 2 and 5 identically on every mask leaves 12 and 15 indistinguishable. |
 | Fixed-contact control · b9e0ced | Missed | Late deletion of the first direct increment merges 12 and 15 before the fixed sequence even with later writes enabled. |
+| Representation · 571a909 | Caught | Infinitely many raw states and as many future classes. All-high then all-low returns only the latter to its initial state. Cardinality alone gives no unique realisation. |
+| Representation · 571a909 | Caught | Late subtraction after blank or 123. Force o with 1 intermediate, then 1 alone. The next o drives are 1/12 and −5/6. |
+| Representation · 571a909 | Missed | Allowing 1 in the cue lowers five to three. 1,7,8 separates only after balance. |
+| Representation · 571a909 | Missed | The 6t > 9s + 4b size counter survives changing the initial count. Replacing the second xc by xg gives 0000 instead of 1100. |
+| Representation · 571a909 | Missed | With two helpers 12 then 36 yields −10/33. The all-pulse claim requires later dots in different columns. |
+| Representation · 571a909 | Missed | The 78 permutation survives either installation and disagrees on 48 and 57. |
