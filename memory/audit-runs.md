@@ -379,3 +379,6 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 
 [What one more square can do](../agenda/video/square-review.md) at 37ab9d0. One 1.1a comparison. Coverage across the image excludes the down-left route. Under these fixed last two views there is a reflection pairing the alternatives. The row-deletion rule can fail even when the relation still suffices. Vary the common images to test the stronger claim. Use whole sites after rotation and separate time 3 from time 4.
 
+
+[Video survey](../experiments/video-grid/README.md) at b9ed883. One 1.1a comparison. An interruption after a commit and before its live summary left the separate reader behind. Check direction names, event descriptions, masks and partial counts as well as the returned examples. Specify the membership comparison and the necessary landing-site bounds.
+

@@ -517,3 +517,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Fourth sample · 37ab9d0 | Missed | q+2L=q+2R. At q+3v the nine velocities give distinct sites. After a quarter turn the column alone misses the left-right separation. |
 | Fourth sample · 37ab9d0 | Missed | A single sign along q−p handles the named movies through every square symmetry. Reverse for dark. |
 
+| Video survey · b9ed883 | Caught | M=005f, X=002b, motions 3 and 5. 008c satisfies the candidate bounds and fails coverage for both 002b and 008b. |
+| Video survey · b9ed883 | Missed | Single partial snapshot with Y=1208f and a joint-only count of −1 passed. |
+| Video survey · b9ed883 | Missed | Membership digest has repeated classes and a count of legal prefixes. No singleton identities. |
+
