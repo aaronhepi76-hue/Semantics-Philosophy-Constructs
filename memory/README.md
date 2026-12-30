@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-four](checkpoints/after-four.json)
+Latest recorded in this copy · [after-one-delivery](checkpoints/after-one-delivery.json)
 
 ## relative-contact
 
@@ -10,11 +10,11 @@ Latest recorded in this copy · [after-four](checkpoints/after-four.json)
 
 Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
 
-**Last decision** — The fixed comparison and two local panels in When the copies agree are complete. Four-return-watch is waiting for a new external return. The order question is still a proposal. All the new groups were given simultaneous contacts.
+**Last decision** — The first return and the single-pulse study are complete. The order proposal is still a proposal. A later return can be compared with the last private pin.
 
-**Last checked** — The two-recipient trials could lose a message's correspondence before its value changed. In the new ring, copies agreeing again need not have erased a change. Compare alternative histories and check every remaining setting. The new larger survey has a separate reader.
+**Last checked** — A changed act can leave every other recipient and the transmitted settings unchanged. In another history the same substitution reached a third member and changed inheritance. The ring supplied a common clock.
 
-**Next** — If a new run folder arrives, use four-return-watch. For the order proposal, audit the question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Identify what can cross, what persists, what might arrive later and whether a message can be attached to the wrong contact with the same value. Derive a separating case and a sufficient construction before any new trial.
+**Next** — For further saved results use four-return-watch. For the order proposal audit the question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Separate a difference in a local act from the difference actually delivered. Establish a separating case and a sufficient construction before any new trial.
 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
@@ -38,7 +38,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
-| [four-return-watch](README.md#four-return-watch) | waiting | On receipt, pin Ada-live.json or Ada-return.json from the new folder. Verify it with read_return.py using the matching edition. Record the head and interval privately. Verify continuity before subtracting older counts, replay selected examples and distinguish ancestral from current settings. Never write into the run or pool cumulative totals. |
+| [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
 
 ## Return history
 
@@ -225,6 +225,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [review-four-coverage](checkpoints/review-four-coverage.json) → [relative-contact](README.md#relative-contact). The saved reader verifies a pinned return. The corrected record preserves the earlier capture even on restart. A separate study, folder and identity keep older survey snapshots out of these totals.
 - [ready-four](checkpoints/ready-four.json) → [relative-contact](README.md#relative-contact). Explained why a refreshed summary need not mark new work. The handover separates the new GPU study, its independent capture time and the additional archive needed across a longer gap.
 - [after-four](checkpoints/after-four.json) → [relative-contact](README.md#relative-contact). The fixed comparison and two local panels in When the copies agree are complete. Four-return-watch is waiting for a new external return. The order question is still a proposal. All the new groups were given simultaneous contacts.
+- [review-one-delivery](checkpoints/review-one-delivery.json) → [relative-contact](README.md#relative-contact). The index gained links. The saved comparison leaves all prior timing work and the separate contact survey intact. Continue the original-pair and four-line counts separately. The evolving group return now needs the next verified head.
+- [live-four-read](checkpoints/live-four-read.json) → [relative-contact](README.md#relative-contact). The first return arrived. Use its saved chain for all subsequent comparisons.
+- [told-one-delivery](checkpoints/told-one-delivery.json) → [relative-contact](README.md#relative-contact). Reported the failed one-delivery prediction, the single substitution and the two consequences for others. Distinguished a local reversal from what gets inherited.
+- [after-one-delivery](checkpoints/after-one-delivery.json) → [relative-contact](README.md#relative-contact). The first return and the single-pulse study are complete. The order proposal is still a proposal. A later return can be compared with the last private pin.
 
 ## survey
 
@@ -344,9 +348,11 @@ Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](REA
 
 The new survey concerns repeated groups, variation at birth and changes during a life. It has its own header, groups and hardware checks. The earlier contact survey is separate.
 
-**Last checked** — The one-cell edition at 054967d has 43 CPU references. The local comparisons include the first 256 keys and the following 256 in each configuration. Simulated device and local recovery tests are separate from any Colab evidence.
+**Last decision** — The first return arrived. Use its saved chain for all subsequent comparisons.
 
-**Next** — On receipt, pin Ada-live.json or Ada-return.json from the new folder. Verify it with read_return.py using the matching edition. Record the head and interval privately. Verify continuity before subtracting older counts, replay selected examples and distinguish ancestral from current settings. Never write into the run or pool cumulative totals.
+**Last checked** — Checked the archive and scalar examples. The first report compares 29 to 35 and 35 to 41. Later continuity checks and the newest pin are in the private run index. The rotated placements and single receipts are CPU results.
+
+**Next** — Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files.
 
 **What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
 

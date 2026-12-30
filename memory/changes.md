@@ -62,6 +62,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A partner can change which differences survive receipt](#preserved-together)
 - [Two copies can agree again while their earlier disagreement still matters](#after-reunion)
 - [A fresh timestamp need not be a new comparison](#four-coverage)
+- [One changed act does not tell us what reached the others](#one-delivery)
 
 ## level
 
@@ -874,5 +875,19 @@ Review if these change — [four-adas](studies.md#four-adas), [two-adas](studies
 **Keep** — The local comparisons, paired controls and study design survive. There is no live Colab result in the local edition. A full read still cannot rule out loss of a whole unobserved newer history.
 
 Review if these change — [four-return-watch](README.md#four-return-watch), [four-adas](studies.md#four-adas). [four-adas](../experiments/four-adas/README.md) · [ledger.py](../experiments/four-adas/evidence/ledger.py) · [test_return.py](../experiments/four-adas/evidence/test_return.py) · [read_return.py](../experiments/four-adas/evidence/read_return.py)
+
+## one-delivery
+
+**One changed act does not tell us what reached the others** · qualified
+
+**Earlier** — The first CPU placement study exchanged a whole sequence. It left open whether one differing delivery could suffice. The original reader had yet to receive a live run. The four-line merger counter was a stricter condition than merger of the two original histories.
+
+**Current reading** — The one-natural-difference prediction failed. The observed minimum was eight in the fixed panel. Replacing one delivery still exchanged both acts in 177 of 193 selected pairs at one or more steps. At step 17 in 14958 one direction changed no other member and the reverse changed the inputs of member three. At the end of the original life the first had no difference in inheritance, the second did.
+
+**Why** — The pulse received, the pulse emitted, the connection that was used and the settings passed on can differ separately. The two histories had the same local start at 64 but different response settings by step 17. A different last outside mark leaves all pulses unchanged in the P comparison but changes a final setting.
+
+**Keep** — The earlier whole-sequence result, reunion argument and need for independent receipt checks survive. New links in the agenda and previous study indexes leave all earlier cases, order proposals and deferrals unchanged. A received return replaces the waiting assumption for the first snapshot only. Further saves must extend the pinned chain. The earlier contact survey is separate.
+
+Review if these change — [after-reunion](changes.md#after-reunion), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [four-adas](studies.md#four-adas), [four-coverage](changes.md#four-coverage), [four-return-watch](README.md#four-return-watch), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [what-reached-the-others.md](../reports/four-adas/what-reached-the-others.md) · [return](../experiments/four-adas/return/README.md) · [quiet.json](../experiments/four-adas/return/quiet.json) · [distance.json](../experiments/four-adas/return/distance.json) · [contacts.json](../experiments/four-adas/return/contacts.json) · [boundary.json](../experiments/four-adas/return/boundary.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
