@@ -309,3 +309,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Second use and memory](../agenda/automatic-suppression/memory-question.md) at 29e6b29. One 1.1a comparison. Restrict the first operation to its scheduled response. The full picture comparison can already require unboundedly many states. Try a common ordinary future, equal ages, an ordinary alternative picture and a separate consequence before anything resets.
 
 [Suppression and two uses](../reports/automatic-suppression/README.md) at 56e98e7. One 1.1a comparison. Fresh probes change after contact 3. The changes at 5 preserve that change past 6. Each single admission still requires both sites. The silence interval on 37 and 67 has a separate early domain. Cue totals change even when the recurring contributions cancel.
+
+[Memory of ordinary contacts](../agenda/memory-of-contacts/qualifications.md) at 6dc23cd. One 1.1a comparison. Distinguish the defined b from its effective comparison after changing G. With absolute age the finite examples need three states. At 2 test the sum of two incident increases separately from the third edge. Vary W inside and outside the silent interval.

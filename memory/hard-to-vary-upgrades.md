@@ -437,3 +437,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Second use · 29e6b29 | Missed | Replace 3 by 9 in both G of all but n intact blocks before a fixed low-4 block. With n ≥ 2, b then equals 2−n. First future j6 is n blocks away. |
 | Second use · 29e6b29 | Missed | Cut only the third j input at l. With two l6 changes, the fourth receipt gives 10/12 instead of zero. |
 | Suppression and two uses · 56e98e7 | Missed | In 11 after one joint use, admit X alone, prevent Y at contact 3. The next X input falls from 29/2 to −27/4 and the final arrival fails. |
+| Memory of contacts · 6dc23cd | Missed | After the first missed h receipt at 11+25r, signed values −6,−4,−2,0,2 recur. All earlier prefixes in this family agree on h after the last such miss at a common age. |
+| Memory of contacts · 6dc23cd | Missed | Replace 134h by 134l only before g starts. For every wait the qth g through the first miss gives 42−8q. |
