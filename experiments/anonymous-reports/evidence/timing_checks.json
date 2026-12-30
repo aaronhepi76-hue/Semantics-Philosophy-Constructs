@@ -1,0 +1,153 @@
+{
+  "empty_list_conflicts": 3,
+  "advancing": [
+    {
+      "places": 1,
+      "records": 3,
+      "feasible": 2,
+      "assignments": 2,
+      "first_conflicts": 1,
+      "cuts": 1,
+      "settled_at_entry": 1,
+      "can_settle_later": 0,
+      "never_settles": 0,
+      "reversal_groups": 0
+    },
+    {
+      "places": 2,
+      "records": 20,
+      "feasible": 8,
+      "assignments": 10,
+      "first_conflicts": 8,
+      "cuts": 7,
+      "settled_at_entry": 5,
+      "can_settle_later": 1,
+      "never_settles": 1,
+      "reversal_groups": 0
+    },
+    {
+      "places": 3,
+      "records": 182,
+      "feasible": 49,
+      "assignments": 95,
+      "first_conflicts": 63,
+      "cuts": 48,
+      "settled_at_entry": 28,
+      "can_settle_later": 7,
+      "never_settles": 13,
+      "reversal_groups": 0
+    },
+    {
+      "places": 4,
+      "records": 1902,
+      "feasible": 380,
+      "assignments": 1358,
+      "first_conflicts": 553,
+      "cuts": 379,
+      "settled_at_entry": 198,
+      "can_settle_later": 47,
+      "never_settles": 134,
+      "reversal_groups": 0
+    },
+    {
+      "places": 5,
+      "records": 21527,
+      "feasible": 3400,
+      "assignments": 25940,
+      "first_conflicts": 5344,
+      "cuts": 3399,
+      "settled_at_entry": 1669,
+      "can_settle_later": 366,
+      "never_settles": 1364,
+      "reversal_groups": 0
+    },
+    {
+      "places": 6,
+      "records": 256958,
+      "feasible": 33469,
+      "assignments": 619919,
+      "first_conflicts": 55517,
+      "cuts": 33468,
+      "settled_at_entry": 15805,
+      "can_settle_later": 3271,
+      "never_settles": 14392,
+      "reversal_groups": 4
+    }
+  ],
+  "reversals": [
+    {
+      "k": 2,
+      "places": 6,
+      "receipts": 5,
+      "target_tick": 17,
+      "assignments_per_record": 4,
+      "records": [
+        {
+          "sole_place": 2,
+          "settled_at_receipt": 5
+        },
+        {
+          "sole_place": 3,
+          "settled_at_receipt": 3
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "places": 8,
+      "receipts": 7,
+      "target_tick": 37,
+      "assignments_per_record": 36,
+      "records": [
+        {
+          "sole_place": 3,
+          "settled_at_receipt": 7
+        },
+        {
+          "sole_place": 4,
+          "settled_at_receipt": 7
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "places": 10,
+      "receipts": 9,
+      "target_tick": 65,
+      "assignments_per_record": 576,
+      "records": [
+        {
+          "sole_place": 4,
+          "settled_at_receipt": 9
+        },
+        {
+          "sole_place": 5,
+          "settled_at_receipt": 9
+        }
+      ]
+    }
+  ],
+  "physical": [
+    {
+      "earlier_ticks": [
+        0,
+        2
+      ],
+      "feasible_schedules": 20,
+      "continuations": 160,
+      "prefixes": 58,
+      "silent_after_receipt": 31
+    },
+    {
+      "earlier_ticks": [
+        0,
+        2,
+        3
+      ],
+      "feasible_schedules": 57,
+      "continuations": 456,
+      "prefixes": 140,
+      "silent_after_receipt": 76
+    }
+  ]
+}

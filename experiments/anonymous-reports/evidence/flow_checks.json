@@ -1,0 +1,114 @@
+{
+  "three_kinds": {
+    "signals": "XYXYXYXZYZZZ",
+    "zeros": {
+      "X": 2,
+      "Y": 2,
+      "Z": 2
+    },
+    "slots": [
+      "AB",
+      "AB",
+      "CD",
+      "EF",
+      "GH"
+    ],
+    "comparison": {
+      "conflicts": 0,
+      "physical_histories": 3456,
+      "records": 32,
+      "compatible": 32,
+      "origin_sets": 160,
+      "value_sets": 384
+    },
+    "five_zeros": {
+      "histories": 12,
+      "remaining_by_kind": {
+        "X": 1,
+        "Y": 1,
+        "Z": 2
+      },
+      "last_by_individual_counts": "GH",
+      "origins": [
+        "AB",
+        "AB",
+        "CD",
+        "EF",
+        "H"
+      ],
+      "values": [
+        "0",
+        "0",
+        "01",
+        "01",
+        "01",
+        "01",
+        "1",
+        "0",
+        "1",
+        "01",
+        "01",
+        "01"
+      ]
+    }
+  },
+  "wider": [
+    {
+      "pools": [
+        "ACE",
+        "BD"
+      ],
+      "signal_partitions": 52,
+      "preparations": 878,
+      "physical_histories": 133120,
+      "records": 92190,
+      "compatible": 32792,
+      "origin_sets": 99928,
+      "value_sets": 163960,
+      "conflicts": 59398
+    },
+    {
+      "pools": [
+        "ABDE",
+        "C"
+      ],
+      "signal_partitions": 52,
+      "preparations": 878,
+      "physical_histories": 216320,
+      "records": 81654,
+      "compatible": 29198,
+      "origin_sets": 92888,
+      "value_sets": 145990,
+      "conflicts": 52456
+    }
+  ],
+  "three_pools": {
+    "signals": "XXYYYZZZX",
+    "pools": [
+      "ABC",
+      "DEF",
+      "GHI"
+    ],
+    "zero_options_per_kind": [
+      1,
+      2
+    ],
+    "physical_histories": 884736,
+    "records": 27000,
+    "compatible": 15252,
+    "origin_sets": 93804,
+    "value_sets": 137268,
+    "conflicts": 11748
+  },
+  "controls": {
+    "reassignment_empty_and_overfull": {
+      "physical_histories": 4,
+      "records": 26,
+      "conflicts": 23,
+      "compatible": 3,
+      "origin_sets": 9,
+      "value_sets": 9
+    },
+    "partial_overlap": "outside model"
+  }
+}

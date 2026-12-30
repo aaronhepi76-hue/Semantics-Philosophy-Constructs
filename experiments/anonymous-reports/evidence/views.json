@@ -1,0 +1,133 @@
+{
+  "signals": "01001101",
+  "rows": 1743,
+  "required": "possible bits at G",
+  "always": "number of reports in each pair, canonical timings",
+  "optional": [
+    "timed history of settled reports and bits",
+    "all final origin sets",
+    "total zeros",
+    "ordered bits"
+  ],
+  "columns": [
+    "mask",
+    "groups",
+    "disagreements",
+    "first row",
+    "second row"
+  ],
+  "comparisons": [
+    [
+      0,
+      81,
+      58,
+      3,
+      4
+    ],
+    [
+      1,
+      481,
+      69,
+      3,
+      4
+    ],
+    [
+      2,
+      253,
+      217,
+      3,
+      4
+    ],
+    [
+      3,
+      481,
+      69,
+      3,
+      4
+    ],
+    [
+      4,
+      293,
+      132,
+      20,
+      24
+    ],
+    [
+      5,
+      757,
+      105,
+      20,
+      24
+    ],
+    [
+      6,
+      663,
+      173,
+      20,
+      24
+    ],
+    [
+      7,
+      757,
+      105,
+      20,
+      24
+    ],
+    [
+      8,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      9,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      11,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      12,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      13,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      14,
+      1743,
+      0,
+      0,
+      0
+    ],
+    [
+      15,
+      1743,
+      0,
+      0,
+      0
+    ]
+  ]
+}

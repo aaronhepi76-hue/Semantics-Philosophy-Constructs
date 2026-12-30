@@ -1,0 +1,1502 @@
+{
+  "legend": "A is first, dash inactive. Equal 1 means comparison true.",
+  "timing": {
+    "three_places": [
+      {
+        "ticks": [
+          6,
+          8,
+          9
+        ],
+        "bits": "000",
+        "possible_origin_orders": [
+          "ABC",
+          "ACB"
+        ],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "A--"
+        ],
+        "first_conflict": null,
+        "last_comparison": {
+          "operands": "A",
+          "old_bits": "0",
+          "equal": "1--"
+        },
+        "releases_tick_receipt_place": [
+          [
+            9,
+            1,
+            "A"
+          ]
+        ]
+      },
+      {
+        "ticks": [
+          6,
+          7,
+          9
+        ],
+        "bits": "000",
+        "possible_origin_orders": [
+          "ABC",
+          "ACB",
+          "BAC"
+        ],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "---"
+        ],
+        "first_conflict": null,
+        "last_comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "---"
+        },
+        "releases_tick_receipt_place": []
+      }
+    ],
+    "six_places": [
+      {
+        "ticks": [
+          13,
+          14,
+          17,
+          19,
+          20
+        ],
+        "bits": "00000",
+        "possible_origin_orders": [
+          "ABCDE",
+          "ABCED",
+          "BACDE",
+          "BACED"
+        ],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "---",
+          "----",
+          "--C--"
+        ],
+        "first_conflict": null,
+        "last_comparison": {
+          "operands": "C",
+          "old_bits": "0",
+          "equal": "--1--"
+        },
+        "releases_tick_receipt_place": [
+          [
+            20,
+            3,
+            "C"
+          ]
+        ]
+      },
+      {
+        "ticks": [
+          15,
+          16,
+          17,
+          21,
+          22
+        ],
+        "bits": "00000",
+        "possible_origin_orders": [
+          "BCDEF",
+          "BCDFE",
+          "CBDEF",
+          "CBDFE"
+        ],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "--D",
+          "--D-",
+          "--D--"
+        ],
+        "first_conflict": null,
+        "last_comparison": {
+          "operands": "D",
+          "old_bits": "1",
+          "equal": "--0--"
+        },
+        "releases_tick_receipt_place": [
+          [
+            17,
+            3,
+            "D"
+          ]
+        ]
+      },
+      {
+        "ticks": [
+          13,
+          14,
+          17,
+          21,
+          22
+        ],
+        "bits": "00000",
+        "possible_origin_orders": [
+          "ABCEF",
+          "ABCFE",
+          "ABDEF",
+          "ABDFE",
+          "BACEF",
+          "BACFE",
+          "BADEF",
+          "BADFE"
+        ],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "---",
+          "----",
+          "-----"
+        ],
+        "first_conflict": null,
+        "last_comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "-----"
+        },
+        "releases_tick_receipt_place": []
+      },
+      {
+        "ticks": [
+          15,
+          16,
+          17,
+          19,
+          20
+        ],
+        "bits": "00000",
+        "possible_origin_orders": [],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "--D",
+          "--DE",
+          "-----"
+        ],
+        "first_conflict": 5,
+        "last_comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "-----"
+        },
+        "releases_tick_receipt_place": [
+          [
+            17,
+            3,
+            "D"
+          ],
+          [
+            19,
+            4,
+            "E"
+          ]
+        ]
+      },
+      {
+        "ticks": [
+          13,
+          14,
+          17,
+          18,
+          21
+        ],
+        "bits": "00000",
+        "possible_origin_orders": [
+          "ABCDE",
+          "ABCDF",
+          "ABDCE",
+          "ABDCF",
+          "BACDE",
+          "BACDF",
+          "BADCE",
+          "BADCF"
+        ],
+        "installed_after_each_receipt": [
+          "-",
+          "--",
+          "---",
+          "----",
+          "-----"
+        ],
+        "first_conflict": null,
+        "last_comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "-----"
+        },
+        "releases_tick_receipt_place": []
+      }
+    ],
+    "if_overtaking_forbidden_last_row": [
+      "ABCDE",
+      "ABCDF"
+    ]
+  },
+  "covered": [
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22
+      ],
+      "bits": "0100",
+      "possible_origin_orders": [
+        "BACD",
+        "BADC"
+      ],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "BA--"
+      ],
+      "first_conflict": null,
+      "last_comparison": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "releases_tick_receipt_place": [
+        [
+          22,
+          1,
+          "B"
+        ],
+        [
+          22,
+          2,
+          "A"
+        ]
+      ]
+    },
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22
+      ],
+      "bits": "0111",
+      "possible_origin_orders": [
+        "ABCD",
+        "ABDC"
+      ],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "AB--"
+      ],
+      "first_conflict": null,
+      "last_comparison": {
+        "operands": "AB",
+        "old_bits": "01",
+        "equal": "11--"
+      },
+      "releases_tick_receipt_place": [
+        [
+          22,
+          1,
+          "A"
+        ],
+        [
+          22,
+          2,
+          "B"
+        ]
+      ]
+    },
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22
+      ],
+      "bits": "0101",
+      "possible_origin_orders": [
+        "ABCD",
+        "ABDC",
+        "BACD",
+        "BADC"
+      ],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "----"
+      ],
+      "first_conflict": null,
+      "last_comparison": {
+        "operands": "",
+        "old_bits": "",
+        "equal": "----"
+      },
+      "releases_tick_receipt_place": []
+    },
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22,
+        25,
+        26
+      ],
+      "bits": "010001",
+      "possible_origin_orders": [
+        "BACDEF",
+        "BACDFE",
+        "BADCEF",
+        "BADCFE"
+      ],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "BA--",
+        "BA---",
+        "BA----"
+      ],
+      "first_conflict": null,
+      "last_comparison": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00----"
+      },
+      "releases_tick_receipt_place": [
+        [
+          22,
+          1,
+          "B"
+        ],
+        [
+          22,
+          2,
+          "A"
+        ]
+      ]
+    },
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22,
+        25,
+        26
+      ],
+      "bits": "010100",
+      "possible_origin_orders": [
+        "ABCDEF",
+        "ABCDFE",
+        "ABDCEF",
+        "ABDCFE"
+      ],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "----",
+        "-----",
+        "AB----"
+      ],
+      "first_conflict": null,
+      "last_comparison": {
+        "operands": "AB",
+        "old_bits": "01",
+        "equal": "11----"
+      },
+      "releases_tick_receipt_place": [
+        [
+          26,
+          1,
+          "A"
+        ],
+        [
+          26,
+          2,
+          "B"
+        ]
+      ]
+    },
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22,
+        25,
+        26
+      ],
+      "bits": "010101",
+      "possible_origin_orders": [
+        "ABCDEF",
+        "ABCDFE",
+        "ABDCEF",
+        "ABDCFE",
+        "BACDEF",
+        "BACDFE",
+        "BADCEF",
+        "BADCFE"
+      ],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "----",
+        "-----",
+        "------"
+      ],
+      "first_conflict": null,
+      "last_comparison": {
+        "operands": "",
+        "old_bits": "",
+        "equal": "------"
+      },
+      "releases_tick_receipt_place": []
+    },
+    {
+      "ticks": [
+        17,
+        18,
+        21,
+        22
+      ],
+      "bits": "0000",
+      "possible_origin_orders": [],
+      "installed_after_each_receipt": [
+        "-",
+        "--",
+        "---",
+        "----"
+      ],
+      "first_conflict": 4,
+      "last_comparison": {
+        "operands": "",
+        "old_bits": "",
+        "equal": "----"
+      },
+      "releases_tick_receipt_place": []
+    }
+  ],
+  "scope_changes": [
+    {
+      "outside": "ABCDE",
+      "actual_ages": [
+        13,
+        12,
+        13,
+        13,
+        12
+      ],
+      "receiver_used": "C",
+      "correct_3": true,
+      "third_possible_under_actual_law": "C"
+    },
+    {
+      "outside": "ABDCE",
+      "actual_ages": [
+        13,
+        12,
+        11,
+        15,
+        12
+      ],
+      "receiver_used": "C",
+      "correct_3": false,
+      "third_possible_under_actual_law": "CD"
+    },
+    {
+      "outside": "ABDEE",
+      "actual_ages": [
+        13,
+        12,
+        11,
+        11,
+        12
+      ],
+      "receiver_used": "C",
+      "correct_3": false,
+      "third_possible_under_actual_law": "CD"
+    }
+  ],
+  "waiting_and_release": {
+    "extra_F": {
+      "ordinary": [
+        {
+          "tick": 13,
+          "bit": 0,
+          "installed": "-",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "-"
+          },
+          "waiting_or_copied": "A",
+          "last_forward": "A"
+        },
+        {
+          "tick": 14,
+          "bit": 0,
+          "installed": "--",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "--"
+          },
+          "waiting_or_copied": "AA",
+          "last_forward": "B"
+        },
+        {
+          "tick": 17,
+          "bit": 0,
+          "installed": "---",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "---"
+          },
+          "waiting_or_copied": "AAC",
+          "last_forward": "C"
+        },
+        {
+          "tick": 19,
+          "bit": 0,
+          "installed": "----",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "----"
+          },
+          "waiting_or_copied": "AACD",
+          "last_forward": "D"
+        },
+        {
+          "tick": 20,
+          "bit": 0,
+          "installed": "--C--",
+          "comparison": {
+            "operands": "C",
+            "old_bits": "0",
+            "equal": "--1--"
+          },
+          "waiting_or_copied": "AACDD",
+          "last_forward": "E"
+        },
+        {
+          "tick": 23,
+          "bit": 0,
+          "installed": "--C--F",
+          "comparison": {
+            "operands": "CF",
+            "old_bits": "01",
+            "equal": "--1--0"
+          },
+          "waiting_or_copied": "AACDDF",
+          "last_forward": "F"
+        }
+      ],
+      "after_waiting_change": [
+        {
+          "tick": 13,
+          "bit": 0,
+          "installed": "-",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "-"
+          },
+          "waiting_or_copied": "A",
+          "last_forward": "A"
+        },
+        {
+          "tick": 14,
+          "bit": 0,
+          "installed": "--",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "--"
+          },
+          "waiting_or_copied": "AA",
+          "last_forward": "B"
+        },
+        {
+          "tick": 17,
+          "bit": 0,
+          "installed": "---",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "---"
+          },
+          "waiting_or_copied": "AAC",
+          "last_forward": "C"
+        },
+        {
+          "tick": 19,
+          "bit": 0,
+          "installed": "----",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "----"
+          },
+          "waiting_or_copied": "AADD",
+          "last_forward": "D"
+        },
+        {
+          "tick": 20,
+          "bit": 0,
+          "installed": "--D--",
+          "comparison": {
+            "operands": "D",
+            "old_bits": "1",
+            "equal": "--0--"
+          },
+          "waiting_or_copied": "AADDD",
+          "last_forward": "E"
+        },
+        {
+          "tick": 23,
+          "bit": 0,
+          "installed": "--D--F",
+          "comparison": {
+            "operands": "DF",
+            "old_bits": "11",
+            "equal": "--0--0"
+          },
+          "waiting_or_copied": "AADDDF",
+          "last_forward": "F"
+        }
+      ],
+      "recalculated_at_5": "--C--",
+      "with_early_change_and_installed_block": {
+        "operands": "F",
+        "old_bits": "1",
+        "equal": "-----0"
+      },
+      "with_early_change_and_copy_restored": {
+        "operands": "CF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      },
+      "release_held_separately": {
+        "operands": "F",
+        "old_bits": "1",
+        "equal": "-----0"
+      }
+    },
+    "raw_B_held_C": {
+      "ordinary": [
+        {
+          "tick": 11,
+          "bit": 0,
+          "installed": "-",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "-"
+          },
+          "waiting_or_copied": "A",
+          "last_forward": "A"
+        },
+        {
+          "tick": 12,
+          "bit": 0,
+          "installed": "--",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "--"
+          },
+          "waiting_or_copied": "AA",
+          "last_forward": "B"
+        },
+        {
+          "tick": 15,
+          "bit": 0,
+          "installed": "---",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "---"
+          },
+          "waiting_or_copied": "AAC",
+          "last_forward": "C"
+        },
+        {
+          "tick": 18,
+          "bit": 0,
+          "installed": "----",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "----"
+          },
+          "waiting_or_copied": "AACD",
+          "last_forward": "D"
+        },
+        {
+          "tick": 19,
+          "bit": 0,
+          "installed": "--C--",
+          "comparison": {
+            "operands": "C",
+            "old_bits": "0",
+            "equal": "--1--"
+          },
+          "waiting_or_copied": "AACDD",
+          "last_forward": "E"
+        }
+      ],
+      "after_waiting_change": [
+        {
+          "tick": 11,
+          "bit": 0,
+          "installed": "-",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "-"
+          },
+          "waiting_or_copied": "A",
+          "last_forward": "A"
+        },
+        {
+          "tick": 12,
+          "bit": 0,
+          "installed": "--",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "--"
+          },
+          "waiting_or_copied": "AA",
+          "last_forward": "B"
+        },
+        {
+          "tick": 15,
+          "bit": 0,
+          "installed": "---",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "---"
+          },
+          "waiting_or_copied": "AAC",
+          "last_forward": "C"
+        },
+        {
+          "tick": 18,
+          "bit": 0,
+          "installed": "----",
+          "comparison": {
+            "operands": "",
+            "old_bits": "",
+            "equal": "----"
+          },
+          "waiting_or_copied": "AADD",
+          "last_forward": "D"
+        },
+        {
+          "tick": 19,
+          "bit": 0,
+          "installed": "--D--",
+          "comparison": {
+            "operands": "D",
+            "old_bits": "1",
+            "equal": "--0--"
+          },
+          "waiting_or_copied": "AADDD",
+          "last_forward": "E"
+        }
+      ],
+      "recalculated_at_5": "--C--",
+      "with_early_change_and_installed_block": {
+        "operands": "",
+        "old_bits": "",
+        "equal": "-----"
+      },
+      "with_early_change_and_copy_restored": {
+        "operands": "C",
+        "old_bits": "0",
+        "equal": "--1--"
+      },
+      "release_held_separately": {
+        "operands": "",
+        "old_bits": "",
+        "equal": "-----"
+      }
+    }
+  },
+  "installed_and_operands": {
+    "at_5": {
+      "original": {
+        "operands": "C",
+        "old_bits": "0",
+        "equal": "--1--"
+      },
+      "changed_selected_bit": {
+        "operands": "C",
+        "old_bits": "1",
+        "equal": "--0--"
+      },
+      "changed_unused_bit": {
+        "operands": "C",
+        "old_bits": "0",
+        "equal": "--1--"
+      },
+      "block": {
+        "operands": "",
+        "old_bits": "",
+        "equal": "-----"
+      },
+      "redirect": {
+        "operands": "D",
+        "old_bits": "1",
+        "equal": "--0--"
+      },
+      "restore": {
+        "operands": "C",
+        "old_bits": "0",
+        "equal": "--1--"
+      },
+      "recalculation_under_link_changes": {
+        "operands": "C",
+        "old_bits": "0",
+        "equal": "--1--"
+      },
+      "equal_bits_before_redirect": {
+        "operands": "C",
+        "old_bits": "0",
+        "equal": "--1--"
+      },
+      "equal_bits_after_redirect": {
+        "operands": "D",
+        "old_bits": "0",
+        "equal": "--1--"
+      }
+    },
+    "two_live": {
+      "original": {
+        "operands": "CF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      },
+      "changed_selected_bit": {
+        "operands": "CF",
+        "old_bits": "11",
+        "equal": "--0--0"
+      },
+      "changed_unused_bit": {
+        "operands": "CF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      },
+      "block": {
+        "operands": "F",
+        "old_bits": "1",
+        "equal": "-----0"
+      },
+      "redirect": {
+        "operands": "DF",
+        "old_bits": "11",
+        "equal": "--0--0"
+      },
+      "restore": {
+        "operands": "CF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      },
+      "recalculation_under_link_changes": {
+        "operands": "CF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      },
+      "equal_bits_before_redirect": {
+        "operands": "CF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      },
+      "equal_bits_after_redirect": {
+        "operands": "DF",
+        "old_bits": "01",
+        "equal": "--1--0"
+      }
+    },
+    "first_B": {
+      "original": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "changed_selected_bit": {
+        "operands": "BA",
+        "old_bits": "00",
+        "equal": "10--"
+      },
+      "changed_unused_bit": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "block": {
+        "operands": "A",
+        "old_bits": "0",
+        "equal": "-0--"
+      },
+      "redirect": {
+        "operands": "CA",
+        "old_bits": "00",
+        "equal": "10--"
+      },
+      "restore": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "recalculation_under_link_changes": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "equal_bits_before_redirect": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "equal_bits_after_redirect": {
+        "operands": "CA",
+        "old_bits": "10",
+        "equal": "00--"
+      }
+    },
+    "second_A": {
+      "original": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "changed_selected_bit": {
+        "operands": "BA",
+        "old_bits": "11",
+        "equal": "01--"
+      },
+      "changed_unused_bit": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "block": {
+        "operands": "B",
+        "old_bits": "1",
+        "equal": "0---"
+      },
+      "redirect": {
+        "operands": "BD",
+        "old_bits": "11",
+        "equal": "01--"
+      },
+      "restore": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "recalculation_under_link_changes": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "equal_bits_before_redirect": {
+        "operands": "BA",
+        "old_bits": "10",
+        "equal": "00--"
+      },
+      "equal_bits_after_redirect": {
+        "operands": "BD",
+        "old_bits": "10",
+        "equal": "00--"
+      }
+    }
+  },
+  "boundary": {
+    "01_00": [
+      {
+        "tick": 17,
+        "bit": 0,
+        "installed": "-",
+        "comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "-"
+        },
+        "available": [
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01"
+        ],
+        "remaining": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "tick": 18,
+        "bit": 1,
+        "installed": "--",
+        "comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "--"
+        },
+        "available": [
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01"
+        ],
+        "remaining": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "tick": 21,
+        "bit": 0,
+        "installed": "---",
+        "comparison": {
+          "operands": "",
+          "old_bits": "",
+          "equal": "---"
+        },
+        "available": [
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01"
+        ],
+        "remaining": [
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "tick": 22,
+        "bit": 0,
+        "installed": "BA--",
+        "comparison": {
+          "operands": "BA",
+          "old_bits": "10",
+          "equal": "00--"
+        },
+        "available": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "01",
+          "01",
+          "1",
+          "01"
+        ],
+        "remaining": [
+          0,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "passed_to_old": {
+      "receipt_ticks": [
+        17,
+        18,
+        21,
+        22
+      ],
+      "settled_reports": [
+        [
+          22,
+          1,
+          "B",
+          0
+        ],
+        [
+          22,
+          2,
+          "A",
+          1
+        ]
+      ],
+      "old_G": "01"
+    },
+    "G_without_second_CD_zero": "01",
+    "identical_timed_settled_streams": [
+      {
+        "inside": "10011",
+        "restricted": {
+          "receipt_ticks": [
+            17,
+            21,
+            22,
+            25,
+            26
+          ],
+          "settled_reports": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ],
+          "old_G": "01"
+        },
+        "required_G": "1",
+        "steps": [
+          {
+            "tick": 17,
+            "bit": 1,
+            "installed": "-",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "-"
+            },
+            "available": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ],
+            "remaining": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "tick": 21,
+            "bit": 0,
+            "installed": "--",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "--"
+            },
+            "available": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ],
+            "remaining": [
+              1,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "tick": 22,
+            "bit": 0,
+            "installed": "---",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "---"
+            },
+            "available": [
+              "1",
+              "01",
+              "0",
+              "0",
+              "01",
+              "01",
+              "1",
+              "01"
+            ],
+            "remaining": [
+              0,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "tick": 25,
+            "bit": 1,
+            "installed": "----",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "----"
+            },
+            "available": [
+              "1",
+              "01",
+              "0",
+              "0",
+              "01",
+              "01",
+              "1",
+              "01"
+            ],
+            "remaining": [
+              0,
+              2,
+              2,
+              1
+            ]
+          },
+          {
+            "tick": 26,
+            "bit": 1,
+            "installed": "A----",
+            "comparison": {
+              "operands": "A",
+              "old_bits": "0",
+              "equal": "0----"
+            },
+            "available": [
+              "1",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1",
+              "1",
+              "0"
+            ],
+            "remaining": [
+              0,
+              2,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "inside": "10111",
+        "restricted": {
+          "receipt_ticks": [
+            17,
+            21,
+            22,
+            25,
+            26
+          ],
+          "settled_reports": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ],
+          "old_G": "01"
+        },
+        "required_G": "0",
+        "steps": [
+          {
+            "tick": 17,
+            "bit": 1,
+            "installed": "-",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "-"
+            },
+            "available": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ],
+            "remaining": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "tick": 21,
+            "bit": 0,
+            "installed": "--",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "--"
+            },
+            "available": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ],
+            "remaining": [
+              1,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "tick": 22,
+            "bit": 1,
+            "installed": "---",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "---"
+            },
+            "available": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ],
+            "remaining": [
+              1,
+              1,
+              2,
+              2
+            ]
+          },
+          {
+            "tick": 25,
+            "bit": 1,
+            "installed": "----",
+            "comparison": {
+              "operands": "",
+              "old_bits": "",
+              "equal": "----"
+            },
+            "available": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ],
+            "remaining": [
+              1,
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "tick": 26,
+            "bit": 1,
+            "installed": "A----",
+            "comparison": {
+              "operands": "A",
+              "old_bits": "0",
+              "equal": "0----"
+            },
+            "available": [
+              "1",
+              "0",
+              "01",
+              "01",
+              "1",
+              "1",
+              "0",
+              "0"
+            ],
+            "remaining": [
+              1,
+              1,
+              2,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "CD_only": [
+      {
+        "word": "00",
+        "origin_orders": [
+          "CD",
+          "DC"
+        ],
+        "required_G": "1"
+      },
+      {
+        "word": "11",
+        "origin_orders": [
+          "CD",
+          "DC"
+        ],
+        "required_G": "0"
+      },
+      {
+        "word": "01",
+        "origin_orders": [
+          "CD",
+          "DC"
+        ],
+        "required_G": "01"
+      }
+    ]
+  }
+}
