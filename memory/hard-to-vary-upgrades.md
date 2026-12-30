@@ -443,3 +443,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Counting later uses · 821da8d | Missed | At t≥2, 13 repeated max(1,t−3) times then 15 then 13 distinguishes both roles separately, length max(3,t−1) is necessary. |
 | Counting later uses · 821da8d | Missed | Strict state-count increase at horizon H+1 strengthens the lower bound at the jump to ceil((H+3)/2). |
 | Memory required by a use · 83dec8e | Missed | Two cases counted as shared sizes were (3,2) and (3,3), both at one length. |
+| Between contacts · b3e89fc | Caught | One versus two 12s, clear and scale by 1/4. All ordinary future pulses agree despite unequal tables. The 3/4 pair separates after 13. |
+| Between contacts · b3e89fc | Missed | Scaling Q by c and later increments by one gives the same pulses as preserving Q and multiplying each later increment by 1/c. |
+| Between contacts · b3e89fc | Missed | Two 12s versus two 13s, scale by 1/4 then force 13. Site 1 loses the difference on cue 3. Force 12 and cue 3 to restore it. |
