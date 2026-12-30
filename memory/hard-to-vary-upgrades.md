@@ -354,3 +354,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Four Adas question · d7e5da9 | Caught | Identical ring at 101111 and 011111 gives all 01 versus all 11. Each break merges the histories. One four-state machine suffices. |
 | Four Adas question · d7e5da9 | Missed | Four two-place delays with an exclusive-or from the earlier store. Eight reads on zeros recover all eight marks. All 256 conditions, one direction. |
 | Four Adas question · d7e5da9 | Missed | 010 and 100. Three copies of the previous mark go to AND. Every deletion matters. One copy suffices. |
+| Transmission proposal · bf0c733 | Caught | Four sites at initial high. Old pulses at sites 0 and 3 on step two are opposite. Site 1 switching sender changes delivery with identical emitted records so far. |
+| Transmission proposal · bf0c733 | Missed | Read parity of connection count xor rule at site 1. Connections 0000 or 0100, rules 0010 or 0100. Reversal 6 survives a count-preserving rule exchange without using connection position. |

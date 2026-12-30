@@ -235,3 +235,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Corrected criterion and final report](../papers/what-a-partner-can-preserve.md) at 963a1bf. One 1.1a comparison. The shared continuation condition, finite permission tables, early stopping case and separation of completed from unfinished contacts hold under the stated assumptions. No further material change.
 
 [Four Adas, question](../agenda/four-adas.md) at d7e5da9. One 1.1a comparison. Complete access to 256 conditions, loss on every broken link or a private disconnected act can all be reproduced by simpler mechanisms in different cases. Name the exact act and rival.
+
+[Transmission proposal](../agenda/four-adas-test.md) at bf0c733. One 1.1a comparison. Larger rings can repeat smaller rings exactly. Check the starting settings in each generation, isolated settings as well as acts, and placements of both maps. Track incoming pulses separately from emitted pulses.
