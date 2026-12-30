@@ -32,6 +32,8 @@ Call the six arrival places A through F in their own order. Both zeros are third
 
 In each case all four individual ones can remain unlocated. A rule selecting the first repeated signal, or the nearest entry, fails. A device that kept **only** the two separate ordered lists, the positions of the zero in those lists and the final counts would have identical information on the two cases. No fixed response on that information can use the right earlier place in both. This result also covers arbitrary computations on those two separate lists and no other differing state.
 
+At the fourth one the histories have had five and six arrivals respectively. A rule acting then could use that count. To isolate an earlier difference compare **U X Y Z 1 1 0 X Y 1 1** with the second case. Both now have identical contacts from the zero onwards. In the new case both B and C remain possible. In the second, B had already been taken before Y or Z arrived. This comparison concerns the difference between an open connection and a settled one.
+
 The single recipient has access to **relative arrival order across the inlets**. It has no duration measure, shared sender clock, assigned pairing, record of actual senders, or requirement that neighbouring reports go together. Separated contacts and the ability to register the condition of one process when the other changes are substantial provisions. We keep them explicit.
 
 ## A general result
@@ -46,7 +48,7 @@ At each one, let j be its number among the ones so far. Count n(g), the arrivals
 
 This is the most ones that the arrivals could supply if no place had to be reserved for the zero. Dividing the number of ones between the kinds need never be performed by the receiver.
 
-1. If j exceeds C, there is conflict.
+1. If j exceeds C, there is conflict. All conflict is permanent on extensions of this record. Suppress all candidates and the route once a conflict occurs, including after a zero with no surviving place.
 2. Whenever j equals C, exclude every place **then present** of a kind with n(g) at most b(g) from the possible origins of a zero. Never restore a place once excluded. Do this even before a zero has arrived.
 3. The possible places for the zero are exactly the places present when it came that survive all those exclusions. An empty set means conflict. A sole survivor gives the address. A subsequent arrival never becomes a candidate for an earlier receipt.
 
@@ -56,7 +58,7 @@ Reserve one candidate i for the zero. No one, earlier or later, may use it. Befo
 
 At every one we need at least j available in this revised count. This condition is necessary. It is also sufficient. In each kind remove the places already used from the available places and subtract the same number from the allowance. The smaller of the two remaining numbers falls by exactly the number used. Thus regardless of how the previous j − 1 ones were placed legally, a revised supply of at least j leaves space for this one, with i reserved throughout. Induction places all the ones and leaves i for the zero. This constructs a genuine history for every survivor.
 
-A candidate can therefore be lost only at equality and under precisely the condition in step 2. An equality before the zero can do work that no total at the end recovers. In the second case the earlier X was already excluded when the first two ones had arrived. A later X cannot undo it. In the first case neither X was required by that early stage.
+In a feasible record a candidate can therefore be lost only at equality and under precisely the condition in step 2. An equality before the zero can do work that no total at the end recovers. In the second case the earlier X was already excluded when the first two ones had arrived. A later X cannot undo it. In the first case neither X was required by that early stage.
 
 ### When could a further receipt ever decide it?
 

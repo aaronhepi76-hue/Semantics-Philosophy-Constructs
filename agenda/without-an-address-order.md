@@ -18,3 +18,7 @@ The timing work through c3a3438 had already been run. Its fixed pair constructio
 6. Break the supplied limit in the first history. In receipt order A,B,C,D,E can supply 1,1,0,1,1 if both X arrivals can report one. The same contacts should still produce B under the old law. C should become possible if X can supply two ones. An undetectable change to the transmission process is a possible cause of wrong attribution. No automatic recognition of the problem is predicted.
 
 If these checks survive, the result is about the relative order that could reach this particular recipient. A shared sequence of accessible events is a grant even in the absence of measured duration. It does not settle what a recipient restricted to separate, unordered inlets can acquire for itself.
+
+## After the independent review, before execution
+
+Keep conflict in force through every extension and inhibit any previously active route, including on 1X0 and X0X11. The first two principal examples allow a shortcut at release, since the fourth one occurs after five versus six arrivals. Add UXYZ110XY11 against UX11YZ0XY11. Both now have identical contacts from zero onwards and identical counts at release. The first should still permit B and C together as alternatives. The second should require C. Inhibiting just the earlier exclusion in the second should reproduce the open response. This is the comparison that excludes reliance solely on counts at release.
