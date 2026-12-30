@@ -1,6 +1,6 @@
 # Research reports
 
-[**What changed when the same sites fired together?**](sensing-reorganised/README.md) · 30 December · [Offline reader](sensing-reorganised/Read.html) · [Plain text](sensing-reorganised/Read.txt) · [Neuroscience and models](sensing-reorganised/literature.md) · [Limits and proofs](sensing-reorganised/bounds.md) · [GPU survey](sensing-reorganised/gpu.md) · [Moving case](sensing-reorganised/next.md)
+[**What changed when the same sites fired together?**](sensing-reorganised/README.md) · 30 December · [Offline reader](sensing-reorganised/Read.html) · [Plain text](sensing-reorganised/Read.txt) · [Neuroscience and models](sensing-reorganised/literature.md) · [Limits and proofs](sensing-reorganised/bounds.md) · [GPU survey](sensing-reorganised/gpu.md) · [Moving case](sensing-reorganised/next.md) · [Compare the paths](sensing-reorganised/Positions.html)
 
 [Home](../README.md) · [Papers](../papers/README.md) · [Experiments](../experiments/README.md) · [Source guide](../sources/README.md)
 

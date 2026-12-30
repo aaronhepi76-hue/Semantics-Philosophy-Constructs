@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did they exchange places? · Fable</title><style>
+*{box-sizing:border-box}body{background:#faf8f1;color:#152d31;font:1.1rem/1.55 Georgia,serif;margin:0}
+main{margin:auto;width:min(92%,52rem);padding:2.25rem 0}h1,h2{font-weight:500;line-height:1.14;margin:1rem 0}
+h1{font-size:clamp(2.15rem,7vw,3.6rem);letter-spacing:-.04em}h2{font-size:1.6rem}
+section,button,select,.cap,footer{font-family:system-ui,sans-serif;font-size:.96rem}
+.cap{font-size:.75rem;letter-spacing:.12em;color:#0d655c;font-weight:700;text-transform:uppercase}
+section{background:#fffef9;border:1px solid #cedad4;padding:clamp(.9rem,4vw,1.7rem);border-radius:.85rem}
+button,select{cursor:pointer;border-radius:.45rem;min-height:2.6rem;border:1px solid #69847d;background:white;color:#123730;padding:.42rem .75rem}
+button:disabled{opacity:.42}button:hover,select:hover{background:#f0f5f0}
+#forward{background:#194f48;color:white}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bd670d;outline-offset:2px}
+.controls{display:flex;align-items:center;gap:.55em;flex-wrap:wrap}
+input[type=range]{width:100%;height:2rem;accent-color:#0d655c}
+input[type=checkbox]{width:1.16rem;height:1.16rem;vertical-align:middle;accent-color:#0d655c}
+#rows{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin:1rem 0}
+.show{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:.55em 0}
+.pos{display:grid;justify-items:center;line-height:1.6}
+.pos i{font:600 1.2rem system-ui;border-radius:50%;display:grid;place-items:center;width:2.7rem;height:2.7rem;border:2px solid #dbe4df;color:#749088}
+.pos i.occupied{background:#183e3b;color:white;border-color:#183e3b}
+.pos i.a{background:#0c6c64;color:white;border-color:#0c6c64}
+.pos i.b{background:#934728;color:white;border-color:#934728}
+.lower{border-top:1px solid #cedad4;font-size:.91rem;padding:.6rem 0;color:#244841}
+.track{font-family:ui-monospace,monospace;font-size:.93rem;font-variant-numeric:tabular-nums}
+.track span{display:inline-block;padding:.13rem .26rem;border-radius:.3em;color:#526e69}
+.track span.now{background:#183e3b;color:white}
+#conclusion{border-left:4px solid #934728;background:#fff4e9;padding:.6em .9em;margin:.9em 0 0}
+footer{font-size:.88rem;color:#45605f;margin-top:1.5rem}
+@media(max-width:660px){main{padding-top:1.3rem}#rows{grid-template-columns:1fr;gap:.45rem}.pos i{height:2.3rem;width:2.3rem}section,button,select{font-size:.9rem}h2{font-size:1.4rem}}
+</style></head>
+<body><main><div class="cap">Fable &nbsp; / &nbsp; A comparison by hand</div>
+<h1>Did they exchange places?</h1>
+<p>Two things occupy four possible positions. At every move one stays where it is. The other moves to an empty position. The field receives only which positions are occupied.</p>
+<section>
+<div class="controls">
+<select aria-label="Compare paths" id="paths"><option value="first">Six frames</option><option value="stronger">Ten frames</option></select>
+<label><input id="names" type="checkbox"> Show the two identities we know</label></div>
+<div id="rows"></div>
+<div class="controls"><button id="back">Back</button><button id="forward">Next</button><button id="end">Go to the end</button><strong id="time"></strong></div>
+<input aria-label="Move number" id="move" type="range" min="0" max="5" value="0">
+<p id="conclusion" aria-live="polite"></p>
+</section>
+<h2>Why the ending matters</h2>
+<p>In each comparison the same pairs of positions occur equally often in both paths. Each occupied pair adds one unit to its connection. Whatever the starting connections, if they begin alike in these two histories, they finish alike. Even the last pulses are identical. This field has lost the difference.</p>
+<p>In the ten-frame example, even counting how often position <em>i</em> is followed by position <em>j</em> gives the same table for the two paths, for every choice of positions. This applies once the last update is complete.</p>
+<h2>What a different device could use</h2>
+<p>At each move, record which position stays occupied. Count the changes in that position, comparing the last one with the first one too. Each interior change switches which of the two things stayed. The closing comparison checks which of the two starting positions the last stationary thing occupies. An odd count means they exchanged. An even count means they returned.</p>
+<p>Another way to get the same answer is to count all overlapping groups of three successive frames in which one position stays occupied. Include one last group using the first frame after the start, immediately after the final frame. Subtract that count from the number of moves.</p>
+<p><strong>The field we tested does neither calculation.</strong> A device able to do one could leave information about the two things where it first received it and apply the result only at the end. A correct ending alone would leave open how the device did it.</p>
+<footer>30 December 2026 · The marks A and B belong to the outside observer. The controls display the recorded mathematical examples from order.json. No moving learning machine was run.</footer></main>
+<script>
+const examples={"first": {"traces": [{"path": ["12", "13", "23", "12", "14", "12"], "from_1": "112242", "cyclic_counts": [2, 0, 0, 0], "sites_ever_in_three_noncyclic": 1}, {"path": ["12", "13", "14", "12", "23", "12"], "from_1": "111131", "cyclic_counts": [2, 1, 0, 0], "sites_ever_in_three_noncyclic": 2}], "consecutive_11": null, "same_single_site_transition_tables": false}, "stronger": {"traces": [{"path": ["12", "24", "14", "34", "13", "23", "12", "13", "14", "12"], "from_1": "1444122342", "cyclic_counts": [2, 0, 1, 1], "sites_ever_in_three_noncyclic": 3}, {"path": ["12", "24", "12", "14", "34", "14", "13", "23", "13", "12"], "from_1": "1411311211", "cyclic_counts": [0, 1, 1, 1], "sites_ever_in_three_noncyclic": 3}], "consecutive_11": [[3, 3, 3, 3], [3, 2, 1, 2], [3, 2, 2, 1], [3, 1, 2, 2]], "same_single_site_transition_tables": true}};
+const el=id=>document.getElementById(id);
+function show(){
+const key=el('paths').value, n=Number(el('move').value), ids=el('names').checked, data=examples[key].traces, last=data[0].path.length-1;
+el('move').max=last; el('time').textContent='Move '+n+' of '+last;
+el('back').disabled=n===0;el('forward').disabled=n===last;
+el('rows').replaceChildren();
+for(const [i,r] of data.entries()){
+ const pair=r.path[n], section=document.createElement('div'), src=r.path;
+ const content=['1','2','3','4'].map(p=>{
+ const present=pair.includes(p), what=!present?'':ids?(p===r.from_1[n]?'A':'B'):'●';
+ return '<div class="pos"><span>'+p+'</span><i class="'+(present?(ids?what.toLowerCase():'occupied'):'')+'" aria-label="Position '+p+', '+(!present?'empty':ids?what:'occupied')+'">'+what+'</i></div>'});
+ const history=src.map((p,j)=>'<span class="'+(j===n?'now':'')+'">'+p+'</span>').join(' ');
+ const positions=src.slice(1,n+1).map((p,j)=>[...p].find(x=>src[j].includes(x)));
+ let tail=positions.length?'Stayed occupied · '+positions.join(' '):'Each two-digit entry gives a pair of occupied positions.';
+ if(n===last){
+  const agreements=r.cyclic_counts.reduce((a,b)=>a+b,0), diff=n-agreements;
+  tail+='<br>'+n+' moves − '+agreements+' agreements = '+diff+' switches.';
+  if(ids)tail+='<br><b>A ends at '+r.from_1[n]+(diff%2?'. They exchanged.':'. They returned.')+'</b>';
+ }
+ section.innerHTML='<strong>Path '+(key==='first'?['X','Y']:['P','Q'])[i]+'</strong><div class="show">'+content.join('')+'</div><div class="track">'+history+'</div><div class="lower">'+tail+'</div>';
+ el('rows').append(section);
+}
+el('conclusion').textContent=n===0?'Both begin at 1 and 2. Letters are available only to the outside observer.':n===last?'The last positions are the same, but their occupants are different. The field adds the same changes in a different order.':data[0].path[n]===data[1].path[n]?'The current positions agree. That alone tells us nothing about whether the connections still differ.':'The field receives different inputs at this point. What will be left of that difference at the end?';
+}
+el('paths').onchange=()=>{el('move').value=0;show()};
+el('names').onchange=show;el('move').oninput=show;
+el('back').onclick=()=>{el('move').stepDown();show()};el('forward').onclick=()=>{el('move').stepUp();show()};
+el('end').onclick=()=>{el('move').value=el('move').max;show()};show();
+</script></body></html>
