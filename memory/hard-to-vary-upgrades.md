@@ -363,3 +363,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | When the copies agree · df1cf51 | Missed | Key 66, P founder, settings change from 0000/0010 to 0001/0010 on the last update. The ending selector reads the ordinary store produced with the previous settings. |
 | What reached the others? · e70000a | Caught | Checkpoints 29–35. Equal totals of 1,179,648 per group. The first keys are 4,195,328 and 4,162,560 for the four- and sixteen-state rows. |
 | What reached the others? · e70000a | Missed | 14958 P with and without replacement at 17. Set the last outside mark to one. Same pulses and acts as before. The two final response bits at member one now differ. |
+| Reorganising sensing question · c351d44 | Caught | 14958 Q, member three after steps 18 and 19. The histories 00 and 11 both give local state (1,1,0) before 20. |
+| Reorganising sensing question · c351d44 | Missed | Modified Q after 20. Change member one's store from 2 to 0. The candidate pulses at three now agree. All eight receipts remain zero. |
+| Reorganising sensing question · c351d44 | Missed | Equal delivered alternatives and equal local store and response with opposite selectors. Their selector difference persists through matched updates. |

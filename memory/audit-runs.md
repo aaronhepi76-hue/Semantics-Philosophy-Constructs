@@ -247,3 +247,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [When the copies agree](../reports/four-adas/README.md) at df1cf51. One 1.1a comparison. Specify the treatment for case 373 and the timing of the two reversals, separate an available setting from its earlier use and explain that the live totals count merger in one direction.
 
 [What reached the others?](../reports/four-adas/what-reached-the-others.md) at e70000a. One 1.1a comparison. Check recipients and steps, the difference between one act and the whole local state, the ordered examples and the key ranges behind equal denominators. Under zero receipt an outside mark can still alter inheritance.
+
+[Reorganising sensing](../agenda/sensing-reorganised/question.md) at c351d44. One 1.1a comparison. The state before the alleged grouping matters. A selected pulse can change the next source without registering agreement between the candidate senders. Separate the selected input from both potential signals.
