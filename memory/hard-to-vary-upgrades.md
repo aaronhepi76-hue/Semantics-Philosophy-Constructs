@@ -335,3 +335,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Revised anonymous reports · 89d6bbc | Missed | After a changed waiting destination, independently block or restore its installed copy. A mismatch bypass passes the two uncrossed changes. |
 | Expiry and transfer · 022bfe8 | Missed | 6,8 with AB BC cut at B. Clipping the first answer leaves AB. Reapplying the constraint gives A. |
 | Expiry and transfer · 022bfe8 | Missed | Five timing receipts have one active use. Add tick 23 for F before blocking C to distinguish selective and total block. |
+| Which earlier arrival · 9ba204a | Caught | UX11YZ0XY11 with B restored gives BC internally. All four legal histories still require C. In UX11YZ0X11Y the altered device uses B despite no legal history. |
+| Which earlier arrival · 9ba204a | Missed | Two earlier ticks both 0 and delays 1–2. At 1 the cut gives A. After 2 the two receipts still exchange places. The report needs the distinct-tick condition. |
+| Which earlier arrival · 9ba204a | Missed | solve on one X with one zero and a single-use iterator for (1,0) drops the origin. A tuple retains it. |
+| Which earlier arrival · 9ba204a | Missed | UX11YZ versus U1XYZ1 differ at B alone, then 0XY11 gives a C read versus none. |

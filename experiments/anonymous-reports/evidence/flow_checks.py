@@ -146,6 +146,7 @@ def three_kinds():
 
 
 def controls():
+    assert solve("X", {"X": 1}, iter(((1, 0),))) == ((1,), (1,))
     # In the first case, sending X's zero to AB first requires undoing it.
     signals = "XYX"
     zeros = dict(X=1, Y=1)

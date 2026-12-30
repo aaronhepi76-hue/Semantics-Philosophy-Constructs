@@ -65,12 +65,12 @@ We inspected the two states immediately before the zero. The signals, their plac
 We exchanged that set between the two states and continued with identical contacts. The device that had been leaving the connection open now read C. The other made no read. We then separated the two earlier exclusions.
 
 * Restore A alone. The comparison still reads C.
-* Restore B alone. Both B and C now remain possible. No comparison occurs.
+* Restore B alone. The altered device now admits B and C. No comparison occurs. The original physical conditions still require C. We changed what Ada retained, leaving the contacts intact.
 * Replay the original contacts with no alteration. C is read again.
 
 The final one would have excluded A anyway. **The exclusion of B before the zero existed made a difference to the later use.** At that earlier stage there was no zero to attach, and no particular one had acquired its own address.
 
-This is an effect on a particular operation. At activation a settled report is compared with an independent bit kept at the earlier place. The input to the comparison was recorded. Redirecting the installed address changed the read. A fresh calculation from the original input can give the same ordinary answer and ignore the altered internal connection. A final output alone would have left both accounts open.
+This is an effect on a particular operation. At activation the clock-free device fetches an independent bit kept at the installed place and compares it with the constant zero. The zero event affects which place can be used. No separate memory of the report bit is read at this comparison. The input to the comparison was recorded. Redirecting the installed address changed the read. A fresh calculation from the original input can give the same ordinary answer and ignore the altered internal connection. A final output alone would have left both accounts open.
 
 [The actual transfers and the four histories](../../experiments/anonymous-reports/evidence/order_use.json) · [The receiving mechanism](../../experiments/anonymous-reports/evidence/interleaved.py) · [Controls added before running](../../agenda/without-an-address-order.md)
 
@@ -96,7 +96,7 @@ The receiver need not store every possible order of sending. It must retain enou
 
 ## 5. Why another sense can change what is possible
 
-Suppose instead that the recipient has a reliable way of registering age. It knows the shortest and longest possible delay. There are no restrictions on values. Every assignment to distinct eligible earlier places is permitted, arrivals may stay silent and reports may overtake one another.
+Suppose instead that the recipient has a reliable way of registering age. The earlier contacts have already arrived at distinct integer ticks. At most one report arrives per tick. Every legal future tick is available. It knows the shortest and longest possible delay. There are no restrictions on values. Every assignment to distinct eligible earlier places is permitted, arrivals may stay silent and reports may overtake one another.
 
 With A, B and C as earlier places, the first report could concern A or B. Each of the next two could concern B or C. Together the last two need both B and C. That settles the first at A. Again the later two remain interchangeable.
 
@@ -143,7 +143,7 @@ The two ones from EF rule out B for the initial one. In the first case CD uses b
 
 The effect also runs in the other direction. With 0 then 1 from AB, two zeros from CD force the first report to **B**. Two ones instead force it to **A**. The entire past through AB and all timing agree. This would have been impossible under the timing-only result. The law relating the covered values changes which assignments are allowed.
 
-[How the count works](../../papers/an-address-from-the-other-reports.md) · [Actual transfer to the old receiver](../../experiments/anonymous-reports/evidence/connections.json) · [What the restricted channel loses](../../experiments/anonymous-reports/evidence/views.json)
+[How the count works](../../papers/an-address-from-the-other-reports.md) · [Examiner’s replay to the old receiver](../../experiments/anonymous-reports/evidence/connections.json) · [What the restricted channel loses](../../experiments/anonymous-reports/evidence/views.json)
 
 ## 7. What this changes in the candidate basis
 

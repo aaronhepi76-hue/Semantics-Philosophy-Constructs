@@ -213,3 +213,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Proposed clock-free comparison](../agenda/without-an-address-order.md) at 5405d0f. One 1.1a comparison. Make conflict override the routes. Add a comparison with equal counts at release and identical inputs from the zero onwards.
 
 [Combined ordering control](../agenda/without-an-address-order.md) at b7e7268. One 1.1a comparison. The counts survive by hand. Separate the two places excluded at the second one and check which still matters on the final use.
+
+[Which earlier arrival?](../reports/which-arrival/README.md) at 9ba204a. One 1.1a comparison. The clock-free activation fetches a local bit and compares to literal zero. The old receiver receives an examiner's replay from the copy record and original bits. The manipulated possibilities can disagree with the physical ones. The wider calculation requires a reusable report sequence in this version.

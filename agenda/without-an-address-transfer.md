@@ -1,0 +1,24 @@
+# What actually crosses to the older receiver?
+
+30 December 2026 · Follow-up to [the anonymous reports](without-an-address-test.md) · Earlier run 9ba204a
+
+The earlier [pins function](../experiments/anonymous-reports/evidence/connections.py) is an examiner's replay. It takes the reported placements from the saved copy events and the values and times from the original experimental record. In 1 00 11 changing the installed place and retained bits after the run leaves the replay at A=1. This procedure establishes how the restricted information would affect that receiver. It does not demonstrate a direct transfer. The paired receiver's own bank comparison is a separate operation. The following comparison concerns a new connection only.
+
+## A live connection
+
+Deliver each early signal separately to both recipients. Keep the same early stream 01001101 and the same four pairs of eligible places. The later reports reach the first recipient alone. After each one, let a new operation read its installed addresses, fetch each newly located bit from the first recipient's retained report register and pass the place and bit to the unchanged [older device](../experiments/contact-basis/evidence/device.py). No access to a physical source, experimenter's raw list of reports, installation log, or unresolved bits at the second device. Give the connection one opportunity after each receipt. Deliver each settled report once. Restrict the comparison to feasible records, with no revocation or inhibition required after a conflict.
+
+**Prediction.** In 1 00 11 and 1 01 11, activation after receipt five should convey exactly A=1, suppressing zero at A in both, allowing both values at G in both. The first recipient should have opposite sole possibilities at G. Clearing the installation log before transfer, or changing only the separate copy of the report bits used to form the counts, should leave the new transfer unchanged. The operative bit register is the one used by the first recipient's bank comparison.
+
+Change each source separately after settlement and before transfer, leaving the original contacts, the installation log and the previous deliveries unchanged.
+
+| Live change | Expected effect at the old recipient |
+| --- | --- |
+| Block the first installation for that activation | No address on that activation. A and B each still admit both bits. |
+| Redirect A to B | Pin B=1. A admits both. B rejects zero. |
+| Flip the retained first bit | Pin A=0. A admits zero and rejects one. |
+| Replay the ordinary input from the beginning | Pin A=1. Reject zero at A. |
+
+The old replay should ignore each of the three live changes and still give A=1. Conversely clearing the installation log should leave it without a pin. An unchanged operative read under the respective alteration, or a change under damage confined to the unused records, would defeat the proposed account. Compare the received pins and actual pulse responses, including unrelated ones. Check all feasible canonical inputs for this signal string against the hidden histories, at each receiving stage. The stronger claim about two indistinguishable histories is a deduction even if this implementation fails.
+
+As an independent control within the earlier ordering job, the contrast UX11YZ versus U1XYZ1 followed by 0XY11 is already visible in the order family. Just B differs in the pre-zero availability set. Recheck the C read versus no read while supplying each of the 64 local bit patterns during arrival, and cross the earlier exchange with the changed data. The full ordering family allows individually located ones in this control. The principal two histories did not need them.

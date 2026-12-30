@@ -80,6 +80,7 @@ def solve(signals, zeros, returns):
     Bit i names place i, starting at 0. The two value bits name 0 and 1.
     The masks are separate possibilities and need not be attainable together.
     """
+    returns = tuple(returns)  # Both the count pass and the origin pass need them.
     sizes = Counter(signals)
     if sizes.keys() - zeros.keys():
         raise ValueError("missing total for a signal kind")
