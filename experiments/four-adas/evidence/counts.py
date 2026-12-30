@@ -158,7 +158,7 @@ def validate_counts(counts, size):
 
 def highlights(counts):
     h, meta, pats, combos, x = unpack(counts)
-    # Last two values in each row are limited to the joint treatment at generation 64.
+    # The "both" fields concern the treatment with life changes and birth variation.
     return [int(i) for i in (counts[0], h[[2, 6]].sum(), h[[1, 5]].sum(),
             h[[4, 5]].sum(), h[[2, 3]].sum(), meta[2], meta[5], x[3, 0, 0],
             x[3, 3, 0], x[3, 3, 1], x[3, 3, 4], x[3, 3, 8], combos[3, 8],

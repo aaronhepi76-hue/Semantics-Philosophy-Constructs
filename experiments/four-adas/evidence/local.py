@@ -22,7 +22,8 @@ class LocalCases:
             self._compare.restype = None
 
     def __call__(self, first, count, n, d, family, seed=230237, offers=2):
-        if (n not in (4, 8, 16, 32, 64) or d not in (2, 4, 8, 16) or family not in (0, 1)
+        if (n not in (4, 8, 16, 32, 64) or d not in (2, 4, 8, 16) or family not in (0, 1, 2, 3)
+                or (family == 2 and n <= (1<<d)) or (family == 3 and (n,d)!=(8,2))
                 or not 0 <= first < first+count <= 2**64 or not 0 < count <= 2**24
                 or not 0 <= seed < 2**32 or offers not in range(4)):
             raise ValueError("Invalid case range or group")

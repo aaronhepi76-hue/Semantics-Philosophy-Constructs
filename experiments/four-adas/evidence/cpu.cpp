@@ -22,14 +22,18 @@ inline U mix(U z) {
 
 struct Case {
     U a, b, n, mask, top;
-    U tag[max_n], offers;
+    U tag[max_n], source[max_n], offers;
     U read(U s) const { return (offers >> (s >> top)) & 1u; }
 
     Case(K k, U seed, U size, U d, U family, U pair)
         : a(mix(U(k) ^ seed)), b(mix(U(k >> 32) ^ a ^ 0x9e3779b9u)),
           n(size), mask((1u << d) - 1), top(d - 1), offers(pair) {
-        for (U i = 0; i < n; ++i)
-            tag[i] = family == 0 ? (i & mask) : U(i == 0);
+        for (U i = 0; i < n; ++i) {
+            tag[i] = family == 1 ? U(i == 0) : (i & mask);
+            // Families 2 and 3 are explicit copy controls for family zero.
+            source[i] = family == 2 ? (i & mask) :
+                        (family == 3 && i >= 4 ? ((i - 1) & 3u) : i);
+        }
     }
 
     U mark(U g, U t) const {
@@ -47,7 +51,7 @@ struct Maps {
 
     void vary(const Case &c, U g) {
         for (U i = 0; i < c.n; ++i) {
-            const U v = mix(c.b ^ 0xa511e9b3u ^ (g * 0x9e3779b9u) ^ (i * 0x7f4a7c15u));
+            const U v = mix(c.b ^ 0xa511e9b3u ^ (g * 0x9e3779b9u) ^ (c.source[i] * 0x7f4a7c15u));
             for (U j = 0; j < 4; ++j) {
                 p[i][j] ^= U((v & 63u) == 0);
                 r[i][j] ^= U(((v >> 6) & 63u) == 0);
@@ -220,7 +224,7 @@ void one(const Case &c, U *out) {
 }
 } // namespace
 
-// Contract: n in {4,8,16,32,64}, d in {2,4,8,16}, family in {0,1},
+// Contract: n in {4,8,16,32,64}, d in {2,4,8,16}, family in {0,1} plus the two copy controls,
 // first + count <= 2^64 (mathematically), out has count*20 native unsigned words.
 extern "C" void compare(unsigned long long first, unsigned count, unsigned seed,
                         unsigned n, unsigned d, unsigned family, unsigned offers, unsigned *out) {

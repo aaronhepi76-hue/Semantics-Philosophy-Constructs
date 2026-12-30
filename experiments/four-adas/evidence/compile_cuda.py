@@ -11,7 +11,7 @@ for arch in sys.argv[1:]:
     prog=c_void_p()
     print(arch)
     check(lib.nvrtcCreateProgram(byref(prog),(root/'engine.cu').read_bytes(),b'engine.cu',0,None,None))
-    options=[b'--std=c++11',b'--gpu-architecture='+arch.encode(),b'--ptxas-options=-v']
+    options=[b'--std=c++17',b'--gpu-architecture='+arch.encode(),b'--ptxas-options=-v']
     code=lib.nvrtcCompileProgram(prog,len(options),(c_char_p*len(options))(*options))
     size=c_size_t()
     check(lib.nvrtcGetProgramLogSize(prog,byref(size)))
