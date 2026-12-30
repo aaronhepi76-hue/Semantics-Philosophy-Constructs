@@ -288,3 +288,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | --- | --- | --- |
 | One possibility · d2c850c7 | Caught | Fixed agreement signal 0. A = first B, second B = C, first B differs from second B. Returns 00, A differs from C. |
 | One possibility · d2c850c7 | Missed | Two property sets plus displays 1 and 2. All 6,441 final reports recovered without the selected local pairs. |
+
+## 1.1a · Blood trial
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Blood trial · 641798f | Caught | Selected and answer codes identical on all 6,441 rows. Reverse the visits with both first signs fixed. Same local pairs, two complete answers. |

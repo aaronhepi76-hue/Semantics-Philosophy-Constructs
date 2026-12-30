@@ -191,3 +191,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two kinds of separation](../verifier/Pairings.md) at 999ddd2. The local rule keeps an association in 58 cases in which the two sets alone already determine the answer. A three-display example rules out a shortest-duration reading. The four-display bound and reconstruction stand. One 1.1a comparison.
 
 [Can Ada use the same possibility twice?](../reports/one-possibility.md) · first version d2c850c7 on evidence cba41a3. One earlier arrangement can admit two different assignments at 4. The mark candidates embody their grouping and convention before any signal. The proposed response is required in both directions. One 1.1a comparison.
+
+[Blood trial](../tools/blood/README.md) at 641798f. One 1.1a comparison. The fourth display contributes no new distinction here and each display uses only fifteen labels. The selected and answer labels coincide. Additional checks vary each bit independently and break the recovery condition outside the archive. The original counts stand.

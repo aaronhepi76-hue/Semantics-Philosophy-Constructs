@@ -1,0 +1,20 @@
+{
+  "id": "blood-tested",
+  "parents": [
+    "before-blood"
+  ],
+  "action": "resume",
+  "note": "Blood can narrow repeated exact checks. See tools/blood/README.md for the witness, the compilation cost, the 16 selections and the independent reference. Keep ordinary Python checks. Use the new tool on suitable tables only.",
+  "focus": "which-transmission",
+  "returns": [],
+  "updates": {
+    "blood-tool": {
+      "state": "done",
+      "last": "Blood can narrow repeated exact checks. See tools/blood/README.md for the witness, the compilation cost, the 16 selections and the independent reference. Keep ordinary Python checks. Use the new tool on suitable tables only."
+    },
+    "which-transmission": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

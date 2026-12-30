@@ -1,5 +1,6 @@
 """Run the optional offline comparison on disposable copies. See README.md."""
 import argparse
+import gzip
 import json
 import os
 import platform
@@ -136,6 +137,45 @@ def control(d, data):
     return wanted
 
 
+def separation_controls(d):
+    # The archive cannot expose a missing fourth field or every high bit.
+    # Force each bit of each column to be the sole decisive difference.
+    blank = sweep.SIX.pack(0, 0, 0, 0, 0, 0)
+    checked = 0
+    for field in range(6):
+        for bit in range(16):
+            row = [0]*6
+            row[field] = 1 << bit
+            if field != 5:
+                row[5] = 1
+            data = blank + sweep.SIX.pack(*row)
+            got = run([d / 'sweep'], d, data)[1]
+            expected = []
+            for selection in range(16):
+                separates = field == 0 or (field < 5 and bool(selection & (1 << (field-1))))
+                expected.append((selection, 2, 0, 0, 0) if separates else (selection, 1, 1, 1, 2))
+            sweep.check(got, expected)
+            checked += 1
+    limit = sweep.SIX.pack(0, 0, 0, 0, 0, 0) * 65534 + sweep.SIX.pack(0, 0, 0, 0, 0, 65535)
+    sweep.check(run([d / 'sweep'], d, limit)[1], [(s, 1, 1, 1, 65535) for s in range(16)])
+
+    # Deliberately outside the motion law. Both change patterns have the
+    # same sign at the first site. Exchanging their visit patterns changes
+    # the complete relation while leaving the selected local pairs identical.
+    def synthetic(v1, v2):
+        observations = [
+            [[4, 3, 'above', v1], [5, 3, 'above', 'again']],
+            [[4, 3, 'above', v2], [5, 3, 'below', 'again']]]
+        return (json.dumps(dict(observations=observations)) + '\n').encode()
+    mock = gzip.compress(synthetic('again', 'new') * (base.N - 1) + synthetic('new', 'again'))
+    packed = run([d / 'project'], d, mock)[1]
+    require(packed == base.ROW.pack(0, 0, 0) * (base.N - 1) + base.ROW.pack(0, 0, 1),
+            'answer leaking into local view')
+    for method in ('group', 'scan'):
+        require(run([d / method], d, packed)[1] == b'6440 6440\n', 'missed synthetic conflict')
+    return dict(single_bit_checks=checked, longest_input=65535, synthetic_conflicts=6440)
+
+
 def survey(d, repetitions):
     base.verify_inputs()
     base.check_marks()
@@ -151,6 +191,7 @@ def survey(d, repetitions):
     binaries = d / 'lights'
     out['build_ms'] = build(binaries)
     out['changed_answer'] = control(binaries, data)
+    out['controls'] = separation_controls(binaries)
     cases, truth = sweep.example()
     packed = list(sweep.PACKED.iter_unpack(cases))
     # Complement every label. This changes the codes but preserves all equality tests.

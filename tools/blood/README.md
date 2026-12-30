@@ -11,7 +11,7 @@ The project still runs without Blood. None of these times is a goal for Ada.
 
 The [light records](../../experiments/what-changed/evidence/records/motion.jsonl.gz)
 contain 6,441 inputs. Count pairs of inputs that look the same under a proposed
-summary and require different complete answers. Test two summaries in one pass.
+summary and require different complete answers. The pair scan tests two summaries together. The grouped Blood count takes one pass for each.
 With changes of strength and visits kept separately, there are 1,318 such pairs,
 in 42 ambiguous groups. Adding the local pairings at a place that distinguishes
 the two sets when both vary leaves zero. Deliberately assigning line 2719 the
@@ -53,7 +53,7 @@ complete relation. Only the four selections containing both displays 1 and 2
 suffice on the archive. For the other twelve the checker returns a pair of
 line numbers. Python independently checked every witness against the original
 fields. All group counts matched [the earlier calculation](../../verifier/recovery.py).
-Changing every label by a one-to-one substitution preserved the results.
+Changing every label by a one-to-one substitution preserved the results. The sweep build took 587 ms, about 36 times the saving on one prepared table.
 
 The tool accepts 1 to 65,535 rows via standard input. Each row is six
 unsigned 16-bit little-endian numbers in order, one required label, four
@@ -64,6 +64,18 @@ number of conflicting groups and two one-based row numbers, or 0 0 when none
 conflict. This is for one exact answer per row. When several answers are
 acceptable in a case use [the original checker](../../verifier/README.md).
 In that setting even agreement on every pair can miss a conflict.
+
+### Can a wrong program also pass?
+
+Yes. The fourth display is redundant here. Moreover the selected view and
+the answer have identical equality labels throughout this archive. Ignoring
+the fourth field or copying the answer into the selected column could escape
+the original comparisons. Additional controls require every bit of each of
+the six input columns to matter separately. A synthetic file reverses the
+pairings while the chosen local information stays unchanged. The chosen
+place deliberately fails the condition for recovery. The local view stays
+the same and the answer changes. These checks of the software use artificial
+inputs outside the movement study. They add no new observation by Ada.
 
 ## Can it find a short counterexample?
 
