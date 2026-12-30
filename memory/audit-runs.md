@@ -382,3 +382,6 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 
 [Video survey](../experiments/video-grid/README.md) at b9ed883. One 1.1a comparison. An interruption after a commit and before its live summary left the separate reader behind. Check direction names, event descriptions, masks and partial counts as well as the returned examples. Specify the membership comparison and the necessary landing-site bounds.
 
+
+[Unknown next contact](../agenda/video/which-next-contact.md) at 298f92f. One 1.1a comparison. The one-bit rival is sufficient on the two named movies. Decide when the contact address is known, when a possible input is promised, and which locations can receive the mark. Require a whole-site response after stated preparation with an explicit conflict outcome.
+

@@ -521,3 +521,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Video survey · b9ed883 | Missed | Single partial snapshot with Y=1208f and a joint-only count of −1 passed. |
 | Video survey · b9ed883 | Missed | Membership digest has repeated classes and a count of legal prefixes. No singleton identities. |
 
+| Unknown contact · 298f92f | Caught | M=005f, Y=208f. At (0,0) after (2,2), ordered starts 02af, 012f, 0aaf give yes on dark, no / impossible / yes on light. |
+| Unknown contact · 298f92f | Missed | X=3020 or 7020, contact only at (3,0). Both permit up and down on their own legal input. Requiring conflict distinguishes the starts. |
+
