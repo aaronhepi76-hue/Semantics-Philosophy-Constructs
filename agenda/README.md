@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## Can observation and perception arise as sensing reorganises itself?
+
+[First formulation](sensing-reorganised/question.md) · [Roles](sensing-reorganised/roles.md) · [Field](sensing-reorganised/proposal.md) · [Tests](sensing-reorganised/test.md) · [Repaired comparison](sensing-reorganised/repair.md) · [Uniform continuation](sensing-reorganised/continuation.md) · [Decisions](sensing-reorganised/decisions.md) · [Boundary and correction](sensing-reorganised/limit.md)
+
+[Report](../reports/sensing-reorganised/README.md) · [Proposed movement comparison](../reports/sensing-reorganised/next.md)
+
 ## What happens if we connect four or more Adas?
 
 [First return and placement](four-adas-return.md) · [One replacement](four-adas-substitution.md) · [Zero receipts](four-adas-quiet.md) · [Findings](../reports/four-adas/what-reached-the-others.md)

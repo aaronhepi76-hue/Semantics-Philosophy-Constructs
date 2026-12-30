@@ -1,5 +1,7 @@
 # Research reports
 
+[**What changed when the same sites fired together?**](sensing-reorganised/README.md) · 30 December · [Neuroscience and models](sensing-reorganised/literature.md) · [Limits and proofs](sensing-reorganised/bounds.md) · [GPU survey](sensing-reorganised/gpu.md) · [Moving case](sensing-reorganised/next.md)
+
 [Home](../README.md) · [Papers](../papers/README.md) · [Experiments](../experiments/README.md) · [Source guide](../sources/README.md)
 
 [**What can Ada perceive?**](what-can-ada-perceive/README.md) · 29 December · [Single reading copy](what-can-ada-perceive/Read.html) · [Plain text](what-can-ada-perceive/Read.txt) · [Try it](../machine/README.md). Start here for the current account, its assumptions and the limits of its application to an explainer.

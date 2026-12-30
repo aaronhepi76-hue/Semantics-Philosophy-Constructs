@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What changed when the same sites fired together?**](reports/sensing-reorganised/README.md) · [Neuroscience](reports/sensing-reorganised/literature.md) · [Field checks](experiments/sensing-reorganised/README.md) · [Next question](reports/sensing-reorganised/next.md)
+
 [**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)
 
 [**What reached the others?**](reports/four-adas/what-reached-the-others.md) · [Replay the pulse](reports/four-adas/One-pulse.html) · [GPU and CPU checks](experiments/four-adas/return/README.md)

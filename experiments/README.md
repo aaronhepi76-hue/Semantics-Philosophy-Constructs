@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## Can changing sensitivity organise later contacts?
+
+[Which sites changed together?](sensing-reorganised/README.md) · [Predictions](../agenda/sensing-reorganised/test.md) · [Effect of one change](sensing-reorganised/evidence/limits.json) · [Results](../reports/sensing-reorganised/README.md)
+
 ## What could a later reading change?
 
 [**What reached the others?**](four-adas/return/README.md) · [Checkpoint intervals](four-adas/return/survey.json) · [Single substitutions](four-adas/return/contacts.json) · [Report](../reports/four-adas/what-reached-the-others.md)
