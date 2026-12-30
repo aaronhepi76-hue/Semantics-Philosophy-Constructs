@@ -313,3 +313,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Memory of ordinary contacts](../agenda/memory-of-contacts/qualifications.md) at 6dc23cd. One 1.1a comparison. Distinguish the defined b from its effective comparison after changing G. With absolute age the finite examples need three states. At 2 test the sum of two incident increases separately from the third edge. Vary W inside and outside the silent interval.
 
 [Counting later uses](../agenda/memory-of-contacts/counting.md) at 821da8d. One 1.1a comparison. Regenerate the unmerged prefixes and test membership across complete continuations on copies. There is a shorter common continuation that identifies the separate roles on the same run.
+
+[Memory required by a use](../reports/memory-of-contacts/README.md) at 83dec8e. One 1.1a comparison. The separate three-picture word still needed direct checking at larger ages. At age three the two ways of interrupting a response can already disagree on 37. The proposed bound and the common range from age four survive.

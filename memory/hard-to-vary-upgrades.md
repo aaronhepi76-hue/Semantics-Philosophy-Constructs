@@ -442,3 +442,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Counting later uses · 821da8d | Caught | For t≥1 the number of distinct records of p,g paired with picture counts is 1+2^(t−1)+t(t−1)/2, giving 558 at ten. |
 | Counting later uses · 821da8d | Missed | At t≥2, 13 repeated max(1,t−3) times then 15 then 13 distinguishes both roles separately, length max(3,t−1) is necessary. |
 | Counting later uses · 821da8d | Missed | Strict state-count increase at horizon H+1 strengthens the lower bound at the jump to ceil((H+3)/2). |
+| Memory required by a use · 83dec8e | Missed | Two cases counted as shared sizes were (3,2) and (3,3), both at one length. |

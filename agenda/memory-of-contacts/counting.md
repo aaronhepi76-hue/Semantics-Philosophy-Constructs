@@ -56,3 +56,9 @@ For each t=2 through 20 compare the proposed classifications with the actual out
 * For the proposed horizon bound restrict both alphabets to be finite. At a strict jump, S(H)≤S(H+1)−1 implies the slightly stronger S(H+1)≥ceil((H+3)/2). This says nothing about access to a clock. For t=0 the two-state and higher counts are unnecessary. At t=1 the pair and g each need one input, p needs 15 then 13.
 
 Retain the mathematics separately from what the field does. A field pulse distinguishing two pasts does not establish that it computed a partition or carried out a test. A mismatch on any of the stated cases retires the relevant claim.
+
+## Additional checks after the report at 83dec8e
+
+The first calculation did not test the word 13 15 13 directly above age nine. The longer combined word was checked there. Check this three-picture word at every age from two to twenty and verify the exact members of its p groups. Include the age-one word 15 13 as well. The lower bound comes from the argument, not a stored length. In the earlier modified group comparison the two common cases were both of length three. Repeat the original calculation at length eight as well and compare all nine common (length, original count) pairs. Any unmatched value or missing case defeats the claimed agreement.
+
+The [earlier independent record](../../experiments/memory-of-contacts/evidence/ordinary_reference.json) already separates 15 and low 4 on a terminal 37 at age three. An examiner replay for n=1 and 2 recovered the same inputs at 2 and j. Keep the common range from age four and include the smaller exception in the report.
