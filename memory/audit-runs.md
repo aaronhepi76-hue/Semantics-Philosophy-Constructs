@@ -269,3 +269,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two-picture plan](../agenda/representation/comparison.md) at 4501277. One 1.1a comparison. An early direct-write deletion can change the generated response. Compare late deletion and replacement. Include identical large pictures and two occupancies that converge at the outlet.
 
 [Return to one outlet](../agenda/representation/return-question.md) at 1c912b6. One 1.1a comparison. Keep allowed contacts, time and the possibility of using a fresh copy explicit. A different pulse elsewhere can fail to return. Rule out an increase of sensitivity alone.
+
+[One outlet and one copy](../agenda/representation/return.md) at c70e959. One 1.1a comparison. Check the sharpened first split. Omit the return link after the response separately from omitting the picture write beforehand.

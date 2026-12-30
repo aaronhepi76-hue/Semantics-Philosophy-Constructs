@@ -387,3 +387,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Return question · 1c912b6 | Caught | Any differing sign at i can be paired with forced o alone elsewhere. This converts a uniform row difference at o to a nonuniform one. |
 | Return question · 1c912b6 | Missed | 12 vs 15 then 1, then 238 or 358. Equal second group sizes, opposite replies at o. |
 | Return question · 1c912b6 | Missed | At least 257 distinct starting states pulse on each nonempty first probe. Nine binary replies cannot identify one unknown state. Five states per occupied single column after merging singleton pictures. |
+| One outlet · c70e959 | Missed | Deleting the direct 1234 increment before response changes drives at 3 from 1/20, −3/10 to 4/5, 9/20. Deleting the subsequent o3 increment preserves the split at 3. |
