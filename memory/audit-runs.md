@@ -285,3 +285,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Coexisting uses, before trials](../agenda/coexisting-uses/repairs.md) at edcdbbc. One 1.1a comparison. Repeated activity can be sustained by old writes. A shared enabling condition can lack case information. Correct the 16 prediction. Keep the last pulses distinct from a later overwrite. Distinguish a restriction to common forced increments from common contacts with different internal effects.
 
 [Continuing use, question](../agenda/coexisting-uses/continuing-question.md) at de80be8. One 1.1a comparison. The seventeenth joint exercise need no longer depend on its current sender. Distinguish two separated schedules and a moment of success from lasting recovery. A uniform finite repair is impossible.
+
+[Continuing use, pretrial](../agenda/coexisting-uses/continuing-controls.md) at 3cf9586. One 1.1a comparison. Distinguish scheduled and intermediate dependence, try matched recipient drives, check the most recent write and state the conditions of equality in the repair bound.

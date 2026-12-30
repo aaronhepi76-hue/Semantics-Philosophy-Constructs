@@ -409,3 +409,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Coexisting uses · edcdbbc | Missed | After k writes in C only, k−1 conditional oh, 3k−2 forced o369 and 2k−1 o58 put all two-dot thresholds above k−1/2 and no higher than each excluded load. |
 | Coexisting uses · edcdbbc | Missed | After 12 vs 13, force 13 with 5 intermediate, then 123,35. Same two new transmissions. Three 12 then 3 recover the old distinction at sender 1. |
 | Continuing use · de80be8 | Missed | In C use 15 and 68 together. The drive sum starts at k/3 and falls by at most 2/3 per write. At least ⌈k/2⌉ writes to o are required. |
+| Continuing use · 3cf9586 | Caught | H with k = 0. Omitting only the previous 4j increment reduces j’s next drive from 1/3 to zero. With k > 0 it remains positive. |
+| Continuing use · 3cf9586 | Caught | At k/2 writes for even k, disjoint a5,b8 with distinct a,b in 147 force all the addition at o onto 5 and 8, k/4 each. |
+| Continuing use · 3cf9586 | Missed | K RR GG at k = 24, t = 9. Intercepted j ties at the boundary, fires after K and ties again after one G while the profile stays right. |
