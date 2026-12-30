@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
-[**How many readings can first make a difference?**](how-many-readings-can-first-matter.md) · [A light that had to leave](../reports/camera-edges/README.md) · [Open field replay](../experiments/camera-edges/README.md)
+[**How many readings can first make a difference?**](how-many-readings-can-first-matter.md) · [A light that had to leave](../reports/camera-edges/README.md) · [Open field replay](../experiments/open-camera/README.md)
 
 [**What must travel with a moving light?**](what-must-travel-with-a-moving-light.md) · [Pictures and meaning](../reports/video/README.md) · [Replays](../experiments/video/README.md)
 

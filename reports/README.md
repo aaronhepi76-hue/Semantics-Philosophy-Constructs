@@ -1,6 +1,6 @@
 # Research reports
 
-[**Could the light have stayed?**](camera-edges/README.md) · 30 December · [Six squares](camera-edges/Six-squares.html) · [A route and a division](../experiments/camera-edges/README.md)
+[**Could the light have stayed?**](camera-edges/README.md) · 30 December · [Six squares](camera-edges/Six-squares.html) · [A route and a division](../experiments/open-camera/README.md)
 
 [**What can a moving light tell Ada?**](video/README.md) · 30 December · [Interactive films](video/Watch.html) · [A division, one signal and two dark places](../papers/what-must-travel-with-a-moving-light.md)
 

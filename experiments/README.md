@@ -8,7 +8,7 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## What does one more square change?
 
-[Camera with an edge](camera-edges/README.md) · [Six-square comparison](../reports/camera-edges/Six-squares.html) · [How much has to be retained](../papers/how-many-readings-can-first-matter.md)
+[Camera with an edge](open-camera/README.md) · [Six-square comparison](../reports/camera-edges/Six-squares.html) · [How much has to be retained](../papers/how-many-readings-can-first-matter.md)
 
 [Boundaries and direction](video/README.md) · [Every class in the four-by-four comparison](video-grid/README.md) · [Single-cell notebook](video-grid/evidence/Ada-video.ipynb) · [What changed](../reports/video/README.md)
 

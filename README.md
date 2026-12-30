@@ -4,7 +4,7 @@
 
 ## Start with the current account
 
-[**Could the light have stayed?**](reports/camera-edges/README.md) · [Try the six squares](reports/camera-edges/Six-squares.html) · [What is lost in combining cases](papers/how-many-readings-can-first-matter.md) · [Ordinary camera checks](experiments/camera-edges/README.md)
+[**Could the light have stayed?**](reports/camera-edges/README.md) · [Try the six squares](reports/camera-edges/Six-squares.html) · [What is lost in combining cases](papers/how-many-readings-can-first-matter.md) · [Ordinary camera checks](experiments/open-camera/README.md)
 
 [**What can a moving light tell Ada?**](reports/video/README.md) · [Five interactive films](reports/video/Watch.html) · [Timing and overlap](papers/what-must-travel-with-a-moving-light.md) · [Tests](experiments/video/README.md) · [Single-cell Colab study](experiments/video-grid/README.md)
 

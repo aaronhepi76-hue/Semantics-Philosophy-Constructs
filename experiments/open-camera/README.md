@@ -5,7 +5,7 @@
 Use Python 3.11 or later with assertions enabled in the repository root. The replay uses only local files and the standard library.
 
 ```sh
-python3 -ISB tools/replay.py camera-edges
+python3 -ISB tools/replay.py open-camera
 ```
 
 The job runs the listed programs in a fresh directory and compares their output with the saved JSON. It does not use the [four-by-four Colab study](../video-grid/README.md). That study has a cyclic boundary and a different comparison. The ordinary-camera arguments below use finite counterexamples and proofs. The program [camera.py](evidence/camera.py) receives readings with coordinates and times, permitted motion sets, the field at the next exposure and mark positions. Its prepared state has no connection to the input images. Some input information can still be reconstructed from it. It waits for a sample and a payload. An unlit **measured** square and a missing measurement are different inputs.

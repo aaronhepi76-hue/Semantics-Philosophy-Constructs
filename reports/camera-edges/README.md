@@ -1,6 +1,6 @@
 # Could the light have stayed?
 
-30 December 2026 · [Change the six readings yourself](Six-squares.html) · [Plain text](Six-squares.txt) · [Proofs and limits](../../papers/how-many-readings-can-first-matter.md) · [Reproduce the comparisons](../../experiments/camera-edges/README.md)
+30 December 2026 · [Change the six readings yourself](Six-squares.html) · [Plain text](Six-squares.txt) · [Proofs and limits](../../papers/how-many-readings-can-first-matter.md) · [Reproduce the comparisons](../../experiments/open-camera/README.md)
 
 **The upper-right square stays bright in both films. In one film an earlier light in that square could still be there. In the other, every light there had to move away.** A different light took its place. What changed in the first picture was the bottom left.
 
@@ -44,7 +44,7 @@ Our receiver prepared for the later readings without knowing which would arrive.
 
 **The third movement control.** Let a third movement be permitted while keeping the visible images fixed. A stationary light in B is possible again. Use the account for A and let the extra bottom light leave down-left. In fact the upper-right destinations now agree on all 729 patterns. In a two-column camera left and right motions already allow every old light to leave and every required new light to enter. A third motion can take the mark anywhere its own endpoints permit. Removing the requirement that the earlier bottom light continue can also restore the stationary path on the displayed film.
 
-Changing the camera law has a different effect. If we know there are no entrants, neither film permits rest at the marked site on these complete pictures. If we prohibit departures too, both films become impossible. [Controls on the same pictures](../../experiments/camera-edges/evidence/same_film.json).
+Changing the camera law has a different effect. If we know there are no entrants, neither film permits rest at the marked site on these complete pictures. If we prohibit departures too, both films become impossible. [Controls on the same pictures](../../experiments/open-camera/evidence/same_film.json).
 
 ## 3. What does the receiver make before a new reading arrives?
 
@@ -88,7 +88,7 @@ For both films the possible movements at a and q are identical, even as pairs.
 
 In a fourth view, z now reads dark. In the alternative with rest and right, how could h have been lit in the **third** view? It could have received a rightward contribution from p in the middle. But that would now be at z, which is dark. Or a contribution could have stayed at h. That needs h to have been lit in the first view.
 
-In A this removes the whole alternative with rightward motion. Only staying at a and moving up at q remain possible. They cannot share a movement. In B either alternative is still possible, including both moving right. A signal from q can still travel along that second route. A separate check of the histories establishes that all the claimed routes can really occur. [Independent path sets](../../experiments/camera-edges/evidence/crossing_reference.json)
+In A this removes the whole alternative with rightward motion. Only staying at a and moving up at q remain possible. They cannot share a movement. In B either alternative is still possible, including both moving right. A signal from q can still travel along that second route. A separate check of the histories establishes that all the claimed routes can really occur. [Independent path sets](../../experiments/open-camera/evidence/crossing_reference.json)
 
 We then made two different changes inside the machines.
 
