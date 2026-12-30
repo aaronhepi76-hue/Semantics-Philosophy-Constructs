@@ -35,3 +35,11 @@ Here is a wider obstruction for arbitrary numbers of sites and intervening write
 * For empty T and both additions nonempty, the mixed difference is 1−|C|/m because there is no 00 write. If only U is nonempty it is |B|/m, if only V it is |A|/m, and if neither, zero.
 
 So even with overlapping and repeated participation of the receiver, joint suppression under the required positive separate uses is impossible in this class. Possible ways outside it include a signal already used by both routes, additional activity conditioned on context or a participant that makes a change when admitted in one capacity and later arrives in another. Leaving the class is not sufficient. Check Δ itself and reconstruct it from the separate contributions.
+
+## Two proposed ways beyond this limit
+
+[An indication that a route is available](context.md) can accompany even a silent sender. It might let the recipient answer according to the second sender while still responding to the first when that one is offered separately.
+
+[Earlier activity of the same two sites](crossed.md) can change how the recipient responds to their later pulses. This case seeks a reversal of effect without any third arrival at the final read. It grants a long common sequence of specified contacts. The issue is what earlier activity contributes even with that sequence given.
+
+See the [separate qualification for the picture study](correction.md). There a sender can interfere with reception of a signal that remains intact at its source. It plays a positive role elsewhere. That example alone does not demonstrate the two positive transmissions into one recipient studied here.
