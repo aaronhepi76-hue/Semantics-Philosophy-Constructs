@@ -1,0 +1,316 @@
+{
+  "3": {
+    "by_length_including_readout": {
+      "1": 12,
+      "2": 63,
+      "3": 99,
+      "4": 43,
+      "5": 5,
+      "6": 9,
+      "7": 2,
+      "8": 1
+    },
+    "by_route": {
+      "other_row": 24,
+      "other_sign": 12,
+      "outlet_row": 186,
+      "outlet_sign": 12
+    },
+    "class_pairs_per_outlet": 78,
+    "classes": 13,
+    "continuations": 234,
+    "cross_class_state_pairs_per_outlet": 687,
+    "examples": {
+      "other_row": {
+        "forced_histories": [
+          [],
+          [
+            "23"
+          ]
+        ],
+        "high_medium": [
+          [
+            "1",
+            "-"
+          ],
+          [
+            "1",
+            "2"
+          ],
+          [
+            "3",
+            "-"
+          ],
+          [
+            "-",
+            "123"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "1100",
+          "1101"
+        ]
+      },
+      "other_sign": {
+        "forced_histories": [
+          [],
+          [
+            "23",
+            "1"
+          ]
+        ],
+        "high_medium": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "3",
+            "-"
+          ],
+          [
+            "-",
+            "123"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "100",
+          "101"
+        ]
+      },
+      "outlet_row": {
+        "forced_histories": [
+          [],
+          [
+            "12"
+          ]
+        ],
+        "high_medium": [
+          [
+            "3",
+            "-"
+          ],
+          [
+            "-",
+            "123"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "00",
+          "01"
+        ]
+      },
+      "outlet_sign": {
+        "forced_histories": [
+          [
+            "12"
+          ],
+          [
+            "12",
+            "3"
+          ]
+        ],
+        "high_medium": [
+          [
+            "-",
+            "123"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    "other_sign_with_write_in_first_copy": 3,
+    "outlets": 3,
+    "states": 40
+  },
+  "4": {
+    "by_length_including_readout": {
+      "1": 348,
+      "2": 3572,
+      "3": 175,
+      "4": 7925,
+      "5": 254,
+      "6": 3619,
+      "7": 95,
+      "8": 164,
+      "9": 4,
+      "10": 92,
+      "12": 88,
+      "14": 44
+    },
+    "by_route": {
+      "other_row": 528,
+      "other_sign": 528,
+      "outlet_row": 14976,
+      "outlet_sign": 348
+    },
+    "class_pairs_per_outlet": 4095,
+    "classes": 91,
+    "continuations": 16380,
+    "cross_class_state_pairs_per_outlet": 18060,
+    "examples": {
+      "other_row": {
+        "forced_histories": [
+          [
+            "12"
+          ],
+          [
+            "12",
+            "23"
+          ]
+        ],
+        "high_medium": [
+          [
+            "23",
+            "-"
+          ],
+          [
+            "24",
+            "-"
+          ],
+          [
+            "1",
+            "-"
+          ],
+          [
+            "1",
+            "2"
+          ],
+          [
+            "13",
+            "-"
+          ],
+          [
+            "14",
+            "-"
+          ],
+          [
+            "3",
+            "-"
+          ],
+          [
+            "-",
+            "1234"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "00111100",
+          "00111101"
+        ]
+      },
+      "other_sign": {
+        "forced_histories": [
+          [
+            "12",
+            "234"
+          ],
+          [
+            "34",
+            "12"
+          ]
+        ],
+        "high_medium": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "13",
+            "-"
+          ],
+          [
+            "14",
+            "-"
+          ],
+          [
+            "13",
+            "-"
+          ],
+          [
+            "14",
+            "-"
+          ],
+          [
+            "2",
+            "-"
+          ],
+          [
+            "-",
+            "1234"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "1111100",
+          "1111101"
+        ]
+      },
+      "outlet_row": {
+        "forced_histories": [
+          [
+            "12"
+          ],
+          [
+            "13"
+          ]
+        ],
+        "high_medium": [
+          [
+            "13",
+            "-"
+          ],
+          [
+            "14",
+            "-"
+          ],
+          [
+            "2",
+            "-"
+          ],
+          [
+            "-",
+            "1234"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "1100",
+          "1101"
+        ]
+      },
+      "outlet_sign": {
+        "forced_histories": [
+          [
+            "12"
+          ],
+          [
+            "12",
+            "3"
+          ]
+        ],
+        "high_medium": [
+          [
+            "-",
+            "1234"
+          ]
+        ],
+        "outlet": 1,
+        "outlet_traces": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    "other_sign_with_write_in_first_copy": 180,
+    "outlets": 4,
+    "states": 192
+  }
+}
