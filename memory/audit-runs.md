@@ -349,3 +349,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [When the table arrives](../agenda/receipt-history/late-table.md) at cb40f33. One 1.1a comparison. The fixed positive budget proof survives. Leave a neutral cycle before giving the terminal table. Multiplication of one-recipient lower bounds needs a separate argument. A common budget permits a separation at just one recipient.
 
 [A shared recorder](../agenda/receipt-history/many-records.md) at 1692f83. One 1.1a comparison. The induction preserves equal full tables on the histories used to separate labels. The lower bound uses one fixed schedule for each length. With no opportunities or one for each site in every cycle the terminal table already suffices under the promise.
+
+[Using a pulse while preserving the arrangement](../agenda/reading-a-use/question.md) at 575b406. One 1.1a comparison. An isolated response on the remaining count follows from the earlier formula. It need not reach anyone. Specify a single insertion, no earlier readout, exact preservation versus preservation of all subsequent pulse activity, and use on one history versus a guarantee on all histories.
