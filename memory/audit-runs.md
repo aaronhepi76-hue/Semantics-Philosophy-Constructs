@@ -279,3 +279,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Revised report](../reports/representation/README.md) at eee29b5. One 1.1a comparison. Specify the sampling phase and which contacts respect a symmetry. Locate the 2/7 difference on the probe. The column hypothesis preceded the trial. The half-split result already gave a restricted correspondence.
 
 [Closing comparison](../reports/representation/README.md) at e44d935. One 1.1a comparison. The five answers stand within scope. The twice-only imitation used the simultaneous partner count. Three orders show why the same imitation cannot use only the previous events.
+
+[Coexisting uses, opening question](../agenda/coexisting-uses/questions.md) at 208e568. One 1.1a comparison. Require the two uses to have consequences before and after an ordinary change. Distinguish failure on a particular probe from broader loss. Restore the proposed suppressing influence separately from its trigger.
