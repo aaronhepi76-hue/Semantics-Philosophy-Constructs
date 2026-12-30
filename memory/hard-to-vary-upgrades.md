@@ -551,3 +551,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 
 | Open camera study · 6f6603e | Caught | The ordinary replay compares the Python cases. Removing or changing the reader's JavaScript leaves that check untouched. |
 | Open camera study · 6f6603e | Missed | Only a and q lit in all earlier views. Stationary sharing sends a spurious rightward signal through the special gate. |
+
+| Field size theory · 7d88650 | Missed | Ring of k radial steps including four diagonals, 4≤k≤8. Every proper subset fits after adding rest. |
+| Field size theory · 7d88650 | Missed | At most k−2 interior positions for k=5,6. Preserve one member of every outward triple among 10−k unused motions. No single failure. |
+| Field size theory · 7d88650 | Missed | Add only later 0 to A. Earlier 1 gains a possible route. The contributors to new 2 stay fixed. |

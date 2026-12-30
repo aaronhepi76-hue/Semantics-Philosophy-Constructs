@@ -403,3 +403,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Coverage question](../agenda/camera-edges/width-question.md) at eb0eb0f. One 1.1a comparison. A direction ruled out leaves uniqueness open. Compare one film with a crop of itself. Separate arbitrary pairs of images, compatible inputs, and joint requests under the same movement limit. The test for a single given film was already implicit in the positive-union argument.
 
 [Open camera study](../reports/camera-edges/README.md) at 6f6603e. One 1.1a comparison. The live explanation must distinguish a required departure from replacement when the later site is unmeasured. The two circuits agree on the named comparisons. Sharing by staying defeats the special gate elsewhere. Added a separate browser check alongside the evidence replay.
+
+[Field size and movement theory](../agenda/field-of-view/theory.md) at 7d88650. One 1.1a comparison. Corrected the available exterior steps, required both bright endpoints before accepting a partial witness, and separated two uses that a single switch could imitate. Added checks on the perimeter bound and proper subfamilies before running.
