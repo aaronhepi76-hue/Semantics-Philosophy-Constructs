@@ -1,0 +1,13 @@
+# Does the examiner need to react?
+
+Last control on [the unknown-copy question](return.md), proposed after c81fb59.
+
+All 506 starting states can be distinguished in pairs within two more pictures. A single copy can be identified by choosing contacts in response to what o actually did. The specific [tree](../../experiments/representation/evidence/protocol.json) works in 5 to 31 pictures. The audience might therefore mistake subsequent choice by the examiner for a necessary part of exposing the difference.
+
+Can one fixed sequence give 506 distinct outlet records **without any response-dependent contacts during its application**? This is meaningful for the question of access to a passively changing arrangement. A successful construction would place the dependence on answers entirely outside the application. The sequence may have been found by the examiner in the course of studying these particular arrangements. It carries no information about which of them was used on a particular trial.
+
+I conjecture that one such sequence exists. The reason to try is that one picture can distinguish some states while moving others into a condition where they can be distinguished later. Against this, one ill-chosen picture could collapse histories or make a subsequent whole family of differences inaccessible. Neither the two-picture result nor the tree entails the conjecture.
+
+Test on the exact 13-site preparation and all 512 first pictures. Each later mask must be fixed before a fresh replay starts. Use the same physical field throughout a trial, no resets or new signal, no change of timing, and retain only the sequence of outlet bits for identification. A single pair of distinct initial states yielding the same word refutes that proposed sequence. A failure to find a witness does not establish impossibility.
+
+For the examiner, try a simple common stimulus order first. If it fails, form a sequence offline using common continuations to split remaining groups, including a preliminary common picture if necessary. Consider alternative orders if a tested prefix leaves a tied group with no separation in one step. At no point may the continuation be conditioned on the actual field being examined. Freeze any witness and replay it independently from the original exposures. Compare the same schedule when all post-preparation writes are omitted and when only the writes of later response groups are omitted after the first picture. In the latter case repeated reading of an unchanged outlet row can reveal at most 43 profiles. These are diagnostic changes, not more abilities attributed to the field. The study seeks a witness, with no claim of shortest sequence, uniqueness, spontaneous self-description or optimal search.
