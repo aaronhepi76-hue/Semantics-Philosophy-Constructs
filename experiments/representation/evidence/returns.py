@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from bench import (State, all_middle, bits, change, changed_edges, emit, frame,
-                   label, on, value)
+                   label, value)
 from comparison import O, columns, dots, generate, prepared
 from protocol import initial, profile
 

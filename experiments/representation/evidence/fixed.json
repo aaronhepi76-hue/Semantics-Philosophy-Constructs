@@ -1,0 +1,92 @@
+{
+  "ascending": {
+    "distinct_masks": 511,
+    "first_prefix_reaching_last_count": 510,
+    "length": 511,
+    "mergers": [
+      [
+        "1",
+        "4",
+        "7"
+      ],
+      [
+        "2",
+        "5",
+        "8"
+      ],
+      [
+        "3",
+        "6",
+        "9"
+      ],
+      [
+        "23568",
+        "235678"
+      ],
+      [
+        "23569",
+        "234569"
+      ],
+      [
+        "235689",
+        "1235689",
+        "2356789"
+      ]
+    ],
+    "sha256_row_major_reply_bytes": "f53cb5f05de3591fc7164410f8b64f4f39d95ac7b38edfaa98bfc61cbf8378f4",
+    "words": 502
+  },
+  "fixed": {
+    "distinct_masks": 119,
+    "first_prefix_reaching_last_count": 330,
+    "length": 330,
+    "mergers": [
+      [
+        "1",
+        "4",
+        "7"
+      ],
+      [
+        "2",
+        "5",
+        "8"
+      ],
+      [
+        "3",
+        "6",
+        "9"
+      ]
+    ],
+    "sha256_row_major_reply_bytes": "2b45be315e0a9378b4519bbca09111e128840d8bc61816cc22fedbe99665a1c0",
+    "words": 506,
+    "words_late_deletion_frozen_no_writes": [
+      43,
+      43,
+      1
+    ]
+  },
+  "permuted": {
+    "distinct_masks": 511,
+    "first_prefix_reaching_last_count": 502,
+    "length": 511,
+    "mergers": [
+      [
+        "1",
+        "4",
+        "7"
+      ],
+      [
+        "2",
+        "5",
+        "8"
+      ],
+      [
+        "3",
+        "6",
+        "9"
+      ]
+    ],
+    "sha256_row_major_reply_bytes": "a0449cf5fb1f58acfc89c806393506cc58c3a01c21dc4c74c38c49c3a3ab5d8b",
+    "words": 506
+  }
+}

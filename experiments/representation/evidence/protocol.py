@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from bench import State, frame, emit, all_middle
+from bench import State, frame, all_middle
 from comparison import prepared, generate, O
 
 MASKS = sorted(range(1, 512), key=lambda p: (p.bit_count(), p))

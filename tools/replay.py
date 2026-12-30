@@ -19,6 +19,10 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'representation': rows('access', 'access_reference', 'images', 'visual_reference',
+                           'growth', 'change_reference', 'installation', 'comparison',
+                           'pair_reference', 'profiles', 'outlet', 'returns', 'return_reference',
+                           'protocol', 'identity_reference', 'fixed_search', 'fixed', 'fixed_reference'),
     'sensing-reorganised': rows('run', 'reference', 'limits', 'order'),
     'four-adas': rows('periods', 'copies', 'interventions', 'fresh') + [('study_check.py', None),
                                                                ('../return/arithmetic.py', None)],

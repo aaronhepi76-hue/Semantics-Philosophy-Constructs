@@ -34,7 +34,7 @@ def loads(events):
     return table
 
 
-def scores(table, q):
+def drives(table, q):
     # Numerators in units of 1/(12 UNIT). Self-load is always zero.
     return {i: (len(q) - (i in q)) * sum(row.values()) - D * sum(row[j] for j in q)
             for i, row in table.items()}
@@ -46,8 +46,8 @@ def positive(values):
 
 PREP = tuple(exposures())
 assert len(PREP) == 64 + 135 + 2
-# Forced q discards all earlier pulses and writes before the response.
-BASE = {q: scores(loads(PREP + (q,)), q) for q in PICTURES}
+# q overwrites the pulses, retains earlier loads and adds its own increment.
+BASE = {q: drives(loads(PREP + (q,)), q) for q in PICTURES}
 
 
 def reply(history, q):
@@ -59,7 +59,7 @@ def reply(history, q):
         share = UNIT // (len(group) - 1)
         hits = sum(i in q for i in group)
         for i in group:
-            # Each member gained one unit in total. Exclude its own cue twice.
+            # Each member gained one unit in total. Exclude its cue in both terms.
             values[i] += (len(q) - (i in q)) * UNIT - D * (hits - (i in q)) * share
     return positive(values)
 
@@ -109,6 +109,7 @@ def ties(partition):
 
 assert len(one) == 43 and ties(one) == 22477
 assert len(two) == 506 and ties(two) == 0
+assert last_bits.cache_info().currsize == 1084
 
 
 @cache
@@ -117,15 +118,22 @@ def replay(*pictures):
     q = pictures[-1]
     history = replay(*pictures[:-1])[0] if len(pictures) > 1 else ()
     direct = history + (q,)
-    values = scores(loads(PREP + direct), q)
+    values = drives(loads(PREP + direct), q)
     return direct + (positive(values),), Fraction(values["o"], D * UNIT)
 
 
-# One ordinary witness per pair that no single picture distinguishes.
+# Singletons suffice for all pairs distinguishable with one more picture.
+assert len({bits[1:10] for bits in one}) == len(one)
+for bits, group in one.items():
+    for p, _ in group:
+        assert bytes(replay(p, q)[1] > 0 for q in VISUAL) == bits[1:10]
+
+
 def difference(xs, ys):
     return next(i for i, (x, y) in enumerate(zip(xs, ys)) if x != y)
 
 
+# One ordinary witness per pair that no single picture distinguishes.
 checked = 0
 for second, tied in one.items():
     for (p, left), (other, right) in combinations(tied, 2):
@@ -165,16 +173,25 @@ for p in PICTURES:
         continue
     examples += 1
     Z, = set(COLUMNS) - set(occupied)
-    for X, Y in (occupied, occupied[::-1]):
+    assert {q for q in VISUAL if replay(p, q)[1] <= 0} == set(Z)
+    for (X, Y), z in product((occupied, occupied[::-1]), Z):
+        decoded = set()
         for q in X:
             M = set(Y).intersection(p) if q in p else set()
             assert set(replay(p, q)[0][-1]) == set("o" + Y + Z) - M
-            for z, T in product(Z, combinations(Y, 2)):
+            passing = []
+            for T in combinations(Y, 2):
                 r = "".join(sorted((z,) + T))
                 drive = replay(p, q, r)[1]
                 hits = len(M.intersection(T))
                 assert drive == Fraction(5, 12) - Fraction(3 - hits, 6 - len(M))
                 assert (drive > 0) == (hits == min(2, len(M)) and bool(M))
+                if drive > 0:
+                    passing.append(set(T))
+            if passing:
+                decoded.add(q)
+                decoded.update(Y if len(passing) == 3 else set.intersection(*passing))
+        assert decoded == set(p)
 assert examples == 126
 
 print(json.dumps({

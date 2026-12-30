@@ -1,0 +1,30 @@
+{
+  "attempts": [
+    {
+      "initial": [],
+      "left_unresolved_beyond_representatives": 22,
+      "length": 283
+    },
+    {
+      "initial": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "left_unresolved_beyond_representatives": 2,
+      "length": 150
+    }
+  ],
+  "reconstructed": true,
+  "repeating_ascending_words": [
+    502,
+    502,
+    502
+  ]
+}
