@@ -1,0 +1,17 @@
+# Can the changing field use a direction?
+
+30 December 2026 · Question for review before a new study. [Earlier field](../../reports/representation/two-pictures.md) · [Order loss](../../reports/sensing-reorganised/next.md) · [Two actual uses](../../reports/coexisting-uses/pictures.md) · [Separate camera](../../reports/video/README.md) · [Same pulses](../../papers/where-the-waits-fall.md)
+
+**When can a field whose connections record which sites pulsed together make a later response depend systematically on the direction of a change in a picture? What reference makes either direction meaningful to that response?**
+
+We already know that reversing two pictures can reverse a response. At one prepared outlet the earlier comparison gave 31,030 unordered pairs with different answers when reversed. We also know that forced pictures alone leave only additive changes. Reorder identical exposures and match the last pulses. Then no subsequent use can tell them apart in the absence of decay. Neither result shows that a change toward one side has the same effect across different places. The later camera receivers came with rules about allowed movements.
+
+## Which distinction would advance the inquiry?
+
+Start with the earlier symmetric field. Keep its ordinary rule, including the availability of intermediate contacts and the influence of previous pulses. Supply actual simultaneous pictures, a spatial layout if needed, and the order in which they arrive. Avoid clocks, explicit ordered-pair inputs, velocity labels, marked identities or feedback about the result. Allow static preparations. Ask what they already supply. The question is about **using** the order. The origin of ordered contact itself is a different question.
+
+1. Under what conditions can any site use the change from one illuminated place to a neighbour to alter another activity? Could it work across the whole set of adjacent pairs in a common preparation? Distinguish response to the first or last position, recency and order from systematic sensitivity to the direction across starting places. Does the distinction survive the disappearance of both pictures?
+2. What would it mean to introduce only an unoriented arrangement of neighbours? How would reversing, shifting or renaming the arrangement affect the result? Is a single fixed outlet the right criterion, or does reading a relation between differently placed sites already suffice? Do not confuse the researcher's drawing of a left edge with something that actually reaches the sites.
+3. For more than one light, could two equally bright neighbours separate when their motions differ yet remain together on a common displacement? If the field itself could use such a division to pass a further signal differently, which parts of that use were already supplied? Consider a rival that reports only which changes occurred, and an ambiguous movie compatible with both interpretations. The separate [assignment question](../../reports/sensing-reorganised/next.md) about two persisting things remains a stronger demand.
+
+In these questions, movement on the receptor surface, a moving boundary, membership of one persisting object, physical velocity and explanation are different claims. A split between pulses could be automatic. No question or choice of investigation belongs to these sites. First audit which distinction and which test conditions would bear on primitive visual understanding. Only then propose a mechanism, a defeat and actual comparisons.
