@@ -1,5 +1,7 @@
 # When the examiner can also see the current table
 
+[Follow-up when the table is supplied only at the end](late-table.md)
+
 30 December 2026 · [Question and scope](scope.md) · [Without the table](omissions.md)
 
 For each possible end table, how many **additional** summary values could be needed? The examiner knows k and m. No pulse or table in an earlier cycle is supplied after the summary was made. Initially take the encoding question at the final boundary, allowing full access to the history while preparing this encoding. Distinguish updating with a current table always available from receiving a table only upon the final query.

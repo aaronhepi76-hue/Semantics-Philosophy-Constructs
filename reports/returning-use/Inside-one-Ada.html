@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Inside one Ada · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#196483;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+
+main{width:min(940px,91vw);margin:22px auto 65px}header,nav,.buttons,.key{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
+header{border-bottom:1px solid #314e4d;padding:4px 0 14px;font-size:.84rem;font-weight:640;letter-spacing:.035em}
+h1,h2{font-family:var(--ser);line-height:1.03;letter-spacing:-.03em;font-weight:400}h1{font-size:clamp(2.55rem,7vw,4.7rem);margin:.42em 0 .23em}h2{font-size:clamp(1.7rem,4.1vw,2.2rem);margin:1.12em 0 .4em}p{margin:.4em 0 .88em;max-width:70ch}#intro{max-width:66ch;font-size:1.08em}
+.panel{line-height:1.48;background:#fffef9;overflow:hidden;border:1px solid #bac9c2;border-radius:14px;margin:20px 0}
+nav{background:#e9efe9;padding:14px 20px}button{font:inherit;font-size:14px;font-weight:600;color:inherit;background:#fffef9;border:1px solid #99b3ad;border-radius:7px;padding:9px 12px;min-height:40px;cursor:pointer}button:hover{background:#ddf3ea}:focus-visible{outline:3px solid #bd5725;outline-offset:3px}button[aria-pressed=true]{background:#194a4f;color:white;border-color:#194a4f}button:disabled{color:#697e7d;cursor:default}
+.key{font-size:.83rem;justify-content:center;gap:20px;margin-bottom:6px}i{display:inline-block;width:.88em;height:.88em;border-radius:50%;background:#e7ece9;border:1px solid #557579;margin-right:6px}i.active{background:#146856}i.add{height:.31em;border:none;border-radius:12px;background:#bd5327;vertical-align:middle}
+.pair{display:grid;grid-template-columns:46fr 54fr;align-items:center;padding:14px 22px;gap:20px}
+svg{display:block;width:100%;margin:auto;max-width:360px}.info{font-size:.98em}.info>p:last-child{margin:0}
+#when,.k{font:600 .78rem/1.45 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#306768}
+#when{margin:1px 0 12px}#event{font-size:1.33em;line-height:1.2;font-family:Georgia,serif;letter-spacing:-.01em}
+#action{color:#943e1b;font-weight:610}#why{font-size:.94em}.range{padding:12px 22px;border-top:1px solid #d2dad3}
+.range input{accent-color:#1c5e59;width:100%;margin:12px 0 0;cursor:pointer}label{font-size:.91rem}
+table{width:100%;border-collapse:collapse;font-size:.97em;text-align:left;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid #becdc7;padding:9px 8px}th{font-size:.89rem}details{border-top:1px solid #aebfb8;margin-top:24px;padding:14px 0}summary{cursor:pointer;color:#235f62;font-weight:620}footer{font-size:.82rem;color:#456361;margin-top:20px}
+@media(max-width:690px){body{font-size:16px}main{margin-top:12px}.pair{display:block;padding:8px 15px 16px}.info{padding-top:8px}nav{padding:12px;justify-content:center}nav .k{width:100%;text-align:center}button{font-size:13px;padding:7px 10px}svg{max-width:275px}.range{padding:10px 14px}#when{margin-bottom:5px}th,td{padding:7px 3px;font-size:.88rem}.key{font-size:.78rem}.buttons{justify-content:center}header{font-size:.75rem}}
+</style></head>
+<body><main>
+<header><span>Fable Inquiry</span><span>The four-site experiment</span></header>
+<h1>Inside one Ada</h1>
+<p id="intro">A, B, C and S are four parts of the same machine. Follow B through three repetitions of the same ten inputs. What changes inside B when it responds?</p>
+<section class="panel" aria-label="Replay one history">
+<nav aria-label="Jump to contact"><span class="k">C reaches B</span><div class="buttons">
+<button data-n="6">Round 1</button><button data-n="16">Round 2</button><button data-n="26">Round 3</button>
+</div><button data-n="12">When A reaches B</button></nav>
+<div class="pair"><div><svg id="net" viewBox="0 0 340 236" role="img"></svg>
+<div class="key"><span><i class="active"></i>Fired</span><span><i></i>Quiet</span><span><i class="add"></i>Grew</span></div></div>
+<div class="info" aria-live="polite"><div id="when"></div><p id="event"></p><p id="why"></p><p id="action"></p></div></div>
+<div class="range"><div class="buttons"><button id="back">← Back</button><label for="pos">Contact <b id="number"></b> of 35</label><button id="next">Next →</button></div>
+<input aria-label="Contact in the history" type="range" id="pos" min="0" max="34" step="1" value="6"></div>
+</section>
+<p>The numbers on the lines are the strengths <strong>before</strong> the response. Orange shows what changes afterwards. Every site uses the same rule. The four sites respond together, then the connections change.</p>
+<h2>Why does B fall silent and return?</h2>
+<p>When B gets a borderline input and only C fired on the preceding step, B responds if its connection to C is <strong>below the average</strong> of its three connections.</p>
+<table><thead><tr><th>Round</th><th>B–C</th><th>B’s average</th><th>Response</th></tr></thead><tbody id="rows"></tbody></table>
+<p>B–C gets stronger every round. At first it grows faster than the average, so B falls silent. Then the other connections together gain enough to bring the average back above B–C. B responds again.</p>
+<p><strong>Choose “When A reaches B”.</strong> A supplied the previous signal. S fires alongside B now. That makes B–S stronger. A can thus affect B’s later response to C even though the connection that changes at this step joins B to S.</p>
+<h2>What did we supply?</h2>
+<p>We gave Ada all six possible connections, the rules for responding and changing, five initial contacts and the ten inputs that repeat. She began with every strength at zero. The particular strengths in the diagram arose from her activity. There is no extra observer inside her calculating the comparisons between rounds.</p>
+<p>The separate Colab study connects many little machines. There a member can change which of two neighbours it hears. Here the possible partners stay fixed and their connections change in strength. We have kept those constructions separate.</p>
+<details><summary>How to read every step</summary>
+<p>High input makes a site fire. Low input keeps it quiet. A borderline input allows a response to the preceding activity. The high and borderline inputs at each step were specified in advance. Every other site has low input.</p>
+<p>When two sites fire together their connection gains one. When three fire together each of the three connections gains half. Each participant then gains one in total. The number at a connection records the amount accumulated. In this machine, a higher number can have a suppressing effect.</p>
+<p>The first five contacts prepare the arrangement. The next thirty repeat the ten inputs three times. You can step backwards through the record. Ada herself does not replay it.</p></details>
+<footer>Computational Semantics · 30 December 2026 · Actual trace from “Can a signal stop mattering and then matter again?” · Ordinary four-site case with both recipients reached. Values rounded to two decimal places where needed.</footer>
+</main>
+<script>
+'use strict';
+const data=[{"cycle":0,"step":1,"high":"ABC","medium":"","prev":"","active":"ABC","start":{"BA":0.0,"BC":0.0,"BS":0.0,"AC":0.0,"AS":0.0,"CS":0.0},"end":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":0.0}},{"cycle":0,"step":2,"high":"SC","medium":"","prev":"ABC","active":"SC","start":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":0.0},"end":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":1.0}},{"cycle":0,"step":3,"high":"A","medium":"","prev":"SC","active":"A","start":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":1.0},"end":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":1.0}},{"cycle":0,"step":4,"high":"","medium":"S","prev":"A","active":"S","start":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":1.0},"end":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":1.0}},{"cycle":0,"step":5,"high":"S","medium":"AB","prev":"S","active":"SAB","start":{"BA":0.5,"BC":0.5,"BS":0.0,"AC":0.5,"AS":0.0,"CS":1.0},"end":{"BA":1.0,"BC":0.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0}},{"cycle":1,"step":1,"high":"C","medium":"","prev":"SAB","active":"C","start":{"BA":1.0,"BC":0.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0},"end":{"BA":1.0,"BC":0.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0}},{"cycle":1,"step":2,"high":"C","medium":"B","prev":"C","active":"BC","start":{"BA":1.0,"BC":0.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0},"end":{"BA":1.0,"BC":1.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0}},{"cycle":1,"step":3,"high":"C","medium":"","prev":"BC","active":"C","start":{"BA":1.0,"BC":1.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0},"end":{"BA":1.0,"BC":1.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0}},{"cycle":1,"step":4,"high":"S","medium":"A","prev":"C","active":"SA","start":{"BA":1.0,"BC":1.5,"BS":0.5,"AC":0.5,"AS":0.5,"CS":1.0},"end":{"BA":1.0,"BC":1.5,"BS":0.5,"AC":0.5,"AS":1.5,"CS":1.0}},{"cycle":1,"step":5,"high":"BC","medium":"","prev":"SA","active":"BC","start":{"BA":1.0,"BC":1.5,"BS":0.5,"AC":0.5,"AS":1.5,"CS":1.0},"end":{"BA":1.0,"BC":2.5,"BS":0.5,"AC":0.5,"AS":1.5,"CS":1.0}},{"cycle":1,"step":6,"high":"SAB","medium":"","prev":"BC","active":"SAB","start":{"BA":1.0,"BC":2.5,"BS":0.5,"AC":0.5,"AS":1.5,"CS":1.0},"end":{"BA":1.5,"BC":2.5,"BS":1.0,"AC":0.5,"AS":2.0,"CS":1.0}},{"cycle":1,"step":7,"high":"A","medium":"","prev":"SAB","active":"A","start":{"BA":1.5,"BC":2.5,"BS":1.0,"AC":0.5,"AS":2.0,"CS":1.0},"end":{"BA":1.5,"BC":2.5,"BS":1.0,"AC":0.5,"AS":2.0,"CS":1.0}},{"cycle":1,"step":8,"high":"S","medium":"B","prev":"A","active":"SB","start":{"BA":1.5,"BC":2.5,"BS":1.0,"AC":0.5,"AS":2.0,"CS":1.0},"end":{"BA":1.5,"BC":2.5,"BS":2.0,"AC":0.5,"AS":2.0,"CS":1.0}},{"cycle":1,"step":9,"high":"SAB","medium":"","prev":"SB","active":"SAB","start":{"BA":1.5,"BC":2.5,"BS":2.0,"AC":0.5,"AS":2.0,"CS":1.0},"end":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":0.5,"AS":2.5,"CS":1.0}},{"cycle":1,"step":10,"high":"AC","medium":"","prev":"SAB","active":"AC","start":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":0.5,"AS":2.5,"CS":1.0},"end":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0}},{"cycle":2,"step":1,"high":"C","medium":"","prev":"AC","active":"C","start":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0},"end":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0}},{"cycle":2,"step":2,"high":"C","medium":"B","prev":"C","active":"C","start":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0},"end":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0}},{"cycle":2,"step":3,"high":"C","medium":"","prev":"C","active":"C","start":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0},"end":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0}},{"cycle":2,"step":4,"high":"S","medium":"A","prev":"C","active":"SA","start":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":2.5,"CS":1.0},"end":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":3.5,"CS":1.0}},{"cycle":2,"step":5,"high":"BC","medium":"","prev":"SA","active":"BC","start":{"BA":2.0,"BC":2.5,"BS":2.5,"AC":1.5,"AS":3.5,"CS":1.0},"end":{"BA":2.0,"BC":3.5,"BS":2.5,"AC":1.5,"AS":3.5,"CS":1.0}},{"cycle":2,"step":6,"high":"SAB","medium":"","prev":"BC","active":"SAB","start":{"BA":2.0,"BC":3.5,"BS":2.5,"AC":1.5,"AS":3.5,"CS":1.0},"end":{"BA":2.5,"BC":3.5,"BS":3.0,"AC":1.5,"AS":4.0,"CS":1.0}},{"cycle":2,"step":7,"high":"A","medium":"","prev":"SAB","active":"A","start":{"BA":2.5,"BC":3.5,"BS":3.0,"AC":1.5,"AS":4.0,"CS":1.0},"end":{"BA":2.5,"BC":3.5,"BS":3.0,"AC":1.5,"AS":4.0,"CS":1.0}},{"cycle":2,"step":8,"high":"S","medium":"B","prev":"A","active":"SB","start":{"BA":2.5,"BC":3.5,"BS":3.0,"AC":1.5,"AS":4.0,"CS":1.0},"end":{"BA":2.5,"BC":3.5,"BS":4.0,"AC":1.5,"AS":4.0,"CS":1.0}},{"cycle":2,"step":9,"high":"SAB","medium":"","prev":"SB","active":"SAB","start":{"BA":2.5,"BC":3.5,"BS":4.0,"AC":1.5,"AS":4.0,"CS":1.0},"end":{"BA":3.0,"BC":3.5,"BS":4.5,"AC":1.5,"AS":4.5,"CS":1.0}},{"cycle":2,"step":10,"high":"AC","medium":"","prev":"SAB","active":"AC","start":{"BA":3.0,"BC":3.5,"BS":4.5,"AC":1.5,"AS":4.5,"CS":1.0},"end":{"BA":3.0,"BC":3.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0}},{"cycle":3,"step":1,"high":"C","medium":"","prev":"AC","active":"C","start":{"BA":3.0,"BC":3.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0},"end":{"BA":3.0,"BC":3.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0}},{"cycle":3,"step":2,"high":"C","medium":"B","prev":"C","active":"BC","start":{"BA":3.0,"BC":3.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0},"end":{"BA":3.0,"BC":4.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0}},{"cycle":3,"step":3,"high":"C","medium":"","prev":"BC","active":"C","start":{"BA":3.0,"BC":4.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0},"end":{"BA":3.0,"BC":4.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0}},{"cycle":3,"step":4,"high":"S","medium":"A","prev":"C","active":"SA","start":{"BA":3.0,"BC":4.5,"BS":4.5,"AC":2.5,"AS":4.5,"CS":1.0},"end":{"BA":3.0,"BC":4.5,"BS":4.5,"AC":2.5,"AS":5.5,"CS":1.0}},{"cycle":3,"step":5,"high":"BC","medium":"","prev":"SA","active":"BC","start":{"BA":3.0,"BC":4.5,"BS":4.5,"AC":2.5,"AS":5.5,"CS":1.0},"end":{"BA":3.0,"BC":5.5,"BS":4.5,"AC":2.5,"AS":5.5,"CS":1.0}},{"cycle":3,"step":6,"high":"SAB","medium":"","prev":"BC","active":"SAB","start":{"BA":3.0,"BC":5.5,"BS":4.5,"AC":2.5,"AS":5.5,"CS":1.0},"end":{"BA":3.5,"BC":5.5,"BS":5.0,"AC":2.5,"AS":6.0,"CS":1.0}},{"cycle":3,"step":7,"high":"A","medium":"","prev":"SAB","active":"A","start":{"BA":3.5,"BC":5.5,"BS":5.0,"AC":2.5,"AS":6.0,"CS":1.0},"end":{"BA":3.5,"BC":5.5,"BS":5.0,"AC":2.5,"AS":6.0,"CS":1.0}},{"cycle":3,"step":8,"high":"S","medium":"B","prev":"A","active":"SB","start":{"BA":3.5,"BC":5.5,"BS":5.0,"AC":2.5,"AS":6.0,"CS":1.0},"end":{"BA":3.5,"BC":5.5,"BS":6.0,"AC":2.5,"AS":6.0,"CS":1.0}},{"cycle":3,"step":9,"high":"SAB","medium":"","prev":"SB","active":"SAB","start":{"BA":3.5,"BC":5.5,"BS":6.0,"AC":2.5,"AS":6.0,"CS":1.0},"end":{"BA":4.0,"BC":5.5,"BS":6.5,"AC":2.5,"AS":6.5,"CS":1.0}},{"cycle":3,"step":10,"high":"AC","medium":"","prev":"SAB","active":"AC","start":{"BA":4.0,"BC":5.5,"BS":6.5,"AC":2.5,"AS":6.5,"CS":1.0},"end":{"BA":4.0,"BC":5.5,"BS":6.5,"AC":3.5,"AS":6.5,"CS":1.0}}], el=id=>document.getElementById(id), points={A:[45,37],B:[295,37],C:[295,199],S:[45,199]},
+labels={BA:[170,37],BC:[295,118],BS:[109,158],AC:[109,78],AS:[45,118],CS:[170,199]};
+const fmt=x=>Number(x.toFixed(2)).toString(), list=s=>s.split('').join(', ')||'none', avg=t=>(t.BA+t.BC+t.BS)/3;
+function draw(i){
+ const v=data[i], t=v.start, adds=Object.keys(t).filter(k=>t[k]!=v.end[k]);
+ let out='',caps='',story=[];
+ for(const [key,value] of Object.entries(t)){
+  const [x,y]=points[key[0]], [xx,yy]=points[key[1]], [x1,y1]=labels[key];
+  const add=adds.includes(key);
+  out+='<line x1="'+x+'" y1="'+y+'" x2="'+xx+'" y2="'+yy+'" stroke="'+(add?'#bd5327':'#99aeac')+'" stroke-width="'+(add?5:value?2.4:1)+'" '+(value?'':'stroke-dasharray="4 5"')+'/>';
+  caps+='<rect x="'+(x1-20)+'" y="'+(y1-12)+'" rx="5" width="40" height="24" fill="'+(add?'#fce0cd':'#fffef9')+'"/><text x="'+x1+'" y="'+(y1+5)+'" fill="'+(add?'#853210':'#1c4850')+'" font-size="15" font-weight="600">'+fmt(value)+'</text>';
+  story.push(key.split('').join(' to ')+' '+fmt(value));
+ }
+ out+=caps;
+ for(const [name,[x,y]] of Object.entries(points)){
+  const on=v.active.includes(name);
+  out+='<circle cx="'+x+'" cy="'+y+'" r="25" fill="'+(on?'#146856':'#e7ece9')+'" stroke="'+(on?'#146856':'#557579')+'" stroke-width="1.5"/><text x="'+x+'" y="'+(y+7)+'" fill="'+(on?'white':'#153b40')+'" font-size="21" font-weight="650">'+name+'</text>';
+ }
+ el('net').innerHTML='<g text-anchor="middle">'+out+'</g>';
+ el('net').setAttribute('aria-label','Connection strengths before this contact. '+story.join('. ')+'. Fired now. '+list(v.active)+'.');
+ el('when').textContent=(v.cycle?'Round '+v.cycle:'Preparation')+' · Step '+v.step;
+ const b=v.medium==='B', prev=v.prev, yes=v.active.includes('B');
+ el('event').textContent=b?prev+' just fired. B '+(yes?'responds.':'stays quiet.'):'Firing now — '+list(v.active)+'.';
+ el('why').textContent=b?'B–'+prev+' is '+fmt(t['B'+prev])+', '+(yes?'below':t['B'+prev]===avg(t)?'equal to':'above')+' B’s average of '+fmt(avg(t))+'. '+(prev==='A'?'S has high input now. A is quiet.':'C also has high input now.'):
+ 'High input — '+list(v.high)+'. Borderline input — '+list(v.medium)+'. Previously active — '+list(v.prev)+'.';
+ el('action').textContent=adds.length?adds.map(k=>k.split('').join('–')+' grows from '+fmt(t[k])+' to '+fmt(v.end[k])+'.').join(' '):'Only one site fires. No connection grows.';
+ el('number').textContent=i+1;el('pos').value=i;el('next').disabled=i===data.length-1;el('back').disabled=i===0;
+ document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.n)===i));
+}
+el('rows').innerHTML=[6,16,26].map(i=>data[i]).map(v=>'<tr><td>'+v.cycle+'</td><td>'+fmt(v.start.BC)+'</td><td>'+fmt(avg(v.start))+'</td><td>'+(v.active.includes('B')?'Yes':'No')+'</td></tr>').join('');
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>draw(Number(b.dataset.n)));
+el('pos').oninput=e=>draw(Number(e.target.value));
+el('next').onclick=()=>draw(Number(el('pos').value)+1);
+el('back').onclick=()=>draw(Number(el('pos').value)-1);
+draw(6);
+</script></body></html>

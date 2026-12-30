@@ -1,0 +1,28 @@
+{
+  "id": "check-one-network",
+  "parents": [
+    "after-returning"
+  ],
+  "action": "review",
+  "note": "Replayed all 35 contacts from zero in one ordinary network and checked the six responses against the original study. The new diagram changes no trial.",
+  "focus": "past-omission",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "one-network",
+    "checked": [
+      "one-network",
+      "returning-use"
+    ],
+    "retained": [
+      "past-omission"
+    ],
+    "affected": [
+      "distinct-return",
+      "one-network",
+      "past-omission",
+      "returning-use"
+    ]
+  }
+}

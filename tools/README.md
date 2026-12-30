@@ -1,5 +1,9 @@
 # Check the repository
 
+## Which part of Ada changes?
+
+Run `python3 -ISB tools/inside_one_ada.py` to rebuild [the illustrated replay](../reports/returning-use/Inside-one-Ada.html). The script follows all 35 initial contacts through three rounds and checks the six conditional responses at B against the existing ordinary record.
+
 ## Does one original delivery still matter?
 
 Run `python3 -ISB tools/replay.py returning-use` for [fifteen replays](../experiments/returning-use/README.md). Run `python3 -B tools/read_returning_use.py` with Pandoc and lxml for the [interactive reader](../reports/returning-use/Read.html) and text. Compare both original recipients, three mechanisms and two indicators of joint receipt.

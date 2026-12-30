@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-returning](checkpoints/after-returning.json)
+Latest recorded in this copy · [after-one-network](checkpoints/after-one-network.json)
 
 ## past-omission
 
@@ -10,11 +10,11 @@ Latest recorded in this copy · [after-returning](checkpoints/after-returning.js
 
 The complete field can become identical after different histories with different answers to a question about changing the past. Answering such questions may be much more demanding than carrying out the ordinary activity.
 
-**Last decision** — Which earlier events count for a later activity is now a distinct question about what a comparison needs. Keep the automatic field and the outside reconstruction apart.
+**Last decision** — A diagram of one ordinary history makes the distinction between the field and the separate recorder explicit.
 
-**Last checked** — Checked recurring effects under identical contacts, four receipt histories, proof of the fixed-total restriction and both equal-length controls. First arithmetic and contact checks on the next question agree.
+**Last checked** — The short checks of omitted receipts and the one-site recorder bound have been reviewed. The original repeating experiment was replayed unchanged.
 
-**Next** — Reconcile examiner summaries under different query grants. Check shortest losses of group information, distinguish duration from number of activations, and keep the Colab survey separate.
+**Next** — Check the several-recipient width with only terminal access to the table, integrate the omitted receipt findings and then resume the effect of waiting.
 
 **What would change this** — An answer missed by equal summaries, an infeasible common table, an unaccounted conditional label or a shorter ambiguity would defeat the corresponding claim.
 
@@ -266,6 +266,9 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-returning](checkpoints/check-returning.json) → [past-omission](README.md#past-omission). Reviewed earlier histories and the dependency links. Existing held tasks ask about different conditions. The earlier preparation comparison stands. The new local comparison changes its interpretation and the status of a steady response.
 - [return-explained](checkpoints/return-explained.json) → [past-omission](README.md#past-omission). Explained the failed return, the difference between preserving activity and preserving dependence, and two indications with different effects on B.
 - [after-returning](checkpoints/after-returning.json) → [past-omission](README.md#past-omission). Which earlier events count for a later activity is now a distinct question about what a comparison needs. Keep the automatic field and the outside reconstruction apart.
+- [check-one-network](checkpoints/check-one-network.json) → [past-omission](README.md#past-omission). Replayed all 35 contacts from zero in one ordinary network and checked the six responses against the original study. The new diagram changes no trial.
+- [one-network-told](checkpoints/one-network-told.json) → [past-omission](README.md#past-omission). Explained the four sites, the two separate moments of response and increase, and the difference from the groups in Colab.
+- [after-one-network](checkpoints/after-one-network.json) → [past-omission](README.md#past-omission). A diagram of one ordinary history makes the distinction between the field and the separate recorder explicit.
 
 ## survey
 

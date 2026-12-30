@@ -73,6 +73,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which intervals can alter use?](#further-interval)
 - [A continuing response can cease to require one earlier arrival](#distinguish-reliance)
 - [A returning response can hide lost influence, and a continuing response can outlast its cause](#distinct-return)
+- [Which parts of Ada change when she responds?](#one-network)
 
 ## level
 
@@ -1039,5 +1040,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The preparation contrast and earlier timing results survive. A conditional response in this particular field remains distinct from a judgement about what occurred. The repeating contacts were supplied. The result concerns histories under stated continuations, with unbounded connections.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [past-omission](README.md#past-omission), [priority](changes.md#priority), [returning-use](studies.md#returning-use), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [distinction.md](../reports/returning-use/distinction.md) · [protected.md](../reports/returning-use/protected.md) · [together.md](../reports/returning-use/together.md) · [when-an-effect-returns.md](../papers/when-an-effect-returns.md) · [returning-use](../experiments/returning-use/README.md)
+
+## one-network
+
+**Which parts of Ada change when she responds?** · qualified
+
+**Earlier** — Talk of several Adas, sites and perceptual roles could suggest that each site contains another observer. Firing in response to a site might also be taken to mean firing alongside it.
+
+**Current reading** — In the four-site example one network changes its own pair strengths by supplied rules. At step eight of the first round B responds to A while S fires with B. BS increases, with a later effect on the response to C. The groups in Colab use changing predecessor and response settings instead.
+
+**Why** — The ordinary trace identifies both the previous input and the simultaneous partner. These are different contacts with different consequences.
+
+**Keep** — The response and intervention checks are unchanged. No new level of interpretation, machinery for asking questions, or rule revision was demonstrated. The outside observer can keep a separate record.
+
+Review if these change — [returning-use](studies.md#returning-use). [Inside-one-Ada.html](../reports/returning-use/Inside-one-Ada.html) · [inside_one_ada.py](../tools/inside_one_ada.py) · [activity.py](../experiments/returning-use/evidence/activity.py) · [four-adas](../experiments/four-adas/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
