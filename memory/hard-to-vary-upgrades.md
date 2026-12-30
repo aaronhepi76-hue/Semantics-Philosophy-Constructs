@@ -495,3 +495,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Actual route · 0f19cbe | Missed | The first J read has the same predecessor S, but every successful omission differs earlier at S. |
 | Actual route · 0f19cbe | Missed | One A receipt, no activities. Omit the last J repair on the intact copy. A later empty cycle permits J's first response. |
 | Actual route · 0f19cbe | Missed | m=3, one empty cycle. Without the final completion K's input on S rises by 36. A later empty cycle permits K's first response. |
+| Destination as relay · 40936f5 | Missed | Remove all marked A receipts at S. Then u=v=1−P. J gives x on every history, still with restoration. |
