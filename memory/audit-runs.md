@@ -201,3 +201,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One further light reading](../agenda/basis-lights.md) at ff56ecd. One 1.1a comparison. A state corresponds here to a set of joint reports. Fixed visit profiles reproduce a previous partition with 16 unresolved groups each. Check a common initial display, the cross-place visit dependence and the possibility of identical sets arising from different journeys.
 
 [Completed candidate basis](../reports/candidate-basis/README.md) at 81ecbb1. One 1.1a comparison. Mixed contacts need the inherited ability to present each collection in any order or an equivalent matching of local histories. The guide now distinguishes the two recorded source changes. The earlier recorder also recurs across three studies.
+
+[Which earlier arrival?](../agenda/without-an-address.md) at eec8673. One 1.1a comparison. The earlier three-inlet calculation settles the existence question under its own grants. A local arrival, its outside origin, the address computed for it and its later use can differ. Unrestricted order of hidden-value disclosures defeats attachment even with both deliveries present.
