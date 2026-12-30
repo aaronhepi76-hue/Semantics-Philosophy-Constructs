@@ -423,3 +423,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Repaired uses · 3ba4423 | Missed | Shared increase on 2o from 236o. Totals 1/3, 1/3, 2/3. Only the increase was identical. |
 | Repaired uses · 3ba4423 | Missed | Three sites. Two 12s scaled once by 1/4 versus 3/4. After 13, 1 on 3 separates. Half-integral row contrasts prevent a tie on every ordinary continuation. |
 | Interference question · 83dd8ca | Caught | B after three H and one 12 substitution. On 58o, 4 fires without 2. The originally specified 2 dependence at 4 is lost on that input. |
+| Destination · 1cd2ae6 | Missed | W = 1349 includes 4j = 5. First drives times 12 in A/B and C are −56 and −64. W = 134h gives 4 and −4. |
+| Destination · 1cd2ae6 | Missed | k=t=15. First 14 j6 forced, last conditional. Restore just its increase. q goes from 0 to 1. |
