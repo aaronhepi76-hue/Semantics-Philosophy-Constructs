@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-one-delivery](checkpoints/after-one-delivery.json)
+Latest recorded in this copy · [who-can-get-through](checkpoints/who-can-get-through.json)
 
 ## relative-contact
 
@@ -10,11 +10,11 @@ Latest recorded in this copy · [after-one-delivery](checkpoints/after-one-deliv
 
 Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
 
-**Last decision** — The first return and the single-pulse study are complete. The order proposal is still a proposal. A later return can be compared with the last private pin.
+**Last decision** — A closer reading of case 14958 separates an active input from the two available signals. No new trial or change of research direction.
 
-**Last checked** — A changed act can leave every other recipient and the transmitted settings unchanged. In another history the same substitution reached a third member and changed inheritance. The ring supplied a common clock.
+**Last checked** — In modified Q the same candidates 1 and 0, outside mark 0, ordinary store 1 and response setting 0 at member three give different receipts at steps 18 and 21. The selector changed at step 20. Her emitted pulse sequence matched the original Q throughout. The provision for switching was supplied. A circuit with memory can implement it.
 
-**Next** — For further saved results use four-return-watch. For the order proposal audit the question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Separate a difference in a local act from the difference actually delivered. Establish a separating case and a sufficient construction before any new trial.
+**Next** — For new returns use four-return-watch. The minimum order proposal is still a proposal. Audit that question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Separate the available signals from the one actually received.
 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
@@ -229,6 +229,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [live-four-read](checkpoints/live-four-read.json) → [relative-contact](README.md#relative-contact). The first return arrived. Use its saved chain for all subsequent comparisons.
 - [told-one-delivery](checkpoints/told-one-delivery.json) → [relative-contact](README.md#relative-contact). Reported the failed one-delivery prediction, the single substitution and the two consequences for others. Distinguished a local reversal from what gets inherited.
 - [after-one-delivery](checkpoints/after-one-delivery.json) → [relative-contact](README.md#relative-contact). The first return and the single-pulse study are complete. The order proposal is still a proposal. A later return can be compared with the last private pin.
+- [who-can-get-through](checkpoints/who-can-get-through.json) → [relative-contact](README.md#relative-contact). A closer reading of case 14958 separates an active input from the two available signals. No new trial or change of research direction.
 
 ## survey
 
