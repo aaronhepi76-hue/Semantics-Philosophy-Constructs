@@ -1,0 +1,426 @@
+{
+  "links": {
+    "10011": {
+      "original_G": "1",
+      "results": {
+        "ordinary": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "block": {
+          "live": {
+            "assertions": [],
+            "admitted": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "redirect": {
+          "live": {
+            "assertions": [
+              "B=1"
+            ],
+            "admitted": [
+              "01",
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "change_data": {
+          "live": {
+            "assertions": [
+              "A=0"
+            ],
+            "admitted": [
+              "0",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "clear_copy_log": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": []
+        },
+        "change_other_register": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "restored": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "10111": {
+      "original_G": "0",
+      "results": {
+        "ordinary": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "block": {
+          "live": {
+            "assertions": [],
+            "admitted": [
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "redirect": {
+          "live": {
+            "assertions": [
+              "B=1"
+            ],
+            "admitted": [
+              "01",
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "change_data": {
+          "live": {
+            "assertions": [
+              "A=0"
+            ],
+            "admitted": [
+              "0",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "clear_copy_log": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": []
+        },
+        "change_other_register": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        },
+        "restored": {
+          "live": {
+            "assertions": [
+              "A=1"
+            ],
+            "admitted": [
+              "1",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01",
+              "01"
+            ]
+          },
+          "replay": [
+            [
+              26,
+              1,
+              "A",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "rivals": {
+    "ordinary_pair": {
+      "assertions": [
+        "B=0",
+        "A=1"
+      ],
+      "admitted": [
+        "1",
+        "0",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01"
+      ]
+    },
+    "second_bit_altered": {
+      "assertions": [
+        "B=0",
+        "A=0"
+      ],
+      "admitted": [
+        "0",
+        "0",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01",
+        "01"
+      ]
+    },
+    "old_data_changed_after_delivery": {
+      "continuing": {
+        "assertions": [
+          "A=1",
+          "G=1"
+        ],
+        "admitted": [
+          "1",
+          "01",
+          "0",
+          "0",
+          "01",
+          "01",
+          "1",
+          "01"
+        ]
+      },
+      "rebuilt": {
+        "assertions": [
+          "A=0",
+          "G=1"
+        ],
+        "admitted": [
+          "0",
+          "01",
+          "01",
+          "01",
+          "01",
+          "01",
+          "1",
+          "01"
+        ]
+      }
+    }
+  },
+  "one_bit_exchange": {
+    "ordinary_C_reads": 64,
+    "changed_C_reads": 64,
+    "ordinary_C_zero": 32,
+    "changed_C_zero": 32
+  },
+  "canonical": {
+    "records": 1743,
+    "after_receipt_checks": 9208,
+    "assertions": 1224,
+    "records_with_loss_at_one_or_more_places": 1078
+  }
+}

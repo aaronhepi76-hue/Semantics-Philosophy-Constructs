@@ -68,6 +68,8 @@ We exchanged that set between the two states and continued with identical contac
 * Restore B alone. The altered device now admits B and C. No comparison occurs. The original physical conditions still require C. We changed what Ada retained, leaving the contacts intact.
 * Replay the original contacts with no alteration. C is read again.
 
+A further comparison avoids deliberately restoring a place. Give the receiver U X 1 1 Y Z or U 1 X Y Z 1 before the zero. At that stage the two ordinary states differ at B alone. Exchange just this one difference, continue with 0 X Y 1 1, and the C read follows the exchange under all 64 possible settings of the six independent stored bits. This extra case allows the first one to have an individual address.
+
 The final one would have excluded A anyway. **The exclusion of B before the zero existed made a difference to the later use.** At that earlier stage there was no zero to attach, and no particular one had acquired its own address.
 
 This is an effect on a particular operation. At activation the clock-free device fetches an independent bit kept at the installed place and compares it with the constant zero. The zero event affects which place can be used. No separate memory of the report bit is read at this comparison. The input to the comparison was recorded. Redirecting the installed address changed the read. A fresh calculation from the original input can give the same ordinary answer and ignore the altered internal connection. A final output alone would have left both accounts open.
@@ -132,7 +134,7 @@ Give the receiver two reports from the pair CD and nothing else.
 
 C, D and G have the same signal. The first row uses both zeros of that kind. The second uses both ones. The third leaves either possible at G. **Even a complete list of the possible orders of origin is identical across all three.** Anything passed forward that preserves only those orders loses the distinction at G.
 
-There is a stronger comparison with an actual address. Use the same five receipt times in both rows.
+Here is another comparison, this time with an actual address. Use the same five receipt times in both rows.
 
 | AB | CD | EF | All individually settled reports | G |
 | --- | --- | --- | --- | --- |
@@ -143,7 +145,11 @@ The two ones from EF rule out B for the initial one. In the first case CD uses b
 
 The effect also runs in the other direction. With 0 then 1 from AB, two zeros from CD force the first report to **B**. Two ones instead force it to **A**. The entire past through AB and all timing agree. This would have been impossible under the timing-only result. The law relating the covered values changes which assignments are allowed.
 
-[How the count works](../../papers/an-address-from-the-other-reports.md) · [Examiner’s replay to the old receiver](../../experiments/anonymous-reports/evidence/connections.json) · [What the restricted channel loses](../../experiments/anonymous-reports/evidence/views.json)
+We first replayed the settled reports from the examiner's records. We then connected the receivers directly. The new operation reads the installed place and retained bit when an address first becomes available. Changing only the place moves the delivery. Changing only the stored bit changes the delivered value. Erasing the examiner's copy record leaves the direct delivery intact. Changing an old bit at the sender after delivery leaves the recipient's earlier contribution intact.
+
+For these early signals there are 1,743 feasible records with the four fixed pairs, counting equivalent times once. In 1,078 of them the old receiver, given every individually settled report, still permits a value somewhere that the first receiver has already excluded. There is a reason to be careful about what the next process can receive, even when every transmitted address is right.
+
+[Direct transfer checks](../../experiments/anonymous-reports/evidence/transfer.json) · [How the count works](../../papers/an-address-from-the-other-reports.md) · [Examiner’s replay to the old receiver](../../experiments/anonymous-reports/evidence/connections.json) · [What the restricted channel loses](../../experiments/anonymous-reports/evidence/views.json)
 
 ## 7. What this changes in the candidate basis
 
