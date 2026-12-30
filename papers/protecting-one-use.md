@@ -80,7 +80,7 @@ Choose a nonempty forced cue A, a nonempty disjoint set B of potential senders, 
 2. All sites in B get intermediate input, all others low.
 3. Give j intermediate input and read its pulse. Other simultaneous inputs at that last frame are immaterial.
 
-This includes the joint picture exercise, with A = {1,3}, B = {2,o} and either j or 4 read. For **every fully forced preceding sequence**, the tests agree in two states if and only if these 2|B| numbers agree between the tables for every x in B.
+This includes the joint picture exercise, with A = {1,3}, B = {2,o} and either j or 4 read. Here is the equivalence. The test results agree in the two states **after all fully forced preceding sequences** if and only if the following 2|B| numbers agree between the tables, taking both numbers for every x in B.
 
 * The drive at x on cue A.
 * The drive at j on the single neighbour x.
@@ -105,7 +105,7 @@ In B the other recipient 4 receives 2. Its drive falls from 11/60 by 11/12 becau
 
 * **The location of the conditional frame can matter.** On three sites force 12 twice. Finish with 2 alone versus 3 alone. Only the pulses differ. Any first forced frame before the conditional one loses that difference. For a fixed test force 2 then read 1 at intermediate. If no forced frames are allowed *after* the conditional one, a single extra pair cannot move the start from Q12 = 2, Q13 = 0 to Q13 > Q12. Yet an immediate frame with 1 intermediate and 3 high, followed by two further forced 13 pairs, separates these cases.
 * **The connected partner can matter.** On five sites compare blank with one 34 increment. Finish both in silence. Force 2 then read 1 at intermediate as the test. If the only possible high companion in a conditional frame is 5, no difference at 3 or 4 can reach row 1 via that single write. Intermediate 1 sees identical conditions. All other writes are common. The fixed test agrees. Allow a high 1 and a responsive 3 instead. One can expose a difference.
-* **A single forced repetition is insufficient.** To defeat a guarantee for all permitted circumstances the examiner need find only one continuation. To protect a particular repeated activity one need protect only the circumstances it actually enters. The two results coexist.
+* **The quantifier is over preceding contacts.** To defeat a guarantee for all permitted circumstances the examiner need find only one continuation. To protect a particular repeated activity one need protect only the circumstances it actually enters. The two results coexist.
 * The theorem requires the allowed operations, the exact symmetric rule, and a nonconstant finite result of **new pulses**. An absolute load comparison, a test returning the incoming pulse set directly, or a physically limited set of forced contacts changes the problem. It says nothing about a machine inventing a test or explaining a failure.
 
 The underlying one-site theorem allowed an arbitrary continuation with a fixed site observed. Stopping at a differing pulse would already suffice if only the time of reading changed. The new restriction is that the terminal activity and the reported consequence can be prescribed in full. The new permission sufficient to defeat perfect protection is a single earlier conditional writing opportunity with the stated freedom around it.

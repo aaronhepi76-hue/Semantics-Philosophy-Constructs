@@ -287,3 +287,7 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Continuing use, question](../agenda/coexisting-uses/continuing-question.md) at de80be8. One 1.1a comparison. The seventeenth joint exercise need no longer depend on its current sender. Distinguish two separated schedules and a moment of success from lasting recovery. A uniform finite repair is impossible.
 
 [Continuing use, pretrial](../agenda/coexisting-uses/continuing-controls.md) at 3cf9586. One 1.1a comparison. Distinguish scheduled and intermediate dependence, try matched recipient drives, check the most recent write and state the conditions of equality in the repair bound.
+
+[Scope of protection](../agenda/coexisting-uses/scope-question.md) at 903140f. One 1.1a comparison. Fixing a terminal operation is a stronger restriction than observing a final response alone. Forced-prefix protection concerns comparison between versions and need not preserve sensitivity to the original cases. Check the general finite test and the minimum freedom needed for an earlier conditional write.
+
+[Fixed-operation proof](../papers/protecting-one-use.md) at 249e3b8. One 1.1a comparison. Locate the universal quantifier on the agreement side. State the inequivalence requirement for producing a separator. Check dependence on each directed conditional permission and a two-frame picture witness.

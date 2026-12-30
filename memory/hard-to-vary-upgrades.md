@@ -412,3 +412,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Continuing use · 3cf9586 | Caught | H with k = 0. Omitting only the previous 4j increment reduces j’s next drive from 1/3 to zero. With k > 0 it remains positive. |
 | Continuing use · 3cf9586 | Caught | At k/2 writes for even k, disjoint a5,b8 with distinct a,b in 147 force all the addition at o onto 5 and 8, k/4 each. |
 | Continuing use · 3cf9586 | Missed | K RR GG at k = 24, t = 9. Intercepted j ties at the boundary, fires after K and ties again after one G while the profile stays right. |
+| Scope of protection · 903140f | Caught | Any nonconstant finite pulse test beginning fully forced. One high companion suffices. Large additions from one centre, with one spoke dominant, fix every nontrivial drive sign in all rows through the test. |
+| Fixed operation · 249e3b8 | Caught | Forbid just i intermediate with b high. Add ib and all pairs ending ic. Only i differs against the same table followed by silence. The missing choice then all bk for k ≠ i gives b on c a drive difference of 1/d. |
