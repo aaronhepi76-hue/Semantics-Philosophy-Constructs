@@ -271,3 +271,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Return to one outlet](../agenda/representation/return-question.md) at 1c912b6. One 1.1a comparison. Keep allowed contacts, time and the possibility of using a fresh copy explicit. A different pulse elsewhere can fail to return. Rule out an increase of sensitivity alone.
 
 [One outlet and one copy](../agenda/representation/return.md) at c70e959. One 1.1a comparison. Check the sharpened first split. Omit the return link after the response separately from omitting the picture write beforehand.
+
+[Fixed-contact control](../agenda/representation/fixed.md) at b9e0ced. One 1.1a comparison. Exclude the response to the unknown picture. Test identical words against identical states, remove the initial direct increment late and preserve all later updates.

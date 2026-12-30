@@ -388,3 +388,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Return question · 1c912b6 | Missed | 12 vs 15 then 1, then 238 or 358. Equal second group sizes, opposite replies at o. |
 | Return question · 1c912b6 | Missed | At least 257 distinct starting states pulse on each nonempty first probe. Nine binary replies cannot identify one unknown state. Five states per occupied single column after merging singleton pictures. |
 | One outlet · c70e959 | Missed | Deleting the direct 1234 increment before response changes drives at 3 from 1/20, −3/10 to 4/5, 9/20. Deleting the subsequent o3 increment preserves the split at 3. |
+| Fixed-contact control · b9e0ced | Caught | Blank and 123 have the same row at o but opposite first bits. Including that bit with the singleton probes raises the frozen-row count from 43 to 44. |
+| Fixed-contact control · b9e0ced | Caught | X separates AB from CD. Y distinguishes A,B but merges C,D and Z the converse. Adaptive identification works and every fixed order fails. |
+| Fixed-contact control · b9e0ced | Missed | Treating 2 and 5 identically on every mask leaves 12 and 15 indistinguishable. |
+| Fixed-contact control · b9e0ced | Missed | Late deletion of the first direct increment merges 12 and 15 before the fixed sequence even with later writes enabled. |
