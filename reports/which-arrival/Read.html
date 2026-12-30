@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which earlier arrival? · Fable Inquiry</title><style>
+:root{--paper:#fcfbf7;--ink:#192e34;--leaf:#006455;--line:#c3d4d0;--pale:#e6f1ec}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:19px/1.62 Georgia,serif}
+main{max-width:48rem;padding:clamp(15px,4vw,35px);margin:auto}
+header{border-top:4px solid var(--leaf);padding-top:1.4rem}h1,h2,h3{line-height:1.14;text-wrap:balance}
+h1{letter-spacing:-.04em;font-size:clamp(2.45rem,7vw,4.25rem);margin:.43em 0}
+h2{font-size:clamp(1.6rem,4vw,2.15rem);margin:1.8em 0 .58em;letter-spacing:-.017em}
+h3{margin-top:2em}li{margin:.65em 0}ul,ol{padding-left:1.4em}
+.overline{font:700 .78rem/1.4 system-ui,sans-serif;color:var(--leaf);text-transform:uppercase;letter-spacing:.115em}
+a{color:var(--leaf);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:#943415}sup{font:600 .64em system-ui;color:var(--leaf)}
+summary{cursor:pointer;color:var(--leaf);font:600 1rem system-ui}details nav{margin-top:.8rem}
+nav,.buttons{display:flex;gap:.45rem;flex-wrap:wrap}
+button,nav a{padding:.48rem .8rem;background:var(--paper);border:1px solid #8baaa2;border-radius:7px;
+font:600 .89rem/1.4 system-ui,sans-serif;text-decoration:none;color:var(--leaf);cursor:pointer}
+nav a:hover,button:hover{background:var(--pale)}
+button[aria-pressed=true]{background:var(--leaf);color:white;border-color:var(--leaf)}
+:focus-visible{outline:3px solid #ac5520;outline-offset:3px}
+p{margin:1em 0}.up,.aside{font: .95rem/1.5 system-ui;color:#435861}
+.up{border-top:1px solid var(--line);padding:.65em 0 1.3em;margin-top:3em}
+.lab{margin-top:2rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+padding:clamp(12px,3vw,26px);font:1rem/1.55 system-ui}
+.lab h2,.title{margin-top:.45em}.lab h2{font:700 1.65rem/1.2 Georgia,serif}
+#grid,.scroll,pre{overflow-x:auto;max-width:100%}
+#grid{margin:1.2em 0}
+table{width:100%;border-collapse:collapse;font:1rem/1.42 system-ui,sans-serif}
+th,td{padding:.7em;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--pale);color:#134439}
+#grid td,#grid th{text-align:center;padding:.5rem .18rem;font-variant-numeric:tabular-nums;vertical-align:middle}
+#grid th:first-child{text-align:left;width:18%;padding-left:.5em}
+#grid td.diff{background:#ffe2ac;color:#613800;font-weight:750}
+#grid .signals td{color:#455e64;background:#f3f7f6}
+#grid select{font:inherit;border:1px solid #91aaa7;background:white;color:#103d36;min-height:2.15rem;border-radius:6px}
+#result{color:#00493e;font-weight:630}
+pre,code{font: .84rem/1.5 ui-monospace,monospace}pre{background:var(--pale);padding:1em}
+#sources code{display:block;overflow-wrap:anywhere}#sources li:target{background:#ffe2ac}
+article{overflow-wrap:anywhere}
+@media(max-width:540px){body{font-size:17px}th,td{padding:.42em;font-size:.89rem}
+#grid td,#grid th{padding:.42rem 1px;font-size:.81rem}#grid select{width:1.85rem}
+.lab{margin-inline:-8px;padding:12px}.lab .aside{font-size:.86rem}
+nav a,button{padding:.5rem .6rem}.scroll table{min-width:305px}}
+@media(max-width:355px){
+#grid{margin-left:-7px;margin-right:-7px;max-width:none}
+#grid th:first-child{padding-left:.20em;width:15%}
+#grid select{width:1.68rem;min-height:2.45rem;padding:0;appearance:none;
+-webkit-appearance:none;text-align:center;text-align-last:center;font-size:1rem;border-bottom:3px solid #65978d}
+#grid td,#grid th{padding:.42rem 1px;font-size:.78rem}}
+@media print{.lab,.up,nav{display:none}article{break-before:page}
+a{color:inherit;text-decoration:none}body{font-size:11pt}main{max-width:none}h2,h3{break-after:avoid}tr{break-inside:avoid}}
+</style></head>
+<body><main><header id="contents">
+<div class="overline">Fable Inquiry &nbsp; / &nbsp; 30 December 2026</div>
+<h1>Which earlier arrival?</h1>
+<p>How can Ada find where a report belongs when the report carries no address?</p>
+<p class="quick"><a href="#report">Read the report</a> &nbsp; · &nbsp; <a href="#try">Try four histories</a></p>
+<details><summary>Proofs, records and predictions</summary><nav><a href="#report">Report</a><a href="#order">Without ticks</a><a href="#delay">With ticks</a><a href="#counting">Covered values</a><a href="#memory">Memory</a><a href="#records">Experiments</a><a href="#question">Question</a><a href="#plans">Predictions</a><a href="#later">Order test</a><a href="#sources">Sources</a></nav></details></header>
+<style>
+.quick{font:600 1rem/1.5 system-ui,sans-serif}
+#try{box-shadow:0 8px 25px #1e534809}
+#try .buttons{display:grid;grid-template-columns:1fr 1fr;gap:.55em}
+#try fieldset{border:0;margin:.95em 0;padding:0;min-width:0}
+#try legend{padding:0 0 .4rem;font-weight:650;font-size:.95rem}
+#try button{min-height:44px;touch-action:manipulation}
+#try button:disabled{cursor:default;opacity:.48}
+#try p{margin:.78rem 0}
+#strip{display:grid;grid-template-columns:repeat(11,1fr);gap:clamp(2px,.5vw,7px);margin:1.4rem 0 .75rem}
+#strip span{display:grid;place-items:center;color:#154f46;background:#e0efe9;font:700 clamp(1rem,3vw,1.3rem)/1.8 ui-monospace,monospace;border-radius:.25em}
+#strip .reportBit{background:#f8e9d2;color:#76430d}
+#strip .focusZero{background:#80371f;color:white}
+#strip .current{outline:2px solid var(--ink);outline-offset:2px}
+#strip .later{color:#697472;background:#f2f2ee}
+#stepper{display:flex;align-items:center;justify-content:space-between;gap:.3em}
+#stepper span{font-size:.9rem}
+#scrub{width:100%;margin:0 0 .45em;accent-color:var(--leaf)}
+#review{border-top:1px solid var(--line);margin-top:.85em;padding:.9rem 0 0}
+#review p{font-size:.95em}
+#review .slots{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+#review .place{padding:.4em 0;text-align:center;border:1px solid #bccdc7;border-radius:.4em;font-weight:700;background:#fbfaf6}
+#review .place small{display:block;font-weight:400}
+#review .possible{border-color:#006455;background:#e1f3eb;color:#084d44}
+#review .chosen{color:white;background:#00594d}
+#review .absent{background:transparent;border-style:dashed;color:#697470}
+#review #result{font:700 1.2rem/1.4 Georgia,serif;margin:.8rem 0 .25rem}
+#review #reason{margin-top:.35rem}
+#review #actual{border-left:3px solid #c16a30;padding-left:.7rem}
+#try .aside{font-size:.9em}
+@media(max-width:480px){#try .buttons button,#stepper button{font-size:.82rem;padding:.46em}#try .buttons{gap:.35em}#strip{gap:3px}}
+</style>
+<section class="lab" id="try" aria-label="Try the histories">
+<div class="overline">Replay &nbsp;/&nbsp; Four recorded histories</div>
+<h2>Where did the zero come from?</h2>
+<p>Letters are arrivals. Digits are reports. Each arrival can report once. Each letter can supply at most one <b>1</b>, even if that letter occurs twice.</p>
+<fieldset><legend>When do the first two ones arrive?</legend>
+<div class="buttons"><button id="early0">After U X Y Z</button><button id="early1">After U X</button></div>
+</fieldset>
+<fieldset><legend>When do the last two ones arrive?</legend>
+<div class="buttons"><button id="late0">After the second X, before the second Y</button><button id="late1">After the second X and Y</button></div>
+</fieldset>
+<div id="strip" aria-label="Contacts in order"></div>
+<input type="range" id="scrub" aria-label="Contact number" min="1" max="11" value="11">
+<div id="stepper"><button id="prev">← Earlier</button><span id="page"></span><button id="next">Later →</button></div>
+<div id="review" aria-live="polite">
+<div class="slots" id="places"></div>
+<p id="result"></p>
+<p id="reason"></p>
+<p id="actual"></p>
+</div>
+<p class="aside">A to F are earlier places in order. Move back to contact 6 to see what had already changed before the zero arrived. The highlighted places are the receiver’s possibilities.</p>
+<noscript>This replay uses JavaScript. The written comparison below includes all four histories.</noscript>
+</section>
+<script>
+(() => {
+'use strict';
+const records={"UX11YZ0X11Y": [{"available": "A", "in": "U", "installed": "-", "ones": 0, "supply": 1, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "AB", "in": "X", "installed": "-", "ones": 0, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "AB", "in": "1", "installed": "-", "ones": 1, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "!", "in": "1", "installed": "-", "ones": 2, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "C", "in": "Y", "installed": "-", "ones": 2, "supply": 3, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "CD", "in": "Z", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "CD", "in": "0", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "CDE", "in": "X", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "CDE", "in": "1", "installed": "-", "ones": 3, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "!", "in": "1", "installed": "-", "ones": 4, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "!"}, {"available": "!", "in": "Y", "installed": "-", "ones": 4, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "!"}], "UX11YZ0XY11": [{"available": "A", "in": "U", "installed": "-", "ones": 0, "supply": 1, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "AB", "in": "X", "installed": "-", "ones": 0, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "AB", "in": "1", "installed": "-", "ones": 1, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "!", "in": "1", "installed": "-", "ones": 2, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "C", "in": "Y", "installed": "-", "ones": 2, "supply": 3, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "CD", "in": "Z", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "CD", "in": "0", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "CDE", "in": "X", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "CDEF", "in": "Y", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "CDEF", "in": "1", "installed": "-", "ones": 3, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "CD"}, {"available": "CEF", "in": "1", "installed": "C", "ones": 4, "supply": 4, "use": {"equal": true, "read": "C"}, "zero": "C"}], "UXYZ110X11Y": [{"available": "A", "in": "U", "installed": "-", "ones": 0, "supply": 1, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "AB", "in": "X", "installed": "-", "ones": 0, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABC", "in": "Y", "installed": "-", "ones": 0, "supply": 3, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "Z", "installed": "-", "ones": 0, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "1", "installed": "-", "ones": 1, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "1", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "0", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "ABCDE", "in": "X", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "ABCDE", "in": "1", "installed": "-", "ones": 3, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "BE", "in": "1", "installed": "B", "ones": 4, "supply": 4, "use": {"equal": false, "read": "B"}, "zero": "B"}, {"available": "BEF", "in": "Y", "installed": "B", "ones": 4, "supply": 4, "use": {"equal": false, "read": "B"}, "zero": "B"}], "UXYZ110XY11": [{"available": "A", "in": "U", "installed": "-", "ones": 0, "supply": 1, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "AB", "in": "X", "installed": "-", "ones": 0, "supply": 2, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABC", "in": "Y", "installed": "-", "ones": 0, "supply": 3, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "Z", "installed": "-", "ones": 0, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "1", "installed": "-", "ones": 1, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "1", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "-"}, {"available": "ABCD", "in": "0", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "ABCDE", "in": "X", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "ABCDEF", "in": "Y", "installed": "-", "ones": 2, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "ABCDEF", "in": "1", "installed": "-", "ones": 3, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "ABCD"}, {"available": "BCEF", "in": "1", "installed": "-", "ones": 4, "supply": 4, "use": {"equal": null, "read": ""}, "zero": "BC"}]};
+const get=id=>document.getElementById(id);
+let early=0, late=0;
+function describe(row, j) {
+  if (row.zero==='!') return 'The first two ones already needed A and B. The next two need Y and Z. Neither C nor D is left for the zero.';
+  if (row.zero==='B') return 'Four kinds have to supply the four ones. Only X had repeated in time. Its second occurrence came after the zero, leaving the first X at B.';
+  if (row.zero==='C') return 'The first two ones took A and B. Z must supply a one, ruling out D. That leaves the first Y at C.';
+  if (row.zero==='BC') return 'X and Y both repeated in time. Either earlier place can account for the zero.';
+  if (row.zero==='CD') return 'The first two ones had already used A and B. Only C and D had also arrived before the zero.';
+  if (row.zero==='ABCD') return 'The first two ones could have used any pair of the four places. A place added after the zero cannot supply it.';
+  if (early && j>=4) return 'Both places present at the second one were needed. Neither A nor B can supply a later zero.';
+  return 'No zero has arrived. Every place so far could still supply one.';
+}
+function render(){
+  const j=Number(get('scrub').value);
+  const word=(early?'UX11YZ':'UXYZ11')+'0'+(late?'XY11':'X11Y');
+  const row=records[word][j-1], through=word.slice(0,j);
+  for(const i of [0,1]) {
+    get('early'+i).setAttribute('aria-pressed',i===early);
+    get('late'+i).setAttribute('aria-pressed',i===late);
+  }
+  get('strip').innerHTML=[...word].map((c,i)=>{
+    const cls=(c==='0'?'focusZero':c==='1'?'reportBit':'')+(i===j-1?' current':i>=j?' later':'');
+    return '<span class="'+cls+'">'+c+'</span>';
+  }).join('');
+  get('next').disabled=j===11;
+  get('prev').disabled=j===1;
+  get('page').textContent='Contact '+j+' of 11';
+  const marks=through.replace(/[01]/g,'');
+  const options=row.zero==='-'?row.available:row.zero;
+  get('places').innerHTML=[...'ABCDEF'].map((slot,i)=>{
+    const kind=marks[i]||'–';
+    const cls=i>=marks.length?'absent':row.installed===slot?'chosen':options.includes(slot)?'possible':'';
+    return '<div class="place '+cls+'">'+slot+'<small>'+kind+'</small></div>';
+  }).join('');
+  get('result').textContent=row.zero==='-'?'Before the zero':row.zero==='!'?'Conflict':row.installed!=='-'?'The zero belongs to '+row.installed:'Still possible · '+[...options].join(', ');
+  get('reason').textContent=describe(row,j);
+  get('actual').textContent=row.use.read?'The comparison reads place '+row.use.read+'. Its stored bit is '+(row.use.equal?'zero.':'one.'):'The comparison reads no earlier place.';
+}
+for(const i of [0,1]){
+  get('early'+i).onclick=()=>{early=i;render()};
+  get('late'+i).onclick=()=>{late=i;render()};
+}
+get('scrub').oninput=render;
+get('prev').onclick=()=>{get('scrub').stepDown();render()};
+get('next').onclick=()=>{get('scrub').stepUp();render()};
+render();
+})();
+</script>
+
+<article id="report"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Report</div><p><strong>How a later report can find its place in Ada's record</strong></p>
+<p>Computational Semantics and Fable Inquiry · 30 December 2026</p>
+<p><a href="#question">What we asked</a> · <a href="#records">What we ran</a> · <a href="#ref1">The earlier basis</a><sup>1</sup></p>
+<p><strong>Ada can form an address without receiving one.</strong> What makes it possible is that using one earlier arrival for a report can leave too little room for other reports. The receiver can register that consequence without working out which particular arrivals supplied those other reports.</p>
+<p>The strongest case needs no measurement of time. It does need one process to be affected by the order in which contacts from two different inlets reach it. We can now say which earlier effect mattered to a later act in that construction.</p>
+<h2>1. Try the simplest case</h2>
+<p>Imagine two arrivals, a red one and a green one. A second inlet then registers a zero. The zero could have come from either.</p>
+<p>We supply two restrictions. Each arrival can give at most one report. Each colour can give at most one <strong>one</strong>. A report carries no colour. Reports may arrive in either order and some arrivals may never report.</p>
+<p>Another red arrives. Then two ones.</p>
+<ol type="1">
+<li>The ones need different colours. One must have come from the green arrival.</li>
+<li>The green arrival cannot also have given the zero.</li>
+<li>The second red arrived after the zero. That leaves the first red.</li>
+</ol>
+<p>Which one came from the green arrival? Either. <strong>The two reports that located the zero can themselves remain unlocated.</strong></p>
+<p>There is something unsatisfactory about stopping here. The colour of the third arrival happens to match the answer. Did we give the machine a different way of reading the address straight off the next signal? If we have only seen that one example, we cannot tell.</p>
+<h2>2. Keep each sequence exactly the same</h2>
+<p>Give Ada six arrivals. We use letters for their signals. Call their local places A to F, in the order she receives them. Only the examiner uses these names.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Place</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Signal</td>
+<td>U</td>
+<td>X</td>
+<td>Y</td>
+<td>Z</td>
+<td>X</td>
+<td>Y</td>
+</tr>
+</tbody>
+</table></div>
+<p>The report inlet always gives <strong>1 1 0 1 1</strong>. The zero always comes after the first four arrivals. At that point Ada has received four different signals and two ones. Both histories have exactly the same next arrival, X.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>History</th>
+<th>Before the zero</th>
+<th>At the zero</th>
+<th>Afterwards</th>
+<th>Earlier place</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First</td>
+<td>U X Y Z 1 1</td>
+<td>0</td>
+<td>X 1 1 Y</td>
+<td>B</td>
+</tr>
+<tr class="even">
+<td>Second</td>
+<td>U X 1 1 Y Z</td>
+<td>0</td>
+<td>X Y 1 1</td>
+<td>C</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read each row from left to right. A digit is a report. A letter is an arrival.</p>
+<p><strong>First history.</strong> When the last one arrives, only X has occurred twice. Four ones need four different kinds. The only U, the only Y and the only Z so far must each have given a one. That leaves X for the zero. Only the first X was present when the zero arrived. Its place is B.</p>
+<p><strong>Second history.</strong> The first two ones arrived when only U and X were present. They took both places between them. The zero must therefore belong to Y or Z. The last two ones need Y and Z between them, since U and X have already given their ones. There is only one Z. That rules it out for the zero. Only the first Y had arrived in time. Its place is C.</p>
+<p>In both histories the zero stays open until the fourth one. Every one still has more than one possible origin at the end. In one history Ada then uses B. In the other she uses C.</p>
+<h2>3. Which earlier difference did Ada use?</h2>
+<p>The first comparison still left a shortcut. At the fourth one, five arrivals had occurred in one history and six in the other. We crossed the earlier and later orders to remove it.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Before the zero</th>
+<th>Then 0 X 1 1 Y</th>
+<th>Then 0 X Y 1 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>U X Y Z 1 1</td>
+<td>B</td>
+<td>B or C</td>
+</tr>
+<tr class="even">
+<td>U X 1 1 Y Z</td>
+<td>Conflict</td>
+<td>C</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Read down the right column.</strong> From the zero onwards every contact agrees. Where the first two ones occurred in the earlier order determines whether the device uses C or leaves the connection open.</p>
+<p>We inspected the two states immediately before the zero. The signals, their places, the number of ones and how many could have reported all agreed. Just one stored set differed. In the upper case all four places were still available for a zero. In the lower case A and B had been excluded.</p>
+<p>We exchanged that set between the two states and continued with identical contacts. The device that had been leaving the connection open now read C. The other made no read. We then separated the two earlier exclusions.</p>
+<ul>
+<li>Restore A alone. The comparison still reads C.</li>
+<li>Restore B alone. The altered device now admits B and C. No comparison occurs. The original physical conditions still require C. We changed what Ada retained, leaving the contacts intact.</li>
+<li>Replay the original contacts with no alteration. C is read again.</li>
+</ul>
+<p>A further comparison avoids deliberately restoring a place. Give the receiver U X 1 1 Y Z or U 1 X Y Z 1 before the zero. At that stage the two ordinary states differ at B alone. Exchange just this one difference, continue with 0 X Y 1 1, and the C read follows the exchange under all 64 possible settings of the six independent stored bits. This extra case allows the first one to have an individual address.</p>
+<p>Return to U X 1 1 Y Z. The final one would have excluded A anyway. <strong>The exclusion of B before the zero existed made a difference to the later use.</strong> At that earlier stage there was no zero to attach, and no particular one had acquired its own address.</p>
+<p>We also found a <a href="#ref2">one-place difference</a><sup>2</sup> where every one stays unlocated. Compare U X Y 1 1 1 Z W and U X 1 1 Y Z W 1. The stored sets differ only at C. Follow both with 0 Y Z 1 1. One reads D, the other does not read. Exchanging the difference at C exchanges the read under all 128 settings of the seven earlier bits.</p>
+<p>This is an effect on a particular operation. At activation the clock-free device fetches an independent bit kept at the installed place and compares it with the constant zero. The zero event affects which place can be used. No separate memory of the report bit is read at this comparison. The input to the comparison was recorded. Redirecting the installed address changed the read. A fresh calculation from the original input can give the same ordinary answer and ignore the altered internal connection. A final output alone would have left both accounts open.</p>
+<p><a href="#ref3">The actual transfers and the four histories</a><sup>3</sup> · <a href="#ref4">The receiving mechanism</a><sup>4</sup> · <a href="#later">Controls added before running</a></p>
+<h2>4. The rule that applies to any number of kinds</h2>
+<p>Take a record with a single zero, a known limit on the number of ones from each kind and no expiry. An arrival gives at most one report. Keep every assignment possible subject to those restrictions and the order of contact.</p>
+<p>At each one, count how many ones the arrivals so far could supply if no place had to be set aside for a zero. For each kind count its arrivals up to its allowance. Add the results.</p>
+<ul>
+<li>If the number of ones exceeds this supply, there is a conflict.</li>
+<li>If the number equals the supply, each kind whose arrivals are still within its allowance must give a one from every one of its places so far. Exclude those places from use by a zero. The exclusion persists even if the kind occurs again.</li>
+<li>When a zero arrives, only earlier places still available to it can be its origin. Later exclusions can narrow this set. Once there is only one, use it. On any conflict suppress the route.</li>
+</ul>
+<p>Why is nothing more required? Set aside one possible place for the zero. Doing so can reduce the supply of ones by at most one. It matters at precisely those equalities where the place was already present and its kind had no spare arrival. If the place survives, each successive one can still take an unused place within its allowance. That gives a history in which the zero really did belong there.</p>
+<p>This calculation also tells us when such contacts have nothing further to offer. Once a kind has more arrivals than its allowance, its <strong>surviving</strong> candidates can no longer be excluded. At the first equality after the zero, all remaining candidates become permanent under this law. If two remain, no further arrivals and ones of the stipulated kind can distinguish them.</p>
+<p>There is a converse worth noticing. Let r different kinds arrive once each. Receive a zero. <strong>Any of those r places could become the only one left.</strong> Repeat its kind and supply r ones, with the limit one per kind. Through the first r − 1 ones all r original places still fit. The last one settles the address. The r ones can still exchange places freely.</p>
+<p>The receiver need not store every possible order of sending. It must retain enough about the earlier order to respond to the permitted continuations. With r fixed signal names, each of the r factorial orders must leave distinguishable effects in this last example. Any two orders disagree on the position of some name. The same continuation using that name demands different addresses. For six kinds this requires 720 distinguishable preparations. A device can simply retain the one order it received.</p>
+<p><a href="#order">Proof, future possibilities and assumptions</a> · <a href="#ref5">Independent check over interleavings</a><sup>5</sup></p>
+<h2>5. Why another sense can change what is possible</h2>
+<p>Suppose instead that the recipient has a reliable way of registering age. The earlier contacts have already arrived at distinct integer ticks. At most one report arrives per tick. Every legal future tick is available. It knows the shortest and longest possible delay. There are no restrictions on values. Every assignment to distinct eligible earlier places is permitted, arrivals may stay silent and reports may overtake one another.</p>
+<p>With A, B and C as earlier places, the first report could concern A or B. Each of the next two could concern B or C. Together the last two need both B and C. That settles the first at A. Again the later two remain interchangeable.</p>
+<p>But this law has a different consequence. <strong>At the instant a report arrives, at most one place could ever become its sole address.</strong> The earliest genuinely possible place survives every feasible continuation. The receiver can retain that place and delay using it. Sometimes there is no possible continuation that settles the matter.</p>
+<p>Here is how to find out what could survive every future of this kind. On paper put the reports in increasing order of place, giving each the earliest eligible place after the preceding one. This is possible on a feasible record because the two ends of each age range only advance. Let the last place used be P. Now allow every order again, restricting all current reports to places up to P.</p>
+<p>Every assignment still possible after that restriction can survive any feasible continuation. Sort a witness for the longer record. Its future reports all lie beyond P, leaving room to substitute any of the retained assignments. Conversely, at the current receipt, let every place beyond P report at its last permitted tick. This is a single possible continuation that requires all those places. It eliminates everything that could have been eliminated. The receiver need never be able to bring that continuation about.</p>
+<p><strong>Silence can remove an opportunity without changing a single current possibility.</strong> Let A and B arrive at ticks 0 and 2. Delays can be 4 through 7 ticks. The lone receipt at 6 could belong to either. A report at 9 could only be B, forcing the earlier one to A. If tick 9 goes by in silence, the earlier alternatives still stand. The opportunity to tell them apart this way is gone. Other future senses or interventions might still distinguish them.</p>
+<p><a href="#delay">The complete timing argument, including elapsed silence</a> · <a href="#ref6">Release and timing checks</a><sup>6</sup></p>
+<h2>6. What would be lost if only the addresses went forward?</h2>
+<p>Return to the <a href="#ref7">earlier study of eight arrivals</a><sup>7</sup>. Each of two signals occurs four times. Among the four of either kind, two conceal zeros and two conceal ones. An earlier contact may later report its concealed value once. The earlier study gave that report its address. Here we remove it.</p>
+<p>In the absence of any further restriction, receiving <strong>all</strong> the anonymous values in arbitrary order could leave every earlier arrangement possible. Each arrangement has exactly the required counts. Take each value from a different place that has it. The two histories can then be identical at the input, although a particular report actually came from different places.</p>
+<p>Now let timing narrow each report to one of four pairs AB, CD, EF or GH. It never says which place in the pair sent it.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Place</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+<th>G</th>
+<th>H</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Signal</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Give the receiver two reports from the pair CD and nothing else.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Reports</th>
+<th>Possible origins in order</th>
+<th>What remains possible at G?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0 then 0</td>
+<td>CD or DC</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>1 then 1</td>
+<td>CD or DC</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>0 then 1</td>
+<td>CD or DC</td>
+<td>0 or 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>C, D and G have the same signal. The first row uses both zeros of that kind. The second uses both ones. The third leaves either possible at G. <strong>Even a complete list of the possible orders of origin is identical across all three.</strong> Anything passed forward that preserves only those orders loses the distinction at G.</p>
+<p>Here is another comparison, this time with an actual address. Use the same five receipt times in both rows.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>AB</th>
+<th>CD</th>
+<th>EF</th>
+<th>All individually settled reports</th>
+<th>G</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>00</td>
+<td>11</td>
+<td>At receipt 5 the first report settles at A with value 1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>01</td>
+<td>11</td>
+<td>At receipt 5 the first report settles at A with value 1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two ones from EF rule out B for the initial one. In the first case CD uses both zeros for A's kind. In the second, A and one of CD use both ones. An earlier device that receives only the settled report still allows both values at G. No recipient of that same restricted history, however sophisticated, can give the two different required answers without some additional difference reaching it.</p>
+<p>The effect also runs in the other direction. With 0 then 1 from AB, two zeros from CD force the first report to <strong>B</strong>. Two ones instead force it to <strong>A</strong>. The entire past through AB and all timing agree. This would have been impossible under the timing-only result. The law relating the covered values changes which assignments are allowed.</p>
+<p>We first replayed the settled reports from the examiner's records. We then connected the receivers directly. The new operation reads the installed place and retained bit when an address first becomes available. Changing only the place moves the delivery. Changing only the stored bit changes the delivered value. Erasing the examiner's copy record leaves the direct delivery intact. Changing an old bit at the sender after delivery leaves the recipient's earlier contribution intact.</p>
+<p>For these early signals there are 1,743 feasible records with the four fixed pairs, counting equivalent times once. In 1,078 of them the old receiver, given every individually settled report, still permits a value somewhere that the first receiver has already excluded. How much of this is due to the information sent, and how much to what the recipient does with it?</p>
+<p>Consider a uniquely placed zero. If the other place in its pair had the same value, the two places could exchange senders, including which one stayed silent. So the other place <strong>must</strong> have a one. The older device treats each received value as an ordinary assertion. It overlooks what follows from the fact that the sender was able to locate it.</p>
+<p>There are 49 distinct ordered lists of place and bit delivered in these records. Give a recipient just those calls, the early signals and the known rules. Give it no additional information from the time of delivery or from unlocated reports. Collect all records producing each list. This tells us exactly which separate values remain possible on that information. For this one arrangement, adding the opposite bit at each partner and applying the two counts gives those same possibilities on all 49 lists.</p>
+<p>That recovers 64 records in full. In <strong>1,014</strong> records, even this use of the calls permits a value that the original inputs exclude. The distinction between information lost in transmission and information present but unused is measurable here. These are counts of constructed cases, with no probability attached to them.</p>
+<p><a href="#ref8">What the calls disclose</a><sup>8</sup> · <a href="#ref9">Direct transfer checks</a><sup>9</sup> · <a href="#counting">How the count works</a> · <a href="#ref10">Examiner’s replay to the old receiver</a><sup>10</sup> · <a href="#ref11">What the restricted channel loses</a><sup>11</sup></p>
+<h2>7. What this changes in the candidate basis</h2>
+<p>The earlier result of 35 distinguishable preparations before later addressed readings stands. Removing the individual address changes the result in a way we can calculate. There are 35 possible divisions of eight places into two unnamed groups of four. Allow the receiver to retain anything, anywhere it can still use it. Ask how many preparations must remain distinguishable immediately after the early signals, when the later reports could still be any of those permitted.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>What must remain possible for a later process?</th>
+<th style="text-align: right;">Fewest preparations</th>
+<th style="text-align: right;">Fewest reports that must be allowed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Give the possible origins of each receipt, on feasible inputs, with the four fixed pairs</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>Give those origins and detect impossible inputs</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td>Give the possible covered values at every early place, with the four fixed pairs</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>Give the possible values when any neighbouring pair can give two reports</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Why does the last change matter? For any two different divisions, some neighbours agree in signal in one division and differ in the other. Let just those neighbours report two zeros. If they agree, they exhaust the zeros for their kind. If they differ, neither kind has exhausted its zeros. This distinguishes the preparations even though both reports can still exchange places. The availability of a <strong>joint</strong> future contact can require preserving an entire prior distinction without any individual report ever acquiring an address.</p>
+<p>The <a href="#memory">count and its limits</a> include a way to handle any number of kinds and disjoint sets of eligible places, even when a separate count for each kind fails. The <a href="#ref12">finite comparisons</a><sup>12</sup> examine each pair of preparations. These numbers apply to the jobs above. A real device may keep more.</p>
+<h2>8. Where sensing, observation and perception enter</h2>
+<p>The following is my interpretation of the constructions. The calculations do not establish a unique division of mental faculties.</p>
+<ul>
+<li><strong>Sensing.</strong> The receiver can be affected by a signal, by a report and, in one construction, by elapsed ticks. Some physical differences do not change these contacts at all.</li>
+<li><strong>Observation.</strong> The supplied operations let it register a recurrence, a difference, or that the ones so far need every place of a given kind. The earlier exclusion of B is an example of a distinction with an effect that outlasts the contact.</li>
+<li><strong>Perception.</strong> The surviving relations determine which earlier contributions can enter a subsequent activity together. They may yield a single earlier occurrence. They may also settle a property while leaving the individual connections open.</li>
+</ul>
+<p>An operation can contribute to more than one of these roles. The examples do not require three separate modules, a compulsory order of development or a question inside Ada.</p>
+<p><strong>What we supplied.</strong> Individuated contacts, local places to keep their effects, the limits on possible reports, the means of comparing signals, and a consequence of installing a place. The first construction gives the receiver access to relative order across inlets. The age construction gives it ticks. The paired construction gives it a shared count law and timing that narrows the possible places to two.</p>
+<p><strong>What the receivers did.</strong> They formed particular exclusions, availability sets and addresses under those provisions. On the checked paths, the address determined the earlier operand read by a comparison. The count receivers did this without storing a complete list of possible histories.</p>
+<p><strong>What the investigator did.</strong> We defined the job, calculated which future contacts could separate alternatives, generated hidden histories and varied the apparatus. We interpreted an address as concerning the earlier occurrence that produced a report. We did not establish recognition of an enduring external object, an independently invented law, or an act of criticism.</p>
+<p>The conflict in the fourth ordering case is useful. Change the earlier order alone and B works. Change the later order alone and C works. An investigator can describe both changes. The occurrence of a conflict does not determine whether either order was wrongly registered or whether a transmission rule failed. Conversely, if two X arrivals can actually give ones in the first history, the zero can really have come from C while the unmodified receiver still reads B. No sensory difference need disclose that failure.</p>
+<h2>9. What I would carry forward</h2>
+<p>I would remove the requirement that every useful report must first be assigned to an individual place. An unresolved contribution may already have changed what another process can do. I would keep the requirement to preserve enough of those consequences for the later activities the machine has to support. The precise amount can change when we change what might arrive next.</p>
+<p>The next missing step concerns <strong>which relative order itself becomes available</strong>. In the strongest example we supplied a process reached by both inlets. Keeping two complete sequences separately failed. Giving the process every event in one succession sufficed. How little has to pass from one process to the other, and at what stage, for the earlier exclusion to survive? The right column of the four histories gives a first test. Anything that leaves those two preparations alike before the common continuation cannot meet both demands if nothing else about their past can reach it later.</p>
+<p>I would start there before giving either process a common record of every contact. This leaves the later problem of criticism in its own place. I see no reason from this result to revise the Semantics drastically or reorder the development of the agent.</p>
+<p><a href="#records">Evidence and replay guide</a> · <a href="#ref13">Project home</a><sup>13</sup></p>
+</article><article id="order"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Without ticks</div><h2 class="title">A place without a clock</h2><p>30 December 2026 · <a href="#question">Question</a> · <a href="#delay">The delay result</a> · <a href="#later">Proposed checks</a></p>
+<h3>One earlier report, and a later difference</h3>
+<p>Suppose Ada registers two arrivals, one red and one green. These are examples of distinguishable signals. A separate inlet gives a zero. Either arrival could have supplied it.</p>
+<p>A third arrival is red. The other inlet gives two ones.</p>
+<ul>
+<li>Each report comes from one earlier arrival, which cannot report twice.</li>
+<li>Each kind of signal can supply at most one <strong>one</strong>. No report carries a colour. They may arrive in either order or be omitted altogether.</li>
+</ul>
+<p>The two ones need a red and a green between them. The only green arrival must therefore have supplied a one. The zero must have come from the first red arrival since it was already present before the third arrival. Either order of the two ones is still possible. If the third arrival had been green the zero would have belonged to the first green arrival.</p>
+<p>This example has an easy shortcut. The new colour matches exactly one earlier colour. A rule copying that match would give both answers. It would act too early if it did so immediately. A second one might never arrive, and a further green could arrive first. We need a stronger comparison.</p>
+<h3>Keep both sequences unchanged</h3>
+<p>A letter means an arrival with that signal. A digit means a report on the other inlet. Read each row from left to right. The same letter can recur on a different arrival.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Case</th>
+<th>Order available to one receiver</th>
+<th>Arrival signals alone</th>
+<th>Reports alone</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First</td>
+<td>U X Y Z 1 1 <strong>0</strong> X 1 1 Y</td>
+<td>U X Y Z X Y</td>
+<td>1 1 0 1 1</td>
+</tr>
+<tr class="even">
+<td>Second</td>
+<td>U X 1 1 Y Z <strong>0</strong> X Y 1 1</td>
+<td>U X Y Z X Y</td>
+<td>1 1 0 1 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Call the six arrival places A through F in their own order. Both zeros are third reports after the first <strong>four</strong> arrivals. In both cases the next new signal is X. Neither zero has a unique place when it arrives.</p>
+<p><strong>First case.</strong> By the fourth one there have been just five arrivals. Four ones require four different kinds. U, Y and Z have each occurred just once by then. Each must supply a one. Only X has occurred twice. The zero precedes the second X. It must concern <strong>B</strong>, the first X.</p>
+<p><strong>Second case.</strong> The first two ones must have come from A and B, in either order. The zero can still concern C or D. The last two ones require Y and Z. Only one Z has occurred. D must supply a one. The zero precedes the second Y. It must concern <strong>C</strong>, the first Y.</p>
+<p>In each case all four individual ones can remain unlocated. A rule selecting the first repeated signal, or the nearest entry, fails. A device that kept <strong>only</strong> the two separate ordered lists, the positions of the zero in those lists and the final counts would have identical information on the two cases. No fixed response on that information can use the right earlier place in both. This result also covers arbitrary computations on those two separate lists and no other differing state.</p>
+<p>At the fourth one the histories have had five and six arrivals respectively. A rule acting then could use that count. To isolate an earlier difference compare <strong>U X Y Z 1 1 0 X Y 1 1</strong> with the second case. Both now have identical contacts from the zero onwards. In the new case both B and C remain possible. In the second, B had already been taken before Y or Z arrived. This comparison concerns the difference between an open connection and a settled one.</p>
+<p>The single recipient has access to <strong>relative arrival order across the inlets</strong>. It has no duration measure, shared sender clock, assigned pairing, record of actual senders, or requirement that neighbouring reports go together. Separated contacts and the ability to register the condition of one process when the other changes are substantial provisions. We keep them explicit.</p>
+<h3>A general result</h3>
+<p>Consider any finite record with a single zero and any number of ones. A zero need not be designated in advance. This is a condition on the records for which we ask what can be computed. It may be applied with the two values exchanged under the corresponding provisions.</p>
+<p>An arrival of kind g is available the instant after it has occurred. There is no expiry. A reading uses a different previously arrived place each time. At most b(g) ones can come from arrivals of kind g in total, where b(g) is a known nonnegative integer. Every earlier place is otherwise able to supply the zero. Every assignment respecting these conditions is possible. We impose no further obligations on missing, future or silent arrivals. No mark name has to be specified for a reading. The simple case b(g) = 1 for every g needs just equality of signals, with no advance list of kinds.</p>
+<p>At each one, let j be its number among the ones so far. Count n(g), the arrivals of each kind <strong>by then</strong>. Compute</p>
+<pre><code>C = sum over g of min(n(g), b(g)).</code></pre>
+<p>This is the most ones that the arrivals could supply if no place had to be reserved for the zero. Dividing the number of ones between the kinds need never be performed by the receiver.</p>
+<ol type="1">
+<li>If j exceeds C, there is conflict. All conflict is permanent on extensions of this record. Suppress all candidates and the route once a conflict occurs, including after a zero with no surviving place.</li>
+<li>Whenever j equals C, exclude every place <strong>then present</strong> of a kind with n(g) at most b(g) from the possible origins of a zero. Never restore a place once excluded. Do this even before a zero has arrived.</li>
+<li>The possible places for the zero are exactly the places present when it came that survive all those exclusions. An empty set means conflict. A sole survivor gives the address. A subsequent arrival never becomes a candidate for an earlier receipt.</li>
+</ol>
+<h3>Why is checking the counts enough?</h3>
+<p>Reserve one candidate i for the zero. No one, earlier or later, may use it. Before i arrives this changes nothing. Afterwards the supply of ones falls by one exactly when the kind of i has arrived no more often than its allowance. It stays unchanged when that kind has more arrivals than it can use for ones.</p>
+<p>At every one we need at least j available in this revised count. This condition is necessary. It is also sufficient. In each kind remove the places already used from the available places and subtract the same number from the allowance. The smaller of the two remaining numbers falls by exactly the number used. Thus regardless of how the previous j − 1 ones were placed legally, a revised supply of at least j leaves space for this one, with i reserved throughout. Induction places all the ones and leaves i for the zero. This constructs a genuine history for every survivor.</p>
+<p>In a feasible record a candidate can therefore be lost only at equality and under precisely the condition in step 2. An equality before the zero can do work that no total at the end recovers. In the second case the earlier X was already excluded when the first two ones had arrived. A later X cannot undo it. In the first case neither X was required by that early stage.</p>
+<h3>When could a further receipt ever decide it?</h3>
+<p>Assume a feasible record with more than one candidate. Permit arbitrary further arrivals of the existing kinds and further ones under the same law. Do not add a second zero. There is no assumption that the device can make any particular continuation happen.</p>
+<p>Call a surviving candidate <em>permanent</em> once its kind has more arrivals than its allowance for ones. It can no longer be removed by these contacts. The first equality after the zero removes every candidate that has not become permanent by that point. All survivors of this equality are permanent. Later ones can produce a conflict, but no later feasible report can narrow the group again.</p>
+<ul>
+<li>With two permanent candidates a sole address is already impossible.</li>
+<li>With exactly one, only that one could become the sole address. Add enough ones to reach the current supply without further arrivals. This is feasible with the permanent place reserved.</li>
+<li>With none, a candidate can become sole exactly when no other <strong>surviving candidate</strong> has its kind. Two current candidates of the same kind face identical further exclusions. For a kind represented once among the candidates, add arrivals of that kind alone until its count exceeds the allowance, then enough ones to reach equality. Only that candidate survives. New arrivals could not have supplied the earlier zero.</li>
+</ul>
+<p>This result differs from the <a href="#delay">delay-only law</a>. Start with r distinct arrivals followed by a zero, with r ≥ 2 and every allowance one. <strong>Any of the r</strong> could become sole. Repeat its kind once and present r ones. Through the first r − 1 ones there has been no equality and all r candidates still fit. The final one settles the zero. The r ones can still be permuted freely among their r places. A set of later contributions may locate an earlier one without any of those later contributions ever having its own unique place.</p>
+<h3>Which properties of the arrangement have to survive?</h3>
+<p>For a concrete memory question take r fixed distinguishable signal names. Any permutation may be presented as the first r arrivals. The zero follows. No outside record of that order will remain available. At this point all r positions are possible. Yet a recipient required to route the zero to the correct local position under every continuation just described must be able to occupy at least <strong>r factorial</strong> distinguishable preparations. Pick any two permutations. Some signal name g occurs at different places. The identical continuation consisting of another g and r ones requires different positions. This separates every pair of preparations. Keeping the permutation suffices for this restricted family at this boundary. A stored association of a name with a local place is one way of doing it. A changed connection can also count as storage. The lower bound counts states and does not require a list of all permutations inside the device.</p>
+<p>This last family reuses a signal that is different at each of the first r places. The grant is substantial. The two interleaved cases above make both inlet sequences identical and break simple matching to the next signal. Neither argument explains why a particular physical channel should respect the assumed limit on reports. A failure of the limit could leave an identical received record, with the actual source elsewhere.</p>
+</article><article id="delay"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">With ticks</div><h2 class="title">Which arrival can still have reported?</h2><p>30 December 2026 · <a href="#question">Question and earlier evidence</a> · <a href="#counting">When the values are related</a></p>
+<h3>Three earlier arrivals</h3>
+<p>A, B and C name successive entries in the receiver's own record. Each can produce at most one later report. It may produce none. A report gives no name. Suppose the range of delay leaves these possibilities.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Report</th>
+<th>Early enough and recent enough</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First</td>
+<td>A, B</td>
+</tr>
+<tr class="even">
+<td>Second</td>
+<td>B, C</td>
+</tr>
+<tr class="odd">
+<td>Third</td>
+<td>B, C</td>
+</tr>
+</tbody>
+</table></div>
+<p>After the second, the first could still belong to B. The third changes this. The last two require B and C between them. <strong>The first belongs to A. The very reports that settle this need never acquire individual addresses.</strong> If every list has at least two places, this takes at least two other reports and three places. One other report can always avoid any single place.</p>
+<p>This is possible on one local count. Record the earlier contacts at 0, 2, 3. Permit delays from 4 through 7 inclusive. Receive at 6, 8, 9. Move the middle receipt to 7. It can now concern A as well. Both A,B,C and B,A,C in receipt order fit. The external origin may stay A in both trials.</p>
+<p>There is a stronger claim. Under the conditions below, when an initially ambiguous report comes in, <strong>there is already at most one place that could ever become its sole remaining address</strong>. A device can calculate this place when the report arrives. It would be a mistake to use it as settled then. It may even be the wrong place. For AB, AB neither report can ever be placed individually. Their places can always be exchanged.</p>
+<h3>What is given?</h3>
+<ol type="1">
+<li>There are n distinguishable earlier occurrences, in local order. A later reading is a contribution from exactly one of them. One occurrence can contribute at most once. There may be omissions. Reports can overtake one another. Nothing else can send. A reading counts as a particular receipt, even when its value repeats.</li>
+<li>Local evidence gives each report j a set Cⱼ of eligible earlier places. <strong>Every</strong> assignment of the observed reports to distinct eligible places is possible. Values impose no additional restriction in this paper. Every feasible prefix may end without another receipt. The absence of a later report adds no constraint.</li>
+<li>For the stronger claim each Cⱼ is an interval [Lⱼ, Uⱼ] of integer positions. Both ends stay fixed or advance as reports come in. A common inclusive minimum and maximum delay, a reliable local count for both streams and nondecreasing contact times imply this form. The receiver can count locally. It need not share a clock with the sender. If an interval is empty the input already conflicts. We take the earlier records to be in place before the first report.</li>
+</ol>
+<p>A pair of ends can supply considerable information. One can restrict a contact to a single earlier place. The examples below leave at least two eligible for <strong>every</strong> report. A, B and so on are the examiner's labels. The receiver can count its own arrivals, but sees no earlier position in the later signal. A relation to that local record is weaker than identifying an enduring individual outside it.</p>
+<h3>The limit for arbitrary eligibility sets</h3>
+<p>For reports S write N(S) for the union of their lists. A consistent assignment exists exactly when every such group has at least as many places as reports. This is Hall's marriage theorem for finite sets. A short proof starts with any largest partial matching. If a report is unmatched, start from it and follow all eligible places and from each occupied place follow its owner. A free place would let us reverse the path and match one more. Otherwise all reached places are occupied and their owners together with the starting report have fewer places than reports. Necessity follows by counting.</p>
+<p>For a consistent record, a candidate i on report t is possible <strong>unless</strong> some group S of <em>other</em> reports has exactly as many places as reports and includes i among those places. Reserve i for t and delete both. Only a group that previously had no spare place can now violate the count. This also covers unequal totals and silent earlier occurrences. It is the use here of the <a href="#ref14">earlier reservation argument</a><sup>14</sup>. Restricting the lists jointly by a law of values changes the problem.</p>
+<h3>A calculation on ordered intervals</h3>
+<p>Index places from 1. Write m for the current number of receipts. Starting at the left and then independently at the right, calculate</p>
+<pre><code>p₀ = 0                   pⱼ = max(Lⱼ, pⱼ₋₁ + 1)
+qₘ₊₁ = n + 1             qⱼ = min(Uⱼ, qⱼ₊₁ − 1).</code></pre>
+<p>If an earlier report used a greater place than a later report, swapping these two places is legal. The two left ends and the two right ends are ordered. Sort by such swaps. This proves that if any assignment exists there is an increasing one. Every increasing assignment lies between p and q entry by entry, by induction from each end. Thus a pⱼ above Uⱼ detects conflict, and otherwise p itself works. In a feasible record q works too. <strong>Sorting proves existence. It can change the very address we are investigating.</strong></p>
+<p>The following bounds give all possible places for report t, allowing overtaking. Use 0 for a missing earlier maximum, n + 1 for a missing later minimum.</p>
+<pre><code>aₜ = max(Lₜ, 1 + max { Uₛ | s &lt; t and pₛ = Uₛ })
+bₜ = min(Uₜ,     min { Lₛ | s &gt; t and qₛ = Lₛ } − 1).</code></pre>
+<p><strong>Claim.</strong> Exactly the places from aₜ through bₜ inclusive are possible. This is a separate list for each report. It gives no permission to combine entries of different lists arbitrarily.</p>
+<p><em>Necessity.</em> If pₛ = Uₛ, unroll the recurrence to find h ≤ s with Lₕ + s − h = Uₛ. The initial 0 contributes no larger term since L₁ ≥ 1. Reports h through s can use only the places from Lₕ through Uₛ. They occupy that entire interval. A later report starts no further left than Lₕ. It must use a place above Uₛ. The reverse argument at qₛ = Lₛ accounts for the other end.</p>
+<p><em>Attainment.</em> Both p and q are feasible, so aₜ ≤ pₜ ≤ qₜ ≤ bₜ. To put t at a place i between pₜ and qₜ, use p before it and q after it. For aₜ ≤ i &lt; pₜ, start with p. Move t to i. Move every earlier report with pⱼ ≥ i one place right. All of those reports have room, since an earlier pⱼ = Uⱼ ≥ i would contradict the bound on i. The shifted places are distinct and stop at or before the old pₜ. No other report is displaced. Reverse the construction starting with q for qₜ &lt; i ≤ bₜ.</p>
+<h3>What can be computed on receipt?</h3>
+<p>The lower end <strong>aₜ is permanent</strong> throughout every feasible continuation under these grants. Only the upper end can retreat. In particular, a report that eventually has just one place must then have aₜ. When it enters, the upper end is Uₜ. It is settled immediately if and only if aₜ = Uₜ. The earliest place on the raw list can already be unavailable. Lists AB, AB, BC force C on the third report.</p>
+<p>Here is an exact rule for delaying use, requiring neither the later lists in advance nor a reverse pass through them. For an initially open report remember a = aₜ. Wait for the first later report s whose left end is a + 1. From s onwards release the old report at the first k for which</p>
+<pre><code>Uₖ − a = k − s + 1.</code></pre>
+<p>These reports s through k need the whole interval from a + 1 through Uₖ. Thus they settle the old report at a. Conversely, if bₜ falls to a, some s &gt; t has Lₛ = a + 1 and qₛ = Lₛ. Expanding q shows that Uₖ − (k − s) = Lₛ for some k ≥ s. This gives precisely the equality above. A previous later report with the same left end would have to fit in that very interval as well, which is impossible. It suffices to watch the first such s. A skip past a + 1 before encountering it rules out any later resolution under the same law. When an input conflicts, report conflict separately. There is no assignment left.</p>
+<p>So a receiver for this particular job can maintain the most recent forward equality, the current p and count, and for each report its a, its first s if any and whether release is possible. Its measure of delay belongs to the <strong>supplied</strong> sense. The earlier place and the change that makes it usable can be formed at distinct stages of processing. How they affect another operation is an additional question.</p>
+<h3>Could any later record settle it?</h3>
+<p><strong>There is a single feasible continuation that eliminates every current possibility that any continuation could ever eliminate.</strong> Here allow arbitrary further advancing intervals, or the stated physical delay law with unrestricted omissions, distinct integer early ticks, one return per tick and no further restriction on eligible future ticks. Keep n fixed. In particular, allow lists with just one place. This is a statement about possible inputs to a receiver. It gives Ada no means to procure them.</p>
+<p>Stop <strong>at the instant of receipt</strong> of report m ≥ 1 in a feasible record. Cut every current list off just after place pₘ. The assignments left by this cut are exactly the assignments that remain possible under <strong>every</strong> feasible continuation.</p>
+<ol type="1">
+<li>Take any feasible continuation and sort a witness for the whole record. The first m in this sorted witness cannot end before pₘ. All future reports therefore use places above pₘ. Replace the entire prefix by <strong>any</strong> assignment that fits the cut. Leave the future as it was. This proves survival, including for an unsorted earlier assignment.</li>
+<li>Conversely append one report for each i from pₘ + 1 through n with list [i,n]. This is a permitted sequence of advancing ends. In the physical case append them instead at each of those places' last legal ticks. They occur strictly after the current tick since place pₘ is still in range and early ticks are distinct. Each new report can use its own place, and no place earlier than that. The prefix p witnesses feasibility. The new reports between them have to take <strong>all</strong> places above pₘ. If there are no such places, the empty continuation suffices.</li>
+</ol>
+<p>What if time has since passed? After processing a tick with no further report, let e be the number of earlier places whose last legal tick has passed <strong>or is the tick just processed</strong>. Cut instead at max(pₘ, e). Every future place in the sorted witness must be above <strong>both</strong> bounds. Appending reports at expiry for the places above this revised cut is still possible and fills them all. This proves the same result with the larger cut. For earlier ticks 0 and 2, delays 4 through 7, the lone receipt at 6 could belong to either A or B. At 6 only A survives every possible future. After silence through 9 both survive every possible future. <strong>Silence has removed no current possibility. It has removed a way of later distinguishing them.</strong></p>
+<p>At the instant a report t arrives, the cut is just after pₜ. The permanently possible places for this report then run exactly from aₜ to pₜ. The proof of attainment above uses nothing higher on that prefix. <strong>It can ever become settled if and only if aₜ = pₜ</strong> under these permissions. A future in which this happens need never occur. If other observations later become available, if earlier records can still be added or if only some future timings are allowed, the claim requires fresh examination. In particular a newly supplied observation might distinguish even two assignments that survive this cut.</p>
+<h3>Keeping the target, clock and report count the same</h3>
+<p>Record A through F at 0, 2, 4, 6, 8, 10. Delays range from 11 to 14. The target for the examiner is always the third receipt at 17.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Receipt times</th>
+<th>Eligible places</th>
+<th>Third receipt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>13, 14, 17, 19, 20</td>
+<td>AB AB CD DE DE</td>
+<td>C, first settled at receipt 5</td>
+</tr>
+<tr class="even">
+<td>15, 16, 17, 21, 22</td>
+<td>BC BC CD EF EF</td>
+<td>D, settled at receipt 3</td>
+</tr>
+<tr class="odd">
+<td>13, 14, 17, 21, 22</td>
+<td>AB AB CD EF EF</td>
+<td>Open</td>
+</tr>
+<tr class="even">
+<td>15, 16, 17, 19, 20</td>
+<td>BC BC CD DE DE</td>
+<td>Conflict at 5</td>
+</tr>
+<tr class="odd">
+<td>13, 14, 17, 18, 21</td>
+<td>AB AB CD CD EF</td>
+<td>Open, even though sorting would give C</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first two rows have <strong>different pasts</strong> at 17. The first and third share that past. One later settles and the other stays open. No common past can lead to two different sole addresses under these assumptions. With the <a href="#counting">additional law on values</a>, it can.</p>
+<h3>How small could a reversal be?</h3>
+<p>Compare two feasible records with the same n, m, target rank t and target interval. Require at least k ≥ 2 eligible places on every raw list. If one record forces a lower place and the other forces a higher place, the first has to eliminate the higher end with a later full interval, and the second must eliminate the lower end with an earlier one. Each requires at least k reports since each list already has k places. Thus m ≥ 2k + 1. If n = m, the increasing assignment must put report t at t. A forced place cannot differ between records. Hence n ≥ 2k + 2.</p>
+<p>Both bounds are attained. Space 2k + 2 places k ticks apart, starting at zero. Give them a common delay from D through D + k² − 1 with D after the last place. Write Wⱼ for the k places starting at j. This list occurs for the k ticks starting at D + (j + k − 2)k for the windows used below. Give k reports the first list, one report the common middle list Wₖ₊₁, and k reports the last list. Use the first tick of the middle list.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>First</th>
+<th>Last</th>
+<th>Forced place</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>W₁</td>
+<td>Wₖ₊₂</td>
+<td>k + 1</td>
+</tr>
+<tr class="even">
+<td>W₂</td>
+<td>Wₖ₊₃</td>
+<td>k + 2</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first and last groups take all their places. In each row only the indicated place remains in the middle list. This is a bound for this comparison. A single late settlement needs less.</p>
+<p>The proof is about what a particular restriction permits. A false delay bound, a repeated sender, a constraint on which values can occur together or additional access may defeat its use. The <a href="#plans">pre-run comparisons</a> separate those possibilities.</p>
+</article><article id="counting"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Covered values</div><h2 class="title">An address from the other reports</h2><p>30 December 2026 · <a href="#question">Question</a> · <a href="#delay">Timing alone</a> · <a href="#memory">What has to survive</a></p>
+<h3>Try to place the first zero</h3>
+<p>The first two arrivals, A and B, give different signals. A later 0 and a later 1 each have just these two possible sources. Which earlier arrival gave the zero?</p>
+<p>There is no way to tell yet. Now two more zeros arrive. Neither can belong to A or B. They can each belong to C or D. C and D both gave the same signal as A.</p>
+<p>Return to the <a href="#ref15">eight earlier arrivals</a><sup>15</sup>. Of the four with each signal, exactly two have a covered zero and two a covered one. Any arrangement within those counts is allowed. Each later report uncovers the value of one different arrival. Reports may be lost and may overtake one another. No address is sent.</p>
+<ol type="1">
+<li>The last two zeros have to use C and D between them.</li>
+<li>They use up both zeros for A's kind. A must have a one.</li>
+<li>So the first zero belongs to <strong>B</strong>. It is still impossible to tell which of the last two belonged to C.</li>
+</ol>
+<p>Change only the last two readings to ones. They exhaust the ones for A's kind. Now the first zero belongs to <strong>A</strong>. Change them to 0 and 1. Both possibilities remain. None of the reports places itself by its own timing. At receipt 3 a second return from C or D need never come. Both assignments of the first two still fit.</p>
+<p>Here is the entire local preparation.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Earlier record</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+<th>G</th>
+<th>H</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tick</td>
+<td>0</td>
+<td>2</td>
+<td>4</td>
+<td>6</td>
+<td>8</td>
+<td>10</td>
+<td>12</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>Signal</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Permit a delay from 15 through 18 ticks. At 17, 18 the eligible places are AB. At 21, 22 they are CD. At 25, 26 they are EF. At 29, 30 they are GH. The examples use these times. Other timings could give overlapping lists. The special construction below is for disjoint pairs.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Values at the same six receipt times</th>
+<th>First zero</th>
+<th>When settled</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>01 00 01</td>
+<td>B</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>01 01 00</td>
+<td>A</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>01 01 01</td>
+<td>A or B</td>
+<td>Still open</td>
+</tr>
+</tbody>
+</table></div>
+<p>Even the number of zeros and ones is the same in the first two rows. There is also an immediate conflict control. With 00 00 in the first two pairs, three zeros would have to belong to A's kind, although the overall number of zeros is legal.</p>
+<p>This refutes an <strong>extension</strong> of the timing result. That result allows every assignment to distinct places within the lists. Here one cannot vary the assignment while disregarding the values. The same past and the same future timings can lead to either of two sole addresses. Content can determine <em>which</em>, even after timing has done all it can.</p>
+<h3>The supplies that do the work</h3>
+<p>The receiver gets separated contacts, a local order, the earlier signals, the means to retain effects at different places, a delay range and a way to register passage of local time. At most one truthful contribution per earlier occurrence. Each receipt comes from one of those occurrences. Missing reports need never arrive. Signal names may have been exchanged once throughout the preparation. The receiver knows the counts associated with equality of signals. These are substantial provisions. In particular a range of delay can give a <strong>pair</strong> of possible places. We are explaining how an individual position can be determined within it. The <a href="#delay">timing example with overlapping lists</a> does not assume disjoint pairs.</p>
+<p>For a general result take two kinds of signal, X and Y. Each kind has m zeros and m ones, m ≥ 1. The earlier 4m places fall into disjoint pairs. Any report from a pair has those two and only those two eligible places. There can be zero, one or two reports there. A pair is <em>uniform</em> when its signals are equal and <em>mixed</em> otherwise. Reports in different pairs have no common eligible place. Their order of receipt carries no further information. The receiver can construct the pairs from identical or disjoint two-place lists as they occur. No unseen pairing has to be communicated to it.</p>
+<p>We shall prove a counting rule. It answers three different questions for the investigator.</p>
+<ul>
+<li>Does any history fit?</li>
+<li>For a particular receipt, which earlier places are possible?</li>
+<li>For a particular earlier place, which covered values are possible?</li>
+</ul>
+<p>The last question still makes sense when the second has no unique answer.</p>
+<h3>What has already been taken?</h3>
+<p>Count H(g,v), the reports of value v in uniform pairs of kind g. Count D(v), the mixed pairs that have returned <strong>two</strong> copies of v. For kind g and bit v let</p>
+<pre><code>R(g,v) = m − H(g,v) − D(v).</code></pre>
+<p>A uniform pair contributes a known kind for each report. A double return of the same value in a mixed pair uses one copy of that value for each kind. R counts what remains after <strong>only these</strong> consequences. A pair of opposite bits from a mixed pair does not yet contribute to these counts. Neither does a single report from a mixed pair.</p>
+<p><strong>Feasibility.</strong> Provided each pair has at most two reports, a history fits exactly when all four R are nonnegative and neither value occurs more than 2m times in all the reports.</p>
+<p><strong>An individual address.</strong> Work with a feasible record.</p>
+<ul>
+<li>Neither report in a double return of equal values can be placed individually. Nor can any receipt within a uniform pair. Exchanging places within the pair preserves all reports and counts, allowing an exchange of concealed values too when required.</li>
+<li>For a lone v in a mixed pair, either place is possible unless R(g,v) = 0 for one kind. Then the other place must have sent it.</li>
+<li>For opposite bits in a mixed pair, an orientation is possible exactly when each of its two required counts R is positive. For example, to have 0 at X and 1 at Y requires R(X,0) and R(Y,1) both positive. Test the other orientation in the same way.</li>
+</ul>
+<p><strong>A covered value.</strong> Temporarily take the reports of one pair out of the count. Try its four complete assignments of two bits, respecting what has actually been received there. Charge both proposed bits to their respective kinds. Check feasibility for the remaining pairs with these charges included. Keep all values occurring in at least one successful completion. A silent pair can be handled the same way. Below we justify why the count remains exact after this reservation.</p>
+<h3>Why the count suffices</h3>
+<p>Use up the uniform reports and the double equal returns. We can also reserve an entire pair by specifying both values, or fix a single report at a specified place and leave its silent partner uncommitted. Subtract any such fixed contributions just once. In this proof R denotes the counts left after those subtractions as well. Exclude the reserved reports from the following numbers.</p>
+<p>There are w mixed pairs with opposite bits and u(v) mixed pairs with the lone value v. All have both places still available. For each value v,</p>
+<pre><code>w + u(v) ≤ R(X,v) + R(Y,v)</code></pre>
+<p>is precisely the remaining total count restriction. For each kind g,</p>
+<pre><code>w ≤ R(g,0) + R(g,1)</code></pre>
+<p>because each of the w untouched mixed pairs still contains one place of each kind. Every charge made so far has its own distinct actual place. Also require all R ≥ 0.</p>
+<p>Let a of the w pairs use 0 at X and 1 at Y. The others use the reverse. The bounds on a are</p>
+<pre><code>max(0, w − R(X,1), w − R(Y,0)) ≤ a ≤ min(w, R(X,0), R(Y,1)).</code></pre>
+<p>Compare each lower term with each upper term. The inequalities just given imply all nine comparisons. So some integer a works. Choose that many pairs in either order. For each v distribute the u(v) lone reports among the remaining capacities. There is space by the total restriction, and each has a different pair with either place available. Fill all silent places with the remaining values of their own kinds.</p>
+<p>This proves feasibility, including after reserving a pair. To test a lone mixed report at a particular place, fix it there and subtract it. The overall totals do not change. All remaining counts stay nonnegative exactly when its original R was positive. The same argument fixes both opposite reports together. This proves both directions of the address rule. In particular, a more elaborate search cannot decide a still open address from this record alone.</p>
+<h3>How early could it happen?</h3>
+<p>There must be the same number h of uniform pairs of each kind, since every mixed pair consumes one place of each. There are r = 2m − 2h mixed pairs.</p>
+<ul>
+<li><p>If h = m all pairs are uniform. No report ever has a unique origin.</p></li>
+<li><p>If h = 0 all pairs are mixed. Any arrangement can be reflected by exchanging the two places within every pair. This exchanges the roles of the two kinds and preserves the equal totals. Again there is no unique origin.</p></li>
+<li><p>For 0 &lt; h &lt; m the fewest receipts with which <strong>any</strong> individual address can be determined, over feasible contents and orders permitted by the pair model, is</p>
+<pre><code>1 + max(m, 2m − 2h).</code></pre></li>
+</ul>
+<p>For a mixed receipt to be determined, some R must be zero through other pairs. At most 2h of the required m copies can have cost just one report apiece. Every other copy requires both reports of a mixed pair. This costs at least m + max(0,m − 2h) reports outside the target. Conversely take min(m,2h) zero reports in uniform X pairs, then double zeros in max(0,m − 2h) mixed pairs. Let another mixed pair give a single zero. There is room for that pair and Y can still contribute a zero since h &gt; 0. Feasibility holds. Only Y can provide the last zero. This counts receipts. If the order of eligible times is prescribed one may have to wait for the relevant pair or reverse the order of the reports. The count is attained when only those receipts occur.</p>
+<p>An imbalance of <em>arrangement</em> can therefore do something that many further repetitions cannot. Sixteen balanced earlier places with just one uniform pair of each kind require seven receipts for a first individual address. With two such pairs of each kind five can suffice. With none, even sixteen reports can fail to place a single one.</p>
+<h3>A boundary for the simple rule</h3>
+<p>With three kinds, let each have two zeros and two ones. Use six pairs</p>
+<pre><code>XY   XY   XY   XZ   YZ   ZZ
+00   0    0    0    –    –</code></pre>
+<p>Here a dash means no receipt. The first three pairs need all four zeros of X and Y together. The zero from XZ must be Z. All four earlier zero receipts remain individually open. The double has charged one zero to X and one to Y, with room for another of each. No individual count of already placed contributions is full. The two-kind test would miss the forced address if extended using just those individual charges. The <a href="#memory">general test</a> treats groups together.</p>
+<h3>What the explanation commits us to</h3>
+<p>These are implications of a transmission law and accessible distinctions. They leave open which device implements them. A table over histories, a count updated at each receipt and a later calculation from a log could agree. To claim a particular connection made a contribution, inspect and vary its earlier formation and its use. The <a href="#plans">recorded proposal</a> sets out the comparison.</p>
+<p>An old place can acquire a determinate value with no unique report to put there. On 01 00 the values at C and D are both zero, and G is one. An operation that passes along <strong>only</strong> individually located reports can supply just the one at A and the zero at B. The <a href="#ref16">earlier addressed receiver</a><sup>16</sup> on those two assertions alone still allows zero at G. A later operation may need the consequence of the unresolved pair itself.</p>
+</article><article id="memory"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Memory</div><h2 class="title">What an anonymous report can change</h2><p>30 December 2026 · <a href="#question">Question</a> · <a href="#counting">Two kinds and pairs</a> · <a href="#ref17">Earlier addressed result</a><sup>17</sup></p>
+<h3>Same eight arrivals, different jobs</h3>
+<p>The receiver can distinguish eight early places A through H. Four showed each signal. Each kind conceals two zeros and two ones. The marks may be renamed throughout. There are 70 possible signal strings, or <strong>35</strong> different divisions of the places into two kinds once the names are discarded.</p>
+<p>How many distinguishable preparations are required <strong>after the eight early contacts, before any return</strong>? Count everything that can affect future use, including retained wires and external records still accessible. Allow a receiver built in advance for the job. Assume equivalent signal names, a fixed early time pattern, no other usable differences, no later access to erased inputs and exact deterministic responses. A response may be a set of enabled operations. These are functional requirements. The number of distinguishable preparations need not measure the number of stored cells, the work per contact or the ease of making the preparation.</p>
+<p>Use the same timing as in <a href="#counting">the worked example</a>. For now permit reports only with eligible pairs AB, CD, EF, GH. Any subcollection may occur, including two reports per pair. They arrive in the local order allowed by the times. No report identifies its place within the pair. Require the answer at every permitted prefix. For a compatible job no response is prescribed on an impossible input. The additional conflict job requires an indication of impossibility there.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>What the recipient must be ready to make available</th>
+<th style="text-align: right;">Up to one receipt</th>
+<th style="text-align: right;">Up to two</th>
+<th style="text-align: right;">Three or more allowed, up to eight</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Possible covered values at each earlier place</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="even">
+<td>Possible places for each receipt, compatible inputs only</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>Possible places for each receipt, with conflict indication</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">28</td>
+</tr>
+</tbody>
+</table></div>
+<p>For covered values, requiring conflict as well makes no change here. We count the preparations for the job across <strong>all</strong> permitted inputs. We can derive each number before making a device.</p>
+<h3>Counting the divisions</h3>
+<p>There are three possibilities.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Uniform pairs of each kind</th>
+<th style="text-align: right;">Mixed pairs</th>
+<th style="text-align: right;">Divisions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four mixed pairs allow two orientations each, with a common reversal immaterial. For one uniform pair of each kind, choose which two pairs are uniform in six ways. Regard the earlier uniform kind as X. Choose which place is X in each of the two mixed pairs. With only uniform pairs, divide four pairs into two groups of two without naming the groups.</p>
+<p>The eight all-mixed divisions are interchangeable for all three jobs. In each pair changing which place has which kind gives the same possibilities up to exchanging those places. Both places already have identical separate possibilities. To see this, exchange the places in <strong>every</strong> pair in a completion. This preserves the counts and the anonymous receipts while reversing every orientation. Either place can have sent any particular report. This argument concerns the listed jobs. It does not preserve every possible joint claim about the earlier values.</p>
+<h3>Why 28 for covered values?</h3>
+<p>With just one receipt, either place in its pair could have supplied it. A second copy of that value is still available even in the kind that supplied it. Every individual place still admits either bit.</p>
+<p>Give two zeros from the same pair P. Both its places are zero. If P is uniform the two other places of its kind must be one. If mixed, each kind still has a spare zero and every other place admits either bit. All preparations permit this input. Whenever P is uniform the response to these two contacts therefore identifies the entire division. For any two different divisions with at least one uniform pair between them, pick such a P in one. Their answers differ. This separates all 27 divisions with a uniform pair from each other and from the interchangeable eight. Keep a name for the division in the first 27 cases and a single common state for the rest. This attains 28.</p>
+<h3>Why 25 for addresses, then 28 if conflict matters?</h3>
+<p>Any two reports fit and either eligible place can supply either of its own pair's receipts. Each kind has at least two copies of either bit. No preparation need be distinguished for this job yet.</p>
+<p>With three receipts available, give 00 in a uniform pair P and 0 in a different mixed pair Q. The single zero must come from the place in Q opposite in kind to P. The time order of P and Q does not matter. This separates the 24 divisions with both types of pair.</p>
+<ul>
+<li>Different uniform pairs? Choose P uniform in the first and mixed in the second. Choose Q mixed in the first. In the second, P has used one zero of each kind. Either place in Q could supply the third zero.</li>
+<li>Same uniform pairs, different assignments to the mixed places? Some Q must differ in which place is of P's kind. That changes the only possible place for the single zero.</li>
+</ul>
+<p>For a comparison with an all-mixed division the same three reports work. For a comparison with an all-uniform division choose one of the two mixed Q in the first that is of the other kind from P in the all-uniform division. At least one exists since only one other pair there can be of P's kind. This keeps the comparison feasible on both sides. No single origin ever emerges in either of the two extreme classes, all mixed or all uniform. On compatible inputs one state suffices for these eleven divisions together. Hence 24 + 1.</p>
+<p>If conflict matters, two zeros in P and one in Q fail on an all-uniform division exactly when P and Q have the same kind. This separates its three divisions from each other and from all mixed. This gives 24 + 3 + 1. All lower bounds compare feasible responses on both sides unless conflict is expressly required. The arguments for merging preparations apply to every longer allowed list as well.</p>
+<h3>How restrictive was the choice of pair?</h3>
+<p>Allow any specified collection of eligible pairs. A particular history still uses pairs that are disjoint or identical. Each allowed pair can by itself give two zeros. Let c be the number of the 35 divisions for which <strong>every allowed pair</strong> would be mixed. For the separate covered values at a budget of two or more receipts, the exact number of preparations is</p>
+<pre><code>35 − c + (1 if c is positive, otherwise 0).</code></pre>
+<p>The same two zeros distinguish every other division. For any particular record in the c class, all represented pairs are mixed. The untouched places have equal numbers left of either kind. Pair them temporarily across kinds. No report came from either place in any of these temporary pairs, so this adds no restriction. Exchanging all pairs shows that a covered value at any one untouched place can also occur at a place of the other kind. Untouched places of the same kind may be exchanged freely. Thus every untouched place has the same separate possibilities. A permutation within represented pairs and among untouched places carries a completion in one such division to the corresponding one in any other. This proves the merger without giving the recipient an unobserved pairing.</p>
+<p>In particular permit <strong>any adjacent pair</strong> to give the two zeros. With the same early ticks and delay, the first two receipt ticks for AB are 17, 18, for BC they are 19, 20, and so on through GH. Only the alternating division has every adjacent pair mixed. Hence c = 1 and <strong>all 35 preparations are required again</strong>. Another way to see this is that two different binary divisions must differ somewhere on whether neighbours agree. The two zeros there have different consequences. This last lower bound survives any extension allowing other eligible lists or overlaps, as long as these particular trials remain possible and carry the same information. Keeping the division still suffices under the same transmission rules.</p>
+<p>This comparison reverses an easy inference. Every later report still lacks an individual address. The expanded range of <strong>where two reports might jointly apply</strong> restores the entire earlier memory requirement for covered values. In the distinguishing trials themselves the two zeros can always exchange origins. No individual report acquires an address.</p>
+<h3>A more general calculation of possible values and origins</h3>
+<p>Take any finite number of signal kinds and known binary totals for each. Suppose the eligible lists are identical or disjoint, of any sizes. Call the distinct lists pools. Put unused places in one extra pool with no reports. As before the only constraints are these lists, the counts, truthful reports, at most one per place and arbitrary omissions. First reject a pool with more receipts than places.</p>
+<p>A history is specified, as far as feasibility is concerned, by which earlier places have value zero. Each kind must have its prescribed number of zeros. A pool of size d receiving z zeros and o ones must have between z and d − o zeros. Conversely, with such an arrangement, give each report any unused matching place in its own pool. All can be accommodated. Thus these two sets of counts suffice jointly.</p>
+<p>Here is a finite way of doing the check. Form one point per kind, one per pool and two extra points called start and end. Think of one unit as one place assigned zero.</p>
+<ol type="1">
+<li>Start sends the exact prescribed zero count to each kind.</li>
+<li>From the kind of each earlier place to its pool allow zero or one unit, using a separate connection for each place.</li>
+<li>Each pool sends from z through d − o units to end. Require end to return the sum of the prescribed zeros to start. Every point must send as much as it receives.</li>
+</ol>
+<p>This is the standard integral circulation with lower and upper bounds. To see why integers suffice, start every connection at its lower bound. Each point with excess incoming flow has to send that excess on. Attach a temporary source sending those amounts to the excess points and a temporary sink receiving the deficits. Use the remaining capacities on the original connections. Send whole units along paths from temporary source to sink, allowing later paths to cancel units previously sent. If all demands are met, discard the temporary connections. If a path ceases to exist too soon, the points reachable from the temporary source have all outgoing capacity full and no cancellable incoming flow. No valid completion can cross that boundary in the required amount. This proves the test without an assumption of fractional places.</p>
+<p>In a feasible arrangement the possible values at a place follow by fixing its connection first at zero flow and then at one and checking feasibility. There is a shorter equivalent check. A used unit can be removed exactly when the reverse of its connection lies on a directed cycle of permitted changes. An unused unit can be added exactly when its forward direction does. A cycle lets one unit go round. Conversely the difference between two integer solutions balances at every point, so it is a union of directed cycles. Respect both bounds, and distinguish parallel connections. In particular the two directions of a single capacity-one place cannot both be available.</p>
+<p>A receipt of value v can have come from <strong>every place in its pool at which v is still possible</strong>. In a completion with v there, assign this receipt there first, then distribute the others. If more than one place can serve, the origin remains open. This is exact even when the places cannot all have v together. The <a href="#counting">three-kind obstruction</a> is decided by this test. The simple four counts belong to the two-kind case. Arbitrarily overlapping lists require a separate analysis.</p>
+<p>The counting and flow arguments describe possible implementations. They tell us nothing by themselves about which connection a particular later act used. See the <a href="#plans">predictions and controls</a>.</p>
+</article><article id="records"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Experiments</div><h2 class="title">Which earlier arrival did the report concern?</h2><p>30 December 2026 · <a href="#question">Question</a> · <a href="#plans">Predictions</a> · <a href="#later">Challenge without measured time</a></p>
+<p>A report carries no place number. In these trials a settled address means the one earlier occurrence compatible with the accessible record and the supplied conditions. We check actual contributions to a later operation separately.</p>
+<h3>Start with the inputs and the reads</h3>
+<p>Three arrivals A, B and C occur at ticks 0, 2 and 3. Each may report once after 4 through 7 ticks. Receipt times 6, 8 and 9 leave lists AB, BC, BC. On the last receipt, A alone is possible for the first. Both orders of B and C survive. Move the middle receipt to 7 and the first stays open.</p>
+<p><a href="#ref18">The transfer record</a><sup>18</sup> starts here. A dash means inactive. The entries under <code>possible_origin_orders</code> come from the examiner. The entries under <code>installed_after_each_receipt</code> come from the receiver. Some invalid prefixes appear deliberately. A conflict suppresses all subsequent use. It cannot undo a previous operation.</p>
+<p>The <a href="#ref19">local front end</a><sup>19</sup> receives ticks, earlier contacts and anonymous bits. It measures ages. Compare the <a href="#ref20">timing device</a><sup>20</sup> with the <a href="#ref21">device using earlier signals and counts</a><sup>21</sup>. A separate bank stores an arbitrary additional bit for each arrival. At a common activation every installed connection compares its report bit with the stored bit it reaches. <code>operands</code> and <code>old_bits</code> give the places and values actually fetched. <code>equal</code> is indexed by report and shows 1 for equality, 0 for inequality and a dash for no comparison.</p>
+<p><a href="#ref22">The interventions</a><sup>22</sup> include <code>waiting_and_release</code>. Look for <code>raw_B_held_C</code>. At entry B, C and D meet the age test for receipt 3. Earlier reports require A and B. C is retained and the installed place is blank until receipt 5. Altering the pending destination to D before receipts 4 and 5 changes the later read to D. Changing the installed copy back to C restores C while the earlier alteration remains. In <code>extra_F</code> an independent use of F survives a block of C.</p>
+<p>Under <code>installed_and_operands</code>, changing a selected bit changes its comparison. With equal bits, changing the connection can leave every visible comparison unchanged. A fresh calculation from the visible record agrees during ordinary use and ignores a change confined to the installed connection. Under <code>scope_changes</code> the third report can actually come from D if C reports one tick too late for the assumed range, or if E reports twice. The device receives identical contacts and still uses C. The alternative schedules fit the relaxed physical laws.</p>
+<h3>Which checks belong to the examiner?</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Calculation</th>
+<th>Independent comparison</th>
+<th>What was checked</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#delay">Timing and possible futures</a></td>
+<td><a href="#ref23">Enumeration</a><sup>23</sup> · <a href="#ref24">Results</a><sup>24</sup></td>
+<td>All 280,592 records of advancing nonempty intervals on one through six places, including empty sequences and up to one excess report. Three extra empty-list checks.</td>
+</tr>
+<tr class="even">
+<td><a href="#counting">The paired count</a></td>
+<td><a href="#ref25">Hidden arrangements</a><sup>25</sup> · <a href="#ref26">Clock trials</a><sup>26</sup> · <a href="#ref27">Results</a><sup>27</sup></td>
+<td>All 70 early signal strings and all 7⁴ canonical records. Also all timings obtained by permitting either tick for a lone report, for 459,270 inputs including the canonical ones.</td>
+</tr>
+<tr class="odd">
+<td><a href="#memory">Required memory</a></td>
+<td><a href="#ref28">Pairs of preparations</a><sup>28</sup> · <a href="#ref29">Results</a><sup>29</sup></td>
+<td>All 595 pairs of divisions across nine budgets and four jobs. A separate two-zero comparison at any adjacent pair.</td>
+</tr>
+<tr class="even">
+<td>Wider disjoint groups</td>
+<td><a href="#ref30">Bounded flows</a><sup>30</sup> · <a href="#ref31">Direct checks</a><sup>31</sup> · <a href="#ref32">Results</a><sup>32</sup></td>
+<td>200,902 comparisons across families, including three kinds, wider groups, missing reports and impossible records. Counts include overlaps between test families.</td>
+</tr>
+<tr class="odd">
+<td><a href="#order">Without measured time</a></td>
+<td><a href="#ref33">Sender assignments</a><sup>33</sup> · <a href="#ref34">Results</a><sup>34</sup></td>
+<td>207,210 ordered inputs with limits, including 21,147 unit-limit cases. All 4,964 reduced continuations on 133 feasible unit-limit inputs with a zero through three places.</td>
+</tr>
+<tr class="even">
+<td>What survived across inlets?</td>
+<td><a href="#ref35">Interventions</a><sup>35</sup> · <a href="#ref36">Results</a><sup>36</sup></td>
+<td>Ninety orders of two fixed words, three earlier changes, the joint change, actual uses and all initial permutations under the stated continuations for two through six kinds.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three timings 6,8,9 are examples in local units. The general interval enumeration instead supplies eligible lists. It checks 37,302 feasible nonempty prefixes, including intersections over their continuations. The last report is settled on entry in 17,706, can settle later in 3,692 and can never settle using further contacts of that form in 15,904. This classification belongs to the examiner. The operational timing device only retains candidates and releases connections. The physical future check uses 198 dated prefixes on two small early schedules.</p>
+<p>In the paired case there are 1,575,000 complete hidden histories including the decisions to omit reports. They produce 119,990 feasible canonical records. Another 48,080 records conflict. The counting receiver agrees with the hidden histories on separate origins and separate values. On 45,136 feasible records it settles a value while leaving every receipt individually open. Counts are of records in this construction and have no frequency interpretation outside it. The additional examples for one through twelve copies per bit attain the predicted first possible settlement where one exists. The two extremes are examples of continued ambiguity. The proofs, rather than sampling more repetitions, cover all sizes.</p>
+<p>The <a href="#ref37">extra grouping check</a><sup>37</sup> uses the 1,743 feasible canonical records for signals 01001101. It asks about the possible bits at G. Under mask 7, even after grouping by the timing, the timed list of all settled bits and places, every final separate origin set and the total count of zeros, 105 of 757 groups still disagree on the answer. Mask 8 includes all bits in order. <a href="#ref38">All sixteen results</a><sup>38</sup>. The optional <a href="#ref39">Blood sweep</a><sup>39</sup> independently reproduced the group and witness calculations on these same labelled rows. It receives the examiner's answers, so it cannot check their physical derivation.</p>
+<h3>Interleaved contacts</h3>
+<p>The <a href="#ref40">working recipient</a><sup>40</sup> takes one letter or bit at a time. At most one zero is in scope. Any single earlier occurrence may report once. Each kind can supply a limited number of ones. In the central cases this limit is one. The marks can recur. They never arrive on the report inlet. No tick is supplied.</p>
+<ul>
+<li>In <a href="#ref41">the ordering record</a><sup>41</sup> look under <code>earlier_update</code>. The four columns keep the normal exclusions or restore A alone, B alone or both at the second one. A later read of C survives restoring A alone. Restoring B leaves the altered receiver open. Its state can then disagree with the unchanged physical possibilities. An empty read is shown as an empty string. The earlier available-place record can also be exchanged between two naturally reached states. The final use moves with it.</li>
+<li>The <a href="#ref42">independent examination</a><sup>42</sup> takes every pattern of equal signals through four arrivals, interleaved with up to one extra report and at most one zero. For a kind occurring d times it tries every allowance 0 through d. Prefix visits include repetitions. On the smaller unit family, only the earliest new arrival of each <strong>existing</strong> kind needs to be allowed in a future. Only one one can use that kind, and the zero is already past. Move a later contribution to that first new place, or leave extra arrivals silent in the reverse direction. For the larger family, the 42,019 checks of constructed continuations do not by themselves rule out other successful continuations.</li>
+<li><code>Subject.future()</code> reads the state for a separate examiner check. The apparatus never uses this forecast to install a place. The clock-free comparison reads the installed earlier place and tests its bit against literal zero. It has no need to recover a separate report bit. A second zero is outside this job. This restriction is separate from a contradictory input within the job.</li>
+</ul>
+<h3>What reached the older device?</h3>
+<p>The first test in <a href="#ref43">connections.py</a><sup>43</sup> uses an examiner's replay of the old device. It combines the recorded places with times and bits from the original contacts. It leaves the physical transfer open. This is distinct from the bank reads in the same study, which use the actual installed locations and stored bits.</p>
+<p>In a <a href="#ref44">separately proposed follow-up</a><sup>44</sup>, the <a href="#ref45">new relay</a><sup>45</sup> reads the installed place and retained bit at the first activation with a unique address. It sends this pair to the same continuing addressed receiver once. The two devices here receive identical copies of the early signals, in the same local order. The connection supplies this correspondence. No unresolved value or placement goes to the second device.</p>
+<p><a href="#ref46">Direct transfer outcomes</a><sup>46</sup>. Altering the second retained bit when two reports settle together changes its delivery even though the opposite of the first would have supplied an ordinary answer. Altering an earlier bit after delivery changes what a fresh reconstruction would assert while the continuing recipient retains the earlier pin. Clearing the copy log affects only the original replay. The checks include 9,208 post-receipt stages on the 1,743 feasible canonical inputs for 01001101. On 1,078 complete input records at least one earlier place still permits an extra bit at the older device. This concerns the interface given, including the absence of unresolved content.</p>
+<p>The follow-up also compares UX11YZ and U1XYZ1 before the common continuation 0XY11. At this earlier point the two natural states differ in availability only at B. A single exchange transfers the use of C under all 64 settings of the six stored bits, each delivered with its arrival. This further control permits an individually located first one.</p>
+<p>The <a href="#ref47">retrospective check of the calls</a><sup>47</sup> compares all 49 observed call lists with a second calculation that fills in the opposite value at the partner of every individually located report. <a href="#ref48">Results</a><sup>48</sup>. A value mask of 1 permits zero, 2 permits one and 3 permits either. The 1,014 count measures extra possibilities after projecting onto these calls alone, at a common comparison point with no arrival timing information beyond the calls. It differs from the 1,078 count for the specific recipient. This is a calculation on the records. No extra deduction was installed in the old device.</p>
+<p>The same check preserves an additional one-bit example in which every one remains ambiguous. The common continuation 0YZ11 leaves D versus CD after the two prefixes shown in the record. A change to the stored availability of C alone exchanges a D read with no read under all 128 local bit patterns.</p>
+<h3>Replay</h3>
+<p>From the project root with Python 3.11 or newer and assertions enabled run</p>
+<pre><code>python3 -ISB tools/replay.py anonymous-reports</code></pre>
+<p>The replay includes the original <a href="#ref49">addressed receiver</a><sup>49</sup> at its saved identity. All other Python dependencies are inside this study or the standard library. Each script in the replay prints its matching JSON. To repeat the optional grouping cross-check with an existing <a href="#ref50">Blood installation</a><sup>50</sup>, supply the compiled sweep path to <code>python3 -ISB experiments/anonymous-reports/evidence/views.py</code>. The ordinary replay needs no Blood installation.</p>
+<p><a href="#ref51">Study checksums</a><sup>51</sup> · <a href="#ref52">Earlier addressed study</a><sup>52</sup> · <a href="#ref53">Project home</a><sup>53</sup></p>
+</article><article id="question"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Question</div><h2 class="title">Which earlier arrival does a later reading concern?</h2><p>30 December 2026 · First question for review · Earlier evidence at 63dded6</p>
+<p><strong>Can Ada establish which earlier arrival a later reading concerns when the designer does not give her the address?</strong> What, if anything, can settle that connection while the automatic processes of sensing, observing and perceiving are at work?</p>
+<h3>Why take this next?</h3>
+<p>In <a href="#ref54">the covered-value study</a><sup>54</sup> a receiver formed which earlier positions could affect each other. A later report came <strong>at</strong> a specified position. The <a href="#ref55">receiver</a><sup>55</sup> could use the connection without having to find where the later report belonged. Our account of the contents made available to another process depends on understanding that grant.</p>
+<p>Allow earlier arrivals to be distinguishable for the recipient. Ask about two or more that are still in play when a later reading comes. Do not start by assuming a common name, a paired record or a privileged display of the true association. If an order, range of delay, physical regularity or new channel matters, specify exactly what it supplies. The examiner can keep an independent history for checking the attribution. Ada does not have to ask a question, give a reason or assess a conjecture.</p>
+<h3>What might defeat this question?</h3>
+<p>A route selected by the apparatus, a logically forced connection and the external origin may be different. A later reading could concern neither, both or a relation. A unique address might be unnecessary for the next activity. A result confined to final movements could fail to distinguish two mechanisms.</p>
+<p>Look first at <a href="#ref56">the matched histories</a><sup>56</sup>, <a href="#ref57">unpaired transfers</a><sup>57</sup> and <a href="#ref58">the four previous routes</a><sup>58</sup>, as well as the earlier studies under other names. If an existing construction has already answered the question under the same conditions, use it. If every relevant difference has been supplied or is inaccessible, identify that limit. A new investigation needs a consequence that could come out differently and a clear statement of whose activity is at issue.</p>
+<h3>What survives the question audit?</h3>
+<p>The broad existence question was answered earlier. <a href="#ref59">The private-name case</a><sup>59</sup> has seven physical arrivals before a word in the separate delivery order. Four physical records remain possible with five arithmetic deliveries. After the sixth the integrator has computed 4 or 7 in the two cases. The earlier histories also differ before that sixth delivery. Local order, faithful distinctions, a common bounded sequence and the means of integration were supplied. The downstream rail <em>receives</em> an address. It would be a mistake to credit it with forming that relation.</p>
+<p><a href="#ref60">The two openings</a><sup>60</sup> have the opposite lesson. Rows 2 and 15 of the matched histories supply identical accessible inputs and the same use of L, with different physical senders. A gate in the <a href="#ref61">pulse study</a><sup>61</sup> is already reached through a particular wire. The <a href="#ref62">four transfers</a><sup>62</sup> give the downstream recipient identical packets while varying earlier work. And <a href="#ref63">an earlier unrun proposal</a><sup>63</sup> already shows a retrospective inference from a known zero and stable samples. None of these results requires us to conflate a source, an arrival and a use.</p>
+<p><strong>Removing the last address alone has an exact answer.</strong> In <a href="#ref64">the four-arrival construction</a><sup>64</sup>, signals 0101 and values 0011 allow the same later 0 to concern either place 1 or place 2. Uncovering the first would force 1 at place 3. Uncovering the second would leave 3 open. Even two truthful reports, 0 then 1, can arise from places 1 then 3 in order 1324 or 3 then 1 in order 2314. The value at 3 is opposite.</p>
+<p>More generally, when a fixed collection of values is distributed among earlier places and any distinct places may disclose their values in any order, every arrangement admits every later list within the common counts. Assign each occurrence in that list to a different matching place. Even the entire unlabelled list leaves every arrangement possible. If arbitrary reuse is permitted, only the set of values matters. A longer record of this same kind cannot solve the problem. The impossibility concerns these contacts alone.</p>
+<h3>A narrower question</h3>
+<p><strong>With several earlier records awaiting possible contributions, what can make a later anonymous reading usable with one of them, even if other readings can overtake it?</strong> The target is the earlier <em>occurrence in the recipient's own record</em> connected by the stipulated physical process to this report. Physical origin is checked independently. The test of a mechanism is a subsequent selective use, with alternatives still possible elsewhere. If nothing singles out a connection, ask exactly which narrower uses remain possible. Keep the identity of an enduring external object separate.</p>
+<p>Retain the possibility of two overlapping transmissions. Compare what order, delay, omissions and accessible joint restrictions supply. Avoid explaining the formation of an address by giving each report a unique key, a dedicated destination or just one pending earlier record. A restriction on the possible histories is legitimate. Specify how a particular connection is made under it, whether it was already locally unique, and which outcomes would distinguish loss of a connection from loss of the content it carried.</p>
+</article><article id="plans"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Predictions</div><h2 class="title">Before the trial · Can a later reading find its earlier place?</h2><p>30 December 2026 · First proposal after <a href="#question">the question review</a></p>
+<p><a href="#delay">Delay and exclusion</a> · <a href="#counting">The contribution of values</a> · <a href="#memory">Memory and a wider test</a></p>
+<h3>What is still at stake?</h3>
+<p>The two openings, the independent inlets, the earlier matching argument, the unrun stable-zero example and the explicitly addressed receiver were seen before this proposal. They are identified in the question review and the papers. The examples and expected counts below have been worked out on paper. No new receiver or enumeration has yet been run. The finite work is to try to refute the deductions, check a proposed way of implementing them and separate a use from a successful calculation on the examiner's part. It cannot show how the supplied transmission law originated.</p>
+<p><strong>Job.</strong> Every earlier contact leaves a separate local record. Each can generate at most one later anonymous receipt. Some generate none. A physical schedule, held outside the recipient, associates an actual earlier occurrence with each receipt. Later contacts arrive without an index, key, dedicated input per earlier occurrence, disclosed order of departure, or complete assignment. Deliver a series of local ticks and anonymous reports. The recipient has earlier signals and local timing, the counting and equality operations and the stated laws. The examiner alone varies and records physical origin. A permitted assignment never requires identifying the external individual behind a local contact.</p>
+<p>For every receipt the timing device should indicate a sole possible earlier place, wait when there is more than one, or inhibit use on a conflicting prefix. The covered-value device should also supply <strong>all</strong> possible earlier places per receipt and <strong>all</strong> possible values per earlier place. The examiner can demand each result separately. The hypothesis concerns the set compatible with the given restrictions. The receiver never has to choose a history, ask for evidence, issue a conjecture or justify an answer.</p>
+<h3>1. Can the receiver know which place it could release, before it can release it?</h3>
+<p>Use the delay paper's intervals, holes permitted in the actual deliveries, independent contents, overtaking and the possibility of no further report. In the clock examples generate the eligible lists from earlier ticks and anonymous receipt times. For the mathematical check feed the lists directly. Distinguish the two interfaces. In particular the second gives the device the result of a comparison the first has to perform.</p>
+<ul>
+<li>Check the three-place comparison at 6,8,9 versus 6,7,9 and all five six-place lists in the paper. The third report in the five lists should be C first at 5, D first at 3, open, conflict at 5, and open. A fixed response to tick 17 or to receipt rank fails. Taking the increasing placement as actual would settle CD on the last list. Choosing the earliest remaining place at once fails on the common prefix. Freeze or withhold the later influence and check whether the earlier state alone has already released it.</li>
+<li>Implement the permanent lower end and the rule for release on <strong>all</strong> reports as they come. Compare the exact interval calculation, status at every feasible prefix and first conflict with an independent examination of all assignments to distinct eligible earlier places. Include all weakly advancing nonempty interval lists with 1 through 6 places and from 0 through n + 1 reports. Check an empty list separately. Try to defeat the bound for a reversal at fixed target rank and interval with all list sizes at least two. Check the attaining construction for k = 2, 3, 4. The proofs concern arbitrary finite sizes.</li>
+<li>A hole in a predicted range, failure to attain either endpoint, a change of the lower endpoint, early or late release or a false conflict within these conditions would count against the corresponding calculation or implementation. If the two implementations disagree, reconstruct the assignments by hand. Feasible continuations can shrink possibility sets. Their enlargement under unchanged constraints would indicate a fault.</li>
+<li>On the first six-place schedule compare A B C D E with A B D C E in receipt order. The latter requires age 15 for C at tick 19. Also try A B D E E with reuse. Give the receiver the same anonymous inputs throughout. Under its old assumptions it should still act on C for the third receipt, wrong in the two changed worlds. Reopen the age bound to 15 or allow reuse respectively. D should now be possible. These are scope tests. Correct calculation from false provisions cannot guarantee the actual address.</li>
+</ul>
+<h3>2. Can later <em>values</em> change the earlier place?</h3>
+<p>Fix the eight local ticks, marks and delay in the second paper. The timing law alone allows either orientation within each pair. Restore the count restriction of the <a href="#ref65">earlier receiver</a><sup>65</sup>. The signal convention is fixed but unnamed. No covered bit or pairing with a receipt is available at early contact. For the paired trials limit receipt ticks to 17,18 then 21,22 then 25,26 then 29,30. A missing report adds no information. This supplies a range of two, a considerable part of the association problem.</p>
+<ul>
+<li>Use the common prefix 01 then 00, 11 or 01. Expect the first zero to be placed at B, A or neither uniquely. It must still be open after three receipts. Test the equal-total six-report cases and the early conflict 00 00 in the paper. A timing-only account, a rule based on the first eligible place, a fixed continuation from receipt two and a rule seeing just the final totals have different failure cases here. No apparatus receives the instruction to consider only the first report.</li>
+<li>Check all 70 balanced signal strings. In every pair include no return, either single bit and all four ordered pairs of bits. This gives 70 × 7⁴ input records, including inconsistent reports. Use the earlier of two allowed ticks for a lone return in this enumeration and verify separately that the alternate tick for the same list preserves the result. The apparatus has to form the eligible pairs from the contacts in the clock trials. A bare pair table is acceptable only for the separate mathematical checks.</li>
+<li>Against the counting device generate hidden <strong>complete</strong> arrangements by placing two zeros of each kind, then independently allowing no report, either place alone or both in either order within each pair. Erase the origin before presenting the input. Collect the genuine origins and covered values available on each received record separately. An unattainable input requires conflict. Check every feasible actual assignment lies within the returned possibilities. Compare full separate sets, without mixing different completions into a new history. This examiner must not read the proposed counts or the receiver's results when generating worlds.</li>
+<li>Check the general bounds by varying the number of copies, including preparations that remain all mixed or all uniform. For the three-kind obstruction compare the count of already spent copies with a direct set of completions and a calculation using bounded flows. Include wider pools and omissions. Failure of the four-count rule outside two kinds limits its scope. A compatible occurrence escaped by either stated exact rule within scope would defeat it.</li>
+</ul>
+<h3>3. Which preparations really have to differ?</h3>
+<p>For the eight-place comparison use the physical examiner's record of possible responses. Compare <strong>each pair of divisions</strong> at all budgets up to eight. On compatible jobs require a common feasible continuation with different required outcomes to separate two preparations. On the conflict job also compare a conflict with a feasible input. Never infer a lower bound by treating a response to an impossible input as obligatory on a compatible job. A chain of pairwise agreements need not imply agreement of its endpoints. Verify all within-class mergers and all between-class separations claimed in the paper, using the same response for every history of a merged class.</p>
+<p>Predictions are 1 then 28 for covered values at two reports, 1 then 25 for possible addresses at three, 1 then 28 for addresses with conflict at three. Check the claim of 35 with two zeros at any adjacent pair, changing only the range of allowed receipt times. A pair of required preparations with no separating continuation or one within a proposed merged class with a separating continuation would refute the relevant bound or construction. A receiver can retain extra state. Counting its actual stored records by itself would not establish necessity.</p>
+<p>If available, reuse the <a href="#ref66">independent Blood comparison</a><sup>66</sup> on a finite table of examiner outcomes. Compare its equality groups with a separate calculation. Treat agreement as a check on grouping only.</p>
+<h3>4. Did the new connection actually contribute?</h3>
+<p>Give each earlier occurrence a further arbitrary stored bit independent of all assignment rules. It cannot identify any later report. On an ordinary common activation after a receipt, every settled link should let that receipt's bit be compared with the bit at the installed earlier address. Leave open receipts inactive. A conflict suppresses all these operations. In the covered case also let each earlier place admit just the still possible bits. These uses are supplied. Register the actual input read at each operation. Check timing and covered constructions separately. The examiner never tells the receiver which report to place.</p>
+<p>In the first six-place schedule the third receipt should use C only after the fifth. In the covered example 01 00 the first receipt should use B and the second A. Switch just the stored bit at the selected earlier place. The affected comparison should change, and changing an unused place alone should leave it intact. Keep both original bits equal in another case. An unchanged visible comparison can then hide a change of place. Check a common activation before settlement, after it, with one link inhibited, redirected and restored. Verify unaffected operations and the inputs at the comparison itself. These are changes inside the apparatus. The altered states need not be natural transmission histories.</p>
+<p>Give a second device the same raw record and a fresh calculation when activated. It can duplicate the ordinary outputs while ignoring the installed address. Withhold both from it only if that is an explicit control. Changing only the earlier installed link should affect the first device and spare the recalculation. A matching output alone cannot locate an earlier calculation. An unchanged read despite the change, or a second surviving copy doing the job, would defeat the attribution to that link.</p>
+<p>Finally compare 01 00 with the <a href="#ref67">addressed construction</a><sup>67</sup> given only the uniquely located reports. It should still allow zero at G. The new construction should disallow it while the CD reports remain interchangeable. Withhold the second CD zero in the original record and check that G can again be zero. A receiver waiting for individually placed reports would lose a usable distinction. This last claim concerns the consequence of passing <strong>only those reports</strong> across a boundary.</p>
+<h3>What would remain open?</h3>
+<p>A difference between the two worlds with the same accessible input is an impossibility for exact attribution on that input, given the stated access. New observations of another kind could change it. No final outcome establishes recognition of a persisting object, the origin of an interpretation, criticism of the rules or a need for one format of memory. We have deliberately kept a sensory law, segmented events and the means of applying the law. If a calculation alone settles a question, reserve trials for the implementation or for a genuinely different claim.</p>
+<h3>Revisions after the first challenge, before any trial</h3>
+<p>The <a href="#delay">original timing claim</a> at 2d0e0be said “only one”. It should say <strong>at most one</strong>. AB, AB lets neither receipt settle, even in a larger record.</p>
+<ul>
+<li>Check the stronger rule now derived in that paper. At any feasible prefix with arbitrary further advancing intervals, cut all current lists off at the last forward placement p. The possible places for each receipt after this cut should equal the intersection of that receipt's possible places over <strong>all feasible continuations</strong>, including stopping. Check those intersections independently in the same finite tree through n receipts. This tests separate possibilities. The general proof concerns entire assignments. At entry a report can ever become settled exactly when its lower end equals its forward placement. Check a physical continuation at expiry as well. Do not impose the minimum list size from the reversal comparison on future contacts here.</li>
+<li>A device that recalculates only at settlement could pass the original use test. Separate the anticipated destination retained on entry from the condition controlling release. Inspect the waiting state after receipt 3 in the first six-place schedule. With the receipt record and release condition held fixed, change only the waiting destination from C to D <strong>before</strong> 4 and 5. Expect use of D only at 5, unchanged release time, no change to other cases and restoration on an ordinary replay. A calculation from the original information at settlement, like one at activation, should still use C. Check a separate interruption of the release condition. Keep the early destination and its subsequent copy distinct.</li>
+<li>The earlier comparison at G establishes a claim about the old receiver. Removing one CD receipt can also remove the AB addresses themselves. For a claim about <strong>any</strong> recipient of settled addresses, compare the same early signals and times 17,21,22,25,26 with 1 00 11 versus 1 01 11 in AB, CD and EF respectively. Even disclose the original receipt ranks, the receipt ticks, the time of each settlement and the settled bit and address. Disclose nothing else about unresolved reports beyond their occurrence. In both cases only the first receipt should settle, at the fifth, giving A=1. In one case G must be 1 and in the other it must be 0. If these restricted histories differ, or G is not opposite, this refutation fails. If a boundary transmits the other bits or another effect of them, this impossibility need not apply.</li>
+</ul>
+<p>All initial predictions about the listed feasible cases stand. The new checks constrain the claims about possible futures, entry-time formation and which information crosses a boundary.</p>
+<h3>Scope and controls at the second review</h3>
+<ul>
+<li>In physical time, the unmodified cut applies at the receipt instant. With later silence also count expired places, as in the corrected proof. For A,B at 0,2 and the lone receipt at 6 under delays 4 through 7, compare possible futures immediately and through silent tick 9. The current alternatives should stay AB. The ones that no future can remove should change from A to AB. For a small independent check include all continuations on both earlier ticks and on the three-place example.</li>
+<li>Inspect the ordinary transfer in the apparatus. Add early ticks 0,2,4,6,7 with delay 9 through 13. Receipts 11,12,15,18,19 give AB AB BCD DE DE. At receipt 3 the raw left end is B, the forward placement and retained candidate should already be C, with no release until 5. A separate AB AB prefix has forward placement B and lower end A at the second receipt. Check which was actually retained. Cross a pre-release change with a separate block or restoration of the installed copy before activation. Check the ordinary copy and its actual operand too. A processor that internally compensates for a perturbation might duplicate an external effect. The mechanism claim is about observed transfers in these constructions.</li>
+<li>Within the prepared enumeration, inspect a still simpler consequence. Two receipts in CD alone, 00 or 11 or 01, should leave both assignments of receipt origins possible at every common stage. G should respectively allow only 1, only 0 or both. These cases concern an interface carrying even the full possibilities for origins, with the bits withheld.</li>
+</ul>
+<p>These checks record the boundary of the claims. Timing, computed places and actual use must be inspected separately.</p>
+<p>On the final review the derivations survived. In the implementation recompute the implications of shortening the lists. Merely clipping old answers would leave AB at 6 after the later list BC at 8 is cut back to B. Include a common activation with a second live comparison. Tick 23 after 13,14,17,19,20 adds F alone. Disturbing the use of C must spare F. No settled use can distinguish retaining p instead of a on all ordinary releases since those agree wherever a release occurs.</p>
+</article><article id="later"><p class="up"><a href="#contents">Contents ↑</a></p><div class="overline">Order test</div><h2 class="title">A check without measured time</h2><p>30 December 2026 · <a href="#question">Question and earlier results</a> · <a href="#order">Derivation</a></p>
+<h3>Why add this comparison?</h3>
+<p>The timing work through c3a3438 had already been run. Its fixed pair construction supplies a two-place range by age. Its delay calculation relies on a common local count. The earlier <a href="#ref68">private-inlet study</a><sup>68</sup> already establishes that a clock is unnecessary under other grants. We need a case that leaves the return anonymous and separates two compulsory uses <strong>while keeping both inlet sequences fixed</strong>. The examples and predictions below were derived by hand before any new clock-free implementation. No claim about how the channel law originated is at issue.</p>
+<p><strong>Target.</strong> One recipient receives a local succession of arrival signals and reports. There is no time variable, pairing, end signal or reading of an external source. An earlier place can supply at most one report. In any prefix under study there is at most one zero, and the number of ones contributed by each kind is bounded. Any earlier arrival may otherwise supply either report. The zero inlet event supplies a bit, with no origin. Its place among the reports is observable. Under these restrictions, can the recipient automatically keep the exact candidate set for a zero, signal conflict and enable use of a single earlier entry when possible? A zero need never arrive. A second zero is outside this particular job. A sole zero can be identified as the contact under study by its value. This does not identify its source.</p>
+<h3>What could fail?</h3>
+<ol type="1">
+<li>Compare all finite prefixes on up to four arrival places, all patterns of equality of the arrival signals, all interleavings with up to n + 1 reports and zero or one zero. Check unit allowances and variations from zero through the final size of each kind. Generate every legal assignment independently, before examining any receiver answer. Compare conflict, and all possible earlier places for a zero. Any surviving candidate without an assignment or assignment omitted from the receiver defeats the corresponding calculation. If the receiver alone disagrees with the count proof, isolate the first incorrect update. Empty records and impossible prefixes count.</li>
+<li>For every feasible such prefix already containing a zero, compare which single addresses could still emerge. Derive that set by direct continuations independent of the proposed count shortcut on a smaller complete family up to three places and unit allowances, allowing only existing kinds. Also try the proposed constructions for larger allowances. Any further equality that separates two permanent candidates would defeat the future claim. A finite search alone cannot rule out a longer successful continuation.</li>
+<li>Check the r distinct signals family, r from 2 through 6, all initial permutations and each permitted choice of repeated signal. Before the final one, expect all r positions. Then just the position of the repeated kind. Expect r factorial distinct patterns of required addresses across the common continuations. Retaining all permutations in a receiver or crediting it with identifying the senders of the ones would be a different claim.</li>
+<li>Compare UXYZ110X11Y with UX11YZ0XY11. A letter is an arrival signal. The hidden sender is held only by the examiner. Expect B and C respectively for the zero, first released at the fourth one in both. Both histories of ones should have no individually compelled sender at the end. Check that the two ordered inlet strings, the report rank and the number of arrivals at zero agree. A rule depending just on them, a rule simply taking the next repeated signal and a rule looking at the final counts cannot meet both requirements. Restricting both inlets to their own relative orders defeats the claim of access to the decisive difference. A full log of the interleaving would still suffice.</li>
+<li>Record an operative effect of a stage before the zero. During UX11YZ0XY11, inhibit only the earlier exclusion at the second one. With the later contacts intact expect both B and C to survive at the end, leaving the route inactive. Replay normally to restore C. Apply the same inhibition where that equality never occurred in the other case. Expect B unchanged. Also alter the installed place just before a common activation with independent earlier bits, then restore it. Record which earlier contribution the comparison actually read. A fresh calculation from the original intact stream may produce the ordinary answer while ignoring the altered state. If the inspected route does not change as proposed, or if a second surviving route supplies it independently, do not credit the saved exclusion.</li>
+<li>Break the supplied limit in the first history. In receipt order A,B,C,D,E can supply 1,1,0,1,1 if both X arrivals can report one. The same contacts should still produce B under the old law. C should become possible if X can supply two ones. An undetectable change to the transmission process is a possible cause of wrong attribution. No automatic recognition of the problem is predicted.</li>
+</ol>
+<p>If these checks survive, the result is about the relative order that could reach this particular recipient. A shared sequence of accessible events is a grant even in the absence of measured duration. It does not settle what a recipient restricted to separate, unordered inlets can acquire for itself.</p>
+<h3>After the independent review, before execution</h3>
+<p>Keep conflict in force through every extension and inhibit any previously active route, including on 1X0 and X0X11. The first two principal examples allow a shortcut at release, since the fourth one occurs after five versus six arrivals. Add UXYZ110XY11 against UX11YZ0XY11. Both now have identical contacts from zero onwards and identical counts at release. The first should still permit B and C together as alternatives. The second should require C. Inhibiting just the earlier exclusion in the second should reproduce the open response. This is the comparison that excludes reliance solely on counts at release.</p>
+<h3>Further prediction after the three route checks</h3>
+<p>The first three receivers have now produced B, C and open between B and C. The following prediction was added before running the remaining combined case or the ninety-way comparison.</p>
+<p>Fix the two ordered words UXYZXY and 11011 and the presence of four arrivals before the zero. The fourth combination UX11YZ0X11Y should conflict. The first two ones use U and X. The zero must use Y or Z. At the last one, Y and Z have appeared only once each and both are required.</p>
+<p>There are 15 possible ways to mix the four letters and two ones before the zero and six ways to mix the last two letters and ones after it. Of the former, nine avoid demanding more ones than arrivals, with each one after sufficiently many arrivals. Two of those nine already need both U and X before Y arrives. Of the six latter orders, one has no repeated kind by the final one. Two have X alone repeated and three have both X and Y repeated. Thus predict 14 cases with B alone, six with C alone, 21 open between them and 49 conflicts including earlier failures. Check the full ninety independently against actual assignments. This finer claim concerns a fixed family. It does not promote a shortcut on the earlier three histories to a general mechanism.</p>
+<p>Check the earlier exclusions separately. In UX11YZ0XY11 saving just A from exclusion at the second one should still give C. Saving just B should leave BC. Withholding the update at the second one in the conflicting fourth case should produce B unless a second route retains the exclusion. Count ones from the start. Exchange the available-place record after UXYZ11 and UX11YZ, with a common continuation 0XY11. The ordinary states should differ only in availability, and the outcome should follow the exchange in both directions.</p>
+</article>
+<article id="sources"><p class="up"><a href="#contents">Contents ↑</a></p>
+<h2>Where to find the sources</h2><p>Paths start at the root of the research package. An arrow returns to the referring chapter.</p>
+<ol><li id="ref1"><a href="#report">The earlier basis ↑</a><code>reports/candidate-basis/README.md</code></li><li id="ref2"><a href="#report">one-place difference ↑</a><code>experiments/anonymous-reports/evidence/readout.json</code></li><li id="ref3"><a href="#report">The actual transfers and the four histories ↑</a><code>experiments/anonymous-reports/evidence/order_use.json</code></li><li id="ref4"><a href="#report">The receiving mechanism ↑</a><code>experiments/anonymous-reports/evidence/interleaved.py</code></li><li id="ref5"><a href="#report">Independent check over interleavings ↑</a><code>experiments/anonymous-reports/evidence/order_checks.json</code></li><li id="ref6"><a href="#report">Release and timing checks ↑</a><code>experiments/anonymous-reports/evidence/timing_checks.json</code></li><li id="ref7"><a href="#report">earlier study of eight arrivals ↑</a><code>reports/candidate-basis/README.md</code></li><li id="ref8"><a href="#report">What the calls disclose ↑</a><code>experiments/anonymous-reports/evidence/readout.json</code></li><li id="ref9"><a href="#report">Direct transfer checks ↑</a><code>experiments/anonymous-reports/evidence/transfer.json</code></li><li id="ref10"><a href="#report">Examiner’s replay to the old receiver ↑</a><code>experiments/anonymous-reports/evidence/connections.json</code></li><li id="ref11"><a href="#report">What the restricted channel loses ↑</a><code>experiments/anonymous-reports/evidence/views.json</code></li><li id="ref12"><a href="#report">finite comparisons ↑</a><code>experiments/anonymous-reports/evidence/preparations.json</code></li><li id="ref13"><a href="#report">Project home ↑</a><code>README.md</code></li><li id="ref14"><a href="#delay">earlier reservation argument ↑</a><code>reports/count-together/reservation.md</code></li><li id="ref15"><a href="#counting">eight earlier arrivals ↑</a><code>papers/a-grouping-made-before-use.md</code></li><li id="ref16"><a href="#counting">earlier addressed receiver ↑</a><code>experiments/contact-basis/evidence/device.py</code></li><li id="ref17"><a href="#memory">Earlier addressed result ↑</a><code>papers/a-grouping-made-before-use.md</code></li><li id="ref18"><a href="#records">The transfer record ↑</a><code>experiments/anonymous-reports/evidence/connections.json</code></li><li id="ref19"><a href="#records">local front end ↑</a><code>experiments/anonymous-reports/evidence/stream.py</code></li><li id="ref20"><a href="#records">timing device ↑</a><code>experiments/anonymous-reports/evidence/delay.py</code></li><li id="ref21"><a href="#records">device using earlier signals and counts ↑</a><code>experiments/anonymous-reports/evidence/counted.py</code></li><li id="ref22"><a href="#records">The interventions ↑</a><code>experiments/anonymous-reports/evidence/connections.py</code></li><li id="ref23"><a href="#records">Enumeration ↑</a><code>experiments/anonymous-reports/evidence/timing_checks.py</code></li><li id="ref24"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/timing_checks.json</code></li><li id="ref25"><a href="#records">Hidden arrangements ↑</a><code>experiments/anonymous-reports/evidence/worlds.py</code></li><li id="ref26"><a href="#records">Clock trials ↑</a><code>experiments/anonymous-reports/evidence/paired.py</code></li><li id="ref27"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/paired.json</code></li><li id="ref28"><a href="#records">Pairs of preparations ↑</a><code>experiments/anonymous-reports/evidence/preparations.py</code></li><li id="ref29"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/preparations.json</code></li><li id="ref30"><a href="#records">Bounded flows ↑</a><code>experiments/anonymous-reports/evidence/pools.py</code></li><li id="ref31"><a href="#records">Direct checks ↑</a><code>experiments/anonymous-reports/evidence/flow_checks.py</code></li><li id="ref32"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/flow_checks.json</code></li><li id="ref33"><a href="#records">Sender assignments ↑</a><code>experiments/anonymous-reports/evidence/order_checks.py</code></li><li id="ref34"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/order_checks.json</code></li><li id="ref35"><a href="#records">Interventions ↑</a><code>experiments/anonymous-reports/evidence/order_use.py</code></li><li id="ref36"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/order_use.json</code></li><li id="ref37"><a href="#records">extra grouping check ↑</a><code>experiments/anonymous-reports/evidence/views.py</code></li><li id="ref38"><a href="#records">All sixteen results ↑</a><code>experiments/anonymous-reports/evidence/views.json</code></li><li id="ref39"><a href="#records">Blood sweep ↑</a><code>tools/blood/lights/sweep.blood</code></li><li id="ref40"><a href="#records">working recipient ↑</a><code>experiments/anonymous-reports/evidence/interleaved.py</code></li><li id="ref41"><a href="#records">the ordering record ↑</a><code>experiments/anonymous-reports/evidence/order_use.json</code></li><li id="ref42"><a href="#records">independent examination ↑</a><code>experiments/anonymous-reports/evidence/order_checks.py</code></li><li id="ref43"><a href="#records">connections.py ↑</a><code>experiments/anonymous-reports/evidence/connections.py</code></li><li id="ref44"><a href="#records">separately proposed follow-up ↑</a><code>agenda/without-an-address-transfer.md</code></li><li id="ref45"><a href="#records">new relay ↑</a><code>experiments/anonymous-reports/evidence/transfer.py</code></li><li id="ref46"><a href="#records">Direct transfer outcomes ↑</a><code>experiments/anonymous-reports/evidence/transfer.json</code></li><li id="ref47"><a href="#records">retrospective check of the calls ↑</a><code>experiments/anonymous-reports/evidence/readout.py</code></li><li id="ref48"><a href="#records">Results ↑</a><code>experiments/anonymous-reports/evidence/readout.json</code></li><li id="ref49"><a href="#records">addressed receiver ↑</a><code>experiments/contact-basis/evidence/device.py</code></li><li id="ref50"><a href="#records">Blood installation ↑</a><code>tools/blood/README.md</code></li><li id="ref51"><a href="#records">Study checksums ↑</a><code>experiments/anonymous-reports/SHA256SUMS</code></li><li id="ref52"><a href="#records">Earlier addressed study ↑</a><code>experiments/contact-basis/README.md</code></li><li id="ref53"><a href="#records">Project home ↑</a><code>README.md</code></li><li id="ref54"><a href="#question">the covered-value study ↑</a><code>experiments/contact-basis/README.md</code></li><li id="ref55"><a href="#question">receiver ↑</a><code>experiments/contact-basis/evidence/device.py</code></li><li id="ref56"><a href="#question">the matched histories ↑</a><code>experiments/late-reading/README.md</code></li><li id="ref57"><a href="#question">unpaired transfers ↑</a><code>experiments/unpaired-pulses/README.md</code></li><li id="ref58"><a href="#question">the four previous routes ↑</a><code>papers/which-part-could-have-seen.md</code></li><li id="ref59"><a href="#question">The private-name case ↑</a><code>reports/private-kinds/README.md</code></li><li id="ref60"><a href="#question">The two openings ↑</a><code>experiments/late-reading/README.md#two-openings-in-the-earlier-examples</code></li><li id="ref61"><a href="#question">pulse study ↑</a><code>experiments/unpaired-pulses/README.md</code></li><li id="ref62"><a href="#question">four transfers ↑</a><code>papers/which-part-could-have-seen.md</code></li><li id="ref63"><a href="#question">an earlier unrun proposal ↑</a><code>experiments/contact-survey/evidence/theory/Ada-next-session.md</code></li><li id="ref64"><a href="#question">the four-arrival construction ↑</a><code>papers/a-grouping-made-before-use.md</code></li><li id="ref65"><a href="#plans">earlier receiver ↑</a><code>experiments/contact-basis/evidence/device.py</code></li><li id="ref66"><a href="#plans">independent Blood comparison ↑</a><code>experiments/contact-basis/evidence/views.py</code></li><li id="ref67"><a href="#plans">addressed construction ↑</a><code>experiments/contact-basis/evidence/device.py</code></li><li id="ref68"><a href="#later">private-inlet study ↑</a><code>reports/private-kinds/README.md</code></li></ol></article></main></body></html>

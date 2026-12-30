@@ -20,7 +20,7 @@ def rows(*names):
 # A missing filename means the study has a verifier of its own.
 JOBS = {
     'anonymous-reports': rows('timing_checks', 'paired', 'flow_checks',
-                              'preparations', 'connections', 'views', 'order_checks', 'order_use', 'transfer'),
+                              'preparations', 'connections', 'views', 'order_checks', 'order_use', 'transfer', 'readout'),
     'contact-basis': rows('necessity', 'delivery', 'circuit', 'arrivals', 'lights'),
     'audit-contrast': rows('verify'),
     'one-or-two': rows('orders', 'patterns', 'reconstruct', 'uses', 'checked', 'timing', 'wide',

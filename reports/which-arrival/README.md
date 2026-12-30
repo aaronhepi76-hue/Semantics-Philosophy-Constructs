@@ -70,7 +70,9 @@ We exchanged that set between the two states and continued with identical contac
 
 A further comparison avoids deliberately restoring a place. Give the receiver U X 1 1 Y Z or U 1 X Y Z 1 before the zero. At that stage the two ordinary states differ at B alone. Exchange just this one difference, continue with 0 X Y 1 1, and the C read follows the exchange under all 64 possible settings of the six independent stored bits. This extra case allows the first one to have an individual address.
 
-The final one would have excluded A anyway. **The exclusion of B before the zero existed made a difference to the later use.** At that earlier stage there was no zero to attach, and no particular one had acquired its own address.
+Return to U X 1 1 Y Z. The final one would have excluded A anyway. **The exclusion of B before the zero existed made a difference to the later use.** At that earlier stage there was no zero to attach, and no particular one had acquired its own address.
+
+We also found a [one-place difference](../../experiments/anonymous-reports/evidence/readout.json) where every one stays unlocated. Compare U X Y 1 1 1 Z W and U X 1 1 Y Z W 1. The stored sets differ only at C. Follow both with 0 Y Z 1 1. One reads D, the other does not read. Exchanging the difference at C exchanges the read under all 128 settings of the seven earlier bits.
 
 This is an effect on a particular operation. At activation the clock-free device fetches an independent bit kept at the installed place and compares it with the constant zero. The zero event affects which place can be used. No separate memory of the report bit is read at this comparison. The input to the comparison was recorded. Redirecting the installed address changed the read. A fresh calculation from the original input can give the same ordinary answer and ignore the altered internal connection. A final output alone would have left both accounts open.
 
@@ -147,9 +149,15 @@ The effect also runs in the other direction. With 0 then 1 from AB, two zeros fr
 
 We first replayed the settled reports from the examiner's records. We then connected the receivers directly. The new operation reads the installed place and retained bit when an address first becomes available. Changing only the place moves the delivery. Changing only the stored bit changes the delivered value. Erasing the examiner's copy record leaves the direct delivery intact. Changing an old bit at the sender after delivery leaves the recipient's earlier contribution intact.
 
-For these early signals there are 1,743 feasible records with the four fixed pairs, counting equivalent times once. In 1,078 of them the old receiver, given every individually settled report, still permits a value somewhere that the first receiver has already excluded. There is a reason to be careful about what the next process can receive, even when every transmitted address is right.
+For these early signals there are 1,743 feasible records with the four fixed pairs, counting equivalent times once. In 1,078 of them the old receiver, given every individually settled report, still permits a value somewhere that the first receiver has already excluded. How much of this is due to the information sent, and how much to what the recipient does with it?
 
-[Direct transfer checks](../../experiments/anonymous-reports/evidence/transfer.json) · [How the count works](../../papers/an-address-from-the-other-reports.md) · [Examiner’s replay to the old receiver](../../experiments/anonymous-reports/evidence/connections.json) · [What the restricted channel loses](../../experiments/anonymous-reports/evidence/views.json)
+Consider a uniquely placed zero. If the other place in its pair had the same value, the two places could exchange senders, including which one stayed silent. So the other place **must** have a one. The older device treats each received value as an ordinary assertion. It overlooks what follows from the fact that the sender was able to locate it.
+
+There are 49 distinct ordered lists of place and bit delivered in these records. Give a recipient just those calls, the early signals and the known rules. Give it no additional information from the time of delivery or from unlocated reports. Collect all records producing each list. This tells us exactly which separate values remain possible on that information. For this one arrangement, adding the opposite bit at each partner and applying the two counts gives those same possibilities on all 49 lists.
+
+That recovers 64 records in full. In **1,014** records, even this use of the calls permits a value that the original inputs exclude. The distinction between information lost in transmission and information present but unused is measurable here. These are counts of constructed cases, with no probability attached to them.
+
+[What the calls disclose](../../experiments/anonymous-reports/evidence/readout.json) · [Direct transfer checks](../../experiments/anonymous-reports/evidence/transfer.json) · [How the count works](../../papers/an-address-from-the-other-reports.md) · [Examiner’s replay to the old receiver](../../experiments/anonymous-reports/evidence/connections.json) · [What the restricted channel loses](../../experiments/anonymous-reports/evidence/views.json)
 
 ## 7. What this changes in the candidate basis
 

@@ -1,0 +1,106 @@
+<style>
+.quick{font:600 1rem/1.5 system-ui,sans-serif}
+#try{box-shadow:0 8px 25px #1e534809}
+#try .buttons{display:grid;grid-template-columns:1fr 1fr;gap:.55em}
+#try fieldset{border:0;margin:.95em 0;padding:0;min-width:0}
+#try legend{padding:0 0 .4rem;font-weight:650;font-size:.95rem}
+#try button{min-height:44px;touch-action:manipulation}
+#try button:disabled{cursor:default;opacity:.48}
+#try p{margin:.78rem 0}
+#strip{display:grid;grid-template-columns:repeat(11,1fr);gap:clamp(2px,.5vw,7px);margin:1.4rem 0 .75rem}
+#strip span{display:grid;place-items:center;color:#154f46;background:#e0efe9;font:700 clamp(1rem,3vw,1.3rem)/1.8 ui-monospace,monospace;border-radius:.25em}
+#strip .reportBit{background:#f8e9d2;color:#76430d}
+#strip .focusZero{background:#80371f;color:white}
+#strip .current{outline:2px solid var(--ink);outline-offset:2px}
+#strip .later{color:#697472;background:#f2f2ee}
+#stepper{display:flex;align-items:center;justify-content:space-between;gap:.3em}
+#stepper span{font-size:.9rem}
+#scrub{width:100%;margin:0 0 .45em;accent-color:var(--leaf)}
+#review{border-top:1px solid var(--line);margin-top:.85em;padding:.9rem 0 0}
+#review p{font-size:.95em}
+#review .slots{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+#review .place{padding:.4em 0;text-align:center;border:1px solid #bccdc7;border-radius:.4em;font-weight:700;background:#fbfaf6}
+#review .place small{display:block;font-weight:400}
+#review .possible{border-color:#006455;background:#e1f3eb;color:#084d44}
+#review .chosen{color:white;background:#00594d}
+#review .absent{background:transparent;border-style:dashed;color:#697470}
+#review #result{font:700 1.2rem/1.4 Georgia,serif;margin:.8rem 0 .25rem}
+#review #reason{margin-top:.35rem}
+#review #actual{border-left:3px solid #c16a30;padding-left:.7rem}
+#try .aside{font-size:.9em}
+@media(max-width:480px){#try .buttons button,#stepper button{font-size:.82rem;padding:.46em}#try .buttons{gap:.35em}#strip{gap:3px}}
+</style>
+<section class="lab" id="try" aria-label="Try the histories">
+<div class="overline">Replay &nbsp;/&nbsp; Four recorded histories</div>
+<h2>Where did the zero come from?</h2>
+<p>Letters are arrivals. Digits are reports. Each arrival can report once. Each letter can supply at most one <b>1</b>, even if that letter occurs twice.</p>
+<fieldset><legend>When do the first two ones arrive?</legend>
+<div class="buttons"><button id="early0">After U X Y Z</button><button id="early1">After U X</button></div>
+</fieldset>
+<fieldset><legend>When do the last two ones arrive?</legend>
+<div class="buttons"><button id="late0">After the second X, before the second Y</button><button id="late1">After the second X and Y</button></div>
+</fieldset>
+<div id="strip" aria-label="Contacts in order"></div>
+<input type="range" id="scrub" aria-label="Contact number" min="1" max="11" value="11">
+<div id="stepper"><button id="prev">← Earlier</button><span id="page"></span><button id="next">Later →</button></div>
+<div id="review" aria-live="polite">
+<div class="slots" id="places"></div>
+<p id="result"></p>
+<p id="reason"></p>
+<p id="actual"></p>
+</div>
+<p class="aside">A to F are earlier places in order. Move back to contact 6 to see what had already changed before the zero arrived. The highlighted places are the receiver’s possibilities.</p>
+<noscript>This replay uses JavaScript. The written comparison below includes all four histories.</noscript>
+</section>
+<script>
+(() => {
+'use strict';
+const records=__STEPS__;
+const get=id=>document.getElementById(id);
+let early=0, late=0;
+function describe(row, j) {
+  if (row.zero==='!') return 'The first two ones already needed A and B. The next two need Y and Z. Neither C nor D is left for the zero.';
+  if (row.zero==='B') return 'Four kinds have to supply the four ones. Only X had repeated in time. Its second occurrence came after the zero, leaving the first X at B.';
+  if (row.zero==='C') return 'The first two ones took A and B. Z must supply a one, ruling out D. That leaves the first Y at C.';
+  if (row.zero==='BC') return 'X and Y both repeated in time. Either earlier place can account for the zero.';
+  if (row.zero==='CD') return 'The first two ones had already used A and B. Only C and D had also arrived before the zero.';
+  if (row.zero==='ABCD') return 'The first two ones could have used any pair of the four places. A place added after the zero cannot supply it.';
+  if (early && j>=4) return 'Both places present at the second one were needed. Neither A nor B can supply a later zero.';
+  return 'No zero has arrived. Every place so far could still supply one.';
+}
+function render(){
+  const j=Number(get('scrub').value);
+  const word=(early?'UX11YZ':'UXYZ11')+'0'+(late?'XY11':'X11Y');
+  const row=records[word][j-1], through=word.slice(0,j);
+  for(const i of [0,1]) {
+    get('early'+i).setAttribute('aria-pressed',i===early);
+    get('late'+i).setAttribute('aria-pressed',i===late);
+  }
+  get('strip').innerHTML=[...word].map((c,i)=>{
+    const cls=(c==='0'?'focusZero':c==='1'?'reportBit':'')+(i===j-1?' current':i>=j?' later':'');
+    return '<span class="'+cls+'">'+c+'</span>';
+  }).join('');
+  get('next').disabled=j===11;
+  get('prev').disabled=j===1;
+  get('page').textContent='Contact '+j+' of 11';
+  const marks=through.replace(/[01]/g,'');
+  const options=row.zero==='-'?row.available:row.zero;
+  get('places').innerHTML=[...'ABCDEF'].map((slot,i)=>{
+    const kind=marks[i]||'–';
+    const cls=i>=marks.length?'absent':row.installed===slot?'chosen':options.includes(slot)?'possible':'';
+    return '<div class="place '+cls+'">'+slot+'<small>'+kind+'</small></div>';
+  }).join('');
+  get('result').textContent=row.zero==='-'?'Before the zero':row.zero==='!'?'Conflict':row.installed!=='-'?'The zero belongs to '+row.installed:'Still possible · '+[...options].join(', ');
+  get('reason').textContent=describe(row,j);
+  get('actual').textContent=row.use.read?'The comparison reads place '+row.use.read+'. Its stored bit is '+(row.use.equal?'zero.':'one.'):'The comparison reads no earlier place.';
+}
+for(const i of [0,1]){
+  get('early'+i).onclick=()=>{early=i;render()};
+  get('late'+i).onclick=()=>{late=i;render()};
+}
+get('scrub').oninput=render;
+get('prev').onclick=()=>{get('scrub').stepDown();render()};
+get('next').onclick=()=>{get('scrub').stepUp();render()};
+render();
+})();
+</script>

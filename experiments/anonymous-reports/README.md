@@ -51,6 +51,10 @@ In a [separately proposed follow-up](../../agenda/without-an-address-transfer.md
 
 The follow-up also compares UX11YZ and U1XYZ1 before the common continuation 0XY11. At this earlier point the two natural states differ in availability only at B. A single exchange transfers the use of C under all 64 settings of the six stored bits, each delivered with its arrival. This further control permits an individually located first one.
 
+The [retrospective check of the calls](evidence/readout.py) compares all 49 observed call lists with a second calculation that fills in the opposite value at the partner of every individually located report. [Results](evidence/readout.json). A value mask of 1 permits zero, 2 permits one and 3 permits either. The 1,014 count measures extra possibilities after projecting onto these calls alone, at a common comparison point with no arrival timing information beyond the calls. It differs from the 1,078 count for the specific recipient. This is a calculation on the records. No extra deduction was installed in the old device.
+
+The same check preserves an additional one-bit example in which every one remains ambiguous. The common continuation 0YZ11 leaves D versus CD after the two prefixes shown in the record. A change to the stored availability of C alone exchanges a D read with no read under all 128 local bit patterns.
+
 ## Replay
 
 From the project root with Python 3.11 or newer and assertions enabled run
