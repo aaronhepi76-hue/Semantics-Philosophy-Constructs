@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Possible together.** At least one allowed history contains every specified contribution. Each alone can be possible in different histories. In the [two pictures](../reports/visible-catalogues/README.md), even agreement on every pair can miss a restriction on three movements.
+
 **Possible and required movement.** A path may occur in at least one history that fits a picture sequence, or be required in every such history. Require a compatible sequence before making this distinction. Even a required path need not be the only path from its source or into its destination. Several individually possible movements can be impossible together. [Change the two sets separately](../reports/field-of-view/README.md)
 
 **A shared pulse and a received pulse.** Two sites active at the same step can change their connection. A recipient can also respond to a pulse that reached it from the preceding step. [The four-site example](../reports/reading-a-use/README.md) has both kinds of effect.

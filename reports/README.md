@@ -1,5 +1,7 @@
 # Research reports
 
+[**Can the same lights move together?**](visible-catalogues/README.md) · 30 December · [Interactive example](visible-catalogues/Together.html) · [What the individual list leaves out](../papers/when-all-the-single-answers-agree.md)
+
 [**Which way did the light go?**](field-of-view/README.md) · 30 December · [Interactive reader](field-of-view/Which-way.html) · [What size and shape change](../papers/how-much-of-the-picture.md)
 
 [**Could the light have stayed?**](camera-edges/README.md) · 30 December · [Six squares](camera-edges/Six-squares.html) · [A route and a division](../experiments/open-camera/README.md)

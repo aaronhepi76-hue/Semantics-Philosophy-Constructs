@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Can the same lights move together?**](reports/visible-catalogues/README.md) · [Try three](reports/visible-catalogues/Together.html) · [How much information is missing?](papers/when-all-the-single-answers-agree.md) · [Exchange the record](experiments/joint-releases/README.md)
+
 [**Which way did the light go?**](reports/field-of-view/README.md) · [Change one reading](reports/field-of-view/Which-way.html) · [Size and distance proofs](papers/how-much-of-the-picture.md) · [Exclusions and uses](experiments/field-of-view/README.md)
 
 [**Could the light have stayed?**](reports/camera-edges/README.md) · [Try the six squares](reports/camera-edges/Six-squares.html) · [What is lost in combining cases](papers/how-many-readings-can-first-matter.md) · [Ordinary camera checks](experiments/open-camera/README.md)

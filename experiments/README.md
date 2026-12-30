@@ -8,6 +8,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## What does one more square change?
 
+[Joint releases after seeing two pictures](joint-releases/README.md) · [Change the active signals](../reports/visible-catalogues/Together.html) · [The smallest additional record](../papers/when-all-the-single-answers-agree.md)
+
 [Can one reading force a direction?](field-of-view/README.md) · [Two uses of one result](../reports/field-of-view/Which-way.html) · [When endpoints suffice](../papers/how-much-of-the-picture.md)
 
 [Camera with an edge](open-camera/README.md) · [Six-square comparison](../reports/camera-edges/Six-squares.html) · [How much has to be retained](../papers/how-many-readings-can-first-matter.md)

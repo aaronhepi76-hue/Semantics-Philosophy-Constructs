@@ -19,6 +19,7 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'joint-releases': rows('physical', 'geometry', 'local', 'all_small', 'class_controls', 'reader'),
     'field-of-view': rows('certificates', 'direct', 'enumerate_films', 'uses',
                           'distance', 'reader'),
     'open-camera': rows('crossing', 'crossing_reference', 'agree', 'rows_reference',

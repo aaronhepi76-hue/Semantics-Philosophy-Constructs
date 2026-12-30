@@ -1,5 +1,9 @@
 # What should we try next?
 
+## If every individual route agrees, can the group still differ?
+
+[Question](field-of-view/catalogue-question.md) · [What is retained](visible-catalogues/design.md) · [Predictions](visible-catalogues/bounds.md) · [Joint use](visible-catalogues/use.md) · [Possible defeats](visible-catalogues/tests.md) · [Further checks](visible-catalogues/checks.md) · [Result](../reports/visible-catalogues/README.md)
+
 ## Can one more reading settle the direction?
 
 [Scope](field-of-view/scope.md) · [Size and grouping conjectures](field-of-view/theory.md) · [Classification](field-of-view/classification.md) · [Two uses](field-of-view/direction.md) · [Distance](field-of-view/distance.md) · [Result](../reports/field-of-view/README.md)

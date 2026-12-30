@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Can the same lights move together? · Fable</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ee;color:#16333e;font:16px/1.48 system-ui,sans-serif}
+main{max-width:838px;padding:24px 18px 52px;margin:auto}
+header{border-top:3px solid #183942;padding-top:13px}
+h1,h2,h3,p{margin:0 0 .62rem}
+h1,h2{font:normal 2.05rem/1.09 Georgia,serif;letter-spacing:-.024em}
+h1{font-size:clamp(2.02rem,5.6vw,3.2rem);margin:.65rem 0}
+h2{font-size:1.65rem}
+.tag{font-size:.77rem;text-transform:uppercase;font-weight:760;letter-spacing:.105em;color:#15645f}
+.lead{max-width:70ch;font-size:1.11rem}
+figure{background:#fffefa;border:1px solid #b7c7c0;border-radius:14px;margin:15px 0 18px;padding:19px 21px 16px}
+.controls,.legend,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+.controls{justify-content:space-between;margin-bottom:9px}
+button,select{background:#faf9f2;border:1px solid #8ca6a1;border-radius:8px;min-height:42px;padding:6px 12px;color:#133d40;font:650 .93rem/1.28 system-ui;cursor:pointer;touch-action:manipulation}
+button:hover,select:hover{box-shadow:inset 0 0 0 2px #4d9894}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c35a18;outline-offset:2px}
+label{font-weight:640}select{padding:5px 9px}
+#source{max-width:430px;margin:10px auto 12px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;align-items:center}
+.cell{aspect-ratio:1;display:grid;place-items:center;font-weight:700;border-radius:7px;border:1px solid #5c767e;background:#203c48;color:white;line-height:1;min-width:0;min-height:0;padding:0}
+.light{background:#fff6d6;border-color:#a8945c;color:#193f43}
+.cell[aria-pressed=true]{background:#12645e;color:white;border-color:#125d56}
+button.cell{font-size:clamp(1.26rem,6.6vw,2rem)}
+.aim{outline:3px solid #117568;outline-offset:-4px}
+.extra{background:#f9d8b6;color:#814313;outline:2px solid #be541d;outline-offset:-2px}
+.legend,.muted{font-size:.91rem;color:#334f58}
+.legend{justify-content:center;margin-bottom:12px}
+.bar{justify-content:center;margin:11px 0}
+#match{background:#14635b;border-color:#14635b;color:white}
+#list{font-weight:660;text-align:center;font-size:.95rem}
+hr{border:0;border-top:1px solid #cad6d0;margin:14px 0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.panel{padding:15px;border:1px solid #bdd8cb;background:#e9f4ed;border-radius:11px;min-width:0}
+.no{background:#f9ebe0;border-color:#e1c3ad}
+.panel .grid{margin:.69rem 0 .73rem;max-width:305px}
+.panel .cell{font-size:clamp(.9rem,3vw,1.5rem)}
+.panel h3{font-size:.99rem;font-weight:660}
+.panel strong{display:block;font:normal 1.62rem Georgia,serif;margin-bottom:.2rem}
+.panel p{margin:0;font-size:.92rem}
+#why{margin:.89rem 0 .4rem;font-weight:520}
+details{border-top:1px solid #bac9c1;padding:.72rem 3px}
+summary{font-weight:710;cursor:pointer}details p{margin:.63rem 0}
+.cap{font-size:.96rem}
+#message{margin:0}
+@media(max-width:610px){
+ main{padding:14px 11px 48px}.lead{font-size:1rem}.tag{font-size:.69rem}
+ figure{padding:13px 11px 12px}.controls{gap:10px}
+ .pair{gap:7px}.panel{padding:10px 8px}
+ .panel .grid{gap:2px}.panel .cell{border-radius:3px;font-size:.8rem}
+ .aim{outline-width:2px;outline-offset:-2px}
+ .panel h3{font-size:.92rem}.panel strong{font-size:1.35rem}.panel p{font-size:.86rem}
+ .bar{gap:6px}.bar button{font-size:.89rem;padding:6px 9px}
+ .muted,.legend{font-size:.86rem}
+}
+@media(max-width:378px){
+ .pair{grid-template-columns:1fr}.panel .grid{max-width:211px}
+ .panel .cell{font-size:1.08rem}.panel .grid{gap:3px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="tag">Fable &nbsp; / &nbsp; One earlier picture, two possible later pictures</div>
+<h1>Can the same lights move together?</h1>
+<p class="lead">Every route from a visible earlier light that works in one film works in the other. With three movements allowed, even every pair gives the same answer. Try three together.</p>
+</header>
+<figure>
+<div class="controls">
+<label for="budget">Movement limit <select id="budget"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label for="target">Aim at <select id="target"><option value="0">Top middle</option><option value="1">Bottom middle</option></select></label>
+</div>
+<p class="muted">Rest counts. A light can move one square, including diagonally. Several lights can share a square. A light may enter or leave at an edge.</p>
+<hr>
+<div class="tag">Earlier picture &nbsp; · &nbsp; same in both</div>
+<p class="cap">Tap a bright square to include or remove its movement to the ringed position. The six bright squares occupy the left half.</p>
+<div id="source" class="grid"></div>
+<div class="legend">An arrow means a step. A dot means rest. Blank yellow is free.</div>
+<p id="list"></p>
+<div class="bar">
+<button id="match">Use three</button><button id="less">One fewer</button><button id="reset">Reset</button>
+</div>
+<hr>
+<div class="tag">Later pictures &nbsp; · &nbsp; one extra light each</div>
+<p class="muted">The ring shows where the chosen movements must end. The orange square is too far from any earlier light. It must be supplied from outside.</p>
+<section aria-live="polite" aria-atomic="true">
+<div class="pair">
+<div id="a" class="panel"><h3>A · Extra at top</h3><div class="grid" role="img"></div><strong></strong><p></p></div>
+<div id="b" class="panel"><h3>B · Extra at bottom</h3><div class="grid" role="img"></div><strong></strong><p></p></div>
+</div>
+<p id="why"></p>
+<p class="muted" id="message"></p>
+</section>
+</figure>
+<details open>
+<summary>Why do the separate answers agree?</summary>
+<p>A single downward movement can supply all the lights in A. The earlier top row goes down. The earlier bottom row leaves. The later top row gets entries from above. In B a single upward movement does the same job the other way around.</p>
+<p>As long as one movement remains available, that extra step can cover every other need. With a limit of three, the two films agree on all the individual routes and all the pairs of routes, even those outside this display.</p>
+</details>
+<details>
+<summary>What did Ada have to keep?</summary>
+<p>There are 50 individually possible routes from the earlier lights in each film, including exits. They are the same 50. In this comparison, one further distinction suffices. Does the extra light need a movement with a downward or an upward component?</p>
+<p>In the general study, the receiver keeps which entries have to be possible. It can release several later signals together only when their routes fit in one history. The direction rule and this use were supplied by the designer.</p>
+</details>
+<details>
+<summary>Where does the result stop?</summary>
+<p>We have held fixed a movement allowance shared across the picture. The result concerns possibilities under this law. It leaves the identity and the number of occupants undecided. When as many as seven of the nine movements may be used, every set of seven already permits an entry at each edge. The individual routes then suffice on compatible films.</p>
+</details>
+<noscript>This comparison needs JavaScript. The accompanying text gives the starting example.</noscript>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const seq=n=>Array.from({length:n},(_,i)=>i);
+function drawPath(b,d,selected){
+ b.replaceChildren();
+ if(!selected)return;
+ const ns='http://www.w3.org/2000/svg';
+ const svg=document.createElementNS(ns,'svg');
+ svg.setAttribute('viewBox','0 0 32 32');
+ svg.setAttribute('width','62%');
+ svg.setAttribute('aria-hidden','true');
+ const mark=document.createElementNS(ns,d===4?'circle':'path');
+ if(d===4){
+  for(const [key,val] of [['cx','16'],['cy','16'],['r','5.5'],['fill','currentColor']])mark.setAttribute(key,val);
+ }else{
+  const degrees=[-135,-90,-45,180,0,0,135,90,45][d];
+  for(const [key,val] of [['d','M5 16H27 M18 7L27 16L18 25'],['fill','none'],['stroke','currentColor'],
+   ['stroke-width','2.7'],['stroke-linecap','round'],['stroke-linejoin','round'],['transform','rotate('+degrees+' 16 16)']])
+   mark.setAttribute(key,val);
+ }
+ svg.append(mark);
+ b.append(svg);
+}
+const names=['up-left','up','up-right','left','rest','right','down-left','down','down-right'];
+const numbers=['zero','one','two','three','four','five','six'];
+const pop=x=>{let n=0;while(x){n++;x&=x-1}return n};
+const topRow=[1,4,0,2,3,5];
+let k=3, aim=0, marked=0;
+function standard(n){
+ marked=topRow.slice(0,n).reduce((s,i)=>s|(1<<(aim?(i+3)%6:i)),0);
+}
+function direction(i){return 4+1-(i%3)+3*(aim-Math.floor(i/3))}
+function place(i){return (i>2?'bottom ':'top ')+['left','middle','right'][i%3]}
+function grid(parent,type){
+ for(let j of seq(12)){
+  const x=j%6,y=Math.floor(j/6),i=x+3*y;
+  const c=document.createElement(type==='early'&&x<3?'button':'span');
+  c.className='cell'+(x<3?' light':'');
+  if(type==='early'&&x<3){
+   c.id='p'+i;
+   c.onclick=()=>{marked^=1<<i;draw()};
+  }
+  if(type!=='early'){
+   if(x===1)c.id=type+'goal'+y;
+   if(x===4&&y===Number(type==='b')){
+    c.textContent='◆';
+    c.classList.add('extra');
+   }
+  }
+  parent.appendChild(c);
+ }
+}
+// Include every path on this two-by-six field fitting a particular
+// allowance. The empty background is measured darkness inside it.
+function inside(x,y){return x>=0&&x<6&&y>=0&&y<2}
+function old(x,y){return x<3}
+function light(x,y,extra){return x<3||(x===4&&y===extra)}
+function open(group,extra){
+ const steps=seq(9).filter(i=>group&(1<<i)).map(i=>[i%3-1,Math.floor(i/3)-1]);
+ for(let y=0;y<2;y++)for(let x=0;x<6;x++){
+  if(old(x,y)&&!steps.some(([u,v])=>!inside(x+u,y+v)||light(x+u,y+v,extra)))return false;
+  if(light(x,y,extra)&&!steps.some(([u,v])=>!inside(x-u,y-v)||old(x-u,y-v)))return false;
+ }
+ return true;
+}
+const cases=seq(2).map(r=>seq(512).filter(g=>open(g,r)));
+function responses(k,request){
+ return cases.map(cs=>cs.some(g=>pop(g)===k&&(g&request)===request));
+}
+function draw(){
+ el('budget').value=k;el('target').value=aim;
+ let req=0;
+ for(let i=0;i<6;i++){
+  const selected=!!(marked&(1<<i)),d=direction(i),b=el('p'+i);
+  if(selected)req|=1<<d;
+  drawPath(b,d,selected);
+  b.setAttribute('aria-pressed',String(selected));
+  b.setAttribute('aria-label',place(i)+', '+names[d]);
+ }
+ const n=pop(req),go=responses(k,req);
+ el('list').textContent=n+' of '+k+' movements selected'+(n>k?' · limit exceeded':'');
+ el('match').textContent='Use '+numbers[k];
+ el('less').textContent='Use '+numbers[k-1];
+ const free=n<k;
+ const difference=go[0]!==go[1];
+ const vertical=[!!(req&448),!!(req&7)];
+ for(const [r,id] of ['a','b'].entries()){
+  for(const y of [0,1]){const c=el(id+'goal'+y);c.classList.toggle('aim',y===aim);c.textContent=y===aim?'○':''}
+  const box=el(id);
+  box.classList.toggle('no',!go[r]);
+  box.querySelector('strong').textContent=go[r]?'Possible':'Impossible';
+  box.querySelector('.grid').setAttribute('aria-label','Six lights at left, target '+(aim?'bottom':'top')+' middle, extra light '+(r?'bottom':'top')+' in the fifth column');
+  const step=r?'upward':'downward';
+  box.querySelector('p').textContent=n>k?'Too many movements.':free?'Room for '+(r?'an upward':'a downward')+' step.':
+    !vertical[r]?'No '+step+' entry.':go[r]?(r?'An upward':'A downward')+' entry fits.':'An entry fits. Another light is stranded.';
+ }
+ el('why').textContent=n>k?'Each selected source needs a different movement. Remove at least '+(n-k)+' to fit the limit.':
+  free?'There is room for a further movement. One step can supply all remaining lights, downward in A and upward in B.':
+  difference?'The chosen movements use the full allowance. The extra light in '+(go[0]?'B needs an upward':'A needs a downward')+' movement. None of the chosen steps can provide it.':
+  'There is no spare movement. The listed steps cannot serve all the lights in either film.';
+ el('message').textContent=!n?'No earlier signal has been selected. Both pictures are possible.':
+  difference?'The receiver can pass all the selected signals together in '+(go[0]?'A only.':'B only.'):
+  go[0]?'The receiver admits the selected group in both films.':'The receiver withholds the selected group in both films.';
+ return {go,n,req};
+}
+grid(el('source'),'early');for (const id of ['a','b'])grid(el(id).querySelector('.grid'),id);
+el('budget').onchange=e=>{k=Number(e.target.value);standard(k);draw()};
+el('target').onchange=e=>{aim=Number(e.target.value);standard(k);draw()};
+el('match').onclick=()=>{standard(k);draw()};
+el('less').onclick=()=>{standard(k-1);draw()};
+el('reset').onclick=()=>{k=3;aim=0;standard(k);draw()};
+standard(k);draw();
+</script>
+</body>
+</html>

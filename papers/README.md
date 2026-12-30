@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**When all the single answers agree**](when-all-the-single-answers-agree.md) · [Three movements](../reports/visible-catalogues/README.md) · [A joint release](../experiments/joint-releases/README.md)
+
 [**How much of a picture could one movement depend on?**](how-much-of-the-picture.md) · [What the receiver uses](../reports/field-of-view/README.md) · [All sizes and the limits on grouping](../experiments/field-of-view/README.md)
 
 [**How many readings can first make a difference?**](how-many-readings-can-first-matter.md) · [A light that had to leave](../reports/camera-edges/README.md) · [Open field replay](../experiments/open-camera/README.md)
