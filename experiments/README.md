@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## How much history does each use require?
+
+[Two responses of one site](memory-of-contacts/README.md) · [Initial proposal](../agenda/automatic-suppression/ordinary-memory.md) · [Current counts](memory-of-contacts/evidence/classes.json) · [Later recipient](memory-of-contacts/evidence/interval.json)
+
 ## What can a missing change protect?
 
 [Automatic suppression and the two losses](automatic-suppression/README.md) · [Trial predictions](../agenda/automatic-suppression/second-loss.md) · [Every eight-block history](automatic-suppression/evidence/loss_paths.json) · [Independent calculations](automatic-suppression/evidence/reconcile.json)

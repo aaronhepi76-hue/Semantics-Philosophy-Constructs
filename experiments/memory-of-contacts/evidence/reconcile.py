@@ -40,6 +40,26 @@ def ordinary():
             'common_future_delays':sum(x['distinct_delays'] for x in arrivals)}
 
 
+def membership():
+    # The prefix-to-state map is recorded separately from the counts.
+    a,b=data('ordinary'),data('classes')
+    for t,total,states,histories,modes in a['through_ten']:
+        prefixes=b['all_prefixes'][str(t)]
+        info=b['partitions'][str(t)]
+        where=prefixes['boundary_by_picture_word']
+        assert info['counts'][:2]==[total,states]
+        assert prefixes['records']==histories and len(where)==total
+        assert set(where)==set(range(states))
+        breakdown={}
+        for i,row in enumerate(info['membership']):
+            n,z,mass,p,g,joint=row
+            assert mass==where.count(i)
+            label='ordinary' if n==t else 'protected' if n==0 else 'lost'
+            breakdown[label]=breakdown.get(label,0)+mass
+        assert modes==breakdown
+    return {'lengths':len(a['through_ten']),'at_ten':b['partitions']['10']['counts']}
+
+
 def order():
     a,b = data('order'),data('order_reference')
     small=a['small']
@@ -95,5 +115,6 @@ def interval():
 
 
 if __name__=='__main__':
-    print(json.dumps({'ordinary':ordinary(),'order':order(),'interval':interval()},
+    print(json.dumps({'ordinary':ordinary(),'order':order(),'interval':interval(),
+                      'membership':membership()},
                      indent=2,sort_keys=True))
