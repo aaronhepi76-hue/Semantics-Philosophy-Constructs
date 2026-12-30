@@ -1,0 +1,76 @@
+namespace marks
+
+// Compare two histories, one stage at a time. Entries are for the examiner.
+@derive(Copy, Eq, Ord, Hash)
+priv struct Pair { priv stage: u64, priv left: u64, priv right: u64, priv next: u64 }
+
+@derive(Copy)
+priv struct Check { priv kinds: u64, priv keep_first: bool }
+
+impl verify.Named<u64> for Check {
+    fn action_name(_m: Self, a: u64) -> str { "signal $a" }
+}
+
+impl verify.Model<Pair, u64> for Check {
+    fn init(_m: Self, mut out: Vec<Pair>) {
+        out.push(Pair { stage: 0, left: 0, right: 0, next: 0 })
+    }
+    fn actions(_m: Self, s: Pair, mut out: Vec<u64>) {
+        if s.stage == 0 { for pair in 0u64..4u64 { out.push(pair) } }
+        if s.stage == 1 { out.push(0u64); out.push(1u64) }
+    }
+    fn step(_m: Self, s: Pair, a: u64) -> Option<Pair> {
+        if s.stage == 0 && a < 4 {
+            return .Some(Pair { stage: 1, left: a / 2, right: a % 2, next: 0 })
+        }
+        if s.stage == 1 && a < 2 {
+            return .Some(Pair { stage: 2, left: s.left, right: s.right, next: a })
+        }
+        .None
+    }
+    fn check(m: Self, s: Pair, mut broken: Vec<verify.FailureId>) {
+        if s.stage != 2 { return }
+        if m.keep_first && s.left != s.right { return }
+        if report(m.kinds, s.left, .None) != report(m.kinds, s.right, .None) { return }
+        if report(m.kinds, s.left, .Some(s.next)) != report(m.kinds, s.right, .Some(s.next)) {
+            broken.push(verify.FailureId.invariant("update", .Custom("same-report-different-future")))
+        }
+    }
+}
+
+test "search for a collision after a common continuation" {
+    for kinds in 2u64..4u64 {
+        let found = verify.spec<Check, Pair, u64>(Check { kinds, keep_first: false })
+            .try_explore(.{ name: "summaries" })
+        if found.verdict is verify.Proof.Violated { id, witness, .. } {
+            assert id == verify.FailureId.in_suite("summaries", "update", .Custom("same-report-different-future"))
+            if witness is verify.Witness.Trace { steps, .. } {
+                assert steps.len() == 2
+                let left = steps[0] / 2
+                let right = steps[0] % 2
+                let next = steps[1]
+                assert left < 2 && right < 2 && next < 2
+                assert left != right
+                assert report(kinds, left, .None) == report(kinds, right, .None)
+                assert report(kinds, left, .Some(next)) != report(kinds, right, .Some(next))
+                // The optional native demo prints the witness here.
+            } else { assert false }
+        } else { assert false }
+    }
+}
+
+test "also keeping the first bit handles every second signal" {
+    for kinds in 2u64..4u64 {
+        let found = verify.spec<Check, Pair, u64>(Check { kinds, keep_first: true })
+            .try_explore(.{ name: "retained" })
+        if found.verdict is verify.Proof.Proved { stats: verify.ProofStats.Graph { states, edges, depth, .. } } {
+            assert states == 13 && edges == 12 && depth == 2
+        } else { assert false }
+    }
+}
+
+test "a depth limit must leave the question open" {
+    let found = verify.spec<Check, Pair, u64>(Check { kinds: 2, keep_first: false })
+        .try_explore(.{ name: "short", max_depth: .Some(1u64) })
+    assert found.verdict is verify.Proof.Bounded { reason: .MaxDepth, .. }
+}

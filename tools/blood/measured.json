@@ -1,0 +1,476 @@
+{
+  "version": "blood 0.0.26 (#9278c48e, store vintage #33f2e756)",
+  "python": "3.12.14",
+  "platform": "Linux x86_64",
+  "answer": [
+    1318,
+    0
+  ],
+  "cycles": [
+    {
+      "first": {
+        "executed": 5,
+        "cached": 0,
+        "failed": 0,
+        "ms": 1452.396,
+        "reused": []
+      },
+      "unchanged": {
+        "executed": 3,
+        "cached": 2,
+        "failed": 0,
+        "ms": 424.777,
+        "reused": [
+          "marks.match all eight original two-contact responses",
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "edited": {
+        "executed": 4,
+        "cached": 1,
+        "failed": 1,
+        "ms": 408.965,
+        "reused": [
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "restored": {
+        "executed": 3,
+        "cached": 2,
+        "failed": 0,
+        "ms": 335.789,
+        "reused": [
+          "marks.match all eight original two-contact responses",
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "forced": {
+        "executed": 5,
+        "cached": 0,
+        "failed": 0,
+        "ms": 317.076,
+        "reused": []
+      }
+    },
+    {
+      "first": {
+        "executed": 5,
+        "cached": 0,
+        "failed": 0,
+        "ms": 943.195,
+        "reused": []
+      },
+      "unchanged": {
+        "executed": 3,
+        "cached": 2,
+        "failed": 0,
+        "ms": 651.157,
+        "reused": [
+          "marks.match all eight original two-contact responses",
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "edited": {
+        "executed": 4,
+        "cached": 1,
+        "failed": 1,
+        "ms": 524.91,
+        "reused": [
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "restored": {
+        "executed": 3,
+        "cached": 2,
+        "failed": 0,
+        "ms": 339.165,
+        "reused": [
+          "marks.match all eight original two-contact responses",
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "forced": {
+        "executed": 5,
+        "cached": 0,
+        "failed": 0,
+        "ms": 327.825,
+        "reused": []
+      }
+    },
+    {
+      "first": {
+        "executed": 5,
+        "cached": 0,
+        "failed": 0,
+        "ms": 1095.907,
+        "reused": []
+      },
+      "unchanged": {
+        "executed": 3,
+        "cached": 2,
+        "failed": 0,
+        "ms": 322.807,
+        "reused": [
+          "marks.match all eight original two-contact responses",
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "edited": {
+        "executed": 4,
+        "cached": 1,
+        "failed": 1,
+        "ms": 381.265,
+        "reused": [
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "restored": {
+        "executed": 3,
+        "cached": 2,
+        "failed": 0,
+        "ms": 326.771,
+        "reused": [
+          "marks.match all eight original two-contact responses",
+          "marks.the first report is open under either kind bound"
+        ]
+      },
+      "forced": {
+        "executed": 5,
+        "cached": 0,
+        "failed": 0,
+        "ms": 345.745,
+        "reused": []
+      }
+    }
+  ],
+  "witnesses": [
+    [
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      0
+    ]
+  ],
+  "shrink": {
+    "original": "bt1_49_marks.agreement would follow for every kind bound_0_2_0",
+    "reduced": "bt1_49_marks.agreement would follow for every kind bound_0_1_0",
+    "probes": 10,
+    "detail": "assertion_failed: 15 != 7"
+  },
+  "build_ms": {
+    "scan": 477.337,
+    "group": 464.442,
+    "project": 830.999,
+    "sweep": 586.98
+  },
+  "changed_answer": [
+    1318,
+    8
+  ],
+  "sweep": [
+    [
+      0,
+      236,
+      42,
+      8,
+      51
+    ],
+    [
+      1,
+      1383,
+      36,
+      8,
+      51
+    ],
+    [
+      2,
+      970,
+      46,
+      8,
+      326
+    ],
+    [
+      3,
+      3393,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      737,
+      38,
+      8,
+      51
+    ],
+    [
+      5,
+      2925,
+      36,
+      8,
+      51
+    ],
+    [
+      6,
+      2004,
+      46,
+      5,
+      329
+    ],
+    [
+      7,
+      6441,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      236,
+      42,
+      8,
+      51
+    ],
+    [
+      9,
+      1383,
+      36,
+      8,
+      51
+    ],
+    [
+      10,
+      970,
+      46,
+      8,
+      326
+    ],
+    [
+      11,
+      3393,
+      0,
+      0,
+      0
+    ],
+    [
+      12,
+      737,
+      38,
+      8,
+      51
+    ],
+    [
+      13,
+      2925,
+      36,
+      8,
+      51
+    ],
+    [
+      14,
+      2004,
+      46,
+      5,
+      329
+    ],
+    [
+      15,
+      6441,
+      0,
+      0,
+      0
+    ]
+  ],
+  "elapsed_ms": {
+    "Python marks": [
+      38.941,
+      23.145,
+      21.12,
+      24.721,
+      22.914,
+      27.428,
+      23.655,
+      24.601,
+      21.718,
+      24.105,
+      25.24
+    ],
+    "Python pairs": [
+      782.438,
+      658.025,
+      635.099,
+      638.839,
+      673.027,
+      670.179,
+      660.64,
+      837.547,
+      723.748,
+      719.669,
+      846.795
+    ],
+    "Blood pairs": [
+      21.881,
+      13.349,
+      14.686,
+      16.431,
+      14.036,
+      18.752,
+      21.177,
+      19.288,
+      24.84,
+      17.501,
+      18.072
+    ],
+    "Python groups": [
+      31.218,
+      27.558,
+      25.477,
+      29.131,
+      29.289,
+      96.411,
+      36.323,
+      34.233,
+      41.406,
+      31.609,
+      50.364
+    ],
+    "Blood groups": [
+      1.79,
+      1.372,
+      1.392,
+      2.506,
+      1.817,
+      3.808,
+      2.001,
+      3.213,
+      1.789,
+      1.425,
+      1.561
+    ],
+    "Python prepare": [
+      73.069,
+      98.636,
+      72.642,
+      114.297,
+      67.081,
+      86.512,
+      67.998,
+      166.023,
+      113.597,
+      85.102,
+      91.241
+    ],
+    "Blood prepare": [
+      11.425,
+      9.207,
+      6.491,
+      6.143,
+      6.751,
+      7.543,
+      7.681,
+      7.513,
+      6.943,
+      6.034,
+      7.374
+    ],
+    "Python archive": [
+      77.332,
+      144.192,
+      78.329,
+      87.736,
+      79.086,
+      87.195,
+      88.369,
+      96.789,
+      202.643,
+      87.874,
+      116.832
+    ],
+    "Blood archive": [
+      9.111,
+      6.97,
+      8.218,
+      8.298,
+      8.69,
+      8.184,
+      7.664,
+      11.132,
+      11.269,
+      8.832,
+      16.356
+    ],
+    "Python prepare then Blood pairs": [
+      91.227,
+      84.726,
+      90.468,
+      88.261,
+      98.416,
+      83.035,
+      98.951,
+      103.217,
+      110.797,
+      100.924,
+      102.234
+    ],
+    "Python sweep in memory": [
+      15.514,
+      23.622,
+      23.12,
+      33.284,
+      16.759,
+      19.776,
+      19.703,
+      14.606,
+      14.497,
+      22.377,
+      17.749
+    ],
+    "Blood sweep": [
+      3.027,
+      3.564,
+      2.737,
+      13.807,
+      3.181,
+      4.174,
+      2.885,
+      2.936,
+      3.096,
+      4.116,
+      3.018
+    ],
+    "Python groups in memory": [
+      5.098,
+      8.233,
+      3.944,
+      8.536,
+      4.064,
+      6.072,
+      3.999,
+      3.773,
+      3.793,
+      3.811,
+      5.574
+    ]
+  },
+  "median_ms": {
+    "Python marks": 24.105,
+    "Python pairs": 673.027,
+    "Blood pairs": 18.072,
+    "Python groups": 31.609,
+    "Blood groups": 1.79,
+    "Python prepare": 86.512,
+    "Blood prepare": 7.374,
+    "Python archive": 87.874,
+    "Blood archive": 8.69,
+    "Python prepare then Blood pairs": 98.416,
+    "Python sweep in memory": 19.703,
+    "Blood sweep": 3.096,
+    "Python groups in memory": 4.064
+  }
+}

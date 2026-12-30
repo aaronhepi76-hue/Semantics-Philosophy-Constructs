@@ -1,0 +1,5 @@
+namespace lights.grouped
+
+pub fn main() -> u8 needs { std.sys.Stdio } fails { std.sys.IoError } {
+    lights.run(true)?
+}

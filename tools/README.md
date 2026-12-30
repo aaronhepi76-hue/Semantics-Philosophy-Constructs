@@ -21,6 +21,8 @@ An unequal record or failed assertion stops the run. First check the study folde
 
 **Scope.** Some verifiers use a second procedure. Others check the output of a supplied program byte for byte. A repeat of the same rules is no independent experimental replication. See each study's guide for what was supplied. For two-exposures and contact-survey, the runner enables imports of the study's own neighbouring modules on its temporary copy. Study commands are listed explicitly in the replay file.
 
+[Optional Blood trial](blood/README.md) · A checked counterexample, timings and a reusable comparison of 16 possible records. No additional tools are needed for the ordinary Python checks.
+
 [Check a claim about a receiver](../verifier/README.md) · [Scope and trials](../verifier/Plan.md)
 
 Use `python3 -ISB verifier/check.py --list` to find a claim, then `python3 -ISB verifier/check.py motor-bind` to see one counterexample. A single counterexample exits 1. Run `python3 -ISB verifier/test_verifier.py` for the controls and the two independent reconstructions. [Guide to the results](../verifier/Findings.md)

@@ -1,0 +1,99 @@
+namespace lights.project
+
+// This reader is deliberately confined to the four-display study.
+// Every entry is [place, 3, comparison, visit]. Each place has 2 x 2
+// possible property values. A bit at position i records possibility i.
+@derive(Copy)
+priv struct Item { priv place: u64, priv sign: u64, priv visit: u64 }
+
+priv fn item(r: std.json.DocNode) -> Option<Item> {
+    if !r.is_array() || r.len() != 4 { return .None }
+    let .Some(a) = r.at(0) else { return .None }
+    let .Some(b) = r.at(1) else { return .None }
+    let .Some(c) = r.at(2) else { return .None }
+    let .Some(d) = r.at(3) else { return .None }
+    let .Some(place) = a.as_u64() else { return .None }
+    let .Some(count) = b.as_u64() else { return .None }
+    let .Some(sign) = c.as_str() else { return .None }
+    let .Some(visit) = d.as_str() else { return .None }
+    if place >= 6 || count != 3 { return .None }
+    if sign != "above" && sign != "below" { return .None }
+    if visit != "again" && visit != "new" { return .None }
+    .Some(Item { place, sign: if sign == "above" { 0u64 } else { 1u64 },
+                 visit: if visit == "again" { 0u64 } else { 1u64 } })
+}
+
+priv fn intern(mut map: std.Map<u64, u64>, key: u64) -> u16 {
+    if map.get_cloned(key) is .Some(found) { return found.to_u16() }
+    let id = map.len()
+    map.insert(key, id)
+    id.to_u16()
+}
+
+priv fn row(doc: std.json.Doc, mut raw: std.Map<u64, u64>, mut kept: std.Map<u64, u64>,
+            mut joint: std.Map<u64, u64>, mut bytes: Vec<u8>) -> bool {
+    let root = doc.root()
+    let .Some(entries) = root.get("observations") else { return false }
+    if !entries.is_array() || entries.len() == 0 { return false }
+    let sites = 0u64
+    let changes = 0u64
+    let visits = 0u64
+    let pairs = 0u64
+    let first = 0u64
+    let second = 0u64
+    for i in 0u64..entries.len() {
+        let .Some(r) = entries.at(i) else { return false }
+        if !r.is_array() || r.len() != 2 { return false }
+        let .Some(x) = r.at(0) else { return false }
+        let .Some(y) = r.at(1) else { return false }
+        let .Some(a) = item(x) else { return false }
+        let .Some(b) = item(y) else { return false }
+        if a.place >= b.place { return false }
+        let here = 6u64 * a.place + b.place
+        if i > 0 && sites != here { return false }
+        sites = here
+        let s = a.sign * 2 + b.sign
+        let v = a.visit * 2 + b.visit
+        changes |= 1u64 << s
+        visits |= 1u64 << v
+        pairs |= 1u64 << (4u64 * s + v)
+        first |= 1u64 << (a.sign * 2 + a.visit)
+        second |= 1u64 << (b.sign * 2 + b.visit)
+    }
+    let association = 0u64
+    if (changes & (changes - 1)) != 0 && (visits & (visits - 1)) != 0 {
+        // The high bit of the two-place visit pattern is the lower site's visit.
+        let varies_here = (visits & 3u64) != 0 && (visits & 12u64) != 0
+        association = if varies_here { first } else { second }
+    }
+    let both = sites * 256 + changes * 16 + visits
+    bytes.push_u16_le(intern(mut raw, both))
+    bytes.push_u16_le(intern(mut kept, 16u64 * both + association))
+    bytes.push_u16_le(intern(mut joint, 65536u64 * sites + pairs))
+    true
+}
+
+pub fn main() -> u8 needs { std.sys.Stdio } fails { std.sys.IoError } {
+    let archive = std.sys.Stdio.read_all_bytes(1048576u64)?
+    let data = try { std.compress.gzip.decompress(archive, 4194304u64)? } catch {
+        _ => { std.sys.Stdio.write_err_bytes("Cannot expand archive.\n")?; return 2u8 }
+    }
+    let raw = std.Map.new<u64, u64>()
+    let kept = std.Map.new<u64, u64>()
+    let joint = std.Map.new<u64, u64>()
+    let bytes: Vec<u8> = []
+    let pos = 0u64
+    let doc = std.json.Doc.new()
+    while pos < data.len() {
+        let start = pos
+        let end = std.bytes.next_line(data, mut pos)
+        if bytes.len() >= 6441u64 * 6u64 { return 2u8 }
+        try { doc.parse_bytes_into(data[start..end])? } catch {
+            _ => { std.sys.Stdio.write_err_bytes("Invalid JSON line.\n")?; return 2u8 }
+        }
+        if !row(doc, mut raw, mut kept, mut joint, mut bytes) { return 2u8 }
+    }
+    if bytes.len() != 6441u64 * 6u64 { return 2u8 }
+    std.sys.Stdio.write_out(bytes)?
+    0u8
+}

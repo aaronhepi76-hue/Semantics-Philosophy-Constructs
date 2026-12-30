@@ -1,0 +1,45 @@
+namespace lights.sweep
+
+// Unordered views of an investigator's table. The input order matters only
+// when identifying an example by its 1-based line number. Each row contains
+// six little-endian u16 equality codes: base, four optional fields, answer.
+@derive(Eq, Hash, Copy)
+priv struct View { priv base: u64, priv optional: u64 }
+@derive(Copy)
+priv struct Seen { priv line: u64, priv value: u64, priv mixed: bool }
+
+pub fn main() -> u8 needs { std.sys.Stdio } fails { std.sys.IoError } {
+    let data = std.sys.Stdio.read_all_bytes(65535u64 * 12u64)?
+    if data.len() == 0 || data.len() % 12u64 != 0 {
+        std.sys.Stdio.write_err_bytes("Expected nonempty rows of six 16-bit labels.\n")?
+        return 2u8
+    }
+    for subset in 0u64..16u64 {
+        let mask = 0u64
+        for i in 0u64..4u64 {
+            if (subset & (1u64 << i)) != 0 { mask |= 65535u64 << (16u64 * i) }
+        }
+        let table = std.Map.new<View, Seen>()
+        let conflicts = 0u64
+        let left = 0u64
+        let right = 0u64
+        for i in 0u64..(data.len() / 12u64) {
+            let p = 12u64 * i
+            let key = View { base: std.bytes.load_u16_le(data, p).to_u64(),
+                             optional: std.bytes.load_u64_le(data, p+2) & mask }
+            let value = std.bytes.load_u16_le(data, p+10).to_u64()
+            if table.get_cloned(key) is .Some(old) {
+                if !old.mixed && value != old.value {
+                    if conflicts == 0 { left = old.line; right = i+1 }
+                    conflicts += 1
+                    table.insert(key, Seen { line: old.line, value: old.value, mixed: true })
+                }
+            } else {
+                table.insert(key, Seen { line: i+1, value, mixed: false })
+            }
+        }
+        let n = table.len()
+        std.sys.Stdio.write_out("$subset $n $conflicts $left $right\n")?
+    }
+    0u8
+}

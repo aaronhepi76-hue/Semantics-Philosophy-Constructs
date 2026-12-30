@@ -1,0 +1,26 @@
+namespace marks
+
+// 7 = either convention, same. 11 = either, different. 15 = both open.
+// A small oracle for all the endings in the original eight archived cases.
+priv fn expected_if_equal(kinds: u64) -> u64 {
+    if kinds == 2 { 7u64 } else { 15u64 }
+}
+
+test "the first report is open under either kind bound" {
+    for kinds in 2u64..4u64 {
+        for first in 0u64..2u64 {
+            assert report(kinds, first, .None) == 15
+        }
+    }
+}
+
+test "match all eight original two-contact responses" {
+    for kinds in 2u64..4u64 {
+        for first in 0u64..2u64 {
+            for second in 0u64..2u64 {
+                let expected = if first == second { expected_if_equal(kinds) } else { 11u64 }
+                assert report(kinds, first, .Some(second)) == expected
+            }
+        }
+    }
+}

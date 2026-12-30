@@ -1,0 +1,9 @@
+namespace marks
+
+// Intentionally false. Run only in a disposable copy.
+test "agreement would follow for every kind bound" (seed: u64, mut t: std.Tape) {
+    let kinds = 2u64 + t.pick(7u64)
+    let signal = t.pick(2u64)
+    let both = report(kinds, signal, .Some(signal))
+    assert both == 7u64
+}
