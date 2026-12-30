@@ -366,3 +366,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Reorganising sensing question · c351d44 | Caught | 14958 Q, member three after steps 18 and 19. The histories 00 and 11 both give local state (1,1,0) before 20. |
 | Reorganising sensing question · c351d44 | Missed | Modified Q after 20. Change member one's store from 2 to 0. The candidate pulses at three now agree. All eight receipts remain zero. |
 | Reorganising sensing question · c351d44 | Missed | Equal delivered alternatives and equal local store and response with opposite selectors. Their selector difference persists through matched updates. |
+| Field prediction · 3d9efe4 | Missed | Preparations 123/456 and 145/236. Pulse 2, masks 16 then 35. Both end at 3 via different middle sites. Exchange loads before the end and both give 5. |
+| Field prediction · 3d9efe4 | Missed | First 11 with middle 2 blocked versus 01. Both end at 6. Follow with 14 then 24 strong and 1 intermediate. Inputs to 1 are −2/15 and 7/15. |
