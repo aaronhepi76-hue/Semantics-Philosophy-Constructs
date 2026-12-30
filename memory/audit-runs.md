@@ -409,3 +409,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Size proof and distance claim](../papers/how-much-of-the-picture.md) at 25b5d12. One 1.1a comparison. Distinguished the k=1 crop from the single missing reading, forced motion from sole supply at a boundary, and possible from required suppliers in the joint control. No change to the three statements.
 
 [Field of view](../reports/field-of-view/README.md) at 637cb80. One 1.1a comparison. The two receivers can differ causally even when the ordinary outputs only use the union of the surviving movements. Pin the earlier inputs, construct intervention copies before first use and test rendered paths. A strip example separates equal pair catalogues.
+
+[Visible-source lists](../agenda/field-of-view/catalogue-question.md) at e8477a2. One 1.1a comparison. Fix exactly which light addresses are known, include exits and specify arbitrary binary storage. Use an extra light on a side away from the corner. Whole later port lists would reveal the answer.

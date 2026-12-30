@@ -90,7 +90,7 @@ details p{margin:.65rem 0}
 <p>Give each earlier site an extra value. Compare a fresh 2 at the later site with each value that could reach it.</p>
 <div class="points"><button id="swap" aria-pressed="false">Swap values</button><p id="values" class="small"></p></div>
 <p id="compare" aria-live="polite"></p>
-<p class="small">These values arrive after the movement calculation. They cannot affect the directions.</p>
+<p class="small">These values arrive after the movement calculation. They cannot affect the directions. The value at 3 is available even when that site is dark, but only an open route can carry it.</p>
 <hr>
 <h2>Pull the two effects apart</h2>
 <p>With 4 dark and two movements allowed, add either light. Watch which answer changes. Then add both and check which arrows are required.</p>
@@ -102,7 +102,8 @@ details p{margin:.65rem 0}
 </figure>
 <div class="bottom">
 <details>
-<summary>How can a distant light matter?</summary>
+<summary>Why the starting pair works</summary>
+<p>These two cases have no added lights and allow up to two movements. Use Restore first film to return to these settings.</p>
 <p>In the first film, the old light at 6 can only go left to 5. With 4 dark, the earlier 4 has to go right to 5. That uses both movements. The old 1 cannot go left into the dark square 0, so it has to go right.</p>
 <p>With 4 bright instead, the new 4 has only one possible source, the earlier 4. Left and rest are now the two movements. The old 1 must stay. The old 2 must supply the new 2, although another light from that same earlier square can also travel to 1.</p>
 <p>With the third movement available, a light can stay, go left or go right in the same film. The distant pair no longer decides what happens at 1.</p>
@@ -206,12 +207,13 @@ function render(){
  else if(s.k===3) reason='Left, right and rest can all occur. Both staying and moving right from 1 are possible.';
  else if(s.mode==='missing') reason='The other readings leave both brightness values open at 4. The possible paths include the outcomes of both readings.';
  else if(s.mode==='bright'&&s.old)reason='The new 4 can also be supplied from the old 3. Left is still needed at 6. Either right or rest can accompany it.';
+ else if(s.mode==='bright'&&s.new)reason='Left and rest are the only movements. Only 1 can supply the new 0. Another light at 1 may stay, or the old 2 can supply 1 as well as 2.';
  else if(s.mode==='bright')reason='The light at 6 must go left. The later 4 requires rest at 4. A rightward movement would be a third movement.';
  else if(s.old&&s.new)reason='The old 3 must supply 2. The old 1 can therefore send only to 0, only to 2, or to both if it holds several lights. An entry can also supply 0.';
  else reason='The old 6 must go left. The old 4 must go right. Both reach 5. These two movements leave no room for rest.';
  by('reason').textContent=reason;
  const values=s.swap?{1:3,2:1,3:4}:{1:1,2:3,3:4};
- by('values').textContent='Earlier values '+[1,2,...(s.old?[3]:[])].map(i=>values[i]+' at '+i).join(', ')+'.';
+ by('values').textContent='Earlier values '+[1,2,3].map(i=>values[i]+' at '+i).join(', ')+'.';
  by('compare').textContent=m.inc.map(i=>'From '+i+', '+values[i]+' → 2 is '+(values[i]<2?'an increase.':'a decrease.')).join(' ');
  return m;
 }

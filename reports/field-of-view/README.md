@@ -43,7 +43,7 @@ Only **after** the direction calculation, give earlier 1 the value 1, earlier 2 
 
 Exchange the two stored movement results, leaving the local lists fixed. Both effects reverse. Change just one connection carrying that result and just its operation changes. Restore the original and the effects return. Swap the two earlier values and the increases and decreases reverse. Equal values yield no change in value despite the different routes.
 
-We also built a second device. It retains both pictures and calculates the two operations afresh when the values arrive. It can display the same movement result. Changing that display does nothing to either operation. Ordinary answers alone cannot tell us which construction we have. The exchange tests the specified wiring. It can make the control disagree with its own film.
+We also built a second device. It retains both pictures and calculates the two operations afresh when the values arrive. It can display the same movement result. Changing that display does nothing to either operation. Ordinary answers alone cannot tell us which construction we have. The exchange tests the specified wiring. It can make the control disagree with its own film. In the revised check both exchanged copies are formed before introducing any values. The value at 3 is present on every one of the four controls below, even when the earlier 3 is dark.
 
 ## 3. Did we count one operation twice?
 
@@ -56,7 +56,7 @@ For A and B a yes-or-no switch for the path from 1 to 2 could imitate both effec
 | Later 0 | 0, 2 | 1 | Yes |
 | Both | 0, 2 | 1, 3 | No |
 
-When earlier 3 is lit it must supply 2. When later 0 is lit it can be reached from 1 or supplied by an entry from outside. Only together do these changes let 1 cease supplying 2. A possibility has become optional even though it is still open. The two local lists now do different work. The tested circuit actually reads the shared result in each branch. These four cases still leave many possible implementations.
+When earlier 3 is lit it must supply 2. When later 0 is lit it can be reached from 1 or supplied by an entry from outside. Only together do these changes let 1 cease supplying 2. A possibility has become optional even though it is still open. The two local lists now do different work. The tested circuit actually reads the shared result in each branch. Both operations only use the collection of **individually** available movements. Neither consults which movements can occur together or which paths are compulsory. For these four cases and the starting pair, a single switch between two sets of movements combined with the local lists would still suffice. The four controls do not refute that rival.
 
 We checked a simpler rival as well. Two equally wide films both show the later 4 bright. In one, an earlier 5 can now supply 4 and a farther 9 must move right to 10. The old 6 still has to go left. The mark at 1 goes right despite 4 being bright. Reading just 4 cannot explain all of these answers.
 
@@ -75,7 +75,7 @@ Bottom        · · · · · · ● · · ·
 
 Follow the eight earlier interior positions. The first can only go left, the next three up to the same target, the next three down to another, and the last right. These are eight different movements. None is rest. Even where a light remains visible, the original light must have left. On a 4×6 camera there are also eight interior positions. Yet **no possible pair of pictures** there can exclude even one movement that passes the endpoint check under this allowance. Trying to force all eight other movements necessarily repeats one. The geometric argument gives the complete answer for all rectangular sizes and every allowance under the law.
 
-**Combinations.** With three movements allowed take two columns of three squares. Start fully lit. Keep only the right column bright. Every individual movement consistent with its endpoints works. So does every eligible pair from different earlier sites. Ask whether the right-hand lights at the top, middle and bottom could all go to the middle of their column. That would use down, rest and up. The old middle left has nowhere to go with those three. Accepting a group whenever every pair works therefore fails. This leaves open what another calculation might reconstruct from the whole collection of pair records.
+**Combinations.** With three movements allowed take two columns of three squares. Start fully lit. Keep only the right column bright. Every individual movement consistent with its endpoints works. So does every eligible pair from different earlier sites. Ask whether the right-hand lights at the top, middle and bottom could all go to the middle of their column. That would use down, rest and up. The old middle left has nowhere to go with those three. Accepting a group whenever every pair works therefore fails. The example alone does not settle what another calculation could reconstruct from the entire collection of pair records. A subsequent review found a stronger counterexample on one row of six. When the only earlier sources recorded are visible ones, an extra light supplied from outside can be invisible to the entire list of singles and pairs. The [next question](../../agenda/field-of-view/catalogue-question.md) gives the two films.
 
 ## 5. How much of video understanding is that?
 

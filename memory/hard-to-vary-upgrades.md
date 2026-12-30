@@ -559,3 +559,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Field of view · 637cb80 | Missed | One row of six, k=3, both pictures light 0,1,2. Add only later 4. Same all visible-source singles and pairs. 0→1, 1→0, 2→2 fails only after addition. |
 | Field of view · 637cb80 | Missed | Bright 4 and added later 0 at k=2. 1→0 required, 1→1 optional. The fixed starting explanation still says stay. |
 | Field of view · 637cb80 | Missed | The original call consumed the payload before the exchanged copy was prepared. The intervention preceded its own use only. |
+
+| Visible-source lists · e8477a2 | Caught | Two rows of six. Move the extra later light between the two rows at column 4. Same brightness count and compulsory paths. Up to six requests split. |
+| Visible-source lists · e8477a2 | Missed | Full 6×3 horizontal band at top of 6×6. Add later (5,4). Six distinct earlier sources with six distinct in-field destinations can force a split. |

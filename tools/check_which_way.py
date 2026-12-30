@@ -32,6 +32,10 @@ with sync_playwright() as driver:
         p.click('[data-mode=bright]')
         assert p.inner_text('#inc') == "Can receive from 2"
         assert "a decrease" in p.inner_text('#compare')
+        p.click('#new')
+        assert p.inner_text('#outneed') == 'Required at 0.'
+        assert 'Only 1 can supply' in p.inner_text('#reason')
+        p.click('#new')
         p.click('#swap')
         assert "an increase" in p.inner_text('#compare')
         p.click('#reset')
@@ -52,7 +56,7 @@ with sync_playwright() as driver:
           const m=render();
           return [m.edges,by('compare').textContent,
             [...document.querySelectorAll('#diagram svg path[marker-end]')].map(
-                e=>e.getAttribute('marker-end')==='url(#yes)'),
+                e=>[e.getAttribute('marker-end'),e.getAttribute('d')]),
             document.documentElement.scrollWidth<=innerWidth &&
             [...document.querySelectorAll('main,figure,.answer,button,summary')].every(
                e=>e.scrollWidth<=e.clientWidth+2)];
@@ -61,13 +65,23 @@ with sync_playwright() as driver:
         for i, (edges, comparisons, drawn, fits) in enumerate(states):
             target = truth[i//2]
             assert edges == target["edges"], (target, edges)
-            assert [e[2] for e in edges] == drawn
+            assert len(edges) == len(drawn)
+            for (a, b, forced), (marker, track) in zip(edges, drawn):
+                assert marker == ('url(#yes)' if forced else 'url(#may)')
+                start, sy, end, ey = track.split()
+                # Each arrow begins at an earlier box and ends on the
+                # later side. Verify the column at each end independently.
+                assert int(sy) == 112 and int(ey) == 219
+                assert abs(int(start.removeprefix('M'))-(38+74*a)) <= 20
+                assert abs(int(end.removeprefix('L'))-(38+74*b)) <= 20
             assert fits, (width, target)
             values = (0, 3, 1, 4) if i%2 else (0, 1, 3, 4)
+            messages = []
             for a, b, required in edges:
                 if b == 2:
                     term = 'an increase' if values[a] < 2 else 'a decrease'
-                    assert f'From {a}, {values[a]} → 2 is {term}.' in comparisons
+                    messages.append(f'From {a}, {values[a]} → 2 is {term}.')
+            assert ' '.join(messages) == comparisons
         print(width, "pixels. All 64 states matched.")
         p.close()
     browser.close()

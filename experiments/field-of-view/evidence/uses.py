@@ -104,6 +104,9 @@ def exchange():
     for on, device in enumerate(circuits):
         new = row(1, 2, 5) | (row(4) if on else set())
         rivals.append(Recalculate((3, 8, row(1, 2, 4, 6), new, 2), device.control))
+    # Form the altered immutable copies before introducing any payloads.
+    swaps = [replace(circuits[i], control=circuits[1-i].control) for i in range(2)]
+    displays = [replace(rivals[i], display=circuits[1-i].control) for i in range(2)]
     examples = {}
     tests = 0
     for a, b, fresh in product(range(4), repeat=3):
@@ -114,7 +117,7 @@ def exchange():
             expected = source.act(vals, fresh)
             contrast = other.act(vals, fresh)
             assert rivals[index].act(vals, fresh) == expected
-            visit = replace(source, control=other.control)
+            visit = swaps[index]
             altered = visit.act(vals, fresh)
             assert altered == contrast
             out_only = source.act(vals, fresh, cable_out=other.control)
@@ -123,7 +126,7 @@ def exchange():
             assert in_only == (expected[0], contrast[1])
             restored = replace(visit, control=control)
             assert restored.act(vals, fresh) == expected
-            display = replace(rivals[index], display=other.control)
+            display = displays[index]
             assert display.act(vals, fresh) == expected
             v = (a, b)[index]
             result = ({(TWO, ONE)[index]: a},
@@ -167,8 +170,8 @@ def controls():
     for old3, new0 in product((False, True), repeat=2):
         state = shifted(old3=old3, new0=new0).read(False)
         channels = connect(state)
-        vals = signals if old3 else {ONE: 1, TWO: 3}
-        output = channels.act(vals, 2)
+        # Keep the value at 3 present even when that earlier site is dark.
+        output = channels.act(signals, 2)
         out, comp = output
         assert out == ({(1, 0): 1, TWO: 1} if new0 else {TWO: 1})
         assert comp == ({ONE: 1, THREE: -1} if old3 else {ONE: 1})

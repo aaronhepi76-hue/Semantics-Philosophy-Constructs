@@ -26,7 +26,7 @@
 
 [Prior signal study](reading-a-use/comparisons.md) · [What a substitution misses](reading-a-use/shorter.md) · [A real omission](reading-a-use/actual.md) · [Without a separate relay](reading-a-use/small-actual.md) · [Results](../reports/reading-a-use/README.md)
 
-[Placing the waits](return-after-time/question.md) · [Strict comparison under examination](return-after-time/strict.md)
+[Placing the waits](return-after-time/question.md) · [Strict comparison under examination](return-after-time/strict.md) · [Minimum before comparing the waits](return-after-time/minimum.md)
 
 ## From an earlier response to its later uses
 
