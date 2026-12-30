@@ -189,3 +189,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Could any other rule recover the paired reports?](../verifier/Two-lists.md) at 39b991b. A bad assignment of marks challenges that assignment. Canonicalise the two sets and relation separately. Supplying a count includes the information in the flag. One 1.1a comparison.
 
 [Two kinds of separation](../verifier/Pairings.md) at 999ddd2. The local rule keeps an association in 58 cases in which the two sets alone already determine the answer. A three-display example rules out a shortest-duration reading. The four-display bound and reconstruction stand. One 1.1a comparison.
+
+[Can Ada use the same possibility twice?](../reports/one-possibility.md) · first version d2c850c7 on evidence cba41a3. One earlier arrangement can admit two different assignments at 4. The mark candidates embody their grouping and convention before any signal. The proposed response is required in both directions. One 1.1a comparison.

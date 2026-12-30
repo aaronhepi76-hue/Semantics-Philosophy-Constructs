@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [verifier-explained](checkpoints/verifier-explained.json)
+Latest recorded in this copy · [same-assignment](checkpoints/same-assignment.json)
 
 ## which-transmission
 
@@ -10,9 +10,11 @@ Latest recorded in this copy · [verifier-explained](checkpoints/verifier-explai
 
 The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
 
-**Last checked** — The four saved movements, two local comparisons and the unpaired records distinguish access, use and a change of recipient. The general synthesis and working reader are complete.
+**Last decision** — A candidate rule compares uses of one assignment. The next question about transmissions remains a proposal.
 
-**Next** — Before proposing an experiment, compare the permitted order, delay and loss of overlapping departures and receipts with existing delivery records.
+**Last checked** — See reports/one-possibility.md. The same possible predecessor supplied both comparisons in records 87 and 2719. A different receiver used fixed candidate groupings and conventions. One selected place suffices for recovery under additional conditions. Neither example establishes a necessary machine primitive.
+
+**Next** — Compare order, delay and loss in existing records of overlapping departures and receipts. Check what could require two operations to use the same connection before supplying a common reference.
 
 **What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
 
@@ -193,6 +195,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [attributions-reviewed](checkpoints/attributions-reviewed.json) → [reading-check](README.md#reading-check). The scope of the earlier per-place comparison is clearer. It still works. The new contrast separates different properties. The circularity check now points to the instrument. The need for an unresolved use before a clock or overlapping transmission study remains.
 - [from-verifier](checkpoints/from-verifier.json) → [which-transmission](README.md#which-transmission). The offline verifier tests named records and the consequences of proposed summaries. The four-display comparison, installation check, reversible controls and independent walks are complete. Use verifier/README.md for the commands.
 - [verifier-explained](checkpoints/verifier-explained.json) → [which-transmission](README.md#which-transmission). Reported receipt at the register, the stopping qualification, the two kinds of separate list, what four marks mean and the limits of attribution to an informed hypothetical recorder.
+- [same-assignment](checkpoints/same-assignment.json) → [which-transmission](README.md#which-transmission). A candidate rule compares uses of one assignment. The next question about transmissions remains a proposal.
 
 ## survey
 

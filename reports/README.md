@@ -4,6 +4,8 @@
 
 [**What can Ada perceive?**](what-can-ada-perceive/README.md) · 29 December · [Single reading copy](what-can-ada-perceive/Read.html) · [Plain text](what-can-ada-perceive/Read.txt) · [Try it](../machine/README.md). Start here for the current account, its assumptions and the limits of its application to an explainer.
 
+[**Can Ada use the same possibility twice?**](one-possibility.md) How a restriction can affect two observations even while the thing they concern remains unsettled. A candidate rule for a general basis.
+
 [**What has to stay together?**](../verifier/Pairings.md) · [Offline reader](../verifier/Read.html) · [Plain text](../verifier/Read.txt) · [Why two displays suffice](../verifier/Why-two-displays.md). A comparison of two ways to separate the same reports and a local way to keep the missing distinction.
 
 [**What did the motor receive?**](../verifier/Findings.md) · [Use the verifier](../verifier/README.md). Which earlier claims survive a check of the recipient, the moment and the relationships that must be preserved?

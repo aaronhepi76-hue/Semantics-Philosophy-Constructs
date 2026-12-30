@@ -281,3 +281,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two lists · 999ddd2 | Caught | 66 inputs with an opening exchange and disjoint final pair. One visit list in every case. |
 | Two lists · 999ddd2 | Missed | 53, 1177 and 1610. Both sets vary, one joint answer. 58 such inputs in 27 groups. |
 | Two lists · 999ddd2 | Missed | 02, 01, 01 and 15, 01, 01. Opposite pairings in three displays. |
+
+## 1.1a · One possibility twice
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| One possibility · d2c850c7 | Caught | Fixed agreement signal 0. A = first B, second B = C, first B differs from second B. Returns 00, A differs from C. |
+| One possibility · d2c850c7 | Missed | Two property sets plus displays 1 and 2. All 6,441 final reports recovered without the selected local pairs. |

@@ -1,0 +1,19 @@
+{
+  "id": "same-assignment",
+  "parents": [
+    "verifier-explained"
+  ],
+  "action": "save",
+  "note": "A candidate rule compares uses of one assignment. The next question about transmissions remains a proposal.",
+  "focus": "which-transmission",
+  "returns": [],
+  "updates": {
+    "which-transmission": {
+      "last": "See reports/one-possibility.md. The same possible predecessor supplied both comparisons in records 87 and 2719. A different receiver used fixed candidate groupings and conventions. One selected place suffices for recovery under additional conditions. Neither example establishes a necessary machine primitive.",
+      "next": "Compare order, delay and loss in existing records of overlapping departures and receipts. Check what could require two operations to use the same connection before supplying a common reference.",
+      "reason": "A candidate rule compares uses of one assignment. The next question about transmissions remains a proposal.",
+      "hold": []
+    }
+  },
+  "told": []
+}
