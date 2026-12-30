@@ -2,19 +2,19 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [next-address](checkpoints/next-address.json)
+Latest recorded in this copy · [take-address](checkpoints/take-address.json)
 
 ## which-transmission
 
-**Which departures and arrivals could concern the same transmission?** · proposed
+**Which departures and arrivals could concern the same transmission?** · active
 
 The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
 
 **Last decision** — A later contact can expose a prior relation without identifying the actual sender. The origin of its address is still a separate proposed inquiry.
 
-**Last checked** — The candidate basis is in reports/candidate-basis/README.md. Two records can require different uses before any sender is known. The law of equal signals and the address at which a later value arrives are still provided. An order restriction can itself disclose a remote fact.
+**Last checked** — The first question and its revision are in agenda/without-an-address.md. Delay can limit the range of a receipt. Reuse, missing transmissions, hidden values and later uses have to be stated separately.
 
-**Next** — Begin with the late-reading witness rows 2 and 15, the unpaired pulse transfers, and the four movement records. For two unresolved departures and receipts, separate source, delivery address and actual use. Compare what order, delay and loss could rule out before naming a pair or writing a new trial.
+**Next** — Derive what timing alone permits. Restore the earlier covered values. Challenge the explanations and tests before implementing any receiver.
 
 **What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
 
@@ -203,6 +203,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [reported-basis](checkpoints/reported-basis.json) → [constructive-basis](README.md#constructive-basis). Reported the fixed destination correction, actual use versus recalculation, why the 230, 280 and 308 distinctions differ and the remaining grant of a later address.
 - [built-basis](checkpoints/built-basis.json) → [which-transmission](README.md#which-transmission). The candidate basis, exact memory and path conditions, role distinctions, archive application and two working alternatives are recorded in reports/candidate-basis/README.md. The new receiver uses the particular connections it forms, under a given grouping rule and address. All 46 previous studies and contact-basis replayed.
 - [next-address](checkpoints/next-address.json) → [which-transmission](README.md#which-transmission). A later contact can expose a prior relation without identifying the actual sender. The origin of its address is still a separate proposed inquiry.
+- [take-address](checkpoints/take-address.json) → [which-transmission](README.md#which-transmission). The question review distinguished earlier occurrence, physical source, possible attribution and a use. The prior unrestricted case has an answer. Continue with the contribution of accessible restrictions.
 
 ## survey
 
