@@ -11,7 +11,7 @@ In each simultaneous step compute the following for every site, using only old p
 \[
 \bar q_i=\frac{\sum_{j\ne i}q_{ij}}{n-1},\qquad
 D_i=\sum_{j\ne i}p_j(\bar q_i-q_{ij}),\qquad
-y_i={\bf1}\left[x_i+\frac{D_i}{1+\sum_{j\ne i}q_{ij}}>0\right].
+y_i=\mathbf{1}\left[x_i+\frac{D_i}{1+\sum_{j\ne i}q_{ij}}>0\right].
 \]
 
 The positive and negative totals in the numerator each have magnitude bounded by the row sum. Strong always pulses and low never does. At intermediate intensity only positive net input passes. The mean subtraction and the strict threshold are supplied. They implement a comparison of previous activity against current sensitivity. No label for one particular comparison is supplied.

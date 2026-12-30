@@ -1,0 +1,289 @@
+{
+  "through_nine_moves": [
+    {
+      "moves": 1,
+      "paths": 4,
+      "closed": 0,
+      "exchanges": 0
+    },
+    {
+      "moves": 2,
+      "paths": 16,
+      "closed": 4,
+      "exchanges": 0
+    },
+    {
+      "moves": 3,
+      "paths": 64,
+      "closed": 8,
+      "exchanges": 4
+    },
+    {
+      "moves": 4,
+      "paths": 256,
+      "closed": 48,
+      "exchanges": 16
+    },
+    {
+      "moves": 5,
+      "paths": 1024,
+      "closed": 160,
+      "exchanges": 80
+    },
+    {
+      "moves": 6,
+      "paths": 4096,
+      "closed": 704,
+      "exchanges": 320
+    },
+    {
+      "moves": 7,
+      "paths": 16384,
+      "closed": 2688,
+      "exchanges": 1344
+    },
+    {
+      "moves": 8,
+      "paths": 65536,
+      "closed": 11008,
+      "exchanges": 5376
+    },
+    {
+      "moves": 9,
+      "paths": 262144,
+      "closed": 43520,
+      "exchanges": 21760
+    }
+  ],
+  "first": {
+    "traces": [
+      {
+        "path": [
+          "12",
+          "13",
+          "23",
+          "12",
+          "14",
+          "12"
+        ],
+        "from_1": "112242",
+        "cyclic_counts": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "sites_ever_in_three_noncyclic": 1
+      },
+      {
+        "path": [
+          "12",
+          "13",
+          "14",
+          "12",
+          "23",
+          "12"
+        ],
+        "from_1": "111131",
+        "cyclic_counts": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "sites_ever_in_three_noncyclic": 2
+      }
+    ],
+    "consecutive_11": null,
+    "same_single_site_transition_tables": false
+  },
+  "appended": {
+    "traces": [
+      {
+        "path": [
+          "12",
+          "13",
+          "23",
+          "12",
+          "14",
+          "12",
+          "23",
+          "12"
+        ],
+        "from_1": "11224222",
+        "cyclic_counts": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "sites_ever_in_three_noncyclic": 2
+      },
+      {
+        "path": [
+          "12",
+          "13",
+          "14",
+          "12",
+          "23",
+          "12",
+          "23",
+          "12"
+        ],
+        "from_1": "11113131",
+        "cyclic_counts": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "sites_ever_in_three_noncyclic": 2
+      }
+    ],
+    "consecutive_11": null,
+    "same_single_site_transition_tables": false
+  },
+  "repeated": {
+    "traces": [
+      {
+        "path": [
+          "12",
+          "13",
+          "23",
+          "12",
+          "14",
+          "12",
+          "13",
+          "14",
+          "34",
+          "13",
+          "12",
+          "13",
+          "14",
+          "12",
+          "24",
+          "14",
+          "13",
+          "14",
+          "12"
+        ],
+        "from_1": "1122423441111144342",
+        "cyclic_counts": [
+          9,
+          0,
+          0,
+          0
+        ],
+        "sites_ever_in_three_noncyclic": 1
+      },
+      {
+        "path": [
+          "12",
+          "13",
+          "14",
+          "12",
+          "23",
+          "12",
+          "13",
+          "14",
+          "12",
+          "13",
+          "34",
+          "13",
+          "14",
+          "12",
+          "13",
+          "14",
+          "24",
+          "14",
+          "12"
+        ],
+        "from_1": "1111311111411111211",
+        "cyclic_counts": [
+          9,
+          1,
+          1,
+          1
+        ],
+        "sites_ever_in_three_noncyclic": 4
+      }
+    ],
+    "consecutive_11": null,
+    "same_single_site_transition_tables": true
+  },
+  "stronger": {
+    "traces": [
+      {
+        "path": [
+          "12",
+          "24",
+          "14",
+          "34",
+          "13",
+          "23",
+          "12",
+          "13",
+          "14",
+          "12"
+        ],
+        "from_1": "1444122342",
+        "cyclic_counts": [
+          2,
+          0,
+          1,
+          1
+        ],
+        "sites_ever_in_three_noncyclic": 3
+      },
+      {
+        "path": [
+          "12",
+          "24",
+          "12",
+          "14",
+          "34",
+          "14",
+          "13",
+          "23",
+          "13",
+          "12"
+        ],
+        "from_1": "1411311211",
+        "cyclic_counts": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "sites_ever_in_three_noncyclic": 3
+      }
+    ],
+    "consecutive_11": [
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        2,
+        2
+      ]
+    ],
+    "same_single_site_transition_tables": true
+  }
+}

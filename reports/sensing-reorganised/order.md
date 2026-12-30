@@ -74,3 +74,9 @@ The rule with a three-frame count alone breaks if two things move at once, if th
 ## Check planned before adding the calculation to this package
 
 The examples and the parity argument came from examination of the proposed next test, including an earlier finite enumeration. This is a check of a known mathematical result, with no independent discovery claim. Enumerate every path on four positions starting at 12 through nine moves. Compare direct following with the rank and open calculations on every prefix, and with cyclic local counts at every nonempty return to 12. Check the complete earlier-to-later binary tables in P and Q, their different assignments and the original short and repeated examples. A single legal counterexample refutes the relevant formulation. No new sensing rule or moving receiver is tested here.
+
+## Outcome of the mathematical check
+
+[Independent arithmetic](../../experiments/sensing-reorganised/evidence/order.py) · [Counts and paths](../../experiments/sensing-reorganised/evidence/order.json)
+
+The computations agree on all 349,524 nonempty paths of lengths one through nine beginning at 12 on four positions. Of the 58,140 returning to 12, 28,900 exchange the occupants. This is a finite check of the scope of the argument. The proof covers arbitrary path length under its conditions. The examples P and Q agree on all 16 binary transition tables. In particular, the fact that each table separately loses the assignment is compatible with a joint comparison of consecutive frames retaining it.

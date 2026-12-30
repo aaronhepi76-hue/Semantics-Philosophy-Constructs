@@ -18,6 +18,7 @@ Or use the programs below from this directory. Each prints the corresponding sav
 python3 -ISB evidence/run.py
 python3 -ISB evidence/reference.py
 python3 -ISB evidence/limits.py
+python3 -ISB evidence/order.py
 ```
 
 The GPU comparison is [separate](../../reports/sensing-reorganised/gpu.md) and has no role in this replay.
@@ -38,6 +39,8 @@ The GPU comparison is [separate](../../reports/sensing-reorganised/gpu.md) and h
 - [world.py](evidence/world.py) constructs the outside histories, checks single and joint frequencies on each partition and checks the individual increments for the first partition at each sign. It sends only the three possible local intensities at each step. [trials.py](evidence/trials.py) checks predictions, disjoint masks, exchanges and residual effects. [returning.py](evidence/returning.py) follows unselected contacts, interruptions, equal totals and transfers of four connections. [run.py](evidence/run.py) combines them.
 - [reference.py](evidence/reference.py) independently implements the stated rule using exact fractions, including the full division in the threshold test. It uses the contiguous divisions, the first two singleton cues for the 32-step comparisons, a selected pair contrast and one active-row rival. A three-triple implementation check also uses 4,096 exposures per sign. It shares the mathematical proposal, with no imports from the other calculation.
 - [limits.py](evidence/limits.py) tests altered histories and whether a freshly formed change is necessary for a particular response. It reuses the original receiver. No second independent implementation of these additional checks is claimed.
+
+- [order.py](evidence/order.py) checks the [moving calculation](../../reports/sensing-reorganised/order.md) supplied after review. It compares direct following and two mathematical ways to recover the assignment. The [record](evidence/order.json) counts paths, not trained or moving machines.
 
 ## Reading the records
 

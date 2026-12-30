@@ -4,7 +4,7 @@
 
 ## Start with the current account
 
-[**What changed when the same sites fired together?**](reports/sensing-reorganised/README.md) · [Neuroscience](reports/sensing-reorganised/literature.md) · [Field checks](experiments/sensing-reorganised/README.md) · [Next question](reports/sensing-reorganised/next.md)
+[**What changed when the same sites fired together?**](reports/sensing-reorganised/README.md) · [Offline reader](reports/sensing-reorganised/Read.html) · [Plain text](reports/sensing-reorganised/Read.txt) · [Neuroscience](reports/sensing-reorganised/literature.md) · [Field checks](experiments/sensing-reorganised/README.md) · [Next question](reports/sensing-reorganised/next.md)
 
 [**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)
 

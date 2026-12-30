@@ -1,0 +1,1136 @@
+What changed when the same sites fired together?
+
+30 December 2026 · The question · Evidence and replay · Neuroscience and computational neuroscience · Separate GPU study
+
+Can observation and perception arise as sensing reorganises itself? We can now give a particular example of a change in sensing that organises which contacts affect one another. The organisation can also change the way a new event is registered, and that registration can change the next one. One set of sites does all three jobs. How far this takes us depends on what we mean by observing something.
+
+There is an important correction. I first described one site as participating once less often. All three had fired equally often. One had fired alone once. That matters because in this field firing alone leaves all connections unchanged. We needed to separate how often a site fired, how much it changed and where it changed.
+
+1. Start with three sites
+
+A site is a part of the toy machine that can receive a signal and give a pulse. When several sites pulse together, each makes one unit of change, shared equally among its connections to the others that pulsed. A connection changed more in this way has less influence in encouraging another response. Each site compares its connections with their own average. The whole rule is given below.
+
+There are six sites. Earlier exposure has made the first three particularly responsive to one another. We will come back to how. The other three stay quiet in this example. Give site 1 a strong signal. From then on give all six sites exactly the same unchanging, intermediate signal. It cannot make a site pulse on its own.
+
+  ----------------------------------------------------------------------------------------------------------------------------
+  Step              Which sites pulse      Times each has pulsed since the start of this example   Extra change at each site
+  ----------------- ---------------------- ------------------------------------------------------- ---------------------------
+  0                 1 alone                1, 0, 0                                                 0, 0, 0
+
+  1                 2 and 3                1, 1, 1                                                 0, 1, 1
+
+  2                 1, 2 and 3             2, 2, 2                                                 1, 2, 2
+
+  3 through 11      1, 2 and 3 each time   By step 11, 11, 11, 11                                  By step 11, 10, 11, 11
+
+  12                1 alone                12, 11, 11                                              10, 11, 11
+
+  13                2 and 3                12, 12, 12                                              10, 12, 12
+  ----------------------------------------------------------------------------------------------------------------------------
+
+Repeat, starting at 2. For ten steps, from 2 through 11, every pulse in the whole machine agrees between the two histories. Then 2 returns alone in the second history where 1 returned in the first. No one has asked the field to remember the first site. No recogniser reads a list of previous pulses.
+
+What made this possible? During the interval of agreement, each site gets a signal from all the other members of its group. For that particular input, the total change at each site suffices to determine which of them goes quiet first. Sites 2 and 3 began with one additional unit. They stop responding together one step before site 1 would. That leaves 1 alone. Its pulse can therefore have a different effect on them again.
+
+Exchanging the changed connections between the two runs at step 2 exchanges which site returns alone. Restoring them restores the result. Freezing the earlier connections before step 0 leaves the three pulsing together. Removing just the change made at step 1 and allowing the ordinary rule to continue leaves all three alike once they fire together. They then stop together.
+
+What we cannot conclude from that return. A separate running total at each site could explain who returned first during this particular interval. Exchanging the connections exchanges those totals too. So far we have no need for the machine to distinguish which other site contributed to the extra unit.
+
+Complete trajectories and interventions · Why steps 11 and 12 differ
+
+2. What if the totals are also identical?
+
+Take four members of an eight-site field. The other four receive the same background contact and remain quiet during this example. Begin both histories with exactly the same earlier preparation.
+
+  --------------------------------------------------------------------------------------------------------------------------------------
+  What happens                                                                 First history                Second history
+  ---------------------------------------------------------------------------- ---------------------------- ----------------------------
+  We make a pair fire                                                          1 and 2                      1 and 3
+
+  We give everyone the same intermediate input                                 The field produces 3 and 4   The field produces 2 and 4
+
+  We make every input low                                                      No pulses                    No pulses
+
+  Extra change at sites 1, 2, 3, 4                                             1, 1, 1, 1                   1, 1, 1, 1
+
+  We give 1 alone a strong signal, then everyone the same intermediate input   3 and 4 respond              2 and 4 respond
+  --------------------------------------------------------------------------------------------------------------------------------------
+
+The two entire fields agree on every site's total and every current pulse before that last test. The sole difference in their changing state is which connections carry those amounts. Move just those four connection values across. The later responses exchange. Put them back. The old responses return. We checked all 35 divisions of the eight sites, both groups in each, all six possible first pairs in a group and all four possible later single contacts there.
+
+The first pair was supplied. The field produced the second. That distinction matters. It also matters that a different machine could keep a record of when each site fired and give the same answers. This test identifies what this machine used. It excludes an explanation based on current pulses and individual totals alone for both histories.
+
+3. Did the second pair actually contribute?
+
+Here my first example concealed something. Start with 1 and 2. The field produces 3 and 4. Leave those pulses intact and prevent just the change they would make together. Clear the pulses. Keep everything else the same.
+
+  ---------------------------------------------------------------------------------------------
+  Later single signal   Ordinary change   Remove the change made by 3 and 4   Restore it
+  --------------------- ----------------- ----------------------------------- -----------------
+  At 1                  3 and 4           3 and 4                             3 and 4
+
+  At 3                  1 and 2           1, 2 and 4                          1 and 2
+  ---------------------------------------------------------------------------------------------
+
+The first line alone could have fooled us. The connection between 3 and 4 did change, but that change was dispensable for the visible answer to 1. Its effect becomes evident when 3 fires. In the intact history, the earlier joint activity of 3 and 4 now keeps 4 quiet. It makes a difference through an absence of firing.
+
+In the first comparison we held individual amounts fixed to establish that their distribution mattered. In the second we removed a particular change to find out when it mattered. Removing it also alters two totals. The two comparisons answer different questions.
+
+A failed prediction. I extended that last pattern too far. In four sites, beginning from blank, give 1, 2, 3 a strong signal together, then 1 and 4. With everyone at intermediate intensity the field produces 2 and 3. I expected removal of their change to make 3 join a later response to 2. It didn't. The initial triple had already reduced the influence of 2 on 3 enough to keep 3 quiet. A later signal at 1 does reveal the change. Both 2 and 3 respond with it and neither responds without it. The first failure is preserved in the record.
+
+Every removal, including the four-site controls · A general calculation for the two halves
+
+4. Where did the first organisation come from?
+
+At the beginning all sites work alike and all connections have zero load. Consider six as before. Outside the field, two sources each reach three sites. A source can light any subset of its three. In one preparation it produces each particular odd-sized subset three times as often as each even-sized one. The two sources vary independently in the prescribed list. All 64 patterns occur. The field receives only the local strong or low contacts. The rule has no names for the sources, no number of groups and no list of their members.
+
+In 256 steps every site fires 128 times. Every pair fires together 64 times, whether the two belong to the same source or to different sources. All ten divisions of six positions into two triples agree on these counts.
+
+A coincidence nevertheless changes a connection more when the two are alone than when several other sites join them. That is the point at which a relation involving more sites reaches the pair. The amount left at the connection now depends on the company in which the pair fired. After this history, a fresh signal at 1 can recruit 2 and 3. Another history with identical individual and pair counts makes that same signal recruit 4 and 5. Even the entire ordered inputs to sites 1 and 2 can be held fixed for this comparison.
+
+An obvious shortcut nearly escaped us. Simply counting how often each pair fired alone would do as well on the first use. In the eight-site study every exposure involved five or six sites and both groups always contributed. There were no isolated pairs at all. Every site fired 560 times and every pair together 350 times. The field still formed a selective response. The eight-site exposure uses a different, deliberately constructed joint law. We gave up independence between the two sources in this second control.
+
+The difference is in the sensory history. No rule can recover a distinction from identical complete inputs, identical starting states and identical updates. The relevant advance is narrower. We can now show how a particular relation comes to affect new sensory activity without supplying a separate component that reads out that relation. In both cases we supplied a powerful way to be sensitive to the joint statistics.
+
+Exact exposure laws · Removing the shortcut · Frequency tables and alternatives
+
+5. Did it form groups, or do its responses happen to fit groups?
+
+There is a way to prise these apart. Change some of the exposures, keeping every site and every pair equally frequent as before. Keep the same list of possible patterns and the same numbers of five- and six-site events.
+
+The smallest possible number of replacements that can change the immediate response to a lone pulse in the specified positive eight-site history is 28 of the 840 events. With one such change of 28 events we get the following.
+
+-   Site 1 can bring in both 2 and 5.
+-   Site 2 can bring in 1. It cannot bring in 5.
+-   Site 5 can bring in 1. It cannot bring in 2.
+
+If “belonging together” meant belonging to the same one of several separate groups, this would be impossible. Overlapping groupings, local relations and an underlying partition with exceptions are still possible descriptions. The field is under no obligation to make all its immediate responses agree with a single division. This is a counterexample to a strong reading of our own earlier result.
+
+The bound applies to one pulse in that specified comparison. With two pulses simultaneously at 2 and 7, just eight changed events could silence the response at 1. We should always ask which use a claimed stability concerns.
+
+Proof and precise changes · All nine cases
+
+6. What we put in
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Supplied by the constructor or examiner                                                                                                                                                                                                Formed and used during operation                                                                                                                                    Added in our interpretation
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------
+  Distinct sites, all possible pair connections, simultaneous steps and three input levels                                                                                                                                               Each site's changing pattern of connection loads and its previous pulse                                                                                             Calling some of the positions members of a common outside source
+
+  A high input always passes. A low one never does. An intermediate one needs positive net influence from the previous pulses.                                                                                                           Which intermediate contacts now pass and which of those pulses contribute to the next change                                                                        Identifying a selective response as a candidate registration of an occurrence
+
+  A site compares each active neighbour's connection load with the mean across all its connections. Lower than average contributes positively. When several pulse, each shares one unit of new load across the others pulsing with it.   Which other positions eventually encourage or suppress the effect of a new signal, including changes produced by the field's own activity                           Describing a pattern of effects as an organisation and measuring where it ceases to fit a proposed grouping
+
+  The outside statistics, fresh signals, blank intervals and interventions. Some earlier tests also chose which places would be eligible at each step.                                                                                   There is no designated reporting component, distinguished leader, external history, training target or instruction to identify anything. The same rule continues.   Judging a response right or wrong by facts about the outside sources known to us
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Every activation in a group of two or more adds one unit at each participant, divided among the others. This already requires a way of combining concurrent activity. The sites have access to information about how many others pulsed. We have not explained how to build that access from independent detectors. The formal account spells out when such a restriction really does make the task impossible.
+
+7. What would count as observation or perception?
+
+The earlier account proposed roles. It did not require three anatomically separate components. The new example suggests a closer relation between those roles.
+
+Sensing. A change is admitted within a range of sensitivity. It can change the conditions for the next admission. This is directly part of the apparatus.
+
+Observing. In the narrow reporting sense of Computational Semantics II, a later response can register whether a particular earlier contact occurred, under specified other settings. With only one possible fresh strong input at 1, a later response at 2 can distinguish its presence from its absence. The report can change while that input is fixed, and changing the later response cannot change the earlier contact. The exact scope and edit matter. A switch can meet that test. When several inputs are free, the pulse need no longer tell us which one occurred.
+
+Perceiving. One proposed role is organising which effects count together, which stay separate and which jointly cease to be effective. For a limited class of contacts the field does this automatically. Its acquired organisation selects the effects of a new input. The new effect itself can alter that organisation. There is no moment when the field stops sensing to ask what its input means. The counterexample in section 5 is a reason to stop short of saying it must already organise its experience into separate individuals.
+
+The stronger question. Does the field register “this property of that individual on this occasion”? We supplied times and positions. A continuing source can switch positions unseen, with identical contacts at the field. Everything the field does will be identical until some accessible difference arrives. Even the timing of two opposite assignments can disappear from the surviving connections. At present there is no example here of the field carrying a subject through a change of access and using it to resolve competing assignments of two independently varying properties.
+
+So the answer depends partly on the scope of “building them in”. We gave the field the ability to compare and alter sensitivity through joint activity. We could not honestly claim that all capacity to organise arose from passive, mutually isolated reception. What arose without our specifying it site by site was which particular contacts would come to matter to one another, and how the field's own later activity could change that relation again.
+
+8. The comparison with neurons
+
+There are several independent reasons to take the comparison seriously.
+
+1.  Markram and colleagues recorded cases where the same sending cell had different effects at different destinations. Ölveczky and colleagues found retinal adaptation sensitive to which inputs contributed. Both give reasons to vary a route separately from the amount of activity.
+2.  Yu and colleagues recorded cells sensitive to patterns whose generating laws matched the simple pair statistics. Ziemba and colleagues help separate sensitivity from a role in an animal's response. Detecting such a pattern while it is present and having it change what a later contact does are separate accomplishments.
+3.  O'Herron and von der Heydt found a previous figure could influence the response to an ambiguous edge after an interruption. In hearing, Elhilali and colleagues showed how earlier timing changed people's ability to detect a later timing difference. These are close comparisons of function.
+4.  A self-organising recurrent network develops selectivity with several pre-existing adjustment rules. A model of hidden memory shows how a synaptic change could leave a later stimulus effective. Other work challenges the inference from failure to decode a signal to silent storage.
+
+The strongest link is a common causal problem. When the present stimulation is held fixed and the response still depends on the past, some present difference must carry that dependence. To have distinct effects at different destinations it must also meet something that can distinguish those destinations. That necessity makes a functional resemblance unsurprising. It does not determine where a nervous system keeps the difference. Ongoing firing, changing transmission, feedback, adaptation within a cell and activity elsewhere are real alternatives. Neurons need not use our equal sharing, common clock, exact threshold or indefinitely accumulating load.
+
+The 61-source review includes evidence against a universal developmental story. Some selectivity is present before ordinary vision. No paper in this review demonstrates the entire construction in tissue. The numbers of studies, reviewers and matching examples do not decide which explanation is true.
+
+9. Where this leaves the research
+
+The GPU run concerns a different receiver. Its contribution was to make us examine how a pathway can change without a conspicuous change in the sender. It does not implement the field in these experiments.
+
+I would keep the distinction between sensing, observation and perception and give up any presumption that they must first be built as three consecutive devices. The results require no change to the core Semantics or to a general order of development. They constrain what we could count as a demonstrated transition between roles.
+
+I would do one further comparison. Can a relationship remain effective when the same outside source reaches a different site? An unchanged location, an automatic grouping and an enduring subject currently give too many of the same answers. The proposed comparison makes them disagree and identifies a case in which no receiver could succeed. There is no reason to spend another long GPU run on that question yet.
+
+A result obtained during review sharpens this proposal. Two things move one at a time and finish at the original two positions. Did they exchange? Every coincidence count between one position and another a moment later can be identical in an exchange and a return. Yet counting how often a position remains occupied for three successive moments, with the closing comparison included, suffices under these conditions. A device could therefore give the correct ending while leaving both earlier properties where they began. Proof, counterexample and implications for the next experiment.
+
+Which earlier contact can still affect a moving thing?
+
+30 December 2026 · Main result · The earlier order problem · Moving lights
+
+I would pursue a small test of relative order next. There is already a counterexample on paper. Running the current rule again to see whether it loses this difference would add little. The next machine should have to do something the present one demonstrably cannot.
+
+A distinction the present field loses
+
+There are four possible positions, 1 to 4. Two things occupy two of them. At each step exactly one thing stays in place. The other moves to a previously empty position. The outside process continues both individuals and rules out replacement. Those are strong assumptions. The field sees only which sites are occupied, with strong input there and low input elsewhere. No position tells it who moved.
+
+Write 13 for positions 1 and 3 occupied. Compare these histories.
+
+  ----------------------------------------------------------------------------------------------------------------------------------
+  Step                                                             0          1          2          3          4          5
+  ---------------------------------------------------------------- ---------- ---------- ---------- ---------- ---------- ----------
+  X                                                                12         13         23         12         14         12
+
+  Y                                                                12         13         14         12         23         12
+
+  Where the thing originally at 1 is in X, known to the examiner   1          1          2          2          4          2
+
+  Where the thing originally at 1 is in Y, known to the examiner   1          1          1          1          3          1
+  ----------------------------------------------------------------------------------------------------------------------------------
+
+The two histories start and end with the same positions occupied. Each visits 12 three times and 13, 14, 23 once each. Each contains five changes. In X the things exchange places. In Y they return to their original places.
+
+Why this is a decisive negative case. Start the field in the very same state in both histories. This includes any prior differences it might have recorded between the two things. Strong and low contacts fix the pulses. Each pair adds one to its connection, independent of the previous loads. Addition in a different order gives the same final load on every connection. The final pulses are also identical. A common continuation can never distinguish X from Y inside this field. In particular, this remains true if we put independently variable marks on the two original occupants before the six frames, allow any common initial processing of those marks, and then allow any identical contacts at the end. No extra memory outside the field can be consulted in this proof.
+
+The outside observer could follow the successive moves. The machine had distinguishing inputs while they occurred. The loss is therefore caused by the way this machine retains their effects. It is different from a completely hidden exchange that never reaches a sense. Adding more copies of the same complete erased state would leave the loss intact.
+
+The first rival worth ruling out
+
+In X position 2 changes occupancy four times, in Y twice. A counter of changes there could distinguish this particular pair without following either thing. There is a compact way to remove that convenience.
+
+Take the two rows as patterns in letters, substituting a, b, c, d for the numbers 1, 2, 3, 4. In the first pattern the counts of occupancy changes exceed those of the second by two at b, fall short by two at c and agree elsewhere. In each history use its own pattern three times, with a fixed at 1 and the other letters assigned successively to (2,3,4), (3,4,2), (4,2,3). Between blocks go from the end pair of the preceding block to the starting pair of the next. These moves keep position 1 occupied and are the same in both histories. Return from the last pair 14 to 12.
+
+Now the differences of two cancel separately at each position. Each site has the same occupancy counts and number of changes in both histories, and the two full multisets of simultaneous inputs are equal. The numbers of single-site transitions of each kind also match, since initial and final occupancies agree. The first pattern exchanges the individuals three times relative to the second. The common transitions preserve the occupant at 1. The final distinction survives for the examiner. This control still permits rules that depend on the exact local order or on transitions between specific pairs.
+
+What the review changed
+
+An earlier proposal to try sums of connections between each previous site and each current one has been overtaken by a deduction. The two stronger paths and the local counting proof show that even every such pair count can agree when the occupants have exchanged. Counting occurrences at the same position across three successive frames can resolve the exchange under the stated restrictions. Comparing two entire joint frames can also suffice. The relevant issue is what is compared together, as well as how much time is available.
+
+Even a rule that counts how many sites were ever occupied for three successive frames, and declares exchange when that number is one, passes both the short and repeated tests above. Append 23, 12 to each short history. Now two positions meet that criterion in both. These extra moves leave the earlier assignments intact. This defeats that shortcut, while the full counting proof still works.
+
+I would use the stronger paths and include the successful counting mechanism as a rival. Do not declare tracking from a correct ending. A count that continues updating can also answer at intermediate times. Establish what currently determines which earlier mark is effective, through an intervention on the route as well as the mark. Allow that keeping a relation and leaving its two properties where they began may be an entirely sufficient implementation.
+
+What to try after auditing this question
+
+1.  Start with the previous two-inlet comparison. In Which earlier arrival? two complete separate lists could be identical and the relative order still matter. A common receiver there was given the full order. Here concurrent pairs are given but the field loses their order. These are different obstructions. Establish what difference must cross from one contact to another before it disappears. A given order and the ability to preserve a consequence of it are distinct.
+2.  Fix the scope of the new claim. Compare the present unordered sum, the three-contact calculation and an examiner that explicitly moves a stored mark with each occupancy change. In the candidate field, ask whether a change made on one step can condition how the next contact alters a relation on a third. An additive count of one-step pairs alone has been ruled out. The last is an upper bound with the assignment rule supplied. Do not count it as discovery. Audit where the update gets its timing, which positions it can compare and whether the rule itself already says where a property goes.
+3.  Make a mark matter. Vary two earlier properties independently, including cases where both agree. After a common ending let a new contact at one of the two occupied positions affect an ordinary operation. Require a pre-existing difference in what that operation can receive or transmit. Test whether exchanging the earlier properties exchanges which contribution affects the same physical ending, and repeat with either destination. The investigator will know the true path. No order label, target answer or question goes to the receiver.
+4.  Try to defeat the proposed route. Include both patterns, renamed positions and the repeated control. Hold the current pulses fixed, remove and restore the proposed old contribution before the new contact, and look for a cheaper description that gives all the effects. An order-sensitive signal that merely says which row occurred would fall short of differential use of the two earlier properties. A single bit can in principle represent the final permutation of two known things. Such a bit alone does not explain how the system obtains it or binds it to those properties.
+5.  Keep a genuinely ambiguous alternative. Permit instantaneous hidden replacement with the very same accessible contacts. Any claimed reliable assignment in both versions would imply access beyond the stated inputs or a faulty test. In the visible-movement case, reversing a path should change the result only where it changes the relevant assignment. Interchange of names alone should not affect it.
+
+This is a proposal, with the impossibility for the present field derived by hand. No moving version of the field has been run. The next comparison belongs with the existing relative-order question. A long GPU survey would become useful only once there were competing mechanisms and a family of histories large enough to distinguish their failure conditions.
+
+Can the right assignment be recovered without following either thing?
+
+30 December 2026 · A deduction made while reviewing the proposed movement comparison. It changes the proposed test before building another receiver.
+
+Yes, under a specific restriction. Let two things occupy two distinct positions among any number of positions. At every move exactly one stays where it was. The other moves to a previously empty position. There is no replacement. The system receives occupied positions, never names. First suppose we end with the same two positions occupied as at the beginning. We want to distinguish whether the occupants exchanged places.
+
+A way of working it out needs very little from each position. Count how often that position was occupied at three consecutive samples. Count overlapping triples. Include the comparison across the end of the path, using the first frame after the start once more after the final frame. The final frame already repeats the starting positions. Add the counts for the positions.
+
+Subtract this total from the number of moves. An odd remainder means the occupants exchanged places. An even remainder means both returned. Only odd or even matters. The rule works however many times the two move and however many positions they can visit. It needs the stated conditions, including which observations follow which and where the episode closes.
+
+Why it works
+
+For each move there is exactly one position shared between the frames on either side of that move. Call it the stationary position for that move. Consider two successive moves.
+
+-   If the same position is stationary both times, it is occupied in all three frames. The same individual stayed put in both moves.
+-   If the stationary position changes, the stationary individual changes. The two stationary positions occur together in the middle frame and contain different occupants.
+
+There are only two individuals. Every interior change of stationary position therefore switches which one is stationary. The parity of the number of these switches tells us whether the last stationary individual was the first one.
+
+One more comparison is needed. The last stationary position and the first stationary position can themselves be the same or different. In the common endpoint pair, the original occupant of the last stationary position was the first stationary individual if those positions agree, the other one if they differ. Consequently the final occupants are exchanged exactly when the number of interior switches plus this last position difference is odd. This last comparison is about positions. Assuming the same person at the same place across the closure would beg the question.
+
+Each of the cyclic comparisons contributes either one three-frame occupancy somewhere or one change of stationary position. There are as many such comparisons as moves. This gives the subtraction rule.
+
+A worked case
+
+In the first of our two short paths, the positions occupied at each step are
+
+    12   13   23   12   14   12
+
+The five stationary positions are 1, 3, 2, 1, 1. Counting the last-to-first comparison too, there are two agreements and three switches. The occupants exchange. In the second path
+
+    12   13   14   12   23   12
+
+the stationary positions are 1, 1, 1, 2, 2. Three agreements and two switches. The occupants return.
+
+A device could leave two original properties at their original places, count these agreements and use a switch at the end. Correct use of a property at that endpoint cannot tell us whether the device kept moving a property along with its bearer. The counting rule, access to successive local frames, knowledge of closure and a way of applying the result would be provisions.
+
+Even every one-step pair count can be insufficient
+
+Here are two longer paths.
+
+    P   12   24   14   34   13   23   12   13   14   12
+    Q   12   24   12   14   34   14   13   23   13   12
+
+An independent way to check the endpoints is to follow the occupant originally at 1. In P its positions are 1, 4, 4, 4, 1, 2, 2, 3, 4, 2. In Q they are 1, 4, 1, 1, 3, 1, 1, 2, 1, 1. Both paths obey the rule. P exchanges and Q returns.
+
+They use the same complete set of frames with the same multiplicities. Now count every time an occupied site on the left of a step is followed by an occupied site on the right. Include comparisons of a site with itself. For both histories the counts are
+
+  Earlier site     Later 1   Later 2   Later 3   Later 4
+  -------------- --------- --------- --------- ---------
+  1                      3         3         3         3
+  2                      3         2         1         2
+  3                      3         2         2         1
+  4                      3         1         2         2
+
+The endpoints match, so each site's earlier and later occupancy totals also match. Thus all four combinations of occupied and unoccupied agree in frequency for every earlier-site and later-site pair. The closing comparison from the last to the first subsequent frame is identical if included. The present field plus any number of sums of fixed functions of one earlier binary contact and one next binary contact has the same remaining information for these paths once the current contacts are the same. This assumes no retained information about their order beyond those sums. Adding unvisited positions preserves the counterexample for any number of positions at least four.
+
+The counts of cyclic three-frame occupancy, summed across sites, are 4 and 3. Subtract from nine moves. Five switches give an exchange and six give a return. That is a precise separation between two forms of memory for this task.
+
+What the argument leaves open
+
+It would be a mistake to conclude that three successive moments are absolutely necessary. Give positions a fixed order. Keep a bit, initially zero. At each step change it exactly if the position that stayed lies strictly between the departing and arriving positions in the chosen order. This is precisely when the occupants reverse their order. The bit tells which of the two original ranks now occupies each current rank, even before the end. It uses a richer joint comparison of two complete frames. Changing the arbitrary ranking consistently cannot change the physical assignment.
+
+Nor is closure needed for every version of the local calculation. In a nonempty open path, remember which starting position was stationary on the first move and which current position was stationary on the last. Compare the interior switches only. Even means the occupant of that last stationary position came from the first stationary position. Odd means it came from the other start. This gives another way of applying an old property without taking it through every intermediate position.
+
+The rule with a three-frame count alone breaks if two things move at once, if they can be silently replaced, or if an interval of no movement is treated as a move. In the last case a repeated frame can have two occupied positions in common with the next. A more permissive world would need a new argument. For three or more moving individuals a switch in who stayed no longer identifies the next individual by elimination.
+
+Check planned before adding the calculation to this package
+
+The examples and the parity argument came from examination of the proposed next test, including an earlier finite enumeration. This is a check of a known mathematical result, with no independent discovery claim. Enumerate every path on four positions starting at 12 through nine moves. Compare direct following with the rank and open calculations on every prefix, and with cyclic local counts at every nonempty return to 12. Check the complete earlier-to-later binary tables in P and Q, their different assignments and the original short and repeated examples. A single legal counterexample refutes the relevant formulation. No new sensing rule or moving receiver is tested here.
+
+Outcome of the mathematical check
+
+Independent arithmetic · Counts and paths
+
+The computations agree on all 349,524 nonempty paths of lengths one through nine beginning at 12 on four positions. Of the 58,140 returning to 12, 28,900 exchange the occupants. This is a finite check of the scope of the argument. The proof covers arbitrary path length under its conditions. The examples P and Q agree on all 16 binary transition tables. In particular, the fact that each table separately loses the assignment is compatible with a joint comparison of consecutive frames retaining it.
+
+Which parts generalise?
+
+Main argument · Rule and first proof · Uniform continuation · First tests
+
+These are statements about the specified constructions. The deductions for other sizes are mathematical extensions. The principal field runs used six and eight sites. A separate calculation also checked formation in nine, arranged as three triples. The small unprepared example uses four.
+
+1. A necessary difference and a sufficient construction
+
+Suppose every site changes only its own private state from its own contacts. If two histories agree at a site, induction gives identical state and future local activity there under identical local continuations. A second site changing what the first can do therefore requires a route between their histories and the first site's response. A route through the world also counts. Two independent parts together can contain a difference an outside observer can read, without either obtaining it.
+
+Suppose instead that every pair may accumulate arbitrary sums of fixed functions of those two simultaneous binary contacts during exposure. For any such function the sum is the sum of its four values multiplied by the corresponding counts of 00, 01, 10 and 11. Matched pair tables make all those sums identical. If they and the last pulses are the whole remaining state, a common fresh strong or low frame that resets the pulses without using the old ones leaves no distinction for that mechanism. An order-sensitive update or a third input is outside this argument. Indeed the rule used here takes information from the simultaneous total. It cannot distinguish histories that match every pair's joint count at every total once previous pulses have been overwritten.
+
+The first derivation applies to any g ≥ 2 equal groups of m ≥ 3 sites. A generating law favours odd totals within each source by a parameter λ. The contrast between cross and within loads has the sign of λ for every prescribed complete multiset with the stated frequencies. For fewer than m input positions, the whole simultaneous frequency table is unchanged. A nonzero difference still reaches the apparatus, through the joint effect of all the active sites. For irrational frequencies the integral is a statement about the expected load difference per exposure. Exact empirical symmetry does not follow for an arbitrary finite sample.
+
+Take a new frame with at most one strong contact per group. For positive separation the subsequent intermediate response at each previously silent site says exactly whether its own group was contacted. This follows from g(m − 1) < mg − 1 in the silent-site equation. It requires no supplied choice of which silent site to examine at the time. The examiner can vary the new event independently of the history that formed the sensitivity.
+
+2. What must be retained, irrespective of implementation?
+
+Fix the contract just described for all partitions into equal groups. Allow every singleton probe with its physical position held fixed. Two different partitions disagree on some pair i, j. A probe at i therefore produces different responses at j. In any deterministic receiver meeting that contract, the post-exposure states for the two partitions must be distinct if nothing else carries the history. This gives the lower bound (m × g)! divided by [(m!)^g × g!] on the number of distinguishable retained states. Count orderings of the sites, remove order within each group and remove order among groups. For the two sizes this is 10 and 35, requiring at least 4 and 6 binary positions respectively in a fixed-length code. For the restricted one-probe contract an examiner could achieve the bound by storing a partition index and supplying a table for its effects. That would put grouping and reading into the design. The bound does not tell us how to form the state, how each part of a distributed receiver accesses it, or how to keep it usable across updates.
+
+The eight-site preparation has a different joint law but the same singleton property. For the generic counting argument we assume a history available for every partition. A deterministic receiver cannot meet that contract if the supposed partitions can be exchanged with identical accessible histories and starting conditions. Making the same observation at two times is also insufficient to establish identical state. The next common input can reveal a difference. When the whole state really has coalesced, by induction every common input sequence gives identical subsequent activity. A later new external difference could still inform the receiver.
+
+3. What is acquired under a narrow reporting criterion?
+
+Use the time-indexed role criterion. Take two distinct sites i, j. At time 0 the high-or-low port at i can be set alone. The other sites are held low. At time 1 all get an intermediate input. The proposed report is the pulse at j then. The admissible reverse interventions set just that pulse, with earlier settings fixed. We can also replace the row used in the report calculation by a different, previously formed sensitivity row, leaving the time-0 source alone. This last edit is a test of the reporting map. It need not be an ordinary local development. Replacing the entire field by the other reachable preparation at a singleton is a separate, joint comparison.
+
+1.  In the blank setting no singleton can affect a distinct site's next pulse in this scope. All loads are equal and a lone pulse adds nothing.
+2.  After positive formation, if the sites belong to the same group, the low and high settings at i give zero and one at j. There is an effect.
+3.  For both source settings and all retained histories in this scope, setting either value of the later pulse cannot affect the earlier input. The unrolled update evaluates the earlier step before the later one, with no backward assignment. Both edits have a solution. The changed pulse can still affect subsequent activity.
+4.  At the fixed high setting exchange the reporting row for one formed where j and i are separated. Its contribution from i is now negative and the pulse goes quiet. If the fixed program is the only thing called the reporting relation, ordinary changes of its state alone do not change that program. In this comparison the effective input-to-report function at the retained setting is the relation. One can explicitly edit the coefficient row in the time-indexed assignment for j. Holding the report constant by fiat was not needed.
+
+Thus a particular directed reporting relation becomes available within this restricted comparison. The power to realise different maps is present from the start. There is a stronger timing limit. Starting at zero, no first frame can alter any second pulse under these intensities. With k ≥ 2 active, each newly loaded row receives from every site with which it just fired. Its drive is (k − 1)/(n − 1) − 1 ≤ 0. Other rows are zero, as are all rows when fewer than two sites fired. A common further step makes a difference possible. Force 12 versus 2, then 3 in both and then all intermediate. The third outputs are 12 versus silence for any n ≥ 3. No claim of an absolute first moment of observation follows. A single-site pulse under unrestricted conditions need not identify even which other site fired. Additional evidence is needed for a judgement about a persistent subject.
+
+4. More than two pairs
+
+Here is a deduction from the eight-site comparison. Consider a prepared group of 2s sites, s ≥ 2, with W > 0 outside, common within and cross loads and positive separation Δ. Assume each outside row receives a strictly negative contribution from each member of the group, as in the equal-group construction. Let T = WΔ. Force any half A to pulse, leaving every other site low. Call the other half B.
+
+At the next uniform intermediate step the scaled inputs (n − 1)D are
+(s − 1)T − (s + W) on A,   sT on B.
+Each recently active member has added one unit, divided among its s − 1 active neighbours. Each member of B has so far added nothing. Therefore exactly B responds if and only if
+0 < T ≤ (s + W)/(s − 1).
+The equality is included because ties stay silent. Each further step involving only a half lowers the next influence within that half while increasing the mean relative to its links to the other half. More explicitly, after the last pulse of A the two expressions become (s − 1)T − (s + W)v_(A) and s(T + v_(B)), where v_(A), v_(B) are their respective counts of half-only steps. Exchange the letters after a pulse of B. This establishes continued alternation in the ideal rule.
+
+Instead, clear all pulses immediately after each half has fired once. For a later singleton in A the scaled inputs are zero at the sender, T − (s + W)/(s − 1) at the other members of A and T + 1 at B. Thus exactly B responds again, with the reverse result for a singleton in B. The cleared state cannot distinguish which half was first. Its later use distinguishes each of the half of the number of ways of selecting s from 2s unordered splits. A different device with a membership bit at each site and an appropriate comparison rule would suffice for that narrow use. Storing a separate connection for every potential pair is sufficient and has not been proved necessary.
+
+This extension was derived after planning the two-pair result. The actual eight-site trial has s = 2, W = 4, Δ = 7/10. Only the specified finite cases were run.
+
+5. The role of the boundary
+
+The changes are cumulative. The next contact is offered at exactly intermediate intensity. Actual responses use the sign of x + D/(1 + row sum). For a previously silent site after one fresh pulse in the eight-site positive preparation the two nonzero drives are 2/5 and −3/10 before division by 561. An intensity change smaller in magnitude than 3/(10 ⋅ 561) preserves those two classifications. A positive change can immediately alter a zero-drive tie elsewhere. This is a local margin in the chosen units, not a general noise guarantee.
+
+The 28-occurrence bound covers some alterations of the exposures while all single and pair tables are preserved. Neither result licenses claims about unsynchronised input, imprecise weights, a finite lifetime of a change, or every source process. The load sums need not be bounded as time goes on. The proof of an indefinitely repeating output is not a proof of periodic complete state.
+
+What the nervous system evidence can decide
+
+30 December 2026 · Main argument · How to repeat the field checks
+
+Finding. There is independent evidence that previous activity can change which future contacts influence a cell, that the relation between several contacts can matter when simple frequencies match, and that previous organisation can influence a later ambiguous event. Those are three different findings. No study in this selection demonstrates their development together from initially interchangeable sites under our rule.
+
+A short route through this reading is to compare the retina, changed visual correspondences, multipoint patterns, a disappearing edge effect, a timing judgement in hearing, the challenge to hidden memory, and a self-organising network. Each comparison could change what we claim of the construction.
+
+How the literature was selected
+
+This is a directed critical review of 61 distinct records. I used public Europe PMC title and abstract searches, PubMed identifiers and article text at PubMed Central. The first searches were for the earlier circuit comparison, adaptation, temporal pairing, grouping, sensory conflict and recurrent models. I then searched for alternative accounts, matched higher-order statistics, feature selectivity and memory returning after loss of a measured difference. Those last searches were prompted by the mathematical argument. I did not predict our result from the literature.
+
+Examples of search terms included retinal adaptation to object motion, visuomotor mismatch, temporal contiguity, border ownership, auditory stream segregation, isodipole, multipoint correlations, nonlinear Hebbian learning, self-organizing recurrent, activity-silent, pinging, reactivation, synaptic depression and alternation. Searches included known paper titles, opposing accounts and corrections. Each query retrieved at most its first hundred results. I selected papers for their ability to separate particular explanations. The list is neither a census of the field nor a quantitative review of effects.
+
+I used specific passages of 36 article texts, including one correction, and relied on abstracts for 25 entries. Each entry gives the scope consulted. Follow the title for the article, the record for indexed metadata, and the full text where consulted. The dates follow the bibliographic records, which can reflect an online first appearance. I have kept the authors' findings, their interpretations and my comparisons distinct. The papers were not independently replicated. This review cannot settle historical priority or demonstrate that no closer model exists.
+
+1. Can the history of contact change a sense itself?
+
+If a sense were a fixed report of its present input, matching the present stimulation ought to settle the response. The following work makes that premise difficult to defend for the tissue studied. It also shows why simply calling a site a neuron would explain so little.
+
+Markram H, Wang Y, Tsodyks M (1998)
+
+Differential signaling via the same axon of neocortical pyramidal neurons https://doi.org/10.1073/pnas.95.9.5323 · Proceedings of the National Academy of Sciences of the United States of America · Record https://pubmed.ncbi.nlm.nih.gov/9560274/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC20259/
+
+Abstract, methods and converging and diverging connections. In juvenile rat cortical slices, repeated signals from a single pyramidal cell could have opposite effects on transmission to different targets. One connection could decline in effectiveness while another facilitated. The experiment holds the sending cell fixed. It demonstrates target dependence in an already differentiated circuit. Our field starts with identical connections and has no cell types.
+
+Reyes A et al. (1998)
+
+Target-cell-specific facilitation and depression in neocortical circuits https://doi.org/10.1038/1092 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/10195160/
+
+Abstract. Pyramidal cells contacting different kinds of inhibitory neurons showed target-specific facilitation and depression. This supports tracing particular destinations. A cell-wide total cannot in general describe its transmission at all destinations. The work leaves open how the targets acquired their properties.
+
+Abbott LF et al. (1997)
+
+Synaptic depression and cortical gain control https://doi.org/10.1126/science.275.5297.221 · Science (New York, N.Y.) · Record https://pubmed.ncbi.nlm.nih.gov/8985017/
+
+Abstract. The proposed mechanism makes gain control input specific through depression at cortical synapses. This gives a concrete alternative to every change being a new relation. It also illustrates why counting spikes alone can miss how much effect each spike has.
+
+Hosoya T, Baccus SA, Meister M (2005)
+
+Dynamic predictive coding by the retina https://doi.org/10.1038/nature03689 · Nature · Record https://pubmed.ncbi.nlm.nih.gov/16001064/
+
+Abstract. Retinal ganglion cells changed the spatial and temporal patterns to which they responded within seconds of a change of image statistics. A plastic network accounted for a range of adaptations. The experimental change in sensitivity and the model's explanation of it have different evidential status.
+
+Ölveczky BP, Baccus SA, Meister M (2007)
+
+Retinal adaptation to object motion https://doi.org/10.1016/j.neuron.2007.09.030 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/18031685/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2117331/
+
+Results, switching subsets of bipolar input and Fig. 8. Changing which inputs participated in differential motion produced a fresh transient even with aggregate differential motion maintained. Adaptation before pooling explains why changing the contributing inputs mattered. Depression at the particular terminals was inferred. Synchrony among outputs is insufficient to establish a downstream judgement of common object identity. Correlations between pairs could differ here.
+
+Baccus SA et al. (2008)
+
+A retinal circuit that computes object motion https://doi.org/10.1523/jneurosci.4206-07.2008 · The Journal of neuroscience : the official journal of the Society for Neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/18596156/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC6670970/
+
+Results, intracellular injection and circuit model. Suppressing a ganglion cell's inputs through the activity of an amacrine cell helps explain why motion in one part of a scene is effective only in a particular surround. The injection matters because it manipulates a candidate route. Different cell types, rectification and pooling already provide a great deal of organisation.
+
+Nikolaev A et al. (2013)
+
+Synaptic mechanisms of adaptation and sensitization in the retina https://doi.org/10.1038/nn.3408 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/23685718/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3924174/
+
+Results, Figs. 3–5 and pharmacological interventions. In zebrafish retina some individual terminals weakened at one temporal frequency and strengthened at another. Interfering with inhibitory signalling prevented facilitation. This is evidence about circuit dependence. The broad interventions and existing differences between retinal layers limit the comparison with interchangeable sites.
+
+Carandini M, Heeger DJ (2011)
+
+Normalization as a canonical neural computation https://doi.org/10.1038/nrn3136 · Nature reviews. Neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/22108672/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3273486/
+
+Review, cross-orientation suppression and candidate mechanisms. A second pattern ineffective alone can suppress a favoured pattern. A response divided by pooled activity can describe quite different systems. The review itself discusses different implementations. Dividing a current response and dividing the lasting change between active sites are distinct operations. No claim about the latter follows from the review. An erratum is indexed in volume 14, page 152 (2013). I did not verify its text and rely on no numerical detail from the review.
+
+Consequence for Ada. A unit of analysis smaller than the sending site can matter. This motivates examining the exact connection. In the field the relevant location sometimes turns out to be a receiving site's mean over all its connections. The effect of one connection need not travel along that connection.
+
+2. How much organisation precedes experience?
+
+Studies of changed experience provide a better test than asking whether a response looks appropriate. One particularly telling contrast is between experience that induces a wrong correspondence and selectivity already present when ordinary experience begins.
+
+Elstrott J et al. (2008)
+
+Direction selectivity in the retina is established independent of visual experience and cholinergic retinal waves https://doi.org/10.1016/j.neuron.2008.03.013 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/18498732/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2474739/
+
+Results, dark rearing and disruption of cholinergic waves. Mouse retinal cells selective for direction were present at eye opening, in darkness-reared animals and in animals lacking normal cholinergic retinal waves. This challenges necessity of the tested patterned activity for that competence. It leaves other spontaneous activity, pre-existing organisation and later refinement open.
+
+Sharma J, Angelucci A, Sur M (2000)
+
+Induction of visual orientation modules in auditory cortex https://doi.org/10.1038/35009043 · Nature · Record https://pubmed.ncbi.nlm.nih.gov/10786784/
+
+Abstract. After retinal signals were directed to the auditory pathway of developing ferrets, orientation-selective organisation was observed in auditory cortex. The organisation differed in regularity from ordinary visual cortex. Altered projections, an existing cortical substrate and development are substantial starting conditions.
+
+von Melchner L, Pallas SL, Sur M (2000)
+
+Visual behaviour mediated by retinal projections directed to the auditory pathway https://doi.org/10.1038/35009102 · Nature · Record https://pubmed.ncbi.nlm.nih.gov/10786793/
+
+Abstract. Companion behavioural work found that ferrets used the rerouted pathway in visual discriminations and had poorer spatial acuity through it. Testing behaviour adds something to finding a map. Neither study starts with identical blank units.
+
+Ostrovsky Y et al. (2009)
+
+Visual parsing after recovery from blindness https://doi.org/10.1111/j.1467-9280.2009.02471.x · Psychological science · Record https://pubmed.ncbi.nlm.nih.gov/19891751/
+
+Abstract. In people gaining sight late, motion helped separate objects when static cues were initially ineffective. Static parsing improved over subsequent months. This is a developmental case series with prior nonvisual experience and changing visual function. It does not establish motion as necessary for every possible perceiver.
+
+Cox DD et al. (2005)
+
+'Breaking' position-invariant object recognition https://doi.org/10.1038/nn1519 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/16116453/
+
+Abstract. Exposure to systematic identity changes across eye movements induced predictable object confusions across positions in humans. Stable position is a poor substitute for testing whether identity survives changed access.
+
+Li N, DiCarlo JJ (2008)
+
+Unsupervised natural experience rapidly alters invariant object representation in visual cortex https://doi.org/10.1126/science.1160028 · Science (New York, N.Y.) · Record https://pubmed.ncbi.nlm.nih.gov/18787171/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3307055/
+
+Results, exposure and test phases, Figs. 1–4. Two images occurred equally often at two peripheral positions. Identity was exchanged across eye movements at one position. Tests separated from exposure showed position- and shape-dependent changes in macaque inferotemporal selectivity, including weakened responses to a preferred image and stronger responses to a less preferred one. Simple fatigue is an inadequate account of both directions. The temporal pairing was imposed, and an existing recognition system was modified.
+
+Li N, Dicarlo JJ (2012)
+
+Neuronal learning of invariant object representation in the ventral visual stream is not dependent on reward https://doi.org/10.1523/jneurosci.3786-11.2012 · The Journal of neuroscience : the official journal of the Society for Neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/22573683/
+
+Abstract. In the tested visual learning paradigm, changes persisted across variations of reward size and temporal pairing with reward, including a task not requiring attention to the objects. This constrains one account of that change. It says little about what reinforcement might have contributed at earlier developmental stages.
+
+Consequence for Ada. A system can acquire a way of treating two contacts as related that systematically misassigns them in another environment. The next question is which contact determined that organisation. The agreement between observed responses and a label chosen by the investigator cannot settle it.
+
+3. What if the system's own activity alters what a contact does?
+
+An internal event can change which later external signal has an effect. It takes additional work to establish where the internal event came from, what the system has learned and whether the consequences are specific to that original event.
+
+Kennedy A et al. (2014)
+
+A temporal basis for predicting the sensory consequences of motor commands in an electric fish https://doi.org/10.1038/nn.3650 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/24531306/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC4070001/
+
+Recordings, granule-cell population model and pairing experiments. In electric fish, a command recruits a temporally diverse population. A model using recorded response properties and modifiable inputs cancelled predictable sensory drive. Removing delayed inputs or altering their temporal organisation impaired the model. Pairing at different delays tested predictions in cells. The command system and suitable temporal inputs already existed. Relative timing in that circuit is much richer than our one common step.
+
+Requarth T, Sawtell NB (2014)
+
+Plastic corollary discharge predicts sensory consequences of movements in a cerebellum-like circuit https://doi.org/10.1016/j.neuron.2014.03.025 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/24853945/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC4032477/
+
+Results, opposite pairings and spinal blockade. A cell could acquire opposite responses to different movement commands paired with opposite sensory changes. Blocking ascending spinal input after pairing interfered with the cancellation. This is a strong case of a particular altered route affecting a later response. The experiment supplies the pairings, and the organism already has command-related pathways.
+
+Schneider DM, Sundararajan J, Mooney R (2018)
+
+A cortical filter that learns to suppress the acoustic consequences of movement https://doi.org/10.1038/s41586-018-0520-5 · Nature · Record https://pubmed.ncbi.nlm.nih.gov/30209396/
+
+Abstract. In an acoustic virtual environment, motor-related signals and cortical inhibition became involved in suppressing a sound tied to a mouse's own movement. Detection of other tones during movement also changed. The specific coincidence between movement and sound was experimentally provided. Preserving sensitivity to other sounds matters to the interpretation.
+
+Keller GB, Bonhoeffer T, Hübener M (2012)
+
+Sensorimotor mismatch signals in primary visual cortex of the behaving mouse https://doi.org/10.1016/j.neuron.2012.03.040 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/22681686/
+
+Abstract. The combination of running and an unexpected change in visual flow affected mouse visual cortex. A response coinciding with a mismatch is consistent with several accounts. It cannot on its own establish a computation of a discrepancy.
+
+Attinger A, Wang B, Keller GB (2017)
+
+Visuomotor Coupling Shapes the Functional Development of Mouse Visual Cortex https://doi.org/10.1016/j.cell.2017.05.023 · Cell · Record https://pubmed.ncbi.nlm.nih.gov/28602353/
+
+Abstract. Rearing with ordinary versus random visual coupling to movement affected later mismatch responses. The authors implicate a transient release from inhibition. Changing the coupling while retaining movement and visual input is an important improvement on a single response comparison.
+
+Muzzu T, Saleem AB (2021)
+
+Feature selectivity can explain mismatch signals in mouse visual cortex https://doi.org/10.1016/j.celrep.2021.109772 · Cell reports · Record https://pubmed.ncbi.nlm.nih.gov/34610298/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC8655498/
+
+Results on orientation and speed, with an erratum indexed separately. A visual halt could recruit cells selective for particular orientations and low speeds, with responses enhanced during running. That provides a sensory and movement-based alternative. I use it as a proposed rival. The text of the indexed 2022 correction https://doi.org/10.1016/j.celrep.2022.110413 was unavailable here.
+
+Vasilevskaya A et al. (2023)
+
+Locomotion-induced gain of visual responses cannot explain visuomotor mismatch responses in layer 2/3 of primary visual cortex https://doi.org/10.1016/j.celrep.2023.112096 · Cell reports · Record https://pubmed.ncbi.nlm.nih.gov/36821437/
+
+Abstract. Comparing interrupted flow under previous coupling and uncoupled flow revealed experience-dependent enhancement that locomotion-related gain alone did not explain. A rival sufficient to elicit a response may be insufficient to explain the difference between conditions. This result still falls short of identifying the unique computation.
+
+Consequence for Ada. Recording the return of activity and asking what abolishes that return are different tests. A convincing account must also survive an ordinary alternative history in which a different pathway does the same work. An automatic difference signal has no need to doubt a theory.
+
+4. What can be detected when every pair looks alike?
+
+The logic closest to our first comparison comes from experiments in which the frequencies of small parts are controlled. A collection of individual pairs may all look alike in their separate counts while triples and larger patterns differ. Interpreting the result requires distinguishing the generating law, the realised finite patterns, changes in a neural response and the use made of those changes.
+
+Victor JD, Conte MM (2012)
+
+Local image statistics: maximum-entropy constructions and perceptual salience https://doi.org/10.1364/josaa.29.001313 · Journal of the Optical Society of America. A, Optics, image science, and vision · Record https://pubmed.ncbi.nlm.nih.gov/22751397/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3396046/
+
+Construction of binary textures and discrimination experiments. Victor and Conte varied statistics of triples and squares in overlapping patterns with lower-order controls. Observers could locate targets using those regularities. Interactions between cues constrain mechanisms. The task and geometry are supplied. Their sign for even square parity must not be confused with the sign of our odd-count preference.
+
+Purpura KP, Victor JD, Katz E (1994)
+
+Striate cortex extracts higher-order spatial correlations from visual textures https://doi.org/10.1073/pnas.91.18.8482 · Proceedings of the National Academy of Sciences of the United States of America · Record https://pubmed.ncbi.nlm.nih.gov/8078907/
+
+Abstract. Recordings in anaesthetised monkeys found sensitivity to texture differences involving more than pair statistics in some primary visual cortical cells. This is important counterevidence against placing all sensitivity of this kind at one later level.
+
+Yu Y, Schmid AM, Victor JD (2015)
+
+Visual processing of informative multipoint correlations arises primarily in V2 https://doi.org/10.7554/elife.06604 · eLife · Record https://pubmed.ncbi.nlm.nih.gov/25915622/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC4426555/
+
+Results, seven ensembles, comparisons across layers and discussion of cascades. Yu and colleagues used ensembles in which pairs are independent in the generating law. Across 421 macaque neurons they found stronger sensitivity to particular multipoint differences in the second visual area, especially its superficial layers. Field size and stimulus scaling were checked. A prearranged cascade that detects edges, pools aligned edges and thresholds the result is a serious rival. The experiment measured selectivity to patterns on display. It did not supply our two different histories followed by a common fresh pulse.
+
+Freeman J et al. (2013)
+
+A functional and perceptual signature of the second visual area in primates https://doi.org/10.1038/nn.3402 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/23685719/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3710454/
+
+Texture synthesis, phase-randomised controls and population responses. With power spectra matched, more recorded cells in the second visual area showed stronger responses to naturalistic textures than did cells in the first. Human discrimination varied with texture family. Several statistics changed at once, and nonlinear pooling could account for apparent sensitivity to correlations. Matching a power spectrum is different from fixing every pair's complete history.
+
+Ziemba CM et al. (2024)
+
+Neuronal and Behavioral Responses to Naturalistic Texture Images in Macaque Monkeys https://doi.org/10.1523/jneurosci.0349-24.2024 · The Journal of neuroscience : the official journal of the Society for Neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/39197942/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC11484546/
+
+Selection of stimuli, repeated images and choice-related activity. Ziemba and colleagues recorded while two trained macaques made texture discriminations. The authors selected a discriminable texture family for each recording. Sensitivity of individual cells in the second visual area did not predict the degree of association with the animal's choice. Stimulus selectivity, linkage to behaviour and a causal role require separate evidence.
+
+Fitzgerald JE, Clark DA (2015)
+
+Nonlinear circuits for naturalistic visual motion estimation https://doi.org/10.7554/elife.09123 · eLife · Record https://pubmed.ncbi.nlm.nih.gov/26499494/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC4663970/
+
+Motion models, three-point tests and competing nonlinearities. Different nonlinear motion circuits could respond to patterns with no pair correlation. Some missed the direction of the effect. Several richer models got directions right. The authors fitted models using image motion with known velocity. The measured fly behaviour is a constraint from earlier work. This is a good reason to predict reversals and to test magnitudes or different interventions when the predicted signs agree.
+
+Consequence for Ada. A receiver can exploit information unavailable in ordinary pair counts. In our field it does so because each connection also gets the total number active. Giving the weighted coincidence count to a fixed reader would transfer the crucial work to the supplier. Recording the increments and their later effect makes the division of work inspectable. No case here establishes that the field's sharing rule is present in cortex.
+
+5. Does one signal come to concern this thing?
+
+The edge where two regions meet can look identical locally while belonging to one side or the other. Here “ownership” is the investigator's term for the side to which a boundary is assigned. A neuron sensitive to which side contains the figure need not itself represent an enduring individual. The distinction is important because we are asking what an actual receiver does with the relation.
+
+Zhou H, Friedman HS, von der Heydt R (2000)
+
+Coding of border ownership in monkey visual cortex https://doi.org/10.1523/jneurosci.20-17-06594.2000 · The Journal of neuroscience : the official journal of the Society for Neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/10964965/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC4784717/
+
+Results, position controls, overlapping figures and C-shaped figures. For an identical local edge, changing which side contained the square could change the response in monkey visual cortex. Contrast and position were controlled. Of 42 cells selected for sensitivity in the square test, 20 retained the preference with overlapping figures, 21 lost significant modulation and one reversed. A function well described by an assignment in one display can fail to carry over.
+
+Qiu FT, von der Heydt R (2005)
+
+Figure and ground in the visual cortex: v2 combines stereoscopic cues with gestalt rules https://doi.org/10.1016/j.neuron.2005.05.028 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/15996555/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC1564069/
+
+Results, combinations of disparity and configuration. Individual cells could combine depth information with the larger arrangement of contours. Configuration could enhance or cancel a depth effect. A conflict need not become an explicit question to affect processing. The study starts with a developed system.
+
+O'Herron P, von der Heydt R (2009)
+
+Short-term memory for figure-ground organization in the visual cortex https://doi.org/10.1016/j.neuron.2009.01.014 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/19285475/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2707495/
+
+Results, reversing figures and interrupting the ambiguous edge. After one side was specified, the same ambiguous edge could produce different responses. New figures could rapidly reverse the effect. In an average of 47 cells, a 500 ms blank abolished the measured side difference, which returned with the edge. This is close to the question about a surviving difference. It cannot establish that all pulses everywhere were identical or that a local connection was the storage site.
+
+O'Herron P, von der Heydt R (2011)
+
+Representation of object continuity in the visual cortex https://doi.org/10.1167/11.2.12 · Journal of vision · Record https://pubmed.ncbi.nlm.nih.gov/21343328/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3160770/
+
+Results on a new figure versus a change of assignment. When an earlier object remained present, border responses could continue to reflect its earlier assignment despite conflicting cues. The result constrains simple instantaneous accounts. A persistent signal and a system representing the numerical identity of a thing are different claims.
+
+O'Herron P, von der Heydt R (2013)
+
+Remapping of border ownership in the visual cortex https://doi.org/10.1523/jneurosci.2797-12.2013 · The Journal of neuroscience : the official journal of the Society for Neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/23365235/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC4086328/
+
+Saccade and moving-display experiments, limitations of sampling. A figure remote from the recorded location left an ambiguous edge. Eye or display movement then brought the edge into that location. Responses could depend on the earlier side. This makes a fixed local trace an inadequate whole explanation. The proposed means for transferring the assignment were model interpretations. Sampling favoured cells with the relevant selectivity and persistence.
+
+Keller AJ, Roth MM, Scanziani M (2020)
+
+Feedback generates a second receptive field in neurons of the visual cortex https://doi.org/10.1038/s41586-020-2319-4 · Nature · Record https://pubmed.ncbi.nlm.nih.gov/32499655/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC7790439/
+
+Results, inverse stimulation and inactivation of higher areas. A surround could drive a response when the centre was unstimulated. Higher-area suppression and scattered-light controls constrained the feedback explanation. Parts of a field can affect one another through a remote route. A local change in response can therefore have a nonlocal origin.
+
+Kirchberger L et al. (2021)
+
+The essential role of recurrent processing for figure-ground perception in mice https://doi.org/10.1126/sciadv.abe1833 · Science advances · Record https://pubmed.ncbi.nlm.nih.gov/34193411/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC8245045/
+
+Results, changing the onset of inhibition and selectively inhibiting different populations. Inhibiting mouse primary visual cortex at different times interfered with figure discrimination later than simple contrast detection. Local stimulus matching, light and task-difficulty controls help. Higher-area and interneuron interventions affected figure modulation. Silencing a population establishes dependence on some of its activity. It does not isolate a specific assignment as the critical contribution. Modulation could also occur on mistakes.
+
+Mitroff SR, Scholl BJ, Wynn K (2005)
+
+The relationship between object files and conscious perception https://doi.org/10.1016/j.cognition.2004.03.008 · Cognition · Record https://pubmed.ncbi.nlm.nih.gov/15833307/
+
+Abstract. With ambiguous moving displays, effects on later recognition associated with an object's prior contents could indicate a bounce while people reported seeing motion straight through. The inference from the recognition effect to an object file is itself a hypothesis. A single behavioural measure can misrepresent another aspect of the same episode.
+
+Consequence for Ada. Changing where something appears, keeping the local contact identical, is a much stronger challenge to assignment than leaving every object at its own port. Those are separable studies. The present field addresses the second.
+
+6. Does the distinction travel beyond vision?
+
+A receiver can separate groups of tones by frequency yet still fail to distinguish whether the groups are heard as a single stream. What a subsequent tone can change is often a more revealing comparison.
+
+Pressnitzer D et al. (2008)
+
+Perceptual organization of sound begins in the auditory periphery https://doi.org/10.1016/j.cub.2008.06.053 · Current biology : CB · Record https://pubmed.ncbi.nlm.nih.gov/18656355/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2559912/
+
+Results, build-up and neurometric analysis. Responses in the cochlear nucleus of anaesthetised guinea pigs exhibited adaptation over repeated tone sequences. Applying a fitted threshold to coactivity reproduced aspects of the changing human reports. The experimenter applied that threshold. The authors discuss a failure for synchronous fusion. This is a particularly close warning against installing the result in the reader.
+
+Elhilali M et al. (2009)
+
+Temporal coherence in the perceptual organization and cortical representation of auditory scenes https://doi.org/10.1016/j.neuron.2008.12.005 · Neuron · Record https://pubmed.ncbi.nlm.nih.gov/19186172/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2673083/
+
+Human timing experiments, Fig. 2, ferret recordings and model. Following synchronous sequences, people detected a shift of the last tone at roughly 2–4 ms. With different preceding rhythms, thresholds were about 10–20 ms. The standard final pair was synchronous. Frequency separation in ferret cortical rates alone poorly explained the change in grouping with timing. Measuring temporal coherence was a model operation. The physiological and human behavioural parts were in different species.
+
+Takegata R et al. (2005)
+
+Preattentive representation of feature conjunctions for concurrent spatially distributed auditory objects https://doi.org/10.1016/j.cogbrainres.2005.05.006 · Brain research. Cognitive brain research · Record https://pubmed.ncbi.nlm.nih.gov/15953710/
+
+Abstract. An electrical response to changed feature combinations coexisted with reports combining features incorrectly during a later search task. The interpretation that integration preceded attention is plausible but is not identified by the response alone. A distinction can be available to one process and fail at another.
+
+Winkler I, Takegata R, Sussman E (2005)
+
+Event-related brain potentials reveal multiple stages in the perceptual organization of sound https://doi.org/10.1016/j.cogbrainres.2005.06.005 · Brain research. Cognitive brain research · Record https://pubmed.ncbi.nlm.nih.gov/16005616/
+
+Abstract. Some early electrical effects of deviations were relatively insensitive to the reported sound grouping. Other responses varied with the organisation listeners reported. Several kinds of processing can act on the same sound without coinciding in their assignment.
+
+Beauvois MW, Meddis R (1991)
+
+A computer model of auditory stream segregation https://doi.org/10.1080/14640749108400985 · The Quarterly journal of experimental psychology. A, Human experimental psychology · Record https://pubmed.ncbi.nlm.nih.gov/1775655/
+
+Abstract. In a model of streaming, activity in noisy frequency channels accumulated and decayed. An attention mechanism responded to the most active channel. That selection mechanism is an important starting assumption, even when the time course of segregation is a consequence.
+
+Consequence for Ada. Evidence that a population could be read a particular way must be distinguished from an effect on the next reception within the population. The same issue arises in an ear, a visual field and a toy calculation.
+
+7. What exactly is being remembered?
+
+A distinction can disappear from a measurement for at least four reasons. A noisy measure may miss it. A different part can carry it. A system can change the way it carries it. Or the relevant states can genuinely become identical. The last case makes recovery from those states alone impossible under common future inputs. Real recordings rarely settle which case applies without another intervention.
+
+Mongillo G, Barak O, Tsodyks M (2008)
+
+Synaptic theory of working memory https://doi.org/10.1126/science.1150769 · Science (New York, N.Y.) · Record https://pubmed.ncbi.nlm.nih.gov/18339943/
+
+Abstract. A model proposes that changes in synaptic efficacy associated with residual calcium can preserve a short-term difference across periods of low firing. The account provides a physical candidate, with a time course and sign quite different from permanently accumulating a load.
+
+Rose NS et al. (2016)
+
+Reactivation of latent working memories with transcranial magnetic stimulation https://doi.org/10.1126/science.aah7011 · Science (New York, N.Y.) · Record https://pubmed.ncbi.nlm.nih.gov/27934762/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC5221753/
+
+Experiments 2–4. A magnetic pulse temporarily restored the ability to classify the category of an unattended memory when it might matter again. In a later experiment, stimulation increased certain false alarms to the unattended item. An earlier experiment did not show a recognition change. A category-level classifier, a behavioural error and storage at a particular synapse are different claims.
+
+Wolff MJ et al. (2017)
+
+Dynamic hidden states underlying working-memory-guided behavior https://doi.org/10.1038/nn.4546 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/28414333/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC5446784/
+
+Experiments 1–3, impulse timing and cross-epoch classification. After a common visual impulse, a distinction between remembered orientations could be decoded in human electrical recordings when the unattended item still mattered. Discarded items behaved differently. A classifier learned at encoding did not simply generalise to the impulse response. Varying the impulse relative to omission did not establish an accuracy advantage. Failure to decode before an impulse is a weak test of absence.
+
+Barbosa J, Lozano-Soldevilla D, Compte A (2021)
+
+Pinging the brain with visual impulses reveals electrically active, not activity-silent, working memories https://doi.org/10.1371/journal.pbio.3001436 · PLoS biology · Record https://pubmed.ncbi.nlm.nih.gov/34673775/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC8641864/
+
+Pre-impulse analysis, power and variance, read with the correction below. Reanalysis found unattended information in ongoing oscillatory power and, in higher-decoding sessions, in pre-impulse voltages. In the pooled voltage analysis the result just before the impulse was less decisive. A decrease in trial-to-trial variability could also improve later decoding. Electrophysiological silence and hidden synaptic storage cannot be deduced from a failed classification alone.
+
+Barbosa J, Lozano-Soldevilla D, Compte A (2022)
+
+Correction: Pinging the brain with visual impulses reveals electrically active, not activity-silent, working memories https://doi.org/10.1371/journal.pbio.3001603 · PLoS biology · Record https://pubmed.ncbi.nlm.nih.gov/35333863/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC8956321/
+
+Correction to Fig. 3 and the results text. The authors removed an inset and an inference linking particular sessions to reactivation because the subtraction of an earlier baseline could introduce apparent information. The corrected article retains the narrower pre-impulse observation. I have excluded the removed inference.
+
+Barbosa J et al. (2020)
+
+Interplay between persistent activity and activity-silent dynamics in the prefrontal cortex underlies serial biases in working memory https://doi.org/10.1038/s41593-020-0644-4 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/32572236/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC7392810/
+
+Previous-trial effects, paired spikes, timing and stimulation. In monkey prefrontal cortex a previous-location effect in mean firing could disappear and return, while the timing of pairs of spikes still depended on the previous location. Time-specific human electrical analyses could recover more than a single decoder. Timing expectations mattered. The proposed circuit includes a reset and changing drive. These are genuine alternatives to our fixed-drive calculation.
+
+Oberauer K, Awh E (2022)
+
+Is There an Activity-silent Working Memory? https://doi.org/10.1162/jocn_a_01917 · Journal of cognitive neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/36122353/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC10158524/
+
+Object reuse and distraction comparisons. Behavioural tests found interference from reusing objects with new colours at high memory loads, with evidence against the same interference at lower loads despite distraction. This puts pressure on a particular fallback account of memory. A behavioural delay alone cannot establish the state of the neural activity during it.
+
+Pals M et al. (2020)
+
+A functional spiking-neuron model of activity-silent working memory in humans based on calcium-mediated short-term synaptic plasticity https://doi.org/10.1371/journal.pcbi.1007936 · PLoS computational biology · Record https://pubmed.ncbi.nlm.nih.gov/32516337/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC7282629/
+
+Spiking model, impulse response, design choices and limitations. A model with synaptic facilitation and depletion reproduces aspects of an impulse experiment. Its modules, orientation encoding, selective refresh and baseline firing choices matter. The authors discuss a weak response to a white impulse and a changed stimulus. The model demonstrates a possible route and exposes what it took to get the effect.
+
+Moreno-Bote R, Rinzel J, Rubin N (2007)
+
+Noise-induced alternations in an attractor network model of perceptual bistability https://doi.org/10.1152/jn.00116.2007 · Journal of neurophysiology · Record https://pubmed.ncbi.nlm.nih.gov/17615138/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2702529/
+
+Attractor model and manipulation of noise. An unchanging stimulus accompanied by fluctuating background activity can produce alternation in a model with preassigned competing populations. Removing noise stopped switching in the rate model under the relevant parameters. This is an alternative to any inference from alternating activity to recovered earlier identity.
+
+Consequence for Ada. The field allows a stronger internal comparison than ordinary recordings. We can see and change its entire remaining state. The history in which every pulse agrees for ten steps still has different connections. The reversed comparison alternates with no surviving trace of which member fired first within its group. The same word, “return”, would obscure this difference.
+
+8. Where did the organisation in a model come from?
+
+These models address different questions. A mathematical objective may be exactly right for a particular modeller. If it supplies the criterion for the feature ultimately reported, it has to be counted among the provisions in our question.
+
+Craft E et al. (2007)
+
+A neural model of figure-ground organization https://doi.org/10.1152/jn.00203.2007 · Journal of neurophysiology · Record https://pubmed.ncbi.nlm.nih.gov/17442769/
+
+Abstract. A model of figure and ground explicitly supplies dedicated circuits that combine contours and send information back. It predicts physiological effects of a proposed grouping architecture. Getting a particular border assignment out of such a circuit leaves the origin of that capacity open.
+
+Russell AF et al. (2014)
+
+A model of proto-object based saliency https://doi.org/10.1016/j.visres.2013.10.005 · Vision research · Record https://pubmed.ncbi.nlm.nih.gov/24184601/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3902215/
+
+Feature channels, border and grouping cells, examples and discussion. Opposing assignments, pooling around potential figures and competition give a scene-specific organisation that contributes to a map of salience. Controls compare predicted locations with fixations. The feedforward calculation imposes a great deal of the relevant geometry. It requires no acquisition of that geometry between scenes.
+
+Eguchi A, Stringer SM (2016)
+
+Neural network model develops border ownership representation through visually guided learning https://doi.org/10.1016/j.nlm.2016.10.007 · Neurobiology of learning and memory · Record https://pubmed.ncbi.nlm.nih.gov/27743879/
+
+Abstract. A hierarchical model uses a temporal trace, competition and connections between successive layers. Feedback helps shape border responses. The authors also examine simultaneous objects. This is a closer construction for the acquisition question than merely encoding the answer in dedicated units. The architecture, trace rule and exposure sequence remain provisions.
+
+Olshausen BA, Field DJ (1996)
+
+Emergence of simple-cell receptive field properties by learning a sparse code for natural images https://doi.org/10.1038/381607a0 · Nature · Record https://pubmed.ncbi.nlm.nih.gov/8637596/
+
+Abstract. An image model given a criterion favouring sparse activity develops localised, oriented receptive fields. It demonstrates how a specified coding principle and image statistics could yield particular response preferences. It does not demonstrate the origin of that coding principle.
+
+Wiskott L, Sejnowski TJ (2002)
+
+Slow feature analysis: unsupervised learning of invariances https://doi.org/10.1162/089976602317318938 · Neural computation · Record https://pubmed.ncbi.nlm.nih.gov/11936959/
+
+Abstract. A nonlinear expansion and a criterion favouring slowly varying signals can produce invariants. Time becomes informative by design. A slowly changing property need not identify a particular continuing individual.
+
+Dähne S, Wilbert N, Wiskott L (2014)
+
+Slow feature analysis on retinal waves leads to V1 complex cells https://doi.org/10.1371/journal.pcbi.1003564 · PLoS computational biology · Record https://pubmed.ncbi.nlm.nih.gov/24810948/
+
+Abstract. Using patterns of spontaneous retinal activity with a slow-feature procedure can produce some response properties associated with complex cells. The generated activity is itself structured. This is a specific reason to distinguish “before patterned vision” from “without prior input structure”.
+
+Brito CS, Gerstner W (2016)
+
+Nonlinear Hebbian Learning as a Unifying Principle in Receptive Field Formation https://doi.org/10.1371/journal.pcbi.1005070 · PLoS computational biology · Record https://pubmed.ncbi.nlm.nih.gov/27690349/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC5045191/
+
+Analysis of effective nonlinearities, exceptions and generality. Brito and Gerstner show how several differently motivated models can share an effective nonlinear update and similar receptive fields. Some nonlinearities and input symmetries fail. A field resembling another model can be compatible with several explanations of its construction. The new field also has distinct update rules with overlapping consequences.
+
+Rao RP, Ballard DH (1999)
+
+Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects https://doi.org/10.1038/4580 · Nature neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/10195184/
+
+Abstract. In a hierarchical model with predictions descending and residual differences ascending, some units acquire surround effects. The distinction between prediction and residual was part of the design. A sensory inhibition is insufficient by itself to assign either of these roles.
+
+Maass W, Natschläger T, Markram H (2002)
+
+Real-time computing without stable states: a new framework for neural computation based on perturbations https://doi.org/10.1162/089976602760407955 · Neural computation · Record https://pubmed.ncbi.nlm.nih.gov/12433288/
+
+Abstract. A recurrent circuit can preserve information transiently that trained outputs can extract. This is a powerful account of availability. The trained output changes the answer to the question of who made the distinction useful.
+
+Lazar A, Pipa G, Triesch J (2009)
+
+SORN: a self-organizing recurrent neural network https://doi.org/10.3389/neuro.10.023.2009 · Frontiers in computational neuroscience · Record https://pubmed.ncbi.nlm.nih.gov/19893759/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC2773171/
+
+Network equations, recurrent-only states and removal of plasticity mechanisms. Lazar, Pipa and Triesch combine directed changes based on spike timing, control of incoming weight totals and adjustment of excitability. They observe development of selectivity against a fixed comparison. Removing weight normalisation or threshold adjustment changes network dynamics. Prediction by fitted outputs and post hoc clustering of the calculated recurrent component are additional operations. Regulating an incoming sum differs from dividing each new increment among active contacts.
+
+Zenke F, Hennequin G, Gerstner W (2013)
+
+Synaptic plasticity in neural networks needs homeostasis with a fast rate detector https://doi.org/10.1371/journal.pcbi.1003330 · PLoS computational biology · Record https://pubmed.ncbi.nlm.nih.gov/24244138/ · Article text https://pmc.ncbi.nlm.nih.gov/articles/PMC3828150/
+
+Model, time-scale manipulations and limitations. In a model with a particular spike-timing rule, delayed regulation of responses can destabilise background activity. The result depends on the plasticity law. It is a reason to examine the time scale and the lack of saturation in our own field before making physical claims.
+
+Consequence for Ada. A significant contribution of a model is often to reveal which part of the result is implicit in its design. Here the common clock, joint activity detector, sign of the change and the use of a row average make the reorganisation possible. The histories determine where its effects fall. We have no reason to insert a trained interpreter into the field and attribute its work to sensing.
+
+The separate GPU survey through checkpoint 100
+
+30 December 2026 · Earlier interpretation · Public arithmetic · Archive reader · The sensory-field study
+
+This is a fixed comparison within the running survey. Later checkpoints are cumulative. The contents of the live folder are separate from the public study. I read the writer's saved data without changing it.
+
+Checkpoint 50 covered 331,939,840 cases. Checkpoint 100 covered 725,155,840. Subtraction gives 393,216,000 additional cases, across 40 configurations. The published comparison uses only the new interval. I checked the archive through its saved head, confirmed the two earlier 620-column panel comparisons and reproduced all 16 named examples at the later checkpoint. This is verification of the records and selected calculations. I did not recompute all the GPU cases.
+
+A split means that two histories beginning with a different order of two outside marks eventually give the first member different acts. The rows compare an exact repetition of a smaller ring against a ring of the same size permitting different changes at birth at the corresponding positions. Both conditions also permit changes during life. These are the paired comparisons at generation 64. Each row has 9,830,400 matched cases. The columns count histories giving a split in only the named arrangement.
+
+  -----------------------------------------------------------------------------------------------------------------
+         Members   Ordinary states per member   Exact repetition only   Site-dependent changes only   Disagreements
+  -------------- ---------------------------- ----------------------- ----------------------------- ---------------
+               8                            4                  57,221                       936,425         993,646
+
+              16                            4                  54,240                     1,786,910       1,841,150
+
+              32                            4                  54,448                     2,063,909       2,118,357
+
+              64                            4                  53,968                     2,194,633       2,248,601
+
+              32                           16               2,416,715                     2,415,845       4,832,560
+
+              64                           16               2,415,908                     2,418,874       4,834,782
+  -----------------------------------------------------------------------------------------------------------------
+
+Within the 32-member, sixteen-state row, a difference of 870 in totals coexists with 4,832,560 disagreements about particular histories. In that narrow sense the result of the earlier interval survives. Changing how a group repeats can help preserve one distinction and destroy another. None of these cases identifies a propensity to perceive individuals.
+
+Keys recur across rows. In the four-state rows the first and last keys here are 8,324,096 and 18,154,495. In the sixteen-state rows both limits are 32,768 lower. The size of the repeating unit, visited rules and other conditions also change. Comparing these rows does not isolate the effect of memory size. There is no independence or general prevalence claim.
+
+The new sensing field uses a different update law, different sensory contacts and a different comparison. No result from this GPU run counts as a test of formation or use of its connections. The useful shared lesson is to preserve the paired histories. Merely subtracting totals can conceal the effect one is trying to explain.
+
+Which sites changed together?
+
+30 December 2026 · Main report · What generalises · First question · Outside evidence
+
+Try this example. In the eight-site preparation, make sites 1 and 2 pulse. The field produces 3 and 4 when all sites next get the same intermediate contact. Clear the pulses. Give only 3 a strong contact and again make every input intermediate. Now 1 and 2 pulse. Remove only the earlier connection change made by 3 and 4. The same later sequence gives 1, 2 and 4. Restore the change and 4 stays quiet again. In the deletion record see omissions → eight → 12 → later → 3. A later signal at 1 instead leaves the visible response unchanged under that same deletion.
+
+Replay
+
+Use Python 3.11 or later, standard library only. From the repository root, with checks enabled, run
+
+    python3 -ISB tools/replay.py sensing-reorganised
+
+Or use the programs below from this directory. Each prints the corresponding saved JSON without modifying the records.
+
+    python3 -ISB evidence/run.py
+    python3 -ISB evidence/reference.py
+    python3 -ISB evidence/limits.py
+    python3 -ISB evidence/order.py
+
+The GPU comparison is separate and has no role in this replay.
+
+What was fixed when
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Stage                                                Scope
+  ---------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------
+  First question and role distinctions                 A difference in access can occur without representing agreement. Which further effects would discriminate between explanations?
+
+  First derivation and proposed attempts to break it   Six sites, exact frequencies, paired histories, masks and rivals.
+
+  Repair, continued uniform input and last decisions   Added before trials, through 9c115fc. Dense exposure, a rival with altered increments, interventions, grouping by pairs and return after identical activity.
+
+  Principal record and fractional check                At 400e277. Predictions for earlier results were known at design. No fitting or selection by these outputs.
+
+  Limit on interpretation and follow-up record         New predictions after the first results. The additional four-site extrapolation failed at c753afc. Its correction at 8d6cc46 is a post-result repair.
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Which parts did the work?
+
+-   field.py contains the receiver. One bit per current pulse and a symmetric table of connection loads are all that changes. The main law uses no groups, truth labels, reward, report, step number or stage. Rivals are chosen by the examiner, outside the field. Integer units of 1/60 and 1/420 implement the exact increments for six and eight sites.
+
+-   world.py constructs the outside histories, checks single and joint frequencies on each partition and checks the individual increments for the first partition at each sign. It sends only the three possible local intensities at each step. trials.py checks predictions, disjoint masks, exchanges and residual effects. returning.py follows unselected contacts, interruptions, equal totals and transfers of four connections. run.py combines them.
+
+-   reference.py independently implements the stated rule using exact fractions, including the full division in the threshold test. It uses the contiguous divisions, the first two singleton cues for the 32-step comparisons, a selected pair contrast and one active-row rival. A three-triple implementation check also uses 4,096 exposures per sign. It shares the mathematical proposal, with no imports from the other calculation.
+
+-   limits.py tests altered histories and whether a freshly formed change is necessary for a particular response. It reuses the original receiver. No second independent implementation of these additional checks is claimed.
+
+-   order.py checks the moving calculation supplied after review. It compares direct following and two mathematical ways to recover the assignment. The record counts paths, not trained or moving machines.
+
+Reading the records
+
+Digits are one-based site numbers. A string like 234 indicates three simultaneously active positions. A dash means no pulses. The sign 1 indicates positive exposure, 0 neutral and −1 reversed. D is the sum of influences before the final positive division. The upper and lower input levels force the pulse. At intermediate intensity, positive D gives a pulse and a tie is silent.
+
+  -------------------------------------------------------------------------------------------------------------
+  Examiner checks                                                           Six sites               Eight sites
+  --------------------------------------------------------- ------------------------- -------------------------
+  Divisions into equal halves                                                      10                        35
+
+  Preparations including the three signs                                           30                       105
+
+  Fresh subset followed by eligible intermediate contacts                     122,880                    26,880
+
+  Singletons followed by 32 uniform steps                                         180                       840
+
+  Ordered exchanges of loads at step 2 and restorations                           120                       840
+
+  Ordered interruption checks                                                   1,200                     3,360
+  -------------------------------------------------------------------------------------------------------------
+
+At six sites all 64 fresh subsets were crossed with all 64 intermediate masks for every preparation. At eight sites all 256 fresh subsets were followed by uniform input. These are overlapping deterministic comparisons. They are not independent samples. Of the positive cases at previously silent positions, the simpler claim “any peer is enough” failed in 540 of 1,920 at six and 13,720 of 35,840 at eight when arbitrary subsets were allowed. There were no such failures in the restricted comparisons with at most one input per group. These counts describe the chosen coverage, with no objective for the site.
+
+The six-site staged test used all 36 assignments of first, middle and last place within the two groups, four initial bit patterns and all preparations. In 720 reversed cases the middle contact went to the other side yet the final pattern agreed with the original. Those masks are an examiner provision. The uniform comparison removes that particular help.
+
+The eight-site pairing test checked 420 first pairs in their respective groups and 1,680 later probes. It exchanged and restored the four affected connections in 6,720 ordered comparisons including the particular probe. Complementary first pairs produce the same cleared state and are checked separately. Removing the second change altered the visible answer in 840 of the 1,680. This withdrawal can also change row totals.
+
+The proofs, the field's actual use, the independent calculation and the interpretation answer different questions. The calculations do not establish the creation of a subject of judgement or a biological implementation.
+
+Can observation and perception arise as sensing reorganises itself?
+
+30 December 2026 · First formulation before question review. Starting point 35cc384. See the working roles, observation and scope and one changed input.
+
+In case 14958 in the modified Q history, member three encounters the same two potential senders' outputs, the same outside mark and the same ordinary store and response bit at steps 18 and 21. The selected source differs after step 20. Member three emits the same sequence as in unmodified Q. The construction specifies the two potential sources, the two settings and rules, a common step, variation, a private act and reset. It does not name a thing in the world to which a delivered pulse belongs.
+
+The question is whether a change in what reaches a receiver can also bring about the other two roles without the designer supplying the particular distinctions, grouping or their use. Sensing admits differences. Observation would register something as holding of something on an occasion. Perception would organise the possible connections among such registrations in ongoing activity. These are tentative roles. They may overlap. There is no requirement that the recipient ask a question, attempt an explanation or seek a score.
+
+We need to distinguish a possible construction from an explanation of this particular case, and either from a claim about actual nervous systems. A switching device could be a rival. A designer could hide a solution in timing, input structure, what the next part reads, the selected history or the way the result is described. A refutation would have to respect the exact scope claimed. Which part of this question can actually be answered, and is this the right place to look next?
+
+Which consequence has to be left open?
+
+30 December 2026 · After the first question. No new run yet.
+
+What the older example resolves. In case 14958 of the saved study, at steps 18 and 19 member three receives 00 in original Q and 11 in modified Q. Immediately before step 20 all her local resources agree at (1,1,0). A different arriving pulse suffices to explain the subsequent change. At 21 in modified Q, changing the unselected sender from 2 to 0 would make its offered signal agree with the selected one without affecting her. No one selects that sender and the zero-input condition then persists. There is no evidence here of member three using the agreement or disagreement between the two candidates. The contrast between 18 and 21 establishes changed access. The older address study established actual use of a particular link under supplied eligibility and reading rules. Repeating either result would miss the question.
+
+Revised question
+
+Can a field of initially interchangeable sensing sites acquire, through what reaches it, a relation among its sites that determines which new, independently variable occurrence will affect which later site? Can that first effect itself influence a further receipt after the original pulse is gone? Can the relation correspond to an independently specified common source, and can it come apart from it?
+
+Distinguish three claims.
+
+1.  Activity changes sensitivity. A local gain change could do this.
+2.  A particular organisation of several independent contributions is formed before a new occurrence. The recipient uses that organisation to give a fresh signal a selective effect. Which effect depends separately on the organisation and on the fresh occurrence. That effect can change subsequent activity. These are candidates for perceptual organisation and for a limited observation role.
+3.  The recipient registers that an independently persisting individual on a particular occasion has a property, through changes in how the individual is encountered. It treats conflicting reports as being about that same individual. The second claim leaves the third open. A law that wires ports to sources permanently can make a successful attribution look much stronger than it is.
+
+A changeable reporting relation in CS II can be a switch. Report what meets that weaker operational sense and what the stronger project reading would still require. No answering of questions, reasoned criticism, reward or optimisation is part of the proposed receiver.
+
+What would count as building in the answer?
+
+Always supplied are a boundary, possible couplings, time structure, update rule and what one counts as an effect. A literal demand for a capability that is not a consequence of the construction and its history cannot be met by a deterministic construction. A programming-language test for absence of a named module is also empty. One can rewrite a finite process as a single table or as many parts.
+
+Here the narrower exclusion is checkable. The operating rule and starting settings must be identical under every renaming of sites. No source names, particular partitions, labelled demonstrations, group size, success variable, reporting query or phase-specific reader inside the field. External histories must differ where information enters. Every possible pattern must be compatible with each proposed organisation in the principal comparison. Separate counts and the counts for any pair must agree. Neither an isolated frame nor such counts may determine the required groups. We will explicitly supply candidate paths, coincidence sensitivity, the common timing and the statistical law of a world. A relation in the statistics can be a powerful provision. A test with that provision cannot explain its origin.
+
+A bound. Two outside histories that give the same complete accessible history and initial state must leave the same state under deterministic updates. A continuing hidden swap of source behind an unchanged contact history cannot be detected before another difference arrives. If an input history is fixed under every permutation of a set of sites and the mechanism respects those permutations, any unique partition it forms on that set must be all together or all apart. Any related distinct pair could be carried to every other pair. Symmetries of an external description alone are insufficient. Include clocks, wiring, order and carried state. A partition can survive exchange of whole groups. It need not name a privileged member.
+
+One can learn something here even if the strongest claim fails. A switch with a suitably large internal state can duplicate the entire exterior trace. A causal claim requires following the actual production and use of an intermediate difference. A biological claim needs independent evidence about nervous tissue.
+
+A field with one rule throughout
+
+30 December 2026 · First derivation before running a new machine. Question and limits. The calculations below are known when choosing the finite comparison. They are consequences to check. An exhaustive check cannot supply evidence independent of the rule for why nature should use it.
+
+Mechanism
+
+There are n identical sensory sites. A local outside intensity x_(i) is low (−1), intermediate (0) or strong (+1). A site emits a pulse y_(i) or remains at zero. Its previous pulse can affect every other site for one step. There are no self connections. Initially all pulses and all connection loads q_(ij) are zero. The load of a connection increases through joint activity. A heavily used connection contributes less to sensitivity.
+
+In each simultaneous step compute the following for every site, using only old pulses p and loads.
+
+For each i let M be the mean of q(i,j) for j other than i. D(i) is the sum of p(j) × [M − q(i,j)] over those j. Site i pulses exactly if x(i) + D(i)/(1 + sum of the row) > 0.
+
+The positive and negative totals in the numerator each have magnitude bounded by the row sum. Strong always pulses and low never does. At intermediate intensity only positive net input passes. The mean subtraction and the strict threshold are supplied. They implement a comparison of previous activity against current sensitivity. No label for one particular comparison is supplied.
+
+When K = ∑_(i)y_(i) ≥ 2, every active site divides one unit of load equally among the other sites active with it.
+
+Add y(i) × y(j)/(K − 1) to q(i,j) for unlike positions i and j.
+
+Otherwise load does not change. Then replace p by y. There is no other memory, list of earlier frames, phase signal, grouping algorithm, dedicated report or fitted reader. A simultaneous population total, symmetric initially equivalent connections for every possible pair and joint activation signals are substantial equipment. The field can count simultaneous activity. A single isolated detector cannot do this. The abstract derivation uses ideal arithmetic and slow loads with no decay. The finite experiment uses bounded exact integers.
+
+Outside process and matched histories
+
+An investigator connects g ≥ 2 independent generators to disjoint groups of m ≥ 3 sites each, n = mg. This grouping is an external benchmark. Neither the identities nor m, g enter the operating equations. Each generator simultaneously lights some of its sites strongly, leaving the rest low. For one specific bit pattern with s strong sites its probability is
+
+2^(−m)[1 − λ(−1)^(s)],   − 1 < λ < 1.
+
+Positive bias favours odd totals, negative favours even totals. This highly artificial law isolates an effect mathematically. An actual finite history will contain each complete frame in exact proportion, for rational bias. Use all combinations across groups. No row is forbidden. Any proper subset of a single group's sites has uniform marginal frequencies, since summing over a missing bit cancels the sign. In particular, the count of every joint pattern on fewer than m sites is identical across partitions and the three biases. At one time the counts cannot reveal the partition. Ordered sequences can differ. We make no claim about what an examiner with the entire list could infer. The equal-frequency guarantee concerns the completed prescribed multiset. A prefix can be informative. Timing and the grouping law were supplied.
+
+Prediction for any number of groups
+
+Let U and V be the loads on same-generator and different-generator pairs after L frames. All pairs of each kind have equal loads because the complete multiset is symmetric. Frame order is immaterial for the loads because on these frames the output is forced by the strong and low contacts. The final pulse could depend on order. The next strong or low frame overwrites it.
+
+For a single generator put a = 1 + z, b = 1 − z. The generating polynomials for its count, its count less one when a specified site fires, and its count less two when two specified sites fire are, with the firing indicators included rather than conditioned on,
+
+A = (a^(m) − λb^(m))/2^(m),  B = (a^(m − 1) + λb^(m − 1))/2^(m),  C = (a^(m − 2) − λb^(m − 2))/2^(m).
+
+For a coactive pair 1/(K − 1) = ∫₀¹z^(K − 2) dz. The same-generator pair contributes CA^(g − 1) inside this integral, the other B²A^(g − 2), before multiplying by L. Thus
+
+(V − U)/L = integral from 0 to 1 of A^(g−2) × (B² − AC) dz = λ/4^(m−1) times the integral from 0 to 1 of A^(g−2) × (1−z²)^(m−2) dz.
+
+The integral multiplying the bias is positive. Counts of pairwise coincidences alone could not have produced this separation. The amount shared at a coincidence depends on the rest of the field. A calculation of plain joint counts instead gives a tie. This is sensitivity to a higher-order pattern by a rule expressly sensitive to population activity. The calculation does not discover an optimal rule or show a unique mechanism.
+
+New use after formation
+
+Take an arbitrary new strong or low frame. At the next step let any previously silent site i receive an intermediate intensity. Its own row is unchanged by the new frame. If k sites fired there, of which h were from its own generator, then
+
+D(i) = (V − U) × [h − (m − 1)k/(n − 1)].
+
+With positive bias and at most one fresh pulse per generator, k ≤ g and g(m − 1) < mg − 1. So the intermediate contact passes exactly when a member of its group fired. This holds even under a uniform intermediate field with no addressed probe. With a single pulse, the other m − 1 members of its group fire and the rest stay quiet, including the original sender. It has no self link. With no bias, none fires. With negative bias and a nonempty set of fresh pulses, the previously silent sites respond on the opposite side of this test. The field has no test of its own reliability. If too many sites are strong the simpler one-per-group reading can fail by dilution, as the equation specifies.
+
+For a more restrictive test let an examiner assign three distinct positions in each group as first, second and third. They have no such roles in the rule. Supply one independent fresh bit per group to the first positions, all others low. At the next step give all second positions intermediate intensity and the rest low. Then do the same for the third positions only. A third site's loads have remained unchanged since formation. Only the second pulses now enter its sum. Positive bias should transmit the original bit through both positions. With negative bias and a proper nonempty subset of first positions active, the two reversals predict a misleadingly correct final result. With all active the first reversal yields none and the second yields none. A zero input stays zero in all conditions.
+
+In particular, a late result alone cannot distinguish a proposed assignment from a repeated wrong assignment. This test supplies the three disjoint masks, which are informed by the outside partition. It must be separated from the uniform field test and from the exhaustive test with all masks independent of the partition. The first role is a short-lived change in what an incoming contact can do. The second is an organisation observed in the field's effects before the final act. A fixed position could serve as a proxy for an individual. There is no claim that the group interpreted a signal or registered a proposition.
+
+What would defeat the proposed explanation?
+
+30 December 2026 · Before implementation. Derivation · Question.
+
+Use six sensing sites, two groups of three, all ten unordered partitions. For each generator give each odd subset weight three and each even subset weight one. Reverse those weights for the opposite condition. Give every subset weight two for the neutral condition. A six-site frame's multiplicity is the product for its two groups. That gives 256 contacts in time, each of the 64 patterns at least once. The complete counts are a mathematical convenience supplied in advance. Nothing in the receiver checks that a cycle has completed. This is not a sample of naturally occurring scenes. Do not read a permutation of a finite list as unique experience.
+
+The GPU study has a different rule and measures different outcomes. It can tell us about reception and transmission within its own conditions. It cannot supply this new comparison.
+
+Checks which could fail
+
+1.  Every single site and pair of sites must have exactly the same frequency table in all preparations. Check the incoming distribution separately from the receiver. Check that the mechanism never receives the partition, bias, prior labels, the probe role or a phase signal. Every preparation must expose the receiver to every possible pattern. If this fails, withdraw the corresponding no-label or frequency claim.
+2.  Compute all loads from actual pulses. Predict cross minus within load of 16/3 for positive bias, zero for neutral and −16/3 for negative. Require the same loads when the exposure order is reversed. Verify the one-step outcomes from the formula by an independent calculation. A discrepancy challenges the derivation or its implementation. The model's weights were designed using the derivation. Agreement cannot tell us that nervous systems use this rule.
+3.  For every preparation present every fresh active subset. After that present every subset of the sites with intermediate intensity while the others are low. The apparatus runs the same operations throughout. Include the all-intermediate case. Check every previously silent site's actual response against the equation. A single counterexample under its premises defeats the finite prediction. Report failures of the simpler same-group claim when the restriction on the number of fresh pulses is removed. The bit for a group's new occurrence can vary independently of the formation history.
+4.  For all choices of three different positions per group, try all four fresh pairs of bits and the two successive masks. Predict the middle AND final patterns in advance, including the wrong middle under the reversed preparation. No result-based choice of positions. Compare selective propagation with no prior loads and with the same exposure applied to a rival rule that adds one whole unit per coincidence. A selective effect in the absence of any load differences in the relevant rows defeats this mechanism.
+5.  For one fixed physical case name the sites 1 through 6. Use 123 / 456, then 145 / 236 with the same strong site 1 and identical subsequent inputs. Verify on the uniform intermediate step that a particular later response, for example at 2, follows the earlier organisation. After the fresh pulse replace the whole load field with that of the rival preparation, then restore. With only one pulse fresh, the two fields are also ordinarily reachable with identical current pulses. Separately vary an eligible new bit under the same preparation. Remove all previous pulses while preserving loads. No selective effect should follow without a prior pulse.
+6.  Under the staged comparison with 123 / 456 use sites 1 and 4 first, 2 and 5 second, 3 and 6 last. At the boundary before final use, block the pulse from 2 while keeping both last contacts identical, then restore. Also test a change of the original bit after its pulse is no longer present by checking what the receiver can still access. Do not edit a fictitious log the mechanism cannot consult. A response that bypasses the proposed middle effect refutes that mediation account. A causal effect of one route need not be an exclusive cause.
+7.  A detector that looks only at a fixed pair's ordered sequence is a further rival. Arrange the two full positive histories in check 5 by the input pair at sites 1 and 2 so that those two complete histories are identical. The difference must still be available at 2 on the first uniform intermediate step after a lone pulse at 1. A separate rival with access to the other contacts, their total activity or more detailed joint timing could succeed.
+8.  Keep the change in external grouping after exposure hidden while the receiver gets identical fresh inputs. An examiner who calls the old assignments wrong is using an independent benchmark. State which role cannot be claimed for the field. A successful placement tied to fixed ports cannot establish a persisting external individual, let alone epistemological criticism.
+
+Evidence for use
+
+Before the first new input, the field can contain different sensitivities. The later active bit can be varied without changing that exposure. Changing a site response must affect another ordinary site under the same rule. A decoder fitted after the run, a trace report, or an average difference over groups will not count. We supply the contact sites and the two possible intensities used during exposure, the availability of a third intensity later, coincidence responses, common timing, competition against a local mean and all possible pairs. Even a positive result concerns the particular organisation generated under these grants. It cannot establish that the capacity to organise came from bare transduction or that the field has a concept of a source.
+
+A way of getting the predicted result much too easily
+
+30 December 2026 · Changes to the first plan after checking the derivation, before building the field. Keep the original tests and limits.
+
+The number of occasions on which a given pair fires alone is particularly informative. Under positive preparation it is 1 for a pair in one group and 9 for a pair spanning two. Reversing the bias exchanges these. Under neutral preparation it is 4 throughout. The original load gap of 16/3 comprises 8 from these occasions and −8/3 from all others together. Even a counter that increases only on these occasions gives the same first effects at the silent sites and the same staged transmissions. More generally the corresponding gap per frame for the counter is 4λ(1 − λ)^(g − 2)/2^(mg), by subtracting the probabilities of two specified isolated pairs. The first test would be much too weak to distinguish the two rules by effects alone.
+
+Record contributions by total number active, the two rules and the rival which counts all joint contacts equally. A pair of input histories can be identical while the supplied simultaneous total differs. If every pair's coincidences at each total were also matched across preparations, the proposed rule could form no different loads. It uses exactly those statistics in a weighted sum. Do not claim an association in the absence of a difference available to the apparatus.
+
+Remove the shortcut
+
+Keep the field rule. Use all 35 unordered divisions of eight positions into two groups of four. At every step of exposure either five or six are strong, so both groups always participate. This is a second kind of world with a joint law. The independence of the two earlier generators is not assumed here. All 84 possible patterns at those two totals occur for every partition. Write d = 1, 0, −1 for positive, neutral and reversed. Set the repetitions by which positions are quiet.
+
+  Active     Quiet in one group   Quiet in both groups
+  -------- -------------------- ----------------------
+  5                     10 − 6d                 10 + d
+  6                     10 + 8d                10 − 6d
+
+Eight quiet triples lie in one group and 48 span both. Twelve quiet pairs lie in one and 16 span both. The two active totals occur 560 and 280 times. Every position fires 560 times and every pair 350 times. To check the last claim, for five active sites a given within pair is missing together in two pure and four mixed triples, a cross pair in six mixed triples. The cross minus within difference is 14d when counting both quiet and the same when counting both active, since the single counts agree. With six active the difference is −14d. Equal weighting gives zero. The proposed sharing gives
+Δ = V − U = 14d/4 − 14d/5 = 7d/10.
+Check these counts and the gap in both orders, then every fresh subset followed by a uniform intermediate contact. Test the same prediction at every previously silent site. The rivals that count all pairs or isolated pairs should both fail to separate the groups after any lone pulse. A counter limited to five-active frames would still give the same ordering. A family of possible mechanisms remains. This preparation cannot test the claim that both groups developed independently.
+
+Resolve the mediation ambiguities
+
+Use the strict threshold. For instance with five fresh peers in six sites the silent site receives zero under either sign. A tie survives reversal.
+
+-   In the first plan's sixth check use 10 and 00. The loads are unchanged everywhere. Remove and restore the sole middle pulse. In a separate comparison of 11 with 01, remove middle pulse 2 only in the former. Both final responses should be 6. The extra loads on 14 and 25 in the former cannot affect 3 or 6 then. Follow this with strong 14 and then strong 24, all others low, then just 1 intermediate. The unscaled input at 1 should be −2/15 versus 7/15. Its baseline 16/15 loses 3/5 per extra unit on 14. The field can still use a difference later.
+-   To keep both masks fixed across two different partitions use positive A = 123/456, B = 145/236. Pulse 2, make only 1 and 6 intermediate, then only 3 and 5. Predict 1 then 3 in A, 6 then 3 in B. Exchange only the loads before the last step. Both should give 5. Restoring should give 3. The exchanged states can also be reached by starting at 4 in the receiving preparation. The last response hides two different uses of the relation.
+-   Add a stronger prediction without selected masks. No claim that agreement with any of these forecasts would single out the mechanism.
+
+When a difference returns after every pulse agrees
+
+30 December 2026 · Deduction and predictions written before implementing the field. Earlier controls.
+
+This is the comparison I would most like to see fail. If all we have is a way to direct one pulse to a preselected place, removing the prompts should expose that. Give just one strong contact at step 0, all others low. Beginning at step 1 give every site intermediate intensity indefinitely. No examiner decides which site to visit or which previous pulses to present. Only the changes in the field distinguish these contacts.
+
+Prediction
+
+With positive separation Δ = V − U, call the original position the first site, the other members of its group its peers. Only that group can be active. The peers alone fire at step 1. In the two planned positive cases all group members then fire together, for ten steps in six sites and two steps in eight. The first site then fires alone, then its peers alone, then the first alone, and so on. Two different first positions within one group should therefore be completely indistinguishable in the entire visible pulse pattern for several consecutive steps and become distinguishable again under the same continuing stimulus. The field has no external log, prompt or store for the index of the first site.
+
+A fixed version that preserves the acquired loads from just before step 0, but stops updating them, should give the same earliest responses and then remain at the whole group. Under zero separation a lone contact is followed by permanent silence. Under reversed separation for two equal groups, the other group fires, then the whole original group, alternating. In this last case two choices of first site within a group should leave identical entire states at step 1. There is nothing left in those states to recover that distinction, whatever common inputs follow. The negative case is a particularly important rival to a claim about what alternation means.
+
+Derivation for a positive separation
+
+Write H = m − 1 for the number of peers, W = n − m for the number outside, H ≥ 2, W > 0. Start with equal within loads and equal cross loads. No outside site can be recruited by an active subset of this group alone. Its unchanged row gives a negative contribution for every pulse from here.
+
+By symmetry all peers stay alike. Write u for the number of whole-group pulses since the first stimulus and v for the number of peers-only pulses. A singleton does not change loads. Each whole-group step adds 1/H to every internal connection. Each peers-only step adds 1/(H − 1) between peers. Put r = Δ − u/H. The table gives the numerator D_(i) multiplied by n − 1 after those increments and before the indicated next response.
+
+  Last pulsing set      First site              Each peer
+  ------------------- ------------ ----------------------
+  First alone                    0                 Wr + v
+  Peers alone                  HWr   (H − 1)Wr − (W + 1)v
+  All group members            HWr              W(Hr − v)
+
+After step 1, u = 0, v = 1. If (H − 1)WΔ ≤ W + 1, only the first site returns. Each further peers-only step increases v, so this alternation continues. Otherwise the whole group fires at step 2. While that continues, v = 1. The first step where a whole-group pulse leaves u ≥ HΔ − 1 is u = ⌈HΔ⌉ − 1. The first site still has r > 0, but the peers cease firing. Now 0 < r ≤ 1/H. The second row's peer term is strictly negative, the first row's peer term positive and the first site's response to its peers positive. Each new peers-only step increases v. This proves the alternation. The small-gap case can skip the interval of agreement entirely.
+
+For the negative case with two groups, at step 1 the entire opposite group fires. Within-group loads thereafter only increase. Cross loads are unchanged because just one group fires at a time. Thus after each full group response the other group fires and the current one goes quiet. Its first full response depended only on the first group, never on which member fired.
+
+Attempts to break this explanation
+
+1.  For every partition, every singleton and all three preparations, compare 32 intermediate steps to these forecasts. At step 1 save full states in the reversed case. Compare within each group. Run the fixed-load rival from the same formed state.
+2.  In the positive cases compare all possible first sites within one group at step 2. Change only the then-current loads to the state reached by a different first site, hold the common pulses and future inputs fixed, and restore. Which site later fires alone should follow the loads. Replacement by the other case is reachable. If the pulses are unequal at exchange, the comparison fails.
+3.  One further difference is decisive. Immediately after the first peers-only response replace its new loads with the pre-cue loads, retaining its pulses. Resume ordinary updating. The group should fire together, then go completely quiet together once the within loads catch up. There is now symmetry between all members once they fire together. These edited states need not have occurred in the unedited trajectory. A blanket explanation in terms of the compartment selected during exposure would miss the freshly acquired difference within it.
+4.  None of these proves robustness. The field receives continued outside support at precisely the intermediate intensity. Interpose one step entirely low in the common interval. Pulse activity should end, with loads still different. An inference from silence to loss of all distinction would fail. Check also that a later lone strong site in the same group can reveal a surviving difference, or report if this last extension fails. No assumption of sustained activity in complete sensory deprivation.
+
+Exact equality, simultaneous pulses, centred sensitivity, prescribed histories and unsaturated arithmetic are important. The idealised indefinitely alternating outputs do not mean the loads themselves cycle. They can grow without bound. Finite tests cover the recorded steps only. No biological oscillation is inferred.
+
+Last decisions before trials
+
+30 December 2026 · Read the original tests, the repaired comparison and the prediction under continuing input first. No results yet.
+
+What could imitate each result?
+
+A different sharing rule. Increase loads by 1/20 at five simultaneous pulses and zero at six, keeping the rest of the rule unchanged. Each prepared eight-site edge loses 70 because it has 350 shared occurrences. In six sites both totals affect all edges equally within a preparation. The input tested against zero at intermediate intensity cancels any constant added to a row. This rival escapes all the earlier silent-row checks. Its absolute loads already differ. Test the previously active sites as well. If site i was active along with k − 1 others and h of these are from its own group, use the earlier formula with k − 1 in place of k, then subtract
+(k − 1)(n − k)w_(k)/(n − 1)
+where w_(k) is the increment on a jointly active edge, zero if alone. Compare both rules on all fresh subsets of eight with a uniform intermediate step. For three strong from 1234 and two from 5678, a site among the three has D = −8/35 under sharing and 4/35 in the rival. This also checks the moment when new loads take effect.
+
+A local count. When the whole group is active the return of the first site can be explained using just its one fewer increment in total row load. The whole-load exchange also transfers that difference. A claim that the return requires a particular distribution across each row would be too strong.
+
+-   Clean check with supplied pairs. In the positive eight-site preparation 1234/5678, force 12 then 34 versus 13 then 24. Clear pulses with low input. Give strong 1, then a uniform intermediate step. The respective outputs should be 34 and 24. All row sums and previous pulses are equal at comparison.
+-   A stronger case, deduced after the review. Give only the first pair, then all intermediate. Each recently active site gets 7D = 4(7/10) − 6 < 0 and the other two group members each get 7D = 8(7/10) > 0. No other site can respond. Thus the field should supply the second pair. Clear pulses as before. Verify equality of the entire states with their forced counterparts. Each member of the group has one unit added, but a different pair of edges is affected in the two histories. When site 1 is pulsed alone, a receiver in its group gets 7D = 4(7/10) + 1 − 7e where e = 1 for its recent partner and 0 otherwise. Exchange only the four affected edge values at the cleared boundary and restore. Test all first pairs in a group and all later singletons there, all groups and partitions. The response of the other two should follow the pairing. The criterion for the first pair is supplied by simultaneous activation. Neither the second pair nor a permanent relation between an outside object and a site is supplied. A different device could store when it fired and obtain the same effect. The test excludes a state consisting only of current pulses and row totals.
+-   After the trial in which activity agrees, check every possible interruption time in that interval. Give one all-low frame and a uniform intermediate frame to check for silence. Pulse a third common peer, then all intermediate. A peer receiving from a peer has scaled input Wr − (W + 1)/(H − 1). Thus two choices of first member can be told apart on that next step only after 8, 9 or 10 full responses in six sites, after either 1 or 2 in eight. At 8 in six the threshold tie is decisive. In the earlier cases a single failed probe cannot show erasure.
+-   Removing the first peers-only increment after step 1 should yield 11 or 3 whole-group pulses from step 2 then silence. With continuing updates all sites of that group have equal rows up to exchange after the first whole response.
+
+The last two steps of investigation now have distinct targets. The return under identical stimulation tests availability after agreement. The last pairing test asks whether a distinction among the relations can still have an effect with all individual amounts equal. Neither constitutes judgement of an external fact.
+
+Does the field require an actual group?
+
+30 December 2026 · Follow-up to the completed first checks at 400e277. The following counterexamples were worked out after those checks, before testing the changes. They address limits on a reading of the results. They do not change any original test.
+
+An alternative to always forming a partition
+
+A positive preparation makes each site responsive to its own group. But the field might merely maintain separate pair sensitivities that happened to agree on those exposures. Can we break agreement while preserving every single and pair count? If the resulting immediate effects no longer fit a partition, it would be a mistake to ascribe a requirement to make one.
+
+Start in the positive eight-site history for 1234/5678. Change its multiset before exposure. Keep 840 steps, only five or six strong at each step, every site strong 560 times, every pair strong together 350 times. This preserves all four entries in every pair's frequency table and forces the two totals' frequencies. It also forces the number of times each individual is strong at each total. Indeed, across all pairs involving that individual the joint count is four times its count at five plus five times its count at six.
+
+For distinct i, j, let C₅ count their joints at total five. Then q_(ij) = 350/5 + C₅/20 and the row mean is 80. A fresh singleton at j makes the intermediate contact at i effective just when C₅ < 200. The starting counts are 192 within, 206 across. Gaining a new across response requires a change of at least 7. Losing a within response requires a change of at least 8.
+
+Count replacements by the number of occurrences changed after allowing arbitrary reordering. Within each total, the four categories 00, 01, 10 and 11 for the chosen pair have fixed margins. Changing 11 by t changes 00 by t and both other categories by −t. This requires at least 2|t| replacements among patterns of that total. The other total needs the opposite change, requiring another 2|t|. Thus no permitted change of fewer than 28 occurrences can alter a singleton response anywhere.
+
+A proposed sharp example changes four occurrences at a time. In the table the common strong sites are added to each of the two specified pairs. All others are low.
+
+    Total strong Common   Remove once each   Add once each
+  -------------- -------- ------------------ ---------------
+               5 347      15 and 26          12 and 56
+               6 3478     12 and 56          15 and 26
+
+This preserves the total counts of every pair. Removing and adding compensating occurrences at the two totals leaves individual counts unchanged within each. Pairs among the four varying sites are changed in opposite directions between the two totals. A pair involving any common site is unchanged within its total. The removed five-site rows have 11 copies each and the six-site rows have 18.
+
+Apply zero through eight such changes, always starting with a blank field. Check every single and pair count, support and all immediate singleton responses. Predict no change through six, then 1 brings in 5 as well as 2, 3, 4 at seven. Yet 2 will still have no effect on 5. At eight, 2 drops out of the response to 1. The table preserves full support over both totals. It deliberately changes the complete prescribed frequencies. This could disprove a general partition claim. It would leave the full-history calculation intact.
+
+How much organisation was really required?
+
+A further limit on the interpretation is available by hand. For a fresh first pair in eight sites, the later use of the two pairs needed much less than a general representation of individuals. Test also the following extreme simplification, a direct consequence of the same formula.
+
+Begin with four blank sites. Force strong 123 then 14, then make all intermediate. Predict 23. Exchange 14 for 24 and predict 13. In both cases clear by one all-low contact, then give site 4 alone and all intermediate. Expect the same respective answers with row totals 2, 2, 2, 1 in both histories. At the first uniform step the two returning sites each get 2/3 − 1/2 > 0. The recently active member from 123 gets 2/3 − 1 < 0 and site 4 gets 1/3 − 1 < 0. At the second use, row 4 has recently loaded just the one connection, and the crossing connections into 4 from the other two positions have zero load. Verify each choice of omitted site and its partner. Check a single strong subset from blank followed by all intermediate. It must always go quiet, since previously silent rows have no loads and the newly loaded rows receive from every site with which they just fired.
+
+This deliberately supplies the first pair through coincidence. It can demonstrate the difference between forming the second pair in the field and supplying both, without showing how a group arises under matched histories. Distinguish a short example showing the mechanism from a stronger control on what the apparatus was told.
+
+After review, still before the checks in this note
+
+The first return in four sites needs a correction of attribution. Firing counts and joint participation are different. A singleton adds nothing. In the return in six sites each of the three fires eleven times before the first returns. They add 10, 11 and 11 units respectively. Under the matched pairing comparison, each member of the group adds one.
+
+Equal amounts in two intact histories cannot by themselves show that the second increment matters. Remove only the increment made by the autonomously firing second pair, leaving its pulses in place. Compare restoration and an ordinary path where low contacts prevent the second response. Compare the entire states after clearing. Try every later singleton.
+
+-   At four sites after 123 then 14, cuing 4 should still give 23 even without the second increment. The two drives fall from 2/3 to 1/3. Cuing 1 should give 23 only with the increment. Without it their drives are 1/3 − 1/2 instead of 2/3 − 1/2. The difference comes through the change to the mean in each receiving row.
+-   At eight sites after 12 produces 34, cuing 1 should give 34 with or without the second increment. But cuing 3 should give 12 with the increment and 124 without it. Test every within-group pair, every singleton in that group and the 35 prepared partitions. This is a second comparison. Withdrawing a load changes individual totals. It does not isolate pair specificity on its own.
+-   For the altered eight-site histories, also probe with 27 strong. At site 1 the drive should change from 1/10 to zero after just two changes of four frames each. The lower bound of 28 concerns singletons alone.
+
+A failed extrapolation retained
+
+The first deletion check at c753afc failed. I had put an extra prediction in the checker. I expected the four-site case to behave like the eight-site case when cuing a member of the second pair. After 123 then 14, I expected a cue at 2 to yield 14 intact and 134 after removing the 23 increment. It gives 14 in both. The original triple had already added 1/2 to the 23 connection. At site 3 with the increment removed its input is 1/3 − 1/2 = −1/6. Including the increment makes it −5/6. Both are below threshold. In eight sites the analogous input changes sign. The original tests with cues 4 and 1 in four sites remain. The next saved version uses this post-result correction for the extra cases. The original failed line is preserved in this note as the prediction that every member except the cue would have responded after deletion.
