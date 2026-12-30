@@ -343,3 +343,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One common sequence on four histories](../agenda/returning-use/split.md) at bc08afb. One 1.1a comparison. Distinguished a joint-specific change in the table from joint dependence of selected pulses. Added separate growth controls, a test of a different continuation and two ordinary ways of recovering the original tables.
 
 [What the two indicators change](../reports/returning-use/together.md) at 1cfd301. One 1.1a comparison. Distinguished ordinary integer losses from fractional interventions, a response from its immediate changes, and equal totals at one boundary from later divergence. All fifteen saved replays checked.
+
+[An effect after different waits](../agenda/return-after-time/scope.md) at adc52d8. One 1.1a comparison. The ordinary example depends on the first reduction and its position. Require the same intervals, complete agreement of the intact state at a later point and strict opposite signs at the step that separates the changed histories.

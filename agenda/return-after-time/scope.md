@@ -1,0 +1,15 @@
+# Which interval comparisons are still open?
+
+30 December 2026 · Following review of [the question](question.md) at adc52d8. No trials yet.
+
+The [previous interval work](../../reports/gaps/position.md) already changed a pulse at fixed total duration. The [one-arrival study](../../papers/one-signal-two-uses.md) already changed what an individual response depended on at a common final state by changing activities. Now give exactly the same contacts in exactly the same order, even on the histories where an original arrival is withheld. Change only **where the same waits occur**. Ask for agreement of all intact pulses throughout and agreement of complete intact states at a specified later point. Could the single delivery still have different effects on the same later responses **indefinitely**? Check whether its effect elsewhere is preserved.
+
+## Why the unmodified case is too weak
+
+Apply the factor c after the ordinary block. For the intact repeated ten contacts g remains one. If x is in (0,1), the next x=c(x−1) lies in (−1,0). If x is in (−1,0), the next x=c(x+1) lies in (0,1). The state with B originally missed remains at (x,z)=(−½,−½) until the first factor below one. A's number changes by the independent rule a next=c(a+[a>0]) and its sign persists. Immediately after the first reduction, at the later B read the number is (1−c)/2>0. This releases the missed history from a tie. If the reduction was after round k the first positive b on that history comes in round k+2. Thereafter it stays aligned with the intact alternation for k odd and in the opposite phase for k even. Later positive factors do not affect this classification. This is sensitive to the first departure from unity. It cannot distinguish the sizes of two positive reductions at every boundary.
+
+## A stronger comparison to develop
+
+Use an ordinary first round with S low at 9 instead of high, or the [eleven-contact transition](../returning-use/joint-effect.md#a-less-selective-change-with-fewer-altered-opportunities). Hold the choice fixed on all histories in a comparison. For both constructions x=−½ and z=−½ with both reached and z=−2 with A alone. Now the second-round g on the B-missed history has number ½−2c. A gap factor below ¼ or above ¼ yields opposite **strict** signs. All four factors in a proposed pair of schedules can be below one. Separate any earlier shared ties from the new strict comparison. Also ask whether a test is possible with **no ties on either relevant history at all** over the entire transition and continuation, and whether it needs a special choice of transition.
+
+The main result sought is structural. Give conditions for equal whole states at a specified later point with different continuing effects, and ways the conditions can fail. Include a negative test where the second effect returns only for a time and one where only the selected pulses agree. Distinguish sensitivity to duration from sensitivity to placement and from sensitivity solely to the order of contacts. Any mathematical clock, interval interpretation, comparisons, or changes made on copies belong to the examiner.
