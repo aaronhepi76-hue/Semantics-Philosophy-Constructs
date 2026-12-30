@@ -76,6 +76,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which parts of Ada change when she responds?](#one-network)
 - [What has to be kept to trace a past effect?](#examiner-access)
 - [Which signal did the later response actually use?](#signal-route)
+- [One reply, its source and a further use](#boundary-after-counts)
 
 ## level
 
@@ -1084,5 +1085,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Threshold decomposition and the general proof of preserved responses after a uniform addition and a forced restart still hold. The supplied timing, specified initial count and chosen comparisons are substantive conditions. No origin of the procedure or intended explanation is ascribed to the field.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [count-responses](README.md#count-responses), [duration-link](changes.md#duration-link), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reading-a-use](studies.md#reading-a-use), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [reading-a-use](../reports/reading-a-use/README.md) · [why.md](../reports/reading-a-use/why.md) · [preserving-a-later-use.md](../papers/preserving-a-later-use.md) · [tiny.json](../experiments/reading-a-use/evidence/tiny.json) · [scope.md](../agenda/reading-a-count/scope.md)
+
+## boundary-after-counts
+
+**One reply, its source and a further use** · qualified
+
+**Earlier** — A later response reversing with loss of a particular delivery at an empty destination might require that the designer supply the exact initial state. Any joint response might also be treated as an ongoing use of the distinction.
+
+**Current reading** — A bound on the destination suffices here. A prior response may already reveal that count. At four sites a pulse at step 7 genuinely combines two conditions and is then discarded without changing any future state. The underlying difference remains.
+
+**Why** — The signed numerator can be reordered by conditional gains and the total gains restored separately. The isolated response changes no strength and is followed by a forced replacement. This matters when deciding whether a boundary in an image was used to organise later motion.
+
+**Keep** — The earlier failure with one use left is real for its own sequence. The earlier fixed-duration obstruction remains when no destination is bounded. Navigation was extended without changing the earlier cases.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [count-responses](README.md#count-responses), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reading-a-count](studies.md#reading-a-count), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video-boundaries](README.md#video-boundaries), [where-entered](README.md#where-entered). [reading-a-count](../reports/reading-a-count/README.md) · [what-one-response-can-distinguish.md](../papers/what-one-response-can-distinguish.md) · [one-each.md](../agenda/reading-a-count/one-each.md) · [question.md](../agenda/video/question.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

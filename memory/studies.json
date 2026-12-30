@@ -2977,5 +2977,62 @@
       "reports/reading-a-use/README.md",
       "reports/reading-a-use/why.md"
     ]
+  },
+  "reading-a-count": {
+    "title": "What can one response make available?",
+    "aliases": [
+      "one count",
+      "remaining uses",
+      "when does J fire",
+      "unknown bound",
+      "one response",
+      "fixed horizon",
+      "exclusive or",
+      "seven contacts",
+      "unused pulse",
+      "bounded destination",
+      "XOR"
+    ],
+    "comparison": "Vary the history realising a count, keep the contacts fixed and compare one intermediate reply with what a reader of many responses could infer. Check the entire field after restart and whether any subsequent activity depends on the reply.",
+    "depends": [
+      "reading-a-use",
+      "receipt-history",
+      "representation",
+      "automatic",
+      "logic"
+    ],
+    "refs": [
+      "experiments/reading-a-count/README.md",
+      "papers/what-one-response-can-distinguish.md",
+      "tools/count_reader.html",
+      "tools/count_reader.py",
+      "experiments/reading-a-count/evidence/bench.py",
+      "experiments/reading-a-count/evidence/ceiling.json",
+      "experiments/reading-a-count/evidence/ceiling.py",
+      "experiments/reading-a-count/evidence/combine.json",
+      "experiments/reading-a-count/evidence/combine.py",
+      "experiments/reading-a-count/evidence/compare.py",
+      "experiments/reading-a-count/evidence/field.py",
+      "experiments/reading-a-count/evidence/scalar.py",
+      "experiments/reading-a-count/evidence/schedule.py",
+      "experiments/reading-a-count/evidence/separate.py",
+      "experiments/reading-a-count/evidence/seven.json",
+      "experiments/reading-a-count/evidence/seven.py",
+      "experiments/reading-a-count/evidence/tables.json",
+      "experiments/reading-a-count/evidence/tables.py",
+      "experiments/reading-a-count/evidence/varying.json",
+      "experiments/reading-a-count/evidence/varying.py",
+      "agenda/reading-a-count/cases.md",
+      "agenda/reading-a-count/ceilings.md",
+      "agenda/reading-a-count/checks.md",
+      "agenda/reading-a-count/combine.md",
+      "agenda/reading-a-count/levels.md",
+      "agenda/reading-a-count/one-each.md",
+      "agenda/reading-a-count/question.md",
+      "agenda/reading-a-count/scope.md",
+      "agenda/reading-a-count/unknown.md",
+      "reports/reading-a-count/Four.html",
+      "reports/reading-a-count/README.md"
+    ]
   }
 }

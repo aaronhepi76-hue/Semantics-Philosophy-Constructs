@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-signal](checkpoints/after-signal.json)
+Latest recorded in this copy · [after-counts](checkpoints/after-counts.json)
 
-## count-responses
+## video-boundaries
 
-**Which distinctions can a single intermediate response supply about unknown counts?** · active
+**What makes a visible boundary usable in understanding a movement?** · active
 
-At zero remaining uses J can reverse its later response after one missed delivery. A single use left can defeat that particular arrangement. A series of thresholds already supplies finite records for a later reader. A claim about one response must be tested there.
+A difference between neighbouring samples can be registered without organising what is subsequently kept together. Starting with known items, tracks or labelled edges can supply that organisation in advance. Visible changes, pattern direction and motion of continuing individuals can also disagree.
 
-**Last decision** — Keep the supply of a rule distinct from one physical response to an unknown count and from an outside record of several pulses.
+**Last decision** — Examine boundaries before attributing movement to a thing. Keep the choice to investigate them first separate from a requirement that a perceiving system always construct them first.
 
-**Last checked** — The direct and separate implementations agree across 2,412 histories at four sites and all 528 displayed rows. A candidate classification with a varying count at the later recipient has been checked by argument.
+**Last checked** — The five count studies, common-block argument and seventeen-contact display have been checked. A reply can be made and immediately discarded while underlying strengths continue to matter.
 
-**Next** — Test scalar operations, finite combinations, capped counts and single omissions with unknown bounds. Keep the strict interval comparison as the next separate return.
+**Next** — Review the question in agenda/video/question.md and the earlier pictures, lights and order example. Separate a causal use of a boundary from an interpretation of a pattern. After refutations and review, use a single checkpointed Colab cell for a large comparison only if it can change the account.
 
-**What would change this** — Different answers on histories with equal counts, a variable total on a single pair after completion, an unnoticed adaptive choice or a read coming only from an external interpretation would defeat the corresponding claim.
+**What would change this** — A supplied grouping, loss with equal visible histories, reinterpretation by the examiner or a separate calculation from raw records would defeat a claim that a specific boundary governed how the receiver used subsequent changes.
 
-Review if these change — [reading-a-use](studies.md#reading-a-use), [receipt-history](studies.md#receipt-history), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-count/question.md) · [scope.md](../agenda/reading-a-count/scope.md) · [levels.md](../agenda/reading-a-count/levels.md) · [ceilings.md](../agenda/reading-a-count/ceilings.md) · [combine.md](../agenda/reading-a-count/combine.md) · [unknown.md](../agenda/reading-a-count/unknown.md) · [checks.md](../agenda/reading-a-count/checks.md)
+Review if these change — [reading-a-count](studies.md#reading-a-count), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [sensing-reorganised](studies.md#sensing-reorganised), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/video/question.md) · [next.md](../reports/sensing-reorganised/next.md) · [representation](../reports/representation/README.md) · [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [reading-a-count](../reports/reading-a-count/README.md) · [moving-lights](../experiments/moving-lights/README.md)
 
 ## Before continuing
 
@@ -40,7 +40,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
-| [interval-influence](README.md#interval-influence) | deferred | After the bounded recipient study audit the proposed recurrence, minimality, strict signs and complete intact reunion. Require ordinary contact reconstruction before attributing a continuing effect to where a wait was placed. |
+| [interval-influence](README.md#interval-influence) | deferred | Return separately after the inquiry into boundaries and movement, or if the result turns on duration. Audit the recurrence and strict signs before any trials. Do not conflate the order of sampled input with a physical duration. |
 
 ## Return history
 
@@ -278,6 +278,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-signal](checkpoints/check-signal.json) → [count-responses](README.md#count-responses). The substitution finding narrows the kind of test required. Earlier agreement and the held studies are unaffected by this additional case. The new classification and timing proposal have distinct dependencies.
 - [signal-explained](checkpoints/signal-explained.json) → [count-responses](README.md#count-responses). Described where the omitted arrival affects J, why an opposite series can mislead and why earlier direct preparation matters even though a later connection carries the difference.
 - [after-signal](checkpoints/after-signal.json) → [count-responses](README.md#count-responses). Keep the supply of a rule distinct from one physical response to an unknown count and from an outside record of several pulses.
+- [count-examined](checkpoints/count-examined.json) → [video-boundaries](README.md#video-boundaries). The actual response at step seven and its further use came apart. Apply that distinction to boundaries and motion. This takes priority over the prepared question about intervals.
+- [count-checked](checkpoints/count-checked.json) → [video-boundaries](README.md#video-boundaries). The new evidence changes the requirement on prior counts for the new construction and separates the pulse from the surviving contrast. Older case links share a changed agenda index only. Keep their conditions. The deferred interval comparison is unchanged.
+- [count-explained](checkpoints/count-explained.json) → [video-boundaries](README.md#video-boundaries). Reported the response and the preservation separately, along with the failure beyond the bound. Recorded the shift to primitive video understanding before returning to the duration proposal.
+- [after-counts](checkpoints/after-counts.json) → [video-boundaries](README.md#video-boundaries). Examine boundaries before attributing movement to a thing. Keep the choice to investigate them first separate from a requirement that a perceiving system always construct them first.
 
 ## survey
 
@@ -431,7 +435,7 @@ A result about changing an effect while waiting is weaker when only one selected
 
 **Last checked** — A strict four-gap reunion and temporary and unequal-state controls are proposed at dbfa8f2. The prior question audit stands. No new interval trials have been run.
 
-**Next** — After the bounded recipient study audit the proposed recurrence, minimality, strict signs and complete intact reunion. Require ordinary contact reconstruction before attributing a continuing effect to where a wait was placed.
+**Next** — Return separately after the inquiry into boundaries and movement, or if the result turns on duration. Audit the recurrence and strict signs before any trials. Do not conflate the order of sampled input with a physical duration.
 
 **What would change this** — A different intact pulse, unequal complete intact states at the chosen meeting, or convergence of the proposed two continuing effects would defeat that example.
 
@@ -736,5 +740,11 @@ Review if these change — [two-uses](studies.md#two-uses), [returning-use](stud
 **Completed** · Can one site affect another while preserving every later ordinary response?. A missed A delivery can reverse a later J response and still leave every ordinary use intact after forced restart. In four sites some effects travel through a changed intermediate J response, others through simultaneous firing. A direct AJ preparation is important as well.
 
 Review if these change — [receipt-history](studies.md#receipt-history), [two-uses](studies.md#two-uses), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-use/question.md) · [scope.md](../agenda/reading-a-use/scope.md) · [no-change.md](../agenda/reading-a-use/no-change.md) · [transfer.md](../agenda/reading-a-use/transfer.md) · [refute.md](../agenda/reading-a-use/refute.md) · [limits.md](../agenda/reading-a-use/limits.md)
+
+## count-responses
+
+**Completed** · Which distinctions can a single intermediate response supply about unknown counts?. A finite word imposes a count threshold for uniform rules on all histories. Every eventually constant rule at a single recipient can be supplied. For one bounded destination even combined rules can be given in a single response. The four-site response at contact 7 has no further role. The same underlying strengths can still matter.
+
+Review if these change — [reading-a-use](studies.md#reading-a-use), [receipt-history](studies.md#receipt-history), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-count/question.md) · [scope.md](../agenda/reading-a-count/scope.md) · [levels.md](../agenda/reading-a-count/levels.md) · [ceilings.md](../agenda/reading-a-count/ceilings.md) · [combine.md](../agenda/reading-a-count/combine.md) · [unknown.md](../agenda/reading-a-count/unknown.md) · [checks.md](../agenda/reading-a-count/checks.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
