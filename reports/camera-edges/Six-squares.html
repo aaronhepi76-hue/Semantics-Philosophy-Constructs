@@ -82,31 +82,33 @@ td,th{padding:.35rem;font-size:.86rem}.intro{font-size:1rem}h1{font-size:2.1rem}
 <button data-set="100110">Three dark readings</button>
 <button data-set="000000">Hide everything</button>
 </div>
-<div class="law"><label for="grant">Allowed pairs of movements</label>
+<div class="law"><label for="grant">Allowed movements</label>
 <select id="grant">
 <option value="36">All 36 pairs</option>
 <option value="6">Six pairs</option>
 <option value="4">Four pairs</option>
+<option value="84">Allow a third movement</option>
 </select></div>
 <p class="note" id="scope"></p>
 </figure>
-<details open><summary>Why the four dark readings matter</summary>
+<details open><summary id="whytop">Why the four dark readings matter</summary>
 <p id="reason"></p>
-<table><thead><tr><th>Movement paired with rest</th><th>Why it fails in B on the original film</th></tr></thead><tbody id="exclusions"></tbody></table>
-<p>In A the bottom left starts dark. The upper left light can move right into the circled square. The two earlier lights lower down the right side can leave to the right. This permits the circled light to stay. Another light can reach the middle left from outside the picture.</p>
-<p><strong>One reading is easy to overlook.</strong> The upper right is still bright in B. The film rules out every way the original light could have stayed there, so another contribution must now supply that light. We haven’t established which one it is.</p>
+<div id="twoOnly"><table><thead><tr><th>Movement paired with rest</th><th>Why it fails in B on the original film</th></tr></thead><tbody id="exclusions"></tbody></table>
+<div id="original"><p><strong>On the original film</strong>, the bottom left in A starts dark. The upper left light can move right into the circled square. The two earlier lights lower down the right side can leave to the right. This permits the circled light to stay. Another light can reach the middle left from outside the picture.</p>
+<p><strong>One reading is easy to overlook.</strong> The upper right is still bright in B. The film rules out every way the original light could have stayed there, so another contribution must now supply that light. We haven’t established which one it is.</p></div></div>
+<p id="replacement"></p>
 </details>
 <details><summary>Where could the circled light go now?</summary>
 <p>Each direction listed is possible in at least one complete account of the current readings. Different directions can come from different accounts. Some land outside the field of view.</p>
 <div id="routes" class="routes"></div>
 </details>
 <details><summary>What has the receiver been given?</summary>
-<p>A reading is bright if at least one light reaches the site. Several lights can coincide. Every light continues. Lights can enter and leave the view. There are two supplied exposure times, and at most two constant movements in the whole scene. Rest counts as one movement. Either of the allowed movements may go unused.</p>
-<p>The receiver is given the first picture and possible motion pairs. It works out which places each old light can reach. If any path can leave the picture, that old light can survive every later in-frame dark report by taking that path. It also works out where a new light could arrive.</p>
-<p>The changing display tests each pair against the second picture. It collects the permitted destinations for a contribution from the circled site. The user’s question and these words are supplied by the reader. Nothing in the mechanism asks a question, discovers a law or names an object.</p>
-<p>Each square has three settings. Across all 729 ways of setting the six squares, exactly six give different destinations between the films. This holds under each of the three rules. All the choices are possible in both films. Two of the six differences occur even with every square measured.</p>
+<p>A reading is bright if at least one light reaches the site. Several lights can coincide. Every light continues. Lights can enter and leave the view. There are two supplied exposure times, and the original rule allows at most two constant movements in the whole scene. The last setting allows three. Rest counts as one movement. An allowed movement may go unused.</p>
+<p>The receiver is given the first picture and the allowed sets of motions. It works out which places each old light can reach. If any path can leave the picture, that old light can survive every later in-frame dark report by taking that path. It also works out where a new light could arrive.</p>
+<p>The changing display tests each allowed set against the second picture. It collects the permitted destinations for a contribution from the circled site. The user’s question and these words are supplied by the reader. Nothing in the mechanism asks a question, discovers a law or names an object.</p>
+<p>Each square has three settings. Across all 729 ways of setting the six squares, exactly six give different destinations between the films. This holds for all three settings that allow up to two movements. After permitting a third movement, every one of the 729 patterns gives the same destinations in the two films. All the choices are possible in both films. Two of the six differences occur even with every square measured.</p>
 </details>
-<footer>Computational Semantics and Fable Inquiry &nbsp;·&nbsp; 30 December 2026<br>Works offline. Every result was checked against an independent enumeration of whole paths.</footer>
+<footer>Computational Semantics and Fable Inquiry &nbsp;·&nbsp; 30 December 2026<br>Works offline. The destination lists were checked against complete path sets for two movements and direct path constructions for three.</footer>
 </main>
 <script>
 "use strict";
@@ -116,7 +118,8 @@ const labels=["Top left","Top right","Middle left","Middle right","Bottom left",
 const statusText=["Unseen","Dark","Bright"], css=["omit","dark","bright"];
 const early=["110101","110111"].map(row=>[...row].map(Number));
 const pairs=s=>s.flatMap((a,i)=>s.slice(i+1).map(b=>[a,b]));
-const grants={36:pairs(speeds),6:pairs([4,5,6,8]),4:[[4,5],[4,8],[6,5],[6,8]]};
+const triples=s=>s.flatMap((v,i)=>pairs(s.slice(i+1)).map(p=>[v,...p]));
+const grants={84:triples(speeds),36:pairs(speeds),6:pairs([4,5,6,8]),4:[[4,5],[4,8],[6,5],[6,8]]};
 const loc=(p,v,step=1)=>{
  let x=p%2+(v%3-1)*step,y=Math.floor(p/2)+(Math.floor(v/3)-1)*step;
  return x<0||x>1||y<0||y>2 ? -1 : 2*y+x;
@@ -151,8 +154,10 @@ const direction=v=>motion[v].toLowerCase();
 function setup(){
  const selected=$("grant").value;
  pre=early.map(old=>prepare(old,grants[selected]));
- $("rule").textContent="A light may stay or move to a neighbouring square. The whole film can use at most two movements, counting rest. Several lights may meet. A light may enter or leave the picture.";
- $("scope").textContent=selected==="36"?"Any pair from the nine movements is allowed.":selected==="6"?
+ $("rule").textContent="A light may stay or move to a neighbouring square. The whole film can use at most "+(selected==="84"?"three":"two")+" movements, counting rest. Several lights may meet. A light may enter or leave the picture.";
+ $("whytop").textContent=selected==="84"?"What a third movement changes":"Why the four dark readings matter";
+ $("twoOnly").hidden=selected==="84";
+ $("scope").textContent=selected==="84"?"All 84 triples from the nine movements are allowed.":selected==="36"?"Any pair from the nine movements is allowed.":selected==="6"?
  "Take any pair from rest, right, down-left and down-right.":
  "Pair rest or down-left with right or down-right. There are four combinations.";
  const missed=[[0,3],[1,5],[2,4],[3,5],[5,4],[6,3],[7,3],[8,0]];
@@ -181,7 +186,17 @@ function draw(){
   blocked?"The top right is dark now. Every contribution there had to move in both films.":
   "In both films a light could have stayed at the top right. Both also permit it to have moved.";
  const four=[0,3,4,5].every(p=>state[p]===1);
- $("reason").textContent=blocked?
+ const extra=$("grant").value==="84";
+ $("original").hidden=state.join("")!=="122111";
+ $("replacement").textContent=state[1]===0?
+  "The top right is unmeasured. Whether it is still bright remains open.":
+  blocked?"The top right is now dark. No light took the old one’s place.":
+  !stay[1]&&state.join("")!=="122111"?"The top right is again bright in B. A different contribution had to supply it.":
+  stay[1]?"The top right is bright, but replacement is not required in either film.":"";
+ $("replacement").hidden=$("replacement").textContent==="";
+ $("reason").textContent=extra?
+  "In a camera two squares wide, left and right let every old light leave and every new light enter. One more movement is available for the circled light. It can take any step that does not land on a measured dark square.":
+  blocked?
   "This setting rules out rest directly. Choose the original film to see the harder case below.":
   four?"In B the four dark squares rule out every allowed companion to rest. To see why, follow an earlier light for which neither movement works.":
   "At least one of the four crucial dark readings is missing. In B, "+

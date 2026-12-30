@@ -42,7 +42,7 @@ Our receiver prepared for the later readings without knowing which would arrive.
 
 The third movement control. Let a third movement be permitted while keeping the visible images fixed. A stationary light in B is possible again. Use the account for A and let the extra bottom light leave down-left. In fact the upper-right destinations now agree on all 729 patterns. In a two-column camera left and right motions already allow every old light to leave and every required new light to enter. A third motion can take the mark anywhere its own endpoints permit. Removing the requirement that the earlier bottom light continue can also restore the stationary path on the displayed film.
 
-Changing the camera law has a different effect. If we know there are no entrants, neither film permits rest at the marked site on these complete pictures. If we prohibit departures too, both films become impossible. Controls on the same pictures.
+Changing the camera law has a different effect. If we know there are no entrants, neither film permits rest at the marked site on these complete pictures. If we prohibit departures too, both films become impossible. Controls on the same pictures. Try Allow a third movement in the reader.
 
 3. What does the receiver make before a new reading arrives?
 
@@ -62,7 +62,7 @@ We need to pull apart three statements.
 -   A receiver computed that separation and also used different routes.
 -   The separation itself controlled the route.
 
-The first two do not entail the third. We made two receivers whose ordinary answers agree and for which the third statement has different answers.
+The first two do not entail the third. We made two receivers whose answers on the following trials agree and for which the third statement has different answers.
 
 Take a different pair of films. This time a light keeps the same movement over several exposures. Here is the centre of the middle picture. Each letter stands for a lit square. The other lights are shown with dots and the empty squares with dashes.
 
@@ -89,7 +89,9 @@ In A this removes the whole alternative with rightward motion. Only staying at a
 We then made two different changes inside the machines.
 
 1.  Change just the stored requirement that the case with rightward motion needs z lit. Under the later dark reading, both the shared-movement signal and the rightward permission reverse. Restoring the requirement restores both results. A machine recalculating from the pictures ignores the changed copy. A different film where we keep h lit in the first view and remove p from the third also forces z in that case. Simply remembering the first h would miss it.
-2.  Change the shared-movement signal itself, leaving the earlier requirement, remaining cases, incoming sample and marked paths unchanged. One receiver still sends the mark to precisely the same places. Its permission for a rightward route and its calculation of possible sharing had a common cause. In the other we deliberately wired the shared-movement signal to the rightward gate. There the rightward delivery changes and returns on restoration. That special connection works because the only shared movement at a and q in these trials is right. The alteration can produce a route no legal history permits.
+2.  Change the shared-movement signal itself, leaving the earlier requirement, remaining cases, incoming sample and marked paths unchanged. One receiver still sends the mark to precisely the same places. Its permission for a rightward route and its calculation of possible sharing had a common cause. In the other we deliberately wired the shared-movement signal to the rightward gate. There the rightward delivery changes and returns on restoration. Here shared movement is possible exactly when the rightward route is possible. The only shared movement on these trials is right. Whenever q can move right, the third light at q also requires a rightward contribution from a, since the earlier q was dark. The alteration can produce a route no legal history permits.
+
+The agreement is specific to these films. Light only a and q in three successive pictures with z dark on the fourth. Both can stay. Neither can move right in this movie. The specially wired circuit now sends a mark right even without an intervention. The counterexample rules out using that particular connection as a general rule.
 
 This distinction matters when attributing perception. We can establish what the signal does in a particular machine even when its unaltered behaviour cannot tell the two machines apart. It does not follow that a working recipient has to compute an explicit boundary first.
 
@@ -121,7 +123,7 @@ The earlier cyclic camera supplied a shortcut. With enough complete pictures, wi
 
 There is a difference between a site continuing to be bright and a light continuing to be there. Under the specified conditions, a machine can use the way earlier observations constrain one another to treat those differently. That is a candidate primitive for understanding a film.
 
-Sensing here supplies a bounded reading or none. Observing includes the automatic comparison between a possible contribution and the next place it could reach. Perceiving, in the proposed functional account, includes keeping contributions organised across comparisons so that an observation can change what is available for a different use. Two machines can perform that organisation differently while agreeing on all ordinary answers. None of these terms supplies a criticism, an explanation, or a justification to Ada.
+Sensing here supplies a bounded reading or none. Observing includes the automatic comparison between a possible contribution and the next place it could reach. Perceiving, in the proposed functional account, includes keeping contributions organised across comparisons so that an observation can change what is available for a different use. Two machines can perform that organisation differently while agreeing on every unaltered comparison in a given experiment. None of these terms supplies a criticism, an explanation, or a justification to Ada.
 
 The designer gave the camera positions and exposure times, the possible movements, the rule about their coexistence, the marked site and the operations. The receiver computed and used particular surviving requirements and routes from the observed film. The later interpreter described possible replacement, sharing and separation. This is a new experimental receiver. The four-site arrangement and the evolving groups have yet to be shown to make these distinctions.
 

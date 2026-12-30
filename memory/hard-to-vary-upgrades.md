@@ -548,3 +548,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Coverage question · eb0eb0f | Caught | Full 2×3 to right column. With three velocities every two of down, rest, up at three right sites fit. All three strand middle left. |
 | Coverage question · eb0eb0f | Missed | Full 2×4 to bottom row. Rest and down jointly fail with three permitted velocities. |
 | Coverage question · eb0eb0f | Missed | Full 3×3 to top centre. Three velocities. Rest returns on the two-column crop. |
+
+| Open camera study · 6f6603e | Caught | The ordinary replay compares the Python cases. Removing or changing the reader's JavaScript leaves that check untouched. |
+| Open camera study · 6f6603e | Missed | Only a and q lit in all earlier views. Stationary sharing sends a spurious rightward signal through the special gate. |

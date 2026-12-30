@@ -21,7 +21,7 @@ def rows(*names):
 JOBS = {
     'open-camera': rows('crossing', 'crossing_reference', 'agree', 'rows_reference',
                          'line_reference', 'extent', 'six_reference', 'six', 'same_film',
-                         'product_reference', 'product'),
+                         'product_reference', 'product', 'reader_control'),
     'video': rows('bands', 'paths', 'literal', 'contact', 'dark', 'distribution',
                   'neighbor', 'orbit', 'joint_check', 'permissions'),
     'video-grid': rows('check_coord', 'gridcheck'),

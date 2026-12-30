@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-video](checkpoints/after-video.json)
+Latest recorded in this copy · [after-open-camera](checkpoints/after-open-camera.json)
 
-## camera-edges
+## field-coverage
 
-**Which motion distinctions survive an ordinary edge of the field of view?** · active
+**Can a change of coverage alone settle a marked direction?** · active
 
-A finite cyclic camera can both reveal artificial constraints and remove genuine entrances and departures. A sampled zero cannot stand in for unobserved space.
+Ruling out one movement can still leave several alternatives. The third-velocity control is partly a consequence of a two-column sensor. The single-mark and combined tasks can differ.
 
-**Last decision** — Continue with the ordinary edge of a camera and leave the independent timing proposal available.
+**Last decision** — Investigate ordinary coverage with a fixed marked route and separately check shared use. Leave the interval proposal preserved until this step is complete.
 
-**Last checked** — The camera case, the complete finite comparison, visible counterexamples and two replay routes have been checked. The supplied model does not establish a law acquired by an agent.
+**Last checked** — The aggregate bound, open reader, separate history checks, scope repair and the special-gate test are complete. The earlier closed-camera archive is distinct.
 
-**Next** — Read the proposed edge question first. Keep unknown exterior apart from dark. Test whether a division, an actual mark and a change of outcome can survive without cyclic return.
+**Next** — Use the reviewed coverage question. Fix the law and crop one film. Separate the per-film test, all possible sizes, and any intervention on an actual signal. After the coverage step return to the independent interval and receipt question.
 
-**What would change this** — A conclusion relying on tiling alone, an imposed empty exterior, a known velocity encoded in the readout, or a difference without a common possible use would weaken the account.
+**What would change this** — A demonstration relying on a changed underlying film for the crop, varying the velocities with the field, or exceeding the joint grant in the requests would miss the question.
 
-Review if these change — [video](studies.md#video), [video-grid](studies.md#video-grid), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [a-camera-with-an-edge.md](../agenda/video/a-camera-with-an-edge.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md) · [video](../reports/video/README.md) · [orbit.json](../experiments/video/evidence/orbit.json) · [dark.json](../experiments/video/evidence/dark.json)
+Review if these change — [open-camera](studies.md#open-camera), [video](studies.md#video), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [width-question.md](../agenda/camera-edges/width-question.md) · [camera-edges](../reports/camera-edges/README.md) · [how-many-readings-can-first-matter.md](../papers/how-many-readings-can-first-matter.md) · [same_film.json](../experiments/open-camera/evidence/same_film.json)
 
 ## Before continuing
 
@@ -286,6 +286,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [video-checked](checkpoints/video-checked.json) → [camera-edges](README.md#camera-edges). The case test changes what a proposed earlier pair table can accomplish. Keep earlier tasks with their own assumptions. The revised navigation and glossary do not alter their results. The question of coverage now has a specific contrast.
 - [video-explained](checkpoints/video-explained.json) → [camera-edges](README.md#camera-edges). Reported the single and double contact cases, the corrected role of a third velocity, tested communication time and the separate status of GPU compilation and a live run.
 - [after-video](checkpoints/after-video.json) → [camera-edges](README.md#camera-edges). Continue with the ordinary edge of a camera and leave the independent timing proposal available.
+- [edge-comparisons](checkpoints/edge-comparisons.json) → [field-coverage](README.md#field-coverage). An ordinary camera requires careful handling of unmeasured exterior. Earlier inputs can oblige an apparent replacement at an unchanged bright site. Test when a marked direction can be decided at all on a single existing film and its crop.
+- [edge-checked](checkpoints/edge-checked.json) → [field-coverage](README.md#field-coverage). Only the open view corrects the wording on unsampled space. Preserve the earlier closed-camera results, the independent timing operation and the older tasks with navigation changes only.
+- [edge-explained](checkpoints/edge-explained.json) → [field-coverage](README.md#field-coverage). Reported the six-site failure of a stationary contribution, the shared signal intervention and its counterexample, the consequence of more permissive motion, and the separate roles of coverage and simultaneous contacts.
+- [after-open-camera](checkpoints/after-open-camera.json) → [field-coverage](README.md#field-coverage). Investigate ordinary coverage with a fixed marked route and separately check shared use. Leave the interval proposal preserved until this step is complete.
 
 ## survey
 
@@ -756,5 +760,11 @@ Review if these change — [reading-a-use](studies.md#reading-a-use), [receipt-h
 **Completed** · What makes a visible boundary usable in understanding a movement?. A surviving division between rows changes the comparison with a later reading. Two sites can have the same direction lists while different pairs are possible. Even identical pairs can hide whether a contribution can survive without another. A local case record and the whole output table can separate under two dark samples. Two complete CPU continuations agreed. Four axial or two diagonal rounds after preparation are necessary and sufficient for the selected late contact. Raising the velocity cap changes q even with all five pictures unchanged.
 
 Review if these change — [reading-a-count](studies.md#reading-a-count), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [sensing-reorganised](studies.md#sensing-reorganised), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/video/question.md) · [next.md](../reports/sensing-reorganised/next.md) · [representation](../reports/representation/README.md) · [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [reading-a-count](../reports/reading-a-count/README.md) · [moving-lights](../experiments/moving-lights/README.md)
+
+## camera-edges
+
+**Completed** · Which motion distinctions survive an ordinary edge of the field of view?. Two identical lists of prior movement pairs can leave different divisions and routes after the same new dark contact. The open-camera controls separate an actual gate from a concurrent effect and from an overgeneralised special circuit. Four readings first matter on a two-by-three camera. More generally, the sum over cases is a sharp bound for the stipulated table of final answers.
+
+Review if these change — [video](studies.md#video), [video-grid](studies.md#video-grid), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [a-camera-with-an-edge.md](../agenda/video/a-camera-with-an-edge.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md) · [video](../reports/video/README.md) · [orbit.json](../experiments/video/evidence/orbit.json) · [dark.json](../experiments/video/evidence/dark.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

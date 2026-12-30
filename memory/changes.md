@@ -78,6 +78,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which signal did the later response actually use?](#signal-route)
 - [One reply, its source and a further use](#boundary-after-counts)
 - [What does one more contact reveal about a retained division?](#movement-and-use)
+- [When does an apparently unchanged light require a change of source?](#when-brightness-persists)
 
 ## level
 
@@ -1114,5 +1115,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Earlier limits on identifying a thing, the distinction between calculation and a role in activity, and the separate timing proposal all stand. The camera and the rules of motion here were provided. The new Colab notebook and the ongoing connected-group run are separate studies.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [camera-edges](README.md#camera-edges), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video](studies.md#video), [video-grid](studies.md#video-grid), [where-entered](README.md#where-entered). [video](../reports/video/README.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md) · [permissions.json](../experiments/video/evidence/permissions.json) · [joint_check.json](../experiments/video/evidence/joint_check.json) · [video-grid](../experiments/video-grid/README.md) · [a-camera-with-an-edge.md](../agenda/video/a-camera-with-an-edge.md)
+
+## when-brightness-persists
+
+**When does an apparently unchanged light require a change of source?** · qualified
+
+**Earlier** — A cyclic camera allowed two-velocity cases to recover joint exclusions from isolated requirements once all relative positions had been seen. A division can change along with a marked route.
+
+**Current reading** — A finite camera may lose a point from coverage without removing a supplier. On an ordinary plane the earlier shortcut can fail after arbitrarily many pictures. A general receiver can switch its route and its division together without using that division to route. The special connection that makes one control the other produces an impossible route on a different movie.
+
+**Why** — A direct change of the common-motion signal leaves the general permission unchanged. On a separate six-site camera a bright position has to change its source for one start. Four dark readings expose that difference. The number of contacts required and the number of distinguishable internal states are different bounds.
+
+**Keep** — All earlier cyclic results retain their assumptions. We have tested fixed law and position grants, the opposed contact cases and the blank exterior controls. Neither a learned law nor use of this machinery in the original four-site network follows. The interval comparison remains separate.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [camera-edges](README.md#camera-edges), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [field-coverage](README.md#field-coverage), [missing-reading](README.md#missing-reading), [movement-and-use](changes.md#movement-and-use), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [open-camera](studies.md#open-camera), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video](studies.md#video), [where-entered](README.md#where-entered). [camera-edges](../reports/camera-edges/README.md) · [open-camera](../experiments/open-camera/README.md) · [reader_control.json](../experiments/open-camera/evidence/reader_control.json) · [how-many-readings-can-first-matter.md](../papers/how-many-readings-can-first-matter.md) · [width-question.md](../agenda/camera-edges/width-question.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
