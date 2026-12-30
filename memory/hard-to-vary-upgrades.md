@@ -414,3 +414,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Continuing use · 3cf9586 | Missed | K RR GG at k = 24, t = 9. Intercepted j ties at the boundary, fires after K and ties again after one G while the profile stays right. |
 | Scope of protection · 903140f | Caught | Any nonconstant finite pulse test beginning fully forced. One high companion suffices. Large additions from one centre, with one spoke dominant, fix every nontrivial drive sign in all rows through the test. |
 | Fixed operation · 249e3b8 | Caught | Forbid just i intermediate with b high. Add ib and all pairs ending ic. Only i differs against the same table followed by silence. The missing choice then all bk for k ≠ i gives b on c a drive difference of 1/d. |
+| Coexisting uses · 6693c71 | Caught | H in C, omit both 2 and o after writing. Site 4 on 58 has drive −3/10 + (k+t)/6, positive at k+t = 2. |
+| Coexisting uses · 6693c71 | Caught | One-or-two §2. Disable incoming gates and lift a read block. Stored 1 returns. Delete the copy and it cannot. |
+| Coexisting uses · 6693c71 | Caught | A and C on 15 require e < (2+R)/6 and e ≥ (k+R)/6. No common forced repair from k = 2. |
+| Coexisting uses · 6693c71 | Missed | Earlier detector, last job. Restoring only X’s permission after the changed Y reopens the forecast. |
+| Coexisting uses · 6693c71 | Missed | Kerrén 2022 Fig. 4. Phase separation at recall three. First–third mean angle comparison p = .29. |

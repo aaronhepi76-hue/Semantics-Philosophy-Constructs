@@ -2,7 +2,7 @@
 
 30 December 2026 · Computational Semantics and Fable Inquiry
 
-[The question](../../agenda/coexisting-uses/questions.md) · [Full proof](../../papers/protecting-one-use.md) · [Procedures and results](../../experiments/sharing-and-loss/README.md) · [Previous study](../representation/README.md)
+[Offline reader](Read.html) · [Plain text](Read.txt) · [The question](../../agenda/coexisting-uses/questions.md) · [Full proof](../../papers/protecting-one-use.md) · [Procedures and results](../../experiments/sharing-and-loss/README.md) · [Previous study](../representation/README.md)
 
 **It depends on what a difference is allowed to affect next.** We found a case in which the same connection contributes to two activities. One of those activities changes what it responds to. The other continues exactly as before. We also found an activity which keeps giving the expected result long after it has ceased to need the signal that originally made the difference.
 
@@ -16,7 +16,7 @@ Stop the first contribution from reaching the receiver. Now the difference at th
 
 **This is one reason suppression can be useful.** A difference elsewhere in the arrangement can prevent the current process from making a distinction. To let that distinction matter, the system need not forget anything. In this example we did the interrupting. In a separate test the field's own rule kept one participant quiet. That changed how its neighbours divided the next change between them. One operation acquired a new sensitivity while another continued. We traced the result to that distribution and tested it by restoring the missing participant.
 
-[Read the four cases](five.md). They include a moment when every connection in two histories is identical and the field can nevertheless still make use of the old difference. One step later it cannot.
+[Read the four cases](five.md). They include a moment when every connection in two histories is identical and the field can nevertheless still make use of the old difference. A prescribed pulse at 2 on the next step overwrites the remaining difference. Other continuations can keep it in use.
 
 ## Did the destruction of a use help?
 
@@ -58,8 +58,8 @@ The designer chose the sites, the rule, the examples, contact strengths and timi
 
 ## What remains worth asking
 
-[Time has already mattered elsewhere](time.md). The earlier detector can expend something that takes time to recover. The picture field has no autonomous decay. Keep the number and order of operations still while changing the time between them before attributing any change in a use to elapsed time.
+[Time has already mattered elsewhere](time.md). An earlier detector could register a signal too soon for either of its outgoing paths to pass it on. Each path needed time to replenish its own supply. The picture field has no autonomous decay. Keep the number and order of operations still while changing the time between them before attributing any change in a use to elapsed time.
 
-A second issue is where the suppression comes from. The supplied contacts in the continuing exercise were chosen with considerable knowledge of which distinctions to preserve. Can the **same incoming activity that would otherwise interfere** bring about a change that prevents the interference, without the examiner selecting which input to withhold at that point? The automatic withholding in the five-site field and the investigator's intervention at a competing receiver answer different parts of that question.
+A second issue is where the suppression comes from. The supplied contacts in the continuing exercise were chosen with considerable knowledge of which distinctions to preserve. Can the **same incoming activity that would otherwise interfere** bring about a change that prevents the interference, without the examiner selecting which input to withhold at that point? We already know that a [previous machine could block a stored value without losing it](../one-or-two/results.md). What we need to account for here is how the interfering activity itself can alter a later transmission. During review we found candidate constructions by hand. We will distinguish a previous contact quieting its own source, recruiting a third participant and changing the receiver itself. Each might still owe its selectivity to how we arranged the contacts.
 
 The GPU study of evolving groups uses a different rule. Its counts are separate from all results above. [How to reproduce these comparisons](../../experiments/sharing-and-loss/README.md).

@@ -2,11 +2,11 @@
 
 **We have investigated time-dependent memory in other arrangements. We have not yet varied elapsed time independently in this particular picture field.** Its ordinary rule updates when a contact occurs. It has no term for how much time has gone by. Two hours between contacts and two seconds make exactly the same difference to the specified state, namely none.
 
-There are four earlier results worth keeping apart.
+There are several different effects of time worth keeping apart.
 
 ### A recovery interval can determine whether the next signal arrives
 
-In the [earlier detector calculation](../a-missing-occasion/inside.md) a low input of 3 lets the detector respond to another 7. A 4 leaves it unable to do so. A pulse draws on a supply that takes time to recover. With the specified equal intervals of one quarter unit the results are as follows.
+In the [earlier detector calculation](../a-missing-occasion/inside.md) a low input of 3 lets the detector respond to another 7. A 4 leaves it unable to do so. This change in the detector's readiness is separate from the next effect. Each outgoing path expends part of its own supply when a pulse arrives there. Each supply takes time to recover. With the specified equal intervals of one quarter unit the results are as follows.
 
 | Contacts | Detector pulses | Current received on either path |
 | --- | --- | --- |
@@ -16,6 +16,12 @@ In the [earlier detector calculation](../a-missing-occasion/inside.md) a low inp
 The middle pulse passes no current to either destination. But it spends part of the available supply. In the other history the pulse never occurs. Enough supply remains for both destinations to receive the last pulse. The earlier derivation gives an interval from about 0.20 up to about 0.40 of the detector's time unit for this particular hidden difference to affect both final currents. The exact endpoints and assumptions are in that derivation.
 
 This is a reason why the absence of a response can be useful later. The suppression has to occur **before** the expenditure to give this benefit. Simply hiding the current from its receiver would do nothing here. The detector's condition of readiness was supplied. The example alone shows no active attempt to suppress a pulse.
+
+Later in [that inquiry](../a-missing-occasion/inside.md), a change in what was registered at Y meant that a still available X was automatically left out of a later forecast. Restoring just its permission to enter reopened the forecast. This shows one way a difference in reception can decide which earlier values affect a subsequent activity. The designer had already grouped the contacts.
+
+### An opportunity can disappear while the alternatives remain the same
+
+In the [arrival study](../which-arrival/README.md), two earlier occurrences at times 0 and 2 can each give rise to a report with a delay of 4 through 7. A report at time 6 could concern either. A second report at 9 could concern only the later one, settling the first assignment. Let 9 pass without a report. The same two assignments remain possible, yet the last opportunity for a second report of this kind has gone. Timing matters here through what the system can still receive.
 
 ### A conflict can disappear before anything acts upon it
 

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When a signal stops mattering · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#066a63;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.demo{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;border-block:1px solid var(--hair);background:#e4eee8}
+.tile{display:flex;flex-direction:column;gap:9px;min-width:0;padding:22px 28px}
+.tile.inverse{color:var(--white);background:var(--ink)}
+.tile strong{font:400 clamp(1.7rem,3.7vw,3.12rem)/1 var(--ser);display:flex;align-items:center;gap:12px}
+.tile .name{text-transform:none}.tile .number{font:14px var(--mono)}
+.tile strong:before{content:"";width:.42em;height:.42em;border:2px solid currentColor;border-radius:50%;flex:none}
+.tile strong.on:before{background:currentColor}
+.inverse strong{color:var(--sun)}.inverse strong.on{color:var(--mint)}
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 28px 21px}
+.outcome{padding:18px;background:#f5e4d4;border-radius:9px;display:grid;align-content:start;gap:8px;line-height:1.33;font-size:14px}
+.outcome.yes{background:#dcece3}.outcome strong{font-size:1.24rem;letter-spacing:-.02em}
+.outcome span{font-size:13px;color:#883918;font-weight:700}.outcome.yes span{color:#055a49}
+.milestones{display:flex;gap:.5rem;flex-wrap:wrap}.caption{padding:18px 28px}.caption p{max-width:78ch}
+.inline{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+h1{max-width:21ch}.reading{max-width:980px;margin:0 auto}#interactive[hidden]{display:none}
+@media(max-width:740px){
+body{font-size:16px}.toc{grid-template-columns:1fr}.wrap,.tile,.caption{padding:18px 15px}
+.band{grid-template-columns:1fr;padding:0 15px 10px}.outcome{padding:12px 16px;gap:4px}
+.tile strong{gap:6px;font-size:clamp(1.3rem,5.8vw,2.15rem)}.tile .number,.tile .name{font-size:11px;letter-spacing:.02em}
+header{padding:14px 0}header>a{font-size:15px;gap:6px}nav{gap:.75rem}nav a:last-child{display:none}
+.eyebrow{margin:1.8rem 0 1rem;font-size:11px}.name,.chapter{font-size:10.5px}.chapter{gap:3px}
+h1{font-size:clamp(2.36rem,9.9vw,4rem)}h2{font-size:2rem}h3{font-size:1.6rem}
+.lead{font-size:17px;line-height:1.42;margin-bottom:18px}article{margin:2.5rem 0}
+ol,ul{padding-left:1.28em}th,td{padding:9px;min-width:5em}.lab button{font-size:13px;padding-inline:10px}
+footer{font-size:12px;gap:12px}.wrap .buttons{gap:6px}
+}
+@media(max-width:385px){.tile{padding:15px 10px}nav a:first-child{display:none}.wrap p{font-size:15px}}
+@media print{#interactive,nav,.chapter a,footer,details,#plans,#files{display:none!important}body{font:12pt/1.5 Georgia;background:white}main,.chapters{width:100%}article{break-before:page}a{color:inherit}h2,h3{break-after:avoid}.tablewrap{overflow:visible}td,th{font-size:10pt;min-width:0}th{color:inherit}}
+</style>
+</head>
+<body id="start">
+<header><a href="#start">Fable Inquiry</a>
+<nav aria-label="Report"><a href="#try">Try it</a><a href="#contents">Contents</a><a href="#evidence">Evidence</a></nav></header>
+<main class="reading">
+<p class="eyebrow">Sensing, observing and perceiving &nbsp;·&nbsp; 30 December 2026</p>
+<h1>When a signal stops mattering</h1>
+<p class="lead">You do the same thing again. You get the same response. How could you tell whether the response still depends on the signal that first produced it?</p>
+<noscript><p>The two controls require JavaScript. <a href="#continuing">Read the complete results</a> or <a href="#contents">browse the study</a>.</p></noscript>
+<div id="interactive" hidden>
+<section class="lab" id="try" aria-labelledby="first-title">
+<div class="wrap"><div class="kicker">01 &nbsp; / &nbsp; Necessity</div>
+<h2 id="first-title">Take away one signal.</h2>
+<p>Two sites, 2 and o, respond to the same picture on every repetition. Both send a pulse to j. We interrupt just the pulse from o on a copy of that repetition, after the senders have changed their connections.</p>
+<p>Site j responds only when its total input is above zero. Try repetitions 16 and 17.</p>
+<div class="inline"><label for="round">Repetition</label><output for="round" id="rep"></output></div>
+<input type="range" min="1" max="61" value="17" step="1" id="round">
+<div class="buttons" id="first-set"><button>1</button><button>16</button><button>17</button><button>30</button></div></div>
+<div class="demo" aria-live="polite">
+<div class="tile"><span class="name">2 and o reach j</span><strong id="normal"></strong><span class="number" id="drive"></span></div>
+<div class="tile inverse"><span class="name">Only 2 reaches j</span><strong id="cut"></strong><span class="number" id="rest"></span></div>
+</div>
+<div class="caption"><p id="caption"></p><p id="meaning"></p></div>
+</section>
+<section class="lab" aria-labelledby="second-title">
+<div class="wrap"><div class="kicker">02 &nbsp; / &nbsp; Recovery</div>
+<h2 id="second-title">Can the dependence return?</h2>
+<p>After many repetitions we repeat a longer sequence. It includes the picture again. Twice we let o respond alongside two more sites. Then we activate a fixed group twice. Call this one block.</p>
+<p>We keep trying the original activity on copies. We also check which of 27 possible pictures would still make o respond as it did initially. Try 10, 15 and 16 blocks after 30 repetitions.</p>
+<div class="inline"><label for="earlier">Earlier repetitions</label><select id="earlier"></select></div>
+<div class="inline"><label for="blocks">Completed blocks</label><output id="done" for="blocks"></output></div>
+<input type="range" min="0" step="1" max="37" value="10" id="blocks">
+<div class="buttons" id="milestones"></div></div>
+<div class="band" aria-live="polite">
+<div class="outcome" id="pictures-out"><span>At this point</span><strong></strong>pictures give their original response at o</div>
+<div class="outcome" id="need-out"><span>Next repetition</span><strong></strong>for j to respond</div>
+<div class="outcome" id="all-out"><span>Throughout next block</span><strong></strong>both conditions at every step</div>
+</div>
+<div class="caption"><p id="recover"></p><p>These are three separate checks in the same history, C. The machine receives no targets or instructions about what to recover. <a href="#continuing">Read how the sequence works.</a></p></div>
+</section>
+</div>
+<section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>11</b><span>Plans and corrections</span></a>
+<a href="#files"><b>12</b><span>Programs and records</span></a></div>
+<p class="caption">This file works offline. It includes the study, the proof and the records from which the examples were calculated. External citations open separately when you are online.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main>
+<footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+function signal(id,n,where,d) {
+  el(id).textContent=n?'Pulse':'Silent';
+  el(id).classList.toggle('on',!!n);
+  el(where).textContent='Input '+d.replace('-','−');
+}
+function highlight(set,n) {
+  for(const button of el(set).children) button.setAttribute('aria-pressed',Number(button.textContent)===n?'true':'false');
+}
+function first() {
+  const r=+el('round').value,[d,c,v,w,e]=data.first[r-1];
+  highlight('first-set',r);
+  el('rep').textContent=r+' of '+data.first.length;
+  signal('normal',v,'drive',d);signal('cut',w,'rest',c);
+  el('caption').textContent=w?'Site j responds even without o. The pulse from o still increases the input, but 2 alone now suffices.':c==='0'?'The remaining input is exactly zero. Site j stays silent. It still needs the pulse from o.':'With o blocked, the remaining input is negative. Site j still needs the pulse from o.';
+  el('meaning').textContent='Each earlier joint response of j and 4 increased this remaining input by 1/12. There have been '+(r-1)+' such responses.';
+}
+function status(id,yes,msg) {
+  el(id).classList.toggle('yes',yes);
+  el(id).querySelector('strong').textContent=msg;
+}
+function update() {
+  const k=+el('earlier').value,n=+el('blocks').value,[e,f,g]=data.returning[k][n];
+  highlight('milestones',n);
+  el('done').textContent=n;
+  status('pictures-out',e===0,(27-e)+' of 27');
+  status('need-out',!f,f?'o is optional':'o is necessary');
+  status('all-out',g,g?'Yes':'No');
+  el('recover').textContent=g?'Both the comparisons and the need for o hold even on copies stopped midway through the next block.':!e&&!f?'Both checks pass now. At least one would fail partway through the next block.':!e?'The comparisons have returned. Site j can still respond without o.':!f?'Site j needs o. Some other pictures still give a different response at o.':'Some other pictures give a different response at o. Site j still responds without it.';
+}
+function linkButtons(id,range,fn) {
+  for(const b of el(id).children) b.onclick=()=>{el(range).value=b.textContent;fn();};
+}
+function chosen(initial=false) {
+  const rows=data.returning[+el('earlier').value];
+  el('blocks').max=rows.length-1;
+  el('blocks').value=initial?10:0;
+  el('milestones').replaceChildren();
+  const values=new Set([0,rows.findIndex(x=>!x[0]),rows.findIndex(x=>!x[1]),rows.findIndex(x=>x[2]),rows.length-1]);
+  for(const n of [...values].sort((a,b)=>a-b)){
+    const b=document.createElement('button');b.textContent=n;el('milestones').append(b);
+  }
+  linkButtons('milestones','blocks',update);update();
+}
+function target() {
+  const id=decodeURIComponent(location.hash.substring(1));
+  if(!id)return;
+  const a=el(id),d=a&&a.closest('details');
+  if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+el('round').oninput=first;
+el('blocks').oninput=update;
+linkButtons('first-set','round',first);
+for(const k of Object.keys(data.returning))el('earlier').add(new Option(k,k));
+el('earlier').value=30;
+el('earlier').onchange=()=>chosen();
+first();chosen(true);
+el('interactive').hidden=false;
+window.addEventListener('hashchange',target);
+target();
+</script>
+</body></html>

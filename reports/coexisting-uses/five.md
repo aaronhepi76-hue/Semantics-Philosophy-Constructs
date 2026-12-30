@@ -19,6 +19,8 @@ The examiner prepared four histories. Write p for which of two earlier pairings 
 | 1 | 4 | 0 | 0 | 0 | 0 |
 | 1 | 5 | 0 | 1 | 1 | 1 |
 
+The prediction that “No sender gives a tie” needs clarification. Site 5 gets a tie when neither sender fires. At the senders themselves there **are** ties. Site 4 ties when s = 4, and 1 ties when p = 1 and s = 5. All ties are silent under the specified rule. The predicted pulse table stands.
+
 When p is zero, 1 always responds. So 5 responds whether or not 4 did. In those two cases we have made a difference at 4 which has **no effect on 5**. Remove 1's contribution to 5 on that occasion and the difference at 4 has an effect again. We held fixed what 1 and 4 had already done to their connections together. Both separate uses still work.
 
 This is one precise sense in which suppression could help. Something already available in one part fails to make a difference to another. Prevent what interferes with its reception and it can make a difference there. Who prevented it here? **We did.** Starting with a low contact at 1 gave the same immediate result and also prevented a change between 1 and 4. The two interventions differ.
