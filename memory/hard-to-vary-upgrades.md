@@ -573,3 +573,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Wait placement · 3e3f613 | Missed | For rational retention per integer unit, equal alternating suffix sums after R force equal parity at the missed crossing even with zero waits. |
 | Extended joint releases · 92d7388 · follow-up | Caught | Both pictures bright, bright, dark on a row of three at k=1. Two westward steps have clear endpoints but leave a later light unsupported. 44 such groups. |
 | Extended joint releases · 92d7388 · follow-up | Missed | Disable redraw on target change. At reset, choosing bottom leaves the top ring and B only. Both the prior state check and separate redraw pass. |
+| One common exposure · cd7a9d5 | Caught | Three contacts and one wait near t₀. Only BC, 420/719, SAB can cancel the opposite slopes at the last read. |
+| One common exposure · cd7a9d5 | Missed | First interval. No two-contact probe covers both 23/50 and 473/1000. Two cover it using ABC, ?B after 1000/1279 or 500/643. |

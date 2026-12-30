@@ -419,3 +419,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Wait placement and continued influence](../agenda/return-after-time/minimum.md) at 3e3f613. One 1.1a comparison. Three reductions apply to the common list or at least one of two lists with equal product. The alternating sum of suffixes constrains the case of a rational rate even with zero durations.
 
 [Extended joint releases](../agenda/visible-catalogues/extension.md) at 92d7388. One follow-up 1.1a comparison. Distinguish physical allowance counts from bypassing the individual check at k=1. Test the rendered outcome and ring immediately after each selector change.
+
+[One common exposure](../agenda/return-after-time/one-probe.md) at cd7a9d5. One 1.1a comparison. Capping the pair-specific retention at one extends the two-contact result across the family. A fixed three-contact comparison needs a specific shift and interval. Two fixed two-contact tests suffice on the first open interval.
