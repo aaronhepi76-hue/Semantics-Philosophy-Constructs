@@ -4,7 +4,7 @@ We asked for one set of contacts which could alter B's later activity when **bot
 
 In this comparison the first round has 18 contacts. We changed two of them between versions. Each change moved a single high contact from one site to another. Both versions give every conditional opportunity in exactly the same place. Both end with the same active sites. They match every site's total in every one of the four histories, relative to the corresponding history in the other version. B receives exactly the same input at its first opportunity in round two.
 
-**The two versions differ in their final connections only if both originally received the pulse.**
+**At the end of the eighteen contacts, the two versions differ in their connection strengths only if both originally received the pulse.** The first further difference in their totals then arises in round two, when B joins S at step 8 in just one version.
 
 | Original delivery | A at its later opportunity in both versions | B at its first opportunity in successive rounds, starting at round two |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Yes. Start immediately after S has responded at 8 on the joint history. On one c
 1. Make A and C active and allow S to respond. With the gain, S receives a signed number of −1 and stays quiet. Without it the number is +1 and S responds.
 2. Allow B to respond. With A and C as senders B has +½ and responds. With A, C and S it has zero and stays quiet.
 
-One contact could not have distinguished these two copies at B. B had the same connections and the same incoming pulses on both. Two contacts suffice. The earlier CS gain can affect B without being part of B's own row. Its absence of influence on the repeated activity was real and **specific to that activity**.
+One contact could not have changed **B’s pulse** between these two copies. B had the same connections and the same incoming pulses on both. Two contacts suffice. But a difference in B's connections can already arise after one. Force B and allow S to respond instead. B fires on both copies. Only without the CS gain does S join B, so only then does BS strengthen. This last comparison follows directly from the same two S inputs. The earlier CS gain can affect B without being part of B's own row. Its absence of influence on the repeated activity was real and **specific to that activity**.
 
 ## Does the final pattern require a response to joint receipt?
 

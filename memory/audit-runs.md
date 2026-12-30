@@ -341,3 +341,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which changes protect a dependence](../agenda/returning-use/control-limits.md) at c423b58. One 1.1a comparison. Strengthened the obstruction to fixed totals alone under common additive changes. Separated this from giving two histories the same contacts. Added a second control for where the total changes.
 
 [One common sequence on four histories](../agenda/returning-use/split.md) at bc08afb. One 1.1a comparison. Distinguished a joint-specific change in the table from joint dependence of selected pulses. Added separate growth controls, a test of a different continuation and two ordinary ways of recovering the original tables.
+
+[What the two indicators change](../reports/returning-use/together.md) at 1cfd301. One 1.1a comparison. Distinguished ordinary integer losses from fractional interventions, a response from its immediate changes, and equal totals at one boundary from later divergence. All fifteen saved replays checked.

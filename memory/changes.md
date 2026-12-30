@@ -72,6 +72,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [The amount of memory needed depends on the use](#memory-and-role)
 - [Which intervals can alter use?](#further-interval)
 - [A continuing response can cease to require one earlier arrival](#distinguish-reliance)
+- [A returning response can hide lost influence, and a continuing response can outlast its cause](#distinct-return)
 
 ## level
 
@@ -1024,5 +1025,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The interval results, fixed-contact comparisons, and distinction between the examiner and the sites all survive. The stated count is exact only for the labelled pulses of complete future activities. The opportunities and their meaning remain supplied.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [returning-original](README.md#returning-original), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [two-uses](studies.md#two-uses), [where-entered](README.md#where-entered). [two-receipts](../reports/two-receipts/README.md) · [who.md](../reports/two-receipts/who.md) · [what-the-recipients-retain.md](../papers/what-the-recipients-retain.md) · [one-signal-two-uses.md](../papers/one-signal-two-uses.md) · [two-uses](../experiments/two-uses/README.md)
+
+## distinct-return
+
+**A returning response can hide lost influence, and a continuing response can outlast its cause** · qualified
+
+**Earlier** — The controlled timing cases used changes by the examiner. One previous five-site history appeared to give a return of the effect of an arrival. Holding one response constant was a plausible control for a second.
+
+**Current reading** — The old arrival had a reversed effect and then no effect at all. A local interception now establishes recurring influence under repeated contacts. A change can preserve all totals but remove a dependence. A common sequence can produce different changes and selectively stop B on the history in which both received. Two equally accurate indicators have different consequences.
+
+**Why** — Compare one missing original delivery in each history. Cancel just the increase after a pulse. Match totals and signed numbers. Keep the indicator at step 14 while varying its companion, then change the two contacts after step 8.
+
+**Keep** — The preparation contrast and earlier timing results survive. A conditional response in this particular field remains distinct from a judgement about what occurred. The repeating contacts were supplied. The result concerns histories under stated continuations, with unbounded connections.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [past-omission](README.md#past-omission), [priority](changes.md#priority), [returning-use](studies.md#returning-use), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [distinction.md](../reports/returning-use/distinction.md) · [protected.md](../reports/returning-use/protected.md) · [together.md](../reports/returning-use/together.md) · [when-an-effect-returns.md](../papers/when-an-effect-returns.md) · [returning-use](../experiments/returning-use/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -1,0 +1,36 @@
+{
+  "id": "return-examined",
+  "parents": [
+    "after-two"
+  ],
+  "action": "advance",
+  "note": "Under repeated identical contacts an earlier delivery can make a recurring difference at one position and a continuing one at another. The cases also bring out how demanding it can be to say which earlier event mattered.",
+  "focus": "past-omission",
+  "returns": [],
+  "updates": {
+    "returning-original": {
+      "state": "done",
+      "last": "Checked three constructions, the single-response obstruction and the cost of common changes. Distinguished an indication of joint receipt from what its effects contribute under two continuations.",
+      "next": "See returning-use. Keep the open question of what the examiner would have to retain to test altered pasts separate from how a field produces its own effects."
+    },
+    "past-omission": {
+      "title": "How much must the examiner keep to trace a later response to an earlier delivery?",
+      "why": "The complete field can become identical after different histories with different answers to a question about changing the past. Answering such questions may be much more demanding than carrying out the ordinary activity.",
+      "state": "active",
+      "last": "Separated unrestricted positions from omissions promised to be real. Audited the revised theory, checked the first counts and compared the field on shorter cases.",
+      "next": "Check the fixed-table and first-ambiguity proofs against complete enumeration. Establish how much arises from the naming convention. Keep the nontransitive compatibility cases.",
+      "test": "An answer missed by equal summaries, an infeasible common table, an unaccounted conditional label or a shorter ambiguity would defeat the corresponding claim.",
+      "depends": [
+        "two-uses",
+        "returning-use"
+      ],
+      "refs": [
+        "agenda/receipt-history/question.md",
+        "agenda/receipt-history/checks.md",
+        "agenda/receipt-history/different-grants.md",
+        "agenda/receipt-history/literal.md"
+      ]
+    }
+  },
+  "told": []
+}

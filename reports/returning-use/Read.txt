@@ -35,7 +35,7 @@ What counts as preserving a use?
 
 We also caught a mistake we could have made in one of our controls. A kept firing, but had stopped needing the original signal. When we required the dependence itself to survive, we found a precise restriction and a way to meet the stronger demand using ordinary contacts.
 
-The strongest comparison gives the same opportunities over eighteen steps to four possible histories. It preserves every site's total in every history. It changes which connections survive only when both originally received S. Two sites each indicate joint receipt perfectly. Only one of their increases affects B in the repeated activity. A different continuation allows the other one to affect B in just two contacts.
+The strongest comparison gives the same opportunities over eighteen steps to four possible histories. At the end of the eighteen steps, each site's total agrees between versions on every history. Only when both originally received S do any connection strengths differ. All six connections remain present. Later activity can change the totals again. Two sites each indicate joint receipt perfectly. Only one of their increases affects B in the repeated activity. A different continuation allows the other one to affect B in just two contacts.
 
 Which part of the arrangement is responsible?
 
@@ -179,7 +179,7 @@ One change can make silence arrive earlier or later
 
 Each of these checks kept the response itself and cancelled one resulting increase on AS.
 
--   After the first A response in round one, this takes A to the number at which it would have started had it never received the original arrival, by the end of the round. Its first response never returns under this sequence.
+-   After the first A response in round one, this leaves A at −½ by the end of the round. That is also its starting number if the delivery was missed. Its first response never returns under this sequence.
 -   After the first A response in round two, this keeps A quiet at the third opportunity in the same round. The first opportunity in round three now has ½ in place of zero, so A responds.
 -   After the fourth A opportunity in round three, this leaves A quiet at the first opportunity of the following round too. It returns in round five.
 
@@ -219,7 +219,7 @@ The redistribution cannot change this sum. The three numbers needed would have a
 
 What if just one total can change?
 
-At step 9 of the first round, let A and B be active together as usual, but leave S quiet. Make no other change. S loses one unit from its total and everyone else keeps theirs. This is the smallest possible change at S under the requirements above.
+At step 9 of the first round, let A and B be active together as usual, but leave S quiet. Make no other change. S loses one unit from its total and everyone else keeps theirs. This is the smallest possible loss at S for a common change of the six strengths produced through ordinary contacts, since each site's total goes up in whole units. An examiner allowed fractional alterations can sometimes do it with less. The precise bounds depend on which signed inputs are held fixed.
 
 Now A's selected input and dependence on its original delivery remain exactly as before. B's first response stops returning if both originally received. But if only B originally received, B still responds on alternate rounds. There is now a second consequence of the original delivery at A. It prevents a later response at B. The change of contacts has made a pre-existing difference in B's connections affect its responses.
 
@@ -241,7 +241,7 @@ We asked for one set of contacts which could alter B's later activity when both 
 
 In this comparison the first round has 18 contacts. We changed two of them between versions. Each change moved a single high contact from one site to another. Both versions give every conditional opportunity in exactly the same place. Both end with the same active sites. They match every site's total in every one of the four histories, relative to the corresponding history in the other version. B receives exactly the same input at its first opportunity in round two.
 
-The two versions differ in their final connections only if both originally received the pulse.
+At the end of the eighteen contacts, the two versions differ in their connection strengths only if both originally received the pulse. The first further difference in their totals then arises in round two, when B joins S at step 8 in just one version.
 
   ----------------------------------------------------------------------------------------------------------------------------------------------
   Original delivery       A at its later opportunity in both versions   B at its first opportunity in successive rounds, starting at round two
@@ -299,7 +299,7 @@ Yes. Start immediately after S has responded at 8 on the joint history. On one c
 1.  Make A and C active and allow S to respond. With the gain, S receives a signed number of −1 and stays quiet. Without it the number is +1 and S responds.
 2.  Allow B to respond. With A and C as senders B has +½ and responds. With A, C and S it has zero and stays quiet.
 
-One contact could not have distinguished these two copies at B. B had the same connections and the same incoming pulses on both. Two contacts suffice. The earlier CS gain can affect B without being part of B's own row. Its absence of influence on the repeated activity was real and specific to that activity.
+One contact could not have changed B’s pulse between these two copies. B had the same connections and the same incoming pulses on both. Two contacts suffice. But a difference in B's connections can already arise after one. Force B and allow S to respond instead. B fires on both copies. Only without the CS gain does S join B, so only then does BS strengthen. This last comparison follows directly from the same two S inputs. The earlier CS gain can affect B without being part of B's own row. Its absence of influence on the repeated activity was real and specific to that activity.
 
 Does the final pattern require a response to joint receipt?
 
@@ -458,6 +458,22 @@ For the eleven contacts, the conditional S responses at 6 and 11 occur respectiv
 Both results use fixed sequences after the initial receipt. Both are followed by a forced C. All subsequent conditional pulses follow by the original recurrence. The two constructions disagree in some signed quantities. Neither matches the original signed a on H. Neither requires the field to assign a name to a joint event.
 
 For an equal-length comparison in the longer construction, change the singleton at step 7 to S and the singleton at step 9 to C. S at step 8 always ties. A at 10 now responds on i, and at 12 on 1−i. Thus AC increases once in every history. A at 14 stays silent and B at 16 always responds. The resulting gains are the ordinary ones on every history. The last pulses are BC in both long versions. The further interventions separate the changes contributing to B's silence from those needed only to meet the other requirements.
+
+Fractional edits and ordinary totals
+
+Suppose the common alteration is allowed to be an arbitrary fractional addition or subtraction, leaving every resulting strength nonnegative. If only S's total changes by s, retaining a_M≤0 and imposing x_H≤0 and z_H≤−½ require 3s/2≤−½. If x_H stays at −½ the bound becomes 3s/2≤−1. Requiring both x_H and a_M unchanged gives 3s/2≤−1½. The first two bounds can also be attained as formal redistributions on the original round-one tables.
+
+  ---------------------------------------------------------------------------------------------------------------
+  Additional requirements   Change to (AB,AC,AS,BC,BS,CS), divided by six   s                 New (x_H,z_H,a_M)
+  ------------------------- ----------------------------------------------- ----------------- -------------------
+  No other numbers fixed    (3,−1,−2,−1,−2,2)                               −⅓                (0,−½,0)
+
+  Keep x fixed              (3,−1,−2,0,−3,1)                                −⅔                (−½,−½,0)
+
+  Keep x and a fixed        (3,0,−3,0,−3,0)                                 −1                (−½,−½,−½)
+  ---------------------------------------------------------------------------------------------------------------
+
+Each line is checked by adding the indicated entries to the row sums. In each case A on H is two units above the listed a_M. The first two fractional losses cannot arise as differences of totals reached by ordinary contacts from the same starting state. The third is realised by omitting high S at step 9 as described in the report.
 
 A single delivery during recurring activity
 

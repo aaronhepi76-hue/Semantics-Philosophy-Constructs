@@ -95,3 +95,15 @@ For the [eleven contacts](../agenda/returning-use/joint-effect.md#a-less-selecti
 Both results use fixed sequences after the initial receipt. Both are followed by a forced C. All subsequent conditional pulses follow by the original recurrence. The two constructions disagree in some signed quantities. Neither matches the original signed a on H. Neither requires the field to assign a name to a joint event.
 
 For an equal-length comparison in the longer construction, change the singleton at step 7 to S and the singleton at step 9 to C. S at step 8 always ties. A at 10 now responds on i, and at 12 on 1−i. Thus AC increases once in every history. A at 14 stays silent and B at 16 always responds. The resulting gains are the ordinary ones on **every** history. The last pulses are BC in both long versions. The [further interventions](../reports/returning-use/together.md) separate the changes contributing to B's silence from those needed only to meet the other requirements.
+
+### Fractional edits and ordinary totals
+
+Suppose the common alteration is allowed to be an arbitrary fractional addition or subtraction, leaving every resulting strength nonnegative. If only S's total changes by s, retaining a_M≤0 and imposing x_H≤0 and z_H≤−½ require 3s/2≤−½. If x_H stays at −½ the bound becomes 3s/2≤−1. Requiring both x_H and a_M unchanged gives 3s/2≤−1½. The first two bounds can also be attained as formal redistributions on the original round-one tables.
+
+| Additional requirements | Change to (AB,AC,AS,BC,BS,CS), divided by six | s | New (x_H,z_H,a_M) |
+| --- | --- | --- | --- |
+| No other numbers fixed | (3,−1,−2,−1,−2,2) | −⅓ | (0,−½,0) |
+| Keep x fixed | (3,−1,−2,0,−3,1) | −⅔ | (−½,−½,0) |
+| Keep x and a fixed | (3,0,−3,0,−3,0) | −1 | (−½,−½,−½) |
+
+Each line is checked by adding the indicated entries to the row sums. In each case A on H is two units above the listed a_M. The first two fractional losses cannot arise as differences of totals reached by ordinary contacts from the same starting state. The third is realised by omitting high S at step 9 as [described in the report](../reports/returning-use/protected.md).

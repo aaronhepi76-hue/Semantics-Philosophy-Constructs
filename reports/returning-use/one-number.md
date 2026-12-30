@@ -21,7 +21,7 @@ Start a fourth round. Its first number is back to ½. The same sequence now foll
 
 Each of these [checks](../../experiments/returning-use/evidence/number.json) kept the response itself and cancelled one resulting increase on AS.
 
-* After the first A response in round one, this takes A to the number at which it would have started had it never received the original arrival, by the end of the round. Its first response never returns under this sequence.
+* After the first A response in round one, this leaves A at −½ by the end of the round. That is also its starting number if the delivery was missed. Its first response never returns under this sequence.
 * After the first A response in round two, this keeps A quiet at the third opportunity in the **same** round. The first opportunity in round three now has ½ in place of zero, so A responds.
 * After the fourth A opportunity in round three, this leaves A quiet at the first opportunity of the following round too. It returns in round five.
 

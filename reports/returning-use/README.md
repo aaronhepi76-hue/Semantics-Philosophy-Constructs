@@ -30,7 +30,7 @@ So on the second round there is **no difference at that particular B response**.
 
 We also caught a mistake we could have made in one of our controls. A kept firing, but had stopped needing the original signal. When we required the dependence itself to survive, we found a [precise restriction](protected.md) and a way to meet the stronger demand using ordinary contacts.
 
-The strongest comparison gives the [same opportunities over eighteen steps](together.md) to four possible histories. It preserves every site's total in every history. It changes which connections survive only when both originally received S. Two sites each indicate joint receipt perfectly. Only one of their increases affects B in the repeated activity. A different continuation allows the other one to affect B in just two contacts.
+The strongest comparison gives the [same opportunities over eighteen steps](together.md) to four possible histories. At the end of the eighteen steps, each site's total agrees between versions on every history. Only when both originally received S do any connection strengths differ. All six connections remain present. Later activity can change the totals again. Two sites each indicate joint receipt perfectly. Only one of their increases affects B in the repeated activity. A different continuation allows the other one to affect B in just two contacts.
 
 ## Which part of the arrangement is responsible?
 

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-two](checkpoints/after-two.json)
+Latest recorded in this copy · [after-returning](checkpoints/after-returning.json)
 
-## returning-original
+## past-omission
 
-**Can the same earlier signal lose and regain influence during identical repetitions?** · active
+**How much must the examiner keep to trace a later response to an earlier delivery?** · active
 
-In two-uses the examiner moved contacts. Some previous apparent returns were changes of response with loss or reversal of the specific dependence.
+The complete field can become identical after different histories with different answers to a question about changing the past. Answering such questions may be much more demanding than carrying out the ordinary activity.
 
-**Last decision** — The earlier questions about identical external repetition and the examiner’s memory now have specific counterexamples.
+**Last decision** — Which earlier events count for a later activity is now a distinct question about what a comparison needs. Keep the automatic field and the outside reconstruction apart.
 
-**Last checked** — Completed two-uses, its exact pulse classes, independent comparisons and changed dependence. An apparent previous return in five sites failed under local interception.
+**Last checked** — Checked recurring effects under identical contacts, four receipt histories, proof of the fixed-total restriction and both equal-length controls. First arithmetic and contact checks on the next question agree.
 
-**Next** — Complete the argument on a returning dependence. Audit the changes and their predicted consequences before experiments. Preserve the separate question about altered histories.
+**Next** — Reconcile examiner summaries under different query grants. Check shortest losses of group information, distinguish duration from number of activations, and keep the Colab survey separate.
 
-**What would change this** — An ordinary history that disagrees at a specified read, a reversal disguised as agreement, a return independent of the previous changes, or loss of the other dependence would defeat the corresponding claim.
+**What would change this** — An answer missed by equal summaries, an infeasible common table, an unaccounted conditional label or a shorter ambiguity would defeat the corresponding claim.
 
-Review if these change — [two-uses](studies.md#two-uses), [automatic-suppression](studies.md#automatic-suppression), [memory-of-contacts](studies.md#memory-of-contacts), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/returning-use/question.md) · [limits.md](../agenda/returning-use/limits.md) · [question.md](../agenda/receipt-history/question.md)
+Review if these change — [two-uses](studies.md#two-uses), [returning-use](studies.md#returning-use). [question.md](../agenda/receipt-history/question.md) · [checks.md](../agenda/receipt-history/checks.md) · [different-grants.md](../agenda/receipt-history/different-grants.md) · [literal.md](../agenda/receipt-history/literal.md)
 
 ## Before continuing
 
@@ -262,6 +262,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-two](checkpoints/check-two.json) → [returning-original](README.md#returning-original). Reviewed the cross-links and held activities after adding two-uses. The changes qualify the reliance claim. Existing open work addresses other assumptions. The return requires literal local withholding where earlier preparation comparisons were insufficient.
 - [two-explained](checkpoints/two-explained.json) → [returning-original](README.md#returning-original). Reported the 38th-activity qualification, the role of sharing a connection and the distinct after-effect of a missing response. Delivered the interactive and text editions.
 - [after-two](checkpoints/after-two.json) → [returning-original](README.md#returning-original). The earlier questions about identical external repetition and the examiner’s memory now have specific counterexamples.
+- [return-examined](checkpoints/return-examined.json) → [past-omission](README.md#past-omission). Under repeated identical contacts an earlier delivery can make a recurring difference at one position and a continuing one at another. The cases also bring out how demanding it can be to say which earlier event mattered.
+- [check-returning](checkpoints/check-returning.json) → [past-omission](README.md#past-omission). Reviewed earlier histories and the dependency links. Existing held tasks ask about different conditions. The earlier preparation comparison stands. The new local comparison changes its interpretation and the status of a steady response.
+- [return-explained](checkpoints/return-explained.json) → [past-omission](README.md#past-omission). Explained the failed return, the difference between preserving activity and preserving dependence, and two indications with different effects on B.
+- [after-returning](checkpoints/after-returning.json) → [past-omission](README.md#past-omission). Which earlier events count for a later activity is now a distinct question about what a comparison needs. Keep the automatic field and the outside reconstruction apart.
 
 ## survey
 
@@ -688,5 +692,11 @@ Review if these change — [automatic-suppression](studies.md#automatic-suppress
 **Completed** · When are two uses of one arrival actually separate?. Two and many recipients can continue using separately variable consequences. The delayed and pairing examples distinguish counts sufficient for specified activities from other consequential changes.
 
 Review if these change — [gaps](studies.md#gaps), [memory-of-contacts](studies.md#memory-of-contacts), [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [priority.md](../agenda/two-receipts/priority.md) · [question.md](../agenda/two-receipts/question.md) · [continued.md](../reports/gaps/continued.md)
+
+## returning-original
+
+**Completed** · Can the same earlier signal lose and regain influence during identical repetitions?. Checked three constructions, the single-response obstruction and the cost of common changes. Distinguished an indication of joint receipt from what its effects contribute under two continuations.
+
+Review if these change — [two-uses](studies.md#two-uses), [automatic-suppression](studies.md#automatic-suppression), [memory-of-contacts](studies.md#memory-of-contacts), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/returning-use/question.md) · [limits.md](../agenda/returning-use/limits.md) · [question.md](../agenda/receipt-history/question.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

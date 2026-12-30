@@ -26,7 +26,7 @@ The redistribution cannot change this sum. The three numbers needed would have a
 
 ## What if just one total can change?
 
-At step 9 of the first round, let A and B be active together as usual, but leave S quiet. Make no other change. S loses one unit from its total and everyone else keeps theirs. This is the smallest possible change at S under the requirements above.
+At step 9 of the first round, let A and B be active together as usual, but leave S quiet. Make no other change. S loses one unit from its total and everyone else keeps theirs. This is the smallest possible loss at S for a common change of the six strengths produced through ordinary contacts, since each site's total goes up in whole units. An examiner allowed fractional alterations can sometimes do it with less. The [precise bounds](../../agenda/returning-use/control-limits.md) depend on which signed inputs are held fixed.
 
 Now A's selected input and dependence on its original delivery remain exactly as before. B's first response stops returning if **both** originally received. But if **only B** originally received, B still responds on alternate rounds. There is now a second consequence of the original delivery at A. It prevents a later response at B. The change of contacts has made a pre-existing difference in B's connections affect its responses.
 
