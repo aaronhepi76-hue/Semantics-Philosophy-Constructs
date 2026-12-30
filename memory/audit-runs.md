@@ -421,3 +421,7 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Extended joint releases](../agenda/visible-catalogues/extension.md) at 92d7388. One follow-up 1.1a comparison. Distinguish physical allowance counts from bypassing the individual check at k=1. Test the rendered outcome and ring immediately after each selector change.
 
 [One common exposure](../agenda/return-after-time/one-probe.md) at cd7a9d5. One 1.1a comparison. Capping the pair-specific retention at one extends the two-contact result across the family. A fixed three-contact comparison needs a specific shift and interval. Two fixed two-contact tests suffice on the first open interval.
+
+[Where the waits fall](../papers/where-the-waits-fall.md) at 89a94f5. One 1.1a comparison. Correct the factor of two in the missed inputs and check against the incident entries. A three-contact read can reverse which intact-versus-missed comparison distinguishes the earlier delivery. Specify the selected block for the illustration.
+
+[Direction in the changing field](../agenda/movement-field/question.md) at 0619ae9. One 1.1a comparison. A single uniform ring with fixed helpers already excludes an absolute-direction answer at a fixed outlet under reflection. Test the relative direction of two disjoint steps.

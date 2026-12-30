@@ -2,7 +2,7 @@
 
 30 December 2026 · [Question](../agenda/return-after-time/question.md) · [Scope](../agenda/return-after-time/scope.md) · [Strict construction](../agenda/return-after-time/strict.md) · [Minimum](../agenda/return-after-time/minimum.md) · [Challenges](../agenda/return-after-time/tests.md)
 
-**Can two preparations produce all the same pulses and even the same final state, yet leave different effects of a particular earlier delivery?** Yes. Compare what would have happened if the delivery had been withheld on a separate copy of each history. The copies can still differ indefinitely in a fixed activity. The only difference between preparations can be the order of the very same waits.
+**Can two preparations produce all the same pulses in contact order and even the same final state, yet leave different effects of a particular earlier delivery?** Yes. Compare what would have happened if the delivery had been withheld on a separate copy of each history. The copies can still differ indefinitely in a fixed activity. The only difference between preparations can be the order of the very same waits. An outside observer with timestamps can of course distinguish the waits.
 
 This is a property of two comparisons of histories. Once the complete intact states agree, no common continuation can reveal to either machine which preparation occurred.
 
@@ -111,6 +111,8 @@ Missed, right                 00010101 …          00111111 …
 ```
 
 Consequently from round three on, withholding B has no effect at b on the left. On the right it changes every b. It has no further effect at g on either. A still depends on A's original receipt at u throughout. This is one way a use can disappear while another persists.
+
+**The opposite use remains.** At entry to round five replace the next contacts on fresh copies by BC, AB, ?B. The first two contacts add one then subtract two from d_B(A). In both intact histories it starts at 421/420. On the missed copies it starts at 209/210 in the first order and 127/105 in the second. The read therefore gives 1/420 in both intact histories and −1/210 or 22/105 on their respective copies. This time blocking B matters only in the first order. It is the very same pair of comparisons for which the repeated early response depends on receipt only in the second. A particular response can have lost its dependence while ordinary further activity can still expose the effect of that delivery.
 
 ### Three ways to weaken the result
 
@@ -252,7 +254,7 @@ Only BC has opposite slopes. A second response testing it or its complement need
 
 Even on the interval (50/109,100/211), which is separated from t₀, one fixed two-contact exposure cannot suffice. Use t=23/50 and 473/1000. For each of the sixteen first pulse sets, test all sites at the second step. This includes every possible witness because a forced site would agree. Each signed number is affine in the first retention. Check the zeros in (0,1] and one point per intervening open interval. The [eighty resulting group and factor cases](../experiments/wait-placement/evidence/exposure.json) include twelve separating the first t and twelve separating the second. None separates both.
 
-Two fixed tests on fresh copies do suffice there. Give ABC then ?B after a retention of 1000/1279 or 500/643. The response uses `−(1+c d_B(S))`. The first test separates up to and including 1279/2710. The second separates above 143/305. These ranges overlap across the middle and cover the interval.
+Two fixed tests on fresh copies do suffice there. First retain 1000/1279 on one pair of copies and 500/643 on the other. Then give ABC and finally ?B on both pairs. The response uses `−(1+c d_B(S))`. The first test separates up to and including 1279/2710. The second separates above 143/305. These ranges overlap across the middle and cover the interval.
 
 ## 8. Two additional results from the comparisons
 

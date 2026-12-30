@@ -14,7 +14,7 @@ We returned to the four sites S, A, B and C. Each can pulse or stay quiet. Each 
 
 The sites receive three kinds of contact. A high contact makes a site pulse and a low one keeps it quiet. At an intermediate contact the site responds when its connections to the neighbours that just pulsed are weaker on average than its connections in general. This gives joint activity a way to suppress a later response.
 
-We added a rule from the earlier work on time. During a wait, every connection loses the same proportion of its strength. The sites do nothing else during the wait. We allowed different lengths of wait. Neither machine receives the length as a reading.
+We added a rule from the earlier work on time. We compare pulses at corresponding contacts. A separate clock would reveal the difference in timing. During a wait, every connection loses the same proportion of its strength. The sites do nothing else during the wait. We allowed different lengths of wait. Neither machine receives the length as a reading.
 
 Each round has ten contacts. B has an early opportunity to respond to C, and a later one to respond to A. The activity is the same in both machines. For the first comparison even the waits are the same. Only their order changes.
 
@@ -37,9 +37,19 @@ First order              Pulse              Pulse
 Second order             Pulse              Quiet
 ```
 
-This continues to matter. From round three onwards, in the first order blocking the signal makes no difference to B's early response. In the second order blocking it reverses every one of those responses. This continues for as long as the activity is repeated, even if we now apply further waits alike.
+This continues to matter in the repeated activity. From round three onwards, in the first order blocking the signal makes no difference to B's early response. In the second order blocking it reverses every one of those responses. This continues for as long as the activity is repeated, even if we now apply further waits alike.
 
 At the later B response the difference in dependence is over by round three. At A the response to C continues to depend on whether A itself received the original signal. Blocking delivery to B has no effect there. In the other direction, blocking delivery to A can change what happens at B.
+
+**Has the first copy lost the effect of the signal entirely?** We tried a different use of the very same connections. Just before round five, make B and C pulse together, then A and B together. Now let B respond to A.
+
+```text
+                         Intact             Copy
+First order              Pulse              Quiet
+Second order             Pulse              Pulse
+```
+
+The order in which blocking matters has reversed. No more waiting was needed. An account saying simply that one machine kept the effect and the other lost it cannot explain both uses.
 
 ## Why the order matters
 

@@ -56,6 +56,20 @@ for sign in (-1,0,1):
         final.append(int(seen[1]['B']>0))
     extra[str(sign)]=final
 
+cross=[]
+for order in reference['strict']:
+    states=[]
+    for rx in ('AB','A'):
+        s=Field()
+        frames=physical(rx,tuple(map(F,order['factors'])))
+        for (i,j),v in zip(PAIRS,frames[-1][1],strict=True):
+            s.q[i][j]=s.q[j][i]=v
+        s.previous=frames[-1][0][-1]
+        s.contact('BC')
+        s.contact('AB')
+        states.append(int('B' in s.contact('?B')[0]))
+    cross.append(states)
+assert cross==[[1,0],[1,1]]
 doc = (root/'reports/return-after-time/Waits.html').read_text()
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=which('chromium'),headless=True)
@@ -68,6 +82,14 @@ with sync_playwright() as pw:
         page.set_default_timeout(5000)
         if screens:
             page.screenshot(path=screens/f'first-{w}.png')
+        assert page.evaluate("Array.from(el('cut').options,o=>[o.value,o.text])")==[
+            ['A','B only'],['B','A only'],['neither','Both A and B']]
+        assert 'block the signal to B only' in page.inner_text('main')
+        for ctl in ('replace','original'):
+            page.evaluate("id=>el(id).click()",ctl)
+            got=page.evaluate("Array.from(el('newread').rows,row=>[1,2].map(k=>+(row.cells[k].textContent==='pulse')))")
+            assert got==(cross if ctl=='replace' else [[1,1],[1,0]])
+            assert ('order 1.' if ctl=='replace' else 'order 2.') in page.text_content('#which')
         page.click('#r2')
         page.select_option('#case','not_permanent')
         page.click('details summary >> nth=0')

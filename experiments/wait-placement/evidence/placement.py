@@ -224,7 +224,25 @@ def independently():
                 factor_lists=len(tests),common_extension=tail)
 
 
+def other_use():
+    # Follow-up. Replace the start of the fifth round on fresh copies.
+    result=[]
+    for waits in CASES['strict']:
+        values=[]
+        for rx in ('AB','A'):
+            s=run(rx,waits)[-1].state
+            initial=d(s,'B','A')
+            for word in ('BC','AB','?B'):
+                frame=contact(s,word)
+                s=frame.after
+            assert frame.values['B']==initial-1
+            values.append(frame.values['B'])
+        result.append(values)
+    assert result==[[F(1,420),-F(1,210)],[F(1,420),F(22,105)]]
+    return dict(word=['BC','AB','?B'],order=['intact','blocked_at_B'],inputs=result)
+
+
 if __name__=='__main__':
     result=[comparison(n) for n in CASES]
     emit(dict(order=ORDER,controls=independently(),continuation=CONTINUATION,
-              comparisons=result))
+              comparisons=result,other_use=other_use()))

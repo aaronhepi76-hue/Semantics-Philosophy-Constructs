@@ -157,6 +157,7 @@ def sweep(m, n, max_length):
             # contrasts at scale 2*n**elapsed, before using any suffixes.
             ab, ac, sa, bc, sb, sc = INTACT
             u, v = -1, -4
+            ma, mb, ms = MISSED[0], MISSED[3], MISSED[4]
             R = K = N+1
             elapsed = 0
             for j, d in enumerate(ds, 1):
@@ -165,6 +166,8 @@ def sweep(m, n, max_length):
                 ab, ac, sa = ab*factor, ac*factor, sa*factor
                 bc, sb, sc = bc*factor, sb*factor, sc*factor
                 u, v = u*factor, v*factor
+                ma, mb, ms = ma*factor, mb*factor, ms*factor
+                assert (u, v) == (ma+ms-2*mb, mb+ms-2*ma)
                 x, z = ab+sb-2*bc, bc+sb-2*ab
                 assert ab+sa > 2*ac
                 scale = den[elapsed]
@@ -185,7 +188,11 @@ def sweep(m, n, max_length):
                 if j < N:
                     ab, ac, sa = ab+2*scale, ac+2*scale, sa+4*scale
                     bc, sb = bc+(2+2*b)*scale, sb+(2+2*g)*scale
-                    u, v = u+(k-2*h)*scale, v+(h+k)*scale
+                    # Both contrasts are at twice the common denominator.
+                    u, v = u+2*(k-2*h)*scale, v+2*(h+k)*scale
+                    ma, mb, ms = ma+2*scale, mb+(2+2*h)*scale, ms+(2+2*k)*scale
+                    if (m,n,ds,j)==(1,2,(3,0),1):
+                        assert (u,v)==(15,12) and 2*scale==16
 
             T = elapsed
             tail = suffixes(ds)[1:]

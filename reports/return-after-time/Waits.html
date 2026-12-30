@@ -107,8 +107,17 @@ output{display:block;margin:12px 0}
 <button type="button" id="reset" style="margin-top:12px">Reset comparison</button>
 </figure>
 <h2>How can a signal matter in only one order?</h2>
-<p>Watch B early in round five in the first example. Both intact machines pulse. In the first copy, blocking the original signal still leaves a pulse. In the second copy, blocking it leaves B quiet.</p>
+<p>For this example, reset the comparison. Use four waits, block the signal to B only and watch B early in round five. Both intact machines pulse. In the first copy, blocking the original signal still leaves a pulse. In the second copy, blocking it leaves B quiet.</p>
 <p>In the copies, B starts alternating one round earlier in the first order. That is why the effect can persist after the waits have ended. The two intact machines have no way to tell which history brought them to the same state.</p>
+<details>
+<summary>Has the signal stopped mattering in the first order?</summary>
+<p>Keep the four waits and the block at B only. Begin again just before round five on each intact machine and its copy.</p>
+<div class="buttons"><button id="original">Keep repeating</button><button id="replace">Change the activity</button></div>
+<p id="later"></p>
+<table><thead><tr><th></th><th>Intact</th><th>Copy</th></tr></thead><tbody id="newread"></tbody></table>
+<output id="which"></output>
+<p>Changing how the connections are used can reverse which history reveals the earlier effect. The two intact machines stay identical to one another under either continuation.</p>
+</details>
 <details>
 <summary>What happens during a round?</summary>
 <p>Each site receives high, intermediate or low contact. High makes it pulse, low keeps it quiet. At intermediate contact it can pulse when its connections to the sites active a moment ago are weaker on average than its connections in general. A tie leaves it quiet.</p>
@@ -206,8 +215,29 @@ function test(d){
 }
 for(const b of document.querySelectorAll('#choice button'))b.onclick=()=>test(+b.dataset.d);
 el('reset').onclick=()=>{
- el('case').value='strict';el('read').value='b';el('cut').value='A';round=4;render();test(0)
+ el('case').value='strict';el('read').value='b';el('cut').value='A';round=4;render();test(0);again(false)
 };
+function again(changed){
+ const rec=[["1/420", "-1/210"], ["1/420", "22/105"]];
+ el('original').setAttribute('aria-pressed',String(!changed));
+ el('replace').setAttribute('aria-pressed',String(changed));
+ el('later').textContent=changed?'First B and C pulse together. Then A and B pulse together. Now B responds to A.':'C pulses. B then has its usual early opportunity to respond to C.';
+ el('newread').replaceChildren();
+ const cases=[];
+ for(let side=0;side<2;side++){
+   const tr=node('tr');
+   tr.append(node('th','','Order '+(side+1)));
+   const bits=changed?rec[side].map(x=>x.startsWith('-')?'0':'1'):
+     ['AB','A'].map(k=>study.strict.sides[side].history[k].b[4]);
+   if(bits[0]!==bits[1])cases.push(side+1);
+   for(const bit of bits)tr.append(node('td','',yn(bit)));
+   el('newread').append(tr);
+ }
+ el('which').textContent='Blocking the original delivery changes this response only in order '+cases.join(', ')+'.';
+}
+el('original').onclick=()=>again(false);
+el('replace').onclick=()=>again(true);
+again(false);
 render();test(0);
 </script>
 </body>
