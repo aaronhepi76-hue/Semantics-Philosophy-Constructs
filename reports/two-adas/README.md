@@ -51,7 +51,7 @@ The rule explains more than the two examples. From two low switches, a high rais
 
 So after a low the level in A tells us exactly whether two successive highs have ever occurred. Immediately after a high it has a second possible meaning. It can be a temporary response to that high alone. We need B to distinguish these cases before the next low.
 
-[Proof for every sequence](../../papers/what-a-partner-can-preserve.md) · [All shorter contrasts](../../experiments/two-adas/evidence/cuts.json)
+[Proof for every sequence](../../papers/what-a-partner-can-preserve.md) · [Earliest equal-length contrasts](../../experiments/two-adas/evidence/cuts.json)
 
 ## 3. Did A actually use what B sent back?
 
@@ -158,7 +158,7 @@ The third pair makes the transfer particularly clear. Begin with 00111 or 01101.
 | After the common high | 01 | 11 | A only |
 | Next read after disconnection | Left | Right | A acts on it |
 
-When they worked apart, both switches were high after either of the first five readings. Joining then could not produce this result. In the linked pair the first difference passed through B. We changed the outward delivery and the return separately. Restoring the original reply removed the effect of altering A's outward message on A's later act.
+When they worked apart, both switches were high at the end of either five-contact past. Joining then could not produce this result. In the linked pair the first difference passed through B. We changed the outward delivery and the return separately. Restoring the original reply removed the effect of altering A's outward message on A's later act.
 
 There is a further control. After 01011 the pair has reached 10. Compare this with 11 after 00111. A sends exactly the same high on the next contact. B is in a different condition when that high arrives. Its return is different. A's later act changes. **What B had retained mattered to what it did with A's message.**
 
@@ -191,7 +191,7 @@ Use the third pair. Suppress just A's sixth transmission and let A continue. A s
 
 For 00111 the substitute at six had exactly the expected value. At seven it had the wrong value. I initially expected that second change to affect B's eighth pulse as well. That extra expectation failed in the first check. With B low and a high arriving, either message raises B. The incoming value changed and the next act stayed the same.
 
-For 01101 the substitute at six changed B's stored bit. Its pulse at seven changed. Its changed return reached A, which gave a low pulse at eight where it would have given a high one. Restoring the transmission on a fresh run restored the original acts. In both runs with loss B is still waiting to finish its eighth contact. In neither run is there a moment with both finished at seven and ready for eight.
+For 01101 the substitute at six changed B's stored bit. Its pulse at seven changed. Its changed return reached A, which gave a low pulse at eight where it would have given a high one. Restoring the transmission on a fresh run restored the original acts. We attempted the same sequence of steps with and without the missing transmission. At seven, B took the peer message first with reliable delivery and the outside reading first after loss. Either local order gives the same update for the same inputs. A different machine might retain the order. These examples do not establish which losses could be detected generally. In both runs with loss B is still waiting to finish its eighth contact. In neither run is there a moment with both finished at seven and ready for eight.
 
 This separates three events. A recipient can use a message from a different occasion. The **value** it takes can change later. The **act** can change later still, or never change during the period examined. A pulse record alone can miss the first two.
 

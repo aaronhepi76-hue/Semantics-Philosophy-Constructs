@@ -51,7 +51,7 @@ Group the stores that can affect one another through directed paths. Order these
 
 ## 2. Could the partner always be a delay?
 
-The first two examples permit a delay if we change A's rule. The following construction distinguishes two recipients that each need information about **both** old states from a device that only copies a signal back, even with an arbitrary rule at the other end.
+If we change A's rule, the first example permits a strict delay. The second permits a delay that clears on a high. The following construction distinguishes two recipients that each need information about **both** old states from a device that only copies a signal back, even with an arbitrary rule at the other end.
 
 Here the local mechanism suggested the description of the job. We give that origin explicitly. This is a mathematical example of what is possible. It provides no independent evidence that a learner would encounter or invent such a job.
 

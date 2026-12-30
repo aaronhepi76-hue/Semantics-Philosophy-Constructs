@@ -348,3 +348,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two Adas proposal · d19d74d | Missed | Consecutive highs. After 10 and 01, one more low gives left in both cases. Use 11 versus 01 for that continuation. |
 | Two Adas proposal · d19d74d | Missed | On reachable 00, 11, 10 the low update at B can use just the opposite of A. Deliver 0 instead of 1 after the mark in 100. The next A read separates the rules. |
 | Separate delivery proposal · fa7c48e | Caught | Drop A’s sixth send after 01101. B’s pulse at seven changes before A’s at eight. Both cannot commit seven before A sends eight. |
+| Two Adas results · c62cb26 | Caught | Permit 0ᵏ and 0ᵏ1, also 0ᵏ10 if a calculation stops by k. Comparing with 0ᵏ⁺¹1 decides halting despite a terminating test per past. |
+| Two Adas results · c62cb26 | Missed | 1100 and 1010 leave 10 and 00. Absent from the list of earliest equal-length contrasts. |
+| Two Adas results · c62cb26 | Missed | After 10 and 11 a strict copy can leave identical stores. A further low separates the required position acts. The replacement needs reset. |

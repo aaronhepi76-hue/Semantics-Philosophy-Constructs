@@ -229,3 +229,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two Adas, revised scope](../agenda/two-adas-test.md) at 0b9c3fb. One 1.1a comparison. The histories, controls and finite scopes hold on the stated grants. The sharp transient example is written with initial zeros throughout.
 
 [Two Adas, first results and separate delivery proposal](../agenda/two-adas-delivery.md) at fa7c48e. One 1.1a comparison. The seven first records replay. The interpreter can exhibit the pulse function while the first apparatus records the actual operand read. Lost and substituted letters can affect different recipients at different times.
+
+[What two Adas can remember together](../reports/two-adas/README.md) at c62cb26. One 1.1a comparison. The ordered-delivery counts, loss cases, causal readings and period bounds survived. The decision procedure now requires effective finite restrictions on admissible histories. The record of short contrasts is selective. A strict delay and one that clears on high differ.
