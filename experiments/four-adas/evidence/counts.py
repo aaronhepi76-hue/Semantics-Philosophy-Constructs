@@ -6,14 +6,14 @@ TREATMENTS = ("held", "life", "birth", "both")
 PARENT_FIELDS = ("isolated_s_equal", "isolated_all_equal", "maps_differ", "local_equal",
                  "matched_totals", "matched_inventory", "connected_full_s_equal")
 OBS_FIELDS = ("split", "reversal", "same_local", "split_same_local",
-              "reversal_same_local", "reversal_matched_totals", "reversal_same_inventory",
+              "reversal_same_local", "reversal_equal_founder_totals", "reversal_equal_inventory_at_cross",
               "quiet", "quiet_then_split", "quiet_then_new_output", "quiet_different_input",
-              "silent_and_maps_differ", "reversal_equal_local_and_counts",
+              "silent_and_maps_differ", "reversal_same_local_at_cross_and_birth_equal_founder_totals",
               "split_complete_isolation_and_local", "same_local_different_input",
               "split_after_first_reads_agreed", "return_after_missing_at_4")
 WITNESS_NAMES = ("example", "fixed_gain", "fixed_loss", "changing_gain", "changing_loss",
                  "descendant_without_local", "reversal", "reversal_without_local",
-                 "both_counts", "all_inventories", "quiet_split", "quiet_deliveries",
+                 "equal_founder_totals", "equal_inventory_at_cross", "quiet_split", "quiet_deliveries",
                  "joint_only", "return")
 # State counts use actual private acts, not a count of different world rows.
 
@@ -167,7 +167,7 @@ def highlights(counts):
 
 HIGHLIGHTS = ("cases", "fixed_gains_over_isolation", "fixed_losses_to_isolation",
               "changing_gains_over_fixed", "changing_losses_to_fixed", "both_maps_differ",
-              "all_cross_inventories_equal", "both_split_g1", "both_split_g64",
+              "all_inventories_equal_before_first_variation", "both_split_g1", "both_split_g64",
               "both_reversal_g64", "both_reversal_same_local_at_g64",
               "both_split_g64_after_quiet_g1", "only_both_split_g64",
               "both_split_g1_miss_g4_split_g64")

@@ -101,6 +101,32 @@ class Recovery(unittest.TestCase):
         (self.where/'Ada-return.json').write_bytes(b'garbage')
         self.assertEqual(Writer(self.where,SPEC).state["hi"],6)
 
+    def test_new_session_does_not_relabel_a_checkpoint(self):
+        first = Interval(0)
+        first.add(0,self.cases[:1])
+        old = self.w.commit(first,{"device":"A","mode":"first"})
+        w = Writer(self.where,SPEC)
+        new = w.publish({"device":"B","mode":"checking"})
+        self.assertEqual(old['head'],new['head'])
+        self.assertEqual(old['capture'],new['capture'])
+        self.assertEqual(new['capture']['device'],"A")
+        self.assertEqual(new['capture']['site_updates'],263680)
+        self.assertEqual(new['status']['device'],"B")
+
+    def test_interrupt_in_merge(self):
+        actual = ledger.plus
+        fired = False
+        def interrupt(a,b):
+            nonlocal fired
+            if a and b and b['0'][0]==1 and not fired:
+                fired = True
+                raise KeyboardInterrupt
+            return actual(a,b)
+        with patch.object(ledger,'plus',side_effect=interrupt):
+            collect_run(self.w,TestDevice(self.impl,1),0,10,end=5,print_fn=discard)
+        self.assertEqual(Writer(self.where,SPEC).state['hi'],2)
+        self.assertEqual(read_json(self.where/'Ada-live.json')['status']['mode'],'stopped')
+
     def test_hidden_newest(self):
         self.add()
         self.add()

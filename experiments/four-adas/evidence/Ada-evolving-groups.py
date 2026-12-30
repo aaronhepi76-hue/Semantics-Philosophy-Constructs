@@ -272,14 +272,14 @@ TREATMENTS = ("held", "life", "birth", "both")
 PARENT_FIELDS = ("isolated_s_equal", "isolated_all_equal", "maps_differ", "local_equal",
                  "matched_totals", "matched_inventory", "connected_full_s_equal")
 OBS_FIELDS = ("split", "reversal", "same_local", "split_same_local",
-              "reversal_same_local", "reversal_matched_totals", "reversal_same_inventory",
+              "reversal_same_local", "reversal_equal_founder_totals", "reversal_equal_inventory_at_cross",
               "quiet", "quiet_then_split", "quiet_then_new_output", "quiet_different_input",
-              "silent_and_maps_differ", "reversal_equal_local_and_counts",
+              "silent_and_maps_differ", "reversal_same_local_at_cross_and_birth_equal_founder_totals",
               "split_complete_isolation_and_local", "same_local_different_input",
               "split_after_first_reads_agreed", "return_after_missing_at_4")
 WITNESS_NAMES = ("example", "fixed_gain", "fixed_loss", "changing_gain", "changing_loss",
                  "descendant_without_local", "reversal", "reversal_without_local",
-                 "both_counts", "all_inventories", "quiet_split", "quiet_deliveries",
+                 "equal_founder_totals", "equal_inventory_at_cross", "quiet_split", "quiet_deliveries",
                  "joint_only", "return")
 # State counts use actual private acts, not a count of different world rows.
 
@@ -433,7 +433,7 @@ def highlights(counts):
 
 HIGHLIGHTS = ("cases", "fixed_gains_over_isolation", "fixed_losses_to_isolation",
               "changing_gains_over_fixed", "changing_losses_to_fixed", "both_maps_differ",
-              "all_cross_inventories_equal", "both_split_g1", "both_split_g64",
+              "all_inventories_equal_before_first_variation", "both_split_g1", "both_split_g64",
               "both_reversal_g64", "both_reversal_same_local_at_g64",
               "both_split_g64_after_quiet_g1", "only_both_split_g64",
               "both_split_g1_miss_g4_split_g64")
@@ -684,7 +684,7 @@ def stamp(total, rows, samples, root):
 
 
 def initial(root):
-    return dict(root=root, seq=0, lo=0, hi=0, previous=None, delta={}, recent={},
+    return dict(root=root, seq=0, lo=0, hi=0, previous=None, capture=None, delta={}, recent={},
                 totals={}, examples={}, science=stamp(0, {}, {}, root))
 
 
@@ -726,6 +726,10 @@ def check_block(block, root, previous=None):
         need(block==initial(root), "Invalid empty checkpoint")
         return
     need(a < b and re.fullmatch('[0-9a-f]{64}', block['previous']), "Invalid parent or range")
+    c = block["capture"]
+    need(type(c) is dict and set(c)=={"utc","device","site_updates"} and
+         isinstance(c["utc"],str) and datetime.fromisoformat(c["utc"]).tzinfo is not None and
+         c["site_updates"]==step_count(block["delta"]), "Missing checkpoint record")
     check_rows(block["delta"],a,b)
     check_rows(block["totals"],0,b)
     check_samples(block["recent"],a,b)
@@ -785,10 +789,18 @@ def recent_heads(index):
     return [[j+1,index[j][0],index[j][1]] for j in range(max(0,len(index)-32),len(index))]
 
 
+def step_count(row):
+    """Logical site updates including smaller equivalent controls."""
+    return 64*(6+16*64)*sum((GROUPS[int(i)][0]+
+                           ((1<<GROUPS[int(i)][1]) if duplicate(GROUPS[int(i)]) else 0))*v[0]
+                           for i,v in row.items())
+
+
 def views(spec, index, head, state, info, trace):
     light = dict(kind="live", protocol=spec, root=state["root"], checkpoint=state["seq"],
                  head=head, previous=state["previous"], begin=state["lo"], end=state["hi"],
-                 science=state["science"], utc=utc(), status=info, history=recent_heads(index),
+                 science=state["science"], published_utc=utc(), status=info, history=recent_heads(index),
+                 capture=state["capture"],
                  completed_rounds=state["hi"]//(STRIDE*len(GROUPS)),
                  next=locate(state["hi"])[:2], cumulative=aggregate(state["totals"]),
                  interval=aggregate(state["delta"]), fields=list(HIGHLIGHTS),
@@ -796,8 +808,8 @@ def views(spec, index, head, state, info, trace):
                  groups=row_digest(state["totals"]), latest_groups=row_digest(state["delta"]),
                  repeats=repeated_counts(state["totals"]), latest_repeats=repeated_counts(state["delta"]),
                  latest_examples=state["recent"], first_case=trace,
-                 read="Ranges exclude the upper end. Group indices point into protocol.groups. Each group is members, ordinary bits, family. Copies use the same keyed case. Paired rows give birth only, then both. Counts describe matched cases, never scores.")
-    full = dict(kind="return", protocol=spec, status=info, utc=light["utc"], head=head,
+                 read="Capture dates a committed interval. Status describes the current process, even on restart. Inventories and matched counts concern the original cross, before birth variation. Ranges exclude the upper end. Group indices point into protocol.groups. Each group is members, ordinary bits, family. Copies use the same keyed case. Paired rows give birth only, then both. Counts describe matched cases, never scores.")
+    full = dict(kind="return", protocol=spec, status=info, published_utc=light["published_utc"], head=head,
                 checkpoint=state["seq"], history=light["history"], block=state, first_case=trace,
                 fields=dict(parents=list(PARENT_FIELDS), observation=list(OBS_FIELDS),
                             pairs=list(PAIR_FIELDS)))
@@ -806,22 +818,25 @@ def views(spec, index, head, state, info, trace):
 
 class Interval:
     def __init__(self, lo):
-        self.lo = self.hi = lo
-        self.rows = {}
-        self.samples = {}
+        self.lo = lo
+        self._data = (lo,{},{})
+
+    hi = property(lambda self:self._data[0])
+    rows = property(lambda self:self._data[1])
+    samples = property(lambda self:self._data[2])
 
     def add(self, position, z, small=None):
         need(position == self.hi, "Out-of-order batch")
         i,counts,samples = batch_stats(position,z,small,set(NAMES)-self.samples.keys())
-        self.rows = plus(self.rows, {i:counts})
-        self.samples.update(samples)
-        self.hi += len(z)
+        # Publish a single tuple so that interruption sees either complete prefix.
+        self._data = (self.hi+len(z), plus(self.rows,{i:counts}), {**self.samples,**samples})
 
-    def make(self, head, old):
+    def make(self, head, old, info):
         need(self.lo == old["hi"] and self.lo < self.hi, "Empty or misordered commit")
         totals = plus(old["totals"],self.rows)
         saved = add_sample(old["examples"],self.samples)
         return dict(root=old["root"],seq=old["seq"]+1,lo=self.lo,hi=self.hi,previous=head,
+                    capture=dict(utc=utc(),device=info.get("device"),site_updates=step_count(self.rows)),
                     delta=self.rows,recent=self.samples,totals=totals,examples=saved,
                     science=stamp(self.hi,totals,saved,old["root"]))
 
@@ -886,7 +901,7 @@ class Writer:
 
     def commit(self, chunk, info):
         self.ensure_writer()
-        block = chunk.make(self.head,self.state)
+        block = chunk.make(self.head,self.state,info)
         check_block(block, self.root, (self.head,self.state))
         trace = describe_first(block["recent"]["example"], self.spec["seed"])
         raw = dump(block)
@@ -1080,14 +1095,6 @@ def duration_limit(hours, interval):
          "Choose a checkpoint target between 10 and 3600 seconds")
 
 
-def step_count(row):
-    # Logical site-state updates in the six founders and sixteen lines of 64 generations.
-    # Includes the separate, smaller equivalent controls. No profiler estimate.
-    return 64*(6+16*64)*sum((GROUPS[int(i)][0]+
-                         ((1<<GROUPS[int(i)][1]) if duplicate(GROUPS[int(i)]) else 0))*v[0]
-                            for i,v in row.items())
-
-
 def collect_run(writer, device, hours, interval, *, end=LIMIT, clock=perf_counter, print_fn=print):
     duration_limit(hours, interval)
     device.seed = writer.spec["seed"]
@@ -1110,8 +1117,7 @@ def collect_run(writer, device, hours, interval, *, end=LIMIT, clock=perf_counte
                     previous_write_s=round(prior_write,3), cases_this_session=qty,
                     cases_per_s=round(qty/elapsed,3),
                     timed_kernel_s=round(kernel_seconds,4),
-                    kernel_elapsed_fraction=round(kernel_seconds/elapsed,4),
-                    interval_site_updates=step_count(batch.rows))
+                    kernel_elapsed_fraction=round(kernel_seconds/elapsed,4))
 
     def save(status):
         nonlocal batch, prior_write, next_save, active
@@ -1124,7 +1130,7 @@ def collect_run(writer, device, hours, interval, *, end=LIMIT, clock=perf_counte
         prior_write = clock()-t
         a = state["cumulative"]
         both = a["both_split_g64"]
-        print_fn(f"{state['utc']}  saved #{state['checkpoint']:,}   {state['end']:,} comparisons   "
+        print_fn(f"{state['published_utc']}  saved #{state['checkpoint']:,}   {state['end']:,} comparisons   "
                  f"{both:,} original lines split at 64 with both changes   "
                  f"{state['status']['cases_per_s']:,.1f} cases/s   save {prior_write:.2f}s   "
                  f"kernel time {100*state['status']['kernel_elapsed_fraction']:.1f}%   {status}",
@@ -1459,7 +1465,7 @@ extern "C" __global__ void survey(unsigned long long first, unsigned count,
 
 REFERENCE_ROWS = [[512,[4,2,0],230237,[[96335,496,496,496,496],[96335,496,496,496,496],[96335,496,496,496,496],[96335,496,496,496,511]]],[523,[4,2,1],230237,[[174451,832,847,832,837],[174451,847,847,496,511],[174451,832,847,832,837],[174451,847,847,496,496]]],[534,[8,2,0],230237,[[132548,517,513,518,513],[132548,513,523,521,511],[132548,517,512,518,512],[132548,513,517,527,776]]],[545,[8,2,1],230237,[[1999,512,514,514,521],[1999,523,512,513,191],[1999,512,513,525,526],[1999,523,517,512,527]]],[556,[16,2,0],230237,[[165359,512,517,517,512],[165359,527,897,928,496],[165359,512,517,517,518],[165359,527,897,517,516]]],[567,[16,2,1],230237,[[133060,512,514,517,520],[133060,512,513,521,513],[133060,512,518,515,512],[133060,512,524,524,512]]],[578,[32,2,0],230237,[[252131,911,899,908,908],[252131,768,511,511,511],[252131,899,911,899,896],[252131,783,515,524,783]]],[589,[32,2,1],230237,[[132063,512,521,527,514],[132063,522,527,527,512],[132063,512,521,527,526],[132063,522,527,519,527]]],[600,[64,2,0],230237,[[169980,517,512,527,517],[169980,525,514,709,496],[169980,519,513,523,523],[169980,522,520,515,526]]],[611,[64,2,1],230237,[[132588,520,526,524,514],[132588,512,517,521,514],[132588,512,513,515,513],[132588,512,519,516,520]]],[622,[4,4,0],230237,[[133119,514,516,513,518],[133119,513,526,520,511],[133119,514,516,526,522],[133119,513,526,518,655]]],[633,[4,4,1],230237,[[980,527,515,524,519],[980,521,516,526,518],[980,527,515,520,513],[980,521,516,516,519]]],[644,[8,4,0],230237,[[3035,523,514,527,513],[3035,520,521,524,527],[3035,523,512,525,515],[3035,520,527,518,527]]],[655,[8,4,1],230237,[[134644,514,515,523,525],[134644,525,512,522,524],[134644,514,522,527,512],[134644,525,525,524,512]]],[666,[16,4,0],230237,[[132032,526,523,517,516],[132032,515,524,516,526],[132032,526,527,524,513],[132032,515,514,514,774]]],[677,[16,4,1],230237,[[4587,776,777,773,783],[4587,774,526,526,519],[4587,776,769,779,781],[4587,781,526,520,512]]],[688,[32,4,0],230237,[[2019,514,517,512,520],[2019,515,517,518,773],[2019,514,517,517,513],[2019,515,513,512,512]]],[699,[32,4,1],230237,[[120959,511,511,511,511],[120959,511,511,511,511],[120959,511,511,511,511],[120959,511,511,511,511]]],[710,[64,4,0],230237,[[1008,518,512,515,516],[1008,522,525,517,521],[1008,524,527,521,525],[1008,525,523,519,527]]],[721,[64,4,1],230237,[[131568,271,256,271,271],[131568,256,512,526,525],[131568,271,271,783,783],[131568,783,514,519,526]]],[732,[4,8,0],230237,[[5035,526,512,513,515],[5035,514,516,776,511],[5035,526,520,518,516],[5035,514,516,514,518]]],[743,[4,8,1],230237,[[131475,781,772,780,782],[131475,782,513,527,527],[131475,781,781,769,776],[131475,782,517,522,519]]],[754,[8,8,0],230237,[[136097,512,516,521,513],[136097,525,520,512,514],[136097,512,516,521,513],[136097,525,520,512,512]]],[765,[8,8,1],230237,[[3987,516,522,527,523],[3987,522,520,522,515],[3987,527,525,527,525],[3987,522,523,526,527]]],[776,[16,8,0],230237,[[920,514,514,525,518],[920,517,519,512,527],[920,514,522,515,523],[920,517,526,514,519]]],[787,[16,8,1],230237,[[1974,515,516,525,514],[1974,518,518,519,518],[1974,515,516,523,524],[1974,518,527,518,514]]],[798,[32,8,0],230237,[[133108,526,519,516,526],[133108,520,521,516,524],[133108,526,513,521,526],[133108,520,516,516,519]]],[809,[32,8,1],230237,[[907,513,517,512,518],[907,525,521,516,525],[907,513,515,521,526],[907,525,512,525,517]]],[820,[64,8,0],230237,[[1442,514,513,521,525],[1442,522,516,517,513],[1442,514,519,513,519],[1442,522,523,518,522]]],[831,[64,8,1],230237,[[131484,773,777,779,776],[131484,782,518,520,523],[131484,769,778,770,782],[131484,783,521,525,515]]],[842,[4,16,0],230237,[[2326,335,335,320,320],[2326,768,522,512,517],[2326,335,335,320,320],[2326,768,522,517,512]]],[853,[4,16,1],230237,[[5566,516,519,516,525],[5566,517,518,526,512],[5566,516,519,516,526],[5566,517,518,526,778]]],[864,[8,16,0],230237,[[1462,522,522,520,516],[1462,523,519,518,517],[1462,522,522,513,517],[1462,523,519,512,515]]],[875,[8,16,1],230237,[[1945,523,513,527,516],[1945,514,515,513,522],[1945,523,521,525,521],[1945,514,515,522,516]]],[886,[16,16,0],230237,[[909,521,515,513,518],[909,527,516,780,522],[909,521,523,526,518],[909,527,517,520,516]]],[897,[16,16,1],230237,[[132998,512,519,521,520],[132998,519,520,516,513],[132998,512,518,512,513],[132998,519,515,517,526]]],[908,[32,16,0],230237,[[950,522,525,512,523],[950,527,523,522,521],[950,522,525,514,524],[950,527,523,520,527]]],[919,[32,16,1],230237,[[1956,522,515,514,514],[1956,522,519,518,520],[1956,514,524,524,523],[1956,526,518,521,520]]],[930,[64,16,0],230237,[[1415,512,525,515,514],[1415,516,525,515,526],[1415,512,514,514,525],[1415,516,518,512,519]]],[941,[64,16,1],230237,[[1924,514,521,526,517],[1924,517,512,525,516],[1924,514,524,515,524],[1924,517,515,521,515]]],[4294967295,[4,2,1],0,[[142323,512,559,520,521],[142323,512,511,496,511],[142323,512,559,520,527],[142323,512,511,496,511]]],[4294967296,[8,4,0],4294967295,[[135155,521,525,527,526],[135155,512,519,521,527],[135155,521,523,527,527],[135155,512,518,525,526]]],[18446744073709551615,[4,16,1],17,[[1438,527,526,521,522],[1438,524,513,527,911],[1438,527,514,521,521],[1438,524,512,513,527]]]]
 
-CODE_ID = '10d067e1d2acd0756d8e467574b12556d3b5443903d950c00dc8e27459125110'
+CODE_ID = '936e688f175531e21f83304f20979af4b5acc86fd7b0f9359ee803a8081d317d'
 
 if __name__ == "__main__":
     run_colab(CUDA_SOURCE, REFERENCE_ROWS, CODE_ID, SEED, RUN_LABEL,

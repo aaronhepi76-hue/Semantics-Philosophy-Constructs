@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**When would a fourth member have to participate?**](when-a-fourth-part-matters.md) · [Test of the bound](../experiments/four-adas/evidence/periods.json) · [What a repetition can conceal](../reports/four-adas/README.md)
+
 [**What a partner can change about the same past**](what-a-partner-can-preserve.md) · [When can a return do something a one-way connection cannot?](when-a-return-is-needed.md) · [The actual deliveries](../experiments/two-adas/evidence/delivery.json)
 
 [**A place without a clock**](a-place-without-a-clock.md) · [Which arrival can still have reported?](which-arrival-can-still-have-reported.md) · [An address from the other reports](an-address-from-the-other-reports.md) · [What an anonymous report can change](what-an-anonymous-report-can-change.md)

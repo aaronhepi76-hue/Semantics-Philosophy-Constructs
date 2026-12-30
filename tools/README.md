@@ -87,3 +87,7 @@ Run `python3 -ISB tools/read_basis.py` at the repository root with Pandoc 3 to r
 ## Follow two Adas
 
 Rebuild the [interactive reader](../reports/two-adas/Read.html) and [plain text](../reports/two-adas/Read.txt) with `python3 -ISB tools/read_together.py` and Pandoc 3. The controls display saved [contact histories](../experiments/two-adas/evidence/histories.json) and [changes to individual messages](../experiments/two-adas/evidence/delivery.json). The report, arguments and research plans can also be read without scripting. Use `python3 -ISB tools/replay.py two-adas` for the nine record comparisons in the [study](../experiments/two-adas/README.md).
+
+## Follow repeated copies through changes
+
+Run `python3 -ISB tools/replay.py four-adas` to repeat the local cases. See the [study](../experiments/four-adas/README.md) for the one-cell survey, independent C++ checks, optional CPU emulation and read-only checkpoint inspection. Rebuild the [standalone reader](../reports/four-adas/Read.html) and [text](../reports/four-adas/Read.txt) with `python3 -ISB tools/read_copies.py` and Pandoc 3.

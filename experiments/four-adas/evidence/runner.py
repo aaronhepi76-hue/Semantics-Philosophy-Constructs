@@ -10,14 +10,6 @@ def duration_limit(hours, interval):
          "Choose a checkpoint target between 10 and 3600 seconds")
 
 
-def step_count(row):
-    # Logical site-state updates in the six founders and sixteen lines of 64 generations.
-    # Includes the separate, smaller equivalent controls. No profiler estimate.
-    return 64*(6+16*64)*sum((GROUPS[int(i)][0]+
-                         ((1<<GROUPS[int(i)][1]) if duplicate(GROUPS[int(i)]) else 0))*v[0]
-                            for i,v in row.items())
-
-
 def collect_run(writer, device, hours, interval, *, end=LIMIT, clock=perf_counter, print_fn=print):
     duration_limit(hours, interval)
     device.seed = writer.spec["seed"]
@@ -40,8 +32,7 @@ def collect_run(writer, device, hours, interval, *, end=LIMIT, clock=perf_counte
                     previous_write_s=round(prior_write,3), cases_this_session=qty,
                     cases_per_s=round(qty/elapsed,3),
                     timed_kernel_s=round(kernel_seconds,4),
-                    kernel_elapsed_fraction=round(kernel_seconds/elapsed,4),
-                    interval_site_updates=step_count(batch.rows))
+                    kernel_elapsed_fraction=round(kernel_seconds/elapsed,4))
 
     def save(status):
         nonlocal batch, prior_write, next_save, active
@@ -54,7 +45,7 @@ def collect_run(writer, device, hours, interval, *, end=LIMIT, clock=perf_counte
         prior_write = clock()-t
         a = state["cumulative"]
         both = a["both_split_g64"]
-        print_fn(f"{state['utc']}  saved #{state['checkpoint']:,}   {state['end']:,} comparisons   "
+        print_fn(f"{state['published_utc']}  saved #{state['checkpoint']:,}   {state['end']:,} comparisons   "
                  f"{both:,} original lines split at 64 with both changes   "
                  f"{state['status']['cases_per_s']:,.1f} cases/s   save {prior_write:.2f}s   "
                  f"kernel time {100*state['status']['kernel_elapsed_fraction']:.1f}%   {status}",

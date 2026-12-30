@@ -19,6 +19,7 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'four-adas': rows('periods', 'copies', 'interventions', 'fresh') + [('study_check.py', None)],
     'two-adas': rows('examine', 'histories', 'intervene', 'limits', 'rivals',
                      'cuts', 'crosscheck', 'delivery', 'schedules'),
     'anonymous-reports': rows('timing_checks', 'paired', 'flow_checks',

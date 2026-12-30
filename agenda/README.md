@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What happens if we connect four or more Adas?
+
+[Question](four-adas.md) · [Proposed mechanism](four-adas-test.md) · [Record](four-adas-record.md) · [Breaking one repetition](four-adas-copies.md) · [Fresh comparisons](four-adas-fresh.md) · [Result](../reports/four-adas/README.md)
+
 ## Which operations can serve as a general basis?
 
 [Question and scope](candidate-basis.md) · [Proposed refutations](candidate-basis-test.md) · [One more light reading](basis-lights.md) · [Outcome](../reports/candidate-basis/README.md) · [The earlier possibility](../reports/one-possibility.md)

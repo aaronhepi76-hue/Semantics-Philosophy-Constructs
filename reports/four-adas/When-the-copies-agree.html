@@ -401,8 +401,8 @@
   const observations = [
     ['Before the change', 'Every site begins at 3. Both first sites give Right. On the next step, site 5 in the lower ring alone will use a different rule.'],
     ['One site differs', 'Site 5 gets 2 above and 3 below. Both numbers send a high signal to site 6. From now on each site follows its original rule.'],
-    ['Two signals at site 5', 'Site 5 now sends low from 1 above and high from 2 below. Site 6 will receive those different signals on the next step.'],
-    ['The difference reaches site 6', 'Site 6 now holds 0 above and 3 below. It sends low above and high below. The first four sites still match across the two rings.'],
+    ['Six sites in state 3', 'In the upper row, six sites now hold 3. Sites 2 and 6 hear low from their neighbours. The other four hear high. Take one step.'],
+    ['Two change and four stay', 'In the upper row, sites 2 and 6 went from 3 to 0. The other four stayed at 3. In the lower row, site 6 heard high from site 5, so it stayed at 3.'],
     ['The difference reaches site 7', 'At site 7 the upper ring now sends low and the lower ring sends high. Site 8 receives those signals next.'],
     ['Site 8 sends to site 1', 'Site 8 sends low from 0 above and high from 3 below. Both first sites still hold 2. They will receive different signals on the next step.'],
     ['The halves agree again', 'Both lower halves now read 1330. The upper halves read 0330. Site 1 holds a different number in each ring, yet 0 and 1 both give Left. Take one more step.'],

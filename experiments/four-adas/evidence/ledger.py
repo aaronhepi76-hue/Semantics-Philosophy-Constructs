@@ -60,7 +60,7 @@ def stamp(total, rows, samples, root):
 
 
 def initial(root):
-    return dict(root=root, seq=0, lo=0, hi=0, previous=None, delta={}, recent={},
+    return dict(root=root, seq=0, lo=0, hi=0, previous=None, capture=None, delta={}, recent={},
                 totals={}, examples={}, science=stamp(0, {}, {}, root))
 
 
@@ -102,6 +102,10 @@ def check_block(block, root, previous=None):
         need(block==initial(root), "Invalid empty checkpoint")
         return
     need(a < b and re.fullmatch('[0-9a-f]{64}', block['previous']), "Invalid parent or range")
+    c = block["capture"]
+    need(type(c) is dict and set(c)=={"utc","device","site_updates"} and
+         isinstance(c["utc"],str) and datetime.fromisoformat(c["utc"]).tzinfo is not None and
+         c["site_updates"]==step_count(block["delta"]), "Missing checkpoint record")
     check_rows(block["delta"],a,b)
     check_rows(block["totals"],0,b)
     check_samples(block["recent"],a,b)
@@ -161,10 +165,18 @@ def recent_heads(index):
     return [[j+1,index[j][0],index[j][1]] for j in range(max(0,len(index)-32),len(index))]
 
 
+def step_count(row):
+    """Logical site updates including smaller equivalent controls."""
+    return 64*(6+16*64)*sum((GROUPS[int(i)][0]+
+                           ((1<<GROUPS[int(i)][1]) if duplicate(GROUPS[int(i)]) else 0))*v[0]
+                           for i,v in row.items())
+
+
 def views(spec, index, head, state, info, trace):
     light = dict(kind="live", protocol=spec, root=state["root"], checkpoint=state["seq"],
                  head=head, previous=state["previous"], begin=state["lo"], end=state["hi"],
-                 science=state["science"], utc=utc(), status=info, history=recent_heads(index),
+                 science=state["science"], published_utc=utc(), status=info, history=recent_heads(index),
+                 capture=state["capture"],
                  completed_rounds=state["hi"]//(STRIDE*len(GROUPS)),
                  next=locate(state["hi"])[:2], cumulative=aggregate(state["totals"]),
                  interval=aggregate(state["delta"]), fields=list(HIGHLIGHTS),
@@ -172,8 +184,8 @@ def views(spec, index, head, state, info, trace):
                  groups=row_digest(state["totals"]), latest_groups=row_digest(state["delta"]),
                  repeats=repeated_counts(state["totals"]), latest_repeats=repeated_counts(state["delta"]),
                  latest_examples=state["recent"], first_case=trace,
-                 read="Ranges exclude the upper end. Group indices point into protocol.groups. Each group is members, ordinary bits, family. Copies use the same keyed case. Paired rows give birth only, then both. Counts describe matched cases, never scores.")
-    full = dict(kind="return", protocol=spec, status=info, utc=light["utc"], head=head,
+                 read="Capture dates a committed interval. Status describes the current process, even on restart. Inventories and matched counts concern the original cross, before birth variation. Ranges exclude the upper end. Group indices point into protocol.groups. Each group is members, ordinary bits, family. Copies use the same keyed case. Paired rows give birth only, then both. Counts describe matched cases, never scores.")
+    full = dict(kind="return", protocol=spec, status=info, published_utc=light["published_utc"], head=head,
                 checkpoint=state["seq"], history=light["history"], block=state, first_case=trace,
                 fields=dict(parents=list(PARENT_FIELDS), observation=list(OBS_FIELDS),
                             pairs=list(PAIR_FIELDS)))
@@ -182,22 +194,25 @@ def views(spec, index, head, state, info, trace):
 
 class Interval:
     def __init__(self, lo):
-        self.lo = self.hi = lo
-        self.rows = {}
-        self.samples = {}
+        self.lo = lo
+        self._data = (lo,{},{})
+
+    hi = property(lambda self:self._data[0])
+    rows = property(lambda self:self._data[1])
+    samples = property(lambda self:self._data[2])
 
     def add(self, position, z, small=None):
         need(position == self.hi, "Out-of-order batch")
         i,counts,samples = batch_stats(position,z,small,set(NAMES)-self.samples.keys())
-        self.rows = plus(self.rows, {i:counts})
-        self.samples.update(samples)
-        self.hi += len(z)
+        # Publish a single tuple so that interruption sees either complete prefix.
+        self._data = (self.hi+len(z), plus(self.rows,{i:counts}), {**self.samples,**samples})
 
-    def make(self, head, old):
+    def make(self, head, old, info):
         need(self.lo == old["hi"] and self.lo < self.hi, "Empty or misordered commit")
         totals = plus(old["totals"],self.rows)
         saved = add_sample(old["examples"],self.samples)
         return dict(root=old["root"],seq=old["seq"]+1,lo=self.lo,hi=self.hi,previous=head,
+                    capture=dict(utc=utc(),device=info.get("device"),site_updates=step_count(self.rows)),
                     delta=self.rows,recent=self.samples,totals=totals,examples=saved,
                     science=stamp(self.hi,totals,saved,old["root"]))
 
@@ -262,7 +277,7 @@ class Writer:
 
     def commit(self, chunk, info):
         self.ensure_writer()
-        block = chunk.make(self.head,self.state)
+        block = chunk.make(self.head,self.state,info)
         check_block(block, self.root, (self.head,self.state))
         trace = describe_first(block["recent"]["example"], self.spec["seed"])
         raw = dump(block)

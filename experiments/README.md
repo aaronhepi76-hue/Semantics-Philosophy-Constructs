@@ -8,6 +8,8 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 ## What could a later reading change?
 
+[**When the copies agree**](four-adas/README.md) · [Evolving groups in one Colab cell](four-adas/evidence/Ada-evolving-groups.ipynb) · [What survives a new generation](four-adas/evidence/fresh.json) · [Report](../reports/four-adas/README.md)
+
 [**Two Adas with the same readings**](two-adas/README.md) · [Change one transmission](two-adas/evidence/intervene.json) · [Separate progress](two-adas/evidence/schedules.json) · [Report](../reports/two-adas/README.md)
 
 [**Which earlier arrival?**](anonymous-reports/README.md) · [Two ways an address becomes available](anonymous-reports/evidence/connections.json) · [Why reporting the addresses alone loses information](../papers/an-address-from-the-other-reports.md)

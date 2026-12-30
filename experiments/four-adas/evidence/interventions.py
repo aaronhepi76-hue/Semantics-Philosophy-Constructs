@@ -226,10 +226,10 @@ def main():
             names.append(label)
             if x["generation"] is not None:
                 choices.setdefault((x["condition"], x["generation"]), []).append(label)
-        # A second cell already printed in the both_counts sample. An exploratory
+        # A second cell already printed in the equal_founder_totals sample. An exploratory
         # replay of these four lines, not a new search or an independent test.
-        if "both_counts" in names:
-            choices[3, 4] = ["both_counts_at_3_4"]
+        if "equal_founder_totals" in names:
+            choices[3, 4] = ["equal_founder_totals_at_3_4"]
         founders_record, played = founders(sim)
         selected = []
         for (c, age), labels in choices.items():

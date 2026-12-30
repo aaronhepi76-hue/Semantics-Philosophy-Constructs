@@ -30,3 +30,57 @@ Where family zero has more members than ordinary settings, the smaller equivalen
 [Fixed periods](evidence/periods.json) · [Eight-site disruptions](evidence/copies.json) · [Initial comparisons](evidence/discovery.json) · [Reserved cases](evidence/reserved.json) · [Fresh detailed checks](evidence/fresh.json) · [Independent paired calculation](evidence/paired.json) · [Interventions](evidence/interventions.json)
 
 These files are CPU calculations. The GPU notebook runs a separate survey. The independently computed CPU results are used to check the GPU before processing that survey. Local software emulation cannot establish that a particular GPU or Drive session ran.
+
+## Inspect a saved copy without writing to it
+
+From the evidence directory, with Python 3.11 or later and NumPy, use a downloaded summary or a static copy of a run folder. The reader loads the known local notebook version identifier, never a program supplied by the run directory. File timestamps can reflect a restart. The interval's own capture time, device, head and end identify what was already saved.
+
+```sh
+python3 -B read_return.py /path/to/Ada-live.json --groups
+python3 -B read_return.py /path/to/Ada-return.json --previous /path/to/older.json
+python3 -B read_return.py /path/to/run-folder --archive --replay all
+```
+
+The first command checks the small file, scheduled counts and the exposed first generation. A summary by itself reports the last 32 heads. The second command checks the earlier head is listed and gives the changes since that save. For a longer gap use the third form with --previous. It checks every named block through the saved cutoff, recomputes the totals from the intervals, verifies the selected examples accumulate in order and reruns each of the cumulative first examples in the pinned return from key and seed. Snapshot comparisons alone cannot exclude a hidden branch, confirm mounting success elsewhere or verify every individual GPU computation. If a running folder changes while being copied, pin the return first and retry missing files. Keep later blocks out of the counts.
+
+### How to read the numbers
+
+The three fields of each group are member count, ordinary bits per member, family. Group indices are zero based. In the compact file, fields describes the columns of groups and latest_groups. A case counts once per group. The 16 experimental lines within it are related. In repeats each of the two sets of six counters is in paired_fields order, birth variation alone then birth variation plus lifetime change. Only groups in family 0 with more members than ordinary settings have such comparisons. Here copies means that every corresponding site in every copy receives the same birth variation. The other arrangement uses the full site number. These particular counters describe age 64 and merger by the end of age 16. Cumulative snapshots overlap. Compare their difference, never their sum.
+
+In Ada-return.json each row in block.totals or block.delta has the following contiguous fields.
+
+| Entries, starting at zero | Meaning |
+|---|---|
+| 0 | Completed comparisons |
+| 1 to 8 | Histogram of splits between the two founding histories, bits for isolated, fixed, changing, in that order from the low bit |
+| 9 to 15 | Founding counts named by fields.parents |
+| 16 to 271 | 4 conditions × 4 ages × 16 private act patterns |
+| 272 to 335 | 4 ages × 16 combinations of which conditions split the actual PP and QQ lines |
+| 336 to 607 | 4 conditions × 4 ages × 17 counts named by fields.observation |
+| 608 to 619 | Birth alone then both, with the six fields.pairs counters each |
+
+The last dimension varies fastest. A split compares PP and QQ. The ancestral reversal patterns 6 and 9 have no such split. Local settings refer to the named generation unless the name also says cross. Inventory and matched counts always concern the founding cross, before its first birth variation. Quiet means no difference anywhere in emitted pulses in that lifetime. A comparison with a quiet first lifetime can still have later differences. See [the word definitions](../../agenda/four-adas-record.md). Examples are the earliest scheduled cases of named kinds, including an unselected first example. They are neither a random sample nor a measure of frequency.
+
+## Reproduce the work
+
+From the repository root, run `python3 -ISB tools/replay.py four-adas`. The standard replay recomputes the fixed enumeration, the disturbance comparison, selected interventions and all 256 fresh comparisons with eight-site controls, then checks notebook identity and table accounting. It uses only the Python standard library. The live survey remains separate. Run the optional checks below in a disposable copy of the evidence folder.
+
+```sh
+python3 -B -m unittest test_reference test_return
+OMP_NUM_THREADS=4 python3 -B test_cell.py
+python3 -B fixture.py | cmp - fixture.json
+python3 -B paired.py --verify | cmp - paired.json
+OMP_NUM_THREADS=4 python3 -B panel.py discovery --parallel | cmp - discovery.json
+OMP_NUM_THREADS=4 python3 -B panel.py reserved --parallel | cmp - reserved.json
+g++ -std=c++17 -O2 reunion.cpp -o reunion
+./reunion
+g++ -std=c++17 -O2 paircheck.cpp -o paircheck
+./paircheck
+g++ -std=c++17 -O2 check_host.cpp -o check_host
+./check_host
+python3 -ISB compile_cuda.py compute_75 sm_75 sm_80 sm_89 sm_90
+```
+
+The optional checks use NumPy, a C++17 compiler and Linux. The two panel commands use OpenMP with --parallel. Omit it to run the portable build. The cell test substitutes a CPU kernel for the device to exercise the actual collection code with tiny batches. The host check executes the unchanged CUDA source with simulated lane communication, separately from that CPU kernel. The final command uses NVIDIA's NVRTC library, optionally located with NVRTC set to its path. Compilation and emulation cannot certify hardware execution. The first C++ enumeration writes cases.tsv into the current directory and the second program checks that file. The source notebook can be regenerated with `python3 -ISB build.py`.
+
+[Full interpretation](../../reports/four-adas/README.md) · [One-file reader](../../reports/four-adas/Read.html)

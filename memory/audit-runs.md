@@ -241,3 +241,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Broken repetition](../agenda/four-adas-copies.md) at 371644a. One 1.1a comparison. Begin recurrence after the single intervention. Include transient differences strictly after reunion, and use the entire final cycle for the permanent rule change.
 
 [Fresh repetition comparison](../agenda/four-adas-fresh.md) at 880957f. One 1.1a comparison. A control with complete merger cannot split again. Check actual PP and QQ starts and messages in their own right. The four-line flags and an exchange of mutation locations cannot establish these local facts.
+
+[Colab study](../experiments/four-adas/README.md) at 07db89b. One 1.1a comparison. Keep the date and device of a saved interval apart from the latest session. Publish each completed batch as one unit. Label the counts of original settings at the time of the cross.
