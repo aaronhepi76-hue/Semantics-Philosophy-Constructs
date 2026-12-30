@@ -1,0 +1,26 @@
+{
+  "id": "review-four-coverage",
+  "parents": [
+    "four-return"
+  ],
+  "action": "review",
+  "note": "The saved reader verifies a pinned return. The corrected record preserves the earlier capture even on restart. A separate study, folder and identity keep older survey snapshots out of these totals.",
+  "focus": "relative-contact",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "four-coverage",
+    "checked": [
+      "four-coverage",
+      "four-return-watch"
+    ],
+    "retained": [
+      "four-return-watch"
+    ],
+    "affected": [
+      "four-coverage",
+      "four-return-watch"
+    ]
+  }
+}

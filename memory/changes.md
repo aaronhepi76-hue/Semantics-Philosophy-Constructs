@@ -60,6 +60,8 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Does a surviving relation require a shared assignment in the machine?](#preserved-distinctions)
 - [A report can affect an earlier place before its own origin is known](#report-location)
 - [A partner can change which differences survive receipt](#preserved-together)
+- [Two copies can agree again while their earlier disagreement still matters](#after-reunion)
+- [A fresh timestamp need not be a new comparison](#four-coverage)
 
 ## level
 
@@ -844,5 +846,33 @@ Review if these change — [anonymous-reports](studies.md#anonymous-reports), [m
 **Keep** — The previous results on order and availability stand. Connecting only after all accessible differences disappear cannot recover them without a fresh source. A larger single device could implement these operations. The supplied rules, the correspondence of the contacts and the origins of enquiries still require separate accounts. The earlier question about communication between inlets remains open.
 
 Review if these change — [two-adas](studies.md#two-adas), [with-partner](README.md#with-partner), [relative-contact](README.md#relative-contact), [report-location](changes.md#report-location). [two-adas](../reports/two-adas/README.md) · [what-a-partner-can-preserve.md](../papers/what-a-partner-can-preserve.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md) · [intervene.json](../experiments/two-adas/evidence/intervene.json) · [delivery.json](../experiments/two-adas/evidence/delivery.json) · [schedules.json](../experiments/two-adas/evidence/schedules.json)
+
+## after-reunion
+
+**Two copies can agree again while their earlier disagreement still matters** · qualified
+
+**Earlier** — Increasing the number of recipients could simply repeat the same activities. It was tempting to treat restoration of that agreement as evidence that a temporary difference had lost its effects.
+
+**Current reading** — Equal current states can lead to different responses on different inputs. Exact copies stay together while corresponding rules and contacts stay alike. Restoring agreement within one group can leave that group in a different state from its undisturbed counterpart. Erasure across histories requires considering every setting passed on and every future difference still accessible.
+
+**Why** — In table 50323 the two halves agree again at update six. The first differing act relative to the untouched ring comes at seven and recurs. In case 309 moving the same changes at birth preserves an ancestral effect through generation 64. The repeated control merged at generation nine. In that life the first member inherited identical local settings across the actual lines, but exchanging incoming sequences exchanged the acts.
+
+**Keep** — The two-recipient result and the impossibility of recovering a difference from entirely identical remaining resources and matched future inputs stand. The fixed period test did not prove a need for four mutually influencing members. The agreement of contact boundaries remains supplied. Agent criticism and the origin of the rules are separate issues. The added agenda links locate the extension. They change none of the earlier experiments, ordering proposals or interpretations.
+
+Review if these change — [four-adas](studies.md#four-adas), [two-adas](studies.md#two-adas), [preserved-together](changes.md#preserved-together), [credit](clarifications.md#credit), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [four-connected](README.md#four-connected), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [four-adas](../reports/four-adas/README.md) · [when-a-fourth-part-matters.md](../papers/when-a-fourth-part-matters.md) · [copies.json](../experiments/four-adas/evidence/copies.json) · [fresh.json](../experiments/four-adas/evidence/fresh.json) · [interventions.json](../experiments/four-adas/evidence/interventions.json) · [four-adas-fresh.md](../agenda/four-adas-fresh.md)
+
+## four-coverage
+
+**A fresh timestamp need not be a new comparison** · qualified
+
+**Earlier** — A new publication of the summary after a restart could give the previous interval a new time and device. Counting such views would count work twice.
+
+**Current reading** — Use the study identity, committed head and exact range. Keep capture time and device with the interval. Current publication time and process status refer to the present session. Keep this new return separate from the earlier contact survey.
+
+**Why** — Changing the session without a completed new case leaves the head and all cumulative totals unchanged. The reader accepts reported links only for nearby summaries. A gap beyond the last 32 heads needs the archived chain.
+
+**Keep** — The local comparisons, paired controls and study design survive. There is no live Colab result in the local edition. A full read still cannot rule out loss of a whole unobserved newer history.
+
+Review if these change — [four-return-watch](README.md#four-return-watch), [four-adas](studies.md#four-adas). [four-adas](../experiments/four-adas/README.md) · [ledger.py](../experiments/four-adas/evidence/ledger.py) · [test_return.py](../experiments/four-adas/evidence/test_return.py) · [read_return.py](../experiments/four-adas/evidence/read_return.py)
 
 *Generated from the [working records](guide.md). Change the records first.*

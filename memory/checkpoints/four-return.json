@@ -1,0 +1,31 @@
+{
+  "id": "four-return",
+  "parents": [
+    "completed-four"
+  ],
+  "action": "advance",
+  "note": "Keep the order proposal distinct from the external survey. The fixed comparisons and two local panels have already run. No live hardware return has been inspected.",
+  "focus": "relative-contact",
+  "returns": [],
+  "updates": {
+    "four-return-watch": {
+      "title": "Read a saved return from the evolving groups",
+      "state": "waiting",
+      "why": "The new survey concerns repeated groups, variation at birth and changes during a life. It has its own header, groups and hardware checks. The earlier contact survey is separate.",
+      "last": "The one-cell edition at 054967d has 43 CPU references. The local comparisons include the first 256 keys and the following 256 in each configuration. Simulated device and local recovery tests are separate from any Colab evidence.",
+      "next": "On receipt, pin Ada-live.json or Ada-return.json from the new folder. Verify it with read_return.py using the matching edition. Record the head and interval privately. Verify continuity before subtracting older counts, replay selected examples and distinguish ancestral from current settings. Never write into the run or pool cumulative totals.",
+      "test": "A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.",
+      "depends": [
+        "four-adas",
+        "after-reunion",
+        "credit"
+      ],
+      "refs": [
+        "experiments/four-adas/README.md",
+        "experiments/four-adas/evidence/read_return.py",
+        "reports/four-adas/README.md"
+      ]
+    }
+  },
+  "told": []
+}

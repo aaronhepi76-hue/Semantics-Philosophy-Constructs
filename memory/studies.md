@@ -55,6 +55,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [What does Ada need to keep?](#contact-basis)
 - [Which earlier arrival?](#anonymous-reports)
 - [What two Adas can remember together](#two-adas)
+- [When the copies agree](#four-adas)
 
 ### Related plans, texts and earlier cases
 
@@ -713,5 +714,15 @@ two Adas · identical sensory access · two slightly different recipients · rec
 Three pairs take identical outside contacts. In the first, interaction preserves a distinction lost from both isolated states and removes another. A third pair passes a difference from A to B and back to a later act of A. A return every three steps separates reciprocal from any finite ordered collection of binary stores after the outside inputs become constant. Losing a message can change which transmission is used, which value is received and how a recipient acts at different times.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [one-machine](studies.md#one-machine), [shared-reversals](studies.md#shared-reversals), [contact-basis](studies.md#contact-basis), [automatic](clarifications.md#automatic), [means-and-result](clarifications.md#means-and-result), [credit](clarifications.md#credit). [two-adas](../experiments/two-adas/README.md) · [two-adas](../reports/two-adas/README.md) · [Read.html](../reports/two-adas/Read.html) · [what-a-partner-can-preserve.md](../papers/what-a-partner-can-preserve.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md) · [two-adas.md](../agenda/two-adas.md) · [two-adas-test.md](../agenda/two-adas-test.md) · [two-adas-delivery.md](../agenda/two-adas-delivery.md) · [histories.json](../experiments/two-adas/evidence/histories.json) · [intervene.json](../experiments/two-adas/evidence/intervene.json) · [examine.json](../experiments/two-adas/evidence/examine.json) · [limits.json](../experiments/two-adas/evidence/limits.json) · [rivals.json](../experiments/two-adas/evidence/rivals.json) · [cuts.json](../experiments/two-adas/evidence/cuts.json) · [crosscheck.json](../experiments/two-adas/evidence/crosscheck.json) · [delivery.json](../experiments/two-adas/evidence/delivery.json) · [schedules.json](../experiments/two-adas/evidence/schedules.json)
+
+## four-adas
+
+**When the copies agree**
+
+four Adas · evolving groups · six same states · broken symmetry · many checkpoints · birth variation · inheritance · repetition · copies · case 309 · copies rejoin · 50323 · 53624 · 13301330 · site dependent · quiet for 41 generations · Colab groups · change during life · transmission with variation · four-state ring · 64 generations · emergence · Ada-live.json
+
+Fixed groups of four with four states, eight with two copies and a one-step disturbance, then four through 64 members with transmission of both connection and response settings. Compare reunion with erasure and actual lineages with exchanged settings. The local fresh comparison changes the placement of the same variations. The separate live cell adds a larger survey.
+
+Review if these change — [two-adas](studies.md#two-adas), [preserved-together](changes.md#preserved-together), [sensor-limits](studies.md#sensor-limits), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [means-and-result](clarifications.md#means-and-result). [four-adas](../reports/four-adas/README.md) · [Read.html](../reports/four-adas/Read.html) · [four-adas](../experiments/four-adas/README.md) · [when-a-fourth-part-matters.md](../papers/when-a-fourth-part-matters.md) · [four-adas.md](../agenda/four-adas.md) · [four-adas-test.md](../agenda/four-adas-test.md) · [four-adas-record.md](../agenda/four-adas-record.md) · [four-adas-copies.md](../agenda/four-adas-copies.md) · [four-adas-fresh.md](../agenda/four-adas-fresh.md) · [copies.json](../experiments/four-adas/evidence/copies.json) · [fresh.json](../experiments/four-adas/evidence/fresh.json) · [interventions.json](../experiments/four-adas/evidence/interventions.json) · [periods.json](../experiments/four-adas/evidence/periods.json) · [discovery.json](../experiments/four-adas/evidence/discovery.json) · [reserved.json](../experiments/four-adas/evidence/reserved.json) · [paired.json](../experiments/four-adas/evidence/paired.json) · [Ada-evolving-groups.ipynb](../experiments/four-adas/evidence/Ada-evolving-groups.ipynb) · [read_return.py](../experiments/four-adas/evidence/read_return.py)
 
 *Generated from the [working records](guide.md). Change the records first.*

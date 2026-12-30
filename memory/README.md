@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [ask-four](checkpoints/ask-four.json)
+Latest recorded in this copy · [after-four](checkpoints/after-four.json)
 
-## four-connected
+## relative-contact
 
-**Can increasing both the number of recipients and their memory reveal an unrequested capacity?** · active
+**What has to pass between two inlets for the earlier exclusion to survive?** · proposed
 
-Preserve the order question. Examine four recipients with four states apiece first, then provide the larger comparison as one resumable Colab cell.
+Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
 
-**Last checked** — The two-recipient study separates a live return from pooled isolated records. The new question at d7e5da9 asks what could be learned beyond that result.
+**Last decision** — The fixed comparison and two local panels in When the copies agree are complete. Four-return-watch is waiting for a new external return. The order question is still a proposal. All the new groups were given simultaneous contacts.
 
-**Next** — Examine the question, specify controls for memory, arrangement and retrospective selection, then compare actual uses. Separate local executions from external returns.
+**Last checked** — The two-recipient trials could lose a message's correspondence before its value changed. In the new ring, copies agreeing again need not have erased a change. Compare alternative histories and check every remaining setting. The new larger survey has a separate reader.
 
-**What would change this** — A difference already specified by a rule, unused in a recipient or equally available in the comparison apparatus defeats the corresponding stronger reading.
+**Next** — If a new run folder arrives, use four-return-watch. For the order proposal, audit the question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Identify what can cross, what persists, what might arrive later and whether a message can be attached to the wrong contact with the same value. Derive a separating case and a sufficient construction before any new trial.
 
-Review if these change — [two-adas](studies.md#two-adas), [preserved-together](changes.md#preserved-together), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [four-adas.md](../agenda/four-adas.md) · [two-adas](../reports/two-adas/README.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md)
+**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
-**Return in this order** — [relative-contact](README.md#relative-contact)
+Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
 
 ## Before continuing
 
@@ -38,7 +38,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
-| [relative-contact](README.md#relative-contact) | paused | Audit the order question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Identify what can cross, what persists, what might arrive later and whether a message can be attached to the wrong contact with the same value. Derive a separating case and a sufficient construction before any new trial. |
+| [four-return-watch](README.md#four-return-watch) | waiting | On receipt, pin Ada-live.json or Ada-return.json from the new folder. Verify it with read_return.py using the matching edition. Record the head and interval privately. Verify continuity before subtracting older counts, replay selected examples and distinguish ancestral from current settings. Never write into the run or pool cumulative totals. |
 
 ## Return history
 
@@ -218,6 +218,13 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [completed-pair](checkpoints/completed-pair.json) → [relative-contact](README.md#relative-contact). What two Adas can remember together, report and records at 963a1bf. In the first and third pairs a changed return changed a private act after disconnection. The three-step example excludes every finite one-way ordering of binary stores under fixed outside contacts. The successful separate programs still assumed correspondence by order.
 - [after-pair](checkpoints/after-pair.json) → [relative-contact](README.md#relative-contact). The two-recipient inquiry is complete. Return to the earlier proposal as a proposal. Distinguish which contact a message concerns from the value it carries and from the act that uses it.
 - [ask-four](checkpoints/ask-four.json) → [four-connected](README.md#four-connected). Preserve the order question. Examine four recipients with four states apiece first, then provide the larger comparison as one resumable Colab cell.
+- [review-four](checkpoints/review-four.json) → [four-connected](README.md#four-connected). The new links change navigation alone for earlier agenda entries. The clocks, colour, criticism, previous GPU survey and unfinished inlet-order comparison keep their separate conditions. The new fixed and changing groups give different tests of repetition. Their simultaneous contacts cannot answer the order question.
+- [told-four](checkpoints/told-four.json) → [four-connected](README.md#four-connected). Reported that exact copies and equal current states differ, that the first changed use can occur after reunion, and that identical transmitted settings preclude a split only with matched future inputs.
+- [completed-four](checkpoints/completed-four.json) → [relative-contact](README.md#relative-contact). When the copies agree at 054967d. Temporary disagreement can change activity after reunion. The eight-member placement comparison can preserve or remove a distinction across generations. The local study and Colab cell are complete, with a live return still to check. The earlier proposal about order stays open.
+- [four-return](checkpoints/four-return.json) → [relative-contact](README.md#relative-contact). Keep the order proposal distinct from the external survey. The fixed comparisons and two local panels have already run. No live hardware return has been inspected.
+- [review-four-coverage](checkpoints/review-four-coverage.json) → [relative-contact](README.md#relative-contact). The saved reader verifies a pinned return. The corrected record preserves the earlier capture even on restart. A separate study, folder and identity keep older survey snapshots out of these totals.
+- [ready-four](checkpoints/ready-four.json) → [relative-contact](README.md#relative-contact). Explained why a refreshed summary need not mark new work. The handover separates the new GPU study, its independent capture time and the additional archive needed across a longer gap.
+- [after-four](checkpoints/after-four.json) → [relative-contact](README.md#relative-contact). The fixed comparison and two local panels in When the copies agree are complete. Four-return-watch is waiting for a new external return. The order question is still a proposal. All the new groups were given simultaneous contacts.
 
 ## survey
 
@@ -331,21 +338,19 @@ The switch and private inlet studies supplied examples of forming a particular c
 
 Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
 
-## relative-contact
+## four-return-watch
 
-**What has to pass between two inlets for the earlier exclusion to survive?** · paused
+**Read a saved return from the evolving groups** · waiting
 
-Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
+The new survey concerns repeated groups, variation at birth and changes during a life. It has its own header, groups and hardware checks. The earlier contact survey is separate.
 
-**Last decision** — The two-recipient inquiry is complete. Return to the earlier proposal as a proposal. Distinguish which contact a message concerns from the value it carries and from the act that uses it.
+**Last checked** — The one-cell edition at 054967d has 43 CPU references. The local comparisons include the first 256 keys and the following 256 in each configuration. Simulated device and local recovery tests are separate from any Colab evidence.
 
-**Last checked** — The saved exclusion in Which earlier arrival? can change a later use. In What two Adas can remember together, losing one transmission could change which contact supplied a message before it changed its value. Reliable delivery in the successful programs already supplied the correspondence.
+**Next** — On receipt, pin Ada-live.json or Ada-return.json from the new folder. Verify it with read_return.py using the matching edition. Record the head and interval privately. Verify continuity before subtracting older counts, replay selected examples and distinguish ancestral from current settings. Never write into the run or pool cumulative totals.
 
-**Next** — Audit the order question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Identify what can cross, what persists, what might arrive later and whether a message can be attached to the wrong contact with the same value. Derive a separating case and a sufficient construction before any new trial.
+**What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
 
-**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
-
-Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
+Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
 
 ## publish
 
@@ -592,5 +597,11 @@ Review if these change — [contact-basis](studies.md#contact-basis), [later-con
 **Completed** · Can a partner change what Ada can distinguish when their outside contacts agree?. What two Adas can remember together, report and records at 963a1bf. In the first and third pairs a changed return changed a private act after disconnection. The three-step example excludes every finite one-way ordering of binary stores under fixed outside contacts. The successful separate programs still assumed correspondence by order.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [shared-reversals](studies.md#shared-reversals), [one-machine](studies.md#one-machine), [means-and-result](clarifications.md#means-and-result). [two-adas.md](../agenda/two-adas.md) · [one-machine](../reports/one-machine/README.md) · [shared-reversals](../reports/shared-reversals/README.md)
+
+## four-connected
+
+**Completed** · Can increasing both the number of recipients and their memory reveal an unrequested capacity?. When the copies agree at 054967d. Temporary disagreement can change activity after reunion. The eight-member placement comparison can preserve or remove a distinction across generations. The local study and Colab cell are complete, with a live return still to check. The earlier proposal about order stays open.
+
+Review if these change — [two-adas](studies.md#two-adas), [preserved-together](changes.md#preserved-together), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [four-adas.md](../agenda/four-adas.md) · [two-adas](../reports/two-adas/README.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
