@@ -1,0 +1,37 @@
+{
+  "id": "before-blood",
+  "parents": [
+    "same-assignment"
+  ],
+  "action": "pause",
+  "note": "Assess the testing tools while keeping the receiver and its grants unchanged.",
+  "focus": "blood-tool",
+  "returns": [
+    "which-transmission"
+  ],
+  "updates": {
+    "which-transmission": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "blood-tool": {
+      "title": "Can Blood shorten the search for a failing case?",
+      "why": "Assess the testing tools while keeping the receiver and its grants unchanged.",
+      "state": "active",
+      "last": "Read the existing two-mark histories and the four-display archive. Their outcomes are known.",
+      "next": "Check a witness and its repair, distinguish cached tests from fresh runs and compare the same finite calculation with a grouped check.",
+      "test": "An omitted case, false cache hit, changed set of histories or cost of conversion could defeat the claimed advantage.",
+      "depends": [
+        "cost",
+        "credit",
+        "unlabelled",
+        "what-changed"
+      ],
+      "refs": [
+        "reports/one-possibility.md",
+        "verifier/Pairings.md"
+      ]
+    }
+  },
+  "told": []
+}
