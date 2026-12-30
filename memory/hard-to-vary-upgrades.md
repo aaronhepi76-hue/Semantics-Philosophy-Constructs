@@ -403,4 +403,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Representation · eee29b5 | Missed | 12 vs 13 on three blank sites. Intermediate then 2 alone breaks the exchange symmetry, giving −½ vs ½ at 1. |
 | Representation · eee29b5 | Missed | The earlier half-split on 1234 already gives three possible rows at 1 and three response profiles on 2,3,4. |
 | Representation · e44d935 | Missed | A twice-only imitation with prior events only cannot fit a,b,bc,ac and both bc,a,b,ac and bc,ac,b,a. First admission forced, second decisions conflict. |
-| Coexisting uses · 208e568 | Missed | Insert 23 before testing 12 versus 15 with 13. Site 2 loses its split as both drives decrease by 5/6. With 16 both increase by 1/6 and still separate. |
+| Coexisting uses · 208e568 | Missed | Insert 23 before testing 12 versus 15 with 13. Site 2 loses its split as both drives decrease by 5/6. With 26 both increase by 1/6 and still separate. |
+| Coexisting uses · edcdbbc | Caught | Freeze 14 and 24 after the first simultaneous split. Balanced singleton transmissions persist. On probes 13, 43 twice, 23, omitting the fresh write gives a tie instead of 2. |
+| Coexisting uses · edcdbbc | Missed | Forced 16 leaves row 2 unchanged. Forced 26 gives +1/6. |
+| Coexisting uses · edcdbbc | Missed | After k writes in C only, k−1 conditional oh, 3k−2 forced o369 and 2k−1 o58 put all two-dot thresholds above k−1/2 and no higher than each excluded load. |
+| Coexisting uses · edcdbbc | Missed | After 12 vs 13, force 13 with 5 intermediate, then 123,35. Same two new transmissions. Three 12 then 3 recover the old distinction at sender 1. |
