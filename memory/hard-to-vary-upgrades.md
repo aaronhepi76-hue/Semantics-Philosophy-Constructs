@@ -382,3 +382,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Representation plans · 8aee811 | Missed | Set all other links of a row to a value between the disputed loads. A singleton at the other end separates any unequal link with repeatable absolute edits. |
 | Reference question · 4112c9c | Caught | Replace 7 by 15 in the five-site cue. The column triple stays. Each half now has two hits and 1 responds after either collection. |
 | Reference question · 4112c9c | Missed | Four sites prepared by rh, ha, hb. Singleton a or b, intermediate, singleton, intermediate. At r a single inhibitory link suffices for exact repetition. |
+| Two-picture plan · 4501277 | Missed | Repeating 12345 fails. Equal-sized 124578 and 123457 occupy different columns but both give o with 369. |

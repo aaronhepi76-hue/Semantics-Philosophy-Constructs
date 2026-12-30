@@ -35,3 +35,15 @@ On a first picture of k columns with one dot per column, 1 ≤ k ≤ c, every un
 Check all ordered pairs for c = 2,…,5 and m = 1,2 and for c = 3,4 and m = 3, for every k. Where d exceeds cm+1, remove one inactive site. Expect a false positive on a one-column disagreement at a maximising k. The bound is sufficient, with this local failure under reduction. It is not a global minimum over architectures. Also check the four-site and 7-to-15 cases in the question review. Independently reconstruct the decisive comparison from the numbers in the exposure.
 
 A successful comparison would add a use assembled from two actual occasions. It would still leave open what was responsible for the supplied timing, grouping, audience and scope, whether the current task requires an enduring object, and whether a later use has any responsibility to report equality.
+
+## Review corrections before running
+
+The ordinary equality conjecture is for **positive** common size. Two blank pictures give a tie at o despite having identical supports. Check them explicitly.
+
+My direct-write prediction was wrong for an early deletion. With 12, deleting its increment while retaining its pulses before the first intermediate makes each cued site's drive 11/60. Both join the omitted column. Now B = 12369. The later 46 passes with 2/15 rather than tying, while exact repetition 12 fails with −1/15. Preserve and try this failed prediction. Separately subtract the same increment **after** the intermediate response has written. Expect every final response at o to be preserved by late deletion. With the early deletion, substitute the ordinary response before it writes and test for restoration of the later response. Exchange and restore the row of o independently. This separates an earlier part in forming the reference from a later part in applying it.
+
+Stronger contrasts from inspection of the formula:
+
+* Following 12, both 46 and 456 hit just 6 in B. Expect a tie then a pulse, defeating an overlap-only rule that ignores size. A ratio of intersection to picture size remains an exact rival with a threshold determined by b.
+* 12345 followed by itself should fail. Its only intermediate visual pulse is 3. This is a test of unrestricted repetition at the same size.
+* 124578 and 123457 have equal size and different column sets. Both should give precisely o and 369. Compare all possible later pictures at o, and compare the entire remaining tables separately. Group all 512 first pictures by B, by the row left at o, and by their actual profiles of 512 replies at o. Any proposed wider content must respect these losses at the stated recipient.
