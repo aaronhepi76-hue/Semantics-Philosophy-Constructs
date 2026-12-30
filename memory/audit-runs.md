@@ -405,3 +405,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Open camera study](../reports/camera-edges/README.md) at 6f6603e. One 1.1a comparison. The live explanation must distinguish a required departure from replacement when the later site is unmeasured. The two circuits agree on the named comparisons. Sharing by staying defeats the special gate elsewhere. Added a separate browser check alongside the evidence replay.
 
 [Field size and movement theory](../agenda/field-of-view/theory.md) at 7d88650. One 1.1a comparison. Corrected the available exterior steps, required both bright endpoints before accepting a partial witness, and separated two uses that a single switch could imitate. Added checks on the perimeter bound and proper subfamilies before running.
+
+[Size proof and distance claim](../papers/how-much-of-the-picture.md) at 25b5d12. One 1.1a comparison. Distinguished the k=1 crop from the single missing reading, forced motion from sole supply at a boundary, and possible from required suppliers in the joint control. No change to the three statements.
