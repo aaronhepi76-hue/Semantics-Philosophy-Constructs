@@ -21,7 +21,7 @@ def rows(*names):
 JOBS = {
     'returning-use': rows('prior', 'period', 'same', 'changed', 'number',
                           'same_reference', 'changed_reference', 'number_reference',
-                          'check_returns'),
+                          'check_returns', 'companion','companion_reference','companion_check'),
     'two-uses': rows('four', 'order', 'moving', 'further', 'many', 'smaller',
                          'defer', 'pairs', 'recipient_reference', 'postponed_reference',
                          'pairing_reference', 'reconcile'),
