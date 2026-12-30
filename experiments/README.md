@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## Can waiting change what the same activity exposes?
+
+[Intervals and positions](gaps/README.md) · [One continuing recipient](gaps/evidence/uses.json) · [Earlier predictions](../agenda/gaps/intervals.md) · [Report](../reports/gaps/README.md)
+
 ## How much history does each use require?
 
 [Two responses of one site](memory-of-contacts/README.md) · [Initial proposal](../agenda/automatic-suppression/ordinary-memory.md) · [Current counts](memory-of-contacts/evidence/classes.json) · [Later recipient](memory-of-contacts/evidence/interval.json)
