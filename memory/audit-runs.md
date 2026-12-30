@@ -211,3 +211,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Scoped expiry and transfer checks](../agenda/without-an-address-test.md) at 022bfe8. One 1.1a comparison. No material change to the explanation. Recompute after the cut and include another active comparison in the timing control.
 
 [Proposed clock-free comparison](../agenda/without-an-address-order.md) at 5405d0f. One 1.1a comparison. Make conflict override the routes. Add a comparison with equal counts at release and identical inputs from the zero onwards.
+
+[Combined ordering control](../agenda/without-an-address-order.md) at b7e7268. One 1.1a comparison. The counts survive by hand. Separate the two places excluded at the second one and check which still matters on the final use.
