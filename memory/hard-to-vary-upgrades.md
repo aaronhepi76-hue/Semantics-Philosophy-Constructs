@@ -582,3 +582,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Relative direction · 3b91db1 | Caught | Removing the fourth companion leaves a singleton. On five sites 0134 and 0132 then equal a three-picture history after clearing. |
 | Relative direction · 3b91db1 | Missed | The H positions admit at most one legal assignment given B and C. Two would require a four-cycle. |
 | Relative direction · 3b91db1 | Missed | Films 0123 and 0143. Same propagation. Moving just the C unit after propagation recovers the opposite ordinary state. |
+| Alternating companions · 10951fa | Missed | A start, fourth picture, omit B at A. Drive (2n−25)/(3D) turns positive at 13. |
+| Alternating companions · 10951fa | Missed | Film 0123 with B start. At the second propagation response, missing 3 to 4 changes 1/6 to −1/3. Missing 1 to 4 leaves 1/6. |
+| Alternating companions · 10951fa | Missed | Move the N unit from YZ to YC. Same final Y drive. Moving the G unit from YW to YC at (1,1) reverses its sign. |
+| Alternating companions · 10951fa | Missed | Withhold one of two N inputs. Y still fires. Omitting the entire Y response prevents the YZ increment. |

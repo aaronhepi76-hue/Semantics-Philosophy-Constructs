@@ -427,3 +427,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Direction in the changing field](../agenda/movement-field/question.md) at 0619ae9. One 1.1a comparison. A single uniform ring with fixed helpers already excludes an absolute-direction answer at a fixed outlet under reflection. Test the relative direction of two disjoint steps.
 
 [Relative direction by propagation](../agenda/movement-field/around.md) at 3b91db1. One 1.1a comparison. Check admissibility after reordering and distinguish access to a labelled row from a fixed pulse. Hold the path fixed while moving the third mark, and test a later delivery with every mark intact.
+
+[Alternating companions](../agenda/movement-field/alternation.md) at 10951fa. One 1.1a comparison. Separate zero from delivery, one pulse from a complete row, and the row total from a particular incoming strength. Extend the missed-delivery check through the size transition.
