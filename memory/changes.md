@@ -77,6 +77,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What has to be kept to trace a past effect?](#examiner-access)
 - [Which signal did the later response actually use?](#signal-route)
 - [One reply, its source and a further use](#boundary-after-counts)
+- [What does one more contact reveal about a retained division?](#movement-and-use)
 
 ## level
 
@@ -1099,5 +1100,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The earlier failure with one use left is real for its own sequence. The earlier fixed-duration obstruction remains when no destination is bounded. Navigation was extended without changing the earlier cases.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [count-responses](README.md#count-responses), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [reading-a-count](studies.md#reading-a-count), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video-boundaries](README.md#video-boundaries), [where-entered](README.md#where-entered). [reading-a-count](../reports/reading-a-count/README.md) · [what-one-response-can-distinguish.md](../papers/what-one-response-can-distinguish.md) · [one-each.md](../agenda/reading-a-count/one-each.md) · [question.md](../agenda/video/question.md)
+
+## movement-and-use
+
+**What does one more contact reveal about a retained division?** · qualified
+
+**Earlier** — A pair of possible movements might seem enough to determine which can continue after a new reading. A general table of single-contact answers could appear to cover a simultaneous pair.
+
+**Current reading** — A carrier can change which earlier comparison is made. The joint relation at two places suffices for a positive indication of one path at the first. It may lose whether a second movement can occur without that path. Every isolated answer combined across cases can agree while two dark samples disagree. For two velocities on the four-by-four grid the per-case record before merger preserves enough for any simultaneous samples after three complete pictures.
+
+**Why** — The difference appears at an earlier light whose possible alternative supplier was available in just one film. An actual neighbour implementation uses this distinction. Case viability precedes the tests of possible and necessary landings. A third motion can remove the uniqueness of the neighbour's direction while keeping the first source fixed.
+
+**Keep** — Earlier limits on identifying a thing, the distinction between calculation and a role in activity, and the separate timing proposal all stand. The camera and the rules of motion here were provided. The new Colab notebook and the ongoing connected-group run are separate studies.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [camera-edges](README.md#camera-edges), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video](studies.md#video), [video-grid](studies.md#video-grid), [where-entered](README.md#where-entered). [video](../reports/video/README.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md) · [permissions.json](../experiments/video/evidence/permissions.json) · [joint_check.json](../experiments/video/evidence/joint_check.json) · [video-grid](../experiments/video-grid/README.md) · [a-camera-with-an-edge.md](../agenda/video/a-camera-with-an-edge.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

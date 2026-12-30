@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-counts](checkpoints/after-counts.json)
+Latest recorded in this copy · [after-video](checkpoints/after-video.json)
 
-## video-boundaries
+## camera-edges
 
-**What makes a visible boundary usable in understanding a movement?** · active
+**Which motion distinctions survive an ordinary edge of the field of view?** · active
 
-A difference between neighbouring samples can be registered without organising what is subsequently kept together. Starting with known items, tracks or labelled edges can supply that organisation in advance. Visible changes, pattern direction and motion of continuing individuals can also disagree.
+A finite cyclic camera can both reveal artificial constraints and remove genuine entrances and departures. A sampled zero cannot stand in for unobserved space.
 
-**Last decision** — Examine boundaries before attributing movement to a thing. Keep the choice to investigate them first separate from a requirement that a perceiving system always construct them first.
+**Last decision** — Continue with the ordinary edge of a camera and leave the independent timing proposal available.
 
-**Last checked** — The five count studies, common-block argument and seventeen-contact display have been checked. A reply can be made and immediately discarded while underlying strengths continue to matter.
+**Last checked** — The camera case, the complete finite comparison, visible counterexamples and two replay routes have been checked. The supplied model does not establish a law acquired by an agent.
 
-**Next** — Review the question in agenda/video/question.md and the earlier pictures, lights and order example. Separate a causal use of a boundary from an interpretation of a pattern. After refutations and review, use a single checkpointed Colab cell for a large comparison only if it can change the account.
+**Next** — Read the proposed edge question first. Keep unknown exterior apart from dark. Test whether a division, an actual mark and a change of outcome can survive without cyclic return.
 
-**What would change this** — A supplied grouping, loss with equal visible histories, reinterpretation by the examiner or a separate calculation from raw records would defeat a claim that a specific boundary governed how the receiver used subsequent changes.
+**What would change this** — A conclusion relying on tiling alone, an imposed empty exterior, a known velocity encoded in the readout, or a difference without a common possible use would weaken the account.
 
-Review if these change — [reading-a-count](studies.md#reading-a-count), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [sensing-reorganised](studies.md#sensing-reorganised), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/video/question.md) · [next.md](../reports/sensing-reorganised/next.md) · [representation](../reports/representation/README.md) · [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [reading-a-count](../reports/reading-a-count/README.md) · [moving-lights](../experiments/moving-lights/README.md)
+Review if these change — [video](studies.md#video), [video-grid](studies.md#video-grid), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [a-camera-with-an-edge.md](../agenda/video/a-camera-with-an-edge.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md) · [video](../reports/video/README.md) · [orbit.json](../experiments/video/evidence/orbit.json) · [dark.json](../experiments/video/evidence/dark.json)
 
 ## Before continuing
 
@@ -282,6 +282,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [count-checked](checkpoints/count-checked.json) → [video-boundaries](README.md#video-boundaries). The new evidence changes the requirement on prior counts for the new construction and separates the pulse from the surviving contrast. Older case links share a changed agenda index only. Keep their conditions. The deferred interval comparison is unchanged.
 - [count-explained](checkpoints/count-explained.json) → [video-boundaries](README.md#video-boundaries). Reported the response and the preservation separately, along with the failure beyond the bound. Recorded the shift to primitive video understanding before returning to the duration proposal.
 - [after-counts](checkpoints/after-counts.json) → [video-boundaries](README.md#video-boundaries). Examine boundaries before attributing movement to a thing. Keep the choice to investigate them first separate from a requirement that a perceiving system always construct them first.
+- [video-comparisons](checkpoints/video-comparisons.json) → [camera-edges](README.md#camera-edges). The closed field links an earlier division to later use, separates one contact from a pair and supplies a delivery bound. A field which can lose lights at an edge is a consequential check of the claims.
+- [video-checked](checkpoints/video-checked.json) → [camera-edges](README.md#camera-edges). The case test changes what a proposed earlier pair table can accomplish. Keep earlier tasks with their own assumptions. The revised navigation and glossary do not alter their results. The question of coverage now has a specific contrast.
+- [video-explained](checkpoints/video-explained.json) → [camera-edges](README.md#camera-edges). Reported the single and double contact cases, the corrected role of a third velocity, tested communication time and the separate status of GPU compilation and a live run.
+- [after-video](checkpoints/after-video.json) → [camera-edges](README.md#camera-edges). Continue with the ordinary edge of a camera and leave the independent timing proposal available.
 
 ## survey
 
@@ -746,5 +750,11 @@ Review if these change — [receipt-history](studies.md#receipt-history), [two-u
 **Completed** · Which distinctions can a single intermediate response supply about unknown counts?. A finite word imposes a count threshold for uniform rules on all histories. Every eventually constant rule at a single recipient can be supplied. For one bounded destination even combined rules can be given in a single response. The four-site response at contact 7 has no further role. The same underlying strengths can still matter.
 
 Review if these change — [reading-a-use](studies.md#reading-a-use), [receipt-history](studies.md#receipt-history), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [question.md](../agenda/reading-a-count/question.md) · [scope.md](../agenda/reading-a-count/scope.md) · [levels.md](../agenda/reading-a-count/levels.md) · [ceilings.md](../agenda/reading-a-count/ceilings.md) · [combine.md](../agenda/reading-a-count/combine.md) · [unknown.md](../agenda/reading-a-count/unknown.md) · [checks.md](../agenda/reading-a-count/checks.md)
+
+## video-boundaries
+
+**Completed** · What makes a visible boundary usable in understanding a movement?. A surviving division between rows changes the comparison with a later reading. Two sites can have the same direction lists while different pairs are possible. Even identical pairs can hide whether a contribution can survive without another. A local case record and the whole output table can separate under two dark samples. Two complete CPU continuations agreed. Four axial or two diagonal rounds after preparation are necessary and sufficient for the selected late contact. Raising the velocity cap changes q even with all five pictures unchanged.
+
+Review if these change — [reading-a-count](studies.md#reading-a-count), [representation](studies.md#representation), [moving-lights](studies.md#moving-lights), [sensing-reorganised](studies.md#sensing-reorganised), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic). [question.md](../agenda/video/question.md) · [next.md](../reports/sensing-reorganised/next.md) · [representation](../reports/representation/README.md) · [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [reading-a-count](../reports/reading-a-count/README.md) · [moving-lights](../experiments/moving-lights/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

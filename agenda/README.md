@@ -6,7 +6,7 @@
 
 [Counting plan](video/survey.md) · [Direct and forward calculations](video/accounting.md) · [One more square](video/one-more-square.md) · [How the geometry matters](video/square-review.md) · [What absence can reveal](video/after-the-dark.md)
 
-[An unknown contact](video/which-next-contact.md) · [Preparatory record and distance](video/waiting-for-one-sample.md) · [Controls](video/contact-tests.md) · [Two dark sites](video/two-dark-sites.md) · [Results](../reports/video/README.md)
+[An unknown contact](video/which-next-contact.md) · [Preparatory record and distance](video/waiting-for-one-sample.md) · [Controls](video/contact-tests.md) · [Two dark sites](video/two-dark-sites.md) · [Results](../reports/video/README.md) · [A camera with an edge](video/a-camera-with-an-edge.md)
 
 ## What can one site make available?
 
