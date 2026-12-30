@@ -1,0 +1,11 @@
+# Can the exercise itself preserve or restore what it uses?
+
+30 December 2026 · Follow-up question after [the first trials](../../experiments/sharing-and-loss/README.md) at 833ceb4. No follow-up trials yet.
+
+We have two kinds of result. A repeated exercise on the thirteen-site picture field keeps the particular two downstream differences on display even as a larger range of immediate comparisons fails. An additional schedule of ordinary contacts restores every one of the 27 immediate column comparisons after k exercises of that kind. That repair was supplied for a known k. An earlier four-site check showed why an old write could suffice for a result after new writes ceased to matter.
+
+**What is genuinely required to keep a relation in use when the activity itself makes changes that would otherwise prevent its continuation?** In the picture field, can the same fixed recurring activity exercise both comparisons and preserve the immediate column relation, with a causal role for both senders? Can a common activity restore a previously spoiled relation without being told how many exercises preceded it? How far is the intervention that achieves this doing the work?
+
+Start with A = 12, B = 15, C = 13 and the unchanged ordinary field. Earlier joint exercise means K in [this proposal](exercise.md), starting after the first all-intermediate response. Distinguish a named pair of outcomes, causal dependence on the senders, the 27 immediate two-dot comparisons on separate continuations, agreement after every block and agreement at every intermediate stage. Distinguish enabling one further use from repair that can be continued. Changing the supplied timing or stimulating helpers changes the construction and must be declared.
+
+A fixed number of contacts for every k, a repeated block that eventually works at each k, and a choice requiring knowledge of k are different grants. The strongest rival is that the remaining differences between the histories or the inserted contacts do all the work independently of the claimed use. If the original exercise, the full-knowledge repair or [the earlier theorem](../../papers/what-one-site-can-reveal.md) already settles any reading, identify it and retire that reading. Keep the questions of time and natural inhibition distinct.
