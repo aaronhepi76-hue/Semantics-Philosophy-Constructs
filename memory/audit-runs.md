@@ -237,3 +237,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Four Adas, question](../agenda/four-adas.md) at d7e5da9. One 1.1a comparison. Complete access to 256 conditions, loss on every broken link or a private disconnected act can all be reproduced by simpler mechanisms in different cases. Name the exact act and rival.
 
 [Transmission proposal](../agenda/four-adas-test.md) at bf0c733. One 1.1a comparison. Larger rings can repeat smaller rings exactly. Check the starting settings in each generation, isolated settings as well as acts, and placements of both maps. Track incoming pulses separately from emitted pulses.
+
+[Broken repetition](../agenda/four-adas-copies.md) at 371644a. One 1.1a comparison. Begin recurrence after the single intervention. Include transient differences strictly after reunion, and use the entire final cycle for the permanent rule change.
