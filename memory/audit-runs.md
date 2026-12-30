@@ -251,3 +251,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Reorganising sensing](../agenda/sensing-reorganised/question.md) at c351d44. One 1.1a comparison. The state before the alleged grouping matters. A selected pulse can change the next source without registering agreement between the candidate senders. Separate the selected input from both potential signals.
 
 [The first field prediction](../agenda/sensing-reorganised/test.md) at 3d9efe4. One 1.1a comparison. Counting the occasions on which exactly one pair fires can give the same early effects. Distinguish erasure of all earlier influence from absence of a route to the two last sites. Add a common pair of masks and an exposure with no isolated pairs.
+
+[Uniform continuation](../agenda/sensing-reorganised/continuation.md) at 41574be. One 1.1a comparison. A return during a common stimulus could reflect the total activity at each position. Separate this from the particular pairs affected. A different rule for groups of five and six can match the silent rows. Read the already active rows as well.

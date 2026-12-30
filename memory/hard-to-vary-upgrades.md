@@ -368,3 +368,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Reorganising sensing question · c351d44 | Missed | Equal delivered alternatives and equal local store and response with opposite selectors. Their selector difference persists through matched updates. |
 | Field prediction · 3d9efe4 | Missed | Preparations 123/456 and 145/236. Pulse 2, masks 16 then 35. Both end at 3 via different middle sites. Exchange loads before the end and both give 5. |
 | Field prediction · 3d9efe4 | Missed | First 11 with middle 2 blocked versus 01. Both end at 6. Follow with 14 then 24 strong and 1 intermediate. Inputs to 1 are −2/15 and 7/15. |
+| Uniform continuation · 41574be | Caught | Replace weights at five and six by 1/20 and 0. The eight-site prepared loads lose 70 uniformly. A previously active site on the three side of a fresh 3 + 2 gives 4/35 versus −8/35. |
+| Uniform continuation · 41574be | Missed | At the return the first site has one less row increment. In group 1234 force 12 then 34 versus 13 then 24, pulse 1. Same row totals, responses 34 versus 24. |
