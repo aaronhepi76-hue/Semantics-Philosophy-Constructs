@@ -359,3 +359,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Broken repetition · 371644a | Missed | Before step six the first four stores still equal the reference. Reunion then rules out any later difference. A first changed act strictly after reunion cannot precede step seven. |
 | Fresh comparison · 880957f | Caught | Site zero gets identical masks across schedules. A change of split status forces a different input to site zero in some life in at least one original line. It need not occur at 64. |
 | Fresh comparison · 880957f | Missed | Two halves start with 1000 and 1000. Repeat toggle 1000 or rotate the second to 0100. The results are 0000 and 0000 versus 0000 and 1100. Equal toggle counts, unequal final counts. |
+| When the copies agree · df1cf51 | Missed | Family 0, four members, eight ordinary bits held. Keys 66 and 94 at generation 1 give 0110 and 1001. At 4 the same maps give 0101 and 1111. |
+| When the copies agree · df1cf51 | Missed | Key 66, P founder, settings change from 0000/0010 to 0001/0010 on the last update. The ending selector reads the ordinary store produced with the previous settings. |

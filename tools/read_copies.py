@@ -23,7 +23,8 @@ CSS = """
     .longread { padding-inline: 4px }
     .longread p, .longread li { font-size: 1rem; line-height: 1.53 }
     .longread td,.longread th { font-size:.86rem; min-width: 4.85rem; padding: .48rem .3rem }
-    .longread td:first-child, .longread th:first-child { min-width: 6rem }
+    .longread td:first-child, .longread th:first-child { min-width: 5rem }
+    .longread .scroll:first-of-type td, .longread .scroll:first-of-type th { min-width: 4.35rem; overflow-wrap: anywhere }
     .longread code {font-size: .89rem;}
   }
   @media print { .longread h2,.longread h3 {break-after:avoid} .longread tr{break-inside:avoid} .jump{display:none} }

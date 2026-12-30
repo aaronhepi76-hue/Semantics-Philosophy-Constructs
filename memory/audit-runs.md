@@ -243,3 +243,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Fresh repetition comparison](../agenda/four-adas-fresh.md) at 880957f. One 1.1a comparison. A control with complete merger cannot split again. Check actual PP and QQ starts and messages in their own right. The four-line flags and an exchange of mutation locations cannot establish these local facts.
 
 [Colab study](../experiments/four-adas/README.md) at 07db89b. One 1.1a comparison. Keep the date and device of a saved interval apart from the latest session. Publish each completed batch as one unit. Label the counts of original settings at the time of the cross.
+
+[When the copies agree](../reports/four-adas/README.md) at df1cf51. One 1.1a comparison. Specify the treatment for case 373 and the timing of the two reversals, separate an available setting from its earlier use and explain that the live totals count merger in one direction.
