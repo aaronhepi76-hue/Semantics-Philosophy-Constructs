@@ -1,0 +1,38 @@
+# Can one use change while another continues?
+
+[Question](../../agenda/coexisting-uses/questions.md) · [Proposed explanation](../../agenda/coexisting-uses/theory.md) · [Pretrial corrections](../../agenda/coexisting-uses/repairs.md) · [Earlier study](../representation/README.md)
+
+From the repository root use Python 3.11 or newer. No additional packages or network connection are required for these comparisons.
+
+```sh
+python3 -ISB tools/replay.py sharing-and-loss
+```
+
+Each program can also be run separately, for example `python3 -ISB experiments/sharing-and-loss/evidence/loss.py`. It prints its results and checks assertions. Keep assertions enabled. The replay command checks against the saved output on a disposable copy.
+
+## What was specified first?
+
+The question at 208e568 was narrowed at d7ab679. The proposals at edcdbbc cover [two picture uses](../../agenda/coexisting-uses/pictures.md), [simultaneous activity](../../agenda/coexisting-uses/exercise.md), [the last available difference](../../agenda/coexisting-uses/loss.md) and [jointly attainable changes](../../agenda/coexisting-uses/joint.md). [Revisions and extra controls](../../agenda/coexisting-uses/repairs.md) at f7f28f7 preceded these trials. The original documents retain mistaken predictions.
+
+[Field](evidence/field.py) and [examiner](evidence/bench.py) are unchanged copies of those in [the previous experiment](../representation/evidence/field.py). The main calculations share [ordinary contacts, controlled changes and repetition checks](evidence/study.py). The three separate reconstructions use their own representations of the field and their own arithmetic with fractions. They do not read the main results. All four implementations share the specification. Agreement cannot rule out a common mistake in it.
+
+## Where to check
+
+| Question | Procedure and saved record | Separate calculation |
+| --- | --- | --- |
+| Does the earlier distinction have to be destroyed? | [Five sites](evidence/loss.py) · [Results](evidence/loss.json) | [Reconstruction](evidence/loss_reference.py) · [Results](evidence/loss_reference.json) |
+| Can two separately possible changes happen together? | [Four sites](evidence/joint.py) · [Results](evidence/joint.json) | [Reconstruction](evidence/joint_reference.py) · [Results](evidence/joint_reference.json) |
+| When will a prescribed repeating activity fail? | [Three sites](evidence/cycles.py) · [Results](evidence/cycles.json) | [A further starting state](evidence/joint_reference.py) · [Results](evidence/joint_reference.json) |
+| Which of two comparisons of pictures can change? | [Separated opportunities](evidence/pictures.py) · [Results](evidence/pictures.json) | [Reconstruction](evidence/visual_reference.py) · [Results](evidence/visual_reference.json) |
+| Can all 27 comparisons come back after both uses have acted together? | [Exercise and recovery](evidence/exercise.py) · [Results](evidence/exercise.json) | [Reconstruction](evidence/visual_reference.py) · [Results](evidence/visual_reference.json) |
+
+## How to read the records
+
+* The names `123456789ohjl` identify distinct sites. A string such as `13` denotes the set containing 1 and 3, with no internal order. A dash denotes silence. A binary pattern such as 011 refers to three histories in the stated order. Drives are exact. A tie stays quiet.
+* Ordinary changes occur through contacts. Editing a connection in one direction, intercepting a pulse after it has contributed to a joint change and blocking an increment are diagnostic interventions. They are absent from the ordinary rule. Later tests which could change the results run on copies unless the series expressly includes them.
+* In the five-site record, `p0s4` identifies a history supplied to a field. Pairs of output bits refer in order to the transmission through site 1 and through site 4. The joint comparison gives three responses at 5 with both contributions present, then each singly blocked. The delayed opportunity still makes a 25 increment in both histories. The first trial incorrectly asserted no increment. The second trial corrected that assertion. Merger across the histories stands.
+* The four-site counts enumerate multisets of up to six nonuniform forced groups. They exclude redundant orderings, silent frames, singletons and full sets. The precise counts for arrival at 4 after a forced 3 were observed in the separate calculation and then checked in the main one. They are specific to that continuation.
+* A repetition record lists a frame number, site, first drive and change per block. Failure times use one-based repetitions and frames. A null result follows from the drift argument. The direct trials run for a finite number of blocks.
+* In the separated picture exercise the starts are 12, 24 and 13. In the simultaneous exercise they are 12, 15 and 13. K is defined separately in each test. The immediate domain comprises all 27 two-dot pictures on two distinct columns of the visual grid. The out-of-domain check 1hjl was identified during reconstruction. The return of the original recipients after the general repair was left open before trial.
+
+These records concern an exact field under controlled contacts. The GPU survey of evolving groups has different rules and contributes no observations to these tests.

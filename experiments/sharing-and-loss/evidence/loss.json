@@ -1,0 +1,307 @@
+{
+  "additional_joint_exercises": {
+    "s4_a0": {
+      "q14": [
+        4,
+        4
+      ],
+      "reads": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "s4_a1": {
+      "q14": [
+        4,
+        4
+      ],
+      "reads": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "s4_a10": {
+      "q14": [
+        4,
+        4
+      ],
+      "reads": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "s4_a2": {
+      "q14": [
+        4,
+        4
+      ],
+      "reads": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "s4_a3": {
+      "q14": [
+        4,
+        4
+      ],
+      "reads": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "s5_a0": {
+      "q14": [
+        5,
+        5
+      ],
+      "reads": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "s5_a1": {
+      "q14": [
+        6,
+        5
+      ],
+      "reads": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "s5_a10": {
+      "q14": [
+        15,
+        5
+      ],
+      "reads": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "s5_a2": {
+      "q14": [
+        7,
+        5
+      ],
+      "reads": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "s5_a3": {
+      "q14": [
+        8,
+        5
+      ],
+      "reads": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "complete_merger_after_2_with_no_prior_joint_exercise": true,
+  "ordinary": {
+    "p0s4": {
+      "after": [
+        0,
+        0
+      ],
+      "before": [
+        1,
+        0
+      ],
+      "competition_both_block1_block4": [
+        1,
+        0,
+        1
+      ],
+      "old_total_zero_difference": [
+        1,
+        0
+      ],
+      "rescue": {
+        "delayed_pulses_both": "25",
+        "drive_5": "1/2",
+        "keep_in_same_sender": 1,
+        "positive_now": "5",
+        "pulses": "12",
+        "use_before_overwrite": 0
+      },
+      "restore_third": [
+        1,
+        0
+      ],
+      "third_present_redirected": [
+        0,
+        0
+      ]
+    },
+    "p0s5": {
+      "after": [
+        1,
+        1
+      ],
+      "before": [
+        1,
+        1
+      ],
+      "competition_both_block1_block4": [
+        1,
+        1,
+        1
+      ],
+      "old_total_zero_difference": [
+        1,
+        1
+      ],
+      "rescue": {
+        "delayed_pulses_both": "25",
+        "drive_5": "1/2",
+        "keep_in_same_sender": 1,
+        "positive_now": "15",
+        "pulses": "12",
+        "use_before_overwrite": 0
+      },
+      "restore_third": [
+        1,
+        1
+      ],
+      "third_present_redirected": [
+        1,
+        1
+      ]
+    },
+    "p1s4": {
+      "after": [
+        0,
+        0
+      ],
+      "before": [
+        0,
+        0
+      ],
+      "competition_both_block1_block4": [
+        0,
+        0,
+        0
+      ],
+      "old_total_zero_difference": [
+        1,
+        0
+      ],
+      "rescue": {
+        "delayed_pulses_both": "25",
+        "drive_5": "-1/2",
+        "keep_in_same_sender": 0,
+        "positive_now": "-",
+        "pulses": "13",
+        "use_before_overwrite": 1
+      },
+      "restore_third": [
+        0,
+        0
+      ],
+      "third_present_redirected": [
+        0,
+        0
+      ]
+    },
+    "p1s5": {
+      "after": [
+        1,
+        1
+      ],
+      "before": [
+        0,
+        1
+      ],
+      "competition_both_block1_block4": [
+        1,
+        1,
+        0
+      ],
+      "old_total_zero_difference": [
+        1,
+        1
+      ],
+      "rescue": {
+        "delayed_pulses_both": "25",
+        "drive_5": "-1/2",
+        "keep_in_same_sender": 0,
+        "positive_now": "1",
+        "pulses": "13",
+        "use_before_overwrite": 1
+      },
+      "restore_third": [
+        0,
+        1
+      ],
+      "third_present_redirected": [
+        1,
+        1
+      ]
+    }
+  }
+}

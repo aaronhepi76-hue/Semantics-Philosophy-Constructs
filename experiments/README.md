@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## Can one use change while another continues?
+
+[Sharing, loss and recovery](sharing-and-loss/README.md) · [Earlier questions](../agenda/coexisting-uses/questions.md) · [Five-site checks](sharing-and-loss/evidence/loss.json) · [Picture comparison](sharing-and-loss/evidence/exercise.json)
+
 ## Which relation can the connections carry into use?
 
 [What does the arrangement represent?](representation/README.md) · [Predictions](../agenda/representation/questions.md) · [Compare two pictures](../reports/representation/Read.html) · [When an effect returns](../reports/representation/return.md) · [Result](../reports/representation/README.md)
