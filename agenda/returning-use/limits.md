@@ -1,0 +1,22 @@
+# A returning response and a returning dependence
+
+After review of [the opening question](question.md) at be4e7a9, before proposing another field. The return of a specific contribution has priority. The related problem of which joint histories a table can retain is also open beyond [these examples](../two-receipts/what-remains.md).
+
+## A return we have to reject
+
+In the five-site [context example](../../experiments/automatic-suppression/evidence/context.json) the third contact at R in preparation 10 gives 101 over three repetitions. In preparation 00 it gives 000. But use 10 in both and withhold just the first A signal at R on one history. In the first two repetitions the intact and interrupted responses are 10 and 01. The A response at the final contact still occurs the second time when the earlier AR increase was lost. Its input on U at that time is 10/4−2=1/2. Thus each history gains two UV, two UA and one AR and no other rises. At the next forced UV the full states agree. From then on all responses coincide. This gives 101 against 011. A reversed effect followed by complete loss about that arrival would be misread as a return if we looked only at the preparation contrast.
+
+## Two existing families cannot give the required result
+
+* For any repeated word consisting just of the four-site [R and K procedures](../two-receipts/coupled.md), take the signed numerator at a given site just before a specified read in the word. Its return to that position consists of a composition of translations and the increasing function d ↦ d + [d>0]. The other recipient's read adds one whether it fires or not. Therefore the same increasing map F applies every time to either starting value. Each sequence of iterates is monotone, since the order between the first two terms is preserved thereafter. The higher and lower histories keep their order. To go from respectively positive and silent to two silences the higher must have fallen, so can never rise to positive again. For two positives the lower must have risen and can never fall to silent again. Neither coincidence permits a return.
+* In the complete [count cycles](../two-receipts/what-remains.md), an isolated extra receipt for one site adds one to its count. Equal subsequent receipts and calls cannot enlarge the count difference. At the first complete activity with different results only the greater count loses one. The count difference disappears. The corresponding sender remains positive in both. Within this family there is no new effect of that missing receipt at a subsequent complete activity. This is not a claim about all uses of the whole table.
+
+## What to distinguish next
+
+Compare the ordinary history with an otherwise identical one in which **one delivery at the original receipt** was locally withheld. After that point give exactly the same recurring contacts. Use the same named opportunity within each repetition. Treat 10 and 01 as opposite effects and 00 and 11 as agreement. For a return look for a difference, agreement, then renewed difference on the same pair of histories. Identify which earlier steps make this possible. A second consequence must still depend on the original signal at its own place on the continuing histories, checked against its own interception.
+
+Prefer a loss and return actually visible on the intact path as well. If a dependence changes only on a diagnostic alternative, say so. Identify a further ordinary effect of the suppressed or newly effective contribution on an actual history. Test whether varying a prior exercise, cancelling a change after the pulses have occurred and restoring that change while preserving the number of opportunities can shift when the effect returns. Is an independent timer sufficient? Which counts have been matched? A count resulting from exercise is itself a possible mechanism. An outside demand for a particular competitor or for no count in any description would prejudge the answer.
+
+## A separate remaining question
+
+At three recipients with all having one activity per cycle, three receipts with all three together plus each singly once give the same final state as two occurrences of each pair. Each recipient participates four times, each pair gains one at receipt and each recipient's link to the high partner gains two there. All other changes depend on equal totals. This hand equality at six cycles shows that even some changes in who took part together disappear. It deserves a general treatment after determining the role of the recurring activity.

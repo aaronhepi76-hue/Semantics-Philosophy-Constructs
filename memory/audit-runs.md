@@ -325,3 +325,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which intervals can matter?](../reports/gaps/README.md) at ed59ddf. One 1.1a comparison. A fixed irrational remaining weight permits a separating word for every pair differing nonuniformly. Three-site examples can fail at four. The restored continuation follows from equality within the interrupted block.
 
 [One arrival and several uses](../agenda/two-receipts/refutations.md) at 5c224c1. One 1.1a comparison. Four cycles distinguish equal individual totals at two recipients. An early shared increase can determine the effect of a later silence. Restoration depends on precisely which change was withheld and what happened before the next cycle.
+
+[When a use goes quiet and returns](../agenda/returning-use/question.md) at be4e7a9. One 1.1a comparison. A contrast between preparations can give an apparent return where an original arrival's effect has reversed and vanished. A repeated word of the old R and K steps cannot restore a lost same-position difference.

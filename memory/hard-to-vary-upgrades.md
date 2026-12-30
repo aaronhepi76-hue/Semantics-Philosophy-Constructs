@@ -456,3 +456,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One arrival · 5c224c1 | Caught | Six sites. AB alone or AD alone gives 0 or −3/2 in Together and −3/2 or 0 in Apart. Joint exchange reverses the pulse. |
 | One arrival · 5c224c1 | Missed | At m=2 one extra A use before closing leaves one subsequent success after omitting the final S pair. |
 | One arrival · 5c224c1 | Missed | Initial BC half removed, one early K_B. Removing only the new BC half leaves +1/2. Substituting AC alone gives zero. |
+| Returning use · be4e7a9 | Caught | Complete count cycles. One extra ordinary arrival gives one surplus, consumed at the first differing complete success under common later receipts. |
+| Returning use · be4e7a9 | Missed | Five-site 10. Withhold first A at R. Compare 101 with 011. Identical tables after two uses and identical states at the next UV. |
+| Returning use · be4e7a9 | Missed | Three recipients. Three joint triples and one each alone equal two of each pair after every site has its activity once per cycle. |
