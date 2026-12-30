@@ -4,6 +4,8 @@
 
 [The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md) · [Proposed explanation](movement-field/around.md) · [Five helpers](movement-field/five.md) · [Lower bound](movement-field/cut.md) · [Possible defeats](movement-field/refute.md) · [Revised controls](movement-field/tighten.md)
 
+[Identical treatment of pictures](movement-field/alternation.md) · [Two propagating responses](movement-field/two-waves.md) · [Second set of predictions](movement-field/alternation-tests.md)
+
 ## If every individual route agrees, can the group still differ?
 
 [Question](field-of-view/catalogue-question.md) · [What is retained](visible-catalogues/design.md) · [Predictions](visible-catalogues/bounds.md) · [Joint use](visible-catalogues/use.md) · [Possible defeats](visible-catalogues/tests.md) · [Further checks](visible-catalogues/checks.md) · [Result](../reports/visible-catalogues/README.md)
