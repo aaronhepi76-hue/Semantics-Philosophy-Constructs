@@ -1,0 +1,38 @@
+{
+  "id": "ask-together",
+  "parents": [
+    "after-address"
+  ],
+  "action": "pause",
+  "note": "The earlier order proposal remains open. First hold the order fixed and examine whether the mutual influence of two continuing recipients can change what they retain.",
+  "focus": "with-partner",
+  "returns": [
+    "relative-contact"
+  ],
+  "updates": {
+    "relative-contact": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "with-partner": {
+      "title": "Can a partner change what Ada can distinguish when their outside contacts agree?",
+      "why": "The earlier order proposal remains open. First hold the order fixed and examine whether the mutual influence of two continuing recipients can change what they retain.",
+      "state": "active",
+      "last": "The question at c9b2762 separates a constant enabling return from a history-dependent transfer and gives a condition under which joining is too late.",
+      "next": "Derive when the difference of a common past survives only during interaction, which act could use it and what would refute that claim. Examine a rival with the same memory allowance.",
+      "test": "A comparison available only to an examiner, a changing delivery schedule or a hidden store could account for a difference. Compare the same pasts at the same use.",
+      "depends": [
+        "anonymous-reports",
+        "shared-reversals",
+        "one-machine",
+        "means-and-result"
+      ],
+      "refs": [
+        "agenda/two-adas.md",
+        "reports/one-machine/README.md",
+        "reports/shared-reversals/README.md"
+      ]
+    }
+  },
+  "told": []
+}
