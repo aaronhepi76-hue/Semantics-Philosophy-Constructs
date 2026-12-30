@@ -489,3 +489,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Using a pulse · 575b406 | Caught | In one cycle A alone receives. Offer B versus A then B. S remains alone. Only A on S changes sign. No site responds to A. |
 | Transfer · a38094b | Caught | One A receipt. Exchange the A success and the B failure. Same strengths. S versus SA gives C input 2 versus −2 before a forced restart. |
 | Transfer · a38094b | Missed | B=X=S and r_A=0. K successes only at A versus only elsewhere force opposite signs of unbounded size on A. A single fixed binary response cannot encode zero and change on interception in both. |
+| History recorder · 972e66f | Missed | Opportunities 10, receipts 11 versus 01. Every omission answer agrees. Only receipt membership after the last zero is needed for single omissions. |
