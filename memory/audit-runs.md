@@ -345,3 +345,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What the two indicators change](../reports/returning-use/together.md) at 1cfd301. One 1.1a comparison. Distinguished ordinary integer losses from fractional interventions, a response from its immediate changes, and equal totals at one boundary from later divergence. All fifteen saved replays checked.
 
 [An effect after different waits](../agenda/return-after-time/scope.md) at adc52d8. One 1.1a comparison. The ordinary example depends on the first reduction and its position. Require the same intervals, complete agreement of the intact state at a later point and strict opposite signs at the step that separates the changed histories.
+
+[When the table arrives](../agenda/receipt-history/late-table.md) at cb40f33. One 1.1a comparison. The fixed positive budget proof survives. Leave a neutral cycle before giving the terminal table. Multiplication of one-recipient lower bounds needs a separate argument. A common budget permits a separation at just one recipient.

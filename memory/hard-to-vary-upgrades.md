@@ -485,3 +485,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Joint receipt · bc08afb | Missed | C at 8 and C?A at 14. Original tables restored with A's indicator at 14 intact. |
 | Joint receipt · bc08afb | Missed | On joint receipt, follow 8 with AC?S then ?B. Keep versus cancel CS. B reads ½ versus zero. |
 | Continuing and joint uses · 1cfd301 | Missed | Immediately after 8 give B?S. Retaining versus cancelling CS leaves B's pulse identical but B's total 4 versus 5. |
+| Terminal table · cb40f33 | Caught | All received for t cycles. Keep one count fixed with one opportunity. Give every other site t+1. Equal count and differing rise lists at the preserved site now separate even with different earlier counts elsewhere. |
