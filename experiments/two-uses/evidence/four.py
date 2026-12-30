@@ -78,7 +78,9 @@ def application(s,i,coupled=True,how='actual'):
         assert d(end,i,source)==d(prev,i)+bit
         assert d(end,j,source)==d(prev,j,source)+int(coupled)
         assert q(end,i,'C' if coupled else 'S')-q(s,i,'C' if coupled else 'S')==bit*(HALF if coupled else 1)
-    return end,(d(prev,i),bit)
+    # Record the effective numerator under interception. Under forced intensities
+    # the ordinary input is still present but its sign does not select the pulse.
+    return end,(0 if how=='block' else d(prev,i),bit)
 
 
 def unit(s,name):
@@ -109,7 +111,7 @@ def mixed(s,coupled,word,expected):
         initial=s
         s,read=application(s,i,coupled)
         no,blocked=application(initial,i,coupled,'block')
-        assert blocked[1]==0 and (s==no)==(not read[1])
+        assert blocked==(0,0) and (s==no)==(not read[1])
         if coupled:
             s,_=apply(s,U[i][1:])
         for j in 'AB':

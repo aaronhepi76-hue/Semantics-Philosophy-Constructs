@@ -327,3 +327,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One arrival and several uses](../agenda/two-receipts/refutations.md) at 5c224c1. One 1.1a comparison. Four cycles distinguish equal individual totals at two recipients. An early shared increase can determine the effect of a later silence. Restoration depends on precisely which change was withheld and what happened before the next cycle.
 
 [When a use goes quiet and returns](../agenda/returning-use/question.md) at be4e7a9. One 1.1a comparison. A contrast between preparations can give an apparent return where an original arrival's effect has reversed and vanished. A repeated word of the old R and K steps cannot restore a lost same-position difference.
+
+[Continued use and changed dependence](../reports/two-receipts/README.md) at f4edb1a. One 1.1a comparison. Corrected the prefix for the temporary tie, the effective input under local interception, the scope of delay and deletion, and the necessity claimed in the pre-trial interruption condition. Equal ordinary end states can still have different dependencies on one earlier delivery.

@@ -59,6 +59,8 @@ def surgery():
             assert (s==ref)==(what in ('low','block','replace'))
             samples[what]=[row[2],row[3],row[4][0]]
         out[case+' with '+str(n)]=samples
+        assert samples['block'][0]==(0,0)
+        assert samples['block'][1:]==samples['low'][1:]
     test=out['drop-B with 1']
     assert test['one'][1][1]==F(1,2) and test['replace'][1][1]==0
     assert test['one'][2][1][2]==1 and test['replace'][2][1][2]==0
@@ -87,7 +89,7 @@ def returns():
 
 
 if __name__=='__main__':
-    emit(dict(early_K_B=[2,1,0],read='numerator then pulse',
+    emit(dict(early_K_B=[2,1,0],read='effective numerator then pulse, zero input when S is withheld',
               columns=['prior AB','next A','next B','ending A and B numerators',
                        'further AB numbers 1 and 40'],
               timing=together(),

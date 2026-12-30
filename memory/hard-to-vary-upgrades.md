@@ -459,3 +459,12 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Returning use · be4e7a9 | Caught | Complete count cycles. One extra ordinary arrival gives one surplus, consumed at the first differing complete success under common later receipts. |
 | Returning use · be4e7a9 | Missed | Five-site 10. Withhold first A at R. Compare 101 with 011. Identical tables after two uses and identical states at the next UV. |
 | Returning use · be4e7a9 | Missed | Three recipients. Three joint triples and one each alone equal two of each pair after every site has its activity once per cycle. |
+| Two uses · f4edb1a | Caught | Remove the extra AC gain at six sites. After cycle three a new B cue still gives −5/3 versus 5/6 at A. |
+| Two uses · f4edb1a | Caught | With S high and immediate replacement, m+1 sites distinguish the subsets once either empty or full is excluded. |
+| Two uses · f4edb1a | Caught | First A read without the two B reductions. Missed B sees −1/2+1 and fires. |
+| Two uses · f4edb1a | Missed | Two A receipts and one use, early or late. Equal states. Withhold the first receipt and one count remains versus zero. |
+| Two uses · f4edb1a | Missed | A carried count of one, no receipt, one activity with missing final increase. Still m left. |
+| Two uses · f4edb1a | Missed | At 37 unused receipts plus one, losing one of the earlier 37 no longer stops activity 37. |
+| Two uses · f4edb1a | Missed | Neither K early. One K brought forward next gives (2,1/2,0). Two give (3/2,0,−1/2). |
+| Two uses · f4edb1a | Missed | Single half deletion leaves two nonintegral totals, unreachable from blank. |
+| Two uses · f4edb1a | Missed | Blocked S reported [1/2,0]. Effective input was zero. |

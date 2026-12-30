@@ -48,6 +48,18 @@ def recipients():
             assert vector(read)==vector(got) and vector(values)==vector(end)
             interventions+=1
         assert [x[2] for x in suffix]==response
+    recoveries=0
+    for ref,normal,changed,full,shifted,later_normal,later_shifted in refs['temporary_loss'][1:]:
+        # Ordinary controls put B first or last. In complete activities
+        # the readings agree by recipient and occurrence number.
+        a,b,u,v=moved['temporary'][names[ref]]
+        assert [r[0] for r in a+b]==['RB','RA','RA','RA','RA','RB']
+        assert [vector(r[1:]) for r in a]==[vector(r) for r in changed]
+        assert [vector(r[1:]) for r in (b[2],b[0],b[1])]==[vector(r) for r in normal]
+        for readings,end,bits in [(u,shifted,later_shifted),(v,full,later_normal)]:
+            assert vector(r[0] for r in readings[::-1])==vector(end)
+            assert [r[1] for r in readings[::-1]]==bits
+        recoveries+=1
     for row in refs['order'][1:]:
         case=names[row[0]]
         word=row[1]
@@ -66,7 +78,7 @@ def recipients():
         op=later[names[row[0]]][row[1]][4][how]
         assert vector(op[1])==vector(row[7:12])
         controls+=1
-    return dict(preparation=rows,moved=timing,changes=interventions,ordered=orders,controls=controls)
+    return dict(preparation=rows,moved=timing,changes=interventions,ordered=orders,controls=controls,temporary=recoveries)
 
 
 def domains():

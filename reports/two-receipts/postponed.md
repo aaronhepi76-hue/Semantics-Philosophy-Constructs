@@ -1,6 +1,6 @@
 # How long can a signal wait?
 
-We can arrange for an extra signal to make no difference to a recipient's first 37 activities and to determine whether the 38th occurs. We could have used any whole number in place of 37. There is no clock and nothing in the rule refers to 38.
+We can arrange for an extra signal to leave every pulse and increase of a recipient's first 37 complete activities unchanged and to determine whether the 38th occurs. We could have used any whole number in place of 37. There is no clock and nothing in the rule refers to 38.
 
 ## What are we counting?
 
@@ -24,7 +24,7 @@ Allow A to participate on 37 occasions without offering it its own further activ
 | 38 | Quiet | Responds |
 | 39 and 40 | Quiet | Quiet |
 
-We checked two through five recipients. The first difference was always at 38. The timing follows from how much remained available before the last receipt. No change in the strength of a connection is tagged with the identity of an occasion. We could exchange the order of some receipts and leave no trace at all of the exchange.
+We checked two through five recipients. The first difference in these activity pulses was always at 38. The inputs already differ at the first activity. And what the 37th requires has changed. Without the extra receipt, losing any one of the earlier 37 stops the 37th activity. With it, losing any one of them still permits that activity. The additional receipt changes what matters before it changes what happens. This last comparison is a deduction from the tally. The timing follows from how much remained available before the last receipt. The site has no tag identifying individual occasions. We could exchange the order of some receipts and leave no trace at all of the exchange.
 
 This is one answer to the question about time-dependent memory. **The number and kind of intervening activities can matter, independently of elapsed time.** For a construction in which the length of an interval can itself matter, see [the interval comparison](../gaps/position.md).
 

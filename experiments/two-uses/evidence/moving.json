@@ -37,7 +37,7 @@
       ],
       "block": [
         [
-          "1",
+          0,
           0
         ],
         [
@@ -171,7 +171,7 @@
       ],
       "block": [
         [
-          "1/2",
+          0,
           0
         ],
         [
@@ -305,7 +305,7 @@
       ],
       "block": [
         [
-          "1/2",
+          0,
           0
         ],
         [
@@ -420,7 +420,7 @@
     "ending A and B numerators",
     "next AB"
   ],
-  "read": "numerator then pulse",
+  "read": "effective numerator then pulse, zero input when S is withheld",
   "return_columns": [
     "3 K before B, then A twice",
     "ordinary AAB",

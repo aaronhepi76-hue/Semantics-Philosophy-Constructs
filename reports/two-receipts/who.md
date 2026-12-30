@@ -26,7 +26,7 @@ Allow all four to respond in a third cycle. Partway through A's activity, give a
 
 A is sensitive to the difference. The direction is worth noticing. Earlier joint activity makes A **less** responsive to B under this rule.
 
-When A responds alone there is no new joint change. Once we resume, even the complete state agrees with what it would have been had we left this extra opportunity out, separately for each history. Now make C active at that opportunity. The A response is unchanged, but when it occurs AC gains one. In the next cycle, with **no further receipt at any recipient**, A can perform one more complete activity. Its four pulses occur. No other recipient does this. Removing the extra AC increase abolishes the whole difference.
+When A responds alone there is no new joint change. Once we resume, even the complete state agrees with what it would have been had we left this extra opportunity out, separately for each history. Now make C active at that opportunity. The A response is unchanged, but when it occurs AC gains one. In the next cycle, with **no further receipt at any recipient**, A can perform one more complete activity. Its four pulses occur. No other recipient does this. Removing the extra AC increase abolishes the further activity. It leaves both the earlier pairing and the already different responses to the extra B cue intact. Even a second B signal just after the third cycle could still expose the pairing. That last claim follows from [the calculation](../../papers/what-the-recipients-retain.md#what-remains-outside-the-stipulated-activities) and is separate from the trials.
 
 ## How much does this demonstrate about representation?
 

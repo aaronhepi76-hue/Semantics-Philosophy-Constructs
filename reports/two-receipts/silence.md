@@ -6,16 +6,16 @@ In this example it can. The crucial event happened while B was quiet. A and C we
 
 ## Two ways to arrive at the same opportunity
 
-Start with the four sites again. S sends the original signal. A can respond to it. Give B a low contact on that step, so it stays quiet. This is one ordinary history. Intercepting the arrival at B on a copy with B free to respond gives the same state. A has already used the signal before we change anything else.
+Start with the four sites again. S sends the original signal. A can respond to it. Give B a low contact on that step, so it stays quiet. This is one ordinary history. Intercepting the arrival at B on a copy with B free to respond gives the same state. Before either order, give the complete A activity once and the B activity twice, including the intervening contacts [described here](contribution.md). A has already used the original signal. B has been quiet at both its opportunities.
 
-Offer B a new signal from S at a particular point, while A and C are made active. On one history put the pairs BS and AC just before this opportunity. On the other put AS and BC there. Put the unused pair of contacts later. Every site has taken part exactly once in either pair of contacts.
+Offer B a new signal from S at a particular point, while A and C are made active. On one history put the pairs BS and AC just before this opportunity. On the other put AS and BC there. Complete that B activity, put the unused pair of contacts next and then give AB. Every site has taken part exactly once in either pair of contacts.
 
 B's total has gone up by the same amount. In the first order its connection to S has also gone up. In the second it has stayed the same. Thus the same S leaves B quiet in the first order and makes B respond in the second.
 
 * With B quiet, A assigns a full unit to C.
 * With B active, A assigns a half to C and a half to B.
 
-Complete the sequence, including the same further contacts in both histories. Give a pulse from B and allow A to respond alongside S and C.
+Complete the sequence, with AB three times, AS twice, BS twice and ABC once on both histories. Give a pulse from B and allow A to respond alongside S and C.
 
 | Earlier B | Total at A | Connection AB | Average at A | Does A respond to B? |
 | --- | ---: | ---: | ---: | --- |

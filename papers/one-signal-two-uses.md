@@ -63,7 +63,9 @@ After U_A U_B R_A, do 2, 1 or 0 of the usual K_B before R_B. Finish the two K_B 
 | After receipt remove BC half | 0 | 1/2 | 1 |
 | Withhold at B | −1/2 | 0 | 1/2 |
 
-The next complete activities preserve the resulting sign classes. For the ordinary path all three orders have the same additions, since B responds in all three. Their last pulses also coincide. This proves that the final ordinary state need not distinguish the past dependence. It makes no claim of equality between the altered histories. Nor would the field respond identically to all possible changes of order. Put three K_B before that R_B in a longer sequence and it ties even on the ordinary path. [That comparison](../experiments/two-uses/evidence/moving.json) supplies the interruption externally.
+The next complete activities preserve the resulting sign classes. For the ordinary path all three orders have the same additions, since B responds in all three. Their last pulses also coincide. This proves that the final ordinary state need not distinguish the past dependence. It makes no claim of equality between the altered histories. Nor would the field respond identically to all possible changes of order. In a different sequence, start just after U_A U_B. Give three K_B **before any further R_A**, then U_B, R_A, R_A, K_B. Intact B ties at 3/2−3/2=0. Retaining the earlier R_A would instead give 5/2−3/2=1. Ordinary complete controls U_B U_A U_A and U_A U_A U_B have the same three readings by site and occurrence, with B at 3/2. [That comparison](../experiments/two-uses/evidence/moving.json) supplies the interruption externally.
+
+A sharper limit follows directly from the first comparison above. After the neither-early order the intact, deleted BC and withheld B numerators are 5/2, 1 and 1/2. In a continuation U_B U_A, bring one or both K_B of U_A ahead of U_B. These triples become (2,1/2,0) or (3/2,0,−1/2) at R_B. This restores the earlier delivery contrast, then also the deletion contrast without changing which contacts occur or the order of the reads. The complete activities have been broken up.
 
 ## A later consequence when even participation matches
 
