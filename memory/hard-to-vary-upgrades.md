@@ -428,3 +428,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Earlier load · e98c83d | Caught | Prevent every new 4j in C with k=1. At t=2 the scheduled 258o ties. No actual increase remains to prevent. |
 | Earlier load · e98c83d | Missed | Transfer only new increases from 4 to 9 while reading W. The first j6 is at t=k, q=−14. Transfer only the old k≥2 and j6 always occurs. |
 | Earlier load · e98c83d | Missed | At k=0 omit just first 4j. Before W, all later blocks give both 4j and j6. After W, all later 258o tie. |
+| Two losses · 0a104ab | Caught | At second late omission after first early, removing j6 leaves a = −1. After two earlier blocks with the second intact the same paired omission leaves a = 0. |
+| Two losses · 0a104ab | Missed | In the intact and early histories the second late omission costs the same 4/12. The next pulse changes only in the former. |
