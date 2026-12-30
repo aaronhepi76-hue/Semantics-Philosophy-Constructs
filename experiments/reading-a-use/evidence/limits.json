@@ -1,0 +1,335 @@
+{
+  "large": {
+    "L": 6,
+    "changes": {
+      "SB": "-1"
+    },
+    "cue": "A",
+    "cycles": 496,
+    "firing": [
+      "SB",
+      "B"
+    ],
+    "later": {
+      "affected_minima": [
+        "251/2",
+        "253/2"
+      ],
+      "contact": 64,
+      "later_inputs": [
+        "-1/2",
+        "3/2"
+      ],
+      "later_pulses": [
+        "",
+        "B"
+      ],
+      "pair_repetitions": 63
+    },
+    "minimum_absolute": "63/2",
+    "multiplicity": [
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "one_step": 81,
+    "short_family": [
+      [
+        "",
+        "S"
+      ],
+      [
+        "",
+        "A"
+      ],
+      [
+        "",
+        "B"
+      ],
+      [
+        "",
+        "C"
+      ],
+      [
+        "",
+        "SABC"
+      ],
+      [
+        "A",
+        "S"
+      ],
+      [
+        "S",
+        "B"
+      ],
+      [
+        "C",
+        "A"
+      ]
+    ],
+    "signed_values": {
+      "A from B": "-2529/2",
+      "A from BC": "-63/2",
+      "A from C": "1233",
+      "A from S": "63/2",
+      "A from SB": "-1233",
+      "A from SC": "2529/2",
+      "B from A": "-1185/2",
+      "B from AC": "-255/2",
+      "B from C": "465",
+      "B from S": "255/2",
+      "B from SA": "-465",
+      "B from SC": "1185/2",
+      "C from A": "815",
+      "C from AB": "190",
+      "C from B": "-625",
+      "C from S": "-190",
+      "C from SA": "625",
+      "C from SB": "-815",
+      "S from A": "253/2",
+      "S from AB": "-323",
+      "S from AC": "899/2",
+      "S from B": "-899/2",
+      "S from BC": "-253/2",
+      "S from C": "323"
+    },
+    "three_steps": 512,
+    "types": [
+      [
+        "",
+        ""
+      ],
+      [
+        "A",
+        ""
+      ],
+      [
+        "A",
+        "A"
+      ],
+      [
+        "B",
+        ""
+      ],
+      [
+        "B",
+        "B"
+      ]
+    ]
+  },
+  "preservation": {
+    "matched": [
+      {
+        "cycles": 4,
+        "largest_input_on_A": "-1",
+        "m": 2,
+        "maximum_count": 3,
+        "successes": 1
+      },
+      {
+        "cycles": 8,
+        "largest_input_on_A": "-1",
+        "m": 2,
+        "maximum_count": 6,
+        "successes": 2
+      },
+      {
+        "cycles": 9,
+        "largest_input_on_A": "-1",
+        "m": 3,
+        "maximum_count": 8,
+        "successes": 1
+      },
+      {
+        "cycles": 18,
+        "largest_input_on_A": "-1",
+        "m": 3,
+        "maximum_count": 16,
+        "successes": 2
+      },
+      {
+        "cycles": 16,
+        "largest_input_on_A": "-1",
+        "m": 4,
+        "maximum_count": 15,
+        "successes": 1
+      },
+      {
+        "cycles": 32,
+        "largest_input_on_A": "-1",
+        "m": 4,
+        "maximum_count": 30,
+        "successes": 2
+      }
+    ],
+    "overlap_horizons": [
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        2,
+        6,
+        3
+      ],
+      [
+        2,
+        7,
+        3
+      ],
+      [
+        2,
+        8,
+        4
+      ],
+      [
+        2,
+        9,
+        4
+      ],
+      [
+        2,
+        10,
+        5
+      ],
+      [
+        2,
+        11,
+        5
+      ],
+      [
+        2,
+        12,
+        6
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        4,
+        1
+      ],
+      [
+        3,
+        5,
+        2
+      ],
+      [
+        3,
+        6,
+        2
+      ],
+      [
+        3,
+        7,
+        2
+      ],
+      [
+        3,
+        8,
+        3
+      ],
+      [
+        3,
+        9,
+        3
+      ],
+      [
+        3,
+        10,
+        3
+      ],
+      [
+        3,
+        11,
+        4
+      ],
+      [
+        3,
+        12,
+        4
+      ],
+      [
+        4,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        4,
+        6,
+        2
+      ],
+      [
+        4,
+        7,
+        2
+      ],
+      [
+        4,
+        8,
+        2
+      ],
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        4,
+        10,
+        3
+      ],
+      [
+        4,
+        11,
+        3
+      ],
+      [
+        4,
+        12,
+        3
+      ]
+    ]
+  }
+}

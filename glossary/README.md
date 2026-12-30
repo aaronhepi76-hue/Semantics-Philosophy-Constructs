@@ -8,6 +8,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**A shared pulse and a received pulse.** Two sites active at the same step can change their connection. A recipient can also respond to a pulse that reached it from the preceding step. [The four-site example](../reports/reading-a-use/README.md) has both kinds of effect.
+
+**Preserving a use.** Specify which earlier state, which permitted continuations and what responses must agree. Compare against leaving the extra activity out. Two altered copies becoming identical can still leave both different from the original. [Three comparisons](../papers/preserving-a-later-use.md)
+
 **Record of a contribution.** The ability to respond again can survive while the history needed to predict the effect of changing an earlier receipt is absent. Specify [what the recorder receives](../reports/receipt-history/access.md) before comparing the memory requirements.
 
 **A member and a site.** In the ring each member keeps its own memory and two settings. In the separate experiment four sites belong to one arrangement and each pair shares one changing strength. [See both constructions](../reports/ada-parts/README.md).

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**Using a delivered signal while preserving all subsequent responses**](preserving-a-later-use.md) · [Four-site case](../reports/reading-a-use/README.md) · [Checks](../experiments/reading-a-use/README.md)
+
 [**What a history recorder needs**](what-a-history-recorder-needs.md) · [Changing the past](../reports/receipt-history/README.md) · [One recorder for several recipients](../agenda/receipt-history/many-records.md)
 
 [**When can the effect of a single arrival return?**](when-an-effect-returns.md) · [Experiments](../experiments/returning-use/README.md) · [What must stay fixed?](../agenda/returning-use/control-limits.md)

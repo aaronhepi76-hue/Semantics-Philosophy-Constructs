@@ -1,5 +1,9 @@
 # Check the repository
 
+## What changes between step 14 and step 22?
+
+Use `python3 -ISB tools/replay.py reading-a-use` for [the nine checks](../experiments/reading-a-use/README.md). Rebuild [the four-site reader](../reports/reading-a-use/Follow.html) with `python3 -ISB tools/walk_signal.py`.
+
 ## What if an earlier delivery had been missed?
 
 Run `python3 -ISB tools/replay.py receipt-history` for [the five checks](../experiments/receipt-history/README.md). Rebuild [the offline comparisons](../reports/receipt-history/Read.html) and plain text with `python3 -B tools/read_receipt_history.py`, Pandoc and lxml.

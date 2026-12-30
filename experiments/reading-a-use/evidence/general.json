@@ -1,0 +1,1174 @@
+{
+  "adverse_arbitrary": {
+    "3 to C": {
+      "R": 28,
+      "minimum_initial_absolute_nonzero": [
+        "56",
+        "56"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "3 to S": {
+      "R": 28,
+      "minimum_initial_absolute_nonzero": [
+        "56",
+        "56"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "4 to C": {
+      "R": 53,
+      "minimum_initial_absolute_nonzero": [
+        "159",
+        "159"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "4 to S": {
+      "R": 113,
+      "minimum_initial_absolute_nonzero": [
+        "339",
+        "339"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "5 to C": {
+      "R": 175,
+      "minimum_initial_absolute_nonzero": [
+        "700",
+        "700"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "5 to S": {
+      "R": 265,
+      "minimum_initial_absolute_nonzero": [
+        "1060",
+        "1060"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "6 to C": {
+      "R": 473,
+      "minimum_initial_absolute_nonzero": [
+        "2365",
+        "2365"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "6 to S": {
+      "R": 773,
+      "minimum_initial_absolute_nonzero": [
+        "3865",
+        "3865"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    }
+  },
+  "adverse_complete": {
+    "2": {
+      "R": 69,
+      "minimum_initial_absolute_nonzero": [
+        "273/2",
+        "279/2"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "3": {
+      "R": 142,
+      "minimum_initial_absolute_nonzero": [
+        "860/3",
+        "1282/3"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    "4": {
+      "R": 245,
+      "minimum_initial_absolute_nonzero": [
+        "985/2",
+        "3925/4"
+      ],
+      "records": [
+        [
+          "0010",
+          "0001"
+        ],
+        [
+          "1000",
+          "0100"
+        ]
+      ],
+      "within_family_orders_by_length": [
+        0,
+        0,
+        0,
+        6
+      ]
+    }
+  },
+  "capped_at_four_by_m_then_r": {
+    "2": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "4": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "counts_including_repeats": {
+    "actual_single_cuts": 854,
+    "all_local_series_including_intact": 6832,
+    "changed_but_still_codes_same_bit": 43,
+    "different_without_completion_on_A_then_destination": 165,
+    "fractional_replays": 88,
+    "later_contacts_including_restart": 135101,
+    "nonuniform_without_completion": 427,
+    "opposite_series": 427,
+    "removed_excitation": 243,
+    "removed_suppression": 233,
+    "resumptions": 456,
+    "tested_histories_with_plan": 427,
+    "ties_on_all_sites": 427,
+    "zero_comparison_at_1": 36,
+    "zero_comparison_at_2": 29,
+    "zero_comparison_at_3": 21,
+    "zero_comparison_at_4": 9
+  },
+  "examples": {
+    "K4_single_interception": [
+      {
+        "a": "-1/2",
+        "arrivals": "0110",
+        "cuts": {
+          "2": "1100",
+          "3": "1000"
+        },
+        "opposite": "0101",
+        "r": 0,
+        "record": "1000",
+        "successes": 1,
+        "y_after_initial": "-7/2"
+      },
+      {
+        "a": "1/2",
+        "arrivals": "1001",
+        "cuts": {
+          "1": "1101",
+          "4": "0100"
+        },
+        "opposite": "1000",
+        "r": 1,
+        "record": "0101",
+        "successes": 1,
+        "y_after_initial": "-7/2"
+      },
+      {
+        "a": "1/2",
+        "arrivals": "1001",
+        "cuts": {
+          "1": "1100",
+          "4": "0100"
+        },
+        "opposite": "1000",
+        "r": 1,
+        "record": "0100",
+        "successes": 2,
+        "y_after_initial": "-11/2"
+      }
+    ],
+    "local_opposite_and_donor": [
+      {
+        "a": "1/2",
+        "arrivals": "1001",
+        "cuts": {
+          "1": "1001",
+          "4": "0000"
+        },
+        "offers": "B",
+        "opposite": "1010",
+        "receipt": "AB",
+        "record": "0001",
+        "y_after_initial": "-1/2"
+      },
+      {
+        "a": "-1/2",
+        "arrivals": "0110",
+        "cuts": {
+          "2": "0010",
+          "3": "0000"
+        },
+        "offers": "B",
+        "opposite": "0001",
+        "receipt": "B",
+        "record": "0010",
+        "y_after_initial": "-1/2"
+      }
+    ],
+    "lost_correction_from_blank": {
+      "all_completion": {
+        "gain": {
+          "AC": "3/2",
+          "SA": "3/2",
+          "SC": "11/2"
+        },
+        "inputs": [
+          "0",
+          "4",
+          "0"
+        ],
+        "original_omitted_completed": [
+          "",
+          "S",
+          ""
+        ],
+        "then": "A, ?S"
+      },
+      "last_contact": {
+        "gain": {
+          "AC": "5",
+          "SA": "6",
+          "SC": "6"
+        },
+        "inputs": [
+          "0",
+          "1",
+          "0"
+        ],
+        "original_omitted_completed": [
+          "",
+          "C",
+          ""
+        ],
+        "then": "A, ?C"
+      }
+    },
+    "no_restart": {
+      "C_pulses_before_then_after_insertion": [
+        "C",
+        "",
+        "C",
+        "C"
+      ],
+      "inputs": [
+        2,
+        -2
+      ],
+      "previous": [
+        "S",
+        "SA"
+      ]
+    }
+  },
+  "general_designs": {
+    "3 to C": {
+      "added_per_pair": 6,
+      "cef": [
+        "1",
+        "1",
+        "1"
+      ],
+      "completion": 9,
+      "contacts": 27,
+      "down": [
+        "AS"
+      ],
+      "initial": [],
+      "pair_increases": 21,
+      "reads": [
+        3,
+        8,
+        12,
+        18
+      ],
+      "starts_at": 1,
+      "total_added": 18,
+      "up": [
+        "AC"
+      ]
+    },
+    "3 to S": {
+      "added_per_pair": 6,
+      "cef": [
+        "1",
+        "1",
+        "1"
+      ],
+      "completion": 9,
+      "contacts": 27,
+      "down": [
+        "AS"
+      ],
+      "initial": [],
+      "pair_increases": 21,
+      "reads": [
+        3,
+        9,
+        13,
+        18
+      ],
+      "starts_at": 1,
+      "total_added": 18,
+      "up": [
+        "AC"
+      ]
+    },
+    "4 to C": {
+      "added_per_pair": 4,
+      "cef": [
+        "1",
+        "1",
+        "1"
+      ],
+      "completion": 10,
+      "contacts": 26,
+      "down": [
+        "ASB"
+      ],
+      "initial": [],
+      "pair_increases": 45,
+      "reads": [
+        3,
+        7,
+        10,
+        16
+      ],
+      "starts_at": 1,
+      "total_added": 24,
+      "up": [
+        "ASB",
+        "AB"
+      ]
+    },
+    "4 to S": {
+      "added_per_pair": 9,
+      "cef": [
+        "3/2",
+        "1",
+        "3/2"
+      ],
+      "completion": 36,
+      "contacts": 56,
+      "down": [
+        "ASB"
+      ],
+      "initial": [],
+      "pair_increases": 75,
+      "reads": [
+        3,
+        9,
+        13,
+        20
+      ],
+      "starts_at": 1,
+      "total_added": 54,
+      "up": [
+        "ASB",
+        "AB"
+      ]
+    },
+    "5 to C": {
+      "added_per_pair": 7,
+      "cef": [
+        "1",
+        "1",
+        "1"
+      ],
+      "completion": 41,
+      "contacts": 58,
+      "down": [
+        "ASBD"
+      ],
+      "initial": [],
+      "pair_increases": 154,
+      "reads": [
+        3,
+        7,
+        10,
+        17
+      ],
+      "starts_at": 1,
+      "total_added": 70,
+      "up": [
+        "ASBD",
+        "ASBD",
+        "AB"
+      ]
+    },
+    "5 to S": {
+      "added_per_pair": 10,
+      "cef": [
+        "5/3",
+        "1",
+        "4/3"
+      ],
+      "completion": 67,
+      "contacts": 88,
+      "down": [
+        "ASBD"
+      ],
+      "initial": [],
+      "pair_increases": 184,
+      "reads": [
+        3,
+        9,
+        13,
+        21
+      ],
+      "starts_at": 1,
+      "total_added": 100,
+      "up": [
+        "ASBD",
+        "ASBD",
+        "AB"
+      ]
+    },
+    "6 to C": {
+      "added_per_pair": 11,
+      "cef": [
+        "1",
+        "1",
+        "1"
+      ],
+      "completion": 95,
+      "contacts": 118,
+      "down": [
+        "ASBD",
+        "ASBD",
+        "ASBDE",
+        "ASBDE",
+        "ASBDE",
+        "AB",
+        "AB"
+      ],
+      "initial": [],
+      "pair_increases": 435,
+      "reads": [
+        3,
+        13,
+        16,
+        23
+      ],
+      "starts_at": 1,
+      "total_added": 165,
+      "up": [
+        "ASBD",
+        "ASBDE",
+        "AB"
+      ]
+    },
+    "6 to S": {
+      "added_per_pair": 16,
+      "cef": [
+        "23/12",
+        "1",
+        "13/12"
+      ],
+      "completion": 164,
+      "contacts": 193,
+      "down": [
+        "ASBD",
+        "ASBD",
+        "ASBDE",
+        "ASBDE",
+        "ASBDE",
+        "AB",
+        "AB"
+      ],
+      "initial": [],
+      "pair_increases": 510,
+      "reads": [
+        3,
+        17,
+        21,
+        29
+      ],
+      "starts_at": 1,
+      "total_added": 240,
+      "up": [
+        "ASBD",
+        "ASBDE",
+        "AB"
+      ]
+    }
+  },
+  "one_response": {
+    "2": {
+      "K": 70,
+      "successes_only_at": {
+        "A": {
+          "cuts": {
+            "2": "1100",
+            "3": "1000"
+          },
+          "record": "1000",
+          "y": "-283/2"
+        },
+        "B": {
+          "cuts": {
+            "2": "0010",
+            "3": "0000"
+          },
+          "record": "0010",
+          "y": "137/2"
+        }
+      }
+    },
+    "3": {
+      "K": 143,
+      "successes_only_at": {
+        "A": {
+          "cuts": {
+            "2": "1100",
+            "3": "1000"
+          },
+          "record": "1000",
+          "y": "-1291/3"
+        },
+        "B": {
+          "cuts": {
+            "2": "0010",
+            "3": "0000"
+          },
+          "record": "0010",
+          "y": "425/3"
+        }
+      }
+    },
+    "4": {
+      "K": 246,
+      "successes_only_at": {
+        "A": {
+          "cuts": {
+            "2": "1100",
+            "3": "1000"
+          },
+          "record": "1000",
+          "y": "-3941/4"
+        },
+        "B": {
+          "cuts": {
+            "2": "0010",
+            "3": "0000"
+          },
+          "record": "0010",
+          "y": "979/4"
+        }
+      }
+    }
+  },
+  "strict_concatenations_by_m_then_threshold": {
+    "2": [
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 19,
+        "contacts": 34,
+        "down": [],
+        "initial": [],
+        "pair_increases": 45,
+        "reads": [
+          3,
+          7,
+          11,
+          15
+        ],
+        "starts_at": 1,
+        "total_added": 30,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 17,
+        "contacts": 34,
+        "down": [],
+        "initial": [
+          "AS",
+          "AB"
+        ],
+        "pair_increases": 45,
+        "reads": [
+          39,
+          43,
+          47,
+          51
+        ],
+        "starts_at": 35,
+        "total_added": 30,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 18,
+        "contacts": 34,
+        "down": [],
+        "initial": [
+          "AS"
+        ],
+        "pair_increases": 45,
+        "reads": [
+          72,
+          76,
+          80,
+          84
+        ],
+        "starts_at": 69,
+        "total_added": 30,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 16,
+        "contacts": 34,
+        "down": [],
+        "initial": [
+          "AS",
+          "AS",
+          "AB"
+        ],
+        "pair_increases": 45,
+        "reads": [
+          108,
+          112,
+          116,
+          120
+        ],
+        "starts_at": 103,
+        "total_added": 30,
+        "up": []
+      }
+    ],
+    "3": [
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 32,
+        "contacts": 47,
+        "down": [],
+        "initial": [],
+        "pair_increases": 98,
+        "reads": [
+          3,
+          7,
+          11,
+          15
+        ],
+        "starts_at": 1,
+        "total_added": 50,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 29,
+        "contacts": 47,
+        "down": [],
+        "initial": [
+          "AS",
+          "AB",
+          "AB"
+        ],
+        "pair_increases": 98,
+        "reads": [
+          53,
+          57,
+          61,
+          65
+        ],
+        "starts_at": 48,
+        "total_added": 50,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 30,
+        "contacts": 47,
+        "down": [],
+        "initial": [
+          "AS",
+          "AB"
+        ],
+        "pair_increases": 98,
+        "reads": [
+          99,
+          103,
+          107,
+          111
+        ],
+        "starts_at": 95,
+        "total_added": 50,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 31,
+        "contacts": 47,
+        "down": [],
+        "initial": [
+          "AS"
+        ],
+        "pair_increases": 98,
+        "reads": [
+          145,
+          149,
+          153,
+          157
+        ],
+        "starts_at": 142,
+        "total_added": 50,
+        "up": []
+      }
+    ],
+    "4": [
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 46,
+        "contacts": 61,
+        "down": [],
+        "initial": [],
+        "pair_increases": 189,
+        "reads": [
+          3,
+          7,
+          11,
+          15
+        ],
+        "starts_at": 1,
+        "total_added": 75,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 42,
+        "contacts": 61,
+        "down": [],
+        "initial": [
+          "AS",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "pair_increases": 189,
+        "reads": [
+          68,
+          72,
+          76,
+          80
+        ],
+        "starts_at": 62,
+        "total_added": 75,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 43,
+        "contacts": 61,
+        "down": [],
+        "initial": [
+          "AS",
+          "AB",
+          "AB"
+        ],
+        "pair_increases": 189,
+        "reads": [
+          128,
+          132,
+          136,
+          140
+        ],
+        "starts_at": 123,
+        "total_added": 75,
+        "up": []
+      },
+      {
+        "added_per_pair": 5,
+        "cef": [
+          "1",
+          "1",
+          "1"
+        ],
+        "completion": 44,
+        "contacts": 61,
+        "down": [],
+        "initial": [
+          "AS",
+          "AB"
+        ],
+        "pair_increases": 189,
+        "reads": [
+          188,
+          192,
+          196,
+          200
+        ],
+        "starts_at": 184,
+        "total_added": 75,
+        "up": []
+      }
+    ]
+  },
+  "tables_and_near_ties": {
+    "3 to C": {
+      "a": {
+        "-1": 12,
+        "-2": 8,
+        "-3": 4,
+        "0": 16,
+        "1": 12,
+        "2": 8,
+        "3": 4
+      },
+      "cases": 64,
+      "records": {
+        "0001": 21,
+        "0010": 36,
+        "0101": 3,
+        "1000": 1,
+        "1010": 3
+      }
+    },
+    "3 to S": {
+      "a": {
+        "-1": 12,
+        "-2": 8,
+        "-3": 4,
+        "0": 16,
+        "1": 12,
+        "2": 8,
+        "3": 4
+      },
+      "cases": 64,
+      "records": {
+        "0001": 24,
+        "0010": 29,
+        "1000": 4,
+        "1010": 7
+      }
+    },
+    "4 to C": {
+      "a": {
+        "-1/2": 7,
+        "0": 7,
+        "1/2": 7
+      },
+      "cases": 21,
+      "records": {
+        "0001": 4,
+        "0010": 6,
+        "0100": 2,
+        "0101": 1,
+        "1000": 6,
+        "1010": 2
+      }
+    },
+    "4 to S": {
+      "a": {
+        "-1/2": 7,
+        "0": 7,
+        "1/2": 7
+      },
+      "cases": 21,
+      "records": {
+        "0001": 5,
+        "0010": 6,
+        "0100": 1,
+        "0101": 1,
+        "1000": 4,
+        "1010": 4
+      }
+    },
+    "5 to C": {
+      "a": {
+        "-1/3": 7,
+        "0": 7,
+        "1/3": 7
+      },
+      "cases": 21,
+      "records": {
+        "0001": 4,
+        "0010": 6,
+        "0100": 2,
+        "0101": 1,
+        "1000": 6,
+        "1010": 2
+      }
+    },
+    "5 to S": {
+      "a": {
+        "-1/3": 7,
+        "0": 7,
+        "1/3": 7
+      },
+      "cases": 21,
+      "records": {
+        "0001": 5,
+        "0010": 6,
+        "0100": 1,
+        "0101": 1,
+        "1000": 3,
+        "1010": 5
+      }
+    },
+    "6 to C": {
+      "a": {
+        "-1/12": 7,
+        "0": 7,
+        "1/12": 7
+      },
+      "cases": 21,
+      "records": {
+        "0001": 4,
+        "0010": 6,
+        "0100": 2,
+        "0101": 1,
+        "1000": 6,
+        "1010": 2
+      }
+    },
+    "6 to S": {
+      "a": {
+        "-1/12": 7,
+        "0": 7,
+        "1/12": 7
+      },
+      "cases": 21,
+      "records": {
+        "0001": 5,
+        "0010": 6,
+        "0100": 1,
+        "0101": 1,
+        "1000": 3,
+        "1010": 5
+      }
+    }
+  }
+}

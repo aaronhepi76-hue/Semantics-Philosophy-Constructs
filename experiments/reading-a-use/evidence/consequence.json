@@ -1,0 +1,1537 @@
+{
+  "controls": {
+    "early_J": [
+      0,
+      0
+    ],
+    "early_inputs": [
+      "-1/3",
+      "-4/3"
+    ],
+    "extra_prior_use": {
+      "J": "100",
+      "S": "0001",
+      "cue": "S",
+      "input": "2/3"
+    },
+    "no_completion_change_K": "36",
+    "no_completion_next_K": [
+      {
+        "reply": [
+          0,
+          0,
+          0
+        ],
+        "sender": 1,
+        "sender_input": "1"
+      },
+      {
+        "reply": [
+          0,
+          0,
+          0
+        ],
+        "sender": 1,
+        "sender_input": "1"
+      },
+      {
+        "reply": [
+          1,
+          1,
+          1
+        ],
+        "sender": 0,
+        "sender_input": "-45"
+      }
+    ],
+    "no_last_repair_next_J": [
+      {
+        "reply": [
+          0,
+          0,
+          0
+        ],
+        "sender": 1,
+        "sender_input": "1"
+      },
+      {
+        "reply": [
+          0,
+          0,
+          0
+        ],
+        "sender": 1,
+        "sender_input": "1"
+      },
+      {
+        "reply": [
+          1,
+          1,
+          1
+        ],
+        "sender": 0,
+        "sender_input": "0"
+      }
+    ],
+    "order": "no insertion, full, incomplete"
+  },
+  "large_counts": [
+    {
+      "P": 0,
+      "altered": {
+        "J": "000",
+        "S": "0011",
+        "cue": "S",
+        "input": "-7/3"
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "IV",
+      "gain": 65,
+      "last_repair_pulses": [
+        "S",
+        "S"
+      ],
+      "m": 3,
+      "original": {
+        "J": "100",
+        "S": "0010",
+        "cue": "S",
+        "input": "2/3"
+      },
+      "other_omissions": {
+        "I": 1,
+        "I+IV": 0,
+        "IV": 0
+      },
+      "pair": "SJ",
+      "x": 0,
+      "y": "-4/3"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "011",
+        "S": "0000",
+        "cue": "S",
+        "input": "-1/3"
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "I",
+      "gain": 65,
+      "last_repair_pulses": [
+        "S",
+        "SJ"
+      ],
+      "m": 3,
+      "original": {
+        "J": "100",
+        "S": "1000",
+        "cue": "S",
+        "input": "2/3"
+      },
+      "other_omissions": {
+        "I": 0,
+        "I+IV": 0,
+        "IV": 1
+      },
+      "pair": "KJ",
+      "x": 0,
+      "y": "2/3"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "100",
+        "S": "0011",
+        "cue": "S",
+        "input": "2/3"
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "III",
+      "gain": 65,
+      "last_repair_pulses": [
+        "SJ",
+        "S"
+      ],
+      "m": 3,
+      "original": {
+        "J": "011",
+        "S": "0001",
+        "cue": "S",
+        "input": "-1/3"
+      },
+      "other_omissions": {
+        "II": 0,
+        "II+III": 1,
+        "III": 1
+      },
+      "pair": "KJ",
+      "x": 1,
+      "y": "-4/3"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "111",
+        "S": "0000",
+        "cue": "S",
+        "input": "8/3"
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "II",
+      "gain": 65,
+      "last_repair_pulses": [
+        "SJ",
+        "SJ"
+      ],
+      "m": 3,
+      "original": {
+        "J": "011",
+        "S": "0100",
+        "cue": "S",
+        "input": "-1/3"
+      },
+      "other_omissions": {
+        "II": 1,
+        "II+III": 1,
+        "III": 0
+      },
+      "pair": "SJ",
+      "x": 1,
+      "y": "2/3"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "000",
+        "S": "0011",
+        "cue": "S",
+        "input": "-13/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "IV",
+      "gain": 101,
+      "last_repair_pulses": [
+        "S",
+        "S"
+      ],
+      "m": 4,
+      "original": {
+        "J": "100",
+        "S": "0010",
+        "cue": "S",
+        "input": "3/4"
+      },
+      "other_omissions": {
+        "I": 1,
+        "I+IV": 0,
+        "IV": 0
+      },
+      "pair": "SJ",
+      "x": 0,
+      "y": "-5/4"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "011",
+        "S": "0000",
+        "cue": "S",
+        "input": "-1/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "I",
+      "gain": 101,
+      "last_repair_pulses": [
+        "S",
+        "SJ"
+      ],
+      "m": 4,
+      "original": {
+        "J": "100",
+        "S": "1000",
+        "cue": "S",
+        "input": "3/4"
+      },
+      "other_omissions": {
+        "I": 0,
+        "I+IV": 0,
+        "IV": 1
+      },
+      "pair": "KJ",
+      "x": 0,
+      "y": "3/4"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "100",
+        "S": "0011",
+        "cue": "S",
+        "input": "3/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "III",
+      "gain": 101,
+      "last_repair_pulses": [
+        "SJ",
+        "S"
+      ],
+      "m": 4,
+      "original": {
+        "J": "011",
+        "S": "0001",
+        "cue": "S",
+        "input": "-1/4"
+      },
+      "other_omissions": {
+        "II": 0,
+        "II+III": 1,
+        "III": 1
+      },
+      "pair": "KJ",
+      "x": 1,
+      "y": "-5/4"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "111",
+        "S": "0000",
+        "cue": "S",
+        "input": "15/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "II",
+      "gain": 101,
+      "last_repair_pulses": [
+        "SJ",
+        "SJ"
+      ],
+      "m": 4,
+      "original": {
+        "J": "011",
+        "S": "0100",
+        "cue": "S",
+        "input": "-1/4"
+      },
+      "other_omissions": {
+        "II": 1,
+        "II+III": 1,
+        "III": 0
+      },
+      "pair": "SJ",
+      "x": 1,
+      "y": "3/4"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "000",
+        "S": "0011",
+        "cue": "S",
+        "input": "-21/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "IV",
+      "gain": 145,
+      "last_repair_pulses": [
+        "S",
+        "S"
+      ],
+      "m": 5,
+      "original": {
+        "J": "100",
+        "S": "0010",
+        "cue": "S",
+        "input": "4/5"
+      },
+      "other_omissions": {
+        "I": 1,
+        "I+IV": 0,
+        "IV": 0
+      },
+      "pair": "SJ",
+      "x": 0,
+      "y": "-6/5"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "011",
+        "S": "0000",
+        "cue": "S",
+        "input": "-1/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "I",
+      "gain": 145,
+      "last_repair_pulses": [
+        "S",
+        "SJ"
+      ],
+      "m": 5,
+      "original": {
+        "J": "100",
+        "S": "1000",
+        "cue": "S",
+        "input": "4/5"
+      },
+      "other_omissions": {
+        "I": 0,
+        "I+IV": 0,
+        "IV": 1
+      },
+      "pair": "KJ",
+      "x": 0,
+      "y": "4/5"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "100",
+        "S": "0011",
+        "cue": "S",
+        "input": "4/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "III",
+      "gain": 145,
+      "last_repair_pulses": [
+        "SJ",
+        "S"
+      ],
+      "m": 5,
+      "original": {
+        "J": "011",
+        "S": "0001",
+        "cue": "S",
+        "input": "-1/5"
+      },
+      "other_omissions": {
+        "II": 0,
+        "II+III": 1,
+        "III": 1
+      },
+      "pair": "KJ",
+      "x": 1,
+      "y": "-6/5"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "111",
+        "S": "0000",
+        "cue": "S",
+        "input": "24/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "II",
+      "gain": 145,
+      "last_repair_pulses": [
+        "SJ",
+        "SJ"
+      ],
+      "m": 5,
+      "original": {
+        "J": "011",
+        "S": "0100",
+        "cue": "S",
+        "input": "-1/5"
+      },
+      "other_omissions": {
+        "II": 1,
+        "II+III": 1,
+        "III": 0
+      },
+      "pair": "SJ",
+      "x": 1,
+      "y": "4/5"
+    }
+  ],
+  "note": "Uppercase J and K here name the physical B and D of the stored field.",
+  "panel": [
+    {
+      "P": 0,
+      "altered": {
+        "J": "000",
+        "S": "0011",
+        "cue": "S",
+        "input": "-7/3"
+      },
+      "altered_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "A",
+          "pulses": "",
+          "received": "A",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "JKC",
+          "pulses": "S",
+          "received": "JKC",
+          "signed_input": "4/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "IIIk",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "41/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "IV",
+          "previous": "AJKC",
+          "pulses": "SJ",
+          "received": "JKC",
+          "signed_input": "4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "first",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-7/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "K",
+          "received": "S",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-4/3"
+        }
+      ],
+      "before_J_pair_values": {
+        "SJ": [
+          "58/3",
+          "61/3"
+        ]
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "IV",
+      "gain": 65,
+      "intact_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "A",
+          "pulses": "",
+          "received": "A",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "JKC",
+          "pulses": "S",
+          "received": "JKC",
+          "signed_input": "4/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "IIIk",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "41/3"
+        },
+        {
+          "direct_change": {},
+          "position": "IV",
+          "previous": "AJKC",
+          "pulses": "J",
+          "received": "AJKC",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "first",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "K",
+          "received": "S",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-4/3"
+        }
+      ],
+      "last_repair_pulses": [
+        "S",
+        "S"
+      ],
+      "m": 3,
+      "original": {
+        "J": "100",
+        "S": "0010",
+        "cue": "S",
+        "input": "2/3"
+      },
+      "other_omissions": {
+        "I": 1,
+        "I+IV": 0,
+        "IV": 0
+      },
+      "pair": "SJ",
+      "shown_as": "S, A, J, K, additional recipients, C",
+      "x": 0,
+      "y": "-4/3"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "011",
+        "S": "0000",
+        "cue": "S",
+        "input": "-1/3"
+      },
+      "altered_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "A",
+          "pulses": "",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "JKC",
+          "pulses": "",
+          "received": "JKC",
+          "signed_input": "-2/3"
+        },
+        {
+          "direct_change": {},
+          "position": "IIIk",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IV",
+          "previous": "AJKC",
+          "pulses": "J",
+          "received": "AJKC",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "first",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-1/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "5/3"
+        }
+      ],
+      "before_J_pair_values": {
+        "JK": [
+          "79/6",
+          "73/6"
+        ]
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "I",
+      "gain": 65,
+      "intact_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "A",
+          "pulses": "S",
+          "received": "A",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "Ik",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "38/3"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "JKC",
+          "pulses": "",
+          "received": "JKC",
+          "signed_input": "-2/3"
+        },
+        {
+          "direct_change": {},
+          "position": "IIIk",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IV",
+          "previous": "AJKC",
+          "pulses": "J",
+          "received": "AJKC",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "first",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "K",
+          "received": "S",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-4/3"
+        }
+      ],
+      "last_repair_pulses": [
+        "S",
+        "SJ"
+      ],
+      "m": 3,
+      "original": {
+        "J": "100",
+        "S": "1000",
+        "cue": "S",
+        "input": "2/3"
+      },
+      "other_omissions": {
+        "I": 0,
+        "I+IV": 0,
+        "IV": 1
+      },
+      "pair": "KJ",
+      "shown_as": "S, A, J, K, additional recipients, C",
+      "x": 0,
+      "y": "2/3"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "100",
+        "S": "0011",
+        "cue": "S",
+        "input": "2/3"
+      },
+      "altered_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "",
+          "pulses": "",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "A",
+          "pulses": "J",
+          "received": "A",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "AJKC",
+          "pulses": "S",
+          "received": "JKC",
+          "signed_input": "4/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "IIIk",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "50/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "IV",
+          "previous": "JKC",
+          "pulses": "SJ",
+          "received": "JKC",
+          "signed_input": "4/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "first",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "K",
+          "received": "S",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-4/3"
+        }
+      ],
+      "before_J_pair_values": {
+        "JK": [
+          "91/6",
+          "97/6"
+        ]
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "III",
+      "gain": 65,
+      "intact_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "",
+          "pulses": "",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "A",
+          "pulses": "J",
+          "received": "A",
+          "signed_input": "-4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "AJKC",
+          "pulses": "",
+          "received": "AJKC",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IIIk",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "IV",
+          "previous": "JKC",
+          "pulses": "SJ",
+          "received": "JKC",
+          "signed_input": "4/3"
+        },
+        {
+          "direct_change": {},
+          "position": "first",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-1/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "5/3"
+        }
+      ],
+      "last_repair_pulses": [
+        "SJ",
+        "S"
+      ],
+      "m": 3,
+      "original": {
+        "J": "011",
+        "S": "0001",
+        "cue": "S",
+        "input": "-1/3"
+      },
+      "other_omissions": {
+        "II": 0,
+        "II+III": 1,
+        "III": 1
+      },
+      "pair": "KJ",
+      "shown_as": "S, A, J, K, additional recipients, C",
+      "x": 1,
+      "y": "-4/3"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "111",
+        "S": "0000",
+        "cue": "S",
+        "input": "8/3"
+      },
+      "altered_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "",
+          "pulses": "",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "II",
+          "previous": "A",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "AJKC",
+          "pulses": "",
+          "received": "AJKC",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IIIk",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IV",
+          "previous": "JKC",
+          "pulses": "J",
+          "received": "JKC",
+          "signed_input": "-2/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "first",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "8/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "5/3"
+        }
+      ],
+      "before_J_pair_values": {
+        "SJ": [
+          "67/3",
+          "64/3"
+        ]
+      },
+      "contacts": 680,
+      "core": 213,
+      "cut": "II",
+      "gain": 65,
+      "intact_contacts": [
+        {
+          "direct_change": {},
+          "position": "I",
+          "previous": "",
+          "pulses": "",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "Ik",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "II",
+          "previous": "A",
+          "pulses": "SJ",
+          "received": "A",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {},
+          "position": "III",
+          "previous": "AJKC",
+          "pulses": "",
+          "received": "AJKC",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IIIk",
+          "previous": "",
+          "pulses": "J",
+          "received": "",
+          "signed_input": "0"
+        },
+        {
+          "direct_change": {},
+          "position": "IV",
+          "previous": "JKC",
+          "pulses": "J",
+          "received": "JKC",
+          "signed_input": "-5/3"
+        },
+        {
+          "direct_change": {},
+          "position": "first",
+          "previous": "S",
+          "pulses": "S",
+          "received": "S",
+          "signed_input": "-1/3"
+        },
+        {
+          "direct_change": {
+            "JK": "1"
+          },
+          "position": "restoreK",
+          "previous": "S",
+          "pulses": "JK",
+          "received": "S",
+          "signed_input": "2/3"
+        },
+        {
+          "direct_change": {
+            "SJ": "1"
+          },
+          "position": "restoreS",
+          "previous": "S",
+          "pulses": "SJ",
+          "received": "S",
+          "signed_input": "5/3"
+        }
+      ],
+      "last_repair_pulses": [
+        "SJ",
+        "SJ"
+      ],
+      "m": 3,
+      "original": {
+        "J": "011",
+        "S": "0100",
+        "cue": "S",
+        "input": "-1/3"
+      },
+      "other_omissions": {
+        "II": 1,
+        "II+III": 1,
+        "III": 0
+      },
+      "pair": "SJ",
+      "shown_as": "S, A, J, K, additional recipients, C",
+      "x": 1,
+      "y": "2/3"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "000",
+        "S": "0011",
+        "cue": "S",
+        "input": "-13/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "IV",
+      "gain": 101,
+      "last_repair_pulses": [
+        "S",
+        "S"
+      ],
+      "m": 4,
+      "original": {
+        "J": "100",
+        "S": "0010",
+        "cue": "S",
+        "input": "3/4"
+      },
+      "other_omissions": {
+        "I": 1,
+        "I+IV": 0,
+        "IV": 0
+      },
+      "pair": "SJ",
+      "x": 0,
+      "y": "-5/4"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "011",
+        "S": "0000",
+        "cue": "S",
+        "input": "-1/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "I",
+      "gain": 101,
+      "last_repair_pulses": [
+        "S",
+        "SJ"
+      ],
+      "m": 4,
+      "original": {
+        "J": "100",
+        "S": "1000",
+        "cue": "S",
+        "input": "3/4"
+      },
+      "other_omissions": {
+        "I": 0,
+        "I+IV": 0,
+        "IV": 1
+      },
+      "pair": "KJ",
+      "x": 0,
+      "y": "3/4"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "100",
+        "S": "0011",
+        "cue": "S",
+        "input": "3/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "III",
+      "gain": 101,
+      "last_repair_pulses": [
+        "SJ",
+        "S"
+      ],
+      "m": 4,
+      "original": {
+        "J": "011",
+        "S": "0001",
+        "cue": "S",
+        "input": "-1/4"
+      },
+      "other_omissions": {
+        "II": 0,
+        "II+III": 1,
+        "III": 1
+      },
+      "pair": "KJ",
+      "x": 1,
+      "y": "-5/4"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "111",
+        "S": "0000",
+        "cue": "S",
+        "input": "15/4"
+      },
+      "contacts": 1462,
+      "core": 305,
+      "cut": "II",
+      "gain": 101,
+      "last_repair_pulses": [
+        "SJ",
+        "SJ"
+      ],
+      "m": 4,
+      "original": {
+        "J": "011",
+        "S": "0100",
+        "cue": "S",
+        "input": "-1/4"
+      },
+      "other_omissions": {
+        "II": 1,
+        "II+III": 1,
+        "III": 0
+      },
+      "pair": "SJ",
+      "x": 1,
+      "y": "3/4"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "000",
+        "S": "0011",
+        "cue": "S",
+        "input": "-21/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "IV",
+      "gain": 145,
+      "last_repair_pulses": [
+        "S",
+        "S"
+      ],
+      "m": 5,
+      "original": {
+        "J": "100",
+        "S": "0010",
+        "cue": "S",
+        "input": "4/5"
+      },
+      "other_omissions": {
+        "I": 1,
+        "I+IV": 0,
+        "IV": 0
+      },
+      "pair": "SJ",
+      "x": 0,
+      "y": "-6/5"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "011",
+        "S": "0000",
+        "cue": "S",
+        "input": "-1/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "I",
+      "gain": 145,
+      "last_repair_pulses": [
+        "S",
+        "SJ"
+      ],
+      "m": 5,
+      "original": {
+        "J": "100",
+        "S": "1000",
+        "cue": "S",
+        "input": "4/5"
+      },
+      "other_omissions": {
+        "I": 0,
+        "I+IV": 0,
+        "IV": 1
+      },
+      "pair": "KJ",
+      "x": 0,
+      "y": "4/5"
+    },
+    {
+      "P": 0,
+      "altered": {
+        "J": "100",
+        "S": "0011",
+        "cue": "S",
+        "input": "4/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "III",
+      "gain": 145,
+      "last_repair_pulses": [
+        "SJ",
+        "S"
+      ],
+      "m": 5,
+      "original": {
+        "J": "011",
+        "S": "0001",
+        "cue": "S",
+        "input": "-1/5"
+      },
+      "other_omissions": {
+        "II": 0,
+        "II+III": 1,
+        "III": 1
+      },
+      "pair": "KJ",
+      "x": 1,
+      "y": "-6/5"
+    },
+    {
+      "P": 1,
+      "altered": {
+        "J": "111",
+        "S": "0000",
+        "cue": "S",
+        "input": "24/5"
+      },
+      "contacts": 2825,
+      "core": 413,
+      "cut": "II",
+      "gain": 145,
+      "last_repair_pulses": [
+        "SJ",
+        "SJ"
+      ],
+      "m": 5,
+      "original": {
+        "J": "011",
+        "S": "0100",
+        "cue": "S",
+        "input": "-1/5"
+      },
+      "other_omissions": {
+        "II": 1,
+        "II+III": 1,
+        "III": 0
+      },
+      "pair": "SJ",
+      "x": 1,
+      "y": "4/5"
+    }
+  ],
+  "short": [
+    {
+      "cuts": {
+        "I": 2,
+        "II": 1,
+        "III": 11,
+        "IV": 34
+      },
+      "cycles": 1,
+      "distinct_states": 27,
+      "eligible": 48,
+      "histories": 64
+    },
+    {
+      "cuts": {
+        "I": 240,
+        "II": 240,
+        "III": 720,
+        "IV": 1360
+      },
+      "cycles": 2,
+      "distinct_states": 348,
+      "eligible": 2560,
+      "histories": 4096
+    }
+  ]
+}
