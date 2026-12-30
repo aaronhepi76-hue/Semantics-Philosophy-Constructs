@@ -1,0 +1,413 @@
+{
+  "2": {
+    "extra": {
+      "classes": 4,
+      "collisions": [],
+      "different_replies": 4,
+      "recipients": "AC",
+      "replies": {
+        "-": "001",
+        "A": "010",
+        "AC": "000",
+        "C": "100"
+      }
+    },
+    "high": {
+      "classes": 3,
+      "collisions": [
+        [
+          "",
+          "AC"
+        ]
+      ],
+      "different_replies": 3,
+      "recipients": "AC",
+      "replies": {
+        "-": "000",
+        "A": "010",
+        "AC": "000",
+        "C": "100"
+      }
+    },
+    "low": {
+      "classes": 2,
+      "collisions": [
+        [
+          "",
+          "A",
+          "C"
+        ]
+      ],
+      "different_replies": 2,
+      "recipients": "AC",
+      "replies": {
+        "-": "000",
+        "A": "000",
+        "AC": "001",
+        "C": "000"
+      }
+    }
+  },
+  "3": {
+    "extra": {
+      "classes": 8,
+      "collisions": [],
+      "different_replies": 8,
+      "recipients": "ABC",
+      "replies": {
+        "-": "0001",
+        "A": "0110",
+        "AB": "0011",
+        "ABC": "0000",
+        "AC": "0101",
+        "B": "1011",
+        "BC": "1000",
+        "C": "1101"
+      }
+    },
+    "high": {
+      "classes": 7,
+      "collisions": [
+        [
+          "",
+          "ABC"
+        ]
+      ],
+      "different_replies": 7,
+      "recipients": "ABC",
+      "replies": {
+        "-": "0000",
+        "A": "0110",
+        "AB": "0010",
+        "ABC": "0000",
+        "AC": "0100",
+        "B": "1010",
+        "BC": "1000",
+        "C": "1100"
+      }
+    },
+    "low": {
+      "classes": 5,
+      "collisions": [
+        [
+          "",
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "different_replies": 2,
+      "recipients": "ABC",
+      "replies": {
+        "-": "0000",
+        "A": "0000",
+        "AB": "0001",
+        "ABC": "0001",
+        "AC": "0001",
+        "B": "0000",
+        "BC": "0000",
+        "C": "0000"
+      }
+    }
+  },
+  "4": {
+    "extra": {
+      "classes": 16,
+      "collisions": [],
+      "different_replies": 16,
+      "recipients": "ABDC",
+      "replies": {
+        "-": "00001",
+        "A": "01110",
+        "AB": "00110",
+        "ABC": "00101",
+        "ABD": "00011",
+        "ABDC": "00000",
+        "AC": "01100",
+        "AD": "01010",
+        "ADC": "01001",
+        "B": "10111",
+        "BC": "10101",
+        "BD": "10011",
+        "BDC": "10000",
+        "C": "11101",
+        "D": "11011",
+        "DC": "11001"
+      }
+    },
+    "high": {
+      "classes": 15,
+      "collisions": [
+        [
+          "",
+          "ABDC"
+        ]
+      ],
+      "different_replies": 15,
+      "recipients": "ABDC",
+      "replies": {
+        "-": "00000",
+        "A": "01110",
+        "AB": "00110",
+        "ABC": "00100",
+        "ABD": "00010",
+        "ABDC": "00000",
+        "AC": "01100",
+        "AD": "01010",
+        "ADC": "01000",
+        "B": "10110",
+        "BC": "10100",
+        "BD": "10010",
+        "BDC": "10000",
+        "C": "11100",
+        "D": "11010",
+        "DC": "11000"
+      }
+    },
+    "low": {
+      "classes": 12,
+      "collisions": [
+        [
+          "",
+          "A",
+          "B",
+          "D",
+          "C"
+        ]
+      ],
+      "different_replies": 2,
+      "recipients": "ABDC",
+      "replies": {
+        "-": "00000",
+        "A": "00000",
+        "AB": "00001",
+        "ABC": "00001",
+        "ABD": "00001",
+        "ABDC": "00001",
+        "AC": "00001",
+        "AD": "00001",
+        "ADC": "00001",
+        "B": "00000",
+        "BC": "00000",
+        "BD": "00000",
+        "BDC": "00000",
+        "C": "00000",
+        "D": "00000",
+        "DC": "00000"
+      }
+    }
+  },
+  "5": {
+    "extra": {
+      "classes": 32,
+      "collisions": [],
+      "different_replies": 32,
+      "recipients": "ABDEC",
+      "replies": {
+        "-": "000001",
+        "A": "011110",
+        "AB": "001110",
+        "ABC": "001101",
+        "ABD": "000111",
+        "ABDC": "000101",
+        "ABDE": "000011",
+        "ABDEC": "000000",
+        "ABE": "001011",
+        "ABEC": "001001",
+        "AC": "011100",
+        "AD": "010110",
+        "ADC": "010101",
+        "ADE": "010011",
+        "ADEC": "010001",
+        "AE": "011010",
+        "AEC": "011001",
+        "B": "101111",
+        "BC": "101101",
+        "BD": "100111",
+        "BDC": "100101",
+        "BDE": "100011",
+        "BDEC": "100000",
+        "BE": "101011",
+        "BEC": "101001",
+        "C": "111101",
+        "D": "110111",
+        "DC": "110101",
+        "DE": "110011",
+        "DEC": "110001",
+        "E": "111011",
+        "EC": "111001"
+      }
+    },
+    "high": {
+      "classes": 31,
+      "collisions": [
+        [
+          "",
+          "ABDEC"
+        ]
+      ],
+      "different_replies": 31,
+      "recipients": "ABDEC",
+      "replies": {
+        "-": "000000",
+        "A": "011110",
+        "AB": "001110",
+        "ABC": "001100",
+        "ABD": "000110",
+        "ABDC": "000100",
+        "ABDE": "000010",
+        "ABDEC": "000000",
+        "ABE": "001010",
+        "ABEC": "001000",
+        "AC": "011100",
+        "AD": "010110",
+        "ADC": "010100",
+        "ADE": "010010",
+        "ADEC": "010000",
+        "AE": "011010",
+        "AEC": "011000",
+        "B": "101110",
+        "BC": "101100",
+        "BD": "100110",
+        "BDC": "100100",
+        "BDE": "100010",
+        "BDEC": "100000",
+        "BE": "101010",
+        "BEC": "101000",
+        "C": "111100",
+        "D": "110110",
+        "DC": "110100",
+        "DE": "110010",
+        "DEC": "110000",
+        "E": "111010",
+        "EC": "111000"
+      }
+    },
+    "low": {
+      "classes": 27,
+      "collisions": [
+        [
+          "",
+          "A",
+          "B",
+          "D",
+          "E",
+          "C"
+        ]
+      ],
+      "different_replies": 2,
+      "recipients": "ABDEC",
+      "replies": {
+        "-": "000000",
+        "A": "000000",
+        "AB": "000001",
+        "ABC": "000001",
+        "ABD": "000001",
+        "ABDC": "000001",
+        "ABDE": "000001",
+        "ABDEC": "000001",
+        "ABE": "000001",
+        "ABEC": "000001",
+        "AC": "000001",
+        "AD": "000001",
+        "ADC": "000001",
+        "ADE": "000001",
+        "ADEC": "000001",
+        "AE": "000001",
+        "AEC": "000001",
+        "B": "000000",
+        "BC": "000000",
+        "BD": "000000",
+        "BDC": "000000",
+        "BDE": "000000",
+        "BDEC": "000000",
+        "BE": "000000",
+        "BEC": "000000",
+        "C": "000000",
+        "D": "000000",
+        "DC": "000000",
+        "DE": "000000",
+        "DEC": "000000",
+        "E": "000000",
+        "EC": "000000"
+      }
+    }
+  },
+  "6": {
+    "extra": {
+      "classes": 64,
+      "collisions": [],
+      "different_replies": 64,
+      "recipients": "ABDEFC",
+      "replies": {}
+    },
+    "high": {
+      "classes": 63,
+      "collisions": [
+        [
+          "",
+          "ABDEFC"
+        ]
+      ],
+      "different_replies": 63,
+      "recipients": "ABDEFC",
+      "replies": {}
+    },
+    "low": {
+      "classes": 58,
+      "collisions": [
+        [
+          "",
+          "A",
+          "B",
+          "D",
+          "E",
+          "F",
+          "C"
+        ]
+      ],
+      "different_replies": 2,
+      "recipients": "ABDEFC",
+      "replies": {}
+    }
+  },
+  "7": {
+    "extra": {
+      "classes": 128,
+      "collisions": [],
+      "different_replies": 128,
+      "recipients": "ABDEFGC",
+      "replies": {}
+    },
+    "high": {
+      "classes": 127,
+      "collisions": [
+        [
+          "",
+          "ABDEFGC"
+        ]
+      ],
+      "different_replies": 127,
+      "recipients": "ABDEFGC",
+      "replies": {}
+    },
+    "low": {
+      "classes": 121,
+      "collisions": [
+        [
+          "",
+          "A",
+          "B",
+          "D",
+          "E",
+          "F",
+          "G",
+          "C"
+        ]
+      ],
+      "different_replies": 2,
+      "recipients": "ABDEFGC",
+      "replies": {}
+    }
+  }
+}

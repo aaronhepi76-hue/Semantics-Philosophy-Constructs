@@ -1,0 +1,716 @@
+{
+  "four_cycles_m2_call_lengths_0_to_3": [
+    {
+      "distinct_totals": 9,
+      "histories": 60,
+      "k": 1,
+      "states": 9,
+      "totals_with_several_vectors": 0,
+      "vectors": 4
+    },
+    {
+      "distinct_totals": 40,
+      "histories": 3600,
+      "k": 2,
+      "states": 40,
+      "totals_with_several_vectors": 0,
+      "vectors": 9
+    },
+    {
+      "distinct_totals": 124,
+      "histories": 216000,
+      "k": 3,
+      "states": 125,
+      "totals_with_several_vectors": 1,
+      "vectors": 16
+    },
+    {
+      "distinct_totals": 305,
+      "histories": 12960000,
+      "k": 4,
+      "states": 315,
+      "totals_with_several_vectors": 10,
+      "vectors": 25
+    }
+  ],
+  "probe_columns": [
+    "S numerator",
+    "S pulse",
+    "SC increase"
+  ],
+  "site_order": "m recipients starting with A and B, then S and C",
+  "sizes": {
+    "2": {
+      "after_reset": {
+        "A_cue_after_A_or_B": [
+          [
+            "-5/2",
+            false,
+            0
+          ],
+          [
+            "1/2",
+            true,
+            1
+          ]
+        ],
+        "A_then_B_equals_B_then_A": true
+      },
+      "disclosure": {
+        "distinct_disclosures": 16,
+        "histories": 43,
+        "k": 3,
+        "states": 31
+      },
+      "interrupted": {
+        "after_lost_C_boundary_count": -1,
+        "after_lost_C_next_two_full": [
+          0,
+          1
+        ],
+        "after_lost_S_next_without_receipt": 2,
+        "current_cue_interceptions": 4,
+        "intact": 0,
+        "next_A_successes_by_extra_calls": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "omitted_whole_call": 1
+      },
+      "matched_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              3
+            ],
+            "first_d_A": "-1/2",
+            "responses": [
+              0,
+              1
+            ],
+            "totals": [
+              18,
+              18,
+              14,
+              9
+            ]
+          },
+          {
+            "counts": [
+              3,
+              0
+            ],
+            "first_d_A": "5/2",
+            "responses": [
+              1,
+              0
+            ],
+            "totals": [
+              18,
+              18,
+              14,
+              9
+            ]
+          }
+        ],
+        "k": 4,
+        "same_offered_calls": true
+      },
+      "receipt": {
+        "matched_subset_orders": 8,
+        "negative_cycles": 4,
+        "subsets": 4,
+        "successive_subset_pairs": 16
+      },
+      "shorter_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              3
+            ],
+            "first_d_A": "-1/2",
+            "responses": [
+              0,
+              1
+            ],
+            "totals": [
+              15,
+              15,
+              11,
+              7
+            ]
+          },
+          {
+            "counts": [
+              3,
+              0
+            ],
+            "first_d_A": "5/2",
+            "responses": [
+              1,
+              0
+            ],
+            "totals": [
+              15,
+              15,
+              11,
+              7
+            ]
+          }
+        ],
+        "k": 3,
+        "same_offered_calls": false
+      },
+      "unequal": {
+        "all_arrive": [
+          38,
+          1
+        ],
+        "counts": [
+          37,
+          0
+        ],
+        "differing_A_calls": [
+          38
+        ],
+        "earlier_cycles": 37,
+        "without_A": [
+          37,
+          1
+        ]
+      }
+    },
+    "3": {
+      "after_reset": {
+        "A_cue_after_A_or_B": [
+          [
+            "-10/3",
+            false,
+            0
+          ],
+          [
+            "2/3",
+            true,
+            1
+          ]
+        ],
+        "A_then_B_equals_B_then_A": true
+      },
+      "disclosure": {
+        "distinct_disclosures": 64,
+        "histories": 183,
+        "k": 3,
+        "states": 127
+      },
+      "interrupted": {
+        "after_lost_C_boundary_count": -1,
+        "after_lost_C_next_two_full": [
+          0,
+          1
+        ],
+        "after_lost_S_next_without_receipt": 3,
+        "current_cue_interceptions": 9,
+        "intact": 0,
+        "next_A_successes_by_extra_calls": [
+          3,
+          2,
+          1,
+          0,
+          0
+        ],
+        "omitted_whole_call": 1
+      },
+      "matched_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              4,
+              0
+            ],
+            "first_d_A": "-1/3",
+            "responses": [
+              0,
+              1,
+              0
+            ],
+            "totals": [
+              28,
+              28,
+              24,
+              22,
+              12
+            ]
+          },
+          {
+            "counts": [
+              4,
+              0,
+              0
+            ],
+            "first_d_A": "11/3",
+            "responses": [
+              1,
+              0,
+              0
+            ],
+            "totals": [
+              28,
+              28,
+              24,
+              22,
+              12
+            ]
+          }
+        ],
+        "k": 5,
+        "same_offered_calls": true
+      },
+      "receipt": {
+        "matched_subset_orders": 48,
+        "negative_cycles": 8,
+        "subsets": 8,
+        "successive_subset_pairs": 64
+      },
+      "shorter_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              4,
+              0
+            ],
+            "first_d_A": "-1/3",
+            "responses": [
+              0,
+              1,
+              0
+            ],
+            "totals": [
+              24,
+              24,
+              20,
+              18,
+              10
+            ]
+          },
+          {
+            "counts": [
+              4,
+              0,
+              0
+            ],
+            "first_d_A": "11/3",
+            "responses": [
+              1,
+              0,
+              0
+            ],
+            "totals": [
+              24,
+              24,
+              20,
+              18,
+              10
+            ]
+          }
+        ],
+        "k": 4,
+        "same_offered_calls": false
+      },
+      "unequal": {
+        "all_arrive": [
+          38,
+          1,
+          38
+        ],
+        "counts": [
+          37,
+          0,
+          37
+        ],
+        "differing_A_calls": [
+          38
+        ],
+        "earlier_cycles": 37,
+        "without_A": [
+          37,
+          1,
+          38
+        ]
+      }
+    },
+    "4": {
+      "after_reset": {
+        "A_cue_after_A_or_B": [
+          [
+            "-17/4",
+            false,
+            0
+          ],
+          [
+            "3/4",
+            true,
+            1
+          ]
+        ],
+        "A_then_B_equals_B_then_A": true
+      },
+      "disclosure": {
+        "distinct_disclosures": 256,
+        "histories": 751,
+        "k": 3,
+        "states": 511
+      },
+      "interrupted": {
+        "after_lost_C_boundary_count": -1,
+        "after_lost_C_next_two_full": [
+          0,
+          1
+        ],
+        "after_lost_S_next_without_receipt": 4,
+        "current_cue_interceptions": 16,
+        "intact": 0,
+        "next_A_successes_by_extra_calls": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          0
+        ],
+        "omitted_whole_call": 1
+      },
+      "matched_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "first_d_A": "-1/4",
+            "responses": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "totals": [
+              40,
+              40,
+              35,
+              35,
+              32,
+              15
+            ]
+          },
+          {
+            "counts": [
+              5,
+              0,
+              0,
+              0
+            ],
+            "first_d_A": "19/4",
+            "responses": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "totals": [
+              40,
+              40,
+              35,
+              35,
+              32,
+              15
+            ]
+          }
+        ],
+        "k": 6,
+        "same_offered_calls": true
+      },
+      "receipt": {
+        "matched_subset_orders": 384,
+        "negative_cycles": 16,
+        "subsets": 16,
+        "successive_subset_pairs": 256
+      },
+      "shorter_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "first_d_A": "-1/4",
+            "responses": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "totals": [
+              35,
+              35,
+              30,
+              30,
+              27,
+              13
+            ]
+          },
+          {
+            "counts": [
+              5,
+              0,
+              0,
+              0
+            ],
+            "first_d_A": "19/4",
+            "responses": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "totals": [
+              35,
+              35,
+              30,
+              30,
+              27,
+              13
+            ]
+          }
+        ],
+        "k": 5,
+        "same_offered_calls": false
+      },
+      "unequal": {
+        "all_arrive": [
+          38,
+          1,
+          38,
+          38
+        ],
+        "counts": [
+          37,
+          0,
+          37,
+          37
+        ],
+        "differing_A_calls": [
+          38
+        ],
+        "earlier_cycles": 37,
+        "without_A": [
+          37,
+          1,
+          38,
+          38
+        ]
+      }
+    },
+    "5": {
+      "after_reset": {
+        "A_cue_after_A_or_B": [
+          [
+            "-26/5",
+            false,
+            0
+          ],
+          [
+            "4/5",
+            true,
+            1
+          ]
+        ],
+        "A_then_B_equals_B_then_A": true
+      },
+      "disclosure": {
+        "distinct_disclosures": 1024,
+        "histories": 3039,
+        "k": 3,
+        "states": 2047
+      },
+      "interrupted": {
+        "after_lost_C_boundary_count": -1,
+        "after_lost_C_next_two_full": [
+          0,
+          1
+        ],
+        "after_lost_S_next_without_receipt": 5,
+        "current_cue_interceptions": 25,
+        "intact": 0,
+        "next_A_successes_by_extra_calls": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          0
+        ],
+        "omitted_whole_call": 1
+      },
+      "matched_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              6,
+              0,
+              0,
+              0
+            ],
+            "first_d_A": "-1/5",
+            "responses": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "totals": [
+              54,
+              54,
+              48,
+              48,
+              48,
+              44,
+              18
+            ]
+          },
+          {
+            "counts": [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_d_A": "29/5",
+            "responses": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "totals": [
+              54,
+              54,
+              48,
+              48,
+              48,
+              44,
+              18
+            ]
+          }
+        ],
+        "k": 7,
+        "same_offered_calls": true
+      },
+      "receipt": {
+        "matched_subset_orders": 3840,
+        "negative_cycles": 32,
+        "subsets": 32,
+        "successive_subset_pairs": 1024
+      },
+      "shorter_totals": {
+        "histories": [
+          {
+            "counts": [
+              0,
+              6,
+              0,
+              0,
+              0
+            ],
+            "first_d_A": "-1/5",
+            "responses": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "totals": [
+              48,
+              48,
+              42,
+              42,
+              42,
+              38,
+              16
+            ]
+          },
+          {
+            "counts": [
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            "first_d_A": "29/5",
+            "responses": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "totals": [
+              48,
+              48,
+              42,
+              42,
+              42,
+              38,
+              16
+            ]
+          }
+        ],
+        "k": 6,
+        "same_offered_calls": false
+      },
+      "unequal": {
+        "all_arrive": [
+          38,
+          1,
+          38,
+          38,
+          38
+        ],
+        "counts": [
+          37,
+          0,
+          37,
+          37,
+          37
+        ],
+        "differing_A_calls": [
+          38
+        ],
+        "earlier_cycles": 37,
+        "without_A": [
+          37,
+          1,
+          38,
+          38,
+          38
+        ]
+      }
+    }
+  }
+}

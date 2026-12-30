@@ -19,6 +19,9 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'two-receipts': rows('four', 'order', 'moving', 'further', 'many', 'smaller',
+                         'defer', 'pairs', 'recipient_reference', 'postponed_reference',
+                         'pairing_reference', 'reconcile'),
     'gaps': rows('uses', 'windows', 'available', 'target', 'placement',
                  'receipt_reference', 'pulse_reference', 'placement_reference', 'reconcile'),
     'memory-of-contacts': rows('ordinary', 'ordinary_reference', 'order', 'order_reference',

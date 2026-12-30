@@ -1,0 +1,614 @@
+{
+  "m_plus_one": {
+    "2": {
+      "extra_read": {
+        "common_test": {
+          "": "001",
+          "A": "010",
+          "AB": "000",
+          "B": "100"
+        },
+        "distinct_reply_strings": 4,
+        "extra_pulses": {
+          "": "AB",
+          "A": "A",
+          "AB": "",
+          "B": "B"
+        },
+        "matched_tables_mod_uniform": [],
+        "table_classes": 4
+      },
+      "immediate_S_high": {
+        "distinct_reply_strings": 3,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "AB"
+          ]
+        ],
+        "table_classes": 3
+      },
+      "immediate_S_low": {
+        "distinct_reply_strings": 2,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "A",
+            "B"
+          ]
+        ],
+        "table_classes": 2
+      }
+    },
+    "3": {
+      "extra_read": {
+        "common_test": {
+          "": "0001",
+          "A": "0110",
+          "AB": "0011",
+          "ABD": "0000",
+          "AD": "0101",
+          "B": "1011",
+          "BD": "1000",
+          "D": "1101"
+        },
+        "distinct_reply_strings": 8,
+        "extra_pulses": {
+          "": "ABD",
+          "A": "ABD",
+          "AB": "AB",
+          "ABD": "",
+          "AD": "AD",
+          "B": "ABD",
+          "BD": "BD",
+          "D": "ABD"
+        },
+        "matched_tables_mod_uniform": [],
+        "table_classes": 8
+      },
+      "immediate_S_high": {
+        "distinct_reply_strings": 7,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "ABD"
+          ]
+        ],
+        "table_classes": 7
+      },
+      "immediate_S_low": {
+        "distinct_reply_strings": 2,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "A",
+            "B",
+            "D"
+          ]
+        ],
+        "table_classes": 5
+      }
+    },
+    "4": {
+      "extra_read": {
+        "common_test": {
+          "": "00001",
+          "A": "01110",
+          "AB": "00110",
+          "ABD": "00011",
+          "ABDE": "00000",
+          "ABE": "00101",
+          "AD": "01010",
+          "ADE": "01001",
+          "AE": "01100",
+          "B": "10111",
+          "BD": "10011",
+          "BDE": "10000",
+          "BE": "10101",
+          "D": "11011",
+          "DE": "11001",
+          "E": "11101"
+        },
+        "distinct_reply_strings": 16,
+        "extra_pulses": {
+          "": "ABDE",
+          "A": "ABDE",
+          "AB": "ABDE",
+          "ABD": "ABD",
+          "ABDE": "",
+          "ABE": "ABE",
+          "AD": "ABDE",
+          "ADE": "ADE",
+          "AE": "ABDE",
+          "B": "ABDE",
+          "BD": "ABDE",
+          "BDE": "BDE",
+          "BE": "ABDE",
+          "D": "ABDE",
+          "DE": "ABDE",
+          "E": "ABDE"
+        },
+        "matched_tables_mod_uniform": [],
+        "table_classes": 16
+      },
+      "immediate_S_high": {
+        "distinct_reply_strings": 15,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "ABDE"
+          ]
+        ],
+        "table_classes": 15
+      },
+      "immediate_S_low": {
+        "distinct_reply_strings": 2,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "A",
+            "B",
+            "D",
+            "E"
+          ]
+        ],
+        "table_classes": 12
+      }
+    },
+    "5": {
+      "extra_read": {
+        "common_test": {
+          "": "000001",
+          "A": "011110",
+          "AB": "001110",
+          "ABD": "000111",
+          "ABDE": "000011",
+          "ABDEF": "000000",
+          "ABDF": "000101",
+          "ABE": "001011",
+          "ABEF": "001001",
+          "ABF": "001101",
+          "AD": "010110",
+          "ADE": "010011",
+          "ADEF": "010001",
+          "ADF": "010101",
+          "AE": "011010",
+          "AEF": "011001",
+          "AF": "011100",
+          "B": "101111",
+          "BD": "100111",
+          "BDE": "100011",
+          "BDEF": "100000",
+          "BDF": "100101",
+          "BE": "101011",
+          "BEF": "101001",
+          "BF": "101101",
+          "D": "110111",
+          "DE": "110011",
+          "DEF": "110001",
+          "DF": "110101",
+          "E": "111011",
+          "EF": "111001",
+          "F": "111101"
+        },
+        "distinct_reply_strings": 32,
+        "extra_pulses": {
+          "": "ABDEF",
+          "A": "ABDEF",
+          "AB": "ABDEF",
+          "ABD": "ABDEF",
+          "ABDE": "ABDE",
+          "ABDEF": "",
+          "ABDF": "ABDF",
+          "ABE": "ABDEF",
+          "ABEF": "ABEF",
+          "ABF": "ABDEF",
+          "AD": "ABDEF",
+          "ADE": "ABDEF",
+          "ADEF": "ADEF",
+          "ADF": "ABDEF",
+          "AE": "ABDEF",
+          "AEF": "ABDEF",
+          "AF": "ABDEF",
+          "B": "ABDEF",
+          "BD": "ABDEF",
+          "BDE": "ABDEF",
+          "BDEF": "BDEF",
+          "BDF": "ABDEF",
+          "BE": "ABDEF",
+          "BEF": "ABDEF",
+          "BF": "ABDEF",
+          "D": "ABDEF",
+          "DE": "ABDEF",
+          "DEF": "ABDEF",
+          "DF": "ABDEF",
+          "E": "ABDEF",
+          "EF": "ABDEF",
+          "F": "ABDEF"
+        },
+        "matched_tables_mod_uniform": [],
+        "table_classes": 32
+      },
+      "immediate_S_high": {
+        "distinct_reply_strings": 31,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "ABDEF"
+          ]
+        ],
+        "table_classes": 31
+      },
+      "immediate_S_low": {
+        "distinct_reply_strings": 2,
+        "matched_tables_mod_uniform": [
+          [
+            "",
+            "A",
+            "B",
+            "D",
+            "E",
+            "F"
+          ]
+        ],
+        "table_classes": 27
+      }
+    }
+  },
+  "six_sites": {
+    "at_end_of_two": {
+      "contacts": 94,
+      "exposure": {
+        "A": {
+          "groups": {
+            "2": 6,
+            "3": 1,
+            "4": 12,
+            "5": 1
+          },
+          "high": 15,
+          "middle": 9
+        },
+        "B": {
+          "groups": {
+            "2": 6,
+            "3": 1,
+            "4": 12,
+            "5": 1
+          },
+          "high": 15,
+          "middle": 9
+        },
+        "C": {
+          "groups": {
+            "1": 14,
+            "2": 14,
+            "3": 2
+          },
+          "high": 30,
+          "middle": 0
+        },
+        "D": {
+          "groups": {
+            "2": 6,
+            "3": 1,
+            "4": 12,
+            "5": 1
+          },
+          "high": 15,
+          "middle": 9
+        },
+        "E": {
+          "groups": {
+            "2": 6,
+            "3": 1,
+            "4": 12,
+            "5": 1
+          },
+          "high": 15,
+          "middle": 9
+        },
+        "S": {
+          "groups": {
+            "1": 38,
+            "2": 14,
+            "5": 1
+          },
+          "high": 51,
+          "middle": 2
+        }
+      },
+      "mask": "CS",
+      "tables_by_unordered_partition": {
+        "AB DE": {
+          "AB": "19/4",
+          "AC": "7/2",
+          "AD": "17/4",
+          "AE": "17/4",
+          "AS": "13/4",
+          "BC": "7/2",
+          "BD": "17/4",
+          "BE": "17/4",
+          "BS": "13/4",
+          "CD": "7/2",
+          "CE": "7/2",
+          "CS": "2",
+          "DE": "19/4",
+          "DS": "13/4",
+          "ES": "13/4"
+        },
+        "AD BE": {
+          "AB": "17/4",
+          "AC": "7/2",
+          "AD": "19/4",
+          "AE": "17/4",
+          "AS": "13/4",
+          "BC": "7/2",
+          "BD": "17/4",
+          "BE": "19/4",
+          "BS": "13/4",
+          "CD": "7/2",
+          "CE": "7/2",
+          "CS": "2",
+          "DE": "17/4",
+          "DS": "13/4",
+          "ES": "13/4"
+        },
+        "AE BD": {
+          "AB": "17/4",
+          "AC": "7/2",
+          "AD": "17/4",
+          "AE": "19/4",
+          "AS": "13/4",
+          "BC": "7/2",
+          "BD": "19/4",
+          "BE": "17/4",
+          "BS": "13/4",
+          "CD": "7/2",
+          "CE": "7/2",
+          "CS": "2",
+          "DE": "17/4",
+          "DS": "13/4",
+          "ES": "13/4"
+        }
+      },
+      "totals": {
+        "A": "20",
+        "B": "20",
+        "C": "16",
+        "D": "20",
+        "E": "20",
+        "S": "15"
+      }
+    },
+    "orders_at_B": {
+      "AB DE": "-2",
+      "AD BE": "1/2",
+      "AE BD": "1/2",
+      "BD AE": "1/2",
+      "BE AD": "1/2",
+      "DE AB": "-2"
+    },
+    "probes": {
+      "apart": {
+        "AB": "9/2",
+        "T_A": "23",
+        "d_A_B": "1/2",
+        "trials": {
+          "?A": {
+            "change": {},
+            "control_pulses_restoring_ordinary_course": {
+              "A_low": "",
+              "B_blocked_at_A": "",
+              "B_low": ""
+            },
+            "cycle_4_first_inputs": {
+              "A": "-1/4",
+              "B": "-1/4",
+              "D": "-1/4",
+              "E": "-1/4"
+            },
+            "cycle_4_pulses": {
+              "A": "0000",
+              "B": "0000",
+              "D": "0000",
+              "E": "0000"
+            },
+            "ordinary_state_on_resumption": true,
+            "pulses": "A",
+            "r_after_cycle_3": {
+              "A": "0",
+              "B": "0",
+              "D": "0",
+              "E": "0"
+            },
+            "remaining_A_inputs": [
+              "7/4",
+              "11/4",
+              "15/4"
+            ]
+          },
+          "C?A": {
+            "change": {
+              "AC": "1"
+            },
+            "control_pulses_restoring_ordinary_course": {
+              "A_low": "C",
+              "B_blocked_at_A": "C",
+              "B_low": "C",
+              "delete_AC": "AC"
+            },
+            "cycle_4_first_inputs": {
+              "A": "3/4",
+              "B": "-1/4",
+              "D": "-1/4",
+              "E": "-1/4"
+            },
+            "cycle_4_pulses": {
+              "A": "1111",
+              "B": "0000",
+              "D": "0000",
+              "E": "0000"
+            },
+            "ordinary_state_on_resumption": false,
+            "pulses": "AC",
+            "r_after_cycle_3": {
+              "A": "1",
+              "B": "0",
+              "D": "0",
+              "E": "0"
+            },
+            "remaining_A_inputs": [
+              "11/4",
+              "15/4",
+              "19/4"
+            ]
+          }
+        }
+      },
+      "together": {
+        "AB": "5",
+        "T_A": "23",
+        "d_A_B": "-2",
+        "trials": {
+          "?A": {
+            "change": {},
+            "control_pulses_restoring_ordinary_course": {
+              "A_low": "",
+              "B_blocked_at_A": "",
+              "B_low": ""
+            },
+            "cycle_4_first_inputs": {
+              "A": "-1/4",
+              "B": "-1/4",
+              "D": "-1/4",
+              "E": "-1/4"
+            },
+            "cycle_4_pulses": {
+              "A": "0000",
+              "B": "0000",
+              "D": "0000",
+              "E": "0000"
+            },
+            "ordinary_state_on_resumption": true,
+            "pulses": "",
+            "r_after_cycle_3": {
+              "A": "0",
+              "B": "0",
+              "D": "0",
+              "E": "0"
+            },
+            "remaining_A_inputs": [
+              "7/4",
+              "11/4",
+              "15/4"
+            ]
+          },
+          "C?A": {
+            "change": {},
+            "control_pulses_restoring_ordinary_course": {
+              "A_low": "C",
+              "B_blocked_at_A": "C",
+              "B_low": "C"
+            },
+            "cycle_4_first_inputs": {
+              "A": "-1/4",
+              "B": "-1/4",
+              "D": "-1/4",
+              "E": "-1/4"
+            },
+            "cycle_4_pulses": {
+              "A": "0000",
+              "B": "0000",
+              "D": "0000",
+              "E": "0000"
+            },
+            "ordinary_state_on_resumption": true,
+            "pulses": "C",
+            "r_after_cycle_3": {
+              "A": "0",
+              "B": "0",
+              "D": "0",
+              "E": "0"
+            },
+            "remaining_A_inputs": [
+              "7/4",
+              "11/4",
+              "15/4"
+            ]
+          }
+        }
+      }
+    },
+    "substitutions": {
+      "columns": [
+        "T_A",
+        "d_A_B",
+        "pulses"
+      ],
+      "copies_by_edges_moved": {
+        "0": 24,
+        "1": 96,
+        "2": 144,
+        "3": 96,
+        "4": 24
+      },
+      "examples": {
+        "AB DE to AD BE": {
+          "AB": [
+            "45/2",
+            "0",
+            ""
+          ],
+          "AB AD BE DE": [
+            "23",
+            "1/2",
+            "A"
+          ],
+          "AD": [
+            "47/2",
+            "-3/2",
+            ""
+          ],
+          "BE": [
+            "23",
+            "-2",
+            ""
+          ],
+          "DE": [
+            "23",
+            "-2",
+            ""
+          ]
+        },
+        "AD BE to AB DE": {
+          "AB": [
+            "47/2",
+            "-3/2",
+            ""
+          ],
+          "AB AD BE DE": [
+            "23",
+            "-2",
+            ""
+          ],
+          "AD": [
+            "45/2",
+            "0",
+            ""
+          ],
+          "BE": [
+            "23",
+            "1/2",
+            "A"
+          ],
+          "DE": [
+            "23",
+            "1/2",
+            "A"
+          ]
+        }
+      }
+    }
+  }
+}
