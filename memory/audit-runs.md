@@ -205,3 +205,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which earlier arrival?](../agenda/without-an-address.md) at eec8673. One 1.1a comparison. The earlier three-inlet calculation settles the existence question under its own grants. A local arrival, its outside origin, the address computed for it and its later use can differ. Unrestricted order of hidden-value disclosures defeats attachment even with both deliveries present.
 
 [Proposed anonymous reports](../agenda/without-an-address-test.md) at 2d0e0be. One 1.1a comparison. A sole address might never be attainable. Recalculation at settlement survives a test only at activation. Equal timed streams of settled addresses are required for the stronger claim about the lost use.
+
+[Revised anonymous reports](../agenda/without-an-address-test.md) at 89d6bbc. One 1.1a comparison. The physical cut depends on the last processed tick. A raw endpoint and an earlier calculated place must be separated. The restricted timed histories agree.
