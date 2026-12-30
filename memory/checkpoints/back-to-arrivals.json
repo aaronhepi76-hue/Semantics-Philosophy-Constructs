@@ -1,0 +1,20 @@
+{
+  "id": "back-to-arrivals",
+  "parents": [
+    "assess-methods"
+  ],
+  "action": "resume",
+  "note": "The large enumeration belongs to the examiner. A per-world bit vector is one implementation. Neither a different solver nor a different inference rule can distinguish identical inputs without another difference.",
+  "focus": "which-transmission",
+  "returns": [],
+  "updates": {
+    "method-limits": {
+      "state": "done",
+      "last": "Separate loops for preparations and graphs. The witness budget is distinct from the conflict check. The receiver job still concerns exact distinctions and actual use."
+    },
+    "which-transmission": {
+      "state": "active"
+    }
+  },
+  "told": []
+}

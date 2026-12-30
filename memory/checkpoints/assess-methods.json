@@ -1,0 +1,35 @@
+{
+  "id": "assess-methods",
+  "parents": [
+    "take-address"
+  ],
+  "action": "pause",
+  "note": "Distinguish limits on an examiner and on a particular implementation from limits on the proposed operation.",
+  "focus": "method-limits",
+  "returns": [
+    "which-transmission"
+  ],
+  "updates": {
+    "which-transmission": {
+      "state": "paused",
+      "return_state": "active",
+      "last": "The timing, paired and transfer checks are local at c3a3438.",
+      "next": "Check interleaving without ticks. Compare UX11YZ0XY11 with UXYZ110X11Y. Work through the capacity argument before new trials. Integrate c3a3438."
+    },
+    "method-limits": {
+      "title": "Which computational limits apply to the claimed operation?",
+      "why": "Keep the work of the examiner, the available information and the receiver's actual use apart.",
+      "state": "active",
+      "last": "The covered-value construction exhibits both a world-list examiner and a receiver that uses counts.",
+      "next": "Check the loops, graph cases, imposed limits and stated task in the primary sources.",
+      "test": "Does a proposed replacement preserve the same information, responses and causal claim?",
+      "depends": [
+        "contact-basis"
+      ],
+      "refs": [
+        "experiments/contact-basis/README.md"
+      ]
+    }
+  },
+  "told": []
+}
