@@ -37,7 +37,9 @@ The five stationary positions are 1, 3, 2, 1, 1. Counting the last-to-first comp
 
 the stationary positions are 1, 1, 1, 2, 2. Three agreements and two switches. The occupants return.
 
-A device could leave two original properties at their original places, count these agreements and use a switch at the end. Correct use of a property at that endpoint cannot tell us whether the device kept moving a property along with its bearer. The counting rule, access to successive local frames, knowledge of closure and a way of applying the result would be provisions.
+**The move count matters.** Take 12, 23, 13, 12 once and then consider going around that same circuit twice. Neither path has a three-frame occupancy, even across the closure. One circuit exchanges the occupants, two restore them. A single bit that changes on each move can retain whether the number is odd.
+
+A device could leave two original properties at their original places, count these agreements and moves and use a switch at the end. Correct use of a property at that endpoint cannot tell us whether the device kept moving a property along with its bearer. The counting rule, access to successive local frames, knowledge of closure and a way of applying the result would be provisions.
 
 ## Even every one-step pair count can be insufficient
 
@@ -61,7 +63,9 @@ They use the same complete set of frames with the same multiplicities. Now count
 
 The endpoints match, so each site's earlier and later occupancy totals also match. Thus all four combinations of occupied and unoccupied agree in frequency for every earlier-site and later-site pair. The closing comparison from the last to the first *subsequent* frame is identical if included. The present field plus any number of sums of fixed functions of **one earlier binary contact and one next binary contact** has the same remaining information for these paths once the current contacts are the same. This assumes no retained information about their order beyond those sums. Adding unvisited positions preserves the counterexample for any number of positions at least four.
 
-The counts of cyclic three-frame occupancy, summed across sites, are 4 and 3. Subtract from nine moves. Five switches give an exchange and six give a return. That is a precise separation between two forms of memory for this task.
+**When the comparison applies.** It is after the last transition has entered the sums. At the preceding step the occupied positions differ. One can append 13 then 12 to both histories if the receiver retains the immediately preceding frame too. This adds the same transitions and takes one occupant out and back, preserving the opposite assignments. A richer state can still distinguish the earlier paths.
+
+The counts of cyclic three-frame occupancy, summed across sites, are 4 and 3 in the original paths. Subtract from nine moves. Five switches give an exchange and six give a return. That is a precise separation between two forms of memory for this task.
 
 ## What the argument leaves open
 
@@ -69,7 +73,9 @@ It would be a mistake to conclude that three successive moments are absolutely n
 
 Nor is closure needed for every version of the local calculation. In a nonempty open path, remember which starting position was stationary on the first move and which current position was stationary on the last. Compare the interior switches only. Even means the occupant of that last stationary position came from the first stationary position. Odd means it came from the other start. This gives another way of applying an old property without taking it through every intermediate position.
 
-The rule with a three-frame count alone breaks if two things move at once, if they can be silently replaced, or if an interval of no movement is treated as a move. In the last case a repeated frame can have two occupied positions in common with the next. A more permissive world would need a new argument. For three or more moving individuals a switch in who stayed no longer identifies the next individual by elimination.
+The endpoints carry additional information in this open version. The paths 12, 13, 23, 24 and 12, 13, 34, 24 have the same length, first move, final frame and zero three-frame counts. Yet the occupant originally at 1 finishes at 2 and 4 respectively. The latest stationary positions differ.
+
+The stated calculation need no longer work if two things move at once, if they can be silently replaced, or if an interval of no movement is treated as a move. In the last case a repeated frame can have two occupied positions in common with the next. A more permissive world would need a new argument. For three or more moving individuals a switch in who stayed no longer identifies the next individual by elimination.
 
 ## Check planned before adding the calculation to this package
 

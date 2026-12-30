@@ -63,6 +63,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Two copies can agree again while their earlier disagreement still matters](#after-reunion)
 - [A fresh timestamp need not be a new comparison](#four-coverage)
 - [One changed act does not tell us what reached the others](#one-delivery)
+- [Identical pulse totals can conceal different relations](#change-and-company)
 
 ## level
 
@@ -889,5 +890,19 @@ Review if these change — [four-return-watch](README.md#four-return-watch), [fo
 **Keep** — The earlier whole-sequence result, reunion argument and need for independent receipt checks survive. New links in the agenda and previous study indexes leave all earlier cases, order proposals and deferrals unchanged. A received return replaces the waiting assumption for the first snapshot only. Further saves must extend the pinned chain. The earlier contact survey is separate.
 
 Review if these change — [after-reunion](changes.md#after-reunion), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [four-adas](studies.md#four-adas), [four-coverage](changes.md#four-coverage), [four-return-watch](README.md#four-return-watch), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [what-reached-the-others.md](../reports/four-adas/what-reached-the-others.md) · [return](../experiments/four-adas/return/README.md) · [quiet.json](../experiments/four-adas/return/quiet.json) · [distance.json](../experiments/four-adas/return/distance.json) · [contacts.json](../experiments/four-adas/return/contacts.json) · [boundary.json](../experiments/four-adas/return/boundary.json)
+
+## change-and-company
+
+**Identical pulse totals can conceal different relations** · qualified
+
+**Earlier** — The switching example already showed changed access. An unequal visible return could have been attributed to a particular association. Preserving all pair coincidences across one step was a candidate way to retain the movement distinction.
+
+**Current reading** — A field can acquire and use particular connections. During the common interval the totals of joint changes suffice to distinguish the first site even when individual pulse counts agree. Matching these totals too exposes the role of the connections. Removing the second change can have no effect at one later contact and a decisive effect at another. Some immediate pair effects are intransitive. At the movement boundary every lag-one pair total can agree across opposite assignments. Move parity and cyclic counts of three consecutive local occupancies suffice for return to the same positions under the one-mover law.
+
+**Why** — The time of use and the receiver matter. Sharing a unit only during coactivity separates participation from total change. The field adds changes irrespective of order on forced frames. In the two-occupant case changes of the stationary position reveal switches of the stationary individual. An alternative can leave both original marks in place and recover the assignment when needed.
+
+**Keep** — The earlier pulse case and the relative-order question survive. No evidence for judgement of a persisting individual or for a unique neural implementation follows. An experiment based only on additive one-step pairs or a correct final answer would now repeat a resolved question. The new index links leave the earlier order, timing, criticism and colour proposals intact. The two GPU surveys stay separate and future returns extend the verified chain.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [sensing-reorganised](studies.md#sensing-reorganised), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [sensing-reorganised](../reports/sensing-reorganised/README.md) · [order.md](../reports/sensing-reorganised/order.md) · [next.md](../reports/sensing-reorganised/next.md) · [run.json](../experiments/sensing-reorganised/evidence/run.json) · [limits.json](../experiments/sensing-reorganised/evidence/limits.json) · [order.json](../experiments/sensing-reorganised/evidence/order.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

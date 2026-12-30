@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [who-can-get-through](checkpoints/who-can-get-through.json)
+Latest recorded in this copy · [after-sensing-reorganised](checkpoints/after-sensing-reorganised.json)
 
 ## relative-contact
 
@@ -10,11 +10,11 @@ Latest recorded in this copy · [who-can-get-through](checkpoints/who-can-get-th
 
 Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
 
-**Last decision** — A closer reading of case 14958 separates an active input from the two available signals. No new trial or change of research direction.
+**Last decision** — The field separates selective organisation from judgement. A final correct assignment can also arise without moving either earlier property.
 
-**Last checked** — In modified Q the same candidates 1 and 0, outside mark 0, ordinary store 1 and response setting 0 at member three give different receipts at steps 18 and 21. The selector changed at step 20. Her emitted pulse sequence matched the original Q throughout. The provision for switching was supplied. A circuit with memory can implement it.
+**Last checked** — In the 12 then 34 comparison the second change affects a cue at 3, but the response at 1 survives its removal. In the new movement comparison P and Q all one-step site pairs agree. A different calculation needs only move parity and local three-frame counts at a closed endpoint under the one-mover law. No moving field has run.
 
-**Next** — For new returns use four-return-watch. The minimum order proposal is still a proposal. Audit that question first. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Separate the available signals from the one actually received.
+**Next** — Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin.
 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
@@ -230,6 +230,9 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [told-one-delivery](checkpoints/told-one-delivery.json) → [relative-contact](README.md#relative-contact). Reported the failed one-delivery prediction, the single substitution and the two consequences for others. Distinguished a local reversal from what gets inherited.
 - [after-one-delivery](checkpoints/after-one-delivery.json) → [relative-contact](README.md#relative-contact). The first return and the single-pulse study are complete. The order proposal is still a proposal. A later return can be compared with the last private pin.
 - [who-can-get-through](checkpoints/who-can-get-through.json) → [relative-contact](README.md#relative-contact). A closer reading of case 14958 separates an active input from the two available signals. No new trial or change of research direction.
+- [review-sensing-reorganised](checkpoints/review-sensing-reorganised.json) → [relative-contact](README.md#relative-contact). Checked the six continuing lines. Index links change no historical measurement. The new order calculation limits a candidate comparison, leaving relative contact open. Newer returns belong to the evolving ring. The other survey and the three deferred questions retain their own conditions.
+- [told-sensing-reorganised](checkpoints/told-sensing-reorganised.json) → [relative-contact](README.md#relative-contact). Reported the firing-count correction, deletion and restoration, the intransitive case, and the need for move parity in the stronger order result.
+- [after-sensing-reorganised](checkpoints/after-sensing-reorganised.json) → [relative-contact](README.md#relative-contact). The field separates selective organisation from judgement. A final correct assignment can also arise without moving either earlier property.
 
 ## survey
 

@@ -33,11 +33,11 @@ Now the differences of two cancel separately at each position. Each site has the
 
 ## What the review changed
 
-An earlier proposal to try sums of connections between each previous site and each current one has been overtaken by a deduction. The [two stronger paths and the local counting proof](order.md) show that even every such pair count can agree when the occupants have exchanged. Counting occurrences at the same position across three successive frames can resolve the exchange under the stated restrictions. Comparing two entire joint frames can also suffice. The relevant issue is *what is compared together*, as well as how much time is available.
+An earlier proposal to try sums of connections between each previous site and each current one has been overtaken by a deduction. The [two stronger paths and the local counting proof](order.md) show that even every such pair count can agree when the occupants have exchanged. Counting overlapping three-frame occupancies including the closing comparison, together with knowing whether the number of moves is odd, can resolve the exchange under the stated restrictions. Comparing two entire joint frames can also suffice. The relevant issue is *what is compared together*, as well as how much time is available.
 
 Even a rule that counts how many sites were ever occupied for three successive frames, and declares exchange when that number is one, passes both the short and repeated tests above. Append 23, 12 to each short history. Now two positions meet that criterion in both. These extra moves leave the earlier assignments intact. This defeats that shortcut, while the full counting proof still works.
 
-I would use the stronger paths and include the successful counting mechanism as a rival. Do not declare tracking from a correct ending. A count that continues updating can also answer at intermediate times. Establish what currently determines which earlier mark is effective, through an intervention on the route as well as the mark. Allow that keeping a relation and leaving its two properties where they began may be an entirely sufficient implementation.
+I would use the stronger paths and include the successful counting mechanism as a rival. Do not declare tracking from a correct ending. An ongoing count, combined with the number of moves and the first and latest stationary positions, can also recover the assignment at intermediate times. Establish what currently determines which earlier mark is effective, through an intervention on the route as well as the mark. Allow that keeping a relation and leaving its two properties where they began may be an entirely sufficient implementation.
 
 ## What to try after auditing this question
 

@@ -375,3 +375,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Sensing reorganised · 85ce290 | Caught | Count sites ever occupied three consecutive frames. One versus two in X/Y, one versus four in the repeated control. Append 23,12 to both originals. Both now give two. |
 | Sensing reorganised · 85ce290 | Missed | Two things, one move per step, same endpoint pair. Moves minus total cyclic three-frame occupancies is odd exactly on exchange. |
 | Sensing reorganised · 85ce290 | Missed | 12 24 14 34 13 23 12 13 14 12 versus 12 24 12 14 34 14 13 23 13 12. Equal adjacent site-pair totals, opposite assignments. |
+| Order and assignment · 1ad36ee | Missed | 12 13 23 24 versus 12 13 34 24. Same length, first move, last pair, zero three-frame totals. From 1 the endpoints are 2 and 4. |
