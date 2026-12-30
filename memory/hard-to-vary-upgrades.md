@@ -351,3 +351,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two Adas results · c62cb26 | Caught | Permit 0ᵏ and 0ᵏ1, also 0ᵏ10 if a calculation stops by k. Comparing with 0ᵏ⁺¹1 decides halting despite a terminating test per past. |
 | Two Adas results · c62cb26 | Missed | 1100 and 1010 leave 10 and 00. Absent from the list of earliest equal-length contrasts. |
 | Two Adas results · c62cb26 | Missed | After 10 and 11 a strict copy can leave identical stores. A further low separates the required position acts. The replacement needs reset. |
+| Four Adas question · d7e5da9 | Caught | Identical ring at 101111 and 011111 gives all 01 versus all 11. Each break merges the histories. One four-state machine suffices. |
+| Four Adas question · d7e5da9 | Missed | Four two-place delays with an exclusive-or from the earlier store. Eight reads on zeros recover all eight marks. All 256 conditions, one direction. |
+| Four Adas question · d7e5da9 | Missed | 010 and 100. Three copies of the previous mark go to AND. Every deletion matters. One copy suffices. |

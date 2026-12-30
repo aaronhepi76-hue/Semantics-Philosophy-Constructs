@@ -1,0 +1,38 @@
+{
+  "id": "ask-four",
+  "parents": [
+    "after-pair"
+  ],
+  "action": "pause",
+  "note": "Preserve the order question. Examine four recipients with four states apiece first, then provide the larger comparison as one resumable Colab cell.",
+  "focus": "four-connected",
+  "returns": [
+    "relative-contact"
+  ],
+  "updates": {
+    "relative-contact": {
+      "state": "paused",
+      "return_state": "proposed"
+    },
+    "four-connected": {
+      "title": "Can increasing both the number of recipients and their memory reveal an unrequested capacity?",
+      "why": "Preserve the order question. Examine four recipients with four states apiece first, then provide the larger comparison as one resumable Colab cell.",
+      "state": "active",
+      "last": "The two-recipient study separates a live return from pooled isolated records. The new question at d7e5da9 asks what could be learned beyond that result.",
+      "next": "Examine the question, specify controls for memory, arrangement and retrospective selection, then compare actual uses. Separate local executions from external returns.",
+      "test": "A difference already specified by a rule, unused in a recipient or equally available in the comparison apparatus defeats the corresponding stronger reading.",
+      "depends": [
+        "two-adas",
+        "preserved-together",
+        "automatic",
+        "credit"
+      ],
+      "refs": [
+        "agenda/four-adas.md",
+        "reports/two-adas/README.md",
+        "papers/when-a-return-is-needed.md"
+      ]
+    }
+  },
+  "told": []
+}
