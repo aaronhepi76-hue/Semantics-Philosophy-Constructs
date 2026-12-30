@@ -21,7 +21,44 @@
     "transfers": 16
   },
   "ordinary": {
-    "changed_G_shared_sizes": 2,
+    "changed_G_shared_cases": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ]
+    ],
     "common_future_delays": 165,
     "terminal_37_histories": 8,
     "words": 2046

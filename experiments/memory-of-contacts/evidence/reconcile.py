@@ -21,13 +21,14 @@ def ordinary():
         assert early['first_positive_future_blocks']==list(
             range(ref['first_delay'],ref['last_delay']+1,ref['step']))
     lookup = {item['T']:item['after_low4_by_n'] for item in b['changed_G_before_low4']}
-    shared=0
+    shared=set()
     for T,n,value,eff,delay in a['changed_G']:
         if T in lookup:
             answer = lookup[T][str(n)]
             assert (value,eff,delay)==(answer['raw_b'],answer['effective_b'],answer['delay_blocks'])
-            shared+=1
-    assert shared>=2
+            shared.add((T,n))
+    assert shared=={(T,int(n)) for T,rows in lookup.items() for n in rows}
+    assert len(shared)==9 and {T for T,_ in shared}=={3,8}
     pictures=0
     for item in b['terminal_37_on_fresh_copies']['probes']:
         ref=a['terminal_37_after_low_4_and_after_15'].get(str(item['n']))
@@ -36,7 +37,7 @@ def ordinary():
             assert (item['silent_interval'] or [])==window
             pictures+=1
     assert pictures>1
-    return {'words':totals['words'],'changed_G_shared_sizes':shared,'terminal_37_histories':pictures,
+    return {'words':totals['words'],'changed_G_shared_cases':sorted(shared),'terminal_37_histories':pictures,
             'common_future_delays':sum(x['distinct_delays'] for x in arrivals)}
 
 

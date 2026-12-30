@@ -176,12 +176,15 @@ def certificates():
         assert fixed(table,t,act)==want
         assert fixed(table,t,(0,)*length)[2]==want[2]
         assert fixed(table,t,(0,)*max(1,t-1))[1]==want[1]
+        first_only=(1,0) if t==1 else (0,1,0)
+        assert fixed(table,t,first_only)[0]==want[0]
         minima=[2,1,1,2] if t==1 else [3,t-1,length,len(act)]
         if t<=9:
             assert shortest(table,t,want)==minima
         rowdata=[[n,z,mass[t][i],*(a[i] for a in reached)] for i,(n,z) in enumerate(keys)]
         summary[t]={'counts':[2**t,len(keys),*sizes],
                     'shortest_lengths':minima,
+                    'first_response_test':[PICS[j] for j in first_only],
                     'one_word_for_both_separately':[PICS[j] for j in act],
                     'membership':rowdata}
     return {'checked_depth_each_age':T,'field_through_age':2*T,

@@ -1,0 +1,768 @@
+How much of the past does one response need?
+
+Computational Semantics and Fable Inquiry · 30 December 2026 · Offline reader · Plain text
+
+Plans · Reproduction · Earlier result on suppression
+
+Take one site in Ada. Give it two chances to become active in the course of the same activity. How much of its past must we keep if we want to reproduce what it will do from here on?
+
+For the first opportunity four conditions suffice. For the second no fixed finite number suffices. Both statements hold for the very same pasts and the same permitted futures. There is no change in the site, the rule, or the pictures it can receive. Only the response we require an exact replacement to reproduce has changed.
+
+This answers part of our question about one use changing while another survives. Two histories can be interchangeable for one use and irreplaceable by one another for a second. Remaining quiet can still allow other contacts to change what the site will do at the second opportunity. If we broaden the permitted pictures, even the first use can require arbitrarily many distinctions.
+
+Follow the result
+
+1.  Move one picture. A single change in order leaves the same first response lost. It can leave a hundred different waits before the second begins.
+2.  Count the differences. After ten pictures 56 different physical arrangements matter in only seven different ways for the two responses together. It takes fewer further pictures to tell these seven apart than to tell the six cases for the second response apart by watching it alone.
+3.  Add a recipient. The first three pulses can prevent the fourth from having an effect. Another recipient changes while it waits. These changes determine whether a later pulse has any effect at all.
+4.  Look at an earlier sender. After matching every pulse at a site and every change to its connections through 120 steps, the same next picture gives it two different responses. The deciding difference was still elsewhere.
+
+What was supplied and what occurred?
+
+We chose the histories and which sites would have the opportunity to respond. We supplied a rule of comparison and a rule of change. The field produced pulses and altered its connections before we tried any further pictures. Which of the optional sites joined in, and hence which connections changed, depended on the earlier activity. We checked the effect of particular pulses and changes by withholding and restoring them on copies.
+
+The four conditions, the long waits, the seven groups, and the alternative devices that need less storage are our descriptions and constructions. Ada has no instruction to name the pictures, count a wait, save memory, preserve a use or discover an explanation. There is no claim that an unbounded physical resource exists in an animal. The field permits exact strengths to grow indefinitely. A finite implementation could not reproduce every consequence forever.
+
+What we have yet to explain
+
+The strength of a connection mattered because particular later signals could make it matter. Suppressing one response can prevent an increase which would otherwise prevent a later response. These cases by themselves do not explain how an arrangement would come to sustain a division of work in a wider range of activities.
+
+We can now separate three questions. How much information about earlier activity could still affect a specified response? Which actual earlier changes affected it here? What difference, if any, would the passage of time make if we held the activity fixed? We have results on the first two. The next question concerns the third.
+
+Proofs for this field · Counts and bounds for a wider family · Earlier human and neuroscience evidence
+
+One different picture
+
+Start · The arithmetic · Earlier field
+
+Let Ada receive two dots in a three by three grid. Number the positions by rows, with 1, 2 and 3 on the top row. Picture 13 has dots at 1 and 3. Picture 15 has dots at 1 and 5. Here is the smallest comparison in one of our families.
+
+  -----------------------------------------------------------------------------------------------------------------
+  Earlier pictures in order   First response to the next 13   Second response to the next three repetitions of 13
+  --------------------------- ------------------------------- -----------------------------------------------------
+  13, 13, 15, 13              Quiet                           Pulse, pulse, pulse
+
+  13, 13, 13, 15              Quiet                           Quiet, quiet, pulse
+  -----------------------------------------------------------------------------------------------------------------
+
+The number of pictures is identical. The number of each kind is identical. In both cases there has been no second response yet. How could putting a single different picture one place earlier bring forward the second response by two occasions?
+
+What occurs between the pictures?
+
+We gave the field a particular history of contacts which ends in the preparation called C. We then gave the three pairs 45, 46 and j6. They are the same for every history. We do not reset connections during the comparison.
+
+Each picture begins one block of contacts. These are all the opportunities in the ordinary comparison.
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Step                    What we supply                                 What can happen as a result
+  ----------------------- ---------------------------------------------- ------------------------------------------------------------------------------------------------------------
+  1                       Make the two picture sites active              They change their connection.
+
+  2                       Make 5 and 8 active                            Sites 2 and o may join them. Both do on 13 and neither does on 15.
+
+  3                       Let 4 and j respond                            This is the first opportunity of interest at j. If both respond they increase the connection between them.
+
+  4                       Make 1, 3, 4 and h active                      Their connections to one another increase.
+
+  5                       Make 6 active                                  This is the second opportunity at j. If it responds it increases its connection with 6.
+
+  6                       Make 4, 5 and 6 active                         Their connections increase.
+
+  7 and 8                 Make 2, 3, 5, 6, 7, 8 and j active each time   Each of them divides a unit among six partners each time.
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+All other sites are quiet at each step. A site with an opportunity to respond reads the sites active one step earlier. Each contributes the receiving site's mean connection strength less the strength of its connection with that particular site. A positive sum gives a pulse. Active sites subsequently share out an increase among their active partners. Equalities are exact. This is the same rule we used before.
+
+Why two occasions?
+
+Before the different picture, the first opportunity makes 4 and j active together every time. On 15, j receives too little. It misses one increase between 4 and j. Thereafter the ordinary 13 gives too little as well. A later change beside 6 can keep this input from falling further. Under these conditions it cannot make it positive.
+
+At the second opportunity an active 4 contributes to the input. Each earlier increase on 4 and j has made it harder for 4 to make j respond to this group. The other changes in the block act in the opposite direction. Once the picture response has fallen silent they continue acting alone until j responds beside 6.
+
+Moving 15 one place later therefore makes two differences. The increase at 4 and j occurs once more, and the first block without it occurs once later. Under this arrangement both delay the second response. The calculation gives the first such response in block 2n+1 when the sole 15 follows n copies of 13. A 15 at the very beginning gives the exceptional protected case from the previous study.
+
+How much of this past has to survive?
+
+Imagine replacing the field with a device that receives one picture at a time. We only require it to reproduce the first response on every future picture. It cannot look back at what it has seen. It has no clock.
+
+It can do this with just four possibilities.
+
+  Where it is now   On receiving 13            On receiving 15
+  ----------------- -------------------------- ---------------------------
+  Beginning         Pulse and enter ordinary   Quiet and enter protected
+  Ordinary          Pulse and stay ordinary    Quiet and enter lost
+  Protected         Pulse and stay protected   Quiet and stay protected
+  Lost              Quiet and stay lost        Quiet and stay lost
+
+The word “lost” needs a qualification. We mean the first response, under these two pictures, with the same other contacts in each block. We can tell each of the four conditions from every other by what will happen on subsequent pictures. If we give the replacement an external indication of the first block it can dispense with the beginning state. Three possibilities still matter at the very same age.
+
+Now require only the second response. Consider 200 pictures. All are 13 except for a single 15 in one of the last 100 places. There are 100 such sequences. In every case the first response is now lost and the second has yet to occur. Start giving 13 again.
+
+-   When 15 was in position 101, the second response occurs on the first further picture.
+-   In position 102, it occurs on the third.
+-   In position 200, it occurs on the 199th.
+
+All the intervening odd waits occur as well. These 100 histories must therefore leave at least 100 different conditions in any exact replacement. The replacement could know the age and the number of each picture, and it would still need to make these distinctions. Each initial length of twice as many pictures gives twice as many different waits. No fixed finite number suffices. A single number allowed to grow, together with a few fixed rules, suffices.
+
+That number belongs to our explanation. In the field there is a different history of changes between 4 and j. This alters the effects of later contacts. We have not added any counter to the field.
+
+How permanent is the loss?
+
+On another copy after each block, try a single different picture, 37. Begin with thirty 13s, give a 15 and return to 13. The first response to 13 stays silent. The response to 37 is present after 31 blocks, absent after 54 through 72, then present again from 73 onwards. Nothing was done to restore it. The ordinary contacts continued to change the connections while 13 elicited no first response.
+
+Allow this one extra picture as a last test, after any number of ordinary ones. Now no fixed finite replacement suffices even for the first response. The dates when the silence starts can distinguish arbitrarily many histories. This statement depends on being free to choose the time of the last test. These tests were on copies. We did not return a tested copy to the earlier history.
+
+The earlier result concerned a missing increase imposed by the investigator. Here we get the same change in the response to 37 with an ordinary different picture. The two histories are physically different. The agreement on 37 holds from age four onwards in this comparison. At age three we can still see a difference. Give 13, 15, 13. The next 37 elicits a pulse at j. Give 13 each time and prevent the increase with 4 on the second block by holding 4 quiet. Now 37 gives an exact tie at j and no pulse. Site 2 sends in just this latter case.
+
+What the two responses reveal together · Record of these comparisons
+
+How many of the differences matter?
+
+Start · The first two responses · Proof for any number of pictures
+
+Take any two histories of ten pictures. Give both fields exactly the same further pictures, for as long as we like. Can we make their first responses differ at least once? If so, they have to occupy different groups for the first use. Do the same for the second use. Then allow a difference in either response to count. Those are three different comparisons of the very same arrangements.
+
+  ---------------------------------------------------------------------------------------------------------------------
+  What we keep apart at ten pictures                                                                             Number
+  ---------------------------------------------------------------------------- ----------------------------------------
+  All possible earlier picture sequences                                                                          1,024
+
+  Earlier records of both responses together with the number of each picture                                        558
+
+  Physically different arrangements at the end                                                                       56
+
+  Different possible futures of the first response                                                                    3
+
+  Different possible futures of the second response                                                                   6
+
+  Different possible futures of the two taken together                                                                7
+  ---------------------------------------------------------------------------------------------------------------------
+
+The table counts possible conditions at a given age. There are only three for the first response here because the beginning is long past. We can already see why 558 records might leave so few physical differences. Start with 15. Then 13 followed by 15, or 15 followed by 13, will call out the first pulse on different occasions. They make exactly the same total changes. After those three pictures the complete states coincide. Replaying either record as a memory would give the examiner information the field itself has lost.
+
+Why seven?
+
+-   If ten 13s have occurred, the next 13 produces the first response alone.
+-   If the first picture was 15, the next 13 produces both.
+-   Otherwise the first response is lost. There can still be 0, 2, 4, 6 or 8 quiet pictures left before the second response begins. These five possibilities matter whatever pictures follow.
+
+The last five and the first two give seven. For the second response alone the protected case and zero remaining wait amount to the same thing. All further pictures elicit it. This is why there are six. And for the first response alone the five waits make no difference.
+
+Why is it quicker to look at both?
+
+Imagine giving only 13 from here on. Watching the second response alone we cannot tell eight remaining quiet pictures from a history of all 13s until we reach the ninth picture. This delay cannot be shortened by a cleverer choice of pictures. With ten earlier 13s the second response cannot arise in the next eight blocks, even if we introduce a 15 immediately.
+
+Watching both, the first new 13 already tells us whether the first response was lost. Among the histories where it was lost we need only separate a wait of six from a wait of eight. The seventh picture does that. So seven identical pictures separate all seven groups, and no shorter sequence can do it.
+
+There is a further distinction here. The seven pictures do not separate the ordinary and protected states by the first response on its own. Both give a first pulse on each of the seven. If we want to see each distinction through its own response alone, give 15 then 13 as well. After this the ordinary history has lost the first response, the protected history still gives it, and the two longest second-response records have separated.
+
+Nothing in the field selected a test. These are possible ways for us to tell what differences might still matter. What the field changes in a further recipient is a different question.
+
+Recorded memberships · Earlier calculation and competing interpretations
+
+When does the wait affect something else?
+
+Start · How the second response arises · The arithmetic
+
+A long delay before a pulse tells us something as observers. What does it change inside the arrangement?
+
+We gave another site a chance to respond immediately after j's second opportunity. We kept 6 active at this new step. If the recipient responds it increases its connection to 6. It can then encounter its own previous changes. The original two responses and the changes that produced them are unaffected. We tried two recipients separately.
+
+A change that prevents the fourth response
+
+Call the first site ℓ, a lower-case L. It responds to the first three pulses from j beside 6. Each time it changes its connection to 6. On the fourth pulse the input balances exactly. The fourth and all subsequent pulses have no effect on its response.
+
+We let j pulse and change its connection to 6 on the third occasion, then stopped that pulse from reaching ℓ. The fourth pulse now worked. We got the same result by allowing the third pulse to reach ℓ and allowing ℓ to respond, but removing the change in its connection to 6. Restoring the change restores the original outcome. This distinguishes the effect of the increase from the effect of having been active three times.
+
+The timing of the first of these pulses can vary indefinitely. Once given the pulses a replacement for ℓ needs only four possibilities, from no changes yet to all three made. It can ignore how long it waited.
+
+The sixth response
+
+The other recipient, h, takes part in one further activity. In every block we make 1, 3, 4 and h active together. Each occurrence increases the total strength of h's connections by one. It leaves h's connections to j and 6 alone. The longer the history before the first pulse from j, the more of these changes h has already undergone. It can even start responding to 6 alone.
+
+Start the pulse sequence early enough to avoid this last effect. Give one or two 13s, a 15, then 13 from then on.
+
+  ------------------------------------------------------------------------------------------------------------------------------------
+  When the second pulse at j begins   First five responses at h from then on   Sixth              Input on sixth, multiplied by twelve
+  ----------------------------------- ---------------------------------------- ---------------- --------------------------------------
+  Block 3                             All five                                 Quiet                                                −2
+
+  Block 5                             All five                                 Pulse                                                +2
+  ------------------------------------------------------------------------------------------------------------------------------------
+
+We withheld j at h alone on the sixth receipt of the second history. This takes the input from +2 to −59. The response depends on that arrival. Yet if j starts in block 15, h would respond in that block even if we withheld the pulse. Seeing two sites active together does not settle whether one made the other active.
+
+Is h measuring how long j was quiet?
+
+If that was the whole explanation, preventing h from taking part in one group after the silence should have left the difference intact. Instead, the +2 becomes an exact tie whichever single participation we remove, from block one through ten. Removing two at the beginning and removing two at the end both give −2. Keeping h out of that group throughout makes it respond to just four pulses in either case.
+
+We also kept the total number of presentations and number of pulses reaching h equal. On two histories we let 6 become active alone for one additional step in every block. Usually that step followed receipt. Twice we put it just before receipt, so h saw only 6. We did this in blocks 9 and 10 in one history and blocks 3 and 4 in the other. The pulses and changes at j stayed the same. Seven of those pulses had reached h by the time of receipt in block 11, including the present one.
+
+  ----------------------------------------------------------------------------------------------------------------
+  Earlier interruptions       Changes already made at h beside 6   Input now, multiplied by twelve Response now
+  ------------------------- ------------------------------------ --------------------------------- ---------------
+  Later, blocks 9 and 10                                       5                                +4 Pulse
+
+  Earlier, blocks 3 and 4                                      6                                −6 Quiet
+  ----------------------------------------------------------------------------------------------------------------
+
+So h depends on its own history of responses, which can differ even for the same number of received pulses. We supplied which other activities were available. The sequence of actual increases was produced before the last response.
+
+How long can this make a difference?
+
+We found seven histories of length 1,105 blocks with all future signals to h identical and the first subsequent missed pulse in seven different blocks, from 1,111 to 1,261. By block 1,261 all seven are behaving alike and have made the same number of increases beside 6. They continue alike for as long as these contacts continue. The argument gives families with as many different earlier waits as we like. Reproducing every response requires remembering a difference that eventually stops mattering.
+
+These are histories of activity. Inserting quiet steps immediately before the pictures made no difference. The model so far has no operation that changes strengths merely because time has passed. Elapsed time needs a separate comparison.
+
+Results · What happened before a signal was sent
+
+Where was the difference before the signal arrived?
+
+Start · Calculation for longer histories · Contact record
+
+There is a temptation to look for the memory responsible for j's next response somewhere in j. Here is a case in which that search would fail.
+
+Keep the preparation, all eight steps of each block and both opportunities at j. Change just the two permitted pictures. Use 19 and 12. Give these sequences to two copies.
+
+  Copy   First eight pictures      Next seven pictures    One more picture
+  ------ ------------------------- ---------------------- ------------------
+  One    19 19 12 12 19 19 19 19   12 12 12 12 12 12 19   19
+  Two    19 19 12 19 19 19 19 12   12 12 12 12 12 12 19   19
+
+For all 120 steps up to the last picture, the two histories agree on whether j was active. Every single change to a connection of j agrees as well. The number of each picture agrees by the end of the eighth block. Nevertheless on that last 19, j gives its first response in one copy and stays quiet in the other.
+
+This agreement has a precise limit. If you had been recording the sets of incoming signals or the inputs that did not elicit a response, you could have seen a difference already in block four. At j the first opportunity had input −36 in one case and zero in the other, multiplying by twelve. Neither produced a pulse. A record of subthreshold inputs would preserve distinctions absent from a record of j's pulses and connections.
+
+What happened on the last picture?
+
+Three connections in the entire arrangement differed before the last picture. In copy two, the connections of 2 with 5 and 8 were each half a unit greater and the one between 5 and 8 was half a unit less. On an earlier 12, site 2 had once joined 5 and 8 in copy two where the corresponding total number of such participations in copy one was zero.
+
+At the next picture the extra unit in the total at 2 raises its response to the very same two dots. Here are the actual values, again multiplied by twelve.
+
+  -----------------------------------------------------------------------------------------------------------------
+  Copy               Input at 2 Sites active after the picture         Input at j Result
+  ------------ ---------------- -------------------------------- ---------------- ---------------------------------
+  One                      −8/5 5, 8, o                                        30 4 and j change their connection
+
+  Two                      +2/5 2, 5, 8, o                                      0 Only 4 responds
+  -----------------------------------------------------------------------------------------------------------------
+
+The extra arrival from 2 prevents the response at j. Both histories still produce the second response beside 6.
+
+How we isolated the cause
+
+1.  On copies we moved each possible subset of the three differences both ways. Raising either of the two connections at 2 by half a unit in copy one left its input at −3/5. Raising both gave +2/5. Lowering either in copy two sufficed to silence 2. Changing the connection between 5 and 8 was irrelevant to these responses.
+2.  We could instead make up that unit with a different partner absent from the picture. This had the same effect. On this contact it was the total at 2 that mattered. These substitutions need not all be reachable by ordinary pictures.
+3.  We let 2 act in copy two and kept its resulting changes. We then withheld its signal at j alone. This restored both j's pulse and the increase with 4. Withholding it at 4 alone left j silent. Putting the signal back at j restored the silence.
+
+The history selected which earlier joint changes took place. The current picture made them matter through a sender before the pulse was received. No address for an earlier event, question about an object or judgement about its history was given to j.
+
+The longer construction makes the difference as large as we like. At age 705 blocks we checked 33 histories agreeing on every pulse and change of j. Giving them the same 19s called out 33 different lengths of further first responses before silence. An examiner who knew all those past pulses, all those changes, the age and the picture counts would still lack something the arrangement could use.
+
+Limits of the claim · Interventions
+
+How much must remain available for a later response?
+
+Computational Semantics and Fable Inquiry · 30 December 2026
+
+Account in words · Tests · Companion proof on exact counts
+
+1. The common machine and the two outputs
+
+Use the thirteen-site preparation and schedule in C with k=0. Give 45, 46, j6 once. Use the eight contacts per block with 13 or 15 as the first. All finite words are permitted, including repetitions. No investigator edits. Record p and g, respectively j's pulses at steps 3 and 5. The first happens before the second. All updates are exact.
+
+A replacement is deterministic, receives the current picture on each block and must emit the specified output in that block without access to the field, to a record of previous inputs or outputs, or to the future. Count every possible internal configuration. The initial state and rules can be fixed as desired. An external absolute age where explicitly given is free. Replacements in section 3 below receive a different specified input.
+
+At each block boundary
+
+Write Q for strength and D for the signed input multiplied by twelve. Each active neighbour contributes the recipient's row total less twelve times its strength to that neighbour. Self is omitted. A positive D produces an optional pulse. Only two or more jointly active sites change strengths. Each shares one unit equally among its partners.
+
+After t blocks let z count 13s, r count first pulses and m count second pulses. At step 2 the inputs are
+
+  Current picture         D at 2   D at o
+  ----------------- ------------ --------
+  13                   32/5 + 2z   4 + 2z
+  15                  −52/5 − 2z      −2z
+
+The constants follow from the preparation. Neither picture changes these two rows. At 2 each pair of large final groups adds two to the total and 1/3 to its strength to either 3 or 5. Thus its effect on either input cancels. The group 258o adds one to each sender total and 1/3 on each internal pair. This gives the increments ±2 in the table. The group 58 changes neither row. Hence by induction the two groups arriving are 258o and 58 respectively. At 4 the input on 258o stays positive by the earlier calculation. The same is true for 58o when needed below. On 58 the response of 4 is immaterial while j is quiet.
+
+At j we have
+
+    r = Q(4,j) − 5            m = Q(6,j) − 6 − t/3
+    a = r+m−t                 b = 1+t−2r+m
+    T = 46+r+m+2t             q = T−60−4t = a−t−14
+
+Here T is the total at j. Each of 2, 5 and 8 contributes q, while o contributes T. Since r,m≤t, q≤−14. On 13 the input is T+3q=4(a+1). On 15 it is 2q. Exactly p joint increases of 4j result. The input at the second opportunity is 4(b−2p), since the new increase at 4 contributes once to the total and once to the strength to an active neighbour. Thus
+
+    p = [picture 13 and a≥0]      g = [b>2p]
+    a′ = a+p+g−1                  b′ = b+1−2p+g.
+
+These identities describe an existing update. The field stores no variables with these names.
+
+Four states for the first, no finite number for the second
+
+Initially (a,b)=(0,1). After n initial 13s this is (0,1−n). An immediate 15 gives (0,3). Both a≥0 and b≥3 persist from there, since g=1. If the first 15 follows n≥1 initial 13s it gives (−1,2−n). Thereafter p=0 and a never increases. In this case g first occurs at block 2n+1 and occurs in every later block. Indeed while g is absent b increases by one per block. Once positive it stays positive. If 15 never occurs then g stays absent.
+
+The four-state table follows. All states are reachable. Input 13 separates Lost from the others. Inputs 15 then 13 distinguish Ordinary from Beginning and Protected. Inputs 13,15,13 distinguish Beginning from Protected. With an external age, Beginning can be omitted. At age two the histories 13 13, 15 13 and 13 15 require three distinct states by the same tests.
+
+Consider histories of length 2h with a single 15 after n initial 13s for h≤n<2h. Each has the same age and picture counts, no earlier g, and lost p. On a common future of 13s the first g is 2n+1−2h blocks away. All h waits differ. Even a replacement designed only through an announced horizon H≥4h needs at least h states at the common age. A growing count suffices. Count the initial 13s until the first 15. If n=0 emit g immediately and forever. Otherwise emit zero on that 15 and for n−1 more blocks, then one forever. Keep the finitely many p states too if both outputs are required.
+
+2. Enlarging the allowed last picture
+
+Keep the equal-age construction but permit a single terminal test of p on 37. For an already interrupted history with n≥1 and t≥n+1 the input at 2 is 32/5−4t+2z with z=t−1. For t≥2 this is at most 2/5 and is negative for t≥3. At o the input is 4+2z. For t≥3 the resulting group is 58o and therefore
+
+D at j = T+2q = 18+3n−2t+3 max(0,t−2n).
+
+For n≥18 the first silent test occurs at t=ceil((18+3n)/2). The first return is at t=3n−17. At n=17 even the minimum is positive. At a common large age u choose 2u/3<n<u, n≥18. These first silent tests all lie in the future and increase strictly with n. Carry out as many further 13s as required, then a single 37, stopping on that test. The earlier of any two first silences separates the pair. The number of required states for p is therefore unbounded under this added permission. The tests at different t use separate copies.
+
+Another way to cause the interruption is to keep 13 but give 4 low at that receipt. For n≥1 j still fires but no pair increases at step 3, and g stays absent on that block. The complete boundary equals the one from removing the increase only after the second opportunity. For subsequent 37 use z=t in the calculation at 2. For t≥4 this also gives 58o. The two histories with 15 and with low 4 need not have equal physical states.
+
+The earlier change of large groups makes a different control. Replace 3 by 9 in each pair of large groups in T−n of T earlier intact blocks, then give the low 4 interruption on a normal block, n≥2. Step 2 on 13 stays positive at 2. Compared with the ordinary formula at j the strength to 3 is lower by (T−n)/3. This adds T−n to the effective b. During the intact blocks this effective value is at most one before the second opportunity, since it falls by one per ordinary intact block and is unchanged by the modified ones. After the interruption the raw b is 2−T but its effective value is 2−n. There are n more blocks to the first g. Identical times since interruption can give different waits.
+
+3. A later recipient
+
+Insert one contact after step 5 before 456, giving high 6 and permitting either ℓ (written l in the program) or h to respond. On control copies give high 6 alone. The only possible extra change is to the edge between 6 and that recipient. The subsequent 456 overwrites the pulses. Neither 6 nor either potential recipient makes an optional decision elsewhere, and the extra edge has no other endpoint. Hence this change cannot affect the original responses.
+
+For a replacement of the additional recipient, supply only the incoming g stream and the fixed ordinary opportunities. Every attainable g stream has zeros followed by ones, either part possibly empty. Its first one, if present, occurs at an odd block. Index blocks by k from one and let c count increases at this receipt before k. The initial total is 45 at ℓ and 46 at h. Each starts with strength five to 6 and zero to j. Each intended 134h contributes one to h's total but neither of those edges. Hence
+
+  Recipient     Without j      With j
+  ----------- ----------- -----------
+  ℓ               −15−11c      30−10c
+  h             −14+k−11c   32+2k−10c
+
+ℓ needs four possibilities for c with no clock. The values zero through three respectively admit three, two, one and zero more successes on an all-ones future. With a clock merge counts one and two. While between zero and three, at an odd age the count is one and at an even age two. At age four, choosing n=2,1,0 gives counts 0,2,3 and three, one, zero future successes. Three states are necessary and sufficient under this grant. Do not use this reduction on unrestricted g streams.
+
+At h, take n=2+11r initial 13s followed by one 15 and then only 13, with r any nonnegative integer in this section. While g=0 h responds at 15,26,37,… by the first column of the table. Before the first g at k=5+22r there have been exactly 2r such responses. Thus at the qth consecutive g up to and including the first miss, the input is
+
+42 + 24r − 8(q−1).
+
+The first miss has q=7+3r and k=11+25r. At a common age 550u+5, u≥1, choose integers 22u≤r≤25u. All g streams have begun but every miss is still ahead. From then on the inputs to the replacement are identical and the first misses all differ. This forces at least 3u+1 distinct states at that age even with a clock. An upper bound is given by storing c and k. The field realises their consequences in existing strengths.
+
+The first miss has input −6. From then on, because g=1, a miss increases the next input by two and a response reduces it by eight. The ensuing cycle is −6,−4,−2,0,2. All starting blocks 11+25r agree modulo five. After the latest first miss all histories of the chosen family have identical inputs and responses at identical ages. Their c also coincide, since it is fixed by the age and current input. Other parts of the field may still differ.
+
+The k term arises from participation in 134h. If h participates in just v such groups through k, replace k by v. Substituting 134ℓ leaves the inputs at j unchanged because the edges from j to the two possible fourth members are zero throughout. At n=2 the sixth g receipt in block 10 gives 32+20−50=2. Any single substitution makes it zero, even in the latest block. Earlier positive receipts remain positive. Thus sensitivity to which other activity took place can give what looks like sensitivity to the length of silence. The order controls also vary receipt with v fixed.
+
+4. Matching the entire history of changes at the receiver
+
+Keep C and all contacts of section 1 except for two different pictures, A=19 and B=12. Throughout the following prefixes every A gives 258o. A B gives either 258 or 58. Let i,u be the preceding counts of A,B and w the count of B on which 2 sent.
+
+At 2 the total before the picture is 48+3i+3u+w. The two large groups per block contribute 2(i+u), sender responses i+w, and picture 12 contributes u. The large groups omit 1 and 9. On picture A both dots contribute to the input. Picture B itself changes 2's strength to 1 before the read, and its only contributing neighbour is 1. At o the input remains positive on A and is −2i on B. Thus, provided every earlier A gave 258o,
+
+    D₂(A) = 32/5 + 6(i−u) + 2w
+    D₂(B) = −39/5 + 3i − 9u + w.
+
+Take h≥1 and d from 0 to h. Superscripts in the following word are repetition counts.
+
+A^(4h) B A^(6d) B^(4h−1) A^(6(h−d)) B^(8h+1).
+
+Before every A we have i≥u, proving the sender claim by induction. The first B sends 2. During the next B run i=4h+6d. While w=u the condition for one more response is 8(u+1)≤3i, since 3i and 8u are integers. Once a response fails no later B in that run gives one. This leaves w=floor(3(4h+6d)/8) by u=4h, since even the largest such count is below 4h. In the final run i=10h and u≥4h, so −9u+w≤−32h and no B sends 2.
+
+At j each B gives two or three contributions q<0, and each A gives T+3q as before. The first B ends p after 4h blocks. The first g is in block 8h+1. All contacts therefore agree on j's pulse and on each change of all its incident edges throughout the prefix. The agreement excludes the signals actually arriving at j. At age t=22h+1 all histories have 10h As and 12h+1 Bs. The only varying entries are the strengths on 25, 28 and 58. Each extra response at 2 on B replaces an increase of one at 58 by 1/2 on each of these three.
+
+Give every history the same further As. The first input at 2 is 2/5−12h+2w. Each preceding new A with 2 silent increases that input by four through the large groups. After 2 starts responding it increases by six instead. Site o remains active since every new sender group including o adds to its total without changing its connections to 1 or 9. Consequently 2 stays quiet for precisely
+
+L = ceil((12h−2/5−2w)/4)
+
+new As. Values of w increase by at least two per step of d. The L are positive, distinct and at most 3h. At j we have a=−4h initially. While 2 stays silent the group 58o gives D=18+t−12h on the first A. This is positive, as is the input at 4. Both p and g are one. The next such D increases by four, b remains fixed and a increases by one per block. When 2 first responds, a=−4h+L<0. The group is now 258o and j stays silent on this first opportunity thereafter. Hence 3h+1 new As separate all h+1 prefixes by the length of the first-pulse run. They fit a finite horizon 25h+2.
+
+Even an examiner who has retained the exact age, the picture counts, all prior pulses of j and the full history of strengths incident on j needs arbitrarily many alternatives elsewhere to reproduce these responses. The examiner does not get a continuing copy of the other sites or their future internal signals. Given those signals, j's existing local rule suffices. The result locates an earlier difference without installing a judgement about its origin.
+
+Check the separating pairs · The small example with changes and restorations
+
+Counting what one use can still distinguish
+
+Computational Semantics and Fable Inquiry · 30 December 2026
+
+The example in words · First calculation and refutations · Companion proof for j · Tests
+
+Two histories are interchangeable for a given use when every common continuation gives exactly the same subsequent outputs for that use. The list of allowable continuations is fixed and is the same after both. We count the resulting classes at a common age first. We then give a bound on storage including histories of different ages. The two questions are distinct.
+
+1. Exact counts for the two pictures
+
+Keep 13 and 15 and the two outputs p and g of the companion proof. For a prefix of length t>0 let n count the leading 13s and z all 13s. Let r,m count earlier p,g. These determine the whole state at the boundary when t and z are known. Picture and sender changes depend only on the numbers of each picture. The only other variable changes come from joint 4j and 6j activity. The last pulse set is fixed. Conversely the total at o equals 2+z and the strengths at 4j and 6j give r and m with t known. Thus different triples (z,r,m) give physically different states.
+
+  --------------------------------------------------------------------------------------------------------------
+  Past           Possible z     (r,m)             Future p       Future g
+  -------------- -------------- ----------------- -------------- -----------------------------------------------
+  n=t            t              (t,0)             Ordinary       Quiet on all 13s, and can change after a 15
+
+  n=0            0,…,t−1        (z,t)             Protected      Always present
+
+  1≤n<t          n,…,t−1        (n,max(0,t−2n))   Lost           d=max(0,2n−t) more zeros, then always present
+  --------------------------------------------------------------------------------------------------------------
+
+All possibilities are realised. The second and third rows cannot have equal m. The first is separated by z. The third row determines n from r. Each pair (n,z) therefore corresponds to one complete state at this age. For t≥2 we get
+
+  What counts                                       Number at t
+  ------------------------------------ ------------------------
+  Picture histories                                         2^t
+  Histories of p and g paired with z     1 + 2^(t−1) + t(t−1)/2
+  Complete physical states                         1 + t(t+1)/2
+  Future responses p alone                                    3
+  Future responses g alone                        1 + ceil(t/2)
+  Future responses p and g together               2 + ceil(t/2)
+
+For the second row of counts, the protected group records the later pictures exactly through p. In the lost group each n fixes both pulse sequences and is determined by the number of earlier p. There are t−n different z. The all-13 case adds one. For physical states sum 1+t and the same t−n terms. For p the three rows of the first table are all distinct. In the lost group, d takes ceil(t/2) values including zero. For g alone merge zero remaining wait with the protected case. The all-13 case stays separate because it can keep g quiet indefinitely. In the joint comparison the protected case is separated again through p. Distinct waits require different futures. At t=1 all six counts equal two. At t=0 all equal one.
+
+These are available distinctions. They imply lower bounds on replacement memory. A machine without a clock may need to distinguish additional histories of different ages.
+
+2. Shortest single future that exposes all differences at a given age
+
+Here the examiner fixes one further word before being told the actual past. Require the resulting output sequences to be different for every two different classes of the stated comparison. This is stronger than having a test for each pair. For t≥2 the following lengths are minimal.
+
+  -----------------------------------------------------------------------------------------------------------------------
+  Comparison                                            One suitable word                                          Length
+  ----------------------------------------------------- ------------------------------------ ----------------------------
+  p alone                                               13,15,13                                                        3
+
+  g alone                                               t−1 copies of 13                                              t−1
+
+  Sequence of paired outputs                            L copies of 13, where L=max(1,t−3)                              L
+
+  Each response viewed separately using the same word   L copies of 13 then 15,13                              max(3,t−1)
+  -----------------------------------------------------------------------------------------------------------------------
+
+For p, distinguish Ordinary from Lost with a 13 before the first 15, and Ordinary from Protected with a 13 after the first 15. For g the all-13 prefix remains silent for at least t further blocks even if the next picture is 15. The largest d is t−2, so the last remaining lost history must be given t−1 pictures to distinguish it from this ordinary prefix.
+
+For the pair, a 13 produces p on the first two rows of the first table and g separates those rows immediately. Among the remaining rows, when t≥5 the largest and second largest waits are t−2 and t−4. There can be no difference between them until the latter wait ends. That takes t−3 pictures. By then every shorter wait has ended as well. Ages two to four require only one 13. For the last comparison the two separate lower bounds hold simultaneously. The added 15 then 13 supplies the needed p separation, and the all-13 past still yields zero g throughout because its initial run is then longer. This last word need not be shortest for the joint comparison. At t=1 the shortest lengths are 2,1,1,2 respectively, using 15 then 13 for p and one 13 for g and the pair. An empty past needs no test.
+
+The field calculation compares membership, including every prefix through ten blocks, and exact future agreement through length twenty at ages one to twenty by recursive comparison. It also checks every shorter candidate word for ages one to nine. The unlimited-future claims rest on the argument above.
+
+3. A bound which does not use the special pictures
+
+Fix a finite number of sites, a fixed rational initial arrangement, the ordinary sharing rule and a finite alphabet of fixed blocks of contacts. Allow all words over those blocks. The output at each block is a fixed designated pulse or fixed finite list of such readings in that block. No external counter or free access to past observations is available. The replacement must work for every finite history and emit before the next block. Include all mutable storage and control states, whatever physical implementation is proposed.
+
+Either a finite deterministic replacement suffices, or the worst-case number of bits an economical exact replacement requires through histories of length at most T grows as log₂(T+2). This latter statement gives matching upper and lower orders, without specifying an optimal coefficient.
+
+For the upper bound, multiply the strengths by a fixed common denominator including all initial denominators and all group sizes minus one. Each entry is now an integer growing at most linearly in T. The number of entries is fixed. A bounded number of additional integers of the same order suffices to form all the signed sums. The previous pulses and position in the block have fixed size. This constructs the upper bound directly.
+
+For the lower bound, group all histories by the identical future criterion. Equivalent histories give the same output on the next block, and move to equivalent histories. If there are finitely many groups, their transition table suffices. Otherwise there are classes at arbitrarily large minimum distance from the beginning, since the alphabet is finite. Take a shortest path to any class at distance at least T. Its first T+1 vertices are distinct. A repetition would let us omit the intervening segment and reach the same class sooner. Therefore any exact replacement must reach at least T+1 different configurations by age T. Encoding those configurations costs at least log₂(T+1) bits in a fixed-width encoding, up to an additive constant if varying lengths are permitted. The ages on this path may differ. Section 1 gives stronger statements at equal ages for one particular family.
+
+An announced last block
+
+If the machine may be redesigned for each finite horizon, the shortest-path argument does not give the same lower bound at that horizon. Some distinctions may require much longer continuations. Let S(H) be the fewest states of a deterministic transition table correct through H blocks. Require total transitions, fixed finite input and output alphabets and no free clock.
+
+S(H) is nondecreasing. A uniform bound would give only finitely many tables up to renaming. One would work for arbitrarily large horizons and hence for all. If no finite table works there must therefore be infinitely many strict jumps. At any jump, the minimal tables for H and H+1 agree from their starts through H and must differ by H+1. Otherwise the smaller would have sufficed through H+1.
+
+Take their disjoint union. Start with all states together. At step k+1 split states by their output for each input and the step k classes of the successors. This gives precisely agreement on all words through length k+1, and equality of successive partitions precludes any later split. Thus reaching the first disagreement at H+1 requires H+1 strict refinements. There are at most S(H)+S(H+1)−1 such refinements. Using S(H)≤S(H+1)−1 gives
+
+S(H+1) ≥ ceil((H+3)/2)
+
+at these jumps. This is a bound along an infinite subsequence. In contrast the equal-age witnesses in the companion proof give a linear lower bound in states for every sufficiently large announced horizon in their own settings.
+
+These bounds can change if the number of sites grows, a block has unbounded size, an unseen archive is free, permissions change with the history or the rule changes the precision required at every step. A finite number of exact real or integer registers is not a finite number of configurations.
+
+How much of the past does one response need?
+
+30 December 2026 · Report · Field proof · Counting uses · Previous preparation
+
+From the repository root with Python 3.11 or newer and assertions enabled, run
+
+    python3 -ISB tools/replay.py memory-of-contacts
+
+Eight comparisons run on a disposable copy and are checked against their respective JSON files. For a single record, for example, run python3 -ISB experiments/memory-of-contacts/evidence/order.py. The checks use the standard library. No GPU, network or outside data are required. Checksums.
+
+What came first?
+
+The question at 29e6b29 and ordinary proposal at f9d0d63 followed the earlier work on an omitted change. Predictions for two recipients and matching previous pulses at 6dc23cd preceded the amendments at 9440666. These qualify the interpretation of a wait, correct an expression for a modified group and distinguish replacements given a clock. Results first collected at efd6768 motivated the counting comparison at 821da8d, amended at a804382 before the additional checks.
+
+The ordinary calculation initially omitted the initial state when counting which replacement states had been visited. This failed a check on reachability. We included it before comparing the four states. The first state has already gone by the first complete block. In the altered large-group control the raw b is 2−T, while the input at the second opportunity uses 2−n. For an earlier control with a supplied age, three states suffice at ℓ. Neither correction changes the unlimited second-response result.
+
+Which things were given?
+
+Field, bench, preparation and paths are unchanged copies from the automatic suppression study. Blocks uses those transitions. We supply the preparation, opportunities, pictures and any explicit interventions. Pulses and increases are computed from the strengths and preceding pulses, including the comparisons that leave an input just at zero. Counts and exact signed inputs are inspected by the examiner. The independent programs each reconstruct the preparation and field from the same supplied rules without calling those transitions. They can share a faulty premise. Reconciliation compares specified overlapping quantities.
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Comparison                 Record and procedure                                      Specific threat
+  -------------------------- --------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Pictures 13 and 15         Ordinary · program · second calculation · program         All 2,046 nonempty words through ten blocks. A mismatched pulse, state transition, first delay or last test with picture 37 would reopen the calculation.
+
+  Additional use of g        Receipts · program · second calculation · program         If the original responses change, the new recipient is interfering. Check 11 distinct histories in two equal-age groups, matched numbers of receipts, and the first subsequent miss.
+
+  Pictures 19 and 12         Earlier sender · program · second calculation · program   A different earlier pulse or incident connection at j, failed transfer, or shared length of further pulses within one family defeats a stated equality or separation. The 69 long histories yield 727 within-family pairs.
+
+  Counts and memberships     Classes · program                                         Regenerate every word through ten, then merge only identical physical states in a second calculation. Compare response sequences on all futures through length twenty at ages one through twenty. Shorter-word exhaustion ends at age nine. After review we directly checked the three-picture p word through age twenty and included all common altered-group cases of lengths three and eight.
+
+  Agreement across records   Reconciliation · program                                  Disagreement of the listed quantities across records defeats the corresponding agreement claim.
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The last comparison reads the other saved records. Replay checks each preceding output against those records. The count program shares the field with the ordinary program. It uses a different comparison of futures, without its replacement table. Its shortest lengths above age nine include proved predictions with the proposed distinguishing words checked. The finite checks alone cannot rule out a disagreement on a longer history.
+
+The reports distinguish three matters. A difference might be available somewhere, might be required to reproduce a particular response, or might actually contribute to a later change. The extra recipients are different conditions. They are not part of the baseline two-response field. The next question about elapsed time requires a change to what happens between contacts.
+
+Can a second use of the same site require unbounded memory?
+
+Opening question · 30 December 2026. This follows the two losses, their first recorded checks and an unrun hand analysis of their range. Start at 56b7972.
+
+A field can have exact connection strengths that grow without bound. This tells us nothing by itself about what memory an alternative receiver would require to continue a particular operation. We can already see two roles of site j in the same history. It can respond to one sender in the picture activity. It can also join 6 after a different contact. If an examiner were required to reproduce just the first use, would a fixed finite number of states suffice? If it had to reproduce the second as well, or make that difference available to another operation, would any fixed number still suffice?
+
+A hand argument suggests that a missed increase after many intact blocks leaves a long interval before the next joint activity with 6. At k=0 the first scheduled response once absent never returns under the stated schedule. The interval before the second response may still be used, or may simply be something we as interpreters could count. This difference may be evidence about what the arrangement represents or may be an immediate consequence of our supplied arithmetic.
+
+What would be compared?
+
+-   Start in C, corrected W. Set the original count k to zero unless specified. Work first at complete block boundaries. The controls available to the investigator during the past and the future must be specified separately. An ordinary uninterrupted future differs from one allowing fresh intervention on every block. Preserve an input with a direct ordinary realisation of the relevant earlier differences wherever possible.
+-   States are interchangeable for a specified use if the same responses occur on all permitted common continuations. Look for a distinction already forced at equal ages, so the investigator's access to elapsed time alone cannot stand in for retained history. This is the earlier continuation criterion, with a much smaller collection of permissible contacts.
+-   A finite-state explanation uses a fixed finite set of physical alternatives and a deterministic update. Its initial conditions, fresh inputs, any timer and any access to previous activity must be specified. A finite number of exact real or integer registers need not give a finite number of possible states. A bounded delay and a replayable log can each predetermine a different answer.
+
+What would threaten the investigation?
+
+The existing theorem covers much freer future contacts. Check what this removes from consideration before claiming anything new. If the apparent increase in required memory follows simply from changing what future activity is allowed, it cannot be credited to the second use alone. Try the same future for both. A failure which can arise only through an examiner's private intervention narrows the result. A duration encoded in the sensory stimulus itself is a rival to a distinction retained by the mechanism.
+
+A finite exact replacement covering all permitted histories would defeat any claimed impossibility. Any two histories merged by a proposed replacement and separated by future receipt would defeat that replacement. An absence of immediate differences does not give a lower bound. If a proposed recipient can act in the same way when the pulse is removed only at its input and no other consequences are changed, credit for that pulse must be limited.
+
+Consider an additional ordinary receipt immediately after j has had its chance to join 6. It could give a further consequence without the examiner choosing when the secondary pulse should arrive. Changing what happens in that extra contact should not silently supply a new history of inputs to the two earlier operations. Determine whether this helps address the explanatory issue. A system exploiting an interval between operations need not be measuring elapsed physical time. Keep the time proposal separate.
+
+Can one site require four states for one use and unboundedly many for another?
+
+Deductions and refutations after review of the question at 29e6b29. No change to the thirteen-site field. Revision 1 · 30 December 2026.
+
+Hold the entire family of permitted contacts fixed when changing the response to be reproduced. Give a replacement machine the pictures in order, one at a time. It may have whatever fixed program and initial state we like. It gets no copy of the field, previous history or future. Its outputs do not affect its inputs. Ask how many possible states it requires, counting all internal storage. Allowing it unbounded precision can already allow unboundedly many states with a single register. When separating histories of equal age, even supplying the absolute age alone in addition would not help.
+
+Use ordinary contacts only
+
+Start in C with k=0, use the prelude once. Use the corrected 134h schedule. On every block independently allow either 13 or 15 for the picture. Do not clear connections or omit any increase. The two outputs are j when offered the picture senders and j when given an opportunity beside 6. We call them the first and second pulse. These are contacts at different times. No additional test of the comparison on other pictures is required of this replacement. A terminal test on 37 will be a separate condition.
+
+The conjecture is that the first pulse alone requires exactly four states. The second pulse alone, or the two pulses together, admits no finite exact replacement. This is a statement about all finite picture sequences no matter how long. It is compatible with a small memory for any specified length. The replacement need not give any of the other pulses or signed sums.
+
+Let z be the count of earlier 13 pictures in this sequence. Site 2 responds on 13 and stays quiet on 15. Site o does the same. Before their response the strengths at 2 give, in twelfths, 32/5 + 2z on 13 and −52/5 − 2z on 15. The two G changes per block cancel in these sums. A response in 258o raises the mean at 2 by 1/12 each time but also adds 1/3 to the connection with 5. A quiet 2 causes no change in that row. At o, 13 gives 4+2z and 15 gives −2z in twelfths. The first picture in a block affects neither row. This is an induction since the sender groups are 258o and 58 respectively. Check all four claims. In particular test the tie at z=0.
+
+Use the previous two quantities, a=r+m−t and b=1+t−2r+m, counting actual retained picture increases r between 4 and j, extra increases m beside 6, and t completed blocks. On 13, site 4 remains positive on 258o. On 15 the two senders give j twice a nonpositive contribution, since q=a−t−14 ≤ −14. Thus 15 prevents both the first j pulse and the corresponding increase. The earlier recurrence applies with
+
+p = [picture is 13 and a≥0],   g = [b>2p],   a′ = a+p+g−1,   b′ = b+1−2p+g.
+
+On 15 we do not need the value at 4 to predict these two pulses. Check the recurrence against actual changes before classifying any history.
+
+Minimal explanations under this restriction
+
+  --------------------------------------------------------------------------------------------------
+  Entering the block     First pulse on 13   First pulse on 15 Next state on 13   Next state on 15
+  -------------------- ------------------- ------------------- ------------------ ------------------
+  Initial                                1                   0 Ordinary           Protected
+
+  Ordinary                               1                   0 Ordinary           Lost
+
+  Protected                              1                   0 Protected          Protected
+
+  Lost                                   0                   0 Lost               Lost
+  --------------------------------------------------------------------------------------------------
+
+From the initial state, an immediate 15 gives a=0,b=3. This enters the protected class and the second pulse is always present. After n≥1 consecutive 13s, a=0,b=1−n. The first subsequent 15 makes a negative. Once negative it stays negative. These facts give the table for arbitrary continuations. The rows are inequivalent. A 13 separates Lost. The pair 15 then 13 separates Ordinary from Initial and Protected. A 13 followed by 15 then 13 separates Initial and Protected. All four states can occur. No claim of minimality for an examiner supplied with an absolute age is needed here.
+
+For the second pulse take all histories of length 2h where exactly one 15 occurs, after n intact pictures with h≤n<2h. Every history has the same numbers of each picture. The first 15 is followed only by 13. At age 2h all are Lost and no second pulse has yet occurred. Until the first second pulse, r=n,m=0. Hence the next second pulse occurs in block 2n+1. From the common age this takes 2n+1−2h blocks, all supplied with exactly the same picture 13. These h future sequences disagree in pairs. As h grows, no bound on the number of states can hold. Try h=2, then h=3, 10, 50 and larger. A schedule where only 13 ever occurs cannot produce this lower bound.
+
+This account does not require storing the entire history. While still Ordinary keep n. On the first 15 the silent wait remaining is n−1 blocks. Count down one per block to the stage where g is always present. The second pulse can therefore be reproduced from a fixed number of modes and one growing count. At maximum age T this takes O(log(T+2)) bits. The argument at equal age gives the corresponding lower bound for replacements that must still handle arbitrary continuations. Check an equal-horizon formulation separately.
+
+What would change the conclusion?
+
+-   In actual ordinary histories a different sender set, drive, pulse or joint increase would refute the corresponding deduction. Inspect the full field before merging any histories. A pair with the same four-state prediction yet different first pulses on a common future would refute sufficiency. A fixed finite exact replacement for all second pulses would defeat the claimed lower bound. Agreeing on a finite list cannot establish either general result.
+-   Include a single terminal picture 37 among the required first responses, on a copy after any number of further 13s. The first use can now itself require unbounded memory. Even using just 13 before and after a low-4 contact in place of one intact receipt after n intact blocks, all later blocks have identical contacts. At t≥4 the response on 37 has drive in twelfths 18+3n−2t+3 max(0,t−2n) in histories already interrupted, n≥1. At age T choose 2T/3<n<T with n≥18. The first silence at ceil((18+3n)/2) gives different future observations. This is a different permitted range. Check whether the literal picture 15 can also give the same separation. It changes contributions at 2 and o.
+-   On 13 alone with one earlier loss let the investigator lower 4 at that one receipt, preserving j. For n≥1 this has the same boundary state as one late omission. Before W there is only a solitary j. W overwrites the difference and 1−n≤0 leaves the opportunity beside 6 unused. Recheck the full state here. This equivalence of boundaries is stronger than agreement of two pulses.
+-   To rule out merely waiting since the interruption, fix a total T intact pictures and the occasion of low 4. Use both G with 3 replaced by 9 in all but n of those T earlier blocks. With n≥2, W should stay quiet before the interruption, b immediately afterwards should be 2−n and the first ensuing joint pulse should be n blocks away. Check this modification separately. It changes the permitted earlier contacts. Holding the earlier counts of each variant fixed would require another construction.
+-   A second pulse at the predicted time might have no later effect. Compare adding a possible recipient after every opportunity in every block with a common contact that does nothing. Verify ordinary responses first, block the pulse locally after its increase beside 6, restore it, check any later changes, and ask what kind of use this shows. A recipient getting the second pulse as an input might be very small.
+
+A delayed response with no change in the intervening times is a case of memory of events. It leaves the effect of elapsed time open.
+
+Does another activity make use of the wait?
+
+Hand proposals · 30 December 2026 · after the two-picture question and ordinary comparison at f9d0d63. Use the same C schedule at k=0. These are predictions before trials. Neither site will be given a time or a count.
+
+Give 13 or 15 in any order. Call j's opportunity after the picture senders the first read and j's opportunity beside 6 the second. Let g be its pulse on the second. Use one-based block numbers k here, with no earlier K exercises. We provide an extra contact immediately after the second opportunity in every block, before 456 overwrites the pulses. On separate histories try
+
+-   6 high and l intermediate, using the thirteenth site, lower-case ell,
+-   6 high and h intermediate,
+-   6 high and nobody intermediate.
+
+The added contact can change only the strength between 6 and the recipient. The earlier operations never allow either of those sites to decide an intermediate response. Even if h participates in 134h, it is high there. The following 456 overwrites the extra pulse set. Inductively all of the other actual pulse groups and increases in the ordinary schedule should therefore be identical on matched pictures across these comparisons. The added contact reads the preceding set, 6 or 6j, after all its increases have taken effect. We will check the extra pulse, the consequent change and how that change affects the next use.
+
+A recipient which stops using the signal
+
+At l the sum of strengths starts at 45, its strength to 6 is five and to j is zero. Neither 134h nor the rest of the ordinary schedule makes any further direct change to this row. After c additional joint 6l responses, the signed sums in twelfths on 6 and on 6j are
+
+−15−11c      and      30−10c.
+
+Thus only the first three second pulses lead to a change between 6 and l. On the fourth it ties. The same four-state count of effective receptions, capped at three, suffices whatever the earlier delay. All four values should be necessary when every continuation of g=1 is possible from the histories in question. At the first effective receipt, withhold j's pulse only at the recipient after the 6j write. Restore it and try again. Withhold it on the third only, then the fourth should succeed. Compare the effect of retaining the pulse but withholding the new 6l increase on the third. Restore only that increase and check the fourth. These are examiner interventions. They do not occur in the ordinary histories.
+
+A recipient which changes while the signal is absent
+
+Site h also has the connection to o, giving initial total 46. Every block W=134h adds one to h's total without adding to its connections to 6 or j. After c earlier joint 6h responses the signed inputs at the receipt in block k are
+
+−14+k−11c      and      32+2k−10c.
+
+Consider pictures consisting of n copies of 13, then 15 once, then 13 indefinitely. For n≥1 the first g is predicted in block s=2n+1, then on every block. Take n=1 and 2. No 6h change has yet occurred at the start of either run of g. The first five g pulses then cause five 6h changes in both. At the sixth positive g, block 8 or 10, the signed inputs in twelfths should be −2 and +2. Removing the current j arrival at h in block 10 should turn +2 into −59. Restore the same arrival without changing the earlier 6j interaction and it should be positive again.
+
+For a different control, give 134l in place of 134h every block, keeping the added h receipt unchanged. Both fourth members have zero initial strength to j. The rise of one in h's total per W is now absent. The signed inputs at h should be −14−11c and 32−10c. Now the first four g pulses give increases, whatever the wait. Test that there is no other consequence for the two earlier decisions. As a further test, insert zero to several all-low contacts before the next high picture. These replace the active set but never change the strengths, and the fresh picture erases the pulse difference. They should have no effect on the result. Simply extending elapsed time changes no part of this model.
+
+A lower bound at the recipient itself
+
+Imagine an exact replacement of the further receiver given the sequence of g, the constant contacts and even the current absolute block number. If W has its original form, during g=0 the recipient h fires at blocks 15,26,37,… . Take n=2+11r, r≥0. The first g is in block 5+22r and before it h has fired 2r times. From that point, at the qth pulse of g up to and including the first missed receipt, the drive in twelfths is
+
+42+24r−8(q−1).
+
+Hence the first missed receipt is number 7+3r, block 11+25r. For a common age T=550m+5, m≥1, choose integers 22m≤r≤25m. Every g has begun. No g receipt has yet failed. The future input to the replacement is identical, g=1 in every block, yet the first failures occur at distinct blocks. This needs at least 3m+1 states at that age, ruling out any fixed finite number for all histories. The count c is an upper bound on what the recipient could store when also given k. Without k it can retain both c and k. At l there is no such lower bound from the very same g histories.
+
+These claims are about a recipient required to yield every future pulse, not simply the last pulse at some prescribed end. There is no claim that h represents a unit of time. We have supplied a change on W in every block. The comparison with 134l identifies it. The duration is a number of specific events.
+
+Accounts that would otherwise look alike
+
+On these ordinary pictures g has the form zeros followed by ones, either part possibly empty. At the same age, specifying how many g there have been already fixes their order. No comparison with both quantities equal can establish sensitivity to their order within this family. Test a separate condition.
+
+Use the same source as n=1 on both copies through block 11. At h alone make j unavailable in blocks 9 and 10 in the first copy, and in blocks 3 and 4 in the second. Keep all the actual g pulses and 6j changes. In block 11 seven g pulses including the present one have reached each h. One should have written 6h five times and the other six. The predicted signed inputs are +4 and −6. Next, realise the withholding with ordinary contacts. Include one high singleton 6 either just before or just after the h receipt in each block, before it on the two withheld occasions and after it otherwise. Only the order varies. A single high 6 never increases a connection and prevents the older pulse from reaching h. Check this in all histories. These scripts give the recipient different inputs. They are a control for dependence on accumulated changes, not a proof of an order effect with identical intervening inputs.
+
+Any changed upstream pulse, unmatched earlier increase, discrepancy in the signed sums or earlier first miss defeats the corresponding prediction. Distinguish the predicted failure on 6j from cases where h would already fire on 6 alone. If the h comparison survives removing all its changes in W, the proposed cause is inadequate. A finite exact replacement on all allowed g histories defeats the lower bound. Repeating a finite prefix successfully cannot by itself establish the lower bound.
+
+What can be absent from the entire response history of a site?
+
+Predictions before new trials · 30 December 2026 · Earlier proposal · Schedule
+
+Use the thirteen-site C preparation with no intervening K exercises. Use the corrected 134h schedule, with no extra contact after j's opportunity beside 6. Measure p, j's pulse on receiving the picture senders, and g, its pulse following 134h. A copy of all earlier p and g is a generous grant to an examiner. The field receives no such copy. Can p,g and the same next input determine the two future responses? Can this fail even for histories with every earlier pulse and every connection change at j identical?
+
+A limit with pictures 13 and 15
+
+If the two pulse words agree, both counts r=sum p and m=sum g agree as well as the length t. Thus the previous two quantities a,b agree, and every future p,g response is identical as long as the only two possible pictures are 13 and 15. With equal picture counts too, even the complete states at a boundary should agree. The picture changes are fixed by the counts. On 13 the sender group is 258o, on 15 it is 58. A lone 4 makes no change. The last G fixes the pulse set. A comparison of histories before that high G must be specified separately.
+
+One terminal extra picture already alters the memory question for the first pulse. Let 15 first occur after n≥1 copies of 13, with only 13 afterwards. At age t≥n+1, apply 37 to a fresh copy. With one fewer past 258o than after t intact pictures, the input at 2 in twelfths is 22/5−2t. Thus from t=3 the senders are 58o, since o is positive on the outside columns. From there, the formula at j in the earlier plan again gives the interval of later silence. This uses ordinary contacts and makes the contrast visible without imposing a loss. Check this separately.
+
+A different pair of ordinary pictures
+
+Use A for picture 19 and B for 12 in this note only. These letters do not denote the initial preparations. Allow these two pictures in both past and future. A is in the two outside columns as 13 was. B has its second dot at the site which can subsequently be an intermediate sender. A choice of picture can therefore affect the condition of a subsequent sender before it sends anything.
+
+Suppose the i earlier A pictures all gave a pulse at 2, u pictures B occurred and w of the latter gave a pulse at 2. Write D* for a signed input multiplied by twelve. The equations to check, including the current picture's own increase, are
+
+D*₂(A) = 32/5 + 6(i−u) + 2w.
+
+D*₂(B) = −39/5 + 3i − 9u + w.
+
+Indeed the row at 2 has total 48+3i+3u+w before the current picture. Of this growth, 2(i+u) comes from the two G per block, i+w from sender participation and u from picture 12. Both G omit 1 and 9. The connection with 1 increases by u. On B, 2 sees only 1 and the picture itself adds one to their connection before this read. At o the input is positive for A, and equals −2i for B, as long as every earlier A produced 258o. If B gives 258 or 58, both possibilities give silence at j when its individual visual contributions are negative. At 4 the arrival of either 258o or 58o gives a strictly positive drive throughout. Neither picture touches 4 and W and 456 together never reduce those drives.
+
+A hand example
+
+Compare the following two histories then give each the same continuation. Exponents denote repetitions.
+
+A² B² A⁴        versus        A² B A⁴ B
+
+Common continuation        B⁶ A²
+
+The first two As give the first pulse. The B in block 3 prevents it. The first pulse then stays absent until the last two As of the continuation. The second pulse has begun in block 5 in both. The numbers w should be 0 and 1 before the final two As. At 2 the next signed inputs in twelfths are −28/5 and −18/5, then −8/5 and 2/5. Thus both instances give 58o followed by a pulse at j on the penultimate A. On the final A the first gives 58o again. The second gives 258o. At j only the first should respond. Check every contact and every change to j through the preceding block. A difference there would limit this to an output comparison.
+
+A family with no fixed bound
+
+Take integers h≥1 and 0≤d≤h. Use
+
+A^(4h) B A^(6d) B^(4h−1) A^(6(h−d)) B^(8h+1).
+
+Each history has 10h As and 12h+1 Bs. Before each A, i≥u, so every A gives 258o. The first B gives 258. At the next run of B, i=4h+6d. While all Bs so far have sent 2, w=u and the condition for another such response is 8u<3i−39/5. Once 2 fails to respond it stays quiet within that run. The count at u=4h must therefore be
+
+w_d = floor(3(4h+6d)/8).
+
+The formula uses the integer nature of 3i. The largest possible count is below 4h. No B in the final run sends 2 since 3i=30h and −9u+w≤−32h. The first pulse p occurs on the initial 4h occasions only. The first g is in block 8h+1. It occurs thereafter on every block. This follows from the previous recurrence because A has the same senders as 13 throughout these histories and on B, q<0 with no o. The failure of p on the first B leaves a<0.
+
+At the common age T=22h+1 the two counts at j are r=4h and m=T−8h. Hence a=−4h. All pulses and increases involving j should have matched even before then. The complete physical states at age T should differ only on the three strengths among 2,5,8. Each additional B on which 2 responded replaced a 58 increase of one by 258 with three increases of 1/2. Thus with respect to increasing w by one, the three strengths Q25, Q28, Q58 change by 1/2, 1/2, −1/2. No count of which blocks were of which type is given to the field.
+
+Now give A repeatedly to every history. On the first A, D*₂ is 2/5−12h+2w_d. Each earlier new A on which 2 is quiet adds four units to this input through G. After 2 begins responding the increase is six. Site o remains positive. The number of initial quiet responses at 2 should therefore be
+
+L_d = ceil((12h−2/5−2w_d)/4).
+
+The w values increase by at least two per step in d. The L values are distinct and at most 3h. On 58o, j's input in twelfths at T is 18+T−12h>0. While p=g=1 this sum increases and b stays fixed. At the first 258o, a=−4h+L_d<0, and j stays quiet on that and all later A pictures. Thus a common future of 3h+1 copies of A should separate all h+1 histories by when p ceases. Test the positions immediately either side of every predicted change.
+
+Consequence and refutations
+
+If this derivation holds, an observer who has the entire past of j as pulses and increases, the present connections of j, the common age and the numbers of pictures still lacks a distinction needed to reproduce j's future in this second family. An unbounded number of alternatives elsewhere can matter. This statement excludes knowing all subthreshold inputs or all earlier incoming sets. It grants no conclusion about unknown objects or what the receiver judges. Even for the same initial field a different pair of pictures can require a different account of which past events matter.
+
+Try all words of the first family through at least eight blocks. Check the two-picture formula and complete state agreement with the stated equalities. For the second family try the hand example and all d at several h, including 1,2,3,8,17 and 32. A divergent earlier change at j or any other changed edge at T refutes that part of the construction. Any two of the specified histories still equivalent throughout the full common suffix refute the explicit bound. A finite exact explanation using just the granted past information refutes the general impossibility.
+
+On the small example intervene at the first divergence. Transfer just the three relational strengths between matched copies at the common boundary and check whether this transfers the responses. Check a copy with only the arrival from 2 intercepted at j, after its effects on the other sites. Restore the pulse as a control. Intercept it at 4 alone as a separate comparison. Try transplanting just j's row, which should be inert. At receipt after the senders have acted, try a common increase to all twelve connections of j, which must leave incoming signed sums unchanged there. Restore the row before the next contact. A failure of transfer would reopen the proposed explanation. Diagnose the earliest operative difference and only then describe what information about the past this arrangement made available.
+
+Qualifications to the memory comparison
+
+Pretrial amendments after 6dc23cd. Keep the earlier versions. The ordinary proposal gives two different controls. A low-4 contact after n ordinary blocks with n≥1 preserves the complete boundary of a late omission. Changing the earlier G contacts in addition does not preserve that boundary.
+
+Correction to the changed G case
+
+The numerical assertion about b was false. At T=3 and n=2, immediately after the low-4 block, t=4,r=3,m=0, so the defined b=1+t−2r+m gives −1. The input at W must now use b+(T−n). Each altered pair of G removes 1/3 from j's strength to site 3 relative to its earlier formula. The same total is added to the row. Thus the effective value is 2−n as proposed, and the predicted n-block wait survives. Check both quantities separately and change the order of the altered pairs too.
+
+Grant the same clock to both replacements
+
+With the two recipients, l needs four states without a clock. On a common all-ones continuation the numbers of future successes at counts 0,1,2,3 are 3,2,1,0 respectively. This applies also at the initial state with immediate 15. With an external absolute block number and only valid g input strings, three states suffice and are necessary. Every run of ones begins at an odd age. While the count is partial, after an odd block it is one, after an even block it is two. Merge counts one and two. At age four, histories with n=2,1,0 have counts 0,2,3, then respectively three, one and zero successes on an all-ones future. An unconstrained input g would remove this reduction.
+
+The first picture response on 13 and 15 similarly requires only three states with the same external clock. The initial rule can now run at the first block without being stored. At age two, 13 13, 15 13 and 13 15 give Ordinary, Protected and Lost. The suffix 13 separates Lost and 15 13 separates Ordinary from Protected. The second pulse and the h response still require an unbounded number even with the clock by the equal-age witnesses. These are accounts of replacements given particular inputs. The field does not itself read a clock.
+
+Where the difference at 2 matters
+
+In the small 19 and 12 example, transfer Q25 or Q28 alone after the penultimate A. Either adds 1/2 to the lower total or subtracts it from the higher. In twelfths at 2 this takes either of −8/5 and 2/5 to −3/5 if moved towards the other history. Transfer both to exchange the two values. Transferring Q58 alone must have no effect. It alters rows that never receive an intermediate opportunity. Check both directions for every subset. Also shift an equal amount into a different absent partner at 2 on the lower copy. The same increase in the total should have the same effect on that particular read. This limits any credit specifically assigned to 5 or 8.
+
+Do earlier events have a special effect while g is quiet?
+
+For h at n=2, replace 134h with 134l at just one of the first ten blocks. The first five g receipts should remain positive. The sixth should now tie, regardless of whether that replacement was before or after g started. Replacing the pair 1,2 or 9,10 should likewise give the same sixth signed input of −2 in twelfths. This would defeat the idea that h specifically counts the time without a signal. It counts participation in W and is also changed by receipt. Try removing W participation only before g, only after its onset and throughout. If before only, the qth receipt through the first miss gives 42−8q. If h participates only in the quiet part for n=2+11r, the qth gives 40+24r−10(q−1) while earlier g receipts have all succeeded.
+
+In the unmodified h case, after g begins the signed value on 6j increases by two when the preceding receipt failed and falls by eight after a success. In the family with n=2+11r the first missed value is −6 in all histories, at absolute block 11+25r. From then on the cycle of values is −6,−4,−2,0,2. All these starting blocks agree modulo five. Hence identical absolute ages after all first misses no longer distinguish these histories by h under this continuation. Exact reproduction requires the transient, even if their eventual activity would fit a finite rule. Check the distinction by computing c as well as h. With all g present and W continued c is then fixed by the age and the signed value.
+
+Scope of the checks
+
+For n=1 and 2 count each added change separately and check both interventions at l. Use r=0,1,2 and 5, and the whole equal-age family with m=1 and 2 for h. Check the boundary and the position of the first miss, and continuation for at least two cycles. For 13 and 15 compare the physical field with the two replacements on all words through ten blocks. Test h=2,3,10,50 and 100 for the original equal-age family. Measure the individual changes on 37 with n=17,18,19 and 30. A discrepancy reopens the relevant claim. A larger finite sweep cannot rescue an incorrect general proof.
+
+The lower bound at age 2h also applies when an examiner can build a different receiver for each announced finite horizon H, since all witnesses and the common continuation fit into H=4h blocks. This yields at least floor(H/4) states for such a receiver at a single known age. Similarly H=25h+2 suffices for the family with A and B. These statements about required information do not identify an actual calculation of age or a judgement of time.
+
+Exactly how many different futures does one use have?
+
+Follow-up hand interpretation after efd6768 · 30 December 2026. Initial comparison · Earlier bound with free contacts
+
+At ten blocks the record of ordinary contacts contains 1,024 words leading to 56 distinct complete physical states, and 558 distinct records of past j pulses paired with picture counts. What do the actual roles require? These three numbers alone do not answer.
+
+Proposed calculation for 13 and 15
+
+Keep only histories and continuations of the declared two pictures, always starting in C before the first of the corrected blocks. Compare states after exactly t completed blocks. Put two in the same class for a role if every common finite sequence of pictures gives the same subsequent sequence at that role. This is a question about what needs to be retained from the past, without access to that past afterwards. Do not use further arbitrary probes in this definition.
+
+After t≥2, I expect the following exact counts.
+
+  What must agree             Number of classes at this age
+  ------------------------- -------------------------------
+  Complete physical state                      1 + t(t+1)/2
+  First response p                                        3
+  Second response g                           1 + ceil(t/2)
+  Both p and g                                2 + ceil(t/2)
+
+At t=1 all four counts are two. At t=0 all are one.
+
+Let n be the number of leading 13s, z the total number of 13s.
+
+-   All 13. A single state. The next 13 gives p=1,g=0.
+-   First 15 immediate. The two values r,m are z,t and z ranges from 0 through t−1. All t states transmit p=1 on 13 only and g=1 on every picture.
+-   First 15 after n≥1 with n<t. Then r=n, m=max(0,t−2n), with z from n through t−1. All later p are zero. There are d=max(0,2n−t) more zeros of g before ones forever. There are t−n physical states with the same delay for this n.
+
+The counts z,r,m follow directly from the total at o, and the 4j and 6j strengths. Given t they also determine the whole state. Sum the three groups for the physical count. For g merge the second group with d=0 from the third. Group one can be kept at zero by giving only 13, so it stays separate. For p distinguish groups one and two by giving 15 then 13. Group three differs from them on the next 13. For the two uses together group one remains separate, the second cannot merge with the third, and the third divides into exactly ceil(t/2) values of d. These tests witness every necessary separation. No terminal 37 is permitted.
+
+A striking possibility is that one fixed continuation, t copies of 13, exposes every inequivalence of both uses together at age t≥2. It exposes all d since d≤t−2, and distinguishes the other groups by p and g. It cannot separate every physical state. It cannot even separate groups one and two by p alone. This is a test the investigator could give without identifying the unknown state or selecting a different future for each pair. It is distinct from an operation the field has itself constructed.
+
+A restriction on what we should call unbounded
+
+For a fixed finite number of sites, a finite beginning, a finite list of allowed blocks of bounded length repeated arbitrarily, a fixed designated pulse output and the ordinary update rule, I conjecture a simple alternative. Either a fixed finite set of states suffices for exact future responses or the number of bits needed in the worst case up to age T grows as log(T+2). In this statement the replacement has to remain correct however long the sequence continues. There is no free clock. Count the maximum storage actually reached through histories of at most T blocks. The memory bound is for an economical exact replacement, not every implementation.
+
+The upper bound follows from the old table calculation. Each connection strength changes by bounded multiples of a fixed rational unit. The number of entries is fixed and each is at most linear in T. Store the pulses, counts and sufficient temporary arithmetic. Fixed initial rational values need only fixed extra precision. More generally the initial values can be included if their threshold comparisons with the resulting grid have an effective fixed description.
+
+For the lower bound consider the set of classes for all permitted finite histories, with all common finite continuations allowed. Stipulate every string of the given block alphabet is permitted. The replacement must emit the current output on the transition before reading a further input and cannot consult old emissions. If there are finitely many classes the finite transition table on them suffices. Otherwise the shortest paths to these classes have arbitrarily large lengths, as the alphabet is finite. The first T+1 vertices of any shortest path to distance at least T are all distinct. If any class occurred twice we could remove the intervening segment. Those T+1 states require logarithmically many bits in every exact replacement, counting all storage. Their ages can differ. The earlier examples have the stronger property of a lower bound at a single known age and within a fixed multiple of that age.
+
+If the maximum horizon is announced, a machine can sometimes merge histories which only much later yield different outputs. For unbounded required state count let S(H) be the least number of states of a deterministic transition table correct only through H complete blocks. S(H) is nondecreasing, and bounded S(H) would imply an exact finite table by finiteness of the set of tables of a given size. Whenever S(H+1)>S(H), machines for H and H+1 agree through H and must differ on some word of length H+1. On a disjoint union of their states, repeatedly grouping states by agreement of output words through length k, strict refinement must continue until they separate. That takes no more than S(H)+S(H+1)−1 steps. Hence S(H+1)≥(H+2)/2 at infinitely many horizons. This last claim gives a subsequence. Do not infer the same lower bound for every H in arbitrary restricted tasks. The direct families give stronger claims in their settings.
+
+Attempts to disprove this
+
+Compare all actual prefixes without merging any and count full states through t=10 from the record. For t up to at least 20 run a separate calculation on reachable complete states, merging only identical states. Measure classes using explicit suffixes, including repeated 13, one 15 then 13, and all shorter alternatives where feasible. Try to separate two states with a predicted common response by a word the formulas did not use. A different count, separation of a merged pair, failure of the fixed continuation or a failure of the general quantifiers would require correcting the corresponding claim. Any free external integer, undisclosed history, unbounded block, new scale factor or differently restricted future changes the question.
+
+After independent review and before the additional checks
+
+The JSON table gives aggregates. Its first program visited every word but did not retain every boundary in the saved record. Regenerate those prefixes without merging. Check the memberships as well as the totals. Through age t>0 the number at t of pulse histories paired with picture counts should be 1 + 2^(t−1) + t(t−1)/2. In the protected group, p gives the subsequent pictures exactly. The all-13 case adds one. For each other n the pulses are fixed but z has t−n possibilities. At t=3 the words 15 13 15 and 15 15 13 should have different past pulse records and one complete state.
+
+For each t=2 through 20 compare the proposed classifications with the actual output sequences. Include continuations to twice the age if needed, and short arbitrary futures after each candidate merger. Use the following stronger predictions. All lengths are of the common, nonadaptive suffix, chosen for the known age without knowing the state.
+
+-   For p alone 13,15,13 is shortest. To distinguish the lost condition from the all-13 history requires a 13 before the first 15. To distinguish the latter from the protected case there must be a 15 followed by 13.
+-   For g alone, t−1 further 13s suffice. Nothing shorter separates delay t−2 from the all-13 history.
+-   For the joint pair, max(1,t−3) repetitions of 13 suffice. At t≥5 the two longest delays are t−2 and t−4. Both give p=0 and cannot differ at g until the shorter expires. Ages two to four require just one. Testing two outputs jointly can need fewer intervening contacts than testing the second alone.
+-   To distinguish each role viewed on its own from one shared future, 13 repeated max(1,t−3) times then 15 then 13 should be shortest, length max(3,t−1). The all-13 past still gives no g throughout this suffix. The bounds for the separate roles apply together.
+-   For the proposed horizon bound restrict both alphabets to be finite. At a strict jump, S(H)≤S(H+1)−1 implies the slightly stronger S(H+1)≥ceil((H+3)/2). This says nothing about access to a clock. For t=0 the two-state and higher counts are unnecessary. At t=1 the pair and g each need one input, p needs 15 then 13.
+
+Retain the mathematics separately from what the field does. A field pulse distinguishing two pasts does not establish that it computed a partition or carried out a test. A mismatch on any of the stated cases retires the relevant claim.
+
+Additional checks after the report at 83dec8e
+
+The first calculation did not test the word 13 15 13 directly above age nine. The longer combined word was checked there. Check this three-picture word at every age from two to twenty and verify the exact members of its p groups. Include the age-one word 15 13 as well. The lower bound comes from the argument, not a stored length. In the earlier modified group comparison the two common cases were both of length three. Repeat the original calculation at length eight as well and compare all nine common (length, original count) pairs. Any unmatched value or missing case defeats the claimed agreement.
+
+The earlier independent record already separates 15 and low 4 on a terminal 37 at age three. An examiner replay for n=1 and 2 recovered the same inputs at 2 and j. Keep the common range from age four and include the smaller exception in the report.

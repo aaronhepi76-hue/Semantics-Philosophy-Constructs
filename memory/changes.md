@@ -69,6 +69,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A response can continue on a new basis](#signal-and-response)
 - [The joint change can precede the first completed use](#surviving-a-loss)
 - [An admission can depend on the other site](#site-and-role)
+- [The amount of memory needed depends on the use](#memory-and-role)
 
 ## level
 
@@ -979,5 +980,19 @@ Review if these change — [attachment](README.md#attachment), [automatic-suppre
 **Keep** — The separate admissions, ordinary repetition and limits on switching survive. The final reader removes only trailing table padding from the text. The next memory comparison still concerns named responses on specified contacts.
 
 Review if these change — [automatic-suppression](studies.md#automatic-suppression). [onset.json](../experiments/automatic-suppression/evidence/onset.json) · [routes.md](../reports/automatic-suppression/routes.md)
+
+## memory-and-role
+
+**The amount of memory needed depends on the use** · qualified
+
+**Earlier** — An isolated response of one site looked as if it might have a single requirement for memory, with a longer wait revealing how much time the field remembers.
+
+**Current reading** — Even with identical picture histories the two responses at j need different amounts of memory to reproduce. A further recipient can change with the number of intervening participations. The elapsed interval itself was never varied.
+
+**Why** — Four states versus unboundedly many for pictures 13 and 15. Allowing a single 37 as the last picture also removes the four-state bound. One missed participation either during or after silence defeats an explanation specific to the quiet interval.
+
+**Keep** — The previous protection and interruption results hold under their respective conditions. The added counts and alternatives describe exact replacements. No conclusion about a clock follows. The directory changes supply navigation to this study.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [memory-of-contacts](studies.md#memory-of-contacts), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [memory-of-contacts](../reports/memory-of-contacts/README.md) · [memory-of-two-pulses.md](../papers/memory-of-two-pulses.md) · [during-silence.md](../reports/memory-of-contacts/during-silence.md) · [an-exact-memory-bound.md](../papers/an-exact-memory-bound.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

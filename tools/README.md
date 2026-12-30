@@ -1,5 +1,9 @@
 # Check the repository
 
+## Memory of contacts
+
+Use `python3 -ISB tools/replay.py memory-of-contacts` for the [eight comparisons](../experiments/memory-of-contacts/README.md). With Pandoc and lxml, run `python3 -B tools/read_contact_memory.py` to regenerate [the interactive report](../reports/memory-of-contacts/Read.html) and text. The examples use the same field as the trials.
+
 ## When one missing change protects a later use
 
 Run `python3 -ISB tools/replay.py automatic-suppression` for the [eleven comparisons](../experiments/automatic-suppression/README.md). Rebuild the [offline report](../reports/automatic-suppression/Read.html) and [text](../reports/automatic-suppression/Read.txt) using `python3 -B tools/read_suppression.py` with Pandoc and lxml. This recalculates both controls from the field and compares them with the saved measurements. No web services are needed.

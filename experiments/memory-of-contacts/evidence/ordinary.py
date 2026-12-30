@@ -193,4 +193,4 @@ if __name__=='__main__':
           'terminal_37_after_low_4_and_after_15':{n:terminal(n) for n in (17,18,19,30)},
           'changed_G_columns':['intact blocks','original G pairs','b at boundary',
                                'effective b','first positive future block'],
-          'changed_G':[modified_g(T,n) for T in (3,6,20,50) for n in range(2,T+1)]})
+          'changed_G':[modified_g(T,n) for T in (3,6,8,20,50) for n in range(2,T+1)]})

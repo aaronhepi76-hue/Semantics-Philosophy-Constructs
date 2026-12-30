@@ -1,5 +1,9 @@
 # What should we try next?
 
+## How much history does one use require?
+
+[Opening question](automatic-suppression/memory-question.md) · [Two uses](automatic-suppression/ordinary-memory.md) · [Two recipients](memory-of-contacts/two-recipients.md) · [Same pulses](memory-of-contacts/same-pulses.md) · [Changed permissions](memory-of-contacts/qualifications.md) · [Exact numbers](memory-of-contacts/counting.md) · [Report](../reports/memory-of-contacts/README.md)
+
 ## When does an activity reduce its own influence?
 
 [Question](automatic-suppression/question.md) · [At the destination](automatic-suppression/destination.md) · [Conditional change](automatic-suppression/replacement.md) · [First error](automatic-suppression/correction.md) · [Protection after a loss](automatic-suppression/second-loss.md) · [Addition limit](automatic-suppression/separate.md) · [Context](automatic-suppression/context.md) · [Exchanging roles](automatic-suppression/crossed.md) · [Independent comparisons](automatic-suppression/reconcile.md) · [What happened](../reports/automatic-suppression/README.md)

@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**How much of the past does one response need?**](reports/memory-of-contacts/README.md) · [Move one picture](reports/memory-of-contacts/Read.html) · [Plain text](reports/memory-of-contacts/Read.txt) · [One receiver](papers/memory-of-two-pulses.md) · [General bounds](papers/an-exact-memory-bound.md) · [Records](experiments/memory-of-contacts/README.md)
+
 [**When a missing change protects a later use**](reports/automatic-suppression/README.md) · [Try the interruptions](reports/automatic-suppression/Read.html) · [Plain text](reports/automatic-suppression/Read.txt) · [Proof](papers/when-a-lost-change-protects.md) · [Neuroscience](reports/automatic-suppression/neuroscience.md) · [Records](experiments/automatic-suppression/README.md)
 
 Two arrangements can give the same signed inputs and the same 27 picture responses, yet differ on the next interruption. We can say exactly when withholding one increase protects against every later omission of its kind. Separately, an activity can change how a second contribution matters while both routes remain available. Actually using one alone can undo the result.

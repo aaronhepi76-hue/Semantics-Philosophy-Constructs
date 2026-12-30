@@ -68,6 +68,6 @@ On another copy after each block, try a single different picture, 37. Begin with
 
 Allow this one extra picture as a last test, after any number of ordinary ones. Now no fixed finite replacement suffices even for the first response. The dates when the silence starts can distinguish arbitrarily many histories. This statement depends on being free to choose the time of the last test. These tests were on copies. We did not return a tested copy to the earlier history.
 
-The earlier result concerned a missing increase imposed by the investigator. Here we get the same change in the response to 37 with **an ordinary different picture**. The two histories are physically different. On the conditions given, the difference does not reach this last response.
+The earlier result concerned a missing increase imposed by the investigator. Here we get the same change in the response to 37 with **an ordinary different picture**. The two histories are physically different. The agreement on 37 holds from age four onwards in this comparison. At age three we can still see a difference. Give 13, 15, 13. The next 37 elicits a pulse at j. Give 13 each time and prevent the increase with 4 on the second block by holding 4 quiet. Now 37 gives an exact tie at j and no pulse. Site 2 sends in just this latter case.
 
 [What the two responses reveal together](counts.md) · [Record of these comparisons](../../experiments/memory-of-contacts/evidence/ordinary.json)

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**How much must remain available for a later response?**](memory-of-two-pulses.md) · [**Counting what one use can still distinguish**](an-exact-memory-bound.md) · [Examples](../reports/memory-of-contacts/README.md). The same site can need four states for one response and arbitrarily many for another. Exact counts for two pictures and a general bound for finite sets of blocks.
+
 [**When can missing one change protect the next use?**](when-a-lost-change-protects.md) · [**What keeps two positive routes from producing joint silence?**](when-two-signals-arrive.md) · [Examples and scope](../reports/automatic-suppression/README.md). A proof for all allowed sequences of omissions, a limit on identical changes, a limit on addition and two causes of a change in joint use.
 
 [**When is a particular use protected?**](protecting-one-use.md) · [How to read the two results](../reports/coexisting-uses/scope.md) · [Evidence](../experiments/sharing-and-loss/README.md). In a particular field, one conditional opportunity to write can make a difference accessible to a fixed nonconstant operation after suitable prescribed contacts.

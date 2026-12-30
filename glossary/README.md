@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Memory for a particular use.** Specify the permitted pasts and futures, what a replacement receives and the exact responses it must still give. If some common future requires two different responses, the two pasts cannot leave that replacement in the same state. This gives a bound on the information required. It does not locate the changes in the original device. [Two uses of one site](../reports/memory-of-contacts/README.md) · [An earlier sender](../reports/memory-of-contacts/earlier-sender.md)
+
 **Available separately.** Give each ordinary activity a fresh copy of the current state. Either can still be carried out. That claim is weaker than being able to carry them out one after another on the same changing state. Admitting one route alone can still require the other site's participation. [Two examples](../reports/automatic-suppression/routes.md)
 
 **Protection against interruption.** Specify the earlier history, the operation which must survive, the exact changes which may be withheld and when they may be withheld. Passing all present tests can coexist with a loss of protection. [Two losses](../reports/automatic-suppression/earlier-loss.md)

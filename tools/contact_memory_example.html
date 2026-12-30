@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>How much of the past does one response need? · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#066a63;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.demo{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;border-block:1px solid var(--hair);background:#e4eee8}
+.tile{display:flex;flex-direction:column;gap:9px;min-width:0;padding:22px 28px}
+.tile.inverse{color:var(--white);background:var(--ink)}
+.tile strong{font:400 clamp(1.7rem,3.7vw,3.12rem)/1 var(--ser);display:flex;align-items:center;gap:12px}
+.tile .name{text-transform:none}.tile .number{font:14px var(--mono)}
+.tile strong:before{content:"";width:.42em;height:.42em;border:2px solid currentColor;border-radius:50%;flex:none}
+.tile strong.on:before{background:currentColor}
+.inverse strong{color:var(--sun)}.inverse strong.on{color:var(--mint)}
+[hidden]{display:none!important}
+.call{display:flex;justify-content:space-between;align-items:center;gap:1em;margin-top:20px}
+.tape{display:grid;grid-template-columns:92px repeat(8,1fr) 1px repeat(8,1fr);gap:5px;align-items:center;background:var(--ink);padding:20px 26px 25px;color:var(--white)}
+.tape span,.dotline .square{display:flex;justify-content:center;align-items:center;border-radius:5px;min-height:34px}
+.tape .ruler{font:13px var(--mono);color:#d3e4e6;justify-content:start}
+.tape .center{justify-content:center}
+.tape .mark{background:#5c7479;width:1px;align-self:stretch}
+.tape .pic,.tape .diff{font:600 14px var(--mono)}
+.tape .pic{background:#28464e}.tape .diff{background:var(--sun);color:var(--ink)}
+.square:before,.sample:before{display:inline-block;content:"";width:7px;height:7px;background:#88a2a4;border-radius:100%}
+.square.fire:before,.sample.fire:before{background:var(--mint);width:17px;height:17px}
+.sample:before{background:#789192}.sample.fire:before{background:var(--pop);height:14px;width:14px}
+.tape .fire:before{width:clamp(9px,2vw,19px);height:clamp(9px,2vw,19px)}
+.tally{margin-top:14px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.tally b{font:2.2rem/1.12 var(--ser)}.tally span{font-size:14px;color:var(--sub)}
+.lines{background:var(--ink);padding:16px 26px;color:var(--white)}
+.dotline{display:grid;align-items:center;grid-template-columns:115px repeat(9,1fr) 90px;gap:4px;font:14px var(--mono);border-top:1px solid #405860;min-height:40px}
+.dotline:first-child{border-top:0;color:#cbdfdf}
+.dotline span{text-align:center}
+.dotline .square{min-height:32px}
+.dotline .square.blank:before{display:none}.dotline .blank{background:#29444a}
+.dotline .text{text-align:left}.dotline .label{justify-self:end;text-align:center;padding:3px 10px;border-radius:15px}
+.dotline .fire:before{height:13px;width:13px}
+.label{font:600 13px var(--mono)}
+.chip{color:#172f33}
+.tone0{background:#c3e9e1}.tone1{background:#f8d3aa}.tone2{background:#dfd1e8}.tone3{background:#d2e4ee}.tone4{background:#f7e2aa}.tone5{background:#cadcae}.tone6{background:#f7c5b8}
+#which{margin-top:15px}.subtle{color:var(--sub);font-size:15px}
+.touches{margin-top:15px;font:600 14px var(--sans);display:flex;align-items:center;flex-wrap:wrap;gap:16px}.touches label{display:flex;align-items:center;gap:6px;font:600 15px var(--mono)}input[type=checkbox]{height:21px;width:21px;margin:0}
+.gridpic{display:inline-grid;grid-template-columns:repeat(3,6px);gap:3px;margin:0 5px 0 3px;vertical-align:middle}
+.gridpic i{width:6px;height:6px;border-radius:2px;background:#ccd6d1}.gridpic i:nth-child(1),.gridpic.m13 i:nth-child(3),.gridpic.m15 i:nth-child(5){background:var(--ink)}.gridpic.m15 i:nth-child(1),.gridpic.m15 i:nth-child(5){background:var(--rust)}
+.sample{display:inline-flex;min-width:1em;justify-content:center;vertical-align:middle}
+@media(max-width:720px){
+header{padding:14px 0}nav{gap:12px}nav a:first-child{display:none}
+.toc{grid-template-columns:1fr}.eyebrow{margin-top:2.2rem}
+.wrap,.setting,.caption{padding:16px}.lab{border-radius:12px}
+.tape{grid-template-columns:56px repeat(8,1fr) 1px repeat(8,1fr);gap:2px;padding:13px 9px}
+.tape .pic,.tape .diff{font-size:clamp(9px,2.65vw,13px)}.tape .ruler{font-size:11px}
+.tape .square:before{width:5px;height:5px}.tape .fire:before{width:10px;height:10px}
+.tape span{min-height:31px}.tape .diff,.tape .pic{min-height:25px}
+.lines{padding:11px}.dotline{grid-template-columns:68px repeat(9,1fr) 43px;font-size:11px;gap:2px}.label{font-size:11px}
+.dotline .label{padding:2px 5px}
+.dotline .square:before{width:5px;height:5px}.dotline .fire:before{width:11px;height:11px}
+.tile{padding:15px}.tile strong{font-size:1.65rem}.tile strong:before{width:.35em;height:.35em}
+.tile .number{font-size:12px}
+.tally b{font-size:1.75rem}.tally{gap:5px 12px}
+article{margin:2.25rem 0}.chapter{font-size:11px}.lab h2{font-size:1.68rem}
+.wrap p{font-size:15px}button,select{font-size:14px;padding:7px 12px}
+}
+@media(max-width:375px){
+.tape{padding:10px 5px;grid-template-columns:43px repeat(8,1fr) 1px repeat(8,1fr);column-gap:1px}
+.tape .ruler{font-size:10px}.tile strong{font-size:1.35rem;gap:6px}.tile{padding:11px}.tile .name{font-size:11px}.tile .number{font-size:11px}header>a{font-size:14px}.lines{padding:8px}.call{gap:8px}
+}
+@media print{
+#interactive,nav,header,#files~details{display:none}
+main,footer{width:100%}body{font-size:11pt}h1{font-size:30pt}h2{font-size:22pt}h3{font-size:16pt}
+article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}td,th{font-size:9pt;padding:5px;min-width:0;color:#102b36;background:#fff}a{color:inherit}
+}
+</style></head>
+<body id="start"><header><a href="#start">Fable Inquiry</a><nav><a href="#try">Pictures</a><a href="#contents">Contents</a><a href="#files">Records</a></nav></header>
+<main>
+<div class="eyebrow">Computational Semantics &nbsp; / &nbsp; 30 December 2026</div>
+<h1>How much of the past does one response need?</h1>
+<p class="lead">Each time a picture appears, the same site in Ada has two chances to respond. We can reproduce the first response with four possible states. For the second response no fixed finite number suffices. What changes between the two?</p>
+<noscript><p>Read <a href="#contents">the report</a> below. The three worked examples also have interactive versions when scripting is available.</p></noscript>
+<div id="interactive" hidden>
+<section class="lab" id="try" aria-labelledby="first-title"><div class="wrap">
+<div class="kicker">01 &nbsp; / &nbsp; Order</div>
+<h2 id="first-title">Move one picture</h2>
+<p>In the first eight pictures, seven show <span class="gridpic m13" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span> dots at 1 and 3. One shows <span class="gridpic m15" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span> dots at 1 and 5. Then we repeat 13 eight times. Move the different picture one place later and watch when the second response begins.</p>
+<div class="call"><label for="place">Position of picture 15</label><output id="pos" for="place"></output></div>
+<input type="range" id="place" value="5" min="1" max="8">
+<div class="buttons"><button id="left">← Earlier</button><button id="right">Later →</button></div>
+</div><div class="tape" aria-hidden="true" id="tape"></div>
+<div class="caption" aria-live="polite"><p id="moved"></p><p><span class="sample fire"></span> A pulse &nbsp; <span class="sample"></span> Quiet &nbsp;·&nbsp; <a href="#pictures">Why the delay changes</a></p></div></section>
+<section class="lab" id="compare" aria-labelledby="compare-title"><div class="wrap">
+<div class="kicker">02 &nbsp; / &nbsp; What can still differ</div>
+<h2 id="compare-title">Why watching both can take less time</h2>
+<p>Each row begins after ten pictures. One past is entirely 13. The others contain one 15 in the position shown. These seven examples cover every future difference of the two responses under pictures 13 and 15. Now give them all the same further 13s.</p>
+<div class="buttons" id="which"><button data-see="both" aria-pressed="true">Both</button><button data-see="g" aria-pressed="false">Second only</button><button data-see="p" aria-pressed="false">First only</button></div>
+<div class="call"><label for="depth">Further repetitions of 13</label><output id="depth-read" for="depth"></output></div>
+<input id="depth" type="range" min="1" max="9" value="7">
+<div class="tally"><b id="tally"></b><span>different records so far</span></div>
+</div><div id="lines" class="lines" aria-hidden="true"></div>
+<div class="caption" aria-live="polite"><p id="groups"></p><p id="effect"></p><p>Rows marked with the same letter have answered alike through this point. The letters are our labels. <a href="#counts">Read the explanation</a></p></div></section>
+<section class="lab" id="change" aria-labelledby="change-title">
+<div class="wrap">
+<div class="kicker">03 &nbsp; / &nbsp; Earlier changes</div>
+<h2 id="change-title">Change what reaches the receiver</h2>
+<p>Two different histories matched on all 120 previous pulses and quiet contacts at site j. Every connection of j was identical. Just three strengths differed elsewhere. Try moving one or more of those strengths from the other copy before the last picture.</p>
+<div class="controls"><label>Starting copy <select id="copy"><option value="lower">One</option><option value="higher">Two</option></select></label></div>
+<div class="touches" role="group" aria-label="Take connections from the other copy">
+<label><input id="edge25" type="checkbox">2–5</label><label><input id="edge28" type="checkbox">2–8</label><label><input id="edge58" type="checkbox">5–8</label><button id="reset">Restore all</button></div>
+</div><div class="demo" aria-live="polite"><div class="tile"><span class="name">Sender 2</span><strong id="two"></strong><span class="number" id="d2"></span></div>
+<div class="tile inverse"><span class="name">Receiver j</span><strong id="jay"></strong><span class="number" id="dj"></span></div></div>
+<div class="caption"><p id="make"></p><p>Inputs are multiplied by twelve. A positive total gives a pulse. Zero leaves the site quiet. <a href="#sender">Which earlier change mattered?</a></p></div></section>
+</div>
+<section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>09</b><span>Plans and corrections</span></a>
+<a href="#files"><b>10</b><span>Programs and records</span></a></div>
+<p class="caption">This reader works offline. The three examples use calculations from the same field as the report. Earlier studies are named for reference in the repository.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main><footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+function span(parent,text,cls=''){
+ const s=document.createElement('span');s.className=cls;s.textContent=text;parent.append(s);return s;
+}
+function move(){
+ const pos=+el('place').value,record=data.move[pos-1],box=el('tape');
+ el('pos').textContent=pos+' / 8';el('left').disabled=pos<=1;el('right').disabled=pos>=8;
+ box.replaceChildren();
+ for(const [i,key] of ['','Picture','First','Second'].entries()){
+    span(box,key,'ruler');
+    for(let j=0;j<16;j++){
+       if(j===8)span(box,'','mark');
+       if(!i){
+          const h=span(box,j?'Common future':'Earlier pictures','ruler center');
+          h.style.gridColumn='span 8';j+=7;
+       }else if(i===1)span(box,j===pos-1?'15':'13',j===pos-1?'diff':'pic');
+       else span(box,'','square'+(record[j][i-2]?' fire':''));
+    }
+ }
+ const starts=record.findIndex(a=>a[1])+1;
+ const msg=pos===1?'The first response is quiet on 15, then pulses on every 13.':('The first response stops at picture '+pos+' and stays quiet.');
+ el('moved').textContent=msg+' The second begins at picture '+starts+(starts>8?', '+(starts-8)+' into the common future.':' and continues.');
+}
+function shift(d){el('place').value=+el('place').value+d;move();}
+el('left').onclick=()=>shift(-1);el('right').onclick=()=>shift(1);el('place').oninput=move;
+let see='both';
+function compare(){
+ const d=+el('depth').value,box=el('lines'),seen=new Map();
+ el('depth-read').textContent=d+' / 9';
+ box.replaceChildren();
+ function line(){
+   let r=document.createElement('div');r.className='dotline';box.append(r);return r;
+ }
+ const top=line();
+ span(top,'Past','text');
+ for(let i=1;i<=9;i++)span(top,i);
+ span(top,'Group');
+ for(const [pos,steps] of data.groups){
+   const r=line();span(r,pos?'15 at '+pos:'Only 13','text');
+   let key='';
+   for(let i=0;i<9;i++){
+     if(i>=d){span(r,'','square blank');continue;}
+     const [p,g]=steps[i];
+     if(see==='both'){
+       span(r,['··','·●','●·','●●'][2*p+g]);
+       key+=String(2*p+g);
+     }else{
+       const val=see==='p'?p:g;
+       span(r,'','square'+(val?' fire':''));
+       key+=val;
+     }
+   }
+   if(!seen.has(key))seen.set(key,seen.size);
+   span(r,String.fromCharCode(65+seen.get(key)),'chip label tone'+seen.get(key));
+ }
+ el('tally').textContent=seen.size+' of '+(see==='both'?7:see==='g'?6:3);
+ const same={};for(const node of [...box.children].slice(1)){
+    let group=node.lastChild.textContent;
+    (same[group]??=[]).push(node.firstChild.textContent);
+ }
+ const matches=Object.values(same).filter(a=>a.length>1).map(a=>a.join(', '));
+ el('groups').textContent=(see==='both'?'Each cell gives first then second. A large dot means a pulse. ':'A large dot means a pulse. ')+(matches.length?'Still alike within each group — '+matches.join(' / ')+'.':'The seven records are now distinct.');
+ el('effect').textContent=see==='p'?'The first two rows keep giving the same first response. All five other rows remain quiet. A 15 followed by a 13 would separate them.':see==='g'?'The 15 at position ten leaves eight quiet pictures. The ninth distinguishes it from the past with only 13.':'The first response separates a past of only 13s from one with 15 in the last place immediately. Seven pictures expose all the remaining differences.';
+}
+for(const b of el('which').children)b.onclick=()=>{
+ see=b.dataset.see;
+ for(const v of el('which').children)v.setAttribute('aria-pressed',v===b?'true':'false');
+ compare();
+};
+el('depth').oninput=compare;
+function edges(){
+ const test=el('copy').value;
+ const mask=['25','28','58'].reduce((n,e,i)=>n+(el('edge'+e).checked?1<<i:0),0);
+ const [at2,group,atj,out,written]=data.transfer[test][mask];
+ for(const [site,v] of [['two',group.includes('2')],['jay',out.includes('j')]]){
+   el(site).textContent=v?'Pulse':'Quiet';el(site).classList.toggle('on',v);
+ }
+ el('d2').textContent='Input '+at2.replace('-','−');el('dj').textContent='Input '+atj;
+ el('make').textContent='Sites '+group.split('').join(', ')+' were active. '+(written?'Both 4 and j respond and change their connection.':'The extra pulse from 2 prevents a response at j. Only 4 responds.')+' The second response at j still occurs.';
+}
+for(const k of ['copy','edge25','edge28','edge58'])el(k).onchange=edges;
+el('reset').onclick=()=>{for(const e of ['25','28','58'])el('edge'+e).checked=false;edges();};
+function target(){
+ const id=decodeURIComponent(location.hash.substring(1));
+ if(!id)return;
+ const a=el(id),d=a&&a.closest('details');
+ if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+move();compare();edges();el('interactive').hidden=false;
+window.addEventListener('hashchange',target);target();
+</script>
+</body></html>

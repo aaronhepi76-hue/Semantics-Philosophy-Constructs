@@ -2043,5 +2043,36 @@
       "experiments/automatic-suppression/evidence/onset.json",
       "reports/automatic-suppression/routes.md"
     ]
+  },
+  "memory-and-role": {
+    "title": "The amount of memory needed depends on the use",
+    "kind": "qualified",
+    "before": "An isolated response of one site looked as if it might have a single requirement for memory, with a longer wait revealing how much time the field remembers.",
+    "now": "Even with identical picture histories the two responses at j need different amounts of memory to reproduce. A further recipient can change with the number of intervening participations. The elapsed interval itself was never varied.",
+    "why": "Four states versus unboundedly many for pictures 13 and 15. Allowing a single 37 as the last picture also removes the four-state bound. One missed participation either during or after silence defeats an explanation specific to the quiet interval.",
+    "survives": "The previous protection and interruption results hold under their respective conditions. The added counts and alternatives describe exact replacements. No conclusion about a clock follows. The directory changes supply navigation to this study.",
+    "refs": [
+      "reports/memory-of-contacts/README.md",
+      "papers/memory-of-two-pulses.md",
+      "reports/memory-of-contacts/during-silence.md",
+      "papers/an-exact-memory-bound.md"
+    ],
+    "depends": [
+      "attachment",
+      "before-a-row",
+      "conditional-combinations",
+      "duration-link",
+      "memory-of-contacts",
+      "missing-reading",
+      "next-candidate",
+      "one-middle",
+      "partners-and-origin",
+      "passage-and-use",
+      "priority",
+      "roles",
+      "shutter",
+      "stage",
+      "where-entered"
+    ]
   }
 }

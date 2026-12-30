@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [route-given](checkpoints/route-given.json)
+Latest recorded in this copy · [after-memory](checkpoints/after-memory.json)
 
-## retain-by-use
+## time-between
 
-**How much of a history is required for a second use of the same site?** · active
+**What difference can elapsed time make without a new contact?** · active
 
-Two preparations can pass the same immediate test while reacting differently to a subsequent change. The number of states an exact replacement needs depends on what is to be preserved and the permitted continuations.
+Time-dependent recovery is already relevant in other devices. The picture field has no autonomous change during a gap. A result based on its ordinary reachable states can fail after a single proportional decrease.
 
-**Last decision** — The same present behaviour can coexist with unequal future use. We need to specify which contacts to repeat before attributing memory to any site.
+**Last decision** — Now vary what happens between contacts independently of what is presented.
 
-**Last checked** — The suppression study includes two proofs and both qualifying cases. At fixed elapsed timing the follow-up asks for a replacement for either of two responses on the same picture histories. The hand proposal separates four states from an unbounded count.
+**Last checked** — The two-response result concerns changes made during intervening actions. Waiting and taking part can come apart. Under a single proportional change a previously available fixed test may lose access.
 
-**Next** — Compare a recipient which just counts pulses with one that changes during intervening blocks. Seek equal past responses at the same place with unequal common futures. Audit before running anything. Keep elapsed time separate.
+**Next** — Review the proposed question on elapsed time before devising new comparisons. Specify pulse persistence and the operations allowed in the gap. Compare at identical contacts and keep ordinary timing as a control.
 
-**What would change this** — Two histories merged by the candidate replacement and separated on an allowed common future refute it. A finite exact replacement defeats a claim of unbounded memory. Equal-age witnesses prevent substitution of a shared age for memory of the past.
+**What would change this** — An immediate shift in sign after strictly positive common scaling alone would contradict the proposed rule. A changed comparison after a new joint write need not. Separate one gap, repeated gaps, decay and recovery.
 
-Review if these change — [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [theory-first](clarifications.md#theory-first). [memory-question.md](../agenda/automatic-suppression/memory-question.md) · [ordinary-memory.md](../agenda/automatic-suppression/ordinary-memory.md) · [earlier-loss.md](../reports/automatic-suppression/earlier-loss.md) · [time-between.md](../agenda/time-between.md)
+Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [another-occasion](studies.md#another-occasion), [logic](clarifications.md#logic). [time-between.md](../agenda/time-between.md) · [time.md](../reports/coexisting-uses/time.md) · [protecting-one-use.md](../papers/protecting-one-use.md)
 
 ## Before continuing
 
@@ -40,7 +40,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
-| [time-between](README.md#time-between) | deferred | Return after identifying the causes of interference under unchanged contact timing. Audit the comparison in agenda/time-between.md. Vary the interval independently of number, order, write and maintenance of earlier pulses. |
 
 ## Return history
 
@@ -251,6 +250,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [after-suppression](checkpoints/after-suppression.json) → [retain-by-use](README.md#retain-by-use). The same present behaviour can coexist with unequal future use. We need to specify which contacts to repeat before attributing memory to any site.
 - [suppression-text](checkpoints/suppression-text.json) → [retain-by-use](README.md#retain-by-use). Rechecked the added control for both sites and inspected the reader. Removed trailing table padding. The offline page remained byte-identical.
 - [route-given](checkpoints/route-given.json) → [retain-by-use](README.md#retain-by-use). Explained that a route operating separately can still require both sites, and dated the new response relative to the first final receipt.
+- [memory-by-use](checkpoints/memory-by-use.json) → [time-between](README.md#time-between). Retention for a particular response and actual contributions can differ. A different use of the same site may need a different amount of memory. The next question is whether the interval by itself can matter.
+- [check-contacts](checkpoints/check-contacts.json) → [time-between](README.md#time-between). Reviewed the new record, corrected short word, controls and added links. Changes to earlier dependencies are index entries. No previously recorded trial changed. Preserve timing, relative order, both survey watches and deferred lines.
+- [uses-explained](checkpoints/uses-explained.json) → [time-between](README.md#time-between). Reported the three and six classes, the seven jointly, the shortest distinguishing words and the terminal-picture qualification.
+- [after-memory](checkpoints/after-memory.json) → [time-between](README.md#time-between). Now vary what happens between contacts independently of what is presented.
 
 ## survey
 
@@ -395,20 +398,6 @@ The new survey concerns repeated groups, variation at birth and changes during a
 **What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
 
 Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
-
-## time-between
-
-**What difference can elapsed time make without a new contact?** · deferred
-
-Time-dependent recovery is already relevant in other devices. The picture field has no autonomous change during a gap. A result based on its ordinary reachable states can fail after a single proportional decrease.
-
-**Last checked** — On three sites one reduction creates two states whose half-integer row contrasts cannot be brought to a tie under ordinary additions. Both are distinguishable on a named cue. This is a hand deduction only.
-
-**Next** — Return after identifying the causes of interference under unchanged contact timing. Audit the comparison in agenda/time-between.md. Vary the interval independently of number, order, write and maintenance of earlier pulses.
-
-**What would change this** — An immediate shift in sign after strictly positive common scaling alone would contradict the proposed rule. A changed comparison after a new joint write need not. Separate one gap, repeated gaps, decay and recovery.
-
-Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [another-occasion](studies.md#another-occasion), [logic](clarifications.md#logic). [time-between.md](../agenda/time-between.md) · [time.md](../reports/coexisting-uses/time.md) · [protecting-one-use.md](../papers/protecting-one-use.md)
 
 ## publish
 
@@ -673,5 +662,11 @@ Review if these change — [credit](clarifications.md#credit), [logic](clarifica
 **Completed** · When can interfering activity itself allow another contribution to have an effect?. A returned signal can change the receiver. Joint silence can appear after contact 3 and persist through contact 6 because of contact 5. Each single admission can still require both sites. One missed increase at the first opportunity can protect all later scheduled responses against a specified family of omissions.
 
 Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [representation](studies.md#representation), [one-or-two](studies.md#one-or-two), [theory-first](clarifications.md#theory-first). [question.md](../agenda/automatic-suppression/question.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [suppression.md](../reports/coexisting-uses/suppression.md)
+
+## retain-by-use
+
+**Completed** · How much of a history is required for a second use of the same site?. For identical allowed pictures 13 and 15 the first response needs four states with no external clock, the second a growing count. Exact classes and shortest tests are recorded. One recipient responds to three pulses, another is also altered by other activity. In a second picture family the decisive earlier difference can be outside the whole pulse and connection history of j.
+
+Review if these change — [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [theory-first](clarifications.md#theory-first). [memory-question.md](../agenda/automatic-suppression/memory-question.md) · [ordinary-memory.md](../agenda/automatic-suppression/ordinary-memory.md) · [earlier-loss.md](../reports/automatic-suppression/earlier-loss.md) · [time-between.md](../agenda/time-between.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
