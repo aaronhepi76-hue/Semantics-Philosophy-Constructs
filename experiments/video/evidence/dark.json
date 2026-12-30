@@ -1,0 +1,119 @@
+{
+  "M": "0b03",
+  "Y": "a0f0",
+  "p": [
+    0,
+    0
+  ],
+  "q": [
+    1,
+    0
+  ],
+  "sample_t3": [
+    0,
+    2
+  ],
+  "sole_source_at_M": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "M_assignments": 8685,
+  "MY_assignments": 18,
+  "MY_light": 6,
+  "MY_dark": 12,
+  "velocities": {
+    "W": [
+      -1,
+      -1
+    ],
+    "U": [
+      0,
+      -1
+    ],
+    "D": [
+      0,
+      1
+    ]
+  },
+  "movies": {
+    "3020": {
+      "relation": [
+        "DD",
+        "WD",
+        "WU"
+      ],
+      "q_light": [
+        "D"
+      ],
+      "q_dark": [
+        "U"
+      ],
+      "histories": [
+        {
+          "masks_M": {
+            "W": "0901",
+            "U": "0302"
+          },
+          "light": false
+        },
+        {
+          "masks_M": {
+            "W": "0901",
+            "D": "0203"
+          },
+          "light": true
+        }
+      ]
+    },
+    "7020": {
+      "relation": [
+        "DD",
+        "WD",
+        "WU"
+      ],
+      "q_light": [
+        "D"
+      ],
+      "q_dark": [
+        "D",
+        "U"
+      ],
+      "histories": [
+        {
+          "masks_M": {
+            "W": "0b01",
+            "U": "0202"
+          },
+          "light": false
+        },
+        {
+          "masks_M": {
+            "W": "0b01",
+            "U": "0302"
+          },
+          "light": false
+        },
+        {
+          "masks_M": {
+            "W": "0b01",
+            "D": "0202"
+          },
+          "light": false
+        },
+        {
+          "masks_M": {
+            "W": "0b01",
+            "D": "0203"
+          },
+          "light": true
+        }
+      ]
+    }
+  }
+}

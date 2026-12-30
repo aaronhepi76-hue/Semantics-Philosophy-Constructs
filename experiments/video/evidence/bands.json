@@ -1,0 +1,412 @@
+{
+  "key": {
+    "frames": "Rows A, B, C in column order 0 to 3. Views start at 1.",
+    "signs": "Minus is left. Plus is right. Empty shift string means neither.",
+    "live": "Surviving divisions after each transition, including ABC if allowed.",
+    "payload": "Index of the view 2 array in payloads.",
+    "at_three": "B column 2 at view 3. Sign compares that reading with view 2.",
+    "at_four": "The same comparison transported to destination in view 4.",
+    "from_B1": "Comparisons whose source was B column 1 in view 2.",
+    "steps": "One joint displacement per step from view 2, in A B C order.",
+    "common_payload_matrix": "A and C moves into view 3. Copies 0, 1 in ordinary, exchanged, restored order. Both use payload array 0.",
+    "row_pairs": "Counts by allowed shifts for every pair of four-site rows.",
+    "census": "A word lists one row's allowed shifts over time. One film per triple of words. Fixed division, brightness bound one.",
+    "transition_entries": "Distinct pairs of prior live divisions and the three local shift sets."
+  },
+  "payloads": [[[21, 82, 47, 63], [19, 56, 75, 32], [44, 68, 93, 15]], [[41, 23, 59, 86], [87, 12, 36, 94], [16, 38, 27, 65]]],
+  "examples": {
+    "main_0": {
+      "frames": [["0100", "1030", "0001"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [["AB|C"], ["AB|C"]],
+      "shifts": [["+", "+", "-"], ["+", "-+", "-"]],
+      "at_three": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+    },
+    "reversal_0": {
+      "frames": [["0100", "1030", "0001"], ["0010", "0103", "0010"], ["0001", "2020", "0100"], ["0010", "0202", "0010"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [["AB|C"], ["AB|C"], ["AB|C"]],
+      "shifts": [["+", "+", "-"], ["+", "-+", "-"], ["-", "-+", "+"]],
+      "at_three": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+      "at_four": [{"cuts": ["AB|C", "AB|C"], "steps": ["++-", "--+"], "destination": 1, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+      "from_B1": [{"cuts": ["AB|C", "AB|C"], "steps": ["++-", "--+"], "destination": 1, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+    },
+    "varying_0": {
+      "frames": [["0100", "1030", "0001"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": true,
+      "live": [["AB|C"], ["AB|C", "A|BC"]],
+      "shifts": [["+", "+", "-"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ]
+    },
+    "loose_first_0": {
+      "frames": [["0100", "1030", "0001"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 2,
+      "redivide": false,
+      "live": [["AB|C", "A|BC"], ["AB|C", "A|BC"]],
+      "shifts": [["+", "-+", "-"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ]
+    },
+    "main_1": {
+      "frames": [["0001", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [["A|BC"], ["A|BC"]],
+      "shifts": [["-", "+", "+"], ["+", "-+", "-"]],
+      "at_three": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}]
+    },
+    "reversal_1": {
+      "frames": [["0001", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"], ["0010", "0202", "0010"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [["A|BC"], ["A|BC"], ["A|BC"]],
+      "shifts": [["-", "+", "+"], ["+", "-+", "-"], ["-", "-+", "+"]],
+      "at_three": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}],
+      "at_four": [{"cuts": ["A|BC", "A|BC"], "steps": ["+--", "-++"], "destination": 3, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}],
+      "from_B1": [{"cuts": ["A|BC", "A|BC"], "steps": ["+--", "-++"], "destination": 1, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+    },
+    "varying_1": {
+      "frames": [["0001", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": true,
+      "live": [["A|BC"], ["AB|C", "A|BC"]],
+      "shifts": [["-", "+", "+"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ]
+    },
+    "loose_first_1": {
+      "frames": [["0001", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 2,
+      "redivide": false,
+      "live": [["AB|C", "A|BC"], ["AB|C", "A|BC"]],
+      "shifts": [["-", "-+", "+"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ]
+    },
+    "aligned": {
+      "frames": [["0100", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"], ["1000", "0202", "1000"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [["ABC", "AB|C", "A|BC"], ["AB|C", "A|BC"], ["AB|C", "A|BC"]],
+      "shifts": [["+", "+", "+"], ["+", "-+", "-"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ],
+      "at_four": [
+        {"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 1, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ],
+      "from_B1": [
+        {"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}
+      ]
+    },
+    "aligned_varying": {
+      "frames": [["0100", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"], ["1000", "0202", "1000"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": true,
+      "live": [["ABC", "AB|C", "A|BC"], ["AB|C", "A|BC"], ["AB|C", "A|BC"]],
+      "shifts": [["+", "+", "+"], ["+", "-+", "-"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ],
+      "at_four": [
+        {"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["AB|C", "A|BC"], "steps": ["++-", "+--"], "destination": 1, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC", "AB|C"], "steps": ["+--", "++-"], "destination": 3, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1},
+        {"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 1, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}
+      ],
+      "from_B1": [
+        {"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["AB|C", "A|BC"], "steps": ["++-", "+--"], "destination": 1, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC", "AB|C"], "steps": ["+--", "++-"], "destination": 1, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+        {"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}
+      ]
+    },
+    "aligned_inverted": {
+      "frames": [["0100", "3010", "0100"], ["0010", "0301", "0010"], ["0001", "2020", "0100"], ["1000", "0202", "1000"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [["ABC", "AB|C", "A|BC"], ["AB|C", "A|BC"], ["AB|C", "A|BC"]],
+      "shifts": [["+", "+", "+"], ["+", "-+", "-"], ["+", "-+", "-"]],
+      "at_three": [
+        {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 3, "after": 2, "sign": -1},
+        {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}
+      ],
+      "at_four": [
+        {"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 56, "before": 3, "after": 2, "sign": -1},
+        {"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 1, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}
+      ],
+      "from_B1": [
+        {"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 56, "before": 3, "after": 2, "sign": -1},
+        {"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 3, "source": 1, "amount": 56, "before": 3, "after": 2, "sign": -1}
+      ]
+    },
+    "impossible": {
+      "frames": [["0100", "3010", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+      "payload": 0,
+      "first_bound": 1,
+      "redivide": false,
+      "live": [[], []],
+      "shifts": [["+", "-", "+"], ["+", "-+", "-"]],
+      "at_three": []
+    }
+  },
+  "exchange": {
+    "pairs": 32,
+    "changed_sources_in_both_copies": 16,
+    "unchanged_sources_in_both_copies": 16,
+    "single_amount_changes": 24,
+    "common_payload_matrix": [
+      {"outer": "--", "B_second": "0103", "sources": [3, 3, 3, 3, 3, 3], "signs": [-1, -1, -1, -1, -1, -1]},
+      {"outer": "--", "B_second": "0301", "sources": [3, 3, 3, 3, 3, 3], "signs": [1, 1, 1, 1, 1, 1]},
+      {"outer": "-+", "B_second": "0103", "sources": [3, 1, 1, 3, 3, 1], "signs": [-1, 1, 1, -1, -1, 1]},
+      {"outer": "-+", "B_second": "0301", "sources": [3, 1, 1, 3, 3, 1], "signs": [1, -1, -1, 1, 1, -1]},
+      {"outer": "+-", "B_second": "0103", "sources": [1, 3, 3, 1, 1, 3], "signs": [1, -1, -1, 1, 1, -1]},
+      {"outer": "+-", "B_second": "0301", "sources": [1, 3, 3, 1, 1, 3], "signs": [-1, 1, 1, -1, -1, 1]},
+      {"outer": "++", "B_second": "0103", "sources": [1, 1, 1, 1, 1, 1], "signs": [1, 1, 1, 1, 1, 1]},
+      {"outer": "++", "B_second": "0301", "sources": [1, 1, 1, 1, 1, 1], "signs": [-1, -1, -1, -1, -1, -1]}
+    ],
+    "examples": {
+      "common_amounts": {
+        "frames": [
+          [["0100", "1030", "0001"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+          [["0001", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]]
+        ],
+        "payloads": [0, 0],
+        "results": [
+          {
+            "stage": "ordinary",
+            "copy": 0,
+            "live": ["AB|C"],
+            "routed": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+            "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+          },
+          {
+            "stage": "ordinary",
+            "copy": 1,
+            "live": ["A|BC"],
+            "routed": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}],
+            "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}]
+          },
+          {
+            "stage": "exchanged",
+            "copy": 0,
+            "live": ["A|BC"],
+            "routed": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}],
+            "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+          },
+          {
+            "stage": "exchanged",
+            "copy": 1,
+            "live": ["AB|C"],
+            "routed": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+            "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}]
+          },
+          {
+            "stage": "restored",
+            "copy": 0,
+            "live": ["AB|C"],
+            "routed": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+            "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+          },
+          {
+            "stage": "restored",
+            "copy": 1,
+            "live": ["A|BC"],
+            "routed": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}],
+            "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}]
+          }
+        ]
+      },
+      "different_amounts": {
+        "frames": [
+          [["0100", "1030", "0001"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]],
+          [["0001", "1030", "0100"], ["0010", "0103", "0010"], ["0001", "2020", "0100"]]
+        ],
+        "payloads": [0, 1],
+        "results": [
+          {
+            "stage": "ordinary",
+            "copy": 0,
+            "live": ["AB|C"],
+            "routed": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+            "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+          },
+          {
+            "stage": "ordinary",
+            "copy": 1,
+            "live": ["A|BC"],
+            "routed": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 3, "after": 2, "sign": -1}],
+            "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 3, "after": 2, "sign": -1}]
+          },
+          {
+            "stage": "exchanged",
+            "copy": 0,
+            "live": ["A|BC"],
+            "routed": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 3, "after": 2, "sign": -1}],
+            "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+          },
+          {
+            "stage": "exchanged",
+            "copy": 1,
+            "live": ["AB|C"],
+            "routed": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}],
+            "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 3, "after": 2, "sign": -1}]
+          },
+          {
+            "stage": "restored",
+            "copy": 0,
+            "live": ["AB|C"],
+            "routed": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+            "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}]
+          },
+          {
+            "stage": "restored",
+            "copy": 1,
+            "live": ["A|BC"],
+            "routed": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 3, "after": 2, "sign": -1}],
+            "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 3, "after": 2, "sign": -1}]
+          }
+        ]
+      }
+    }
+  },
+  "late_selection": {
+    "films": [
+      {
+        "frames": [["0100", "1010", "0100"], ["0010", "0101", "0010"], ["0001", "1020", "0100"], ["1000", "0301", "1000"]],
+        "payload": 0,
+        "first_bound": 1,
+        "redivide": false,
+        "live": [["ABC", "AB|C", "A|BC"], ["AB|C", "A|BC"], ["A|BC"]],
+        "shifts": [["+", "-+", "+"], ["+", "-+", "-"], ["+", "-", "-"]],
+        "at_three": [
+          {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1},
+          {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}
+        ],
+        "at_four": [{"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 1, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}],
+        "from_B1": [{"cuts": ["A|BC", "A|BC"], "steps": ["+--", "+--"], "destination": 3, "source": 1, "amount": 56, "before": 1, "after": 1, "sign": 0}]
+      },
+      {
+        "frames": [["0100", "1010", "0100"], ["0010", "0101", "0010"], ["0001", "1020", "0100"], ["1000", "0103", "1000"]],
+        "payload": 1,
+        "first_bound": 1,
+        "redivide": false,
+        "live": [["ABC", "AB|C", "A|BC"], ["AB|C", "A|BC"], ["AB|C"]],
+        "shifts": [["+", "-+", "+"], ["+", "-+", "-"], ["+", "+", "-"]],
+        "at_three": [
+          {"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1},
+          {"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 1, "after": 2, "sign": 1}
+        ],
+        "at_four": [{"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}],
+        "from_B1": [{"cuts": ["AB|C", "AB|C"], "steps": ["++-", "++-"], "destination": 3, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}]
+      }
+    ],
+    "lookup_controls": [
+      {
+        "stage": "ordinary",
+        "copy": 0,
+        "live": ["A|BC"],
+        "lookup": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}],
+        "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}]
+      },
+      {
+        "stage": "ordinary",
+        "copy": 1,
+        "live": ["AB|C"],
+        "lookup": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}],
+        "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}]
+      },
+      {
+        "stage": "exchanged",
+        "copy": 0,
+        "live": ["AB|C"],
+        "lookup": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 56, "before": 1, "after": 2, "sign": 1}],
+        "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}]
+      },
+      {
+        "stage": "exchanged",
+        "copy": 1,
+        "live": ["A|BC"],
+        "lookup": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 94, "before": 1, "after": 2, "sign": 1}],
+        "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}]
+      },
+      {
+        "stage": "restored",
+        "copy": 0,
+        "live": ["A|BC"],
+        "lookup": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}],
+        "direct": [{"cuts": ["A|BC"], "steps": ["+--"], "destination": 2, "source": 3, "amount": 32, "before": 1, "after": 2, "sign": 1}]
+      },
+      {
+        "stage": "restored",
+        "copy": 1,
+        "live": ["AB|C"],
+        "lookup": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}],
+        "direct": [{"cuts": ["AB|C"], "steps": ["++-"], "destination": 2, "source": 1, "amount": 12, "before": 1, "after": 2, "sign": 1}]
+      }
+    ]
+  },
+  "row_pairs": {"": 58640, "+": 2800, "-": 2800, "-+": 1296},
+  "census": [
+    {
+      "transitions": 1,
+      "row_words": 4,
+      "films": 64,
+      "live": {"ABC,AB|C,A|BC": 15, "AB|C": 4, "AB|C,A|BC": 2, "A|BC": 4, "none": 39},
+      "transition_entries": 64,
+      "literal_histories_per_film": 10,
+      "accepted_histories": 80,
+      "routed_suffixes_across_films": 80,
+      "routed_sites": 960
+    },
+    {
+      "transitions": 2,
+      "row_words": 16,
+      "films": 4096,
+      "live": {"ABC,AB|C,A|BC": 225, "AB|C": 152, "AB|C,A|BC": 64, "A|BC": 152, "none": 3503},
+      "transition_entries": 320,
+      "literal_histories_per_film": 36,
+      "accepted_histories": 2304,
+      "routed_suffixes_across_films": 1584,
+      "routed_sites": 19008
+    },
+    {
+      "transitions": 3,
+      "row_words": 64,
+      "films": 262144,
+      "live": {"ABC,AB|C,A|BC": 3375, "AB|C": 4348, "AB|C,A|BC": 1538, "A|BC": 4348, "none": 248535},
+      "transition_entries": 320,
+      "literal_histories_per_film": 136,
+      "accepted_histories": 69632,
+      "routed_suffixes_across_films": 46848,
+      "routed_sites": 562176
+    }
+  ]
+}
