@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[Using relative movement in the changing field](movement-field/README.md) · [What has to be there before the second step](../agenda/movement-field/cut.md)
+
 [Home](../README.md) · [Synthesis](../reports/sensing-observing-perceiving/README.md) · [Papers](../papers/README.md) · [Replay instructions](../tools/README.md)
 
 Start with a study question. Each guide separates the conditions supplied, the recorded effects and the conclusion. Follow the record links to see particular examples. Use the [source guide](../sources/README.md) for related results that are not included as runnable studies.

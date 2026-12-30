@@ -1,0 +1,229 @@
+{
+  "opposite_pairs": "One positive and one negative prefix. A shared directed suffix excludes equal states.",
+  "common_suffix_example": "01 and 10 admit 23 at every size.",
+  "marker_example": "01 and 43 both mark 2. Suffix 56 separates them for n>=7.",
+  "orbit": "One symmetric ring, fixed helpers, pulses, equivariant cut. Abstract only.",
+  "parity": "For even n, 01 and 10 have identical edge sets but mark even and odd sites respectively.",
+  "projections": "Sites or edges alone each give p states, each state with both signs.",
+  "roles": {
+    "patterns": 52,
+    "empty": 37,
+    "nonempty_with_equal_step_ends": 8,
+    "passing": [
+      "HBHB",
+      "HBHC",
+      "HBBH",
+      "HBBC",
+      "HBCH",
+      "HBCB",
+      "HBCD"
+    ],
+    "two_films_per_key": [
+      "HBHB",
+      "HBBH"
+    ],
+    "omission_witnesses": [
+      [
+        "0134",
+        "2134"
+      ],
+      [
+        "1234",
+        "1034"
+      ],
+      [
+        "0123",
+        "0143"
+      ],
+      [
+        "0134",
+        "0132"
+      ]
+    ],
+    "reversal_witnesses": [
+      [
+        "0123",
+        "1023"
+      ],
+      [
+        "0123",
+        "0132"
+      ]
+    ]
+  },
+  "rings": [
+    {
+      "n": 5,
+      "films": 40,
+      "excluded_pairs": 15,
+      "triples": 40,
+      "pairs_by_suffix_count": {
+        "0": 10,
+        "2": 10,
+        "4": 5
+      },
+      "valid_offsets": [
+        2,
+        4
+      ],
+      "offset2_mixed_keys": 0,
+      "distance_ties": 0,
+      "distance_errors_excluding_ties": 0,
+      "p": 5,
+      "encoded_states": 10,
+      "orbit_lower_bound": 5,
+      "HBCH_keys": 40,
+      "HBBH_keys": 20
+    },
+    {
+      "n": 6,
+      "films": 72,
+      "excluded_pairs": 30,
+      "triples": 108,
+      "pairs_by_suffix_count": {
+        "0": 6,
+        "2": 12,
+        "4": 12,
+        "6": 6
+      },
+      "valid_offsets": [
+        2,
+        5
+      ],
+      "offset2_mixed_keys": 0,
+      "distance_ties": 0,
+      "distance_errors_excluding_ties": 0,
+      "p": 2,
+      "encoded_states": 4,
+      "orbit_lower_bound": 4,
+      "HBCH_keys": 72,
+      "HBBH_keys": 36
+    },
+    {
+      "n": 7,
+      "films": 112,
+      "excluded_pairs": 49,
+      "triples": 224,
+      "pairs_by_suffix_count": {
+        "2": 14,
+        "4": 14,
+        "6": 14,
+        "8": 7
+      },
+      "valid_offsets": [],
+      "offset2_mixed_keys": 14,
+      "distance_ties": 28,
+      "distance_errors_excluding_ties": 0,
+      "p": 7,
+      "encoded_states": 14,
+      "orbit_lower_bound": 14,
+      "HBCH_keys": 112,
+      "HBBH_keys": 56
+    },
+    {
+      "n": 8,
+      "films": 160,
+      "excluded_pairs": 64,
+      "triples": 400,
+      "pairs_by_suffix_count": {
+        "4": 24,
+        "6": 16,
+        "8": 16,
+        "10": 8
+      },
+      "valid_offsets": [],
+      "offset2_mixed_keys": 32,
+      "distance_ties": 0,
+      "distance_errors_excluding_ties": 32,
+      "p": 2,
+      "encoded_states": 4,
+      "orbit_lower_bound": 4,
+      "HBCH_keys": 160,
+      "HBBH_keys": 80
+    },
+    {
+      "n": 9,
+      "films": 216,
+      "excluded_pairs": 81,
+      "triples": 648,
+      "pairs_by_suffix_count": {
+        "6": 36,
+        "8": 18,
+        "10": 18,
+        "12": 9
+      },
+      "valid_offsets": [],
+      "offset2_mixed_keys": 54,
+      "distance_ties": 36,
+      "distance_errors_excluding_ties": 36,
+      "p": 3,
+      "encoded_states": 6,
+      "orbit_lower_bound": 6,
+      "HBCH_keys": 216,
+      "HBBH_keys": 108
+    },
+    {
+      "n": 10,
+      "films": 280,
+      "excluded_pairs": 100,
+      "triples": 980,
+      "pairs_by_suffix_count": {
+        "8": 50,
+        "10": 20,
+        "12": 20,
+        "14": 10
+      },
+      "valid_offsets": [],
+      "offset2_mixed_keys": 80,
+      "distance_ties": 0,
+      "distance_errors_excluding_ties": 80,
+      "p": 2,
+      "encoded_states": 4,
+      "orbit_lower_bound": 4,
+      "HBCH_keys": 280,
+      "HBBH_keys": 140
+    },
+    {
+      "n": 11,
+      "films": 352,
+      "excluded_pairs": 121,
+      "triples": 1408,
+      "pairs_by_suffix_count": {
+        "10": 66,
+        "12": 22,
+        "14": 22,
+        "16": 11
+      },
+      "valid_offsets": [],
+      "offset2_mixed_keys": 110,
+      "distance_ties": 44,
+      "distance_errors_excluding_ties": 88,
+      "p": 11,
+      "encoded_states": 22,
+      "orbit_lower_bound": 22,
+      "HBCH_keys": 352,
+      "HBBH_keys": 176
+    },
+    {
+      "n": 12,
+      "films": 432,
+      "excluded_pairs": 144,
+      "triples": 1944,
+      "pairs_by_suffix_count": {
+        "12": 84,
+        "14": 24,
+        "16": 24,
+        "18": 12
+      },
+      "valid_offsets": [],
+      "offset2_mixed_keys": 144,
+      "distance_ties": 0,
+      "distance_errors_excluding_ties": 144,
+      "p": 2,
+      "encoded_states": 4,
+      "orbit_lower_bound": 4,
+      "HBCH_keys": 432,
+      "HBBH_keys": 216
+    }
+  ]
+}

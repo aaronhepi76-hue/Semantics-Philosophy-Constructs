@@ -1,0 +1,22 @@
+# A direction relative to another step
+
+30 December 2026 · [Question](../../agenda/movement-field/question.md) · [Films and permissions](../../agenda/movement-field/scope.md) · [Earlier reversed pictures](../../reports/representation/two-pictures.md)
+
+Run `python3 -ISB tools/replay.py movement-field` from the repository root. This uses Python 3.11 or later and disposable copies. It checks each stored result byte for byte. Run `python3 -ISB tools/check.py` for checksums and navigation.
+
+On a ring of at least five sites give four successive different singleton pictures a,b,c,d. Each picture contains just one illuminated visual site. Require that a,b and separately c,d are neighbours. The experimenter knows the two displacements and checks whether their signs agree. Each field receives only contacts. A response is always automatic. No correct sign, goal or feedback about the result is supplied.
+
+## First comparison
+
+[Proposed explanation](../../agenda/movement-field/around.md) · [Preparation](../../agenda/movement-field/five.md) · [What must survive the first step](../../agenda/movement-field/cut.md) · [Predictions](../../agenda/movement-field/refute.md) · [Revised controls](../../agenda/movement-field/tighten.md)
+
+The designer supplies the ring, companion contacts H,B,C,H and subsequent activities. The [original field](evidence/field.py) is byte-identical to [returning-use](../returning-use/evidence/field.py). The [contact schedule](evidence/ring.py) uses that update with no decay. Integers count units of the reciprocal of the least common multiple of 1 through the row degree. The sites update loads as the pictures and subsequent contacts arrive. All conclusions about agreement use the later contacts, including after simultaneous firing has ended.
+
+1. [Independent reconstruction](evidence/physical.py) and [counts](evidence/physical.json). Direct fraction arithmetic and row sums. Every film at n=5 through 12, then two controls. On 832 films YL gains a unit, on the other 832 YH does. Flattening the visual links makes the result constant within a size, YL at 5 and 6 and YH thereafter. Omitting the fourth helper makes YL gain in every case.
+2. [Ordinary replay](evidence/around.py) and [complete comparisons](evidence/around.json). Compare every pulse set and table from the prepared clearing through the final contact against the independent reconstruction. The 4,992 runs give 119,376 state comparisons. Rotation and reflection checks, selected drives, distinct first-step states and cleared records are counted separately.
+3. [Mathematical checks](evidence/cut.py) and [record](evidence/cut.json). Enumerate legal continuations, one position as memory, the rotation bound and an abstract way to meet it. Test all 52 equality patterns of four forced companion groups including the option of no companion. This calculation has no pulse update. The coincident cases describe information available under the specified restrictions. They establish no mechanism for using it.
+4. [Local tests](evidence/interrupt.py) and [record](evidence/interrupt.json). Change just the receiving comparison on a copy, including both count and input sum. The sender still fires. All ordinary increments use the resulting actual pulses. Direct edits of symmetric entries are separate examiner tests.
+
+In 1,392 ordered transfers to the other possible third position at fixed a,b,d, the path stayed the same and moving just one C unit after propagation recreated the other complete state. All 3,292 cuts from a position along a successful path to its next position stopped the effect, including 2,460 from a place never illuminated. Miss the same sender at a instead and every subsequent state stays unchanged. On all 832 opposed films missing H at d on the attempt to enter d lets the pulse continue, whereas missing the incoming visual pulse alone does not. Redirecting the extra H unit to the inactive L link at d preserves d's row total and gives the same subsequent pulse sets as missing H. All 1,664 single YL exchanges change the final response. Allowing ties to fire after clearing changes 944 visual reads and 832 final pulse sets.
+
+For example, use 0,1,3,4 or 0,1,5,4 on eight positions. In both films the visual activity after launch passes through 1, 2, 3. Only in the former does the third flash lie along this path. A change in path duration cannot explain the result. The first preparation allows an examiner to reconstruct every legal film exactly. That greater availability does not establish how much the fixed recipient uses.

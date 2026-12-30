@@ -1,5 +1,9 @@
 # Check the repository
 
+## Can a changing ring use a direction?
+
+Run `python3 -ISB tools/replay.py movement-field` for [the original field and independent reconstruction](../experiments/movement-field/README.md).
+
 ## Does a signal still matter after the waits?
 
 Run `python3 -ISB tools/replay.py wait-placement` for [the five checks](../experiments/wait-placement/README.md). Rebuild the [timing reader](../reports/return-after-time/Waits.html) with `python3 -ISB tools/read_waits.py`. To check its controls against a fresh physical replay, run `python3 -B tools/check_waits.py` with Chromium and Playwright.
