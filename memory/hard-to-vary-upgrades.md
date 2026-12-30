@@ -534,3 +534,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 
 | Camera edge question · b5ba16d | Caught | Same SR,RR,SU at adjacent sites. Losing the rightward case forces separation in only one movie. |
 | Camera edge question · b5ba16d | Missed | A left-edge light at (−1,−2) can need a predecessor at (−2,−2) for right. Seeing zero there still leaves down. |
+
+| Open camera · 65dab2e | Caught | In B, h is forced. The requirement {h,z} for Y(h) disappears on minimisation. |
+| Open camera · 65dab2e | Caught | One past image, R alone. The possible light at (1,0) reads the earlier left bit. |
+| Open camera · 65dab2e | Missed | Project a departing right light to the right site and minimise first. Removing the singleton afterward loses the genuine pair. |
