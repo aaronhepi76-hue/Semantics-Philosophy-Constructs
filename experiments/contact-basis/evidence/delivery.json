@@ -1,0 +1,91 @@
+{
+  "orders": [
+    "pins by ascending site, then FIFO",
+    "pins by ascending site, then LIFO",
+    "pins by descending site, one FIFO step after each pin, then FIFO"
+  ],
+  "cycle_1231_all_nonempty_binary_triple_relations_b3": {
+    "preparations": 255,
+    "patterns_per_preparation": 27,
+    "fitting_cases_per_order": 5023,
+    "conflicts_per_order": 1862,
+    "runs": 20655,
+    "matched_required_runs": 20655,
+    "missed_conflicts_outside_job": 0,
+    "wire_deliveries": 123930,
+    "duplicates_suppressed": 41310
+  },
+  "equality_12_free_3_b2_compatible_pair_only": {
+    "preparations": 1,
+    "patterns_per_preparation": 19,
+    "fitting_cases_per_order": 17,
+    "conflicts_per_order": 2,
+    "runs": 57,
+    "matched_required_runs": 51,
+    "missed_conflicts_outside_job": 6,
+    "wire_deliveries": 120,
+    "duplicates_suppressed": 60
+  },
+  "equality_12_free_3_b2_conflict_pair_plus_2_to_3": {
+    "preparations": 1,
+    "patterns_per_preparation": 19,
+    "fitting_cases_per_order": 17,
+    "conflicts_per_order": 2,
+    "runs": 57,
+    "matched_required_runs": 57,
+    "missed_conflicts_outside_job": 0,
+    "wire_deliveries": 180,
+    "duplicates_suppressed": 60
+  },
+  "even_parity_1=0_3=1_observe_2": {
+    "required_at_2": [
+      1
+    ],
+    "settled_at_2_by_order": [
+      {
+        "heard": "1=0 then 3=1",
+        "possible": [
+          1
+        ]
+      },
+      {
+        "heard": "3=1 then 1=0",
+        "possible": [
+          1
+        ]
+      },
+      {
+        "heard": "3=1 then 1=0",
+        "possible": [
+          1
+        ]
+      }
+    ],
+    "while_3_to_1_held_and_after_first_hop": {
+      "heard": "1=0",
+      "possible": [
+        0,
+        1
+      ]
+    },
+    "after_release_and_forwarding": {
+      "heard": "1=0 then 3=1",
+      "possible": [
+        1
+      ]
+    },
+    "fresh_without_3_to_1": {
+      "heard": "1=0",
+      "possible": [
+        0,
+        1
+      ]
+    },
+    "fresh_with_3_to_1_restored": {
+      "heard": "1=0 then 3=1",
+      "possible": [
+        1
+      ]
+    }
+  }
+}

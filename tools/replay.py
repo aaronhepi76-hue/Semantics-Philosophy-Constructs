@@ -19,6 +19,7 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'contact-basis': rows('necessity', 'delivery', 'circuit', 'arrivals', 'lights'),
     'audit-contrast': rows('verify'),
     'one-or-two': rows('orders', 'patterns', 'reconstruct', 'uses', 'checked', 'timing', 'wide',
                        'repairs', 'table'),
@@ -127,6 +128,13 @@ def repeat(name, verbose=False):
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(STUDIES / source, target)
+        if name == 'contact-basis':
+            record = Path('what-changed/evidence/records/motion.jsonl.gz')
+            target = directory.parent / record
+            target.parent.mkdir(parents=True)
+            shutil.copy2(STUDIES / record, target)
+            shutil.copy2(STUDIES.parent / 'verifier/reference_motion.py',
+                         directory / 'evidence/reference_motion.py')
         if name == 'private-inlets':
             for filename in ('rail.py', 'apparatus.py', 'inlets.py', 'selection.py'):
                 source = Path('incomplete-inlets/evidence') / filename

@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## What could a later reading change?
+
+[**A candidate basis**](contact-basis/README.md) · [What a path has to carry](contact-basis/evidence/delivery.json) · [What the receivers did](contact-basis/evidence/arrivals.json)
+
 ## From a reading to its later use
 
 [**Which occurrence without common marks?**](private-inlets/README.md) · [Use the receiver](private-inlets/evidence/demo.py) · [Change the calculation](private-inlets/evidence/movement.json)

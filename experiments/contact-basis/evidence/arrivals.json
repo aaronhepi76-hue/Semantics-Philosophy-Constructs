@@ -1,0 +1,201 @@
+{
+  "edits": {
+    "stored": [
+      {
+        "change": "ordinary",
+        "count_inputs_at_place_3": [
+          1,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "1",
+          "01"
+        ]
+      },
+      {
+        "change": "replace links",
+        "count_inputs_at_place_3": [
+          2,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "01",
+          "1"
+        ]
+      },
+      {
+        "change": "restore links",
+        "count_inputs_at_place_3": [
+          1,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "1",
+          "01"
+        ]
+      }
+    ],
+    "recomputing": [
+      {
+        "change": "ordinary",
+        "count_inputs_at_place_3": [
+          1,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "1",
+          "01"
+        ]
+      },
+      {
+        "change": "replace links",
+        "count_inputs_at_place_3": [
+          1,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "1",
+          "01"
+        ]
+      },
+      {
+        "change": "restore links",
+        "count_inputs_at_place_3": [
+          1,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "1",
+          "01"
+        ]
+      },
+      {
+        "change": "replace signals",
+        "count_inputs_at_place_3": [
+          2,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "01",
+          "1"
+        ]
+      },
+      {
+        "change": "restore signals",
+        "count_inputs_at_place_3": [
+          1,
+          3
+        ],
+        "passed_values_by_place": [
+          "0",
+          "01",
+          "1",
+          "01"
+        ]
+      }
+    ]
+  },
+  "limits": [
+    {
+      "law": "ordinary",
+      "order": "1324",
+      "flips": "0000",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passes_actual_value_at_3": true
+    },
+    {
+      "law": "other stable convention",
+      "order": "3142",
+      "flips": "1111",
+      "actual": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "passes_actual_value_at_3": true
+    },
+    {
+      "law": "changing convention",
+      "order": "1234",
+      "flips": "0110",
+      "actual": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "passes_actual_value_at_3": false
+    },
+    {
+      "law": "repeated sources",
+      "order": "1313",
+      "flips": "0000",
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "passes_actual_value_at_3": false
+    }
+  ],
+  "surveys": [
+    {
+      "places": 4,
+      "permutations_with_convention": 48,
+      "balanced_records": 6,
+      "distinct_value_relations": 3,
+      "fitting_per_device": 294,
+      "conflicting_per_device": 192,
+      "pulse_checks_per_device": 3888,
+      "order_transition_checks_per_device": 216,
+      "order_check_record": "0011",
+      "actual_closure_states_main": 3,
+      "actual_closure_states_rival": 6,
+      "required_by_budget_from_zero": [
+        1,
+        3
+      ],
+      "pairs_separated_by_common_fitting_pins": 3
+    },
+    {
+      "places": 8,
+      "permutations_with_convention": 80640,
+      "balanced_records": 70,
+      "distinct_value_relations": 35,
+      "fitting_per_device": 277830,
+      "conflicting_per_device": 181440,
+      "pulse_checks_per_device": 7348320,
+      "order_transition_checks_per_device": 34992,
+      "order_check_record": "00001111",
+      "actual_closure_states_main": 35,
+      "actual_closure_states_rival": 70,
+      "required_by_budget_from_zero": [
+        1,
+        1,
+        35
+      ],
+      "pairs_separated_by_common_fitting_pins": 595
+    }
+  ]
+}

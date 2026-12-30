@@ -1,0 +1,197 @@
+[
+  {
+    "job": "compatible",
+    "budget": 0,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 18654,
+    "distinct_preparations": 27,
+    "network_cases": 16320,
+    "enough_networks": 16320,
+    "insufficient_networks": 0,
+    "directed_paths_in_examples": {
+      "even": [],
+      "A=B": [],
+      "A always zero": [],
+      "free": []
+    }
+  },
+  {
+    "job": "conflict",
+    "budget": 0,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 18654,
+    "distinct_preparations": 27,
+    "network_cases": 16320,
+    "enough_networks": 16320,
+    "insufficient_networks": 0,
+    "directed_paths_in_examples": {
+      "even": [],
+      "A=B": [],
+      "A always zero": [],
+      "free": []
+    }
+  },
+  {
+    "job": "compatible",
+    "budget": 1,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 663,
+    "distinct_preparations": 165,
+    "network_cases": 16320,
+    "enough_networks": 7942,
+    "insufficient_networks": 8378,
+    "directed_paths_in_examples": {
+      "even": [],
+      "A=B": [
+        "A->B",
+        "B->A"
+      ],
+      "A always zero": [],
+      "free": []
+    }
+  },
+  {
+    "job": "conflict",
+    "budget": 1,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 663,
+    "distinct_preparations": 165,
+    "network_cases": 16320,
+    "enough_networks": 6722,
+    "insufficient_networks": 9598,
+    "directed_paths_in_examples": {
+      "even": [],
+      "A=B": [
+        "A->B",
+        "B->A"
+      ],
+      "A always zero": [
+        "A->B",
+        "A->C"
+      ],
+      "free": []
+    }
+  },
+  {
+    "job": "compatible",
+    "budget": 2,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 0,
+    "distinct_preparations": 255,
+    "network_cases": 16320,
+    "enough_networks": 6210,
+    "insufficient_networks": 10110,
+    "directed_paths_in_examples": {
+      "even": [
+        "A->B",
+        "A->C",
+        "B->A",
+        "B->C",
+        "C->A",
+        "C->B"
+      ],
+      "A=B": [
+        "A->B",
+        "B->A"
+      ],
+      "A always zero": [],
+      "free": []
+    }
+  },
+  {
+    "job": "conflict",
+    "budget": 2,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 0,
+    "distinct_preparations": 255,
+    "network_cases": 16320,
+    "enough_networks": 4810,
+    "insufficient_networks": 11510,
+    "directed_paths_in_examples": {
+      "even": [
+        "A->B",
+        "A->C",
+        "B->A",
+        "B->C",
+        "C->A",
+        "C->B"
+      ],
+      "A=B": [
+        "A->B",
+        "A->C",
+        "B->A",
+        "B->C"
+      ],
+      "A always zero": [
+        "A->B",
+        "A->C"
+      ],
+      "free": []
+    }
+  },
+  {
+    "job": "compatible",
+    "budget": 3,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 0,
+    "distinct_preparations": 255,
+    "network_cases": 16320,
+    "enough_networks": 6210,
+    "insufficient_networks": 10110,
+    "directed_paths_in_examples": {
+      "even": [
+        "A->B",
+        "A->C",
+        "B->A",
+        "B->C",
+        "C->A",
+        "C->B"
+      ],
+      "A=B": [
+        "A->B",
+        "B->A"
+      ],
+      "A always zero": [],
+      "free": []
+    }
+  },
+  {
+    "job": "conflict",
+    "budget": 3,
+    "preparations": 255,
+    "preparation_pairs": 32385,
+    "pairs_without_separator": 0,
+    "distinct_preparations": 255,
+    "network_cases": 16320,
+    "enough_networks": 4810,
+    "insufficient_networks": 11510,
+    "directed_paths_in_examples": {
+      "even": [
+        "A->B",
+        "A->C",
+        "B->A",
+        "B->C",
+        "C->A",
+        "C->B"
+      ],
+      "A=B": [
+        "A->B",
+        "A->C",
+        "B->A",
+        "B->C"
+      ],
+      "A always zero": [
+        "A->B",
+        "A->C"
+      ],
+      "free": []
+    }
+  }
+]

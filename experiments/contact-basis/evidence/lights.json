@@ -1,0 +1,235 @@
+{
+  "archive_lines": 6441,
+  "walks": 7269,
+  "report_sets": 308,
+  "comparisons_per_permission": 47278,
+  "controls": {
+    "legend": "a = again, n = new. Pairs in lower, higher order.",
+    "first_pair": [
+      6100,
+      3953
+    ],
+    "lower_above": [
+      [
+        "aa"
+      ],
+      [
+        "an"
+      ]
+    ],
+    "reflected": [
+      1132,
+      3026
+    ],
+    "higher_below": [
+      [
+        "aa"
+      ],
+      [
+        "na"
+      ]
+    ],
+    "same_singleton": [
+      5570,
+      3009
+    ],
+    "same_low_association": [
+      1607,
+      2719
+    ],
+    "lower_new": [
+      [
+        "na"
+      ],
+      [
+        "nn"
+      ]
+    ],
+    "earlier_pair": [
+      87,
+      2719
+    ],
+    "above_at_four": [
+      [
+        "aa"
+      ],
+      [
+        "nn"
+      ]
+    ],
+    "earlier_control": [
+      87,
+      1
+    ],
+    "below_at_four": [
+      [
+        "nn"
+      ],
+      [
+        "aa",
+        "nn"
+      ]
+    ]
+  },
+  "permissions": [
+    {
+      "allowed": [],
+      "states": 230,
+      "unresolved_groups": 38,
+      "pairs_left_together": 142,
+      "largest_group": 5
+    },
+    {
+      "allowed": [
+        "SL"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "VL"
+      ],
+      "states": 280,
+      "unresolved_groups": 16,
+      "pairs_left_together": 45,
+      "largest_group": 4
+    },
+    {
+      "allowed": [
+        "VH"
+      ],
+      "states": 280,
+      "unresolved_groups": 16,
+      "pairs_left_together": 45,
+      "largest_group": 4
+    },
+    {
+      "allowed": [
+        "SL",
+        "SH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SL",
+        "VL"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SL",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SH",
+        "VL"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SH",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "VL",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SL",
+        "SH",
+        "VL"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SL",
+        "SH",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SL",
+        "VL",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SH",
+        "VL",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    },
+    {
+      "allowed": [
+        "SL",
+        "SH",
+        "VL",
+        "VH"
+      ],
+      "states": 308,
+      "unresolved_groups": 0,
+      "pairs_left_together": 0,
+      "largest_group": 1
+    }
+  ]
+}
