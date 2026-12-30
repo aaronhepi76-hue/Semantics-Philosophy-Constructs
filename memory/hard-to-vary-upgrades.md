@@ -487,3 +487,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Continuing and joint uses · 1cfd301 | Missed | Immediately after 8 give B?S. Retaining versus cancelling CS leaves B's pulse identical but B's total 4 versus 5. |
 | Terminal table · cb40f33 | Caught | All received for t cycles. Keep one count fixed with one opportunity. Give every other site t+1. Equal count and differing rise lists at the preserved site now separate even with different earlier counts elsewhere. |
 | Using a pulse · 575b406 | Caught | In one cycle A alone receives. Offer B versus A then B. S remains alone. Only A on S changes sign. No site responds to A. |
+| Transfer · a38094b | Caught | One A receipt. Exchange the A success and the B failure. Same strengths. S versus SA gives C input 2 versus −2 before a forced restart. |
+| Transfer · a38094b | Missed | B=X=S and r_A=0. K successes only at A versus only elsewhere force opposite signs of unbounded size on A. A single fixed binary response cannot encode zero and change on interception in both. |
