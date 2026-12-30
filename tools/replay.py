@@ -21,7 +21,7 @@ def rows(*names):
 JOBS = {
     'sharing-and-loss': rows('loss', 'loss_reference', 'joint', 'joint_reference',
                              'cycles', 'pictures', 'exercise', 'visual_reference',
-                             'continuing', 'continuing_reference'),
+                             'continuing', 'continuing_reference', 'protection', 'protection_reference'),
     'representation': rows('access', 'access_reference', 'images', 'visual_reference',
                            'growth', 'change_reference', 'installation', 'comparison',
                            'pair_reference', 'profiles', 'outlet', 'returns', 'return_reference',

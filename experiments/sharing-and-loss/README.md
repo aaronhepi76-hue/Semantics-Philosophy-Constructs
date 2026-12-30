@@ -44,3 +44,15 @@ The [follow-up question](../../agenda/coexisting-uses/continuing-question.md) at
 [Continuing use](evidence/continuing.py) · [Record](evidence/continuing.json) · [Separate calculation](evidence/continuing_reference.py) · [Record](evidence/continuing_reference.json)
 
 Each row in the main recovery table names the count k of preceding plain exercises. K denotes a new K followed every time by R twice and G twice. 58 denotes H. Values give the number of completed blocks before the comparisons are checked again. Both means all 27 immediate comparisons and the present sender tests. Every stage also includes checks on separate copies taken between contacts. The separate calculation reuses the earlier direct visual reconstruction. It keys the profile checks by the starting picture and row at o. The main program checks additional rows on individual intermediate stages and keys them by the required two columns and row at o. Their totals of cached rows should not be equated.
+
+## Protection under a whole class of intervening contacts
+
+[Scope question](../../agenda/coexisting-uses/scope-question.md) at 903140f · [General proof](../../papers/protecting-one-use.md) and [proposed checks](../../agenda/coexisting-uses/scope-prediction.md) at 249e3b8 with pretrial clarifications at a0ebbed.
+
+[Constructed separators](evidence/protection.py) · [Record](evidence/protection.json) · [Independent comparison of all answers on short lists](evidence/protection_reference.py) · [Record](evidence/protection_reference.json)
+
+On three sites the main check builds a particular separating input for each of 78 pairs of ordinary classes on each specified test. The first run failed to find a nonconstant example of the transmission test within the 73 preparation histories. This is explained by the strict order needed among three connections. The extra witness 23,13,13 was already in the pretrial plan. Adding this witness to the nonconstancy check leaves the short-history census unchanged. The main construction reports the prefixes it chose. A one-conditional prefix being used does not mean a forced one was unavailable.
+
+The separate check reads the sequence of test results for each short starting history on a growing common set of prefixes. It finds the longest required separation in this finite list, which need not equal the longest construction. Its change test compares the responses after singleton 2 and singleton 3. The main test comparing immediate response to a later response on 2 is different. The main program also checks the two-cue version following the separate calculation.
+
+On four sites the main check constructs a witness for each differing coordinate in every pair. The separate check groups starting histories by their responses to common prefixes. It covers all 471,744 agreed comparisons through length two and checks every ordered prefix at length three. The checks on the thirteen-site field and on removing a single directed choice from three to seven sites belong to the main program. The general claims require the proofs.

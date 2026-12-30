@@ -1,0 +1,98 @@
+{
+  "four": {
+    "all_short_prefixes_on_equal_pairs": 471744,
+    "equal": 1728,
+    "forced_separators_per_disputed_coordinate": [
+      27846,
+      27846,
+      27846,
+      27846
+    ],
+    "pairs": 37128,
+    "tuple_count_by_multiplicity": {
+      "1": 10,
+      "2": 45,
+      "13": 10,
+      "43": 1
+    },
+    "unequal": 35400
+  },
+  "permission": {
+    "3": {
+      "missing_choices": 6,
+      "retained_alternatives": 30
+    },
+    "4": {
+      "missing_choices": 12,
+      "retained_alternatives": 132
+    },
+    "5": {
+      "missing_choices": 20,
+      "retained_alternatives": 380
+    },
+    "6": {
+      "missing_choices": 30,
+      "retained_alternatives": 870
+    },
+    "7": {
+      "missing_choices": 42,
+      "retained_alternatives": 1722
+    }
+  },
+  "thirteen": [
+    [
+      [
+        "11/60",
+        "1/6",
+        1
+      ],
+      [
+        "11/60",
+        "1/6",
+        1
+      ]
+    ],
+    [
+      [
+        "-11/15",
+        "0",
+        0
+      ],
+      [
+        "-19/60",
+        "0",
+        0
+      ]
+    ]
+  ],
+  "three": {
+    "change": {
+      "chosen_preparations": {
+        "conditional_used": 16,
+        "forced_chosen": 62
+      },
+      "longest_constructed_prefix": 21
+    },
+    "initial": {
+      "chosen_preparations": {
+        "conditional_used": 40,
+        "forced_chosen": 38
+      },
+      "longest_constructed_prefix": 19
+    },
+    "transmission": {
+      "chosen_preparations": {
+        "conditional_used": 18,
+        "forced_chosen": 60
+      },
+      "longest_constructed_prefix": 23
+    },
+    "two_cues": {
+      "chosen_preparations": {
+        "conditional_used": 16,
+        "forced_chosen": 62
+      },
+      "longest_constructed_prefix": 21
+    }
+  }
+}

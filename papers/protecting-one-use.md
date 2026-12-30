@@ -109,3 +109,27 @@ In B the other recipient 4 receives 2. Its drive falls from 11/60 by 11/12 becau
 * The theorem requires the allowed operations, the exact symmetric rule, and a nonconstant finite result of **new pulses**. An absolute load comparison, a test returning the incoming pulse set directly, or a physically limited set of forced contacts changes the problem. It says nothing about a machine inventing a test or explaining a failure.
 
 The underlying one-site theorem allowed an arbitrary continuation with a fixed site observed. Stopping at a differing pulse would already suffice if only the time of reading changed. The new restriction is that the terminal activity and the reported consequence can be prescribed in full. The new permission sufficient to defeat perfect protection is a single earlier conditional writing opportunity with the stated freedom around it.
+
+## Corollary. Every permitted direction can matter
+
+Fix an ordered choice i intermediate and b high. For the universal claim over pairs and tests, **removing even this one choice can suffice to break Theorem 1**. This concerns the protocol with at most one conditional frame. It is no claim that every test requires every choice.
+
+Choose a third site c. From blank force ib once, then every unordered pair once ending with ic. Compare this state with the same history followed by silence. Both tables contain one everywhere off the diagonal and one extra unit at ib. In the first state the previous active sites are i,c. Site i sees c and has drive 1/d. Site b sees i and c and has drive 2/d−1 ≤ 0. The other rows are uniform. In the second state all sites tie. Hence **only i** differs in present positivity.
+
+Take as the fixed test a forced c followed by reading b at intermediate. Any first forced frame makes the two copies identical. If the first frame is conditional, the only way for a different write to affect row b is to have i intermediate and b high. Without it all subsequent forced frames leave row b in agreement. The test cannot separate the cases.
+
+Restore that choice as the first frame. Force each pair bk with k other than b and i once. In the second copy all entries of row b now equal two. In the first, ib has one extra unit. Thus our fixed test gives drives 1/d and zero and produces different pulses. This construction is valid for every n ≥ 3 and every ordered choice.
+
+## An explicit separating procedure
+
+The proof can be checked without an unbounded search for a distinguishing continuation. Assume condition 3 fails. Supply any two reachable witnesses on which the fixed test differs. If needed take the forced beginning in B above, using the incoming mask of a witness whose result differs from the uniform result. Prepare the two classes *before* that extra forced frame.
+
+1. Expose the different positivity at i as in D. Order the copies so the second one would write. Their difference in this order is H.
+2. Find an edge E at i and a table Y with f(Y) different from f(Y+E) by the two walks in C. Each step is a single unit edge, including the steps that make up each W. For any nonnegative physical witness tables let T be the maximum of their initial row sums plus the length of the enlarged test. All residual drive magnitudes are at most T. All nontrivial W contrasts have magnitude at least 1/d. Hence more than dT copies of W suffice to reach agreement on the walks.
+3. By forced additions translate the second exposed table to Y. The first reaches Y−H. If the results on these two tables differ, that gives the separator. Otherwise insert the conditional write **before that same translation**. The first still reaches Y−H and the second now reaches Y+E. Its result must differ.
+
+The whole sequence can be specified before replay given the histories, the test and the two witnesses of nonconstancy. The construction makes no claim that its chosen sequences are shortest. The field only receives contacts.
+
+**In the thirteen-site example** force 2 after the two versions of B. Now allow 4 intermediate with o high. Only the unchanged version writes 4o. The next K has a drive of 1/6 at o in this version, against zero in the other. With both senders versus only 2, the result at j differs. This takes two preparatory frames. The early pattern of pulses was deliberately equalised by the first. Without this opportunity, simply repeating K in B would keep j quiet in both versions indefinitely.
+
+[Recorded challenges and pretrial counts](../agenda/coexisting-uses/scope-prediction.md) · [Constructed checks](../experiments/sharing-and-loss/evidence/protection.py) · [Results](../experiments/sharing-and-loss/evidence/protection.json)
