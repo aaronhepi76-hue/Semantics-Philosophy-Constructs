@@ -54,3 +54,41 @@ more cheaply, a faster pair scan would not warrant a port for this use.
 The source records, known outcomes, supplied language features, independent
 checks and decisions about adoption are all on the investigator's side.
 No result here predicts the speed of a larger untested investigation.
+
+## Extension after the first timing
+
+The first process measurements on prepared data were about 16 ms for the
+Blood pair loop, 823 ms for Python pairs and 38 ms for Python groups. Direct
+Python grouping from the compressed file took about 108 ms. Python preparation
+for the other routes alone took about 106 ms. These are exploratory single
+readings. To avoid attributing the effect of grouping to the language, also
+run a Blood grouped count on exactly the same labels. Compare already-built
+executables on prepared bytes and the complete archive-to-answer paths. A
+large speed difference on one stage may have little effect overall. Change
+one retained label in a control so the second conflict count becomes positive.
+The compressed input itself will stay unchanged.
+
+## Read the original reports directly
+
+The preliminary comparison used Python to prepare the three labels. This
+could obscure an improvement in the reading stage itself. Test a separate
+Blood translation from the original compressed archive. Check each of its
+19,323 labels for agreement with the Python encoding, before counting any
+benefit from that route. Include decompression, parsing and startup in the
+archive comparison. A match of just the two totals is insufficient. This
+additional comparison concerns two complete implementations, with different
+representations, so cannot isolate a language effect.
+
+## Several different claims on one table
+
+Repeating one answer is an incomplete model of routine use. The existing
+[recovery calculation](../../verifier/recovery.py) asks about all 16 subsets
+of four earlier displays. Make a reusable examiner for one required and four
+optional entries plus one exact answer, and run those same checks. Require
+the same number of groups and conflicting groups as the earlier calculation,
+give one actual pair of conflicting rows when there is a conflict, and verify
+each pair in the original records. Measure fresh compiled calls on a prepared
+table against Python with the table already decoded in memory. If Python can
+already perform this small task promptly, report it. A different field coding
+must not alter the conclusions. This will tell us whether the compiled tool
+can be used again when the proposed information changes.
