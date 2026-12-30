@@ -17,11 +17,14 @@
    "compatible": 144,
    "dark_source": 7851,
    "exit_open": 2044,
+   "extra_dark_source": 21,
+   "extra_dark_target": 7,
    "families": 14400,
    "passed": 3377,
    "repeated_velocity_open": 261,
    "shared_destination_open": 32,
-   "unlisted_route_would_pass": 8375
+   "unlisted_route_would_pass": 8375,
+   "without_receiver_membership": 8403
   },
   "first": {
    "all_sources_lit_but_dark_target": {
@@ -69,6 +72,36 @@
     "x": 3,
     "y": 0
    },
+   "extra_dark_source": {
+    "group": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "k": 1,
+    "x": 0,
+    "y": 1
+   },
+   "extra_dark_target": {
+    "group": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "k": 1,
+    "x": 3,
+    "y": 0
+   },
    "repeated_velocity_open": {
     "group": [
      [
@@ -100,6 +133,21 @@
     "y": 1
    },
    "unlisted_route_would_pass": {
+    "group": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "k": 1,
+    "x": 0,
+    "y": 0
+   },
+   "without_receiver_membership": {
     "group": [
      [
       0,
@@ -125,11 +173,15 @@
    "compatible": 576,
    "dark_source": 392267,
    "exit_open": 51884,
+   "extra_dark_source": 475,
+   "extra_dark_target": 111,
+   "extra_endpoints_free": 22,
    "families": 576000,
    "passed": 59974,
    "repeated_velocity_open": 12987,
    "shared_destination_open": 1433,
-   "unlisted_route_would_pass": 413482
+   "unlisted_route_would_pass": 413482,
+   "without_receiver_membership": 414090
   },
   "first": {
    "all_sources_lit_but_dark_target": {
@@ -177,6 +229,51 @@
     "x": 3,
     "y": 0
    },
+   "extra_dark_source": {
+    "group": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "k": 1,
+    "x": 0,
+    "y": 1
+   },
+   "extra_dark_target": {
+    "group": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "k": 1,
+    "x": 3,
+    "y": 0
+   },
+   "extra_endpoints_free": {
+    "group": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "k": 1,
+    "x": 3,
+    "y": 3
+   },
    "repeated_velocity_open": {
     "group": [
      [
@@ -208,6 +305,21 @@
     "y": 1
    },
    "unlisted_route_would_pass": {
+    "group": [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "k": 1,
+    "x": 0,
+    "y": 0
+   },
+   "without_receiver_membership": {
     "group": [
      [
       1,
@@ -233,11 +345,15 @@
    "compatible": 576,
    "dark_source": 392267,
    "exit_open": 51884,
+   "extra_dark_source": 475,
+   "extra_dark_target": 111,
+   "extra_endpoints_free": 22,
    "families": 576000,
    "passed": 59974,
    "repeated_velocity_open": 12987,
    "shared_destination_open": 1433,
-   "unlisted_route_would_pass": 413482
+   "unlisted_route_would_pass": 413482,
+   "without_receiver_membership": 414090
   },
   "first": {
    "all_sources_lit_but_dark_target": {
@@ -285,6 +401,51 @@
     "x": 3,
     "y": 0
    },
+   "extra_dark_source": {
+    "group": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "k": 1,
+    "x": 0,
+    "y": 1
+   },
+   "extra_dark_target": {
+    "group": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "k": 1,
+    "x": 3,
+    "y": 0
+   },
+   "extra_endpoints_free": {
+    "group": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "k": 1,
+    "x": 3,
+    "y": 3
+   },
    "repeated_velocity_open": {
     "group": [
      [
@@ -316,6 +477,21 @@
     "y": 1
    },
    "unlisted_route_would_pass": {
+    "group": [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "k": 1,
+    "x": 0,
+    "y": 0
+   },
+   "without_receiver_membership": {
     "group": [
      [
       1,

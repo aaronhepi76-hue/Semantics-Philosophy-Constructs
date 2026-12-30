@@ -35,6 +35,11 @@ with sync_playwright() as driver:
               [...document.querySelectorAll('main,figure,.panel,button,summary')].every(
                 e=>e.scrollWidth<=e.clientWidth+2)""")
         test('Impossible','Possible')
+        p.select_option('#target','1')
+        test('Possible','Impossible')
+        assert p.evaluate("marked===19 && el('agoal1').classList.contains('aim')")
+        p.select_option('#target','0')
+        test('Impossible','Possible')
         p.select_option('#budget','4')
         test('Possible','Possible')
         assert p.evaluate('marked') == 19
@@ -93,21 +98,30 @@ with sync_playwright() as driver:
           return line;
         })""",reference)
         assert len(got) == 10 and got == [r['cases'] for r in reference]
-        assert p.evaluate("""()=>{
+        assert p.evaluate("""ref=>{
+          function visible(m,k,y){
+            const correct=Number(ref.find(q=>q.k===k&&q.target===y).cases[m]);
+            return ['a','b'].every((id,i)=>
+              el(id).querySelector('strong').textContent===((correct & (1<<i))?'Possible':'Impossible')
+              && el(id+'goal'+y).classList.contains('aim')
+              && !el(id+'goal'+(1-y)).classList.contains('aim'))
+              && el('list').textContent.startsWith(pop(m)+' of '+k+' movements')
+              && seq(6).every(i=>el('p'+i).getAttribute('aria-pressed')===String(!!(m&(1<<i))));
+          }
           const select = (id,v)=>{el(id).value=String(v);el(id).dispatchEvent(new Event('change'))};
           for(let m=0;m<64;m++){
             marked=m;
             for(const g of [2,4,3,6,5]){
               select('budget',g);
-              if(marked!==m||k!==g) return false;
+              if(marked!==m||k!==g||!visible(m,g,aim)) return false;
               for(const y of [0,1]){
                 select('target',y);
-                if(marked!==m||aim!==y) return false;
+                if(marked!==m||aim!==y||!visible(m,g,y)) return false;
               }
             }
           }
           return true;
-        }""")
+        }""",reference)
         assert not errors, errors
         print(width,'pixels. 640 states and 1,280 answer checks matched.')
         p.close()

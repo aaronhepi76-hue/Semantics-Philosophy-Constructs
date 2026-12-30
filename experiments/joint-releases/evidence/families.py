@@ -45,6 +45,11 @@ def test(w, h):
             M,P = real
             paths = {(a+w*b,d) for a,b,d in M}
             ok = {m for m in masks if any(m & p == m for p in P)}
+            decoded = dev.decode(record)
+            bypass = {m for m in masks if any((decoded >> j) & 1 and m & j == m
+                                               for j in range(512))}
+            assert ok <= bypass
+            assert k==1 or ok==bypass
             for group, mask in groups:
                 def note(category):
                     results[category] += 1
@@ -71,6 +76,16 @@ def test(w, h):
                         note('shared_destination_open')
                     if len(inside) < len(endpoints):
                         note('exit_open')
+                if mask in bypass and not listed:
+                    note('without_receiver_membership')
+                    if not allowed:
+                        assert k==1
+                        if any((i%w,i//w) not in X for i,d in group):
+                            note('extra_dark_source')
+                        elif set(inside) - Y:
+                            note('extra_dark_target')
+                        else:
+                            note('extra_endpoints_free')
                 if allowed and not listed:
                     note('unlisted_route_would_pass')
                     if any((i%w,i//w) not in X for i,d in group):
@@ -90,4 +105,10 @@ if __name__ == '__main__':
     assert both.release(both.sense(3,3), ((0,4,0),(1,4,-1))) == (0,-1)
     single = Camera(2,1,2)
     assert single.release(single.sense(1,1), ((0,4,0),(1,5,-1))) is None
+    light = Camera(3,1,1)
+    both_west = ((0,3,1),(1,3,2))
+    r = light.sense(3,3)
+    assert light.release(r,both_west) is None
+    assert light.decode(r) & (1 << (1 << 3))
+    assert (1 << 3) not in solve(3,1,1,[(0,0),(1,0)],[(0,0),(1,0)])[1]
     print(json.dumps(rows,indent=1,sort_keys=True))

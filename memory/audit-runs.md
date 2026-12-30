@@ -417,3 +417,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Joint releases](../experiments/joint-releases/README.md) at 8269411. One 1.1a comparison. Keep the selected lines fixed when changing the target or limit and distinguish contact with the camera from an entire history. The follow-up extends the exchange to the two other first records, tests repeated and unavailable paths, and contrasts a field on which all 47 words are interchangeable.
 
 [Wait placement and continued influence](../agenda/return-after-time/minimum.md) at 3e3f613. One 1.1a comparison. Three reductions apply to the common list or at least one of two lists with equal product. The alternating sum of suffixes constrains the case of a rational rate even with zero durations.
+
+[Extended joint releases](../agenda/visible-catalogues/extension.md) at 92d7388. One follow-up 1.1a comparison. Distinguish physical allowance counts from bypassing the individual check at k=1. Test the rendered outcome and ring immediately after each selector change.
