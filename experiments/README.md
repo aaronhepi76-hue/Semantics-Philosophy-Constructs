@@ -6,6 +6,10 @@ Start with a study question. Each guide separates the conditions supplied, the r
 
 [Use the machines with your own readings](../machine/README.md) · [Current synthesis](../reports/what-can-ada-perceive/README.md) · [Check four routes to one movement](../tools/reading_routes.py)
 
+## What can a missing change protect?
+
+[Automatic suppression and the two losses](automatic-suppression/README.md) · [Trial predictions](../agenda/automatic-suppression/second-loss.md) · [Every eight-block history](automatic-suppression/evidence/loss_paths.json) · [Independent calculations](automatic-suppression/evidence/reconcile.json)
+
 ## Can one use change while another continues?
 
 [Sharing, loss and recovery](sharing-and-loss/README.md) · [Earlier questions](../agenda/coexisting-uses/questions.md) · [Five-site checks](sharing-and-loss/evidence/loss.json) · [Picture comparison](sharing-and-loss/evidence/exercise.json)
