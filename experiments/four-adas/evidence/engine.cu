@@ -15,7 +15,17 @@ DEVICE U mix(U z) {
 }
 
 struct Ring {
-    U active, members, prev, prev2;
+    U active, members, prev, prev2, offers;
+
+    // Only at a private cut. Bit zero supplies the left offer, bit one the right.
+    template<int L>
+    DEVICE U take(U selectors) const {
+        U result = 0;
+        #pragma unroll
+        for (int j = 0; j < L; ++j)
+            result |= ((offers >> ((selectors >> j) & 1u)) & 1u) << j;
+        return result;
+    }
 
     // All still-live lanes perform each collective. Only this ring contributes
     // to its results, even in a partially used final warp.
@@ -124,7 +134,7 @@ DEVICE U foundingRecord(const Site (&site)[K], const Ring &ring, U top,
     int both = __popcll(pp & rp);
     bool joint = sameP && sameR && both == __popcll(pq & rq);
     bool allJoint = joint && both == __popcll(pp & rq) && both == __popcll(pq & rp);
-    return (ip.s >> top) | ((iq.s >> top) << 1) | (site[0].pulses(top) << 2)
+    return ring.take<6>((ip.s >> top) | ((iq.s >> top) << 1) | (site[0].pulses(top) << 2))
         | (U(ip.s == iq.s) << 6) | (U(pp != pq) << 7) | (U(rp != rq) << 8)
         | ((((site[0].p >> 2) ^ (site[0].p >> 3)) & 1u) << 9)
         | ((((site[0].r >> 2) ^ (site[0].r >> 3)) & 1u) << 10)
@@ -150,7 +160,7 @@ DEVICE U descendantRecord(const Site (&site)[K], const Ring &ring, U top,
     U allS = !ring.where(!sameState);
     U allP = !ring.where(!sameP);
     U allR = !ring.where(!sameR);
-    return (finalPulses & 15u) | (silent << 4) | (allS << 5) | (allP << 6)
+    return ring.take<4>(finalPulses) | (silent << 4) | (allS << 5) | (allP << 6)
         | (allR << 7) | (U(sameStart) << 8) | (U(receivedDiff != 0) << 9);
 }
 
@@ -220,7 +230,7 @@ DEVICE void simulate(const Ring &ring, U lane, Wide key, U seed, U d,
 
 extern "C" __global__ void survey(unsigned long long first, unsigned count,
                                    unsigned seed, unsigned n, unsigned d,
-                                   unsigned family, unsigned *out) {
+                                   unsigned family, unsigned offers, unsigned *out) {
     U width = n < 32u ? n : 32u;
     Wide tid = Wide(blockIdx.x) * blockDim.x + threadIdx.x;
     Wide slot = tid / width;
@@ -231,7 +241,7 @@ extern "C" __global__ void survey(unsigned long long first, unsigned count,
     U base = threadIdx.x & (32u - width);
     Ring ring = {active, (0xffffffffu >> (32u - width)) << base,
                  base | ((lane - 1u) & (width - 1u)),
-                 base | ((lane - 2u) & (width - 1u))};
+                 base | ((lane - 2u) & (width - 1u)), offers};
     Wide key = first + (slot >> 2);
     U mode = U(slot) & 3u;
     U *row = out + slot * 5u;

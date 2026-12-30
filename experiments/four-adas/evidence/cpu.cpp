@@ -22,11 +22,12 @@ inline U mix(U z) {
 
 struct Case {
     U a, b, n, mask, top;
-    U tag[max_n];
+    U tag[max_n], offers;
+    U read(U s) const { return (offers >> (s >> top)) & 1u; }
 
-    Case(K k, U seed, U size, U d, U family)
+    Case(K k, U seed, U size, U d, U family, U pair)
         : a(mix(U(k) ^ seed)), b(mix(U(k >> 32) ^ a ^ 0x9e3779b9u)),
-          n(size), mask((1u << d) - 1), top(d - 1) {
+          n(size), mask((1u << d) - 1), top(d - 1), offers(pair) {
         for (U i = 0; i < n; ++i)
             tag[i] = family == 0 ? (i & mask) : U(i == 0);
     }
@@ -123,7 +124,7 @@ U life(const Case &c, U g, Maps &maps, Stores &s) {
             dr |= differences(maps.r[i]);
         }
         for (U j = 0; j < 4; ++j)
-            word |= (s[2][j] >> top) << j;
+            word |= c.read(s[2][j]) << j;
         word |= U((pulse_diff >> top) == 0) << 4;
         word |= U(ds == 0) << 5;
         word |= U(dp == 0) << 6;
@@ -147,7 +148,7 @@ U isolated(const Case &c) {
             r[j] ^= U(((h >> 19) & 7u) == 0);
         }
     }
-    return (s[0] >> c.top) | ((s[1] >> c.top) << 1)
+    return c.read(s[0]) | (c.read(s[1]) << 1)
         | (U(s[0] == s[1]) << 6) | (U(p[0] == p[1] && r[0] == r[1]) << 17);
 }
 
@@ -157,7 +158,7 @@ U found(const Case &c, Maps &cross) {
     life<true, true, false>(c, 0, parents, s);
     U w = isolated(c);
     for (U j = 0; j < 4; ++j)
-        w |= (s[2][j] >> c.top) << (2 + j);
+        w |= c.read(s[2][j]) << (2 + j);
 
     U dp = 0, dr = 0, dfixed = 0, dchanging = 0;
     U pc[2] = {}, rc[2] = {};
@@ -222,10 +223,10 @@ void one(const Case &c, U *out) {
 // Contract: n in {4,8,16,32,64}, d in {2,4,8,16}, family in {0,1},
 // first + count <= 2^64 (mathematically), out has count*20 native unsigned words.
 extern "C" void compare(unsigned long long first, unsigned count, unsigned seed,
-                        unsigned n, unsigned d, unsigned family, unsigned *out) {
+                        unsigned n, unsigned d, unsigned family, unsigned offers, unsigned *out) {
 #ifdef _OPENMP
 #pragma omp parallel for schedule(static)
 #endif
     for (unsigned i = 0; i < count; ++i)
-        one(Case(first + i, seed, n, d, family), out + 20ull * i);
+        one(Case(first + i, seed, n, d, family, offers), out + 20ull * i);
 }

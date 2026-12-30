@@ -91,7 +91,7 @@ class FourReplay:
         return FourState(self.blank.s, p, r)
 
     def life(self, g, start=None, *, change=True, mode="ring", parent="P",
-             trace=True, clamp=None, inputs=None, marks=None):
+             trace=True, clamp=None, inputs=None, marks=None, offers=(0, 1)):
         """Use the supplied start as is, after any birth variation.
 
         clamp is a schedule such as another life.states. Only its p and r are
@@ -161,7 +161,7 @@ class FourReplay:
         if trace:
             states.append(final)
             pulses.append(tuple(value >> shift for value in s))
-        return FourLife(initial, final, s[0] >> shift, marks, tuple(states),
+        return FourLife(initial, final, offers[s[0] >> shift], marks, tuple(states),
                         tuple(incoming), tuple(pulses), self.d)
 
     def founders(self, mode="ring", change=True, trace=True):

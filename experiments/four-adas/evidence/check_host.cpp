@@ -36,10 +36,10 @@ unsigned __shfl_sync(unsigned mask,unsigned value,unsigned from) {
 }
 #include "engine.cu"
 Wide first;
-U count,seed,N,D,F;
+U count,seed,N,D,F,offers=2;
 U *buf;
 void laneFunction() {
-    survey(first,count,seed,N,D,F,buf);
+    survey(first,count,seed,N,D,F,offers,buf);
     command[current]=0;
 }
 void simulateWarp() {
@@ -208,6 +208,14 @@ void check(U block) {
         for(warp=0;warp<block;warp+=32) simulateWarp();
     assert(records.front()==~0u && records.back()==~0u);
     for(U i=0;i<count;i++) scalar(first+i,reference.data()+i*20);
+    for(U j=0;j<reference.size();j++) {
+        U bits=(j%5)?15:63;
+        switch(offers){
+        case 0: reference[j]&=~bits; break;
+        case 1: reference[j]^=bits; break;
+        case 3: reference[j]|=bits; break;
+        }
+    }
     for(U j=0;j<reference.size();j++) if(reference[j]!=buf[j]) {
         std::cerr<<"Mismatch "<<first+j/20<<" "<<N<<" "<<D<<" "<<F<<" word "<<j%20
                  <<" observed "<<buf[j]<<" reference "<<reference[j]<<std::endl;
@@ -226,6 +234,7 @@ int main() {
     seed=123;first=811;count=2;N=64;F=1;D=16;check(256);
     seed=230237;first=0xfffffffffffffff0ull;count=3;N=8;F=1;D=4;check(128);
     seed=112;first=0xffffffffull;count=2;N=32;F=0;D=2;check(64);
+    for(offers=0;offers<=3;offers++) check(64);
     std::cout<<verified<<" reserved case configurations, "<<verified*20
              <<" words matched, all collective masks and sentinels checked"<<std::endl;
 }

@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>When the copies agree · Four Adas</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f5f4ed;
+    --surface: #fffefa;
+    --ink: #162f33;
+    --dim: #486165;
+    --teal: #05605b;
+    --dark: #123e40;
+    --mint: #e9f2ec;
+    --rule: #ccd6d0;
+    --amber: #953516;
+    --apricot: #ffeadb;
+    --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, "Times New Roman", serif;
+    --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    --gap: clamp(4px, .72vw, 9px);
+    --gutter: clamp(15px, 3.8vw, 40px);
+  }
+  * { box-sizing: border-box }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 64rem; margin-inline: auto; padding: clamp(22px, 4vw, 54px) clamp(10px, 3vw, 30px) 48px }
+  h1, h2, h3, p, figure { margin: 0 }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.06; text-wrap: balance }
+  h1 { font-size: clamp(2.3rem, 6.7vw, 4.6rem); letter-spacing: -.042em; margin: 8px 0 13px }
+  h2 { font-size: clamp(1.75rem, 3.5vw, 2.25rem); letter-spacing: -.026em }
+  h3 { font-size: clamp(1.42rem, 2.8vw, 1.8rem); letter-spacing: -.018em }
+  b, strong { font-weight: 650 }
+  header, .proof, .mechanism { margin-inline: clamp(5px, 1.4vw, 15px) }
+  .source {
+    display: flex; align-items: center; gap: .7rem;
+    color: var(--teal); font-size: .75rem; font-weight: 700;
+    letter-spacing: .12em; text-transform: uppercase;
+  }
+  .source svg { width: 31px; height: 31px; flex: none }
+  .source .separator { width: 1px; height: 13px; background: #8a9e97 }
+  .deck { max-width: 49rem; font-size: clamp(1rem, 1.9vw, 1.22rem); line-height: 1.48; color: #344d50 }
+  .board {
+    margin-top: clamp(19px, 3vw, 30px);
+    border-radius: 16px; background: var(--surface);
+    box-shadow: 0 0 0 1px #d4dcd5, 0 7px 24px #163e3910;
+  }
+  button, input, summary { cursor: pointer; font: inherit; -webkit-tap-highlight-color: transparent }
+  button { min-height: 44px; color: inherit; background: transparent; border: 0; border-radius: 7px; touch-action: manipulation }
+  button:disabled { cursor: default; opacity: .48 }
+  :focus-visible { outline: 3px solid #1559bb; outline-offset: 3px }
+  .controls {
+    padding: 13px var(--gutter);
+    background: var(--dark); color: white;
+    border-radius: 16px 16px 0 0;
+    display: grid; grid-template-columns: max-content 1fr auto; align-items: center;
+    gap: clamp(13px, 3.4vw, 39px);
+  }
+  .controls :focus-visible { outline-color: #ffe193 }
+  .step-number { display: flex; align-items: baseline; gap: .52rem; font-size: 1.05rem }
+  .step-number strong { font: 500 2.15rem/1 var(--serif); min-width: 1.07em; font-variant-numeric: tabular-nums }
+  .slider { display: flex; gap: .7rem; align-items: center; font-size: .85rem; color: #dce9e5 }
+  input[type=range] {
+    min-width: 0; width: 100%; margin: 0; height: 44px;
+    background: transparent; accent-color: #ffc497; cursor: pointer;
+  }
+  .steppers { display: flex; gap: 9px }
+  .steppers button {
+    display: inline-flex; align-items: center; justify-content: center; gap: .48rem;
+    border: 1px solid #87a2a0; font-size: .975rem; font-weight: 600; padding: 7px 16px;
+  }
+  #next { background: #f4f8f0; color: var(--dark); border-color: transparent }
+  .steppers svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.8 }
+  .jumps {
+    padding: 9px clamp(7px, 1.9vw, 22px);
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .jumps button { display: flex; align-items: center; justify-content: center; gap: .55rem; font-size: .9rem; line-height: 1.2; padding: 7px 2px }
+  .jumps b { font-family: var(--mono); font-size: 1rem; color: var(--teal) }
+  .jumps [aria-current="step"] { background: var(--mint); box-shadow: inset 0 -3px var(--teal); font-weight: 650 }
+  @media (hover: hover) {
+    #prev:hover:enabled { background: #26585a }
+    #next:hover:enabled { background: #ffe1b6 }
+    .jumps button:hover, summary:hover { background: var(--mint) }
+  }
+  .diagram { padding: clamp(15px, 2.1vw, 23px) var(--gutter) 0 }
+  .row {
+    display: grid; grid-template-columns: 1.2fr 2.2fr .45fr 2.2fr 1fr;
+    align-items: center; gap: 0; text-align: center;
+  }
+  .row + .row { margin-top: 13px }
+  .heading { color: var(--dim); font-size: .83rem }
+  .heading .name, .heading .act-label { align-self: end }
+  .name { text-align: left; padding-right: 6px }
+  .act-label { text-align: right }
+  .group { color: var(--teal); font-size: .79rem; font-weight: 650; letter-spacing: .045em }
+  .second { grid-column: 4 }
+  .numbers, .half { display: grid; gap: var(--gap); grid-template-columns: repeat(4, minmax(0, 1fr)); font-family: var(--mono) }
+  .numbers { margin-top: 6px; padding-top: 6px; border-top: 1px solid #b6c9c0; color: var(--dim); line-height: 1; font-weight: 500; font-size: .9rem }
+  .run .name { font-size: clamp(.92rem, 1.64vw, 1rem); font-weight: 650; line-height: 1.2 }
+  .half span {
+    display: grid; place-items: center; aspect-ratio: 1 / 1.04;
+    color: var(--ink); background: #edf1ed; border: 1px solid #dfe6df;
+    border-radius: 8px; font-size: clamp(1.45rem, 3.25vw, 2.06rem);
+    font-weight: 500; line-height: 1;
+  }
+  .half span.changed, .key-mark {
+    color: var(--amber); background: var(--apricot);
+    border: 1px solid #c7673e; border-bottom: 3px solid #aa401a;
+  }
+  .relation { font: 500 clamp(1.4rem, 3.3vw, 2rem)/1 var(--serif); color: var(--teal) }
+  .act { display: inline-flex; justify-self: end; align-items: center; gap: .44rem; font-weight: 650; color: var(--teal); font-size: clamp(1rem, 2vw, 1.19rem) }
+  .act::before { content: "←"; font-size: 1.32em; font-weight: 400; line-height: 1; font-family: Arial, sans-serif }
+  .act.right::before { content: "→" }
+  .act .mobile { display: none }
+  .key { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; margin-top: 15px; color: var(--dim); font-size: .875rem; line-height: 1.4 }
+  .key > span { display: inline-flex; align-items: center; gap: .45rem }
+  .key-mark { width: 15px; height: 15px; border-radius: 3px; flex: none }
+  .verdicts { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--rule); margin-top: 18px; padding: 15px 0 }
+  .verdict { display: flex; justify-content: center; gap: .43rem; text-align: center; font-size: .94rem; line-height: 1.35 }
+  .verdict + .verdict { border-left: 1px solid var(--rule) }
+  .verdict b { color: var(--teal) }
+  .verdict b.different, .relation.different { color: var(--amber) }
+  .observation {
+    display: grid; grid-template-columns: 1.05fr 2fr;
+    align-items: start; gap: clamp(15px, 3vw, 34px);
+    background: var(--mint); padding: 22px var(--gutter) 24px; border-radius: 0 0 16px 16px;
+  }
+  .observation h3 { color: var(--dark) }
+  .observation p { line-height: 1.5 }
+  .proof { padding-block: clamp(30px, 5vw, 50px) 28px }
+  .proof-grid, .detail-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(22px, 5vw, 55px); align-items: start }
+  .proof-grid { margin-top: 18px }
+  .prose p + p { margin-top: .8em }
+  table { width: 100%; border-collapse: collapse; text-align: center; font-size: .98rem; line-height: 1.3 }
+  caption { text-align: left; font-size: .9rem; color: var(--dim); padding-bottom: .55rem }
+  th, td { padding: .65rem .4rem; border-bottom: 1px solid var(--rule) }
+  th { font-size: .88rem; font-weight: 650 }
+  thead th { background: #e6ebe4; border-top: 1px solid #bfcec5 }
+  td { font-family: var(--mono); white-space: nowrap }
+  .proof td { letter-spacing: .055em }
+  .mechanism { border-block: 1px solid #b7c7bf }
+  summary {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 15px 3px; list-style: none; font-weight: 650; color: var(--teal);
+  }
+  summary::-webkit-details-marker { display: none }
+  summary::after { content: "+"; font: 1.55rem/1 var(--mono); margin-left: 8px }
+  details[open] summary::after { content: "−" }
+  .detail-grid { padding: 12px 0 23px }
+  .note { font-size: .9rem; color: var(--dim); margin-top: .8em }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0 }
+  @media (max-width: 51rem) {
+    .jumps button { flex-direction: column; gap: 3px }
+    .run .name { font-size: .91rem }
+    .verdict { flex-direction: column; gap: 3px }
+    .proof-grid, .detail-grid { grid-template-columns: 1fr }
+    .proof-grid table, .detail-grid table { max-width: 36rem; margin: 0 auto }
+    .proof-grid { gap: 18px }
+    .observation { grid-template-columns: 1fr; gap: 9px }
+  }
+  @media (max-width: 42rem) {
+    :root { --gutter: clamp(11px, 3.6vw, 24px) }
+    .source { font-size: .69rem; gap: .55rem }
+    .source svg { width: 26px; height: 26px }
+    .controls { grid-template-columns: 1fr auto; gap: 1px 10px; padding-block: 11px 2px }
+    .slider { grid-column: 1 / -1; grid-row: 2 }
+    .step-number { font-size: .98rem; gap: .4rem }
+    .step-number strong { font-size: 1.9rem }
+    .steppers button { padding: 6px 13px }
+    .jumps { padding: 5px 4px; gap: 2px }
+    .jumps button { font-size: .81rem; padding: 5px 1px; justify-content: flex-start; text-wrap: balance }
+    .row { grid-template-columns: minmax(0, 1fr) clamp(24px, 7vw, 39px) minmax(0, 1fr) }
+    .heading .name, .heading .act-label { display: none }
+    .second { grid-column: 3 }
+    .group { font-size: .77rem }
+    .numbers { margin-top: 4px; padding-top: 6px; font-size: .79rem }
+    .run { row-gap: 6px }
+    .run .name { grid-row: 1; grid-column: 1 / 3; font-size: .92rem; padding: 0 }
+    .act { grid-row: 1; grid-column: 3; font-size: .94rem; gap: .29rem }
+    .act .mobile { display: inline; font-size: .78rem; color: var(--dim); font-weight: 400; order: -1 }
+    .half, .relation { grid-row: 2 }
+    .half span { border-radius: 5px; font-size: clamp(1.25rem, 5.8vw, 1.75rem) }
+    .row + .row { margin-top: 12px }
+    .key { font-size: .81rem; margin-top: 13px; gap: 4px 12px }
+    .verdicts { padding-block: 12px; margin-top: 13px }
+    .verdict { font-size: .83rem; padding-inline: 3px }
+    .verdict b { font-size: .95rem }
+    .observation { padding-block: 17px 20px }
+    .observation p { font-size: .969rem }
+    .proof td { letter-spacing: .012em; font-size: .91rem }
+    th { font-size: .81rem }
+    th, td { padding: .61rem .2rem }
+  }
+  @media (max-width: 23rem) {
+    .steppers button { padding-inline: 8px; gap: .3rem; font-size: .9rem }
+    .jumps button { font-size: .75rem }
+    .verdict { font-size: .78rem }
+    .proof td { font-size: .8rem }
+  }
+  @media (forced-colors: active) {
+    .half span.changed, .key-mark { border: 3px double CanvasText }
+    .jumps [aria-current="step"] { outline: 2px solid Highlight }
+    button { border: 1px solid ButtonText }
+  }
+  @media print {
+    body { background: white; font-size: 10.5pt }
+    main { padding: 0 }
+    h1 { font-size: 32pt }
+    .board, .proof, .detail-grid { break-inside: avoid }
+    .board { box-shadow: none; border: 1px solid #aababb }
+    .controls { background: none; color: var(--ink); padding-bottom: 0 }
+    .steppers, .slider, .jumps, summary::after { display: none }
+    .step-number, .step-number strong { font-size: 14pt }
+    .proof { padding-block: 20px }
+    .half span.changed { border: 2pt solid currentColor }
+    .observation { padding-block: 14px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="source">
+      <svg viewBox="-17 -17 34 34" aria-hidden="true" fill="currentColor">
+        <circle r="12" stroke="currentColor" stroke-width="1" fill="none"/>
+        <circle cy="-12" r="3.8"/><circle cx="8.49" cy="-8.49" r="2.45"/>
+        <circle cx="12" r="2.45"/><circle cx="8.49" cy="8.49" r="2.45"/>
+        <circle cy="12" r="3.8" fill="#ae471a"/><circle cx="-8.49" cy="8.49" r="2.45"/>
+        <circle cx="-12" r="2.45"/><circle cx="-8.49" cy="-8.49" r="2.45"/>
+      </svg>
+      Four Adas <span class="separator"></span> Rule table 50323
+    </div>
+    <h1>When the copies agree</h1>
+    <p class="deck">Each row is a ring of eight sites. The second half copies the rules of the first. Both rings start alike, then site 5 in the lower ring uses a different rule for just one step. When the halves agree again, is the effect gone?</p>
+  </header>
+
+  <section class="board" aria-label="Compare both rings at the same step">
+    <div class="controls">
+      <label for="step" class="step-number">Step <strong id="step-number">6</strong></label>
+      <div class="slider">
+        <span aria-hidden="true">0</span>
+        <input id="step" type="range" min="0" max="27" step="1" value="6" aria-label="Step in both rings">
+        <span aria-hidden="true">27</span>
+      </div>
+      <div class="steppers">
+        <button id="prev" type="button" aria-label="Back one step">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H3m7-7-7 7 7 7"/></svg>Back
+        </button>
+        <button id="next" type="button" aria-label="Next step">
+          Next<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="jumps" role="group" aria-label="Jump to a step">
+      <button type="button" data-step="1"><b>1</b>One change</button>
+      <button type="button" data-step="6" aria-current="step"><b>6</b>Halves agree</button>
+      <button type="button" data-step="7"><b>7</b>Acts differ</button>
+      <button type="button" data-step="9"><b>9</b>Loop starts</button>
+      <button type="button" data-step="18"><b>18</b>Loop repeats</button>
+    </div>
+    <noscript><p>Enable JavaScript to change steps. The diagram shows step 6.</p></noscript>
+    <div class="diagram">
+      <figure role="img" id="rings" aria-label="Step 6. Untouched halves both read 0 3 3 0. Changed halves both read 1 3 3 0. Both acts are Left.">
+        <div class="row heading" aria-hidden="true">
+          <span class="name">Site number</span>
+          <div class="group">First half
+            <div class="numbers"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+          </div>
+          <div class="group second">Second half
+            <div class="numbers"><span>5</span><span>6</span><span>7</span><span>8</span></div>
+          </div>
+          <span class="act-label">Act at site 1</span>
+        </div>
+        <div class="row run" id="upper" aria-hidden="true">
+          <span class="name">Untouched</span>
+          <div class="half"><span>0</span><span>3</span><span>3</span><span>0</span></div>
+          <span class="relation">=</span>
+          <div class="half"><span>0</span><span>3</span><span>3</span><span>0</span></div>
+          <span class="act"><span class="mobile">Site 1</span><span class="direction">Left</span></span>
+        </div>
+        <div class="row run" id="lower" aria-hidden="true">
+          <span class="name">Changed once</span>
+          <div class="half"><span class="changed">1</span><span>3</span><span>3</span><span>0</span></div>
+          <span class="relation">=</span>
+          <div class="half"><span class="changed">1</span><span>3</span><span>3</span><span>0</span></div>
+          <span class="act"><span class="mobile">Site 1</span><span class="direction">Left</span></span>
+        </div>
+      </figure>
+      <p class="key">
+        <span><span class="key-mark" aria-hidden="true"></span>Differs from the site above</span>
+        <span>At site 1, 0 or 1 gives Left and 2 or 3 gives Right.</span>
+      </p>
+      <div class="verdicts">
+        <div class="verdict">Lower halves <b id="halves">Match</b></div>
+        <div class="verdict">Whole rows <b id="rows" class="different">Differ</b></div>
+        <div class="verdict">Acts at site 1 <b id="acts">Match</b></div>
+      </div>
+    </div>
+    <div class="observation">
+      <h3 id="finding">The halves agree again</h3>
+      <p id="explanation">Both lower halves now read 1330. The upper halves read 0330. Site 1 holds a different number in each ring, yet 0 and 1 both give Left. Take one more step.</p>
+    </div>
+    <div class="sr-only" role="status" aria-atomic="true" id="announcement"></div>
+  </section>
+
+  <section class="proof" aria-labelledby="proof-heading">
+    <h2 id="proof-heading">Why the difference returns</h2>
+    <div class="proof-grid">
+      <div class="prose">
+        <p>From step <strong>6</strong> on, the lower halves stay together. Corresponding sites have the same numbers, get the same signals and follow the same rules. At step <strong>7</strong> the two rings give different acts for the first time.</p>
+        <p>At step <strong>9</strong> the lower ring reaches the exact state the upper ring had at step <strong>4</strong>. The two rings now follow the same sequence five steps apart.</p>
+      </div>
+      <div>
+        <table>
+          <caption>All eight sites in each ring</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col">Untouched</th><th scope="col">Changed once</th></tr></thead>
+          <tbody id="proof-rows">
+            <tr><th scope="row">9</th><td>3333 3333</td><td>1003 1003</td></tr>
+            <tr><th scope="row">18</th><td>3333 3333</td><td>1003 1003</td></tr>
+            <tr><th scope="row">27</th><td>3333 3333</td><td>1003 1003</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Both rows return in full after nine steps. With the rules fixed, every return gives Right above and Left below.</p>
+      </div>
+    </div>
+  </section>
+
+  <details class="mechanism">
+    <summary>How to work out any step</summary>
+    <div class="detail-grid">
+      <div class="prose">
+        <p>Start with 3 at every site. Each site sends a low signal for 0 or 1 and a high signal for 2 or 3. Signals go from 1 to 2, from 2 to 3 and so on, with 8 feeding 1. The outside signal stays high.</p>
+        <p>Each site uses its own old number and the incoming signal from its neighbour to look up its next number. All eight sites read the old numbers before any site changes.</p>
+        <p>The act shows what site 1 would take if disconnected at that step and offered 0 on the left and 1 on the right. Reading the act leaves both rings running as before.</p>
+      </div>
+      <div>
+        <table>
+          <caption>Next number under the usual rule, table 50323</caption>
+          <thead><tr><th scope="col">Old number</th><th scope="col">Low incoming</th><th scope="col">High incoming</th></tr></thead>
+          <tbody id="rule-rows">
+            <tr><th scope="row">0</th><td>3</td><td>0</td></tr>
+            <tr><th scope="row">1</th><td>1</td><td>2</td></tr>
+            <tr><th scope="row">2</th><td>0</td><td>1</td></tr>
+            <tr><th scope="row">3</th><td>0</td><td>3</td></tr>
+          </tbody>
+        </table>
+        <p class="note"><strong>Sites 1 and 5</strong> have one special rule. With old number 3 and a high incoming signal they write 2. On the first step alone, site 5 in the lower ring uses the usual table entry and writes 3.</p>
+      </div>
+    </div>
+  </details>
+</main>
+<script>
+(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const slider = byId('step');
+  const limit = Number(slider.max);
+  const rules = Array.from({length: 8}, (_, i) => (50323 >> (2 * i)) & 3);
+  const act = row => row[0] < 2 ? 'Left' : 'Right';
+  const equal = (a, b) => a.every((number, i) => number === b[i]);
+  const halvesAgree = row => equal(row.slice(0, 4), row.slice(4));
+  const grouped = row => row.slice(0, 4).join('') + ' ' + row.slice(4).join('');
+
+  function update(old, omitAtFive) {
+    return old.map((number, i) => {
+      const incoming = old[(i + 7) % 8] >> 1;
+      const entry = 2 * number + incoming;
+      const special = i === 0 || (i === 4 && !omitAtFive);
+      return special && entry === 7 ? rules[entry] ^ 1 : rules[entry];
+    });
+  }
+
+  const upper = [Array(8).fill(3)];
+  const lower = [Array(8).fill(3)];
+  for (let step = 1; step <= limit; step++) {
+    upper.push(update(upper[step - 1], false));
+    lower.push(update(lower[step - 1], step === 1));
+  }
+
+  for (const row of byId('proof-rows').rows) {
+    const n = Number(row.cells[0].textContent);
+    row.cells[1].textContent = grouped(upper[n]);
+    row.cells[2].textContent = grouped(lower[n]);
+  }
+  for (const row of byId('rule-rows').rows) {
+    const n = Number(row.cells[0].textContent);
+    row.cells[1].textContent = rules[2 * n];
+    row.cells[2].textContent = rules[2 * n + 1];
+  }
+
+  const observations = [
+    ['Before the change', 'Every site begins at 3. Both first sites give Right. On the next step, site 5 in the lower ring alone will use a different rule.'],
+    ['One site differs', 'Site 5 gets 2 above and 3 below. Both numbers send a high signal to site 6. From now on each site follows its original rule.'],
+    ['Two signals at site 5', 'Site 5 now sends low from 1 above and high from 2 below. Site 6 will receive those different signals on the next step.'],
+    ['The difference reaches site 6', 'Site 6 now holds 0 above and 3 below. It sends low above and high below. The first four sites still match across the two rings.'],
+    ['The difference reaches site 7', 'At site 7 the upper ring now sends low and the lower ring sends high. Site 8 receives those signals next.'],
+    ['Site 8 sends to site 1', 'Site 8 sends low from 0 above and high from 3 below. Both first sites still hold 2. They will receive different signals on the next step.'],
+    ['The halves agree again', 'Both lower halves now read 1330. The upper halves read 0330. Site 1 holds a different number in each ring, yet 0 and 1 both give Left. Take one more step.'],
+    ['The first difference in acts', 'Site 1 received a low signal in both rings. Above, 0 became 3 and gives Right. Below, 1 stayed at 1 and gives Left. The lower halves still agree.'],
+    ['Both acts are Left again', 'Every upper site reads 0. Both lower halves read 1300. The first sites give the same act from different numbers.'],
+    ['A nine-step loop begins', 'The lower ring now reads 1003 twice, exactly as the upper ring did at step 4. From here it follows the same sequence five steps behind.'],
+  ];
+
+  function observation(n) {
+    if (n < observations.length) return observations[n];
+    if (n === 18 || n === 27) {
+      return ['Step 9 returns in full', 'All eight numbers in each row are back where they were at step 9. The first sites again give Right above and Left below. With the rules unchanged the same nine steps follow.'];
+    }
+    const title = n < 18 ? 'Five steps apart' : 'A repeat of step ' + (n - 9);
+    const a = act(upper[n]), b = act(lower[n]);
+    const reading = a === b ? 'Both first sites give ' + a + '.' :
+      'The upper first site gives ' + a + ' and the lower one gives ' + b + '.';
+    return [title, 'The entire lower row matches the upper row at step ' + (n - 5) + '. ' + reading + ' The halves still match within each ring.'];
+  }
+
+  function drawRow(id, row, reference) {
+    const root = byId(id);
+    root.querySelectorAll('.half span').forEach((cell, i) => {
+      cell.textContent = row[i];
+      cell.classList.toggle('changed', row[i] !== reference[i]);
+    });
+    const sign = root.querySelector('.relation');
+    sign.textContent = halvesAgree(row) ? '=' : '≠';
+    sign.classList.toggle('different', !halvesAgree(row));
+    root.querySelector('.direction').textContent = act(row);
+    root.querySelector('.act').classList.toggle('right', act(row) === 'Right');
+  }
+
+  function verdict(id, match) {
+    const label = byId(id);
+    label.textContent = match ? 'Match' : 'Differ';
+    label.classList.toggle('different', !match);
+  }
+
+  function describe(name, row) {
+    return name + ' ring. Sites 1 to 4, ' + row.slice(0,4).join(', ') +
+      '. Sites 5 to 8, ' + row.slice(4).join(', ') + '. Site 1 gives ' + act(row) + '.';
+  }
+
+  function show(n, announce = true) {
+    n = Math.max(0, Math.min(limit, n));
+    slider.value = n;
+    byId('step-number').textContent = n;
+    byId('prev').disabled = n === 0;
+    byId('next').disabled = n === limit;
+    for (const button of document.querySelectorAll('[data-step]')) {
+      if (Number(button.dataset.step) === n) button.setAttribute('aria-current', 'step');
+      else button.removeAttribute('aria-current');
+    }
+    const a = upper[n], b = lower[n];
+    drawRow('upper', a, a);
+    drawRow('lower', b, a);
+    verdict('halves', halvesAgree(b));
+    verdict('rows', equal(a, b));
+    verdict('acts', act(a) === act(b));
+    const [title, copy] = observation(n);
+    byId('finding').textContent = title;
+    byId('explanation').textContent = copy;
+    byId('rings').setAttribute('aria-label', 'Step ' + n + '. ' + describe('Untouched', a) + ' ' + describe('Changed', b));
+    if (announce) byId('announcement').textContent = 'Step ' + n + '. ' + title + '. ' + copy;
+  }
+
+  slider.addEventListener('input', () => show(Number(slider.value)));
+  byId('prev').addEventListener('click', () => show(Number(slider.value) - 1));
+  byId('next').addEventListener('click', () => show(Number(slider.value) + 1));
+  for (const button of document.querySelectorAll('[data-step]')) {
+    button.addEventListener('click', () => show(Number(button.dataset.step)));
+  }
+  show(Number(slider.value), false);
+})();
+</script>
+</body>
+</html>
