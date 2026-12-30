@@ -1,0 +1,678 @@
+{
+  "across": [
+    {
+      "checked_subsets": 8,
+      "m": 1,
+      "minimal_set": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "checked_subsets": 16,
+      "m": 2,
+      "minimal_set": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "checked_subsets": 16,
+      "m": 1,
+      "minimal_set": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "line": {
+    "maps_checked": 672,
+    "rows": [
+      {
+        "d": 1,
+        "forced": 0,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 4
+      },
+      {
+        "d": 2,
+        "forced": 2,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 6
+      },
+      {
+        "d": 3,
+        "forced": 4,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 8
+      },
+      {
+        "d": 4,
+        "forced": 6,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 10
+      },
+      {
+        "d": 5,
+        "forced": 8,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 12
+      },
+      {
+        "d": 6,
+        "forced": 10,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 14
+      },
+      {
+        "d": 7,
+        "forced": 12,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 16
+      },
+      {
+        "d": 8,
+        "forced": 14,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 18
+      },
+      {
+        "d": 9,
+        "forced": 16,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 20
+      },
+      {
+        "d": 10,
+        "forced": 18,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 22
+      },
+      {
+        "d": 11,
+        "forced": 20,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 24
+      },
+      {
+        "d": 12,
+        "forced": 22,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 26
+      },
+      {
+        "d": 13,
+        "forced": 24,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 28
+      },
+      {
+        "d": 14,
+        "forced": 26,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 30
+      },
+      {
+        "d": 15,
+        "forced": 28,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 32
+      },
+      {
+        "d": 16,
+        "forced": 30,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 34
+      },
+      {
+        "d": 24,
+        "forced": 46,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 50
+      },
+      {
+        "d": 50,
+        "forced": 98,
+        "minimal_pairs_full": 3,
+        "minimal_pairs_hole": 2,
+        "possible": 102
+      }
+    ]
+  },
+  "maps_checked": 5832,
+  "row_checks": [
+    {
+      "challenges": 2,
+      "examples": [
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "tracked": [
+            1,
+            1
+          ],
+          "word": 0
+        },
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "tracked": [
+            1,
+            1
+          ],
+          "word": 1
+        }
+      ],
+      "isolated_preparations": 1,
+      "k": 2,
+      "m": 1,
+      "past": 1,
+      "preparations": 2,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 14
+    },
+    {
+      "challenges": 2,
+      "examples": [
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "tracked": [
+            1,
+            2
+          ],
+          "word": 0
+        },
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ]
+          ],
+          "tracked": [
+            1,
+            2
+          ],
+          "word": 1
+        }
+      ],
+      "isolated_preparations": 1,
+      "k": 3,
+      "m": 1,
+      "past": 1,
+      "preparations": 2,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 74
+    },
+    {
+      "challenges": 2,
+      "examples": [
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tracked": [
+            1,
+            3
+          ],
+          "word": 0
+        },
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ]
+          ],
+          "tracked": [
+            1,
+            3
+          ],
+          "word": 1
+        }
+      ],
+      "isolated_preparations": 1,
+      "k": 4,
+      "m": 1,
+      "past": 1,
+      "preparations": 2,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 352
+    },
+    {
+      "challenges": 2,
+      "examples": [
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "tracked": [
+            1,
+            4
+          ],
+          "word": 0
+        },
+        {
+          "dark": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "reached": [
+            [
+              0,
+              1
+            ]
+          ],
+          "tracked": [
+            1,
+            4
+          ],
+          "word": 1
+        }
+      ],
+      "isolated_preparations": 1,
+      "k": 5,
+      "m": 1,
+      "past": 1,
+      "preparations": 2,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 1588
+    },
+    {
+      "challenges": 2,
+      "examples": [],
+      "isolated_preparations": 1,
+      "k": 2,
+      "m": 1,
+      "past": 2,
+      "preparations": 2,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 14
+    },
+    {
+      "challenges": 2,
+      "examples": [],
+      "isolated_preparations": 1,
+      "k": 2,
+      "m": 1,
+      "past": 101,
+      "preparations": 2,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 14
+    },
+    {
+      "challenges": 8,
+      "examples": [],
+      "isolated_preparations": 1,
+      "k": 3,
+      "m": 2,
+      "past": 7,
+      "preparations": 4,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 224
+    },
+    {
+      "challenges": 64,
+      "examples": [],
+      "isolated_preparations": 1,
+      "k": 4,
+      "m": 4,
+      "past": 3,
+      "preparations": 16,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 11152
+    },
+    {
+      "challenges": 2048,
+      "examples": [],
+      "isolated_preparations": 1,
+      "k": 2,
+      "m": 8,
+      "past": 5,
+      "preparations": 256,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 5376
+    },
+    {
+      "challenges": 160,
+      "examples": [],
+      "isolated_preparations": 1,
+      "k": 3,
+      "m": 5,
+      "past": 10,
+      "preparations": 32,
+      "smaller_tests_each_with_and_without_all_remaining_positives": 4384
+    }
+  ],
+  "unrelated": [
+    {
+      "diagonal": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "left_twice": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "word": 0
+    },
+    {
+      "diagonal": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "left_twice": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "word": 1
+    },
+    {
+      "diagonal": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "left_twice": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "word": 2
+    },
+    {
+      "diagonal": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "left_twice": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "word": 3
+    }
+  ]
+}

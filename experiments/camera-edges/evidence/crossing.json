@@ -1,0 +1,1021 @@
+{
+  "changing_signals": {
+    "A": {
+      "SR_requires_z": true,
+      "after_forced_change": {
+        "can_share": true,
+        "locations": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 2
+      },
+      "bright": {
+        "can_share": true,
+        "locations": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "changed_diagnostic_copy_ignored_by_rebuilder": true,
+      "dark": {
+        "can_share": false,
+        "locations": [
+          [
+            0,
+            -3
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "generic_at_changed_share": [
+        [
+          0,
+          -3
+        ]
+      ],
+      "lit_Xh": false,
+      "restored": true,
+      "special_at_changed_share": [
+        [
+          0,
+          -3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "B": {
+      "SR_requires_z": false,
+      "after_forced_change": {
+        "can_share": false,
+        "locations": [
+          [
+            0,
+            -3
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "bright": {
+        "can_share": true,
+        "locations": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "changed_diagnostic_copy_ignored_by_rebuilder": true,
+      "dark": {
+        "can_share": true,
+        "locations": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 2
+      },
+      "generic_at_changed_share": [
+        [
+          0,
+          -3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "lit_Xh": true,
+      "restored": true,
+      "special_at_changed_share": [
+        [
+          0,
+          -3
+        ]
+      ]
+    },
+    "B without Y(p)": {
+      "SR_requires_z": true,
+      "after_forced_change": {
+        "can_share": true,
+        "locations": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 2
+      },
+      "bright": {
+        "can_share": true,
+        "locations": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "changed_diagnostic_copy_ignored_by_rebuilder": true,
+      "dark": {
+        "can_share": false,
+        "locations": [
+          [
+            0,
+            -3
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "generic_at_changed_share": [
+        [
+          0,
+          -3
+        ]
+      ],
+      "lit_Xh": true,
+      "restored": true,
+      "special_at_changed_share": [
+        [
+          0,
+          -3
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "core": {
+    "samples": {
+      "A dark": {
+        "can_share": false,
+        "locations": [
+          [
+            0,
+            -3
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "A light": {
+        "can_share": true,
+        "locations": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "A silent": {
+        "can_share": true,
+        "locations": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 2
+      },
+      "B dark": {
+        "can_share": true,
+        "locations": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 2
+      },
+      "B light": {
+        "can_share": true,
+        "locations": [
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 1
+      },
+      "B silent": {
+        "can_share": true,
+        "locations": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "pairs": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "viable": 2
+      }
+    },
+    "tested": 96
+  },
+  "edge": {
+    "at_extra_zero_or_contained": [
+      "up"
+    ],
+    "both_routes_with_separate_laws_or_three_motions": true,
+    "checked": [
+      {
+        "L": 6,
+        "distances_q_right_up": [
+          7,
+          10,
+          6
+        ],
+        "late_site": [
+          -5,
+          -2
+        ],
+        "status": {
+          "bright": {
+            "can_share": true,
+            "locations": [
+              [
+                3,
+                0
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "viable": 1
+          },
+          "dark": {
+            "can_share": false,
+            "locations": [
+              [
+                0,
+                -3
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ]
+            ],
+            "viable": 1
+          }
+        }
+      },
+      {
+        "L": 7,
+        "distances_q_right_up": [
+          8,
+          11,
+          7
+        ],
+        "late_site": [
+          -6,
+          -2
+        ],
+        "status": {
+          "bright": {
+            "can_share": true,
+            "locations": [
+              [
+                3,
+                0
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "viable": 1
+          },
+          "dark": {
+            "can_share": false,
+            "locations": [
+              [
+                0,
+                -3
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ]
+            ],
+            "viable": 1
+          }
+        }
+      },
+      {
+        "L": 13,
+        "distances_q_right_up": [
+          14,
+          17,
+          13
+        ],
+        "late_site": [
+          -12,
+          -2
+        ],
+        "status": {
+          "bright": {
+            "can_share": true,
+            "locations": [
+              [
+                3,
+                0
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "viable": 1
+          },
+          "dark": {
+            "can_share": false,
+            "locations": [
+              [
+                0,
+                -3
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ]
+            ],
+            "viable": 1
+          }
+        }
+      },
+      {
+        "L": 31,
+        "distances_q_right_up": [
+          32,
+          35,
+          31
+        ],
+        "late_site": [
+          -30,
+          -2
+        ],
+        "status": {
+          "bright": {
+            "can_share": true,
+            "locations": [
+              [
+                3,
+                0
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "viable": 1
+          },
+          "dark": {
+            "can_share": false,
+            "locations": [
+              [
+                0,
+                -3
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ]
+            ],
+            "viable": 1
+          }
+        }
+      },
+      {
+        "L": 50,
+        "distances_q_right_up": [
+          51,
+          54,
+          50
+        ],
+        "late_site": [
+          -49,
+          -2
+        ],
+        "status": {
+          "bright": {
+            "can_share": true,
+            "locations": [
+              [
+                3,
+                0
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "viable": 1
+          },
+          "dark": {
+            "can_share": false,
+            "locations": [
+              [
+                0,
+                -3
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ]
+            ],
+            "viable": 1
+          }
+        }
+      },
+      {
+        "L": 101,
+        "distances_q_right_up": [
+          102,
+          105,
+          101
+        ],
+        "late_site": [
+          -100,
+          -2
+        ],
+        "status": {
+          "bright": {
+            "can_share": true,
+            "locations": [
+              [
+                3,
+                0
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "viable": 1
+          },
+          "dark": {
+            "can_share": false,
+            "locations": [
+              [
+                0,
+                -3
+              ]
+            ],
+            "pairs": [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  -1
+                ]
+              ]
+            ],
+            "viable": 1
+          }
+        }
+      }
+    ],
+    "entrance_departure_controls": 24
+  },
+  "empty": {
+    "departure_prevents_false_conflict": true,
+    "impossible_bright_and_dark_rejected": true,
+    "late_entry_only": true
+  }
+}
