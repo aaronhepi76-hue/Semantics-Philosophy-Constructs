@@ -415,3 +415,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Order and auxiliary information](../agenda/visible-catalogues/bounds.md) at 7349f88. One 1.1a comparison. Added visible-light obligations, fixed distinct wires, reflected requests, a matched-count control and separate code-position changes before trials.
 
 [Joint releases](../experiments/joint-releases/README.md) at 8269411. One 1.1a comparison. Keep the selected lines fixed when changing the target or limit and distinguish contact with the camera from an entire history. The follow-up extends the exchange to the two other first records, tests repeated and unavailable paths, and contrasts a field on which all 47 words are interchangeable.
+
+[Wait placement and continued influence](../agenda/return-after-time/minimum.md) at 3e3f613. One 1.1a comparison. Three reductions apply to the common list or at least one of two lists with equal product. The alternating sum of suffixes constrains the case of a rational rate even with zero durations.

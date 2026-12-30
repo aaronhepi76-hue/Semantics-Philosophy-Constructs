@@ -570,3 +570,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Joint releases · 8269411 | Missed | The six checks allow a gate rejecting two rests at k=1 and accepting a group containing a dark source at k=2. |
 | Joint releases · 8269411 | Missed | Raise the reader limit from 3 to 4. The original selector adds a fourth route. Holding the three fixed admits both. |
 | Joint releases · 8269411 | Missed | Earlier 22,44,24,42. Later 33,24,42 plus edge marks. All 47 words give the same six allowances at k=4. |
+| Wait placement · 3e3f613 | Missed | For rational retention per integer unit, equal alternating suffix sums after R force equal parity at the missed crossing even with zero waits. |
