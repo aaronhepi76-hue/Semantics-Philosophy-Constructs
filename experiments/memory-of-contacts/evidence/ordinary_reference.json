@@ -1,0 +1,492 @@
+{
+  "all_nonempty_13_15_words_through_10": {
+    "distinct_complete_boundaries": 230,
+    "distinct_pulse_histories_and_picture_counts": 1198,
+    "final_g": 1953,
+    "final_outlet_ties": 10,
+    "final_p": 521,
+    "words": 2046
+  },
+  "changed_G_before_low4": [
+    {
+      "T": 3,
+      "after_low4_by_n": {
+        "2": {
+          "delay_blocks": 2,
+          "effective_b": 0,
+          "raw_b": -1
+        },
+        "3": {
+          "delay_blocks": 3,
+          "effective_b": -1,
+          "raw_b": -1
+        }
+      },
+      "orders": 4
+    },
+    {
+      "T": 8,
+      "after_low4_by_n": {
+        "2": {
+          "delay_blocks": 2,
+          "effective_b": 0,
+          "raw_b": -6
+        },
+        "3": {
+          "delay_blocks": 3,
+          "effective_b": -1,
+          "raw_b": -6
+        },
+        "4": {
+          "delay_blocks": 4,
+          "effective_b": -2,
+          "raw_b": -6
+        },
+        "5": {
+          "delay_blocks": 5,
+          "effective_b": -3,
+          "raw_b": -6
+        },
+        "6": {
+          "delay_blocks": 6,
+          "effective_b": -4,
+          "raw_b": -6
+        },
+        "7": {
+          "delay_blocks": 7,
+          "effective_b": -5,
+          "raw_b": -6
+        },
+        "8": {
+          "delay_blocks": 8,
+          "effective_b": -6,
+          "raw_b": -6
+        }
+      },
+      "orders": 247
+    }
+  ],
+  "first_response_by_prefix_then_suffix": {
+    "age_two": {
+      "13 13": {
+        "13": "1",
+        "15 13": "00"
+      },
+      "13 15": {
+        "13": "0",
+        "15 13": "00"
+      },
+      "15 13": {
+        "13": "1",
+        "15 13": "01"
+      }
+    },
+    "without_clock": {
+      "13": {
+        "13": "1",
+        "13 15 13": "100",
+        "15 13": "00"
+      },
+      "13 15": {
+        "13": "0",
+        "13 15 13": "000",
+        "15 13": "00"
+      },
+      "15": {
+        "13": "1",
+        "13 15 13": "101",
+        "15 13": "01"
+      },
+      "empty": {
+        "13": "1",
+        "13 15 13": "100",
+        "15 13": "01"
+      }
+    }
+  },
+  "scope": "C, k=0, one prelude, W=134h, no extra contact. Blocks start at 1.",
+  "second_response_on_common_13_future": [
+    {
+      "age": 4,
+      "distinct_delays": 2,
+      "first_delay": 1,
+      "last_delay": 3,
+      "step": 2,
+      "through_block": 8
+    },
+    {
+      "age": 6,
+      "distinct_delays": 3,
+      "first_delay": 1,
+      "last_delay": 5,
+      "step": 2,
+      "through_block": 12
+    },
+    {
+      "age": 20,
+      "distinct_delays": 10,
+      "first_delay": 1,
+      "last_delay": 19,
+      "step": 2,
+      "through_block": 40
+    },
+    {
+      "age": 100,
+      "distinct_delays": 50,
+      "first_delay": 1,
+      "last_delay": 99,
+      "step": 2,
+      "through_block": 200
+    },
+    {
+      "age": 200,
+      "distinct_delays": 100,
+      "first_delay": 1,
+      "last_delay": 199,
+      "step": 2,
+      "through_block": 400
+    }
+  ],
+  "terminal_37_on_fresh_copies": {
+    "equal_low4_and_late_boundaries_inclusive_n": [
+      1,
+      30
+    ],
+    "first_silent_age_by_n_one_15_common_age_30": {
+      "21": 41,
+      "22": 42,
+      "23": 44,
+      "24": 45,
+      "25": 47,
+      "26": 48,
+      "27": 50,
+      "28": 51,
+      "29": 53
+    },
+    "probes": [
+      {
+        "interruption": "15",
+        "n": 1,
+        "samples": {
+          "2": [
+            "2/5",
+            "6",
+            "0"
+          ]
+        },
+        "silent_interval": [
+          2,
+          2
+        ],
+        "through_age": 7,
+        "ties": [
+          2
+        ]
+      },
+      {
+        "interruption": "low4",
+        "n": 1,
+        "samples": {
+          "2": [
+            "12/5",
+            "8",
+            "0"
+          ]
+        },
+        "silent_interval": [
+          2,
+          3
+        ],
+        "through_age": 7,
+        "ties": [
+          2,
+          3
+        ]
+      },
+      {
+        "interruption": "15",
+        "n": 2,
+        "samples": {
+          "3": [
+            "-8/5",
+            "8",
+            "18"
+          ],
+          "4": [
+            "-18/5",
+            "10",
+            "16"
+          ]
+        },
+        "silent_interval": [],
+        "through_age": 9,
+        "ties": []
+      },
+      {
+        "interruption": "low4",
+        "n": 2,
+        "samples": {
+          "3": [
+            "2/5",
+            "10",
+            "0"
+          ],
+          "4": [
+            "-8/5",
+            "12",
+            "16"
+          ]
+        },
+        "silent_interval": [
+          3,
+          3
+        ],
+        "through_age": 9,
+        "ties": [
+          3
+        ]
+      },
+      {
+        "interruption": "15",
+        "n": 17,
+        "samples": {
+          "18": [
+            "-158/5",
+            "38",
+            "33"
+          ],
+          "34": [
+            "-318/5",
+            "70",
+            "1"
+          ],
+          "35": [
+            "-328/5",
+            "72",
+            "2"
+          ]
+        },
+        "silent_interval": [],
+        "through_age": 39,
+        "ties": []
+      },
+      {
+        "interruption": "low4",
+        "n": 17,
+        "samples": {
+          "18": [
+            "-148/5",
+            "40",
+            "33"
+          ],
+          "34": [
+            "-308/5",
+            "72",
+            "1"
+          ],
+          "35": [
+            "-318/5",
+            "74",
+            "2"
+          ]
+        },
+        "silent_interval": [],
+        "through_age": 39,
+        "ties": []
+      },
+      {
+        "interruption": "15",
+        "n": 18,
+        "samples": {
+          "19": [
+            "-168/5",
+            "40",
+            "34"
+          ],
+          "36": [
+            "-338/5",
+            "74",
+            "0"
+          ],
+          "37": [
+            "-348/5",
+            "76",
+            "1"
+          ]
+        },
+        "silent_interval": [
+          36,
+          36
+        ],
+        "through_age": 42,
+        "ties": [
+          36
+        ]
+      },
+      {
+        "interruption": "low4",
+        "n": 18,
+        "samples": {
+          "19": [
+            "-158/5",
+            "42",
+            "34"
+          ],
+          "36": [
+            "-328/5",
+            "76",
+            "0"
+          ],
+          "37": [
+            "-338/5",
+            "78",
+            "1"
+          ]
+        },
+        "silent_interval": [
+          36,
+          36
+        ],
+        "through_age": 42,
+        "ties": [
+          36
+        ]
+      },
+      {
+        "interruption": "15",
+        "n": 19,
+        "samples": {
+          "20": [
+            "-178/5",
+            "42",
+            "35"
+          ],
+          "38": [
+            "-358/5",
+            "78",
+            "-1"
+          ],
+          "40": [
+            "-378/5",
+            "82",
+            "1"
+          ]
+        },
+        "silent_interval": [
+          38,
+          39
+        ],
+        "through_age": 45,
+        "ties": [
+          39
+        ]
+      },
+      {
+        "interruption": "low4",
+        "n": 19,
+        "samples": {
+          "20": [
+            "-168/5",
+            "44",
+            "35"
+          ],
+          "38": [
+            "-348/5",
+            "80",
+            "-1"
+          ],
+          "40": [
+            "-368/5",
+            "84",
+            "1"
+          ]
+        },
+        "silent_interval": [
+          38,
+          39
+        ],
+        "through_age": 45,
+        "ties": [
+          39
+        ]
+      },
+      {
+        "interruption": "15",
+        "n": 30,
+        "samples": {
+          "31": [
+            "-288/5",
+            "64",
+            "46"
+          ],
+          "54": [
+            "-518/5",
+            "110",
+            "0"
+          ],
+          "60": [
+            "-578/5",
+            "122",
+            "-12"
+          ],
+          "73": [
+            "-708/5",
+            "148",
+            "1"
+          ]
+        },
+        "silent_interval": [
+          54,
+          72
+        ],
+        "through_age": 78,
+        "ties": [
+          54,
+          72
+        ]
+      },
+      {
+        "interruption": "low4",
+        "n": 30,
+        "samples": {
+          "31": [
+            "-278/5",
+            "66",
+            "46"
+          ],
+          "54": [
+            "-508/5",
+            "112",
+            "0"
+          ],
+          "60": [
+            "-568/5",
+            "124",
+            "-12"
+          ],
+          "73": [
+            "-698/5",
+            "150",
+            "1"
+          ]
+        },
+        "silent_interval": [
+          54,
+          72
+        ],
+        "through_age": 78,
+        "ties": [
+          54,
+          72
+        ]
+      }
+    ],
+    "sample_columns": [
+      "12 D2",
+      "12 Do",
+      "12 Dj"
+    ],
+    "unequal_at_n_zero": true
+  },
+  "units": "Age counts completed blocks. p and g are the first and second j pulses."
+}

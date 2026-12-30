@@ -1,0 +1,301 @@
+{
+  "units": "d = 12 times signed drive. Blocks start at 1. c counts prior 6h or 6l increases.",
+  "l": {
+    "nonempty_prefixes": 2046,
+    "all_ones_left_at_counts_0_to_3": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "age4_c_and_successes_on_1111": [
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ]
+    ]
+  },
+  "n1": {
+    "first_g_block": 3,
+    "l_changes": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "h_changes": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "l_first_and_third_d_received_masked_restored": [
+      [
+        30,
+        -15,
+        30
+      ],
+      [
+        10,
+        -37,
+        10
+      ]
+    ],
+    "l_third_pulse_and_change_then_fourth_d": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        10
+      ],
+      [
+        1,
+        0,
+        10
+      ]
+    ],
+    "h_sixth_d_received_masked_restored": [
+      -2,
+      -61,
+      -2
+    ]
+  },
+  "n2": {
+    "first_g_block": 5,
+    "l_changes": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "h_changes": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "l_first_and_third_d_received_masked_restored": [
+      [
+        30,
+        -15,
+        30
+      ],
+      [
+        10,
+        -37,
+        10
+      ]
+    ],
+    "l_third_pulse_and_change_then_fourth_d": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        10
+      ],
+      [
+        1,
+        0,
+        10
+      ]
+    ],
+    "h_sixth_d_received_masked_restored": [
+      2,
+      -59,
+      2
+    ]
+  },
+  "l_third_order": [
+    "ordinary",
+    "hide j",
+    "withhold 6l increase"
+  ],
+  "time_controls": {
+    "lows_between_blocks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n2_h_d_from_g_by_W_participation": {
+      "always": [
+        42,
+        34,
+        26,
+        18,
+        10,
+        2
+      ],
+      "only_before_g": [
+        40,
+        30,
+        20,
+        10,
+        0,
+        0
+      ],
+      "only_from_g": [
+        34,
+        26,
+        18,
+        10,
+        2,
+        -6
+      ],
+      "never": [
+        32,
+        22,
+        12,
+        2,
+        -8,
+        -8
+      ]
+    },
+    "n2_sixth_d_removing_any_one_or_two_W": [
+      0,
+      -2
+    ],
+    "n7_block15_d_with_and_without_j": [
+      62,
+      1
+    ],
+    "block11_c_d_masking_9_10_then_3_4": [
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        -6
+      ]
+    ]
+  },
+  "h_r_onset_prior_c_first_miss": [
+    [
+      0,
+      5,
+      0,
+      11
+    ],
+    [
+      1,
+      27,
+      2,
+      36
+    ],
+    [
+      2,
+      49,
+      4,
+      61
+    ],
+    [
+      5,
+      115,
+      10,
+      136
+    ]
+  ],
+  "h_cycle_d_from_first_miss": [
+    -6,
+    -4,
+    -2,
+    0,
+    2
+  ],
+  "h_equal_age": [
+    {
+      "age": 555,
+      "c_after_age_and_first_miss": [
+        [
+          111,
+          561
+        ],
+        [
+          91,
+          586
+        ],
+        [
+          71,
+          611
+        ],
+        [
+          51,
+          636
+        ]
+      ],
+      "shared_c_entering_latest_first_miss": 131
+    },
+    {
+      "age": 1105,
+      "c_after_age_and_first_miss": [
+        [
+          221,
+          1111
+        ],
+        [
+          201,
+          1136
+        ],
+        [
+          181,
+          1161
+        ],
+        [
+          161,
+          1186
+        ],
+        [
+          141,
+          1211
+        ],
+        [
+          121,
+          1236
+        ],
+        [
+          101,
+          1261
+        ]
+      ],
+      "shared_c_entering_latest_first_miss": 256
+    }
+  ]
+}
