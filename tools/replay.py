@@ -19,6 +19,8 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'anonymous-reports': rows('timing_checks', 'paired', 'flow_checks',
+                              'preparations', 'connections', 'views', 'order_checks', 'order_use'),
     'contact-basis': rows('necessity', 'delivery', 'circuit', 'arrivals', 'lights'),
     'audit-contrast': rows('verify'),
     'one-or-two': rows('orders', 'patterns', 'reconstruct', 'uses', 'checked', 'timing', 'wide',
@@ -125,6 +127,12 @@ def repeat(name, verbose=False):
         shutil.copytree(STUDIES / name, directory)
         if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts', 'incomplete-inlets', 'private-inlets'):
             source = Path('one-machine/evidence/host.py')
+            target = directory.parent / source
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(STUDIES / source, target)
+        if name == 'anonymous-reports':
+            # Repeat the original addressed receiver at the restricted boundary.
+            source = Path('contact-basis/evidence/device.py')
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(STUDIES / source, target)

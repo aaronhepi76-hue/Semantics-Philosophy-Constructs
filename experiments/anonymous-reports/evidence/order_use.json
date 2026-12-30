@@ -1,0 +1,812 @@
+{
+  "ordinary_and_rerouted": {
+    "UXYZ110X11Y": {
+      "ordinary": {
+        "read": "B",
+        "equal": false
+      },
+      "changed": {
+        "read": "C",
+        "equal": true
+      },
+      "restored": {
+        "read": "B",
+        "equal": false
+      },
+      "events": [
+        {
+          "in": "U",
+          "supply": 1,
+          "ones": 0,
+          "available": "A",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "X",
+          "supply": 2,
+          "ones": 0,
+          "available": "AB",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "Y",
+          "supply": 3,
+          "ones": 0,
+          "available": "ABC",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "Z",
+          "supply": 4,
+          "ones": 0,
+          "available": "ABCD",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 4,
+          "ones": 1,
+          "available": "ABCD",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 4,
+          "ones": 2,
+          "available": "ABCD",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "0",
+          "supply": 4,
+          "ones": 2,
+          "available": "ABCD",
+          "zero": "ABCD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "X",
+          "supply": 4,
+          "ones": 2,
+          "available": "ABCDE",
+          "zero": "ABCD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 4,
+          "ones": 3,
+          "available": "ABCDE",
+          "zero": "ABCD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 4,
+          "ones": 4,
+          "available": "BE",
+          "zero": "B",
+          "installed": "B",
+          "use": {
+            "read": "B",
+            "equal": false
+          }
+        },
+        {
+          "in": "Y",
+          "supply": 4,
+          "ones": 4,
+          "available": "BEF",
+          "zero": "B",
+          "installed": "B",
+          "use": {
+            "read": "B",
+            "equal": false
+          }
+        }
+      ],
+      "orders": [
+        "ACBDE",
+        "ACBED",
+        "ADBCE",
+        "ADBEC",
+        "CABDE",
+        "CABED",
+        "CDBAE",
+        "CDBEA",
+        "DABCE",
+        "DABEC",
+        "DCBAE",
+        "DCBEA"
+      ]
+    },
+    "UX11YZ0XY11": {
+      "ordinary": {
+        "read": "C",
+        "equal": true
+      },
+      "changed": {
+        "read": "B",
+        "equal": false
+      },
+      "restored": {
+        "read": "C",
+        "equal": true
+      },
+      "events": [
+        {
+          "in": "U",
+          "supply": 1,
+          "ones": 0,
+          "available": "A",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "X",
+          "supply": 2,
+          "ones": 0,
+          "available": "AB",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 2,
+          "ones": 1,
+          "available": "AB",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 2,
+          "ones": 2,
+          "available": "!",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "Y",
+          "supply": 3,
+          "ones": 2,
+          "available": "C",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "Z",
+          "supply": 4,
+          "ones": 2,
+          "available": "CD",
+          "zero": "-",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "0",
+          "supply": 4,
+          "ones": 2,
+          "available": "CD",
+          "zero": "CD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "X",
+          "supply": 4,
+          "ones": 2,
+          "available": "CDE",
+          "zero": "CD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "Y",
+          "supply": 4,
+          "ones": 2,
+          "available": "CDEF",
+          "zero": "CD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 4,
+          "ones": 3,
+          "available": "CDEF",
+          "zero": "CD",
+          "installed": "-",
+          "use": {
+            "read": "",
+            "equal": null
+          }
+        },
+        {
+          "in": "1",
+          "supply": 4,
+          "ones": 4,
+          "available": "CEF",
+          "zero": "C",
+          "installed": "C",
+          "use": {
+            "read": "C",
+            "equal": true
+          }
+        }
+      ],
+      "orders": [
+        "ABCDF",
+        "ABCFD",
+        "BACDF",
+        "BACFD"
+      ]
+    },
+    "X_can_send_two_ones": {
+      "word": "UXYZ110X11Y",
+      "actual": "ABCDE",
+      "unchanged_inputs_old_rule_reads": "B",
+      "revised_possible": "ABCD"
+    }
+  },
+  "earlier_update": {
+    "restored_in_order": [
+      "none",
+      "A",
+      "B",
+      "A and B"
+    ],
+    "final_zero_options": {
+      "UXYZ110X11Y": [
+        "B",
+        "B",
+        "B",
+        "B"
+      ],
+      "UX11YZ0XY11": [
+        "C",
+        "C",
+        "BC",
+        "BC"
+      ],
+      "UXYZ110XY11": [
+        "BC",
+        "BC",
+        "BC",
+        "BC"
+      ],
+      "UX11YZ0X11Y": [
+        "!",
+        "!",
+        "B",
+        "B"
+      ]
+    },
+    "prefixes": [
+      "UXYZ11",
+      "UX11YZ"
+    ],
+    "state_fields_that_differ": [
+      "available"
+    ],
+    "prior_availability": [
+      "ABCD",
+      "CD"
+    ],
+    "after_exchange_and_0XY11": [
+      "C",
+      "BC"
+    ],
+    "reads_after_exchange": [
+      {
+        "read": "C",
+        "equal": true
+      },
+      {
+        "read": "",
+        "equal": null
+      }
+    ],
+    "reads_after_individual_restorations": {
+      "UXYZ110X11Y": [
+        "B",
+        "B",
+        "B",
+        "B"
+      ],
+      "UX11YZ0XY11": [
+        "C",
+        "C",
+        "",
+        ""
+      ],
+      "UXYZ110XY11": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "UX11YZ0X11Y": [
+        "",
+        "",
+        "B",
+        "B"
+      ]
+    },
+    "new_calculation_intact_log": {
+      "UXYZ110X11Y": "B",
+      "UX11YZ0XY11": "C",
+      "UXYZ110XY11": "",
+      "UX11YZ0X11Y": ""
+    }
+  },
+  "continuing_uses": [
+    {
+      "r": 2,
+      "continuations_per_order": 2,
+      "distinct_responses": 2
+    },
+    {
+      "r": 3,
+      "continuations_per_order": 3,
+      "distinct_responses": 6
+    },
+    {
+      "r": 4,
+      "continuations_per_order": 4,
+      "distinct_responses": 24
+    },
+    {
+      "r": 5,
+      "continuations_per_order": 5,
+      "distinct_responses": 120
+    },
+    {
+      "r": 6,
+      "continuations_per_order": 6,
+      "distinct_responses": 720
+    }
+  ],
+  "fourth": [
+    {
+      "in": "U",
+      "supply": 1,
+      "ones": 0,
+      "available": "A",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "X",
+      "supply": 2,
+      "ones": 0,
+      "available": "AB",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 2,
+      "ones": 1,
+      "available": "AB",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 2,
+      "ones": 2,
+      "available": "!",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "Y",
+      "supply": 3,
+      "ones": 2,
+      "available": "C",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "Z",
+      "supply": 4,
+      "ones": 2,
+      "available": "CD",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "0",
+      "supply": 4,
+      "ones": 2,
+      "available": "CD",
+      "zero": "CD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "X",
+      "supply": 4,
+      "ones": 2,
+      "available": "CDE",
+      "zero": "CD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 4,
+      "ones": 3,
+      "available": "CDE",
+      "zero": "CD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 4,
+      "ones": 4,
+      "available": "!",
+      "zero": "!",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "Y",
+      "supply": 4,
+      "ones": 4,
+      "available": "!",
+      "zero": "!",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    }
+  ],
+  "open": [
+    {
+      "in": "U",
+      "supply": 1,
+      "ones": 0,
+      "available": "A",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "X",
+      "supply": 2,
+      "ones": 0,
+      "available": "AB",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "Y",
+      "supply": 3,
+      "ones": 0,
+      "available": "ABC",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "Z",
+      "supply": 4,
+      "ones": 0,
+      "available": "ABCD",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 4,
+      "ones": 1,
+      "available": "ABCD",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 4,
+      "ones": 2,
+      "available": "ABCD",
+      "zero": "-",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "0",
+      "supply": 4,
+      "ones": 2,
+      "available": "ABCD",
+      "zero": "ABCD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "X",
+      "supply": 4,
+      "ones": 2,
+      "available": "ABCDE",
+      "zero": "ABCD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "Y",
+      "supply": 4,
+      "ones": 2,
+      "available": "ABCDEF",
+      "zero": "ABCD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 4,
+      "ones": 3,
+      "available": "ABCDEF",
+      "zero": "ABCD",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    },
+    {
+      "in": "1",
+      "supply": 4,
+      "ones": 4,
+      "available": "BCEF",
+      "zero": "BC",
+      "installed": "-",
+      "use": {
+        "read": "",
+        "equal": null
+      }
+    }
+  ],
+  "all_interleavings": {
+    "totals": {
+      "!": 49,
+      "C": 6,
+      "B": 14,
+      "BC": 21
+    },
+    "cases": {
+      "11UXYZ011XY": "!",
+      "11UXYZ01X1Y": "!",
+      "11UXYZ01XY1": "!",
+      "11UXYZ0X11Y": "!",
+      "11UXYZ0X1Y1": "!",
+      "11UXYZ0XY11": "!",
+      "1U1XYZ011XY": "!",
+      "1U1XYZ01X1Y": "!",
+      "1U1XYZ01XY1": "!",
+      "1U1XYZ0X11Y": "!",
+      "1U1XYZ0X1Y1": "!",
+      "1U1XYZ0XY11": "!",
+      "1UX1YZ011XY": "!",
+      "1UX1YZ01X1Y": "!",
+      "1UX1YZ01XY1": "!",
+      "1UX1YZ0X11Y": "!",
+      "1UX1YZ0X1Y1": "!",
+      "1UX1YZ0XY11": "!",
+      "1UXY1Z011XY": "!",
+      "1UXY1Z01X1Y": "!",
+      "1UXY1Z01XY1": "!",
+      "1UXY1Z0X11Y": "!",
+      "1UXY1Z0X1Y1": "!",
+      "1UXY1Z0XY11": "!",
+      "1UXYZ1011XY": "!",
+      "1UXYZ101X1Y": "!",
+      "1UXYZ101XY1": "!",
+      "1UXYZ10X11Y": "!",
+      "1UXYZ10X1Y1": "!",
+      "1UXYZ10XY11": "!",
+      "U11XYZ011XY": "!",
+      "U11XYZ01X1Y": "!",
+      "U11XYZ01XY1": "!",
+      "U11XYZ0X11Y": "!",
+      "U11XYZ0X1Y1": "!",
+      "U11XYZ0XY11": "!",
+      "U1X1YZ011XY": "!",
+      "U1X1YZ01X1Y": "!",
+      "U1X1YZ01XY1": "C",
+      "U1X1YZ0X11Y": "!",
+      "U1X1YZ0X1Y1": "C",
+      "U1X1YZ0XY11": "C",
+      "U1XY1Z011XY": "!",
+      "U1XY1Z01X1Y": "B",
+      "U1XY1Z01XY1": "BC",
+      "U1XY1Z0X11Y": "B",
+      "U1XY1Z0X1Y1": "BC",
+      "U1XY1Z0XY11": "BC",
+      "U1XYZ1011XY": "!",
+      "U1XYZ101X1Y": "B",
+      "U1XYZ101XY1": "BC",
+      "U1XYZ10X11Y": "B",
+      "U1XYZ10X1Y1": "BC",
+      "U1XYZ10XY11": "BC",
+      "UX11YZ011XY": "!",
+      "UX11YZ01X1Y": "!",
+      "UX11YZ01XY1": "C",
+      "UX11YZ0X11Y": "!",
+      "UX11YZ0X1Y1": "C",
+      "UX11YZ0XY11": "C",
+      "UX1Y1Z011XY": "!",
+      "UX1Y1Z01X1Y": "B",
+      "UX1Y1Z01XY1": "BC",
+      "UX1Y1Z0X11Y": "B",
+      "UX1Y1Z0X1Y1": "BC",
+      "UX1Y1Z0XY11": "BC",
+      "UX1YZ1011XY": "!",
+      "UX1YZ101X1Y": "B",
+      "UX1YZ101XY1": "BC",
+      "UX1YZ10X11Y": "B",
+      "UX1YZ10X1Y1": "BC",
+      "UX1YZ10XY11": "BC",
+      "UXY11Z011XY": "!",
+      "UXY11Z01X1Y": "B",
+      "UXY11Z01XY1": "BC",
+      "UXY11Z0X11Y": "B",
+      "UXY11Z0X1Y1": "BC",
+      "UXY11Z0XY11": "BC",
+      "UXY1Z1011XY": "!",
+      "UXY1Z101X1Y": "B",
+      "UXY1Z101XY1": "BC",
+      "UXY1Z10X11Y": "B",
+      "UXY1Z10X1Y1": "BC",
+      "UXY1Z10XY11": "BC",
+      "UXYZ11011XY": "!",
+      "UXYZ1101X1Y": "B",
+      "UXYZ1101XY1": "BC",
+      "UXYZ110X11Y": "B",
+      "UXYZ110X1Y1": "BC",
+      "UXYZ110XY11": "BC"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "unit": {
+    "records": 21147,
+    "prefix_visits_including_empty": 194839,
+    "legal_assignments": 7913,
+    "feasible_without_zero": 339,
+    "conflict": 19466,
+    "feasible_with_zero": 1342,
+    "settled": 423,
+    "construction_trials": 6314,
+    "possible_sole_places": 918,
+    "no_sole_in_constructions": 651
+  },
+  "all_allowances_including_unit": {
+    "records": 207210,
+    "prefix_visits_including_empty": 1924044,
+    "legal_assignments": 49806,
+    "feasible_without_zero": 2363,
+    "conflict": 195731,
+    "feasible_with_zero": 9116,
+    "settled": 3380,
+    "construction_trials": 42019,
+    "possible_sole_places": 6713,
+    "no_sole_in_constructions": 3415
+  },
+  "direct_unit_through_three_places": {
+    "feasible_records_with_zero": 133,
+    "continuations_including_empty": 4964
+  },
+  "after_each_contact": {
+    "1X0": {
+      "conflict": [
+        true,
+        true,
+        true
+      ],
+      "installed": [
+        null,
+        null,
+        null
+      ]
+    },
+    "X0X11": {
+      "conflict": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "installed": [
+        null,
+        0,
+        0,
+        0,
+        null
+      ]
+    }
+  }
+}

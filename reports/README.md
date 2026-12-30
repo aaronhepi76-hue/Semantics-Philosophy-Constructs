@@ -4,6 +4,8 @@
 
 [**What can Ada perceive?**](what-can-ada-perceive/README.md) · 29 December · [Single reading copy](what-can-ada-perceive/Read.html) · [Plain text](what-can-ada-perceive/Read.txt) · [Try it](../machine/README.md). Start here for the current account, its assumptions and the limits of its application to an explainer.
 
+[**Which earlier arrival?**](which-arrival/README.md) · [Predictions](../agenda/without-an-address.md) · [Four histories and the actual reads](../experiments/anonymous-reports/evidence/order_use.json) · [Replay](../experiments/anonymous-reports/README.md)
+
 [**What does Ada need to keep?**](candidate-basis/README.md) · 30 December · [Try four or eight arrivals](candidate-basis/Read.html) · [Plain text](candidate-basis/Read.txt) · [Which jobs recur?](candidate-basis/evidence.md) · [Working construction](../experiments/contact-basis/README.md) · [Exact limits](../papers/which-parts-have-to-communicate.md). A candidate basis and the difference one further reading can make.
 
 [**Can Ada use the same possibility twice?**](one-possibility.md) How a restriction can affect two observations even while the thing they concern remains unsettled. A candidate rule for a general basis.
