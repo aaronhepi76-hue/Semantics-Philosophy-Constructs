@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Prototype](../reports/sensing-observing-perceiving/08-prototype.md) · [Theory supplement](../reports/whose-past/README.md) · [One episode](episode.md)
 
+## What could the arrangement itself represent?
+
+[Five questions](representation/questions.md) · [Proposed account](representation/theory.md) · [Information](representation/access.md) · [Images](representation/images.md) · [Change](representation/growth.md) · [Use](representation/use.md) · [First repairs](representation/repairs.md)
+
+[Two pictures](representation/further-question.md) · [Predictions](representation/comparison.md) · [Immediate effects](representation/profiles.md) · [Later effects](representation/return-question.md) · [One continuing copy](representation/return.md) · [Fixed sequence](representation/fixed.md) · [Scope](representation/scope.md) · [Findings and next question](../reports/representation/README.md#the-next-question)
+
 ## Can observation and perception arise as sensing reorganises itself?
 
 [First formulation](sensing-reorganised/question.md) · [Roles](sensing-reorganised/roles.md) · [Field](sensing-reorganised/proposal.md) · [Tests](sensing-reorganised/test.md) · [Repaired comparison](sensing-reorganised/repair.md) · [Uniform continuation](sensing-reorganised/continuation.md) · [Decisions](sensing-reorganised/decisions.md) · [Boundary and correction](sensing-reorganised/limit.md)

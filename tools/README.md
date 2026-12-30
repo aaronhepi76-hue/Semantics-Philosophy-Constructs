@@ -11,6 +11,8 @@ python3 -ISB tools/replay.py
 
 [check.py](check.py) checks study inventories, the mapping of the first edition, ordinary relative Markdown links including referenced headings, and the format of the historical source register. It does not visit external sites. [replay.py](replay.py) repeats the studies in temporary directories. It compares saved results with the procedures' output or runs the verifiers bundled with the study. It prints a line on completion of each collection. The original directory remains untouched.
 
+Use `python3 -ISB tools/replay.py representation` for the [five questions](../experiments/representation/README.md). This includes two implementations of the fixed sequence and the checks on which conditions let a difference return.
+
 For a shorter inspection use the directory names from the study index. This example repeats two studies and shows their own check messages.
 
 ```sh

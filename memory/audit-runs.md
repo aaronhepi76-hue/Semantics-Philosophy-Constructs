@@ -277,3 +277,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Five questions and first report](../reports/representation/README.md) at 571a909. One 1.1a comparison. Distinguish deletion from overwrite. Require equality of permitted continuations. Qualify the minimum probe, test the extra installation and distinguish a size counter from the full field.
 
 [Revised report](../reports/representation/README.md) at eee29b5. One 1.1a comparison. Specify the sampling phase and which contacts respect a symmetry. Locate the 2/7 difference on the probe. The column hypothesis preceded the trial. The half-split result already gave a restricted correspondence.
+
+[Closing comparison](../reports/representation/README.md) at e44d935. One 1.1a comparison. The five answers stand within scope. The twice-only imitation used the simultaneous partner count. Three orders show why the same imitation cannot use only the previous events.

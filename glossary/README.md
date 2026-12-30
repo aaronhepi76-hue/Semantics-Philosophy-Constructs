@@ -70,6 +70,10 @@ A pair of reports may enter one operation without being reports of the same even
 
 **Available.** There is a route to this operation under the stated conditions. **Used.** A particular contribution entered what actually took place. **Retained.** Some effect can still be drawn upon later. Repeating a question can miss the difference between these three.
 
+**Representation in use.** Specify which difference an arrangement preserves, what it can affect and what the effect is supposed to concern. These can require separate arguments. [A relation carried into the next comparison](../reports/representation/two-pictures.md) · [What gave the use its direction?](../reports/representation/use.md)
+
+**Response profile.** The list of responses a given recipient would give to each permitted next input on separate copies in the same initial state. Identical profiles can lead to [different later effects](../reports/representation/return.md) on one continuing copy.
+
 **Acquisition.** Earlier activity makes a previously unavailable means deployable in a specified use. Test the earlier ability, the change and the later reliance. There can also be a new application of a means the recipient already had.
 
 **Sampling.** Taking a reading through an available contact. A movement can put a contact in position and still collect nothing. A sample can survive until a later request, expire or be replaced.

@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What does the arrangement represent?**](reports/representation/README.md) · [Try the three comparisons offline](reports/representation/Read.html) · [Plain text](reports/representation/Read.txt) · [What one site can reveal](papers/what-one-site-can-reveal.md) · [Experiments and replay](experiments/representation/README.md)
+
 [**What changed when the same sites fired together?**](reports/sensing-reorganised/README.md) · [Offline reader](reports/sensing-reorganised/Read.html) · [Plain text](reports/sensing-reorganised/Read.txt) · [Neuroscience](reports/sensing-reorganised/literature.md) · [Field checks](experiments/sensing-reorganised/README.md) · [Next question](reports/sensing-reorganised/next.md)
 
 [**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)

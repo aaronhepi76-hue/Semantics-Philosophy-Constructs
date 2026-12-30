@@ -402,3 +402,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Representation · eee29b5 | Missed | Read even positions of 000… and 1010… then restart sampling after one step. The agreement fails. |
 | Representation · eee29b5 | Missed | 12 vs 13 on three blank sites. Intermediate then 2 alone breaks the exchange symmetry, giving −½ vs ½ at 1. |
 | Representation · eee29b5 | Missed | The earlier half-split on 1234 already gives three possible rows at 1 and three response profiles on 2,3,4. |
+| Representation · e44d935 | Missed | A twice-only imitation with prior events only cannot fit a,b,bc,ac and both bc,a,b,ac and bc,ac,b,a. First admission forced, second decisions conflict. |

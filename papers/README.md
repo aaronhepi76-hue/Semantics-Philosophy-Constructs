@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**What one site can reveal**](what-one-site-can-reveal.md) · [Five questions about representation](../reports/representation/README.md) · [Tests of the proofs](../experiments/representation/README.md)
+
 [**When would a fourth member have to participate?**](when-a-fourth-part-matters.md) · [Test of the bound](../experiments/four-adas/evidence/periods.json) · [What a repetition can conceal](../reports/four-adas/README.md)
 
 [**What a partner can change about the same past**](what-a-partner-can-preserve.md) · [When can a return do something a one-way connection cannot?](when-a-return-is-needed.md) · [The actual deliveries](../experiments/two-adas/evidence/delivery.json)

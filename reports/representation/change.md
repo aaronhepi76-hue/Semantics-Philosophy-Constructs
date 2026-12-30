@@ -19,7 +19,7 @@ Something consequential happened while x **stayed quiet**. Other sites were chan
 
 ## Why the four final events can mislead us
 
-The drive at x from g runs from 2/5 to 4/15 to −1/30. Let x consult just the preceding positive drive on its third decision, with the accumulations otherwise intact. It now joins that event. Neither a nor b responds to the final x. Restore the ordinary route and the distinction returns. Omitting the first event's update also loses the distinction. Omitting the second alone reverses it. Exchanging the six different connection values exchanges the two complete cleared states and the two outcomes.
+The drive at x from g runs from 2/5 to 4/15 to −1/30. Substitute just the preceding positive drive at the third event, with the accumulations otherwise intact. It now joins that event. Neither a nor b responds to the final x. Restore the ordinary route and the distinction returns. Omitting the first event's update also loses the distinction. Omitting the second alone reverses it. Exchanging the six different connection values exchanges the two complete cleared states and the two outcomes.
 
 One could reproduce those two ordinary cases by opening a gate for exactly two events. So we looked at all 24 orders. In four, the field actually opens three times. A schedule based on the sizes of those four events predicts the admissions in all 24. That particular schedule fails when we give xc three initial contacts instead of two.
 
@@ -27,7 +27,15 @@ A stronger rival survives this change. Call the number of initial xc contacts t,
 
 Replace the second xc with xg. Every event is still the same size. In the first order the field now admits x zero times and a and b both respond at the end. The size-only rule treating the two initial pairs alike would still admit x twice. In fact x now has a strong link to g before the first event. Which partners count was hidden in the original restriction. The examiner can still supply a rule which includes exactly that information. [Counts and the countercase](../../experiments/representation/evidence/scope.json)
 
-There is an even more troublesome rival. Open exactly twice. If both opening events have two named partners, admit x on the first and third. Otherwise admit it on the first and second. The rival gets the **same complete final pulse pattern on all 24 orders**, including the four on which its admissions differ. It suffices to preserve which single-partner encounter x missed. Interrupt bc, ac, b, a just after ac and give the x probe. The rival gives g and a. The field stays silent. That comparison and the actual earlier participation distinguish the accounts.
+There is another rival. Give the examiner access to the size of the event **as it arrives**, before determining whether x joins. Open exactly twice. If the first two events have two named partners each, admit x on the first and third. Otherwise admit it on the first and second. The rival gets the **same complete final pulse pattern on all 24 orders**, including the four on which its admissions differ. It suffices to preserve which single-partner encounter x missed. Interrupt bc, ac, b, a just after ac and give the x probe. The rival gives g and a. The field stays silent. That comparison and the actual earlier participation distinguish the accounts.
+
+That extra access matters. Suppose a rival may decide for x using only the preceding events. It must admit x exactly twice, retain the other rules and reproduce each terminal response. At a and b the final mean is 2/5. A single-partner admission adds ½, a double-partner admission at most ⅓ to either link. Each of a and b appears just once in each kind of event. It therefore responds to the final x exactly if x missed its single-partner event.
+
+* For a, b, bc, ac neither a nor b responds. Both singles must have admitted x. The first decision is therefore to admit, before the rival can see any partner.
+* For bc, a, b, ac only b responds. Given that first admission, the second must be an admission too.
+* For bc, ac, b, a only a responds. Given that first admission, the second must now be a refusal, to leave room for b.
+
+The last two histories agree right up to the second decision. No such rule using the past alone can work. The terminal imitation is real, but the ordinary site does not get the examiner's view of its simultaneous partners.
 
 A limit remains even if the input examiner retains short stretches of history. Insert L silent frames around and between events. No window of length L can span two variable contacts. The histories have the same collection of external windows of that length, including multiplicity. The same holds for the internal pulses when restricted to any two sites. This argument works for any fixed L. We checked 1, 2, 4 and 8. It concerns totals of windows. Their sequence still differs.
 

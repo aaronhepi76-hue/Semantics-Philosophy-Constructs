@@ -1,5 +1,7 @@
 # Research reports
 
+[**What does the arrangement represent?**](representation/README.md) · 30 December · [Interactive reader](representation/Read.html) · [Plain text](representation/Read.txt) · [Which pictures agree?](representation/two-pictures.md) · [What can come back?](representation/return.md) · [Why did that use survive?](representation/use.md) · [Limits](representation/checks.md)
+
 [**What changed when the same sites fired together?**](sensing-reorganised/README.md) · 30 December · [Offline reader](sensing-reorganised/Read.html) · [Plain text](sensing-reorganised/Read.txt) · [Neuroscience and models](sensing-reorganised/literature.md) · [Limits and proofs](sensing-reorganised/bounds.md) · [GPU survey](sensing-reorganised/gpu.md) · [Moving case](sensing-reorganised/next.md) · [Compare the paths](sensing-reorganised/Positions.html)
 
 [Home](../README.md) · [Papers](../papers/README.md) · [Experiments](../experiments/README.md) · [Source guide](../sources/README.md)
