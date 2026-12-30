@@ -94,7 +94,7 @@ First expand r_J to 2mr_J. Correct the two relevant offsets at A on S and at S o
 
 `2mr_J + t,    t=mx+v−mu ∈ {1−m,0,1,m}.`
 
-Intact, t=1−x. Under the effective actual omissions its sign relative to zero gives the opposite bit. The sets for distinct r_J are disjoint. Force a common silence and apply the scalar construction giving `[t>0]` at one J response, restoring the starting integer of that operation and correcting the fixed A offset. This word never reads r_J as a separate value.
+Intact, t=1−x. Under the effective actual omissions its sign relative to zero gives the opposite bit. The sets for distinct r_J are disjoint. Force a common silence and apply the scalar construction giving `[t>0]` at one J response, restoring the starting integer of that operation and correcting the fixed A offset. The designer needs only the bound to specify the word. An earlier actual response may still reveal and use r_J. At m=2,R=1 the expansion is three repeats of S followed by C high with J intermediate. J's first response already equals r_J and controls the first JC increase.
 
 The remaining complementary AJ gains and one prescribed SJ yield `2mr_J+m(1−u)+v`. These labels again identify r_J,u,v. Use f=r_J and e=−u in the last scalar procedure. The variable SJ gains cancel, as do the JC gains, since the last term is `mH−m−v−(2m−1)r_J`. The other contributions all have fixed totals, so completion works on both copies. See [the five steps](../agenda/reading-a-count/unknown.md). The [large-margin obstruction](../agenda/reading-a-use/large-margins.md) rules out this uniform delayed effect on every unrestricted count vector in a fixed finite word once the pulse sets have met. A distinction maintained continuously by different pulses is outside that obstruction.
 

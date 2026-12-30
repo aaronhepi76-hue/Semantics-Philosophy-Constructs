@@ -504,3 +504,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One pulse · d33e76c | Missed | AJ/−, r_J=1. JC gains seven. Contact 11 of the first later cycle loses J. |
 | One pulse · d33e76c | Missed | x=P=0. At 25 C alone, at 27 S alone. Neither step changes a connection. |
 | Seven contacts · 133807d | Missed | x=1, r=0. Suppress the opening AJ gain. After completion A has one fewer use, J one extra. |
+| Which response · 6db1982 | Missed | A empty. Reversal of J at 7 leaves step 13 at +½ versus −½ for J initially empty versus one use. |
+| Which response · 6db1982 | Missed | A with two uses, J empty. J fires at the designated 2m+3. Exactly one site positive. |
