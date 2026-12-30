@@ -88,3 +88,15 @@ Make either of two changes and the conclusion changes.
 The original return can have a causal role even though a delay with a different rule at A could do the job. The delay still counts as storage. A claim that each unit **must** use both old bits requires a stronger example.
 
 [Two stronger limits and their proofs](when-a-return-is-needed.md)
+
+## Further deductions after the trials
+
+These are consequences of the rules, added after [the saved executions](../experiments/two-adas/evidence/histories.json). They were not separate predictions.
+
+**The gain has a converse here.** Compare 00 with 10. Apart the stores end at 00 and 11. Together they end at 00 and 00. Now compare 10 with 11. Apart both end at 11. Together they end at 00 and 10. At the next private act use left 0, right 1. In the first comparison only the isolated A distinguishes the pasts. In the second only the connected A does. Neither record reproduces the other for all pasts. If a later contact disclosed the original marks again the premise about available records would change.
+
+**A different rule is unnecessary for some gains.** Take two copies of B. After 10 together they end at 00, after 01 at 11. Both pasts leave each isolated B high. In effect the linked copies are two instances of one binary memory with a changed update. This is why we also require a job which a single bit with an arbitrary new rule cannot meet. With equal starts, identical rules, identical outside inputs and symmetric access to one another's old bit, equality persists at every step. Replacing both stores by one and feeding its old value to both arguments preserves all their acts. The two-copy system can still behave differently from either isolated receiver, which has 0 on its second argument.
+
+A related test works for many recipients. Group together units with the same initial state, local rule, outside contacts and ordered list of **source groups** supplying their inputs. Require this to hold for all permitted outside histories in the comparison, with transmission of old values and no further memory. Write down any proposed grouping and check those conditions. By induction all members of each group stay equal. One representative per group reproduces all their acts. Distinct roles can arise from different connections even when the local rules agree. Failure to meet this sufficient condition does not prove that every resulting state is used.
+
+**What if all possible interactions were indistinguishable too?** Imagine replacing a recipient by another that sends exactly the same messages and acts after every allowed input history, including every possible sequence of incoming partner levels. With the same outside history, fixed initial preparation and stepwise old-value wiring, the replacements agree by induction. There could be no first different output. Interchangeability in isolation tests only histories with the absent input. Our two recipients agree on all of those. The one different entry lies outside that set.

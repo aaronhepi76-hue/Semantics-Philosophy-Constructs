@@ -4,6 +4,8 @@
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.
 
+[**What a partner can change about the same past**](what-a-partner-can-preserve.md) · [When can a return do something a one-way connection cannot?](when-a-return-is-needed.md) · [The actual deliveries](../experiments/two-adas/evidence/delivery.json)
+
 [**A place without a clock**](a-place-without-a-clock.md) · [Which arrival can still have reported?](which-arrival-can-still-have-reported.md) · [An address from the other reports](an-address-from-the-other-reports.md) · [What an anonymous report can change](what-an-anonymous-report-can-change.md)
 
 [**A candidate basis for local operations**](a-basis-for-local-operations.md) · [What has to survive and travel?](which-parts-have-to-communicate.md) · [A grouping made before use](a-grouping-made-before-use.md) · [When the sense discloses something else](when-the-sense-discloses-something-else.md)

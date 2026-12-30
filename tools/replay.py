@@ -19,6 +19,8 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'two-adas': rows('examine', 'histories', 'intervene', 'limits', 'rivals',
+                     'cuts', 'crosscheck', 'delivery', 'schedules'),
     'anonymous-reports': rows('timing_checks', 'paired', 'flow_checks',
                               'preparations', 'connections', 'views', 'order_checks', 'order_use', 'transfer', 'readout'),
     'contact-basis': rows('necessity', 'delivery', 'circuit', 'arrivals', 'lights'),
@@ -125,7 +127,8 @@ def repeat(name, verbose=False):
     with tempfile.TemporaryDirectory(prefix='fable-replay-') as sandbox:
         directory = Path(sandbox) / name
         shutil.copytree(STUDIES / name, directory)
-        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts', 'incomplete-inlets', 'private-inlets'):
+        if name in ('unlabelled', 'operand', 'without-a-dictionary', 'later-contacts',
+                    'incomplete-inlets', 'private-inlets', 'two-adas'):
             source = Path('one-machine/evidence/host.py')
             target = directory.parent / source
             target.parent.mkdir(parents=True, exist_ok=True)
