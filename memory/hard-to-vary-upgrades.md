@@ -509,3 +509,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Boundaries and direction · f5fa144 | Caught | 10 then 01. One enduring bright mark goes right, or one enduring dark mark goes left. |
 | Boundaries and direction · f5fa144 | Missed | White for x<ct. Advancing white, withdrawing black or a painted surface. Tangential motion also free. |
 | Boundaries and direction · f5fa144 | Missed | Remove the common quarter on 2o. Both uses disappear although that addition carried no difference. |
+| Second view · 4550c92 | Missed | X=5357 or 535d, M=5355, Y=535d, p=9, q=8, hex images. Same counts. Only the latter lets p move diagonally with q stationary. |
+| Second view · 4550c92 | Missed | Fourth view, B1 reaches B3 by ++ or −−. Admitting a fresh division also admits B1. |
+| Second view · 4550c92 | Missed | 1010, 0101, 1020, 0301. Equal inputs at B1 and B3. Late selection retrieves B3's earlier amount. |
+| Second view · 4550c92 | Missed | Four stripes, right aperture at 3½ sees left from 1. At 4½ sees right from 0. |
+

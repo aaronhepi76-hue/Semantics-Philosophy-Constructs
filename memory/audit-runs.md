@@ -373,3 +373,6 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What one response can distinguish](../reports/reading-a-count/README.md) at 6db1982. One 1.1a comparison. The arguments hold. At bound one the first J pulse already reveals and uses its count. The designer is the one who needs only the bound. Distinguish the isolated seventh pulse from the surviving contrast. State the history dependence of the missed signal and which site has a positive count.
 
 [Boundaries and direction](../agenda/video/question.md) at f5fa144. One 1.1a comparison. Separate possibility for each pair, joint possibility, forced separation, actual later use and motion of a continuing individual. Include ambiguous marks, aperture, enabling gains and the earlier alternative count. No inference from scale alone.
+
+[What survives the second view](../agenda/video/retention-review.md) at 4550c92. One 1.1a comparison. At equal lists a common direction is always possible. Test forced sharing separately. Record the late retrievable amounts, fourth-view survival of a division, the correct stripe aperture time and the hand counterexample to sufficiency even with local direction counts. The argument and challenges preceded enumeration.
+
