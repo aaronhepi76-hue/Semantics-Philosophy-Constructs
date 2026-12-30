@@ -531,3 +531,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving light · a782f9d | Caught | Two separate bands each require right. A rule requiring opposite shifts defeats separate nonempty intersections. |
 | Moving light · a782f9d | Missed | Three 000f or three 001f. Left and right case gives the same provisional T,F and q paths. Only the second has an uncovered light. |
 
+
+| Camera edge question · b5ba16d | Caught | Same SR,RR,SU at adjacent sites. Losing the rightward case forces separation in only one movie. |
+| Camera edge question · b5ba16d | Missed | A left-edge light at (−1,−2) can need a predecessor at (−2,−2) for right. Seeing zero there still leaves down. |

@@ -391,3 +391,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 
 [What can a moving light tell Ada](../reports/video/README.md) at a782f9d. One 1.1a comparison. On unchanged images the first picture also excludes down-left at p. A third velocity changes q. Label the display's use of complete histories. Bands need independent simultaneous choices. A failed velocity case must stay excluded before using the cycle rule.
 
+
+[Camera edge question](../agenda/video/a-camera-with-an-edge.md) at b5ba16d. One 1.1a comparison. The current common movement is settled by intersection. Test what a **later** contact can change. An uncovered predecessor remains possible and an outside landing can preserve a requirement. Separate a crossing that happens nearby from one the internal result depends on.
