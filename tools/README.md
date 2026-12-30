@@ -1,5 +1,9 @@
 # Check the repository
 
+## When one missing change protects a later use
+
+Run `python3 -ISB tools/replay.py automatic-suppression` for the [eleven comparisons](../experiments/automatic-suppression/README.md). Rebuild the [offline report](../reports/automatic-suppression/Read.html) and [text](../reports/automatic-suppression/Read.txt) using `python3 -B tools/read_suppression.py` with Pandoc and lxml. This recalculates both controls from the field and compares them with the saved measurements. No web services are needed.
+
 ## Follow a change in dependence
 
 Run `python3 -ISB tools/replay.py sharing-and-loss` for the [recorded comparisons](../experiments/sharing-and-loss/README.md). To rebuild the [interactive report](../reports/coexisting-uses/Read.html) and [plain text](../reports/coexisting-uses/Read.txt) use `python3 -B tools/read_uses.py` with lxml and Pandoc. It recomputes both displays from the field, checks the recovery times and packages the text, plans, proof, programs and records into the reader.

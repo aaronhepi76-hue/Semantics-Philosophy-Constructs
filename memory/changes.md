@@ -67,6 +67,8 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [The next comparison need not exhaust the distinction still present](#later-uses)
 - [Keep a proposed second use distinct from recovery by an examiner](#two-actual-uses)
 - [A response can continue on a new basis](#signal-and-response)
+- [The joint change can precede the first completed use](#surviving-a-loss)
+- [An admission can depend on the other site](#site-and-role)
 
 ## level
 
@@ -949,5 +951,33 @@ Review if these change — [coexisting-uses](README.md#coexisting-uses), [later-
 **Keep** — The earlier picture, order, origin, passage and grouping results stand. The agenda and glossary add navigation and qualifications only. The movement and alignment questions, definitions of inference and criticism, two separate surveys, colour and later timing work keep their own grants.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [own-interference](README.md#own-interference), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [sharing-and-loss](studies.md#sharing-and-loss), [shutter](README.md#shutter), [stage](clarifications.md#stage), [time-between](README.md#time-between), [where-entered](README.md#where-entered). [coexisting-uses](../reports/coexisting-uses/README.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [pictures.md](../reports/coexisting-uses/pictures.md) · [protecting-one-use.md](../papers/protecting-one-use.md) · [question.md](../agenda/automatic-suppression/question.md) · [time-between.md](../agenda/time-between.md)
+
+## surviving-a-loss
+
+**The joint change can precede the first completed use** · qualified
+
+**Earlier** — We could expose a second influence by withholding a competing signal. This did not show how the ordinary activity might change the effect of that signal, how long a use would last or what a recipient could lose.
+
+**Current reading** — An earlier exchange lets one site affect another before its final role. In the five-site case reversal is available after contact 3. Contact 5 preserves it through 6. A separate use can need both sites. Two arrangements that agree on four signed inputs and every ordinary picture can differ on a later interruption.
+
+**Why** — The same increment can aid one response and prevent another. Missing the first increase before a second opportunity can allow a different increase. A common schedule preserves the two uses on copies but can fail if they are actually interleaved.
+
+**Keep** — The earlier outlet result and named dependencies remain within their scope. The agenda and glossary give new links and delineate availability. Other readings, critical reasoning, surveys, movement and timing retain their own assumptions. The two-pulse question is still a proposal. A change of contact count is distinct from elapsed time.
+
+Review if these change — [attachment](README.md#attachment), [automatic-suppression](studies.md#automatic-suppression), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [retain-by-use](README.md#retain-by-use), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [automatic-suppression](../reports/automatic-suppression/README.md) · [routes.md](../reports/automatic-suppression/routes.md) · [earlier-loss.md](../reports/automatic-suppression/earlier-loss.md) · [when-a-lost-change-protects.md](../papers/when-a-lost-change-protects.md) · [when-two-signals-arrive.md](../papers/when-two-signals-arrive.md) · [memory-question.md](../agenda/automatic-suppression/memory-question.md)
+
+## site-and-role
+
+**An admission can depend on the other site** · qualified
+
+**Earlier** — A single transmission could be read as operation of one physical site independently of the other.
+
+**Current reading** — In the crossed example a single admission requires both sites. Suppressing the other at the earlier exchange prevents the eventual arrival. The earlier fresh reversal and its later persistence are also separate.
+
+**Why** — From the same state an earlier response at Y changes the next drive at X from −27/4 to 29/2. The route still operates separately if it is given its ordinary opportunities.
+
+**Keep** — The separate admissions, ordinary repetition and limits on switching survive. The final reader removes only trailing table padding from the text. The next memory comparison still concerns named responses on specified contacts.
+
+Review if these change — [automatic-suppression](studies.md#automatic-suppression). [onset.json](../experiments/automatic-suppression/evidence/onset.json) · [routes.md](../reports/automatic-suppression/routes.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**When can missing one change protect the next use?**](when-a-lost-change-protects.md) · [**What keeps two positive routes from producing joint silence?**](when-two-signals-arrive.md) · [Examples and scope](../reports/automatic-suppression/README.md). A proof for all allowed sequences of omissions, a limit on identical changes, a limit on addition and two causes of a change in joint use.
+
 [**When is a particular use protected?**](protecting-one-use.md) · [How to read the two results](../reports/coexisting-uses/scope.md) · [Evidence](../experiments/sharing-and-loss/README.md). In a particular field, one conditional opportunity to write can make a difference accessible to a fixed nonconstant operation after suitable prescribed contacts.
 
 A paper develops one argument. The [research report](../reports/sensing-observing-perceiving/README.md) brings the arguments together and gives the limits of the larger claim.

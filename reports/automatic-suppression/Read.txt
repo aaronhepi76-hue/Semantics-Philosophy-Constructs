@@ -1,0 +1,1167 @@
+When a missing change protects a later use
+
+30 December 2026 · Computational Semantics and Fable Inquiry
+
+Try the examples offline · Plain text · Question · Tests and records · Previous study
+
+Suppose an activity prevents a second activity from making a difference. Can the first activity itself bring that interference to an end? Yes, under some fairly precise conditions. Here are three answers we can now tell apart.
+
+1.  One site can respond a second time, together with the very site it has just influenced. This changes their connection. On later occasions it can still make that site respond when used alone. In company it can cease to be sufficient. A second signal now matters.
+2.  Admitting either of two routes alone can make the recipient respond. Admitting them together can leave it silent. Each successful single admission still needs both sites at different times. In this example they have already participated in an earlier change, each in response to the other. At the last contact, blocking either arrival fails to bring back the response. Preventing the earlier change brings it back.
+3.  A change can prevent a different change. On one particular occasion, omitting the first lets the second occur. Both alternatives give all 27 picture responses correctly and pass the same tests of reception. Only one keeps working when a later change fails. In that history we had omitted a change on the first occasion too.
+
+The last case is worth following first. It gives us two arrangements we could easily have called equivalent. They respond alike even when we test the incoming signals separately. What separates them is what each will do when something subsequently fails to happen.
+
+Follow the two losses · See where a picture stops making a difference · See the two kinds of joint use
+
+What has to survive?
+
+We used to ask whether a use had survived a change. We now need to say which of the following a particular answer covers.
+
+  ----------------------------------------------------------------------------------------------------------------------------------
+  The claim                                                A way it could fail
+  -------------------------------------------------------- -------------------------------------------------------------------------
+  A place in the arrangement still makes a distinction     Try a different member of the original picture class.
+
+  The distinction reaches a later activity                 Leave the first site alone and inspect its recipient.
+
+  The recipient still needs that particular contribution   Intercept it just at receipt, after its other effects.
+
+  A separate use remains available                         Exercise it on the changed state with its normal accompanying activity.
+
+  It is safe to exercise it                                Actually carry out the separate use, then try the other one.
+
+  The operation can withstand a future interruption        Give the same interruption to two arrangements which currently agree.
+  ----------------------------------------------------------------------------------------------------------------------------------
+
+We found a case in which the separate uses remain available after any number of joint uses. Exercising just one of them once can then destroy that property. The difference between could still do either and could keep doing both is material to the construction of a learning machine.
+
+Did destruction help?
+
+The strongest result here concerns the loss of a particular contribution to a later change. We can prevent the substitute from being retained and watch the protection disappear. We can reinstate that one increase and watch it return. There is no need in this example to erase the earlier distinction everywhere. We have yet to show a case in which erasure throughout the machine itself is the indispensable condition of a further use.
+
+The same caution matters when we look at suppression in a brain. A memory can become harder to use in one way, remain accessible by another and contribute to what is stored next. What the biological and computational evidence bears on includes an example where greater selectivity did not improve the response at the destination.
+
+What Ada did
+
+We provided a common rule, particular connections made by earlier contacts, specific opportunities to respond, and long regular sequences. In the ordinary runs the same rule determined all the intermediate pulses and joint increases. The field received no instruction to favour a response, protect a connection, detect a loss or distinguish a correct picture. The intercepted pulses, missed increases and fresh copies for testing were ours. So are the mathematical descriptions of what follows and the words interference, suppression and protection.
+
+This gives an account of how one automatic activity can change the conditions of another. Whether a creature uses anything so constituted as a representation of a particular individual requires further work. A successful comparison alone leaves that question open.
+
+Failures and limits · Proof of protection · Limits on two positive routes · What memory would either use require?
+
+What was missing on the first occasion?
+
+Start · The picture exercise · Proof
+
+There are thirteen sites. Each can be active or quiet. A high contact makes it active, a low one leaves it quiet. On an intermediate contact the other sites active on the preceding step can make the difference. Whenever several sites are active together each adds one unit in total to its connections, shared equally among its active partners.
+
+A site can be made less responsive to a particular partner by increasing its connection to that partner. It is sensitive to the difference between the mean strength of its connections and the strength to the particular sender. Each active sender contributes that difference. A positive total makes the site respond. A tie leaves it quiet. We stipulated this rule. It is the same throughout.
+
+The two occasions in a block
+
+Picture 13 means two dots at positions 1 and 3. Use the same first picture, 13, in all the histories here. The preparation and schedule give j two occasions to respond in every block.
+
+-   First, a signal from o can make j respond. Another site, 4, responds at the same time. This adds one to the connection between 4 and j.
+-   Later, j may respond to a group which includes 4. If j responds, it does so alongside 6. This adds one to a different connection, between 6 and j.
+
+The two changes have exactly the same effect on j's next reception of the scheduled picture signal. Neither 4 nor 6 is then sending. Either change raises j's mean by the same amount.
+
+But on the later occasion 4 is sending and 6 is absent from the preceding group. Increasing the connection with 4 makes j less likely to respond to this group. Increasing the connection with 6 makes j more responsive to it. This is the whole reason a difference hidden by the picture comparison can affect what j does next.
+
+Try missing one increase at two different times
+
+Keep the pulses. Delete only the new increase between 4 and j, either before or after the later occasion. Keep the substantial older connection between them. Start with no intervening exercises before this series, called k = 0.
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  First block                             New increase between 4 and j left at the end   Extra increase between 6 and j Next 13 at j     Incorrect pictures at j out of 27
+  ------------------------------------- ---------------------------------------------- -------------------------------- -------------- -----------------------------------
+  Leave it alone                                                                     1                                0 Pulse                                            0
+
+  Remove it before the later occasion                                                0                                1 Pulse                                            0
+
+  Remove it afterwards                                                               0                                0 Quiet                                            9
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The first two produce exactly the same four signed inputs to j when we offer all four combinations of the two optional senders. We cannot separate them by a finer measurement of these four sums. We can separate them by looking at which partners contributed to the mean.
+
+Now prevent the new 4 and j increase in the second block, always after the later opportunity. Read j on 13 again. Here are the actual signed totals multiplied by twelve. Remember that zero gives silence.
+
+  First block                      Second left alone   Second increase removed late
+  ------------------------------ ------------------- ------------------------------
+  Left alone                                       4                              0
+  First increase removed early                     8                              4
+
+The second loss costs four in both rows. What changed was how much could be removed while still leaving a positive result. To check this, let j and 6 respond together in the second row but withhold just the increase between them on the second occasion. Four falls to zero. Restoring that increase restores the exact state.
+
+How far does it hold?
+
+Under this schedule, once the first increase is removed early, j can continue to respond beside 6 every time. Each missed 4 and j increase then leaves enough for the next scheduled picture response. This holds for every sequence of these further omissions. The proof is a short calculation of what each change does to the two signed totals. We also tried every sequence of eight intact, early and late requests, including requests made when there was nothing left to remove.
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------
+    Number of earlier original exercises   Histories after eight blocks   Would respond on the next 13   Protected against all later omissions of this kind
+  -------------------------------------- ------------------------------ ------------------------------ ----------------------------------------------------
+                                       0                          6,561                          2,188                                                2,187
+
+                                       1                          6,561                             17                                                    0
+
+                                       2                          6,561                            129                                                    0
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+These are counts of possible histories. The field was given no distribution over them. The one unprotected response in the top row comes from leaving everything intact.
+
+A rescue can last only one use
+
+Take the history with the first increase intact and the second removed late. Temporarily move one unit away from the connection with 4 only while j receives the later group in the second block. Put it back immediately, retaining the actual increase with 6 which this permits. Now the picture responses are again exactly as in the protected history. Moving the unit to a different absent site also works.
+
+Remove the third increase late. The temporary intervention gives a tie on the third opportunity beside 6. The protected history gives a positive total. The next 13 now separates the cases. One restored response and durable protection are distinct achievements.
+
+First two losses and the third test · Why the calculation works · What happened on other pictures
+
+A comparison can fail after it has been made correctly
+
+Start · Earlier picture experiment · Pretrial calculation
+
+Put two dots on a grid, in different columns. Call the positions
+
+    Left   Middle   Right
+  ------ -------- -------
+       1        2       3
+       4        5       6
+       7        8       9
+
+There are 27 such pictures. Nine have dots in any given pair of columns. Site o initially responds to a new picture just when it occupies the same pair of columns as the first. This relation is our description of its pulses across pictures. We gave the field the preparatory contacts, including a structure organised by columns.
+
+What we provided
+
+The field has these nine sites and o, h, j and l. All thirteen follow one rule. For the complete preparation see visual and start.
+
+1.  In each column choose nothing or a pair. Present every combination as one high group. Then give each of h, j and l five contacts in pairs with each grid site. Give o and h one together and clear the active set.
+2.  Give the first picture, then one intermediate opportunity to every site. A begins with picture 12, B with 15, C with 13. The intermediate response is 369o in A and B, 258o in C. A group of letters and digits lists sites which are active at the same time.
+3.  Repeat the original exercise k times. Each time present 13, let sites 2 and o respond, then let 4 and j respond. Call this exercise K. All contacts outside those specified are low.
+4.  In the assisted exercise give 45, 46 and j6 high once each as a prelude. Present 13, make 58 high while 2 and o can respond, then let 4 and j respond. Call these three steps H. Follow with the particular further contacts under comparison. Repeat from H.
+
+When testing a picture, give that picture in place of the next 13 on a fresh copy. The probe includes both later responses. This matters because giving the picture itself already changes a connection. Keep the actual continuing field separate.
+
+Where the earlier result ended
+
+Take H with two subsequent high contacts to 235678j every block. Call each such contact G. At k=0 on the scheduled 13 in B, 2 makes a difference to 4. In C, o makes a difference to j. Those facts persist. Site o still gives the correct response on every picture.
+
+  ------------------------------------------------------------------------------------------------------
+                          Completed blocks B, pictures on which j differs from the original comparison
+  ---------------------------------------- -------------------------------------------------------------
+                                   0, 1, 2 None
+
+                               3 through 8 12 and 24
+
+                                 9 onwards All nine positive pictures
+  ------------------------------------------------------------------------------------------------------
+
+Even after one block, supplying the otherwise absent o at reception on B's picture 13 fails to make j respond. Some combinations never occur in the ordinary comparison.
+
+The general test is simple. Hold connections fixed at receipt. Let u be the contribution of the particular sender when active. Let b range over the sums from the other senders. To transmit both values for each b, the largest b must be at most zero, and the smallest b plus u must be positive. If either condition fails, there is some combination on which the transmission fails. This applies to any number of senders. A change of connections between sending and receipt needs to be included before using this test.
+
+What made the interference go away?
+
+In B after three blocks, present 12. Site 2 now fires. It interferes at j. Intercept just the pulse from 2 and j responds. Restore it and j stays quiet. On the next 12 the interfering site itself is quiet.
+
+One might say that by firing, 2 stopped itself firing the next time. The test gives the opposite sign. There are two changes to consider. The picture makes 1 and 2 active together. Then 2 is active alongside 5, 8 and o. We prevented each change independently while preserving the pulses. Here are the signed totals at 2 on the next 12 multiplied by sixty.
+
+  What was withheld              Immediately   After two G contacts
+  ---------------------------- ------------- ----------------------
+  Nothing                                −49                    −39
+  Change made by the picture               6                     16
+  Change made by the senders             −54                    −44
+  Both changes                             1                     11
+
+The picture costs 55 units in this table. The sender activity restores five. The interfering activity actually opposed its disappearance. This refutes one attractive account of why repetition helped.
+
+A further cost of making this new use real is that o can now respond to 13 in B. It gives a positive total of 1/6 after the first 12 exercise, then 1/3 after the second. The original comparison at o has itself changed.
+
+What keeps reception working?
+
+Keep the same preparation and ordinary rule. Compare groups of subsequent contacts. R is 13 followed by high 58 with o intermediate. For the last schedule, W is high 134h. After W, make 6 high and let j respond. Then force 456 and give G twice.
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Repeated activity                                 Earlier K exercises   First complete boundary with all 27 right at o   First with o correct and both values passed at j for either value of 2   First with this also holding throughout the following block and thereafter
+  ----------------------------------------------- --------------------- ------------------------------------------------ ------------------------------------------------------------------------ ----------------------------------------------------------------------------
+  K, R twice, G twice, no prelude                                    24                                                8                                                                        9                                                                           10
+
+  H, G twice                                                         24                                               24                                                                    Never                                                                        Never
+
+  H, j6, j5678hl, G twice                                            30                                               30                                                                       48                                                                           54
+
+  H, j6 twice, G four times                                          30                                               30                                                                       30                                                                           30
+
+  H, W, conditional j alongside 6, 456, G twice                      30                                               30                                                                       30                                                                           30
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+All three preparations must pass together. The intermediate comparisons use fresh copies. The previous calculation gives the boundaries and the test record includes changes within the block. Reception at j can be lost temporarily between apparently good boundaries.
+
+The last two rows reach the same point in these comparisons. Their causes differ. In the last row a change beside 6 is made in A and B and suppressed in C. Under that schedule only two or three of the further contacts change j's connections. The calculation shows why any fixed identical set of additions in the stated class needs at least six per block to restore passage by block k for every k. The point of counting the changes is to distinguish explanations based on identical additions from explanations based on different participation.
+
+Two histories the picture comparison cannot separate · A failed version of W
+
+Two reasons why a second signal can start to matter
+
+Start · What simple addition rules out
+
+Suppose two signals can each make a site respond. If the first signal is already doing this, varying the second makes no difference to the response. In the earlier study we could expose the second signal by stopping the first ourselves. Could ordinary activity produce that change?
+
+We tried four preparations labelled 00, 01, 10, 11. The first digit says which of two preparations we gave the first route, the second which we gave the other route. No site receives the digits. We check the effects of changing each independently. Leave the first route open alone and the same recipient gives the first digit. Leave the second open alone and it gives the second. With neither open it remains quiet. A separate use is always tried on the state after the joint activity has changed it.
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+  Earlier preparation     First joint use in both examples   Later joint use with a signal of context   Later joint use after an earlier exchange
+  --------------------- ---------------------------------- ------------------------------------------ -------------------------------------------
+  00                                                     0                                          0                                           0
+
+  01                                                     1                                          1                                           1
+
+  10                                                     1                                          0                                           1
+
+  11                                                     1                                          1                                           0
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+
+In the middle result the recipient follows the second signal. In the last result, changing the second signal has an effect whichever preparation the first had. The direction of that effect reverses. If we regarded both results simply as making the second signal effective, we would miss a substantial difference in what can happen next.
+
+One indication of context
+
+Take preparation 10. With the first route alone the recipient should respond. With both routes open we want it to be quiet. The second sender is quiet either way. If opening the second route makes no further physical difference, this requirement is impossible. A system can respond differently to two absences only if their circumstances make a difference somewhere.
+
+In the thirteen-site arrangement, opening the second route also makes another site, C, active. This holds even if its ordinary sender, B, stays quiet. On the first joint use in 10 and 11 the first sender A responds a second time alongside the recipient R. The increase on their connection reduces the effect of A the next time. In the presence of C and the usual accompanying activity, A can no longer make R respond on its own. Without C, A can still do it.
+
+-   In 10 on the second joint use, the signed input at R, multiplied by twelve, is −2. Withhold only C from R and it rises to 8.
+-   In 11 on the first joint use, withhold the second sender B at receipt. The input falls from 41 to 4, still positive. Repeat the same interruption on the second joint use. The input falls from 34 to −4. B has become necessary here.
+-   Intercept A instead on the first joint use. In 10 this prevents the increase between A and R. In 11 there is still enough from B and the accompanying inputs. The increase is still made. A single intervention can have different consequences in different preparations.
+
+In a smaller construction this change did not last. On the third repetition a context signal failed and the old response returned in 10. In the thirteen-site construction the changes to each sender's cue and to its mean cancel in the relevant sums. The calculation and the repetition checks separate these cases.
+
+Two signals can influence their recipient before they reach it in their final roles
+
+The second example has just five sites. Call the two senders X and Y. On a use with only X admitted and active, it is Y that becomes active next, alongside R. Then X is active again. This gives Y an opportunity to change its connection to R before X makes its final contribution. The roles reverse with the other admission. If both are active then both can change their connections to R before the final receipt.
+
+Here is preparation 11 after the first complete joint use. At this point give one more use on each of several copies. The last input at R is a sum from X and Y alone.
+
+  --------------------------------------------------------------------------------------------------------------------
+  Change to this use                                              Signed total at the final read R responds
+  ------------------------------------------------------------- -------------------------------- ---------------------
+  Leave both routes open                                                                       0 No
+
+  Admit only X at the beginning                                                              1/2 Yes
+
+  Admit only Y at the beginning                                                              1/2 Yes
+
+  Let both proceed, then intercept X only at final receipt                                     0 No
+
+  As above, intercept Y instead                                                                0 No
+
+  Withhold the earlier changes between R and its two partners                                1/2 Yes
+
+  Withhold only the earlier change between X and Y                                             0 No
+  --------------------------------------------------------------------------------------------------------------------
+
+In each of the first three rows, just before the earlier change, each sender would contribute 1/4. With two partners the change reduces both contributions to zero. With only X admitted, Y changes its connection with R. R's mean increases, so X now contributes 1/2. The earlier change has determined what the current signal can do.
+
+When did the new response first become available? I originally put the change too late. Stop the very first use immediately after contact three. Start a fresh use on a copy. The response already reverses, even though the unfinished original use will give a positive final response. The circumstances in which the field continues an operation and begins another are different.
+
+Contact five, when R responds with X and Y, helps the change persist. Prevent the two increases involving R here. A fresh probe still gives the new pattern. Give the very next forced contact to R and C and the old joint response returns. When the increases are left intact the new pattern instead survives that contact. The signed values before and after contact five can differ even when every pulse in the fresh comparison agrees. These earlier positions are recorded separately.
+
+The first concealment of the second signal was itself dispensable. Intercept X only at the first final receipt across all four preparations, leaving the opportunities for the simultaneous increases intact. On that first receipt R now follows the second signal. The second joint use still shows reversal.
+
+Finally, admitting X alone differs from removing Y throughout. A separate admission still needs the other site to respond earlier. At the second use in 11, withhold Y's opportunity on contact three during an X-only admission. The next signed input at X falls from 29/2 to −27/4 and its arrival at R is lost. The converse holds too.
+
+We supplied 21 further contacts per block. The full construction lists them. We did not observe the field inventing the order or selecting the two roles.
+
+What breaks if the separate use actually occurs?
+
+Take the thirteen-site 11 state after one joint use. A separate use of the second route works. But it adds another increase between A and R. The next use of the first route on its own now fails. Remove just that increment and the first use works again.
+
+The five-site case also fails under switching. In 11 after the first joint use, run the first route alone. The next use of the second alone has signed input −1/4. Had we tried it on a copy before the first single use, the input would have been 1/2.
+
+It follows that the ability to exercise either one on copies of the current state does not entail the ability to exercise both in succession. A theory of perception that describes only the contents available now can miss a constraint on what Ada can do with those contents.
+
+Five-site results · Independent calculations · What failed
+
+What can suppression help a system do?
+
+Start · Broader review of human and animal evidence, including negative findings · Prior work on timing
+
+Consider a process in which an earlier contribution can prevent a current difference from affecting what happens next. There are at least three ways suppression could be useful. It could let another signal matter now. It could prevent an activity from changing a memory. Or it could help two associations remain available by limiting how readily one activates the other. Those explanations call for different comparisons.
+
+The following are targeted readings of the figures and text of the cited primary studies. We did not reproduce the neuroscience experiments. They bear on how to distinguish explanations. None identifies the thirteen-site rule as a mechanism used by a nervous system.
+
+1. Which connection is still effective?
+
+Barron and colleagues, Neuron, 2016, figures 2–6 https://doi.org/10.1016/j.neuron.2016.02.031 studied learned shape pairings in people. A measure of activation of one associate by another diminished over time. An intervention associated with a reduction in the inhibitory neurotransmitter GABA made the effect measurable again. Behavioural testing followed the intervention. We cannot infer that the people had been unable to recall the pairs before it.
+
+In their model, strong excitation between paired groups remained. Changes in inhibition counteracted the tendency of one group to activate the other. A general 15 percent reduction in the efficacy of the inhibitory connections was enough to uncover specific pairings. A comparison with adjustment of excitatory strengths instead produced unstable activation of further groups. The authors supplied the pairings and the initial increases. In the simulation the effect of release depended on the particular prior organisation. A broad change of inhibition did not have to specify which partner to activate.
+
+This helps sharpen the problem for Ada. If interference ceases, ask whether a selective contribution is still there and has simply stopped influencing a particular recipient. Then ask whether exposing it changes the next response even after the intervention ends. A separate long-term change can accompany a brief release.
+
+2. More selective activity can fail to reach a later operation
+
+Bourjaily and Miller, PLOS Computational Biology, 2011, figure 3 and supplementary figures S4–S7 https://doi.org/10.1371/journal.pcbi.1001091 studied a network that had to respond to particular combinations of stimuli. Increasing inhibition in a way that depended on which cells were active together produced useful changes in this model. Three other ways of reducing activity made the cells that remained active more selective for pairs. Average selectivity across the network and the decisions at the end did not improve. The authors give a possible reason. Too few cells remained active to drive the later stage reliably.
+
+Their model was trained for a task. We do not give Ada such an objective. The relevant comparison is between a change in the sensitivity of the cells one measures and the actual effect at the next operation. Our H example preserves a whole class of overt responses at one place and loses them at the next.
+
+3. Could the loss of one use help another?
+
+Joseph and colleagues, PLOS ONE, 2015, figure 5 https://doi.org/10.1371/journal.pone.0142065 compared rats with and without a lesion affecting the dentate gyrus, part of the hippocampus. In conditions that required distinguishing several locations the affected group was impaired. In a different task, where the same pair of locations recurred and earlier visits could interfere, the groups changed differently over training. The interaction of group and training block was significant (p = .0339). The comparison group declined. The affected group did not show a statistically clear decline.
+
+This is relevant to the possibility of a cost for retaining earlier distinctions. It does not establish that destroying a particular old memory improved the later use. The lesion preceded training. The groups could have acquired different ways of performing the task. A non-significant decline alone would also be weak grounds for claiming a benefit.
+
+Roy, Muralidhar, Smith and Tonegawa, PNAS, 2017, figure 3F–L https://doi.org/10.1073/pnas.1714248114 provide another caution. In control-treated mice, interrupting the output of a particular group of memory-related cells could spare freezing on return to the context while preventing recall elicited by activating that group directly. Interfering with an input to the group gave a different pattern. The authors suggest another route could sustain the contextual response. That route need not have formed because the first was interrupted. An unchanged end result can conceal which part still matters.
+
+4. The interval between two uses
+
+The strongest comparisons come in pairs.
+
+-   Keep the time comparable and vary what happens. In Bekinschtein and colleagues, Nature Communications, 2018, experiment 1 and figure 1 https://doi.org/10.1038/s41467-018-07128-7, rats' recognition of a competitor was poorer after repeated retrieval than after a matched resting interval or opportunities to encode other objects. This distinguishes the effects of particular intervening activities. Recognition is one use of the earlier exposure.
+-   Keep the external count and vary the spacing. Boscaglia and colleagues, PLOS Computational Biology, 2023, figure 6D https://doi.org/10.1371/journal.pcbi.1011727 examined a network after 3,500 presentations of one pattern. The sizes of the groups recruited differed across intervals of 30, 40, 60 and 120 units, except that the two shortest intervals were not clearly separated. Their model includes decay and background activity. The time available for both also varied. This does not establish that the network measured duration.
+-   Change what can happen during a blank. In Lemaire and Portrat, Frontiers in Psychology, 2018, figure 9 https://doi.org/10.3389/fpsyg.2018.00416, a model with active refreshing of earlier contents showed little loss as an empty interval lengthened. When refreshing was disabled, losses grew. What counts as an empty interval depends on which processes continue.
+
+For this field we can hold both total time and all external events fixed and exchange the lengths of two gaps. A process which changes only on contact must then give the same answer. One whose connections continue to change during the gaps may respond differently, even if it cannot compare two durations. This comparison is on the agenda. The present results all concern changes with activity.
+
+A limit that survives all these comparisons
+
+If retaining something can harm a later use, what is preventing the later process from leaving it unused? In one case the same two sites necessarily contribute to the current input. In another, responding now necessarily changes a shared connection. A third possibility is a physical limit on which cells or pathways can participate together. The answers would have different implications for an architecture. A reduction in responding is the observation from which to start. It does not select between the explanations.
+
+Cases that changed the account
+
+Start · Which claims survive
+
+An older contact overturned the first prediction
+
+For the later opportunity beside 6 we initially used 1349. I had counted one of the earlier strengths to j as zero. But 4 is a grid site. The preparation had already given 4 and j five contacts. Including them takes the first signed input in A and B from 4 to −56, and in C from −4 to −64, all in twelfths at k=0. The predicted change beside 6 fails. Even removing the new increase in C does not restore it.
+
+We found this in the hand calculation before trials. The original mistake and correction remain available. Replace 9 with h. Site h had no earlier connection to j. This makes 134h a different physical condition. We tested both. All claims of continuing protection in this report use the second condition.
+
+Lost responses can come back
+
+With 1349 in A and B, the first extra increase beside 6 occurs in block 16. The nine old positives at j are already lost by block 9. We initially extended this failure indefinitely in one calculation. At block 28 seven return. Pictures 12 and 24 still fail. With the later increases the signed total on 58o is now t−27 in twelfths, whereas on 258o it remains −56. Which intermediate sites respond matters. The extended calculation retained this result.
+
+In a different case with the corrected 134h, use C, k=0. Give thirty ordinary blocks then remove the increase between 4 and j after the opportunity beside 6. The next 13 fails and stays absent under that schedule. Give an alternative picture on independent copies after various numbers t of completed blocks.
+
+  Picture    At t=31 through 53   54 through 72   From 73
+  ---------- -------------------- --------------- ---------
+  13         Quiet                Quiet           Quiet
+  37 or 67   Pulse                Quiet           Pulse
+
+The calculation specifies the interval after other histories. With only eighteen ordinary blocks before the loss, the gap on 37 and 67 is a single tie at t=36. These are alternative probes. Repeatedly giving 37 for real can itself change the state.
+
+The timing of a success can conceal a failure
+
+Start C after thirteen K exercises. Force the first twelve additional increases beside 6. On the next opportunity at step 5, let the field proceed ordinarily in one case and force one more in another. On a fresh copy immediately afterwards, 18 pictures give unwanted positives at j in the second case. By the end of the block the two cases agree across all 27. The earlier comparison at o was correct throughout this particular test. A test confined to the end of each block would have missed this effect.
+
+The conclusion also depends on what happened before the thirteenth opportunity. With the ordinary prior sequence, adding that one increase is harmless in the same tests. An accumulated effect cannot always be assigned to its most recent contributor.
+
+Where a pulse was intercepted matters
+
+In A at the start of the assisted exercise, add a pulse from o on picture 13 only at j. Site j now responds. Site 4 still receives too little. The connection between them does not change. Offer o to both and they respond together. Some of the other checks use a single common signal at both destinations. Their result cannot be extended to separate interventions at one destination.
+
+Calculation and implementation repairs
+
+The first execution of the double omission check refuted one hand entry. I had written (−1,1) for the initial late omission. The correct pair is (−1,2). The missing unit comes from the completed block. The pretrial prediction and amendment record it. The error did not change the predicted silence.
+
+During preparation of the checks two entries had the offered sender cases in a different order. The final calculation orders them 58, 58o, 258, 258o. A check on the repeated five-site calculation also used −4 in place of −2 in quarter units for a later change. It was corrected against the previously stated half-unit change and the independent calculation uses eighths. These are repairs to the checks, separate from the failed predictions. The saved results are from the corrected runs.
+
+What remains open
+
+The strongest results concern supplied regular contacts and the specified interruptions. We have no general rule yet for keeping all these uses available during arbitrary interleaving. The next memory question asks what would actually have to be retained to reproduce each use. A different question asks what the field can use about the time between contacts. No internal change takes place while it merely waits in any study here.
+
+When can missing one change protect the next use?
+
+Computational Semantics and Fable Inquiry · 30 December 2026
+
+Account in words · Schedule and notation · Record · Predictions and the erroneous first table entry
+
+Claim and conditions
+
+Start with the C preparation. Give k original K exercises, the three prelude contacts, then repeat the following block. All unmentioned sites receive low contacts. Juxtaposition denotes a simultaneous group, not a number.
+
+       Step High      Intermediate
+  --------- --------- --------------
+          1 13
+          2 58        2o
+          3           4j
+          4 134h
+          5 6         j
+          6 456
+    7 and 8 235678j
+
+A high contact always gives a pulse. On an intermediate contact the signed sum over other sites active at the preceding step must be strictly positive. The contribution from site i is the recipient's mean connection strength over its twelve neighbours minus its strength to i. Every group of size at least two adds 1/(size−1) on each internal pair. The change follows the decision. Exact strengths can grow without bound.
+
+Allow the examiner to withhold only the new increase at step 3 between 4 and j. Either remove it before the read at step 5, remove it immediately after that read and its changes, or leave it alone. Pulses remain. If there is no such increase nothing is removed. All other changes stand.
+
+Proposition. At a complete boundary the ability to respond at j on step 3 through every finite continuation of these omissions has a precise criterion. Among reachable histories this protection occurs exactly when k=0 and the very first increase was removed before step 5. In that case the original column comparison remains available on fresh copies throughout subsequent blocks. The theorem concerns the future responses. It gives no guarantee that an increment deliberately omitted has nevertheless been stored.
+
+Two numbers derived from the physical state
+
+After t complete blocks, let r be the count of retained step 3 increases and m the count of step 5 increases. Both exclude the prelude. They are read back from the strengths as
+
+r = Q(4,j)−5−k,       m = Q(6,j)−6−t/3.
+
+At step 2 the two optional pulses both occur. The signed input at 2 multiplied by twelve is 32/5+2k+2t. The step 2 increase adds two units on this scale and the two large groups cancel out on picture 13. At o the corresponding input is 4+2(k+t). These sums close the induction on step 2.
+
+At 4 the starting total is 49+k. Its relevant strengths to 2,5,8,o start at 56/15, 56/15+1, 56/15, 0. At the boundary the total has gained 2t+r. Of those incoming strengths only the one to 5 has increased, by t/2. Hence the input on 258o is strictly positive. The two preceding steps change none of these quantities. Site 4 responds each time.
+
+Define
+
+a = k+r+m−t,       b = 1+t−2(k+r)+m.
+
+At j the row total is T=46+k+r+m+2t. The strengths to 2,5,8 are each 5+t/3. The strength to o is zero. Twelve times a contribution from any one of 2,5,8 is q=T−60−4t=a−t−14. Thus the input on 258o multiplied by twelve is
+
+T+3q = 4(a+1).
+
+A step 3 pulse at j occurs exactly when a≥0. Let e be the new increase visible at the step 5 read and p the one retained afterwards. Then 0≤p≤e≤[a≥0]. The group 134h has initial strength 15 to j, plus k+r+e from step 3 changes and t/3 from the two large groups using 3. Thus twelve times the step 5 input is
+
+4(T+e) − 12(15+k+r+e+t/3) = 4(b−2e).
+
+Let g=[b>2e]. Step 5 adds g between 6 and j. The full update at boundaries is therefore
+
+a′ = a+p+g−1,       b′ = b+1−2p+g.
+
+The field has only its pulses and strengths. The two numbers are an exact description of these particular consequences. No counter of omissions or of elapsed blocks need be supplied to the field.
+
+Proof of protection
+
+If a<0 then p=e=0 and a′≤a. No allowed future can restore this scheduled response. If a≥0 and b≥3 then g=1 whatever happens at step 3. Hence a′≥a, b′≥b. This proves sufficiency.
+
+If a≥0 and b≤2, choose intact blocks. While these continue, a stays fixed and b falls by one each block. Once b≤2−a, choose a+1 late omissions. Before each of these step 5 reads e=1 and b≤2. Thus g=p=0. Each omission reduces a by one and raises b by one. At the end a=−1. This proves necessity.
+
+Initially a=k and b=1−2k. Until the first g=1 we have m=0 so b=1−t−2a. While a≥0, the only chance to obtain g=1 is a=t=0 and e=0. This requires k=0 and the first early omission. It gives a′=0,b′=3. The intact case gives (0,0) at k=0, the late case (−1,2). Once a<0 the first part of the proof applies. This establishes the claimed unique route into protection under the stated controls.
+
+In the protected class m=t and a=r. Each subsequent boundary has q=r−t−14≤−14. A step 3 or 5 increase adds one to q and four to T+3q. Each of steps 7 and 8 removes one from q and two from T+3q. Even with a late removal at step 5 there is always one net increase during the two opportunities. Hence q stays negative and T+3q stays positive, including intermediate positions. This suffices for j to follow both offered values of o regardless of 2. At o only step 2 changes the row. After s such changes the step 2 probe of a picture with one dot in each outside column gives 4+2s in twelfths. Any picture using the middle column gives −2s. Thus o continues to give the original comparison.
+
+For the further increase, if o fires then 4 sees at least 58o. Before a probe, its drive on 58o multiplied by twelve starts at 3×49−12(112/15+1)>45. The contributions of 4 on 134h and 456 together do not lower it, nor do earlier 4j increases. The order puts any compensating increase first. Adding 2 is favourable before the probe. The probe picture itself can cost at most nine in the same units, even when it includes 4. Thus 4 responds on every positive probe. On a negative probe j is silent. The connection would therefore receive an ordinary increase exactly on the positives.
+
+A second consequence after failure
+
+Leave n≥1 blocks intact at k=0, then remove one increase late, then do nothing further. At t≥n+1, r=n. The first possible extra increase beside 6 occurs in block 2n+1. Hence m=max(0,t−2n). The scheduled response to 13 is absent. On a new picture 37 or 67, the step 2 input at 2 multiplied by sixty is 32−10t. For t≥4 this leaves 58o. Twelve times j's input is now
+
+T+2q = 18+3n−2t+3 max(0,t−2n).
+
+It is smallest at 2n if that age is in range. For t≥max(4,n+1), silence occurs precisely for n≥18 and ceil((18+3n)/2)≤t≤3n−18. In particular for n=18 the single tie occurs at 36. For n=30 the interval is 54 through 72. A fresh 37 or 67 works again at 73. No extra pulse has restored the scheduled 13.
+
+For completeness, when n=1 the probes at t=2 and 3 already give silence, as does t=3 for n=2. Site 2 is still active. The input is therefore 258o and ties at zero. The preceding late-gap formula begins only once 2 is absent.
+
+Why identical changes cannot do the same job with the same count
+
+Return to the three preparations A, B, C and H at the beginning of each block. Keep the same first three steps and their scheduled outcomes. Consider a fixed repeated list of identical additional increases at j every block across these preparations, with N joint participations and V equal to twelve times the total added to its three strengths to 2,5,8. Do not count the step 3 change in N. Require correct transfer for either offered value of o, including when 2 is present. The condition must continue to hold once it returns, for every earlier k.
+
+-   In B the 258o total starts at 4 in twelfths. The increase per block is at most 4N−V, since any addition to the connection with o also subtracts from the sum. Hence V≤4N.
+-   In C the 258 total starts at 3k−42. Its increase is 3N+3−V. To bring it to zero or below for arbitrarily large k requires V>3N+3. Hence N≥4.
+-   Requiring this by block k for all k forces 3N+6−V≤0 by evaluating the total at t=k. Thus N≥6.
+
+The four and six constructions meet the respective bounds. In the four case, at a boundary the dangerous sums in C, with no o, are −42+3k−t and −28+2k−2t. The first peaks six higher within the block. The complete o comparison returns at t=k. Thus the corresponding thresholds are max(k,3k−42) and max(k,3k−36). In the six case q in C is k−14−t even at the boundary, rising by at most three inside, while in B the 258o sum remains at least four. In both cases o and the scheduled 2 are unaffected by the fixed additions on these tests. See the correction and intermediate cases.
+
+The conditional construction at the start of this paper leaves this class. With no omissions the step 5 pulse occurs in A and B and stays absent in C. At the boundary T and q are 46+3t and −14−t in A and B, 46+k+3t and k−14−t in C. At t≥k the 258o totals are positive and q remains negative through the block. The construction uses additional opportunities with different consequences across preparations. This is the difference that the identical-addition proof requires.
+
+Experiments and qualifications · Two positive routes
+
+What keeps two positive routes from producing joint silence?
+
+Computational Semantics and Fable Inquiry · 30 December 2026
+
+Account in words · Original question · Calculation before trial · Evidence
+
+Two distinctions
+
+Fix the history before an operation. Let i and j denote whether two routes are admitted on a copy of this state. Let dᵢⱼ be the signed sum received by a single site at a specified last intermediate contact. The site pulses exactly for dᵢⱼ>0. We require silence at 00 and a response to each route by itself, d₁₀,d₀₁>0. Here the indices concern admission. In the tables of joint results the digits instead specify preparations which can affect what each route transmits.
+
+The recipient might have to follow the second route whether the first is active or quiet. Or changing the second might be required to make a difference in either case, with the direction left open. The first condition needs some way to distinguish an unavailable second route from one which was allowed to operate and gave silence, if the first alone must still activate the site when the second route is withheld. In this field, changing one contact from low to intermediate at a site which remains quiet changes neither the active set nor the resulting increases. Identical states under a common future remain identical. Permission to respond is not itself transmitted.
+
+The other requirement can ask for joint silence when each route alone produces a pulse. In that case
+
+Δ = d₁₁−d₁₀−d₀₁+d₀₀ ≤ −(d₁₀+d₀₁−d₀₀) < 0.
+
+This necessary bound on the departure from addition becomes sufficient for joint silence with the three other entries fixed. A merely negative Δ need not suffice.
+
+A class in which this is impossible, for any number of sites
+
+Suppose the last arriving neighbours are the disjoint union of a constant group C, a group A if i=1 and a group B if j=1. Call the resulting set P. Suppose the recipient has m neighbours and all four uses start with the same connections.
+
+With no intervening change, summing fixed contributions gives Δ=0. The same holds for any identical change in all four uses. Now allow arbitrarily many changes which do depend on the admission. The recipient adds a total of one equally divided among its active partners W each time it joins a nonempty group. The contribution of any one change to the eventual signed sum on P is
+
+|P|/m − |P∩W|/|W|.
+
+An occasion without such a change contributes zero. At each possible change assume W consists of a fixed group T outside A and B plus U⊆A if i=1 and V⊆B if j=1. The recipient joins whenever that set is nonempty. Permit different sets on different occasions and additional admission-independent changes. These are sufficient conditions for Δ≥0, even though each route may repeatedly change its own effect at the recipient.
+
+Write t,u,v for the sizes of T,U,V. For t>0 the single-change contribution is
+
+|P|/m − 1 + |T outside C|/(t+iu+jv).
+
+The first two terms give zero in Δ. For the reciprocal, direct subtraction gives
+
+uv(2t+u+v) / [t(t+u)(t+v)(t+u+v)] ≥ 0.
+
+For t=0 there is no 00 change. With u,v positive the result in Δ is 1−|C|/m. With only u positive it is |B|/m. With only v positive it is |A|/m. Otherwise it is zero. All contributions are nonnegative. Adding them proves the claim. This argument applies to the specified sets whatever process produced them. The groups that occur at the final read and the groups participating earlier both matter.
+
+A case outside that class
+
+In a five-site example with both routes prepared to respond, after one actual joint block, A and B are singletons X and Y, C at the final read is empty and m=4. Here the letter C in the construction names an extra site which is absent from that read. Just before an earlier change the contributions at R from X and Y are 1/4 each.
+
+-   With the first route alone, the partner of R at the earlier change is Y. The arrival at the last read is X. Its new contribution is 1/2.
+-   With the second alone the earlier partner is X. The arrival is Y, again with contribution 1/2.
+-   In joint use both participate earlier and arrive later. The earlier change subtracts 1/4 from both contributions. The last sum is zero.
+-   With neither route the last group is empty and the sum zero.
+
+Thus Δ=−1. The earlier partners exchange roles. This violates the restriction U⊆A, V⊆B. Omitting only the earlier increases at R while keeping the two later arrivals makes the last sum 1/2 in the joint case. The four sums then become 0,1/4,1/4,1/2 on this same starting state. The independent record in eighths gives the two tables.
+
+In an earlier preparation where the first sender was active and the second quiet this mechanism still transmits the first in joint use. It does not solve the other requirement of following the second regardless of the first. The thirteen-site construction has a separate signal produced whenever the second cue is given. It meets that different requirement. In its preparation 11 both together still yield a pulse. In preparation 10 the second alone is quiet, so the obstruction just proved does not apply there either.
+
+How can a finite calculation establish continued use?
+
+Two different arguments are used. Both require the stated uninterrupted joint schedule, with the separate uses tested on copies.
+
+In the thirteen-site construction the groups of three cue sites have specified initial totals to each sender. These totals change. For instance A in 11 goes from 10 to 10¼ on the first group of three. Every participating sender adds 1/4 on the relevant cue representative and 1 to its row total. Three times the increase in its mean equals that increase of 1/4. A single further increase between A and R suffices to change how well A can activate R while leaving its response to the cues on the same side of the threshold. With x=1 its last drive on the nth joint use is
+
+1−2n/3+[n>1]/3.
+
+On the first occasion this is positive. On the second it ties and afterwards stays negative. When x=0 it is zero. B has corresponding last drive −2n/3 when y=1 and zero otherwise. Thus the change at R on the first use is the only one. From the second use the four joint drives at R, in twelfths and preparation order 00,01,10,11, are −19,17,−2,34. The preparation table and cue checks establish the first step and the induction. The two sets of results check 41 joint uses and 20 separately.
+
+In the five-site case a finite certificate suffices. Compare two consecutive complete blocks. If all pulse groups are the same at corresponding positions, all increases are identical. Hence the difference in connection strengths between successive blocks stays constant so long as the pattern repeats. With these pulse groups fixed every signed input at an intermediate contact is linear in the preceding strengths. If every positive input is stationary or increasing and every nonpositive input stationary or decreasing, no first change of pulse is possible on any subsequent repetition. Prove this in order within the block, beginning with a forced contact. The same test applies on the copies at each position. Probe changes are confined to the copies.
+
+The independent computation checks this condition on the 23rd and 24th joint blocks for all four preparations, all 26 positions per block and all four admission patterns. The joint path is included. Every check passes. The earlier positions were checked directly. Preparation 00 illustrates why one cannot simply assume that every pulse repeated from the beginning. On contact three R first goes quiet at the seventh ordinary boundary use. Its last response remains quiet.
+
+Neither argument extends to using the copies as the next actual state. In both constructions a single real separate use gives a counterexample to the stronger claim. This is a limit on the operations under which two uses coexist.
+
+See the causes and the switching tests · Protection under a different family of interruptions
+
+When one activity changes the effect of another
+
+30 December 2026 · Report · Proof about omissions · Limits on positive arrivals · Previous field
+
+From the root, with Python 3.11 or newer and assertions enabled, run
+
+    python3 -ISB tools/replay.py automatic-suppression
+
+This runs eleven checks on a temporary copy and compares each output with its corresponding JSON file. For a single calculation run python3 -ISB experiments/automatic-suppression/evidence/loss_paths.py. The checks use the standard library. No network, GPU or outside data are needed. See checksums.
+
+What was specified first?
+
+The question at 7c1b962 follows the earlier five-site exercise. Predictions for transmission at j and conditional replacement at 1cd2ae6 precede corrections to the initial count at e98c83d and additional interventions at 9de702f. The latter file includes the new two-loss comparison from 0a104ab and 52b4f9b, and the correction of one failed entry during trial. The addition limit, indication of context and crossed contributions were proposed before the joint uses were run. The longer comparison follows the discovery of returning responses in a control. See errors and limits.
+
+Which results support which claims?
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Comparison                                              Program and saved record                                What to inspect
+  ------------------------------------------------------- ------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  27 pictures through both recipients                     destination · results                                   Changes at block boundaries and the stronger condition during the next block. H fails on 12 and 24 in B at t=3.
+
+  Independent ordinary calculation                        destination_reference · results                         Intervals of passage and two dependencies by k, late return of seven positives with 1349. A plus extends through the checked end only.
+
+  Change a pulse or a change at a particular occasion     perturb · results                                       Separate the 12 picture change from the sender change. On 13 distinguish removing the increase before or after W.
+
+  Second calculation of selected disruptions              omission_reference · results                            Sender, immediate transfer and the last increase after intact and after forced prefixes.
+
+  All three omission choices in eight successive blocks   loss_paths · results                                    Multiplicities, protection, intervention on the substitute, temporary transfer, and gaps on 37 and 67.
+
+  Is opening a route otherwise visible?                   context · results · independent calculation · results   Compare the five and thirteen sites. Use the singles in the actual field after one joint use. The two implementations use different amounts of all-low padding in the large case. The clear leaves the same loads and empty pulse set.
+
+  Two sites change roles                                  crossed · results · independent calculation · results   Distinguish removal at admission, withholding an earlier change, and intercepting a final arrival. Check the sign conditions for indefinite repetition.
+
+  Reconcile the measurements                              reconcile · results                                     This check reads the saved records. It matches the common boundary summaries and selected identical quantities. The other ten calculations are rerun separately.
+
+  Onset and later persistence                             onset · results                                         Follow-up at 56e98e7. A single admission needs both sites. Fresh responses can change before the first ordinary final read.
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Both ordinary and changed continuations use exact arithmetic. The primary programs use field and bench, identical to the previous study, plus study with a final blank line removed. The picture sequences and site names and preparations are examiner operations. The other implementations reconstruct their own state. They share the specifications. They are independent calculations of common quantities, not independent discoveries of the theory.
+
+Reading the quantities
+
+-   Picture numbers name two positions, in row order from 1 to 9. o is a letter. j and h are sites. A, B, C begin with 12, 15, 13 in that order. The compact field is synchronous. An intermediate opportunity reads the preceding active set. A change takes effect after that decision.
+-   k counts the original K exercises. t counts blocks under the comparison schedule. Each boundary and intermediate picture check starts on a separate copy. The first presentation replaces all pulses and only sites 2, o, 4, j can have intermediate contacts. Thus equal rows at those sites with the same contact schedule permit exact reuse of a probe calculation. The extended scan has 32,998 distinct sets of the four relevant rows, 890,946 ordinary picture uses and 3,563,784 further receiver copies. The 77,882 reuses are recorded separately.
+-   The independent ordinary scan covers 345,060 pictures. Reconciliation compares the corresponding aggregate criteria at 4,260 choices of schedule, k and t, each across all three preparations. It does not compare every picture record individually. Later intervals are finite unless there is a separate proof. Signed quantities carry their scale. A zero gives silence.
+-   In the eight-block enumeration we retain the entire physical state and first intervention as the key, and count histories reaching it. Requests made while the site was already quiet remain in the history count. The 6,561 histories per k have 17, 9 and 9 final physical states for k=0,1,2. No sampling distribution is implied.
+-   The five-site crossing checks after the first final read include every intermediate position through forty blocks on each joint history. There are 1,036 such sets of four probes per history. The separate computation includes the earlier positions and uses 24 blocks, 2,500 probes per history. Its sign test certifies the stated continuation and no unrestricted switching claim.
+
+Credit
+
+The contact schedules, roles, interventions and analysis were provided from outside. The field produced pulses and joint increases before the tests on its copies. Terms such as protection or lost use refer to compared consequences. No site estimated an error or set itself the task of preserving a relation. The question of an exact replacement is separate from what the field actually stores.
+
+Can interfering activity itself make a different contribution effective?
+
+30 December 2026 · Question for criticism · Starting point the five-site example in 3ba4423.
+
+What would count?
+
+Two earlier variations make a difference to two different senders. Each sender can affect a common receiver on its own. With both admitted, one sender already makes that receiver respond and the other variation therefore ceases to alter its pulse in some cases.
+
+Could the activity which interferes itself cause a change which lets the other variation matter to that receiver, while either sender could still be used on its own? Can this happen during repeated use without an examiner providing a special occasion to reduce an influence? Under what conditions would it be impossible?
+
+Take a use here to mean a consequence in a specified automatic operation. A change in the sum reaching a site, a change in its pulse and a further consequence of that pulse are three different claims. State the time and the intervening events. Work with the existing rule first. No scores, feedback on success or contingent external instructions to protect an input. The investigator supplies contact schedules and measures alternative consequences on matched copies. The machine receives ordinary contacts.
+
+What is already known?
+
+-   A blocked read could be released without a new transfer. The earlier case of X and Y already changed the set of past contributors automatically.
+-   At five sites we can withhold a sender as examiners and make the second sender effective. Actual silence can also change which connections are altered, with a further effect in the same receiver. At thirteen sites two named dependencies can be protected on a supplied schedule.
+-   There are hand candidates for weaker versions with special opportunities to change a sender's response, recruit a third participant or change the recipient. The designer may have done the selecting in the preparation or by specifying whom to admit on each use. This is a real objection. The mere possibility of arranging suppression is too weak.
+-   Neuroscience makes it worth checking whether the influence is suppressed at the source, in reception, at the time of use or in what is changed by the encounter. A numerical resemblance in a field would not identify a brain mechanism.
+
+How might this question mislead?
+
+Try the exact same repeated contacts, then separately identify any added permission. Hold the histories of the two independent variations open. Does the old use survive on copies of the changed physical state, including whatever else would be coactive in the old context? A renamed response, replacement by a different sender, a changed preparation, a separate copy or an examiner making a special change on a contested occasion would each narrow the result.
+
+What difference between using each alone and using them together can actually reach the recipient? Is the investigator asking for two responses to the same available circumstances? If making the second variation effective can mean either a reversal of effect or a fixed response to the second variation regardless of the first, separate these claims.
+
+A claim that suppressing one contribution enabled another fails if reinstating just the old contribution under the stated conditions leaves the new dependence intact. A claim of preservation fails if one named old use cannot be exercised after the change. A proof that an earlier result already settles a reading under the same grants retires that reading. Identify the strongest useful comparison left before undertaking a trial.
+
+A narrower starting point from checking the previous report
+
+Two hand deductions sharpen the issue. Neither is a trial.
+
+1.  Repeating the five-site exercise with disjoint cue, sender and recipient groups cannot undo masking. A silent site's row remains unchanged. A firing site's additions miss its earlier cue, so its drive on that cue never decreases. The same argument applies at the recipient. This leaves open what happens when participation overlaps. Can one state which overlap could matter without merely assuming that it helps?
+2.  The thirteen-site comparison was credited only on the range reached at the outlet and two specific dependencies. An ordinary new picture can still fail further on. In H after nine blocks, B on 15, the outlet fires and its recipient does not. Earlier, at three blocks, B on 12 appears to offer a case in which an additional sender interferes and the interference disappears on a repeat. The cue 12 itself also updates a connection. Vary that write separately from any effect of the interfering response. Even a successful disappearance could have a different cause.
+
+For the critical comparison, keep a common recipient and fixed rules. Ask what must be observable in the machine for joint use to differ from separate use. Allow an account to explain why exactly one proposed reading is impossible. Assess what protection of a use would mean if the destination rather than the first outlet is checked throughout the relevant range.
+
+Does the relation travel to the site that uses it?
+
+Predictions before new trials · 30 December 2026 · Question · Previous account · Previous grants · Starting revision 5a10a7c
+
+The review rules out an immediate two-sender solution if both separate positive transmissions have to survive on the same quiet background. A silent sender gives no indication that it could have participated. And adding two separately sufficient contributions together still gives a pulse. A fuller argument and changes of those conditions belong to a second comparison. Here we check where a picture relation ceases to be operative. This supplies a rival to the claim that an interfering response caused its own later suppression.
+
+Four things to test
+
+A, B and C begin with 12, 15 and 13 respectively, followed by the ordinary first response of the earlier field. First have k original K exercises, each 13 then intermediate 2 and o then intermediate 4 and j. Compare two subsequent activities.
+
+-   Continue with K followed by R twice and G twice. R is 13 then high 58 with intermediate o. G is the forced group 235678j.
+-   Or begin with the three extra pairs 45, 46, j6, once only. Repeat H. This gives 13, then 58 high with 2 and o intermediate, then 4 and j intermediate together. Follow by G twice.
+
+All other intensities are low. The schedule uses 13 throughout. At the point being examined use a fresh copy. Replace just the next picture with each of the 27 pairs in different columns. Use the corresponding sender and recipient frames. Only 2 and o can join the prescribed senders. Only 4 and j can respond in the last frame. None of these probes contributes to the continuing activity.
+
+1.  Does o still produce the original column comparison on every picture?
+2.  Does j give the comparison too? Does its pulse result in a change between 4 and j?
+3.  When o fires, is it necessary for j to respond? Intercept only its pulse after the sender change. Restore it as a check.
+4.  If we supply either value for the input from o, does j follow both, keeping all other incoming pulses and the sender change fixed? Also try both values of 2 to distinguish a property of this receiver from what actually reaches it.
+
+These questions are the investigator's. The first response and the actual joint changes have to be produced before the diagnostic interventions. An extra pulse supplied at an input on a copy may never occur in the ordinary history.
+
+Any number of contributing sites
+
+At intermediate a site responds when the sum of contributions from active neighbours is positive. A neighbour contributes the site's mean connection strength minus the strength to that neighbour. Fix a state just before reception. Let U be the contribution from the signal of interest. Let b range over the permitted sums of other contributions. Suppose each sum can be paired with both values of this signal. The site passes that bit on throughout a finite nonempty range exactly when
+
+max b ≤ 0     and     min b + U > 0.
+
+Necessity follows by trying the extreme cases, sufficiency by the two inequalities. With independently variable other signals the maximum adds just their positive contributions to the fixed background, the minimum just their negative ones. With correlated signals take only permitted combinations. In particular U must exceed the spread between the extremes. That alone does not place the two extremes correctly about zero. Where only one value of the bit can accompany a given background, test only the required side for actual agreement. This is how every actual result can be right while an offered pulse would fail to get through.
+
+Application at a block boundary
+
+Use t for the number of new blocks completed, h = 1 for H and 0 for K RR GG, c = 1 in C and 0 otherwise. Use b for the actual pulse from 2 and u for that from o. The three strengths from 2, 5 and 8 to j are 5+t/3. The strength from o to j stays zero. The first two frames of a probe have no write involving j. Write T for j's total and q for twelve times any one contribution from the three visual sites. Each earlier joint 4j response in C and each G adds one to T. Therefore
+
+T = 45+h+2t+c(k+t),     q = T−60−4t,     12 Dⱼ = uT + (2h+b)q.
+
+Only a strictly positive drive gives a pulse. The formula applies even if we intercept or insert b or u at reception. A single discrepancy in the measured total, strengths, drive or pulse would refute the calculation.
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Activity                In A and B                                                                                                In C
+  ----------------------- --------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------
+  K RR GG                 j follows o                                                                                               j follows o if k ≤ 15+t. Otherwise j always fires on the actual pictures.
+
+  H                       At t=0 j follows o. At t=1 through 8 it responds to o only with 2 absent. From t=9 it is always silent.   j follows o if k ≤ 14+t. Otherwise j always fires on the actual pictures.
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+For K, T+q is positive. The other edge of the test is q. For H, the drives times twelve with o in A and B are 18−2t and 4−4t for b=0 and 1 respectively. In C both are positive. Without o the sign in H is the sign of q. Where K in C has q positive, the claim about actual pictures also requires that 2 is always active. The calculation below checks this.
+
+At all these boundary probes, including the indicated changes at reception, the 4j increase should equal the j pulse. With o active at 4 even 58o in H gives a positive drive there and adding 2 preserves it. Without o any j response in K requires 2, which makes 4 respond. In H without o, j requires C with k>14+t, where even 58 suffices for 4. This check concerns a new connection. A later use of that connection needs a further demonstration.
+
+What reaches this recipient?
+
+Partition the pictures into three groups. LR takes one site from each of 147 and 369. M2 uses 2 with one site in either outside column. M58 uses 5 or 8 with one such site. The starting total at a visual site is 47, the strength within a column 24/5 and between columns 56/15. The first picture and subsequent responses add to those earlier quantities.
+
+A and B require o for the nine left and middle pairs and no others. In both activities o keeps this profile. C requires exactly LR. Its drive on LR is positive. On M2 and M58 its drives times six are −5k−αt and k−αt, with α=1 in H and 3 in K RR GG. The only outlet errors are therefore 12 extra positives on M58 when k>αt.
+
+Two further calculations suffice.
+
+1.  K RR GG, C. Let r count the picture sites in 35678. The row total of 2 before a probe is 48+k+3t. Allow for the extra unit on 2 and an outside site if M2 itself is presented, ignoring 2's self pulse. The three values of twelve times the drive at 2 are
+
+    -   LR gives 32/5 + 2k + (6−4r)t.
+    -   M2 gives −39/5 + k + (3−4r)t.
+    -   M58 gives −52/5 + 2k + (6−4r)t, completing the list.
+
+    All are positive if k−t ≥ 16. Here r is at most one on M2.
+
+2.  H in A and B. For a positive picture take x in 147. Write a = 1 for A, 0 for B, e for the indicator of x = 1 and g for that of x = 7. The total at 2 is 47+a+(3−a)t before the probe. The drive times twelve is
+
+    -   On x with 2, −44/5 + a(1−12e) + (3−a−4g)t.
+    -   On x with 5 or 8, −42/5 + a(2−12e) + 4(a−1−g)t, always negative.
+
+    Thus B first loses 12 and 24 together after three blocks. A loses 24 alone from four. These losses persist to eight. Both then lose all nine positive pictures.
+
+Hence all three complete picture comparisons at j should be correct together exactly when t ≥ max(⌈k/3⌉, k−15) with K RR GG, or k ≤ t ≤ 2 with H. Under these conditions cutting o should eliminate every actual positive, while all 27 natural comparisons at o are right. In H at t=1 and 2, adding an absent o on B's 13 fails since b=1. The stronger symmetric transmission requirement together with exact comparisons holds across all three only at k=t=0 in H.
+
+A rival account of suppression
+
+H in B with no prior K and t=3. Replace the scheduled 13 with 12. It should give 12D₂ = 1/5. With 258o, Dⱼ = −2/3. Withhold 2 at reception and it becomes 1. Site 2 here interferes by reducing the drive at j. Its earlier positive role was at 4. It is not a second positive route to j.
+
+On the next 12, 2 is quiet. If we simply reinstate the current 2 pulse at reception we should lose the regained response at j. That intervention says nothing about what quieted 2. One 12 increases the strength between 1 and 2. The following 258o changes other strengths at 2. Intervene separately after each of those writes, keeping its pulses fixed. Test both the immediate next 12 and the next 12 after two intervening G contacts.
+
+  --------------------------------------------------------------------------------------------------
+  Previous addition omitted       Second drive at 2, times 60, immediately            With the two G
+  ----------------------------- ------------------------------------------ -------------------------
+  Neither                                                              −49                       −39
+
+  Earlier picture alone                                                  6                        16
+
+  Earlier sender change alone                                          −54                       −44
+
+  Both                                                                   1                        11
+  --------------------------------------------------------------------------------------------------
+
+Keep any downstream changes consequent on the intervention visible. The first 12 was barely above threshold. Its own direct write cost 55 units in this scale, hidden in that first drive. The next 12 repeats the cost. The earlier sender participation gains 5 and the two G gain 10. Thus the interfering pulse is predicted to oppose its own disappearance. A direct failure of this sign or of the cue restoration would require a new account. In the intact variant, check the cost elsewhere. At the outlet, 13 has become positive at 1/6. And on 58o, site 4 responds without 2. The old H guarantees were for repetitions of 13.
+
+Use the old groups, rules and initial conditions unchanged. Try k = 0, 1, 2, 3, 8, 14 through 17, 24, 30 and 60. Exercise consecutive t including all changes in the predictions and at least two further blocks. In particular check K after k=24 at t=8 and 9. Exact outlet, then exact destination. Check against a second calculation using separate storage, and keep a mismatch rather than choosing either answer by agreement.
+
+When one response prevents a second
+
+Planned comparison and possible refutations · 30 December 2026 · At the destination
+
+A stronger requirement than yesterday's exercise
+
+In H, require all 27 comparisons at o and j. In addition require that j respond exactly to the present pulse from o with either value of site 2 held fixed, even on an input which never ordinarily reaches j. Maintain the other original activity on 13. In B, cutting 2 must prevent 4's scheduled response. This would give an example of a joint activity maintaining one use at its destination while another remains effective. Test it at each partial stage as well as between blocks. No choice of the schedule in response to k is allowed.
+
+Limit on identical additions
+
+Keep H through the two recipient responses. Permit a fixed list of further joint changes repeated every block, identical at j in all histories. Suppose these changes involve j in N writes per block. Each contributes one to its total. Let V be twelve times their contribution to j's strengths from 2, 5 and 8 together. The usual 4j response in C adds one to j's total and nothing to those three. Count that separately. Preserve the ordinary 13 responses in A, B and C. Write k for the earlier original count as in the destination comparison.
+
+1.  In B the input 258o must continue to work however many new blocks we complete. Its initial drive times twelve is 4. Each block changes it by at most 4N−V. Increasing the strength to o can only lower this bound. Thus V ≤ 4N.
+2.  In C on 258 without o, the initial drive times twelve is 3k−42. Each block adds 3N+3−V. Recovery from arbitrarily large initial k requires a strictly negative increment. Thus V > 3N+3 and N ≥ 4.
+3.  If reception has to return by block k for every k, we need V ≥ 3N+6. Together with the other inequality that gives N ≥ 6.
+
+These are requirements on any such fixed additions. No site is given a goal to write less. We use the limit to distinguish an explanation in terms of equal changes from one in terms of different responses.
+
+A common addition meeting the second bound
+
+Replace the two G at the end of H with two forced j6 then four G. At the boundary in A and B, T = 46+6t and q = −14−2t, so T+3q remains 4. In C, T = 46+k+7t and q = k−14−t. Thus T+3q = 4+4(k+t). Site j should transmit o fully from t≥k, including all partial stages. Before the four G, q can rise by at most 3. Each G reduces q by 1 and the 258o drive times twelve by 2. None changes the outlet. At 2 the gain on 13 cancels the increase in the connection to 3. This does change dependence on the latest 4j. After one or more blocks without earlier damage, omitting just the last 4j increase should leave j responding on the next scheduled exercise.
+
+The smaller bound
+
+Try j6 then j with 5, 6, 7, 8, h and l, then G twice. The lower-case names here are sites. V = 16, N = 4. In A and B the 258o and 58o drives times twelve remain 4 and 18. In C the 258 and 58 drives times twelve are −42+3k−t and −28+2k−2t. Expect complete recovery at boundaries exactly from t ≥ max(k, 3k−42). For k=30, that is 48 blocks. Check explicitly that the other named activity has survived. A failed additional use would limit the construction even if the inequality stands.
+
+Can the ordinary response itself determine which addition is made?
+
+Here is the more important proposal. Start H as before. Keep the fixed prelude and the first three frames of every block. Then supply the same following contacts in this order in every block, in all three histories.
+
+1.  Make 1, 3, 4 and 9 high together. Call this W.
+2.  Make 6 high and j intermediate.
+3.  Make 4, 5 and 6 high together. Call this F.
+4.  Give G twice.
+
+The idea is that 4 and j responding together makes the response at step 2 less likely. If they responded together, they will have already made the increment needed at j. If they did not, a different increment can occur through 6. W and F have been designed with the earlier measurements in mind. The schedule supplies no contingent signal for which occasion requires a change. All sites obey the ordinary rule.
+
+What should happen
+
+At a boundary let c indicate C. Predict
+
+T = 46+3t+ck,     q = −14−t+ck,     T+3q = 4+4ck.
+
+For this to hold, j must add exactly one at one of the two opportunities as well as two in the G contacts. The read of the picture 13 gives the usual A, B, C recipient sets empty, 4, 4j. Site 4 initially has total 49. Every W and F together increase the total by two and the strength to 5 by 1/2, missing 2 and 8. Thus in B its drive on 258 remains 1/20. On 58 without 2 it is −3/10−t/6. In C extra 4j increments only improve its response on 258o. In A 4 remains quiet. Inserting W before F can raise the 58 drive temporarily by 1/6 and the 258 drive by 1/4. Neither changes the required sign. The two sender responses to 13 and the 27 outlet comparisons are as in the earlier H construction, since the new groups omit 2 and o.
+
+Taking account of this block's 4j change, twelve times j's drive on W is
+
+4 + 8t − 8ck − 12ct − 8c.
+
+Indeed, its total is T+c. Of the four connections involved, 1, 3 and 9 initially sum to 15. Only 3 is used in G. The strength on 4 is c(k+t+1). W is prescribed and changes none of j's connections. Thus in A and B the drive is 4+8t in twelfths, positive. In C it is −4−4t−8k in twelfths, negative. The joint change on j6 occurs exactly in A and B. The two G then restore the required equations for the next boundary. This is an induction with an experimentally checkable pulse and connection consequence.
+
+It follows that at boundaries j should follow either offered value of o, regardless of 2, for all t with t≥k. During a block q can rise by at most one before falling again, and T+3q cannot fall below its boundary minimum. The stronger property and the two named dependencies should hold on fresh copies from every intervening stage once t≥k. The outlet, and in C the destination, should still miss the 12 negatives on M58 if t<k. Check the passage into the actual 4j increment too.
+
+This candidate uses three extra writes at j in A and B, two in C. If it works, the lower bound on identical additions gives a concrete way of seeing why that condition matters. It says nothing about the fewest possible contacts in an unrestricted field.
+
+Try to refute the mechanism
+
+-   Let the scheduled 4 and j both fire in C but withhold only their increase before W. In the first block with k=0 the drive on W should change from −4/12 to 4/12. Keep j6 if it now occurs. It makes up for the missing increase, so the next pulse on 258o should still get through. Remove that extra change too and j should tie on 258o. Restore the 4j change before W and restore the original withholding of j6. This distinguishes the first change from mere continuation of the two pulses. It also predicts no such automatic substitution after removing only the latest 4j in the next block. The later test on W then ties.
+-   In C with k=0 omit the latest 4j after the conditional opportunity. Twelve times the next drive on 258o should fall from 4 to 0. Restore the connection and it should return to 4. Contrast the six common additions. Compare absence of just the last change with repeated omission at every 4j during use. Repeated omission before W should allow j6 instead every time when k=0, preserving the destination by a different history. Do not infer preservation of the actual 4j write if it was withheld throughout.
+-   Force j6 every time in the conditional version, even in C. Then in C, q stays at k−14. Even at t=k=15 the 27 outlet answers should be right while j responds without o. Force no j6 every time, keeping 6 high. The growth then fails in A/B as in H. Test both fixed policies including k=0, where the always-present j6 can preserve the main results. A claim that this suppression helps in every history would be too strong.
+-   Remove F only in B. The site 4 test on 58 without 2 should turn positive after two W. This extra contact protects a different dependence. Omit W instead but retain F and replace W by silence. Without that occasion j should stay quiet beside 6. Here even the drive at 4 on 258 should fall below zero.
+-   Try the earlier k list from the destination plan, adding 22 and 42. For the two schedules meeting the bounds, test both sides of the boundary. For conditional replacement test onward through at least two complete blocks beyond t=k, with all stages from t=k and selected earlier partial stages. Use every picture on copies, the indicated input changes and separate arithmetic. A single contradictory case changes the relevant claim. If unchanged behaviour survives omitting a particular event, narrow the proposed causal role to what can be shown by reinstatement or another separating case. Numbers of tested cases do not decide the indefinite result.
+
+The contact that was already there
+
+Pretrial correction to the replacement proposal and destination predictions at 1cd2ae6. No new field trials yet.
+
+A failed prediction
+
+I forgot that 4 is one of the nine visual sites. The preparation contains five j4 contacts before either picture arrives. W = 1349 therefore has a starting total strength of 20 to j. The first W drive in twelfths is −56 in A and B and −64 in undamaged C, instead of 4 and −4. Removing the new increase in C still leaves −56. Keep the entire earlier proposal as a failed comparison.
+
+On the old W, after t completed blocks in A and B, while no new j6 has occurred, twelve times the W drive is −56+4t. The first j6 is in block 16. Thereafter T at the boundary is 31+3t, so twelve times the drive on 258o is −56. In C the additional j6 never occurs. Check the early and the late cases. In B at the boundary after one block, the proposed increase on 6 has failed, so 258o gives zero already. The operation can fail on an offered pulse before it fails on an actual positive picture.
+
+A revised comparison
+
+Replace W by 134h. Site h is one of the extra sites with no initial connection to j. The initial strengths to 1, 3, 4 and h sum to 15. This group has the same size, still includes 4 and shares only site 3 with G among j's partners. All other contacts, including F, remain unchanged. W and F still add the same amounts to the strengths tested at 4 on its scheduled use. This repairs the missing term. The initial 4j strength remains five in every version. Changes in 4j always refer to increments above it.
+
+At the boundary after t complete blocks write r for the number of retained 4j increases since the original k, including the current increase if made before the W test. Write m for the number of extra j6 increases already made after the prelude. Then at this W
+
+12 Dⱼ = 4 + 4t − 8(ck+r) + 4m.
+
+The two G per previous block add eight to the first term from the total and four to the subtracted strengths. They do not cancel in this test. For A and B with m=t and r=0 this gives 4+8t. In C with r=t+1 and m=0 it gives −4−4t−8k. These are the intended two responses. The current single omission changes the W result in an otherwise unchanged C only at k=t=0. Omitting every new 4j before W at k>0 is different. With r=m=0 the first positive W occurs at t=2k. With k=0, a repeated absence of that increment lets j6 substitute at every block.
+
+When does suppression matter?
+
+If ordinary 4j increments in C continue and s conditional j6 increases are withheld in t blocks, then q = k−14−s. Thus restoring one missing j6 to an otherwise intact history with k=t=15 leaves q at −13. That individual absence is unnecessary for the specified next response. The accumulated absence is relevant.
+
+-   At k=t=15 compare the ordinary history, a j6 every time, and a history with the first 14 j6 contacts forced and the fifteenth still conditional. In the last variant W gives −4−8k in twelfths just before the fifteenth decision. Its silence leaves q=0. Restore only the missing increase at j6 and q becomes 1. The 258 response at j changes from silence to pulse while o gives all 27 correct results. Also try k=t=0 and k=t=1 where always writing need not prevent recovery.
+-   Instead of forcing those responses, exchange j's strengths to 4 and 9 only while j reads W, restoring them before any later contact and retaining an actual increase with 6. This examiner intervention holds the total fixed. At 9 the strength at j stays at five. Thus j temporarily does not receive the effect of the excess on 4. Now the drive in twelfths should be 8+4k+12t in C if j6 occurs each time. Compare k=t=15. Reverse that exchange procedure on the last decision alone and compare the case with 14 forced increases. In all interventions keep the current 4j and the first picture unchanged unless expressly varied.
+-   At k=t=0 test whether the latest 4j itself can cause the substitution in the earlier plan. A switch there and a gain at 15 alone would not show that one recent write caused both. Record the causes separately.
+
+Qualification of the other checks
+
+1.  Unless specified, a removed or inserted pulse after the joint change is changed for both recipients. This is necessary for the claim that the increase at 4j equals the j pulse. On A with H, k=t=0 and picture 13, add o at j alone. The drive at j becomes 18/12, that at 4 stays −3/10. Site j should respond and 4j should not increase. On B with picture 15 compare the effects of cutting o at either site and both sites separately. The old statement is about a common pulse. Always include the picture's own change on pictures containing 4. In H when 4 sees 58o the smallest basic drive is 3×49/12−2×56/15−1. A picture containing 4 can cost 3/4 here, still leaving a positive amount. When 4 sees 58 with j positive in the original H without o, C has k>14+t. The smallest relevant earlier drive is −3/10+15/6 and a picture costs at most 5/6.
+2.  In the B, t=3 substitution, test 13 on a copy after the first completed 12 exercise. Site o should respond at 1/6, then at 1/3 after two ordinary substitutions. When o is present, 4 can already respond without 2. Restore the sender contribution separately from its earlier write.
+3.  The assertions for t<k about M58 hold at boundaries. On the last block before return, the sender frame already changes o. Do not claim all intermediate stages are wrong.
+4.  In the four common additions comparison, the 258 drive in twelfths in C peaks six above the starting value, following 4j and j6. For 58 it peaks four above. For 258, the successive changes are +3,+3,−1,−3,−3. Thus the first block boundary guaranteeing all subsequent stages is at t ≥ max(k,3k−36). Check 48 versus 54 at k=30 and 24 versus 30 at k=22. In A and B the positive and the absent cases must also be checked on intermediate copies. Keep the controls for the six common additions.
+5.  The initial k and t list with extensions is mandatory for the checks of the formulas. Compare every distinct intermediate change to the measured responses on a fresh copy. Where the same row and current arrivals recur they may be checked once and reused. Preserve actual and offered pulses separately. A disagreement is to be recorded and explained before extending the claim.
+
+Additional comparisons after the second review
+
+The repaired ordinary recurrence survived the hand check. The following deductions narrow the causal question before trial.
+
+1.  Add k=12 and 13. With every j6 present q in C is k−14 at boundaries. Its peak after 4j and j6 is k−12. The earliest interim failure is at 13. In C give the first twelve j6 increases at k=13. In block thirteen 4j raises q to zero. W gives −108/12. Leaving j6 conditional should keep q at zero. Force just that extra j6 and q rises to one. A fresh picture 12 here gives an actual 258 and the two versions should differ at j while all 27 at o are right. The two G conceal the failure by the next boundary. If only that one j6 is omitted and all subsequent ones occur, q returns to −2 at each later boundary and should never become positive. Contrast k=15 with 14 previous j6, where the next 4j can already push q back above zero.
+2.  At W in C hold j's total fixed and transfer just one part of the excess from 4 to 9 for that calculation only, then restore both. Transfer only the r=t+1 newer increases and the drive in twelfths is 8+8t−8k+4m, giving no j6 until t=k. Then it gives j6 forever. At t=k, q=−14. Transfer only the original k and the drive becomes 4(k−1−t+m). When k≥2 the response should now occur every time. Compare with transferring the whole excess and with transferring none. The earlier accumulation could itself suppress enough increases for recovery. A statement about the necessity of the new increases must say whether they act through the total or through what W reads.
+3.  At k=0 omit only the first 4j change and resume ordinary contacts without another edit. Before W this allows j6. From t=1 the 4j and j6 should both occur indefinitely. At W, r=m=t and the drive in twelfths is 4. In contrast omit the first change only after the W decision, so j6 has not occurred either. T=48 and q=−16 at t=1. The next 258o ties. From then on no 4j is made, at W r=0 and m=t−1 and the drive in twelfths is 8t. Subsequent j6 cannot restore that lost response. In both versions check the outlet, j and each new 4j. Compare with a reinstated increase. A single uncontrolled recurrence would refute persistence. These are deductions from the same rule under different interventions.
+4.  In repeated attempted omissions of 4j before W record actual joint responses, prevented changes and absences separately. If no new 4j is retained then the boundary drive on 258o in twelfths is 4+4k−4t+4m. At k=1, t=2 this ties before the first positive W. There is then no write to withhold. Compare allowing the later writes freely. Continuing to request an intervention does not show it took effect.
+
+Can losing one use change the effect of losing it again?
+
+New comparison · 30 December 2026. Proposed after the W repair at 9de702f and while the ordinary boundary and single-loss checks were under way. This extends the planned continuations. The specific two losses have not been tested here. This is a consequence to challenge, separately from checking the earlier predictions.
+
+At k=0 use C and the corrected group W=134h. Compare the histories below with all scheduled sensory contacts held fixed. An omission is our intervention, never selected by a site.
+
+1.  In one copy keep the first 4j increase. In another omit just that first increase after the two recipients have responded and before W. At the first block end both should have T=49, q=−15. Test all four combinations of 2 and o at j and all 27 pictures at both sites. They ought to agree even though one added to 4j and the other to j6.
+2.  Give the second block through the conditional opportunity. Both should make 4j. W should give drives in twelfths of −8 and +4 respectively. Consequently j and 6 should be active together in the previously disrupted copy alone. Look for that change before imposing a second disruption.
+3.  After this opportunity, omit the second 4j increase on both copies, keeping all activations and any new j6. Finish the two G. On 258o the next j drives in twelfths should be 0 and 4. The previously affected version should be the one still able to transmit. Test the scheduled 13 and the full comparison at the destination.
+
+Where the difference should come from
+
+-   Suppress only the extra j6 write at the second opportunity in the previously affected copy while keeping the pulse. This should abolish the difference at j after the second disruption. Conversely, during only that W read, move one unit of the intact copy's 4j load to j6 with total unchanged. Restore the loads immediately after deciding the response, keeping the consequent change. Its W drive should increase by one and the protection should appear. A surviving benefit when that prospective extra change was withheld or a difference present already in the first j profile refutes this account.
+-   Compare no second disruption, omission before the second W, and omission after it. Also compare a current pulse withheld without any associated stored change. State the intervention precisely. Changing the time can change whether an extra path is already present.
+-   Keep no loss, the earlier loss alone, the later loss alone and both losses. Trace the joint increments and the response to all inputs. The contribution of the old loss must be assessed at fixed later circumstances. Since the time of the first omission was selected by us, this cannot establish that Ada decides what to destroy. The extra joint activity is a further response of the field.
+
+Does the protection itself last?
+
+The prediction above is immediate. Under further ordinary use, follow both copies past 20 blocks by calculation and repetition. Distinguish a temporary extra opportunity from a lasting change of the conditions of use. From an arbitrary boundary in C with k=0 let r be retained new 4j increments, m be j6 additions other than the original prelude, and t be the number of complete intervening blocks. Then T=46+2t+r+m, q=−14−2t+r+m and 12Dⱼ(258o)=4+4(r+m−t). A pulse should occur precisely when r+m≥t. After this possible increase let r′ count what still remains. W has 12Dⱼ(W)=4+4t−8r′+4m. These two integer comparisons specify a candidate recurrence for all later opportunities to omit either change. Test their scope for the actual ordinary continuation and explain any further limits before applying the recurrence to other readings.
+
+A stronger conjecture from the two comparisons
+
+Added after the first k=0 single-omission return. The two-loss and arbitrary omission claims below have not yet been run. Use only the C history, the corrected schedule and its normal continuous contacts. Outside interventions may omit just the new 4j increase before or after W without changing pulses. Never suppress a j6 increase for the main claim. Extra changes to j6 are separate controls.
+
+At a boundary define two integers using the actual retained increments, not the number of requests to omit them.
+
+a = k + r + m − t,       b = 1 + t − 2(k+r) + m.
+
+In C, 2 and o always send with 58 on the scheduled 13. The conditions for the scheduled 4 pulse do not need retained 4j. Its initial drive on 258o is positive. W and F together raise its total by two and its strength on 5 by 1/2. This increases the drive. Retained 4j can only add to it. Hence a natural 4j increase occurs just if j fires. The expression T+3q for twelve times j's drive now becomes 4(a+1). A pulse at j is equivalent to a≥0.
+
+Let e be the 4j increase visible in j's W read after any early omission. Let p be what remains after any further late omission. Thus 0 ≤ p ≤ e ≤ [a≥0]. The W drive in twelfths is 4(b−2e). Let g=[b>2e] be the consequent j6 increase. Then
+
+a′ = a + p + g − 1,       b′ = b + 1 − 2p + g.
+
+The field is not given these quantities. They are a way to predict this particular future from two properties of the physical state. They do not predict every difference at another place in the field. In particular base comparisons between intermediate exposures may require t as well.
+
+With no further interference
+
+-   If a≥0 and b≤2 then p=e=1 and g=0. The first response continues, a remains constant and b falls by one per block.
+-   If a≥0 and b≥3 then p=e=g=1. Both responses continue. a rises by one per block and b stays fixed.
+-   If a<0 then p=e=0. The first response is absent. While b≤0 the two changes are absent, a decreases and b increases. When b>0, j6 alone occurs, a stays negative and b increases by two. The scheduled first response never returns under this continuation.
+
+The last assertion is about a specified continuation. In particular the actual return of other picture responses after losing reception of 13 is possible. An earlier ordinary computation already suggests checking 37 and 67 after four blocks without a retained increase between 4 and j. The supplied recovery opportunities also remain a material contribution. No absolute loss follows.
+
+What could the earlier loss make possible?
+
+For k=0 the intact first block gives (a,b)=(0,0). Removing the first update before W instead gives (0,3). Removing it after W gives (−1,1). These three cases lead to each of the three continuations above. The first two both have the original full reception despite arriving in different conditions.
+
+Suppose a≥0 and b≥3. In any later block, even with an early or late omission, g=1. Therefore a′≥a and b′≥b. The scheduled response should survive any sequence of future omissions of 4j while the contacts remain fixed. In this case even the whole comparison at the destination should be protected for k=0. At a boundary q=a−t−14 ≤ −14 since r,m ≤ t, and the next two contributions can only raise q by two before the two G. The minimum positive-input drive is 4(a+1) in twelfths. Even if this block's 4j is lost, the extra j6 covers the reduction from the two G. Check the signs on every intervening copy. This says nothing about retaining a change of 4j we deliberately block. The claim concerns the responses and the opportunity to change the connection in the ordinary probe.
+
+For the other direction suppose a≥0 and b≤2 at a boundary. Omitting each successive new 4j only after W while that opportunity exists gives p=0, e=1 and g=0 up to the first b≥3. The missing count needed to push a below zero is a+1. There are 3−b such opportunities. If a+1 ≤ 3−b this defeats any guarantee. Even if initial b is too high, first allow enough intact blocks with g=0 and b decreases while a stays fixed. Then the same adverse sequence should work. Thus for the stated scheduled read with arbitrary future 4j omissions the condition a≥0, b≥3 should be both necessary and sufficient. Check also the narrower claim concerning protection of the full incoming range at k=0. Any counterexample within the given set of continuations defeats the corresponding conjecture.
+
+Checks
+
+Try all words of intact, early and late retention for at least six blocks from the undamaged C, merging identical complete states only if the counts retain multiplicity. Repeat at k=1 and 2. Compare measured W, pulse at j, retained changes and the two derived quantities before and after. Keep counts of inactive requests when j is already silent. Test the full picture comparison in the protected cases, a second omitted increase and its control, an initial late omission and the earlier response differences on 37 and 67. On matched copies of the first two cases try a single critical late omission after 1, 2, 5, 10 and 30 earlier blocks. A disturbance to the j6 substitution itself, a different intervening picture, a cue writing to j, or arbitrary intervening activity is outside the proposed protection. Use at least one such change to locate the limit.
+
+After pretrial review
+
+Only one route into the protected class appears reachable by omissions of 4j alone. Before the first j6 increase after the prelude, m=0 gives b=1−t−2a. While a≥0, g=1 is then possible only at t=k=0 with an early omission. If a falls below zero the scheduled response cannot return by these omissions. Thus k=1 and 2 should yield no protected cases. Except in the early first k=0 history the (k+1)st actual omission should defeat the scheduled pulse. In the exceptional case m=t, a=r and b=1+2(t−r). Check reachability, not only closure.
+
+1.  The first disruption changes the effect of the second at the pulse threshold. It should cost four twelfths of drive in both histories. With intact first and second intact or late the next drives are 4 and 0 in twelfths. With the early first and second intact or late they are 8 and 4. This is a change in how much input remains, not in the amount removed by the second loss.
+2.  The temporary transfer during W recovers only the next response. After it and the late second loss the state is (0,2), versus (0,5) after the genuine early and then late history. A third late omission should give W drives of 0 and 12 in twelfths, next scheduled drives 0 and 4. Try an early third omission too. Transfer to j9 rather than j6 during the second W read as a control for specificity to 6. Both sites are outside W.
+3.  After 30 ordinary blocks and one late loss, the scheduled 13 response cannot return under this schedule. But on 37 and 67, 2 is quiet from t=4 and o is present. From t=31 the state has r=30 and m=max(0,t−60). The 58o drive in twelfths is 108−2t+3m. Thus both responses disappear from 54 through 72 and return at 73. Try 18 earlier blocks, where the first such later gap should be just a tie at t=36. Derive the conditions for other counts. Check a long range on copies without treating the finite runs as an indefinite proof.
+
+Failed hand value on first execution
+
+The complete eight-block checks finished before the first named-case comparison stopped. I had written (−1,1) for the first late omission. The observed pair is (−1,2). Inserting t=1, k=r=m=0 into the formula gives b=1+1=2. The shorter statement lost the unit for the elapsed block. The table entry is false. The recurrence and the predicted next quiet response have survived this check. Amend only that expectation and repeat from the start. Keep the unamended statement above.
+
+What must be different about being used together?
+
+A second account before trials · 30 December 2026 · Question · Ordinary five-site example · Current placement of a signal
+
+Two comparisons we should keep apart
+
+In each starting history vary x and y independently. Each is 0 or 1. They are labels for what occurred during the preparation. No site receives either label. There are four starting histories.
+
+In each one test the two uses separately, together and with neither admitted, on copies of the same state before a use. The copies differ only in the admission explicitly specified for each construction. An individual use of the first route should transmit x and of the second should transmit y to the very same receiver. When neither is admitted the recipient should stay silent. No restarting from the old preparation to demonstrate that something survived. Make the first joint operation produce a pulse for either or both, so the effect of varying y is invisible there at x=1. Now repeat the identical joint operation. Did this very activity change the situation?
+
+-   We could recover a positive effect of the second route for either x. Then the recipient produces y throughout the four histories.
+-   A different effect is reversal. At x=0, increasing y produces a pulse. At x=1, increasing y instead prevents one. This gives a difference in both cases without a fixed response to y.
+
+Compare the consequences of a change of history, withholding or offering a route now, withholding a pulse from the recipient after the sender writes, and preventing an earlier write. These four changes need not be equivalent. Even perfect agreement with y across histories could come from a stored property of those histories, with no need for that route now.
+
+Limits independent of preparation
+
+Silence. If in history 10 the only physical difference between admitting both and the first alone is allowing a site which stays quiet to try, then no activity of this field can use that difference. The active set is identical. All changes and hence the complete state are identical. A common continuation preserves identity by induction. To make the joint response zero with the separate response one, some additional difference must reach the process. Even an arbitrarily long delay fails without that difference.
+
+Addition. In 11 write dᵢⱼ for the signed drive on the decisive read, i and j here indicating whether the first and second routes are admitted. If d₀₀ ≤ 0 and d₁₀,d₀₁ > 0, a joint silence requires
+
+Δ = d₁₁ − d₁₀ − d₀₁ + d₀₀ ≤ −(d₁₀ + d₀₁ − d₀₀) < 0.
+
+This is only a bookkeeping identity. The explanation must be in what can make the left side negative. On a common row with disjoint sources simply added to a fixed background, Δ = 0. A change common to all four rows before this read still leaves Δ zero. This holds no matter what an earlier history made the strengths. Together these two limits defeat both proposed changes in the original five-site exercise while both original transmissions still work.
+
+What if the recipient's own connections change in the meantime? Let m be its number of neighbours. Write P for the neighbours active just before the decisive read. On each earlier occasion the recipient wrote with some nonempty set W of neighbours. The contribution of that occasion to this drive is
+
+|P|/m − |P∩W|/|W|.
+
+If there is no such write take zero. Thus a reduction requires a larger fraction of that earlier change to fall within P than the fraction of neighbours in P. Repeating disjoint stages cannot do it.
+
+Here is a wider obstruction for arbitrary numbers of sites and intervening writes. Suppose the arrivals are a common group C, plus group A when i=1 and B when j=1, with all three disjoint. On each earlier occasion of possible change, suppose the other partners of the recipient similarly consist of a fixed group T outside A and B, plus U contained in A for i=1 and V contained in B for j=1. These groups may vary with the occasion. The recipient co-writes whenever this set is nonempty. A common fixed write, even one that overlaps A and B, is also allowed on any other occasion. Then every occasion adds a nonnegative amount to Δ.
+
+-   For nonempty T, the contribution is |P|/m − 1 + |T outside C|/(|T|+i|U|+j|V|). The first two terms cancel in Δ. With positive t=|T| and u=|U|, v=|V|, the mixed difference of the reciprocal is uv(2t+u+v) / [t(t+u)(t+v)(t+u+v)].
+-   For empty T and both additions nonempty, the mixed difference is 1−|C|/m because there is no 00 write. If only U is nonempty it is |B|/m, if only V it is |A|/m, and if neither, zero.
+
+So even with overlapping and repeated participation of the receiver, joint suppression under the required positive separate uses is impossible in this class. Possible ways outside it include a signal already used by both routes, additional activity conditioned on context or a participant that makes a change when admitted in one capacity and later arrives in another. Leaving the class is not sufficient. Check Δ itself and reconstruct it from the separate contributions.
+
+Two proposed ways beyond this limit
+
+An indication that a route is available can accompany even a silent sender. It might let the recipient answer according to the second sender while still responding to the first when that one is offered separately.
+
+Earlier activity of the same two sites can change how the recipient responds to their later pulses. This case seeks a reversal of effect without any third arrival at the final read. It grants a long common sequence of specified contacts. The issue is what earlier activity contributes even with that sequence given.
+
+See the separate qualification for the picture study. There a sender can interfere with reception of a signal that remains intact at its source. It plays a positive role elsewhere. That example alone does not demonstrate the two positive transmissions into one recipient studied here.
+
+Can the same offered contacts cease to conceal a signal?
+
+Hand predictions · 30 December 2026 · What must differ · Earlier example
+
+A small but temporary case
+
+Five sites U, V, A, B and R. Force pairs from a blank field, using low input elsewhere. Prepare each unordered pair the stated number of times, padding with all-low contacts to a common duration. Clear by one last all-low contact. Pair order does not matter after clearing. In the field n−1=4 and every intermediate response needs a strictly positive drive, the sum of mean strength minus individual strength for active neighbours.
+
+  Pair      UV       UA   UB   UR   VA       VB   VR   AB   AR   BR
+  ------- ---- -------- ---- ---- ---- -------- ---- ---- ---- ----
+  Count      0   3(1−x)    2    5    3   2(1−y)    7    3    2    1
+
+1.  Give U and V high contacts. On separate copies of that boundary give only U, only V or neither.
+2.  Let U, A and B respond at intermediate intensity.
+3.  Let A, B and R respond at intermediate intensity. The use at R is its response here.
+
+Use low everywhere else. Repeat exactly the same joint block. The high contacts depend on neither x nor y. On every copy the second and third contacts are identical. V being present can affect U even when the y sender is quiet. This possibility has been supplied in the design.
+
+  --------------------------------------------------------------------------------------------------------------------------------------
+  x,y      Joint senders both times   First final pulses     First drive at R   Second drive   Second with U alone   Second with V alone
+  -------- -------------------------- -------------------- ------------------ -------------- --------------------- ---------------------
+  0,0      U                          none                               −5/4           −5/4                     0                  −5/4
+
+  0,1      UB                         R                                   3/2            3/2                     0                   3/2
+
+  1,0      UA                         AR                                  1/2              0                     1                    −1
+
+  1,1      UAB                        AR                                 13/4              3                     1                     2
+  --------------------------------------------------------------------------------------------------------------------------------------
+
+The mean at R starts at 15/4. A and R are active together at the last contact exactly when x=1. In both these histories they increase AR by one. At the next use R's mean increases by 1/4 and A's contribution changes from 7/4 to 1. In 10 the remaining U contribution is −1. The sum goes from 1/2 to zero. In 11 the transmission now needs the current B. Interrupt B after it has affected its neighbours. With A and U still present the drive on the first occasion is 1/2 and on the second it is zero. Without U in the sender frame the later 10 appears positive again. On the V-only probe in 11, R receives U and B.
+
+Test intervening on the previous mechanism. Prevent only A's second pulse in the first block, or only the first response of R, or remove only the resulting AR increase with the pulses fixed. In each version the response in 10 should reappear. Restore AR alone to reinstate its suppression. Also try preserving the earlier AR increase while omitting only the earlier UA change in 10. R should still tie. Restore only A's earlier signed contribution in the sum at R, leaving U unchanged, as an arithmetic diagnostic.
+
+On the third joint use in 10 the strength UV reaches 3 and U's mean reaches 3. U falls silent and the effect should disappear. More generally, this repeated block adds one to UV and at most 3/4 to U's mean. A transmission requiring U to respond to V cannot be protected indefinitely by this schedule. This is a possible instance of the earlier activity reducing its subsequent influence. It does not guarantee that the resulting use lasts.
+
+A candidate that can last
+
+Instead make U and V groups of three cue sites each. Write them as 123 and 456. Besides these six, use A and a, B and b, C, R and D. All thirteen follow the same rule. Prepare the following integer pair strengths by ordinary forced contacts. Each row in the table should have total 48. Complete it by adding the required strength on its connection to D.
+
+  Intermediate site     Total to U   Total to V
+  ------------------- ------------ ------------
+  A                          14−4x           13
+  a                          10+4x           13
+  B                             13        14−4y
+  b                             13        10+4y
+  C                             13           10
+
+For each total s connect to the three sites in that group with strengths 4, 3, s−7 in order. Aa is 5, Bb is 4. Each of the four connections between Aa and Bb is 3. C has strengths 4, 2, 5, 2 to A, a, B and b respectively. The connections at R to 1, 4, A, a, B, b, C and D have strengths 3, 4, 1, 3, 0, 3, 4 and 19. The total at R is 37. Unspecified strengths are zero. Pad and clear as before.
+
+1.  Force both cue groups. On separate copies give just U, just V or neither.
+2.  Force 1 and 4 on every copy. Let A,a,B,b,C respond at intermediate.
+3.  Let A,B,R respond at intermediate. All unmentioned contacts low as usual.
+
+A and a are paired alternatives supplied by the designer. B and b likewise. The two high cue representatives continue to be present when we make the comparison separate. The earlier variation is built into which role each site can play. No letter or description is presented to the field.
+
+Deductions to check
+
+On a joint occasion exactly one A alternative, one B alternative and C should join 1 and 4. For any responding intermediate site, the mean for a three-site cue rises by 3/12, just the increase on the one member of that triple among the four coactive partners. Thus its cue drive is unchanged by this stage. One further AR increase shifts a three-site cue drive at A up by 1/4. That cannot change its sign here. Check the same cancellation on both cue groups together.
+
+At the third contact A, when x=1, has just been active with four other sites. Their strengths to A initially sum to 15. Every joint second contact increases this sum by one, but the four copies of the mean in its drive by just 1/3. On joint repetition n starting at 1, if AR increases only at the end of the first block, then the drive is
+
+1 − 2n/3 + [n>1]/3.
+
+A responds on the first such repetition, ties on the second and stays quiet thereafter. When x=0 the drive at A is zero. B similarly gives −2n/3 while y=1 and zero otherwise. The resulting AR increase at the first response in both x=1 histories closes the induction.
+
+  Twelve times the drive at R           00         01         10         11
+  ----------------------------- ---------- ---------- ---------- ----------
+  First joint                          −19         17          5         41
+  Every later joint                    −19         17         −2         34
+  Later U alone                         −9         −9          6          6
+  Later V alone                        −20         16        −16         20
+  Neither, before or after        negative   negative   negative   negative
+
+The letter C entered the second pulse set in response to the V cue. Its negative contribution should be needed in the later 10. Intercept just C before reception. On 11 block only the current B pulse. R's first drive in twelfths should fall to 4 and its later one to −4. Check the counterpart too, adding B on 10. Try suppressing just the complementary pulses at reception, leaving their other effects intact. Undo the first AR write or stop A from responding on the final frame and check whether the old masking returns. Distinguish subsequent repetition from this initial check since the blocked operation might later take place. Recover the original effect by replacing just the former A contribution while holding the others fixed.
+
+A contradiction in any one of these controls matters. In particular an equally good response on the 11 copy without the current B pulse would leave open a stored response to an earlier history. The claim of indefinite use concerns the joint history and separate uses available on copies. It makes no claim about arbitrary interleavings of separate and joint occasions. Test at least 20 complete joint blocks plus the sign argument for all later ones. Then check the first isolated occasion which can change what happens at the joint one. Its effect would restrict the interpretation.
+
+Added causal comparisons before trials
+
+In the thirteen-site case intercept only A as it reaches R at the first read. Preserve what A and B see, including A's own opportunity to respond. In 11 R's drive in twelfths should drop from 41 to 16. The pulse and AR increase remain. In 10 the same interruption should take 5 to −20, preventing AR. If so, it is essential to say where the first A contribution was individually necessary. The four-history effect and the necessity of each earlier pulse in each history are different claims.
+
+From 11 after one joint use give V alone for real. Expect A to respond to 14BC at the last step. The additional AR increase should disable the next U-only use, drive −1/4. From 10 after one joint use give U alone. The BR increase this permits should restore masking at the next joint use, with drive 3/12. Intervene on each change separately and compare the same uses on untouched copies. A surviving benefit under arbitrary switching would require another demonstration.
+
+Can a joint use change even with just two arrivals at the final read?
+
+Pretrial deduction · The limitation · An alternative with context
+
+Use five sites X,Y,R,C,D and two starting bits x,y. All trials begin from physical contacts. Prepare XR=YR=26, RC=29, RD=25, XC=21−2x, XD=33+2x, YC=21−2y, YD=33+2y, XY=CD=0. Start blank, use that many high pairs for each, then clear. No site is given x or y. Read all drives before the new change. All unmentioned contacts are low.
+
+1.  Force C.
+2.  Force D, admit X and Y at intermediate. Only here leave out either admission to exercise each route on its own, or both to test neither.
+3.  Let R,X,Y respond at intermediate.
+4.  Let X,Y respond at intermediate.
+5.  Give high contacts to X and Y. Let R respond at intermediate. R's input here is the pulses on the previous contact, before X and Y have been made high. The high contacts only affect the joint change made after the decision.
+6.  Force RC. Three times give each of XRC, YRC, XRD, YRD, XCD and YCD in that order. Then XRD, YRD.
+
+Repeat this entire joint activity. Exercise all four admissions on independent copies of each changed boundary. What matters first is whether the same two uses survive in those states. Also try them on copies at the intervening contacts. The almost entirely prescribed tail is an open design contribution. It is an attempt to test a structural limit under precisely controlled intervening activity.
+
+Proposed cause
+
+If the two admitted signals at the second contact are i and j, expect the two sites to give j,i on the third and i,j again on the fourth. Thus one site can change its connection with R during a response to the other signal. At the decisive read, the two named sites carry their original respective values again. No third pulse arrives at R. R responds on the third contact with any nonempty actual input pair (that is, i or j is 1). Check separately whether an early quiet R in the absence of both matters.
+
+With both active, R initially has mean 26½ and receives a contribution ½ from each. On contact three the increase at R with X and Y changes each to ¼. Its first final drive on the two is therefore ½. The resulting joint change reduces each to zero. The tail changes both to ¼. In future joint repetitions the earlier R participation should reduce them to zero again so the final read ties. The tail can continue to restore both to ¼. On either single admission from that changed 11 state the earlier write is with the opposite partner only. It adds ¼ to the contribution which will actually arrive. The single drive is ½. Both single admissions from the 11 state therefore produce a pulse. If neither is admitted R receives nothing.
+
+So the prediction is a change from an inclusive to an exclusive response. The effect of y reverses at x=1. In histories 10 and 01 the one actual signal should continue to reach R. Every joint repetition on the main history should leave both separate routes available on fresh copies at the next boundary. This would not by itself establish the ability to keep using these routes in any order on one changing device.
+
+Hand checks for arbitrary repetition
+
+Write w_X(Z) for X's mean less its strength to Z. Initially the X contributions from C,D,R,Y are 2x−1, −13−2x, −6 and 20. The tail adds 3 on XC and 3½ each on XD and XR. No tail change on XY. Thus its contributions change by −½, −1, −1 and 5/2 respectively. In the full joint schedule the predicted increments in these four contributions, from a boundary to the next, are
+
+  History         C      D      R     Y
+  ---------- ------ ------ ------ -----
+  00           −1/4   −3/4   −3/4   7/4
+  10              0   −3/2     −1   5/2
+  01              0   −1/2     −2   5/2
+  11 first      1/2   −1/2     −1     1
+  11 later      1/2   −1/2   −1/2   1/2
+
+For Y exchange x and y. Hence C should retain its original effect, D and R alone remain negative while D or R with the other site remain positive whenever needed. Check these inequalities after each relevant write. The predicted histories are linear only while the pulses stay as predicted. In 00 a late change of the third R pulse is possible with no change to any of these X increments. Check its first occurrence.
+
+On R the tail adds 3½ on each of X,Y and 4 on each of C,D. It increases each of the two relevant contributions by ¼. In 10 the X contribution increases by ¼ per complete block and the D contribution by ¼ as well. The 01 case is symmetric. On 11 the unchanged later boundary contributions at R and the strictly positive contribution from D should allow the stated intermediate joint response.
+
+Decisive interventions
+
+On the second joint use in 11, stop only the early update among R,X,Y after the third pulse set. Restore only the two R connections with X,Y. Keep the pulse sets for the later read under observation. Omitting the earlier R changes should restore a positive response. Omitting just the XY component should not. In contrast, removing just one of the last two arrivals after all those changes should leave zero. Blocking one route at the original admission does give a pulse. These are different ways of preventing a contribution.
+
+Omit just the final R change in the first joint use, leaving the two pulses at X,Y as recorded. At the next boundary both contributions at R should be ½ again. The final joint response in that next use should recur. This would distinguish a change conditioned on the earlier actual response from a mere count of prescribed contacts.
+
+On the 11 history try all four admissions on copies between the stages after the first final read. The tail order should keep both contributions nonnegative, their sum at most ½ and X and Y still able to exchange and return the signals. Hence the joint tie or suppression should persist, with both singles positive. On other histories test the separate pulses and ordinary result too. The tail is intricate enough to make a missed intermediate failure a real possibility. Keep the boundary and intermediate claims separate.
+
+Test also using the singles for real, with their own updates, followed immediately by a fresh complete block. For example after one ordinary joint block of 11 use X alone, then try Y alone. Its contribution at R has fallen from ¼ to −½ with the single change and fixed additions. Its fresh arriving contribution should be −¼ and the transmission fail. This would refute arbitrary switching and restrict the claim to preservation on the joint history.
+
+Use at least 20 repetitions and the intervals at which the pulse calculations can change. An identical schedule with one earlier increase withheld that changes neither the immediate signed response nor the later one defeats any claim that this increase explains that particular difference. A counterexample to the swaps, persistence or distinct response should be stated separately.
+
+Added checks after the pretrial audit
+
+First try 11 admitting only Y on the opening block. At its end R has contributions −1/4 and 3/4 from X and Y. On the next block both together should still tie. The X-only read should now tie too. This separates production of joint silence from preservation of both uses.
+
+Also try preventing just the initial X arrival from reaching R on the final read in all four histories. Leave the two forced high contacts in that same frame in place. In 11 Y still supplies 1/4. In 10 R will now be quiet but the next boundary contributions should be 1 and 0. Check that the initial response across histories is y, yet the next exclusive response and both separate uses survive. If they do, that particular first masking effect was unnecessary. Do not attribute the earlier crossed change or the final joint increase to the arrival alone.
+
+Which findings get the same answer by independent routes?
+
+After the initial comparisons through 29e6b29. No claim below depends on having seen two similar counts of pictures. Compare the actual measures in the two independently prepared sets. Preserve the shorter first scan in history at dcb822e. The two sets use different encodings, orders and units.
+
+The second calculation found an unexpected limitation on the original guess for 1349. In A and B, seven responses lost at t=9 return after 28 blocks. The 58o drive in twelfths is 18−2t up to t=15 and t−27 afterwards. The 258o drive stays −56 from 15 onwards. The next picture itself and the visual response at 2 still matter. Predict that only 12 and 24 fail from t=28. Extend the first calculation to at least the longer t limit at every k and compare agreement of o, j and full passage across every common complete boundary. Preserve checks of all intermediate probes. Only the first calculation checks these intervening positions in this comparison.
+
+For the context example check both preparations, the first two response tables and the third on five sites, independent omissions and effects of switching. The thirteen-site preparations are cleared with different counts of low contacts. These leave all rows unchanged and the pulses zero. On five crossed sites compare the first three states and after 24 blocks. Check what changes when an input is withheld at the final read and when an earlier increase fails. Compare drives at the same points, after converting quarters and eighths of a unit.
+
+For the picture effects compare the interruption of a cue with that of its later senders, and omission of the first increase before and after W. Compare the last conditional increase after a forced prefix. A discrepancy in a common event, drive, picture classification or number of writes warrants reopening that claim. These are retrospective consistency checks. They do not turn earlier surprises into predictions.
+
+After the integrated account at 56e98e7
+
+An earlier onset in the saved response table changes the causal question. In preparation 11, a fresh complete read on copies should first reverse the joint effect after contact 3 of the first actual block. That response should persist through contact 5, even if the two new increases at R on contact 5 are withheld. In the latter case the prescribed RC at contact 6 should restore joint drive 1/2. Compare that transition with the intact case. This check was specified after seeing the reversal at contact 3 and after independent hand and calculation checks. It will distinguish production from persistence.
+
+At the next intact boundary admit just X at contact 2. Only on one copy stop Y from responding on contact 3. Leave X and R intermediate and every subsequent contact alone. Check the drive at X immediately after contact 3 and the later pulses. Expect 29/2 with the response of Y and −27/4 without, with no last arrival in the latter case. Try the converse too. A separate admission which can operate while the other site is silent throughout would refute the proposed dependence on that earlier participation. These retrospective checks narrow the interpretation of a surviving single use.
+
+The first version of the check incorrectly held the signed sums constant as well as the pulses at contact 5. The intact update reduces each contribution by 1/4. The fresh-drive table in quarters changes from (0,2,2,0) to (0,1,1,−2). The pulse table remains (0,1,1,0). With the R increases omitted only, both tables stay unchanged through that contact. The next RC restores the positive joint response in that case alone. The corrected check records both measures.
+
+Can a second use of the same site require unbounded memory?
+
+Opening question · 30 December 2026. This follows the two losses, their first recorded checks and an unrun hand analysis of their range. Start at 56b7972.
+
+A field can have exact connection strengths that grow without bound. This tells us nothing by itself about what memory an alternative receiver would require to continue a particular operation. We can already see two roles of site j in the same history. It can respond to one sender in the picture activity. It can also join 6 after a different contact. If an examiner were required to reproduce just the first use, would a fixed finite number of states suffice? If it had to reproduce the second as well, or make that difference available to another operation, would any fixed number still suffice?
+
+A hand argument suggests that a missed increase after many intact blocks leaves a long interval before the next joint activity with 6. At k=0 the first scheduled response once absent never returns under the stated schedule. The interval before the second response may still be used, or may simply be something we as interpreters could count. This difference may be evidence about what the arrangement represents or may be an immediate consequence of our supplied arithmetic.
+
+What would be compared?
+
+-   Start in C, corrected W. Set the original count k to zero unless specified. Work first at complete block boundaries. The controls available to the investigator during the past and the future must be specified separately. An ordinary uninterrupted future differs from one allowing fresh intervention on every block. Preserve an input with a direct ordinary realisation of the relevant earlier differences wherever possible.
+-   States are interchangeable for a specified use if the same responses occur on all permitted common continuations. Look for a distinction already forced at equal ages, so the investigator's access to elapsed time alone cannot stand in for retained history. This is the earlier continuation criterion, with a much smaller collection of permissible contacts.
+-   A finite-state explanation uses a fixed finite set of physical alternatives and a deterministic update. Its initial conditions, fresh inputs, any timer and any access to previous activity must be specified. A finite number of exact real or integer registers need not give a finite number of possible states. A bounded delay and a replayable log can each predetermine a different answer.
+
+What would threaten the investigation?
+
+The existing theorem covers much freer future contacts. Check what this removes from consideration before claiming anything new. If the apparent increase in required memory follows simply from changing what future activity is allowed, it cannot be credited to the second use alone. Try the same future for both. A failure which can arise only through an examiner's private intervention narrows the result. A duration encoded in the sensory stimulus itself is a rival to a distinction retained by the mechanism.
+
+A finite exact replacement covering all permitted histories would defeat any claimed impossibility. Any two histories merged by a proposed replacement and separated by future receipt would defeat that replacement. An absence of immediate differences does not give a lower bound. If a proposed recipient can act in the same way when the pulse is removed only at its input and no other consequences are changed, credit for that pulse must be limited.
+
+Consider an additional ordinary receipt immediately after j has had its chance to join 6. It could give a further consequence without the examiner choosing when the secondary pulse should arrive. Changing what happens in that extra contact should not silently supply a new history of inputs to the two earlier operations. Determine whether this helps address the explanatory issue. A system exploiting an interval between operations need not be measuring elapsed physical time. Keep the time proposal separate.
+
+Can one site require four states for one use and unboundedly many for another?
+
+Deductions and refutations after review of the question at 29e6b29. No change to the thirteen-site field. Revision 1 · 30 December 2026.
+
+Hold the entire family of permitted contacts fixed when changing the response to be reproduced. Give a replacement machine the pictures in order, one at a time. It may have whatever fixed program and initial state we like. It gets no copy of the field, previous history or future. Its outputs do not affect its inputs. Ask how many possible states it requires, counting all internal storage. Allowing it unbounded precision can already allow unboundedly many states with a single register. When separating histories of equal age, even supplying the absolute age alone in addition would not help.
+
+Use ordinary contacts only
+
+Start in C with k=0, use the prelude once. Use the corrected 134h schedule. On every block independently allow either 13 or 15 for the picture. Do not clear connections or omit any increase. The two outputs are j when offered the picture senders and j when given an opportunity beside 6. We call them the first and second pulse. These are contacts at different times. No additional test of the comparison on other pictures is required of this replacement. A terminal test on 37 will be a separate condition.
+
+The conjecture is that the first pulse alone requires exactly four states. The second pulse alone, or the two pulses together, admits no finite exact replacement. This is a statement about all finite picture sequences no matter how long. It is compatible with a small memory for any specified length. The replacement need not give any of the other pulses or signed sums.
+
+Let z be the count of earlier 13 pictures in this sequence. Site 2 responds on 13 and stays quiet on 15. Site o does the same. Before their response the strengths at 2 give, in twelfths, 32/5 + 2z on 13 and −52/5 − 2z on 15. The two G changes per block cancel in these sums. A response in 258o raises the mean at 2 by 1/12 each time but also adds 1/3 to the connection with 5. A quiet 2 causes no change in that row. At o, 13 gives 4+2z and 15 gives −2z in twelfths. The first picture in a block affects neither row. This is an induction since the sender groups are 258o and 58 respectively. Check all four claims. In particular test the tie at z=0.
+
+Use the previous two quantities, a=r+m−t and b=1+t−2r+m, counting actual retained picture increases r between 4 and j, extra increases m beside 6, and t completed blocks. On 13, site 4 remains positive on 258o. On 15 the two senders give j twice a nonpositive contribution, since q=a−t−14 ≤ −14. Thus 15 prevents both the first j pulse and the corresponding increase. The earlier recurrence applies with
+
+p = [picture is 13 and a≥0],   g = [b>2p],   a′ = a+p+g−1,   b′ = b+1−2p+g.
+
+On 15 we do not need the value at 4 to predict these two pulses. Check the recurrence against actual changes before classifying any history.
+
+Minimal explanations under this restriction
+
+  --------------------------------------------------------------------------------------------------
+  Entering the block     First pulse on 13   First pulse on 15 Next state on 13   Next state on 15
+  -------------------- ------------------- ------------------- ------------------ ------------------
+  Initial                                1                   0 Ordinary           Protected
+
+  Ordinary                               1                   0 Ordinary           Lost
+
+  Protected                              1                   0 Protected          Protected
+
+  Lost                                   0                   0 Lost               Lost
+  --------------------------------------------------------------------------------------------------
+
+From the initial state, an immediate 15 gives a=0,b=3. This enters the protected class and the second pulse is always present. After n≥1 consecutive 13s, a=0,b=1−n. The first subsequent 15 makes a negative. Once negative it stays negative. These facts give the table for arbitrary continuations. The rows are inequivalent. A 13 separates Lost. The pair 15 then 13 separates Ordinary from Initial and Protected. A 13 followed by 15 then 13 separates Initial and Protected. All four states can occur. No claim of minimality for an examiner supplied with an absolute age is needed here.
+
+For the second pulse take all histories of length 2h where exactly one 15 occurs, after n intact pictures with h≤n<2h. Every history has the same numbers of each picture. The first 15 is followed only by 13. At age 2h all are Lost and no second pulse has yet occurred. Until the first second pulse, r=n,m=0. Hence the next second pulse occurs in block 2n+1. From the common age this takes 2n+1−2h blocks, all supplied with exactly the same picture 13. These h future sequences disagree in pairs. As h grows, no bound on the number of states can hold. Try h=2, then h=3, 10, 50 and larger. A schedule where only 13 ever occurs cannot produce this lower bound.
+
+This account does not require storing the entire history. While still Ordinary keep n. On the first 15 the silent wait remaining is n−1 blocks. Count down one per block to the stage where g is always present. The second pulse can therefore be reproduced from a fixed number of modes and one growing count. At maximum age T this takes O(log(T+2)) bits. The argument at equal age gives the corresponding lower bound for replacements that must still handle arbitrary continuations. Check an equal-horizon formulation separately.
+
+What would change the conclusion?
+
+-   In actual ordinary histories a different sender set, drive, pulse or joint increase would refute the corresponding deduction. Inspect the full field before merging any histories. A pair with the same four-state prediction yet different first pulses on a common future would refute sufficiency. A fixed finite exact replacement for all second pulses would defeat the claimed lower bound. Agreeing on a finite list cannot establish either general result.
+-   Include a single terminal picture 37 among the required first responses, on a copy after any number of further 13s. The first use can now itself require unbounded memory. Even using just 13 before and after a low-4 contact in place of one intact receipt after n intact blocks, all later blocks have identical contacts. At t≥4 the response on 37 has drive in twelfths 18+3n−2t+3 max(0,t−2n) in histories already interrupted, n≥1. At age T choose 2T/3<n<T with n≥18. The first silence at ceil((18+3n)/2) gives different future observations. This is a different permitted range. Check whether the literal picture 15 can also give the same separation. It changes contributions at 2 and o.
+-   On 13 alone with one earlier loss let the investigator lower 4 at that one receipt, preserving j. For n≥1 this has the same boundary state as one late omission. Before W there is only a solitary j. W overwrites the difference and 1−n≤0 leaves the opportunity beside 6 unused. Recheck the full state here. This equivalence of boundaries is stronger than agreement of two pulses.
+-   To rule out merely waiting since the interruption, fix a total T intact pictures and the occasion of low 4. Use both G with 3 replaced by 9 in all but n of those T earlier blocks. With n≥2, W should stay quiet before the interruption, b immediately afterwards should be 2−n and the first ensuing joint pulse should be n blocks away. Check this modification separately. It changes the permitted earlier contacts. Holding the earlier counts of each variant fixed would require another construction.
+-   A second pulse at the predicted time might have no later effect. Compare adding a possible recipient after every opportunity in every block with a common contact that does nothing. Verify ordinary responses first, block the pulse locally after its increase beside 6, restore it, check any later changes, and ask what kind of use this shows. A recipient getting the second pulse as an input might be very small.
+
+A delayed response with no change in the intervening times is a case of memory of events. It leaves the effect of elapsed time open.

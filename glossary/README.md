@@ -8,6 +8,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Available separately.** Give each ordinary activity a fresh copy of the current state. Either can still be carried out. That claim is weaker than being able to carry them out one after another on the same changing state. Admitting one route alone can still require the other site's participation. [Two examples](../reports/automatic-suppression/routes.md)
+
+**Protection against interruption.** Specify the earlier history, the operation which must survive, the exact changes which may be withheld and when they may be withheld. Passing all present tests can coexist with a loss of protection. [Two losses](../reports/automatic-suppression/earlier-loss.md)
+
 **Preserving a use.** Always say what has to remain the same and when. An arrangement can return the same response while ceasing to need a signal. It can retain a distinction without making that distinction available at a particular place. [Three different conditions of recovery](../reports/coexisting-uses/continuing.md) and [what intervening activity is allowed](../reports/coexisting-uses/scope.md) make this precise.
 
 **Suppression.** Specify which contribution is reduced, where, compared with what and with what subsequent effect. Preventing a pulse, preventing its arrival after it has already changed a connection and blocking a read from an intact store have different consequences. See [a precise comparison](../reports/coexisting-uses/five.md) and [evidence from nervous systems](../reports/coexisting-uses/suppression.md).

@@ -1,5 +1,7 @@
 # Research reports
 
+[**When a missing change protects a later use**](automatic-suppression/README.md) · 30 December · [Interactive reader](automatic-suppression/Read.html) · [Text](automatic-suppression/Read.txt) · [What changes together](automatic-suppression/routes.md) · [Failures](automatic-suppression/limits.md) · [Biological and computational evidence](automatic-suppression/neuroscience.md) · [Trials](../experiments/automatic-suppression/README.md)
+
 [**What lets one use change while another continues?**](coexisting-uses/README.md) · 30 December · [Interactive reader](coexisting-uses/Read.html) · [Text](coexisting-uses/Read.txt) · [Five sites](coexisting-uses/five.md) · [Recovery](coexisting-uses/continuing.md) · [Suppression](coexisting-uses/suppression.md) · [Time](coexisting-uses/time.md) · [Studies](../experiments/sharing-and-loss/README.md)
 
 [**What does the arrangement represent?**](representation/README.md) · 30 December · [Interactive reader](representation/Read.html) · [Plain text](representation/Read.txt) · [Which pictures agree?](representation/two-pictures.md) · [What can come back?](representation/return.md) · [Why did that use survive?](representation/use.md) · [Limits](representation/checks.md)

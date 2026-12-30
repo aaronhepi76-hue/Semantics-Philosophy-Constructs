@@ -1,5 +1,11 @@
 # What should we try next?
 
+## When does an activity reduce its own influence?
+
+[Question](automatic-suppression/question.md) · [At the destination](automatic-suppression/destination.md) · [Conditional change](automatic-suppression/replacement.md) · [First error](automatic-suppression/correction.md) · [Protection after a loss](automatic-suppression/second-loss.md) · [Addition limit](automatic-suppression/separate.md) · [Context](automatic-suppression/context.md) · [Exchanging roles](automatic-suppression/crossed.md) · [Independent comparisons](automatic-suppression/reconcile.md) · [What happened](../reports/automatic-suppression/README.md)
+
+[What would a replacement have to retain?](automatic-suppression/memory-question.md) · [Four states or an unbounded count](automatic-suppression/ordinary-memory.md) · [Elapsed time as a separate influence](time-between.md)
+
 ## What can change while another use continues?
 
 [Question and previous answers](coexisting-uses/questions.md) · [Conjectures](coexisting-uses/theory.md) · [Withholding a contribution](coexisting-uses/loss.md) · [Pictures](coexisting-uses/pictures.md) · [Joint constraints](coexisting-uses/joint.md) · [Repeated exercise](coexisting-uses/exercise.md) · [Controls](coexisting-uses/repairs.md) · [Continuing](coexisting-uses/continuing-question.md) · [Predictions](coexisting-uses/continuing-proposal.md) · [Failed comparison](coexisting-uses/continuing-controls.md) · [Protection](coexisting-uses/scope-question.md) · [Fixed test](coexisting-uses/scope-prediction.md)

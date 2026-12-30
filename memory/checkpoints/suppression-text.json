@@ -1,0 +1,28 @@
+{
+  "id": "suppression-text",
+  "parents": [
+    "after-suppression"
+  ],
+  "action": "review",
+  "note": "Rechecked the added control for both sites and inspected the reader. Removed trailing table padding. The offline page remained byte-identical.",
+  "focus": "retain-by-use",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "site-and-role",
+    "checked": [
+      "automatic-suppression",
+      "site-and-role"
+    ],
+    "retained": [
+      "retain-by-use"
+    ],
+    "affected": [
+      "automatic-suppression",
+      "retain-by-use",
+      "site-and-role",
+      "surviving-a-loss"
+    ]
+  }
+}

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-sharing](checkpoints/after-sharing.json)
+Latest recorded in this copy · [route-given](checkpoints/route-given.json)
 
-## own-interference
+## retain-by-use
 
-**When can interfering activity itself allow another contribution to have an effect?** · active
+**How much of a history is required for a second use of the same site?** · active
 
-The examiner can interrupt a competing input. A change made by the interfering activity itself is a different proposed explanation. The destination may lose information even when earlier responses remain available.
+Two preparations can pass the same immediate test while reacting differently to a subsequent change. The number of states an exact replacement needs depends on what is to be preserved and the permitted continuations.
 
-**Last decision** — The next claim requires an actual physical difference available to the recipient. Mere repetition and naming the two cases separately do not supply it.
+**Last decision** — The same present behaviour can coexist with unequal future use. We need to specify which contacts to repeat before attributing memory to any site.
 
-**Last checked** — Admitting a silent sender makes no difference. Immediate positive uses on a quiet common background cannot produce joint suppression while preserving both separate transmissions. In the altered picture case restoring a present competitor would misattribute its disappearance to its own activity. The cue also writes.
+**Last checked** — The suppression study includes two proofs and both qualifying cases. At fixed elapsed timing the follow-up asks for a replacement for either of two responses on the same picture histories. The hand proposal separates four states from an unbounded count.
 
-**Next** — Derive a case in which the joint activity itself makes a distinction that reaches the recipient in time. Separate the effect of a direct cue from the earlier interfering response. Derive a law for the 27-picture test at the recipient. Specify refutations and audit before trials.
+**Next** — Compare a recipient which just counts pulses with one that changes during intervening blocks. Seek equal past responses at the same place with unequal common futures. Audit before running anything. Keep elapsed time separate.
 
-**What would change this** — The old dependence must survive on the changed state for the preservation claim. If removing only the contact write matters and the responsive write does not, the proposed cause of relief fails. No response can condition on a silent opportunity which has no effect anywhere.
+**What would change this** — Two histories merged by the candidate replacement and separated on an allowed common future refute it. A finite exact replacement defeats a claim of unbounded memory. Equal-age witnesses prevent substitution of a shared age for memory of the past.
 
-Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [representation](studies.md#representation), [one-or-two](studies.md#one-or-two), [theory-first](clarifications.md#theory-first). [question.md](../agenda/automatic-suppression/question.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [suppression.md](../reports/coexisting-uses/suppression.md)
+Review if these change — [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [theory-first](clarifications.md#theory-first). [memory-question.md](../agenda/automatic-suppression/memory-question.md) · [ordinary-memory.md](../agenda/automatic-suppression/ordinary-memory.md) · [earlier-loss.md](../reports/automatic-suppression/earlier-loss.md) · [time-between.md](../agenda/time-between.md)
 
 ## Before continuing
 
@@ -245,6 +245,12 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [uses-checked](checkpoints/uses-checked.json) → [own-interference](README.md#own-interference). Reviewed the added agenda and glossary entries, the new sharing study and both follow-ups. Navigation edits leave earlier stage, selection, arrival and time conditions unchanged. The timing and movement proposals remain separate. Neither survey uses this field. The new question tests actual interference at a named recipient without attributing the examiner's demands to Ada.
 - [shared-correction-given](checkpoints/shared-correction-given.json) → [own-interference](README.md#own-interference). Reported the distinction between a current response and the signal it requires, the shared increase and the total, the additional comparison lost at j, and the continuing timing question.
 - [after-sharing](checkpoints/after-sharing.json) → [own-interference](README.md#own-interference). The next claim requires an actual physical difference available to the recipient. Mere repetition and naming the two cases separately do not supply it.
+- [second-use-begins](checkpoints/second-use-begins.json) → [retain-by-use](README.md#retain-by-use). Distinguish separate availability from successive use. Keep the picture comparisons and the interruption proof. Resolve the memory needed for each operation before adding elapsed time.
+- [suppression-reviewed](checkpoints/suppression-reviewed.json) → [retain-by-use](README.md#retain-by-use). Matched the ordinary comparison and the relevant omissions to two calculations. Other indexed lines retain their earlier evidence and only add navigation or scope. Distinguish separately available uses, actual interleaving and present necessity.
+- [onset-given](checkpoints/onset-given.json) → [retain-by-use](README.md#retain-by-use). Reported the early onset, later retention, need for both sites and the case in which a missed change protects. Supplied the report and examples.
+- [after-suppression](checkpoints/after-suppression.json) → [retain-by-use](README.md#retain-by-use). The same present behaviour can coexist with unequal future use. We need to specify which contacts to repeat before attributing memory to any site.
+- [suppression-text](checkpoints/suppression-text.json) → [retain-by-use](README.md#retain-by-use). Rechecked the added control for both sites and inspected the reader. Removed trailing table padding. The offline page remained byte-identical.
+- [route-given](checkpoints/route-given.json) → [retain-by-use](README.md#retain-by-use). Explained that a route operating separately can still require both sites, and dated the new response relative to the first final receipt.
 
 ## survey
 
@@ -661,5 +667,11 @@ Review if these change — [two-adas](studies.md#two-adas), [preserved-together]
 **Completed** · Can one use change while a second use of the same past remains available?. See sharing-and-loss. An old influence can be suppressed at a recipient, a joint increment can change what a route transmits, and the actual previous distinction can survive in pulses or a different connection. Recovery of a response, its current dependence and its persistence between exercises have different conditions. The fixed-test result requires ordinary reachable states.
 
 Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [later-uses](changes.md#later-uses), [representation](studies.md#representation), [preserving-uses](changes.md#preserving-uses), [shutter](README.md#shutter), [colour](README.md#colour), [one-selection](README.md#one-selection), [possible-continuations](changes.md#possible-continuations). [representation](../reports/representation/README.md) · [return.md](../reports/representation/return.md) · [where-a-reading-has-to-remain.md](../papers/where-a-reading-has-to-remain.md) · [two-continuations.md](../papers/two-continuations.md)
+
+## own-interference
+
+**Completed** · When can interfering activity itself allow another contribution to have an effect?. A returned signal can change the receiver. Joint silence can appear after contact 3 and persist through contact 6 because of contact 5. Each single admission can still require both sites. One missed increase at the first opportunity can protect all later scheduled responses against a specified family of omissions.
+
+Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [representation](studies.md#representation), [one-or-two](studies.md#one-or-two), [theory-first](clarifications.md#theory-first). [question.md](../agenda/automatic-suppression/question.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [suppression.md](../reports/coexisting-uses/suppression.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

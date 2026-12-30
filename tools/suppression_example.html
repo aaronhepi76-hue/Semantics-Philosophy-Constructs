@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When a missing change protects a later use · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#066a63;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.demo{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;border-block:1px solid var(--hair);background:#e4eee8}
+.tile{display:flex;flex-direction:column;gap:9px;min-width:0;padding:22px 28px}
+.tile.inverse{color:var(--white);background:var(--ink)}
+.tile strong{font:400 clamp(1.7rem,3.7vw,3.12rem)/1 var(--ser);display:flex;align-items:center;gap:12px}
+.tile .name{text-transform:none}.tile .number{font:14px var(--mono)}
+.tile strong:before{content:"";width:.42em;height:.42em;border:2px solid currentColor;border-radius:50%;flex:none}
+.tile strong.on:before{background:currentColor}
+.inverse strong{color:var(--sun)}.inverse strong.on{color:var(--mint)}
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 28px 21px}
+.outcome{padding:18px;background:#f5e4d4;border-radius:9px;display:grid;align-content:start;gap:8px;line-height:1.33;font-size:14px}
+.outcome.yes{background:#dcece3}.outcome strong{font-size:1.24rem;letter-spacing:-.02em}
+.outcome span{font-size:13px;color:#883918;font-weight:700}.outcome.yes span{color:#055a49}
+.milestones{display:flex;gap:.5rem;flex-wrap:wrap}.caption{padding:18px 28px}.caption p{max-width:78ch}
+.inline{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+h1{max-width:21ch}.reading{max-width:980px;margin:0 auto}#interactive[hidden]{display:none}
+@media(max-width:740px){
+body{font-size:16px}.toc{grid-template-columns:1fr}.wrap,.tile,.caption{padding:18px 15px}
+.band{grid-template-columns:1fr;padding:0 15px 10px}.outcome{padding:12px 16px;gap:4px}
+.tile strong{gap:6px;font-size:clamp(1.3rem,5.8vw,2.15rem)}.tile .number,.tile .name{font-size:11px;letter-spacing:.02em}
+header{padding:14px 0}header>a{font-size:15px;gap:6px}nav{gap:.75rem}nav a:last-child{display:none}
+.eyebrow{margin:1.8rem 0 1rem;font-size:11px}.name,.chapter{font-size:10.5px}.chapter{gap:3px}
+h1{font-size:clamp(2.36rem,9.9vw,4rem)}h2{font-size:2rem}h3{font-size:1.6rem}
+.lead{font-size:17px;line-height:1.42;margin-bottom:18px}article{margin:2.5rem 0}
+ol,ul{padding-left:1.28em}th,td{padding:9px;min-width:5em}.lab button{font-size:13px;padding-inline:10px}
+footer{font-size:12px;gap:12px}.wrap .buttons{gap:6px}
+}
+@media(max-width:385px){.tile{padding:15px 10px}nav a:first-child{display:none}.wrap p{font-size:15px}}
+@media print{#interactive,nav,.chapter a,footer,details,#plans,#files{display:none!important}body{font:12pt/1.5 Georgia;background:white}main,.chapters{width:100%}article{break-before:page}a{color:inherit}h2,h3{break-after:avoid}.tablewrap{overflow:visible}td,th{font-size:10pt;min-width:0}th{color:inherit}}
+.band{gap:14px}.outcome{gap:9px}.outcome strong{font-family:var(--ser);font-weight:500;font-size:1.65rem;line-height:1.1}
+.outcome small{font-size:14px;line-height:1.4}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+.pair label{display:grid;gap:6px}.pair select{margin:0;font-size:15px}
+#trace{display:flex;gap:2px;height:31px;align-items:center;margin:16px 0 4px}
+#trace span{flex:1;background:var(--pop);height:73%;border-radius:2px}
+#trace span.off{height:31%;background:var(--rust)}
+#trace span.now{outline:2px solid var(--ink);outline-offset:2px}
+.ends{font:13px var(--mono);display:flex;justify-content:space-between}
+@media(max-width:600px){.pair{grid-template-columns:1fr;gap:10px}.outcome strong{font-size:1.35rem}.outcome{gap:4px}}
+</style>
+</head>
+<body id="start">
+<header><a href="#start">Fable Inquiry</a>
+<nav aria-label="Report"><a href="#try">Try it</a><a href="#contents">Contents</a><a href="#evidence">Evidence</a></nav></header>
+<main class="reading">
+<p class="eyebrow">Sensing, observing and perceiving &nbsp;·&nbsp; 30 December 2026</p>
+<h1>When a missing change protects a later use</h1>
+<p class="lead">Two arrangements respond alike on all 27 pictures. One survives a further interruption. The other falls silent on the repeated picture. What difference did the first comparison miss?</p>
+<noscript><p>These examples need JavaScript. <a href="#losses">Read the results</a> or <a href="#contents">browse the study</a>.</p></noscript>
+<div id="interactive" hidden>
+<section class="lab" id="try" aria-labelledby="first-title">
+<div class="wrap"><div class="kicker">01 &nbsp; / &nbsp; Two interruptions</div>
+<h2 id="first-title">When was the change prevented?</h2>
+<p>Each time a picture is presented, site j can become active with 4. Later it may become active with 6. Either pairing strengthens a connection. Try removing just the new increase with 4, before or after j has its chance with 6.</p>
+<div class="pair">
+<label>First block<select id="first"><option value="intact">Leave it intact</option><option value="early" selected>Remove before the chance with 6</option><option value="late">Remove afterwards</option></select></label>
+<label>Second block<select id="second"><option value="intact">Leave it intact</option><option value="early">Remove before the chance with 6</option><option value="late" selected>Remove afterwards</option></select></label>
+</div></div>
+<div aria-live="polite" aria-atomic="true">
+<div class="band">
+<div class="outcome" id="one"><span>After the first block</span><strong></strong><small></small></div>
+<div class="outcome" id="two"><span>After the second</span><strong></strong><small></small></div>
+<div class="outcome" id="third"><span>On the next picture 13</span><strong></strong><small></small></div>
+</div>
+<div class="caption"><p id="meaning"></p><p id="compare"></p>
+<p><a href="#losses">Why the timing matters</a> &nbsp; · &nbsp; <a href="#proof">Proof for any number of later interruptions</a></p></div></div>
+</section>
+<section class="lab" id="return" aria-labelledby="second-title">
+<div class="wrap"><div class="kicker">02 &nbsp; / &nbsp; Other pictures</div>
+<h2 id="second-title">How long did the silence last?</h2>
+<p>Give the same picture repeatedly. Remove the increase with 4 just once, after the chance with 6. Resume ordinary activity. At any later point, try picture 13 or 37 on separate copies.</p>
+<div class="controls"><label>Intact blocks before the interruption <select id="intact"><option>17</option><option>18</option><option>19</option><option selected>30</option></select></label></div>
+<div class="inline"><label for="age">Total blocks completed</label><output id="age-read" for="age"></output></div>
+<input type="range" id="age" min="31" max="97" value="73">
+<div class="buttons" id="samples" aria-label="Jump to a block"></div>
+<div id="trace" aria-hidden="true"></div><div class="ends"><span id="lo"></span><span>Response to 37</span><span id="hi"></span></div></div>
+<div class="demo" aria-live="polite">
+<div class="tile"><span class="name">Picture 13</span><strong id="p13"></strong><span class="number" id="d13"></span></div>
+<div class="tile inverse"><span class="name">Picture 37</span><strong id="p37"></strong><span class="number" id="d37"></span></div>
+</div>
+<div class="caption"><p id="gaptext"></p><p>Positive inputs give a pulse. Zero gives silence. A tall green mark shows a pulse on 37. A short brown mark shows silence. The copies never affect later blocks. <a href="#limits">See the exceptions.</a></p></div>
+</section>
+</div>
+<section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>10</b><span>Plans and corrections</span></a>
+<a href="#files"><b>11</b><span>Programs and records</span></a></div>
+<p class="caption">This file works offline. It includes the study, both proofs and the saved evidence. Links to published articles open separately when online. Prior studies are named for reference in the repository.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main>
+<footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+function status(id,yes,line,note){
+ const box=el(id); box.classList.toggle('yes',yes);
+ box.querySelector('strong').textContent=line;
+ box.querySelector('small').textContent=note;
+}
+function show(){
+ const a=el('first').value,b=el('second').value;
+ const [one,two]=data.two[a+'-'+b];
+ for(const [name,s] of [['one',one],['two',two]]){
+   const change=s.retain?(s.added?'Both increases':'Increase with 4'):(s.added?'Increase with 6':'Neither increase');
+   status(name,s.next>0,change,(27-s.failed)+' of 27 correct at j on copies.');
+ }
+ status('third',two.next>0,two.next>0?'Pulse':'Silent','Signed input at j is '+two.next+'/12.');
+ el('meaning').textContent=a==='early'?'Without the first increase with 4, j was able to respond with 6. This also changed what could happen on the next occasion beside 6.':
+ a==='intact'?'The first increase with 4 prevented an increase with 6. The first comparison still works.':
+ 'The chance to respond with 6 had already passed when the first increase with 4 was lost. In the second block j was already quiet on picture 13. There was no new increase with 4 to remove.';
+ el('compare').textContent=b==='late'&&a!=='late'?'Switch the first block between intact and removal before the chance with 6. The first comparison stays the same. The third response changes.':'Try removing the second increase afterwards. Compare leaving the first intact with removing it before j can respond beside 6.';
+}
+function display(){
+ const n=+el('intact').value,r=data.gap[n],t=+el('age').value;
+ const [v,w]=r[t];el('age-read').textContent=t;
+ for(const [pic,d] of [[13,v],[37,w]]) {
+   const p=el('p'+pic);
+   p.classList.toggle('on',d>0);
+   p.textContent=d>0?'Pulse':'Silent';
+   el('d'+pic).textContent='Input '+String(d).replace('-','−')+'/12';
+ }
+ for(const s of el('trace').children)s.classList.toggle('now',+s.dataset.t===t);
+ for(const b of el('samples').children)b.setAttribute('aria-pressed',+b.textContent===t?'true':'false');
+ const silent=Object.keys(r).filter(k=>r[k][1]<=0).map(Number);
+ const line=!silent.length?'Picture 37 gives a pulse throughout this interval.':silent.length===1?'Picture 37 is quiet only at block '+silent[0]+'.':'Picture 37 is quiet from block '+silent[0]+' through '+silent.at(-1)+'.';
+ el('gaptext').textContent=line+' Picture 13 remains quiet. Picture 67 gives the same results as 37.';
+}
+function arrange(){
+ const r=data.gap[el('intact').value],keys=Object.keys(r).map(Number);
+ const lo=keys[0],hi=keys.at(-1);
+ el('age').max=hi;el('age').min=lo;
+ el('lo').textContent=lo;el('hi').textContent=hi;
+ const btns=new Set([lo,hi]);let initial=lo;
+ el('trace').replaceChildren();el('samples').replaceChildren();
+ for(const t of keys){
+   const active=r[t][1]>0;
+   if(t>lo&&active!==(r[t-1][1]>0)){btns.add(t-1);btns.add(t);initial=t;}
+   const s=document.createElement('span');if(!active)s.className='off';
+   s.dataset.t=t;el('trace').append(s);
+ }
+ for(const t of [...btns].sort((a,b)=>a-b)){
+   const b=document.createElement('button');b.textContent=t;
+   b.onclick=()=>{ el('age').value=t;display(); };el('samples').append(b);
+ }
+ el('age').value=initial;display();
+}
+function target(){
+ const id=decodeURIComponent(location.hash.substring(1));
+ if(!id)return;
+ const a=el(id),d=a&&a.closest('details');
+ if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+el('first').onchange=show;el('second').onchange=show;
+el('age').oninput=display;el('intact').onchange=arrange;
+show();arrange();el('interactive').hidden=false;
+window.addEventListener('hashchange',target);target();
+</script>
+</body></html>

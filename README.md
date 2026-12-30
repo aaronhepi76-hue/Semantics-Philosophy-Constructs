@@ -4,6 +4,10 @@
 
 ## Start with the current account
 
+[**When a missing change protects a later use**](reports/automatic-suppression/README.md) · [Try the interruptions](reports/automatic-suppression/Read.html) · [Plain text](reports/automatic-suppression/Read.txt) · [Proof](papers/when-a-lost-change-protects.md) · [Neuroscience](reports/automatic-suppression/neuroscience.md) · [Records](experiments/automatic-suppression/README.md)
+
+Two arrangements can give the same signed inputs and the same 27 picture responses, yet differ on the next interruption. We can say exactly when withholding one increase protects against every later omission of its kind. Separately, an activity can change how a second contribution matters while both routes remain available. Actually using one alone can undo the result.
+
 [**What lets one use change while another continues?**](reports/coexisting-uses/README.md) · [Try repetitions 16 and 17](reports/coexisting-uses/Read.html) · [Suppression in brains and models](reports/coexisting-uses/suppression.md) · [The proof for a fixed operation](papers/protecting-one-use.md)
 
 Two continuing activities can depend on the same arrangement. One can change its sensitivity while the other continues. Even an unchanged response can conceal a change in what produces it. We can restore the original comparison, its dependence on a current signal and its availability between exercises at three different times.

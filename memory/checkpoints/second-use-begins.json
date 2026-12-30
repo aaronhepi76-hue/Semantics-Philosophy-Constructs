@@ -1,0 +1,40 @@
+{
+  "id": "second-use-begins",
+  "parents": [
+    "after-sharing"
+  ],
+  "action": "advance",
+  "note": "Distinguish separate availability from successive use. Keep the picture comparisons and the interruption proof. Resolve the memory needed for each operation before adding elapsed time.",
+  "focus": "retain-by-use",
+  "returns": [],
+  "updates": {
+    "own-interference": {
+      "state": "done",
+      "last": "A returned signal can change the receiver. Joint silence can appear after contact 3 and persist through contact 6 because of contact 5. Each single admission can still require both sites. One missed increase at the first opportunity can protect all later scheduled responses against a specified family of omissions.",
+      "next": "See automatic-suppression. Keep the question of unrestricted switching separate. Ask what memory the recipient actually needs for two distinct uses of one site."
+    },
+    "retain-by-use": {
+      "title": "How much of a history is required for a second use of the same site?",
+      "state": "active",
+      "why": "Two preparations can pass the same immediate test while reacting differently to a subsequent change. The number of states an exact replacement needs depends on what is to be preserved and the permitted continuations.",
+      "last": "The question audit separated the scheduled first pulse from the response to every picture, which can itself distinguish arbitrarily many histories. Hand predictions at f9d0d63 compare fixed inputs across both uses.",
+      "next": "Verify by hand what a later recipient can do with delays, and whether matching all pulses at one site forces equivalent futures. Audit the completed predictions and refutations before trials. Then vary elapsed time independently in time-between.",
+      "test": "Two histories merged by the candidate replacement and separated on an allowed common future refute it. A finite exact replacement defeats a claim of unbounded memory. Equal-age witnesses prevent substitution of a shared age for memory of the past.",
+      "depends": [
+        "automatic-suppression",
+        "sharing-and-loss",
+        "representation",
+        "logic",
+        "credit",
+        "theory-first"
+      ],
+      "refs": [
+        "agenda/automatic-suppression/memory-question.md",
+        "agenda/automatic-suppression/ordinary-memory.md",
+        "reports/automatic-suppression/earlier-loss.md",
+        "agenda/time-between.md"
+      ]
+    }
+  },
+  "told": []
+}
