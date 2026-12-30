@@ -225,3 +225,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two Adas, question](../agenda/two-adas.md) at 8c1e0d4. One 1.1a comparison. A constant reply can prevent a write. A pair of small counters can separate earlier orders before a common continuation. Require a common loss by both recipients, a specified operation and a difference that actually travels. The order proposal remains open.
 
 [Two Adas, proposed comparisons](../agenda/two-adas-test.md) at d19d74d. One 1.1a comparison. A strict delay and a reset on the high differ. The common low erases the distinction between 10 and 01. A changing reply in the position example need not carry the preceding outward change. The checks now separate these claims.
+
+[Two Adas, revised scope](../agenda/two-adas-test.md) at 0b9c3fb. One 1.1a comparison. The histories, controls and finite scopes hold on the stated grants. The sharp transient example is written with initial zeros throughout.
