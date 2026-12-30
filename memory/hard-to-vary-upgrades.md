@@ -425,3 +425,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Interference question · 83dd8ca | Caught | B after three H and one 12 substitution. On 58o, 4 fires without 2. The originally specified 2 dependence at 4 is lost on that input. |
 | Destination · 1cd2ae6 | Missed | W = 1349 includes 4j = 5. First drives times 12 in A/B and C are −56 and −64. W = 134h gives 4 and −4. |
 | Destination · 1cd2ae6 | Missed | k=t=15. First 14 j6 forced, last conditional. Restore just its increase. q goes from 0 to 1. |
+| Earlier load · e98c83d | Caught | Prevent every new 4j in C with k=1. At t=2 the scheduled 258o ties. No actual increase remains to prevent. |
+| Earlier load · e98c83d | Missed | Transfer only new increases from 4 to 9 while reading W. The first j6 is at t=k, q=−14. Transfer only the old k≥2 and j6 always occurs. |
+| Earlier load · e98c83d | Missed | At k=0 omit just first 4j. Before W, all later blocks give both 4j and j6. After W, all later 258o tie. |
