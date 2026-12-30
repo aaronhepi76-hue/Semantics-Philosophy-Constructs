@@ -21,3 +21,9 @@ If all post-preparation writes are disabled, the only word should give 1 exactly
 An order that always treats positions 2 and 5 identically must fail on 12 versus 15. The permutation interchanging those two sites fixes the preparation, later contacts and outlet. This applies to every sequence made of whole columns. It places no such restriction on asymmetric schedules.
 
 As a logical control, there are finite machines admitting an adaptive test but no fixed one. Let X distinguish AB from CD without changing them, Y distinguish A from B but merge C and D with a common answer, and Z do the converse. X followed by the right branch works. The first non-X probe of any fixed order irretrievably loses one unresolved pair.
+
+## Check exactly when the information goes
+
+The controls above count words after a further forced picture. The first report at 571a909 went further in describing loss. A complete state has two parts. An examiner can leave the loads unchanged while changing the pulses. Check the table alone, the full state **before** the next picture, and what survives forcing the same next picture. If any two equal tables produce different states after the same forced picture under the same update rule, the overwrite argument fails. A fixed-picture record alone cannot establish loss before that contact.
+
+Check all 512 beginnings in the two relevant controls. The review predicts more surviving states than tables in both. With all writes suppressed try a blank and a singleton, then give o an intermediate contact without a forced picture first. With the late subtraction try a blank and 123. Instead of the next picture, force o, give 1 intermediate intensity and all remaining sites low. Then give 1 alone and read o. This should distinguish even the two states with the same table. These are separate checks on the interpretation of the controls, using contacts excluded by the picture schedule.
