@@ -4,6 +4,10 @@
 
 ## Start with the current account
 
+[**Can waiting make an earlier difference matter again?**](reports/gaps/README.md) · [Move one contact](reports/gaps/Read.html) · [Exact conditions](papers/which-intervals-can-matter.md) · [Tests and timing](papers/a-chosen-use-after-a-gap.md) · [Experiments](experiments/gaps/README.md)
+
+The same elapsed duration and same contacts allow different responses when one increase has more time to change. Which differences are still possible depends on which further intervals can occur. Two different accounts of what changes during the wait can give identical pulses.
+
 [**How much of the past does one response need?**](reports/memory-of-contacts/README.md) · [Move one picture](reports/memory-of-contacts/Read.html) · [Plain text](reports/memory-of-contacts/Read.txt) · [One receiver](papers/memory-of-two-pulses.md) · [General bounds](papers/an-exact-memory-bound.md) · [Records](experiments/memory-of-contacts/README.md)
 
 [**When a missing change protects a later use**](reports/automatic-suppression/README.md) · [Try the interruptions](reports/automatic-suppression/Read.html) · [Plain text](reports/automatic-suppression/Read.txt) · [Proof](papers/when-a-lost-change-protects.md) · [Neuroscience](reports/automatic-suppression/neuroscience.md) · [Records](experiments/automatic-suppression/README.md)

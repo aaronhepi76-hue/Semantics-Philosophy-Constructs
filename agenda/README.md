@@ -1,5 +1,11 @@
 # What should we try next?
 
+## What can timing change?
+
+[Question](gaps/question.md) · [Possible futures](gaps/intervals.md) · [One test](gaps/fixed.md) · [A given interval](gaps/spacing.md) · [The same recipient](gaps/recipient.md) · [Qualifications](gaps/limits.md)
+
+[When are there actually two uses?](two-receipts/question.md) · [Which consequences can change separately?](two-receipts/priority.md)
+
 ## How much history does one use require?
 
 [Opening question](automatic-suppression/memory-question.md) · [Two uses](automatic-suppression/ordinary-memory.md) · [Two recipients](memory-of-contacts/two-recipients.md) · [Same pulses](memory-of-contacts/same-pulses.md) · [Changed permissions](memory-of-contacts/qualifications.md) · [Exact numbers](memory-of-contacts/counting.md) · [Report](../reports/memory-of-contacts/README.md)

@@ -1,5 +1,9 @@
 # Check the repository
 
+## What can waiting change?
+
+Run `python3 -ISB tools/replay.py gaps` for the [nine interval comparisons](../experiments/gaps/README.md). Run `python3 -B tools/read_gaps.py` with Pandoc and lxml to rebuild the [offline reader](../reports/gaps/Read.html) and text. The examples compute responses in the field and check the saved records.
+
 ## Memory of contacts
 
 Use `python3 -ISB tools/replay.py memory-of-contacts` for the [eight comparisons](../experiments/memory-of-contacts/README.md). With Pandoc and lxml, run `python3 -B tools/read_contact_memory.py` to regenerate [the interactive report](../reports/memory-of-contacts/Read.html) and text. The examples use the same field as the trials.

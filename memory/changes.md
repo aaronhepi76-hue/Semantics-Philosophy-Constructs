@@ -70,6 +70,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [The joint change can precede the first completed use](#surviving-a-loss)
 - [An admission can depend on the other site](#site-and-role)
 - [The amount of memory needed depends on the use](#memory-and-role)
+- [Which intervals can alter use?](#further-interval)
 
 ## level
 
@@ -994,5 +995,19 @@ Review if these change — [automatic-suppression](studies.md#automatic-suppress
 **Keep** — The previous protection and interruption results hold under their respective conditions. The added counts and alternatives describe exact replacements. No conclusion about a clock follows. The directory changes supply navigation to this study.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [memory-of-contacts](studies.md#memory-of-contacts), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [memory-of-contacts](../reports/memory-of-contacts/README.md) · [memory-of-two-pulses.md](../papers/memory-of-two-pulses.md) · [during-silence.md](../reports/memory-of-contacts/during-silence.md) · [an-exact-memory-bound.md](../papers/an-exact-memory-bound.md)
+
+## further-interval
+
+**Which intervals can alter use?** · qualified
+
+**Earlier** — Ordinary contact history alone determined which pulses could differ. A test active on ordinary reachable states could reveal an available difference.
+
+**Current reading** — After an interval, a specified test must vary within an accessible domain. New intervals alter which contrasts can be exposed. The original answer about ordinary contacts still applies after the last gap. One fixed irrational remaining fraction suffices with pair-dependent contacts for an individual pulse.
+
+**Why** — The timing of a common increase changes its weight relative to earlier contributions. The same pulse histories can also result from changing the size of later increases. Three-site examples can fail when adding a fourth site.
+
+**Keep** — The ordinary criterion and memory bounds retain their permissions. Suppression of one increase can change later use even on the same arrangement. Two opportunities on one connection can still amount to one consequence.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [gaps](studies.md#gaps), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [two-receipts](README.md#two-receipts), [where-entered](README.md#where-entered). [gaps](../reports/gaps/README.md) · [position.md](../reports/gaps/position.md) · [which-intervals-can-matter.md](../papers/which-intervals-can-matter.md) · [a-chosen-use-after-a-gap.md](../papers/a-chosen-use-after-a-gap.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

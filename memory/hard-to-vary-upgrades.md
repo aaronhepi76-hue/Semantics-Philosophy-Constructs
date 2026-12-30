@@ -450,3 +450,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Intervals and their recipients · 3006226 | Missed | At C=1/4 a report testing uniformity never distinguishes (√2,√3,0) and (√2+1,√3,0) with one freely placed interior weight. |
 | Two receipts · 3ac6667 | Caught | Earlier 19 and 12 histories. Adding 2 to 58o silences j while the second response continues. Removing 2 at j restores its increase with 4. |
 | Two receipts · 3ac6667 | Missed | For 0<s≤1 the orders T 12 13 12 13 T 23 and 12 13 T 23 T 12 13 give 10 and 01. Identical strengths and, after a singleton, identical states. |
+| Intervals · ed59ddf | Missed | Before contraction at three sites, 12 once versus twice separates by forcing 13 then letting 1 respond. |

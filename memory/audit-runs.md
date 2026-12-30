@@ -321,3 +321,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Intervals and their recipients](../agenda/gaps/limits.md) at 3006226. One 1.1a comparison. A control with identical native responses already differs on a substituted arrival. A single missed increase can change the whole later course. A single positioned exercise may separate an individual pulse while a particular report remains constant.
 
 [When are there actually two uses?](../agenda/two-receipts/question.md) at 3ac6667. One 1.1a comparison. A change of order can exchange the two responses without leaving any difference after the next reset of the pulse set. Separate the consequences on one continuing history before investigating who controls their timing.
+
+[Which intervals can matter?](../reports/gaps/README.md) at ed59ddf. One 1.1a comparison. A fixed irrational remaining weight permits a separating word for every pair differing nonuniformly. Three-site examples can fail at four. The restored continuation follows from equality within the interrupted block.

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-memory](checkpoints/after-memory.json)
+Latest recorded in this copy · [after-interval](checkpoints/after-interval.json)
 
-## time-between
+## two-receipts
 
-**What difference can elapsed time make without a new contact?** · active
+**When are two uses of one arrival actually separate?** · active
 
-Time-dependent recovery is already relevant in other devices. The picture field has no autonomous change during a gap. A result based on its ordinary reachable states can fail after a single proportional decrease.
+One sender can act at two opportunities while both change the same strength. Omissions at different times can leave identical final states.
 
-**Last decision** — Now vary what happens between contacts independently of what is presented.
+**Last decision** — The timing conditions are explicit. Now distinguish different performances of one use from separate later effects of the same signal.
 
-**Last checked** — The two-response result concerns changes made during intervening actions. Waiting and taking part can come apart. Under a single proportional change a previously available fixed test may lose access.
+**Last checked** — Two opportunities have been shown to have different outcomes even while the same edge receives both increases. The first order question follows from the old recurrence. A single missing change can affect later repetition.
 
-**Next** — Review the proposed question on elapsed time before devising new comparisons. Specify pulse persistence and the operations allowed in the gap. Compare at identical contacts and keep ordinary timing as a control.
+**Next** — Work from agenda/two-receipts/priority.md. Derive retention and loss of distinct consequences across actual mixed later activity. Check an earlier effect was already operative before claiming selective change. Audit before trials.
 
-**What would change this** — An immediate shift in sign after strictly positive common scaling alone would contradict the proposed rule. A changed comparison after a new joint write need not. Separate one gap, repeated gaps, decay and recovery.
+**What would change this** — A later pulse that persists under the removal of its putative cause, loss of either required effect on one permitted continuation or convergence after matching total increases defeats the corresponding claim.
 
-Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [another-occasion](studies.md#another-occasion), [logic](clarifications.md#logic). [time-between.md](../agenda/time-between.md) · [time.md](../reports/coexisting-uses/time.md) · [protecting-one-use.md](../papers/protecting-one-use.md)
+Review if these change — [gaps](studies.md#gaps), [memory-of-contacts](studies.md#memory-of-contacts), [automatic-suppression](studies.md#automatic-suppression), [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [priority.md](../agenda/two-receipts/priority.md) · [question.md](../agenda/two-receipts/question.md) · [continued.md](../reports/gaps/continued.md)
 
 ## Before continuing
 
@@ -254,6 +254,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [check-contacts](checkpoints/check-contacts.json) → [time-between](README.md#time-between). Reviewed the new record, corrected short word, controls and added links. Changes to earlier dependencies are index entries. No previously recorded trial changed. Preserve timing, relative order, both survey watches and deferred lines.
 - [uses-explained](checkpoints/uses-explained.json) → [time-between](README.md#time-between). Reported the three and six classes, the seven jointly, the shortest distinguishing words and the terminal-picture qualification.
 - [after-memory](checkpoints/after-memory.json) → [time-between](README.md#time-between). Now vary what happens between contacts independently of what is presented.
+- [time-examined](checkpoints/time-examined.json) → [two-receipts](README.md#two-receipts). A proportional gap leaves every immediate sign intact. A later contribution can expose an earlier difference. Two opportunities at one edge still need distinct downstream consequences.
+- [check-gaps](checkpoints/check-gaps.json) → [two-receipts](README.md#two-receipts). Reviewed changed navigation, the timing proofs, the earlier group and use conditions, the new comparison and its effect on remaining inquiries. The ongoing survey does not establish these timing interventions. Other schedules, relative order, conditions for sensory contact and later criticism retain their separate questions.
+- [gap-explained](checkpoints/gap-explained.json) → [two-receipts](README.md#two-receipts). Reported the common waiting conditions, extra site counterexample and need to separate real receipt from an ability given to the examiner.
+- [after-interval](checkpoints/after-interval.json) → [two-receipts](README.md#two-receipts). The timing conditions are explicit. Now distinguish different performances of one use from separate later effects of the same signal.
 
 ## survey
 
@@ -662,6 +666,12 @@ Review if these change — [credit](clarifications.md#credit), [logic](clarifica
 **Completed** · When can interfering activity itself allow another contribution to have an effect?. A returned signal can change the receiver. Joint silence can appear after contact 3 and persist through contact 6 because of contact 5. Each single admission can still require both sites. One missed increase at the first opportunity can protect all later scheduled responses against a specified family of omissions.
 
 Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [representation](studies.md#representation), [one-or-two](studies.md#one-or-two), [theory-first](clarifications.md#theory-first). [question.md](../agenda/automatic-suppression/question.md) · [continuing.md](../reports/coexisting-uses/continuing.md) · [suppression.md](../reports/coexisting-uses/suppression.md)
+
+## time-between
+
+**Completed** · What difference can elapsed time make without a new contact?. Fixed and freely positioned gaps were examined separately. Identical pulses can result from changing earlier strengths or the size of later increases. A recipient can use the signal, and one missed increase can change later dependence under repetition.
+
+Review if these change — [sharing-and-loss](studies.md#sharing-and-loss), [representation](studies.md#representation), [another-occasion](studies.md#another-occasion), [logic](clarifications.md#logic). [time-between.md](../agenda/time-between.md) · [time.md](../reports/coexisting-uses/time.md) · [protecting-one-use.md](../papers/protecting-one-use.md)
 
 ## retain-by-use
 

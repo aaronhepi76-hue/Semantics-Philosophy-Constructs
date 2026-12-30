@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Can waiting make an earlier difference matter again? · Fable Inquiry</title>
+<style>
+:root{--paper:#f8f6ef;--ink:#152f38;--sub:#486069;--hair:#cdd3ca;--pop:#066a63;--rust:#963e1f;--sun:#f3c589;--mint:#a6e8da;--cool:#e7eee8;--white:#fffdf8;--ser:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,'DejaVu Sans Mono',monospace}
+*{box-sizing:border-box}html{scroll-padding:1.1rem}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 var(--sans);-webkit-text-size-adjust:100%}
+main,footer,header{width:min(1080px,92vw);margin:auto}
+header,header>a,.chapter,.row,.setting,.statline{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--ink);padding:20px 0;font-size:13px;font-weight:600}
+header>a{font-size:16px;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:-.03em}
+nav{display:flex;gap:1.5em}nav a{color:inherit;text-decoration:none}
+a{color:var(--pop);text-underline-offset:.19em;text-decoration-thickness:1px}a:hover{color:var(--rust);text-decoration:underline}
+:focus-visible{outline:3px solid #b45926;outline-offset:4px}
+.eyebrow,.chapter,.kicker,.name{font-family:var(--mono);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.35}
+.eyebrow{color:var(--pop);margin:3.2rem 0 1.3rem}
+h1,h2,h3,h4{font-family:var(--ser);line-height:1.11;letter-spacing:-.029em;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.7rem,6.2vw,5.5rem);max-width:20ch;margin:.15em 0 .3em;line-height:1}
+.lead{max-width:50em;font-size:clamp(1.07rem,1.8vw,1.28rem);color:var(--sub);line-height:1.55;margin:0 0 2rem}
+h2{font-size:clamp(2.1rem,4.3vw,3.6rem);margin:.5em 0}
+h3{font-size:clamp(1.6rem,3vw,2.2rem);margin:1.55em 0 .75em}
+h4{font-size:1.33rem;font-weight:600}
+button,select,input{font:inherit;color:inherit;accent-color:var(--pop);max-width:100%}
+button,select,summary,input[type=range]{cursor:pointer}
+button,select{background:var(--white);border:1px solid #b7c3bf;padding:8px 14px;border-radius:7px;min-height:40px;font-size:14px;line-height:1.35;font-weight:560}
+button:hover,select:hover{border-color:var(--pop);background:#ebf6ef}button:active{transform:translateY(1px)}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button[aria-pressed=true]:not(.dot){background:var(--ink);border-color:var(--ink);color:white}
+.lab{border:1px solid #bdc7bf;background:var(--white);border-radius:16px;overflow:hidden;margin:24px auto}
+.setting{flex-wrap:wrap;gap:12px;padding:18px 26px;background:#f0f3ec;border-top:1px solid var(--hair)}
+label{font-size:14px;font-weight:580}label select{margin-left:6px}
+.caption{padding:15px 26px 20px;line-height:1.55;font-size:15px}
+.caption p{margin:.25em 0}.caption b{color:var(--pop)}#meaning{color:var(--sub)}
+details{border-top:1px solid var(--hair);padding:13px 0;min-width:0}
+summary{font-weight:600;color:var(--pop);font-size:16px;line-height:1.4;overflow-wrap:anywhere}
+summary:hover{color:var(--rust)}
+.step{margin:48px auto}
+.step h2{font-size:clamp(2rem,4vw,2.95rem)}
+.step .intro{max-width:54em;font-size:16px;margin:12px 0 20px}
+hr{height:1px;background:var(--hair);border:0;margin:2.5rem 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}.controls>label{flex:1}
+input[type=range]{display:block;width:100%;height:32px;margin:8px 0}
+output{font:600 16px var(--mono);color:var(--pop)}
+.wrap{padding:20px 26px}
+#contents,.chapters{max-width:828px;margin:4rem auto}
+#contents{border-top:1px solid var(--ink);padding:1rem 0 0}
+.toc{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.toc a{display:flex;gap:12px;text-decoration:none;font-size:15px;line-height:1.4;align-items:baseline;padding:12px 0;border-top:1px solid var(--hair)}
+.toc b{color:var(--sub);font:13px var(--mono)}
+article{border-top:1px solid var(--ink);padding:24px 0 0;margin:4rem 0;overflow-wrap:anywhere}
+article>p,article>ol,article>ul{max-width:75ch}li{margin-bottom:.7em;padding-left:.2em}
+article h2+p:has(a){font-size:15px;color:var(--sub)}
+.chapter{margin-bottom:2.1rem;color:var(--sub)}
+.chapter a{text-decoration:none}
+pre,code{font:14px/1.55 var(--mono);background:#e8ece6}
+pre{padding:14px 18px;max-height:75vh;overflow:auto;border-radius:7px;tab-size:4}
+code{border-radius:4px;padding:.1em .22em}pre code{padding:0;white-space:pre}
+.equation{overflow-x:auto;display:block;padding:.5rem 0}
+math{font-size:1.09em}math[display=block]{min-width:max-content}
+.tablewrap{width:100%;overflow-x:auto;margin:1.6em 0;line-height:1.5}
+table{border-collapse:collapse;width:100%;font-size:15.5px;text-align:left;background:var(--white);overflow-wrap:normal}
+tr{border-bottom:1px solid var(--hair)}td,th{padding:11px 13px;vertical-align:top;min-width:7em}th{font-weight:600;color:var(--white);background:var(--ink)}
+tr:nth-child(even){background:#ecf0ea}
+details article{margin:1.5rem 0;border:0;padding-top:0}
+details article h2{font-size:2rem}
+footer{border-top:1px solid var(--ink);padding:24px 0 42px;font-size:14px;display:flex;justify-content:space-between}
+.lab h2{font-size:clamp(1.65rem,3vw,2.4rem);margin:.35em 0}.wrap p{margin:.5em 0;font-size:16px}.kicker{color:var(--pop)}
+.wrap{padding:24px 28px}.wrap .buttons{margin:14px 0 2px}.wrap button{min-height:44px}
+.demo{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;border-block:1px solid var(--hair);background:#e4eee8}
+.tile{display:flex;flex-direction:column;gap:9px;min-width:0;padding:22px 28px}
+.tile.inverse{color:var(--white);background:var(--ink)}
+.tile strong{font:400 clamp(1.7rem,3.7vw,3.12rem)/1 var(--ser);display:flex;align-items:center;gap:12px}
+.tile .name{text-transform:none}.tile .number{font:14px var(--mono)}
+.tile strong:before{content:"";width:.42em;height:.42em;border:2px solid currentColor;border-radius:50%;flex:none}
+.tile strong.on:before{background:currentColor}
+.inverse strong{color:var(--sun)}.inverse strong.on{color:var(--mint)}
+[hidden]{display:none!important}
+.call{display:flex;justify-content:space-between;align-items:center;gap:1em;margin-top:20px}
+.rail{display:flex;position:relative;height:14px;border-radius:4px;background:#ceded6;margin:10px 0}
+.rail span{background:var(--pop);width:0}.rail span:first-child{border-radius:4px 0 0 4px}
+.rail span+span{background:#c77c38;border-left:1px solid var(--white)}
+.rail:after{position:absolute;content:"";width:2px;top:-5px;bottom:-5px;background:var(--ink);left:66.666%}
+.inverse .rail{background:#35545d}.inverse .rail span{background:var(--mint)}.inverse .rail span+span{background:var(--sun);border-color:var(--ink)}.inverse .rail:after{background:white}
+.kpair{display:flex;align-items:center;gap:6px;font-size:14px}
+.kpair b{font:600 13px var(--mono);border:1px solid currentColor;padding:3px 7px;border-radius:4px}
+.kpair b.arrived{background:var(--pop);color:white}.inverse .kpair b.arrived{background:var(--mint);color:var(--ink)}
+.titleline{display:flex;justify-content:space-between;gap:6px;align-items:center;flex-wrap:wrap} .titleline b{font:600 14px var(--mono)}
+.width{flex:1;color:var(--sub);min-width:75px}
+.clamp{max-width:720px}.states{background:var(--ink);color:white;display:grid;grid-template-columns:minmax(55px,.8fr) repeat(2,2fr);gap:0 12px;padding:1em 28px}
+.states>div{display:flex;gap:6px;align-items:center;padding:10px 0;border-top:1px solid #56747b;justify-content:flex-start;font-size:13px}
+.states>div:nth-child(-n+3){border:0;color:var(--mint);padding-top:0;font-weight:560;font-size:14px;line-height:1.28}
+.states span{font:14px var(--mono);min-width:56px;color:white}
+.states i{background:#36545d;border-radius:4px;display:block;padding:6px 12px;font:600 13px var(--mono);color:#deeded}.states .hit{background:var(--mint);color:var(--ink)}
+.states .cut{box-shadow:0 0 0 2px var(--sun)}
+#receipt{font-weight:500}
+.check{display:flex;align-items:flex-start;gap:10px;cursor:pointer}.check input{height:20px;width:20px;flex:none;margin:0}
+.line{display:grid;gap:10px;align-items:stretch;grid-template-columns:1fr minmax(45px,1fr) 1fr minmax(45px,1fr) 1fr;margin:22px auto 0}
+.line>span{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;font-size:13px;line-height:1.3;font-weight:580}
+.line>span:nth-child(odd){border:1px solid var(--hair);padding:10px 5px;color:var(--ink);border-radius:7px;background:#f0f3ec}
+.line>span:nth-child(even){color:var(--rust)}
+.line b{font:600 18px var(--mono)}.line span:nth-child(even) b{border-bottom:2px dashed var(--sun);width:100%;text-align:center}
+#when{width:100%}.accent{color:var(--rust)}
+@media(max-width:720px){
+header{padding:14px 0}nav{gap:12px}nav a:first-child{display:none}
+.toc{grid-template-columns:1fr}.eyebrow{margin-top:2.2rem}
+.wrap,.setting,.caption{padding:16px}.lab{border-radius:12px}
+.tile{padding:15px}.tile strong{font-size:1.65rem}.tile strong:before{width:.35em;height:.35em}
+.tile .number{font-size:12px}
+article{margin:2.25rem 0}.chapter{font-size:11px}.lab h2{font-size:1.68rem}
+.wrap p{font-size:15px}button,select{font-size:14px;padding:7px 12px}
+.line{gap:3px}.line>span{font-size:11px}.line b{font-size:15px}
+.states{padding:10px 15px;gap:0 7px;grid-template-columns:42px repeat(2,1fr)}.states>div{gap:4px;flex-wrap:wrap}.states i{font-size:11px;padding:4px 6px}.states span{font-size:12px;min-width:40px}
+.kpair{font-size:12px;flex-wrap:wrap}.kpair b{padding:2px 4px;font-size:11px}
+.label{font-size:11px}.titleline b{font-size:12px}
+}
+@media(max-width:375px){
+.tile strong{font-size:1.35rem;gap:6px}.tile{padding:11px}.tile .name,.tile .number{font-size:11px}header>a{font-size:14px}.call{gap:8px}.states span{min-width:100%}.line>span{font-size:10px}
+}
+@media print{
+#interactive,nav,header,#files~details{display:none}
+main,footer{width:100%}body{font-size:11pt}h1{font-size:30pt}h2{font-size:22pt}h3{font-size:16pt}
+article{page-break-before:always}.chapter{margin:0}.tablewrap{overflow:visible}td,th{font-size:9pt;padding:5px;min-width:0;color:#102b36;background:#fff}a{color:inherit}
+}
+</style></head>
+<body id="start"><header><a href="#start">Fable Inquiry</a><nav><a href="#try">Examples</a><a href="#contents">Contents</a><a href="#files">Records</a></nav></header>
+<main>
+<div class="eyebrow">Computational Semantics &nbsp; / &nbsp; 30 December 2026</div>
+<h1>Can waiting make an earlier difference matter again?</h1>
+<p class="lead">In one history sites 1 and 2 were active together once. In another they were active together twice. Can the timing of one further contact decide whether the two histories have different effects?</p>
+<noscript><p>Read <a href="#contents">the report</a> below. The examples are also interactive with scripting enabled.</p></noscript>
+<div id="interactive" hidden>
+<section class="lab" id="try" aria-labelledby="first-title">
+<div class="wrap">
+<div class="kicker">01 &nbsp; / &nbsp; One new contact</div>
+<h2 id="first-title">Move the contact within the interval</h2>
+<p>A quarter of the old strength of the pair 12 survives in both copies. Make 12 active once during the interval. A later contact leaves more of its increase in place. Then let 1 respond. It needs the total strength of 12 to exceed one.</p>
+<div class="call"><label for="when">Fraction left of the new increase</label><output id="value" for="when"></output></div>
+<input type="range" min="16" max="64" value="40" step="1" id="when">
+<div class="titleline"><span class="name">Earlier &nbsp; ¼</span><span class="name">Later &nbsp; 1</span></div>
+<div class="buttons" role="group" aria-label="Position by fraction left">
+<button data-pos="16">Start</button><button data-pos="32">½</button><button data-pos="40">⅝</button><button data-pos="48">¾</button><button data-pos="64">End</button></div>
+</div>
+<div class="demo" id="strengths">
+<div class="tile">
+<div class="titleline"><span class="name">A · Once</span><b id="total0"></b></div>
+<div class="rail" aria-hidden="true"><span style="width:16.666666666666664%"></span><span id="bar0"></span></div>
+<span class="number" id="drive0"></span>
+<strong id="bit0"></strong>
+<span class="kpair">At 3 <b id="receive0"></b></span>
+</div>
+<div class="tile inverse">
+<div class="titleline"><span class="name">B · Twice</span><b id="total1"></b></div>
+<div class="rail" aria-hidden="true"><span style="width:33.33333333333333%"></span><span id="bar1"></span></div>
+<span class="number" id="drive1"></span>
+<strong id="bit1"></strong>
+<span class="kpair">At 3 <b id="receive1"></b></span>
+</div></div>
+<div class="caption" aria-live="polite"><p><b id="message"></b></p><p id="receipt"></p></div>
+<div class="setting"><label class="check"><input type="checkbox" id="weaken">Prepare 23 once instead of twice before the test at 1.</label><a href="#position">Why this matters</a></div>
+<div class="caption"><p>Green shows earlier strength, <span class="accent">orange the new increase</span>. The vertical mark is one. Site 1 responds above it. Site 3 can receive that pulse and increase 23. The slider steps through equal fractions of strength. <span id="gaps"></span></p></div>
+</section>
+<section class="lab" id="sequence" aria-labelledby="second-title"><div class="wrap">
+<div class="kicker">02 &nbsp; / &nbsp; Two waits</div>
+<h2 id="second-title">Reverse the waits</h2>
+<p>Here 12 begins at 1/5 or 2/5. Use the same three contacts. The two waits together halve the initial strengths, in either order. This time 2 responds if 12 ends stronger than 23.</p>
+<div class="buttons" role="group" aria-label="Order of the two gaps">
+<button data-order="0">Short then long</button><button data-order="1">Long then short</button></div>
+<div class="line"><span>Make<b>12</b></span><span>Leave<b id="w1"></b></span><span>Make<b>23</b></span><span>Leave<b id="w2"></b></span><span>Read<b>2</b></span></div></div>
+<div class="demo">
+<div class="tile"><span class="name">A · Once</span>
+<span class="number" id="test0"></span><strong id="p0"></strong></div>
+<div class="tile inverse"><span class="name">B · Twice</span>
+<span class="number" id="test1"></span><strong id="p1"></strong></div></div>
+<div class="caption" aria-live="polite"><p id="order"></p><p><a href="#three">Read the proof for these two waits</a></p></div>
+</section>
+<section class="lab" id="interrupt" aria-labelledby="third-title"><div class="wrap">
+<div class="kicker">03 &nbsp; / &nbsp; A continuing activity</div>
+<h2 id="third-title">Keep the response. Lose the change.</h2>
+<p>In a new preparation, 1 signals twice in each repetition. Each time, 2 can respond and increase 23. On one repetition we prevent just the first increase. The pulse at 2 still occurs. Compare what happens afterwards.</p>
+<div class="controls"><label for="fraction">Initial fraction left <select id="fraction"><option value="1/4">¼</option><option value="49/100">0.49</option><option value="1/2" selected>½</option><option value="51/100">0.51</option><option value="3/4">¾</option><option value="1">All</option></select></label>
+<label for="block">Interrupt repetition <select id="block"><option>1</option><option>2</option><option>12</option></select></label></div>
+</div>
+<div class="states" id="states" role="group" aria-label="Responses with and without the first increase"></div>
+<div class="caption"><p id="difference" aria-live="polite"></p><p>The number before each pair is the strength of 23 less that of 21 at the start of that repetition. Green means that 2 responded, the outline marks the response without its usual increase. <a href="#continued">How repetition changes 23 and 21</a></p></div></section>
+</div>
+<section id="contents"><h2>Contents</h2><div class="toc">@@NAV@@
+<a href="#plans"><b>09</b><span>Plans and corrections</span></a>
+<a href="#files"><b>10</b><span>Programs and records</span></a></div>
+<p class="caption">This reader works offline. The three examples use calculations from the same field as the report. Earlier studies are named for reference in the repository.</p></section>
+<div class="chapters">@@ARTICLES@@</div>
+</main><footer><span>Computational Semantics &nbsp;·&nbsp; Fable Inquiry</span><a href="#start">Top ↑</a></footer>
+<script>
+'use strict';
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const show=(id,x)=>el(id).textContent=x;
+const pulse=(id,x,who)=>{
+ show(id,x?who+' fires':'Quiet');
+ el(id).classList.toggle('on',!!x);
+};
+const buttons=key=>Array.from(document.querySelectorAll('[data-'+key+']'));
+const set=(key,v)=>buttons(key).forEach(n=>n.setAttribute('aria-pressed',Number(n.dataset[key])===v?'true':'false'));
+function move(){
+ const k=Number(el('when').value), weak=el('weaken').checked;
+ const [w,prev,...pair]=data.inside[k-16];
+ show('value',w);el('when').setAttribute('aria-valuetext',w+' remains');
+ set('pos',k);
+ for(const [i,row] of pair.entries()){
+  const [total,drive,sent,present,off]=row;
+  show('total'+i,'12 = '+total);
+  show('drive'+i,'Input '+drive.replace('-','−'));
+  el('bar'+i).style.width=(100*k/96)+'%';
+  pulse('bit'+i,sent,1);
+  const yes=weak?off:present;
+  show('receive'+i,yes?'23 increases':'No increase');
+  el('receive'+i).classList.toggle('arrived',!!yes);
+ }
+ const differs=pair[0][2]!==pair[1][2];
+ show('message',differs?'Only B exceeds one. The earlier history affects the pulse at 1.':pair[0][2]?'Both exceed one. The same pulse occurs in both.':'Neither exceeds one. Both stay quiet.');
+ show('receipt',!pair[1][2]?'There is no signal for 3 to use.':weak?'The input at 3 is now zero even when 1 fires. The earlier history cannot change this increase.':differs?'Only B can increase 23. Site 3 uses the difference.':'Site 3 responds to the signal in both.');
+ show('gaps','The two fractions left in succession are '+prev+' and '+w+'.');
+}
+el('when').oninput=move;el('weaken').onchange=move;
+buttons('pos').forEach(n=>n.onclick=()=>{el('when').value=n.dataset.pos;move();});
+function order(k){
+ const [first,last,...pair]=data.order[k];
+ show('w1',first);show('w2',last);
+ set('order',k);
+ for(const [i,[a,b,p]] of pair.entries()){
+  show('test'+i,a+(p?' > ':' < ')+b);
+  pulse('p'+i,p,2);
+ }
+ show('order',k?'The final 23 is now stronger than both final values of 12. In fact no ordinary contacts with these two waits in this order could expose the earlier difference.':'The final 23 falls between the two values of 12. Site 2 responds in B alone.');
+}
+buttons('order').forEach(n=>n.onclick=()=>order(Number(n.dataset.order)));
+function interrupt(){
+ const f=el('fraction').value,block=el('block').value;
+ const visits=data.omission[f][block];
+ const holder=el('states');
+ holder.replaceChildren();
+ function add(s,tag='div',root=holder){
+  const a=document.createElement(tag);a.textContent=s;root.append(a);return a;
+ }
+ add('Run');add('Intact');add('One loss');
+ function field(y,p,cut){
+  const d=add('');
+  add(y.replace('-','−'),'span',d);
+  p.forEach((v,i)=>{
+   const n=add(v?'On':'Off','i',d);
+   n.classList.toggle('hit',!!v);n.classList.toggle('cut',cut&&!i);
+  });
+ }
+ for(const [i,a,p,b,r] of visits){add(String(i));field(a,p,false);field(b,r,i===Number(block));}
+ const [u,v]=visits[1][4];
+ show('difference',v?'Both later responses survive this loss. The starting difference had already grown large enough.':u?'The first response survives. The second is lost on this and every later repetition.':'The two immediate responses agree. From the next repetition even the first is lost. This continues as long as this activity repeats.');
+}
+el('fraction').onchange=interrupt;el('block').onchange=interrupt;
+function target(){
+ const id=decodeURIComponent(location.hash.substring(1));
+ if(!id)return;
+ const a=el(id),d=a&&a.closest('details');
+ if(d&&!d.open){d.open=true;a.scrollIntoView();}
+}
+move();order(0);interrupt();el('interactive').hidden=false;
+window.addEventListener('hashchange',target);target();
+</script>
+</body></html>

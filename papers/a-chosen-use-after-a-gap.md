@@ -39,7 +39,7 @@ Orient the pair so T varies on D(Q).
 
 **Use the exposed difference once.** After U, set i intermediate and only the other end of E high. Exactly one copy adds E. Translate both by t−U, ending in P. If Q added E, compare this prefix with a forced prefix of total t ending in P. R has the same result across prefixes while Q has different results. If R added E, use a forced prefix of total t+E instead. In both cases at least one of the two prefixes separates Q and R. This proves the claim even if Q and R lie in different domains.
 
-A single intermediate response to a forced proper nonempty cue varies on every domain. We can increase either a cued or an uncued edge at that site by as much as necessary. A report comparing multiple responses can be constant on particular domains. For example, after clearing and with 12 alone at 1/2 versus 3/2, the comparison of the two opposing singleton cues at 1 always reports unequal answers. Ordinary changes shift their contrast by integers. One of the two answers separately can still differ between histories.
+A single intermediate response to a forced proper nonempty cue varies on every domain. We can increase either a cued or an uncued edge at that site by as much as necessary. A report comparing multiple responses can be constant on particular domains. For example, at three sites after clearing and with 12 alone at 1/2 versus 3/2, the comparison of the two opposing singleton cues at 1 always reports unequal answers. Ordinary changes shift their contrast by integers. One of the two answers separately can still differ between histories.
 
 The [finite checks](../experiments/gaps/evidence/target.json) used 400 comparisons. The claim that a conditional frame **suffices** says nothing about its necessity for a particular positive example. The test here begins after the gap and the common prefix. We have not assumed an unrestricted ability to place other gaps inside the test.
 
@@ -55,7 +55,15 @@ Some row has unequal singleton contrasts, say x<y in the [integer shift units](w
 
 Force a shift of −l at the end. This interval lies strictly inside (C,1), and the final contrasts Cx+wk−l and Cy+wk−l have opposite signs. Force the cue without the recipient, then let it respond. The interval has width C(y−x)/k. At its centre the absolute contrasts are C(y−x)/2. These are robust strict signs for this particular pair. No uniform tolerance to timing error follows for arbitrary real strengths.
 
-For a case requiring an interior instant take cleared 12 strengths 1/4 and 1/2, and C=1/4. Endpoints alone give integer thresholds in the starting units, by [Theorem 2](which-intervals-can-matter.md). No ordinary contacts can separate them using just these endpoints. A new 12 at weight w followed by 13 at the end gives opposite signs for 7/8<w<15/16. In contrast, the [position example](../reports/gaps/position.md) starts at 1 and 2 and uses the earlier window 1/2<w≤3/4 for the prescribed pulse.
+For a case requiring an interior instant take three sites and cleared 12 strengths 1/4 and 1/2, and C=1/4. Endpoints alone give integer thresholds in the starting units, by [Theorem 2](which-intervals-can-matter.md). No ordinary contacts can separate them using just these endpoints. A new 12 at weight w followed by 13 at the end gives opposite signs for 7/8<w<15/16. In contrast, the [position example](../reports/gaps/position.md) starts at 1 and 2 and uses the earlier window 1/2<w≤3/4 for the prescribed pulse.
+
+### Can the instant itself be fixed before seeing the pair?
+
+Yes. This additional consequence came out in review. Fix any irrational remaining weight w in (C,1). The integer combinations kw+l are dense by the same argument as in [Theorem 2](which-intervals-can-matter.md). For every pair x<y some such combination lies strictly between −Cy and −Cx. Force the shift k at w and l at the end. Strict separation follows. The choice of **contacts** remains pair-dependent. There is no one finite word which separates every pair of real tables. It has only finitely many possible pulse histories.
+
+In fact if C itself is irrational the two endpoints already suffice. If C and every one of finitely many designated remaining weights are rational, the effective thresholds are confined to an arithmetic grid, by [Theorem 2](which-intervals-can-matter.md). Small enough unequal positive strengths on one edge then have identical signs on all reachable tests. For any fixed finite n there are only finitely many contrast coefficients to consider. Choose both strengths small enough that every nonzero contrast lies strictly within the first grid step from zero. Clear both masks first.
+
+The three-site restriction in the numerical examples is consequential. Add a fourth site with initially zero incident strengths. Starting with 12=x alone force 14, then let 1 read singleton 2. Its input becomes (1−2x)/3. This separates 1/4 and 1/2 even before a gap. Likewise forcing 134 then 123 gives (1/2−2x)/3 on that cue, separating 1/5 and 2/5 before either of the two waits. These are hand calculations. Adding another site changes which comparisons the field makes.
 
 ### A stronger requirement can fail
 

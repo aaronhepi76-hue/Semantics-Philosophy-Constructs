@@ -4,9 +4,9 @@ Computational Semantics and Fable Inquiry · 30 December 2026 · [Offline reader
 
 [Question](../../agenda/gaps/question.md) · [Evidence and replay](../../experiments/gaps/README.md) · [Previous report](../memory-of-contacts/README.md)
 
-Imagine two copies of an arrangement. One experienced a certain pair of contacts once. The other experienced it twice. A physical difference remains between them. Yet **no sequence of the ordinary contacts available to Ada can ever make a single pulse differ**.
+Imagine two copies of a three-site arrangement. One experienced a certain pair of contacts once. The other experienced it twice. Clear the pulses and let one fifth of the strengths remain in both. A physical difference remains between them. Yet **no sequence of the ordinary contacts available to Ada can ever make a single pulse differ**.
 
-Give both copies one more identical contact of that kind. Wait. Then try the same test in both. Under a particular rule for what happens while waiting, a difference in response can now appear. A further site can receive that difference and change a connection.
+Give both copies one more identical contact of that kind. Wait. Make a different pair active together. Wait again. Then try the same test in both. Under a particular rule for what happens while waiting, a difference in response can now appear. A further site can receive that difference and change a connection.
 
 How is this possible? Ordinary activity could only change an earlier difference in certain steps. Both earlier values lay between the same two steps. Waiting changed how much of a new increase remained when the next contact occurred. The same test could now fall between the two values.
 

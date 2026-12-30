@@ -1,0 +1,666 @@
+Can waiting make an earlier difference matter again?
+
+Computational Semantics and Fable Inquiry · 30 December 2026 · Offline reader · Plain text
+
+Question · Evidence and replay · Previous report
+
+Imagine two copies of a three-site arrangement. One experienced a certain pair of contacts once. The other experienced it twice. Clear the pulses and let one fifth of the strengths remain in both. A physical difference remains between them. Yet no sequence of the ordinary contacts available to Ada can ever make a single pulse differ.
+
+Give both copies one more identical contact of that kind. Wait. Make a different pair active together. Wait again. Then try the same test in both. Under a particular rule for what happens while waiting, a difference in response can now appear. A further site can receive that difference and change a connection.
+
+How is this possible? Ordinary activity could only change an earlier difference in certain steps. Both earlier values lay between the same two steps. Waiting changed how much of a new increase remained when the next contact occurred. The same test could now fall between the two values.
+
+This does not bring back anything which had ceased to exist. The earlier statements about ordinary activity remain true. The new comparison permits one additional kind of change.
+
+Four ways to follow the argument
+
+1.  A three-contact example. The order of two intervals matters even with exactly the same total time and exactly the same contacts.
+2.  Move one contact within a fixed interval. Too early, neither copy responds. Too late, both respond. In between, the response depends on the earlier history.
+3.  What happens to the next use? A first response can condition a later one. Preventing its effect can leave the immediately visible behaviour unchanged and still deprive every later repetition of an earlier response.
+4.  Which comparisons from neuroscience bear on this? One sender can have different effects at different destinations. The loss of a relation can also be separated from the loss of the individual responses.
+
+What was given?
+
+Our earlier field only changed at contacts. Waiting did nothing. We have given it a process which can operate during an interval. Every strength is multiplied by the same positive fraction. No new signal is generated while waiting. The last pulse set is held until another contact in this version. All operations on the contacts themselves remain the same. We chose the histories, opportunities and intervals.
+
+Ada formed the pulses and increased particular connections before the next occasion. We withheld signals or changes on copies to see what would have occurred without them. The proofs say what information these activities can still expose under specified conditions. The field neither reads a clock nor decides which contacts would reveal its past.
+
+We found a further difficulty. Leave every earlier strength alone. Make each new increase larger in the right proportion instead. Every single pulse can come out the same in these two devices. Even complete pulse records would then fail to tell us where the physical change occurred. How the two explanations come apart.
+
+Scope
+
+The arithmetic gives an exact answer for any fixed number of sites under this rule. We distinguish the ability to expose a difference somewhere from its actual use at a chosen place. The proofs allow exact strengths, no noise and freely prescribed contacts. A more restricted activity can hide a difference. A mathematical construction telling an examiner how to reveal something does not yet tell us how Ada could arrange for that to happen.
+
+What future intervals permit · A specified recipient and adjustable timing · What we still mean by two uses
+
+The same three contacts, the same total wait
+
+Start · Full calculation · Shortest examples
+
+Give Ada just three sites, numbered 1, 2 and 3. Call the strength of the connection between 1 and 2 simply the strength of 12. A site can be made active, held quiet or allowed to respond. If two sites are active they increase their mutual strength by one. If all three are active every connection increases by a half.
+
+If 3 alone was active among 2's neighbours and we now allow 2 to respond, 2 responds precisely when 12 is stronger than 23. At equality 2 stays quiet. It is our usual rule. The contribution from an active neighbour is the average of the recipient's two strengths less the strength to that neighbour.
+
+Two histories that ordinary activity cannot tell apart
+
+Make 12 active together once or twice, with an earlier empty step in the first case to keep the lengths equal. Clear both pulse sets. Let one fifth of all strengths remain. At the end, only 12 has any strength. In A it is 1/5. In B it is 2/5.
+
+At site 2 only the difference between 12 and 23 can affect a response. Both values are strictly between zero and one. At site 1 the comparison with the third site is the same. The two copies agree everywhere at 3.
+
+Any common activity adding to a pair can move the relevant differences by whole units only. A triple changes no difference. There is no way to turn 1/5 and 2/5 into numbers on opposite sides of zero by adding the same integer to both. Neither can land on zero. Therefore the pulses agree on the next contact. Since the pulses agree, so do the increases. The argument repeats for as long as we like. This is an earlier result about altered starting strengths.
+
+Change the timing
+
+Here are the three further contacts found by an independent calculation.
+
+1.  Make 1 and 2 active together again.
+2.  After an interval, make 2 and 3 active together.
+3.  After a second interval, permit 2 alone to respond.
+
+Let the shorter interval leave 3/4 of the strengths in place and the longer one 2/3. During the two intervals together, any strength which was there from the beginning is halved. This remains true if we reverse them.
+
+  ---------------------------------------------------------------------------------------------------
+  Order of intervals     Final 12 in A   Final 12 in B   Final 23 in both Which copy responds at 2?
+  -------------------- --------------- --------------- ------------------ ---------------------------
+  Short then long                  3/5            7/10                2/3 B alone
+
+  Long then short                  3/5            7/10                3/4 Neither
+  ---------------------------------------------------------------------------------------------------
+
+Only 23 was increased between the two waits. When 23 ends at 2/3 it is greater than 3/5 and less than 7/10. The very same site can now respond differently to the earlier histories.
+
+We can say more than this. With the longer interval first, no other choice of ordinary contacts before, between or after just these intervals can separate A from B. Reversing the order of the intervals changes what can possibly be exposed.
+
+In the units of the original difference, each ordinary unit increase can be worth 1 before the waits, 3/2 between them, or 2 afterwards, because we divide by the total fraction left at the end. All changes are thus multiples of a half. No multiple of a half falls between 1/5 and 2/5. In the other order the middle amount is 4/3 and the available steps include 1/3. This is the difference the third contact exposed.
+
+We compared the calculation for any list of intervals with all choices of up to five further contacts on 53 preparations in the small exhaustive comparison. Five were enough to expose all the predicted differences for those nine schedules and preparations. This is no general bound. A further recipient shows what the difference can actually change.
+
+Can the position of one contact make a difference?
+
+Start · The three contacts · All 49 positions · Proof and limits
+
+Make 12 active once in A and twice in B. Clear the last pulses. At the end of an interval only one quarter of the initial strengths will remain. Make 12 active once more during that interval. Use exactly the same moment in both copies.
+
+Call the fraction left of this new increase w. If it happened at the start, w is 1/4. If it happened at the end, w is 1. A later contact leaves more of its increase in place.
+
+  At the end                                        A     B
+  --------------------------------------------- ----- -----
+  Old contribution to 12                          1/4   1/2
+  New contribution to 12                            w     w
+  Strength of 13 after we make 13 active once       1     1
+
+Now let 1 respond alone. It has just received a pulse from 3. It responds if 12 is strictly stronger than 13.
+
+  How much remains of the new increase?   A        B
+  --------------------------------------- -------- --------
+  At most 1/2                             Quiet    Quiet
+  Above 1/2 and at most 3/4               Quiet    Active
+  More than 3/4                           Active   Active
+
+Leave 5/8 of the new increase. Then 12 is 7/8 in A and 9/8 in B. The inputs are −1/16 and +1/16. Neither is a tie. Exactly 16 of the 49 equally spaced weights from 1/4 to 1 had different pulses. A second calculation included values one part in 10³⁰ on each side of the two boundaries.
+
+The weights need not be equally spaced in elapsed time. To leave w at the end, the interval before the contact must leave (1/4)/w and the one after it must leave w. At w=5/8 these fractions are 2/5 and 5/8. If the same fraction is lost in every equal period, the contact makes the earlier difference apparent between just after halfway and about 79% of the way through the interval, including the exact upper boundary. We supplied this relation between duration and strength when making the conversion.
+
+Can anything use that pulse?
+
+Just before the common 13 at the end, we also made 23 active twice. Neither affects 1's connections. After letting 1 respond, we let 3 respond alongside an active 2.
+
+The connections at 3 are now identical in the two copies. When 1 stays quiet, 3 receives nothing and stays quiet. When 1 fires, 3 receives a positive contribution of (2−1)/2. It responds, and 23 increases again. We can change the arrival alone after the ordinary pulse has formed. Removing or supplying it switches that increase. The comparison is no longer confined to the examiner's observation of 1.
+
+Now make 23 active just once before the test. The difference at 1 remains. At 3 the contribution is (1−1)/2 even in B. The increase at 23 is lost. The earlier contrast and the circumstances in which a particular recipient can use it are separable.
+
+What can the observer locate?
+
+There is another way to obtain every pulse just described.
+
+-   The first device reduces all old strengths during each interval and adds ordinary increases.
+-   The second device leaves all old strengths unchanged. At a contact, it divides each new increase by the product of all the fractions that the first has retained so far.
+
+In the second device in the example the increase during the interval is 5/2 and a unit after it becomes 4. At any stage, multiply every strength in the second by the product so far and one obtains precisely the strengths in the first. It is true initially. During an interval only that product changes on the second device's side. At an ordinary contact the two sets of strengths give the same signs, hence the same pulses, and the rule for increases preserves the relation.
+
+Even choosing every subsequent contact in response to all the preceding pulses cannot tell these devices apart. A timing effect on the pulses cannot by itself locate the physical process responsible. A measurement of a nonzero strength in common units immediately after the interval would distinguish the two implementations. So could an intervention which made the next increase the same absolute size in both. For example, at w=5/8, setting the final 13 increase to one in both devices would make the second respond in both histories and the first only in B. The second device also needs a supplied means of adjusting its increases.
+
+What extends beyond three sites?
+
+Suppose the two tables differ by more than a uniform addition to every connection. At a fixed positive total loss less than complete, one suitably timed group of ordinary contacts followed by contacts at the end can always make some response differ. The same timing is used in the two copies. There is even a sense in which we can fix the instant in advance. Choose a remaining fraction which cannot be expressed as a ratio of integers. Using sufficiently many contacts at that moment and at the end, we can place a threshold between any two unequal contrasts. The contacts and the cue still depend on the pair. A single fixed finite sequence of contacts cannot tell all possible real strengths apart. The argument assumes exact strengths, arbitrarily many ordered contacts at one instant, and an examiner who knows the pair of histories. Ada has no rule for choosing these contacts.
+
+Further restrictions matter. A required report can stay unchanged even when a pulse varies. And keeping two uses going on the same continuing history is another matter again. Continue to the repeated activity.
+
+Why can losing a change matter when the response stays the same?
+
+Main report · Predicted differences · Corrections before trial · Evidence
+
+Suppose 1 sends a signal on two occasions. At the first, 2 responds. At the second, 2 stays quiet. We prevent a change which would normally accompany the first response. The two responses still look exactly the same. Yet when the activity repeats, neither works again. The sender continues as before.
+
+Here is why that can happen.
+
+Two opportunities on one history
+
+Prepare 12 twice and 23 four times. In A leave the next four contacts empty. In B make 13 active four times. Clear the last pulses in both. Let a fraction c of all the strengths remain. This is the only waiting period.
+
+A single opportunity consists of making 3 active, letting 1 respond alone, then letting 2 respond alongside active 3. We repeat the following sequence.
+
+1.  Give the first opportunity.
+2.  Make 12, 13, 12 and 13 active in that order.
+3.  Give the second opportunity.
+4.  Make 23 active. Start again.
+
+At the start of each opportunity, 12 exceeds 13 by 2c in A. In B it falls short by 2c. Each added 12 between opportunities is matched by a 13. Neither the forced nor the optional increases of 23 affect 1. So 1 sends every time in A and never in B for any c above zero.
+
+In B, 2 receives nothing and stays quiet. In A, 2 receives 1 and responds precisely when 23 exceeds 21. Call the difference between 23 and 21 at the start of a repetition s. Initially s is 2c.
+
+-   If s is positive, 2 responds at the first opportunity. This adds one to 23.
+-   The two 12s reduce the difference by two in total. If the first increase occurred, the second opportunity faces s−1. A response adds another unit to 23.
+-   The last 23 adds one whether 2 previously responded or stayed quiet.
+
+  s at the start in A          First response   Second response   s next time
+  ---------------------------- ---------------- ----------------- -------------
+  Zero or less                 Quiet            Quiet             s−1
+  Above zero and at most one   Active           Quiet             s
+  Above one                    Active           Active            s+1
+
+Thus the two occasions continue to differ whenever at most half the initial strength remains. This follows for arbitrarily long repetition. We checked the physical rule for 44 repetitions at six fractions and a second implementation for 60, including fractions either side of the exact tie.
+
+Lose a single increase
+
+On the very first occasion let 2 respond as usual. Keep 3 quiet while 2 responds. The arrival at 2 is unchanged, but 23 cannot increase. We checked the same consequence by removing just that increase on a copy after both sites pulsed. The next forced pair clears the difference in the active sites. Putting the increase back restores the original course.
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------
+  c                 Intact first and second responses in A   Responses during the interrupted repetition   All later repetitions after that interruption
+  ----------------- ---------------------------------------- --------------------------------------------- -----------------------------------------------
+  1/4               Active, quiet                            Active, quiet                                 Quiet, quiet
+
+  1/2               Active, quiet                            Active, quiet                                 Quiet, quiet
+
+  3/4               Active, active                           Active, quiet                                 Active, quiet
+
+  1                 Active, active                           Active, quiet                                 Active, quiet
+  --------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In the interrupted repetition, the second opportunity faces 2c−2, which is never positive. The next repetition starts at 2c−1. The table above now decides every later response. At c=3/4 delaying that interruption by just one repetition already lets both responses survive. At c=1/2 delaying it has no such effect. We also checked late interruptions.
+
+These are losses under this continuing activity. Other allowed contacts can restore the missing response. For instance when 0<s≤1, moving the final 23 just before the second opportunity takes the second input from (s−1)/2 to s/2, and the next repetition starts at s+1. Nothing extra has been added to the contact list. This last comparison follows by hand.
+
+Could the same apparent result occur without any dependence between the occasions?
+
+Yes. Keep 3 quiet whenever 2 can respond and give just one 12 and one 13 between opportunities. The final 23 restores the initial difference each time. Every ordinary response at the two specified places in A and B agrees with the intact example. The first response now makes no change at all.
+
+Try giving 2 the same signal in B at the second opportunity of the first repetition, with c=3/4. In the original arrangement, the first signal was absent. Its missing increase leaves a difference of −1/2, so the new signal has no effect. In the comparison it meets +1/2, so 2 responds. The two histories agree on what happened at the named responses and disagree on what that very same input could have done there.
+
+Where this leaves the question about two uses
+
+The recipients were actually active on one running arrangement. Nevertheless both opportunities involved the same 23. When s=5/2, preventing just the first increase or just the second leaves exactly one optional increase in either case. Both responses occur either way and the last 23 leaves identical states. From then on there is no difference left for this arrangement to act on. We would learn more by finding two separately effective consequences of a common arrival.
+
+The sharper question · Related neuroscience · Independent comparison
+
+What do effects of time and suppression tell us?
+
+Start · Our earlier review of suppression in humans and other animals · Suppression and later behaviour
+
+There are at least three different comparisons. The same signal can have different consequences at different destinations. A relation between two experiences can be prevented while each still has consequences. And the timing of a further event can change the effect of a history. Results on one comparison need not explain either of the others.
+
+The same train of impulses can have opposite effects on the next responses
+
+Markram, Wang and Tsodyks, 1998, figure 2 https://pmc.ncbi.nlm.nih.gov/articles/PMC20259/ recorded one sender with two different targets in slices of young rat cortex. In four groups of three cells in layer 5, successive impulses from the same sender evoked progressively smaller electrical responses in a second pyramidal cell and facilitated responses in an interneuron. In two groups the interneuron was brought to firing. What was common was the sequence of impulses sent. The resulting changes at the two destinations differed.
+
+That result is especially useful here. Our two opportunities involve the same recipient twice. Even a difference at two actual recipients would still leave open what consequences the rest of the arrangement could use separately. Also, the authors' equations for the availability of resources describe response dynamics. Fitting those equations does not locate a unique physical process.
+
+Sedlacek and Brenowitz, 2014, figures 4–6 https://pmc.ncbi.nlm.nih.gov/articles/PMC4081852/ traced a different possibility in slices of young mouse brainstem. A signal can excite a cell and also activate another cell which inhibits it. At 100 Hz the tenth inhibitory current at the target relative to the first was 59 ± 11% with auditory nerve stimulation. With direct activation of inhibitory inputs the corresponding ratio was 119 ± 13%. The isolated excitatory currents evoked by auditory nerve stimulation retained 86 ± 11% at the target and 35 ± 4% at the cells supplying inhibition.
+
+A weakening of excitation along one route can therefore help explain less inhibition at a later site. An observation of decreasing inhibition alone would be ambiguous about where the change occurred. These population comparisons do not establish the two destinations of one identified sender as in the first study.
+
+Linking experiences and keeping them distinct
+
+Cai and colleagues, 2016, figure 3 https://pmc.ncbi.nlm.nih.gov/articles/PMC5063500/ studied mice encountering different places. After an association was established in C, freezing also occurred in B, encountered five hours earlier. Repeated exposure to C reduced subsequent freezing in C relative to repeated exposure to a new place. Repeated exposure to B did not produce the corresponding reliable reduction in C. In a separate comparison, experience in B enhanced later freezing in C with five hours between them. At seven days the authors did not detect this enhancement over the group with no B. The first result is particularly relevant to our question about changing one use. A common response and overlap in the cells active in two places did not make repeated exercise interchangeable.
+
+Chowdhury and colleagues, 2022, figure 1C–D https://pmc.ncbi.nlm.nih.gov/articles/PMC10508214/ suppressed the activity of cells projecting from the locus coeruleus to an area of the hippocampus. With five hours between contexts, the comparison showed impaired linking. In a separate test both groups still froze more in a conditioned place than in a new one. Retention of that contrast is a real limit on the interpretation. It does not establish complete preservation of every use of either individual experience.
+
+Shen and colleagues, 2022, figure 2 https://pmc.ncbi.nlm.nih.gov/articles/PMC9197199/ found that changing the activity of a receptor called CCR5 could change the interval over which the effect was observed. Reducing its expression allowed linking across two days under conditions where the control did not show it. The effective interval depended on what the system was doing. These studies deal primarily with when links form. They do not show a previously erased association returning unchanged.
+
+What a computational model can help separate
+
+Delamare, Tomé and Clopath, 2024, figures 2, 4 and 7 https://pmc.ncbi.nlm.nih.gov/articles/PMC11112642/ modelled a temporary increase in how readily cells respond, alongside changing connections and inhibition. In a simulation, blocking a subset favoured during the first context reduced the model's measure of memory strength at recall of the second more at six hours than at 24. When they changed the strength of inputs to cells outside their preferred context, the overlap could be low or high at both intervals. The interval by itself did not decide the relation. The authors supplied input preferences, rules for change, and a definition of strength. The resulting overlap and the consequences of blocking cells can be compared separately.
+
+Pals and colleagues, 2020, figure 8 https://pmc.ncbi.nlm.nih.gov/articles/PMC7282629/ modelled a human visual memory task. With the total delay held fixed, a particular black patterned stimulus before the probe interfered most clearly in their simulation at an onset difference of 100 milliseconds. With more time the model recovered. A white stimulus activated the model weakly and had little effect. Two cautions matter. Onset and duration varied together. And the corresponding dip in the human data was not statistically significant. This is a candidate mechanism to challenge. We have not reproduced their model.
+
+What a human comparison cautions against
+
+Souza and Oberauer, 2015, abstract https://doi.org/10.3758/s13423-014-0652-z varied both the period of retention and the interval between trials of a colour recall task. Error depended on the ratio of the two intervals. A simple loss depending only on absolute time misses that relation. This comparison asks how well a past event is separated from competing events.
+
+In Ada we can go one step further on the restricted mathematics. The earlier-strength and later-increase accounts give exactly the same pulses for every allowed history. The human findings do not single out either account. They suggest varying intervening activity, comparing destinations and testing dependence on each input before deciding where change occurred.
+
+How to use this evidence
+
+For the next comparison we should establish actual effects at two destinations, then see what happens if we change the earlier influence at just one. We should compare the effect of the same omission before and after another activity. Someone seeing identical final behaviour might be missing a change in what produces it. That is a reason to inspect the earlier steps even when the later behaviour appears intact.
+
+These are targeted comparisons of published results. Milliseconds of changing transmission, hours between experiences and steps in an abstract field have different meanings. No conversion between them is assumed. The earlier neuroscience review covers activity during a delay and evidence for apparently silent retention.
+
+Which intervals can matter to a later response?
+
+30 December 2026 · Report · Proposed result before trials · Comparison for ordinary contacts · Replay
+
+Suppose the current strengths and pulses have been given. We want to tell whether any allowed common continuation can ever make the labelled pulses of two such fields differ. One must specify which further intervals and contacts are allowed. The physical tables can differ while all future pulses agree. The answer can change when future intervals are allowed, even if they only reduce all the strengths in the same proportion.
+
+The field
+
+There are n ≥ 3 sites and a symmetric table Q of nonnegative strengths with zero diagonal. At each step a low contact prevents a pulse, a high one requires it and an intermediate contact allows site i to pulse just when its input is strictly positive. All read the preceding pulse set simultaneously. With A the previously active neighbours of i, a their number, d=n−1 and S the sum of row i, the input is
+
+a S / d − sum of Qij for j in A.
+
+An empty or full set of neighbours gives zero. After a pulse set P with k≥2 members, every distinct pair in P gains 1/(k−1). Otherwise no strength changes. The new P replaces the old one.
+
+In this extension a gap multiplies every strength by the same prescribed c, with 0<c≤1. The old pulses remain available at the next contact. This is a separate assumption about their duration. No site emits or counts anything during the interval. A step clearing all the pulses would be a different operation. An initial difference in pulse sets matters only through the set of sites with positive input at the first ordinary contact.
+
+The arithmetic of an ordinary contact
+
+For a nonempty proper A use the earlier units
+
+    L = lcm(1, …, d−1)
+    u = gcd(aL,d) / L
+    x = (a S − d sum of Qij for j in A) / u .
+
+The sign agrees with the input. The complement of A gives −x with the same u. Every ordinary update shifts this x by an integer, and any signed integer shift of one chosen x can be forced with high and low contacts. The earlier proof established this for arbitrary starting tables.
+
+To see the step size, a group containing i and k others, b of them in A, adds a−db/k to the numerator. At k=d this is zero. Negatives of contributions are available by forcing all other groups of the same size in turn, since all such groups together add uniformly. A pair outside A with i contributes a. Exchanging a member with a nonmember in a set of k neighbours supplies d/k by subtraction for every k<d. Multiplying by L gives greatest common divisor gcd(aL,d), since the integers L/k have greatest common divisor one. Dividing by u gives all integers. A forced step with A alone afterwards leaves the row of i untouched and lets us test that sign on the next contact.
+
+Theorem 1. A fixed list of intervals
+
+Prescribe a finite list c₁,…,cₖ in that order. Allow any finite ordinary block, including an empty one, before, between and after these gaps. The list may itself be empty. Compare all labelled pulses, beginning with the first contact after the given states. Write
+
+    C₀ = 1,  Cⱼ = c₁⋯cⱼ,
+    H = {z₀/C₀ + z₁/C₁ + … + zₖ/Cₖ  with every zⱼ an integer}.
+
+The two fields agree on all such futures exactly when their present sets of sites with positive input agree and, for every i and A with corresponding contrasts x and y,
+
+x+t > 0   and   y+t > 0   have the same truth value for every t in H.
+
+Proof. While all earlier pulses agree, an ordinary change to this contrast is the same integer in both. Divide the current contrast by Cⱼ after j gaps. A further gap preserves that quotient at the new scale. An ordinary change contributes an integer divided by Cⱼ. Thus the two current contrasts divided by Cⱼ are x+t and y+t with common t in H. The first read was covered by the present positive sets. All later incoming masks agree by induction. Empty and full cues give ties in both.
+
+Conversely, a difference in present positive sets appears on an immediate intermediate contact. Otherwise force the required integer contribution separately in each segment. At the end force A without i and then permit i alone to respond. The final inputs have the signs of x+t and y+t. This proves both directions. No simultaneous control of several rows is required.
+
+For x<y one sign differs if there is a threshold in [x,y). Using the complementary cue too includes the other endpoint. Hence a difference somewhere for either cue is equivalent to H meeting [x,y]. This closed interval rule applies to unequal values and the pair of cues together. With one prescribed cue keep the original strict test.
+
+Theorem 2. Rational factors, repetition and choices
+
+For rational Cⱼ let h be the least common multiple of the numerators of all Cⱼ after reduction. Then H consists of the multiples of 1/h. Indeed, the sum of the groups generated by 1 and by a reduced fraction q/p contains 1/p by the integer combination identity. Applying this to all reciprocals gives the result. The test for each oriented cue is just equality of the ceilings of hx and hy, with both complementary cues included in the collection.
+
+-   A gap p/q in lowest terms repeated k times gives h=pᵏ. Any number of gaps of size 1/q adds no new separating power to arbitrary ordinary contacts. Durations can still change pulses on a particular prescribed contact sequence.
+-   If p>1 and any finite number of repetitions is allowed, the attainable thresholds are dense. The same holds for a family of rational lists with unbounded h. If any cumulative factor is irrational, that single list already gives a dense group. Two of sufficiently many fractional parts of multiples of its reciprocal are as close as desired but distinct. Their difference, adjusted by an integer, gives an arbitrarily small positive member. Integer multiples of that member reach any open interval of greater length.
+-   In the dense case all unequal contrasts can be distinguished somewhere. Equality of the singleton contrasts forces the difference to be constant across each row off the diagonal. Symmetry then makes it one constant across the whole table. A uniform addition indeed has no effect on any input. This still requires checking the current positive sets.
+
+A choice between lists gives the union of their threshold sets. Combining thresholds from mutually exclusive lists would allow contact histories outside the comparison. For example, at three sites 1/8 and 1/4 on 12 alone, after clearing, cannot be separated by a single 2/3 or by a single 3/4. Neither halves nor thirds enter [1/8,1/4]. The sum of the groups would wrongly include 1/6. Repetition would be another permission again.
+
+Why the order can matter
+
+At three sites take 1/5 and 2/5 on 12 alone. For the list 3/4 then 2/3, the cumulative factors are 1, 3/4 and 1/2, so h=3. For 2/3 then 3/4 they are 1, 2/3 and 1/2, so h=2. Only thirds enter the interval. Three common contacts suffice in the first case. No common ordinary blocks of any length suffice in the second.
+
+Our initial example uses another word. Force 13, clear, wait, force 12 twice, clear, wait again, force 13 and let 1 respond. At the final contact the differences 12 minus 13 are −1/15 and 1/30 with the first list and 1/10 and 1/5 with the second. Two extra 23s before the final 13 allow 3 to respond differently to 1 and change 23 in the first order. The shorter word was found later and separates pulses at 2.
+
+How long can exposure take?
+
+At three sites, to obtain a long delay use two positive values strictly inside the first interval of all earlier grids. For example, for r≥1 choose 1/2ʳ⁺¹ and 1/2ʳ. With repeated 2/3 gaps, h=2ᵏ after k gaps. Neither endpoint nor any intermediate value is available at k<r. At r the upper endpoint is available. The opposite cue exposes the tie. This gives no fixed upper bound on the number of gaps needed. Finite checks used r from one through eight.
+
+What this result does not decide
+
+An observer seeing one pulse can be insensitive to other differences. A system producing a specific report about several pulses can discard information present in those pulses. For example, compare the answers at 1 to singleton 2 and singleton 3 in turn, keeping everybody else low and making no changes during that test. They differ exactly when 12 and 13 are unequal. At three sites, starting from 1/4 or 1/2 on 12 alone, with ordinary contacts and any number of 3/4 gaps, 12−13 cannot become zero. After k gaps multiply by 4ᵏ to get 3ᵏ times the original difference plus an integer. The report always gives the same answer although a single separating pulse is possible.
+
+One specified test and a freely positioned exercise distinguishes those questions. The examiner selects the contacts and the times. The field produces responses and changes, with no test for its own future distinguishability.
+
+A chosen use after a gap
+
+30 December 2026 · Report · Field and contrast units · Fixed-test proposal · Placement proposal · Limits recorded before trials
+
+There are three questions here.
+
+1.  Once all waiting is over, can a particular operation be made to depend on a difference between two states?
+2.  If we can choose where contacts occur within one interval, how many distinct interior times does it take to expose a difference somewhere?
+3.  How many such times would it take to impose a specified change on all the relative strengths?
+
+The first is a statement about a particular future report. The second and third count allowed positions, which can accommodate arbitrarily many ordinary steps. None bounds the work of finding or carrying out those steps.
+
+1. An ordinary test after the last gap
+
+Take any two nonnegative symmetric tables Q and R and any previous pulse masks. From now on allow only ordinary contacts. A test T is a fixed, nonempty finite sequence of those contacts and a function of the pulses produced during the test. The result could be a single pulse or a report about many pulses. Prefix pulses themselves are excluded.
+
+Treat a uniform addition to all unordered pairs as immaterial. Write M(P) for the increase due to set P, and G for the additive group generated by all such increases modulo uniform additions. Any g in G can be supplied by a forced prefix. For the negative of M(P), perform every other group of its size once. For any desired final mask P translate by g−M(P), then force P. Actual trajectories use nonnegative increases throughout. A domain, denoted D(Q), consists of all Q+g with all masks. Thus the domain is exactly the set reached with forced prefixes up to uniform addition. Ordinary intermediate contacts cannot leave it.
+
+Theorem. There exists a common ordinary prefix after which T distinguishes the two states exactly when both conditions hold.
+
+-   At least one ordinary future yields different labelled pulses.
+-   T takes different values somewhere within D(Q) or somewhere within D(R).
+
+A forced prefix with at most one additional frame containing one intermediate site and one high site suffices. The prefix can depend on the pair and T.
+
+Necessity
+
+A separating report requires some pulse difference. Suppose instead that T is constant on each domain separately. Start with the same mask in both domains. Choose site i and the integer table V which is zero off the edges touching i, is d+1 on one of them, and one on each other one, with d=n−1. Every nonempty proper set of neighbours at every site gives nonzero input on V. At i the average is two and a set of size a sums to a or a+d. Neither equals 2a for 0<a<d. In each other row there is one positive entry.
+
+Add a sufficiently large common integer multiple of V. T has finite length, so the multiple can dominate both starting tables and all subsequent increases on every proper cue. All signs agree for common incoming sets. Empty and full cues tie. Thus the tests agree from these two starts. The constants on the two domains must be the same. The contrapositive gives the second condition.
+
+Sufficiency
+
+Orient the pair so T varies on D(Q).
+
+First find variation at a fixed mask. For a mask P define W on each pair a,b by adding one for each endpoint belonging to P. In a row with m neighbours in P the input from P on W is m(m−d)/d. This is negative on every nonempty proper cue. Adding a large integer multiple of W therefore silences all intermediate first responses, including ties on empty and full cues. On the resulting table the empty incoming mask produces the same first pulses as P. All later pulses agree. If T were constant at every fixed P as the table varied, all those constants would therefore agree. Hence for some P, f(t)=T(Q+t,P) varies over t in G.
+
+Find a single unit addition which matters. By the ordinary contrast criterion choose a forced prefix exposing a positive input at a site i in just one copy, with net increase U. The prefix can be empty if positivity already differs. Use the preceding V centred at this i. Take two arguments of f giving different results. Adding a sufficiently large multiple of V to both arguments makes the results agree, by the same finite domination argument. Walk each path one unit edge addition at a time, evaluating f at the fixed P. Somewhere there must be an edge E incident to i and a t such that f(t) and f(t+E) differ.
+
+Use the exposed difference once. After U, set i intermediate and only the other end of E high. Exactly one copy adds E. Translate both by t−U, ending in P. If Q added E, compare this prefix with a forced prefix of total t ending in P. R has the same result across prefixes while Q has different results. If R added E, use a forced prefix of total t+E instead. In both cases at least one of the two prefixes separates Q and R. This proves the claim even if Q and R lie in different domains.
+
+A single intermediate response to a forced proper nonempty cue varies on every domain. We can increase either a cued or an uncued edge at that site by as much as necessary. A report comparing multiple responses can be constant on particular domains. For example, at three sites after clearing and with 12 alone at 1/2 versus 3/2, the comparison of the two opposing singleton cues at 1 always reports unequal answers. Ordinary changes shift their contrast by integers. One of the two answers separately can still differ between histories.
+
+The finite checks used 400 comparisons. The claim that a conditional frame suffices says nothing about its necessity for a particular positive example. The test here begins after the gap and the common prefix. We have not assumed an unrestricted ability to place other gaps inside the test.
+
+2. One freely placed instant for a pulse
+
+Take a common prescribed total factor 0<C<1. Allow any finite number of contacts at the start, at the end and at selected interior instants. Ordered contacts can coincide. The weight of a contact is the fraction w of its increase remaining at the end. For successive distinct interior weights C<w₁<…<wᵣ<1 supply gap factors C/w₁, w₁/w₂, …, wᵣ₋₁/wᵣ, wᵣ. Their product is C. Exponential decrease over a fixed duration would permit every such combination.
+
+Theorem. If Q−R is nonuniform, one interior instant suffices for a separating pulse with strictly opposite input signs. Sometimes zero instants cannot suffice.
+
+Some row has unequal singleton contrasts, say x<y in the integer shift units. Choose a large positive integer k and integer l with Ck+Cy < l < k+Cx. The available length k(1−C)−C(y−x) exceeds one for sufficiently large k. Force a shift of k at weight w in the open interval
+
+( (l−Cy)/k, (l−Cx)/k ).
+
+Force a shift of −l at the end. This interval lies strictly inside (C,1), and the final contrasts Cx+wk−l and Cy+wk−l have opposite signs. Force the cue without the recipient, then let it respond. The interval has width C(y−x)/k. At its centre the absolute contrasts are C(y−x)/2. These are robust strict signs for this particular pair. No uniform tolerance to timing error follows for arbitrary real strengths.
+
+For a case requiring an interior instant take three sites and cleared 12 strengths 1/4 and 1/2, and C=1/4. Endpoints alone give integer thresholds in the starting units, by Theorem 2. No ordinary contacts can separate them using just these endpoints. A new 12 at weight w followed by 13 at the end gives opposite signs for 7/8<w<15/16. In contrast, the position example starts at 1 and 2 and uses the earlier window 1/2<w≤3/4 for the prescribed pulse.
+
+Can the instant itself be fixed before seeing the pair?
+
+Yes. This additional consequence came out in review. Fix any irrational remaining weight w in (C,1). The integer combinations kw+l are dense by the same argument as in Theorem 2. For every pair x<y some such combination lies strictly between −Cy and −Cx. Force the shift k at w and l at the end. Strict separation follows. The choice of contacts remains pair-dependent. There is no one finite word which separates every pair of real tables. It has only finitely many possible pulse histories.
+
+In fact if C itself is irrational the two endpoints already suffice. If C and every one of finitely many designated remaining weights are rational, the effective thresholds are confined to an arithmetic grid, by Theorem 2. Small enough unequal positive strengths on one edge then have identical signs on all reachable tests. For any fixed finite n there are only finitely many contrast coefficients to consider. Choose both strengths small enough that every nonzero contrast lies strictly within the first grid step from zero. Clear both masks first.
+
+The three-site restriction in the numerical examples is consequential. Add a fourth site with initially zero incident strengths. Starting with 12=x alone force 14, then let 1 read singleton 2. Its input becomes (1−2x)/3. This separates 1/4 and 1/2 even before a gap. Likewise forcing 134 then 123 gives (1/2−2x)/3 on that cue, separating 1/5 and 2/5 before either of the two waits. These are hand calculations. Adding another site changes which comparisons the field makes.
+
+A stronger requirement can fail
+
+At three sites take (12,13,23) equal to (√2,√3,0) versus (√2+1,√3,0) with C=1/4. Consider a fixed report testing uniformity after the interval. Give each possible singleton cue to each other site in turn, solely one response opportunity at a time. No connections change. All these responses are silent together exactly when every row is constant, hence the table is uniform.
+
+Every increase in a relative strength with just one interior weight w is a rational linear combination of 1 and w, even with arbitrary intermediate steps. To cancel both differences relative to 23 would require 1, √2 and √3 in that two-dimensional space. They are rationally independent. Thus uniformity cannot occur on either history. A particular report can be unresponsive even though a single pulse can distinguish the states.
+
+3. Prescribing the relative strengths
+
+Let m=n(n−1)/2. To impose an additive displacement X on C Q, modulo uniformity, m−1 interior instants always suffice, and in general fewer do not. To impose a final pulse set P as well, first subtract M(P) from X and force P last.
+
+Subtract the least coordinate of the requested displacement from all the coordinates. For each of the at most m−1 positive residuals v choose an integer k large enough that k(1−C)>v. At weight w=1−v/k force the negative of k on that edge modulo uniformity, by using all other pairs k times. At the end force k on that edge. The difference is k(1−w)=v. Sort the chosen weights and use the factors given above. This establishes sufficiency.
+
+For a lower bound, after fixing a finite list of pulse sets and which contacts occur at each of r distinct interior positions or at the endpoints, the displacement is an affine function of r weights. The space of relative strengths has dimension m−1. When r<m−1, each such image has zero volume there. Only countably many such finite choices exist. Their union still has zero volume. This includes pulse sets produced by intermediate contacts. The lower bound is for every real target, not a particular target or all rational targets.
+
+In particular, choose X=−C Q to make one table uniform. A nonuniform difference between the two tables survives, so a singleton cue exposes it. The first theorem now carries it to any test varying on the resulting ordinary D(0). Every ordinarily generated arrangement from a blank field belongs to that domain.
+
+A refinement derived after the trials
+
+For a particular prescribed exact displacement the minimum can be stated without counting a volume. Subtract one reference edge from each other edge so G is now a group of rational vectors of length m−1 containing all integer vectors. Define r(v) as the dimension over the rationals of the span of the entries of v as real numbers. For a prescribed final mask remove its increase from X as above. The minimum number of distinct interior instants required is
+
+min r(X−g−C h) over g,h in G.
+
+The minimum exists since the ranks belong to a finite set. Any execution with t interior instants has endpoint contributions g+C h. The remaining vector is a sum of t weights times rational vectors, so its rank is at most t.
+
+Conversely, choose a minimizing pair. Expand the residual on a rational basis of its entries and clear denominators in the coefficient vectors, absorbing the denominators into the basis numbers. This writes it as a sum of r terms α b with b an integer vector. For each term choose a positive integer N large enough and an integer k such that C<(α+k)/N<1. The open interval for k has length N(1−C). Force N b at weight (α+k)/N and −k b at the end. The resulting contribution is α b. All these translations belong to G and can be forced. A prescribed last mask can be restored as the final step. This proves the minimum.
+
+In particular a vector of rational relative displacements needs at most one interior instant, irrespective of the number of sites. It needs none exactly when it belongs to G+C G. This refinement is a deduction after the calculations. The many contacts used by different edges can share a time. Distinct real weights are the resource being counted here. An actual minimum separation between successive contacts or finite precision would change the problem.
+
+Can waiting make an earlier difference matter again?
+
+30 December 2026 · Report · Fixed intervals · Chosen test and timing · Checksums
+
+Run from the repository root with Python 3.11 or later and assertions enabled.
+
+    python3 -ISB tools/replay.py gaps
+
+This compares nine records against calculations in a disposable directory. For one example run python3 -ISB experiments/gaps/evidence/windows.py. All use the standard library. No network, accelerator, external data or wall clock enters the rule.
+
+What was already known?
+
+The previous ordinary field has no change due to elapsed time. The criterion for arbitrary initial strengths and the fixed-use theorem on ordinary reachable states predate this study. The question at e0bd0ac came first, then the proposed interval, test, timing and receipt comparisons at 3006226. Amendments at e603230 preceded the trials. Evidence at 0c86d5b includes a shorter example found during the calculation. The refined formula for the exact number of instants for a particular real displacement came after these trials. It is an argument on paper.
+
+What went in?
+
+Field is unchanged from the preceding study. Contacts supplies low, intermediate and high contacts, retains exact fractional strengths after each specified contraction, and preserves the most recent active set during the gap. It can separately operate a device with unaltered earlier strengths and larger later increases. Shifts constructs common continuations for an examiner. Labels are one-based, so 12 indicates sites 1 and 2, and a blank group contains no sites. The 3 letters L, M and H refer to contact levels in site order. An input of zero at M means silence.
+
+The examiner supplies all histories, time positions, recipients and substitutions. In each trial ordinary decisions and resulting increases come from the inputs and previous state. A search identifying which word will expose a distinction is external. A calculated separation says more about the permitted contacts than about whether the field has a mechanism for finding that word.
+
+Records and possible failures
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Record                              What was compared
+  ----------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  windows · program                   49 positions, both tie boundaries, two orders, further gaps and a changed arrival at 3. A false interval or a receipt insensitive to the signal could refute the route. The second implementation of the interval effect agrees on pulses and scaled strengths after each step in the paired runs.
+
+  uses · program                      Two preparations at six fractions, 44 repetitions and the control without optional increases. Interrupt the first increase in repetition 1, 2 or 12 and compare 44 more repetitions in the interrupted and intact cases. Restoration was checked by complete state equality during the interrupted repetition. The identical future after restoration follows by determinism. The first pulse alone fails to identify what was written.
+
+  available · program                 560 directed unit shifts for all proper nonempty cues at 3–6 sites. For 29 strengths of 12, 406 pairs across ten lists yielded 3,376 separating words, 210 requiring the upper endpoint for the threshold comparison. Another 5,616 individual steps on matched examples and 88 separating examples check the extension at 3–5 sites. For repeated 2/3 the first separating number of gaps in the selected family ranges from one through eight.
+
+  target · program                    For 3 and 4 sites the 400 comparisons include 12 identical on every ordinary pulse and 14 with variable pulses but an unresponsive report. For 374 more, exactly one of the two chosen prefixes separated the report. 73 forced and 301 conditional successes refer to this particular selection of prefixes.
+
+  placement · program                 At 3–6 sites force 16 displacements including a specified last pulse set, 10 one-position sign differences using different cue sizes, and four cases where a further site uses a change. The actual terminal tables, signs and products of interval factors are checked.
+
+  pulse reference · program           Independent three-site construction of all common contact choices up to five ordinary frames with zero, one or two prescribed gaps. 53 preparations give 41 physical states. At depth five nine lists give exactly the predicted partitions, from 12 to 36 classes. Different pulse histories can share a later physical state. The procedure keeps the outputs at each contact. Five need not be enough elsewhere.
+
+  receipt reference · program         Independent three-site rule for 60 repetitions and 30 further ones after an interruption, including 1/2 ± 2⁻⁶⁴ and direct controls over the previous pulse set.
+
+  placement reference · program       Independent displacements at 3–6 sites with total factors through 99/100, checks either side of position boundaries by 10⁻³⁰ and separate tests after contraction. Many coincident frames are allowed.
+
+  reconciliation · program            Replays 18 saved separating words, checks all nine list counts, a choice between two lists, eight shared interruptions, five common positions, three other schedules and four outlet comparisons. These checks cover shared predictions, not every possible duration.
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+One limit of the first search
+
+The first search for an edge which changes the three-site relay allowed only three pair increases before the extra edge. It did not find a required witness. Starting with 12 at 1 and the others zero, a relay from 1 through 2 to 3 needs 13 > 23 > 12. In whole units 23 must reach at least 2 and 13 at least 3. The same counts are needed from 12 at 3/2. The search now allows four pairs before the extra edge. This corrects a search limit. The proof of existence does not impose that bound.
+
+A failure to separate by a finite depth alone would leave an open question. Claims for all allowed ordinary contacts and for exact real timing follow from the arguments linked above. Altering the waiting rule, allowing noisy thresholds, or imposing a minimum spacing between contacts would require a different calculation.
+
+Can a gap change what a recipient can still use?
+
+Question after critical reading of the first proposal at b3e89fc · 30 December 2026 · Earlier results · A recipient which changed during a quiet interval
+
+What would this explain?
+
+The field has no elapsed-time rule. The proposed extension asks about the consequences of a specified change between contacts. Discovering that a supplied multiplier reduces strengths would be circular as an explanation of forgetting. Comparing two intervals on one history might show a response to the interval while leaving it open whether that response used anything of the earlier history. Keep two different earlier histories. For each gap, compare the effects of these histories at the same later receipt.
+
+First make the response to a certain earlier difference clear. Can a change during the gap remove that dependence while leaving another intact? Can the very same later response regain it? Under what permissions is every pulse on every possible continuation now the same? Finally, could a separate recipient actually act on the distinction?
+
+Shared assumptions
+
+Use the ordinary exact field on a fixed n≥3, table Q, previous pulse set P, ordinary steps as in the fixed-test proof. Impose a common clear contact before a gap in the examples, to leave no active pulses. A specified gap multiplies all strengths by the same strictly positive c≤1, making no new pulses or ordinary changes and leaving P unchanged. This is a stipulated dynamics. It could represent c=exp(−duration/constant) but no physical timescale is inferred. Between gaps use the ordinary rule, with no rounding and no change between contacts. Keep all common future operations identical across the two histories. Compare no further gaps, one further specified gap and a declared family of further gaps. Never infer lack of information on every continuation from agreement on a tested list.
+
+An ordinary forced step gives each site high or low. A conditional step as in the fixed-test proof gives exactly one site intermediate contact and one other high. A target test is a fixed finite sequence of ordinary contacts with a result depending only on pulses during that sequence, no access to earlier activity. Measuring all labelled future pulses, measuring only one of these tests, changing an actual later response and assigning an external label to a pattern are different comparisons. Subsequent operations may be chosen by the investigator to separate a specified pair. The field has no such aim.
+
+Cases already on paper
+
+With three sites write x=Q12−Q13. A cue from 3 to 1 gives drive x/2. A forced 13 decreases x by one. Forced 12 increases it by one. A triple does not change x. All examples end in a common clear step before the gap.
+
+-   With two earlier 12s versus two 13s, x is initially +2 versus −2. Cue 3 alone gives different responses after either c=1/4 or c=3/4. Force 13 before reading 1 instead. The distinction disappears for 1/4 and survives for 3/4. A subsequent 12 restores the earlier contrast, observable on cue 3 again. To use the exact same test beginning 13, use two 12s then the test. A single intermediate site responding alone does not change the table.
+-   With one earlier 12 versus two, equalise history length by a preceding all-low step in the first. On 13 followed by a read at 1 the distinction exists with c=3/4 and vanishes with c=1/4. At 1/4 the two tables are physically different. Each has only one nonzero strength, strictly between zero and one. At sites 1 and 2 the two row differences have the same sign and are between adjacent integers. At 3 both are zero. Every ordinary change adds an integer to each row difference, so their signs can never disagree following common changes. Induction gives identical pulses on all ordinary futures. Another permitted scaling reopens the question.
+-   The earlier comparison of 1/2 with 3/2 does give different individual pulses after an intervening 13. Its report of any difference between the two cues is fixed at yes, since no tie is possible. It is nonconstant on ordinary reachable states but constant throughout each of the two present families. We still need to know the general boundary of the one conditional step theorem.
+
+What would count against an explanation?
+
+If a common positive scaling alone changes a drive sign with its cue fixed, the proposed rule is wrong. If a response changes across gaps while the history contrast does not, it need not demonstrate a change of use. One later contact separating a supposedly interchangeable pair refutes that claim. A physical change need never become accessible by the permitted operations. A fixed target which can never change on the states under discussion may conceal a surviving distinction.
+
+Also compare leaving Q alone but multiplying every subsequent increase by 1/c. At each later ordinary step the actual table in the first construction is c times the second. This holds by induction because every pulse and every group agrees. No observation of those pulses, even under further chosen ordinary contacts, can decide between decay of the earlier state and increased weight of later changes. Test additional claims accordingly. No new computation has yet been undertaken for this question.
+
+When can a further interval restore a lost response?
+
+Theoretical proposal before trials · 30 December 2026 · Question and limiting cases at e0bd0ac · Pre-existing arbitrary-table criterion
+
+What is already known
+
+The earlier paper treated altered initial strengths followed by ordinary contacts. Let d=n−1, L=lcm(1,…,d−1), let A be any nonempty proper set of a neighbours of i, let S be the sum of row i, and define
+
+    u = gcd(aL,d)/L
+    x = (aS − d sum over A of Qij) / u.
+
+The ordinary drive has the sign of x. The old proof shows that every ordinary update shifts any such x by an integer, and all integer shifts of any one x can be forced. A neighbour set A can be forced without i immediately afterwards without changing that row. An intermediate i can then distinguish positive x from zero or negative. The complement has the same u and the opposite x. The previous exact criterion for agreement of all ordinary future pulses is agreement of the present positivity set and of every ceil(x). It already covers the comparison of quarter and half on one link. We use that result.
+
+Proposed extension
+
+Specify a finite list of positive gap factors c₁,…,cₖ. Allow arbitrary ordinary blocks, including empty, before, between and after those gaps. There are no other elapsed-time changes. Put C₀=1, Cⱼ=c₁⋯cⱼ. Keep the previous pulse mask through each gap. Label every future pulse at its own contact. Inside the gap nothing emits. Earlier activity can have used any gap law since the two initial tables are arbitrary. All grants to the two cases from here on are the same.
+
+I conjecture that the earlier criterion extends exactly. For each x and its counterpart y in the two states, compare their strict positivity after shifting them by any common value in
+
+H = Z + Z/C₁ + ⋯ + Z/Cₖ.
+
+Here Z denotes the integers and the sum means all integer combinations. For x<y, a difference in strict positivity requires a threshold in [x,y). Using the complementary cue as well allows the closed interval [x,y]. Check present positive drives separately if incoming masks differ. For a choice among lists, use the union of their H sets, without combining timings from mutually exclusive alternatives.
+
+Until a pulse differs the changes in the two cases are common. At the end of segment j the current contrast equals Cⱼ times its starting value plus the scaled contributions of the intervening changes. Dividing it by Cⱼ gives x plus an integer combination of 1/C₀ through 1/Cⱼ. All are in H. Conversely each required integer contribution can be forced separately using the old single-row construction. Combine in chronological order, force A and let i respond alone. Either an incorrect separation or an inaccessible asserted threshold defeats the claim.
+
+For rational Cⱼ write h for the least common multiple of their numerators after reduction, including 1. The subgroup is (1/h)Z by the integer combination rule. If any Cⱼ is irrational the subgroup is dense. One route to the latter claim is to take many fractional parts of the multiples of that reciprocal. Two are within any prescribed positive tolerance, yielding a nonzero increment that small by subtraction. Its integer multiples meet any longer open interval. This proves existence with no uniform bound on the number of contacts. A single rational list has the ceiling test with hx replacing x.
+
+A repeated fixed gap p/q in lowest terms gives h=p^k. Therefore no new distinctions become available by any finite number of future gaps of size 1/q with arbitrary ordinary contacts. Every nonuniform difference in strengths becomes available somewhere if p>1 and arbitrary repetition is allowed. Indeed the attainable thresholds then become dense. Equality of all singleton row contrasts forces one constant difference across all off-diagonal entries by symmetry. The same conclusion follows if the permitted lengths admit even one irrational factor or rational lists with unbounded h. These are exact claims about a choice of future contacts and gaps, with no decision about the timing made by the field.
+
+Specific checks which might fail
+
+Use just three sites, x=Q12−Q13. Apply a preparatory gap c to one versus two earlier 12s after equalising lengths and clearing. The other varying row has the same possibilities, and the third agrees. The test is forced 13 then intermediate 1 with others low. Read site 1 on the preceding 3. Spell out what changes in the following cases.
+
+1.  With c=1/4 no ordinary future can distinguish 1/4 and 1/2. Force 12 once then give a further gap of 3/4. The test should now see x=−1/16 versus 1/8, distinguishing the histories without any exact tie. Using 2/3 instead yields −1/6 and zero. Cue 2 alone sees a difference there. For a different test that reports whether 1 responds differently to cues 2 and 3, repeated 3/4 gaps should never suffice. After k such gaps, 4^k x equals 3^k times the original x plus an integer. Neither starting value can reach zero.
+2.  With c=1/8 the alternatives of either one 2/3 or one 3/4 gap cannot reveal 1/8 versus 1/4. Neither grid meets the closed interval. Closing their union under addition would wrongly grant 1/6. If both gaps are permitted in a specified order inspect the actual products again.
+3.  With c=1/5 take further factors 3/4 then 2/3, total 1/2. Force 13, clear, first gap, two forced 12s, clear, second gap, then the fixed test. The final contrasts should be −1/15 and 1/30. Reverse the two factors with identical contacts. They should become 1/10 and 1/5. The forward order has h=3. The reverse order has h=2 and therefore no other ordinary activity with this one reversed gap list should ever separate the prepared pair. A single 1/2 also cannot. The same elapsed total can thus have quite different consequences under exponential decrease.
+4.  In the separating histories add two forced 23s just before the final 13. They do not affect x. At the subsequent 1 response keep all others low. Then give 3 an intermediate opportunity beside high 2. Its relevant row and incoming contacts except for 1 are identical across the two histories. Arrival from 1 gives drive (Q23−Q31)/2, positive in the first comparison. Absence gives zero. Withhold that pulse locally after the signal was formed or change the recipient's earlier strength with 2. Check the consequent increase.
+
+A finite computation should compare actual pulses with the proposed criteria, include negative shifts, ties and ordered pairs of different factors, and check the quality of the complementary cue argument independently. Finds of indistinguishability from the calculation alone must be labelled finite unless proved. The forced constructions and the small examples above predate the proposed trials.
+
+Can any particular operation make the difference apparent?
+
+Hand proof offered for criticism before trials · 30 December 2026 · Question · Previous proof · Previous arbitrary-table result
+
+Consider two arbitrary nonnegative real symmetric starting tables Q and R with pulse masks possibly different. From now on there are only ordinary contacts. Fix a finite nonempty ordinary test T, with result depending only on the pulses produced during those steps. It can be a particular pulse of a particular site. Define the domain from Q to be every state reachable by a forced prefix, including the initial state, identifying uniform additions to strengths. A forced prefix has only high and low inputs. A conditional frame has a single intermediate site and one other site high.
+
+Conjecture
+
+T can distinguish the two states on a common prefix of ordinary contacts exactly when both of the following hold.
+
+1.  Some ordinary future gives different labelled pulses.
+2.  T varies somewhere on at least one of the two domains.
+
+Whenever this is possible, a prefix of forced steps with at most one conditional frame suffices. All test frames follow that prefix and may themselves be arbitrary. The permitted prefix can depend on the histories and the chosen test. There is no claim of a fixed separating word or a way for the field itself to choose that word.
+
+Proposed proof
+
+Work modulo the same uniform value on every off-diagonal entry of a table. Let L denote the additive group generated by all ordinary increments. The negative of each increment can be realised modulo uniformity by performing every other group of its size once. To reach Q+t with any prescribed incoming mask P, first translate by t−M(P) and then force P, where M is the group increment. Thus every domain consists of a translated group and all masks. Every ordinary future also stays in this domain.
+
+Suppose T is constant across translates at each fixed P separately. Add many copies of the integer table W whose entry on the unordered pair a,b equals [a in P]+[b in P]. In a row with m cued neighbours its contribution to the drive is m(m−d)/d, strictly negative for every nonempty proper cue, with d=n−1. All first intermediate responses are therefore silent for a sufficiently large multiple. The incoming empty mask gives exactly the same first pulses at that same table. The rest must coincide. Thus the constants agree over masks.
+
+Moreover if T is constant on each domain, its two values coincide. At a common mask on the two tables, add to both a large integer multiple of a table V supported on all edges incident to some site i, with strength d+1 on one such edge and one on the others. Every proper nonempty cue in every row has nonzero drive on V. In row i the mean is two. A cue of size m sums to m or m+d, both different from 2m. Each other row has a single positive entry. Because the test has a finite length the multiple can dominate the two starting tables and all possible further additions. Every possible proper cue then has the same sign in both. Empty and full cues tie. The test gives the same result. Hence when a prefix separates the states, both conditions are necessary.
+
+Now let T vary on Q's domain and suppose some ordinary pulse can differ. By the earlier result we can expose a positive drive at one site i in exactly one copy using a common forced prefix of net increment U. It may be empty if present drives already disagree on positivity. By the mask argument T varies for some fixed P, as a function f(t)=T(Q+t,P). Add large multiples of V at i to two different-result witnesses as above until the results agree. Walking individual unit increases reveals an incident edge E and t in L with f(t) different from f(t+E).
+
+After exposing the unequal drives at i, give i intermediate and the other endpoint of E high. Exactly one copy writes E. Then translate both by t−U, ending in mask P. If Q wrote, compare this whole prefix with a forced-only prefix of net t ending P. The results on R agree across prefixes while those on Q differ. If R wrote, use the forced-only prefix of net t+E instead. The same conclusion holds. At least one prefix separates Q and R. This does not require Q−R to belong to L.
+
+Where it could fail
+
+A report may be nonconstant on ordinary states yet constant on both domains. Test the two-cue difference report at x=1/2 and 3/2 in the initial example, as well as zero versus 1/2 where one domain alone should suffice. Include a test reading the starting mask through an intermediate contact. Test present drive differences with identical tables. Include tests insensitive to the original row until a contingent change routes its effect. Try the ordinary three-step picture test of the earlier paper. Explicitly obtain both prefixes, and keep any cases in which just one of them works. Check the theorem on domains of two different fractional offsets rather than assuming the first table can always be cancelled.
+
+Universal claims over arbitrary initial states here require T to vary on every domain. Even within a constant domain an ordinary pulse difference is possible by adding enough of one edge. A fixed test of one row on a forced proper nonempty cue always varies because either a cued or an uncued edge at its recipient can be increased sufficiently. The result above does not automatically apply to an arbitrary target after further gaps. The earlier activity and the permission to alter the time of subsequent activity must be specified.
+
+One interval, the same amount of change, different positions of the activity
+
+Additional theory before trials · Question · Fixed choices of future intervals · One specified use
+
+The ordinary operations can be separated by chosen gaps. Here permit any continuous positioning of finitely many ordinary frames in a fixed elapsed interval. Between these frames strengths decrease proportionally by a positive factor. Require the same total factor C strictly between zero and one in every comparison. For example, an exponential change gives each frame a weight equal to exp(−remaining duration/time constant). These weights are in [C,1], ordered from small to large, and every such choice is possible. Allow coincident successive frames in a specified order. Gaps leave the pulse set unchanged. The remaining time after any last frame can be positive. Do not grant elapsed-time observations or a timing choice to the field itself.
+
+A first test
+
+Choose again one versus two 12s, padded to equal length and cleared before the interval. Use C=1/4. At a specified point inside the interval give just one more forced 12. Let its remaining weight be w. At the end, force 13 then read 1 on 3. This is exactly the earlier test. The two contrasts after 13 are
+
+1/4+w−1,         1/2+w−1.
+
+Thus at w≤1/2 neither fires. At 1/2<w≤3/4 only the second fires. At later w both fire. Include the exact endpoints and w=5/8 for strictly opposite drives. A later site 3 with two fresh 23s provided just before the test can receive the difference as in the ordered-gap trial. With the common factor unchanged, the difference can show up or disappear with just the position of one common exercise. Neither the timing within the separating region nor the contacts need differ between the two pasts.
+
+How general is that comparison?
+
+For any two arbitrary tables whose difference is nonuniform some row and proper singleton cue have unequal contrasts. Let their normalised starting values in the earlier units be x<y. A series of forced operations can add any signed integer to this contrast. Give the same operations adding a sufficiently large positive integer k at one interior instant and adding −l at the very end. Choose integer l strictly between Ck+Cy and k+Cx. Such an integer exists for k large enough. Then the open interval
+
+( (l−Cy)/k, (l−Cx)/k )
+
+lies inside (C,1). For any w in it the two final contrasts Cx+wk−l and Cy+wk−l have strictly opposite signs. Force the proper cue without its recipient and let the recipient respond. This exposes any nonuniform difference with just one independently placed interior instant, even when the total decrease is fixed in advance. There can be many forced contacts at that instant. The width is C(y−x)/k. A contrast difference which is arbitrarily small need not tolerate a fixed uncertainty in placement.
+
+At the midpoint the absolute contrasts are C(y−x)/2. Holding labels fixed, moving other high and low contacts by sufficiently little preserves strict separation. If exact equality fails on an endpoint, that concerns a different and less robust test. Timing can only enter through the relative weights of earlier and later changes. The two cases receive precisely the same timing.
+
+A single interior instant is sometimes necessary under this convention. With C=1/4 take x=1/4 and 1/2 after an earlier preparation and use only forced frames at the ends before reading at the final time. With the contact and gap stages specified like this, all effective thresholds in original units are integers. The identical-pulse case of the fixed interval calculation applies. If allowed to move a new 12 with k=1 the two contrasts can instead straddle zero after an ordinary 13 for w strictly between 7/8 and 15/16.
+
+A separate bound for exact rearrangement
+
+Let m be the number of unordered pairs of sites. At a common total C it seems possible to impose any specified additive displacement X on the final table C Q, modulo a uniform offset, using forced contacts at no more than m−1 distinct interior instants plus contacts at the ends. To reach a prescribed final pulse set P subtract its final increment M(P) from X first and force P at the end.
+
+Subtract the smallest coordinate of the desired displacement from all coordinates. There are at most m−1 positive residuals v. For each choose a positive integer k with k(1−C)>v. Realise −k on its edge modulo uniformity by forcing all other pairs k times when the remaining factor is w=1−v/k. Realise +k on that edge at the end. The net shift modulo uniformity is k(1−w)=v. Sort all the selected w so the frames have these remaining weights. All actual entries stay nonnegative.
+
+Fewer than m−1 separate interior instants cannot suffice for every real displacement. For any fixed finite sequence of pulse masks, times grouped into r interior instants and a specified assignment to endpoints, the displacement lies in an affine subspace of dimension at most r in the m−1 dimensional space of tables modulo uniform values. There are only countably many such finite choices. A countable union of lower-dimensional affine subspaces cannot cover the full space, since each has zero volume. Allowing intermediate contacts would still give at most countably many pulse words. This lower bound concerns exact physical displacements with continuously chosen weights. It does not count the instants needed to elicit one bit, allow a finite precision approximation or distinguish one unknown member of a finite list.
+
+Given the asserted displacement construction, apply X=−C Q. One of a pair of arbitrary starting tables becomes uniform. A nonuniform difference survives in the other. In that case a singleton comparison can distinguish them. After this interval the proposed extension of the fixed-test theorem should carry the distinction to any pulse test which varies on ordinary reachable states, using further forced steps and at most one conditional step. The procedure uses knowledge of the histories. It is neither a change Ada selects nor a simultaneous test of every unknown pair.
+
+Attempts to refute these deductions
+
+-   Try exactly the same labelled contact sequence with just the weight of the intervening exercise changed. Verify the two drive inequalities and both tie endpoints. Use contact controls at both ends and in the middle. Stop the arrival only at the later recipient, then restore it. Compare the same result when only the timing weights of later increments vary in a representation with no decay.
+-   Try nonintegral tables at three to at least five sites, unequal cue sizes and common factors including one close to one. Generate actual pulse groups carrying the intended translations and independently verify physical and uniform-offset effects and signs. Check that weights multiply to the intended total. An accidental lower count for special targets would not refute the claim for all targets.
+-   Include a strictly positive minimum separation of ordinary frames as a change of permissions in interpreting the result. Then the number of allowed frames in a fixed interval is limited, and the construction with arbitrarily many coincident contacts is unavailable. Do not present a count on ideal continuous weights as a finite capacity claim about human memories.
+-   If no common future time can be chosen by the investigator, the witness does not supply an internal procedure. If the pasts are identical up to a uniform offset and have the same mask, the timing changes can never create a difference. Keep a matched example of this kind.
+
+Does the same activity still reach its recipient?
+
+Before trials · Question at e0bd0ac · The original field. These hand examples test a different aspect from the extension to permitted futures.
+
+Change receipt while matching the sender
+
+Use three sites. Prepare 12 twice, 23 four times, then in A give four all-low contacts and in B four forced 13s. Clear in both. This leaves x=Q12−Q13 at +2 in A and −2 in B. At 2 define y=Q23−Q21. Both start at y=2. Only the edge opposite 2 differs. Give the same intervening gap in A and B, with common factor c. Try 1/4, 1/2, 3/4 and 1 as well as the immediate neighbours of 1/2. No other gaps in this comparison.
+
+A receipt T consists of three frames in order.
+
+1.  Force 3 alone.
+2.  Let 1 respond alone. Its drive is x/2.
+3.  Let 2 respond with 3 high. If 1 sent, the drive is y/2. Otherwise it is zero. A response writes a further unit at 23.
+
+Now repeat forever the same ordinary sequence
+
+T, 12, 13, 12, 13, T, 23.
+
+All pairs outside T are forced. At both opportunities x remains +2c versus −2c. The sender always emits in A and never in B at both opportunities. Between receipts the two forced 12s reduce y by two, while the intervening 13s restore x. In block k≥1 the proposed values just before the first T are
+
+y in A = 2c + (k−1)[c>1/2],      y in B = 2c − (k−1).
+
+The first receipt always responds in A and adds one. The second uses the initial y minus one. In A it responds exactly when c>1/2. B never receives 1 at all. The final 23 adds one to y and the recurrence closes. Thus an activity which transmits a distinction at one point can repeatedly fail to transmit it at another in the same running arrangement even when the incoming pulses still carry the very same distinction. A rule making all strengths smaller in the same proportion should suffice to create this difference. In the limit c=0, which is outside the claim, even the original x contrast has gone.
+
+Does the first use change the second?
+
+On the first block, at c=3/4, keep the first pulse at 2 but drop the high 3 at that instant. This does not change what has reached 2. It prevents the increase at 23. The next 12 overwrites the changed pulse set. The second y in A now becomes −1/2 instead of +1/2. The second receipt should fail. Restoring the increase before the next 12 should restore it. Compare removing only the increase on a copy, preserving the pulse set. At the second T supply a solitary 1 in both instead of waiting for it to respond. The difference in y can still make the two sites 2 react differently to identical present inputs. Also give neither the pulse. A response on these examples without the stated arrival, loss of a claimed equality at 1, or absence of an effect on the later write would threaten the corresponding interpretation. Do not infer that any single omission is always decisive, especially after the earlier rises in A.
+
+Controls against different explanations
+
+-   Remove the opportunity for any response-dependent write. Use T with no high 3 at its last step, then just one 12,13 pair between receipts (one each), then 23 as usual. Each block adds exactly one to each edge. The two uses of the arrival vary in the same way as before, but the first response never changes a connection. The observed pulses at the two receipts alone do not prove dependence on an earlier increase. Keep the matched single omission in the original construction as the more specific comparison.
+-   Keep the same history length. Study whether clearing the old pulses produces the same answer as simply waiting and where a single contact changes it. High 3 at the start of T overwrites the gap mask. In a separate control, retain P={3} with x>0. Compare reading at 1 immediately after a gap, inserting an all-low step, forcing 3 alone or forcing 13 (same cue to 1 but adding a unit). An absent first pulse after clearing proves nothing about contraction.
+-   Replace the initial gap by no change of Q and all subsequent increases by 1/c, as explained in the question. Check complete masks and proportional tables throughout. The physical cause of the interval effect cannot be identified from those masks, even with choices about which ordinary contacts to deliver.
+-   A detector that simply reads whether c exceeded a threshold could implement the reported contrast if the history had already been classified elsewhere. Our claims instead concern the route in this construction. We prescribe the opportunities, the histories and the gap law. The active groups make the actual changes before the next read. The threshold for c and the interpretation of a use are the investigator's.
+
+Where to try to refute it
+
+Check at least 30 repetitions and both histories on each side of each boundary, including the tie and no change. Derive all incoming drives and changes directly from the strengths, with the recurrence used only for comparison. Test the first, second and a late interruption. Record when an apparently available arrival could not have made a difference had it been delivered, especially in B after several repetitions. Do not mix this trial with the case in which another gap is permitted.
+
+Amendments before the first interval calculations
+
+30 December 2026 · After criticism of the theory, recipient comparison, earlier fixed test and placement argument at 3006226.
+
+Distinguish the observed pulse and the contribution of an arrival
+
+In the ordinary T comparison at 2 the second y equals the starting y minus one in A, but minus two in B. In B nothing was written by the first receipt. In the comparison with no optional writes the second y is instead 2c−1 in both. In the first block of B with c=3/4 this gives −1/2 versus +1/2. Give a solitary 1 in place of the sender opportunity on matched copies. Only the comparison without writes should respond in B. The native pulse histories of sites 1 and 2 at their named opportunities match. Full masks and possible consequences of a signal need not.
+
+Compare an intact A with an interrupted A for effects of the first increase on the next response to a fixed arrival. Comparing A after omission with B gives two zeros there at c=3/4. Include a matched extra singleton 1 versus all-low after the actual pulse was formed, so that no physical edge changes in the two extra steps. A direct interception or removal of just an increase is an investigator's intervention. Restore the original change. Check the failure or success of the second response and the history of both thereafter.
+
+In A write s for y at the beginning of any block. The next intact value under repetition is
+
+s′ = s−1+[s>0]+[s>1].
+
+If the first increase in block one alone is lost, the second response in that block is absent even for c=1, and s′=2c−1. Thus for c≤1/2 even the first use is lost in every later block, although the second was quiet already and appears unaffected. For c>1/2 the new s′ lies in (0,1] and stays there forever. The first use continues and the second is lost in every later block. At c=3/4 withholding the first increase in block two instead still allows the second response in that block. Verify these claims on complete histories, including the cases of equality. Do not read an irreversible physical loss from the prescribed repetition.
+
+What a permitted time controls
+
+The product of the successive gap factors must be C. The remaining weights w₁≤…≤wᵣ are suffix products. To use them supply C/w₁, w₁/w₂, …, wᵣ. For C=1/4 and w=5/8 the factors are 2/5 and 5/8. Check individual factors, their product, identical external contacts, the prior pulse mask and the use of contacts coincident with the endpoints. The proof for every permitted placement assumes no lower bound on how close successive steps may be.
+
+To keep the claim about one interior instant narrow, consider a fixed test which gives every singleton cue to each other site, one response at a time, and reports whether all those responses were silent. There are no writes. This test detects exactly a uniform table, since in a nonconstant row a below-average neighbour exists. At three sites take edge triples (√2,√3,0) and (√2+1,√3,0), C=1/4. With one adjustable interior weight w, every added contrast belongs to the rational span of 1 and w, even for intermediate contacts. Uniformity is impossible on either history because 1,√2,√3 are rationally independent. One instant can reveal a difference at some pulse and still leave a prescribed report unchanged. This is a paper limit. Rational trials alone cannot test it.
+
+Comparisons to run
+
+-   Reconstruct the signed input and pulse and test the ordinary controls on all three sites. Extend the examples in the question, the fourth comparison of intervals and the actual repeated receipt. At C=1/4, when 23 increases are added to let site 3 receive the signal, check the current y of that site directly. The recipient needs its own comparison. Include ties and omission followed by at least thirty further ordinary blocks.
+-   For three sites compare the gap criterion with completely specified histories and all common contact choices to selected small depths. Generate separating words only after deriving the finite mathematical predictions. Include in particular the two orders of 3/4 and 2/3, single gaps of 1/2 and 3/4 and two mutually exclusive single gaps. Check earliest gap counts by recipients' pulses where feasible. In four and five sites verify the construction of integer shifts for proper cues, not just singletons.
+-   Try the fixed-test construction including a starting-mask difference, a test constant on both current domains, one variable domain, and a pulse test at a third site. Use witnesses on actual tables. Inspect the conditional increase and compare with the forced alternative. A counterexample to a claim of universal negative results cannot be ruled out merely by failing to find a witness up to a horizon.
+-   Check continuous positioning on a range of rational examples using actual contacts. Count distinct instants, distinguish the labels chosen from the values produced, and include at least one nonuniform displacement recovered at a prescribed target. The sharp real lower bound is separate. Retain maximum exact precision. Varying the physical form of decay, finite accuracy and restricted opportunities needs a further question.

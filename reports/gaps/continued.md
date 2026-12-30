@@ -46,7 +46,7 @@ On the very first occasion let 2 respond as usual. Keep 3 quiet while 2 responds
 
 In the interrupted repetition, the second opportunity faces 2c−2, which is never positive. The next repetition starts at 2c−1. The table above now decides every later response. At c=3/4 delaying that interruption by just one repetition already lets both responses survive. At c=1/2 delaying it has no such effect. We also checked late interruptions.
 
-These are losses under **this continuing activity**. Other allowed contacts can restore the missing response. For instance when 0<s≤1, moving the final 23 just before the second opportunity takes the second input from s−1 to s, and the next repetition starts at s+1. Nothing extra has been added to the contact list. This last comparison follows by hand.
+These are losses under **this continuing activity**. Other allowed contacts can restore the missing response. For instance when 0<s≤1, moving the final 23 just before the second opportunity takes the second input from (s−1)/2 to s/2, and the next repetition starts at s+1. Nothing extra has been added to the contact list. This last comparison follows by hand.
 
 ## Could the same apparent result occur without any dependence between the occasions?
 

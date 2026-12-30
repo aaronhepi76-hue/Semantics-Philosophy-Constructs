@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Remaining weight.** How much of an increase is still present at a specified later point. Under proportional loss it is the product of all subsequent fractions retained up to that point. Different orders with the same total loss can affect [a use of the earlier history](../reports/gaps/position.md) differently.
+
 **Memory for a particular use.** Specify the permitted pasts and futures, what a replacement receives and the exact responses it must still give. If some common future requires two different responses, the two pasts cannot leave that replacement in the same state. This gives a bound on the information required. It does not locate the changes in the original device. [Two uses of one site](../reports/memory-of-contacts/README.md) · [An earlier sender](../reports/memory-of-contacts/earlier-sender.md)
 
 **Available separately.** Give each ordinary activity a fresh copy of the current state. Either can still be carried out. That claim is weaker than being able to carry them out one after another on the same changing state. Admitting one route alone can still require the other site's participation. [Two examples](../reports/automatic-suppression/routes.md)

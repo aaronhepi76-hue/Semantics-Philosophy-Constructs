@@ -1,0 +1,41 @@
+{
+  "id": "time-examined",
+  "parents": [
+    "after-memory"
+  ],
+  "action": "advance",
+  "note": "A proportional gap leaves every immediate sign intact. A later contribution can expose an earlier difference. Two opportunities at one edge still need distinct downstream consequences.",
+  "focus": "two-receipts",
+  "returns": [],
+  "updates": {
+    "time-between": {
+      "state": "done",
+      "last": "Fixed and freely positioned gaps were examined separately. Identical pulses can result from changing earlier strengths or the size of later increases. A recipient can use the signal, and one missed increase can change later dependence under repetition.",
+      "next": "Consult gaps for interval conditions and the assumed persistence of pulses. Actual retention with finite precision, limits on the number of coincident contacts and the cause of changes in transmission remain separate."
+    },
+    "two-receipts": {
+      "title": "When are two uses of one arrival actually separate?",
+      "why": "One sender can act at two opportunities while both change the same strength. Omissions at different times can leave identical final states.",
+      "state": "active",
+      "last": "The question has been reviewed. The first-order change is already explained by the recurrence. Two separately effective later consequences on one continuing arrangement have priority.",
+      "next": "Derive a common pulse with two destination effects under the ordinary field. Check signal dependence after each actual activity, including unequal use and a rival explanation by total change. Obtain an independent audit before trying anything.",
+      "test": "A later pulse that persists under the removal of its putative cause, loss of either required effect on one permitted continuation or convergence after matching total increases defeats the corresponding claim.",
+      "depends": [
+        "gaps",
+        "memory-of-contacts",
+        "automatic-suppression",
+        "sharing-and-loss",
+        "representation",
+        "automatic",
+        "credit",
+        "logic"
+      ],
+      "refs": [
+        "agenda/two-receipts/priority.md",
+        "agenda/two-receipts/question.md",
+        "reports/gaps/continued.md"
+      ]
+    }
+  },
+  "told": []
+}
