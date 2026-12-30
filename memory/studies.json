@@ -1988,5 +1988,63 @@
       "experiments/private-inlets/evidence/probes.json",
       "experiments/private-inlets/evidence/feedback.json"
     ]
+  },
+  "contact-basis": {
+    "title": "What does Ada need to keep?",
+    "aliases": [
+      "candidate basis",
+      "primitives",
+      "state required at closure",
+      "which parts must communicate",
+      "minimal exclusion",
+      "one more reading",
+      "four arrivals",
+      "eight arrivals",
+      "230 280 308",
+      "fixed visit permission",
+      "signals and grouping",
+      "one pulse two destinations",
+      "35 divisions",
+      "different senses",
+      "Blood sweep"
+    ],
+    "comparison": "A fixed stock of contacts, retained bits, joint operations and delivery paths can implement specified finite local steps. For up to b pins and exact value sets, the fragments through b+1 determine exactly which earlier preparations must remain distinguishable. With two copies per value, one later pin permits forgetting the whole grouping while two require all 35 divisions. The two receivers differ under a change to the stored grouping. The earlier lights have 230, 280 or 308 required states under three different permissions.",
+    "depends": [
+      "basis",
+      "what-changed",
+      "continuity",
+      "enduring",
+      "unlabelled",
+      "operand",
+      "without-a-dictionary",
+      "later-contacts",
+      "ongoing-lines",
+      "private-inlets",
+      "means-and-result",
+      "theory-first",
+      "roles",
+      "automatic",
+      "reach",
+      "credit"
+    ],
+    "refs": [
+      "reports/candidate-basis/README.md",
+      "reports/candidate-basis/evidence.md",
+      "reports/candidate-basis/Read.html",
+      "papers/a-basis-for-local-operations.md",
+      "papers/a-grouping-made-before-use.md",
+      "papers/which-parts-have-to-communicate.md",
+      "papers/when-the-sense-discloses-something-else.md",
+      "agenda/candidate-basis.md",
+      "agenda/candidate-basis-test.md",
+      "agenda/basis-lights.md",
+      "experiments/contact-basis/README.md",
+      "experiments/contact-basis/evidence/arrivals.json",
+      "experiments/contact-basis/evidence/circuit.json",
+      "experiments/contact-basis/evidence/delivery.json",
+      "experiments/contact-basis/evidence/necessity.json",
+      "experiments/contact-basis/evidence/lights.json",
+      "experiments/contact-basis/evidence/views.json"
+    ]
   }
 }

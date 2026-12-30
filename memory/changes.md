@@ -57,6 +57,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Where does a distinction have to be available if the next use is unknown?](#preserving-uses)
 - [A new entry and a new way of forming entries are different claims](#automatic-layer)
 - [Which facts about a recipient can our records rule out?](#recipient-checks)
+- [Does a surviving relation require a shared assignment in the machine?](#preserved-distinctions)
 
 ## level
 
@@ -799,5 +800,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The earlier paper kept comparison and visit together at each place. That result, the original procedures and the distinction between automatic operation and criticism stand. No lookup, choice of question or criticism is thereby established inside Ada. A supplied pairing cannot test its own origin. The overlap proposal still depends on finding an unresolved comparison.
 
 Review if these change — [automatic](clarifications.md#automatic), [automatic-layer](changes.md#automatic-layer), [circularity](clarifications.md#circularity), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [perception-agenda](studies.md#perception-agenda), [roles](clarifications.md#roles). [verifier](../verifier/README.md) · [Plan.md](../verifier/Plan.md) · [Findings.md](../verifier/Findings.md) · [Two-lists.md](../verifier/Two-lists.md) · [Pairings.md](../verifier/Pairings.md) · [Why-two-displays.md](../verifier/Why-two-displays.md) · [Read.html](../verifier/Read.html) · [check.py](../verifier/check.py) · [kernel.py](../verifier/kernel.py) · [records.py](../verifier/records.py) · [recovery.py](../verifier/recovery.py) · [test_verifier.py](../verifier/test_verifier.py) · [claims.json](../verifier/claims.json) · [f1.json](../verifier/evidence/f1.json) · [recovery.json](../verifier/evidence/recovery.json) · [installation.json](../verifier/evidence/installation.json)
+
+## preserved-distinctions
+
+**Does a surviving relation require a shared assignment in the machine?** · qualified
+
+**Earlier** — Keeping one assignment stable across uses was a possible construction rule. Reconstructing the whole light report could sound like an unnecessary demand. Two dependent outputs could be mistaken for proof of duplication.
+
+**Current reading** — State the later contacts and the exact effects before inferring necessary memory. The four-display family needs all 308 distinctions for even one possible comparison disclosure, but only 280 for one fixed visit disclosure. The grouping receiver can use counts and connections. One variable destination can change two settled outcomes without copying a pulse.
+
+**Why** — A common continuation can demand different effects before anyone asks for a joint report. A change of the earlier connection separates actual use from recomputation. The communication argument also requires a way to hold other observable contact histories unchanged.
+
+**Keep** — The old recovery result and the particular uses stand. Reusing an assignment is one possible construction. The new grouping law, signal comparison and address of a later contact remain grants. The origin of the connection between different ends of a transmission is a separate proposal. The shared agenda index gained links. Earlier plans and their dispositions are unchanged.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [contact-basis](studies.md#contact-basis), [contents](clarifications.md#contents), [duration-link](changes.md#duration-link), [logic](clarifications.md#logic), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [recipient-checks](changes.md#recipient-checks), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [one-possibility.md](../reports/one-possibility.md) · [Pairings.md](../verifier/Pairings.md) · [candidate-basis](../reports/candidate-basis/README.md) · [which-parts-have-to-communicate.md](../papers/which-parts-have-to-communicate.md) · [when-the-sense-discloses-something-else.md](../papers/when-the-sense-discloses-something-else.md) · [lights.json](../experiments/contact-basis/evidence/lights.json) · [arrivals.json](../experiments/contact-basis/evidence/arrivals.json) · [circuit.json](../experiments/contact-basis/evidence/circuit.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [begin-basis](checkpoints/begin-basis.json)
+Latest recorded in this copy · [next-address](checkpoints/next-address.json)
 
-## constructive-basis
+## which-transmission
 
-**Which general abilities let the same machine form and reuse a distinction?** · active
+**Which departures and arrivals could concern the same transmission?** · proposed
 
-Several constructions restrict combinations before the individual or the convention is settled. Reconstruct a candidate general basis and separate recurring, derivable and conditionally indispensable capacities.
+The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
 
-**Last checked** — The four-display archive and two-mark controls distinguish a relation surviving from the construction of that relation. The testing trial is complete.
+**Last decision** — A later contact can expose a prior relation without identifying the actual sender. The origin of its address is still a separate proposed inquiry.
 
-**Next** — Audit the scope, compare previous constructions and state what would defeat the proposed basis before any new implementation.
+**Last checked** — The candidate basis is in reports/candidate-basis/README.md. Two records can require different uses before any sender is known. The law of equal signals and the address at which a later value arrives are still provided. An order restriction can itself disclose a remote fact.
 
-**What would change this** — A replayed answer may conceal a loss of the required operation, a borrowed grouping or a different ability to continue.
+**Next** — Begin with the late-reading witness rows 2 and 15, the unpaired pulse transfers, and the four movement records. For two unresolved departures and receipts, separate source, delivery address and actual use. Compare what order, delay and loss could rule out before naming a pair or writing a new trial.
 
-Review if these change — [contents](clarifications.md#contents), [stage](clarifications.md#stage), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [theory-first](clarifications.md#theory-first), [scale](clarifications.md#scale), [means-and-result](clarifications.md#means-and-result). [one-possibility.md](../reports/one-possibility.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [sources](../sources/README.md)
+**What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
 
-**Return in this order** — [which-transmission](README.md#which-transmission)
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
 
 ## Before continuing
 
@@ -38,7 +38,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
-| [which-transmission](README.md#which-transmission) | paused | Compare order, delay and loss in existing records of overlapping departures and receipts. Check what could require two operations to use the same connection before supplying a common reference. |
 
 ## Return history
 
@@ -200,6 +199,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [before-blood](checkpoints/before-blood.json) → [blood-tool](README.md#blood-tool). Assess the testing tools while keeping the receiver and its grants unchanged.
 - [blood-tested](checkpoints/blood-tested.json) → [which-transmission](README.md#which-transmission). Blood can narrow repeated exact checks. See tools/blood/README.md for the witness, the compilation cost, the 16 selections and the independent reference. Keep ordinary Python checks. Use the new tool on suitable tables only.
 - [begin-basis](checkpoints/begin-basis.json) → [constructive-basis](README.md#constructive-basis). Several constructions restrict combinations before the individual or the convention is settled. Reconstruct a candidate general basis and separate recurring, derivable and conditionally indispensable capacities.
+- [reviewed-basis](checkpoints/reviewed-basis.json) → [constructive-basis](README.md#constructive-basis). The only change to the shared agenda index is a new question and links. The 46 prior replays and the new study preserve their controls. A comparison disclosure makes each earlier light distinction usable in principle. The earlier network and timing questions retain their conditions. Neither the survey nor the colour, clock and criticism proposals acquire a new observation. No contact in the grouping study explains its own address.
+- [reported-basis](checkpoints/reported-basis.json) → [constructive-basis](README.md#constructive-basis). Reported the fixed destination correction, actual use versus recalculation, why the 230, 280 and 308 distinctions differ and the remaining grant of a later address.
+- [built-basis](checkpoints/built-basis.json) → [which-transmission](README.md#which-transmission). The candidate basis, exact memory and path conditions, role distinctions, archive application and two working alternatives are recorded in reports/candidate-basis/README.md. The new receiver uses the particular connections it forms, under a given grouping rule and address. All 46 previous studies and contact-basis replayed.
+- [next-address](checkpoints/next-address.json) → [which-transmission](README.md#which-transmission). A later contact can expose a prior relation without identifying the actual sender. The origin of its address is still a separate proposed inquiry.
 
 ## survey
 
@@ -312,22 +315,6 @@ The switch and private inlet studies supplied examples of forming a particular c
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
 Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
-
-## which-transmission
-
-**Which departures and arrivals could concern the same transmission?** · paused
-
-The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
-
-**Last decision** — A candidate rule compares uses of one assignment. The next question about transmissions remains a proposal.
-
-**Last checked** — See reports/one-possibility.md. The same possible predecessor supplied both comparisons in records 87 and 2719. A different receiver used fixed candidate groupings and conventions. One selected place suffices for recovery under additional conditions. Neither example establishes a necessary machine primitive.
-
-**Next** — Compare order, delay and loss in existing records of overlapping departures and receipts. Check what could require two operations to use the same connection before supplying a common reference.
-
-**What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
-
-Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
 
 ## publish
 
@@ -544,5 +531,11 @@ Review if these change — [logic](clarifications.md#logic), [credit](clarificat
 **Completed** · Can Blood shorten the search for a failing case?. Blood can narrow repeated exact checks. See tools/blood/README.md for the witness, the compilation cost, the 16 selections and the independent reference. Keep ordinary Python checks. Use the new tool on suitable tables only.
 
 Review if these change — [cost](clarifications.md#cost), [credit](clarifications.md#credit), [unlabelled](studies.md#unlabelled), [what-changed](studies.md#what-changed). [one-possibility.md](../reports/one-possibility.md) · [Pairings.md](../verifier/Pairings.md)
+
+## constructive-basis
+
+**Completed** · Which general abilities let the same machine form and reuse a distinction?. The candidate basis, exact memory and path conditions, role distinctions, archive application and two working alternatives are recorded in reports/candidate-basis/README.md. The new receiver uses the particular connections it forms, under a given grouping rule and address. All 46 previous studies and contact-basis replayed.
+
+Review if these change — [contents](clarifications.md#contents), [stage](clarifications.md#stage), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [theory-first](clarifications.md#theory-first), [scale](clarifications.md#scale), [means-and-result](clarifications.md#means-and-result). [one-possibility.md](../reports/one-possibility.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [sources](../sources/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
