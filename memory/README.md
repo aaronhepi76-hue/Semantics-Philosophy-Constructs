@@ -2,23 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-sensing-reorganised](checkpoints/after-sensing-reorganised.json)
+Latest recorded in this copy · [after-five-questions](checkpoints/after-five-questions.json)
 
-## relative-contact
+## coexisting-uses
 
-**What has to pass between two inlets for the earlier exclusion to survive?** · proposed
+**Can one use change while a second use of the same past remains available?** · proposed
 
-Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
+A single outlet can expose more distinctions later, yet the examiner alone interprets that record. This leaves open how two operations in the same changing arrangement could keep using different aspects of the same earlier encounter.
 
-**Last decision** — The field separates selective organisation from judgement. A final correct assignment can also arise without moving either earlier property.
+**Last checked** — The field compared occupied columns of disjoint pictures. Forty-three immediate profiles and 506 starting states were separated. A common later change can reveal or conceal a contrast on a fixed test. The earlier half-split, shared selection, withdrawal, local preservation and different continuations already resolve weaker versions.
 
-**Last checked** — In the 12 then 34 comparison the second change affects a cue at 3, but the response at 1 survives its removal. In the new movement comparison P and Q all one-step site pairs agree. A different calculation needs only move parity and local three-frame counts at a closed endpoint under the one-mover law. No moving field has run.
+**Next** — Audit this proposal against preserving-uses, shutter, colour, one-selection and possible-continuations. Name two actual recipients or operations. Derive what must remain accessible to a location-sensitive use when the conditions for column comparison change. Try to refute the claim before proposing a trial. Keep the movement problem separate in relative-contact.
 
-**Next** — Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin.
+**What would change this** — A difference accessible only through the examiner’s key does not exhibit the second use. Separate intact use, reconstruction and restoration with an added input. If the earlier theorems already decide the question under identical conditions, close it as a duplicate.
 
-**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
-
-Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [later-uses](changes.md#later-uses), [representation](studies.md#representation), [preserving-uses](changes.md#preserving-uses), [shutter](README.md#shutter), [colour](README.md#colour), [one-selection](README.md#one-selection), [possible-continuations](changes.md#possible-continuations). [representation](../reports/representation/README.md) · [return.md](../reports/representation/return.md) · [where-a-reading-has-to-remain.md](../papers/where-a-reading-has-to-remain.md) · [two-continuations.md](../papers/two-continuations.md)
 
 ## Before continuing
 
@@ -38,6 +36,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [single-window](README.md#single-window) | deferred | Revisit only for a separately authorised concurrency study with real capacity and its own prerequisites. |
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
+| [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
 | [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
 
 ## Return history
@@ -233,6 +232,12 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [review-sensing-reorganised](checkpoints/review-sensing-reorganised.json) → [relative-contact](README.md#relative-contact). Checked the six continuing lines. Index links change no historical measurement. The new order calculation limits a candidate comparison, leaving relative contact open. Newer returns belong to the evolving ring. The other survey and the three deferred questions retain their own conditions.
 - [told-sensing-reorganised](checkpoints/told-sensing-reorganised.json) → [relative-contact](README.md#relative-contact). Reported the firing-count correction, deletion and restoration, the intransitive case, and the need for move parity in the stronger order result.
 - [after-sensing-reorganised](checkpoints/after-sensing-reorganised.json) → [relative-contact](README.md#relative-contact). The field separates selective organisation from judgement. A final correct assignment can also arise without moving either earlier property.
+- [review-representation](checkpoints/review-representation.json) → [relative-contact](README.md#relative-contact). Reviewed the full five-question study. General agreement at a site depends on the contacts permitted. The index adds plans to earlier investigations, and the glossary distinguishes a response profile from every later use. The earlier clock, attribution, criticism, movement and separate GPU lines keep their conditions.
+- [told-representation](checkpoints/told-representation.json) → [relative-contact](README.md#relative-contact). Reported that a restricted column comparison leaves 43 immediate profiles while the common sequence reveals 506 starting states, and that making a difference effective can occur later than forming it.
+- [after-representation](checkpoints/after-representation.json) → [relative-contact](README.md#relative-contact). A correct current answer alone does not determine what can still be done with that same past. Preserve the separate relative-order problem and audit the interaction of uses first.
+- [coexisting-uses-proposed](checkpoints/coexisting-uses-proposed.json) → [coexisting-uses](README.md#coexisting-uses). Give the new proposal its own question and keep the exact relative-order comparison separate. Neither experiment has been run.
+- [review-coexisting-uses](checkpoints/review-coexisting-uses.json) → [coexisting-uses](README.md#coexisting-uses). Checked the preceding half-split, local preservation, withdrawal, shared selection and continuation accounts. The present question concerns two actual uses with one changing. Test for overlap before commissioning another study.
+- [after-five-questions](checkpoints/after-five-questions.json) → [coexisting-uses](README.md#coexisting-uses). Proposed examining one changing and one continuing use. Keep the earlier relative-order and movement problem separate.
 
 ## survey
 
@@ -345,6 +350,22 @@ The switch and private inlet studies supplied examples of forming a particular c
 **What would change this** — If every relevant difference is only in the terminology of the investigator, change the question. A fixed rule can form new instances. An already paired inlet, common slot or advance list can supply the relation. Do not treat absence of a dedicated group detector as the origin of a new candidate.
 
 Review if these change — [one-or-two](studies.md#one-or-two), [one-middle](README.md#one-middle), [unpaired-pulses](studies.md#unpaired-pulses), [count-together](studies.md#count-together), [future-access](changes.md#future-access), [theory-first](clarifications.md#theory-first), [circularity](clarifications.md#circularity), [roles](clarifications.md#roles), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [contents](clarifications.md#contents), [grounding](clarifications.md#grounding). [one-or-two](../reports/one-or-two/README.md) · [question.md](../reports/one-or-two/question.md) · [mechanism.md](../reports/one-or-two/mechanism.md) · [retaining.md](../reports/one-or-two/retaining.md) · [results.md](../reports/one-or-two/results.md) · [circuit.py](../experiments/one-or-two/evidence/circuit.py) · [table.py](../experiments/one-or-two/evidence/table.py) · [argument.md](../reports/count-together/argument.md) · [agenda](../agenda/README.md)
+
+## relative-contact
+
+**What has to pass between two inlets for the earlier exclusion to survive?** · proposed
+
+Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
+
+**Last decision** — A correct current answer alone does not determine what can still be done with that same past. Preserve the separate relative-order problem and audit the interaction of uses first.
+
+**Last checked** — In the 12 then 34 comparison the second change affects a cue at 3, but the response at 1 survives its removal. In the new movement comparison P and Q all one-step site pairs agree. A different calculation needs only move parity and local three-frame counts at a closed endpoint under the one-mover law. No moving field has run.
+
+**Next** — Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin.
+
+**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
+
+Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
 
 ## four-return-watch
 

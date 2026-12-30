@@ -64,6 +64,8 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A fresh timestamp need not be a new comparison](#four-coverage)
 - [One changed act does not tell us what reached the others](#one-delivery)
 - [Identical pulse totals can conceal different relations](#change-and-company)
+- [The next comparison need not exhaust the distinction still present](#later-uses)
+- [Keep a proposed second use distinct from recovery by an examiner](#two-actual-uses)
 
 ## level
 
@@ -904,5 +906,33 @@ Review if these change — [after-reunion](changes.md#after-reunion), [attachmen
 **Keep** — The earlier pulse case and the relative-order question survive. No evidence for judgement of a persisting individual or for a unique neural implementation follows. An experiment based only on additive one-step pairs or a correct final answer would now repeat a resolved question. The new index links leave the earlier order, timing, criticism and colour proposals intact. The two GPU surveys stay separate and future returns extend the verified chain.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [sensing-reorganised](studies.md#sensing-reorganised), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [sensing-reorganised](../reports/sensing-reorganised/README.md) · [order.md](../reports/sensing-reorganised/order.md) · [next.md](../reports/sensing-reorganised/next.md) · [run.json](../experiments/sensing-reorganised/evidence/run.json) · [limits.json](../experiments/sensing-reorganised/evidence/limits.json) · [order.json](../experiments/sensing-reorganised/evidence/order.json)
+
+## later-uses
+
+**The next comparison need not exhaust the distinction still present** · qualified
+
+**Earlier** — Earlier firing together could change the use of a later contact. Half-splits already gave distinct responses to a later singleton. This left open what a recipient outside two independently varying pictures could use, what could later return there and what gave a particular use its subject.
+
+**Current reading** — The first response alters the connections that apply to the second picture. With one dot in each of a fixed number of occupied columns, they implement agreement of the occupied columns. In the thirteen-site case 506 initial states give 43 profiles of next answers. One common series of 330 further pictures gives 506 different records. A probe can overwrite an earlier difference or make it effective. In a separate comparison common additions move a fixed test into and out of a region where two responses differ.
+
+**Why** — A contribution can be necessary during formation and dispensable for the immediate answer. A different site can later bring what survived back into use. The examiner chose the relation, exposure distribution, readout and later sequence. The field produced and used particular changes before the next picture. The explanatory account of the counts and the decoding key are external.
+
+**Keep** — The result leaves the three roles provisional. A persistent individual, a general judgement of equality and a responsibility to be right remain distinct issues. Earlier order and movement proposals still need a separate comparison. The index and glossary changes leave the other open questions intact. The two GPU returns stay separate.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [representation](studies.md#representation), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [representation](../reports/representation/README.md) · [change.md](../reports/representation/change.md) · [two-pictures.md](../reports/representation/two-pictures.md) · [return.md](../reports/representation/return.md) · [use.md](../reports/representation/use.md) · [what-one-site-can-reveal.md](../papers/what-one-site-can-reveal.md) · [identity_reference.json](../experiments/representation/evidence/identity_reference.json) · [fixed_reference.json](../experiments/representation/evidence/fixed_reference.json) · [scope.json](../experiments/representation/evidence/scope.json)
+
+## two-actual-uses
+
+**Keep a proposed second use distinct from recovery by an examiner** · qualified
+
+**Earlier** — The heading for the next step still described the earlier relative-order comparison.
+
+**Current reading** — The proposal concerns a location-sensitive use alongside a changing comparison of occupied columns. The earlier movement and relative-order work has its own unchanged question.
+
+**Why** — The fixed sequence proves access to a particular examiner. It supplies neither of the two coexisting recipient operations. Earlier selection, withdrawal, local recovery and branching results should be compared before any further trial.
+
+**Keep** — Both directions are proposals. The five findings and the earlier order examples stand. No experiment has yet addressed this combination of uses.
+
+Review if these change — [coexisting-uses](README.md#coexisting-uses), [later-uses](changes.md#later-uses), [relative-contact](README.md#relative-contact). [representation](../reports/representation/README.md) · [return.md](../reports/representation/return.md) · [order.md](../reports/sensing-reorganised/order.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
