@@ -478,3 +478,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | History summaries · 735a648 | Missed | Four-triple trade with only a first-cycle opportunity at 3. Equal G, counts one and two. |
 | Returning influence · e0ac8ec | Caught | Ordinary six-read variation. B numbers in round two 0 and −½. Both silent thereafter. |
 | Returning influence · e0ac8ec | Missed | Eleven six-read reference histories. Ten full comparisons and twelve B pulses on the eleventh. |
+| Protecting a dependence · c423b58 | Caught | Six-read ordinary change with B missed and A reached. S gains an extra unit in total. |
+| Protecting a dependence · c423b58 | Missed | At steps 5,6,9,10 give ABC, BCS, ACS, AB. Same future responses as the step-9 change with one extra CS. |
