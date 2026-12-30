@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [Reports](../reports/README.md) · [Experimental records](../experiments/README.md)
 
+[**How many readings can first make a difference?**](how-many-readings-can-first-matter.md) · [A light that had to leave](../reports/camera-edges/README.md) · [Open field replay](../experiments/camera-edges/README.md)
+
 [**What must travel with a moving light?**](what-must-travel-with-a-moving-light.md) · [Pictures and meaning](../reports/video/README.md) · [Replays](../experiments/video/README.md)
 
 [**What one response can distinguish**](what-one-response-can-distinguish.md) · [One site and the other recipients](../reports/reading-a-count/README.md) · [Replays](../experiments/reading-a-count/README.md)

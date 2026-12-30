@@ -543,3 +543,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | How many contacts · fd73623 | Missed | k=2,m=1. Both sites in row 0 and the right site in row 1 form a minimal destructive triple. |
 
 | Merged cases · 5f1c327 | Missed | c=k=2, m=1. Remove the extra case carrying the first outgoing motion. Its outside destination can now differ on two zeros. |
+
+| Coverage question · eb0eb0f | Caught | Middle row 1246 then 125 or 1245. Two movements. Only the new 4 changes. At 1 right versus rest. |
+| Coverage question · eb0eb0f | Caught | Full 2×3 to right column. With three velocities every two of down, rest, up at three right sites fit. All three strand middle left. |
+| Coverage question · eb0eb0f | Missed | Full 2×4 to bottom row. Rest and down jointly fail with three permitted velocities. |
+| Coverage question · eb0eb0f | Missed | Full 3×3 to top centre. Three velocities. Rest returns on the two-column crop. |

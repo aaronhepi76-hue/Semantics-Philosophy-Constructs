@@ -86,6 +86,9 @@ See [occasions](../experiments/occasions/README.md), [late evidence](../experime
 | Subject | What is the observation taken to concern? A wrong observation can still have a subject. |
 | Individual | What can be distinguished from another and followed through the changes in question? |
 | Continuation | What carries a particular history into the present comparison? |
+| [Coverage](../reports/camera-edges/README.md) | Where could a reading arrive? Is a place known to be dark or simply outside the camera? |
+| [Replacement](../reports/camera-edges/Six-squares.html) | A place stayed bright. Could an earlier light there have stayed in place? |
+| [Movement case](../papers/how-many-readings-can-first-matter.md) | Which velocities can be used together? A permitted velocity need never occur. |
 | [Motion boundary](../reports/video/README.md) | Which contributions cannot move together under the stated conditions? What subsequent comparison changes with that separation? |
 | [Possible supplier](../papers/what-must-travel-with-a-moving-light.md) | Which paths can still account for an earlier light? Can one cease to be possible while another covers the same reading? |
 | [Sampled darkness](../reports/video/Watch.html) | Was a square examined and found dark, or was it left unexamined? Are several dark readings compatible in one history? |

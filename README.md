@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Could the light have stayed?**](reports/camera-edges/README.md) · [Try the six squares](reports/camera-edges/Six-squares.html) · [What is lost in combining cases](papers/how-many-readings-can-first-matter.md) · [Ordinary camera checks](experiments/camera-edges/README.md)
+
 [**What can a moving light tell Ada?**](reports/video/README.md) · [Five interactive films](reports/video/Watch.html) · [Timing and overlap](papers/what-must-travel-with-a-moving-light.md) · [Tests](experiments/video/README.md) · [Single-cell Colab study](experiments/video-grid/README.md)
 
 [**What can one response make available?**](reports/reading-a-count/README.md) · [Four histories at once](reports/reading-a-count/Four.html) · [Proof and limits](papers/what-one-response-can-distinguish.md) · [Reproduce](experiments/reading-a-count/README.md)

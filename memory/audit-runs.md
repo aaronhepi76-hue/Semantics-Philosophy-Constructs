@@ -399,3 +399,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [How many contacts](../agenda/camera-edges/how-many.md) at fd73623. One 1.1a comparison. The mark and exposure must be fixed. Use a finite choice of witnesses. Four dark contacts can be inclusion-minimal across two velocity pairs. With X(h) unchanged, removing Y(p) tests a competing one-bit computation.
 
 [How far can a combined test reach](../agenda/camera-edges/how-far.md) at 5f1c327. One 1.1a comparison. Six differences predicted even with all nine velocities. Allow a known common cutoff when comparing tables. Case access and unprotected outside destinations change the task. A conflict needs a separate construction.
+
+[Coverage question](../agenda/camera-edges/width-question.md) at eb0eb0f. One 1.1a comparison. A direction ruled out leaves uniqueness open. Compare one film with a crop of itself. Separate arbitrary pairs of images, compatible inputs, and joint requests under the same movement limit. The test for a single given film was already implicit in the positive-union argument.

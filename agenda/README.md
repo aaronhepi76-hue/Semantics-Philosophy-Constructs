@@ -1,5 +1,11 @@
 # What should we try next?
 
+## Could the light have stayed?
+
+[Revised question](camera-edges/scope.md) · [Hand claims and defeats](camera-edges/theory.md) · [Intervention](camera-edges/control.md) · [How many](camera-edges/how-many.md) · [Further checks](camera-edges/additional.md)
+
+[Bound across cases](camera-edges/how-far.md) · [Controls](camera-edges/bound-checks.md) · [Third movement](camera-edges/third-movement.md) · [Report](../reports/camera-edges/README.md) · [Which coverage matters](camera-edges/width-question.md)
+
 ## What can a moving light tell Ada?
 
 [Initial question](video/question.md) · [Which boundary](video/scope.md) · [Bands](video/bands.md) · [Paths](video/paths.md) · [Different divisions](video/discrimination.md) · [Proposed summary](video/retention.md) · [Hand challenge](video/retention-review.md)
