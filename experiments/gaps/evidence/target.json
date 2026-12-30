@@ -1,0 +1,1330 @@
+{
+  "cases": {
+    "no_active_domain": {
+      "kind": "variable pulses, inactive test"
+    },
+    "not_recoverable": {
+      "kind": "same all ordinary pulses"
+    },
+    "only_mask": {
+      "conditional": [
+        1,
+        0
+      ],
+      "conditional_inputs": [
+        [
+          [
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          2
+        ]
+      ],
+      "edge": [
+        1,
+        3
+      ],
+      "forced": [
+        0,
+        0
+      ],
+      "forced_inputs": [
+        [
+          2
+        ]
+      ],
+      "kind": "conditional",
+      "site": 1,
+      "swapped": false,
+      "wrote_in_variable_domain": 1
+    },
+    "only_second_domain_varies": {
+      "conditional": [
+        1,
+        0
+      ],
+      "conditional_inputs": [
+        [
+          3
+        ],
+        [
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        []
+      ],
+      "edge": [
+        1,
+        2
+      ],
+      "forced": [
+        1,
+        1
+      ],
+      "forced_inputs": [
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      "kind": "conditional",
+      "site": 1,
+      "swapped": true,
+      "wrote_in_variable_domain": 0
+    },
+    "unseen_row": {
+      "conditional": [
+        1,
+        0
+      ],
+      "conditional_inputs": [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          [
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        []
+      ],
+      "edge": [
+        1,
+        3
+      ],
+      "forced": [
+        0,
+        0
+      ],
+      "forced_inputs": [
+        []
+      ],
+      "kind": "conditional",
+      "site": 1,
+      "swapped": false,
+      "wrote_in_variable_domain": 1
+    }
+  },
+  "formats": "Sites 1-based. A forced group is a list. A nested pair gives high, intermediate.",
+  "four": {
+    "starting_points": [
+      [
+        "-",
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "1/4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "1/2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "3/2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "1",
+        [
+          "1/3",
+          "2/3",
+          "1",
+          "4/3",
+          "5/3",
+          "2"
+        ]
+      ],
+      [
+        "2",
+        [
+          "1/4",
+          "3/4",
+          "5/4",
+          "0",
+          "1/2",
+          "1"
+        ]
+      ],
+      [
+        "3",
+        [
+          "1/5",
+          "4/5",
+          "0",
+          "3/5",
+          "6/5",
+          "2/5"
+        ]
+      ],
+      [
+        "4",
+        [
+          "1/6",
+          "5/6",
+          "1/3",
+          "1",
+          "1/2",
+          "0"
+        ]
+      ],
+      [
+        "3",
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "2/5",
+          "2/5",
+          "2/5",
+          "2/5",
+          "2/5",
+          "2/5"
+        ]
+      ]
+    ],
+    "test_results": {
+      "immediate": [
+        {
+          "conditional": 44,
+          "forced": 10,
+          "same all ordinary pulses": 1
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                1,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  2
+                ],
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3,
+                  4
+                ],
+                [
+                  2
+                ]
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                0,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  2
+                ]
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 1
+            }
+          ],
+          "forced": [
+            0,
+            8,
+            {
+              "conditional": [
+                0,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  2
+                ]
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2
+                ]
+              ],
+              "kind": "forced",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ]
+        }
+      ],
+      "on 2": [
+        {
+          "conditional": 45,
+          "forced": 9,
+          "same all ordinary pulses": 1
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                1,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  2
+                ],
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3,
+                  4
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                0,
+                0
+              ],
+              "forced_inputs": [
+                []
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 1
+            }
+          ],
+          "forced": [
+            0,
+            8,
+            {
+              "conditional": [
+                0,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                []
+              ],
+              "kind": "forced",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ]
+        }
+      ],
+      "picture": [
+        {
+          "conditional": 47,
+          "forced": 7,
+          "same all ordinary pulses": 1
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                1,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  2
+                ],
+                [
+                  [
+                    4
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                4
+              ],
+              "forced": [
+                0,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 1
+            }
+          ],
+          "forced": [
+            5,
+            6,
+            {
+              "conditional": [
+                0,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    4
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                4
+              ],
+              "forced": [
+                1,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  4
+                ],
+                []
+              ],
+              "kind": "forced",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ]
+        }
+      ],
+      "relay": [
+        {
+          "conditional": 36,
+          "forced": 18,
+          "same all ordinary pulses": 1
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                1,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  2
+                ],
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  1,
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  4
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                0,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  2,
+                  4
+                ],
+                []
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 1
+            }
+          ],
+          "forced": [
+            0,
+            8,
+            {
+              "conditional": [
+                0,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  2,
+                  4
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                []
+              ],
+              "kind": "forced",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "three": {
+    "starting_points": [
+      [
+        "-",
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "1/4",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "1/2",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "3/2",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "1",
+        [
+          "1/3",
+          "2/3",
+          "1"
+        ]
+      ],
+      [
+        "2",
+        [
+          "1/4",
+          "3/4",
+          "5/4"
+        ]
+      ],
+      [
+        "3",
+        [
+          "1/5",
+          "4/5",
+          "0"
+        ]
+      ],
+      [
+        "3",
+        [
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        "-",
+        [
+          "2/5",
+          "2/5",
+          "2/5"
+        ]
+      ]
+    ],
+    "test_results": {
+      "different": [
+        {
+          "conditional": 19,
+          "forced": 10,
+          "same all ordinary pulses": 2,
+          "variable pulses, inactive test": 14
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                0,
+                1
+              ],
+              "conditional_inputs": [
+                [
+                  3
+                ],
+                [
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                2
+              ],
+              "forced": [
+                1,
+                1
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  2
+                ],
+                []
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ],
+          "forced": [
+            0,
+            3,
+            {
+              "conditional": [
+                1,
+                1
+              ],
+              "conditional_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2
+                ],
+                [
+                  [
+                    2
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                2
+              ],
+              "forced": [
+                0,
+                1
+              ],
+              "forced_inputs": [
+                []
+              ],
+              "kind": "forced",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 1
+            }
+          ]
+        }
+      ],
+      "immediate": [
+        {
+          "conditional": 39,
+          "forced": 4,
+          "same all ordinary pulses": 2
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                0,
+                1
+              ],
+              "conditional_inputs": [
+                [
+                  3
+                ],
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  2
+                ]
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                1
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2
+                ]
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ],
+          "forced": [
+            5,
+            7,
+            {
+              "conditional": [
+                0,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    1
+                  ],
+                  [
+                    3
+                  ]
+                ],
+                [
+                  1
+                ]
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  1
+                ]
+              ],
+              "kind": "forced",
+              "site": 3,
+              "swapped": false,
+              "wrote_in_variable_domain": 1
+            }
+          ]
+        }
+      ],
+      "on 2": [
+        {
+          "conditional": 34,
+          "forced": 9,
+          "same all ordinary pulses": 2
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                0,
+                1
+              ],
+              "conditional_inputs": [
+                [
+                  3
+                ],
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                1
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                []
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ],
+          "forced": [
+            0,
+            7,
+            {
+              "conditional": [
+                1,
+                1
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    3
+                  ],
+                  [
+                    2
+                  ]
+                ],
+                [
+                  1,
+                  3
+                ],
+                []
+              ],
+              "edge": [
+                2,
+                3
+              ],
+              "forced": [
+                0,
+                1
+              ],
+              "forced_inputs": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                []
+              ],
+              "kind": "forced",
+              "site": 2,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ]
+        }
+      ],
+      "relay": [
+        {
+          "conditional": 37,
+          "forced": 6,
+          "same all ordinary pulses": 2
+        },
+        {
+          "conditional": [
+            0,
+            1,
+            {
+              "conditional": [
+                0,
+                1
+              ],
+              "conditional_inputs": [
+                [
+                  3
+                ],
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                1
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "kind": "conditional",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ],
+          "forced": [
+            0,
+            8,
+            {
+              "conditional": [
+                0,
+                0
+              ],
+              "conditional_inputs": [
+                [
+                  [
+                    3
+                  ],
+                  [
+                    1
+                  ]
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "edge": [
+                1,
+                3
+              ],
+              "forced": [
+                1,
+                0
+              ],
+              "forced_inputs": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                []
+              ],
+              "kind": "forced",
+              "site": 1,
+              "swapped": false,
+              "wrote_in_variable_domain": 0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

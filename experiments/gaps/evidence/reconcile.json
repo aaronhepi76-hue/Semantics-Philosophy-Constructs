@@ -1,0 +1,33 @@
+{
+  "groups": {
+    "matched_outlet_consequences": 4
+  },
+  "positions": {
+    "matched_positions": {
+      "1": "11",
+      "1/2": "00",
+      "1/4": "00",
+      "3/4": "01",
+      "5/8": "01"
+    },
+    "other_orders": [
+      "3/4,2/3",
+      "2/3,3/4",
+      "3/4"
+    ]
+  },
+  "pulse_tree": {
+    "either": 30,
+    "matched_schedules": 9,
+    "replayed_words": 18
+  },
+  "repetition": {
+    "factors": [
+      "1",
+      "1/2",
+      "1/4",
+      "3/4"
+    ],
+    "omissions_checked": 8
+  }
+}
