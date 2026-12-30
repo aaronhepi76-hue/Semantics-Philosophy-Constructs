@@ -506,3 +506,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Seven contacts · 133807d | Missed | x=1, r=0. Suppress the opening AJ gain. After completion A has one fewer use, J one extra. |
 | Which response · 6db1982 | Missed | A empty. Reversal of J at 7 leaves step 13 at +½ versus −½ for J initially empty versus one use. |
 | Which response · 6db1982 | Missed | A with two uses, J empty. J fires at the designated 2m+3. Exactly one site positive. |
+| Boundaries and direction · f5fa144 | Caught | 10 then 01. One enduring bright mark goes right, or one enduring dark mark goes left. |
+| Boundaries and direction · f5fa144 | Missed | White for x<ct. Advancing white, withdrawing black or a painted surface. Tangential motion also free. |
+| Boundaries and direction · f5fa144 | Missed | Remove the common quarter on 2o. Both uses disappear although that addition carried no difference. |
