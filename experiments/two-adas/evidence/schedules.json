@@ -1,0 +1,191 @@
+{
+  "rows": [
+    {
+      "job": "adjacent",
+      "word": "100110",
+      "paths": "121950602403840",
+      "configurations": 247,
+      "transitions": 396,
+      "largest_layer": 7,
+      "cut": "10",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "adjacent",
+      "word": "101010",
+      "paths": "121950602403840",
+      "configurations": 247,
+      "transitions": 396,
+      "largest_layer": 7,
+      "cut": "00",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "position",
+      "word": "001000000",
+      "paths": "1951576465873470750720",
+      "configurations": 376,
+      "transitions": 606,
+      "largest_layer": 7,
+      "cut": "11",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "position",
+      "word": "000000100",
+      "paths": "1951576465873470750720",
+      "configurations": 376,
+      "transitions": 606,
+      "largest_layer": 7,
+      "cut": "00",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "0011101",
+      "paths": "30731551805767680",
+      "configurations": 290,
+      "transitions": 466,
+      "largest_layer": 7,
+      "cut": "01",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "0110101",
+      "paths": "30731551805767680",
+      "configurations": 290,
+      "transitions": 466,
+      "largest_layer": 7,
+      "cut": "11",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "1100101",
+      "paths": "30731551805767680",
+      "configurations": 290,
+      "transitions": 466,
+      "largest_layer": 7,
+      "cut": "01",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "job": "runs",
+      "word": "0101101",
+      "paths": "30731551805767680",
+      "configurations": 290,
+      "transitions": 466,
+      "largest_layer": 7,
+      "cut": "11",
+      "max_queued_peer": 2,
+      "max_inbox": 2,
+      "possible_early_next_outside_read": [
+        "A",
+        "B"
+      ],
+      "possible_peer_first": [
+        "A",
+        "B"
+      ],
+      "possible_outside_first": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "total_paths": "3903276101855369379840",
+  "total_configurations": 2406,
+  "total_transitions": 3868
+}

@@ -1,0 +1,2746 @@
+{
+  "host_sha256": "d4b2852c46adc0d034d10b7bbdc8efea28d721e95fcbd7b0979b98fd904c9e36",
+  "tables": {
+    "adjacent": {
+      "controls": 30,
+      "ready": [
+        "R0",
+        "R1"
+      ],
+      "receive": [
+        "D00",
+        "D01",
+        "D10",
+        "D11",
+        "R0",
+        "R1",
+        "W00",
+        "W01",
+        "W10",
+        "W11"
+      ],
+      "rows": 80,
+      "checked": {
+        "A": {
+          "rows_used": 80,
+          "cases": 64
+        },
+        "B": {
+          "rows_used": 80,
+          "cases": 64
+        }
+      },
+      "changed_row": "C111",
+      "A_next": "R1",
+      "B_next": "R0"
+    },
+    "position": {
+      "controls": 30,
+      "ready": [
+        "R0",
+        "R1"
+      ],
+      "receive": [
+        "D00",
+        "D01",
+        "D10",
+        "D11",
+        "R0",
+        "R1",
+        "W00",
+        "W01",
+        "W10",
+        "W11"
+      ],
+      "rows": 80,
+      "checked": {
+        "A": {
+          "rows_used": 80,
+          "cases": 64
+        },
+        "B": {
+          "rows_used": 80,
+          "cases": 64
+        }
+      },
+      "changed_row": "C101",
+      "A_next": "R1",
+      "B_next": "R0"
+    },
+    "runs": {
+      "controls": 30,
+      "ready": [
+        "R0",
+        "R1"
+      ],
+      "receive": [
+        "D00",
+        "D01",
+        "D10",
+        "D11",
+        "R0",
+        "R1",
+        "W00",
+        "W01",
+        "W10",
+        "W11"
+      ],
+      "rows": 80,
+      "checked": {
+        "A": {
+          "rows_used": 80,
+          "cases": 64
+        },
+        "B": {
+          "rows_used": 80,
+          "cases": 64
+        }
+      },
+      "changed_row": "C101",
+      "A_next": "R1",
+      "B_next": "R0"
+    }
+  },
+  "cuts": {
+    "100110": {
+      "both": {
+        "cut": "10",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "10",
+          "010": "01",
+          "011": "11",
+          "100": "00",
+          "101": "10",
+          "110": "01",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "101010": {
+      "both": {
+        "cut": "00",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "00",
+          "010": "11",
+          "011": "11",
+          "100": "00",
+          "101": "00",
+          "110": "11",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "001000000": {
+      "both": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "000000100": {
+      "both": {
+        "cut": "00",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "00",
+          "010": "11",
+          "011": "11",
+          "100": "00",
+          "101": "00",
+          "110": "11",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "0011101": {
+      "both": {
+        "cut": "01",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "01",
+          "010": "10",
+          "011": "11",
+          "100": "00",
+          "101": "01",
+          "110": "10",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "00",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "00",
+          "010": "11",
+          "011": "11",
+          "100": "00",
+          "101": "00",
+          "110": "11",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "0110101": {
+      "both": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "00",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "00",
+          "010": "11",
+          "011": "11",
+          "100": "00",
+          "101": "00",
+          "110": "11",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "1100101": {
+      "both": {
+        "cut": "01",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "01",
+          "010": "10",
+          "011": "11",
+          "100": "00",
+          "101": "01",
+          "110": "10",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "00",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "00",
+          "010": "11",
+          "011": "11",
+          "100": "00",
+          "101": "00",
+          "110": "11",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    },
+    "0101101": {
+      "both": {
+        "cut": "11",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "11",
+          "010": "00",
+          "011": "11",
+          "100": "00",
+          "101": "11",
+          "110": "00",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      },
+      "apart": {
+        "cut": "00",
+        "fresh_pulses": {
+          "000": "00",
+          "001": "00",
+          "010": "11",
+          "011": "11",
+          "100": "00",
+          "101": "00",
+          "110": "11",
+          "111": "11"
+        },
+        "orders_per_offer": 2
+      }
+    }
+  },
+  "head_letter_sequence": "actual, then each replacement before consumption",
+  "changes": {
+    "100110": {
+      "before": "11",
+      "outward_at": 5,
+      "orders_per_case": 2,
+      "cases": [
+        {
+          "edit_out": null,
+          "edit_return": null,
+          "at_B": "1",
+          "via": "10",
+          "at_A": "0",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "0",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "00",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "1",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "flip",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "restore",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "010",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": null,
+          "at_B": "10",
+          "via": "11",
+          "at_A": "1",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "0",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "1",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "11",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "flip",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "restore",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "101",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": null,
+          "at_B": "11",
+          "via": "10",
+          "at_A": "0",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "0",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "00",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "1",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "flip",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "restore",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "010",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": null,
+          "at_B": "10",
+          "via": "11",
+          "at_A": "1",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "0",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "1",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "11",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "flip",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "restore",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "101",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": null,
+          "at_B": "101",
+          "via": "10",
+          "at_A": "0",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "0",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "00",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "1",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "flip",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "restore",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "010",
+          "cut": "10",
+          "next_pulse": "10"
+        }
+      ]
+    },
+    "101010": {
+      "before": "00",
+      "outward_at": 5,
+      "orders_per_case": 2,
+      "cases": [
+        {
+          "edit_out": null,
+          "edit_return": null,
+          "at_B": "0",
+          "via": "11",
+          "at_A": "1",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "0",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "1",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "11",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "flip",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "restore",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "101",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": null,
+          "at_B": "00",
+          "via": "11",
+          "at_A": "1",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "0",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "1",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "11",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "flip",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "restore",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "101",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": null,
+          "at_B": "01",
+          "via": "10",
+          "at_A": "0",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "0",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "00",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "1",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "flip",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "restore",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "010",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": null,
+          "at_B": "01",
+          "via": "10",
+          "at_A": "0",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "0",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "00",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "1",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "flip",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "restore",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "010",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": null,
+          "at_B": "010",
+          "via": "11",
+          "at_A": "1",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "0",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "1",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "11",
+          "cut": "00",
+          "next_pulse": "00"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "flip",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "10",
+          "cut": "10",
+          "next_pulse": "10"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "restore",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "101",
+          "cut": "00",
+          "next_pulse": "00"
+        }
+      ]
+    },
+    "0011101": {
+      "before": "11",
+      "outward_at": 6,
+      "orders_per_case": 2,
+      "cases": [
+        {
+          "edit_out": null,
+          "edit_return": null,
+          "at_B": "1",
+          "via": "10",
+          "at_A": "0",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "0",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "00",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "1",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "flip",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "restore",
+          "at_B": "1",
+          "via": "10",
+          "at_A": "010",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": null,
+          "at_B": "10",
+          "via": "11",
+          "at_A": "1",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "0",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "1",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "11",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "flip",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "restore",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "101",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": null,
+          "at_B": "11",
+          "via": "10",
+          "at_A": "0",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "0",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "00",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "1",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "flip",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "restore",
+          "at_B": "11",
+          "via": "10",
+          "at_A": "010",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": null,
+          "at_B": "10",
+          "via": "11",
+          "at_A": "1",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "0",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "1",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "11",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "flip",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "restore",
+          "at_B": "10",
+          "via": "11",
+          "at_A": "101",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": null,
+          "at_B": "101",
+          "via": "10",
+          "at_A": "0",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "0",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "00",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "1",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "flip",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "restore",
+          "at_B": "101",
+          "via": "10",
+          "at_A": "010",
+          "cut": "01",
+          "next_pulse": "01"
+        }
+      ]
+    },
+    "0110101": {
+      "before": "01",
+      "outward_at": 6,
+      "orders_per_case": 2,
+      "cases": [
+        {
+          "edit_out": null,
+          "edit_return": null,
+          "at_B": "0",
+          "via": "11",
+          "at_A": "1",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "0",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "1",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "11",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "flip",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": null,
+          "edit_return": "restore",
+          "at_B": "0",
+          "via": "11",
+          "at_A": "101",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": null,
+          "at_B": "00",
+          "via": "11",
+          "at_A": "1",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "0",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "1",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "11",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "flip",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "0",
+          "edit_return": "restore",
+          "at_B": "00",
+          "via": "11",
+          "at_A": "101",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": null,
+          "at_B": "01",
+          "via": "10",
+          "at_A": "0",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "0",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "00",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "1",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "flip",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "1",
+          "edit_return": "restore",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "010",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": null,
+          "at_B": "01",
+          "via": "10",
+          "at_A": "0",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "0",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "00",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "1",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "flip",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "01",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "flip",
+          "edit_return": "restore",
+          "at_B": "01",
+          "via": "10",
+          "at_A": "010",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": null,
+          "at_B": "010",
+          "via": "11",
+          "at_A": "1",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "0",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "1",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "11",
+          "cut": "11",
+          "next_pulse": "11"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "flip",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "10",
+          "cut": "01",
+          "next_pulse": "01"
+        },
+        {
+          "edit_out": "restore",
+          "edit_return": "restore",
+          "at_B": "010",
+          "via": "11",
+          "at_A": "101",
+          "cut": "11",
+          "next_pulse": "11"
+        }
+      ]
+    }
+  },
+  "received_fields": [
+    "recipient contact",
+    "sender contact",
+    "level"
+  ],
+  "loss": {
+    "00111": {
+      "ordinary": {
+        "offers": {
+          "A": 8,
+          "B": 8
+        },
+        "pulses_from_six": {
+          "A": "110",
+          "B": "101"
+        },
+        "received": {
+          "A": [
+            [
+              6,
+              6,
+              "1"
+            ],
+            [
+              7,
+              7,
+              "0"
+            ],
+            [
+              8,
+              8,
+              "1"
+            ]
+          ],
+          "B": [
+            [
+              6,
+              6,
+              "1"
+            ],
+            [
+              7,
+              7,
+              "1"
+            ],
+            [
+              8,
+              8,
+              "0"
+            ]
+          ]
+        },
+        "snapshots": [
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "W10",
+              {},
+              [
+                [
+                  "peer",
+                  "1"
+                ]
+              ]
+            ]
+          },
+          {
+            "A": [
+              "R0",
+              {},
+              []
+            ],
+            "B": [
+              "C011",
+              {},
+              []
+            ]
+          },
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "R1",
+              {},
+              []
+            ]
+          }
+        ],
+        "events": [
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "A",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "B",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "A",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C101"
+          },
+          {
+            "who": "A",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E11"
+          },
+          {
+            "who": "A",
+            "before": "E11",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W11"
+          },
+          {
+            "who": "B",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C101"
+          },
+          {
+            "who": "B",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          },
+          {
+            "who": "B",
+            "before": "R0",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "D01"
+          },
+          {
+            "who": "B",
+            "before": "D01",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "T011"
+          },
+          {
+            "who": "B",
+            "before": "T011",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "C011"
+          },
+          {
+            "who": "A",
+            "before": "W11",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C110"
+          },
+          {
+            "who": "A",
+            "before": "C110",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          },
+          {
+            "who": "A",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E00"
+          },
+          {
+            "who": "A",
+            "before": "E00",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W00"
+          },
+          {
+            "who": "B",
+            "before": "C011",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "D10"
+          },
+          {
+            "who": "B",
+            "before": "D10",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "T100"
+          },
+          {
+            "who": "B",
+            "before": "T100",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "C100"
+          },
+          {
+            "who": "A",
+            "before": "W00",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C001"
+          },
+          {
+            "who": "A",
+            "before": "C001",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "C100",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          }
+        ]
+      },
+      "one_send_lost": {
+        "offers": {
+          "A": 8,
+          "B": 8
+        },
+        "pulses_from_six": {
+          "A": "110",
+          "B": "101"
+        },
+        "received": {
+          "A": [
+            [
+              6,
+              6,
+              "1"
+            ],
+            [
+              7,
+              7,
+              "0"
+            ],
+            [
+              8,
+              8,
+              "1"
+            ]
+          ],
+          "B": [
+            [
+              6,
+              7,
+              "1"
+            ],
+            [
+              7,
+              8,
+              "0"
+            ]
+          ]
+        },
+        "snapshots": [
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "W10",
+              {},
+              []
+            ]
+          },
+          {
+            "A": [
+              "R0",
+              {},
+              []
+            ],
+            "B": [
+              "W01",
+              {},
+              []
+            ]
+          },
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "W10",
+              {},
+              []
+            ]
+          }
+        ],
+        "events": [
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "A",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": null,
+            "after": "W10"
+          },
+          {
+            "who": "B",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "A",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C101"
+          },
+          {
+            "who": "A",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E11"
+          },
+          {
+            "who": "A",
+            "before": "E11",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W11"
+          },
+          {
+            "who": "B",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C101"
+          },
+          {
+            "who": "B",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          },
+          {
+            "who": "B",
+            "waiting": true
+          },
+          {
+            "who": "B",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E01"
+          },
+          {
+            "who": "B",
+            "before": "E01",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W01"
+          },
+          {
+            "who": "A",
+            "before": "W11",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C110"
+          },
+          {
+            "who": "A",
+            "before": "C110",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          },
+          {
+            "who": "A",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E00"
+          },
+          {
+            "who": "A",
+            "before": "E00",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W00"
+          },
+          {
+            "who": "B",
+            "before": "W01",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C010"
+          },
+          {
+            "who": "B",
+            "before": "C010",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "B",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "A",
+            "before": "W00",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C001"
+          },
+          {
+            "who": "A",
+            "before": "C001",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "waiting": true
+          }
+        ]
+      },
+      "fresh_restoration_matches": true,
+      "first_wrong_source_B": 6,
+      "first_changed_level_B": 7,
+      "first_changed_pulse": {
+        "A": null,
+        "B": null
+      }
+    },
+    "01101": {
+      "ordinary": {
+        "offers": {
+          "A": 8,
+          "B": 8
+        },
+        "pulses_from_six": {
+          "A": "011",
+          "B": "111"
+        },
+        "received": {
+          "A": [
+            [
+              6,
+              6,
+              "1"
+            ],
+            [
+              7,
+              7,
+              "1"
+            ],
+            [
+              8,
+              8,
+              "1"
+            ]
+          ],
+          "B": [
+            [
+              6,
+              6,
+              "0"
+            ],
+            [
+              7,
+              7,
+              "1"
+            ],
+            [
+              8,
+              8,
+              "1"
+            ]
+          ]
+        },
+        "snapshots": [
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "W10",
+              {},
+              [
+                [
+                  "peer",
+                  "0"
+                ]
+              ]
+            ]
+          },
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "C111",
+              {},
+              []
+            ]
+          },
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "R0",
+              {},
+              []
+            ]
+          }
+        ],
+        "events": [
+          {
+            "who": "A",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E00"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "A",
+            "before": "E00",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W00"
+          },
+          {
+            "who": "B",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "A",
+            "before": "W00",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C001"
+          },
+          {
+            "who": "A",
+            "before": "C001",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E11"
+          },
+          {
+            "who": "A",
+            "before": "E11",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W11"
+          },
+          {
+            "who": "B",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C100"
+          },
+          {
+            "who": "B",
+            "before": "C100",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "D11"
+          },
+          {
+            "who": "B",
+            "before": "D11",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "T111"
+          },
+          {
+            "who": "B",
+            "before": "T111",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "C111"
+          },
+          {
+            "who": "A",
+            "before": "W11",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C111"
+          },
+          {
+            "who": "A",
+            "before": "C111",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "A",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "B",
+            "before": "C111",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "D11"
+          },
+          {
+            "who": "B",
+            "before": "D11",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "T101"
+          },
+          {
+            "who": "B",
+            "before": "T101",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "C101"
+          },
+          {
+            "who": "A",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C101"
+          },
+          {
+            "who": "A",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          }
+        ]
+      },
+      "one_send_lost": {
+        "offers": {
+          "A": 8,
+          "B": 8
+        },
+        "pulses_from_six": {
+          "A": "010",
+          "B": "101"
+        },
+        "received": {
+          "A": [
+            [
+              6,
+              6,
+              "1"
+            ],
+            [
+              7,
+              7,
+              "0"
+            ],
+            [
+              8,
+              8,
+              "1"
+            ]
+          ],
+          "B": [
+            [
+              6,
+              7,
+              "1"
+            ],
+            [
+              7,
+              8,
+              "0"
+            ]
+          ]
+        },
+        "snapshots": [
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "W10",
+              {},
+              []
+            ]
+          },
+          {
+            "A": [
+              "R0",
+              {},
+              []
+            ],
+            "B": [
+              "W01",
+              {},
+              []
+            ]
+          },
+          {
+            "A": [
+              "R1",
+              {},
+              []
+            ],
+            "B": [
+              "W10",
+              {},
+              []
+            ]
+          }
+        ],
+        "events": [
+          {
+            "who": "A",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E00"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "A",
+            "before": "E00",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": null,
+            "after": "W00"
+          },
+          {
+            "who": "B",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "A",
+            "before": "W00",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C001"
+          },
+          {
+            "who": "A",
+            "before": "C001",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "A",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E11"
+          },
+          {
+            "who": "A",
+            "before": "E11",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W11"
+          },
+          {
+            "who": "B",
+            "before": "W10",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C101"
+          },
+          {
+            "who": "B",
+            "before": "C101",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          },
+          {
+            "who": "B",
+            "waiting": true
+          },
+          {
+            "who": "B",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "101"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E01"
+          },
+          {
+            "who": "B",
+            "before": "E01",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W01"
+          },
+          {
+            "who": "A",
+            "before": "W11",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C110"
+          },
+          {
+            "who": "A",
+            "before": "C110",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R0"
+          },
+          {
+            "who": "A",
+            "before": "R0",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "0"
+            ],
+            "to": null,
+            "after": "E00"
+          },
+          {
+            "who": "A",
+            "before": "E00",
+            "incoming": null,
+            "send": [
+              "share",
+              "0"
+            ],
+            "to": [
+              "B",
+              "peer"
+            ],
+            "after": "W00"
+          },
+          {
+            "who": "B",
+            "before": "W01",
+            "incoming": [
+              "peer",
+              "0"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C010"
+          },
+          {
+            "who": "B",
+            "before": "C010",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "before": "R1",
+            "incoming": [
+              "out",
+              "001"
+            ],
+            "send": [
+              "pulse",
+              "1"
+            ],
+            "to": null,
+            "after": "E10"
+          },
+          {
+            "who": "B",
+            "before": "E10",
+            "incoming": null,
+            "send": [
+              "share",
+              "1"
+            ],
+            "to": [
+              "A",
+              "peer"
+            ],
+            "after": "W10"
+          },
+          {
+            "who": "A",
+            "before": "W00",
+            "incoming": [
+              "peer",
+              "1"
+            ],
+            "send": null,
+            "to": null,
+            "after": "C001"
+          },
+          {
+            "who": "A",
+            "before": "C001",
+            "incoming": null,
+            "send": null,
+            "to": null,
+            "after": "R1"
+          },
+          {
+            "who": "B",
+            "waiting": true
+          }
+        ]
+      },
+      "fresh_restoration_matches": true,
+      "first_wrong_source_B": 6,
+      "first_changed_level_B": 6,
+      "first_changed_pulse": {
+        "A": 8,
+        "B": 7
+      }
+    }
+  }
+}
