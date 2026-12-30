@@ -19,6 +19,8 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'field-of-view': rows('certificates', 'direct', 'enumerate_films', 'uses',
+                          'distance', 'reader'),
     'open-camera': rows('crossing', 'crossing_reference', 'agree', 'rows_reference',
                          'line_reference', 'extent', 'six_reference', 'six', 'same_film',
                          'product_reference', 'product', 'reader_control'),

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Which way did the light go? · Fable</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ed;color:#142f39;font:16px/1.46 system-ui,sans-serif}
+main{margin:auto;max-width:830px;padding:23px 18px 48px}
+header{border-top:3px solid #183742;padding-top:12px}
+h1,h2,h3,p{margin:0 0 .68rem}
+h1,h2{font:normal 2rem/1.05 Georgia,serif;letter-spacing:-.023em}
+h1{font-size:clamp(2rem,5.8vw,3.4rem);margin:.65rem 0}
+h2{font-size:1.62rem}
+.tag{font-size:.75rem;text-transform:uppercase;font-weight:750;letter-spacing:.11em;color:#145f5d}
+.lead{max-width:70ch;font-size:1.09rem}
+figure{margin:16px 0;background:#fffefa;border-radius:14px;border:1px solid #b8cbc5;padding:16px 20px 18px}
+.controls,.points,.key{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.controls button{flex:1 1 auto}
+.controls,.points{margin:.35rem 0 .9rem}
+button,select{font:inherit;font-size:.94rem;font-weight:620;color:#173d44;border:1px solid #80a19d;background:#fdfcf7;min-height:42px;padding:7px 11px;border-radius:9px;cursor:pointer;touch-action:manipulation}
+button:hover,select:hover{box-shadow:inset 0 0 0 2px #89ada7}
+button[aria-pressed="true"],button.on{background:#156963;color:white;border-color:#145e58}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c95a16;outline-offset:3px}
+label{font-weight:620}
+#diagram{margin:auto;max-width:656px}
+svg{display:block;width:100%;overflow:visible}
+.key{font-size:.83rem;color:#30515c;justify-content:center;column-gap:18px;margin:0 auto 14px}
+.key span{display:flex;align-items:center;gap:5px}
+.rule{height:3px;width:21px;border-top:3px solid #0c6962}
+.rule.maybe{border-top:3px dashed #375ca0}
+.box{height:15px;width:15px;border:2px solid #c85518;border-radius:3px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.answer{padding:12px 14px;border-radius:10px;background:#e3f2eb;min-width:0}
+.answer:nth-child(2){background:#e8eff5}
+.answer b{font-size:1.15rem;display:block;margin:4px 0 2px;letter-spacing:-.02em}
+.answer span{display:block;font-size:.88rem}
+.small{font-size:.9rem;color:#2c4c55}
+#reason{margin:.86rem 0 .45rem}
+hr{border:0;border-top:1px solid #c9d7d1;margin:16px 0}
+details{border-top:1px solid #b9c9c0;padding:.72rem 4px}
+summary{font-weight:720;cursor:pointer}
+details p{margin:.65rem 0}
+.points .small{font-size:.92rem;margin:0}
+.bottom{padding:4px}
+#compare{font-weight:650;margin:.3rem 0 .75rem}
+#reset{margin-top:10px}
+@media(max-width:540px){
+ main{padding:13px 11px 36px}figure{padding:13px 10px}
+ .lead{font-size:1rem}.tag{font-size:.7rem}.key{gap:6px 11px;font-size:.76rem}
+ .controls{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .answer{padding:10px}.answer b{font-size:1.04rem}.answer span{font-size:.84rem}
+ .points button{flex:1;padding-inline:7px}
+}
+@media(max-width:356px){.pair{grid-template-columns:1fr}.controls button{padding-inline:3px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="tag">Fable &nbsp; / &nbsp; Two pictures</div>
+<h1>Which way did the light go?</h1>
+<p class="lead">Squares 1 and 2 stay bright. Did the light in 1 move to 2, or stay where it was? Change just the later reading at 4.</p>
+</header>
+<figure>
+<div class="tag">Later square 4</div>
+<div class="controls" role="group" aria-label="Later square 4">
+<button data-mode="dark" aria-pressed="true">Dark</button>
+<button data-mode="bright" aria-pressed="false">Bright</button>
+<button data-mode="missing" aria-pressed="false">Unmeasured</button>
+<button data-mode="crop" aria-pressed="false">See only 0–3</button>
+</div>
+<p class="small">Pale yellow means bright. Dark blue means dark. Only the middle row is shown. The rows above and below are dark. A light can enter or leave the camera.</p>
+<div id="diagram"></div>
+<div class="key"><span><i class="rule"></i>Required</span><span><i class="rule maybe"></i>Optional</span><span><i class="box"></i>Changed reading</span></div>
+<p class="small">Arrows show every possible path from earlier 1 or into later 2. Other paths are omitted. Optional paths need not all fit together.</p>
+<div aria-live="polite" aria-atomic="true">
+<div class="pair">
+<div class="answer"><div class="tag">From earlier 1</div><b id="out"></b><span id="outneed"></span></div>
+<div class="answer"><div class="tag">Into later 2</div><b id="inc"></b><span id="incneed"></span></div>
+</div>
+<p id="reason"></p>
+</div>
+<div class="points"><label for="k">Different movements allowed</label><select id="k"><option value="2">Up to two</option><option value="3">Up to three</option></select></div>
+<p class="small">One step to a neighbour, or rest. Rest counts as a movement. Many lights can occupy the same place. Each must continue somewhere.</p>
+<hr>
+<h2>What changes for Ada?</h2>
+<p>Give each earlier site an extra value. Compare a fresh 2 at the later site with each value that could reach it.</p>
+<div class="points"><button id="swap" aria-pressed="false">Swap values</button><p id="values" class="small"></p></div>
+<p id="compare" aria-live="polite"></p>
+<p class="small">These values arrive after the movement calculation. They cannot affect the directions.</p>
+<hr>
+<h2>Pull the two effects apart</h2>
+<p>With 4 dark and two movements allowed, add either light. Watch which answer changes. Then add both and check which arrows are required.</p>
+<div class="points">
+<button id="old" aria-pressed="false">Light earlier 3</button>
+<button id="new" aria-pressed="false">Light later 0</button>
+</div>
+<button id="reset">Restore first film</button>
+</figure>
+<div class="bottom">
+<details>
+<summary>How can a distant light matter?</summary>
+<p>In the first film, the old light at 6 can only go left to 5. With 4 dark, the earlier 4 has to go right to 5. That uses both movements. The old 1 cannot go left into the dark square 0, so it has to go right.</p>
+<p>With 4 bright instead, the new 4 has only one possible source, the earlier 4. Left and rest are now the two movements. The old 1 must stay. The old 2 must supply the new 2, although another light from that same earlier square can also travel to 1.</p>
+<p>With the third movement available, a light can stay, go left or go right in the same film. The distant pair no longer decides what happens at 1.</p>
+</details>
+<details>
+<summary>What was built in?</summary>
+<p>We supplied positions, the order of the pictures, allowed steps, the common limit on different steps and the response to make with the values. The receiver gets no list of which light went where. The reader recomputes what the pictures allow. The separate device test exchanged an internal control before the values arrived.</p>
+<p>The diagram distinguishes routes out of one place and sources for another. Brightness alone cannot count occupants, establish which individual continued, or explain where the physical rule came from.</p>
+</details>
+</div>
+<noscript>Enable JavaScript to change these two pictures. The explanations below the controls refer to the starting film.</noscript>
+</main>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const initial=()=>({mode:'dark',k:2,old:false,new:false,swap:false});
+let state=initial();
+const count=x=>{let c=0;for(;x;x&=x-1)c++;return c};
+const range=n=>Array.from({length:n},(_,i)=>i);
+const palette={2:range(512).filter(v=>count(v)===2),3:range(512).filter(v=>count(v)===3)};
+const ordered=s=>[...s].sort((a,b)=>a-b);
+function calculate(s){
+ const w=s.mode==='crop'?4:8;
+ const before=new Set([1,2,4,6].filter(x=>x<w)),after=new Set([1,2,5].filter(x=>x<w));
+ if(s.old)before.add(3);
+ if(s.new)after.add(0);
+ if(s.mode==='bright')after.add(4);
+ // For middle-row lights the only exits cross the lateral borders.
+ // In-frame steps to the top and bottom rows meet measured darkness.
+ const ports=[];
+ for (const t of [0,1])for(const x of t?after:before){
+  let mask=0;
+  for(let d=0;d<9;d++){
+   let y=x+(t?-1:1)*(d%3-1);
+   if(y<0||y>=w||(Math.floor(d/3)===1&&((t?before:after).has(y)||
+      (!t&&y===4&&s.mode==='missing'))))mask|=1<<d;
+  }
+  ports.push({x,t,mask});
+ }
+ const live=palette[s.k].filter(c=>ports.every(p=>p.mask&c));
+ if(!live.length)throw Error("Conflicting readings");
+ const edges=[];
+ for(const x of before)for(const y of after){
+  if((x!==1&&y!==2)||Math.abs(y-x)>1)continue;
+  const bit=1<<(4+y-x);
+  if(!live.some(c=>c&bit))continue;
+  const required=live.every(c=>ports.some(p=>(p.t?y:x)===p.x&&(p.mask&c)===bit));
+  edges.push([x,y,required]);
+ }
+ const select=(out,required)=>ordered(edges.filter(([x,y,r])=>
+   (!required||r)&&(out?x===1:y===2)).map(e=>e[out?1:0]));
+ return {w,before,after,edges:edges.sort((a,b)=>a[0]-b[0]||a[1]-b[1]),
+         out:select(true,false),inc:select(false,false),
+         forcedOut:select(true,true),forcedIn:select(false,true)};
+}
+function makeSvg(s,m){
+ const X=x=>38+74*x, Y=t=>t?255:77;
+ let v='<svg viewBox="0 0 594 299" role="img" aria-label="Two rows of observations with earlier lights at '+
+   ordered(m.before).join(', ')+' and later lights at '+ordered(m.after).join(', ')+
+   (m.w===4?'. Beyond 3 unseen.':s.mode==='missing'?'. Later 4 unknown.':'.')+'"><defs>';
+ for(const [id,col] of [['yes','#08675e'],['may','#355ca4']])
+  v+='<marker id="'+id+'" viewBox="0 0 12 12" markerWidth="18" markerHeight="18" refX="10.5" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 12 6 0 12 3 6Z" fill="'+col+'"/></marker>';
+ v+='</defs>';
+ for(const t of [0,1]){
+  v+='<text x="'+(t?291:6)+'" y="'+(t?210:31)+'" font-size="24" font-weight="650" fill="#264b53">'+(t?'Later':'Earlier')+'</text>';
+  for(let i=0;i<8;i++){
+   const change=t&&i===4&&m.w>4;
+   const hidden=i>=m.w, unknown=t&&i===4&&s.mode==='missing';
+   const marked=t?i===2:i===1, active=(t?m.after:m.before).has(i);
+   const fill=hidden?'#eeeee9':unknown?'#fff8ef':active?'#fff9de':'#203d48';
+   const fg=hidden?'#767e7c':active?'#142e37':unknown?'#9c440e':'#f3f4f1';
+   const edge=change?'#c35413':marked?'#07736a':hidden?'#c8d0ca':active?'#988957':'#203d48';
+   v+='<rect x="'+(X(i)-30)+'" y="'+(Y(t)-29)+'" width="60" height="58" rx="8" fill="'+fill+'" stroke="'+edge+'" stroke-width="'+(change||marked?5:2)+'" '+(hidden||unknown?'stroke-dasharray="6 4"':'')+'/>';
+   v+='<text x="'+X(i)+'" y="'+(Y(t)+10)+'" text-anchor="middle" fill="'+fg+'" font-size="29" font-weight="'+(marked?800:550)+'">'+(hidden?'·':unknown?'?':i)+'</text>';
+  }
+ }
+ for(const [x,y,must] of m.edges){
+  const p=X(x)+(y-x)*9,q=X(y)+(x-y)*11;
+  v+='<path d="M'+p+' 112 L'+q+' 219" stroke="'+(must?'#08675e':'#355ca4')+'" stroke-width="4.5" '+(must?'':'stroke-dasharray="8 6" ')+'marker-end="url(#'+(must?'yes':'may')+')" />';
+ }
+ const right=m.w===4?'4–7 unseen':s.mode==='missing'?'4 unseen':s.mode==='dark'?'4 dark':'4 bright';
+ v+='<text x="584" y="210" font-size="23" text-anchor="end" font-weight="650" fill="'+(m.w===4?'#475b60':'#a34510')+'">'+right+'</text></svg>';
+ by('diagram').innerHTML=v;
+}
+function join(list){
+ return list.join(', ');
+}
+function render(){
+ const s=state,m=calculate(s);
+ for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',s.mode===b.dataset.mode);
+ for(const id of ['old','new','swap'])by(id).setAttribute('aria-pressed',s[id]);
+ by('k').value=s.k;
+ makeSvg(s,m);
+ const need=a=>a.length?'Required at '+join(a)+'.':'No one path required.';
+ by('out').textContent='Can reach '+join(m.out);
+ by('inc').textContent='Can receive from '+join(m.inc);
+ by('outneed').textContent=need(m.forcedOut);
+ by('incneed').textContent=m.forcedIn.length?'Required from '+join(m.forcedIn)+'.':'No one path required.';
+ let reason;
+ if(s.mode==='crop') reason='Ignore the other four columns. The exchange and rest both fit the readings at 1 and 2.';
+ else if(s.k===3) reason='Left, right and rest can all occur. Both staying and moving right from 1 are possible.';
+ else if(s.mode==='missing') reason='The other readings leave both brightness values open at 4. The possible paths include the outcomes of both readings.';
+ else if(s.mode==='bright'&&s.old)reason='The new 4 can also be supplied from the old 3. Left is still needed at 6. Either right or rest can accompany it.';
+ else if(s.mode==='bright')reason='The light at 6 must go left. The later 4 requires rest at 4. A rightward movement would be a third movement.';
+ else if(s.old&&s.new)reason='The old 3 must supply 2. The old 1 can therefore send only to 0, only to 2, or to both if it holds several lights. An entry can also supply 0.';
+ else reason='The old 6 must go left. The old 4 must go right. Both reach 5. These two movements leave no room for rest.';
+ by('reason').textContent=reason;
+ const values=s.swap?{1:3,2:1,3:4}:{1:1,2:3,3:4};
+ by('values').textContent='Earlier values '+[1,2,...(s.old?[3]:[])].map(i=>values[i]+' at '+i).join(', ')+'.';
+ by('compare').textContent=m.inc.map(i=>'From '+i+', '+values[i]+' → 2 is '+(values[i]<2?'an increase.':'a decrease.')).join(' ');
+ return m;
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{state.mode=b.dataset.mode;render()});
+by('k').onchange=e=>{state.k=Number(e.target.value);render()};
+for(const name of ['swap','old','new'])by(name).onclick=()=>{state[name]=!state[name];render()};
+by('reset').onclick=()=>{state=initial();render()};
+render();
+</script>
+</body>
+</html>

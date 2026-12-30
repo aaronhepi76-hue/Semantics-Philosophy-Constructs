@@ -1,5 +1,9 @@
 # What should we try next?
 
+## Can one more reading settle the direction?
+
+[Scope](field-of-view/scope.md) · [Size and grouping conjectures](field-of-view/theory.md) · [Classification](field-of-view/classification.md) · [Two uses](field-of-view/direction.md) · [Distance](field-of-view/distance.md) · [Result](../reports/field-of-view/README.md)
+
 ## Could the light have stayed?
 
 [Revised question](camera-edges/scope.md) · [Hand claims and defeats](camera-edges/theory.md) · [Intervention](camera-edges/control.md) · [How many](camera-edges/how-many.md) · [Further checks](camera-edges/additional.md)

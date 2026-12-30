@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Possible and required movement.** A path may occur in at least one history that fits a picture sequence, or be required in every such history. Require a compatible sequence before making this distinction. Even a required path need not be the only path from its source or into its destination. Several individually possible movements can be impossible together. [Change the two sets separately](../reports/field-of-view/README.md)
+
 **A shared pulse and a received pulse.** Two sites active at the same step can change their connection. A recipient can also respond to a pulse that reached it from the preceding step. [The four-site example](../reports/reading-a-use/README.md) has both kinds of effect.
 
 **Preserving a use.** Specify which earlier state, which permitted continuations and what responses must agree. Compare against leaving the extra activity out. Two altered copies becoming identical can still leave both different from the original. [Three comparisons](../papers/preserving-a-later-use.md)
