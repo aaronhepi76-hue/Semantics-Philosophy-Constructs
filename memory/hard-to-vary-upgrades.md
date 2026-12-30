@@ -541,3 +541,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 
 | How many contacts · fd73623 | Missed | In B remove Y(p) only. X(h) stays lit. M(p) now forces z in SR. |
 | How many contacts · fd73623 | Missed | k=2,m=1. Both sites in row 0 and the right site in row 1 form a minimal destructive triple. |
+
+| Merged cases · 5f1c327 | Missed | c=k=2, m=1. Remove the extra case carrying the first outgoing motion. Its outside destination can now differ on two zeros. |

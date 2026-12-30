@@ -397,3 +397,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Open camera hand argument](../agenda/camera-edges/theory.md) at 65dab2e. One 1.1a comparison. Specify a change to the forced landing, distinguish the boundary from its causes and check the order of eliminating requirements immune to measurement. Cross-row zeros can be related by a diagonal.
 
 [How many contacts](../agenda/camera-edges/how-many.md) at fd73623. One 1.1a comparison. The mark and exposure must be fixed. Use a finite choice of witnesses. Four dark contacts can be inclusion-minimal across two velocity pairs. With X(h) unchanged, removing Y(p) tests a competing one-bit computation.
+
+[How far can a combined test reach](../agenda/camera-edges/how-far.md) at 5f1c327. One 1.1a comparison. Six differences predicted even with all nine velocities. Allow a known common cutoff when comparing tables. Case access and unprotected outside destinations change the task. A conflict needs a separate construction.
