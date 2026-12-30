@@ -425,3 +425,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Where the waits fall](../papers/where-the-waits-fall.md) at 89a94f5. One 1.1a comparison. Correct the factor of two in the missed inputs and check against the incident entries. A three-contact read can reverse which intact-versus-missed comparison distinguishes the earlier delivery. Specify the selected block for the illustration.
 
 [Direction in the changing field](../agenda/movement-field/question.md) at 0619ae9. One 1.1a comparison. A single uniform ring with fixed helpers already excludes an absolute-direction answer at a fixed outlet under reflection. Test the relative direction of two disjoint steps.
+
+[Relative direction by propagation](../agenda/movement-field/around.md) at 3b91db1. One 1.1a comparison. Check admissibility after reordering and distinguish access to a labelled row from a fixed pulse. Hold the path fixed while moving the third mark, and test a later delivery with every mark intact.

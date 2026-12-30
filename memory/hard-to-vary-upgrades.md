@@ -579,3 +579,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Where the waits fall · 89a94f5 | Missed | Rate 1/2, durations 3,0. Missed sweep gave 7/16,1/4 instead of 15/16,3/4. Doubled increments restore magnitudes with identical totals. |
 | Where the waits fall · 89a94f5 | Missed | Reader explanation for B only. Blocking A alone leaves both early copies pulsing at round five. |
 | Direction in the changing field · 0619ae9 | Missed | Two consecutive unit steps by one light on the seven-site ring. Opposite directions are exactly a return to the starting site. |
+| Relative direction · 3b91db1 | Caught | Removing the fourth companion leaves a singleton. On five sites 0134 and 0132 then equal a three-picture history after clearing. |
+| Relative direction · 3b91db1 | Missed | The H positions admit at most one legal assignment given B and C. Two would require a four-cycle. |
+| Relative direction · 3b91db1 | Missed | Films 0123 and 0143. Same propagation. Moving just the C unit after propagation recovers the opposite ordinary state. |

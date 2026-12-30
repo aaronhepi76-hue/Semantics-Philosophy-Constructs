@@ -17,3 +17,5 @@ Check every ordered pair of disjoint adjacent steps on the rings of size 5 throu
 ## Limit on interpretation
 
 A calculation based solely on repetition, an initial position or a single picture cannot change on every independent reversal. But externally supplied temporal roles could enable the whole result. An examiner with a table of the four places could also settle the comparison from their circular arrangement. Such alternatives to forming a direction label survive. Next reduce those roles, or derive a condition under which no reduction is possible. Keep a second activity, boundary formation with simultaneous motion, separate.
+
+[Corrections and sharper predictions after review](tighten.md) distinguish labelled access, legal films and a later missed delivery.
