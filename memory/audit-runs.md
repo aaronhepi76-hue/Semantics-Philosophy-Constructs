@@ -319,3 +319,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What happens between contacts](../agenda/time-between.md) at b3e89fc. One 1.1a comparison. Compare two earlier histories within each interval. The first report of a difference between two cues can be constant on all relevant states. Separate a loss in one use, irrecoverability under the permitted contacts and the inability to locate a physical change from pulses alone.
 
 [Intervals and their recipients](../agenda/gaps/limits.md) at 3006226. One 1.1a comparison. A control with identical native responses already differs on a substituted arrival. A single missed increase can change the whole later course. A single positioned exercise may separate an individual pulse while a particular report remains constant.
+
+[When are there actually two uses?](../agenda/two-receipts/question.md) at 3ac6667. One 1.1a comparison. A change of order can exchange the two responses without leaving any difference after the next reset of the pulse set. Separate the consequences on one continuing history before investigating who controls their timing.
