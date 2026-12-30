@@ -1,0 +1,21 @@
+# Can a second use of the same site require unbounded memory?
+
+Opening question · 30 December 2026. This follows [the two losses](second-loss.md), their [first recorded checks](../../experiments/automatic-suppression/evidence/loss_paths.json) and an unrun hand analysis of their range. Start at 56b7972.
+
+A field can have exact connection strengths that grow without bound. This tells us nothing by itself about what memory an alternative receiver would require to continue a particular operation. We can already see two roles of site j in the same history. It can respond to one sender in the picture activity. It can also join 6 after a different contact. If an examiner were required to reproduce just the first use, would a fixed finite number of states suffice? If it had to reproduce the second as well, or make that difference available to another operation, would any fixed number still suffice?
+
+A hand argument suggests that a missed increase after many intact blocks leaves a long interval before the next joint activity with 6. At k=0 the first scheduled response once absent never returns under the stated schedule. The interval before the second response may still be used, or may simply be something we as interpreters could count. This difference may be evidence about what the arrangement represents or may be an immediate consequence of our supplied arithmetic.
+
+## What would be compared?
+
+* Start in C, corrected W. Set the original count k to zero unless specified. Work first at complete block boundaries. The controls available to the investigator during the past and the future must be specified separately. An ordinary uninterrupted future differs from one allowing fresh intervention on every block. Preserve an input with a direct ordinary realisation of the relevant earlier differences wherever possible.
+* States are interchangeable for a specified use if the same responses occur on all permitted common continuations. Look for a distinction *already forced at equal ages*, so the investigator's access to elapsed time alone cannot stand in for retained history. This is the [earlier continuation criterion](../../papers/what-one-site-can-reveal.md), with a much smaller collection of permissible contacts.
+* A finite-state explanation uses a fixed finite set of physical alternatives and a deterministic update. Its initial conditions, fresh inputs, any timer and any access to previous activity must be specified. A finite number of exact real or integer registers need not give a finite number of possible states. A bounded delay and a replayable log can each predetermine a different answer.
+
+## What would threaten the investigation?
+
+[The existing theorem](../../papers/protecting-one-use.md) covers much freer future contacts. Check what this removes from consideration before claiming anything new. If the apparent increase in required memory follows simply from changing what future activity is allowed, it cannot be credited to the second use alone. Try the **same future** for both. A failure which can arise only through an examiner's private intervention narrows the result. A duration encoded in the sensory stimulus itself is a rival to a distinction retained by the mechanism.
+
+A finite exact replacement covering all permitted histories would defeat any claimed impossibility. Any two histories merged by a proposed replacement and separated by future receipt would defeat that replacement. An absence of immediate differences does not give a lower bound. If a proposed recipient can act in the same way when the pulse is removed only at its input and no other consequences are changed, credit for that pulse must be limited.
+
+Consider an additional ordinary receipt immediately after j has had its chance to join 6. It could give a further consequence without the examiner choosing when the secondary pulse should arrive. Changing what happens in that extra contact should not silently supply a new history of inputs to the two earlier operations. Determine whether this helps address the explanatory issue. A system exploiting an interval between operations need not be measuring elapsed physical time. Keep the [time proposal](../time-between.md) separate.
