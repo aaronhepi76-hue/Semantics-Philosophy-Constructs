@@ -370,3 +370,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Field prediction · 3d9efe4 | Missed | First 11 with middle 2 blocked versus 01. Both end at 6. Follow with 14 then 24 strong and 1 intermediate. Inputs to 1 are −2/15 and 7/15. |
 | Uniform continuation · 41574be | Caught | Replace weights at five and six by 1/20 and 0. The eight-site prepared loads lose 70 uniformly. A previously active site on the three side of a fresh 3 + 2 gives 4/35 versus −8/35. |
 | Uniform continuation · 41574be | Missed | At the return the first site has one less row increment. In group 1234 force 12 then 34 versus 13 then 24, pulse 1. Same row totals, responses 34 versus 24. |
+| Partition limit · e4dbb18 | Missed | Two trades, strong 27. At site 1 the drive drops from 1/10 to zero. The 28-occurrence bound covers singletons. |

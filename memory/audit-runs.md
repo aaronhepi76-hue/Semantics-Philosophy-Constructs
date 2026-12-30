@@ -253,3 +253,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [The first field prediction](../agenda/sensing-reorganised/test.md) at 3d9efe4. One 1.1a comparison. Counting the occasions on which exactly one pair fires can give the same early effects. Distinguish erasure of all earlier influence from absence of a route to the two last sites. Add a common pair of masks and an exposure with no isolated pairs.
 
 [Uniform continuation](../agenda/sensing-reorganised/continuation.md) at 41574be. One 1.1a comparison. A return during a common stimulus could reflect the total activity at each position. Separate this from the particular pairs affected. A different rule for groups of five and six can match the silent rows. Read the already active rows as well.
+
+[Must there be a partition?](../agenda/sensing-reorganised/limit.md) at e4dbb18. One 1.1a comparison. Giving site 4 a pulse can reveal which previous history occurred even if the second pair's increment is dispensable for this response. Test removal and restoration with another recipient. A sharp bound for a lone pulse need not apply to simultaneous probes.
