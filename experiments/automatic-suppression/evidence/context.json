@@ -1,0 +1,1495 @@
+{
+  "five": {
+    "drives_multiplied_by": 4,
+    "histories": {
+      "00": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          },
+          "no R": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          },
+          "no echo A": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          },
+          "normal": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          },
+          "omit AR": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          },
+          "omit prior UA": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "-1/4",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ],
+            "sets": [
+              "UV",
+              "U",
+              "-"
+            ],
+            "without_B": -5
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "-1/4",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ],
+            "sets": [
+              "UV",
+              "U",
+              "-"
+            ],
+            "without_B": -5
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "-1/4",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ],
+            "sets": [
+              "UV",
+              "U",
+              "-"
+            ],
+            "without_B": -5
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {},
+            "isolated": "U",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          },
+          {
+            "changed": {},
+            "isolated": "V",
+            "next_drives": [
+              0,
+              0,
+              -5,
+              -5
+            ]
+          }
+        ]
+      },
+      "01": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "2",
+            "first_drive": 6,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          },
+          "no R": {
+            "AR": "2",
+            "first_drive": 6,
+            "last_pulses": "-",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          },
+          "no echo A": {
+            "AR": "2",
+            "first_drive": 6,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          },
+          "normal": {
+            "AR": "2",
+            "first_drive": 6,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          },
+          "omit AR": {
+            "AR": "2",
+            "first_drive": 6,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          },
+          "omit prior UA": {
+            "AR": "2",
+            "first_drive": 6,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "-1/2",
+              "-5/4"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              0,
+              0,
+              6,
+              6
+            ],
+            "sets": [
+              "UV",
+              "UB",
+              "R"
+            ],
+            "without_B": -5
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "-1/2",
+              "-2"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              0,
+              0,
+              6,
+              6
+            ],
+            "sets": [
+              "UV",
+              "UB",
+              "R"
+            ],
+            "without_B": -5
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "-1/4",
+              "-2"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              0,
+              0,
+              6,
+              -5
+            ],
+            "sets": [
+              "UV",
+              "U",
+              "-"
+            ],
+            "without_B": -5
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {},
+            "isolated": "U",
+            "next_drives": [
+              0,
+              0,
+              6,
+              6
+            ]
+          },
+          {
+            "changed": {
+              "BU": "1"
+            },
+            "isolated": "V",
+            "next_drives": [
+              0,
+              0,
+              6,
+              -5
+            ]
+          }
+        ]
+      },
+      "10": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "2",
+            "first_drive": -5,
+            "last_pulses": "A",
+            "next_drives": [
+              0,
+              7,
+              -5,
+              2
+            ]
+          },
+          "no R": {
+            "AR": "2",
+            "first_drive": 2,
+            "last_pulses": "A",
+            "next_drives": [
+              0,
+              7,
+              -5,
+              2
+            ]
+          },
+          "no echo A": {
+            "AR": "2",
+            "first_drive": 2,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              7,
+              -5,
+              2
+            ]
+          },
+          "normal": {
+            "AR": "3",
+            "first_drive": 2,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              4,
+              -4,
+              0
+            ]
+          },
+          "omit AR": {
+            "AR": "2",
+            "first_drive": 2,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              7,
+              -5,
+              2
+            ]
+          },
+          "omit prior UA": {
+            "AR": "3",
+            "first_drive": 2,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              4,
+              -4,
+              0
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "5/4",
+              "-1"
+            ],
+            "after_AR": "3",
+            "four_drives": [
+              0,
+              7,
+              -5,
+              2
+            ],
+            "sets": [
+              "UV",
+              "UA",
+              "AR"
+            ],
+            "without_B": 2
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "3/4",
+              "-1"
+            ],
+            "after_AR": "3",
+            "four_drives": [
+              0,
+              4,
+              -4,
+              0
+            ],
+            "sets": [
+              "UV",
+              "UA",
+              "A"
+            ],
+            "without_B": 0
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "0",
+              "-1"
+            ],
+            "after_AR": "3",
+            "four_drives": [
+              0,
+              4,
+              -4,
+              4
+            ],
+            "sets": [
+              "UV",
+              "A",
+              "R"
+            ],
+            "without_B": 4
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {},
+            "isolated": "U",
+            "next_drives": [
+              0,
+              4,
+              -4,
+              0
+            ]
+          },
+          {
+            "changed": {},
+            "isolated": "V",
+            "next_drives": [
+              0,
+              4,
+              -4,
+              0
+            ]
+          }
+        ]
+      },
+      "11": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "3",
+            "first_drive": 6,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              4,
+              8,
+              12
+            ]
+          },
+          "no R": {
+            "AR": "2",
+            "first_drive": 13,
+            "last_pulses": "A",
+            "next_drives": [
+              0,
+              7,
+              6,
+              13
+            ]
+          },
+          "no echo A": {
+            "AR": "2",
+            "first_drive": 13,
+            "last_pulses": "R",
+            "next_drives": [
+              0,
+              7,
+              6,
+              13
+            ]
+          },
+          "normal": {
+            "AR": "3",
+            "first_drive": 13,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              4,
+              8,
+              12
+            ]
+          },
+          "omit AR": {
+            "AR": "2",
+            "first_drive": 13,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              7,
+              6,
+              13
+            ]
+          },
+          "omit prior UA": {
+            "AR": "3",
+            "first_drive": 13,
+            "last_pulses": "AR",
+            "next_drives": [
+              0,
+              4,
+              8,
+              12
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "1/2",
+              "-5/2"
+            ],
+            "after_AR": "3",
+            "four_drives": [
+              0,
+              7,
+              6,
+              13
+            ],
+            "sets": [
+              "UV",
+              "UAB",
+              "AR"
+            ],
+            "without_B": 2
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "1/2",
+              "-3"
+            ],
+            "after_AR": "4",
+            "four_drives": [
+              0,
+              4,
+              8,
+              12
+            ],
+            "sets": [
+              "UV",
+              "UAB",
+              "AR"
+            ],
+            "without_B": 0
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "-7/4",
+              "-11/4"
+            ],
+            "after_AR": "4",
+            "four_drives": [
+              0,
+              1,
+              10,
+              14
+            ],
+            "sets": [
+              "UV",
+              "AB",
+              "R"
+            ],
+            "without_B": 1
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {},
+            "isolated": "U",
+            "next_drives": [
+              0,
+              4,
+              8,
+              12
+            ]
+          },
+          {
+            "changed": {
+              "AR": "1",
+              "BU": "1"
+            },
+            "isolated": "V",
+            "next_drives": [
+              0,
+              1,
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    },
+    "last_joint_checked": 3,
+    "probe_order": [
+      "neither",
+      "U",
+      "V",
+      "UV"
+    ]
+  },
+  "thirteen": {
+    "drives_multiplied_by": 12,
+    "histories": {
+      "00": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "1",
+            "first_drive": -19,
+            "last_pulses": "-",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          },
+          "no R": {
+            "AR": "1",
+            "first_drive": -19,
+            "last_pulses": "-",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          },
+          "no echo A": {
+            "AR": "1",
+            "first_drive": -19,
+            "last_pulses": "-",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          },
+          "normal": {
+            "AR": "1",
+            "first_drive": -19,
+            "last_pulses": "-",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          },
+          "omit AR": {
+            "AR": "1",
+            "first_drive": -19,
+            "last_pulses": "-",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ],
+            "sets": [
+              "123456",
+              "14abC",
+              "-"
+            ],
+            "without_B": -19
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ],
+            "sets": [
+              "123456",
+              "14abC",
+              "-"
+            ],
+            "without_B": -19
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ],
+            "sets": [
+              "123456",
+              "14abC",
+              "-"
+            ],
+            "without_B": -19
+          },
+          "4": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ],
+            "sets": [
+              "123456",
+              "14abC",
+              "-"
+            ],
+            "without_B": -19
+          },
+          "21": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ],
+            "sets": [
+              "123456",
+              "14abC",
+              "-"
+            ],
+            "without_B": -19
+          },
+          "41": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ],
+            "sets": [
+              "123456",
+              "14abC",
+              "-"
+            ],
+            "without_B": -19
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {
+              "12": "1/2",
+              "13": "1/2",
+              "14": "1/2",
+              "1a": "1/2",
+              "23": "1/2",
+              "4a": "1/2"
+            },
+            "isolated": "U",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          },
+          {
+            "changed": {
+              "14": "1/3",
+              "1C": "1/3",
+              "1b": "1/3",
+              "45": "1/2",
+              "46": "1/2",
+              "4C": "1/3",
+              "4b": "1/3",
+              "56": "1/2",
+              "Cb": "1/3"
+            },
+            "isolated": "V",
+            "next_drives": [
+              -10,
+              -9,
+              -20,
+              -19
+            ]
+          }
+        ]
+      },
+      "01": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "1",
+            "first_drive": 17,
+            "last_pulses": "R",
+            "next_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ]
+          },
+          "no R": {
+            "AR": "1",
+            "first_drive": 17,
+            "last_pulses": "-",
+            "next_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ]
+          },
+          "no echo A": {
+            "AR": "1",
+            "first_drive": 17,
+            "last_pulses": "R",
+            "next_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ]
+          },
+          "normal": {
+            "AR": "1",
+            "first_drive": 17,
+            "last_pulses": "R",
+            "next_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ]
+          },
+          "omit AR": {
+            "AR": "1",
+            "first_drive": 17,
+            "last_pulses": "R",
+            "next_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "0",
+              "-2/3"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ],
+            "sets": [
+              "123456",
+              "14aBC",
+              "R"
+            ],
+            "without_B": -20
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "0",
+              "-4/3"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ],
+            "sets": [
+              "123456",
+              "14aBC",
+              "R"
+            ],
+            "without_B": -20
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "0",
+              "-2"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ],
+            "sets": [
+              "123456",
+              "14aBC",
+              "R"
+            ],
+            "without_B": -20
+          },
+          "4": {
+            "A_and_B_last_drives": [
+              "0",
+              "-8/3"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ],
+            "sets": [
+              "123456",
+              "14aBC",
+              "R"
+            ],
+            "without_B": -20
+          },
+          "21": {
+            "A_and_B_last_drives": [
+              "0",
+              "-14"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ],
+            "sets": [
+              "123456",
+              "14aBC",
+              "R"
+            ],
+            "without_B": -20
+          },
+          "41": {
+            "A_and_B_last_drives": [
+              "0",
+              "-82/3"
+            ],
+            "after_AR": "1",
+            "four_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ],
+            "sets": [
+              "123456",
+              "14aBC",
+              "R"
+            ],
+            "without_B": -20
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {
+              "12": "1/2",
+              "13": "1/2",
+              "14": "1/2",
+              "1a": "1/2",
+              "23": "1/2",
+              "4a": "1/2"
+            },
+            "isolated": "U",
+            "next_drives": [
+              -10,
+              -9,
+              16,
+              17
+            ]
+          },
+          {
+            "changed": {
+              "14": "1/3",
+              "1B": "1/3",
+              "1C": "1/3",
+              "45": "1/2",
+              "46": "1/2",
+              "4B": "1/3",
+              "4C": "1/3",
+              "56": "1/2",
+              "AR": "1",
+              "BC": "1/3"
+            },
+            "isolated": "V",
+            "next_drives": [
+              -8,
+              -6,
+              20,
+              22
+            ]
+          }
+        ]
+      },
+      "10": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "1",
+            "first_drive": -20,
+            "last_pulses": "A",
+            "next_drives": [
+              -10,
+              15,
+              -20,
+              5
+            ]
+          },
+          "no R": {
+            "AR": "1",
+            "first_drive": 5,
+            "last_pulses": "A",
+            "next_drives": [
+              -10,
+              15,
+              -20,
+              5
+            ]
+          },
+          "no echo A": {
+            "AR": "1",
+            "first_drive": 5,
+            "last_pulses": "R",
+            "next_drives": [
+              -10,
+              15,
+              -20,
+              5
+            ]
+          },
+          "normal": {
+            "AR": "2",
+            "first_drive": 5,
+            "last_pulses": "AR",
+            "next_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ]
+          },
+          "omit AR": {
+            "AR": "1",
+            "first_drive": 5,
+            "last_pulses": "AR",
+            "next_drives": [
+              -10,
+              15,
+              -20,
+              5
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "1/3",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -10,
+              15,
+              -20,
+              5
+            ],
+            "sets": [
+              "123456",
+              "14AbC",
+              "AR"
+            ],
+            "without_B": 5
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "0",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ],
+            "sets": [
+              "123456",
+              "14AbC",
+              "-"
+            ],
+            "without_B": -2
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "-2/3",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ],
+            "sets": [
+              "123456",
+              "14AbC",
+              "-"
+            ],
+            "without_B": -2
+          },
+          "4": {
+            "A_and_B_last_drives": [
+              "-4/3",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ],
+            "sets": [
+              "123456",
+              "14AbC",
+              "-"
+            ],
+            "without_B": -2
+          },
+          "21": {
+            "A_and_B_last_drives": [
+              "-38/3",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ],
+            "sets": [
+              "123456",
+              "14AbC",
+              "-"
+            ],
+            "without_B": -2
+          },
+          "41": {
+            "A_and_B_last_drives": [
+              "-26",
+              "0"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ],
+            "sets": [
+              "123456",
+              "14AbC",
+              "-"
+            ],
+            "without_B": -2
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {
+              "12": "1/2",
+              "13": "1/2",
+              "14": "1/2",
+              "1A": "1/2",
+              "23": "1/2",
+              "4A": "1/2",
+              "BR": "1"
+            },
+            "isolated": "U",
+            "next_drives": [
+              -6,
+              9,
+              -12,
+              3
+            ]
+          },
+          {
+            "changed": {
+              "14": "1/3",
+              "1C": "1/3",
+              "1b": "1/3",
+              "45": "1/2",
+              "46": "1/2",
+              "4C": "1/3",
+              "4b": "1/3",
+              "56": "1/2",
+              "Cb": "1/3"
+            },
+            "isolated": "V",
+            "next_drives": [
+              -8,
+              6,
+              -16,
+              -2
+            ]
+          }
+        ]
+      },
+      "11": {
+        "early_omissions": {
+          "block first A at R": {
+            "AR": "2",
+            "first_drive": 16,
+            "last_pulses": "AR",
+            "next_drives": [
+              -8,
+              6,
+              20,
+              34
+            ]
+          },
+          "no R": {
+            "AR": "1",
+            "first_drive": 41,
+            "last_pulses": "A",
+            "next_drives": [
+              -10,
+              15,
+              16,
+              41
+            ]
+          },
+          "no echo A": {
+            "AR": "1",
+            "first_drive": 41,
+            "last_pulses": "R",
+            "next_drives": [
+              -10,
+              15,
+              16,
+              41
+            ]
+          },
+          "normal": {
+            "AR": "2",
+            "first_drive": 41,
+            "last_pulses": "AR",
+            "next_drives": [
+              -8,
+              6,
+              20,
+              34
+            ]
+          },
+          "omit AR": {
+            "AR": "1",
+            "first_drive": 41,
+            "last_pulses": "AR",
+            "next_drives": [
+              -10,
+              15,
+              16,
+              41
+            ]
+          }
+        },
+        "joint_history": {
+          "1": {
+            "A_and_B_last_drives": [
+              "1/3",
+              "-2/3"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -10,
+              15,
+              16,
+              41
+            ],
+            "sets": [
+              "123456",
+              "14ABC",
+              "AR"
+            ],
+            "without_B": 4
+          },
+          "2": {
+            "A_and_B_last_drives": [
+              "0",
+              "-4/3"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              20,
+              34
+            ],
+            "sets": [
+              "123456",
+              "14ABC",
+              "R"
+            ],
+            "without_B": -4
+          },
+          "3": {
+            "A_and_B_last_drives": [
+              "-2/3",
+              "-2"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              20,
+              34
+            ],
+            "sets": [
+              "123456",
+              "14ABC",
+              "R"
+            ],
+            "without_B": -4
+          },
+          "4": {
+            "A_and_B_last_drives": [
+              "-4/3",
+              "-8/3"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              20,
+              34
+            ],
+            "sets": [
+              "123456",
+              "14ABC",
+              "R"
+            ],
+            "without_B": -4
+          },
+          "21": {
+            "A_and_B_last_drives": [
+              "-38/3",
+              "-14"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              20,
+              34
+            ],
+            "sets": [
+              "123456",
+              "14ABC",
+              "R"
+            ],
+            "without_B": -4
+          },
+          "41": {
+            "A_and_B_last_drives": [
+              "-26",
+              "-82/3"
+            ],
+            "after_AR": "2",
+            "four_drives": [
+              -8,
+              6,
+              20,
+              34
+            ],
+            "sets": [
+              "123456",
+              "14ABC",
+              "R"
+            ],
+            "without_B": -4
+          }
+        },
+        "use_for_real_after_one": [
+          {
+            "changed": {
+              "12": "1/2",
+              "13": "1/2",
+              "14": "1/2",
+              "1A": "1/2",
+              "23": "1/2",
+              "4A": "1/2",
+              "BR": "1"
+            },
+            "isolated": "U",
+            "next_drives": [
+              -6,
+              9,
+              12,
+              27
+            ]
+          },
+          {
+            "changed": {
+              "14": "1/3",
+              "1B": "1/3",
+              "1C": "1/3",
+              "45": "1/2",
+              "46": "1/2",
+              "4B": "1/3",
+              "4C": "1/3",
+              "56": "1/2",
+              "AR": "1",
+              "BC": "1/3"
+            },
+            "isolated": "V",
+            "next_drives": [
+              -6,
+              -3,
+              24,
+              27
+            ]
+          }
+        ]
+      }
+    },
+    "last_joint_checked": 41,
+    "probe_order": [
+      "neither",
+      "U",
+      "V",
+      "UV"
+    ]
+  }
+}

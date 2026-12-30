@@ -305,3 +305,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One loss followed by another](../agenda/automatic-suppression/second-loss.md) at 0a104ab. One 1.1a comparison. Only the first k=0 opportunity can enter the proposed protected range. Distinguish immediate substitution from the next suppression, and the size of a drive change from the pulse it alters. Try an intervening interval of failure on pictures 37 and 67.
 
 [Separate and joint routes](../agenda/automatic-suppression/separate.md) at dcb822e. One 1.1a comparison. Test removing the first arrival at R separately from deleting the preparatory change. Use the isolated routes for real as well as on copies. A first single admission can give the joint silence and lose one route.
+
+[Second use and memory](../agenda/automatic-suppression/memory-question.md) at 29e6b29. One 1.1a comparison. Restrict the first operation to its scheduled response. The full picture comparison can already require unboundedly many states. Try a common ordinary future, equal ages, an ordinary alternative picture and a separate consequence before anything resets.

@@ -19,6 +19,10 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'automatic-suppression': rows('destination', 'destination_reference',
+                                  'perturb', 'omission_reference', 'loss_paths',
+                                  'context', 'context_reference', 'crossed',
+                                  'crossed_reference', 'reconcile'),
     'sharing-and-loss': rows('loss', 'loss_reference', 'joint', 'joint_reference',
                              'cycles', 'pictures', 'exercise', 'visual_reference',
                              'continuing', 'continuing_reference', 'protection', 'protection_reference'),

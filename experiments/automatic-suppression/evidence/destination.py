@@ -154,7 +154,7 @@ def stable_checks(name, k, t, scans):
 
 def motion(name, k):
     states = tuple(begin(name,i,k) for i in range(3))
-    limit = max(18,k+3,3*k-33 if name == 'four' else 0)
+    limit = max(30,k+3,3*k-34+int(name == 'four'))
     activity = word(name)
     transitions, stages = [], 0
     last = None
@@ -163,7 +163,7 @@ def motion(name, k):
         boundary = tuple(check(s,name,i,k,t,True) for i,s in enumerate(states))
         before = stable_checks(name,k,t,boundary)
         if (k,t) in ((0,0),(0,1),(0,2),(0,3),(0,4),(0,9),(0,15),(0,16),
-                     (22,24),(24,8),(24,9),(30,48),(30,54)):
+                     (0,27),(0,28),(0,30),(22,24),(24,8),(24,9),(30,48),(30,54)):
             samples[str(t)] = {key: {'errors': bad, 'transmits': relay,
                                     'offered_drives_x12': list(map(str,dr))}
                                for key,(bad,relay,dr) in zip('ABC',boundary)}

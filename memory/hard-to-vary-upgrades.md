@@ -433,3 +433,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Joint routes · dcb822e | Caught | Thirteen sites, 11. Intercept only first A at R. Drive in twelfths 41 to 16, AR retained. In 10 it falls from 5 to −20, preventing AR. |
 | Joint routes · dcb822e | Missed | Thirteen sites after first joint 11. V alone adds AR again. Next U alone gives −1/4. In 10, U alone adds BR. Joint drive becomes 3/12. |
 | Joint routes · dcb822e | Missed | Crossed first final read, intercept X only at R. First response becomes y, next reversal and both single admissions survive. |
+| Second use · 29e6b29 | Missed | With k=0 in C, a single 15 in place of 13 prevents the 4j increase. At age 4, placing it third or fourth gives different next j6 responses. |
+| Second use · 29e6b29 | Missed | Replace 3 by 9 in both G of all but n intact blocks before a fixed low-4 block. With n ≥ 2, b then equals 2−n. First future j6 is n blocks away. |
+| Second use · 29e6b29 | Missed | Cut only the third j input at l. With two l6 changes, the fourth receipt gives 10/12 instead of zero. |
