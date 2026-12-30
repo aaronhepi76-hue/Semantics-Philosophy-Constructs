@@ -34,7 +34,7 @@ So I would push back on a stronger conjecture. If a reader is free to ignore wha
 
 ## What changed in the picture study?
 
-We found two actual effects of a first picture. One concerns which two columns its dots occupy. Another is sensitive to a particular change of location within a column. They reach further sites. We can alter one while preserving the other. We can also make both depend on a connection that is identical in all three histories. Removing it destroys both comparisons, yet the value removed could not itself identify which history occurred. [An enabling condition can be shared without carrying the difference](pictures.md).
+We found two actual effects of a first picture. One concerns which two columns its dots occupy. Another is sensitive to a particular change of location within a column. They reach further sites. We can alter one while preserving the other. We can also make both depend on the same increase to a connection. Its total strength differs between histories. Removing just the common increase destroys both comparisons, yet the increase itself could not identify which picture occurred. [An enabling condition can be shared without carrying the difference](pictures.md).
 
 Then we let the senders and recipients operate together. The same responses recur indefinitely. Yet after the very first exercise 12 of the 27 possible immediate picture comparisons fail in one history. From the seventeenth exercise a current signal that originally made a difference is no longer necessary to make its recipient respond.
 

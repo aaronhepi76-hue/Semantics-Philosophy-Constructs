@@ -419,3 +419,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Coexisting uses · 6693c71 | Caught | A and C on 15 require e < (2+R)/6 and e ≥ (k+R)/6. No common forced repair from k = 2. |
 | Coexisting uses · 6693c71 | Missed | Earlier detector, last job. Restoring only X’s permission after the changed Y reopens the forecast. |
 | Coexisting uses · 6693c71 | Missed | Kerrén 2022 Fig. 4. Phase separation at recall three. First–third mean angle comparison p = .29. |
+| Repaired uses · 3ba4423 | Caught | B, three H blocks then picture 12. Site 2 at 1/60. Suppress its input to j and −2/3 becomes 1. Repeat 12 and omit only the earlier direct 12 increase. The interference returns. |
+| Repaired uses · 3ba4423 | Missed | Shared increase on 2o from 236o. Totals 1/3, 1/3, 2/3. Only the increase was identical. |
+| Repaired uses · 3ba4423 | Missed | Three sites. Two 12s scaled once by 1/4 versus 3/4. After 13, 1 on 3 separates. Half-integral row contrasts prevent a tie on every ordinary continuation. |

@@ -68,6 +68,8 @@ G changes no connection at o. At 2 it raises the threshold for 13 by just the in
 
 The last row is checked on copies. The exercise itself is never interrupted in the continuing history. Leave out G and the picture relation returns, but this dependence on o can remain absent. Keep G and omit the extra contacts at 5 and 8 and the dependence can return while the picture relation remains damaged.
 
+The 27 comparisons concern o. A successful exercise on 13 does not establish that j can receive the comparison on each of the other 26 pictures.
+
 ### Where the three numbers come from
 
 After t new blocks in C, put k+t for the total K exercises and 2t for r in the repair condition above. The 27 comparisons work at the boundary precisely when 3t ≥ k. The next K alone adds another one to the required count, so continuous preservation requires 3t ≥ k+1.
@@ -85,6 +87,12 @@ In C, 2 and o now join 5 and 8. The single unit from o divides into thirds acros
 That qualification matters. In C, give 4 just the contributions from 5 and 8, intercepting **both** 2 and o after the joint change. The two relevant strengths at 4 sum to 2 × 56/15 + 1. Its total is 49 + k + t after k original exercises and t completed H blocks. The resulting drive is `−3/10 + (k+t)/6`. As soon as k+t reaches 2, 4 can fire without either of the two original senders. This is a deduction from the contacts, additional to the individual interceptions in the replay.
 
 The [full equations](../../agenda/coexisting-uses/continuing-proposal.md) specify the changes for any earlier k. The profile in C recovers after k complete H blocks. The change in its outlet load on 5 and 8 suffices exactly when (1+t)/3 ≥ (2+k+t)/6. The check of current o dependence in C returns when t ≥ k−14. A check on every intervening stage adds one to that last requirement. The particular additional positions 5 and 8 were chosen knowing what relation to preserve.
+
+### A consequential limit to the protection
+
+Here is a separate hand deduction from the supplied H contacts. Take B with no previous damage and change the next picture from 13 to 15 on a copy after nine blocks. The starting picture in B was 15. Site o still fires correctly. The total at j has risen from 46 to 64. The connections with 2, 5 and 8 have each risen from 5 to 8. The connection with o is zero. If the active set is 58o the drive at j is `3 × 64/12 − 16 = 0`. If it is 258o the drive is `4 × 64/12 − 24 = −8/3`. Either way j is silent. Before the nine blocks either group made it respond.
+
+This is a loss at the destination even though the originating site still gives the original response on each of the 27 pictures. We should test the whole range **where the result is used** as well as where it first appears. This deduction was made during review, after the original trials.
 
 ## A failed prediction worth keeping
 

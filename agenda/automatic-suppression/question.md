@@ -24,3 +24,12 @@ Try the exact same repeated contacts, then separately identify any added permiss
 What difference between using each alone and using them together can actually reach the recipient? Is the investigator asking for two responses to the same available circumstances? If making the second variation effective can mean either a reversal of effect or a fixed response to the second variation regardless of the first, separate these claims.
 
 A claim that suppressing one contribution enabled another fails if reinstating just the old contribution under the stated conditions leaves the new dependence intact. A claim of preservation fails if one named old use cannot be exercised after the change. A proof that an earlier result already settles a reading under the same grants retires that reading. Identify the strongest useful comparison left before undertaking a trial.
+
+## A narrower starting point from checking the previous report
+
+Two hand deductions sharpen the issue. Neither is a trial.
+
+1. Repeating the five-site exercise with disjoint cue, sender and recipient groups cannot undo masking. A silent site's row remains unchanged. A firing site's additions miss its earlier cue, so its drive on that cue never decreases. The same argument applies at the recipient. This leaves open what happens when participation overlaps. Can one state which overlap could matter without merely assuming that it helps?
+2. The thirteen-site comparison was credited only on the range reached at the outlet and two specific dependencies. An ordinary new picture can still fail further on. In [H after nine blocks](../../reports/coexisting-uses/continuing.md), B on 15, the outlet fires and its recipient does not. Earlier, at three blocks, B on 12 appears to offer a case in which an additional sender interferes and the interference disappears on a repeat. The cue 12 itself also updates a connection. Vary that write separately from any effect of the interfering response. Even a successful disappearance could have a different cause.
+
+For the critical comparison, keep a common recipient and fixed rules. Ask what must be observable in the machine for joint use to differ from separate use. Allow an account to explain why exactly one proposed reading is impossible. Assess what protection of a use would mean if the **destination** rather than the first outlet is checked throughout the relevant range.
