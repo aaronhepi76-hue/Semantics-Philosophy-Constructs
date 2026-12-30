@@ -7,3 +7,7 @@ Under the [thirteen-site schedule](comparison.md) the 512 first pictures give 50
 When only o's pulses are measured, when is the loss permanent? Separate a finite continuation using this ordinary picture schedule from the unrestricted contact permission of the [general proof](access.md). Is any conclusion obtained solely by granting an examiner access to every site? Keep the time of the first picture fixed. A return can make use of a surviving difference without reconstructing a difference erased from the whole state.
 
 The weak claim that **some** difference can return looks nearly settled by hand. The response 3 with o adds 1 to link o3. A third picture 16 then an intermediate contact should separate the two outputs at o through the change in its row mean. Check whether there is a stronger consequence worth proving or testing and which interpretation would overreach. No presumed ability of the field to construct the separating contacts or to classify its own state.
+
+## Review decision
+
+A positive result for one pair is insufficient. Ask for separation of every pair by some common continuation, then ask separately about identifying an unknown copy. A response elsewhere matters on the following picture only if something retained at o changes its response. Compare equally large groups as well as a difference of total. Include a case with a difference at another site when o is quiet, so neither response writes anything to its row.

@@ -383,3 +383,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Reference question · 4112c9c | Caught | Replace 7 by 15 in the five-site cue. The column triple stays. Each half now has two hits and 1 responds after either collection. |
 | Reference question · 4112c9c | Missed | Four sites prepared by rh, ha, hb. Singleton a or b, intermediate, singleton, intermediate. At r a single inhibitory link suffices for exact repetition. |
 | Two-picture plan · 4501277 | Missed | Repeating 12345 fails. Equal-sized 124578 and 123457 occupy different columns but both give o with 369. |
+| Return question · 1c912b6 | Caught | 12 vs 15 then 13 changes site 2 but o ties. No third picture then separates at o. |
+| Return question · 1c912b6 | Caught | Any differing sign at i can be paired with forced o alone elsewhere. This converts a uniform row difference at o to a nonuniform one. |
+| Return question · 1c912b6 | Missed | 12 vs 15 then 1, then 238 or 358. Equal second group sizes, opposite replies at o. |
+| Return question · 1c912b6 | Missed | At least 257 distinct starting states pulse on each nonempty first probe. Nine binary replies cannot identify one unknown state. Five states per occupied single column after merging singleton pictures. |

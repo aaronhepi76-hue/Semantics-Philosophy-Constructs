@@ -267,3 +267,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Can one response supply a reference?](../agenda/representation/further-question.md) at 4112c9c. One 1.1a comparison. An entire history and a later probe already cross in the sixteen-site case. Exact repetition can be obtained in four sites. Require a single common preparation and variation of the physical exemplars in both slots.
 
 [Two-picture plan](../agenda/representation/comparison.md) at 4501277. One 1.1a comparison. An early direct-write deletion can change the generated response. Compare late deletion and replacement. Include identical large pictures and two occupancies that converge at the outlet.
+
+[Return to one outlet](../agenda/representation/return-question.md) at 1c912b6. One 1.1a comparison. Keep allowed contacts, time and the possibility of using a fresh copy explicit. A different pulse elsewhere can fail to return. Rule out an increase of sensitivity alone.
