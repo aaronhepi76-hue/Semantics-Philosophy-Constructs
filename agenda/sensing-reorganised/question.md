@@ -1,0 +1,9 @@
+# Can observation and perception arise as sensing reorganises itself?
+
+30 December 2026 · First formulation before question review. Starting point 35cc384. See [the working roles](../../reports/what-can-ada-perceive/README.md), [observation and scope](../../reports/semantics-audit.md#observation-and-scope) and [one changed input](../../reports/four-adas/what-reached-the-others.md).
+
+In case 14958 in the modified Q history, member three encounters the same two potential senders' outputs, the same outside mark and the same ordinary store and response bit at steps 18 and 21. The selected source differs after step 20. Member three emits the same sequence as in unmodified Q. The construction specifies the two potential sources, the two settings and rules, a common step, variation, a private act and reset. It does not name a thing in the world to which a delivered pulse belongs.
+
+The question is whether a change in what reaches a receiver can also bring about the other two roles without the designer supplying the particular distinctions, grouping or their use. Sensing admits differences. Observation would register something as holding of something on an occasion. Perception would organise the possible connections among such registrations in ongoing activity. These are tentative roles. They may overlap. There is no requirement that the recipient ask a question, attempt an explanation or seek a score.
+
+We need to distinguish a possible construction from an explanation of this particular case, and either from a claim about actual nervous systems. A switching device could be a rival. A designer could hide a solution in timing, input structure, what the next part reads, the selected history or the way the result is described. A refutation would have to respect the exact scope claimed. Which part of this question can actually be answered, and is this the right place to look next?
