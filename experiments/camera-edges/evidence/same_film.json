@@ -1,0 +1,286 @@
+{
+  "changes_at_three": [],
+  "controls": {
+    "A": {
+      "contained": {
+        "can_stay": false,
+        "compatible": false,
+        "in_frame": []
+      },
+      "no entry": {
+        "can_stay": false,
+        "compatible": true,
+        "in_frame": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "no exit": {
+        "can_stay": false,
+        "compatible": false,
+        "in_frame": []
+      },
+      "one more velocity": {
+        "can_stay": true,
+        "compatible": true,
+        "in_frame": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "open": {
+        "can_stay": true,
+        "compatible": true,
+        "in_frame": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "B": {
+      "contained": {
+        "can_stay": false,
+        "compatible": false,
+        "in_frame": []
+      },
+      "no entry": {
+        "can_stay": false,
+        "compatible": true,
+        "in_frame": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "no exit": {
+        "can_stay": false,
+        "compatible": false,
+        "in_frame": []
+      },
+      "one more velocity": {
+        "can_stay": true,
+        "compatible": true,
+        "in_frame": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "open": {
+        "can_stay": false,
+        "compatible": true,
+        "in_frame": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "measured": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "paths": {
+    "A": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    ],
+    "lost": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        null
+      ]
+    ],
+    "three": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    ]
+  }
+}
