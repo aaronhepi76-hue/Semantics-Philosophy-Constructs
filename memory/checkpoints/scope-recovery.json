@@ -1,0 +1,38 @@
+{
+  "id": "scope-recovery",
+  "parents": [
+    "back-to-arrivals"
+  ],
+  "action": "pause",
+  "note": "Separate what conflict establishes from which component was at fault and what it would take for activity to resume.",
+  "focus": "recover-what",
+  "returns": [
+    "which-transmission"
+  ],
+  "updates": {
+    "which-transmission": {
+      "state": "paused",
+      "return_state": "active",
+      "last": "The first predictions about two interleaved inlets are in 5405d0f.",
+      "next": "Hold the count at the fourth one fixed. Compare preparations immediately before the zero under identical later contacts. Check which exclusions survive and which are used."
+    },
+    "recover-what": {
+      "title": "What can a conflict disclose about its origin?",
+      "why": "Requiring every place to expose a contradiction differs from continuing with unaffected parts or revising a faulty assumption.",
+      "state": "active",
+      "last": "Earlier recipients expose incompatible inputs and permit an instructed withdrawal under distinct specifications.",
+      "next": "Check the exact conflict requirement, the conditions of the delivery argument and the source of an instruction to withdraw.",
+      "test": "Two distinct repairs of the same conflict can have different effects. A set of admissible repairs alone does not identify the actual cause.",
+      "depends": [
+        "contact-basis",
+        "later-contacts"
+      ],
+      "refs": [
+        "experiments/contact-basis/README.md",
+        "experiments/later-contacts/README.md",
+        "papers/which-parts-have-to-communicate.md"
+      ]
+    }
+  },
+  "told": []
+}

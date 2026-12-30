@@ -2046,5 +2046,63 @@
       "experiments/contact-basis/evidence/lights.json",
       "experiments/contact-basis/evidence/views.json"
     ]
+  },
+  "anonymous-reports": {
+    "title": "Which earlier arrival?",
+    "aliases": [
+      "an address without an address",
+      "anonymous report",
+      "clock free",
+      "interleaved inlets",
+      "whose reading",
+      "address and value",
+      "later exclusion",
+      "earlier restriction",
+      "release a route",
+      "UX11YZ",
+      "B or C",
+      "a place without a clock",
+      "silent tick",
+      "25 28 35",
+      "which facts travelled",
+      "ordered calls",
+      "1078 1014",
+      "when can a report be located"
+    ],
+    "comparison": "A local order and a limit on how many ones each kind can supply can determine an earlier place. A single saved exclusion before the zero changed the later read even while the individual ones remained open. Under independent delays the earliest feasible place survives every admissible continuation. Unresolved contacts can settle covered values. The older receiver misses more than its channel loses.",
+    "depends": [
+      "contact-basis",
+      "private-inlets",
+      "count-together",
+      "unpaired-pulses",
+      "preserved-distinctions",
+      "reach",
+      "credit",
+      "automatic",
+      "means-and-result"
+    ],
+    "refs": [
+      "experiments/anonymous-reports/README.md",
+      "reports/which-arrival/README.md",
+      "reports/which-arrival/Read.html",
+      "papers/a-place-without-a-clock.md",
+      "papers/an-address-from-the-other-reports.md",
+      "papers/which-arrival-can-still-have-reported.md",
+      "papers/what-an-anonymous-report-can-change.md",
+      "agenda/without-an-address.md",
+      "agenda/without-an-address-test.md",
+      "agenda/without-an-address-order.md",
+      "agenda/without-an-address-transfer.md",
+      "experiments/anonymous-reports/evidence/order_use.json",
+      "experiments/anonymous-reports/evidence/order_checks.json",
+      "experiments/anonymous-reports/evidence/timing_checks.json",
+      "experiments/anonymous-reports/evidence/paired.json",
+      "experiments/anonymous-reports/evidence/flow_checks.json",
+      "experiments/anonymous-reports/evidence/connections.json",
+      "experiments/anonymous-reports/evidence/preparations.json",
+      "experiments/anonymous-reports/evidence/views.json",
+      "experiments/anonymous-reports/evidence/transfer.json",
+      "experiments/anonymous-reports/evidence/readout.json"
+    ]
   }
 }

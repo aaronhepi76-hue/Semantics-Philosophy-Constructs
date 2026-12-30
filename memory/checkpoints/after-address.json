@@ -1,0 +1,14 @@
+{
+  "id": "after-address",
+  "parents": [
+    "review-address"
+  ],
+  "action": "tell",
+  "note": "Reported which earlier contribution changed a later read and separated information lost in transmission from information the older recipient failed to use.",
+  "focus": "relative-contact",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "report-location"
+  ]
+}

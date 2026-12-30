@@ -1,0 +1,32 @@
+{
+  "id": "review-address",
+  "parents": [
+    "formed-address"
+  ],
+  "action": "review",
+  "note": "Checked the earlier exclusion, live transfers, and the distinct loss at the interface. The follow-up concerns how much of a common order a recipient needs.",
+  "focus": "relative-contact",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "report-location",
+    "checked": [
+      "anonymous-reports",
+      "method-limits",
+      "recover-what",
+      "relative-contact",
+      "report-location"
+    ],
+    "retained": [
+      "relative-contact"
+    ],
+    "affected": [
+      "anonymous-reports",
+      "method-limits",
+      "recover-what",
+      "relative-contact",
+      "report-location"
+    ]
+  }
+}

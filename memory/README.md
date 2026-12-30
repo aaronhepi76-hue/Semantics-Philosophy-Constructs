@@ -2,23 +2,21 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [take-address](checkpoints/take-address.json)
+Latest recorded in this copy · [after-address](checkpoints/after-address.json)
 
-## which-transmission
+## relative-contact
 
-**Which departures and arrivals could concern the same transmission?** · active
+**What has to pass between two inlets for the earlier exclusion to survive?** · proposed
 
-The last movement cannot reveal where an earlier change occurred. If independent contacts are added at the two ends, supplying a common identity could assume the answer.
+Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.
 
-**Last decision** — A later contact can expose a prior relation without identifying the actual sender. The origin of its address is still a separate proposed inquiry.
+**Last checked** — Read Which earlier arrival? sections 2–4 and the earlier private-inlet cases. With the same continuation the stored exclusion at one place can change the use of a different place.
 
-**Last checked** — The first question and its revision are in agenda/without-an-address.md. Delay can limit the range of a receipt. Reuse, missing transmissions, hidden values and later uses have to be stated separately.
+**Next** — Audit this question before designing a test. Compare UX11YZ and U1XYZ1 before 0XY11, then UXY111ZW and UX11YZW1 before 0YZ11. Specify what can cross the two inlets and what can still arrive later. Derive an impossibility pair and a sufficient construction before any new trial.
 
-**Next** — Derive what timing alone permits. Restore the earlier covered values. Challenge the explanations and tests before implementing any receiver.
+**What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
-**What would change this** — A ready-paired record of the two ends would supply a relationship. A change of terminology alone would not warrant another experiment.
-
-Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
+Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
 
 ## Before continuing
 
@@ -204,6 +202,13 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [built-basis](checkpoints/built-basis.json) → [which-transmission](README.md#which-transmission). The candidate basis, exact memory and path conditions, role distinctions, archive application and two working alternatives are recorded in reports/candidate-basis/README.md. The new receiver uses the particular connections it forms, under a given grouping rule and address. All 46 previous studies and contact-basis replayed.
 - [next-address](checkpoints/next-address.json) → [which-transmission](README.md#which-transmission). A later contact can expose a prior relation without identifying the actual sender. The origin of its address is still a separate proposed inquiry.
 - [take-address](checkpoints/take-address.json) → [which-transmission](README.md#which-transmission). The question review distinguished earlier occurrence, physical source, possible attribution and a use. The prior unrestricted case has an answer. Continue with the contribution of accessible restrictions.
+- [assess-methods](checkpoints/assess-methods.json) → [method-limits](README.md#method-limits). Distinguish limits on an examiner and on a particular implementation from limits on the proposed operation.
+- [back-to-arrivals](checkpoints/back-to-arrivals.json) → [which-transmission](README.md#which-transmission). The large enumeration belongs to the examiner. A per-world bit vector is one implementation. Neither a different solver nor a different inference rule can distinguish identical inputs without another difference.
+- [scope-recovery](checkpoints/scope-recovery.json) → [recover-what](README.md#recover-what). Separate what conflict establishes from which component was at fault and what it would take for activity to resume.
+- [resume-order](checkpoints/resume-order.json) → [which-transmission](README.md#which-transmission). All the sets are empty if a common assignment is required and none survives. Withdrawal under instruction is a distinct job. The general delivery argument assumes reliable and fair processing. A few replays alone do not check its implementation on every schedule.
+- [formed-address](checkpoints/formed-address.json) → [relative-contact](README.md#relative-contact). An earlier exclusion can determine which place supplies a later operand even while the reports that caused the exclusion remain individually unresolved. Investigate which part of the supplied order is needed.
+- [review-address](checkpoints/review-address.json) → [relative-contact](README.md#relative-contact). Checked the earlier exclusion, live transfers, and the distinct loss at the interface. The follow-up concerns how much of a common order a recipient needs.
+- [after-address](checkpoints/after-address.json) → [relative-contact](README.md#relative-contact). Reported which earlier contribution changed a later read and separated information lost in transmission from information the older recipient failed to use.
 
 ## survey
 
@@ -521,6 +526,12 @@ Review if these change — [theory-first](clarifications.md#theory-first), [logi
 
 Review if these change — [next-candidate](README.md#next-candidate), [one-machine](studies.md#one-machine), [reach](clarifications.md#reach), [logic](clarifications.md#logic), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [before-an-unknown-use.md](../agenda/before-an-unknown-use.md) · [acting-together.md](../papers/acting-together.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md)
 
+## which-transmission
+
+**Completed** · Which departures and arrivals could concern the same transmission?. The study and report are at d9828d3. Changing one exclusion made before the zero changed the read at D. Direct delivery of settled places and bits loses some consequences of unsettled reports. The older recipient also overlooks information in the act of placement itself.
+
+Review if these change — [credit](clarifications.md#credit), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [reach](clarifications.md#reach), [means-and-result](clarifications.md#means-and-result), [private-kind-access](changes.md#private-kind-access), [preserving-uses](changes.md#preserving-uses), [possible-continuations](changes.md#possible-continuations). [what-can-ada-perceive](../reports/what-can-ada-perceive/README.md) · [which-part-could-have-seen.md](../papers/which-part-could-have-seen.md) · [bounds.md](../reports/a-missing-occasion/bounds.md) · [machine](../machine/README.md)
+
 ## reading-check
 
 **Completed** · Can our saved records refute an overstatement about the recipient?. The offline verifier tests named records and the consequences of proposed summaries. The four-display comparison, installation check, reversible controls and independent walks are complete. Use verifier/README.md for the commands.
@@ -538,5 +549,17 @@ Review if these change — [cost](clarifications.md#cost), [credit](clarificatio
 **Completed** · Which general abilities let the same machine form and reuse a distinction?. The candidate basis, exact memory and path conditions, role distinctions, archive application and two working alternatives are recorded in reports/candidate-basis/README.md. The new receiver uses the particular connections it forms, under a given grouping rule and address. All 46 previous studies and contact-basis replayed.
 
 Review if these change — [contents](clarifications.md#contents), [stage](clarifications.md#stage), [logic](clarifications.md#logic), [automatic](clarifications.md#automatic), [theory-first](clarifications.md#theory-first), [scale](clarifications.md#scale), [means-and-result](clarifications.md#means-and-result). [one-possibility.md](../reports/one-possibility.md) · [a-machine-for-many-senses.md](../papers/a-machine-for-many-senses.md) · [sources](../sources/README.md)
+
+## method-limits
+
+**Completed** · Which computational limits apply to the claimed operation?. Separate loops for preparations and graphs. The witness budget is distinct from the conflict check. The receiver job still concerns exact distinctions and actual use.
+
+Review if these change — [contact-basis](studies.md#contact-basis). [contact-basis](../experiments/contact-basis/README.md)
+
+## recover-what
+
+**Completed** · What can a conflict disclose about its origin?. A conflict, a candidate repair and a failed assumption are distinct. Stronger checks of a stated mechanism remain useful.
+
+Review if these change — [contact-basis](studies.md#contact-basis), [later-contacts](studies.md#later-contacts). [contact-basis](../experiments/contact-basis/README.md) · [later-contacts](../experiments/later-contacts/README.md) · [which-parts-have-to-communicate.md](../papers/which-parts-have-to-communicate.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

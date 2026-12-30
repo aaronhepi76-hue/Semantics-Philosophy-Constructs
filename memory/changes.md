@@ -58,6 +58,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A new entry and a new way of forming entries are different claims](#automatic-layer)
 - [Which facts about a recipient can our records rule out?](#recipient-checks)
 - [Does a surviving relation require a shared assignment in the machine?](#preserved-distinctions)
+- [A report can affect an earlier place before its own origin is known](#report-location)
 
 ## level
 
@@ -814,5 +815,19 @@ Review if these change — [automatic](clarifications.md#automatic), [automatic-
 **Keep** — The old recovery result and the particular uses stand. Reusing an assignment is one possible construction. The new grouping law, signal comparison and address of a later contact remain grants. The origin of the connection between different ends of a transmission is a separate proposal. The shared agenda index gained links. Earlier plans and their dispositions are unchanged.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [contact-basis](studies.md#contact-basis), [contents](clarifications.md#contents), [duration-link](changes.md#duration-link), [logic](clarifications.md#logic), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [recipient-checks](changes.md#recipient-checks), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [one-possibility.md](../reports/one-possibility.md) · [Pairings.md](../verifier/Pairings.md) · [candidate-basis](../reports/candidate-basis/README.md) · [which-parts-have-to-communicate.md](../papers/which-parts-have-to-communicate.md) · [when-the-sense-discloses-something-else.md](../papers/when-the-sense-discloses-something-else.md) · [lights.json](../experiments/contact-basis/evidence/lights.json) · [arrivals.json](../experiments/contact-basis/evidence/arrivals.json) · [circuit.json](../experiments/contact-basis/evidence/circuit.json)
+
+## report-location
+
+**A report can affect an earlier place before its own origin is known** · qualified
+
+**Earlier** — The earlier grouping receiver obtained a place with each later value. Passing on each value as soon as its place was settled could appear to preserve every useful effect of the reports.
+
+**Current reading** — A limit on reports and a locally available order can let a receiver exclude an earlier place in advance. In the separate paired example even the complete list of settled places and bits can leave out information needed elsewhere. The fact that placement was possible also conveys more than an ordinary assertion of a bit.
+
+**Why** — Exchanging a single earlier exclusion exchanged the subsequent read, while every one still had several possible sources. Among 1,743 paired records the old receiver missed a restriction on 1,078. Keeping only the ordered calls made a restriction unavailable in 1,014. Two repairs of the same conflict can point to different places.
+
+**Keep** — The prior addressed calculations stand. A global conflict remains the required effect when the job demands one complete assignment. Neither diagnosis nor an ability to criticise a supplied rule follows. The new clock-free receiver still had access to a common succession of contacts. Which part of that order it needs is a proposal.
+
+Review if these change — [anonymous-reports](studies.md#anonymous-reports), [method-limits](README.md#method-limits), [recover-what](README.md#recover-what), [relative-contact](README.md#relative-contact). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [which-parts-have-to-communicate.md](../papers/which-parts-have-to-communicate.md) · [transfer.json](../experiments/anonymous-reports/evidence/transfer.json) · [readout.json](../experiments/anonymous-reports/evidence/readout.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

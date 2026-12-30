@@ -1,0 +1,38 @@
+{
+  "id": "formed-address",
+  "parents": [
+    "resume-order"
+  ],
+  "action": "advance",
+  "note": "An earlier exclusion can determine which place supplies a later operand even while the reports that caused the exclusion remain individually unresolved. Investigate which part of the supplied order is needed.",
+  "focus": "relative-contact",
+  "returns": [],
+  "updates": {
+    "which-transmission": {
+      "state": "done",
+      "last": "The study and report are at d9828d3. Changing one exclusion made before the zero changed the read at D. Direct delivery of settled places and bits loses some consequences of unsettled reports. The older recipient also overlooks information in the act of placement itself.",
+      "next": "Reopen if multiple zeros, revocation, or a different allowed timing or reporting law matters. The proofs use stated restrictions on permissible future contacts."
+    },
+    "relative-contact": {
+      "title": "What has to pass between two inlets for the earlier exclusion to survive?",
+      "why": "Two complete separate sequences fail. A recipient reached by both in succession suffices. That construction granted access to more order than we have shown necessary.",
+      "state": "proposed",
+      "last": "Read Which earlier arrival? sections 2–4 and the earlier private-inlet cases. With the same continuation the stored exclusion at one place can change the use of a different place.",
+      "next": "Audit this question before designing a test. Compare UX11YZ and U1XYZ1 before 0XY11, then UXY111ZW and UX11YZW1 before 0YZ11. Specify what can cross the two inlets and what can still arrive later. Derive an impossibility pair and a sufficient construction before any new trial.",
+      "test": "If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.",
+      "depends": [
+        "anonymous-reports",
+        "private-inlets",
+        "incomplete-inlets",
+        "count-together"
+      ],
+      "refs": [
+        "reports/which-arrival/README.md",
+        "papers/a-place-without-a-clock.md",
+        "experiments/anonymous-reports/evidence/readout.json",
+        "experiments/private-inlets/README.md"
+      ]
+    }
+  },
+  "told": []
+}

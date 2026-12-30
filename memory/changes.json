@@ -1741,5 +1741,26 @@
       "experiments/contact-basis/evidence/arrivals.json",
       "experiments/contact-basis/evidence/circuit.json"
     ]
+  },
+  "report-location": {
+    "title": "A report can affect an earlier place before its own origin is known",
+    "kind": "qualified",
+    "before": "The earlier grouping receiver obtained a place with each later value. Passing on each value as soon as its place was settled could appear to preserve every useful effect of the reports.",
+    "now": "A limit on reports and a locally available order can let a receiver exclude an earlier place in advance. In the separate paired example even the complete list of settled places and bits can leave out information needed elsewhere. The fact that placement was possible also conveys more than an ordinary assertion of a bit.",
+    "why": "Exchanging a single earlier exclusion exchanged the subsequent read, while every one still had several possible sources. Among 1,743 paired records the old receiver missed a restriction on 1,078. Keeping only the ordered calls made a restriction unavailable in 1,014. Two repairs of the same conflict can point to different places.",
+    "survives": "The prior addressed calculations stand. A global conflict remains the required effect when the job demands one complete assignment. Neither diagnosis nor an ability to criticise a supplied rule follows. The new clock-free receiver still had access to a common succession of contacts. Which part of that order it needs is a proposal.",
+    "depends": [
+      "anonymous-reports",
+      "method-limits",
+      "recover-what",
+      "relative-contact"
+    ],
+    "refs": [
+      "reports/which-arrival/README.md",
+      "papers/a-place-without-a-clock.md",
+      "papers/which-parts-have-to-communicate.md",
+      "experiments/anonymous-reports/evidence/transfer.json",
+      "experiments/anonymous-reports/evidence/readout.json"
+    ]
   }
 }
