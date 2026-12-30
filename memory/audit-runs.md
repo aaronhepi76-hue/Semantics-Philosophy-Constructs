@@ -217,3 +217,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which earlier arrival?](../reports/which-arrival/README.md) at 9ba204a. One 1.1a comparison. The clock-free activation fetches a local bit and compares to literal zero. The old receiver receives an examiner's replay from the copy record and original bits. The manipulated possibilities can disagree with the physical ones. The wider calculation requires a reusable report sequence in this version.
 
 [Live handoff proposal](../agenda/without-an-address-transfer.md) at 52a6143. One 1.1a comparison. Rule out reconstruction of a previously delivered value and substitution of a complement when two reports settle together.
+
+[Direct delivery and stored exclusions](../reports/which-arrival/README.md) at 28d946c. One 1.1a comparison. Live transfers and exchanges survive. A placement itself reveals a constraint on the neighbouring bit. Distinguish what the older recipient lost from what any recipient of those calls must lose. Separate the principal histories from the extra one-place contrast.
