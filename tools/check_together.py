@@ -35,14 +35,26 @@ with sync_playwright() as driver:
               [...document.querySelectorAll('main,figure,.panel,button,summary')].every(
                 e=>e.scrollWidth<=e.clientWidth+2)""")
         test('Impossible','Possible')
+        p.select_option('#budget','4')
+        test('Possible','Possible')
+        assert p.evaluate('marked') == 19
+        p.select_option('#budget','3')
+        test('Impossible','Possible')
         p.click('#less')
         test('Possible','Possible')
+        p.select_option('#target','1')
+        test('Possible','Possible')
+        assert p.evaluate('marked') == 18
+        p.select_option('#target','0')
         p.click('#match')
         test('Impossible','Possible')
         p.click('#p0')
         test('Possible','Possible')
         p.select_option('#budget','6')
         p.select_option('#target','1')
+        test('Possible','Possible')
+        assert p.evaluate('marked') == 18
+        p.click('#match')
         test('Possible','Impossible')
         if opts.screens:
             p.screenshot(path=opts.screens/f'other-{width}.png')
@@ -81,6 +93,21 @@ with sync_playwright() as driver:
           return line;
         })""",reference)
         assert len(got) == 10 and got == [r['cases'] for r in reference]
+        assert p.evaluate("""()=>{
+          const select = (id,v)=>{el(id).value=String(v);el(id).dispatchEvent(new Event('change'))};
+          for(let m=0;m<64;m++){
+            marked=m;
+            for(const g of [2,4,3,6,5]){
+              select('budget',g);
+              if(marked!==m||k!==g) return false;
+              for(const y of [0,1]){
+                select('target',y);
+                if(marked!==m||aim!==y) return false;
+              }
+            }
+          }
+          return true;
+        }""")
         assert not errors, errors
         print(width,'pixels. 640 states and 1,280 answer checks matched.')
         p.close()

@@ -413,3 +413,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Visible-source lists](../agenda/field-of-view/catalogue-question.md) at e8477a2. One 1.1a comparison. Fix exactly which light addresses are known, include exits and specify arbitrary binary storage. Use an extra light on a side away from the corner. Whole later port lists would reveal the answer.
 
 [Order and auxiliary information](../agenda/visible-catalogues/bounds.md) at 7349f88. One 1.1a comparison. Added visible-light obligations, fixed distinct wires, reflected requests, a matched-count control and separate code-position changes before trials.
+
+[Joint releases](../experiments/joint-releases/README.md) at 8269411. One 1.1a comparison. Keep the selected lines fixed when changing the target or limit and distinguish contact with the camera from an entire history. The follow-up extends the exchange to the two other first records, tests repeated and unavailable paths, and contrasts a field on which all 47 words are interchangeable.

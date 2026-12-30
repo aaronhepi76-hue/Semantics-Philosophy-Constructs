@@ -36,7 +36,7 @@ The list starts with what was visible earlier. It contains no route for a new li
 
 We already possess its position while both pictures are present. The problem arises when we choose what to retain. If Ada keeps all later light locations as well, the loss disappears. If she is only going to use combinations of routes, she can often keep much less extra information.
 
-A light that has to enter at the top edge requires some downward movement. A light entering at the top left corner may instead enter from the left. Ten lights requiring downward movement make the same demand as one. One rule requiring downward movement already covers both top corners. This works because the law limits kinds of movements and lets any number of paths use each kind.
+On a picture at least two rows high, a light that has to enter along the top edge away from a corner requires some downward movement. A light entering at the top left corner may instead enter from the left. Ten lights requiring downward movement make the same demand as one. One rule requiring downward movement already covers both top corners. This works because the law limits kinds of movements and lets any number of paths use each kind.
 
 There are four sides and four corners. After removing repetitions and requirements that already follow, there are at most 47 different descriptions. Some cease to matter when more kinds of movement are available. With seven allowed, any set of seven out of the nine must already include at least one of the three ways to move down. The same holds for every other side.
 
@@ -59,7 +59,9 @@ Did anything inside the device use the difference?
 
 We supplied the laws, the camera and an operation which passes several signals together only if their assigned paths could occur in one history. We gave the device pictures without actual paths. It formed the individual list and the extra record before the signals were applied. Its next operation received that record without the pictures.
 
-We held the first list and incoming signals fixed. We exchanged the extra record between two ordinary films, selected signals that separated them, and then restored the record. The joint output changed and returned. Across six sets of films this worked for all 4,208 pairs within those sets. In 512 pairs just one yes-or-no place changed. Each position of the code mattered somewhere. A second device that kept the pictures and calculated afresh ignored the same change to a displayed record.
+We held the first list and incoming signals fixed. We selected a group on which two ordinary films differed. We exchanged just the extra record, applied signals and then restored the record. The joint output changed and returned. The first check covered 4,208 pairs. Extending it to the two smaller sets we had left out brought that number to 4,220. In 514 of those pairs just one yes-or-no place changed. Each position of the code mattered somewhere. A second device that kept the pictures and calculated afresh gave the same answer before, during and after a change to its displayed record.
+
+Does the record always matter? On a different picture we could make it take all 47 values without changing a single release. The visible paths already forced one step diagonally down and right and another diagonally up and left. Together they covered all four entry directions. Nothing a new boundary light could demand was missing. Yet two other movements were still possible separately and impossible together. We would have missed this difference between a record changing and its change having an effect by examining the record alone.
 
 There is a further difference from our previous study. We found pictures on which both of the earlier operations remain unchanged, yet the new joint release changes. A device can use the possible directions separately while losing the restriction on using them together.
 

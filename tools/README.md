@@ -2,7 +2,7 @@
 
 ## Can all the lights move together?
 
-Run `python3 -ISB tools/replay.py joint-releases` for [the six comparisons](../experiments/joint-releases/README.md). With Chromium and Playwright, `python3 -B tools/check_together.py` compares every setting of the [two-row reader](../reports/visible-catalogues/Together.html) with the independent physical record.
+Run `python3 -ISB tools/replay.py joint-releases` for [the six original checks and two follow-ups](../experiments/joint-releases/README.md). With Chromium and Playwright, `python3 -B tools/check_together.py` compares every setting of the [two-row reader](../reports/visible-catalogues/Together.html) with the independent physical record.
 
 ## What changes between step 14 and step 22?
 

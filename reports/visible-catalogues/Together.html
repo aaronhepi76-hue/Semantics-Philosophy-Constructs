@@ -81,7 +81,7 @@ summary{font-weight:710;cursor:pointer}details p{margin:.63rem 0}
 <p class="muted">Rest counts. A light can move one square, including diagonally. Several lights can share a square. A light may enter or leave at an edge.</p>
 <hr>
 <div class="tag">Earlier picture &nbsp; · &nbsp; same in both</div>
-<p class="cap">Tap a bright square to include or remove its movement to the ringed position. The six bright squares occupy the left half.</p>
+<p class="cap">Tap a bright square to include or remove its movement to the ringed position. Changing the limit or the target keeps the same squares selected.</p>
 <div id="source" class="grid"></div>
 <div class="legend">An arrow means a step. A dot means rest. Blank yellow is free.</div>
 <p id="list"></p>
@@ -112,6 +112,7 @@ summary{font-weight:710;cursor:pointer}details p{margin:.63rem 0}
 </details>
 <details>
 <summary>Where does the result stop?</summary>
+<p>This page checks the possibilities directly from both pictures. The separate storage test lets the pictures go before any signal is applied.</p>
 <p>We have held fixed a movement allowance shared across the picture. The result concerns possibilities under this law. It leaves the identity and the number of occupants undecided. When as many as seven of the nine movements may be used, every set of seven already permits an entry at each edge. The individual routes then suffice on compatible films.</p>
 </details>
 <noscript>This comparison needs JavaScript. The accompanying text gives the starting example.</noscript>
@@ -223,8 +224,8 @@ function draw(){
  return {go,n,req};
 }
 grid(el('source'),'early');for (const id of ['a','b'])grid(el(id).querySelector('.grid'),id);
-el('budget').onchange=e=>{k=Number(e.target.value);standard(k);draw()};
-el('target').onchange=e=>{aim=Number(e.target.value);standard(k);draw()};
+el('budget').onchange=e=>{k=Number(e.target.value);draw()};
+el('target').onchange=e=>{aim=Number(e.target.value);draw()};
 el('match').onclick=()=>{standard(k);draw()};
 el('less').onclick=()=>{standard(k-1);draw()};
 el('reset').onclick=()=>{k=3;aim=0;standard(k);draw()};

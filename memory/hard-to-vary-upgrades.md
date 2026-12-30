@@ -566,3 +566,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Order and auxiliary information · 7349f88 | Caught | Earlier 124 versus 126, later 125. Counts and union agree. The compulsory direction and both rest combinations reverse. |
 | Order and auxiliary information · 7349f88 | Missed | More than 32 six-bit words. For each place at least n−32 pairs differ there alone. Test valid changes and restoration. |
 | Order and auxiliary information · 7349f88 | Missed | Seven-square alternating band. E from 23, W from 44, NE from 04, NW from 64, SE from 03, SW from 63. Six distinct in-field destinations. |
+| Joint releases · 8269411 | Caught | One row, three columns, first blank, later centre only. Up from below supplies the top edge. |
+| Joint releases · 8269411 | Missed | The six checks allow a gate rejecting two rests at k=1 and accepting a group containing a dark source at k=2. |
+| Joint releases · 8269411 | Missed | Raise the reader limit from 3 to 4. The original selector adds a fourth route. Holding the three fixed admits both. |
+| Joint releases · 8269411 | Missed | Earlier 22,44,24,42. Later 33,24,42 plus edge marks. All 47 words give the same six allowances at k=4. |
