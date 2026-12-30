@@ -439,3 +439,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Suppression and two uses · 56e98e7 | Missed | In 11 after one joint use, admit X alone, prevent Y at contact 3. The next X input falls from 29/2 to −27/4 and the final arrival fails. |
 | Memory of contacts · 6dc23cd | Missed | After the first missed h receipt at 11+25r, signed values −6,−4,−2,0,2 recur. All earlier prefixes in this family agree on h after the last such miss at a common age. |
 | Memory of contacts · 6dc23cd | Missed | Replace 134h by 134l only before g starts. For every wait the qth g through the first miss gives 42−8q. |
+| Counting later uses · 821da8d | Caught | For t≥1 the number of distinct records of p,g paired with picture counts is 1+2^(t−1)+t(t−1)/2, giving 558 at ten. |
+| Counting later uses · 821da8d | Missed | At t≥2, 13 repeated max(1,t−3) times then 15 then 13 distinguishes both roles separately, length max(3,t−1) is necessary. |
+| Counting later uses · 821da8d | Missed | Strict state-count increase at horizon H+1 strengthens the lower bound at the jump to ceil((H+3)/2). |

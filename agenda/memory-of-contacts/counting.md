@@ -42,3 +42,17 @@ If the maximum horizon is announced, a machine can sometimes merge histories whi
 ## Attempts to disprove this
 
 Compare all actual prefixes without merging any and count full states through t=10 from the record. For t up to at least 20 run a separate calculation on reachable complete states, merging only identical states. Measure classes using explicit suffixes, including repeated 13, one 15 then 13, and all shorter alternatives where feasible. Try to separate two states with a predicted common response by a word the formulas did not use. A different count, separation of a merged pair, failure of the fixed continuation or a failure of the general quantifiers would require correcting the corresponding claim. Any free external integer, undisclosed history, unbounded block, new scale factor or differently restricted future changes the question.
+
+## After independent review and before the additional checks
+
+The JSON table gives aggregates. Its first program visited every word but did not retain every boundary in the saved record. Regenerate those prefixes without merging. Check the memberships as well as the totals. Through age t>0 the number **at t** of pulse histories paired with picture counts should be 1 + 2^(t−1) + t(t−1)/2. In the protected group, p gives the subsequent pictures exactly. The all-13 case adds one. For each other n the pulses are fixed but z has t−n possibilities. At t=3 the words 15 13 15 and 15 15 13 should have different past pulse records and one complete state.
+
+For each t=2 through 20 compare the proposed classifications with the actual output sequences. Include continuations to twice the age if needed, and short arbitrary futures after each candidate merger. Use the following stronger predictions. All lengths are of the common, nonadaptive suffix, chosen for the known age without knowing the state.
+
+* For p alone 13,15,13 is shortest. To distinguish the lost condition from the all-13 history requires a 13 before the first 15. To distinguish the latter from the protected case there must be a 15 followed by 13.
+* For g alone, t−1 further 13s suffice. Nothing shorter separates delay t−2 from the all-13 history.
+* For the joint pair, **max(1,t−3)** repetitions of 13 suffice. At t≥5 the two longest delays are t−2 and t−4. Both give p=0 and cannot differ at g until the shorter expires. Ages two to four require just one. Testing two outputs jointly can need fewer intervening contacts than testing the second alone.
+* To distinguish each role viewed on its own from one shared future, **13 repeated max(1,t−3) times then 15 then 13** should be shortest, length max(3,t−1). The all-13 past still gives no g throughout this suffix. The bounds for the separate roles apply together.
+* For the proposed horizon bound restrict both alphabets to be finite. At a strict jump, S(H)≤S(H+1)−1 implies the slightly stronger S(H+1)≥ceil((H+3)/2). This says nothing about access to a clock. For t=0 the two-state and higher counts are unnecessary. At t=1 the pair and g each need one input, p needs 15 then 13.
+
+Retain the mathematics separately from what the field does. A field pulse distinguishing two pasts does not establish that it computed a partition or carried out a test. A mismatch on any of the stated cases retires the relevant claim.

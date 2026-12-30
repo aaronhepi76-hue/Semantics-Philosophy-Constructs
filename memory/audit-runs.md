@@ -311,3 +311,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Suppression and two uses](../reports/automatic-suppression/README.md) at 56e98e7. One 1.1a comparison. Fresh probes change after contact 3. The changes at 5 preserve that change past 6. Each single admission still requires both sites. The silence interval on 37 and 67 has a separate early domain. Cue totals change even when the recurring contributions cancel.
 
 [Memory of ordinary contacts](../agenda/memory-of-contacts/qualifications.md) at 6dc23cd. One 1.1a comparison. Distinguish the defined b from its effective comparison after changing G. With absolute age the finite examples need three states. At 2 test the sum of two incident increases separately from the third edge. Vary W inside and outside the silent interval.
+
+[Counting later uses](../agenda/memory-of-contacts/counting.md) at 821da8d. One 1.1a comparison. Regenerate the unmerged prefixes and test membership across complete continuations on copies. There is a shorter common continuation that identifies the separate roles on the same run.
