@@ -10,14 +10,6 @@ After a first positive g, x enters (0,1) at the next start, z stays positive and
 
 ## Conditions for reunion
 
-Say R is the first crossing index at 1/3 on the intact trajectories. Agreement of all intact pulses forces a common R, including the possibility that neither crosses. Write Uⱼ=cⱼ⋯c_N. Let D be the single increase on BC, F the increase on BS and E the intact ordinary gain in [the strict comparison](strict.md). The gains at ordinary rounds j≥2 should be E plus bⱼD minus (1−gⱼ)F. The intact table at reunion should be the common transition table times U₁ plus the sum of those gains with coefficients Uⱼ.
-
-The three gains are linearly independent. With common product and identical pulses this gives three tests for equal intact tables. Check the sum of Uⱼ, the sum over the b-pulsing rounds and the sum over the g-silent rounds, all over j=2,…,N. The preceding pulses should already agree. These are hand predictions. Try to break them with a trajectory on which g starts late.
-
-For N≤3 a persistent difference needs R≤N−1 or the missed crossings are the same or absent. With R=1 and N=3 only round 3 has b positive. With R=2 only round 2 of the ordinary rounds has silent g. Each isolates one of the two unknown suffix products. The total isolates the other. The cases N=1,2 give at most one unknown. Positive suffixes recover all factors by division. Thus four boundaries appear necessary, even if the lists are only required to have the same product.
-
-## Conditions for reunion
-
 Let R be the first crossing index at 1/3 on the intact trajectories. Agreement of all intact pulses forces a common R, including the possibility that neither crosses. Write Uⱼ=cⱼ⋯c_N. Let D be the single increase on BC, F the increase on BS and E the intact ordinary gain in [the strict comparison](strict.md). The gains at ordinary rounds j≥2 should be E plus bⱼD minus (1−gⱼ)F. The intact table at reunion should be the common transition table times U₁ plus the sum of those gains with coefficients Uⱼ.
 
 The three gains are linearly independent. With common product and identical pulses this gives three tests for equal intact tables. Check the sum of Uⱼ, the sum over the b-pulsing rounds and the sum over the g-silent rounds, all over j=2,…,N. The preceding pulses should already agree. These are hand predictions. Try to break them with a trajectory on which g starts late.
