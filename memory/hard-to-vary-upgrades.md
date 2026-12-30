@@ -562,3 +562,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 
 | Visible-source lists · e8477a2 | Caught | Two rows of six. Move the extra later light between the two rows at column 4. Same brightness count and compulsory paths. Up to six requests split. |
 | Visible-source lists · e8477a2 | Missed | Full 6×3 horizontal band at top of 6×6. Add later (5,4). Six distinct earlier sources with six distinct in-field destinations can force a split. |
+
+| Order and auxiliary information · 7349f88 | Caught | Earlier 124 versus 126, later 125. Counts and union agree. The compulsory direction and both rest combinations reverse. |
+| Order and auxiliary information · 7349f88 | Missed | More than 32 six-bit words. For each place at least n−32 pairs differ there alone. Test valid changes and restoration. |
+| Order and auxiliary information · 7349f88 | Missed | Seven-square alternating band. E from 23, W from 44, NE from 04, NW from 64, SE from 03, SW from 63. Six distinct in-field destinations. |
