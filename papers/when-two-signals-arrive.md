@@ -53,7 +53,7 @@ In an earlier preparation where the first sender was active and the second quiet
 
 Two different arguments are used. Both require the stated uninterrupted joint schedule, with the separate uses tested on copies.
 
-In the thirteen-site construction the groups of three cue sites have fixed totals to each sender. Every participating sender adds 1/4 on the relevant cue representative and 1 to its row total. Three times the increase in its mean equals that increase of 1/4. A single further increase between A and R suffices to change how well A can activate R while leaving its response to the cues on the same side of the threshold. With x=1 its last drive on the nth joint use is
+In the thirteen-site construction the groups of three cue sites have specified initial totals to each sender. These totals change. For instance A in 11 goes from 10 to 10¼ on the first group of three. Every participating sender adds 1/4 on the relevant cue representative and 1 to its row total. Three times the increase in its mean equals that increase of 1/4. A single further increase between A and R suffices to change how well A can activate R while leaving its response to the cues on the same side of the threshold. With x=1 its last drive on the nth joint use is
 
 `1−2n/3+[n>1]/3.`
 

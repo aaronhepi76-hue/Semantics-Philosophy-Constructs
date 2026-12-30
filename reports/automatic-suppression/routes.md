@@ -45,7 +45,15 @@ Here is preparation 11 after the first complete joint use. At this point give on
 
 In each of the first three rows, just before the earlier change, each sender would contribute 1/4. With two partners the change reduces both contributions to zero. With only X admitted, Y changes its connection with R. R's mean increases, so X now contributes 1/2. The earlier change has determined what the current signal can do.
 
-Why did this begin after the first joint use? On that use the recipient itself had responded alongside X and Y at the last stage. Prevent just its increases with them and the next joint use again gives a positive response. The fixed sequence that follows each read also matters. We supplied 21 further contacts per block. [The full construction](../../agenda/automatic-suppression/crossed.md) lists them. We did not observe the field inventing the order or selecting the two roles.
+**When did the new response first become available?** I originally put the change too late. Stop the very first use immediately after contact three. Start a fresh use on a copy. The response already reverses, even though the unfinished original use will give a positive final response. The circumstances in which the field continues an operation and begins another are different.
+
+Contact five, when R responds with X and Y, helps the change persist. Prevent the two increases involving R here. A fresh probe still gives the new pattern. Give the very next forced contact to R and C and the old joint response returns. When the increases are left intact the new pattern instead survives that contact. The signed values before and after contact five can differ even when every pulse in the fresh comparison agrees. [These earlier positions are recorded separately](../../experiments/automatic-suppression/evidence/onset.json).
+
+The first concealment of the second signal was itself dispensable. Intercept X only at the first final receipt across all four preparations, leaving the opportunities for the simultaneous increases intact. On that first receipt R now follows the second signal. The second joint use still shows reversal.
+
+Finally, admitting X alone differs from removing Y throughout. A separate admission still needs the other site to respond earlier. At the second use in 11, withhold Y's opportunity on contact three during an X-only admission. The next signed input at X falls from 29/2 to −27/4 and its arrival at R is lost. The converse holds too.
+
+We supplied 21 further contacts per block. [The full construction](../../agenda/automatic-suppression/crossed.md) lists them. We did not observe the field inventing the order or selecting the two roles.
 
 ## What breaks if the separate use actually occurs?
 

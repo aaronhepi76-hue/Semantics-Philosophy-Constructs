@@ -70,7 +70,9 @@ Leave n≥1 blocks intact at k=0, then remove one increase late, then do nothing
 
 `T+2q = 18+3n−2t+3 max(0,t−2n).`
 
-It is smallest at 2n if that age is in range. Silence occurs precisely for n≥18 and ceil((18+3n)/2)≤t≤3n−18. In particular for n=18 the single tie occurs at 36. For n=30 the interval is 54 through 72. A fresh 37 or 67 works again at 73. No extra pulse has restored the scheduled 13.
+It is smallest at 2n if that age is in range. For t≥max(4,n+1), silence occurs precisely for n≥18 and ceil((18+3n)/2)≤t≤3n−18. In particular for n=18 the single tie occurs at 36. For n=30 the interval is 54 through 72. A fresh 37 or 67 works again at 73. No extra pulse has restored the scheduled 13.
+
+For completeness, when n=1 the probes at t=2 and 3 already give silence, as does t=3 for n=2. Site 2 is still active. The input is therefore 258o and ties at zero. The preceding late-gap formula begins only once 2 is absent.
 
 ## Why identical changes cannot do the same job with the same count
 

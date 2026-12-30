@@ -8,7 +8,7 @@ From the root, with Python 3.11 or newer and assertions enabled, run
 python3 -ISB tools/replay.py automatic-suppression
 ```
 
-This runs ten checks on a temporary copy and compares each output with its corresponding JSON file. For a single calculation run `python3 -ISB experiments/automatic-suppression/evidence/loss_paths.py`. The checks use the standard library. No network, GPU or outside data are needed. See [checksums](SHA256SUMS).
+This runs eleven checks on a temporary copy and compares each output with its corresponding JSON file. For a single calculation run `python3 -ISB experiments/automatic-suppression/evidence/loss_paths.py`. The checks use the standard library. No network, GPU or outside data are needed. See [checksums](SHA256SUMS).
 
 ## What was specified first?
 
@@ -25,7 +25,8 @@ The [question](../../agenda/automatic-suppression/question.md) at 7c1b962 follow
 | All three omission choices in eight successive blocks | [loss_paths](evidence/loss_paths.py) · [results](evidence/loss_paths.json) | Multiplicities, protection, intervention on the substitute, temporary transfer, and gaps on 37 and 67. |
 | Is opening a route otherwise visible? | [context](evidence/context.py) · [results](evidence/context.json) · [independent calculation](evidence/context_reference.py) · [results](evidence/context_reference.json) | Compare the five and thirteen sites. Use the singles in the actual field after one joint use. The two implementations use different amounts of all-low padding in the large case. The clear leaves the same loads and empty pulse set. |
 | Two sites change roles | [crossed](evidence/crossed.py) · [results](evidence/crossed.json) · [independent calculation](evidence/crossed_reference.py) · [results](evidence/crossed_reference.json) | Distinguish removal at admission, withholding an earlier change, and intercepting a final arrival. Check the sign conditions for indefinite repetition. |
-| Reconcile the measurements | [reconcile](evidence/reconcile.py) · [results](evidence/reconcile.json) | This last check reads the saved records. It matches the common boundary summaries and selected identical quantities. The other nine calculations are rerun separately. |
+| Reconcile the measurements | [reconcile](evidence/reconcile.py) · [results](evidence/reconcile.json) | This check reads the saved records. It matches the common boundary summaries and selected identical quantities. The other ten calculations are rerun separately. |
+| Onset and later persistence | [onset](evidence/onset.py) · [results](evidence/onset.json) | Follow-up at 56e98e7. A single admission needs both sites. Fresh responses can change before the first ordinary final read. |
 
 Both ordinary and changed continuations use exact arithmetic. The primary programs use [field](evidence/field.py) and [bench](evidence/bench.py), identical to the previous study, plus [study](evidence/study.py) with a final blank line removed. The [picture sequences](evidence/paths.py) and [site names and preparations](evidence/named.py) are examiner operations. The other implementations reconstruct their own state. They share the specifications. They are independent calculations of common quantities, not independent discoveries of the theory.
 

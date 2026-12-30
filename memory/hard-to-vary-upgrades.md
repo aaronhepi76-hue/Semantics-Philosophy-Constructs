@@ -436,3 +436,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Second use · 29e6b29 | Missed | With k=0 in C, a single 15 in place of 13 prevents the 4j increase. At age 4, placing it third or fourth gives different next j6 responses. |
 | Second use · 29e6b29 | Missed | Replace 3 by 9 in both G of all but n intact blocks before a fixed low-4 block. With n ≥ 2, b then equals 2−n. First future j6 is n blocks away. |
 | Second use · 29e6b29 | Missed | Cut only the third j input at l. With two l6 changes, the fourth receipt gives 10/12 instead of zero. |
+| Suppression and two uses · 56e98e7 | Missed | In 11 after one joint use, admit X alone, prevent Y at contact 3. The next X input falls from 29/2 to −27/4 and the final arrival fails. |

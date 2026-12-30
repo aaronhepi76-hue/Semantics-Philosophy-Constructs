@@ -1,0 +1,130 @@
+{
+  "fresh_probes_x4_at_start_then_after_each_of_first_six": {
+    "intact": [
+      [
+        0,
+        3,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        -2
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ]
+    ],
+    "without_final_R_increases": [
+      [
+        0,
+        3,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        3,
+        2
+      ]
+    ]
+  },
+  "single_admissions_after_first_joint": {
+    "X intact": {
+      "active_2_through_5": [
+        "XD",
+        "YR",
+        "X",
+        "XYR"
+      ],
+      "drive_at_admitted_site_before_4": "29/2"
+    },
+    "X withhold Y": {
+      "active_2_through_5": [
+        "XD",
+        "R",
+        "-",
+        "XY"
+      ],
+      "drive_at_admitted_site_before_4": "-27/4"
+    },
+    "Y intact": {
+      "active_2_through_5": [
+        "YD",
+        "XR",
+        "Y",
+        "XYR"
+      ],
+      "drive_at_admitted_site_before_4": "29/2"
+    },
+    "Y withhold X": {
+      "active_2_through_5": [
+        "YD",
+        "R",
+        "-",
+        "XY"
+      ],
+      "drive_at_admitted_site_before_4": "-27/4"
+    }
+  }
+}
