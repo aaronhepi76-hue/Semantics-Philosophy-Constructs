@@ -1,0 +1,41 @@
+# What might an arrangement represent?
+
+30 December 2026 · [The five questions and first repairs](questions.md) · Theory before trials · [Mathematical conjectures](access.md) · [Visual comparisons](images.md) · [Changes that change a later registration](growth.md) · [A recipient outside the field](use.md)
+
+## The claim to try to break
+
+An arrangement can carry a relation by **determining which changes elsewhere will make which differences here**. Its ordinary operation can put that relation to use. A separate description of the relation need never be produced. To attribute a subject to that use, we need an account of why it is this particular relation to which the operation is answerable. The description of all its current powers might still leave that open.
+
+That last sentence is conditional on what is counted as current. A record of commissioning inside the boundary could itself be one of the machine's current powers. We will try to produce different dependencies during preparation followed by identical surviving arrangements, with the commissioning equipment disconnected.
+
+Examples might establish feasibility. They cannot establish that every representation works this way. In particular, our tests concern uses that can be put into operation. The content of a damaged record, an unused conjecture and something imagined about a place never visited each raise a further issue.
+
+## A common account
+
+1. Fix the receiving parts, time, boundary, ordinary inputs, allowed alterations and relevant effects. For each earlier history ask what state is left. A property of the history can be recovered from that state exactly when histories leaving the same state agree on the property. This is an examiner's condition. State equality is sufficient for equal futures given the same future inputs in a deterministic complete model.
+2. Ask a different question of those states. Can any common continuation of the admitted kind make the receiver respond differently? Group states together when none can. A historical property is preserved in these groups exactly when it is constant within each. This says there are separating continuations for pairs requiring different answers. It says nothing yet about a single procedure, a readout the recipient possesses, or an actual occasion of use. A new input correlated with the past could independently supply the missing difference.
+3. Trace an actual use, including the contacts which produced the difference and the later dependence which consumed it. Hold the new input fixed, exchange the proposed contribution, remove it, restore it, and check which consequences change. A transient on one route need not affect all later uses. A loss of function under damage alone can implicate a necessary supporting condition.
+4. Give competing candidate subjects independently of the response. Describe what connects the preparation and use of this occurrence to the changes of one subject in particular. Specify a case where those changes part company. If the proposed contents give exactly the same account of all the admissible facts, leave their difference unsettled. A correlation, an accurate reading by the examiner or the entire causal effect of one variable may fall short of this claim. A narrowly directed correspondence can coexist with a broader false reading.
+
+This gives a criterion for **operational availability** and a proposal for investigating **directed use**. We will compare a reading in terms of physical retention, one in terms of what the response differentiates, one in terms of the organization of relationships, and one in terms of the production of the use. We will also keep the rival on which the entire field simply regulates activity. A successful causal account by itself does not decide the applicability of the word representation.
+
+## Grounds, rivals and possible refutations
+
+The working manuscript *Computational Semantics*, lines 285–303, 319–381 and Part V, distinguishes occurrence, content, structural correspondence, coupling, acquisition and direction. In particular, look for an admitted change of the target, a corresponding change in the carrier's actual preparation, and a specific consequence of that correspondence for how the carrier came to be used. We will specify the mapping before trials. We have no general proof of fidelity at every finer level of organization. See [source identities](../../sources/README.md) and [our earlier comparison](../../reports/semantics-audit.md). The possible challenge to the manuscript is whether historical dependence of the permitted kind fixes **what work on each occasion** was selected.
+
+* If two allegedly equivalent arrangements admit one separating continuation within scope, the proposed description fails. If two histories supposed to require different reports leave the proposed receiver in the same complete state, no later common contact can extract the difference from that state. These are separate objections.
+* If a response said to depend on a retained relation survives exchanging all its proposed operative contributions with contrasting ones under the stated conditions, look for another route. If a more restricted account reproduces the applications and interventions, give it the same standing there.
+* If shifting a candidate subject, while preserving the relevant alternatives, has no effect on the preparation supposed to bind that use, the specific historical explanation is in trouble. A fork in the physical dependence of retention would count against an explanation in terms of joint exposure alone. It would not by itself exclude a narrower responsibility such as maintaining electrical balance under the particular contacts used.
+* A new capacity means a specified relation was unavailable to the specified recipient under the earlier means of use, and is available after the change. Distinguish acquiring a particular relation, composing two uses of it, and acquiring an entirely new rule or form of content. A fixed law permits the first two. A counter is a possible implementation. Show the work that a proposed counter cannot reproduce before dismissing it.
+
+## Starting evidence and supplied structure
+
+The [earlier field](../../reports/sensing-reorganised/README.md), [group result](../../reports/sensing-reorganised/bounds.md) and [motion example](../../reports/sensing-reorganised/order.md) already establish selective effects of coactivity, a later effect of a second change in one use, and the danger of reading an assignment process into its endpoint. The [opening study](../../reports/about-an-opening/README.md) and [proposed return contacts](../../reports/about-an-opening/return.md) left the target of one particular release in question. The [earlier count study](../../sources/README.md) already changed a later preparation by exchanging a count. We seek stronger tests of what survives, appears in actual use and fixes a particular application. The previous verifier's finite equal-view checks would not prove a statement over all future contacts.
+
+Use the unaltered `share` field at acf64ad unless a control expressly says otherwise. Denote the last pulse set by P and the symmetric nonnegative loads by Q, with zero diagonal. For d = n−1 and row sum Sᵢ, an intermediate at i fires precisely when
+
+`Dᵢ = |P without i| Sᵢ/d − Σ(j in P without i) Qᵢⱼ > 0`.
+
+High and low force firing and silence. Updates are simultaneous. Each new group of k ≥ 2 pulses adds 1/(k−1) to each link within it. An isolated pulse adds nothing. A forced frame gives the named sites high and everyone else low. Clearing is a forced empty frame. The designer supplies sites, a common step, pairwise access, simultaneous total, precise accumulation, inhibition relative to a row, tie behaviour, geometry of exposures and test schedules. No target, question, feedback on accuracy, search, reward or goal belongs to this field. Where a further device is coupled to it we must account for that grant separately.
+
+All numerical predictions below are deductions or proposals, including those suggested by examining earlier published results. No new trial has been run at this point. Save the plans and their review before implementation. Record mismatches even when corrected. Rerun a decisive case using arithmetic independent of the main procedure.
