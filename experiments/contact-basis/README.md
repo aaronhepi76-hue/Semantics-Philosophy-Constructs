@@ -44,7 +44,7 @@ All patterns are presented in increasing order of address. For one specified sig
 
 With four places no further reading requires only one state. One possible reading requires three. With eight places either zero or one requires only one. Two require 35. Every pair of distinct divisions, 3 pairs at four places and 595 at eight, has a common compatible continuation exposing the difference. Both recipients were built for *all* partial assignments, so they can have more states than necessary for a restricted job. [Proof for arbitrary counts](../../papers/a-grouping-made-before-use.md)
 
-The predicted loss under a changed rule occurred. On 0101, both a changing convention and reuse of sources allow actual values 0101. The unchanged recipient suppresses the actual 0 at 3 after receiving 0 at 1. It can therefore misapply a locally correct calculation when its provisions fail. Its reaction does not amount to discovering that failure.
+The predicted loss under a changed rule occurred. On signals 0101, a changing convention gave actual values 0101 in order 1234. Reusing sources in order 1313 gave actual values 0000. The unchanged recipient suppresses the actual 0 at 3 after receiving 0 at 1. It can therefore misapply a locally correct calculation when its provisions fail. Its reaction does not amount to discovering that failure.
 
 ## Checking the memory and path arguments
 

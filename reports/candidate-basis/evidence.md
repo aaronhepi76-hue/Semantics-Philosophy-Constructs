@@ -8,6 +8,7 @@ These 46 entries cover the registered experiment directories before this inquiry
 
 Repeated files are a warning against counting independent discoveries by folder. The comparisons below concern identical file contents in the earlier snapshot. A changed surrounding use can still matter.
 
+* The same recorder, PulseFile, is used in [03](../../experiments/occasions/evidence/again.py), [10](../../experiments/durations/evidence/recorder_check.py) and [11](../../experiments/continuity/evidence/first.py). The later operations differ.
 * The candidate procedure in 04, 05, 06, 09, 16 and 19 has copies under the same name. The reconstruction and state procedures in 07 and 08 also recur.
 * The timing procedure and recorded calculation in 17 recur within 16. There is no second replication there.
 * The movement receiver and comparison in 19–22 recur. Study 30 imports part of that family. A new use of the resulting pair is a separate contribution.

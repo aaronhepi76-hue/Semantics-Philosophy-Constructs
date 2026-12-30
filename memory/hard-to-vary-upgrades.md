@@ -316,3 +316,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One more light reading · ff56ecd | Caught | 25 34 34 45 and 2719. Same four initial sets and lower local pair. New at L gives returning versus new at H. |
 | One more light reading · ff56ecd | Missed | 03 03 03 03 and 14 03 03 03. Different journeys, identical singleton report sets. |
 | One more light reading · ff56ecd | Missed | 87 and 1. Same result pinning above at 4, different results pinning below. |
+
+## 1.1a · Completed candidate basis
+
+| Study · revision | Result | Smallest case |
+| --- | --- | --- |
+| Completed basis · 81ecbb1 | Caught | Occasions, durations and continuity all call PulseFile from identical sense.py files. |
+| Completed basis · 81ecbb1 | Missed | One origin sends x then y. An origin-only duplicate guard drops y. An effect disabled by the pair can remain enabled. |

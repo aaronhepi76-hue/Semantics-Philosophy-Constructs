@@ -6,7 +6,7 @@
 
 [**What can Ada perceive?**](reports/what-can-ada-perceive/README.md) · [Offline reader](reports/what-can-ada-perceive/Read.html) · [Text](reports/what-can-ada-perceive/Read.txt) · [Run the machine with your own file](machine/README.md)
 
-[**What does Ada need to keep?**](reports/candidate-basis/README.md) · [A candidate basis](papers/a-basis-for-local-operations.md) · [46 earlier studies](reports/candidate-basis/evidence.md) · [Test the construction](experiments/contact-basis/README.md)
+[**What does Ada need to keep?**](reports/candidate-basis/README.md) · [Offline reader](reports/candidate-basis/Read.html) · [Plain text](reports/candidate-basis/Read.txt) · [A candidate basis](papers/a-basis-for-local-operations.md) · [46 earlier studies](reports/candidate-basis/evidence.md) · [Test the construction](experiments/contact-basis/README.md)
 
 [**Check a claim about a receiver**](verifier/README.md) · [What has to stay together?](verifier/Pairings.md) · [What did the motor receive?](verifier/Findings.md) · [Try a claim from the archive](verifier/claims.json)
 

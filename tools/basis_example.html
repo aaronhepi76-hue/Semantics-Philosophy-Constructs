@@ -1,0 +1,102 @@
+<section class="lab" id="try">
+  <div class="overline">Try it · Four or eight arrivals</div>
+  <h2>What can a later reading change?</h2>
+  <p>Each arrival has a visible signal and a covered value. In records A and B the signals arrive in different orders. Reveal the same values in both records.</p>
+  <div id="modes" class="buttons" aria-label="Number of arrivals">
+    <button id="four" aria-pressed="true">Four arrivals</button>
+    <button id="eight" aria-pressed="false">Eight arrivals</button>
+  </div>
+  <p id="given"></p>
+  <div class="buttons" id="presets">
+    <button id="clear">Cover all</button><button id="one">Reveal 0 at 1</button><button id="two" hidden>Reveal 0 at 1 and 2</button>
+  </div>
+  <div id="grid"></div>
+  <p id="result" role="status"></p>
+  <p class="aside">Change any covered value with the menus. A dash means covered. In the results, 0,1 means either value. Each change starts a fresh comparison with the indicated values. You can also impose incompatible readings. An empty result means that no assignment fits. This illustration calculates the possibilities anew. The receiver and its rival are in the study.</p>
+  <noscript>The example needs JavaScript. The full written result and all proofs follow.</noscript>
+</section>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const recordPairs = {4:['0101','0110'],8:['00001111','00110011']};
+let size = 4;
+function permitted(signals,pins){
+  const n = signals.length, perKind=n/4;
+  const count = [[0,0],[0,0]];
+  for(let j=0;j<n;j++){
+    if(pins[j]!==null) count[Number(signals[j])][pins[j]]++;
+  }
+  if(count.some(row=>row.some(k=>k>perKind))) return Array(n).fill('∅');
+  return pins.map((p,i)=>{
+    if(p!==null) return String(p);
+    const row=count[Number(signals[i])];
+    return row[0]===perKind?'1':row[1]===perKind?'0':'0,1';
+  });
+}
+function show(){
+  const pins=Array.from({length:size},(_,i)=> get('pin'+i).value==='-'?null:Number(get('pin'+i).value));
+  const replies=recordPairs[size].map(s=>permitted(s,pins));
+  const diffs=[];
+  for(let i=0;i<size;i++){
+    const diff=replies[0][i]!==replies[1][i];
+    if(diff) diffs.push(i+1);
+    for(let r=0;r<2;r++){
+      const cell=get('out'+r+'_'+i);
+      cell.textContent=replies[r][i];
+      cell.className=diff?'diff':'';
+    }
+  }
+  let reason;
+  if(replies.some(row=>row[0]==='∅')){
+    const there=['A','B'].filter((_,i)=>replies[i][0]==='∅').join(' and ');
+    reason='Conflict in '+there+'. At least one group has too many copies of the same value.';
+  }else if(!diffs.length){
+    reason='The possible values agree at every place.';
+    if(size===8 && pins.filter(p=>p!==null).length===1)
+      reason+=' Each group has two copies of each value. One revelation cannot exhaust either kind.';
+  }else{
+    reason='Different results at '+(diffs.length>1?'places ':'place ')+diffs.join(', ')+'. ';
+    const i=diffs[0]-1;
+    const what=v=>v==='0,1'?'either value':v+' only';
+    reason+='At place '+(i+1)+', A allows '+what(replies[0][i])+' and B allows '+what(replies[1][i])+'.';
+  }
+  get('result').textContent=reason;
+}
+function setPins(k){
+  for(let i=0;i<size;i++)get('pin'+i).value=i<k?'0':'-';
+  show();
+}
+function setup(n){
+  size=n;
+  get('four').setAttribute('aria-pressed',n===4);
+  get('eight').setAttribute('aria-pressed',n===8);
+  get('two').hidden=n!==8;
+  get('given').textContent=n===4?
+  'Each signal kind accompanies one covered 0 and one covered 1. Reveal the first 0 and compare place 3.':
+  'Each kind accompanies two covered zeros and two covered ones. Reveal just one 0 first. Then reveal two.';
+  let grid='<table aria-label="Signals and permitted values"><thead><tr><th scope="col">Place</th>';
+  for(let i=0;i<n;i++) grid+='<th scope="col">'+(i+1)+'</th>';
+  grid+='</tr></thead><tbody><tr><th scope="row">Reveal</th>';
+  for(let i=0;i<n;i++){
+    grid+='<td><select id="pin'+i+'" aria-label="Value at place '+(i+1)+'"><option value="-">–</option><option>0</option><option>1</option></select></td>';
+  }
+  grid+='</tr>';
+  for(let r=0;r<2;r++){
+    const title=r===0?'A':'B';
+    grid+='<tr class="signals"><th scope="row">'+title+' signal</th>';
+    for(const signal of recordPairs[n][r]) grid+='<td>'+signal+'</td>';
+    grid+='</tr><tr><th scope="row">'+title+' allows</th>';
+    for(let i=0;i<n;i++) grid+='<td id="out'+r+'_'+i+'"></td>';
+    grid+='</tr>';
+  }
+  get('grid').innerHTML=grid+'</tbody></table>';
+  get('grid').querySelectorAll('select').forEach(item=>item.onchange=show);
+  setPins(0);
+}
+get('clear').onclick=()=>setPins(0);
+get('one').onclick=()=>setPins(1);
+get('two').onclick=()=>setPins(2);
+get('four').onclick=()=>setup(4);
+get('eight').onclick=()=>setup(8);
+setup(4);
+</script>

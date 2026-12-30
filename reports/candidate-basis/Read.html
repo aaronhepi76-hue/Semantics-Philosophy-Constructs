@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What does Ada need to keep? · Fable Inquiry</title><style>
+:root{--paper:#fcfbf7;--ink:#192e34;--leaf:#006455;--line:#c3d4d0;--pale:#e6f1ec}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:19px/1.62 Georgia,serif}
+main{max-width:48rem;padding:clamp(15px,4vw,35px);margin:auto}
+header{border-top:4px solid var(--leaf);padding-top:1.4rem}h1,h2,h3{line-height:1.14;text-wrap:balance}
+h1{letter-spacing:-.04em;font-size:clamp(2.45rem,7vw,4.25rem);margin:.43em 0}
+h2{font-size:clamp(1.6rem,4vw,2.15rem);margin:1.8em 0 .58em;letter-spacing:-.017em}
+h3{margin-top:2em}li{margin:.65em 0}ul,ol{padding-left:1.4em}
+.overline{font:700 .78rem/1.4 system-ui,sans-serif;color:var(--leaf);text-transform:uppercase;letter-spacing:.115em}
+a{color:var(--leaf);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:#943415}sup{font:600 .64em system-ui;color:var(--leaf)}
+summary{cursor:pointer;color:var(--leaf);font:600 1rem system-ui}details nav{margin-top:.8rem}
+nav,.buttons{display:flex;gap:.45rem;flex-wrap:wrap}
+button,nav a{padding:.48rem .8rem;background:var(--paper);border:1px solid #8baaa2;border-radius:7px;
+font:600 .89rem/1.4 system-ui,sans-serif;text-decoration:none;color:var(--leaf);cursor:pointer}
+nav a:hover,button:hover{background:var(--pale)}
+button[aria-pressed=true]{background:var(--leaf);color:white;border-color:var(--leaf)}
+:focus-visible{outline:3px solid #ac5520;outline-offset:3px}
+p{margin:1em 0}.up,.aside{font: .95rem/1.5 system-ui;color:#435861}
+.up{border-top:1px solid var(--line);padding:.65em 0 1.3em;margin-top:3em}
+.lab{margin-top:2rem;background:#fff;border:1px solid var(--line);border-radius:14px;
+padding:clamp(12px,3vw,26px);font:1rem/1.55 system-ui}
+.lab h2,.title{margin-top:.45em}.lab h2{font:700 1.65rem/1.2 Georgia,serif}
+#grid,.scroll,pre{overflow-x:auto;max-width:100%}
+#grid{margin:1.2em 0}
+table{width:100%;border-collapse:collapse;font:1rem/1.42 system-ui,sans-serif}
+th,td{padding:.7em;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--pale);color:#134439}
+#grid td,#grid th{text-align:center;padding:.5rem .18rem;font-variant-numeric:tabular-nums;vertical-align:middle}
+#grid th:first-child{text-align:left;width:18%;padding-left:.5em}
+#grid td.diff{background:#ffe2ac;color:#613800;font-weight:750}
+#grid .signals td{color:#455e64;background:#f3f7f6}
+#grid select{font:inherit;border:1px solid #91aaa7;background:white;color:#103d36;min-height:2.15rem;border-radius:6px}
+#result{color:#00493e;font-weight:630}
+pre,code{font: .84rem/1.5 ui-monospace,monospace}pre{background:var(--pale);padding:1em}
+#sources code{display:block;overflow-wrap:anywhere}#sources li:target{background:#ffe2ac}
+article{overflow-wrap:anywhere}
+@media(max-width:540px){body{font-size:17px}th,td{padding:.42em;font-size:.89rem}
+#grid td,#grid th{padding:.42rem 1px;font-size:.81rem}#grid select{width:1.85rem}
+.lab{margin-inline:-8px;padding:12px}.lab .aside{font-size:.86rem}
+nav a,button{padding:.5rem .6rem}.scroll table{min-width:305px}}
+@media(max-width:355px){
+#grid{margin-left:-7px;margin-right:-7px;max-width:none}
+#grid th:first-child{padding-left:.20em;width:15%}
+#grid select{width:1.68rem;min-height:2.45rem;padding:0;appearance:none;
+-webkit-appearance:none;text-align:center;text-align-last:center;font-size:1rem;border-bottom:3px solid #65978d}
+#grid td,#grid th{padding:.42rem 1px;font-size:.78rem}}
+@media print{.lab,.up,nav{display:none}article{break-before:page}
+a{color:inherit;text-decoration:none}body{font-size:11pt}main{max-width:none}h2,h3{break-after:avoid}tr{break-inside:avoid}}
+</style></head>
+<body><main>
+<header id="contents">
+<div class="overline">Fable Inquiry &nbsp; / &nbsp; 30 December 2026</div>
+<h1>What does Ada need to keep?</h1>
+<p>One later reading can make an earlier difference indispensable.
+Change the readings below or <a href="#report">go straight to the argument</a>.</p>
+<details><summary>Contents and evidence</summary><nav><a href="#report">Report</a><a href="#make">Construction</a><a href="#survive">Proof</a><a href="#group">Grouping</a><a href="#different">Different senses</a><a href="#trials">Tests</a><a href="#prior">46 studies</a><a href="#sources">Sources</a></nav></details></header>
+<section class="lab" id="try">
+  <div class="overline">Try it · Four or eight arrivals</div>
+  <h2>What can a later reading change?</h2>
+  <p>Each arrival has a visible signal and a covered value. In records A and B the signals arrive in different orders. Reveal the same values in both records.</p>
+  <div id="modes" class="buttons" aria-label="Number of arrivals">
+    <button id="four" aria-pressed="true">Four arrivals</button>
+    <button id="eight" aria-pressed="false">Eight arrivals</button>
+  </div>
+  <p id="given"></p>
+  <div class="buttons" id="presets">
+    <button id="clear">Cover all</button><button id="one">Reveal 0 at 1</button><button id="two" hidden>Reveal 0 at 1 and 2</button>
+  </div>
+  <div id="grid"></div>
+  <p id="result" role="status"></p>
+  <p class="aside">Change any covered value with the menus. A dash means covered. In the results, 0,1 means either value. Each change starts a fresh comparison with the indicated values. You can also impose incompatible readings. An empty result means that no assignment fits. This illustration calculates the possibilities anew. The receiver and its rival are in the study.</p>
+  <noscript>The example needs JavaScript. The full written result and all proofs follow.</noscript>
+</section>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const recordPairs = {4:['0101','0110'],8:['00001111','00110011']};
+let size = 4;
+function permitted(signals,pins){
+  const n = signals.length, perKind=n/4;
+  const count = [[0,0],[0,0]];
+  for(let j=0;j<n;j++){
+    if(pins[j]!==null) count[Number(signals[j])][pins[j]]++;
+  }
+  if(count.some(row=>row.some(k=>k>perKind))) return Array(n).fill('∅');
+  return pins.map((p,i)=>{
+    if(p!==null) return String(p);
+    const row=count[Number(signals[i])];
+    return row[0]===perKind?'1':row[1]===perKind?'0':'0,1';
+  });
+}
+function show(){
+  const pins=Array.from({length:size},(_,i)=> get('pin'+i).value==='-'?null:Number(get('pin'+i).value));
+  const replies=recordPairs[size].map(s=>permitted(s,pins));
+  const diffs=[];
+  for(let i=0;i<size;i++){
+    const diff=replies[0][i]!==replies[1][i];
+    if(diff) diffs.push(i+1);
+    for(let r=0;r<2;r++){
+      const cell=get('out'+r+'_'+i);
+      cell.textContent=replies[r][i];
+      cell.className=diff?'diff':'';
+    }
+  }
+  let reason;
+  if(replies.some(row=>row[0]==='∅')){
+    const there=['A','B'].filter((_,i)=>replies[i][0]==='∅').join(' and ');
+    reason='Conflict in '+there+'. At least one group has too many copies of the same value.';
+  }else if(!diffs.length){
+    reason='The possible values agree at every place.';
+    if(size===8 && pins.filter(p=>p!==null).length===1)
+      reason+=' Each group has two copies of each value. One revelation cannot exhaust either kind.';
+  }else{
+    reason='Different results at '+(diffs.length>1?'places ':'place ')+diffs.join(', ')+'. ';
+    const i=diffs[0]-1;
+    const what=v=>v==='0,1'?'either value':v+' only';
+    reason+='At place '+(i+1)+', A allows '+what(replies[0][i])+' and B allows '+what(replies[1][i])+'.';
+  }
+  get('result').textContent=reason;
+}
+function setPins(k){
+  for(let i=0;i<size;i++)get('pin'+i).value=i<k?'0':'-';
+  show();
+}
+function setup(n){
+  size=n;
+  get('four').setAttribute('aria-pressed',n===4);
+  get('eight').setAttribute('aria-pressed',n===8);
+  get('two').hidden=n!==8;
+  get('given').textContent=n===4?
+  'Each signal kind accompanies one covered 0 and one covered 1. Reveal the first 0 and compare place 3.':
+  'Each kind accompanies two covered zeros and two covered ones. Reveal just one 0 first. Then reveal two.';
+  let grid='<table aria-label="Signals and permitted values"><thead><tr><th scope="col">Place</th>';
+  for(let i=0;i<n;i++) grid+='<th scope="col">'+(i+1)+'</th>';
+  grid+='</tr></thead><tbody><tr><th scope="row">Reveal</th>';
+  for(let i=0;i<n;i++){
+    grid+='<td><select id="pin'+i+'" aria-label="Value at place '+(i+1)+'"><option value="-">–</option><option>0</option><option>1</option></select></td>';
+  }
+  grid+='</tr>';
+  for(let r=0;r<2;r++){
+    const title=r===0?'A':'B';
+    grid+='<tr class="signals"><th scope="row">'+title+' signal</th>';
+    for(const signal of recordPairs[n][r]) grid+='<td>'+signal+'</td>';
+    grid+='</tr><tr><th scope="row">'+title+' allows</th>';
+    for(let i=0;i<n;i++) grid+='<td id="out'+r+'_'+i+'"></td>';
+    grid+='</tr>';
+  }
+  get('grid').innerHTML=grid+'</tbody></table>';
+  get('grid').querySelectorAll('select').forEach(item=>item.onchange=show);
+  setPins(0);
+}
+get('clear').onclick=()=>setPins(0);
+get('one').onclick=()=>setPins(1);
+get('two').onclick=()=>setPins(2);
+get('four').onclick=()=>setup(4);
+get('eight').onclick=()=>setup(8);
+setup(4);
+</script>
+
+<article id="report"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Report</div><p><strong>A candidate basis for sensing, observing and perceiving</strong></p>
+<p>Computational Semantics and Fable Inquiry · 30 December 2026</p>
+<p><a href="#trials">Worked experiments</a> · <a href="#prior">46 earlier studies</a> · <a href="#make">Construction</a> · <a href="#survive">Memory and communication</a> · <a href="#ref1">Earlier synthesis</a><sup>1</sup></p>
+<p><strong>I think we have the beginnings of a general basis.</strong> The most useful part of it is the ability to let one distinction determine <em>which other distinctions can affect each other</em>. What has to survive depends on what the recipient can encounter and do next. Sometimes we can now calculate that requirement before constructing the machine.</p>
+<h2>1. A result from the old light records</h2>
+<p>Two lights move. At the start one is dimmer. Both then have the same brightness. At the end each light is either above or below its own earlier average. Each is also either returning to this place or arriving here for the first time. The movements can leave several assignments possible.</p>
+<p>Suppose Ada only has to maintain the possibilities for each of those two properties at each of the two places. We allow one further reading, or none. If the reading arrives, Ada has to update the four sets. She is never asked for the whole history or even to give a joint report.</p>
+<p>How many different states does she have to be capable of being in <strong>before</strong> that last reading? Assume her old sources are gone. Count all that can still matter, including any changed connections. Give the reader access to all of it. Include the places and the earlier count in the reports, as in the original study.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>What could still reach Ada?</th>
+<th style="text-align: right;">Distinguishable states required</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nothing further</td>
+<td style="text-align: right;">230</td>
+</tr>
+<tr class="even">
+<td>Whether the light at the lower numbered place has been there before</td>
+<td style="text-align: right;">280</td>
+</tr>
+<tr class="odd">
+<td>Whether that light is above its own earlier average</td>
+<td style="text-align: right;">308</td>
+</tr>
+</tbody>
+</table></div>
+<p>There are only <strong>308 different sets of joint reports</strong> in the entire archive. A single possible further comparison therefore makes every distinction between those sets necessary for this limited job. A single possible further visit reading does less. Both readings have two possible values.</p>
+<p>Here is the reason. Exactly one light is above its earlier average. If we settle which one it is at one place, that settles the comparison at the other. For each possible comparison, the device has to be ready to give the corresponding visit possibilities at both places. Taken over the allowed continuations, that preserves every local pairing of comparison and visit. In these four-display records those local pairs determine the full set of joint reports. <a href="#ref2">Why the last step works here</a><sup>2</sup></p>
+<p>A visit reading need have no such effect. Consider two actual archive lines, 6100 and 3953. In both, the final places are 1 and 2. Both lights have been to 1. Only one has been to 2. Before the last movement, either light could still finish at either place.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>What arrives about the light at 1?</th>
+<th>What remains possible at 2 on 6100?</th>
+<th>What remains possible at 2 on 3953?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>It has been to 1 before</td>
+<td>Returning or new</td>
+<td>Returning or new</td>
+</tr>
+<tr class="even">
+<td>It is above its earlier average</td>
+<td>Returning only</td>
+<td>New only</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first reading leaves these records indistinguishable for that use. The second forces different responses. A machine prepared for that contact must already have preserved a difference.</p>
+<p>The qualification matters. <strong>For any two different sets there is some permitted continuation that distinguishes them.</strong> One particular reading need not identify a set. Lines 87 and 1 still agree after the comparison at 4 says above. They differ if it says below. Distinct actual journeys can also leave the same set.</p>
+<p>The <a href="#ref3">examiner</a><sup>3</sup> checked the 6,441 lines against 7,269 possible journeys of the two lights. It compared every pair of the 308 sets under all 16 permissions for a single further reading. The <a href="#ref4">older verifier</a><sup>4</sup> had already found the 16 unresolved groups for each fixed visit association. The new result explains the memory required by a different job. <strong>We supplied the possible later contacts on paper. The earlier machine never received them.</strong> <a href="#ref5">Results</a><sup>5</sup></p>
+<h2>2. Which ability recurs?</h2>
+<p>Start with two vessels. Each appearance drains one unit. There are at most two vessels, and nothing else can change their contents. Ada receives amounts 3 and 2, with brightness readings 1 and 3. One vessel could have come back, or another could have appeared.</p>
+<p>The next amount is 5. Neither earlier vessel could have that much. If the first two appearances concerned different vessels, this would require a third. In the <a href="#ref6">actual receiver</a><sup>6</sup> a provisional connection was already waiting. The arrival of 5 enabled the comparison of brightness 1 with brightness 3. Its own brightness entered neither side.</p>
+<p>Now consider an <a href="#ref7">utterance, a movement and a calculation</a><sup>7</sup>. A numerical reply helped determine which physical place could go with a word. A later act of looking and a later movement check read the installed address. Changing that address affected both. Redirecting only the look left the movement check intact. The designer supplied the law relating the three operations under changes of names. The receiver determined the particular address under that law.</p>
+<p>In the first construction a new amount changes <strong>whether</strong> two old readings can be used together. In the second a calculation changes <strong>where</strong> an operation will get what it uses. The common work is a change in the availability of one contribution to another operation. There need be no resemblance between an amount and a brightness, or between a number and a physical place.</p>
+<p>Other recurring jobs are worth keeping distinct.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Job</th>
+<th>Two places to see it</th>
+<th>What would be too strong?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Retain the effect of an earlier contact</td>
+<td><a href="#ref8">Pitch reversal</a><sup>8</sup> and <a href="#ref9">delayed switch reports</a><sup>9</sup></td>
+<td>A particular format of memory is required.</td>
+</tr>
+<tr class="even">
+<td>Keep competing connections apart</td>
+<td><a href="#ref10">Possible vessel links</a><sup>10</sup> and <a href="#ref11">unknown mark conventions</a><sup>11</sup></td>
+<td>An individual must already have been identified.</td>
+</tr>
+<tr class="odd">
+<td>Let a result change a subsequent operation</td>
+<td><a href="#ref12">Sampling at a later step</a><sup>12</sup> and <a href="#ref13">a movement controlled by an arithmetic return</a><sup>13</sup></td>
+<td>Every such change is criticism or learning.</td>
+</tr>
+<tr class="even">
+<td>Preserve the contribution of removable parts</td>
+<td><a href="#ref14">Stored sample records</a><sup>14</sup> and <a href="#ref15">a named source withdrawn</a><sup>15</sup></td>
+<td>Keeping the present conclusion suffices for every correction.</td>
+</tr>
+<tr class="odd">
+<td>Distinguish use from recalculation</td>
+<td><a href="#ref16">Changing a delivery before storage</a><sup>16</sup> and <a href="#trials">changing a connection before a pulse</a></td>
+<td>Equal answers identify a common mechanism.</td>
+</tr>
+</tbody>
+</table></div>
+<p>I checked the 46 earlier experimental folders against their registered replay procedures. All passed. Some reuse the same programs or even the same results. The <a href="#prior">evidence guide</a> identifies these overlaps, what was given, what happened and what remains open. A replay can catch a discrepancy in a record. It cannot establish the interpretation of the record.</p>
+<h2>3. What would I put in a machine?</h2>
+<p>I would begin with four provisions. This is a proposal for construction. It makes no demand for a smallest set.</p>
+<ol type="1">
+<li><strong>A contact that can make a difference.</strong> Supply a range of sensitivity and a distinguishable place at which an effect occurs. A low reading might reset a detector without sending a pulse. A missed contact need have no such effect.</li>
+<li><strong>A difference that can remain available.</strong> In the simplest version a bit stays as it is until replaced. Supply as many separately usable places as the job requires.</li>
+<li><strong>An operation in which two differences can jointly affect the result.</strong> One possible elementary operation gives zero just when both inputs are one. With copies of it we can construct negation, agreement, conjunction and conditional selection.</li>
+<li><strong>Ways for a result to reach another use.</strong> A result can be read more than once, delivered to another place or returned to affect a later contact. State which routes actually exist and who can change them.</li>
+</ol>
+<p>There is an important distinction between a possible route and the particular connection made in use. Supply two candidate inputs and a control. Let one pass when the control is high and the other pass when it is low. Now let an earlier comparison write that control. <strong>The comparison can change which earlier reading enters a later operation.</strong> Every possible wire can be fixed before the first contact.</p>
+<p>This gives a direct construction of differentiation, separate retention, integration and feedback. Obtain a comparison by combining the lines on which the inputs agree. Preserve separate effects by writing different cells. Combine conditions by requiring them to hold together. Let an effect alter what reaches the next step by returning it through a retained control.</p>
+<p>We can construct any specified deterministic finite local step with these parts. Recognize each admitted combination of old state and contact. For each output bit enable it on the combinations that require it. Do the same for the bits to retain. Connect steps at the prescribed deliveries. This preserves the named steps and permitted edits there. It leaves the designer responsible for the specification, the encoding, the local update, the resources and the delivery arrangements. <a href="#make">Construction and limits</a></p>
+<p>The earlier <a href="#ref17">interpreter with expandable storage</a><sup>17</sup> covers a wider family of discrete processes. Neither construction tells us where a new explanatory idea comes from.</p>
+<h2>4. Did a machine actually form and use the particular grouping?</h2>
+<p>We gave it four successive signals. Each of the two signal kinds accompanies one covered 0 and one covered 1, in either order. The names of the kinds can be interchanged throughout. The machine never sees the departures or who sent what. A later reading can reveal a value at a specified arrival. We supply that address.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Arrival</th>
+<th style="text-align: right;">First record</th>
+<th style="text-align: right;">Second record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Initially either covered value is possible at every arrival in both records. Then the first covered value is revealed as 0.</p>
+<p>In the first record the third arrival must carry 1. In the second it is the fourth arrival that must carry 1. The third remains open. Something must distinguish the two preparations if this one further contact can occur. The four separate sets cannot do it.</p>
+<p>We built two recipients. Both wrote the connections as signals arrived. One erased its signals and used the saved connections when a covered value arrived. The other kept the signals and did the comparisons all over again. Their ordinary responses agreed throughout.</p>
+<ul>
+<li>Give the first record to both. Replace only the written connections by the ones made on the second record. A later 0 at place 1 now allows a 0 pulse through at place 3 in the first device. The second device still blocks it.</li>
+<li>Leave the written connections untouched and exchange only the surviving signals in the second device. Now it too allows the pulse through.</li>
+<li>Restore the changed parts. Both earlier effects return.</li>
+</ul>
+<p>A further assembly made out of the proposed elementary gates also worked. It could discard the first signal after three comparisons, before the later contact. We changed one delivery to the operation that sets which pulses can pass. Only the corresponding output changed. <a href="#trials">Recipient, gates and controls</a></p>
+<p><strong>The designer</strong> supplied the coincidence rule for signals, equal numbers of covered values, the requirement that each item arrive once, arrival order and the means of writing connections. <strong>The recipient</strong> formed which positions were connected on this occasion. We demonstrated one use of that result and one rival that ignored it. <strong>The interpreter</strong> identified the surviving grouping and proved that just three states suffice after four arrivals. It would be circular to use this as an explanation of how the rule of association itself arose.</p>
+<p>If the signal convention changes between contacts, or sources can be reused, the unchanged device can suppress a value actually present. That failure helps locate what the construction depends on. Nothing in the device establishes that it has recognized a problem with its rule.</p>
+<h2>5. What is indispensable?</h2>
+<p>Imagine eight arrivals instead. There are now two covered zeros and two covered ones of each signal kind.</p>
+<ul>
+<li>If at most one value can be revealed, every other place still admits both values. The entire division into groups can be forgotten.</li>
+<li>If two values can be revealed, two zeros in one group rule out zero everywhere else in that group. Two zeros in different groups do no such thing.</li>
+</ul>
+<p>Take any two different divisions. Find places i and j together in the first and apart in the second. Reveal zero at j and at one more member of the first group other than i. Both revelations are possible in both divisions. At i, zero is now impossible in the first and possible in the second. So <strong>every different division has to remain distinguishable</strong>.</p>
+<p>There are 70 ways to select four places from eight. Exchanging the two groups makes no difference. That leaves 35 divisions. The independent check found the separating continuation for all 595 pairs. One accessible state suffices with one later reading. With two later readings all 35 are needed. This is a requirement at the end of preparation. A device might store connections, the original signals or something quite different.</p>
+<h3>How to calculate the requirement more generally</h3>
+<p>Suppose each place has a finite range. Every combination of values is either permitted or excluded by a preparation. A later contact can fix one value at one place. All compatible selections of up to b such readings are possible. Ada must keep the exact possibilities at each place. New readings restrict the old possibilities. They cannot change the law.</p>
+<p><strong>Preserve exactly enough to distinguish which combinations of up to b+1 entries can hold.</strong></p>
+<p>Why one more? Even with b actual readings, to tell whether a value can still occur somewhere one must allow for those readings <em>together with that proposed value</em>. That shows why the information suffices.</p>
+<p>Why is it necessary? Find a shortest combination the two preparations disagree about. Take out one entry. All the rest together must be possible in both, otherwise a shorter combination would already separate them. Supply those remaining readings. The missing value must now be possible in one preparation and impossible in the other.</p>
+<p>This tells us exactly when two preparations can share a state for this job. No assumption is needed that the machine actually tries combinations. With three binary places there are 255 nonempty collections of permitted arrangements. If b is 0, 1 or 2, the required state counts are respectively 27, 165 and 255. <a href="#ref18">Calculation</a><sup>18</sup> · <a href="#survive">General proof</a></p>
+<h3>Which parts need to communicate?</h3>
+<p>Take a forbidden combination. Discard it if any smaller part of it is already forbidden. In each remaining combination of at most b+1 entries, every two different places need a way for an influence to travel in both directions. There can be relays.</p>
+<p>To see why, leave out two entries. The first is still possible. Add the second and the first becomes impossible. All actual readings so far are compatible. Anything responsible for the first display must be reachable from the second. The reverse argument is identical. With reliable eventual delivery, enough storage and the relevant restrictions installed, these routes also suffice. The displays may revise while messages arrive.</p>
+<p>There is an extra duty if <strong>every</strong> place must also indicate a conflict. Suppose A and B must agree and C is independent. C can do its ordinary work in isolation. Give the apparatus contradictory assertions about A and B and require all three displays to go empty. Now C needs a route by which that conflict can reach it. In the <a href="#ref19">working network</a><sup>19</sup>, C missed both contradictions until we added such a route. This observation of influence by itself would have been a poor reason to think C and A were properties of the same individual.</p>
+<p>The distinction matters for generality. Senses can reveal different kinds of facts from the ones the recipient has to maintain. The need for a route survives in a <a href="#different">more general form</a>. The simple count of states can fail. Repeated acts, withdrawals, new laws, numerical precision, discovery of origins and unbounded future uses all need their own account.</p>
+<h2>6. Which part is sensing, which is observing, and which is perceiving?</h2>
+<p>In the four-arrival device we can point to three contributions.</p>
+<ul>
+<li><strong>Sensing.</strong> A difference in the incoming signal can affect the device. The covered value cannot yet do so. A different receiving arrangement could collapse both signal kinds and destroy this basis for comparison.</li>
+<li><strong>Observing.</strong> The device registers that a particular incoming signal agrees with an earlier one. We can identify the two terms of the comparison and the occasion by the inlets and the address being written. This is the proposed primitive judgement in this construction.</li>
+<li><strong>Perceiving.</strong> The device arranges the effects of those registrations so that a later reading at one place can change what happens at another, while leaving other combinations available. Two records with the same separate possibilities can organize the later act differently.</li>
+</ul>
+<p>The comparison helps form the arrangement. In the vessel case an arrangement helps determine which comparison can be made. A resulting act can alter the next sensory contact. There is no requirement for three distinct modules in one permanent order. These are ways of describing work we can locate. Whether an automatic registration deserves the stronger attribution of being <em>about a particular external thing for Ada</em> remains a further question. The delivery test alone cannot settle it.</p>
+<p>Movement, a mathematical operation and a word can each make their own differences available through a common form of construction. What makes a difference in one relevant to another needs a particular account in each case. Neither shared hardware nor the use of bits explains that connection. The three-domain study supplied a relation between operations. We cannot infer from it that a simulated physical childhood is necessary for mathematics or language, or that symbolic contact alone suffices for understanding.</p>
+<h2>7. What should we take forward?</h2>
+<p>I would keep <strong>using one unsettled assignment consistently</strong> as a rule of construction. The lights make clear why it can matter. I would not make a list of candidate individuals, a special pairing operation, or even a literal second read of one stored assignment compulsory. The counts and connections implement the required restriction differently.</p>
+<p>For the next prototype I would keep the following requirements explicit.</p>
+<ul>
+<li>Which contacts can reach which operations, and which apparent absences leave a trace?</li>
+<li>What can still vary together, including alternatives about the subject or occasion of a registration?</li>
+<li>Which present operations can change a later input, make it available elsewhere or prevent its use?</li>
+<li>Which new sense, withdrawal or return of an earlier result must still be possible, and what surviving difference would it need?</li>
+</ul>
+<p>These are the designer's questions. Nothing requires Ada to entertain them. Logical exclusion under a given rule is automatic. A further account is needed of how a way of interpreting contacts becomes the subject of conjecture and criticism. The distinction between a capacity given to a machine and the particular connection formed with it is consistent with the <a href="#ref20">working Semantics</a><sup>20</sup>, especially parts X and XIII. I see no reason here for a drastic revision or a change to the order of development.</p>
+<p><strong>The next precise gap is the address of the later reading.</strong> In the working device an examiner can uncover the value <em>at arrival 1</em>. What if there are two earlier departures and two later receipts, and no one supplies which departure a receipt belongs to? First compare the existing records under their actual allowances for order, delay and loss. Look for two unresolved possibilities under which a later operation must use a different connection. If every admitted contact leaves them indistinguishable, specify which new contact could separate them before designing another experiment.</p>
+<p>That returns us to the <a href="#ref21">transmission question</a><sup>21</sup>. It also gives us a way to tell when we have accidentally installed the very dependence we meant to explain.</p>
+<hr />
+<p><a href="#trials">Study and replay guide</a> · <a href="#ref22">Design and attempted refutations</a><sup>22</sup> · <a href="#ref23">Later light contact</a><sup>23</sup> · <a href="#prior">What earlier work contributes</a> · <a href="#ref24">Project home</a><sup>24</sup></p>
+</article>
+<article id="make"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Further reading · 1</div><h2 class="title">A candidate basis for local operations</h2><p>30 December 2026 · <a href="#ref25">The scope of the question</a><sup>25</sup> · <a href="#survive">What has to survive?</a> · <a href="#group">A grouping made in use</a></p>
+<h2>Where to begin</h2>
+<p>Suppose an event changes a detector without any immediate outward response. A later event has a different effect as a result. There has to be something that can vary, some means by which the first difference can still matter, and an occasion for it to affect a further operation. We have said very little about how to build one. In particular, calling the whole thing “memory” does not explain how a new connection comes to be used.</p>
+<p>There are three different questions.</p>
+<ul>
+<li>Which work recurs, such as preserving two contributions for separate withdrawal?</li>
+<li>From which parts could we assemble a machine that does it?</li>
+<li>What must <em>every</em> suitable machine preserve or be able to affect?</li>
+</ul>
+<p>A recurring job need not be an elementary part. A convenient part need not be indispensable. An indispensable distinction can reside in a pattern of connections without a cell carrying its name.</p>
+<h2>One stock of parts, and what comes with it</h2>
+<p>Take finitely many local machines, with finite states, finite kinds of input and finitely many possible local effects at a step. A contact can stand for an internally delivered result as well as an external event. Keep the boundary of each local step explicit. Here is one choice for constructing them.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Provision</th>
+<th>Exact role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Distinguishable contact</td>
+<td>Make a local difference available, encoded in one or more two-valued lines. Whether a low reading is delivered or silence occurs is a property of this boundary.</td>
+</tr>
+<tr class="even">
+<td>Retained bit</td>
+<td>Hold its value until a local update replaces it. Its previous value is available to the update.</td>
+</tr>
+<tr class="odd">
+<td>Joint operation</td>
+<td>Given two bits return 0 only when both are 1. This is usually called NAND.</td>
+</tr>
+<tr class="even">
+<td>Connections</td>
+<td>Let a result enter a specified later use. It may enter several, including another local update. Distinguish places of delivery and permit a return path where the construction requires one.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Constant levels, initial contents, available contacts, their local order, the limits of a step and the facilities for delivery are grants. For a finite circuit, a local update reads old bits, lets a finite cycle-free circuit settle, then commits its new bits and enabled effects together. A return path crosses a store or delivery boundary. A changing contact during this operation would need a different account. No joint tick between machines is required. A receiving apparatus for a continuous quantity, an atomic write and a path which tells one inlet from another are substantive engineering provisions.</p>
+<p>No primitive says “same object”, “group these observations”, “invent a rule” or “choose a useful conjecture”. Nor do we get contacts with correct identities by declaring lines to be different. Which line is reached is itself part of what needs explaining in some constructions.</p>
+<h2>Rules of construction</h2>
+<ol type="1">
+<li><strong>Use one result twice.</strong> Fork a line to two inlets. With the same bit on both inputs of the joint operation, it negates that bit. Negating the result of a joint operation gives AND. Applying the joint operation to two negated bits gives OR.</li>
+<li><strong>Distinguish and compare.</strong> To recognize a particular pattern, negate the positions where the pattern calls for zero and take the AND of all positions. A pair of bits agrees when both are one or both zero. For longer names require agreement at every position. A supplied representation determines which comparison this effects.</li>
+<li><strong>Let a result decide what can enter another operation.</strong> For a control bit c, combine (c AND x) with ((negated c) AND y) by OR. If c is set, x gets through. Otherwise y does. Use an old retained bit for y and a new reading for x to write selectively. Apply the same construction to several addressed places. An address which changes during operation can change which old result a later step uses, with every physical route fixed in advance.</li>
+<li><strong>Feed a consequence back.</strong> A later result can alter a retained enable bit that controls the next contact. A detector can clear its readiness on a high reading and rearm on a low one without reporting the low. A bounded sequence of such updates can also be laid out as a forward chain. This behaviour alone does not establish a literal loop in the apparatus.</li>
+<li><strong>Preserve a relation.</strong> In a finite construction one can give a bit to each initially permitted row. Keep a row only while it agrees with every pin. Enable a value if some surviving row has that value there. Use the <em>same</em> row for several tests that require the same assignment. Two tests each succeeding on some row need not succeed on any one row together. This device is expensive and often unnecessary. A separate construction using <a href="#group">counts and connections</a> illustrates why.</li>
+<li><strong>Recover after a change of conditions.</strong> If a named restriction can be withdrawn, keep its contribution, or information sufficient to reconstruct the effects of removing it. For each row take the AND over restrictions of “inactive or admits this row”. Change an active bit and recompute. Simply clearing failed rows irreversibly loses possible restorations. Nothing here determines which restriction <em>ought</em> to be withdrawn.</li>
+</ol>
+<p>These are constructive examples. There are other choices of parts. Stable attentional selection, a single continuing individual or persistent identity across two unnamed inlets has not been assumed as a consequence of the examples.</p>
+<h2>What can be established in general?</h2>
+<p><strong>Construction.</strong> Any given finite deterministic local transition, including the output it is to deliver, can be assembled from the same stock. Encode each local state and input with finitely many bits. Recognize every allowed pair of old state and contact as above. For each new-state bit, take the OR of just those recognizers for which that bit should be set. Do the same for message, destination and enable bits, using constants where necessary. Unused encodings can have an explicit default. Store the result. This gives exactly the specified step on all admitted inputs. More copies of the same parts suffice for each finite size.</p>
+<p>Connect these machines at the named delivery points, preserving the original scheduling possibilities, initial state, channel behaviour and acts. Induction on a finite sequence of local steps gives the same encoded state and the same deliveries at those boundaries. Setting a named delivery to a different admitted value before its consumption is covered, provided this edit and its continuations are within the local specification. Internal edits at an undeclared point are <strong>not</strong> covered. A route that had to be open to intervention has to be preserved or exposed explicitly. A device producing the right last bit without making the required delivery need not meet the specification.</p>
+<p>This result assumes one bounded finite list of effects per local step in each installation. Simultaneous writes by several agents to a shared cell require an order or a joint operation with a specified law. Arbitrarily long external queues can supply extra memory. They are not created by a finite circuit. For an account of a fixed interpreter with extensible storage see <a href="#ref26">the earlier construction</a><sup>26</sup>. This finite construction by itself shows neither why a recipient has a particular law nor that it can assemble a new program. An investigator can encode an entire answer table in its wiring.</p>
+<p><strong>Indispensabilities under restrictions.</strong></p>
+<ul>
+<li>If two admitted histories require different subsequent effects after the same continuation, <em>some accessible difference</em> must persist until use. With all other traces, outside sources and opportunities for reconstruction closed, two identical states give identical effects by induction. This conclusion changes when a new contact can disclose the difference. It does not require a memory organ.</li>
+<li>If varying a remote contact alone must alter a result, some route of influence is necessary. Include the environment, available timing and common causes of access in the account. For an exact job we can give <a href="#survive">both directions of the test</a>.</li>
+<li>If every operation is restricted to copying, constants, negation and exclusive OR, every bit at a fixed step is a sum modulo two of inputs and a constant. This remains true through stores under a fixed input-independent schedule, by substitution. Compare four cases 00, 01, 10, 11 with all else held fixed. Each input bit and each constant contributes an even number of ones in total. AND produces exactly one. Some additional ability is necessary for that job. An input-dependent decision to take an extra step could itself supply that ability. No particular gate has been forced.</li>
+<li>Suppose a single delivered bit has to affect two separate sinks. In a finite arrangement where each result has <strong>one fixed possible successor across inputs and executions</strong>, each operation produces only one result, and there is no reread, source repetition, common exposure, timing channel or other side effect, follow the unique possible successor at each stage. Only one terminal sink can lie at the end of this chain. Reading a store twice, changing a state while sending an output or broadcasting relaxes the restriction. So does input-dependent routing. The first proposal said too little here. Initialize two terminal bits to (0,1). On input 0 toggle the second, on 1 toggle the first. One pulse per execution leaves both bits equal to the input. Neither sink detects silence. Both outcomes depend on the input even though no pulse is copied.</li>
+<li>A fixed directed acyclic arrangement with a bounded number of single-use steps per influence cannot preserve a difference through arbitrarily many <strong>successive transfers</strong>. That statement does not rule out a retained value read once much later. Recurrence, fresh storage, renewed contact and unrolling for a bounded task have to be distinguished.</li>
+</ul>
+<p>These arguments are conditional. In particular they do not make every enduring regularity an elementary ability, or fix the number or order of anatomical modules.</p>
+<h2>What this says about the three roles</h2>
+<p>A sense is the route by which some conditions can make a difference to a recipient, with its limits and possible changes of readiness. An observation is a particular automatic determination made with what has become available, for example that the new signal matches an earlier one. A perceptual arrangement lets such determinations constrain what further operations can do together, for example which other position is affected when a value arrives. A signal comparison can presuppose an already available way of keeping its two terms apart. That distinction can be supplied at a contact or itself be the result of earlier perceptual work.</p>
+<p>These are proposed ways to identify contributions in a construction. A single process can play several roles. A pair of readings forced to agree by an examiner's calculation need never have been compared in Ada. A comparison already made can fail to reach the activity where it would matter. A challenge to this account would be a case in which assigning these roles predicts a particular dependence yet changing only that dependence leaves the use intact with all proposed alternative routes excluded.</p>
+<p>The <a href="#ref27">Semantics</a><sup>27</sup> distinguishes capacities available to a thinker from the terms used to evaluate its work. Its discussion of particular connections and later use in parts X and XIII suggests a test. Identify what made a specific connection available and where the very result was used, with the background operations held fixed. It does not follow that the stock here suffices for the invention of a problem, an explanation or a criticism.</p>
+</article><article id="survive"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Further reading · 2</div><h2 class="title">What has to survive, and which parts have to communicate?</h2><p>30 December 2026 · <a href="#ref28">Question</a><sup>28</sup> · <a href="#group">A construction from successive contacts</a> · <a href="#ref29">Proposed checks</a><sup>29</sup></p>
+<h2>The problem</h2>
+<p>Ada has three places for further readings. Suppose the first two must agree and the third can vary freely. Learning the first value changes what is possible at the second. Nothing about the value at the third follows. But suppose every place must also indicate a conflict. Then some influence from the first two must be able to reach the third.</p>
+<p>Now require an even number of ones among the three values. No single reading changes what is possible elsewhere. Any two fix the third. What we would have to retain and what would have to travel depend on <strong>which later contacts are allowed</strong>.</p>
+<p>There is one way to calculate both requirements. Take the combinations the recipient's provisions exclude. Cross out each that already contains a smaller excluded combination. Look at how many entries are left in each of the remaining combinations.</p>
+<h2>Which job?</h2>
+<ul>
+<li>There are n ≥ 1 named places, each with its own nonempty finite range of possible signals. A <strong>preparation</strong> leaves a nonempty collection R of permitted complete assignments, one value per place. Use the restrictions available to this recipient. An examiner might know more. R describes the job. The recipient need never list R.</li>
+<li>A <strong>fragment</strong> fixes particular values at some of the places, at most one per place. It fits if some assignment in R agrees at all these places. A <strong>minimal exclusion</strong> is a fragment that fails to fit although every proper part fits. It suffices to check the removals of one entry. There may be exclusions of different sizes. A signal unused at a place is a one-entry exclusion.</li>
+<li>From this preparation allow <strong>any</strong> further fragment p of at most b places, in any order, where 0 ≤ b ≤ n. An arrival pins one local value. No revocation, second pin at the same place, unseen end marker, or extra information from silence. A history may end at any prefix. These are model conditions, including the ability to tell the places apart.</li>
+<li>The required content at each place i is the set of values there <strong>still possible jointly</strong> with p. Write it Sᵢ(R,p). It is the set of v for which p together with i=v fits. A value different from an existing pin at i always fails. If p fails to fit, all these sets are empty.</li>
+<li>For the <strong>compatible job</strong>, require exact contents only when p fits. For the <strong>conflict job</strong>, require them for every p, including empty sets everywhere on a conflict. The budgets are upper bounds. No device receives a list of which pins will arrive.</li>
+</ul>
+<p>A set can be held as several enabled effects. No recipient has to ask a question, report a belief, choose a best assignment or recognize the externally actual one. These jobs are exacting. A device that only has to turn left in some cases may need substantially less.</p>
+<h2>1. Exactly which earlier differences must survive?</h2>
+<p>Compare preparations on the same places and ranges. After preparation, turn off every source except the new pins. Count the <em>whole</em> accessible state, including any altered connections, surviving displays and undelivered messages. For now allow a single reader of all of it, arbitrary finite capacity and no charge for recomputation. Fix one device across preparations and continuations. Its permanent instructions cannot change secretly with the preparation.</p>
+<p><strong>Two preparations can leave the same state for this job if and only if they agree on which fragments of at most b+1 entries fit.</strong> Equivalently they have exactly the same minimal exclusions through size b+1. The result holds for either job. Sizes above n are immaterial.</p>
+<p><strong>Enough.</strong> A fragment fails exactly when it contains some minimal exclusion. Start with an impossible fragment and delete entries while it is still impossible. This must stop. For a proposed value v at i check the pin at i, then check p enlarged by i=v. There are at most b+1 entries to test. The retained exclusions therefore determine every required answer. Keep the new pins as they arrive. This prescription works across all preparations with the same retained list.</p>
+<p><strong>Necessary.</strong> Suppose two lists differ in what fits through that size. Take a smallest fragment on which they disagree. The empty fragment fits both, so remove one entry i=v. What remains fits <strong>both</strong> preparations and uses at most b pins. Present exactly those pins in the same order to each. Value v at i must remain possible in just one. Even a recipient promised compatible inputs has to distinguish the two preparations. With the same complete state and no further source of difference, this is impossible.</p>
+<p>Consequently the number of distinct such lists across an admitted family is exactly the least number of distinguishable states required <strong>at the end of preparation</strong> in the unrestricted single-reader account. An index into the lists suffices. This counts neither the workspace to construct it nor the copies and routes required in a distributed realization. The argument does not say the device stores a list. For b=0 only the separate sets matter. For b ≥ n−1 the distinction between every two different R must survive. A full surviving assignment still need not record how it was obtained.</p>
+<p><strong>A precaution about discarding early.</strong> This is a boundary after which the <em>only</em> changes are the specified pins. During preparation, two records which look alike for the current budget can react differently to the next restriction. Even and odd parity on three bits agree on every pair. Restrict the third bit to zero and they require respectively agreement and difference on the other two. Dropping the distinction before that restriction would lose a later use. See also <a href="#ref30">withdrawal of a contribution</a><sup>30</sup>.</p>
+<h2>2. Exactly where is a route required?</h2>
+<p>Now fix R. Give each place a separate recipient and prescribe a finite directed network. A path can go through relays. A local operation and storage can be as large as necessary. Give the sites the necessary fixed restrictions in advance. An arriving pin is initially available only at its own site. A path is the only means of influence between sites. No reach through the environment, delivery scheduler, back pressure, shared store, common display or opportunity to observe the passage of time. All of those, if present, would have to be included.</p>
+<p>Each contact is handled locally in finite work. Allow reliable delivery with arbitrary finite delays, no blocking, sufficient storage and fair processing. After the last external pin, the contents must eventually be right and stay right for every allowed schedule. Earlier contents can change. There is no duty to certify completion. The preparation itself can supply the initial contents. A device can be built for this R and b once, before the pins. This question concerns <strong>possible implementation</strong>, not actual use of a path in a particular device.</p>
+<p>Draw an undirected link between two different places when they occur together in a minimal exclusion of size at most b+1.</p>
+<p><strong>Compatible job.</strong> Exactly the following condition suffices and is necessary. Each linked pair can reach one another in both directions. Equivalently, each connected group of links is contained in a region of the actual network whose sites are all mutually reachable. A link need not be a direct wire.</p>
+<p><strong>Necessity.</strong> Let an exclusion contain i=v and j=w. Present its other entries. Then v is possible at i. Now also present j=w. The enlarged input still fits by minimality and uses at most b pins, but v at i is impossible. With no path from j to i the local events at i and all its possible informants can be kept identical in both histories. In particular a fair delivery schedule there can be repeated in both, interleaving the remaining work independently. They cannot settle differently. Exchange i and j to force the reverse path.</p>
+<p><strong>Sufficiency.</strong> Forward pins along directed edges with their origin, remembering which origins have already been seen. Each site sends a given origin at most once on each outgoing edge. Under the delivery assumptions every reachable site gets it and only finitely many sends occur. In a compatible case a proposed unpinned i=v can fail only through an exclusion containing i=v. Every other entry of that exclusion has a path to i. Block v as soon as all those other entries have arrived. Handle a pin at i directly. This leaves exactly the required contents once the information arrives.</p>
+<p><strong>Conflict job.</strong> Keep all the preceding requirements. In addition <strong>each place occurring in a minimal exclusion of size at most b must be able to reach every place</strong>. Self-reach needs no wire.</p>
+<p>For necessity compare that exclusion with the same fragment missing the chosen entry. One history is incompatible and the other compatible. At every place a nonempty set must become empty. For sufficiency use the same delivery. Every complete exclusion that can occur among the actual pins becomes detectable at every site. In its presence block all values. On the remaining inputs the compatible construction applies.</p>
+<p>The cutoffs differ by one. An extra proposed value is available for testing what <em>might</em> hold locally. A conflict of the received pins must already be present without that addition.</p>
+<h2>3. Consequences and limits</h2>
+<p><strong>A first possible influence.</strong> For a pair of places take the size of a smallest minimal exclusion containing both and subtract one. This is the least budget at which adding a pin at one place can eliminate a possibility at the other while both histories fit. The construction in the necessity proof attains it. Conversely any such disappearance gives a failing fragment by adding the lost value to the new pins. Every minimal exclusion in it must contain both that value and the newly arrived pin, since deleting either leaves a fitting fragment. With no such exclusion this kind of influence is impossible. A route through a third site can still be needed to carry other information.</p>
+<p><strong>Independence of whole groups.</strong> When b ≥ n−1 all minimal exclusions are visible for the compatible job. A complete assignment is permitted precisely when it avoids each of them. Each exclusion lies within one connected group. Combining any one permitted local arrangement per group therefore always works. Conversely any partition allowing every combination of its separate projections must keep each minimal exclusion in one part. If split, every piece of the exclusion fits separately and the pieces could be combined, a contradiction. This gives the unique finest partition allowing unrestricted combination. At a smaller budget the link groups need not describe independent full assignments. Parity with one later pin is a counterexample.</p>
+<p><strong>Before the preparation is known.</strong> If the same physical network must cover several preparations, take the union of the path requirements. It is necessary to meet each one. It suffices when the sites can be initialized with their relevant restrictions and can all use the same delivery rule. This makes no claim that those initializations can be achieved on the given network. A machine may realize only a few of those possibilities on any one occasion.</p>
+<p><strong>Where this reasoning stops.</strong> A single output at one site, joint control of a shutter, trusted synchronized batches, only complete reports allowed, uncertain origins, extra senses, or approximate contents can change the answer. If output must be irrevocable before any evidence of completion, an arbitrarily delayed pin that changes it defeats that requirement. Co-located places may communicate internally. Unknown laws leave a different collection of permitted assignments. If a contact itself can change the law, or a later instruction can withdraw a separately named contribution, the list at the stated boundary need no longer suffice. The <a href="#ref31">earlier result about changing the division of labour</a><sup>31</sup> asks about all achievable effects through a specified joint action, a different obligation.</p>
+<p>These are statements about distinctions and access, conditional on the job. The minimal exclusions are one description by an investigator. One can construct a working recipient <a href="#group">by a very different route</a>.</p>
+</article><article id="group"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Further reading · 3</div><h2 class="title">Can a machine form the particular grouping it will use?</h2><p>30 December 2026 · <a href="#ref32">Question</a><sup>32</sup> · <a href="#survive">General result on memory and communication</a> · <a href="#ref33">Proposed checks</a><sup>33</sup></p>
+<h2>Four arrivals</h2>
+<p>We know four things have been sent. Each has a mark and a covered value. The four combinations are</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Mark</th>
+<th>Covered value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>They all arrive once in an arbitrary order. Only a signal for the mark arrives at first. The same two signal names are used throughout. They could be reversed. Ada knows the arrangement of the four kinds sent and the rules of transmission. She receives neither the order of sending nor an identity or time of departure. She can distinguish successive arrivals locally. A later contact can reveal the covered value <strong>at a specified arrival place</strong>. This last provision matters. No attempt is being made to explain how that later contact finds its place.</p>
+<p>A truthful revelation is always compatible. The actual order itself witnesses that. For the separate conflict job allow external <strong>assertions</strong> at specified places that may be false or mutually incompatible. For example on 0101 the assertions 1=0 and 3=0 cannot both be true. Even consistent assertions need not describe the actual covered values.</p>
+<p>Compare the two arrival records.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Arrival number</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>In both records either value remains possible at every place. In A the two with equal signals at 1 and 3 must have opposite values. In B it is 1 and 4. Reveal 0 at place 1. At place 3 only 1 remains possible in A, but either value remains possible in B. At place 4 the reverse holds.</p>
+<p>No machine that closes with just the four separate sets of possible values and the common provisions can do this. And no machine has to settle the individual sources. For record A even revealing all four values as 0011 still permits orders 1324 and 3142 of the rows of the table, under opposite conventions.</p>
+<h3>A short construction</h3>
+<p>Keep the first signal and compare each following one with it. On a valid record precisely one of the last three matches. Store the number of this partner. The remaining two places form the other pair. Erase the signal names. The six possible balanced records reduce to three arrangements. Later pass the complement of any revealed bit to the other place in its pair. A place can use the result in a further local operation, for instance allowing a contact of a particular kind through only when that value is still possible there.</p>
+<p>These three states are necessary at closure for even one possible revelation. For any two different pairings, reveal 0 at place 1. The partner in the first pairing must exclude 0 there, and that place admits 0 in the other pairing. No continuation testing the truth of the inferred identity was used. This is a lower bound on distinguishable preparations. An implementation can employ many more physical states.</p>
+<h2>The law that makes the shortcut possible</h2>
+<p>Suppose there are m ≥ 2 different marks. For <strong>each</strong> mark there are k objects, with the same known collection of covered values. At least two values occur. Write t(v) for the positive number of copies of v in each collection, and d for the least such count. There are n=mk arrivals. The signal names are an unknown fixed one-to-one renaming of the marks. Continue to require each object exactly once, arbitrary order. Different covered values can share a signal. There is no permission to reuse an object.</p>
+<p>Equal signals divide the arrival places into m blocks of size k. The possible complete values are precisely the arrangements of the prescribed collection within each block, independently.</p>
+<ul>
+<li>Any actual order respects these counts by the transmission provisions.</li>
+<li>Conversely choose any one signal convention. Within each block assign the distinct objects of the corresponding mark to the places with their respective values. The counts are exactly right. Every object is used once. This supplies an allowed order.</li>
+</ul>
+<p>A fragment fits precisely when no block uses more than t(v) pins of any v. The still missing objects can fill its still unpinned places arbitrarily. A minimal exclusion consists of t(v)+1 copies of v in a single block. These copies fit in a block since some other value occurs too.</p>
+<h2>A transition in what has to be preserved</h2>
+<ol type="1">
+<li><strong>With fewer than d further revelations, one state at closure suffices.</strong> Every unpinned place still admits every value. A pin sets the content of its own place. No incompatibility is possible.</li>
+<li><strong>From d revelations onwards the entire division into blocks has to remain recoverable.</strong> Take any two different divisions. Some pair i,j is together in the first and separated in the second. At d places in the first block including j and excluding i reveal the same least frequent value v. Such places exist since d ≤ k−1. These pins fit both divisions. Place i loses v in the first division and retains it in the second, where fewer than d of the pins can be in its block. Hence any two divisions require different accessible states. The division also suffices, by counting the pins within each block.</li>
+<li>There are exactly <strong>n! / ((k!)^m m!)</strong> required states in the second case. Arrange the n places in order, discount the k! internal orders in each of the m blocks and the m! orders of blocks. Every division is realizable. The count is for the closure state of a central reader, across all the records, with no retained source elsewhere. It is a requirement on distinguishability, not on storage format or speed.</li>
+</ol>
+<p>For two marks each with values 0,0,1,1 there are eight arrivals. With at most one new revelation every division can be forgotten. With up to two there must be <strong>35</strong> distinguishable states. With three externally asserted values, impossible inputs can occur. An obligation to register those conflicts everywhere adds a further demand on communication. The first distinction between two preparations can therefore appear before either can suffer an actual conflict.</p>
+<h2>What has to travel?</h2>
+<p>For one known division, below d the places need no later influence on one another. From d onwards, every two places in the same block need routes in both directions for exact contents. This follows by the preceding d-pin comparison, varying whether j is pinned, or directly from the <a href="#survive">general result</a>. No compatible case requires a path between blocks. If arbitrary pins may be asserted and every place must indicate a conflict, from d+1 onward every place needs to be able to reach all the others. Every place can then be involved in an actual conflict.</p>
+<p>If the physical network is fixed before any arrivals, from d onwards <strong>every pair of places</strong> must have potential access in both directions even for the compatible job. Each pair could find itself in one block in some preparation. A directed ring with relaying could suffice for the later contacts. This leaves open how the relevant preparation itself was distributed. A common receiving register with local access to all positions is a different implementation.</p>
+<h2>How to construct the particular connections</h2>
+<p>Allocate one place per successive arrival. On a new signal compare it with each retained signal. Record the equalities in both directions. A signal can now be discarded once it has had its last comparison. In the construction for the general case keep all the signals through the comparisons and remove them before the revelations. All potential comparisons and the ability to reuse their results are supplied. The actual pattern of equalities is written as contacts arrive. Within each block count the revealed copies of each value. At an unpinned position leave a value enabled while its number is below the supplied multiplicity. At a pinned position keep exactly the revealed value when the pins fit. An overflow anywhere can shut all positions if that is the required job.</p>
+<p>A device can instead keep the signals and compare them on demand. Both devices have enough state. A change to a retained equality after preparation matters only if the subsequent operation uses it. A third device could directly select one of three responses in the four-arrival case. Settling which device is present requires access to its operations. No finite set of visible answers proves that internal arrows, names or separate possibilities were stored.</p>
+<h2>What the designer has already done</h2>
+<p>The law gives a way to recognize membership of the same group. A stable renaming need never be discovered to use equality. The balance within each group makes a further contact limit a different contact. The recipient can form <strong>which places</strong> are related under that law. It has not discovered that equality should count or why the law holds.</p>
+<p>If the convention can be changed independently at each arrival, signals 0101 can accompany the order 1324 with values 0011 or the order 1234 with values 0101. After revealing 0 at the first place, 0 at the third is now possible. With a stable convention but permission to repeat sources, 1313 allows the same first and third value. Vary the payload counts between marks and a different calculation can also be required. For instance, give one mark two zeros and the other two ones. Two equal signals now require <em>equal</em> values. The comparison alone does not prescribe the subsequent relation.</p>
+<p>There is no claim to have reconstructed the individual origins of overlapping transmissions, the persistence of an individual, a new explanatory rule or a general ability to learn. The question of <a href="#ref34">using one possibility consistently</a><sup>34</sup> survives. The block construction shows how an exact consequence of joint possibilities can be used without listing them.</p>
+</article><article id="different"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Further reading · 4</div><h2 class="title">When the sense discloses something else</h2><p>30 December 2026 · <a href="#make">A candidate basis</a> · <a href="#survive">When a contact fixes a displayed value</a></p>
+<p>The earlier calculation allowed the next contact to supply exactly the sort of value whose possibilities a place had to show. A sense need not be built that way. A numerical reply can affect a movement without naming a place. What becomes of the argument?</p>
+<h2>A direction of influence survives</h2>
+<p>For now keep the earlier delivery conditions. Fix one preparation, finite places and a finite list of possible contacts. The contacts can be of different kinds. A contact first arrives at one specified place. Several kinds can arrive there. Grant that the content of interest depends on the <strong>set</strong> received so far. Every subcollection of an allowed collection must itself be allowed, and <strong>every ordering of each such collection must be admitted</strong>. The outcome depends on the set, but the recipient could also notice the order. This includes a single optional contact, a bound on their number and mutually exclusive readings at a given inlet. It excludes compulsory batches which cannot be interrupted. Repeated indistinguishable arrivals whose number matters or order-sensitive activities need a further construction.</p>
+<p>Each contact rules out some of the original possibilities under a given law. Intersect these restrictions to find the possibilities left by a collection. For each target place take any specified finite set of effects, with each effect enabled exactly if at least one remaining possibility allows it. There need be no contact that corresponds to the effect. Demand exact enabled sets after deliveries settle. Either require every allowed collection, or promise only compatible collections. In the promised case restrict the following argument to that smaller family. It too contains all subcollections of each member.</p>
+<p>For a target effect, consider each <strong>smallest in the sense of inclusion</strong> collection of contacts which rules it out. In other words, it is disabled and removing any member would leave it enabled. The empty collection may already disable it.</p>
+<p><strong>Every contributing contact in every such collection must have a path from its place of arrival to the target. Those paths suffice.</strong></p>
+<ul>
+<li>For necessity, drop one contact from the collection. Both cases are admitted for the job. The target effect changes. Without a path the target and its informants can have exactly the same local events in both.</li>
+<li>For sufficiency, relay each received fact once per edge. Mark a fact by its origin <strong>and which contact occurred</strong>. In the single-pin device the origin alone suffices. Here two distinct reports x and y from one place could be needed together. Discarding the second as a duplicate of the first could lose an indispensable fact. At a target disable an effect on completing any one of its listed collections. An effect disabled in the required answer has at least one such collection among the actual contacts. All its members will arrive by the assumed paths. An enabled effect cannot complete such a collection since additional restrictions can only take possibilities away. An empty collection needs no delivery.</li>
+</ul>
+<p><strong>Why order is a real proviso.</strong> Allow just these histories, including all their prefixes and all subsets as sets, with x and y at the target and z elsewhere. The histories are empty, x, y, z, xy, zx, zy and zyx. Each contact removes one of three enabling possibilities. A fourth possibility with no such effect always remains. Only the triple disables the effect. Yet the target can recognize the triple from local y followed by x. It never needs to receive z. The order constraint itself has given the target the difference. Requiring every order, as in the pin result, prevents this example. More generally the deletion argument needs matching local histories away from the omitted contact's routes.</p>
+<p>The lists can be installed by a designer from the permitted possibilities. An automatic device can use a detector per collection and a shared enable bit. Alternatively it can retain possibilities and remove them as signals arrive. No claim of cheap construction or invention of the lists follows.</p>
+<p>The paths can now be directional even on ordinary, compatible inputs. A number reader can send a bit to a shutter, while no contact at the shutter can change an effect at the number reader. If another module can move a shutter in a way the first can sense, that is another path.</p>
+<p>When the effects are the possible values and <strong>every place</strong> can also receive a pin there, a minimal compatible collection that disables a previously possible value at an unpinned place becomes an exclusion when we add that value. This is the source of the extra entry in the <a href="#survive">b+1 result</a>. Pinning a place to a different value needs only local access. Symmetry in the earlier result came from being able to exchange which entry was a proposed value and which was an actual input.</p>
+<h2>The memory count need not survive</h2>
+<p>Consider a display of possible values 0 and 1. A later sense has just one possible positive report, e. It can stay silent. There is no obligation to display whether e could occur. Suppose only compatible reports are promised. Construct three earlier preparations with the following allowed pairs of value and eligibility for e. A report can arrive only in an eligible case.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Preparation</th>
+<th>Permitted pairs</th>
+<th>Initial display</th>
+<th>After e</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>(0, yes), (1, no)</td>
+<td>0 and 1</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>(0, no), (1, no)</td>
+<td>0 and 1</td>
+<td>No obligation</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>(0, no), (1, yes)</td>
+<td>0 and 1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>A and B may share a record. So may B and C. A and C cannot. It would be a mistake to join all three because one can pass from A to C through a succession of harmless pairwise mergers. Two states suffice, and there are two different ways to give B one of them. Require an empty display on an impossible assertion of e and all three states become necessary.</p>
+<p>For a finite family and one unrestricted reader the <a href="#ref35">earlier test of common continuations</a><sup>35</sup> still applies. Join two preparations by an edge whenever a continuation admitted for both requires different results. Assign a state to each preparation so that adjacent ones have different states. Any such assignment works at this boundary if the reader can store subsequent contacts and compute freely. For each state and input choose the demanded result from any represented preparation admitting it. All such demands agree. Conversely a shared state at the ends of an edge cannot work. This is the familiar graph colouring problem. It concerns possible encodings. No recipient needs to solve it.</p>
+<p>In the full pin setting and in the <a href="#ref36">restricted one-pin light example</a><sup>36</sup>, different accessible profiles always have a <strong>common</strong> separating continuation. There we can simply count profiles. It would be circular to assume that every sense supplies its eligibility as one more visible distinction just to recover that convenience.</p>
+<p>This is a deduction. The three preparations are a counterexample to extending a counting shortcut. They were not an experiment with an extra sense.</p>
+</article><article id="trials"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Further reading · 5</div><h2 class="title">What could a later reading change?</h2><p>30 December 2026 · <a href="#report">Research report</a> · <a href="#ref37">Question</a><sup>37</sup> · <a href="#ref38">Plan and pre-run repairs</a><sup>38</sup> · <a href="#ref39">All studies</a><sup>39</sup> · <a href="#ref40">Checksums</a><sup>40</sup></p>
+<h2>One worked case</h2>
+<p>Four positions receive signals 0,1,0,1. Each signal occurs on one item with covered value 0 and another with value 1. We give the recipient that law and a way to tell the arrivals apart. Before any covering is removed, it connects 1 with 3 and 2 with 4. The first covered value turns out to be 0. A 0 pulse is now blocked at 3. A 1 pulse gets through. Both still get through at 4. With signals 0,1,1,0 the outcomes at 3 and 4 exchange.</p>
+<p>The <a href="#ref41">record</a><sup>41</sup> under <code>edits</code> lists which earlier places entered the count at 3, including 3 itself. The entries <code>"1"</code> and <code>"01"</code> in this record mean that only 1 can pass or that either kind can pass. Indices in this guide and the worked record start at one. Internal Python array offsets start at zero.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Change before revealing the first value</th>
+<th>Uses the written connections at 3</th>
+<th>Computes again from signals at 3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ordinary 0101</td>
+<td>1 only</td>
+<td>1 only</td>
+</tr>
+<tr class="even">
+<td>Replace just the connections by those from 0110</td>
+<td>Either</td>
+<td>1 only</td>
+</tr>
+<tr class="odd">
+<td>Restore</td>
+<td>1 only</td>
+<td>1 only</td>
+</tr>
+<tr class="even">
+<td>Replace just the saved signals by 0110</td>
+<td>No signals remain in this recipient</td>
+<td>Either</td>
+</tr>
+<tr class="odd">
+<td>Restore signals</td>
+<td>No signals remain</td>
+<td>1 only</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both <a href="#ref42">receivers</a><sup>42</sup> construct the pattern on arrival. One erases the signals at closure. The other keeps them and ignores its stored pattern at use. The examiner changes the same register in each. Neither recipient can tell which order the objects actually came from. A supplied overflow test can block every place on contradictory assertions. It is a separate use of counts from all blocks.</p>
+<h2>A second way to make the connection</h2>
+<p>The <a href="#ref43">gate assembly</a><sup>43</sup> uses only fixed applications of one two-input Boolean operation, retained bits, constants, wiring and separately supplied inlets in its receiver steps. Here the later pin is always at 1. Arrival four clears the first signal while writing the last comparison. After the pin, further pulses use the written enable bits. The procedure cannot consult a stored history of all signals.</p>
+<p>In <a href="#ref44">the record</a><sup>44</sup> <code>links</code> gives the comparison of 1 with 2, 3 and 4 in that order. Here each two-bit <code>passes</code> string lists pass flags for pulse 0 and pulse 1. Thus 01 passes only 1. For pin 0, replacing delivery 010 by 000 changes the third place from 01 to 11 and leaves the others unchanged. The substitution 000 could never arise from balanced arrivals. Replacing 010 by another ordinary pattern, 001, also changes the fourth. Restoration restores the response. Across six records, two pins at 1, four places and two pulse kinds the 96 ordinary results matched the possible orders. There were 36 one-line changes with the predicted effect.</p>
+<p>A separate counterexample corrects an overstatement from the <a href="#ref45">first proposal</a><sup>45</sup>. Depending on its destination, a single toggle can make both sinks equal to the input. Reuse cannot be inferred from observing two dependent results alone.</p>
+<h2>Which information was required?</h2>
+<p>The <a href="#ref46">external check</a><sup>46</sup> tries each permutation of distinct departures under each of two naming conventions. It then conceals any subset of the true values to calculate permitted results. Only an examiner has these orders. All incompatible assertions are tested separately by taking the missing combinations of pins. The data are counts of cases, with no sampling probabilities.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Per recipient</th>
+<th style="text-align: right;">Four places</th>
+<th style="text-align: right;">Eight places</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Distinct signal records</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr class="even">
+<td>Orders with convention, including repeats of the same visible signals</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">80,640</td>
+</tr>
+<tr class="odd">
+<td>Compatible partial assignments across records</td>
+<td style="text-align: right;">294</td>
+<td style="text-align: right;">277,830</td>
+</tr>
+<tr class="even">
+<td>Incompatible assertions across records</td>
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">181,440</td>
+</tr>
+<tr class="odd">
+<td>Tests of individual local pulses</td>
+<td style="text-align: right;">3,888</td>
+<td style="text-align: right;">7,348,320</td>
+</tr>
+<tr class="even">
+<td>Different actual closure states, stored grouping</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">35</td>
+</tr>
+<tr class="odd">
+<td>Different actual closure states, recomputation</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">70</td>
+</tr>
+</tbody>
+</table></div>
+<p>All patterns are presented in increasing order of address. For one specified signal record per size and device, every one-pin extension of every partial assignment was also checked for convergence of the full stored state, giving 216 and 34,992 transitions respectively. This is not exhaustive enumeration of all orders for all signal words. By inspection, each assertion writes its one new entry and recomputes from the accumulated pins, with no dependence on their order.</p>
+<p>With four places no further reading requires only one state. One possible reading requires three. With eight places either zero or one requires only one. Two require 35. Every pair of distinct divisions, 3 pairs at four places and 595 at eight, has a common compatible continuation exposing the difference. Both recipients were built for <em>all</em> partial assignments, so they can have more states than necessary for a restricted job. <a href="#group">Proof for arbitrary counts</a></p>
+<p>The predicted loss under a changed rule occurred. On signals 0101, a changing convention gave actual values 0101 in order 1234. Reusing sources in order 1313 gave actual values 0000. The unchanged recipient suppresses the actual 0 at 3 after receiving 0 at 1. It can therefore misapply a locally correct calculation when its provisions fail. Its reaction does not amount to discovering that failure.</p>
+<h2>Checking the memory and path arguments</h2>
+<p>For each nonempty subset of the eight binary triples the <a href="#ref47">examiner</a><sup>47</sup> computed the minimal exclusions, then independently filtered the full triples by all admitted pins. For each limit and job it compared 32,385 pairs of preparations and checked 255 × 64 possible directed networks. The exact criterion for when a difference must survive and the path criterion matched the direct calculations throughout. See <a href="#ref48">the record</a><sup>48</sup> and <a href="#survive">the proofs</a>.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>At most this many later pins</th>
+<th style="text-align: right;">States required for either job</th>
+<th style="text-align: right;">Sufficient networks among 16,320 compatible cases</th>
+<th style="text-align: right;">Sufficient networks among 16,320 conflict cases</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">16,320</td>
+<td style="text-align: right;">16,320</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td style="text-align: right;">165</td>
+<td style="text-align: right;">7,942</td>
+<td style="text-align: right;">6,722</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">6,210</td>
+<td style="text-align: right;">4,810</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">6,210</td>
+<td style="text-align: right;">4,810</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last two columns count preparation and network combinations. A single network can occur in many such combinations. The direct test identifies two histories that look identical from all reachable inputs yet demand different contents. The comparison uses settled results and gives the recipient no signal that all the inputs are in.</p>
+<p><a href="#ref49">Working network</a><sup>49</sup> · <a href="#ref50">Delayed deliveries and controls</a><sup>50</sup>. Each site receives the restrictions at installation and hears subsequent pins only locally or by directed delivery. The directed cycle passed 20,655 runs, all 255 preparations and all 27 partial assignments under three schedules. At even parity with 1=0 and 3=1, site 2 still admitted both values after the first relay step. Delivery of the second pin left only 1. With the path absent it stayed open. With the path restored on a fresh run it settled at 1. For equality of 1 and 2 with 3 free, an isolated third place worked on all 51 compatible runs and missed the conflict in all six incompatible runs. Adding a route from 2 to 3 brought the conflict to 3 as well. These executions do not exhaust delivery schedules.</p>
+<h2>Application to the earlier light records</h2>
+<p><a href="#ref51">Separate proposal</a><sup>51</sup> · <a href="#ref52">Examiner</a><sup>52</sup> · <a href="#ref53">All 16 permissions</a><sup>53</sup>. The <a href="#ref54">earlier independent walks</a><sup>54</sup> reproduced the recorded possibilities and observations for all 6,441 lines from 7,269 walks of the pair. The <a href="#ref55">archive</a><sup>55</sup> is unchanged. Tags include place and count. With four separate sets to maintain and no permitted further pin, 230 states suffice. With permission to pin the visit at just one specified place the number is 280. With permission to pin the comparison at even one place, or to pin either visit, it is 308. The calculation compares 47,278 pairs of distinct sets of reports for each permission. It retains the initial displays in the comparison and requires a <strong>common</strong> feasible continuation.</p>
+<p>Numbers 6100 and 3953 are the predicted journeys. A disclosure of above at the lower place forces returning at the higher place in 6100 and new there in 3953. The reflected examples are 1132 and 3026. Each fixed visit permission reproduces precisely the earlier corresponding partition into property sets plus one fixed association. The 16 groups still unresolved under each are a repeat of <a href="#ref56">an earlier result</a><sup>56</sup>. The former recipient was never given these pin contacts.</p>
+<h2>Repeat</h2>
+<p>From the repository root, Python 3.11 or newer, standard library only, with assertions enabled.</p>
+<pre><code>python3 -ISB tools/replay.py contact-basis</code></pre>
+<p>The five scripts <code>necessity.py</code>, <code>delivery.py</code>, <code>circuit.py</code>, <code>arrivals.py</code> and <code>lights.py</code> each print the corresponding JSON. The replay stages the two earlier inputs for <code>lights.py</code> and compares each output byte for byte. All other steps use this directory alone.</p>
+<h3>Optional second grouping implementation</h3>
+<p><a href="#ref57">Blood comparison</a><sup>57</sup> · <a href="#ref58">Record</a><sup>58</sup> · <a href="#ref59">Build instructions</a><sup>59</sup>. The ordinary replay requires no Blood compiler. To repeat this additional check, build the existing sweep and run the following from the repository root.</p>
+<pre><code>python3 -ISB experiments/contact-basis/evidence/views.py tools/blood/lights/sweep</code></pre>
+<p>The program uses the same predicted path sets and the same directly calculated targets. It sends the packed views to the existing compiled <a href="#ref60">sweep</a><sup>60</sup> as 26 batches with 74,226 rows in all. The two remote fields can vary. The remaining two optional fields are constant. The 416 mask results therefore include repetitions. All group counts, counts of conflicting groups and first discrepant row numbers matched the Python calculation. All 168 returned pairs were checked against their rows. This checks the grouping step only. No timing conclusion about these new cases was drawn.</p>
+</article><article id="prior"><p class="up"><a href="#contents">Back to contents ↑</a></p><div class="overline">Further reading · 6</div><h2 class="title">Where to check the earlier findings</h2><p>30 December 2026 · <a href="#report">Candidate basis</a> · <a href="#survive">The new argument</a> · <a href="#ref61">Studies</a><sup>61</sup></p>
+<p>These 46 entries cover the registered experiment directories before this inquiry, at aebea8c. Each title leads to the original study. Each next link goes directly to one procedure or record. A pointer is an entry point into that study, sometimes one of several records needed to check the whole comparison. The short accounts here are retrospective readings. Proposals, archive sources and papers without a registered experimental folder are outside this count.</p>
+<h2>Which results share a construction?</h2>
+<p>Repeated files are a warning against counting independent discoveries by folder. The comparisons below concern identical file contents in the earlier snapshot. A changed surrounding use can still matter.</p>
+<ul>
+<li>The same recorder, PulseFile, is used in <a href="#ref62">03</a><sup>62</sup>, <a href="#ref63">10</a><sup>63</sup> and <a href="#ref64">11</a><sup>64</sup>. The later operations differ.</li>
+<li>The candidate procedure in 04, 05, 06, 09, 16 and 19 has copies under the same name. The reconstruction and state procedures in 07 and 08 also recur.</li>
+<li>The timing procedure and recorded calculation in 17 recur within 16. There is no second replication there.</li>
+<li>The movement receiver and comparison in 19–22 recur. Study 30 imports part of that family. A new use of the resulting pair is a separate contribution.</li>
+<li>Studies 25, 27 and 28 share a receiver. The lamp record in 28 recurs in 29.</li>
+<li>The rail in 46 extends machinery from 45. Changed access to names matters even with a common movement mechanism.</li>
+</ul>
+<p>An examiner enumerating histories, a device constructing its own working state and another device that introduces a later use can have different access. Early studies also include procedures for asking questions and forecasting. Keep those additional provisions separate from the automatic work under investigation here.</p>
+<h2>Contacts, occasions and what gets retained</h2>
+<h3>01 · <a href="#ref65">What can the two contacts distinguish?</a><sup>65</sup></h3>
+<p><em>Supplied.</em> The investigator specified total light, background light, a lamp adding two units and four ways the contacts could vary.</p>
+<p><em><a href="#ref66">What happened</a><sup>66</sup>.</em> The investigator checked a fixed rule across 144 histories. No learner tried to find the rule.</p>
+<p><em>Contrast.</em> The lamp was on exactly when the absolute difference reached two or more. Two extra units at one contact could imitate it.</p>
+<p><em>Limit.</em> The drift regime adds one unit to the first reading. The conclusion depends on which changes are allowed.</p>
+<h3>02 · <a href="#ref67">What does a second symbolic contact add?</a><sup>67</sup></h3>
+<p><em>Supplied.</em> An evaluator read one fixed position in each ordered letter pair and translated it into a reply using an unknown but stable code.</p>
+<p><em><a href="#ref68">What happened</a><sup>68</sup>.</em> One recipient compared changes in the first letter and the reply to choose a third display.</p>
+<p><em>Contrast.</em> After aa, both ba and bb with replies u then v led to ab. Only ba revealed which position mattered.</p>
+<p><em>Limit.</em> The investigator used the second letter to distinguish the cases. The recipient had a fixed choice rule that ignored it.</p>
+<h3>03 · <a href="#ref69">Did another reading arrive?</a><sup>69</sup></h3>
+<p><em>Supplied.</em> A detector held any high until cleared. The investigator varied the middle read and delivery across three blocks of four updates.</p>
+<p><em><a href="#ref70">What happened</a><sup>70</sup>.</em> The recorder counted each delivered zero towards the duration of a low. It wrote a row only when the level changed.</p>
+<p><em>Contrast.</em> With all inputs low, a fresh zero and a copied zero both gave duration three. Losing the middle delivery gave two.</p>
+<p><em>Limit.</em> The count alone cannot tell whether a new sample supplied the middle zero.</p>
+<h3>04 · <a href="#ref71">What was the zero a reply to?</a><sup>71</sup></h3>
+<p><em>Supplied.</em> The recipient had earlier rows, a target, and one pending request. The investigator could change the pending address and attempted address separately.</p>
+<p><em><a href="#ref72">What happened</a><sup>72</sup>.</em> The recipient filed zero under the pending address and used the earlier agreement for that address in forecasting the target.</p>
+<p><em>Contrast.</em> With R pending, suppressing the R agreement restored a forecast of one. With Q pending, the Q agreement mattered instead.</p>
+<p><em>Limit.</em> The address tells where the reply was used. The physical source that supplied it can still be uncertain.</p>
+<h3>05 · <a href="#ref73">Which zero mattered?</a><sup>73</sup></h3>
+<p><em>Supplied.</em> The designer supplied a rule for forecasts and requests. The investigator reconstructed six possible orders for the same set of target questions.</p>
+<p><em><a href="#ref74">What happened</a><sup>74</sup>.</em> On the third piece Ada expected one at R and Q. In the recorded order, R’s zero first left the target forecast open.</p>
+<p><em>Contrast.</em> All six orders gave identical states after each completed piece. R’s zero mattered first in four orders and Q’s in two.</p>
+<p><em>Limit.</em> The finished table and question set cannot recover that earlier use. Only the investigator compared the alternative orders.</p>
+<h3>06 · <a href="#ref75">When does a reading count?</a><sup>75</sup></h3>
+<p><em>Supplied.</em> The investigator supplied eight prior rows, an initial one and a rule for comparing rows and settings. R stayed hidden.</p>
+<p><em><a href="#ref76">What happened</a><sup>76</sup>.</em> After B returned zero, Ada used A’s agreement with the initial value to predict zero for C while R remained open.</p>
+<p><em>Contrast.</em> Blocking the comparison between B and C removed that prediction. Briefly suppressing the earlier forecast for R left it intact.</p>
+<p><em>Limit.</em> Ada still asked for C. A changed prediction alone gives no evidence that she judged the earlier reply unreliable.</p>
+<h3>07 · <a href="#ref77">What did Ada keep?</a><sup>77</sup></h3>
+<p><em>Supplied.</em> The receiver could store a sample for six steps, replace it and strengthen connections active at collection when support for a forecast changed.</p>
+<p><em><a href="#ref78">What happened</a><sup>78</sup>.</em> The receiver used the strengthened connection to close contact L at step 49, before the next question arrived.</p>
+<p><em>Contrast.</em> With G zero at 42, either stored reply sufficed for movement. Replacing both prevented it. Both mixed histories reached identical states at 43.</p>
+<p><em>Limit.</em> With identical states and common future inputs, the receiver cannot recover which reply came from storage. The investigator kept the collection times.</p>
+<h3>08 · <a href="#ref79">Which earlier reading mattered?</a><sup>79</sup></h3>
+<p><em>Supplied.</em> The designer added a record of fresh samples, a way to withdraw entries separately and permission to ask once after a conflicting report.</p>
+<p><em><a href="#ref80">What happened</a><sup>80</sup>.</em> The ordinary recipient forecast zero without reading R. After disagreement the added procedure checked the origin of E’s reply and requested R.</p>
+<p><em>Contrast.</em> The four ordinary states agreed. With R zero, withdrawing one particular entry changed the forecast. With R one, six entries had that effect.</p>
+<p><em>Limit.</em> This requires a stable panel. A changed reading can mislead, and dependence on an entry does not identify an error.</p>
+<h3>09 · <a href="#ref81">Did the two readings ever disagree at the same time?</a><sup>81</sup></h3>
+<p><em>Supplied.</em> The recipient received eight rows where X, Y and Z agreed. The examiner controlled sample times and kept them private.</p>
+<p><em><a href="#ref82">What happened</a><sup>82</sup>.</em> An early one at X and a late zero at Y stopped the recipient copying X to Y. It later forecast one from Z.</p>
+<p><em>Contrast.</em> Switching together and staying opposed yielded identical recipient states after each job. Restoring permission to copy X left the last forecast open.</p>
+<p><em>Limit.</em> Even retaining every reply cannot settle whether X and Y differed at the same instant.</p>
+<h2>Continuity, delayed reports and joint possibilities</h2>
+<h3>10 · <a href="#ref83">How long did this pitch last?</a><sup>83</sup></h3>
+<p><em>Supplied.</em> Four contacts followed individual pitches and two followed combinations. The investigator chose the connections and interpreted the voltages.</p>
+<p><em><a href="#ref84">What happened</a><sup>84</sup>.</em> The recorder kept separate durations and wrote changes arriving on one call into the same row.</p>
+<p><em>Contrast.</em> Changing one counter reduced the extra contact’s duration from three to two. The inner pitch still lasted one step. Swapping old rows changed neither.</p>
+<p><em>Limit.</em> Sharing a row cannot establish that the extra contact’s duration belongs to that pitch. The recorder made no such attribution.</p>
+<h3>11 · <a href="#ref85">When is a rise also a reversal?</a><sup>85</sup></h3>
+<p><em>Supplied.</em> The designer provided a rule for carrying earlier levels or directions from an ending pitch to a new one.</p>
+<p><em><a href="#ref86">What happened</a><sup>86</sup>.</em> One recipient used the previous direction to mark a rise as a reversal. Another used the two previous levels.</p>
+<p><em>Contrast.</em> Both marked only one of two rises to four. Swapping the stored directions moved the reversal only in the first recipient.</p>
+<p><em>Limit.</em> The transfer rule was supplied. Identifying the outside source of the continuing sound remains a separate question.</p>
+<h3>12 · <a href="#ref87">Which earlier darkness did the shutter concern?</a><sup>87</sup></h3>
+<p><em>Supplied.</em> The investigator assumed faithful shutter reports and a fixed assignment of their two positions to earlier light samples.</p>
+<p><em><a href="#ref88">What happened</a><sup>88</sup>.</em> The recorder updated counters and wrote a row. Only the investigator recovered sets of possible lamp histories.</p>
+<p><em>Contrast.</em> Across 113 delivery sequences, five groups with identical final live values mixed different lamp possibilities. Including the last row separated them.</p>
+<p><em>Limit.</em> The recorder never consulted its written rows to attach delayed reports. Even live values plus the last row could leave the wiring uncertain.</p>
+<h3>13 · <a href="#ref89">Can an apparently irrelevant distinction become decisive?</a><sup>89</sup></h3>
+<p><em>Supplied.</em> The investigator specified three encounters, at most one exchange of connections and two reports about the same marker.</p>
+<p><em><a href="#ref90">What happened</a><sup>90</sup>.</em> The investigator listed 32 histories. No recipient was tested on retaining the first report for use with the second.</p>
+<p><em>Contrast.</em> Either value of the first report left four possibilities. A later report of the left connection gave opposite opening times for the two earlier values.</p>
+<p><em>Limit.</em> Reports from unrelated markers leave all four possibilities. The shared origin was assumed.</p>
+<h3>14 · <a href="#ref91">When can a later mark change a grouping?</a><sup>91</sup></h3>
+<p><em>Supplied.</em> Four timed marks came from two sources. One sent three consecutive marks. A reliable later signal repeated the other source’s single mark.</p>
+<p><em><a href="#ref92">What happened</a><sup>92</sup>.</em> A new reader retained the first mark’s kind and the earlier equality pattern, then used the late mark to select possible groups.</p>
+<p><em>Contrast.</em> ABA then C and CBC then A share an equality pattern. A later A selects BAC in one case and CBC in the other.</p>
+<p><em>Limit.</em> The new design assumes stable names. The original reader did not acquire this comparison, and identical end marks can leave both groups possible.</p>
+<h3>15 · <a href="#ref93">Can every pair agree while the whole differs?</a><sup>93</sup></h3>
+<p><em>Supplied.</em> The investigator allowed repeated figures with three binary qualities and exact counts for every pair of qualities, without shared names or order.</p>
+<p><em><a href="#ref94">What happened</a><sup>94</sup>.</em> The investigator found 329 distinct combinations of reports for 330 displays of four figures. No recipient tried to reconstruct them.</p>
+<p><em>Contrast.</em> Compare 000 011 101 110 with 001 010 100 111. Every pair of positions shows all four combinations once in each display.</p>
+<p><em>Limit.</em> Counting occurrences of 000 resolves this ambiguity. Identifying individual copies remains outside the question.</p>
+<h2>Orders, comparisons and uses of an arrangement</h2>
+<h3>16 · <a href="#ref95">What survived the enquiry?</a><sup>95</sup></h3>
+<p><em>Supplied.</em> The designer supplied possible orders and a rule to stop when all remaining answers agreed. The list excluded the actual delay at P.</p>
+<p><em><a href="#ref96">What happened</a><sup>96</sup>.</em> The reader requested all three reports, then used successive batches until it identified a differing pair or ruled out every listed case.</p>
+<p><em>Contrast.</em> Y first settled the correct pair PM. P then M settled the wrong pair PY. Receiving all three together exposed a contradiction.</p>
+<p><em>Limit.</em> The reader could stop with reports pending. The contradiction alone cannot identify which assumption failed.</p>
+<h3>17 · <a href="#ref97">Which pair made the difference?</a><sup>97</sup></h3>
+<p><em>Supplied.</em> One place P differs. Comparisons stop at the first disagreement. The investigator varied which pairs could come first.</p>
+<p><em><a href="#ref98">What happened</a><sup>98</sup>.</em> The investigator checked whether participation counts identified M at disagreement. No recipient attempted that reconstruction.</p>
+<p><em>Contrast.</em> YZ then MP and YM then ZP give identical counts and answers. Only the first final comparison involves M.</p>
+<p><em>Limit.</em> With a fixed leading place, M’s count and the number of comparisons suffice in the tested cases.</p>
+<h3>18 · <a href="#ref99">Which readings belong together?</a><sup>99</sup></h3>
+<p><em>Supplied.</em> At most two trials, variable first pairs, activity signals and an indication that C led were supplied.</p>
+<p><em><a href="#ref100">What happened</a><sup>100</sup>.</em> The recipient grouped C with A and used their new values to anticipate a third comparison before it occurred.</p>
+<p><em>Contrast.</em> With A and C at one and B at zero, substituting B reversed the expectation. Cutting the link left it open.</p>
+<p><em>Limit.</em> Fixing the first pair across trials leaves no history consistent with those signals.</p>
+<h3>19 · <a href="#ref101">What got stronger?</a><sup>101</sup></h3>
+<p><em>Supplied.</em> Two views gave neighbouring brightness sums. The designer supplied movement limits, continuation rules and comparison with earlier mean strength.</p>
+<p><em><a href="#ref102">What happened</a><sup>102</sup>.</em> The receiver recovered occupied places, continued possible histories and compared the final reading of 2 with an earlier mean.</p>
+<p><em>Contrast.</em> Changing the third position record reversed the fifth comparison at the top. Holding the intervening history fixed prevented reversal.</p>
+<p><em>Limit.</em> The rule for following a light was supplied. Crossings can leave several histories possible.</p>
+<h3>20 · <a href="#ref103">What can perception pass on?</a><sup>103</sup></h3>
+<p><em>Supplied.</em> The study reused the earlier receiver, movement rules, brightness sums and 6,441 display sequences.</p>
+<p><em><a href="#ref104">What happened</a><sup>104</sup>.</em> The receiver continued histories and reported comparisons. The investigator reconstructed possible paths and grouped final states by report.</p>
+<p><em>Contrast.</em> Rows 3 and 22 gave the same report with four and two possible paths respectively.</p>
+<p><em>Limit.</em> The investigator’s path counts were never sent onward. A last report can accompany several retained states.</p>
+<h3>21 · <a href="#ref105">When can Ada use a distinction again?</a><sup>105</sup></h3>
+<p><em>Supplied.</em> The earlier receiver gained a way to carry a visit mark along each possible continuation and compare successive marks.</p>
+<p><em><a href="#ref106">What happened</a><sup>106</sup>.</em> The recipient formed possible pairs of marks before comparing them for agreement.</p>
+<p><em>Contrast.</em> Separate lists agreed. One history forced opposite marks, the other equal marks. Exchanging the earlier marks reversed those results.</p>
+<p><em>Limit.</em> The investigator selected the cases and checked when marks for all lights identified repeats by one particular light.</p>
+<h3>22 · <a href="#ref107">What has to stay connected?</a><sup>107</sup></h3>
+<p><em>Supplied.</em> The designer linked repeat visits by all lights to returns held at zero and supplied substitution of equal parts.</p>
+<p><em><a href="#ref108">What happened</a><sup>108</sup>.</em> The receiver formed possible pairs of visit marks from brightness sums. A second operation used them to restrict substitutions in an expression.</p>
+<p><em>Contrast.</em> If at least one zero arose freely, a rule always yielding 1 was excluded. Allowing two imposed zeros kept that rule possible.</p>
+<p><em>Limit.</em> The device received the connection between the lights and the expression. How it could form that connection remains open.</p>
+<h3>23 · <a href="#ref109">Why all nineteen readings mattered</a><sup>109</sup></h3>
+<p><em>Supplied.</em> The designer supplied stable values, possible sources, a reset device, pair tests and rules for combining restrictions.</p>
+<p><em><a href="#ref110">What happened</a><sup>110</sup>.</em> The procedure registered pair refusals and tested possible endings. The investigator removed each reading in turn.</p>
+<p><em>Contrast.</em> On panel 73, removing reading 12 still excluded one. Removing any other single reading allowed one.</p>
+<p><em>Limit.</em> A restriction requiring three controls together can escape every pair test. The examiner supplied that comparison.</p>
+<h2>Misleading signals, withdrawals and access</h2>
+<h3>24 · <a href="#ref111">What can an illusion tell us?</a><sup>111</sup></h3>
+<p><em>Supplied.</em> The designer supplied calibrated expressions, two property contacts, sixteen contexts and three ways of reusing the record.</p>
+<p><em><a href="#ref112">What happened</a><sup>112</sup>.</em> The recipient selected an expression and inserted it into sixteen contexts before evaluation. Sampling across 01 and 10 could select 00.</p>
+<p><em>Contrast.</em> Editing the ordinary record after selection or copying changed only the route that consulted it again. Restoration reversed the change.</p>
+<p><em>Limit.</em> Without editing the private copy, keeping the selection and computing it again from that copy remained indistinguishable.</p>
+<h3>25 · <a href="#ref113">Which opening supplied the reading?</a><sup>113</sup></h3>
+<p><em>Supplied.</em> The second study supplied two openings, local timing, a fixed pulse duration and a rule retaining ages common to examples.</p>
+<p><em><a href="#ref114">What happened</a><sup>114</sup>.</em> The receiver measured ages, retained five and used the later opening to prepare an equality comparison between two ones.</p>
+<p><em>Contrast.</em> Rows 2 and 15, counting the header, have identical received histories. Changing each potential sender in turn revealed opposite actual sources.</p>
+<p><em>Limit.</em> The pulse duration never varied here. The comparison cannot establish dependence on that duration or recover the actual source.</p>
+<h3>26 · <a href="#ref115">What did the question require?</a><sup>115</sup></h3>
+<p><em>Supplied.</em> The investigator added a request to set aside an earlier example while keeping the same later probe.</p>
+<p><em><a href="#ref116">What happened</a><sup>116</sup>.</em> The investigator recomputed answers from earlier records. No recipient performed the omission.</p>
+<p><em>Contrast.</em> Both histories retained only age five in common. After omitting their common first example, the same probe selected opposite openings.</p>
+<p><em>Limit.</em> Additions alone preserve equal intersections. Allowing omission of the first example raises the required answer patterns from 23 to 58.</p>
+<h3>27 · <a href="#ref117">What stopped when the pairing stopped?</a><sup>117</sup></h3>
+<p><em>Supplied.</em> The designer supplied pulse groups, two destinations, timers and rules for repeating a comparison while its age remained admitted.</p>
+<p><em><a href="#ref118">What happened</a><sup>118</sup>.</em> The recipient paired readings, compared them and later suspended just the comparison whose group lost its required age.</p>
+<p><em>Contrast.</em> Reversing the pulse assignments moved the interruption to the other destination. Both timers continued firing at five.</p>
+<p><em>Limit.</em> With the last three examples retained, later contacts restored the old use. Restoration did not settle whether the original pairing was correct.</p>
+<h3>28 · <a href="#ref119">What can reach a later activity?</a><sup>119</sup></h3>
+<p><em>Supplied.</em> A second recipient received admitted ages, aligned timer positions, storage and a lamp that tests for matching marks.</p>
+<p><em><a href="#ref120">What happened</a><sup>120</sup>.</em> The recipient retained marks from one addition and compared them with the next marks after the earlier process reached identical states.</p>
+<p><em>Contrast.</em> With schedules 8 then 1 the earlier comparison histories agreed. Exchanging the saved marks reversed the lamps and restoration reversed them again.</p>
+<p><em>Limit.</em> The extra report was supplied. Only the investigator could compare several continuations from copies of one state.</p>
+<h3>29 · <a href="#ref121">What changed when the last shared example expired?</a><sup>121</sup></h3>
+<p><em>Supplied.</em> Each sender saw only the ages common to its latest three examples. The designer supplied message rules and an overlap test.</p>
+<p><em><a href="#ref122">What happened</a><sup>122</sup>.</em> The first message was fixed before later additions. A reader compared two messages to determine whether the reports shared an age.</p>
+<p><em>Contrast.</em> Six message values suffice while an example remains shared. After expiry, the short rule falsely matches age two with seven.</p>
+<p><em>Limit.</em> After expiry each occasion requires 21 possible messages under this access. A sender seeing both reports could compute the lamp directly.</p>
+<h2>Dependence between places and continuing individuals</h2>
+<h3>30 · <a href="#ref123">What makes two readings count together?</a><sup>123</sup></h3>
+<p><em>Supplied.</em> The six places supplied adjacent sums. Each light could move one step or stay. Each earlier record had to continue once.</p>
+<p><em><a href="#ref124">What happened</a><sup>124</sup>.</em> The receiver assigned earlier records together, compared strength with the selected mean at zero and carried the updated record to five.</p>
+<p><em>Contrast.</em> Moving another light from three to two left both candidates in range at zero but changed the comparison from below to above.</p>
+<p><em>Limit.</em> The designer supplied the requirement to use each record once. Larger rings were investigated separately.</p>
+<h3>31 · <a href="#ref125">Must the contacts happen together?</a><sup>125</sup></h3>
+<p><em>Supplied.</em> The designer supplied directed gates, local stores, permitted transfers and a numerical comparison. The investigator scheduled transfers.</p>
+<p><em><a href="#ref126">What happened</a><sup>126</sup>.</em> One relay carried an amount through the middle. Another sent permission to fetch the source amount at the destination.</p>
+<p><em>Contrast.</em> With the source at one, changing the middle amount to three reversed the comparison only for the relay carrying amounts.</p>
+<p><em>Limit.</em> The permission route needs source access. A transfer after sampling cannot revise a completed test.</p>
+<h3>32 · <a href="#ref127">Can the parts still work when the whole fails?</a><sup>127</sup></h3>
+<p><em>Supplied.</em> The designer supplied separate paths for amounts and blocking marks, local comparisons and an additional operation using two connections together.</p>
+<p><em><a href="#ref128">What happened</a><sup>128</sup>.</em> A returning mark blocked one use of a stored amount. The first comparison still used 1 while the second used 3 alone.</p>
+<p><em>Contrast.</em> Two histories gave identical local comparisons. The joint operation used two ones in one case and admitted neither in the other.</p>
+<p><em>Limit.</em> The joint operation had its own access. Local availability alone cannot settle whether both connections can be used together.</p>
+<h3>33 · <a href="#ref129">Could the simpler rule work?</a><sup>129</sup></h3>
+<p><em>Supplied.</em> Four fictional problems specified rules and observations. One required continuous ties of lengths six and four from three pieces.</p>
+<p><em><a href="#ref130">What happened</a><sup>130</sup>.</em> The investigator enumerated feasible cuts. No perceiving machine tested which stock record to keep.</p>
+<p><em>Contrast.</em> Lengths (6,7,8) and (7,7,7) have identical totals and threshold marks. The first bag permits two packets, the second just one.</p>
+<p><em>Limit.</em> The calculation cannot establish how a reader found the discrepancy.</p>
+<h3>34 · <a href="#ref131">Could it have been the same individual?</a><sup>131</sup></h3>
+<p><em>Supplied.</em> The apparatus supplied a bound on participating bodies, exact states before and after each change, and a grade for each contact.</p>
+<p><em><a href="#ref132">What happened</a><sup>132</sup>.</em> The receiver kept links between possible successive readings and compared their grades once the bound forced the links.</p>
+<p><em>Contrast.</em> Changing the shared middle grade reversed two comparisons. Changing a separate copy reversed just one.</p>
+<p><em>Limit.</em> An unreported exchange of vessel contents preserved the observations while changing which shell returned.</p>
+<h2>Later operations, new names and the way a use works</h2>
+<h3>35 · <a href="#ref133">What could Ada do with a name she had never met?</a><sup>133</sup></h3>
+<p><em>Supplied.</em> The designer supplied site counts, rules assigning distinct names to distinct cups, a total and a new directive for fresh names.</p>
+<p><em><a href="#ref134">What happened</a><sup>134</sup>.</em> The recipient retained both possible assignments of Bim and Ker. A later reader used their occupied sites to locate Dax.</p>
+<p><em>Contrast.</em> With site counts 1, 2, 3, a total of three sent Dax right and four sent Dax to the middle.</p>
+<p><em>Limit.</em> The original directive returned unknown. The designer connected the new directive to the retained alternatives.</p>
+<h3>36 · <a href="#ref135">How could one part of Ada get a reading made by another?</a><sup>135</sup></h3>
+<p><em>Supplied.</em> The designer supplied two switch programs, separate bits and a shutter. The first pair of sites was calibrated low left and high right.</p>
+<p><em><a href="#ref136">What happened</a><sup>136</sup>.</em> The second program combined its own bit with the returned mark to recover the first bit for a later product.</p>
+<p><em>Contrast.</em> With both arithmetic replies changed to zero and the intervening mark high, using the saved answer opened left. Recalculating on agreement opened right.</p>
+<p><em>Limit.</em> Reversing the first sites could misdirect the third opening even when the final sites returned identical marks.</p>
+<h3>37 · <a href="#ref137">Which signal means agreement?</a><sup>137</sup></h3>
+<p><em>Supplied.</em> The designer supplied recurring pairs, their order, a bound on mark kinds and programs for every grouping and signal convention.</p>
+<p><em><a href="#ref138">What happened</a><sup>138</sup>.</em> The programs eliminated incompatible cases. An earlier reader used the surviving convention to prepare its direction before selection.</p>
+<p><em>Contrast.</em> With two mark kinds and unchanged signals 0011, swapping the first and last pairs reversed which signal meant agreement.</p>
+<p><em>Limit.</em> The instrument kept one convention throughout. Only the investigator recomputed what survived withdrawal.</p>
+<h3>38 · <a href="#ref139">What did Ada actually pass on?</a><sup>139</sup></h3>
+<p><em>Supplied.</em> Two old pairs, reference bits, alternative comparison orders, storage, a later pair selection and a gate were supplied.</p>
+<p><em><a href="#ref140">What happened</a><sup>140</sup>.</em> One program compared the originals first. Another compared the first bit with the reference first. Both produced identical ordinary stores.</p>
+<p><em>Contrast.</em> Replacing an intermediate bit separated their answers when the selected pair was affected and its second bit differed from the reference.</p>
+<p><em>Limit.</em> Only an enabled gate turned different answers into different directions. Each selection consumed its preparation.</p>
+<h3>39 · <a href="#ref141">How can an arithmetic result change where Ada looks?</a><sup>141</sup></h3>
+<p><em>Supplied.</em> Movement, words and arithmetic each had local names. The designer supplied rules for matching their operations under renaming.</p>
+<p><em><a href="#ref142">What happened</a><sup>142</sup>.</em> The recipient tested placements, installed surviving word addresses and later used them for exposure and movement checks.</p>
+<p><em>Contrast.</em> Changing only the arithmetic reply for argument five moved X between the second and third sites and broke a movement check.</p>
+<p><em>Limit.</em> Agreement among old records could survive a mismatch with the actual motor. The matching rule remained supplied.</p>
+<h3>40 · <a href="#ref143">Why keep a report that made no difference?</a><sup>143</sup></h3>
+<p><em>Supplied.</em> The designer supplied a shared set of operations, named reports and a way to withdraw each report by name.</p>
+<p><em><a href="#ref144">What happened</a><sup>144</sup>.</em> The recipient kept possible placements separately for each report and recomputed directions after withdrawal without reopening the sources.</p>
+<p><em>Contrast.</em> Both histories fixed W at P. Removing the second report reopened W only when that report alone said the destination stayed put.</p>
+<p><em>Limit.</em> A common final arrangement alone loses which report supports it. Withdrawal order comes from outside.</p>
+<h2>Further contacts, incomplete views and different conventions</h2>
+<h3>41 · <a href="#ref145">How did the first connection get there?</a><sup>145</sup></h3>
+<p><em>Supplied.</em> The receiver got completed reversals and delayed readings in delivery order, with distinct stable sources and an allowance for hidden reversals.</p>
+<p><em><a href="#ref146">What happened</a><sup>146</sup>.</em> It formed possible drivers for W. A later reader followed the stated number of steps from each to locate Dax.</p>
+<p><em>Contrast.</em> All three possible starts reached D in two steps. Sending only the word open left the reader unable to direct a visit.</p>
+<p><em>Limit.</em> One unreported reversal could introduce an unseen driver. The grammar and movement routes were supplied.</p>
+<h3>42 · <a href="#ref147">Which movements make each earlier possibility matter?</a><sup>147</sup></h3>
+<p><em>Supplied.</em> The designer fixed the site list, movement commands and reporting rule. The donor declared whether other starts remained possible.</p>
+<p><em><a href="#ref148">What happened</a><sup>148</sup>.</em> The donor tested which regions contained all starts. The reader copied those answers along fixed connections as commands arrived.</p>
+<p><em>Contrast.</em> All shorter command sequences left both records open. After bba, excluding start 3 fixed destination 3. Including it left the destination open.</p>
+<p><em>Limit.</em> The reader could reject impossible answer patterns yet accept an incomplete list falsely declared complete.</p>
+<h3>43 · <a href="#ref149">What did another reading need from the past?</a><sup>149</sup></h3>
+<p><em>Supplied.</em> The receiver got ordered reversals and delayed readings. Each line had a distinct stable source. Unreported reversals shared one allowance.</p>
+<p><em><a href="#ref150">What happened</a><sup>150</sup>.</em> The receiver updated the latest bits, possible links and spare reversals for each link without rereading the original contacts.</p>
+<p><em>Contrast.</em> Two histories allowed identical assignments with no allowance left. Reversing P then receiving X high fixed X at P in only one.</p>
+<p><em>Limit.</em> A duty to report impossible histories can require distinctions dispensable when all future contacts are guaranteed lawful.</p>
+<h3>44 · <a href="#ref151">When can another sense use the past?</a><sup>151</sup></h3>
+<p><em>Supplied.</em> The designer specified whether parts could share switches, whether their polarities agreed and when each could begin sampling.</p>
+<p><em><a href="#ref152">What happened</a><sup>152</sup>.</em> Under common polarity the receiver carried a flag for each possible link into the calculation for a newly installed sense.</p>
+<p><em>Contrast.</em> Changing the flag linking X to P left the new line open. Restoring it fixed that line at Q again. X stayed fixed.</p>
+<p><em>Limit.</em> A previously silent sense could have sampled earlier. Combining separate records also assumes the same movement sequence.</p>
+<h3>45 · <a href="#ref153">Can a sense that missed both contacts determine which one is used?</a><sup>153</sup></h3>
+<p><em>Supplied.</em> Three incomplete ordered streams shared broad mark categories. The designer supplied an event cap, grammar, arithmetic and two movement releases.</p>
+<p><em><a href="#ref154">What happened</a><sup>154</sup>.</em> The receiver determined which stored position matched the operation word. A second version kept the first definite reference for both movements.</p>
+<p><em>Contrast.</em> Changing the incoming reference at delivery eight altered only the movements using the saved reference. At nine it affected only the recomputing version.</p>
+<p><em>Limit.</em> Each inlet could report each event at most once. The common categories were supplied.</p>
+<h3>46 · <a href="#ref155">Which occurrence, when every inlet has its own names?</a><sup>155</sup></h3>
+<p><em>Supplied.</em> Three ordered streams used private names. The designer supplied a limit of eight events, local recognition of repeats, arithmetic feedback and the rail.</p>
+<p><em><a href="#ref156">What happened</a><sup>156</sup>.</em> The receiver compared repetition patterns to locate the direction word’s physical partner. The rail read that entry on both movements.</p>
+<p><em>Contrast.</em> Changing two arithmetic returns kept the sum at ten but switched the reference from entry four to seven and changed both destinations.</p>
+<p><em>Limit.</em> Matching assumes stable, distinct names within each inlet. The rail reused the earlier machinery with a wider range of totals.</p>
+</article>
+<article id="sources"><p class="up"><a href="#contents">Back to contents ↑</a></p><h2>Where to find the sources</h2>
+<p>Paths start at the root of the research package. Each arrow returns to the document citing the source.</p>
+<ol><li id="ref1"><a href="#report">Earlier synthesis ↑</a><code>reports/what-can-ada-perceive/README.md</code></li><li id="ref2"><a href="#report">Why the last step works here ↑</a><code>reports/perception-agenda/journeys.md</code></li><li id="ref3"><a href="#report">examiner ↑</a><code>experiments/contact-basis/evidence/lights.py</code></li><li id="ref4"><a href="#report">older verifier ↑</a><code>verifier/Pairings.md</code></li><li id="ref5"><a href="#report">Results ↑</a><code>experiments/contact-basis/evidence/lights.json</code></li><li id="ref6"><a href="#report">actual receiver ↑</a><code>reports/enduring/README.md</code></li><li id="ref7"><a href="#report">utterance, a movement and a calculation ↑</a><code>reports/without-a-dictionary/README.md</code></li><li id="ref8"><a href="#report">Pitch reversal ↑</a><code>experiments/continuity/README.md</code></li><li id="ref9"><a href="#report">delayed switch reports ↑</a><code>reports/continuing-source/README.md</code></li><li id="ref10"><a href="#report">Possible vessel links ↑</a><code>reports/enduring/README.md</code></li><li id="ref11"><a href="#report">unknown mark conventions ↑</a><code>reports/unlabelled/README.md</code></li><li id="ref12"><a href="#report">Sampling at a later step ↑</a><code>experiments/sampling/README.md</code></li><li id="ref13"><a href="#report">a movement controlled by an arithmetic return ↑</a><code>reports/private-kinds/README.md</code></li><li id="ref14"><a href="#report">Stored sample records ↑</a><code>experiments/habit/README.md</code></li><li id="ref15"><a href="#report">a named source withdrawn ↑</a><code>reports/later-contacts/README.md</code></li><li id="ref16"><a href="#report">Changing a delivery before storage ↑</a><code>reports/operand/README.md</code></li><li id="ref17"><a href="#report">interpreter with expandable storage ↑</a><code>papers/a-machine-for-many-senses.md</code></li><li id="ref18"><a href="#report">Calculation ↑</a><code>experiments/contact-basis/evidence/necessity.json</code></li><li id="ref19"><a href="#report">working network ↑</a><code>experiments/contact-basis/evidence/delivery.json</code></li><li id="ref20"><a href="#report">working Semantics ↑</a><code>sources/README.md#computational-semantics</code></li><li id="ref21"><a href="#report">transmission question ↑</a><code>papers/which-part-could-have-seen.md</code></li><li id="ref22"><a href="#report">Design and attempted refutations ↑</a><code>agenda/candidate-basis-test.md</code></li><li id="ref23"><a href="#report">Later light contact ↑</a><code>agenda/basis-lights.md</code></li><li id="ref24"><a href="#report">Project home ↑</a><code>README.md</code></li><li id="ref25"><a href="#make">The scope of the question ↑</a><code>agenda/candidate-basis.md</code></li><li id="ref26"><a href="#make">the earlier construction ↑</a><code>papers/a-machine-for-many-senses.md</code></li><li id="ref27"><a href="#make">Semantics ↑</a><code>sources/README.md#computational-semantics</code></li><li id="ref28"><a href="#survive">Question ↑</a><code>agenda/candidate-basis.md</code></li><li id="ref29"><a href="#survive">Proposed checks ↑</a><code>agenda/candidate-basis-test.md</code></li><li id="ref30"><a href="#survive">withdrawal of a contribution ↑</a><code>papers/what-a-later-sense-can-use.md</code></li><li id="ref31"><a href="#survive">earlier result about changing the division of labour ↑</a><code>papers/where-a-reading-has-to-remain.md</code></li><li id="ref32"><a href="#group">Question ↑</a><code>agenda/candidate-basis.md</code></li><li id="ref33"><a href="#group">Proposed checks ↑</a><code>agenda/candidate-basis-test.md</code></li><li id="ref34"><a href="#group">using one possibility consistently ↑</a><code>reports/one-possibility.md</code></li><li id="ref35"><a href="#different">earlier test of common continuations ↑</a><code>papers/what-must-survive.md</code></li><li id="ref36"><a href="#different">restricted one-pin light example ↑</a><code>agenda/basis-lights.md</code></li><li id="ref37"><a href="#trials">Question ↑</a><code>agenda/candidate-basis.md</code></li><li id="ref38"><a href="#trials">Plan and pre-run repairs ↑</a><code>agenda/candidate-basis-test.md</code></li><li id="ref39"><a href="#trials">All studies ↑</a><code>experiments/README.md</code></li><li id="ref40"><a href="#trials">Checksums ↑</a><code>experiments/contact-basis/SHA256SUMS</code></li><li id="ref41"><a href="#trials">record ↑</a><code>experiments/contact-basis/evidence/arrivals.json</code></li><li id="ref42"><a href="#trials">receivers ↑</a><code>experiments/contact-basis/evidence/device.py</code></li><li id="ref43"><a href="#trials">gate assembly ↑</a><code>experiments/contact-basis/evidence/circuit.py</code></li><li id="ref44"><a href="#trials">the record ↑</a><code>experiments/contact-basis/evidence/circuit.json</code></li><li id="ref45"><a href="#trials">first proposal ↑</a><code>agenda/candidate-basis-test.md#changes-before-the-run</code></li><li id="ref46"><a href="#trials">external check ↑</a><code>experiments/contact-basis/evidence/arrivals.py</code></li><li id="ref47"><a href="#trials">examiner ↑</a><code>experiments/contact-basis/evidence/necessity.py</code></li><li id="ref48"><a href="#trials">the record ↑</a><code>experiments/contact-basis/evidence/necessity.json</code></li><li id="ref49"><a href="#trials">Working network ↑</a><code>experiments/contact-basis/evidence/delivery.py</code></li><li id="ref50"><a href="#trials">Delayed deliveries and controls ↑</a><code>experiments/contact-basis/evidence/delivery.json</code></li><li id="ref51"><a href="#trials">Separate proposal ↑</a><code>agenda/basis-lights.md</code></li><li id="ref52"><a href="#trials">Examiner ↑</a><code>experiments/contact-basis/evidence/lights.py</code></li><li id="ref53"><a href="#trials">All 16 permissions ↑</a><code>experiments/contact-basis/evidence/lights.json</code></li><li id="ref54"><a href="#trials">earlier independent walks ↑</a><code>verifier/reference_motion.py</code></li><li id="ref55"><a href="#trials">archive ↑</a><code>experiments/what-changed/evidence/records/motion.jsonl.gz</code></li><li id="ref56"><a href="#trials">an earlier result ↑</a><code>verifier/Pairings.md</code></li><li id="ref57"><a href="#trials">Blood comparison ↑</a><code>experiments/contact-basis/evidence/views.py</code></li><li id="ref58"><a href="#trials">Record ↑</a><code>experiments/contact-basis/evidence/views.json</code></li><li id="ref59"><a href="#trials">Build instructions ↑</a><code>tools/blood/README.md</code></li><li id="ref60"><a href="#trials">sweep ↑</a><code>tools/blood/lights/sweep.blood</code></li><li id="ref61"><a href="#prior">Studies ↑</a><code>experiments/README.md</code></li><li id="ref62"><a href="#prior">03 ↑</a><code>experiments/occasions/evidence/again.py</code></li><li id="ref63"><a href="#prior">10 ↑</a><code>experiments/durations/evidence/recorder_check.py</code></li><li id="ref64"><a href="#prior">11 ↑</a><code>experiments/continuity/evidence/first.py</code></li><li id="ref65"><a href="#prior">What can the two contacts distinguish? ↑</a><code>experiments/sensor-limits/README.md</code></li><li id="ref66"><a href="#prior">What happened ↑</a><code>experiments/sensor-limits/evidence/check.py</code></li><li id="ref67"><a href="#prior">What does a second symbolic contact add? ↑</a><code>experiments/two-exposures/README.md</code></li><li id="ref68"><a href="#prior">What happened ↑</a><code>experiments/two-exposures/evidence/records/comparisons.jsonl</code></li><li id="ref69"><a href="#prior">Did another reading arrive? ↑</a><code>experiments/occasions/README.md</code></li><li id="ref70"><a href="#prior">What happened ↑</a><code>experiments/occasions/evidence/messages.csv</code></li><li id="ref71"><a href="#prior">What was the zero a reply to? ↑</a><code>experiments/subjects/README.md</code></li><li id="ref72"><a href="#prior">What happened ↑</a><code>experiments/subjects/evidence/use.json</code></li><li id="ref73"><a href="#prior">Which zero mattered? ↑</a><code>experiments/zero/README.md</code></li><li id="ref74"><a href="#prior">What happened ↑</a><code>experiments/zero/evidence/replies.json</code></li><li id="ref75"><a href="#prior">When does a reading count? ↑</a><code>experiments/reading-count/README.md</code></li><li id="ref76"><a href="#prior">What happened ↑</a><code>experiments/reading-count/evidence/comparisons.json</code></li><li id="ref77"><a href="#prior">What did Ada keep? ↑</a><code>experiments/sampling/README.md</code></li><li id="ref78"><a href="#prior">What happened ↑</a><code>experiments/sampling/evidence/followup.csv</code></li><li id="ref79"><a href="#prior">Which earlier reading mattered? ↑</a><code>experiments/habit/README.md</code></li><li id="ref80"><a href="#prior">What happened ↑</a><code>experiments/habit/evidence/four.csv</code></li><li id="ref81"><a href="#prior">Did the two readings ever disagree at the same time? ↑</a><code>experiments/second-question/README.md</code></li><li id="ref82"><a href="#prior">What happened ↑</a><code>experiments/second-question/evidence/timed_comparison.json</code></li><li id="ref83"><a href="#prior">How long did this pitch last? ↑</a><code>experiments/durations/README.md</code></li><li id="ref84"><a href="#prior">What happened ↑</a><code>experiments/durations/evidence/durations.json</code></li><li id="ref85"><a href="#prior">When is a rise also a reversal? ↑</a><code>experiments/continuity/README.md</code></li><li id="ref86"><a href="#prior">What happened ↑</a><code>experiments/continuity/evidence/turn.json</code></li><li id="ref87"><a href="#prior">Which earlier darkness did the shutter concern? ↑</a><code>experiments/late-evidence/README.md</code></li><li id="ref88"><a href="#prior">What happened ↑</a><code>experiments/late-evidence/evidence/extension.json</code></li><li id="ref89"><a href="#prior">Can an apparently irrelevant distinction become decisive? ↑</a><code>experiments/receipt-logic/README.md</code></li><li id="ref90"><a href="#prior">What happened ↑</a><code>experiments/receipt-logic/evidence/cases.py</code></li><li id="ref91"><a href="#prior">When can a later mark change a grouping? ↑</a><code>experiments/regrouping/README.md</code></li><li id="ref92"><a href="#prior">What happened ↑</a><code>experiments/regrouping/evidence/Later.jsonl</code></li><li id="ref93"><a href="#prior">Can every pair agree while the whole differs? ↑</a><code>experiments/joint-reports/README.md</code></li><li id="ref94"><a href="#prior">What happened ↑</a><code>experiments/joint-reports/evidence/count.py</code></li><li id="ref95"><a href="#prior">What survived the enquiry? ↑</a><code>experiments/enquiry-history/README.md</code></li><li id="ref96"><a href="#prior">What happened ↑</a><code>experiments/enquiry-history/evidence/settling.json</code></li><li id="ref97"><a href="#prior">Which pair made the difference? ↑</a><code>experiments/comparison-order/README.md</code></li><li id="ref98"><a href="#prior">What happened ↑</a><code>experiments/comparison-order/evidence/timing.json</code></li><li id="ref99"><a href="#prior">Which readings belong together? ↑</a><code>experiments/inquiry/README.md</code></li><li id="ref100"><a href="#prior">What happened ↑</a><code>experiments/inquiry/evidence/three.json</code></li><li id="ref101"><a href="#prior">What got stronger? ↑</a><code>experiments/what-changed/README.md</code></li><li id="ref102"><a href="#prior">What happened ↑</a><code>experiments/what-changed/evidence/records/middle.json</code></li><li id="ref103"><a href="#prior">What can perception pass on? ↑</a><code>experiments/moving-lights/README.md</code></li><li id="ref104"><a href="#prior">What happened ↑</a><code>experiments/moving-lights/evidence/read_records.txt</code></li><li id="ref105"><a href="#prior">When can Ada use a distinction again? ↑</a><code>experiments/second-use/README.md</code></li><li id="ref106"><a href="#prior">What happened ↑</a><code>experiments/second-use/evidence/matched.py</code></li><li id="ref107"><a href="#prior">What has to stay connected? ↑</a><code>experiments/connected/README.md</code></li><li id="ref108"><a href="#prior">What happened ↑</a><code>experiments/connected/evidence/earlier/What-Ada-can-build/visits.py</code></li><li id="ref109"><a href="#prior">Why all nineteen readings mattered ↑</a><code>experiments/contact-survey/README.md</code></li><li id="ref110"><a href="#prior">What happened ↑</a><code>experiments/contact-survey/evidence/checks/one_list.py</code></li><li id="ref111"><a href="#prior">What can an illusion tell us? ↑</a><code>experiments/illusion/README.md</code></li><li id="ref112"><a href="#prior">What happened ↑</a><code>experiments/illusion/evidence/binding.py</code></li><li id="ref113"><a href="#prior">Which opening supplied the reading? ↑</a><code>experiments/late-reading/README.md</code></li><li id="ref114"><a href="#prior">What happened ↑</a><code>experiments/late-reading/evidence/pairs/witness.csv</code></li><li id="ref115"><a href="#prior">What did the question require? ↑</a><code>experiments/creative-audit/README.md</code></li><li id="ref116"><a href="#prior">What happened ↑</a><code>experiments/creative-audit/evidence/k1.txt</code></li><li id="ref117"><a href="#prior">What stopped when the pairing stopped? ↑</a><code>experiments/after-use/README.md</code></li><li id="ref118"><a href="#prior">What happened ↑</a><code>experiments/after-use/evidence/cycles.csv</code></li><li id="ref119"><a href="#prior">What can reach a later activity? ↑</a><code>experiments/one-path/README.md</code></li><li id="ref120"><a href="#prior">What happened ↑</a><code>experiments/one-path/evidence/lamp.csv</code></li><li id="ref121"><a href="#prior">What changed when the last shared example expired? ↑</a><code>experiments/shared-example/README.md</code></li><li id="ref122"><a href="#prior">What happened ↑</a><code>experiments/shared-example/evidence/compare.py</code></li><li id="ref123"><a href="#prior">What makes two readings count together? ↑</a><code>experiments/count-together/README.md</code></li><li id="ref124"><a href="#prior">What happened ↑</a><code>experiments/count-together/evidence/operands.json</code></li><li id="ref125"><a href="#prior">Must the contacts happen together? ↑</a><code>experiments/unpaired-pulses/README.md</code></li><li id="ref126"><a href="#prior">What happened ↑</a><code>experiments/unpaired-pulses/evidence/compare.json</code></li><li id="ref127"><a href="#prior">Can the parts still work when the whole fails? ↑</a><code>experiments/one-or-two/README.md</code></li><li id="ref128"><a href="#prior">What happened ↑</a><code>experiments/one-or-two/evidence/uses.json</code></li><li id="ref129"><a href="#prior">Could the simpler rule work? ↑</a><code>experiments/audit-contrast/README.md</code></li><li id="ref130"><a href="#prior">What happened ↑</a><code>experiments/audit-contrast/evidence/verify.json</code></li><li id="ref131"><a href="#prior">Could it have been the same individual? ↑</a><code>experiments/enduring/README.md</code></li><li id="ref132"><a href="#prior">What happened ↑</a><code>experiments/enduring/evidence/uses.py</code></li><li id="ref133"><a href="#prior">What could Ada do with a name she had never met? ↑</a><code>experiments/later-module/README.md</code></li><li id="ref134"><a href="#prior">What happened ↑</a><code>experiments/later-module/evidence/unused.py</code></li><li id="ref135"><a href="#prior">How could one part of Ada get a reading made by another? ↑</a><code>experiments/one-machine/README.md</code></li><li id="ref136"><a href="#prior">What happened ↑</a><code>experiments/one-machine/evidence/contacts.py</code></li><li id="ref137"><a href="#prior">Which signal means agreement? ↑</a><code>experiments/unlabelled/README.md</code></li><li id="ref138"><a href="#prior">What happened ↑</a><code>experiments/unlabelled/evidence/readers.py</code></li><li id="ref139"><a href="#prior">What did Ada actually pass on? ↑</a><code>experiments/operand/README.md</code></li><li id="ref140"><a href="#prior">What happened ↑</a><code>experiments/operand/evidence/exercise.py</code></li><li id="ref141"><a href="#prior">How can an arithmetic result change where Ada looks? ↑</a><code>experiments/without-a-dictionary/README.md</code></li><li id="ref142"><a href="#prior">What happened ↑</a><code>experiments/without-a-dictionary/evidence/acting.py</code></li><li id="ref143"><a href="#prior">Why keep a report that made no difference? ↑</a><code>experiments/later-contacts/README.md</code></li><li id="ref144"><a href="#prior">What happened ↑</a><code>experiments/later-contacts/evidence/withdraw.py</code></li><li id="ref145"><a href="#prior">How did the first connection get there? ↑</a><code>experiments/new-switch/README.md</code></li><li id="ref146"><a href="#prior">What happened ↑</a><code>experiments/new-switch/evidence/episodes.py</code></li><li id="ref147"><a href="#prior">Which movements make each earlier possibility matter? ↑</a><code>experiments/movement-words/README.md</code></li><li id="ref148"><a href="#prior">What happened ↑</a><code>experiments/movement-words/evidence/delivery.json</code></li><li id="ref149"><a href="#prior">What did another reading need from the past? ↑</a><code>experiments/ongoing-lines/README.md</code></li><li id="ref150"><a href="#prior">What happened ↑</a><code>experiments/ongoing-lines/evidence/links.py</code></li><li id="ref151"><a href="#prior">When can another sense use the past? ↑</a><code>experiments/shared-reversals/README.md</code></li><li id="ref152"><a href="#prior">What happened ↑</a><code>experiments/shared-reversals/evidence/transfer.json</code></li><li id="ref153"><a href="#prior">Can a sense that missed both contacts determine which one is used? ↑</a><code>experiments/incomplete-inlets/README.md</code></li><li id="ref154"><a href="#prior">What happened ↑</a><code>experiments/incomplete-inlets/evidence/early.py</code></li><li id="ref155"><a href="#prior">Which occurrence, when every inlet has its own names? ↑</a><code>experiments/private-inlets/README.md</code></li><li id="ref156"><a href="#prior">What happened ↑</a><code>experiments/private-inlets/evidence/movement.py</code></li></ol><p class="up"><a href="#contents">Back to contents ↑</a></p></article></main></body></html>

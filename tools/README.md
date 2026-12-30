@@ -79,3 +79,7 @@ python3 tools/make_report.py --output reports/sensing-observing-perceiving.pdf
 ```
 
 The eight numbered chapter files and [reading notes](../reports/sensing-observing-perceiving/reading-notes.md) supply the body. Each second-level heading starts a new page, ending with the source links. The cover and contents are drawn by the script. The generated links use this repository's main branch for the reader's convenience. For a fixed historical copy, use the associated Git revision or the downloaded repository and its local Markdown links. Inspect the rendered result after any change.
+
+## Reading copy for the candidate basis
+
+Run `python3 -ISB tools/read_basis.py` at the repository root with Pandoc 3 to rebuild the [self-contained example and seven texts](../reports/candidate-basis/Read.html) and the [plain report](../reports/candidate-basis/Read.txt). The [example](basis_example.html) needs no network and computes possible values from the supplied counts. The [study](../experiments/contact-basis/README.md) separately tests actual use of a retained connection.

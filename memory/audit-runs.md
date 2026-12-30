@@ -199,3 +199,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Preparation and access](../agenda/candidate-basis-test.md) at 04848fb. One 1.1a comparison. A selectable destination defeats the original single-successor wording. The corrected restriction fixes the possible successor across executions. Truthful revelations, externally asserted pins, held delivery and a missing route are separated. The rival keeps actual signals.
 
 [One further light reading](../agenda/basis-lights.md) at ff56ecd. One 1.1a comparison. A state corresponds here to a set of joint reports. Fixed visit profiles reproduce a previous partition with 16 unresolved groups each. Check a common initial display, the cross-place visit dependence and the possibility of identical sets arising from different journeys.
+
+[Completed candidate basis](../reports/candidate-basis/README.md) at 81ecbb1. One 1.1a comparison. Mixed contacts need the inherited ability to present each collection in any order or an equivalent matching of local histories. The guide now distinguishes the two recorded source changes. The earlier recorder also recurs across three studies.
