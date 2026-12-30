@@ -1,0 +1,522 @@
+{
+  "snapshot": [
+    {
+      "checkpoint": 29,
+      "end": 166789120,
+      "highlights": {
+        "cases": 166789120,
+        "fixed_gains_over_isolation": 41222941,
+        "fixed_losses_to_isolation": 21203206,
+        "changing_gains_over_fixed": 38465302,
+        "changing_losses_to_fixed": 31793895,
+        "both_maps_differ": 137883833,
+        "all_inventories_equal_before_first_variation": 16132455,
+        "both_split_g1": 68289701,
+        "both_split_g64": 62537361,
+        "both_reversal_g64": 14183094,
+        "both_reversal_same_local_at_g64": 385156,
+        "both_split_g64_after_quiet_g1": 143224,
+        "only_both_split_g64": 9916207,
+        "both_split_g1_miss_g4_split_g64": 15345656
+      },
+      "pairs": [
+        {
+          "group": [
+            8,
+            2,
+            0
+          ],
+          "cases": 4194304,
+          "birth": {
+            "neither": 2656074,
+            "copies_only": 515997,
+            "departures_only": 568419,
+            "both": 453814,
+            "copies_merged_by_16": 1289574,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 3753662,
+            "copies_only": 24142,
+            "departures_only": 399072,
+            "both": 17428,
+            "copies_merged_by_16": 3099822,
+            "departures_only_after_merger": 130271
+          }
+        },
+        {
+          "group": [
+            16,
+            2,
+            0
+          ],
+          "cases": 4194304,
+          "birth": {
+            "neither": 2625290,
+            "copies_only": 529715,
+            "departures_only": 599203,
+            "both": 440096,
+            "copies_merged_by_16": 1289574,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 3387822,
+            "copies_only": 23049,
+            "departures_only": 764912,
+            "both": 18521,
+            "copies_merged_by_16": 3099822,
+            "departures_only_after_merger": 390379
+          }
+        },
+        {
+          "group": [
+            32,
+            2,
+            0
+          ],
+          "cases": 4194304,
+          "birth": {
+            "neither": 2623240,
+            "copies_only": 530627,
+            "departures_only": 601253,
+            "both": 439184,
+            "copies_merged_by_16": 1289574,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 3272092,
+            "copies_only": 23038,
+            "departures_only": 880642,
+            "both": 18532,
+            "copies_merged_by_16": 3099822,
+            "departures_only_after_merger": 491502
+          }
+        },
+        {
+          "group": [
+            64,
+            2,
+            0
+          ],
+          "cases": 4194304,
+          "birth": {
+            "neither": 2622032,
+            "copies_only": 530931,
+            "departures_only": 602461,
+            "both": 438880,
+            "copies_merged_by_16": 1289574,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 3215550,
+            "copies_only": 22825,
+            "departures_only": 937184,
+            "both": 18745,
+            "copies_merged_by_16": 3099822,
+            "departures_only_after_merger": 541709
+          }
+        },
+        {
+          "group": [
+            32,
+            4,
+            0
+          ],
+          "cases": 4161536,
+          "birth": {
+            "neither": 1197783,
+            "copies_only": 1021636,
+            "departures_only": 1020611,
+            "both": 921506,
+            "copies_merged_by_16": 1761,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 1196882,
+            "copies_only": 1020253,
+            "departures_only": 1024733,
+            "both": 919668,
+            "copies_merged_by_16": 1955,
+            "departures_only_after_merger": 6
+          }
+        },
+        {
+          "group": [
+            64,
+            4,
+            0
+          ],
+          "cases": 4161536,
+          "birth": {
+            "neither": 1198863,
+            "copies_only": 1021492,
+            "departures_only": 1019531,
+            "both": 921650,
+            "copies_merged_by_16": 1761,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 1196355,
+            "copies_only": 1021788,
+            "departures_only": 1025260,
+            "both": 918133,
+            "copies_merged_by_16": 1955,
+            "departures_only_after_merger": 8
+          }
+        }
+      ]
+    },
+    {
+      "checkpoint": 35,
+      "end": 213975040,
+      "highlights": {
+        "cases": 213975040,
+        "fixed_gains_over_isolation": 52893170,
+        "fixed_losses_to_isolation": 27216974,
+        "changing_gains_over_fixed": 49350471,
+        "changing_losses_to_fixed": 40804430,
+        "both_maps_differ": 176928060,
+        "all_inventories_equal_before_first_variation": 20676365,
+        "both_split_g1": 87634990,
+        "both_split_g64": 80253701,
+        "both_reversal_g64": 18202997,
+        "both_reversal_same_local_at_g64": 494132,
+        "both_split_g64_after_quiet_g1": 183707,
+        "only_both_split_g64": 12722164,
+        "both_split_g1_miss_g4_split_g64": 19694480
+      },
+      "pairs": [
+        {
+          "group": [
+            8,
+            2,
+            0
+          ],
+          "cases": 5373952,
+          "birth": {
+            "neither": 3402662,
+            "copies_only": 661446,
+            "departures_only": 727998,
+            "both": 581846,
+            "copies_merged_by_16": 1652403,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 4808875,
+            "copies_only": 31011,
+            "departures_only": 511671,
+            "both": 22395,
+            "copies_merged_by_16": 3970746,
+            "departures_only_after_merger": 167275
+          }
+        },
+        {
+          "group": [
+            16,
+            2,
+            0
+          ],
+          "cases": 5373952,
+          "birth": {
+            "neither": 3363971,
+            "copies_only": 678676,
+            "departures_only": 766689,
+            "both": 564616,
+            "copies_merged_by_16": 1652403,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 4341427,
+            "copies_only": 29577,
+            "departures_only": 979119,
+            "both": 23829,
+            "copies_merged_by_16": 3970746,
+            "departures_only_after_merger": 499611
+          }
+        },
+        {
+          "group": [
+            32,
+            2,
+            0
+          ],
+          "cases": 5373952,
+          "birth": {
+            "neither": 3360955,
+            "copies_only": 680511,
+            "departures_only": 769705,
+            "both": 562781,
+            "copies_merged_by_16": 1652403,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 4191894,
+            "copies_only": 29515,
+            "departures_only": 1128652,
+            "both": 23891,
+            "copies_merged_by_16": 3970746,
+            "departures_only_after_merger": 629684
+          }
+        },
+        {
+          "group": [
+            64,
+            2,
+            0
+          ],
+          "cases": 5373952,
+          "birth": {
+            "neither": 3359671,
+            "copies_only": 680391,
+            "departures_only": 770989,
+            "both": 562901,
+            "copies_merged_by_16": 1652403,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 4119748,
+            "copies_only": 29292,
+            "departures_only": 1200798,
+            "both": 24114,
+            "copies_merged_by_16": 3970746,
+            "departures_only_after_merger": 693808
+          }
+        },
+        {
+          "group": [
+            32,
+            4,
+            0
+          ],
+          "cases": 5341184,
+          "birth": {
+            "neither": 1537737,
+            "copies_only": 1310948,
+            "departures_only": 1310088,
+            "both": 1182411,
+            "copies_merged_by_16": 2265,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 1536432,
+            "copies_only": 1309839,
+            "departures_only": 1314327,
+            "both": 1180586,
+            "copies_merged_by_16": 2524,
+            "departures_only_after_merger": 6
+          }
+        },
+        {
+          "group": [
+            64,
+            4,
+            0
+          ],
+          "cases": 5341184,
+          "birth": {
+            "neither": 1539140,
+            "copies_only": 1310237,
+            "departures_only": 1308685,
+            "both": 1183122,
+            "copies_merged_by_16": 2265,
+            "departures_only_after_merger": 0
+          },
+          "both": {
+            "neither": 1536003,
+            "copies_only": 1312313,
+            "departures_only": 1314756,
+            "both": 1178112,
+            "copies_merged_by_16": 2524,
+            "departures_only_after_merger": 14
+          }
+        }
+      ]
+    }
+  ],
+  "interval": {
+    "highlights": {
+      "cases": 47185920,
+      "fixed_gains_over_isolation": 11670229,
+      "fixed_losses_to_isolation": 6013768,
+      "changing_gains_over_fixed": 10885169,
+      "changing_losses_to_fixed": 9010535,
+      "both_maps_differ": 39044227,
+      "all_inventories_equal_before_first_variation": 4543910,
+      "both_split_g1": 19345289,
+      "both_split_g64": 17716340,
+      "both_reversal_g64": 4019903,
+      "both_reversal_same_local_at_g64": 108976,
+      "both_split_g64_after_quiet_g1": 40483,
+      "only_both_split_g64": 2805957,
+      "both_split_g1_miss_g4_split_g64": 4348824
+    },
+    "pairs": [
+      {
+        "group": [
+          8,
+          2,
+          0
+        ],
+        "cases": 1179648,
+        "birth": {
+          "neither": 746588,
+          "copies_only": 145449,
+          "departures_only": 159579,
+          "both": 128032,
+          "copies_merged_by_16": 362829,
+          "departures_only_after_merger": 0
+        },
+        "both": {
+          "neither": 1055213,
+          "copies_only": 6869,
+          "departures_only": 112599,
+          "both": 4967,
+          "copies_merged_by_16": 870924,
+          "departures_only_after_merger": 37004
+        }
+      },
+      {
+        "group": [
+          16,
+          2,
+          0
+        ],
+        "cases": 1179648,
+        "birth": {
+          "neither": 738681,
+          "copies_only": 148961,
+          "departures_only": 167486,
+          "both": 124520,
+          "copies_merged_by_16": 362829,
+          "departures_only_after_merger": 0
+        },
+        "both": {
+          "neither": 953605,
+          "copies_only": 6528,
+          "departures_only": 214207,
+          "both": 5308,
+          "copies_merged_by_16": 870924,
+          "departures_only_after_merger": 109232
+        }
+      },
+      {
+        "group": [
+          32,
+          2,
+          0
+        ],
+        "cases": 1179648,
+        "birth": {
+          "neither": 737715,
+          "copies_only": 149884,
+          "departures_only": 168452,
+          "both": 123597,
+          "copies_merged_by_16": 362829,
+          "departures_only_after_merger": 0
+        },
+        "both": {
+          "neither": 919802,
+          "copies_only": 6477,
+          "departures_only": 248010,
+          "both": 5359,
+          "copies_merged_by_16": 870924,
+          "departures_only_after_merger": 138182
+        }
+      },
+      {
+        "group": [
+          64,
+          2,
+          0
+        ],
+        "cases": 1179648,
+        "birth": {
+          "neither": 737639,
+          "copies_only": 149460,
+          "departures_only": 168528,
+          "both": 124021,
+          "copies_merged_by_16": 362829,
+          "departures_only_after_merger": 0
+        },
+        "both": {
+          "neither": 904198,
+          "copies_only": 6467,
+          "departures_only": 263614,
+          "both": 5369,
+          "copies_merged_by_16": 870924,
+          "departures_only_after_merger": 152099
+        }
+      },
+      {
+        "group": [
+          32,
+          4,
+          0
+        ],
+        "cases": 1179648,
+        "birth": {
+          "neither": 339954,
+          "copies_only": 289312,
+          "departures_only": 289477,
+          "both": 260905,
+          "copies_merged_by_16": 504,
+          "departures_only_after_merger": 0
+        },
+        "both": {
+          "neither": 339550,
+          "copies_only": 289586,
+          "departures_only": 289594,
+          "both": 260918,
+          "copies_merged_by_16": 569,
+          "departures_only_after_merger": 0
+        }
+      },
+      {
+        "group": [
+          64,
+          4,
+          0
+        ],
+        "cases": 1179648,
+        "birth": {
+          "neither": 340277,
+          "copies_only": 288745,
+          "departures_only": 289154,
+          "both": 261472,
+          "copies_merged_by_16": 504,
+          "departures_only_after_merger": 0
+        },
+        "both": {
+          "neither": 339648,
+          "copies_only": 290525,
+          "departures_only": 289496,
+          "both": 259979,
+          "copies_merged_by_16": 569,
+          "departures_only_after_merger": 6
+        }
+      }
+    ]
+  },
+  "first_panel_equal_columns": {
+    "0": 620,
+    "2": 620
+  },
+  "replayed_labels": [
+    "after_merger",
+    "changing_gain",
+    "changing_loss",
+    "copies_only",
+    "descendant_without_local",
+    "equal_founder_totals",
+    "equal_inventory_at_cross",
+    "example",
+    "fixed_gain",
+    "fixed_loss",
+    "joint_only",
+    "quiet_deliveries",
+    "quiet_split",
+    "return",
+    "reversal",
+    "reversal_without_local"
+  ]
+}
