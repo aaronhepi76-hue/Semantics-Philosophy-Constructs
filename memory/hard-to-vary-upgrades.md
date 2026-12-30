@@ -408,3 +408,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Coexisting uses · edcdbbc | Missed | Forced 16 leaves row 2 unchanged. Forced 26 gives +1/6. |
 | Coexisting uses · edcdbbc | Missed | After k writes in C only, k−1 conditional oh, 3k−2 forced o369 and 2k−1 o58 put all two-dot thresholds above k−1/2 and no higher than each excluded load. |
 | Coexisting uses · edcdbbc | Missed | After 12 vs 13, force 13 with 5 intermediate, then 123,35. Same two new transmissions. Three 12 then 3 recover the old distinction at sender 1. |
+| Continuing use · de80be8 | Missed | In C use 15 and 68 together. The drive sum starts at k/3 and falls by at most 2/3 per write. At least ⌈k/2⌉ writes to o are required. |
