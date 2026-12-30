@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1130" viewBox="0 0 900 1130" role="img" aria-labelledby="title desc">
+<title id="title">Inside one member of the ring</title><desc id="desc">Ada 3 receives the common outside signal and one binary pulse from Ada 1. Her current state and a fixed rule give the next state. Two outcomes are drawn from one replay.</desc>
+<rect x="0" y="0" width="900" height="1130" rx="0" fill="#f8f7f0" stroke="#f8f7f0" stroke-width="1.6"/>
+<text x="40" y="46" fill="#075c55" text-anchor="start" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">FABLE INQUIRY     /     ADA</text>
+<text x="786" y="46" fill="#425e66" text-anchor="start" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">01 / 03</text>
+<path d="M40,65 L860,65" stroke="#112f39" fill="none" stroke-width="2"/>
+<text x="40" y="130" fill="#112f39" text-anchor="start" font-size="46" font-family="Georgia,DejaVu Serif,serif" font-weight="400">Inside one member of the ring</text>
+<text x="40" y="180" fill="#425e66" text-anchor="start" font-size="26" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">In Colab, one Ada is one member. Here we follow Ada 3.</text>
+<text x="40" y="230" fill="#075c55" text-anchor="start" font-size="19" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">WHAT ARRIVES AT STEP 20</text>
+<rect x="40" y="251" width="400" height="99" rx="14" fill="#fffefa" stroke="#b7c9c4" stroke-width="1.6"/>
+<text x="62" y="290" fill="#425e66" text-anchor="start" font-size="23" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Outside signal</text>
+<text x="62" y="328" fill="#112f39" text-anchor="start" font-size="26" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">1 for everyone</text>
+<path d="M240,350 L240,384" stroke="#075c55" fill="none" stroke-width="3"/>
+<path d="M232,379 h16 l-8,12 z" fill="#075c55"/>
+<rect x="460" y="251" width="400" height="99" rx="14" fill="#fffefa" stroke="#b7c9c4" stroke-width="1.6"/>
+<text x="482" y="290" fill="#425e66" text-anchor="start" font-size="23" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Pulse from Ada 1</text>
+<text x="482" y="328" fill="#112f39" text-anchor="start" font-size="26" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">0 or 1 reaches Ada 3</text>
+<path d="M660,350 L660,384" stroke="#075c55" fill="none" stroke-width="3"/>
+<path d="M652,379 h16 l-8,12 z" fill="#075c55"/>
+<rect x="40" y="392" width="820" height="328" rx="21" fill="#fffefa" stroke="#075c55" stroke-width="1.6"/>
+<text x="66" y="438" fill="#075c55" text-anchor="start" font-size="26" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">ADA 3    /    Three things can change</text>
+<text x="67" y="495" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">Memory</text>
+<text x="410" y="495" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">1  (range 0 to 3)</text>
+<text x="67" y="546" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">Whom she hears</text>
+<text x="410" y="546" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Two places back, Ada 1</text>
+<text x="67" y="597" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">Response setting</text>
+<text x="410" y="597" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">0  (the other setting is 1)</text>
+<path d="M66,623 L833,623" stroke="#b7c9c4" fill="none" stroke-width="2"/>
+<text x="67" y="663" fill="#425e66" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">The same fixed rule acts on the current state</text>
+<text x="67" y="695" fill="#425e66" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">and the two incoming signals.</text>
+<path d="M240,720 L240,762" stroke="#075c55" fill="none" stroke-width="3"/>
+<path d="M232,757 h16 l-8,12 z" fill="#075c55"/>
+<rect x="40" y="770" width="400" height="162" rx="14" fill="#d6eee6" stroke="#d6eee6" stroke-width="1.6"/>
+<text x="58" y="810" fill="#075c55" text-anchor="start" font-size="27" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">Pulse 0 arrives</text>
+<text x="58" y="852" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Memory becomes 0</text>
+<text x="58" y="890" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Next hears Ada 1</text>
+<text x="58" y="918" fill="#425e66" text-anchor="start" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Response setting stays 0</text>
+<path d="M660,720 L660,762" stroke="#9c411c" fill="none" stroke-width="3"/>
+<path d="M652,757 h16 l-8,12 z" fill="#9c411c"/>
+<rect x="460" y="770" width="400" height="162" rx="14" fill="#fce5d3" stroke="#fce5d3" stroke-width="1.6"/>
+<text x="478" y="810" fill="#9c411c" text-anchor="start" font-size="27" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">Pulse 1 arrives</text>
+<text x="478" y="852" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Memory becomes 1</text>
+<text x="478" y="890" fill="#112f39" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Next hears Ada 2</text>
+<text x="478" y="918" fill="#425e66" text-anchor="start" font-size="20" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Response setting stays 0</text>
+<text x="40" y="989" fill="#112f39" text-anchor="start" font-size="28" font-family="Arial,DejaVu Sans,sans-serif" font-weight="700">Different states. The same outgoing pulse.</text>
+<text x="40" y="1030" fill="#425e66" text-anchor="start" font-size="24" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Memory 0 and 1 both send 0. Memory 2 and 3 both send 1.</text>
+<path d="M40,1062 L860,1062" stroke="#b7c9c4" fill="none" stroke-width="2"/>
+<text x="40" y="1100" fill="#425e66" text-anchor="start" font-size="18" font-family="Arial,DejaVu Sans,sans-serif" font-weight="400">Eight members   •   Case 14958, history Q   •   Original and altered arrival histories</text>
+</svg>

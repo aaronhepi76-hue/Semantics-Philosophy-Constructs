@@ -1,5 +1,9 @@
 # Check the repository
 
+## How does one member affect another?
+
+Run `python3 -ISB tools/draw_adas.py` to rebuild [the three diagrams](../reports/ada-parts/README.md) and the interactive comparison of all eight members.
+
 ## Which part of Ada changes?
 
 Run `python3 -ISB tools/inside_one_ada.py` to rebuild [the illustrated replay](../reports/returning-use/Inside-one-Ada.html). The script follows all 35 initial contacts through three rounds and checks the six conditional responses at B against the existing ordinary record.
