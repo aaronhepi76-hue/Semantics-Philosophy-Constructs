@@ -215,3 +215,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Combined ordering control](../agenda/without-an-address-order.md) at b7e7268. One 1.1a comparison. The counts survive by hand. Separate the two places excluded at the second one and check which still matters on the final use.
 
 [Which earlier arrival?](../reports/which-arrival/README.md) at 9ba204a. One 1.1a comparison. The clock-free activation fetches a local bit and compares to literal zero. The old receiver receives an examiner's replay from the copy record and original bits. The manipulated possibilities can disagree with the physical ones. The wider calculation requires a reusable report sequence in this version.
+
+[Live handoff proposal](../agenda/without-an-address-transfer.md) at 52a6143. One 1.1a comparison. Rule out reconstruction of a previously delivered value and substitution of a complement when two reports settle together.

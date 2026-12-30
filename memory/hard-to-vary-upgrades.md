@@ -339,3 +339,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which earlier arrival · 9ba204a | Missed | Two earlier ticks both 0 and delays 1–2. At 1 the cut gives A. After 2 the two receipts still exchange places. The report needs the distinct-tick condition. |
 | Which earlier arrival · 9ba204a | Missed | solve on one X with one zero and a single-use iterator for (1,0) drops the origin. A tuple retains it. |
 | Which earlier arrival · 9ba204a | Missed | UX11YZ versus U1XYZ1 differ at B alone, then 0XY11 gives a C read versus none. |
+| Live handoff proposal · 52a6143 | Caught | 01 00 installs B=0 and A=1 together. Flip only the second retained bit. Its complement inferred from the first would still give A=1. |
+| Live handoff proposal · 52a6143 | Missed | 1 00 11 then GH 1. Change the first register after A=1 was delivered. Continuing with G=1 still forces C=0. Rebuilding from current A=0 leaves C open. |
