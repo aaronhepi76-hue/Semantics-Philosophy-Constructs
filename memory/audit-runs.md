@@ -221,3 +221,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Direct delivery and stored exclusions](../reports/which-arrival/README.md) at 28d946c. One 1.1a comparison. Live transfers and exchanges survive. A placement itself reveals a constraint on the neighbouring bit. Distinguish what the older recipient lost from what any recipient of those calls must lose. Separate the principal histories from the extra one-place contrast.
 
 [Which earlier arrival, closing check](../reports/which-arrival/README.md) at d9828d3. One 1.1a comparison. The additional one-place contrast and the separate possibilities for all 49 lists of calls were reproduced. The comparison to a constant and the live delivery of a retained bit have distinct records.
+
+[Two Adas, question](../agenda/two-adas.md) at 8c1e0d4. One 1.1a comparison. A constant reply can prevent a write. A pair of small counters can separate earlier orders before a common continuation. Require a common loss by both recipients, a specified operation and a difference that actually travels. The order proposal remains open.
