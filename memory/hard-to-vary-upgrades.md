@@ -608,3 +608,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Simultaneous lights · ddcae8c | Missed | Reverse 01→12 at sixteen. The last differing pulses and increments occur at 12. Later updates agree while earlier gains differ. |
 | Directed return · 634708b | Caught | After 01→12 only 2 has no gain on a and a positive gain on b. The table alone already singles it out. |
 | Directed return · 634708b | Missed | 13→02 and 13→24. Place 2 and both neighbours have identical pictures. Arrivals at 2 require 3 and 1 respectively. |
+| Directed return · 6bf57e4 | Caught | At sixteen after 26 or 27 side returns, compare block eight on two unedited histories. The x row is identical. Only 27 also sends o and suppresses x. |
+| Directed return · 6bf57e4 | Missed | At twenty-five after 35 returns, o and the outside entries tie at zero after ten groups of 24. The next single response leaves u at zero. |
+| Directed return · 6bf57e4 | Missed | At the first effect on x, excluding a alone always preserves the response. Excluding u alone removes it. |
