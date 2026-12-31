@@ -601,3 +601,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Simultaneous lights · b4ed144 | Missed | All adjacent increments plus h marks recover both pictures. Keep only adjacent pairs lit at the end. 012→013 and 014→013 can then merge. |
 | Simultaneous lights · c2e7079 | Missed | Final 012 gives sign counts 2,2,1,1 but agreement 3 to 3. Final 6012 on seven gives 2,4,1,2 and agreement 4 to 5. |
 | Simultaneous lights · 048c0ff | Missed | Fix a single recipient. Four possible incoming-neighbour sets suffice. The 2n+1 count concerns the collective replies. |
+| Simultaneous lights · f3d105b | Caught | n=21, 01→{−1,2}, then impose {−1,0}. After four pair writes the drives are 0 and 1/32. The response can settle into 1 alternating with {0,2}. |
+| Simultaneous lights · f3d105b | Missed | Exterior arrival at 01. Hold only 0 low on 29. Activity becomes 1, {0,2}, 1. The late site responds despite opposition. |

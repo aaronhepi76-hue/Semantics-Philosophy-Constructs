@@ -445,3 +445,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Forgetting order](../agenda/simultaneous-lights/forget.md), [direction counts](../agenda/simultaneous-lights/balance.md) and [unexpected response](../agenda/simultaneous-lights/pair-failure.md) at c2e7079. One 1.1a comparison. Distinguish the four signs from binary agreement and test the predicted change of recall at sixteen places.
 
 [What does the unintended response distinguish?](../agenda/simultaneous-lights/unasked.md) and [patterns](../agenda/simultaneous-lights/patterns.md) at 048c0ff. One 1.1a comparison. On adjacent endings a test for shared places already gives the same pattern. Separate the prior table, a later pulse and the change written with it. State whether one place or the whole field is being read.
+
+[What could keep the activity going?](../agenda/simultaneous-lights/indefinite.md) at f3d105b. One 1.1a comparison. Distinguish a bare prepared field from one holding changes from the film. Include the size of each recalled group, a mistimed probe and one disrupted route.
