@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What kept firing?**](reports/simultaneous-lights/README.md) · [Compare fifteen and sixteen places](reports/simultaneous-lights/Lights.html) · [Sharp limits on the pictures](papers/how-far-can-agreement-depend.md) · [Why the activity persists](papers/what-kept-firing.md) · [Reproduce](experiments/simultaneous-lights/README.md)
+
 [**Which way together?**](reports/movement-field/README.md) · [Change a step](reports/movement-field/Steps.html) · [Relative movement and the limit on timing](papers/a-direction-without-a-compass.md) · [Record](experiments/movement-field/README.md)
 
 [**What did the early pulse change?**](reports/return-after-time/README.md) · [Block one delivery](reports/return-after-time/Waits.html) · [Identical states and different effects](papers/where-the-waits-fall.md) · [Replay](experiments/wait-placement/README.md)

@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[What can one moving light change for its neighbour?](simultaneous-lights/README.md) · [Compare 603 and 623 ending at 012](../reports/simultaneous-lights/Lights.html) · [How long can a response continue?](../papers/what-kept-firing.md)
+
 [Which way together?](../reports/movement-field/README.md) · [Using relative movement in the changing field](movement-field/README.md) · [What has to be there before the second step](../agenda/movement-field/cut.md)
 
 [Home](../README.md) · [Synthesis](../reports/sensing-observing-perceiving/README.md) · [Papers](../papers/README.md) · [Replay instructions](../tools/README.md)

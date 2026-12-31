@@ -1,5 +1,9 @@
 # Check the repository
 
+## What kept firing?
+
+Run `python3 -ISB tools/replay.py simultaneous-lights` for the [study of movement at neighbouring places](../experiments/simultaneous-lights/README.md). Rebuild the [offline reader](../reports/simultaneous-lights/Lights.html) with `python3 -ISB tools/read_lights.py`. With Playwright and Chromium run `python3 -B tools/check_lights.py` to compare the displays against a separate reconstruction at five widths.
+
 ## Can a changing ring use a direction?
 
 Run `python3 -ISB tools/replay.py movement-field` for [the original field and independent reconstruction](../experiments/movement-field/README.md). Use `python3 -ISB tools/read_steps.py` to produce the [reader](../reports/movement-field/Steps.html) and text. `python3 -B tools/check_steps.py` uses Playwright and Chromium to check the displays on four widths.

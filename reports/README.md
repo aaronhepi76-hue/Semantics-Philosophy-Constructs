@@ -1,5 +1,7 @@
 # Research reports
 
+[**What kept firing?**](simultaneous-lights/README.md) · 31 December · [When an early change prevents a later one](simultaneous-lights/Lights.html) · [Relative movement in simultaneous pictures](../experiments/simultaneous-lights/README.md)
+
 [**Which way together?**](movement-field/README.md) · 31 December · [Two steps and a timing limit](movement-field/Steps.html) · [Calculation](../papers/a-direction-without-a-compass.md)
 
 [**What did the early pulse change?**](return-after-time/README.md) · 30 December · [Four sites and one delivery](return-after-time/Waits.html) · [When waiting makes a difference](../papers/where-the-waits-fall.md)

@@ -1,5 +1,9 @@
 # What should we try next?
 
+## Can a later activity affect just the new side?
+
+[Which direction, where and when?](directed-return/question.md) · [Why the pulses alone leave the answer open](../papers/what-kept-firing.md)
+
 ## What could a division between simultaneous lights change?
 
 [Question and prior claims](simultaneous-lights/question.md) · [Revised scope](simultaneous-lights/scope.md) · [The proposed local rule](simultaneous-lights/range.md) · [Crowded pictures](simultaneous-lights/dense.md) · [Checks before a field](simultaneous-lights/range-tests.md) · [Two kinds of uncertainty](simultaneous-lights/range-controls.md)
@@ -10,7 +14,7 @@
 
 [When time order matters](simultaneous-lights/forget.md) · [Counting signed movements](simultaneous-lights/balance.md) · [An unexpected response](simultaneous-lights/pair-failure.md) · [Revised checks](simultaneous-lights/after-pairs.md) · [How much the reduced state retains](simultaneous-lights/patterns.md)
 
-[The unsought response](simultaneous-lights/unasked.md) · [What could persist?](simultaneous-lights/indefinite.md) · [Test the proposed mechanism](simultaneous-lights/hold-tests.md)
+[The unsought response](simultaneous-lights/unasked.md) · [What could persist?](simultaneous-lights/indefinite.md) · [Test the proposed mechanism](simultaneous-lights/hold-tests.md) · [Compare the changed and initial tables](simultaneous-lights/hold-controls.md) · [Results](../reports/simultaneous-lights/README.md)
 
 ## Can a field use relative direction?
 

@@ -8,6 +8,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Boundary in transmission.** The same signal can affect a neighbour under one arrangement and fail to reach it under another. Specify the sender, recipient, timing and conditions. In [the neighbouring lights](../reports/simultaneous-lights/README.md) this local division can depend on how lights moved. It leaves open whether the lights belong to a single object.
+
+**Persisting activity.** A pattern of pulses continues under a stated continuation of inputs. [Alternating pulses](../papers/what-kept-firing.md) can repeat indefinitely while a connection changes on each return. A pulse received once at a late time does not establish indefinite persistence.
+
 **Effect of an earlier delivery.** Whether a later response would differ if that particular delivery had been withheld. Two [identical present states](../reports/return-after-time/README.md) can have different answers to this historical comparison. The answer needs its own means of reaching a recipient.
 
 **Possible together.** At least one allowed history contains every specified contribution. Each alone can be possible in different histories. In the [two pictures](../reports/visible-catalogues/README.md), even agreement on every pair can miss a restriction on three movements.
