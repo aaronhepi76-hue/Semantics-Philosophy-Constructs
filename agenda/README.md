@@ -1,5 +1,9 @@
 # What should we try next?
 
+## Before the next delivery
+
+[Is it necessary to tell where a signal started?](without-a-start/question.md) · [Why the two rectangles matter](../papers/first-grid-failure.md)
+
 ## From a line to a square
 
 [Which steps can be forgotten?](moving-square/lines.md) · [When a return matters](moving-square/return.md) · [Predictions](moving-square/tests.md) · [Recovery or repetition?](moving-square/corrections.md) · [Final study](../experiments/motion-topology/README.md)
