@@ -1,5 +1,9 @@
 # Check the repository
 
+## Where did the red go?
+
+Run `python3 -ISB tools/replay.py earlier-colour` for the [ring study](../experiments/earlier-colour/README.md). Rebuild [the interactive reader](../reports/which-neighbour/Earlier-colours.html) with `python3 -ISB tools/read_colours.py`. The optional `python3 -B tools/check_colours.py` compares the displayed responses at six screen widths using Playwright and Chromium.
+
 ## Which place came next?
 
 Run `python3 -ISB tools/replay.py return-order` to reproduce [the two procedures](../experiments/return-order/README.md). Rebuild [the offline reader](../reports/directed-return/A-direction.html) with `python3 -ISB tools/read_returning.py`. The optional `python3 -B tools/check_returning.py` checks the display and selected passages against the fractional calculation using Playwright and Chromium.

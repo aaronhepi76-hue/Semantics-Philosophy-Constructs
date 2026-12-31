@@ -1,8 +1,14 @@
 # What should we try next?
 
+## From a line to a square
+
+[When no light has only one option](moving-square/question.md) · [Which details of the arrangement can be left out?](moving-square/topology-question.md)
+
 ## When both neighbours could have moved here
 
 [Which earlier neighbour can affect this arrival?](which-neighbour/question.md) · [The difference from following an order](../reports/directed-return/README.md)
+
+[Scope](which-neighbour/scope.md) · [Radius](which-neighbour/radius.md) · [How many patterns?](which-neighbour/vacancies.md) · [Physical field](which-neighbour/field.md) · [Planned trials](which-neighbour/tests.md) · [Correction before trials](which-neighbour/corrections.md) · [Results](../reports/which-neighbour/README.md)
 
 ## Can a later activity affect just the new side?
 

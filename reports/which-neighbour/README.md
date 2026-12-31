@@ -16,9 +16,9 @@ An earlier red contact at 3 changed the connections there. At the second picture
 
 Two further signals mattered. One was associated with the only way to reach 0. It prevented the early blue at 1 from reaching 2. The other was associated with 5 having only 4 available. It prevented the red at 3 from reaching 4.
 
-The red then reached 2. The blue from 5 reached 4.
+Only red then reached 2. Only blue reached 4. Red could already reach 2 before those two signals. What they changed was which **other colours** could get through.
 
-The arrangement includes a site that can fire when 3 has to go to 2. **It had never fired.** In a later continuation it did fire, but by then the colour could already get through. This corrected our earlier expectation that both processes would finish together.
+The arrangement includes a site that can fire when 3 has to go to 2. **It had never fired.** We had expected the two processes to finish together. Before running the test we found a flaw in that expectation. In a separate copy we allowed an extra round **before** reading the colours. Only then did the site fire. The same colours got through on both schedules. Across all 2,116 films on eight places, with one colouring per film, an extra round added one such signal in 608 films, two in 64 and none in the rest. Every delivery stayed the same.
 
 A system can use the result of removing alternatives before a separate part of that system has registered the surviving possibility as compulsory. Here the connection for the surviving possibility had been available from the start. What the field had to form was a change to the alternatives.
 
@@ -55,7 +55,7 @@ A single common direction could not explain both responses. A direction for each
 
 Return to places 1, 3 and 5. Their possible later places are 0, 2, 4 and 6. Exactly one must stay empty. Once we know which one, the movements follow. We can apply the same argument to sequences of any length with a vacant earlier place at each end.
 
-Suppose we only care what can reach 2 and 4, which must both be bright later. Then the vacancy is either at 0 or at 6. **One distinction suffices for both movements.** A circuit keeping a single record of that distinction could reproduce the ordinary responses. A separate route in the field for each potential movement was our provision. Its presence is no argument for its necessity in every other design.
+Suppose we only care what can reach 2 and 4, which must both be bright later. Then the vacancy is either at 0 or at 6. **One distinction suffices for both movements.** Given the earlier colours, a circuit keeping a single record of that distinction could reproduce both ordinary responses. A separate route in the field for each potential movement was our provision. Its presence is no argument for its necessity in every other design.
 
 We can also bound how many uses could vary together. Hold the earlier picture fixed. Select any set of places newly lit between two earlier lights, and require every one of them to be lit in all the films being compared. A ring with nine places permits up to eight different patterns of where the earlier contributions came from at those places. With ten places the largest number is only six. Allowing an extra position forces two of the formerly independent regions to compete if we try to keep three such independent distinctions. The [general calculation](../../agenda/which-neighbour/vacancies.md) gives the exact bound for every size from seven up.
 

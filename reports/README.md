@@ -1,5 +1,7 @@
 # Research reports
 
+[**Where did the red go?**](which-neighbour/README.md) · 31 December · [Interrupt one blockage](which-neighbour/Earlier-colours.html) · [Colour, radius and memory](../papers/earlier-colours.md)
+
 [**Which place came next?**](directed-return/README.md) · 31 December · [Change one delivery](directed-return/A-direction.html) · [From a change in a pair to a direction](../papers/why-the-other-place-fired.md)
 
 [**What kept firing?**](simultaneous-lights/README.md) · 31 December · [When an early change prevents a later one](simultaneous-lights/Lights.html) · [Relative movement in simultaneous pictures](../experiments/simultaneous-lights/README.md)

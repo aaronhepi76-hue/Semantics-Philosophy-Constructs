@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[Which earlier colour could reach this place?](earlier-colour/README.md) · [Ordinary responses and changes on copies](../reports/which-neighbour/Earlier-colours.html) · [Joint variation on a ring](../papers/earlier-colours.md)
+
 [When can a difference between opposite shifts be used?](return-order/README.md) · [Keep a response and prevent it continuing](../reports/directed-return/A-direction.html) · [Bounds and substitutions](../papers/why-the-other-place-fired.md)
 
 [What can one moving light change for its neighbour?](simultaneous-lights/README.md) · [Compare 603 and 623 ending at 012](../reports/simultaneous-lights/Lights.html) · [How long can a response continue?](../papers/what-kept-firing.md)

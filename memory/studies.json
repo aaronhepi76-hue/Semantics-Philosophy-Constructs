@@ -3610,5 +3610,59 @@
       "reports/directed-return/A-direction.html",
       "reports/directed-return/README.md"
     ]
+  },
+  "earlier-colour": {
+    "title": "Which earlier colour could reach this place?",
+    "aliases": [
+      "two possible predecessors",
+      "where did the red go",
+      "earlier feature transfer",
+      "one vacancy per run",
+      "position receives an earlier property",
+      "when the compulsory pulse comes later",
+      "colour before assignment",
+      "13n+5",
+      "when two uses change together",
+      "identity of earlier neighbour"
+    ],
+    "comparison": "Use identical two-picture occupancy while varying individual early colours. Sharp radius and simultaneous variation via runs of positions. B marks block a competing route before a compulsory F signal has to occur. Exchange two influences at one destination on a copy and keep the other use. Test full cycles and extra rounds.",
+    "depends": [
+      "return-order",
+      "simultaneous-lights",
+      "anonymous-reports",
+      "field-of-view",
+      "representation",
+      "video"
+    ],
+    "refs": [
+      "experiments/earlier-colour/README.md",
+      "agenda/which-neighbour/extra-round.md",
+      "experiments/earlier-colour/evidence/extra.py",
+      "experiments/earlier-colour/evidence/extra.json",
+      "papers/earlier-colours.md",
+      "tools/read_colours.py",
+      "tools/check_colours.py",
+      "experiments/earlier-colour/evidence/census.json",
+      "experiments/earlier-colour/evidence/census.py",
+      "experiments/earlier-colour/evidence/comparison.json",
+      "experiments/earlier-colour/evidence/comparison.py",
+      "experiments/earlier-colour/evidence/field.py",
+      "experiments/earlier-colour/evidence/network.py",
+      "experiments/earlier-colour/evidence/physical_reference.json",
+      "experiments/earlier-colour/evidence/physical_reference.py",
+      "experiments/earlier-colour/evidence/two_replays.json",
+      "experiments/earlier-colour/evidence/two_replays.py",
+      "experiments/earlier-colour/evidence/use.json",
+      "experiments/earlier-colour/evidence/use.py",
+      "agenda/which-neighbour/corrections.md",
+      "agenda/which-neighbour/field.md",
+      "agenda/which-neighbour/question.md",
+      "agenda/which-neighbour/radius.md",
+      "agenda/which-neighbour/scope.md",
+      "agenda/which-neighbour/tests.md",
+      "agenda/which-neighbour/vacancies.md",
+      "reports/which-neighbour/Earlier-colours.html",
+      "reports/which-neighbour/README.md"
+    ]
   }
 }

@@ -625,3 +625,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving square · 02617e6 | Missed | A three-row strip split by two missing middle positions can remain connected after any one deletion. In columns −6…5 with even sums early, omissions −4 and 3 versus −4 and −3 reverse availability of (1,1) to (0,1). |
 | Topology · 3e0cac8 | Caught | 1357→2468. Mark 3 with 4, then 3 with 6. Same marked interval and roles after suppressing interior points. Only 3→4 is an edge. |
 | Topology · 3e0cac8 | Missed | On the four-by-four lattice fix late 10,01,12,21,23,32 and early 00,11,13,22,31. Add 33 or 02. The step 11→21 is excluded then possible with unchanged endpoint neighbourhoods. |
+| Earlier colour · d8761b1 | Caught | In 135→024 at zero rounds with 3 red, 2 already receives red as well as blue. Blocking changes selectivity. |
+| Earlier colour · d8761b1 | Missed | Keep vacancy 6 fixed and change red mask 8 to 0. Movement at 2 is unchanged but the colour differs. |

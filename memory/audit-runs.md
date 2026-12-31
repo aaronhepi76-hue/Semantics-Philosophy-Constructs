@@ -467,3 +467,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [When no source or destination has one option](../agenda/moving-square/question.md) at 02617e6. One 1.1a comparison. The earlier closure already gives a least reserving group. Separate the use of a retained restriction from a fresh calculation. A list of all permitted sources retains more than the separate colour lists.
 
 [The topology of possible movements](../agenda/moving-square/topology-question.md) at 3e0cac8. One 1.1a comparison. Retaining time roles already fixes path parity. Specify marked steps separately from marked places. Compare colours whose distinct possible sources still need incompatible movements.
+
+[When the earlier colour gets through](../papers/earlier-colours.md) at d8761b1. One 1.1a comparison. The correction preceded execution. Compare a second complete schedule with the extra round before the read. The earlier colours must be fixed or separately retained. Distinguish allowing one contribution from excluding the rest.
