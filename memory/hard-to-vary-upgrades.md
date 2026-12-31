@@ -712,3 +712,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Trace and project memory · 1135bce | Caught | An error confined to the saved catalogue acquired the live edition identifier. |
 | Trace and project memory · 1135bce | Missed | Reversed displayed line pair, correct underlying cells. All 67 checks agreed. |
 | Trace and project memory · 1135bce | Missed | Move switches into dependent conclusions. A failed direct check disappears while its identifier can still be closed. |
+| Trace and project memory · 8a2a06e | Missed | Move ageE outside the receiver’s permitted inputs. The same examiner question still fits. |
+| Trace and project memory · 8a2a06e | Missed | Erase the collected value on line 51 of steps.csv. The empty string differed from the recorded absence and permitted closure. |

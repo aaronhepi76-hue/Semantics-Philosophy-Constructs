@@ -107,7 +107,7 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
   function draw(){
     const v=routes[index];
     routeInfo.replaceChildren(p('At the end · '+v.endpoint.length+' different replies. Anywhere along this route · '+v.ever.length+' in '+v.slots+' slots. Jump to a first different use.','mini'));
-    const steps=line(...v.ever.map(t=>button((t.slot+1)+' at age '+(t.k+1),()=>jump(t.first,Review.pick(proof.revised,index,t.first,t.slot+1,t.k+1)),'link')));
+    const steps=line(...Review.controls(proof.revised,index,button,jump));
     routeInfo.append(steps);jump(n);
   }
   draw();

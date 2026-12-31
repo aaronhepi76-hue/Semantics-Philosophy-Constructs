@@ -2,6 +2,8 @@
   "format": "trace-claims-1",
   "cases": {
     "partners": {
+      "access": {"at":"before the fresh private act","permitted":["here","fresh"],"outside":["apart","ab","ba","old","back"],"later":[]},
+      "types": {"apart":"string","ab":"string","ba":"string","old":"string","back":"string","here":"string","fresh":"string","act":"string"},
       "study": "two-adas",
       "title": "The two isolated bits together cannot determine A’s later private act on this pair.",
       "rows": ["100110", "101010"],
@@ -25,6 +27,8 @@
       "depends": ["partners-1", "partners-3"]
     },
     "return": {
+      "access": {"at":"before A acts after disconnection","permitted":["after"],"outside":["out","old","back"],"later":[]},
+      "types": {"out":"number","old":"string","back":"number","after":"string","act":"string"},
       "study": "two-adas",
       "title": "The outward delivery alone does not determine A’s later side across these interventions.",
       "rows": [
@@ -77,6 +81,8 @@
       "depends": []
     },
     "arrival": {
+      "access": {"at":"at the post-dark North response","permitted":["strength","later"],"outside":["tick","light","incoming","drive","firing","write","last"],"later":[]},
+      "types": {"tick":"number","light":"string","incoming":"string","drive":"number","firing":"string","write":"number","last":"string","strength":"number","later":"number","answer":"string"},
       "study": "ada-detail",
       "title": "Identical last pulses can precede different answers to North after South.",
       "rows": ["Shuffled A", "Shuffled B", "Smooth A", "Smooth B"],
@@ -134,6 +140,8 @@
       "depends": []
     },
     "write": {
+      "access": {"at":"when West responds after dark","permitted":["load","drive"],"outside":["fired"],"later":[]},
+      "types": {"fired":"string","load":"number","drive":"number","answer":"number"},
       "study": "ada-detail",
       "title": "The last visit alone does not settle the later West response.",
       "rows": [
@@ -199,6 +207,8 @@
       "depends": []
     },
     "camera": {
+      "access": {"at":"at comparison of two completed playbacks","permitted":[],"outside":["spacing","arrived","exposed","fire","end","weight","shift","now"],"later":[]},
+      "types": {"spacing":"number","arrived":"boolean","exposed":"boolean","fire":"boolean","end":"boolean","weight":"boolean","shift":"array","possible":"boolean","now":"boolean"},
       "study": "video-arrivals",
       "title": "Whether any strength changed does not settle whether a difference was usable after dark.",
       "rows": [
@@ -317,6 +327,8 @@
       "depends": []
     },
     "rail": {
+      "access": {"at":"as the rail accepts a reference","permitted":["register"],"outside":["computed"],"later":["out","back"]},
+      "types": {"computed":"array","given":"array","register":"number","out":"number","back":"number"},
       "study": "private-inlets",
       "title": "The same reference can deliver different alternatives to the selector.",
       "rows": ["Two alternatives", "None fit", "Ordinary, first", "Edited selection", "Ordinary, second", "Restored"],
@@ -364,6 +376,8 @@
       "depends": ["rail-1"]
     },
     "packet": {
+      "access": {"at":"after the transmission but before release","permitted":[],"outside":["given","sent"],"later":["first","out","again","back"]},
+      "types": {"given":"array","sent":"number","received":"number","first":"number","out":"number","again":"number","back":"number"},
       "study": "private-inlets",
       "title": "A sent reference does not always determine the received reference.",
       "rows": ["Unaltered", "Edit delivery", "Edit offer", "Edit slot before use", "Edit slot between uses", "Unaltered again"],
@@ -412,6 +426,9 @@
       "depends": ["packet-1"]
     },
     "sample": {
+      "access": {"at":"as the collector responds on step 49","permitted":["strength","input"],"outside":["v1","v2","t1","t2"],"later":["reply"]},
+      "types": {"v1":"string","v2":"string","t1":"string","t2":"string","strength":"string","input":"string","took":"string","reply":"string"},
+      "values": {"took":["0","1","none"],"reply":["0","1","none"]},
       "study": "sampling",
       "title": "The two recorded replies do not settle what will be collected at 49.",
       "rows": ["saved · saved", "saved · fresh", "fresh · saved", "fresh · fresh"],
@@ -437,6 +454,8 @@
       "depends": ["sample-1", "sample-2"]
     },
     "sender": {
+      "access": {"at":"at the receiver after the reading","permitted":["duration","picked","expr"],"outside":["first","late"],"later":[]},
+      "types": {"first":"string","late":"string","duration":"string","picked":"string","expr":"string","source":"string"},
       "study": "late-reading",
       "title": "The received record and duration leave the source unsettled.",
       "rows": ["Opening record 0805", "Opening record 0811", "Opening record 0809"],
@@ -465,6 +484,8 @@
       "depends": ["sender-1"]
     },
     "family": {
+      "access": {"at":"in a comparison of the two lives","permitted":[],"outside":["sender","memory","rule"],"later":["base","edit","heir"]},
+      "types": {"sender":"number","memory":"number","rule":"number","base":"number","edit":"number","other":"boolean","heir":"boolean"},
       "study": "four-adas",
       "title": "The specified sender and memory columns alone do not settle whether other receipts differed.",
       "rows": ["Family P", "Family Q"],
@@ -483,6 +504,8 @@
       "depends": []
     },
     "movement": {
+      "access": {"at":"in a proposed summary before joint use","permitted":["one","two"],"outside":["extra","pairs"],"later":[]},
+      "types": {"one":"array","two":"array","extra":"array","pairs":"array","ww":"boolean"},
       "study": "shared-motion",
       "title": "The separate lists of directions do not settle whether both could move west.",
       "rows": ["Extra at (3,0)", "Extra at (2,1)"],
@@ -498,6 +521,8 @@
       "depends": ["movement-1", "movement-2"]
     },
     "waits": {
+      "access": {"at":"in a comparison of round five","permitted":[],"outside":["retained","intact","blocked","normal","edit"],"later":[]},
+      "types": {"retained":"array","intact":"string","blocked":"string","effect":"string","normal":"string","edit":"string"},
       "study": "wait-placement",
       "title": "An intact record need not settle the effect at round five.",
       "rows": ["Order A", "Order B"],
@@ -529,6 +554,7 @@
       "depends": ["waits-1", "waits-2"]
     },
     "switches": {
+      "types": {"mark":"number","word":"number","both":"number","differ":"number"},
       "study": "one-machine",
       "title": "The two private switches cannot jointly give the specified reply for two highs under the split rule.",
       "rows": ["Low · Low", "Low · High", "High · Low", "High · High"],
@@ -542,6 +568,8 @@
       "depends": []
     },
     "access": {
+      "access": {"at":"in the examiner’s proposed order of reading","permitted":[],"outside":["sent","first","again"],"later":[]},
+      "types": {"sent":"number","first":"number","again":"number","kind":"string"},
       "study": "private-inlets",
       "title": "On the original six rows, the message with both readings determines which operation changed.",
       "rows": [
@@ -594,6 +622,8 @@
       "depends": []
     },
     "uses": {
+      "access": {"at":"at the two later attachments","permitted":["kept","ageE","ageL"],"outside":[],"later":["usedL"]},
+      "types": {"kept":"string","ageE":"number","ageL":"number","usedE":"boolean","usedL":"boolean"},
       "study": "late-reading",
       "title": "On the sixteen selected rows the retained set and two ages determine whether E mattered.",
       "rows": [

@@ -234,6 +234,26 @@ console.log(JSON.stringify([focus.k+1,...R.pair(a,opened).map(x=>x.lines[0])]));
         data, _ = self.call('node', '-e', script)
         self.assertEqual(json.loads(data), [5,3780,4450])
 
+    def test_button_request_includes_its_age(self):
+        wrong = self.original.replace('t.first,t.slot+1,t.k+1))', 't.first,t.slot+1,t.k))')
+        self.assertNotEqual(wrong, self.original)
+        self.source.write_text(wrong)
+        self.memory('trace', 'scan', success=False)
+        [e] = self.read()
+        self.assertEqual(e['finding']['id'], 'line-choice')
+        self.assertIn('3780 → 4450), got age 4', ' '.join(e['finding']['details']))
+
+    def test_changed_recipient_and_erased_reading(self):
+        d = json.loads(self.copy)
+        p = next(c for c in d['cases'] if c['id']=='uses')['permissions']['usedE']
+        p['permitted'].remove('ageE')
+        p['outside'].append('ageE')
+        next(c for c in d['cases'] if c['id']=='sample')['rows'][0]['cells']['took']['v'] = ''
+        self.catalogue.write_text(json.dumps(d))
+        self.memory('trace', 'scan', success=False)
+        self.assertEqual({e['finding']['id'] for e in self.read()}, {'sample','sample-2','uses'})
+        self.assertTrue(all(e['finding']['kind']=='unavailable' for e in self.read()))
+
     def test_detect_log_edit(self):
         self.fail_age()
         self.memory('trace', 'scan', success=False)

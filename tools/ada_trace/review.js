@@ -22,6 +22,10 @@ const Review=(()=>{
         t.slot===requested.slot&&t.first===requested.first);
     return {demands,opened,focus:opened||demands[0]};
   }
+  function controls(a,index,button,jump,choose=pick){
+    return routes(a)[index].ever.map(t=>button((t.slot+1)+' at age '+(t.k+1),
+      ()=>jump(t.first,choose(a,index,t.first,t.slot+1,t.k+1)),'link'));
+  }
   function pair(a,t){
     return [t.x,t.y].map(x=>a.records[x].table[t.k][0]);
   }
@@ -70,10 +74,15 @@ const Review=(()=>{
       findings.push({id,...claims[id],kind:unavailable?'unavailable':'disagrees',
         expected,actual,details,affected:consequences(claims,id)});
     }
-    function present(x){
-      // null is a recorded absence in the rail example. An omitted value
-      // anywhere is different, and must never make an inequality pass.
-      return x!=null&&Object.hasOwn(x,'v')&&x.v!==undefined;
+    function present(c,pin,key,x){
+      if(!x||!Object.hasOwn(x,'v'))return false;
+      const v=x.v,field=key.split('.').at(-1);
+      if(v===undefined||(typeof v==='string'&&!v.trim()))return false;
+      if(v===null&&!(c.id==='rail'&&(['register','out','back'].includes(field)||/^@sent\d+$/.test(key))))return false;
+      const allowed=pin.values?.[field]||c.domains?.[field];
+      if(allowed)return allowed.some(a=>same(a,v));
+      const type=Array.isArray(v)?'array':typeof v;
+      return !pin.types?.[field]||type===pin.types[field]||v===null;
     }
     const describe=x=>x.key?x.key+' = '+JSON.stringify(x.cell.v):JSON.stringify(x.cell.v);
     for(const [id,pin] of Object.entries(r.cases)){
@@ -88,11 +97,15 @@ const Review=(()=>{
         const q=T.blank(c);
         const reset=['view','target','mode','skip'].some(k=>!same(q[k],pin[k]))||
           !same(c.modes?.[q.mode]?.groups,pin.groups)||q.hide.length||q.withhold.length;
+        const access=c.permissions?.[q.target];
+        const changedAccess=pin.mode==='records'&&['at','permitted','outside','later']
+          .some(k=>!same(access?.[k],pin.access?.[k]));
         const absent=[];
         for(const [i,row] of c.rows.entries())if(!pin.skip.includes(i))
-          for(const key of [...pin.view,pin.target])if(!present(row.cells?.[key]))absent.push(i+'.'+key);
+          for(const key of [...pin.view,pin.target])if(!present(c,pin,key,row.cells?.[key]))absent.push(i+'.'+key);
         if(reset)check(id,pin.expected,'The starting question changed',[],true);
-        else if(absent.length)check(id,pin.expected,'Missing recorded value',absent,true);
+        else if(changedAccess)check(id,pin.expected,'The recipient or its permitted inputs changed',[],true);
+        else if(absent.length)check(id,pin.expected,'Missing or invalid recorded value',absent,true);
         else{
           const a=c.modes?T.policy(c,q):T.infer(c,q);
           const details=[q.mode+' · '+q.view.join(', ')+' → '+q.target+' · '+(c.rows.length-q.skip.length)+' rows'];
@@ -110,9 +123,9 @@ const Review=(()=>{
           // The stated record checks cover the whole case, including the
           // three extensions deliberately left out of the first access question.
           const a=T.audit({...c,checks:[now]},{...T.blank(c),skip:[]})[0];
-          const absent=a.tests.flatMap(t=>[t.left,t.right]).filter(x=>!present(x.cell));
+          const absent=a.tests.flatMap(t=>[t.left,t.right]).filter(x=>x.key&&!present(c,pin,x.key,x.cell));
           if(absent.length){
-            check(code,'fits','Missing recorded value',absent.map(x=>x.key),true);return;
+            check(code,'fits','Missing or invalid recorded value',absent.map(x=>x.key),true);return;
           }
           const details=a.tests.filter(t=>!t.value).map(t=>describe(t.left)+' '+t.op+' '+describe(t.right));
           check(code,'fits',a.state,details,a.state==='open');
@@ -147,8 +160,16 @@ const Review=(()=>{
         },'entries');
       }catch(e){if(seen.has('line-table'))throw e;check('line-table',labels['line-table'],'Cannot read comparison table',[],true)}
       compare('line-choice',(route,[,step,slot,k])=>{
-        const hit=choose(a,route,step,slot,k);
-        const {opened,focus}=selection(a,route,step,slot,hit);
+        // Exercise the actual callbacks. Supplying their arguments by hand
+        // would hide a mistake in the request sent by the button.
+        const pressed=[];
+        const buttons=controls(a,route,(label,click)=>({label,click}),
+          (n,hit)=>pressed.push({n,hit}),choose);
+        const matches=buttons.filter(b=>b.label===slot+' at age '+k);
+        if(matches.length!==1)return;
+        matches[0].click();
+        if(pressed.length!==1||pressed[0].n!==step)return;
+        const {opened,focus}=selection(a,route,step,slot,pressed[0].hit);
         if(!opened||opened!==focus)return;
         return [opened.k+1,...pair(a,opened).map(x=>x.lines[0])];
       },'selections');
@@ -168,7 +189,7 @@ const Review=(()=>{
   function receipt(report){
     return {format:'trace-notice-1',edition:report.edition,flags:report.findings.map(x=>x.id)};
   }
-  return {pick,pair,selection,scan,previous,receipt};
+  return {pick,pair,selection,controls,scan,previous,receipt};
 })();
 if(typeof module!=='undefined'){
   module.exports=Review;

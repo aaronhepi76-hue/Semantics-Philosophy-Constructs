@@ -557,3 +557,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Observing an earlier observation](../reports/memory-as-environment/README.md) at b181565. One 1.1a comparison. The equal-background condition, common outlet, complete versus incomplete bounds and irreversible three-handle comparison held. Historical direction and ownership remain open. No new material objection.
 
 [Trace and project memory](guide.md#trace) at 1135bce. One 1.1a comparison. A second unreadable catalogue could prevent a completed finding reaching the journal. A missing field could count as a difference, and the selected record, visible pair and displayed line order could diverge. Review before closing a retired check.
+
+[Trace and project memory](guide.md#trace) at 8a2a06e. One 1.1a comparison. Passing the requested age straight to a helper missed a faulty button. The check also needs the permission partition and an explicit distinction between a missing field and a recorded absence.
