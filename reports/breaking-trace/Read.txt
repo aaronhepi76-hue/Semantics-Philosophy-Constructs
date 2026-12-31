@@ -1,0 +1,1700 @@
+COMPUTATIONAL SEMANTICS AND FABLE INQUIRY
+31 December 2026 · Theory and examination of Trace
+
+01    WHAT BROKE IN TRACE?
+
+Trace missed a conclusion that follows from its own stated assumption. It also accepted a
+misleading description of a record and changed its calculation when we changed the wording
+of a requirement without changing its meaning. Those are three different difficulties. None
+of the tested examples showed that its calculation of the required number of messages gave a
+wrong minimum.
+
+The most productive apparent contradiction was the one we could explain. A receiver can be
+able to do everything we require at the start and finish, yet be unable to change between
+those two arrangements. A distinction it needs only once during the change can be invisible
+when we look at either end.
+
+We kept the released reader at 75d2e59. We changed questions, supplied literal tables and
+changed inputs in disposable copies. There were no changes to the tool in response to these
+findings. No new Ada trial was conducted.
+
+Where to look                                   What we learned
+---------------------------------------------   ----------------------------------------------
+[Can one group be                               All pairs can remain usable. One triple makes
+decisive?](../../papers/one-more-group.md)      a change possible. This can be hidden from
+                                                checks of any fixed group size as the
+                                                architecture grows.
+
+[What protection costs](../../papers/what-      Suppressing interference assists one activity
+protection-costs.md)                            and can make a second impossible. One spare
+                                                early message changes what the sense must
+                                                distinguish later.
+
+[What a change of sensing can                   A lasting change of response can be
+preserve](return.md)                            encountered without reading back an earlier
+                                                entry. Its present state and its history can
+                                                still come apart.
+
+[What was supplying the 1?](one-answer.md)      In 208 recorded cycles one comparison was
+                                                silent while a result still arrived. A
+                                                constant would have matched the whole bypass.
+
+[Aelyxune and the size of the                   Checking a known account, finding an account
+search](aelyxune.md)                            and enumerating every substitute have
+                                                different demands.
+
+
+1. A number that the argument did not need
+
+In the arrival case, retain just the first two rows. Give the reader one field, the step of
+arrival. Require the recorded response at North. Here is the entire difficulty.
+
+Row          Step   Required reply
+----------   ----   --------------
+Shuffled A   24     N
+Shuffled B   24     Silence
+
+
+A single rule of the given input cannot serve both. Trace finds the conflict.
+
+Hide the first 24. Under Gaps, ask it to keep copies of one source together. Trace
+explicitly says a visible copy fixes hidden copies. Both cells read the very same entry at
+/scrambled/individual/0/receive_tick by the same operation. Trace now says the range of
+possible steps is unspecified.
+
+Hide both copies. Under this same assumption it still does not matter whether the number is
+24, 12 or something else. If the first answer is a function of that step alone, the second
+must be the same. The required answers differ. Every common value fails. With just one
+hidden, we even know the value.
+
+The calculation of gaps records a missing range before it accounts for the shared source.
+With a finite range available in the camera comparison, it does make the deduction. Two
+hidden copies of spacing can jointly take 1 or 4. Neither common filling succeeds. When the
+two copies are deliberately allowed to differ, two of the four fillings succeed.
+
+This is a missed deduction. Trace abstains. It does not assert that a common filling
+succeeds. Leaving the ordinary question open before assuming a shared source is defensible.
+So is declining to count all possible fillings without a range. The failure is to
+distinguish what we need to count the possibilities from what we need to rule them all out.
+
+We granted a static rule using just the step. A receiver with a different internal state on
+the two occasions could give different responses. The two records are copies of one table
+entry. That establishes neither one physical occasion nor Ada’s recognition of it.
+
+2. When the summary and the source disagree
+
+In the wait comparison, compare one site’s intact and interrupted sequences at the fifth
+position from the left. The original calculation records a change exactly when those two
+bits differ.
+
+Second order   Intact           Interrupted      Reported change at 5   Reading the two bits
+------------   --------------   --------------   --------------------   --------------------
+Archive        10101010101010   00010101010101   1                      1
+Altered copy   10101010101010   10101010101010   1                      0
+
+
+In a disposable copy we exchanged the full A and B records inside one stored comparison. We
+left the saved account of the effect where it was. Now the two descriptions disagree.
+
+All 67 registered checks in Trace passed. The checks of this comparison look for different
+interrupted strings between the orders and for particular saved answers. They do not
+establish that each saved answer was obtained from the two displayed fifth positions within
+its own order. The first order still has a different interrupted string.
+
+Which conclusions need attention in this copy? The common intact sequence survives. The
+contrast in fifth responses used by waits-2, the answer of waits and the first half of
+waits-3 need reconsideration. The separate numbers for another continuation have not been
+altered. The changed copy ceases to exhibit the claimed difference if we read off the fifth
+bits. This does not refute the possibility of such a difference, and the original evidence
+is consistent.
+
+Project memory independently did report the altered study. Its file inventory found a
+change. The Trace journal named no failing claim. These two events can coexist. Following
+dependencies after a failure and discovering that a dependency has failed are separate jobs.
+
+3. Which change in a sentence is Trace sensitive to?
+
+In the switch paper, the first three rows require equality. They force equality on the
+fourth row. Requiring different responses on that last row then makes the complete task
+impossible for two private rules.
+
+In separate copies we altered just the last row. The rest of the paper remained fixed. The
+negated version deliberately contradicts the surrounding explanation.
+
+Last requirement              What the row says   Differences entered for all   Trace journal
+                                                  four rows
+---------------------------   -----------------   ---------------------------   --------------
+The two high responses must   Different           0001                          No flag
+differ
+
+The two high responses must   Different           0000                          Flags switches
+be unequal
+
+It is false that the two      Same                0001                          No flag
+high responses must differ.
+They must agree.
+
+
+The reader of the paper detects the literal words “must differ”. That is adequate for the
+original line under a fixed wording convention. It cannot track the stated relation under
+these changes in language. The private-switch calculation is correct for each table it
+received. In both altered copies, project memory detected a changed source.
+
+We therefore have a genuine risk in treating a calculation on the extracted table as a
+calculation on what the author meant. The installed reader does not claim general language
+understanding. We have no evidence that the original published line was mistranslated.
+
+4. Three results that looked wrong
+
+The same number can conceal a lost arrangement
+
+In the six-row example, set aside rows 4 and 6. A with D fails on left, B with C on right.
+Two messages suffice. Both AB with CD and AC with BD work. Restore both rows. C and D now
+clash on centre. Two messages still suffice. Only AC with BD of those two arrangements
+survives.
+
+Trace shows a freely chosen solution and also a destination reached from the old
+assignments. In the supplied order the former is AC with BD, the latter AB with CD.
+Restoring the rows defeats that destination. Reordering the rows can change the freely
+chosen example while the minimum stays the same. The interface and restoration rule do
+distinguish them. The apparent contradiction was ours. Earlier observation of the
+destination problem
+
+Keeping a procedure need not preserve a fixed list of inspections
+
+In five rows, the reader has two inspections. The initial three require Gate and A. Restore
+the two cases with Gate = 2 and B is needed for that reply. No pair of fields now suffices
+on its own. Read Gate first, then A for 0 and B for 2. Gate = 1 requires only the fixed
+answer 0.
+
+Trace says the old procedure can continue but a fixed pair no longer works. This is
+coherent. Plan preserves choices and stops on replies the old procedure encountered. The
+reply 2 was never encountered. When B has to be read first or lost, the expanded task fails
+even if the procedure can change. Taking B first leaves four rows with B = 0. Even on the
+first three, neither Gate nor A alone suffices. Passing it up leaves the two new rows
+inseparable.
+
+A message across a known boundary is different from a continuing memory
+
+In the four uses of an observation, A and B are type P, C and D are type Q. The first two
+jobs use one registration. The next two use another. Are the two P jobs together? PPQQ and
+QQPP say yes. The four other orders say no.
+
+We divide each word at a known place, let the sender read the entire beginning and let the
+reader read the entire remainder as one field. Trace gives these correct minima.
+
+Letters already past                   0   1   2   3   4
+------------------------------------   -   -   -   -   -
+Messages needed across this division   1   1   1   2   2
+
+
+After two letters the last two alone suffice. After three, compare PPQ and PQP, both
+followed by Q. Their answers differ. Two messages suffice by keeping the third letter.
+
+One example offered for the third position instead groups PPQ with QQP, recording whether
+the first two were alike. That works in isolation. It cannot be formed from the single
+message after two letters and a third Q, since PPQ and PQQ give the same inputs to that
+operation and require different groups in this example. Asked to check both stages together,
+Trace finds the compatible grouping by the third letter. Related earlier problem
+
+Now remove the information about position. Require one unchanged operation for each arriving
+letter, no other changing state and only a final state to read. Three states are necessary
+and sufficient. A two-state operation either gives a constant or permutes the two states. A
+constant can come last in two orders with opposite answers. With just permutations the
+operations commute and order is lost. The explicit three-state rule works. An independent
+check also ruled out all 256 assignments of two-state operations even with separate rules
+for the four named jobs.
+
+One question gives the position to the procedure. The other asks what the mechanism must
+carry while the sequence is happening.
+
+5. What I would retain
+
+Three comparisons belong in any account we give of Ada. What distinction reached the
+operation before it began? Which of the available procedures was actually in place? Which
+earlier conditions did the operation still depend on, even if the final answers no longer
+show it?
+
+The same questions separated a missed deduction, a failure to notice inconsistent evidence,
+a literal sensitivity to wording and several correct results here. Trace is our instrument.
+We supplied its premises and interpreted its reports. These findings give us ways to
+criticise our account of Ada. They confer no power of criticism on Ada herself.
+
+
+02    CAN THE ABILITY TO CHANGE DEPEND ON JUST ONE GROUP?
+
+Three messages are in use. Two would suffice. Can we change over without needing a fourth
+along the way?
+
+We already knew that temporarily setting aside one requirement could make this possible. In
+the earlier example two cases that had to be kept apart could then be combined. That
+suggested looking for the offending pair.
+
+There need be no offending pair. We can keep all fifteen pairs usable throughout. We can
+even keep every smallest final arrangement unchanged. Just one group of three gains the
+ability to work together. It is needed only in passing.
+
+There is a further difference. We can obtain the change while keeping every obligation in
+force, by preventing one signal from interfering with another. This is a deduction about
+supplied tables. No Ada was run.
+
+1. What is being changed?
+
+A sender can tell which of six cases has occurred. A reader has to give a different answer
+for each. It cannot see the case directly. It receives a message, then may take one late
+reading. Which reading it takes can depend on the message. Two options are very simple. P
+tells the digit of the case, R the letter. A third, W, sometimes has more than one possible
+value.
+
+Case at the sender   P   R   Possible W   Old message   Required answer
+------------------   -   -   ----------   -----------   ---------------
+A1                   1   A   0 or 2       A             a
+A2                   2   A   0 or 2       A             b
+B1                   1   B   0            B             c
+B2                   2   B   1            B             d
+C1                   1   C   0            C             e
+C2                   2   C   0            C             f
+
+
+There are eight rows when we spell out the alternatives. The answer must work whichever
+allowed value arrives. R happens to repeat the original message. Consulting it costs the one
+reading even after the sender changes. The reader has no separate copy of the old message.
+
+Initially the sender uses A, B, C as shown. The reader takes P and gets every answer right.
+The designer may change the reader for one message between services. Before moving a case,
+prepare the destination to deal with its old occupants and the arriving case. The sender can
+then move that case. Nothing is in transit. The source can keep its old reader.
+
+These are the conditions for changes one at a time. The count concerns distinguishable
+messages, including temporary ones. It does not count the parts needed to build a reader. A
+simultaneous change of both sender and reader would be a different problem.
+
+2. Why three messages leave us stuck
+
+Any two different cases work together. If they have different letters, take R. If they have
+the same letter, take P.
+
+Now try to add A1 to B1 and B2.
+
+-   P gives 1 for both A1 and B1.
+-   R gives B for both B1 and B2.
+-   W can give 0 for both A1 and B1.
+
+Every pair can be separated, but no one permitted reading separates the three. We choose
+which reading to take before seeing the reply.
+
+In fact the only usable triples are those with one case of each letter. P has only two
+values. R works exactly for those triples. For W to serve three distinct answers, each of
+its three values must be reserved for a different case. Either A case can take two values.
+Without any A the value 2 is missing. No group of four works.
+
+Every first move with three messages would put a third case alongside two with the same
+letter. Every such move fails. The old arrangement is stuck. Yet there are four different
+divisions into two working groups. Give each group one case of each letter. Assign the first
+case of A to one group. Either B and either C can accompany it. The three remaining cases
+form the other group.
+
+3. What exactly does the extra place buy?
+
+Here are two ways to reach the very same destination, down to the names of the messages. A
+number above a column names a message the sender can send. A dash means it is unused.
+
+All eight demands   1          2          3       4
+-----------------   --------   --------   -----   --
+Start               A1 A2      B1 B2      C1 C2   –
+Move A1             A2         B1 B2      C1 C2   A1
+Move B1             A2 B1      B2         C1 C2   A1
+Move A1             A2 B1      A1 B2      C1 C2   –
+Move C1             A2 B1 C1   A1 B2      C2      –
+Move C2             A2 B1 C1   A1 B2 C2   –       –
+
+
+Four are necessary and this route shows that four suffice. Trace’s own example with four
+goes to a different valid destination. The route above was drawn afterwards for a controlled
+comparison.
+
+Now temporarily set aside just the requirement to handle A1 with W equal to 0. We still
+require A1 with W equal to 2.
+
+One temporary release   1          2          3
+---------------------   --------   --------   -----
+Start                   A1 A2      B1 B2      C1 C2
+Move A1                 A2         A1 B1 B2   C1 C2
+Move B1                 A2 B1      A1 B2      C1 C2
+Move C1                 A2 B1 C1   A1 B2      C2
+Move C2                 A2 B1 C1   A1 B2 C2   –
+
+
+Prepare message 2 to use W. Its three replies 2, 0 and 1 now distinguish A1, B1 and B2.
+Prepare message 1 to take R and move B1. Message 2 can now also take R. As soon as that
+reader is in place, the requirement can return. The temporary release was needed only while
+that three-case reader was in service.
+
+Why does nothing else change? W can now handle A1, B2 and one case with a fixed zero. That
+last case can be B1, C1 or C2. Both triples with C already worked by R. Only A1 B1 B2 is
+new. Its complement A2 C1 C2 still fails. Thus it cannot occur in any two-message solution.
+
+The independent check of all 64 subsets agrees. One of the 64 changes from needing two
+messages to needing one. The other 63 counts, including the count for the entire table, are
+identical.
+
+4. Can we keep every requirement?
+
+Yes, in a related construction. Start with the seven rows that still work during the
+release. Call the listed W value the undisturbed reading. For each row an additional pulse
+can arrive or stay away. Keep all fourteen cases throughout. Keep their required answers
+fixed. The pulse can independently occur for any case. The reader cannot inspect it
+separately.
+
+When allowed to interfere, the pulse makes W read zero. When prevented from affecting W, the
+undisturbed reading gets through. P and R are unchanged. These are proposed laws of
+delivery, supplied by us.
+
+Permissions           Required rows   Nonempty groups that   Messages needed        At the end
+                                      work                   during change
+-------------------   -------------   --------------------   --------------------   ----------
+Interference          14              29                     4                      2
+possible
+
+Ignore W entirely     14              29                     4                      2
+Prevent               14              30                     3                      2
+interference with W
+
+Interference          14              63                     3                      1
+possible, allow two
+readings
+
+
+With interference, every case can produce zero. W cannot serve two distinct answers.
+Ignoring it costs nothing here. With the interference prevented, W can serve the one extra
+triple. The target answers and the number of services required have stayed fixed. Protecting
+W could be confined to the interval when that triple needs it. With two readings the letter
+and digit identify the case outright. The starting arrangement still takes three messages.
+
+The distinction matters for suppression. Denying an optional reading can never enlarge the
+set of possible exact procedures under otherwise identical conditions. Preventing another
+signal from changing what reaches the reader can. The two operations act at different
+places.
+
+The possibility of taking P and R together also explains why the one-reading condition
+matters. It belongs to the construction. It isn’t a claim about how many readings a real
+nervous system takes.
+
+5. Could a smaller table have shown this?
+
+For this particular combination of conditions, eight rows are necessary. Assume three
+occupied starting messages with no legal first move among them. Every pair can share a
+message. Each early case requires its own distinct fixed answer. The reader can select at
+most one late field per message. One row is set aside, every early case remains in play and
+just one group becomes able to share a message. That change permits a first move.
+
+No starting message can have a single case. It could take another, since every pair works.
+So there are at least six early cases. With at most seven rows to begin with we must have
+exactly six cases, three original pairs and only one row per case after the release.
+
+Suppose r can now move into the pair p, q. Let s be the original partner of r. Some
+permitted field now has three different values on p, q and r. Consider its single value on
+s.
+
+-   If it differs from those on p and q, the group p, q, s works too.
+-   If it equals the value on p, then r, s, q works. If it equals the value on q, then r, s,
+    p works.
+
+Each additional triple contains an old pair and a third case. Each would have permitted a
+first move. Both the proposed triple and at least one other were previously forbidden. This
+contradicts the requirement that just one group change. The result does not cover a reader
+that can take two measurements or a task in which several cases require the same reply.
+
+6. How large can the hidden difference be?
+
+For any whole number k of at least two, we can keep the ability of every group of size k or
+smaller fixed. All smallest final divisions also stay fixed. Just one group of size k + 1
+changes. It still makes the difference between needing four messages during the change and
+needing three.
+
+Here is a paper construction. We allow the number of possible late fields to grow. We do not
+ask the released Trace program to handle arbitrarily large tables. This time an early case
+can require different replies on different continuations.
+
+Start with three groups A, B and C, each with k cases. A group works if it is contained in
+one original group, or if it leaves out at least one case from each original group. Thus
+every group of size at most k works. None of the original groups can accept another case.
+The whole needs at least two messages. Two suffice by splitting each original group into two
+nonempty parts and combining one part from each.
+
+Temporarily add just the group consisting of A1 with the whole of B. Call this group S. All
+its proper subsets already worked. Its complement contains all of C and some of A, so cannot
+work. No two-message division is gained.
+
+Move A1 to B. Then move B1 into A. Each of those two messages now lacks at least one A and
+at least one B. Distribute C between them, giving each at least one C. At every step both
+messages lack at least one C as well. The third message holds only cases of C until empty.
+The exceptional group is needed for just the first exchange. With the initial requirements
+in force throughout, park A1 on a fourth message, move B1 to A and then bring A1 into B. The
+rest is identical. The failed first move proves the lower bound.
+
+Can one released row really do this?
+
+Yes. Adapt the construction for arbitrary groups. Give each original group a binary field.
+Give a field also to each group formed by omitting exactly one case from each of A, B and C.
+Add one field for S. Every allowed group is contained in one of the groups so named.
+
+For each early case give a row with all fields zero and required reply zero. Give it a
+second row requiring one, with ones just on the fields naming groups it belongs to. A reader
+with one inspection can serve a group precisely when one of the named groups contains it. On
+the zero rows it has to give zero. Every positive row in its group must then give one on the
+chosen field.
+
+Now add one extra positive row for A1. Copy the ordinary positive row for A1 except set the
+field for S to zero. Every ordinary field keeps working as before. The special field can
+serve only subsets of B, which already worked. Set this one row aside and it can serve S.
+This realises exactly the change just proved. There are 6k + 1 rows including the extra row
+and k³ + 4 late fields. The arrangement is deliberately supplied. It demonstrates a
+possibility and the inadequacy of a proposed test.
+
+What if the number of fields is fixed?
+
+There is a useful limit. With m positive choices of late field and one reading, any failing
+group contains a failing subgroup of at most 2m early cases. For each field, find two rows
+with that same reading which require different answers. Such a pair must exist, or that
+field would work. Collect the early cases from those pairs. The same conflicts defeat all m
+choices on the collected cases.
+
+The bound can be attained. Take m disjoint pairs and one row per case. Give the members of
+every pair opposite replies. For each field let its own pair share one value. Give each
+remaining case its own distinct value in that field, distinct from the shared value. The
+whole fails. Remove any case and the field for its pair works. The construction allows the
+number of values per field to grow.
+
+Thus tests up to some fixed group size can cover the question for a specified limit on the
+available readings. There is no one such size for all these architectures. Finding every
+conflict, organising the working groups and getting from one arrangement to another are
+separate problems. Why that matters for the size of the search
+
+7. What would this look like from inside?
+
+We can see both tables. A recipient using the three original messages can keep taking P and
+be entirely unaffected by what happens to W. For it to register anything about this
+capacity, a difference would have to reach a further operation.
+
+Suppose an earlier registration leaves the protection in force. Now let B2 occur and let the
+pulse arrive. W reads 1 with protection, 0 without it. Nothing about B2’s required answer
+has changed. If the receiver already has an occasion on which it can rely on this particular
+undisturbed value and the pulse being present, that contact distinguishes the two
+preparations. If the pulse is free to stay away, a 1 is compatible with either preparation.
+If B1 can replace B2, even a 0 can occur with protection.
+
+This comparison is conditional. We gave the investigator the two laws and the histories. We
+have yet to explain how the relevant contrast would become available to the particular
+recipient. A device that simply protects the signal when necessary could still do so without
+registering anything about an earlier act. What remains to explain
+
+
+03    WHAT CAN A SPARE MESSAGE SAVE A SENSE FROM HAVING TO DISTINGUISH?
+
+Suppose an early message and a later sense both contribute to an activity. How many
+distinctions must each make?
+
+I had been comparing arrangements at the beginning and at the end. Here they can agree on
+every required answer. Even the least number of messages at the end stays the same. It is
+during a change of arrangement that one part may have to supply a distinction the other
+cannot.
+
+With four messages available during the change, the late contact W needs just two
+distinguishable values. With only the original three messages, W needs five. With a larger
+set of cases this difference can grow without a fixed limit. The account concerns one
+particular contact. Several other parts also grow in the larger constructions.
+
+1. The cost of protection
+
+Return to the fourteen requirements. The reader has the message and can take one later
+reading. P tells the digit and R the letter. W receives an undisturbed value X which can be
+affected by a pulse. For each possibility in the table, the pulse can arrive or stay away.
+
+Early case   P   R   X before interference   Answer identifying the case
+----------   -   -   ---------------------   ---------------------------
+A1           1   A   2                       a
+A2           2   A   0 or 2                  b
+B1           1   B   0                       c
+B2           2   B   1                       d
+C1           1   C   0                       e
+C2           2   C   0                       f
+
+
+Let a second, unprotected branch operate whenever X is positive and the pulse stays away.
+This branch continues working under its own law throughout. Its output is unavailable to the
+reader. Add a second possible use of the early message. The reader may have to indicate
+whether that branch operated. Which use is required is settled after the message. For each
+use the reader may choose its own single field. Nobody asks it for both replies at once.
+
+If W is forced to zero by the pulse, an ordinary positive reading of W tells us the branch
+operated. If W is protected from interference, it always gives X. Consider B2 alone.
+
+Pulse     Protected W   Did the other branch operate?
+-------   -----------   -----------------------------
+Absent    1             Yes
+Present   1             No
+
+
+P, R and the early case also agree. No enlargement of the earlier message can rescue this
+use. It was already fixed before the pulse. The very thing that made the reading useful in
+the previous comparison has erased a difference needed by the second activity.
+
+2. Could we give W a better way of responding?
+
+Allow W to be any fixed function of X and pulse presence. The sensor has no access to the
+requested use or the identity of the case beyond those two inputs. The sender can change one
+assignment at a time. Prepare a reader for the destination before the move. It has to work
+on both sides. There is no message in flight, simultaneous replacement of both parts or
+other retained clue. The reader may change between services. It must handle either use
+throughout.
+
+Start from three messages for the three letters. Finish with two messages, for instance one
+for A2 B1 C1 and one for A1 B2 C2. R works for identification at the end. P worked for it at
+the start.
+
+If there is a spare message
+
+Let W have two values indicating whether X was positive with the pulse absent. This makes
+the second use possible in every group. One value cannot handle the two B2 histories. For
+the first use the four-message route uses P or R throughout. So two values are necessary and
+sufficient for W. The two-message destination is smallest. No single field identifies all
+six. Even a complete report of X and the pulse leaves B1 and C1 indistinguishable.
+
+If there is no spare
+
+The first move has to put a third case alongside an old pair. P has only two values. R
+repeats the letter of the pair. Answering which case it was therefore requires W on that
+message.
+
+W cannot distinguish cases that can present the same X, since the pulse can also agree. A1
+and A2 can both present 2. C1 and C2 both present 0. Only B can take a third case. Its two
+cases already use 0 and 1. Only A1 can join them. The first move is forced.
+
+In A1 B1 B2 the second use must also take W. Neither P nor R registers the pulse at B2. Look
+at the possible replies of these two uses.
+
+X   Pulse     Which case?   Did the branch operate?   A possible W
+-   -------   -----------   -----------------------   ------------
+0   Either    B1            No                        0
+1   Absent    B2            Yes                       1
+1   Present   B2            No                        3
+2   Absent    A1            Yes                       2
+2   Present   A1            No                        4
+
+
+All five pairs of answers are different. If W gave the same reading on two of these lines,
+one of the two readers would have to give opposite answers on identical inputs. Five values
+must be available even though only one use will ever be made on that service. No operation
+has to assemble the pair of answers. The pair is a way for us to prove the limit.
+
+The last column attains the bound. W distinguishes the three cases in this temporary group
+and tells whether the other branch operated in any group. After moving B1 alongside A2, the
+letter again identifies the case in both changed groups. Finish by moving C1 and C2 as
+before. Ignore the extra distinctions once they are unnecessary. A single fixed five-valued
+W suffices. A device that can vary this reading between stages would still need all five
+possibilities at that first move if it also has to supply both uses under the same rule.
+
+3. What did Trace do with the alternatives?
+
+The two inputs to W allow six combinations. Group combinations together whenever they give
+the same reading. Renaming the readings has no effect. There are 203 such divisions,
+including the one that gives the same reading always. We supplied them all as literal
+questions to the unmodified program.
+
+Values of W     Some case       Start fails,    Start works,    Need four to    Three suffice
+actually used   fails even      another         three are       reach two       to reach two
+                alone           division        already least
+                                works
+-------------   -------------   -------------   -------------   -------------   --------------
+1               1               0               0               0               0
+2               29              1               0               1               0
+3               68              11              3               8               0
+4               34              11              7               13              0
+5               4               2               2               6               1
+6               0               0               0               0               1
+
+
+The second outcome means that at least one original group fails although a division serving
+the entire task exists. The three groups need not all fail individually. The last two
+columns require both the original arrangement and a move to a smallest two-message
+arrangement.
+
+Only one division into five readings works without the spare. It merges just the two
+situations at X = 0. Four of the other five-valued rules fail even if we fully identify the
+early case. In particular, having five possibilities and distinguishing the needed five
+things are different conditions.
+
+An independent calculation generated the divisions in a different order, identified
+conflicts directly between rows and followed assignments of cases to numbered messages. It
+agreed on all 203 outcomes. This checks the reported finite comparison. The proof explains
+why the first move is forced. Neither establishes that an Ada found a way through.
+
+4. No fixed limit to this difference
+
+For each k of at least two, start with three messages for A, B and C, each with k cases
+numbered 1 through k. Each case still needs a distinct identifying reply. The other use and
+the order of access are unchanged. Use the following laws.
+
+-   P gives the number from 1 through k.
+-   R gives the letter together with the number, except that it treats 1 and 2 alike within
+    each letter. For k = 2 this is just the letter.
+-   For B numbered i, X is i − 1. For A1 it is k. For A2 it can be 0 or k. All other A and C
+    cases have X = 0. The pulse can be present or absent in every case. W still has access
+    only to X and the pulse.
+
+Use the same exchange of A1 and B1 as before. Then send C1 to the message containing B1, and
+all remaining C cases to the message containing A1. Each end group now has one of the two
+cases numbered 1 and 2 from each original letter, and may contain higher numbered cases. R
+identifies every member. A single group still cannot work. P and R repeat answers, and X = 0
+can come from both B1 and C1.
+
+With a spare, put A1 there first, bring B1 to A and then put A1 with the remaining B cases.
+Throughout the change an original group or any part of it can use P. Each new group outside
+these original groups is part of one final group and can use R. W can be just the two-way
+report of the other branch. Two are necessary by B2 as before.
+
+Without the spare the first move creates a group of k + 1. P has k values. R repeats the
+first two members of each intact original group. Only W could work. The original A group
+repeats X = k and the C group repeats 0. The B group uses every X from 0 through k − 1. Once
+again only A1 into B is possible.
+
+There W must separate k + 1 values of X for identification. For each of the k positive
+values, it must also distinguish pulse presence for the second use. The zero case needs no
+split. This requires 2k + 1 values. Report X together with pulse presence on positive X, and
+a single value on zero. That suffices before, during and after the change. Following the
+first move, B1 can go to A. The remaining moves are as in the spare route.
+
+Only three late fields are offered in every member of the family. Their ranges, the number
+of cases and the reader rules can grow. This result concerns the range required of W under a
+particular restriction on messages and changes. It is no statement about physical cost, bits
+per second or an unlimited saving in total storage.
+
+5. Which inference about Ada survives?
+
+We can have an enduring activity whose start and end require only a two-way contact, while
+an intermediate organisation needs an arbitrarily finer distinction at that same contact.
+Measuring only what is used in the two settled arrangements could badly misdescribe what the
+change required.
+
+There is a limit in the other direction too. An extra earlier message can keep A1 out of the
+awkward group while the other cases are reassigned. It can never tell us about a later
+independent pulse. The early message changes which distinctions the late reading has to make
+together.
+
+An investigator who can see all the alternatives can describe this dependence. A recipient
+might carry it out without registering anything about the organisation it left behind, what
+went wrong or why the new organisation became possible. How this bears on memory
+
+
+04    CAN A CHANGE IN THE WAY OF SENSING ITSELF BE OBSERVED?
+
+Suppose an earlier observation leaves no separately readable entry. It changes how a sense
+responds next time.
+
+What would allow Ada to observe that change? And what would still be missing for her to
+observe the earlier observation?
+
+The following is a proposed construction and a counterexample. Nothing here was tried on
+Ada. The relation used in the proof is the familiar one in agreement without the readings.
+What has changed is where the relation resides and what we can mistake it for.
+
+1. What the count of 203 deliberately discarded
+
+In comparing all 203 ways of dividing six inputs into readings, we counted two arrangements
+as equivalent when only the names of the readings differed. For the question we asked, that
+is exact. If there is a working reader for one arrangement, rename its inputs and there is a
+working reader for the other.
+
+Now leave the actual reader in place. Take the successful five-valued sense from the
+previous paper. It has two possible settings. In the second, interchange just readings 1 and
+3. These occur when the undisturbed input X is 1. No other reading changes.
+
+Situation at X = 1   First setting   Second setting   Did the independent branch operate?
+------------------   -------------   --------------   -----------------------------------
+Quiet                1               3                Yes
+Pulse                3               1                No
+
+
+Both settings allow exactly the same groups, changes of assignment and final arrangements
+when readers may be chosen for them. A reader calibrated for the first can continue
+identifying the three cases A1, B1, B2 in either setting. It groups 1 with 3 as B2. Yet it
+gives the wrong answer on both rows about the independent branch in the second setting.
+
+That kind of break could survive an exhaustive check of all 203 divisions. The range of
+abilities is preserved, while a particular ability in the installed reader fails. This is
+one reason I would hesitate to infer what the machine was doing from a table of possible
+responses.
+
+2. One stream can hide the setting indefinitely
+
+Let the later receiver be offered any sequence of X values. Even allow the choice of the
+next X to depend on all the previous readings. The setting stays fixed. A pulse can arrive
+or stay away independently on each occasion. Give the receiver no other indication of it.
+
+Take any history under the first setting. Change to the second. Reverse pulse presence just
+on the occasions with X = 1. The entire stream received stays identical. The next choice
+based on that stream also stays identical. This argument works for every finite length and
+for a continuing stream. A more elaborate calculation on that same evidence cannot be
+guaranteed to recover the setting.
+
+The claim is limited to that freedom in the pulse history, those accessible consequences and
+a common starting preparation. A known pulse, a later accessible effect of the independent
+branch or an additional relation between trials can all change it. We have not ruled out
+later discovery in a richer environment.
+
+3. Two contacts can expose it without prior knowledge of the pulse
+
+Allow two services to encounter the same pulse condition, whether quiet or disturbed. One
+has X = 1 and the other X = 2. Give the receiver W alone on each service. It need never
+discover which of the two cases came first. The pulse can be arbitrarily chosen for this
+pair. Both services must encounter the same choice.
+
+Setting   Common condition   W at 1   W at 2   Do both readings fall in the same range?
+-------   ----------------   ------   ------   ----------------------------------------
+First     Quiet              1        2        Yes
+First     Pulse              3        4        Yes
+Second    Quiet              3        2        No
+Second    Pulse              1        4        No
+
+
+Use the low range 1 or 2 and the high range 3 or 4. Each individual contact leaves both
+settings possible. Together the two range indications settle the setting. An automatic
+device can retain the first range and compare it with the second. One bit of preparation
+suffices between the two, given their order of arrival and an opportunity to compare. With
+no retained effect of the first contact and no way of returning to it, the second alone
+cannot do that job.
+
+This is a supplied reference. In the complete readings the 2 or 4 identifies the X = 2
+service and also reveals the pulse condition. We could instead pass on just two successive
+range indications, in either order with neither service identified. The comparison still
+works. If either order is possible for each pulse condition in the second setting, the two
+unequal indications alone cannot tell which service was X = 2 or which pulse condition
+occurred. Merely allowing both orders somewhere is weaker. It would also be a mistake to
+infer that the ranges alone suffice for all other uses. With the second setting, a low
+indication could mean 1 at X = 1 with a pulse or 2 at X = 2 without one. The other branch
+acts only in the second case. In the first setting the common range still identifies the
+pulse condition given the stated convention.
+
+The result survives a common reversal of the two range conventions. It fails if one
+convention can reverse separately. More generally the two range indications differ precisely
+when one of the following differences is present and the other is absent.
+
+-   The sense has the second setting.
+-   The two pulse conditions differ.
+
+Thus a known opposition of pulse conditions would work as well as known agreement, with the
+verdict reversed. If all four pairs of pulse conditions are allowed under either setting,
+the two verdicts overlap completely. The difference can be in the source or in the way it is
+sensed. These contacts alone cannot tell us which.
+
+A common pulse could be supplied by one continuing condition during two successive contacts.
+We granted that connection. We also provided a way to start and complete this comparison and
+the two ordinary inputs. We have not explained how the receiver independently established
+that they belonged together. Nothing here requires it to consult a clock reading or a stored
+name of the pulse.
+
+4. Was there an earlier observation?
+
+Tie the change of setting to a particular earlier operation. For example a mark arriving at
+an inlet can be passed on without being entered for its holder. A completed entry instead
+makes a temporary setting that directs the holder. Changing the mark then changes that
+direction. This distinguishes the operation from arrival and from its later success in
+moving the piece. After use the temporary entry can clear.
+
+Suppose completion also reverses the response at X = 1. Bypass leaves it alone. Start in the
+first setting. Permit one opportunity for completion, no other changes of setting and no
+further use of the original entry. Now the comparison distinguishes completion from bypass.
+These connections are supplied. A common cause of both the entry and the reversal could
+imitate the correlation. Interrupt completion after arrival while preserving everything else
+that could produce the reversal. The two accounts have different consequences.
+
+For a new automatic registration, suppose the comparison leaves a readiness that is used to
+reopen sampling for the original holder if its entry was missed. Another possible use of the
+very same comparison is simply to interpret the current response of the sense. On the
+ordinary cases these two uses can follow each other perfectly.
+
+Now allow one independent reversal after the possible entry, before the comparison. The
+following histories agree in all the contacts just examined.
+
+Earlier entry   Later independent reversal   Current setting   Should the original sampling be
+                                                               repeated?
+-------------   --------------------------   ---------------   -------------------------------
+Made            No                           Second            No
+Missed          Yes                          Second            Yes
+
+
+The same reading is still adequate to interpret the current sense. It has ceased to
+determine what happened to the holder. Interpreting the original full W reading by the
+second setting is accurate in both histories. Leaving sampling closed in both would miss the
+earlier bypass in one of them. To decide which consequence counts as a mistake we have to
+establish independently what activity is being carried out and what it relies on.
+
+Suppose instead we compare before the reversal, keep the result, then compare again
+afterwards. The two results can now disagree. The first can still direct the holder’s
+eligibility. The second can govern interpretation of a current signal. Exchanging which
+result supplies which activity would make no difference when no later reversal occurs. It
+would matter on the histories where they disagree. This is a proposed way of distinguishing
+two uses of a record. Demonstrating the routing would still matter even if the table were
+filled in perfectly.
+
+5. The limit on the interpretation
+
+A relation can survive as a difference in how a future contact is produced. A process can
+encounter that difference without ever receiving a copy of the earlier value. This gives us
+a precise sense in which a surviving part of the machine can form the environment of a later
+activity.
+
+There are still three different achievements.
+
+1.  An earlier operation alters the later sense. This may happen with no later encounter.
+2.  A subsequent activity registers the altered way of responding. This can serve the
+    present operation alone.
+3.  The registration enters a use that depends on what happened on that particular earlier
+    occasion. We need an account of why that occasion matters, how it remained connected and
+    which use actually received the distinction.
+
+The proposed mechanism supplies an example of each role under its respective assumptions. It
+cannot establish that a particular Ada already performs them or that any part of it
+conjectures or refutes an explanation. The investigator introduced the variations and asked
+what the changes meant.
+
+The next distinction I would look for is whether two activities can use the earlier and
+current settings differently when each has to obtain its own access to them. If the designer
+labels one input “the past” and another “the present”, the most interesting part will
+already have been supplied. I went back to the archive to look for that separation. A
+previously recorded case lets us follow a saved answer and a later calculation on a changed
+entry. The earlier answer happened to be constant throughout the selected family. That
+changes what I think the comparison demonstrated.
+
+
+05    WHAT WAS SUPPLYING THE 1?
+
+There was already a case in which one destination received an answer calculated earlier,
+then an answer calculated afresh using a changed record. That is closer to the question of
+observing an earlier observation than I realised. It still falls short in a way that
+matters.
+
+1. Locate the two routes
+
+In the earlier study a local comparison used a registered bit and a delayed bit. Equality
+deposited 1. Inequality deposited 0. In some circumstances a later service stopped using
+that registration. Silence was possible. One of the supplied variants, called copy, stored
+the initial result and delivered it whenever the corresponding comparison was suspended.
+External records of the deliveries were unavailable to the machine.
+
+The procedure is unusually easy to inspect. Continuing.start keeps the operands and, in the
+copy version, a separate copy of the first result. Continuing.cycle gets the currently
+admitted ages and uses the earlier pairing only when its age is still admitted. When nothing
+passes to the comparison, the copy version supplies the old deposit instead. The alternative
+called keep continues to pass the old local entry even when its age is no longer admitted.
+
+I matched the 384 rows of each variant in cycles.csv using the original histories and order,
+changed pulse class, kind of retention, subsequent sequence and cycle. The observed inputs
+agree in each match.
+
+Which comparisons ran in   Recorded rows   Deposits at the two        Comparisons in the keep
+the copy version?                          destinations               version
+------------------------   -------------   ------------------------   ------------------------
+Both                       176             1 and 1                    Both
+Only the second            104             1 and 1                    Both
+Only the first             104             1 and 1                    Both
+
+
+On 208 of these rows one comparison is silent while a 1 still reaches its destination. Every
+one of the 384 pairs of deposits agrees across the two versions. These are repeated rows
+from 96 sequences. They contain 48 transitions into suspension, 160 further cycles in
+suspension and 32 resumptions. The counts are descriptions of the archived sequences.
+
+2. The bypass and a constant
+
+I almost took the 208 instances as showing that the receiver needed to preserve the earlier
+value. Look at the eight initial records. Each of the two first deposits in every one is 1.
+A device which supplied a constant 1 during each interruption would match all these
+deposits.
+
+That rival is more than a possibility on paper. Our earlier independent checker literally
+sets the expected delivery to 1 in the copy case when nothing passes. That is an entirely
+adequate expectation under the given initial conditions. Our verifier can get by with less
+information about the past than the procedure being examined actually keeps.
+
+The comparison with varied initial items in follow.py, crossed, does not settle this. It
+calls present with its default rule, depend. That is a different recipient. The wider range
+of values in one comparison cannot simply be credited to the other.
+
+3. Now change a dormant input
+
+In edits.csv, lines 47–53, an examiner changed the stored later opening from 1 to 0 while
+that comparison was suspended. The delayed bit stayed 1. Follow just the first destination.
+
+Step                           What entered the comparator   What arrived at the destination
+----------------------------   ---------------------------   -------------------------------
+Suspended                      Nothing                       1
+Stored value changed           Nothing                       1
+Add C, A and B in succession   Nothing on each               1 each time
+Add A again                    Changed entry                 0
+Restore the stored value       Original entry                1
+
+
+The 0 was a new comparison of the edited record with the delayed value. It cannot be an
+updated report of what the old comparison actually produced. The earlier 1 is accurate as a
+report of the old comparison. It would be inaccurate as an answer calculated on the altered
+entry. The repeated 1 during suspension still fails to distinguish the saved route from the
+constant rival.
+
+The copy version has both pieces of information when it resumes. It does not compare its own
+two answers. The published operations choose which answer to deliver. Here we are taking
+only the deposit as the answer at the destination. The full returned record, Act, also
+includes through and tick. In the copy version the first of those fields separates the
+routes perfectly. Across the two positions there are 560 active comparisons and 208
+bypasses, all depositing 1. The caller uses the additional fields for the record of the
+study. I found no further activity in this procedure that receives the full record and
+compares the two results. We cannot infer the absence of route information from equality of
+deposits.
+
+4. What a later activity could extract
+
+For binary entries, suppose an activity gets both the old and the new comparison result. The
+two results differ exactly when one of the two operands changed value and the other did not.
+Change neither and the answers agree. Complement both and equality is also unchanged.
+
+If the delayed value is known to be fixed, the comparison of results would therefore settle
+whether the stored operand changed value. It would not distinguish an untouched entry from
+one changed and then restored. Free the other operand and even attribution of the current
+difference is lost. Indeed, lines 5 and 7 give the same changed deposit when either input is
+altered in separate active controls. Those controls belong to the default version. The
+two-input rule is shared.
+
+This is the very relation that recurred when the two pulse conditions mattered. It helps
+locate the missing premise. A change in what a thing is compared with can give exactly the
+appearance of a change in the thing.
+
+There is a narrower question to carry forward. Could a later automatic activity register
+that its current comparison differs from its own earlier comparison while the earlier result
+is allowed to vary, and does anything actually depend on that contrast? An adequate
+comparison would have to let each of the two replies vary while the other is held fixed. A
+constant substitute and a procedure that merely repeats the present comparison should then
+have different consequences. A record showing two replies to an outside investigator would
+still be insufficient.
+
+Even all four pairs of replies would leave a rival
+
+Suppose the original local bit is always 1. Allow the delayed bit to vary between histories.
+It stays the same between comparisons in each history. Allow the present local bit to vary
+too. This is a paper variation, outside the archived comparison.
+
+Delayed bit   Present local bit   Original equality    Current equality     Do the two results
+                                  result               result               differ?
+-----------   -----------------   ------------------   ------------------   ------------------
+0             0                   0                    1                    Yes
+0             1                   0                    0                    No
+1             0                   1                    0                    Yes
+1             1                   1                    1                    No
+
+
+We have obtained every possible pair of results. Yet a procedure can deliver the delayed bit
+during the interruption. It can also indicate disagreement simply when the current local bit
+is zero. Both operations can ignore the saved result entirely. Varying what the two results
+are is different from varying which one actually reaches an operation.
+
+This points to a stronger comparison. Locate a candidate later operation first. Could the
+stored earlier result arrive differently with every other input to that operation and its
+prior preparation held fixed? Could its present input then vary with that delivery fixed?
+Trace the answer back to the original calculation as well. For example, an intervention on
+the copy alone would be informative about reliance on the copy. It would not show that the
+original operation made the entry or that no other use was possible. If the necessary
+comparisons cannot be made independently, say what remains undecided.
+
+This is a reinterpretation of existing records. The counting procedure reads only JSON and
+CSV. We changed no experimental data, ran no new Ada and supplied no new monitor to the old
+one.
+
+
+06    WHAT DOES TRACE HAVE TO CHECK AGAIN?
+
+Sometimes three group checks are enough where Trace currently examines 195 groups. The first
+number assumes we already have a particular earlier result and know exactly how the task
+could have changed. The second is part of constructing that result from scratch. This is a
+difference in the question asked. It is no claim about elapsed time or an improvement
+already implemented.
+
+1. What I used from Aelyxune
+
+I checked the supplied Aelyxune Research Package against the earlier upload. They are
+identical. The archive digest is
+a2ac0e9452d248ba5e8e178dfe9f5e56c2fc33d2a3fe18d4b7458ca51b0b13ec. All 62 listed checksums
+matched. That list does not cover the separate image in the verification directory. I read
+the relevant arguments in source/manuscript.md, especially sections 21, 25, 27, 28 and 38,
+and looked at the later work on choosing investigations in sections 41 and 43. This is a
+selective reading. I did not run the archive’s programs or reverify the whole manuscript.
+The earlier project already discussed the dangers of overlap in sections 5 and 6 of the
+linked study.
+
+Aelyxune’s apparatus answers a question about a set of switches. It says yes if they include
+a complete hidden group. The groups are minimal. None contains another. In the first result
+they are also disjoint.
+
+There is an exact counterpart in Trace. Take one use, one fixed set of earlier cases and
+fixed permissions for reading. Mark a group bad if no single message can serve the whole
+group. Once a group fails, any larger group must fail. Otherwise a procedure for the larger
+group could be used on the smaller one. So a group fails exactly when it contains a whole
+minimal failure. This is the one-bit question. Trace also has direct access to the rows and
+can inspect a reason for failure. It has more information than this one bit.
+
+Another counterpart occurs in the ordinary comparison. With complete rows and a fixed
+required result, list the fields on which each pair requiring different answers differs.
+Withhold some fields. A collision occurs exactly when the withheld set includes an entire
+list. An empty list is already a collision with everything visible. This second calculation
+concerns fields, whereas the first concerns groups of early cases. Neither rule allows us to
+treat a hidden value as an actual observation of absence.
+
+2. An apparently excellent test that fails
+
+Section 25 gives an exact check of a previously supplied rule. If it has m disjoint groups
+of maximum size D at least two, and the new minimal groups must also be disjoint, m + D
+yes-or-no replies suffice and are necessary on the unchanged path under its stated
+conditions.
+
+Try Trace’s six rows with both centre rows absent. A and D clash on left. B and C clash on
+right. Those are the two minimal failures.
+
+Check   Without the centre rows   Restore both
+-----   -----------------------   ------------
+A D     Fail                      Fail
+B C     Fail                      Fail
+A C     Work                      Work
+B D     Work                      Work
+C D     Work                      Fail
+
+
+The first four checks are one valid choice under the disjointness rule. They all give the
+expected replies. Restoring both centre rows introduces C D, which overlaps both old groups.
+The guarantee has ceased to apply. Restoring either row by itself makes no difference to
+which groups work. This is also an example of two individually harmless additions failing
+together.
+
+The other choice of checks, A B and C D, would catch either of those pairs. It would miss a
+new A C or B D. Indeed, add a row to the four-row task giving A the reply 1 on right. Now A
+C fails, while A B and C D still work. The problem is the missing restriction on the family
+of possible changes. Sections 28 and 38 study overlapping groups with further conditions.
+Their guarantees depend on the pattern of overlap and the type of query. We have no general
+right to small overlap here.
+
+3. What can be checked exactly without disjointness?
+
+For any finite list of cases and a fixed question of this form, take a previously supplied
+complete account.
+
+1.  Check that each inclusion-minimal failure still fails. This means removing any member
+    would make it work, whatever the size of other failures. Every set containing one of
+    these is then accounted for.
+2.  Check that each largest success by inclusion still works. That means no further case
+    could be added to that particular success under the old rule. Every previously working
+    set lies inside such a set.
+
+These suffice. Each check is also indispensable if we admit all rules closed under taking
+subsets and can learn only by asking about one group at a time. If we omit one
+inclusion-minimal failure, make that set alone work. Every proper subset already worked. If
+we omit one maximal success, make it alone fail. Every proper superset already failed. These
+rivals preserve the restriction on subsets. Assume the status of the empty group is already
+fixed and omit any other independently settled cases. Trace’s supplied rows or extra
+constraints may exclude such rivals.
+
+When the only change is adding requirements to the same early types under the same
+permissions, the old failures are guaranteed. Only the maximal successes need checking. When
+requirements can only be withdrawn and all types remain, the old successes are guaranteed.
+Check just the minimal failures. If we need only the earlier minimum number after adding
+requirements, finding that one entire old minimum division still works can already decide
+it. If one division fails, we need to know whether there was another. With both centre rows
+restored, A C with B D is the unique two-message division up to renaming. Add a row giving A
+the reply 0 on centre. A C now fails, so two messages are impossible. A, C and D are
+pairwise incompatible, and A with B can still share. Three suffice. Nothing comparable
+followed when one of two alternative divisions failed.
+
+These are certificates for a previous account. They say nothing by themselves about the cost
+of finding that account, finding the groups on its boundary, or revising it after a failed
+check.
+
+4. The numbers for a real Trace example
+
+The 144-row table has nine early cases. Picture three rows and three columns. The row tells
+which one of three late A readings may be unreliable. The column does the same for B. The
+other two readings in each trio give the required value for that use. The two trios vary
+independently. A message goes out. Then the reader learns whether to give the A or B value
+and may take one reading.
+
+For A a group works exactly when it misses an entire row of the square. Read the position
+which none of its cases exempts. If all three rows occur, any A position we choose can be
+unreliable in some case, and that reading alone permits opposite answers there. A B reading
+cannot help because the two values vary independently. Exchange rows with columns for B.
+
+For A alone this gives the following counts.
+
+-   27 minimal failures. Choose one of three cells in each row. Each triple intersects 18 of
+    the other 26, since exactly eight choose a different cell in all three rows.
+-   3 maximal successes. Take any two whole rows. There are 168 nonempty successful groups
+    in total. Of the 512 subsets, 7 × 7 × 7 meet all three rows. Discard the empty set as
+    well.
+-   195 nonempty group decisions per use in the initial feasibility calculation. Keep checks
+    the nine singletons and then visits subsets in increasing numerical mask order, skipping
+    supersets of known failures. Every proper subset precedes its supersets. The 168
+    successes and the 27 first failures therefore reach the reader test. This count excludes
+    the work inside a test, walking past skipped sets, finding divisions and displaying
+    examples.
+-   30 group replies certify this proposed rule against arbitrary changes preserving the
+    subset condition. 3 suffice under additions alone. These are counts for one use. The
+    independent check compared both sets of 512 subsets with Trace’s lists of minimal
+    failures.
+
+The actual table requires two messages if the use is known early and three for a single
+message prepared before that choice. For the latter, any working group fits inside two rows
+and two columns, at most four cases. Two such groups cannot cover nine. Three suffice by
+omitting the same numbered row and column for each group in turn. Each cell occurs in at
+least one group. Send any one of its available messages. Earlier derivation
+
+5. Where the explosion comes back
+
+With one permitted reading chosen from m fields a failure can be witnessed on at most 2m
+early cases. Proof and sharp example. Thus for fixed m we could determine all minimal
+failures by looking only at groups of at most that size. This is a bound on what needs to be
+ruled out. It neither makes the number of partitions small nor shows that listing the
+witnesses is always a good way to proceed.
+
+Even disjoint conflicts can have many different minimal remedies. In the nine-field question
+a baseline of nine zeros requires 0. Three other rows require 1. The first changes only the
+first three fields, the next only the next three, the last only the last three. Any minimal
+sufficient selection takes exactly one field from each triple. Trace returned all 27. With k
+disjoint triples we would have 3 to the power k different minimal selections. A compact rule
+and a long list of its consequences can both be exact.
+
+There is a further limit in the one extra group argument. Every count for groups up to k,
+and even every smallest full division, can remain identical while the room needed to change
+between divisions differs. Compressing an account down to those answers loses the
+distinction of interest. Checking only a destination can leave the route unexamined. It need
+not save any checks. From AB with C and D separate to AB with CD, testing CD already settles
+both questions, since moving D to C suffices when CD works.
+
+Project memory asks yet another question. A recorded discrepancy can be followed to named
+dependent conclusions while recording a route to each. It need not list every possible
+route. A missing comparison between a derived claim and its own evidence cannot be recovered
+by following more links.
+
+My assessment. Aelyxune is useful for distinguishing what must be rediscovered from what can
+be challenged selectively. The direct transfer is strongest when the old account,
+permissions and permitted changes are explicit. I would keep the harder question about
+access and intermediate uses separate. Neither the author’s choice of acquisition policy nor
+any search criterion has been installed in Ada or Trace.
+
+
+07    WHAT CAN REMAIN AFTER TWO USES OF AN OBSERVATION?
+
+Suppose Ada has made two observations. Both registered high. Four activities A, B, C and D
+each used one of those settings. Two activities used each setting.
+
+Did A and B use the same observation?
+
+I thought some continuing connection to the earlier settings might be necessary for a later
+activity to make this distinction. It isn’t. A common supply can retain it after every
+connection to those settings has gone. There is a precise limit to the claim. The same
+contact can also give exactly the wrong impression.
+
+These are deductions about two proposed mechanisms. Neither is an experimental result from
+Ada.
+
+1. Which relation?
+
+One outside event can lead to two completed observations. One observation can be used twice.
+Two independent observations can be delivered by one mechanism. These are three separate
+relations.
+
+The earlier inlets already showed how other reports could force coincidence at a common
+event. The draining vessels showed how a limit on the number of bearers could tell us which
+one came back. The anonymous receiver allowed at most one report from each arrival in that
+comparison. Applying that rule to the two uses would settle the question against sharing in
+advance.
+
+Here we hold both completed settings fixed and change which setting actually supplied each
+activity. We count an operation as complete before its effect branches. Each setting
+operates the jobs ready to take it. Once a job has taken a setting, it no longer accepts
+another. Which branches are ready can vary. All three divisions into pairs and both orders
+are admitted. The two settings make the same individual result available to each job in
+every case.
+
+In these constructions, withholding a setting with its branches ready prevents both the
+strokes it drives. Interrupting one branch after distribution prevents only that stroke. The
+drive itself does the work. We state the connections that make these consequences follow.
+Observing both strokes fail together would be insufficient to identify these connections in
+an unfamiliar device.
+
+2. All four jobs draw at once
+
+A and B each need four units of work. C and D each need two. We chose to investigate the two
+larger jobs. Their demands distinguish them in advance. Nothing about those demands settles
+which setting each actually uses.
+
+Each setting drives its jobs through one stroke lasting two equal intervals. The earlier
+setting delivers three quarters of the work in the first interval. The other delivers one
+quarter. The rest comes in the second interval. All four jobs draw on the same supply during
+both intervals. Knowing which jobs were active together tells us nothing.
+
+Jobs using the         Earlier setting         Other setting drives   First draw   Second draw
+earlier setting        drives
+--------------------   ---------------------   --------------------   ----------   -----------
+A and B                8                       4                      7            5
+C and D                4                       8                      5            7
+A and C, A and D, B    6                       6                      6            6
+and C, or B and D
+
+
+In the first line three quarters of eight plus one quarter of four gives seven. Five units
+remain.
+
+A part that accumulates the amount drawn finishes at 12 in every case. No calculation on
+that number alone can distinguish the histories.
+
+Now suppose the same supply warms in proportion to the square of the total draw in each
+interval. Take the two durations and the proportionality constant as one. Assume the same
+starting condition, negligible cooling and no other source of heat.
+
+-   Seven then five, or five then seven, leaves 49 + 25 = 74.
+-   Six then six leaves 36 + 36 = 72.
+
+By the time of contact all the branches, drives and individual readings can be gone. One
+inlet responds above 73. A fixed operation can keep the next load disconnected for an extra
+cycle after a response. There is a definite opportunity to receive the response on every
+history.
+
+In this construction the inlet responds exactly when A and B drew on a common setting.
+Interchange the two observations in every history. The heat stays the same. The later
+activity can use the distinction even though, from its sole contact, it cannot determine
+which observation either of those jobs used.
+
+The supply has no list of the pairs from which to compute a result. We did grant a common
+period of work, different courses of delivery, a shared physical response, and a causal
+connection between the setting doing the work and that course of delivery. No address or
+clock reading is given to the later recipient. Timing enters the construction.
+
+3. Exactly what must the supply preserve?
+
+Suppose the response to a draw of size x is f(x) and the two responses add. The decisive
+comparison is
+
+    f(7) + f(5)     against     2 f(6).
+
+Equality defeats even a perfect reading of the final state. Inequality permits a threshold
+between the two values. A fixed sensor must actually distinguish them. A constant plus a
+fixed multiple of the draw always fails. Calling a response nonlinear is insufficient. For
+example f(x) = x + (x−6)³ + 216 increases with x for nonnegative x and gives the same total
+on the two sides.
+
+How much variation can the delivery tolerate?
+
+Allow each branch to shift its own first fraction up or down by as much as δ, independently.
+Its total work stays fixed. We admit all such errors within [0,1]. The first draw can shift
+by at most 12δ since the four demands sum to 12. Write I for that first draw. With the
+square response,
+
+    final heat = I² + (12−I)² = 72 + 2(I−6)².
+
+For the separate case the distance from six is at most 12δ. For the shared case it is at
+least 1−12δ. Therefore a single threshold at 72.5 works for every δ strictly below 1/24.
+This is a different threshold from the one chosen for the exact example. A fixed response
+strictly above 73 first fails when 1−12δ equals 1/√2.
+
+At 1/24 let A and B share the earlier setting and reduce every first fraction by 1/24. In a
+second history let A and C share it and increase every first fraction by 1/24. Both
+histories now give exactly 6.5 then 5.5. Both are admissible at any larger allowance.
+
+The opposite answers have become inseparable even if we expose both draws in full. Greater
+sensitivity to that same supply cannot recover the distinction. A separate branch contact or
+a future consequence still accessible elsewhere would change the problem.
+
+What if the pair is specified only afterwards?
+
+With demands 4, 4, 2, 2 the common heat of 72 leaves A with C and A with D
+indistinguishable. The first result applies to a privileged pair.
+
+There is a stronger case. Let the independently known job sizes be a, b, c, d. Let S be
+their sum and x the sum driven by the earlier setting. Return to the exact three-quarter and
+one-quarter deliveries. Then the first draw is S/4 + x/2. The heat is
+
+    S²/2 + (x−S/2)²/2.
+
+The three divisions use x equal to a+b, a+c and a+d, or their complements. Subtract the heat
+for AC from that for AB. Then do the same for AD. The two differences are
+
+    (a−d)(b−c)/2       and       (a−c)(b−d)/2.
+
+Hence an exact reading distinguishes AB together from both alternatives precisely when no
+job size on the AB side also occurs on the CD side. Equal demands across the two sides can
+be exchanged without changing either draw.
+
+Four different sizes are necessary and sufficient here for recovering the complete division
+in all cases. For 1, 2, 3 and 4 the three possible heats are 52, 50.5 and 50. A contact
+distinguishing these three values can preserve the division. One threshold alone cannot
+distinguish all three. Even one chosen pair can require more than a single threshold. Give
+A, B, C, D sizes 1, 3, 2, 4. The AB heat of 50.5 lies between the AC heat of 52 and the AD
+heat of 50.
+
+With more jobs and two drives the formula still gives just the unordered pair of total
+demands. Distinct individual sizes no longer suffice in general. Even with three activities
+on each drive, sizes 1 through 6 admit both 1+3+6 and 1+4+5 on one side. Each sum is 10,
+each other side sums to 11, and the relation between the jobs of sizes 1 and 3 changes. No
+assumption of unlimited precision repairs that loss.
+
+4. An alternative that uses order alone
+
+This second construction has a stronger scheduling condition and needs no readout of the
+amount drawn. The two uses of one setting finish before either use of the other. Either
+setting may go first, and the two activities within each pair can occur in either order.
+Every use changes one common part. Nothing tells it when a new pair starts.
+
+Start at state 0. A or B applies the first rule. C or D applies the second.
+
+Present state   After A or B   After C or D
+-------------   ------------   ------------
+0               1              2
+1               0              0
+2               0              1
+
+
+One use of each kind in either order returns 0 to 0. So two mixed pairs end at 0. Two of the
+first kind then two of the second give 0 → 1 → 0 → 2 → 1. Reversing the pairs gives 0 → 2 →
+1 → 0 → 1. The final state carries just the distinction we sought.
+
+Three states are necessary during the work, even though only two final answers are required.
+Assume a fixed deterministic operation per activity, no other changing state, no position
+signal and access only to the final state. On two states an operation either erases the
+previous state by giving one constant result or preserves the distinction by leaving the
+states alone or interchanging them. A constant operation can be put last in two histories
+with opposite answers and would erase the difference. If every operation preserves the
+distinction, all four operations can be reordered without changing the result. Neither
+possibility works.
+
+The state during the work matters. In ABCD and ACBD the states immediately before D are 2
+and 1 respectively. Exchanging just those states would reverse both final responses to the
+same last use. An independent calculation from a surviving schedule could ignore this
+exchange. That is a proposed separating intervention, not a report of a trial.
+
+The scheduling condition does real work. Keep the order ABCD but supply A and C from one
+setting and B and D from another. The final state is still 1. More generally, suppose two
+different divisions of the four positions are allowed, each with every assignment of
+activities. Choose two positions together in one division and apart in the other. Put A and
+B there. The entire named sequence can agree across opposite answers. No amount of memory of
+that sequence alone can decide the question.
+
+5. Why this is still short of observing an earlier observation
+
+Let two settings be copied. Drive the energy demands of A and B from one path while the two
+jobs obtain their actual answers from different copies. The supply still warms to 74. Or use
+one earlier setting for both jobs while spreading the power demand evenly. The heat is 72.
+
+Even the separate interruption checks in section 1 may survive. Keep the power branches to
+AB and CD and interchange only the inputs that give B and C their answers. Give a missing
+data input a default low so it cannot prevent a powered stroke. Disabling either drive still
+prevents its two strokes. Cutting one stroke branch still prevents only that stroke. The
+answers stay high on ordinary histories. If possible, vary one setting’s value while holding
+power routing fixed and check which answers change. This proposed comparison goes beyond the
+all-high histories.
+
+The physical rule still works. What failed was the assumed correspondence between the cause
+of the work being measured and the cause of the results being used. In the order example,
+scheduling can take the place of that correspondence. Both deserve independent scrutiny.
+
+Even in the original case the later activity might simply protect a warm supply. A
+connection from the inlet to a cooling delay establishes a use of a present condition. The
+very same mechanism, including its response to altered heat, admits this account. The
+stronger interpretation that the new registration concerns an earlier observation has to
+exclude something further.
+
+Claim                                           What follows
+---------------------------------------------   ----------------------------------------------
+Each setting must remain separately             The two constructions refute this requirement.
+accessible for a pair relation to be
+available later.
+
+Equal results of the four activities imply      Both constructions refute it.
+that no distinction about their origin
+remains.
+
+Any effects of common origin will do.           Simple accumulation and the equal-current
+                                                histories refute this.
+
+The later activity has identified an earlier    Still open. A protective response fits the
+observation as its subject.                     first construction.
+
+
+The designer supplied the local laws, the ordinary demands, the available contacts and the
+permitted histories. In the constructions the work would leave one common state and the
+later rule would use it. The identification of that state with a historical relation, the
+alternative account and all criticism here belong to us.
+
+A permanent attachment and a temporary causal connection are different requirements. We can
+dispense with the former here. Removing every way for the earlier difference to affect what
+survives would defeat the very distinction we want to explain.
+
+
+08    WHAT WOULD COUNT AS BREAKING TRACE?
+
+First comparisons
+
+Try to obtain an incorrect consequence on the stated assumptions. Independently look for an
+apparently wrong result that becomes right when its subject is made precise. Retain both
+kinds. Prefer a case small enough to settle by hand. Preserve the alternatives while
+inspecting the case.
+
+-   A claim that one table of answers works must survive all the included rows. Removing an
+    input cannot cure a collision with the same rows and result. Hiding an entry is
+    different from giving a literal symbol for absence.
+-   A displayed procedure has to use available information in time. Existence of some
+    procedure and survival of the particular procedure are different. Keep the same
+    receiving process and ask where the two checks separate.
+-   A count can survive a loss of information about which groupings or continuations work.
+    Compare all groups of the six-row repair example before and after restoring the two
+    centre rows. A proposal based on disjoint conflicts should be challenged with an
+    overlap.
+-   Check whether the claim, the example shown for it, and the set of further conclusions
+    that would be called into question all concern the same thing. Look beyond the current
+    list of registered checks. Distinguish a true contradiction, failure to notice a change,
+    limitations of access and mistaken interpretation.
+-   Follow any further surprises separately. An example devised after seeing a result must
+    be marked as such.
+
+Limits on interpretation
+
+A program’s response to a table cannot demonstrate that Ada formed that table, observed a
+historical relation, or judged an explanation. The attempt here is to find distinctions a
+theory of the receiving process would need. A failure to refute a claim in a small family is
+no general proof. Leave failures reproducible before considering any change.
+
+A further comparison prompted by the eight rows
+
+The eight rows supplied a counterexample after the first search. An old group could take a
+third case only while one obligation was absent. We had already demonstrated temporary
+release of a demand with a conflicting pair. Here no pair failed. The only new group was A1
+with B1 and B2.
+
+What happens if every demand stays in force? Keep the seven ordinary rows (records 2 through
+8 of the eight), give each an extra pulse which may be present or absent independently, and
+keep both possibilities for every row throughout. The reader can select one of P, R and W.
+The pulse forces W to zero before the reader sees it. Otherwise W carries the old value.
+Compare preventing the pulse from affecting W with simply denying the reader W. Give the
+reader neither the pulse nor the undisturbed value separately.
+
+I expect all 14 demands, every pair, the starting division and every smallest ending
+division to survive in all three tables. With the pulse able to interfere, every case can
+present W = 0, so losing that field should make no difference to which groups work.
+Preventing the interference should let the original three labels suffice through the change,
+with exactly one additional group available. A counterexample would be a valid first move
+with the interference possible, a further group changing, a changed smallest ending, or a
+failed intermediate reader with the interference excluded. As a control allow two reads. P
+with R already tells the case, so even the smallest final count should change.
+
+This is a comparison of formal requirements in the unmodified Trace reader. No physical
+experiment, trial of Ada or change to its records is proposed.
+
+Also check the relationship between the number of disjoint causes of a collision and the
+number of minimal ways to avoid all collisions. Use a baseline of nine zeros and three other
+rows that differ from it on disjoint triples of fields. Give the baseline alone the opposite
+reply. A minimal sufficient selection should consist of one member of each triple. Any
+smaller selection working, or any such selection failing, defeats that account.
+
+A cost that the first question did not include
+
+After seeing the interference comparison, add a second job. An unprotected branch operates
+just when the undisturbed input X is positive and the interfering pulse is absent. Hold its
+law fixed. The reader may be asked which early case occurred or whether that other branch
+operated. The earlier message cannot anticipate the later X, pulse or requested use. For
+either job the reader still gets one late reading.
+
+A simpler expectation would be that three late values suffice, since they distinguish three
+early cases. I think the new demand defeats it. Under ordinary mixing the branch can be read
+from W. Under protection, two B2 records with opposite answers agree on every permitted late
+contact. No number of messages about the early case could restore the distinction about the
+later pulse.
+
+Now allow W to be any deterministic function of X and the pulse. P and R stay fixed. A first
+move without a spare message has to serve a triple containing an original pair. Only A1 B1
+B2 has disjoint possible X values and contains an original pair. Both jobs require W there.
+The number of different pairs of required answers is five. I expect no four-valued W to do
+and a five-valued reading to suffice. A different first move, a way to use different fields
+for the two jobs, a smaller coding that works, or a failure to maintain both jobs at some
+step with five readings would defeat this account. Keep all fourteen histories. Use separate
+question files and the frozen reader. No Ada trial or repair.
+
+The examples with three, four and five values returned the expected divisions or
+impossibility. Check the lower end with W reporting only whether the other branch operates.
+Two values should suffice with a spare message throughout the change. One should fail on B2
+alone. As a separate finite check, classify all functions on the six possible pairs of X and
+pulse up to renaming their outputs. There are 203 partitions of six inputs. Only the
+five-way division that merges the two zero inputs, and the six-way division, should let both
+uses survive a first move without a spare. Compare all 203 with Keep on the unchanged
+reader, independently of how the four particular examples were chosen.
+
+
+09    HOW TO INSPECT THE FINDINGS
+
+The target was the released project at 75d2e597115ce1d4e2cf34c75c1d22c482956f3c. The report
+keeps the identities of its files and cases. No failed example is a change to the installed
+program. The questions and external checks are separate from Trace.
+
+In a browser
+
+Save and open reports/ada-as-a-whole/Trace.html in a full browser. Choose Open at the top.
+Select a JSON file from the questions folder. These are instructions for recalculating a
+question. They contain no accepted verdict. The second column below matters. The ordinary
+Question, Gaps, Plan and Keep examine different permissions even when the table is
+identical.
+
+Files                                      Section    What to compare
+----------------------------------------   --------   ----------------------------------------
+[arrival-1](questions/arrival-1.json),     Gaps       Keep copies of one source together.
+[arrival-2](questions/arrival-2.json)                 Count how many different answers the
+                                                      common step would have to give.
+
+[camera-1](questions/camera-1.json),       Gaps       Same contrast with a listed range.
+[camera-2](questions/camera-2.json)
+
+[repair-four](questions/repair-            Keep       Freely chosen grouping, actual end of
+four.json), [repair-                                  the route and survival of that end on
+six](questions/repair-six.json)                       restoration.
+
+[schedule-ordinary](questions/schedule-    Plan       Try the omitted records. B expires if
+ordinary.json), [schedule-                            passed over in the second file.
+expires](questions/schedule-
+expires.json)
+
+[cut-2](questions/cut-2.json),             Keep       One boundary at a time and then two in
+[cut-3](questions/cut-3.json), [cuts-                 succession. Choose First two as the
+together](questions/cuts-together.json)               earlier input.
+
+[eight-complete](questions/eight-          Keep       Follow the changes starting with the old
+complete.json), [eight-                               assignment. Only the first requirement
+released](questions/eight-released.json)              changes.
+
+[contact-mixed](questions/contact-         Keep       Keep all fourteen rows. Check available
+mixed.json), [unused](questions/contact-              fields and the number of inspections.
+unused.json),
+[protected](questions/contact-
+protected.json), [two
+readings](questions/contact-two.json)
+
+[both-one](questions/both-one.json),       Keep       Either use can be requested after
+[two](questions/both-two.json),                       sending. Compare the first move and the
+[ordinary](questions/both-                            capacity required.
+ordinary.json),
+[protected](questions/both-
+protected.json), [four](questions/both-
+four.json), [five](questions/both-
+five.json)
+
+[three-triples](questions/three-           Question   Minimal sufficient selections of the
+triples.json)                                         nine fields.
+
+
+In the fourteen-row files a label ending in a denotes a quiet row and b a pulse row. Labels
+are for the investigator. Neither the label nor the old message column is a free late input
+to Keep. In the two-use files the ordinary Question may show further fields that have no
+such role in Keep.
+
+Reproduce the checks
+
+Use a fresh public copy with Python 3.11 or later and Node.js 18 or later. These checks ran
+with Python 3.12.14 and Node.js 24.22.3. There are no third-party packages for the replay.
+From the top of the project run
+
+    python3 -ISB reports/breaking-trace/checks/verify.py
+
+Or give verify.py the path to a clean extracted Fable folder from the original release as
+one argument. It checks the program files, registered claims, source records and 15 case
+identities. A later study index can change the edition number. The question contents and
+files listed for comparison must still agree. Use a clean copy with an empty review journal.
+Keep any ongoing reviews in their own project.
+
+-   requests.js calls the released functions and opens all 24 saved questions. Recorded
+    answers include the 203 ways to report six conditions. Each key gives the identities of
+    reported values for X = 0, 1, 2 in order, quiet then pulse at each value. For instance
+    001234 combines the two zero cases. 3-2 means capacity three during a change to two. no
+    means failure even with early cases separated. no-start-3 means the old assignment fails
+    but another division into three works.
+-   crosscheck.py uses no Trace implementation. It compares the reported groups with
+    explicit row conflicts, partitions, numbered message assignments and transformations of
+    two states. Independent results include both routes to one labelled end. The general
+    arguments about arbitrary sizes are proofs on paper.
+-   old_record.py compares the earlier deliveries under the two rules by reading the saved
+    CSV and JSON. Counts
+-   sources.py builds the catalogue in four temporary copies. It leaves every program
+    unchanged. For the altered wait record the exchange is of A and B inside
+    /comparisons/0/sides/1/received in placement.json. The two wording changes affect only
+    the high-high row in acting-together.md. Observed notices distinguish the live Trace
+    scan from project status. The temporary copies disappear after inspection.
+
+The pre-existing integration is described in the memory guide. Its purpose is to retain a
+failed registered comparison and the named claims that use it. Project memory can separately
+notice a changed source file. Neither operation supplies all the missing comparisons. No new
+registration, exception or repair was added for these findings.
+
+
+SOURCES IN THE EVIDENCE PACKAGE
+
+experiments/ada-detail/evidence/one_place.json
+experiments/after-use/evidence/activity.py
+experiments/after-use/evidence/cycles.csv
+experiments/after-use/evidence/edits.csv
+experiments/after-use/evidence/examine.py
+experiments/after-use/evidence/first.json
+experiments/after-use/evidence/follow.py
+experiments/after-use/evidence/prepare.py
+experiments/wait-placement/evidence/placement.json
+experiments/wait-placement/evidence/placement.py
+memory/guide.md
+memory/trace/claims.json
+papers/acting-together.md
+papers/agreement-without-the-readings.md
+papers/keeping-the-use.md
+papers/one-process-two-records.md
+papers/through-a-change.md
+papers/without-a-complete-inlet.md
+reports/breaking-trace/checks/crosscheck.json
+reports/breaking-trace/checks/crosscheck.py
+reports/breaking-trace/checks/frozen.json
+reports/breaking-trace/checks/old-record.json
+reports/breaking-trace/checks/old_record.py
+reports/breaking-trace/checks/requests.js
+reports/breaking-trace/checks/results.json
+reports/breaking-trace/checks/source-results.json
+reports/breaking-trace/checks/sources.py
+reports/breaking-trace/checks/verify.py
+reports/breaking-trace/questions/arrival-1.json
+reports/breaking-trace/questions/arrival-2.json
+reports/breaking-trace/questions/both-five.json
+reports/breaking-trace/questions/both-four.json
+reports/breaking-trace/questions/both-one.json
+reports/breaking-trace/questions/both-ordinary.json
+reports/breaking-trace/questions/both-protected.json
+reports/breaking-trace/questions/both-two.json
+reports/breaking-trace/questions/camera-1.json
+reports/breaking-trace/questions/camera-2.json
+reports/breaking-trace/questions/contact-mixed.json
+reports/breaking-trace/questions/contact-protected.json
+reports/breaking-trace/questions/contact-two.json
+reports/breaking-trace/questions/contact-unused.json
+reports/breaking-trace/questions/cut-2.json
+reports/breaking-trace/questions/cut-3.json
+reports/breaking-trace/questions/cuts-together.json
+reports/breaking-trace/questions/eight-complete.json
+reports/breaking-trace/questions/eight-released.json
+reports/breaking-trace/questions/repair-four.json
+reports/breaking-trace/questions/repair-six.json
+reports/breaking-trace/questions/schedule-expires.json
+reports/breaking-trace/questions/schedule-ordinary.json
+reports/breaking-trace/questions/three-triples.json
+reports/enduring/README.md
+reports/which-arrival/README.md
+tools/ada_trace/carry.js
+tools/ada_trace/examples.js
+tools/ada_trace/gaps.js
+tools/ada_trace/library.py
+tools/ada_trace/plan.js
+tools/ada_trace/reader-carry.js
+tools/ada_trace/reason.js

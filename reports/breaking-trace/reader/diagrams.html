@@ -1,0 +1,43 @@
+<aside class="inset" id="pairs" aria-label="How the hidden number matters">
+<div class="meta">Worked example · step of arrival</div>
+<h3>What did hiding the number change?</h3>
+<div class="switches">
+<button type="button" data-hide="0" aria-pressed="false">See both</button>
+<button type="button" data-hide="1" aria-pressed="false">Hide one</button>
+<button type="button" data-hide="2" aria-pressed="true">Hide both</button>
+</div>
+<div class="pulse" aria-live="polite"><div class="pair"><div class="entry">Shuffled A<br><b id="copy1">?</b> → N</div><div class="entry">Shuffled B<br><b id="copy2">?</b> → silence</div></div>
+<p id="copytext"></p></div>
+<p class="note">This is a reading of the saved cases. The two steps come from the same entry in the source table. They can only be given one value under the shared-source assumption.</p></aside>
+<!-- divide -->
+<aside class="inset" id="path">
+<div class="meta">Worked example · the same destination</div>
+<h3>Follow one change at a time</h3>
+<p>Each box is one message. To tell its cases apart, the reader can read the digit (P), the letter (R), or one other signal (W). It must choose one reading for the whole box.</p>
+<div class="switches">
+<button type="button" data-way="1" aria-pressed="true">Three messages</button>
+<button type="button" data-way="0" aria-pressed="false">Four messages</button>
+</div>
+<div aria-live="polite" aria-atomic="true"><div id="slots" class="slots"></div><div id="journey"></div></div>
+<div class="actions"><button id="prev">← Back</button><span id="count"></span><button id="next" class="primary">Next move →</button></div>
+<p class="note">The highlighted case has just moved. Both routes were checked against every intermediate group. The fourth message is available only in the second route.</p>
+</aside>
+<!-- divide -->
+<aside class="inset" id="uses">
+<div class="meta">Worked example · five distinctions</div>
+<h3>What does the second use cost?</h3>
+<p>At the first move with no spare, A1 joins B1 and B2. Each box below represents things the chosen W reading cannot tell apart. The other branch acts on a positive value only in quiet.</p>
+<div class="switches"><button type="button" data-show="ordinary" aria-pressed="false">Pulse forces zero</button>
+<button type="button" data-show="protected" aria-pressed="true">Protected</button>
+<button type="button" data-show="four" aria-pressed="false">Four values</button>
+<button type="button" data-show="five" aria-pressed="false">Five values</button></div>
+<div aria-live="polite" class="pulse"><div id="groups"></div><p id="jobtext"></p></div>
+<p class="note">Only this temporary group is shown. Each job needs W here. Both jobs must be possible from the same preparation, even though only one will be requested.</p>
+</aside>
+<!-- divide -->
+<aside class="inset" id="recall">
+<div class="meta">Four possibilities · paper construction</div>
+<h3>Keep the pulse condition common</h3>
+<div class="switches"><button type="button" data-condition="0" aria-pressed="true">Quiet on both</button><button type="button" data-condition="1" aria-pressed="false">Pulse on both</button><button type="button" data-condition="2" aria-pressed="false">Pulse only at 1</button><button type="button" data-condition="3" aria-pressed="false">Pulse only at 2</button></div>
+<div aria-live="polite" class="pulse"><div class="pair"><div class="entry">First setting<br><b id="word1"></b><br><small id="same1"></small></div><div class="entry">Second setting<br><b id="word2"></b><br><small id="same2"></small></div></div><p id="paired"></p></div>
+<p class="note">The first reading is at X = 1 and the second at X = 2. The second setting swaps the meanings of readings 1 and 3. Compare 1 or 2, the low range, with 3 or 4, the high range. The last two buttons remove the common-pulse premise.</p></aside>
