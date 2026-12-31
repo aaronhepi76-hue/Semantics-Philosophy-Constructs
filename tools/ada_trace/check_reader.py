@@ -451,6 +451,13 @@ def inspect(page,width,screens):
     part.get_by_text('Inspect their intersections',exact=True).click()
     assert '4 can be necessary' in lab.inner_text()
     page.keyboard.press('Escape')
+    click('#save')
+    with page.expect_download() as take:
+        page.get_by_text('Save question',exact=True).click()
+    loc('#file').set_input_files(dict(name='six.json',mimeType='application/json',buffer=take.value.path().read_bytes()))
+    loc('#alert').get_by_text('Rechecked the table',exact=False).wait_for()
+    tab('Keep')
+    assert '3 at first → 3 needed during' in part.inner_text()
     part.get_by_text('Require record 1 again',exact=True).click()
     assert '3 at first → 4 needed during' in part.inner_text()
     fits()

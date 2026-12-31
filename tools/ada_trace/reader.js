@@ -460,7 +460,17 @@ async function read(file){
     const packet=JSON.parse(await file.text()),subject=packet?.case==='custom'?Tables.parse(packet.source):cases.find(x=>x.id===packet?.case);
     const accepted=Trace.open(subject,packet,ed.logic);
     Trace.examine(subject,accepted.q);
-    if(subject.custom)installTable(subject);
+    if(subject.custom){
+      // Recover only the display for an exact worked example with its
+      // original roles. Never infer a new role from a label or a name.
+      for(const key of Object.keys(Tables.sample)){
+        const example=Tables.parse(Tables.sample[key],key);
+        if(example.fingerprint!==subject.fingerprint)continue;
+        const roles=Carry.initial(example);
+        if(Object.keys(roles).every(k=>raw(roles[k])===raw(accepted.q.carry[k])))subject.template=key;
+      }
+      installTable(subject);
+    }
     query.set(subject.id,accepted.q);notes.set(subject.id,accepted.note);select(subject.id);
     report(subject.custom?'Rechecked the table in your file. These are supplied assumptions.':'Rechecked this question against the recorded comparison. Your note is under Save.');
   }catch(e){

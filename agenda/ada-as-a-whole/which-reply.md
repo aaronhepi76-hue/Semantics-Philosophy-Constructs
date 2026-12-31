@@ -1,0 +1,22 @@
+# Does a whole message have to fall out of use for its meaning to change?
+
+31 December 2026 · [The two routes](../../papers/through-a-change.md) · Fixed revision 6ab0d69
+
+There are 50 checked steps in the constructed route from the old arrangement to the ordinary 22-message assignment. The word “changes” is misleading here. There are 28 moves of early cases and 22 preparations of the receiving side. Thirteen of those preparations leave the written table identical. Five fill previous gaps, two withdraw earlier specifications and two alter previously specified replies. Four previously occupied combinations of slot and age take on different required replies. One altered slot still has two situations using it. Neither can receive the age at issue.
+
+Use the same right to change one part at a time between completed services. Fix the actual 92 middle situations and all their continuations. A slot is one physically distinguishable value among the 23 available throughout. Its name stays fixed. A destination is one of the 22 groups in a particular final arrangement and can occupy any slot of its own. Keep the two reports as a pair of effects. No requirement is allowed to lapse. The old organisation is supplied by the earlier reader. The stakes concern the revision of a proposed instruction. There is no Ada experiment here.
+
+For each slot and final age **actually required together by the old assignment**, ask whether the same combination ever has to give a different pair of replies along a proposed route. Count distinct combinations meeting this condition. A revision to an entry no old situation used, an arbitrary written reply on an unused input, or assigning a new number to a group is insufficient. Compare the fewest differences at the endpoint alone and the fewest such differences over a whole legal passage. This is a comparison of impossibility claims, with no target given to Ada.
+
+## Known before this check
+
+* The special one-group repair needs no different reply on a formerly used combination. It can extend two destinations with earlier gaps and leave the others unchanged.
+* In the ordinary assignment, destinations 5 and 19 each disagree with every old slot on at least one shared age. Each other destination has one compatible old slot. Forgetting how the change is to be made, assigning 5 and 19 to slots 15 and 16 respectively, or reversing those two, can leave just two changed combinations. The constructed route has four.
+* Four patterns in old slots 15 and 16 are promising obstacles. The pairs 000–00 and –000–0 in 15, and 000–10 and –001–0 in 16, use 0 for neither and 1 for L alone. A dash is unavailable. With no prior alteration to other occupied replies, every one of the four can reach only its own slot or its opposite. Moving any one to the opposite while the other three stay put would cause a conflict. The observation is about these four cases, and is not yet a proof of the cost of reaching the final division.
+* A possible rival uses one further change outside those two slots to free a case before another one moves. A different choice of destinations could also allow it. The relevant counts could be two, three or four.
+
+## How to object
+
+Check charges against the required replies, ignoring arbitrary extra replies printed by a program. For an assumed list of combinations that may differ, every situation can go only to slots whose old requirements agree with it outside the list. At the start assume every situation still has its old assignment. Release from consideration a situation that could move without disagreeing with any current occupant of a proposed destination still under consideration. Ignoring all released situations gives a more permissive problem than the one we have. If any situations left at the end must go to different destinations despite sharing one old slot, there is no route under this list. A release need not establish any working route.
+
+Every ordinary destination must fit some separate final slot under the same list. Look for a lower bound combining this observation with the cases that cannot be the first to leave. A witness for fewer changes must give a final assignment with distinct slots, compatible preparations before each sender change, no old requirement lost at any update, and a count including temporary uses of every original slot and age. If the proposed obstruction proves insufficient, report the open bound unless a complete argument is found. No empirical runs.
