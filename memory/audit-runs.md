@@ -455,3 +455,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [How long until the difference can affect a response?](../agenda/directed-return/access.md) and [the next place](../agenda/directed-return/beyond.md) at 6bf57e4. One 1.1a comparison. Separate clearing just before the fixed reset from clearing ahead of another opportunity for a change. Check the same row with and without an opposing delivery and preserve both totals while moving the delay increase.
 
 [Does one further effect amount to motion?](../agenda/directed-return/after-x.md) at aa99783. One 1.1a comparison. Prioritise the response behind as a condition for the next forward response. Separate onset and neighbourhood from attribution of a predecessor.
+
+[When the backward response lets another place fire](../agenda/directed-return/order.md) at aa8348a. One 1.1a comparison. Contrast redirecting a passage and interrupting it. Check the untouched aligned pair, the exact timing of a substitution and an additional partner in a longer wait.
