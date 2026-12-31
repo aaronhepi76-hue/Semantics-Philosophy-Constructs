@@ -443,3 +443,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [The same places send and receive](../agenda/simultaneous-lights/same-sites.md) at b4ed144. One 1.1a comparison. Distant changes can be removed while preserving the information needed to reconstruct them. Test an actual merger as well as a removal.
 
 [Forgetting order](../agenda/simultaneous-lights/forget.md), [direction counts](../agenda/simultaneous-lights/balance.md) and [unexpected response](../agenda/simultaneous-lights/pair-failure.md) at c2e7079. One 1.1a comparison. Distinguish the four signs from binary agreement and test the predicted change of recall at sixteen places.
+
+[What does the unintended response distinguish?](../agenda/simultaneous-lights/unasked.md) and [patterns](../agenda/simultaneous-lights/patterns.md) at 048c0ff. One 1.1a comparison. On adjacent endings a test for shared places already gives the same pattern. Separate the prior table, a later pulse and the change written with it. State whether one place or the whole field is being read.
