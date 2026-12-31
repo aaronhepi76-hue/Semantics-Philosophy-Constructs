@@ -618,3 +618,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Directed return · d9b10e3 | Caught | At sixteen, k=21, o has gained two on a at its last solitary middle. Only the receiving neighbour needs a gain below two. |
 | Directed return · d9b10e3 | Missed | Hold all row totals at k=1. Exchange the a marks through p. The two-contact selection changes from 2 to 0. |
 | Directed return · d9b10e3 | Missed | 13→02 and 13→24. A rule choosing the side opposite the other final light needs no earlier picture. |
+| Earlier neighbour · 02169ae | Missed | Every forced assignment path has one heading. Opposite headings in the same film are on different paths. |
