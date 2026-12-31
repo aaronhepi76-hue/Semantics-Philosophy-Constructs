@@ -3,7 +3,7 @@ function planCard(box){
   const target=record(q.target);
   const P=Plan.solve(Trace,c,q);
   planConclusion(P);
-  const title={fixed:'One order can be fixed in advance',adaptive:'Which field to read next depends on earlier replies',
+  const title={fixed:'One order can be fixed in advance',adaptive:P.masked?'A procedure avoids the gaps':'Which field to read next depends on earlier replies',
     blocked:'No plan can settle every case in time',conflict:'Even all the selected inputs would fall short',
     empty:'Too few rows',open:'A proposed reading is missing'};
   box.append(h('h3','','What if we cannot read everything together?'),
@@ -28,11 +28,12 @@ function planCard(box){
   const pane=div('hypothesis planResult');
   pane.append(cap('One procedure for every case'),h('h3','',title[P.state]));
   if(P.state==='empty')pane.append(p('Include at least two rows to compare answers.'));
-  if(P.state==='open')pane.append(p('Restore the missing readings first. This test needs complete selected columns even when a simpler rule might ignore some of them.'));
+  if(P.masked)pane.append(p('A working plan must avoid each hidden cell on every branch where it could be read. To rule out all plans we give the reader extra help. We leave out rows with missing answers and allow a hidden reading, if requested, to identify its row. Failure even with this help is decisive.','mini'));
+  if(P.state==='open')pane.append(p('Neither check settles this. Showing more of the record may help. The reader has not proved this missing value is necessary.'));
   if(P.state==='conflict')pane.append(p('These two cases agree on every selected input but need different answers. '+P.pair.map(i=>c.rows[i].name).join('  /  ')));
   if(P.separate)pane.append(p('For each pair that requires different answers, some selected field separates that pair.','tight'));
   if(P.fixed)pane.append(p(P.fixed.length?'Read in this order · '+P.fixed.map(record).join(' → ')+'.':'No further reading required.'));
-  if(P.state==='adaptive')pane.append(p('No single fixed list fits the limit. The following plan works because it chooses a further field according to what has arrived.'));
+  if(P.state==='adaptive'&&!P.masked)pane.append(p('No single fixed list fits the limit. The following plan works because it chooses a further field according to what has arrived.'));
   if(P.state==='blocked')pane.append(p('For every first choice there is a possible answer that leaves no successful continuation. Follow the branches to the two cases still unresolved.'));
   function show(t,level=0){
     const group=div('tree');
@@ -58,9 +59,9 @@ function planCard(box){
   if(P.plan){
     const d=fold(P.state==='blocked'?'Check every attempted first reading':'Follow a working plan',pane);
     d.open=true;d.append(show(P.plan));
-    const fixed=fold('Why can we say this about a fixed order?',pane);
+    const fixed=fold(P.masked?'Fixed lists using only complete columns':'Why can we say this about a fixed order?',pane);
     const choices=P.ways.map(s=>s.length?list(s):'Constant answer');
-    fixed.append(p('Every sufficient fixed list contains at least one of the following sets. Its size must fit the limit. At most one of its fields can expire after the first consultation.','mini'));
+    fixed.append(p(P.masked?'We list sufficient sets minimal under removal among complete columns. We make no claim about fixed lists involving missing cells.':'Every sufficient fixed list contains at least one of the following sets. Its size must fit the limit. At most one of its fields can expire after the first consultation.','mini'));
     for(const k of choices)fixed.append(p(k,'tight'));
   }
   box.append(pane);
@@ -76,7 +77,7 @@ function planCard(box){
 function planConclusion(P){
   const frame=div('result '+(['fixed','adaptive'].includes(P.state)?'fits':['blocked','conflict'].includes(P.state)?'conflict':'open'));
   const banner=div('verdict'),result=div();
-  const t={fixed:'A fixed list suffices',adaptive:'Only a conditional plan works',open:'The complete table is unavailable',
+  const t={fixed:'A fixed list suffices',adaptive:P.masked?'A plan works using visible readings':'Only a conditional plan works',open:'No verdict with these omissions',
            empty:'Too few rows',blocked:'No plan meets this limit',conflict:'Even all the selected fields together fail'};
   result.append(h('h2','',t[P.state]),p('Plan · '+q.reads+(q.reads===1?' consultation':' consultations')+' at most. The result required is “'+c.columns[q.target]+'”.'));
   const selected=q.early.filter(k=>q.view.includes(k));
@@ -91,10 +92,10 @@ function planChallenge(){
   const a=Plan.extend(Trace,c,q),d=div();
   d.append(p('Restore '+q.skip.length+' rows. Keep '+q.reads+(q.reads===1?' consultation':' consultations')+' at most. The same fields expire. All hidden cells stay hidden.'));
   const text={conflict:'The selected fields can agree with incompatible results.',blocked:'Every plan fails under the same reading limit and expiry rules.',
-    open:'Some readings are unavailable. The extension remains open.',fixed:'A fixed order works on the larger set.',adaptive:'A conditional plan works. No one fixed list does.'};
+    open:'Unsettled by the checks on the visible readings.',fixed:'A fixed order works on the larger set.',adaptive:a.masked?'A plan works on the visible readings.':'A conditional plan works. No one fixed list does.'};
   d.append(info('Allowing a new plan',text[a.state]));
   if(a.held){
-    const held={conflict:'The plan shown cannot keep all its previous choices and stopping points.',open:'The extension is open.',fits:'The decisions and stopping points shown can be kept.'};
+    const held={conflict:'The plan shown cannot keep all its previous choices and stopping points.',open:'Unsettled by the checks on the visible readings.',fits:'The decisions and stopping points shown can be kept.'};
     d.append(info('Keeping earlier choices',held[a.held.state]));
     if(a.held.pair)d.append(p('A previous stopping point gives the wrong answer for a restored row. Compare '+a.held.pair.map(i=>c.rows[i].name).join(' / ')+'.','tight'));
     if(a.held.rows)d.append(p('An unfamiliar answer leaves too little access for '+a.held.rows.map(i=>c.rows[i].name).join(' / ')+'.','tight'));

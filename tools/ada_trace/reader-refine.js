@@ -35,7 +35,9 @@ function refinementCard(box,r,cases){
 function fixedMessage(box,r,cases,data){
   const part=div('permission');
   part.append(h('h3','','Check the old message you supplied'));
-  if(r.old.state==='invalid'){
+  if(r.old.state==='open'){
+    part.append(p('A supplied old label is hidden. The free redesign above remains independent of that label. This extra comparison requires the whole old column.'));
+  }else if(r.old.state==='invalid'){
     part.append(p('The same earlier record has different old labels in '+r.old.pair.map(i=>data.rows[i].name).join(' and ')+'. This is not a deterministic function of the earlier fields. The result above allows redesign and leaves this field out.'));
   }else{
     const {parts,lost,count}=r.old;

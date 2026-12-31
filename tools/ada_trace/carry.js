@@ -46,12 +46,13 @@ const Carry=(()=>{
   function base(T,c,q){
     T.validate(c,q);
     if(!q.carry)return {state:'unavailable'};
-    const {before,after,uses,budget,full}=q.carry;
+    const {before,uses,budget,full}=q.carry;
+    const after=budget?q.carry.after:[];
     if(full&&(q.skip.length||q.hide.length))return {state:'masked'};
     const data=dataset(c,q);
     const active=data.rows.map((r,i)=>i).filter(i=>!q.skip.includes(i));
     if(!active.length)return {state:'empty'};
-    const keys=[...before,...after,...uses,...(q.carry.legacy?[q.carry.legacy]:[])];
+    const keys=[...before,...after,...uses];
     if(active.some(i=>keys.some(k=>q.hide.includes(i+'.'+k))))return {state:'open'};
     const value=(i,f)=>data.rows[i].cells[f].v;
     const record=(i,fields)=>fields.map(f=>value(i,f));
@@ -151,7 +152,11 @@ const Carry=(()=>{
     const r=base(T,c,q);
     if(r.state==='fits'){
       r.refinement=refine.compare(r);
-      if(q.carry.legacy)r.old=refine.fixed(r,dataset(c,q),q.carry);
+      if(q.carry.legacy){
+        const f=q.carry.legacy;
+        const missing=r.types.some(t=>t.rows.some(i=>q.hide.includes(i+'.'+f)));
+        r.old=missing?{state:'open'}:refine.fixed(r,dataset(c,q),q.carry);
+      }
     }
     return r;
   }

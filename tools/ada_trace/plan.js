@@ -13,23 +13,42 @@ const Plan=(()=>{
     if(ids.length<2)return {state:'empty'};
     const fail=initial.conflicts[0];
     if(fail)return {state:'conflict',pair:[fail.i,fail.j]};
-    if(ids.some(i=>[q.target,...q.view].some(k=>q.hide.includes(i+'.'+k))))
-      return {state:'open'};
+    const hidden=new Set(q.hide),missing=(i,k)=>hidden.has(i+'.'+k);
+    const complete=q.view.filter(k=>!ids.some(i=>missing(i,k)));
+    const masked=complete.length!==q.view.length||ids.some(i=>missing(i,q.target));
     const early=k=>q.early.includes(k);
-    const ways=T.minimal(c,q,q.view);
+    const ways=T.minimal(c,q,complete);
     const eligible=ways.filter(s=>s.filter(early).length<=1).map(a=>[...a].sort((x,y)=>Number(early(y))-Number(early(x))));
     const fixed=eligible.find(row=>row.length<=q.reads);
-    const plan=tree(c,q.target,ids,fixed??q.view,q.reads,q.early,!!fixed);
+    const plan=fixed?tree(c,q.target,ids,fixed,q.reads,q.early,true):
+      inspect(c,q.target,ids,q.view,q.reads,q.early,missing);
+    if(plan.state==='open')return {state:'open',masked};
     if(fixed&&plan.state==='blocked')throw Error('Fixed strategy was incorrectly ruled out');
     return {state:fixed?'fixed':plan.state==='blocked'?'blocked':'adaptive',
-      separate:ways.length>0,fixed:fixed??null,plan,ways,eligible};
+      masked,separate:ways.length>0,fixed:fixed??null,plan,ways,eligible};
   }
-  function tree(c,goal,ids,fields,budget,expires=[],fixed=false){
+  // Lower and upper checks. For a positive answer, never read a hidden
+  // cell on a reached branch. To refute every possible plan, allow a
+  // missing input to give away the entire row when read. Even then each
+  // first choice must have a failing branch made of visible replies.
+  function inspect(c,goal,ids,fields,time,expires,missing){
+    const known=ids.filter(i=>!missing(i,goal));
+    if(!known.length)return {state:'open'};
+    if(known.length===ids.length){
+      const good=tree(c,goal,ids,fields,time,expires,false,missing);
+      if(good.state!=='blocked')return good;
+      if(!fields.some(k=>ids.some(i=>missing(i,k))))return good;
+    }
+    const easier=tree(c,goal,known,fields,time,expires,false,missing,true);
+    return easier.state==='blocked'?easier:{state:'open'};
+  }
+  function tree(c,goal,ids,fields,budget,expires=[],fixed=false,missing=null,gift=false){
     const target=i=>raw(c,i,goal);
     const early=k=>expires.includes(k);
     const response=(group,field)=>{
       const groups=new Map();
       for(const i of group){
+        if(missing?.(i,field))continue;
         const name=JSON.stringify(raw(c,i,field));
         if(!groups.has(name))groups.set(name,[]);
         groups.get(name).push(i);
@@ -43,6 +62,7 @@ const Plan=(()=>{
         return {state:'blocked',pair:[i,j],cause:time===0?'limit':'expired'};
       const reasons=[];
       for(const k of (fixed?remaining.slice(0,1):remaining)){
+        if(!gift&&missing&&group.some(i=>missing(i,k)))continue;
         const next=remaining.filter(f=>f!==k&&!early(f));
         const answers=[];
         const branches=response(group,k);
@@ -67,19 +87,20 @@ const Plan=(()=>{
     T.validate(c,q);
     if(!q.skip.length||c.modes)return {state:'inapplicable'};
     const current=solve(T,c,q),full=solve(T,c,{...q,skip:[]});
-    const result={state:full.state,original:current.state};
+    const result={state:full.state,original:current.state,masked:!!full.masked};
     if(!['adaptive','fixed'].includes(current.state))return result;
-    if(c.rows.some((r,i)=>[...q.view,q.target].some(k=>q.hide.includes(i+'.'+k))))
-      return {...result,held:{state:full.state==='conflict'?'conflict':'open'}};
+    const hidden=new Set(q.hide),missing=(i,k)=>hidden.has(i+'.'+k);
     function reuse(step,group,fields,time){
       if(step.state==='settled'){
-        const bad=group.find(i=>!same(raw(c,i,q.target),step.result));
+        const bad=group.find(i=>!missing(i,q.target)&&!same(raw(c,i,q.target),step.result));
         if(bad!==undefined)return {state:'conflict',pair:[step.rows[0],bad],cause:'settled'};
-        return {state:'fits'};
+        return {state:group.some(i=>missing(i,q.target))?'open':'fits'};
       }
       const remaining=fields.filter(k=>k!==step.field&&!q.early.includes(k));
       const observed=new Map();
+      let uncertain=false;
       for(const i of group){
+        if(missing(i,step.field)){uncertain=true;continue}
         const k=JSON.stringify(raw(c,i,step.field));
         if(!observed.has(k))observed.set(k,[]);
         observed.get(k).push(i);
@@ -87,15 +108,19 @@ const Plan=(()=>{
       for(const [key,ids] of observed){
         const old=step.answers.find(s=>JSON.stringify(s.value)===key);
         if(old){
-          const res=reuse(old.step,ids,remaining,time-1);if(res.state==='conflict')return res;
+          const res=reuse(old.step,ids,remaining,time-1);
+          if(res.state==='conflict')return res;
+          if(res.state==='open')uncertain=true;
         }else{
-          const next=tree(c,q.target,ids,remaining,time-1);
+          const next=inspect(c,q.target,ids,remaining,time-1,[],missing);
+          if(next.state==='open')uncertain=true;
           if(next.state==='blocked')return {state:'conflict',cause:'new reply',rows:ids};
         }
       }
-      return {state:'fits'};
+      return {state:uncertain?'open':'fits'};
     }
     result.held=reuse(current.plan,c.rows.map((r,i)=>i),q.view,q.reads);
+    if(['blocked','conflict'].includes(full.state)&&result.held.state==='open')result.held={state:'conflict'};
     if(result.held.state==='fits'&&!['adaptive','fixed'].includes(full.state))
       throw Error('An extended plan cannot be stronger than a new one');
     return result;

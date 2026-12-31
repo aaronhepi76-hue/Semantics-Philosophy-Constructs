@@ -686,3 +686,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Volume · 4c3f1a1 | Missed | Access. Deselect and reselect sent. The two-consultation limit survives, the expiry disappears. |
 | Volume · 4c3f1a1 | Missed | A first-only. Result A XOR (if B then D else C). Adaptive choice can start at step three. |
 | Volume · 4c3f1a1 | Missed | Old conflicts AB, CD. Add AD and BC. Smallest old divisions cost 2 or 4 after splitting. No 3. |
+| Restored procedures · d759121 | Missed | Sender. Hide duration on 0811 as Old message. First and late signals already conflict on source. Free redesign still reports open. |

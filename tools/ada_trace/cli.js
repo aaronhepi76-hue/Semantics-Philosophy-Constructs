@@ -2,14 +2,13 @@
 'use strict';
 const T=require('./reason.js'),fs=require('node:fs'),path=require('node:path');
 const d=JSON.parse(fs.readFileSync(path.join(__dirname,'edition.json'),'utf8'));
-const args=process.argv.slice(2);
-const put=o=>console.log(JSON.stringify(o,null,2));
 const find=id=>{
   const c=d.cases.find(x=>x.id===id);
   if(!c)throw Error('No such case. Run without arguments to see the case IDs.');
   return c;
 };
-function check(){
+function check(argv,env){
+  const args=argv.slice();
   if(!args.length){
     for(const c of d.cases)console.log(c.id,c.title);
     return;
@@ -19,14 +18,14 @@ function check(){
     const phrase=args.slice(1).join(' ').toLowerCase();
     const results=Object.entries(d.index).filter(([id,r])=>[id,r.title,...r.aliases,r.comparison,...r.paths]
       .join(' ').toLowerCase().includes(phrase));
-    return put(Object.fromEntries(results));
+    return (Object.fromEntries(results));
   }
   const [keep,plan,full]=['--keep','--plan','--trace'].map(x=>x===args[0]);
   if(keep||plan||full)args.shift();
   if(['--keep','--plan','--trace'].includes(args[0]))throw Error('Select one of --plan, --keep or --trace.');
   if(keep&&args[0]!=='--open'&&args.length>(args[0]==='--table'?2:1))
     throw Error('Use BEFORE, LATER, USES and OLD_MESSAGE with --keep. Positional fields define a different comparison.');
-  if(keep&&'FULL_GRID' in process.env&&args[0]!=='--open'&&!['0','1'].includes(process.env.FULL_GRID))
+  if((keep||full)&&'FULL_GRID' in env&&args[0]!=='--open'&&!['0','1'].includes(env.FULL_GRID))
     throw Error('FULL_GRID must be 0 or 1.');
   let c,q;
   if(args[0]==='--open'){
@@ -50,26 +49,29 @@ function check(){
     }
     if(target)q.target=target;
   }
+  if(args[0]!=='--open'&&!c.modes){
+    if(plan||full){
+      if('READ_LIMIT' in env)q.reads=Number(env.READ_LIMIT);
+      if('FIRST_ONLY' in env)q.early=env.FIRST_ONLY?env.FIRST_ONLY.split(','):[];
+    }
+    if(keep||full){
+      for(const [e,k] of [['BEFORE','before'],['LATER','after'],['USES','uses']]){
+        if(e in env)q.carry[k]=env[e]?env[e].split(','):[];
+      }
+      if('READ_LIMIT' in env)q.carry.budget=Number(env.READ_LIMIT);
+      if('KEEP_READ_LIMIT' in env)q.carry.budget=Number(env.KEEP_READ_LIMIT);
+      q.carry.full=env.FULL_GRID==='1';
+      q.carry.legacy=env.OLD_MESSAGE||'';
+    }
+  }
   if(keep){
     if(!q.carry)throw Error('No earlier message in this case.');
-    if(args[0]!=='--open'){
-      for(const [e,k] of [['BEFORE','before'],['LATER','after'],['USES','uses']]){
-        if(e in process.env)q.carry[k]=process.env[e]?process.env[e].split(','):[];
-      }
-      if('READ_LIMIT' in process.env)q.carry.budget=Number(process.env.READ_LIMIT);
-      q.carry.full=process.env.FULL_GRID==='1';
-      q.carry.legacy=process.env.OLD_MESSAGE||'';
-    }
     const result=require('./carry.js').solve(T,c,q);
-    return put({case:c.id,logic:d.logic,question:q.carry,result,...(q.skip.length?{extension:require('./carry.js').extend(T,c,q)}:{}),...(q.carry.full?{grid:c.whole}:{})});
+    return ({case:c.id,logic:d.logic,question:q.carry,result,...(q.skip.length?{extension:require('./carry.js').extend(T,c,q)}:{}),...(q.carry.full?{grid:c.whole}:{})});
   }
   if(plan){
-    if(args[0]!=='--open'){
-      q.reads=Number(process.env.READ_LIMIT||'2');
-      q.early=process.env.FIRST_ONLY?process.env.FIRST_ONLY.split(','):[];
-    }
     const answer=require('./plan.js').solve(T,c,q);
-    return put({case:c.id,logic:d.logic,question:q,consultation:answer,...(q.skip.length?{extension:require('./plan.js').extend(T,c,q)}:{})});
+    return ({case:c.id,logic:d.logic,question:q,consultation:answer,...(q.skip.length?{extension:require('./plan.js').extend(T,c,q)}:{})});
   }
   const result=T.summary(c,q);
   if(full&&!c.modes){
@@ -80,6 +82,12 @@ function check(){
   result.version={case:c.custom?'supplied':c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;
   if(full&&q.skip.length)result.extensions={joint:require('./challenge.js').widen(T,c,q),plan:require('./plan.js').extend(T,c,q),keep:require('./carry.js').extend(T,c,q)};
-  put(result);
+  return result;
 }
-try{check()}catch(error){console.error(error.message);process.exitCode=1}
+module.exports=check;
+if(require.main===module){
+  try{
+    const result=check(process.argv.slice(2),process.env);
+    if(result!==undefined)console.log(JSON.stringify(result,null,2));
+  }catch(error){console.error(error.message);process.exitCode=1}
+}

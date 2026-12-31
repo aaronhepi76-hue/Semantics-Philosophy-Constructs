@@ -170,7 +170,8 @@ assert.equal(available('access',{reads:1}).state,'blocked');
 assert.equal(available('access',{early:['sent']}).state,'blocked');
 assert.equal(available('access',{reads:3,early:['sent']}).state,'fixed');
 assert.equal(available('access',{reads:3,early:['sent','first']}).state,'blocked');
-assert.equal(available('access',{hide:['1.first']}).state,'open');
+assert.equal(available('access',{hide:['1.first']}).state,'adaptive');
+assert.equal(available('access',{hide:['1.kind']}).state,'open');
 assert.throws(()=>available('access',{early:['absent']}));
 assert.throws(()=>available('access',{reads:4}));
 // Verify every leaf of an exhibited plan on the actual records. In a
@@ -395,7 +396,10 @@ assert.deepEqual(restored.held,{state:'conflict',pair:[1,9],cause:'settled'});
 const twoAllowed=P.extend(T,uses,{...firstFour,reads:2});
 assert.equal(twoAllowed.state,'fixed');
 assert.deepEqual(twoAllowed.held,restored.held);
-assert.equal(P.extend(T,uses,{...firstFour,hide:['9.ageE']}).held.state,'open');
+assert.equal(P.extend(T,uses,{...firstFour,hide:['9.ageE']}).held.state,'conflict');
+assert.equal(P.extend(T,uses,{...firstFour,hide:['9.ageL']}).state,'blocked');
+assert.equal(P.extend(T,uses,{...firstFour,reads:2,hide:['9.ageL']}).state,'fixed');
+assert.equal(P.extend(T,uses,{...firstFour,reads:2,hide:['9.ageE']}).state,'open');
 assert.equal(Carry.extend(T,uses,firstFour).count,4);
 const keepOne=Carry.extend(T,uses,{...firstFour,skip:[1,2,3,...firstFour.skip]});
 assert.deepEqual([keepOne.previousCount,keepOne.count],[1,4]);
@@ -411,3 +415,26 @@ const spacedCosts=Tables.parse(['r|early|late|old|new','A1|A|ab|0|0','B1|B|ab|1|
  'B2|B|bc|0|0','C2|C|bc|0|1'].join('\n'),'revision');
 assert.deepEqual(options(message(spacedCosts))[0],[2,2,4]);
 console.log('Verified permissions, restoration with fixed stopping points, changed costs, route baselines and available inputs.');
+
+// An ignored gap cannot dismiss a visible counterexample. A withheld old
+// label restricts only the question about the original instruction.
+const unusedReceipt=edit('packet',{view:['out','again','received'],target:'back',reads:1,skip:[4],hide:['4.received']});
+const sealed=P.extend(T,find('packet'),unusedReceipt);
+assert.equal(sealed.state,'fixed');
+assert.deepEqual(sealed.held.pair,[0,4]);
+const duration=edit('sender',{hide:['1.duration'],skip:[1]});
+duration.carry={...duration.carry,before:['first'],after:['late'],uses:['source'],legacy:'duration'};
+assert.deepEqual(P.extend(T,find('sender'),duration).held.pair,[0,1]);
+assert.equal(Carry.solve(T,find('sender'),duration).state,'fits');
+assert.equal(Carry.extend(T,find('sender'),duration).state,'impossible');
+const gapOld={...duration,skip:[],hide:['2.duration']};
+gapOld.carry={...duration.carry,uses:['expr']};
+assert.equal(Carry.solve(T,find('sender'),gapOld).old.state,'open');
+const cliResult=require('./cli.js');
+for(const how of ['--plan','--trace']){
+  const report=cliResult([how,'access'],{READ_LIMIT:'1',FIRST_ONLY:'sent'});
+  assert.equal(report.consultation.state,'blocked');
+  assert.deepEqual(report.question.early,['sent']);
+  assert.equal(report.question.reads,1);
+}
+console.log('Verified masked challenges and matching command-line permissions.');

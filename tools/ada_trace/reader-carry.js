@@ -32,7 +32,7 @@ function carryCard(box){
   }else{
     text.append(h('h2','',titles[r.state]));
     if(r.state==='impossible')text.append(p('The earlier record “'+early(r.type)+'” admits no procedure for “'+c.columns[r.use]+'” with this later access. The limit is in what can be consulted later.'));
-    if(r.state==='open')text.append(p('Keep needs the assigned columns complete. The present selection has a withheld value.'));
+    if(r.state==='open')text.append(p('This count requires complete early values, required answers and any permitted late columns. A cell is withheld. This limit of the reader does not establish that the hidden value matters.'));
     if(r.state==='masked')text.append(p('The large table requires all rows and readings. Keep the current selection or explicitly restore everything below.'));
     if(r.state==='limit')text.append(p('With different late possibilities across earlier records the reader handles up to nine distinct earlier records and six later fields. This is a limit of the tool.'));
     if(r.state==='empty')text.append(p('Include a row to impose a requirement.'));
@@ -190,7 +190,7 @@ function carryChallenge(){
     impossible:'Even a full description of the earlier record no longer suffices.'};
   d.append(info('Required messages with a fresh design',answer[a.state]));
   if(a.oldMessage){
-    d.append(p(a.oldMessage.state==='checked'?'Preserving the supplied old message as well requires '+a.oldMessage.count+' different labels after restoration.':
+    d.append(p(a.oldMessage.state==='open'?'The old label check needs a withheld label. The new design does not use it.':a.oldMessage.state==='checked'?'Preserving the supplied old message as well requires '+a.oldMessage.count+' different labels after restoration.':
       'On the larger set, a single early record would give different old labels. The supplied label cannot be a deterministic message of these fields.','tight'));
   }
   d.append(p('These counts allow the grouping and later procedures to change. Equal counts alone do not show that a particular rule still works.','mini tight'),
