@@ -615,3 +615,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Directed return · aa8348a | Missed | After 290 returns, use p at every third contact. The centre gains 22 earlier units. Block 30 gives {1,2} in place of 2. |
 | Directed return · aa8348a | Missed | At 414 returns, 0 also receives from 3. Withhold 3 to 2, and 0 and 4 continue. Also withhold 3 to 0, and 4 alone cannot continue. |
 | Directed return · aa8348a | Caught | At sixteen, one return, after 15 the intact successor at 0 is already quiet. Earlier interruptions test necessity only while a successor is live. |
+| Directed return · d9b10e3 | Caught | At sixteen, k=21, o has gained two on a at its last solitary middle. Only the receiving neighbour needs a gain below two. |
+| Directed return · d9b10e3 | Missed | Hold all row totals at k=1. Exchange the a marks through p. The two-contact selection changes from 2 to 0. |
+| Directed return · d9b10e3 | Missed | 13→02 and 13→24. A rule choosing the side opposite the other final light needs no earlier picture. |

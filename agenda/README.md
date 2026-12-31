@@ -4,6 +4,10 @@
 
 [Which direction, where and when?](directed-return/question.md) · [Why the pulses alone leave the answer open](../papers/what-kept-firing.md)
 
+[Revised scope](directed-return/scope.md) · [Bound and continuation](directed-return/access.md) · [General case](directed-return/common.md) · [Beyond the light](directed-return/beyond.md) · [Proposed trials](directed-return/tests.md) · [Two kinds of clearing](directed-return/checks.md)
+
+[What follows at the next place?](directed-return/after-x.md) · [Order](directed-return/order.md) · [Without a film](directed-return/substitute.md) · [Interruptions](directed-return/order-tests.md) · [Redirection](directed-return/direction-controls.md) · [What happened](../reports/directed-return/README.md)
+
 ## What could a division between simultaneous lights change?
 
 [Question and prior claims](simultaneous-lights/question.md) · [Revised scope](simultaneous-lights/scope.md) · [The proposed local rule](simultaneous-lights/range.md) · [Crowded pictures](simultaneous-lights/dense.md) · [Checks before a field](simultaneous-lights/range-tests.md) · [Two kinds of uncertainty](simultaneous-lights/range-controls.md)

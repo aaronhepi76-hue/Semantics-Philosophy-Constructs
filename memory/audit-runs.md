@@ -457,3 +457,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Does one further effect amount to motion?](../agenda/directed-return/after-x.md) at aa99783. One 1.1a comparison. Prioritise the response behind as a condition for the next forward response. Separate onset and neighbourhood from attribution of a predecessor.
 
 [When the backward response lets another place fire](../agenda/directed-return/order.md) at aa8348a. One 1.1a comparison. Contrast redirecting a passage and interrupting it. Check the untouched aligned pair, the exact timing of a substitution and an additional partner in a longer wait.
+
+[Which place came next?](../reports/directed-return/README.md) at d9b10e3. One 1.1a comparison. Restrict the bound on the gain to the receiving neighbour. Specify the unchanged links needed alongside totals. Vary the earlier picture with the whole final picture fixed.

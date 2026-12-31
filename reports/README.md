@@ -1,5 +1,7 @@
 # Research reports
 
+[**Which place came next?**](directed-return/README.md) · 31 December · [Change one delivery](directed-return/A-direction.html) · [From a change in a pair to a direction](../papers/why-the-other-place-fired.md)
+
 [**What kept firing?**](simultaneous-lights/README.md) · 31 December · [When an early change prevents a later one](simultaneous-lights/Lights.html) · [Relative movement in simultaneous pictures](../experiments/simultaneous-lights/README.md)
 
 [**Which way together?**](movement-field/README.md) · 31 December · [Two steps and a timing limit](movement-field/Steps.html) · [Calculation](../papers/a-direction-without-a-compass.md)

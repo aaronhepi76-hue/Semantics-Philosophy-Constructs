@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Which place came next?**](reports/directed-return/README.md) · [Interrupt or reverse a sequence](reports/directed-return/A-direction.html) · [An effect with no fixed deadline](papers/an-effect-with-no-fixed-deadline.md) · [Why the other place fired](papers/why-the-other-place-fired.md) · [Reproduce](experiments/directed-return/README.md)
+
 [**What kept firing?**](reports/simultaneous-lights/README.md) · [Compare fifteen and sixteen places](reports/simultaneous-lights/Lights.html) · [Sharp limits on the pictures](papers/how-far-can-agreement-depend.md) · [Why the activity persists](papers/what-kept-firing.md) · [Reproduce](experiments/simultaneous-lights/README.md)
 
 [**Which way together?**](reports/movement-field/README.md) · [Change a step](reports/movement-field/Steps.html) · [Relative movement and the limit on timing](papers/a-direction-without-a-compass.md) · [Record](experiments/movement-field/README.md)

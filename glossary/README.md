@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Time required for an effect.** An earlier difference may still be able to affect activity following every finite wait even when no fixed number of further contacts suffices for all waits. State the recipient, allowed stimulation and consequence. [An example with no fixed deadline](../papers/an-effect-with-no-fixed-deadline.md)
+
 **Boundary in transmission.** The same signal can affect a neighbour under one arrangement and fail to reach it under another. Specify the sender, recipient, timing and conditions. In [the neighbouring lights](../reports/simultaneous-lights/README.md) this local division can depend on how lights moved. It leaves open whether the lights belong to a single object.
 
 **Persisting activity.** A pattern of pulses continues under a stated continuation of inputs. [Alternating pulses](../papers/what-kept-firing.md) can repeat indefinitely while a connection changes on each return. A pulse received once at a late time does not establish indefinite persistence.

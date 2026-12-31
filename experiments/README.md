@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[When can a difference between opposite shifts be used?](directed-return/README.md) · [Keep a response and prevent it continuing](../reports/directed-return/A-direction.html) · [Bounds and substitutions](../papers/why-the-other-place-fired.md)
+
 [What can one moving light change for its neighbour?](simultaneous-lights/README.md) · [Compare 603 and 623 ending at 012](../reports/simultaneous-lights/Lights.html) · [How long can a response continue?](../papers/what-kept-firing.md)
 
 [Which way together?](../reports/movement-field/README.md) · [Using relative movement in the changing field](movement-field/README.md) · [What has to be there before the second step](../agenda/movement-field/cut.md)

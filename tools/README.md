@@ -1,5 +1,9 @@
 # Check the repository
 
+## Which place came next?
+
+Run `python3 -ISB tools/replay.py directed-return` to reproduce [the two procedures](../experiments/directed-return/README.md). Rebuild [the offline reader](../reports/directed-return/A-direction.html) with `python3 -ISB tools/read_returning.py`. The optional `python3 -B tools/check_returning.py` checks the display and selected passages against the fractional calculation using Playwright and Chromium.
+
 ## What kept firing?
 
 Run `python3 -ISB tools/replay.py simultaneous-lights` for the [study of movement at neighbouring places](../experiments/simultaneous-lights/README.md). Rebuild the [offline reader](../reports/simultaneous-lights/Lights.html) with `python3 -ISB tools/read_lights.py`. With Playwright and Chromium run `python3 -B tools/check_lights.py` to compare the displays against a separate reconstruction at five widths.
