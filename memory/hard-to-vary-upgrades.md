@@ -634,3 +634,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving square · f2be17c | Missed | (1,0) to (0,0) alone is absent from the 278-site preparation. One parity gives 45 occupied pairs and 219 colourings. Both give 2,025 and 47,961. |
 | Without a start · 8c8ae43 | Caught | Four vertices in a path. A set removing duplicates with no degree input keeps every step alike. The middle step alone is impossible. |
 | Without a start · 8c8ae43 | Missed | One identically marked step per disjoint square versus two opposite marked steps on the eight-cycle. Same anonymous histories. Exactly one marked step can be used only in the former. |
+| Without a start · baf5df2 | Missed | A filled two-by-four has no Z and four adjacent middle L sites. The local substitutes block four possible steps. |
+| Without a start · baf5df2 | Missed | Force the two C responses into the exchanged values as they are written. After the solitary t the whole field agrees with the gain exchange. |

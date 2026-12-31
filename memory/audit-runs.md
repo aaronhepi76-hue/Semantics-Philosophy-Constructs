@@ -477,3 +477,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Both time roles and exchanging two read weights](../agenda/moving-square/coverage.md) at 059b2a0. One 1.1a comparison. State the time of the minimum failure, the permission to swap and the difference between a specific read path and an initial block that agrees on two films. [The separating case](../agenda/moving-square/rival.md) was subsequently checked.
 
 [Recognising a signal's starting point](../agenda/without-a-start/question.md) at 8c8ae43. One 1.1a comparison. Distinguish a multiset from a set and a marked joint pattern from individual supports. Separate local completion from a provision for time. Keep colour away from internal step permissions.
+
+[Individual permissions without a start](../agenda/without-a-start/tests.md) at baf5df2. One 1.1a comparison. Add a local substitute without Z, a two-by-four rectangle, a change upstream and the missing short-side meeting. Distinguish a late positive threshold from an initial permanent closure. See the [qualification](../agenda/without-a-start/earlier.md).
