@@ -565,3 +565,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [After shared use](../papers/after-shared-use.md) at 263899b. One 1.1a comparison. Both conditional deductions held. A middle value can defeat a single threshold. Swapping the answer inputs alone preserves the stroke checks. Added these limits and the earlier failure of the original threshold.
 
 [What broke in Trace?](../reports/breaking-trace/README.md) at a268e73. One 1.1a comparison. The alternative pair of checks catches AB as well as CD. Losing a known unique optimum can force the minimum up. Distinguished a reference already in the readings from prior knowledge of the pulse. These qualify the account. The programs were left in place.
+
+[What broke in Trace?](../reports/breaking-trace/one-answer.md) at 47bd7c0. One 1.1a follow-up comparison. The full returned record contains a route field. The 208 silent rows include 48 starts. Even all four pairs of replies allow an alternative that never reads the earlier answer. Scoped the order premise and endpoint comparison.

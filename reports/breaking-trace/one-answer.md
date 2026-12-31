@@ -8,7 +8,7 @@ There was already a case in which **one destination received an answer calculate
 
 In the earlier study a local comparison used a registered bit and a delayed bit. Equality deposited 1. Inequality deposited 0. In some circumstances a later service stopped using that registration. Silence was possible. One of the supplied variants, called `copy`, stored the initial result and delivered it whenever the corresponding comparison was suspended. External records of the deliveries were unavailable to the machine.
 
-The [procedure](../../experiments/after-use/evidence/activity.py) is unusually easy to inspect. `Continuing.start` keeps the operands and, in the copy version, a separate copy of the first result. `Continuing.cycle` gets the currently admitted ages and uses the earlier pairing only when its age is still admitted. When nothing passes to the comparison, the copy version supplies the old deposit instead. The alternative called `keep` continues to admit the old local entry on every cycle.
+The [procedure](../../experiments/after-use/evidence/activity.py) is unusually easy to inspect. `Continuing.start` keeps the operands and, in the copy version, a separate copy of the first result. `Continuing.cycle` gets the currently admitted ages and uses the earlier pairing only when its age is still admitted. When nothing passes to the comparison, the copy version supplies the old deposit instead. The alternative called `keep` continues to pass the old local entry even when its age is no longer admitted.
 
 I matched the 384 rows of each variant in [cycles.csv](../../experiments/after-use/evidence/cycles.csv) using the original histories and order, changed pulse class, kind of retention, subsequent sequence and cycle. The observed inputs agree in each match.
 
@@ -18,7 +18,7 @@ I matched the 384 rows of each variant in [cycles.csv](../../experiments/after-u
 | Only the second | 104 | 1 and 1 | Both |
 | Only the first | 104 | 1 and 1 | Both |
 
-On **208 of these rows** one comparison is silent while a 1 still reaches its destination. Every one of the 384 pairs of deposits agrees across the two versions. These are repeated rows from finite comparisons. They are not independent samples of a population.
+On **208 of these rows** one comparison is silent while a 1 still reaches its destination. Every one of the 384 pairs of deposits agrees across the two versions. These are repeated rows from 96 sequences. They contain 48 transitions into suspension, 160 further cycles in suspension and 32 resumptions. The counts are descriptions of the archived sequences.
 
 ## 2. The bypass and a constant
 
@@ -42,7 +42,7 @@ In [edits.csv](../../experiments/after-use/evidence/edits.csv), lines 47–53, a
 
 The 0 was a new comparison of the edited record with the delayed value. It cannot be an updated report of what the old comparison actually produced. The earlier 1 is accurate as a report of the old comparison. It would be inaccurate as an answer calculated on the altered entry. The repeated 1 during suspension still fails to distinguish the saved route from the constant rival.
 
-The copy version has both pieces of information when it resumes. It does not compare its own two answers. The published operations choose which answer to deliver. There is no separate signal sent to the destination saying that the source changed.
+The copy version has both pieces of information when it resumes. It does not compare its own two answers. The published operations choose which answer to deliver. Here we are taking only the deposit as the answer at the destination. The full returned record, `Act`, also includes `through` and `tick`. In the copy version the first of those fields separates the routes perfectly. Across the two positions there are 560 active comparisons and 208 bypasses, all depositing 1. The caller uses the additional fields for the record of the study. I found no further activity in this procedure that receives the full record and compares the two results. We cannot infer the absence of route information from equality of deposits.
 
 ## 4. What a later activity could extract
 
@@ -53,5 +53,20 @@ If the delayed value is known to be fixed, the comparison of results would there
 This is the very relation that recurred when [the two pulse conditions](return.md) mattered. It helps locate the missing premise. A change in what a thing is compared with can give exactly the appearance of a change in the thing.
 
 There is a narrower question to carry forward. Could a later automatic activity register that its current comparison differs from its own earlier comparison **while the earlier result is allowed to vary**, and does anything actually depend on that contrast? An adequate comparison would have to let each of the two replies vary while the other is held fixed. A constant substitute and a procedure that merely repeats the present comparison should then have different consequences. A record showing two replies to an outside investigator would still be insufficient.
+
+### Even all four pairs of replies would leave a rival
+
+Suppose the original local bit is always 1. Allow the delayed bit to vary between histories. It stays the same between comparisons in each history. Allow the present local bit to vary too. This is a paper variation, outside the archived comparison.
+
+| Delayed bit | Present local bit | Original equality result | Current equality result | Do the two results differ? |
+| ---: | ---: | ---: | ---: | --- |
+| 0 | 0 | 0 | 1 | Yes |
+| 0 | 1 | 0 | 0 | No |
+| 1 | 0 | 1 | 0 | Yes |
+| 1 | 1 | 1 | 1 | No |
+
+We have obtained **every possible pair of results**. Yet a procedure can deliver the delayed bit during the interruption. It can also indicate disagreement simply when the current local bit is zero. Both operations can ignore the saved result entirely. Varying what the two results *are* is different from varying which one actually reaches an operation.
+
+This points to a stronger comparison. Locate a candidate later operation first. Could the stored earlier result arrive differently with every other input to that operation and its prior preparation held fixed? Could its present input then vary with that delivery fixed? Trace the answer back to the original calculation as well. For example, an intervention on the copy alone would be informative about reliance on the copy. It would not show that the original operation made the entry or that no other use was possible. If the necessary comparisons cannot be made independently, say what remains undecided.
 
 This is a reinterpretation of existing records. [The counting procedure](checks/old_record.py) reads only JSON and CSV. We changed no experimental data, ran no new Ada and supplied no new monitor to the old one.

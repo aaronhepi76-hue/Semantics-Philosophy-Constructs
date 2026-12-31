@@ -6,7 +6,7 @@
 
 ## 1. What I used from Aelyxune
 
-I checked the supplied Aelyxune Research Package against the earlier upload. They are identical. The archive digest is `a2ac0e9452d248ba5e8e178dfe9f5e56c2fc33d2a3fe18d4b7458ca51b0b13ec`. All 62 listed checksums matched. I read the relevant arguments in `source/manuscript.md`, especially sections 21, 25, 27, 28 and 38, and looked at the later work on choosing investigations in sections 41 and 43. This is a selective reading. I did not run the archive's programs or reverify the whole manuscript. The earlier project already discussed the dangers of overlap in sections 5 and 6 of the linked study.
+I checked the supplied Aelyxune Research Package against the earlier upload. They are identical. The archive digest is `a2ac0e9452d248ba5e8e178dfe9f5e56c2fc33d2a3fe18d4b7458ca51b0b13ec`. All 62 listed checksums matched. That list does not cover the separate image in the verification directory. I read the relevant arguments in `source/manuscript.md`, especially sections 21, 25, 27, 28 and 38, and looked at the later work on choosing investigations in sections 41 and 43. This is a selective reading. I did not run the archive's programs or reverify the whole manuscript. The earlier project already discussed the dangers of overlap in sections 5 and 6 of the linked study.
 
 Aelyxune's apparatus answers a question about a set of switches. It says yes if they include a complete hidden group. The groups are minimal. None contains another. In the first result they are also disjoint.
 
@@ -66,7 +66,7 @@ With one permitted reading chosen from m fields a failure can be witnessed on at
 
 Even disjoint conflicts can have many different minimal remedies. In the [nine-field question](questions/three-triples.json) a baseline of nine zeros requires 0. Three other rows require 1. The first changes only the first three fields, the next only the next three, the last only the last three. Any minimal sufficient selection takes exactly one field from each triple. Trace returned all 27. With k disjoint triples we would have 3 to the power k different minimal selections. A compact rule and a long list of its consequences can both be exact.
 
-There is a further limit in the [one extra group](../../papers/one-more-group.md) argument. Every count for groups up to k, and even every smallest full division, can remain identical while the room needed to change between divisions differs. Compressing an account down to those answers loses the distinction of interest. Checking a single destination is cheaper precisely because it gives up that question.
+There is a further limit in the [one extra group](../../papers/one-more-group.md) argument. Every count for groups up to k, and even every smallest full division, can remain identical while the room needed to change between divisions differs. Compressing an account down to those answers loses the distinction of interest. Checking only a destination can leave the route unexamined. It need not save any checks. From AB with C and D separate to AB with CD, testing CD already settles both questions, since moving D to C suffices when CD works.
 
 Project memory asks yet another question. A recorded discrepancy can be followed to named dependent conclusions while recording a route to each. It need not list every possible route. A missing comparison between a derived claim and its own evidence cannot be recovered by following more links.
 

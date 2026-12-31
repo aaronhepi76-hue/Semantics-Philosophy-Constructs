@@ -719,3 +719,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | After shared use · 263899b | Missed | With a response above 73, failure starts at (1−1/√2)/12. The 1/24 bound uses 72.5. |
 | Breaking Trace · a268e73 | Caught | W equal to 2 or 4 identifies X = 2 and also reveals the pulse. The pair comparison can ignore that identifier. |
 | Breaking Trace · a268e73 | Missed | Minimal failures AB and ACD. Checking only failures of shortest length and all old maximal successes misses the loss of ACD. |
+| Breaking Trace follow-up · 47bd7c0 | Missed | In 96 copy sequences the 208 suspended rows include 48 starts and 160 continuations. |
+| Breaking Trace follow-up · 47bd7c0 | Missed | First local bit always 1. Original answer equals the delayed bit. The two equality results differ exactly when the current local bit is 0, across all four reply pairs. |
+| Breaking Trace follow-up · 47bd7c0 | Missed | From AB, C, D to AB, CD the same CD check settles the destination and the move. |
+| Breaking Trace follow-up · 47bd7c0 | Missed | The first 85 pinned files omitted the earlier recipient and source of the edited entry. Seven after-use files carry that comparison. |
+| Breaking Trace follow-up · 47bd7c0 | Missed | Second setting, low range. Reading 1 at X=1 with a pulse and reading 2 at X=2 without a pulse require opposite branch replies. |

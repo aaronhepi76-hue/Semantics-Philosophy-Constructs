@@ -13,7 +13,7 @@ We kept the released reader at `75d2e59`. We changed questions, supplied literal
 | [Can one group be decisive?](../../papers/one-more-group.md) | All pairs can remain usable. One triple makes a change possible. This can be hidden from checks of any fixed group size as the architecture grows. |
 | [What protection costs](../../papers/what-protection-costs.md) | Suppressing interference assists one activity and can make a second impossible. One spare early message changes what the sense must distinguish later. |
 | [What a change of sensing can preserve](return.md) | A lasting change of response can be encountered without reading back an earlier entry. Its present state and its history can still come apart. |
-| [What was supplying the 1?](one-answer.md) | In 208 older records a comparison stopped while a result still arrived. A constant would have matched the whole bypass. |
+| [What was supplying the 1?](one-answer.md) | In 208 recorded cycles one comparison was silent while a result still arrived. A constant would have matched the whole bypass. |
 | [Aelyxune and the size of the search](aelyxune.md) | Checking a known account, finding an account and enumerating every substitute have different demands. |
 
 ## 1. A number that the argument did not need
