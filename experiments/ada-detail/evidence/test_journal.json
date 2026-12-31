@@ -1,0 +1,21 @@
+{
+  "passed": 16,
+  "checks": [
+    "test_bad_live_is_preserved",
+    "test_changed_study_or_size",
+    "test_checksum_and_resealed_bad_records",
+    "test_constant_directory_checks_and_final_recheck",
+    "test_damage_after_rename",
+    "test_destination_changed_during_write",
+    "test_foreign_files_duplicates_and_links",
+    "test_fork_with_equal_coverage",
+    "test_interrupt_live",
+    "test_interrupt_part",
+    "test_invalid_parameters_and_batches",
+    "test_missing_middle_and_truncated_end",
+    "test_replay_on_another_device",
+    "test_stale_and_current_live",
+    "test_stale_writer",
+    "test_write_verification_and_sync"
+  ]
+}

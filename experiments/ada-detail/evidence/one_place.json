@@ -1,0 +1,777 @@
+{
+  "selection": "Post-hoc, one address",
+  "position": [
+    818,
+    538
+  ],
+  "south_sender": [
+    818,
+    539
+  ],
+  "radius": 20,
+  "ticks": "zero-based",
+  "variants": [
+    "++",
+    "+-"
+  ],
+  "sites": "NESW, - silent",
+  "pair_order": "NE NS NW ES EW SW, sixths",
+  "actual_display_probe": "Dark, S high, N intermediate, all wires off",
+  "same_movie_frames_per_variant": true,
+  "continuous": {
+    "case": 0,
+    "source_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "differing_pixel_ticks_in_patch": {
+      "byte": 23156,
+      "category": 14628
+    },
+    "identical_direct_bytes": 132,
+    "checked_arrival_bits": 132,
+    "differing_arrival_bits": 1,
+    "differing_pulse_ticks": [],
+    "differing_write_ticks": [],
+    "original": [
+      {
+        "last": "ES",
+        "loads": [
+          16,
+          22,
+          16,
+          19,
+          25,
+          13
+        ],
+        "drive_N": -12,
+        "after": [
+          "-",
+          "S",
+          "-"
+        ]
+      },
+      {
+        "last": "ES",
+        "loads": [
+          16,
+          22,
+          16,
+          19,
+          25,
+          13
+        ],
+        "drive_N": -12,
+        "after": [
+          "-",
+          "S",
+          "-"
+        ]
+      }
+    ],
+    "individual": [
+      {
+        "receive_tick": 18,
+        "original_frame": 18,
+        "direct_bytes": [
+          86,
+          139,
+          255,
+          64
+        ],
+        "from_south_tick": 17,
+        "sender_N": [
+          {
+            "direct": "ILHH",
+            "previous": "N",
+            "before": [
+              8,
+              11,
+              5,
+              26,
+              8,
+              17
+            ],
+            "incoming": "-",
+            "drive": 0,
+            "fired": "SW",
+            "added": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              6
+            ]
+          },
+          {
+            "direct": "ILHH",
+            "previous": "NW",
+            "before": [
+              12,
+              18,
+              12,
+              21,
+              15,
+              3
+            ],
+            "incoming": "-",
+            "drive": 6,
+            "fired": "NSW",
+            "added": [
+              0,
+              3,
+              3,
+              0,
+              0,
+              3
+            ]
+          }
+        ],
+        "receiver_S": [
+          {
+            "direct": "LIHL",
+            "previous": "ESW",
+            "before": [
+              13,
+              19,
+              16,
+              10,
+              25,
+              13
+            ],
+            "incoming": "N",
+            "drive": 15,
+            "fired": "S",
+            "added": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "direct": "LIHL",
+            "previous": "ESW",
+            "before": [
+              13,
+              19,
+              16,
+              10,
+              25,
+              13
+            ],
+            "incoming": "NS",
+            "drive": 15,
+            "fired": "S",
+            "added": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "single_incoming_bit_swapped": [
+          {
+            "last": "ES",
+            "loads": [
+              16,
+              22,
+              16,
+              19,
+              25,
+              13
+            ],
+            "drive_N": -12,
+            "after": [
+              "-",
+              "S",
+              "-"
+            ]
+          },
+          {
+            "last": "ES",
+            "loads": [
+              16,
+              22,
+              16,
+              19,
+              25,
+              13
+            ],
+            "drive_N": -12,
+            "after": [
+              "-",
+              "S",
+              "-"
+            ]
+          }
+        ],
+        "live_incoming_cut_for_one_tick": [
+          {
+            "last": "ES",
+            "loads": [
+              16,
+              22,
+              16,
+              19,
+              25,
+              13
+            ],
+            "drive_N": -12,
+            "after": [
+              "-",
+              "S",
+              "-"
+            ]
+          },
+          {
+            "last": "ES",
+            "loads": [
+              16,
+              22,
+              16,
+              19,
+              25,
+              13
+            ],
+            "drive_N": -12,
+            "after": [
+              "-",
+              "S",
+              "-"
+            ]
+          }
+        ]
+      }
+    ],
+    "all_incoming_swapped": [
+      {
+        "last": "ES",
+        "loads": [
+          16,
+          22,
+          16,
+          19,
+          25,
+          13
+        ],
+        "drive_N": -12,
+        "after": [
+          "-",
+          "S",
+          "-"
+        ]
+      },
+      {
+        "last": "ES",
+        "loads": [
+          16,
+          22,
+          16,
+          19,
+          25,
+          13
+        ],
+        "drive_N": -12,
+        "after": [
+          "-",
+          "S",
+          "-"
+        ]
+      }
+    ],
+    "live_full_movie_cuts": {
+      "south_to_target": [
+        {
+          "last": "ES",
+          "loads": [
+            17,
+            20,
+            17,
+            14,
+            29,
+            8
+          ],
+          "drive_N": -6,
+          "after": [
+            "-",
+            "S",
+            "-"
+          ]
+        },
+        {
+          "last": "ES",
+          "loads": [
+            17,
+            20,
+            17,
+            14,
+            29,
+            8
+          ],
+          "drive_N": -6,
+          "after": [
+            "-",
+            "S",
+            "-"
+          ]
+        }
+      ],
+      "both_directions": [
+        {
+          "last": "ES",
+          "loads": [
+            17,
+            20,
+            17,
+            14,
+            29,
+            8
+          ],
+          "drive_N": -6,
+          "after": [
+            "-",
+            "S",
+            "-"
+          ]
+        },
+        {
+          "last": "ES",
+          "loads": [
+            17,
+            20,
+            17,
+            14,
+            29,
+            8
+          ],
+          "drive_N": -6,
+          "after": [
+            "-",
+            "S",
+            "-"
+          ]
+        }
+      ]
+    },
+    "identical_target_histories_with_each_full_cut": true,
+    "restored_both_histories": true
+  },
+  "scrambled": {
+    "case": 9,
+    "source_frames": [
+      0,
+      15,
+      10,
+      1,
+      31,
+      2,
+      3,
+      26,
+      11,
+      27,
+      6,
+      29,
+      25,
+      5,
+      9,
+      22,
+      8,
+      17,
+      19,
+      4,
+      16,
+      7,
+      20,
+      28,
+      14,
+      21,
+      13,
+      30,
+      24,
+      18,
+      23,
+      12,
+      32
+    ],
+    "differing_pixel_ticks_in_patch": {
+      "byte": 23156,
+      "category": 14628
+    },
+    "identical_direct_bytes": 132,
+    "checked_arrival_bits": 132,
+    "differing_arrival_bits": 1,
+    "differing_pulse_ticks": [
+      24
+    ],
+    "differing_write_ticks": [
+      24
+    ],
+    "original": [
+      {
+        "last": "ES",
+        "loads": [
+          17,
+          17,
+          26,
+          17,
+          14,
+          14
+        ],
+        "drive_N": 9,
+        "after": [
+          "-",
+          "S",
+          "N"
+        ]
+      },
+      {
+        "last": "ES",
+        "loads": [
+          17,
+          23,
+          26,
+          17,
+          14,
+          14
+        ],
+        "drive_N": -3,
+        "after": [
+          "-",
+          "S",
+          "-"
+        ]
+      }
+    ],
+    "individual": [
+      {
+        "receive_tick": 24,
+        "original_frame": 14,
+        "direct_bytes": [
+          236,
+          85,
+          128,
+          67
+        ],
+        "from_south_tick": 23,
+        "sender_N": [
+          {
+            "direct": "IHHL",
+            "previous": "ES",
+            "before": [
+              5,
+              23,
+              14,
+              35,
+              20,
+              32
+            ],
+            "incoming": "ESW",
+            "drive": 0,
+            "fired": "ES",
+            "added": [
+              0,
+              0,
+              0,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "direct": "IHHL",
+            "previous": "ES",
+            "before": [
+              6,
+              21,
+              15,
+              33,
+              27,
+              12
+            ],
+            "incoming": "ESW",
+            "drive": 3,
+            "fired": "NES",
+            "added": [
+              3,
+              3,
+              0,
+              3,
+              0,
+              0
+            ]
+          }
+        ],
+        "receiver_S": [
+          {
+            "direct": "HLIL",
+            "previous": "-",
+            "before": [
+              17,
+              17,
+              26,
+              11,
+              14,
+              14
+            ],
+            "incoming": "-",
+            "drive": 0,
+            "fired": "N",
+            "added": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "direct": "HLIL",
+            "previous": "-",
+            "before": [
+              17,
+              17,
+              26,
+              11,
+              14,
+              14
+            ],
+            "incoming": "S",
+            "drive": 0,
+            "fired": "NS",
+            "added": [
+              0,
+              6,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "single_incoming_bit_swapped": [
+          {
+            "last": "ES",
+            "loads": [
+              17,
+              23,
+              26,
+              17,
+              14,
+              14
+            ],
+            "drive_N": -3,
+            "after": [
+              "-",
+              "S",
+              "-"
+            ]
+          },
+          {
+            "last": "ES",
+            "loads": [
+              17,
+              17,
+              26,
+              17,
+              14,
+              14
+            ],
+            "drive_N": 9,
+            "after": [
+              "-",
+              "S",
+              "N"
+            ]
+          }
+        ],
+        "live_incoming_cut_for_one_tick": [
+          {
+            "last": "ES",
+            "loads": [
+              17,
+              17,
+              26,
+              17,
+              14,
+              14
+            ],
+            "drive_N": 9,
+            "after": [
+              "-",
+              "S",
+              "N"
+            ]
+          },
+          {
+            "last": "ES",
+            "loads": [
+              17,
+              17,
+              26,
+              17,
+              14,
+              14
+            ],
+            "drive_N": 9,
+            "after": [
+              "-",
+              "S",
+              "N"
+            ]
+          }
+        ]
+      }
+    ],
+    "all_incoming_swapped": [
+      {
+        "last": "ES",
+        "loads": [
+          17,
+          23,
+          26,
+          17,
+          14,
+          14
+        ],
+        "drive_N": -3,
+        "after": [
+          "-",
+          "S",
+          "-"
+        ]
+      },
+      {
+        "last": "ES",
+        "loads": [
+          17,
+          17,
+          26,
+          17,
+          14,
+          14
+        ],
+        "drive_N": 9,
+        "after": [
+          "-",
+          "S",
+          "N"
+        ]
+      }
+    ],
+    "live_full_movie_cuts": {
+      "south_to_target": [
+        {
+          "last": "ES",
+          "loads": [
+            18,
+            15,
+            27,
+            15,
+            15,
+            12
+          ],
+          "drive_N": 15,
+          "after": [
+            "-",
+            "S",
+            "N"
+          ]
+        },
+        {
+          "last": "ES",
+          "loads": [
+            18,
+            15,
+            27,
+            15,
+            15,
+            12
+          ],
+          "drive_N": 15,
+          "after": [
+            "-",
+            "S",
+            "N"
+          ]
+        }
+      ],
+      "both_directions": [
+        {
+          "last": "ES",
+          "loads": [
+            18,
+            15,
+            27,
+            15,
+            15,
+            12
+          ],
+          "drive_N": 15,
+          "after": [
+            "-",
+            "S",
+            "N"
+          ]
+        },
+        {
+          "last": "ES",
+          "loads": [
+            18,
+            15,
+            27,
+            15,
+            15,
+            12
+          ],
+          "drive_N": 15,
+          "after": [
+            "-",
+            "S",
+            "N"
+          ]
+        }
+      ]
+    },
+    "identical_target_histories_with_each_full_cut": true,
+    "restored_both_histories": true
+  }
+}

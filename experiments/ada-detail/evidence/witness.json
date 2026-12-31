@@ -1,0 +1,688 @@
+{
+  "field_sha256": "4c9d3f4a820e2920faa4c6844801444b610be995d02dfc2907a813b0866204ee",
+  "units_per_strength": 6,
+  "sites": "NESW = ABCD, pair order NE NS NW ES EW SW, - means silent",
+  "direct": "L low, I intermediate, H high. Positions ordered N E S W.",
+  "stationary": {
+    "shorter": {
+      "distinct_length_3_pairs": 262440,
+      "same_last_pulses": 232920,
+      "unequal_loads_given_same_last_pulses": 0,
+      "equal_binary_two_frame_loads": 256
+    },
+    "AB_C_X_C_vs_C_AB_X_C": [
+      {
+        "pulses": [
+          "AB",
+          "C",
+          "BC",
+          "C"
+        ],
+        "B_to_ACD": [
+          6,
+          6,
+          0
+        ],
+        "drive_B": -6,
+        "B_now_and_after_dark_C": 0
+      },
+      {
+        "pulses": [
+          "C",
+          "AB",
+          "C",
+          "C"
+        ],
+        "B_to_ACD": [
+          6,
+          0,
+          0
+        ],
+        "drive_B": 6,
+        "B_now_and_after_dark_C": 1
+      }
+    ]
+  },
+  "probes": {
+    "one_vs_three_NE": {
+      "initial_agreements": 24,
+      "after_NS_drive_N": [
+        -6,
+        6
+      ],
+      "after_NS_N_given_S": [
+        0,
+        1
+      ],
+      "after_NS_changed": 2
+    },
+    "uniform_offset": {
+      "pulses_ABCD": [
+        [
+          "AD",
+          "BD",
+          "CD",
+          "ABC",
+          "ABCD",
+          "-"
+        ],
+        [
+          "AD",
+          "BD",
+          "ABC",
+          "CD",
+          "D",
+          "-"
+        ]
+      ],
+      "loads_ABCD": [
+        [
+          5,
+          5,
+          8,
+          5,
+          8,
+          8
+        ],
+        [
+          3,
+          3,
+          6,
+          3,
+          6,
+          6
+        ]
+      ],
+      "difference": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "matched_one_step_checks": 20736
+    }
+  },
+  "propagation": {
+    "paired_runs": 48,
+    "vertical_cuts": 20,
+    "normal": {
+      "1": {
+        "distance": 2,
+        "first_W_visit_at_x_1_through_d": [
+          1
+        ],
+        "first_E_visit_at_x_0_through_d_minus_1": [
+          0
+        ],
+        "largest_changed_radius_from_first_difference": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "2": {
+        "distance": 3,
+        "first_W_visit_at_x_1_through_d": [
+          1,
+          3
+        ],
+        "first_E_visit_at_x_0_through_d_minus_1": [
+          0,
+          2
+        ],
+        "largest_changed_radius_from_first_difference": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      "5": {
+        "distance": 6,
+        "first_W_visit_at_x_1_through_d": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "first_E_visit_at_x_0_through_d_minus_1": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "largest_changed_radius_from_first_difference": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6
+        ]
+      },
+      "12": {
+        "distance": 13,
+        "first_W_visit_at_x_1_through_d": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23
+        ],
+        "first_E_visit_at_x_0_through_d_minus_1": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22
+        ],
+        "largest_changed_radius_from_first_difference": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6,
+          7,
+          7,
+          8,
+          8,
+          9,
+          9,
+          10,
+          10,
+          11,
+          11,
+          12,
+          12,
+          13
+        ]
+      }
+    },
+    "outcomes_in_A_B_order_at_every_d": {
+      "normal": {
+        "final_visit": [
+          "SW",
+          "S"
+        ],
+        "SW": [
+          6,
+          0
+        ],
+        "W_drive": [
+          -6,
+          6
+        ],
+        "W_after_dark_S": [
+          0,
+          1
+        ]
+      },
+      "early": {
+        "final_visit": [
+          "S",
+          "S"
+        ],
+        "SW": [
+          0,
+          0
+        ],
+        "W_drive": [
+          6,
+          6
+        ],
+        "W_after_dark_S": [
+          1,
+          1
+        ]
+      },
+      "untagged": {
+        "final_visit": [
+          "W",
+          "-"
+        ],
+        "SW": [
+          0,
+          0
+        ],
+        "W_drive": [
+          6,
+          6
+        ],
+        "W_after_dark_S": [
+          1,
+          1
+        ]
+      },
+      "zero": {
+        "final_visit": [
+          "S",
+          "S"
+        ],
+        "SW": [
+          0,
+          0
+        ],
+        "W_drive": [
+          0,
+          0
+        ],
+        "W_after_dark_S": [
+          0,
+          0
+        ]
+      },
+      "frozen": {
+        "final_visit": [
+          "SW",
+          "S"
+        ],
+        "SW": [
+          0,
+          0
+        ],
+        "W_drive": [
+          6,
+          6
+        ],
+        "W_after_dark_S": [
+          1,
+          1
+        ]
+      },
+      "last_only": {
+        "final_visit": [
+          "SW",
+          "S"
+        ],
+        "SW": [
+          6,
+          0
+        ],
+        "W_drive": [
+          -6,
+          6
+        ],
+        "W_after_dark_S": [
+          0,
+          1
+        ]
+      },
+      "isolated": {
+        "final_visit": [
+          "S",
+          "S"
+        ],
+        "SW": [
+          0,
+          0
+        ],
+        "W_drive": [
+          6,
+          6
+        ],
+        "W_after_dark_S": [
+          1,
+          1
+        ]
+      },
+      "cut": {
+        "final_visit": [
+          "S",
+          "S"
+        ],
+        "SW": [
+          0,
+          0
+        ],
+        "W_drive": [
+          6,
+          6
+        ],
+        "W_after_dark_S": [
+          1,
+          1
+        ]
+      }
+    },
+    "worked_d2": [
+      {
+        "tick": 0,
+        "direct_r": "HLLH",
+        "A_x0_x1_x2": "NE NW NW",
+        "B_x0_x1_x2": "NE NW NW",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 1,
+        "direct_r": "HHLL",
+        "A_x0_x1_x2": "NW NE NE",
+        "B_x0_x1_x2": "NW NE NE",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 2,
+        "direct_r": "LLLL",
+        "A_x0_x1_x2": "- - -",
+        "B_x0_x1_x2": "S - -",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 3,
+        "direct_r": "LLLL",
+        "A_x0_x1_x2": "S - -",
+        "B_x0_x1_x2": "- - -",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 4,
+        "direct_r": "LILI",
+        "A_x0_x1_x2": "EW - -",
+        "B_x0_x1_x2": "- - -",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 5,
+        "direct_r": "LILI",
+        "A_x0_x1_x2": "- W -",
+        "B_x0_x1_x2": "- - -",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 6,
+        "direct_r": "LILI",
+        "A_x0_x1_x2": "EW E -",
+        "B_x0_x1_x2": "- - -",
+        "SW_r": [
+          0,
+          0
+        ]
+      },
+      {
+        "tick": 7,
+        "direct_r": "LIHI",
+        "A_x0_x1_x2": "- W SW",
+        "B_x0_x1_x2": "- - S",
+        "SW_r": [
+          6,
+          0
+        ]
+      },
+      {
+        "tick": 8,
+        "direct_r": "LLLL",
+        "A_x0_x1_x2": "- - -",
+        "B_x0_x1_x2": "- - -",
+        "SW_r": [
+          6,
+          0
+        ]
+      },
+      {
+        "tick": 9,
+        "direct_r": "LLHL",
+        "A_x0_x1_x2": "- - S",
+        "B_x0_x1_x2": "- - S",
+        "SW_r": [
+          6,
+          0
+        ]
+      },
+      {
+        "tick": 10,
+        "direct_r": "LLLI",
+        "A_x0_x1_x2": "- - -",
+        "B_x0_x1_x2": "- - W",
+        "SW_r": [
+          6,
+          0
+        ]
+      }
+    ]
+  },
+  "moving": {
+    "runs": 80,
+    "order": [
+      "++",
+      "+-",
+      "-+",
+      "--"
+    ],
+    "variants": {
+      "lower_x_+1_both_visible": {
+        "distinct_full_frame_multisets": 4,
+        "patterns": {
+          "coupled": {
+            "NE_during": "0110",
+            "N_after_dark_S": "0110"
+          },
+          "lamps": {
+            "NE_during": "0110",
+            "N_after_dark_S": "0110"
+          },
+          "cut": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          },
+          "fixed_zero": {
+            "NE_during": "0110",
+            "N_after_dark_S": "0000"
+          },
+          "isolated": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          }
+        }
+      },
+      "lower_x_+1_alternating_cover": {
+        "distinct_full_frame_multisets": 1,
+        "patterns": {
+          "coupled": {
+            "NE_during": "0110",
+            "N_after_dark_S": "0110"
+          },
+          "lamps": {
+            "NE_during": "0110",
+            "N_after_dark_S": "0110"
+          },
+          "cut": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          },
+          "fixed_zero": {
+            "NE_during": "0110",
+            "N_after_dark_S": "0000"
+          },
+          "isolated": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          }
+        }
+      },
+      "lower_x_-1_both_visible": {
+        "distinct_full_frame_multisets": 4,
+        "patterns": {
+          "coupled": {
+            "NE_during": "1001",
+            "N_after_dark_S": "1001"
+          },
+          "lamps": {
+            "NE_during": "1001",
+            "N_after_dark_S": "1001"
+          },
+          "cut": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          },
+          "fixed_zero": {
+            "NE_during": "1001",
+            "N_after_dark_S": "0000"
+          },
+          "isolated": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          }
+        }
+      },
+      "lower_x_-1_alternating_cover": {
+        "distinct_full_frame_multisets": 1,
+        "patterns": {
+          "coupled": {
+            "NE_during": "1001",
+            "N_after_dark_S": "1001"
+          },
+          "lamps": {
+            "NE_during": "1001",
+            "N_after_dark_S": "1001"
+          },
+          "cut": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          },
+          "fixed_zero": {
+            "NE_during": "1001",
+            "N_after_dark_S": "0000"
+          },
+          "isolated": {
+            "NE_during": "0000",
+            "N_after_dark_S": "0000"
+          }
+        }
+      }
+    }
+  },
+  "corner": {
+    "r_pulses": [
+      [
+        "-",
+        "-"
+      ],
+      [
+        "-",
+        "-"
+      ],
+      [
+        "-",
+        "-"
+      ],
+      [
+        "-",
+        "-"
+      ],
+      [
+        "NE",
+        "E"
+      ],
+      [
+        "-",
+        "-"
+      ]
+    ],
+    "r_NE_after_dark": [
+      6,
+      0
+    ],
+    "artificial_N_after_S": [
+      1,
+      0
+    ],
+    "equal_next_screens": 729,
+    "equal_local_cases": 144,
+    "separate_prime_control": {
+      "connected": {
+        "u_SE_before": [
+          6,
+          0
+        ],
+        "u_S_sent": [
+          1,
+          0
+        ],
+        "r_N_next": [
+          1,
+          0
+        ]
+      },
+      "north_cut": {
+        "u_SE_before": [
+          6,
+          0
+        ],
+        "u_S_sent": [
+          1,
+          0
+        ],
+        "r_N_next": [
+          0,
+          0
+        ]
+      },
+      "isolated": {
+        "u_SE_before": [
+          6,
+          0
+        ],
+        "u_S_sent": [
+          1,
+          0
+        ],
+        "r_N_next": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
