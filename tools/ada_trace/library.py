@@ -203,10 +203,16 @@ def catalogue():
     screen()
     rail()
     more()
+    wires()
     for c in CASES:
-        context(c)
+        if 'modes' not in c:
+            context(c)
+            for m in c['permissions'].values():
+                for col in m['later']+m['outside']+m['permitted']:
+                    assert col in c['columns']
+    index=json.loads((ROOT/'memory/studies.json').read_bytes())
     for x in CASES:
-        assert x['study'] in doc('memory/studies.json')
+        assert x['study'] in index
     return CASES
 
 
@@ -343,4 +349,32 @@ def context(c):
     if c['id']=='camera':
         c['sample']=[0,1,2,3,11]
         assert c['rows'][11]['name']=='(510, 458)'
+
+
+def wires():
+    # These are logical premises from the printed task, not measurements.
+    path='papers/acting-together.md'
+    raw=source(path).splitlines()
+    rows=[]
+    for i in range(4):
+        line=15+i
+        low,high,job=[x.strip() for x in raw[line-1].strip('|').split('|')]
+        assert (low,high)==(('Low','High')[i//2],('Low','High')[i%2])
+        def item(val,op):
+            return dict(v=val,src=path,ptr='L'+str(line),op=op,raw=raw[line-1])
+        x,y=int(low=='High'),int(high=='High')
+        rows.append((low+' · '+high,[item(x,'Mark, high = 1'),item(y,'Word, high = 1'),
+                     item(int('must differ' in job),'Required setting difference'),
+                     item(int(x!=y),'Inequality of the inputs per line 9')]))
+    add('switches','one-machine','Can two parts do what one reader can?',
+        'One switch sees a mark. Another hears a word. A detector points right when their settings differ. Can it go right exactly when both readings are high?',
+        'These four cases are the stated requirements of the earlier proof. They are not recordings of a trial.',
+        '0 means low or left. 1 means high or right. Each part must use one fixed table of its private inputs. One part cannot hear the other unless the wiring explicitly permits it.',
+        'A possible rule is an examiner’s construction. The earlier impossibility concerns independent commitments and the stated physical way the settings combine.',
+        {'mark':'Mark','word':'Word','both':'Right for two highs','differ':'Right for unequal'},
+        rows,['mark','word'],'both',textref(path,7,20),permissions={},
+        modes={'split':dict(label='Two private switches',groups=[['mark'],['word']]),
+               'shared':dict(label='Mark also reaches switch 2',groups=[['mark'],['word','mark']]),
+               'pooled':dict(label='One reader gets both',groups=[['mark','word']])},
+        jobs=['both','differ'])
 

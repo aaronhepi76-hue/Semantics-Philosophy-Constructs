@@ -5,10 +5,15 @@ const Trace=(()=>{
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   const equal=(a,b,key)=>same(a.cells[key].v,b.cells[key].v);
   const need=(ok,msg)=>{if(!ok)throw Error(msg)};
-  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[]});
+  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[],
+                      mode:c.modes?Object.keys(c.modes)[0]:'records'});
   function validate(c,q){
     need(c && c.id===q.case,'Unknown comparison');
     const fields=Object.keys(c.columns);
+    need(fields.length<=12 && c.rows.length<=128,'Table too large');
+    if(c.modes){
+      need(own(c.modes,q.mode)&&c.jobs.includes(q.target)&&same(q.view,c.view),'Invalid switch job');
+    }else need(q.mode==='records','Invalid view');
     for(const k of ['view','hide','skip'])need(Array.isArray(q[k])&&q[k].length===new Set(q[k]).size,'Invalid '+k);
     need(fields.includes(q.target)&&!q.view.includes(q.target),'A result cannot serve as its own input');
     for(const k of q.view)need(fields.includes(k),'Unknown field');
@@ -75,7 +80,60 @@ const Trace=(()=>{
     return {...a,outside,later,kind:later.length?'later':outside.length?'elsewhere':
           a.permitted.length?'listed':'examiner',localSets:minimal(c,q,a.permitted)};
   }
-  return {blank,validate,infer,minimal,access};
+  // A local switch must use the same value each time its own record recurs.
+  // Combine the settings by parity. Reduce the row equations while retaining
+  // the symmetric difference of exactly the rows used in each equation.
+  function policy(c,q){
+    validate(c,q);
+    need(c.modes,'No private switches for these records');
+    const groups=c.modes[q.mode].groups,variables=[],index=new Map(),basis=new Map(),unknown=[];
+    const active=c.rows.map((r,i)=>i).filter(i=>!q.skip.includes(i)),equations=[];
+    const flip=(a,b)=>{for(const x of b)if(a.has(x))a.delete(x);else a.add(x)};
+    for(const i of active){
+      const r=c.rows[i].cells;
+      if([q.target,...groups.flat()].some(f=>q.hide.includes(i+'.'+f))){unknown.push(i);continue}
+      const bits=groups.map((fields,part)=>{
+        const values=fields.map(k=>r[k].v);
+        const k=JSON.stringify([part,values]);
+        if(!index.has(k)){
+          index.set(k,variables.length);
+          variables.push({part,fields,values});
+        }
+        return index.get(k);
+      });
+      const result=r[q.target].v;
+      need(result===0||result===1,'A switch target must be 0 or 1');
+      equations.push({row:i,bits,result});
+    }
+    for(const eq of equations){
+      const t={bits:new Set(eq.bits),rows:new Set([eq.row]),v:eq.result};
+      while(t.bits.size){
+        const k=Math.min(...t.bits);
+        if(!basis.has(k)){basis.set(k,t);break}
+        const from=basis.get(k);
+        flip(t.bits,from.bits); flip(t.rows,from.rows); t.v^=from.v;
+      }
+      if(!t.bits.size&&t.v){
+        return {state:'conflict',active,unknown,variables,equations,certificate:[...t.rows].sort((a,b)=>a-b)};
+      }
+    }
+    if(!active.length||unknown.length){
+      return {state:active.length?'open':'empty',active,unknown,variables,equations};
+    }
+    const settings=variables.map(()=>0);
+    for(const key of [...basis.keys()].sort((a,b)=>b-a)){
+      const line=basis.get(key);let v=line.v;
+      for(const other of line.bits)if(key!==other)v^=settings[other];
+      settings[key]=v;
+    }
+    for(const eq of equations)need(eq.bits.reduce((a,k)=>a^settings[k],0)===eq.result,'Bad assignment');
+    return {state:'fits',active,variables,settings,equations,unknown};
+  }
+  function examine(c,q){
+    if(c.modes)return policy(c,q);
+    return {...infer(c,q),constraints:access(c,q),minima:minimal(c,q)};
+  }
+  return {blank,validate,infer,minimal,access,policy,examine};
 })();
 if(typeof module!=='undefined')module.exports=Trace;
 

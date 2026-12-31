@@ -14,6 +14,7 @@ for(const c of edition.cases){
   for(const row of c.rows)for(const item of Object.values(row.cells)){
     assert.ok(edition.sources[item.src]?.length===64);
   }
+  if(c.modes)continue;
   // Each reported minimum suffices, but removing any member breaks the fit.
   const q=T.blank(c);
   for(const set of T.minimal(c,q)){
@@ -50,3 +51,15 @@ assert.throws(()=>verdict('movement',{view:['fake']}));
 assert.throws(()=>verdict('movement',{skip:[9]}));
 assert.throws(()=>verdict('movement',{hide:['-1.extra']}));
 console.log('Checked source links, recorded comparisons, minimal sets, late access, hidden readings and scope.');
+const sw=(opt={})=>T.examine(find('switches'),edit('switches',opt));
+assert.deepEqual(sw().certificate,[0,1,2,3]);
+assert.equal(sw({target:'differ'}).state,'fits');
+for(let i=0;i<4;i++){
+  assert.equal(sw({skip:[i]}).state,'fits');
+  assert.equal(sw({hide:[i+'.both']}).state,'open');
+}
+assert.equal(sw({mode:'shared'}).state,'fits');
+assert.equal(sw({mode:'pooled'}).state,'fits');
+assert.throws(()=>sw({mode:'toString'}));
+assert.throws(()=>sw({target:'word'}));
+console.log('Checked private switches, permission to share, the joint reader and the four-row contradiction.');
