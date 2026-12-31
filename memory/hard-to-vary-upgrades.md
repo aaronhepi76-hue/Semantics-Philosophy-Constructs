@@ -724,3 +724,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Breaking Trace follow-up · 47bd7c0 | Missed | From AB, C, D to AB, CD the same CD check settles the destination and the move. |
 | Breaking Trace follow-up · 47bd7c0 | Missed | The first 85 pinned files omitted the earlier recipient and source of the edited entry. Seven after-use files carry that comparison. |
 | Breaking Trace follow-up · 47bd7c0 | Missed | Second setting, low range. Reading 1 at X=1 with a pulse and reading 2 at X=2 without a pulse require opposite branch replies. |
+| Which part supplied it · 9c8b962 | Caught | Each of two replies, 0 and 1, fits some constant. No fixed constant fits both in one obtainable record. |
+| Which part supplied it · 9c8b962 | Caught | A second equality at write time gives the same stored bit. Even intervening later on that bit and checking all delivered fields by value misses the substitution. |

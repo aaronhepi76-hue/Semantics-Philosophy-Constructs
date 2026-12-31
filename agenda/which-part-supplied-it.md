@@ -28,3 +28,13 @@ Allow an earlier result to be mistaken about its object. A **part** is a candida
 - If distinguishing a part requires handing the recipient the source label, the result concerns use of that label. If the work merely repeats an existing result with new names, identify the earlier result and stop that extension.
 
 Keep a result about **what must reach a recipient** separate from an account of **what this mechanism used** and from the much stronger attribution that **the recipient discriminates its own earlier act**. Start with conditional arguments, primary literature and archived material. No new trials of Ada. The examination of changes to Trace is a subsequent task.
+
+## A narrower question after criticism
+
+The [case of the wire](../reports/memory-as-environment/records.md#4-even-the-same-recorded-result-can-have-been-produced-differently) already supplies a counterexample to the opening if we infer that an earlier comparison took place from a consequential pulse. The implementation can omit the comparison entirely. Treat the earlier operation as independently established or leave its occurrence in doubt.
+
+Two equal replies may already have been produced separately **before either is stored**. A second evaluation can write the same entry at the same time as the first. Even editing the stored entry later and finding a difference would not identify its maker. A mistake about an object does not eliminate this rival. Both evaluations can share the mistaken inputs.
+
+In the first stopping condition the rival must fit the **whole record obtainable together** by the stated observer under one set of rules. A different constant for each row is no such rival. Conversely two mutually destructive inspections are not one available record.
+
+So set aside the already answered question of which statement the archived procedure executed. When can changing how one branch responds tell us whether a later activity depends on an earlier operation there, if two branches may have received the same inputs and a third can replace either? In particular, what changes if the branch has a local consequence even when the whole cell's reported output stays the same?

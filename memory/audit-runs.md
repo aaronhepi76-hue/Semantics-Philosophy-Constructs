@@ -569,3 +569,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What broke in Trace?](../reports/breaking-trace/one-answer.md) at 47bd7c0. One 1.1a follow-up comparison. The full returned record contains a route field. The 208 silent rows include 48 starts. Even all four pairs of replies allow an alternative that never reads the earlier answer. Scoped the order premise and endpoint comparison.
 
 [The saved reply](../reports/breaking-trace/one-answer.md) at 9b4d811. One 1.1a follow-up comparison. No change to the reported bounds. Made explicit that the alternative needs the operands. Three rows force dependence on both inputs for an operation receiving only the two replies. Their origin is a separate issue.
+
+[Which part supplied it?](../agenda/which-part-supplied-it.md) at 9c8b962. One 1.1a comparison. An effect can persist after the earlier comparison was skipped. A separate calculation can make the surviving entry immediately. A rival must fit the whole record jointly obtainable under the stated access.
