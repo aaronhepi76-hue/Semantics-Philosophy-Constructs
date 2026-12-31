@@ -1,0 +1,324 @@
+{
+  "catalogue": [
+    {
+      "distinct_response_patterns": 15,
+      "first_recoveries": 210,
+      "histories": 210,
+      "n": 7,
+      "rounded": false,
+      "second_states": 112
+    },
+    {
+      "distinct_response_patterns": 15,
+      "first_recoveries": 210,
+      "histories": 210,
+      "n": 7,
+      "rounded": true,
+      "second_states": 112
+    },
+    {
+      "distinct_response_patterns": 17,
+      "first_recoveries": 352,
+      "histories": 352,
+      "n": 8,
+      "rounded": false,
+      "second_states": 160
+    },
+    {
+      "distinct_response_patterns": 17,
+      "first_recoveries": 352,
+      "histories": 352,
+      "n": 8,
+      "rounded": true,
+      "second_states": 160
+    },
+    {
+      "distinct_response_patterns": 19,
+      "first_recoveries": 546,
+      "histories": 546,
+      "n": 9,
+      "rounded": false,
+      "second_states": 219
+    },
+    {
+      "distinct_response_patterns": 19,
+      "first_recoveries": 546,
+      "histories": 546,
+      "n": 9,
+      "rounded": true,
+      "second_states": 219
+    },
+    {
+      "distinct_response_patterns": 21,
+      "first_recoveries": 800,
+      "histories": 800,
+      "n": 10,
+      "rounded": false,
+      "second_states": 290
+    },
+    {
+      "distinct_response_patterns": 21,
+      "first_recoveries": 800,
+      "histories": 800,
+      "n": 10,
+      "rounded": true,
+      "second_states": 290
+    },
+    {
+      "distinct_response_patterns": 23,
+      "first_recoveries": 1122,
+      "histories": 1122,
+      "n": 11,
+      "rounded": false,
+      "second_states": 374
+    },
+    {
+      "distinct_response_patterns": 23,
+      "first_recoveries": 1122,
+      "histories": 1122,
+      "n": 11,
+      "rounded": true,
+      "second_states": 374
+    }
+  ],
+  "examples": [
+    {
+      "films": {
+        "67": {
+          "mode": "both",
+          "original": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "70": {
+          "mode": "N",
+          "original": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_helper": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "73": {
+          "mode": "M",
+          "original": [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_helper": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_link_effect": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "76": {
+          "mode": "M",
+          "original": [
+            0,
+            0,
+            4,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_helper": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_link_effect": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "merged": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rounded": false
+    },
+    {
+      "films": {
+        "67": {
+          "mode": "both",
+          "original": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "70": {
+          "mode": "N",
+          "original": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_helper": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "73": {
+          "mode": "M",
+          "original": [
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_helper": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_link_effect": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "76": {
+          "mode": "M",
+          "original": [
+            0,
+            0,
+            4,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_helper": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "without_link_effect": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "merged": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rounded": true
+    }
+  ],
+  "totals": {
+    "compared_probes": 65144,
+    "interrupted_uses": 8
+  }
+}
