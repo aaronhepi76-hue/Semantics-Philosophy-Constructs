@@ -537,3 +537,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Reconsidering a working group](../papers/why-split-a-group.md) at 36e7b5d. One 1.1a comparison. The mathematical bounds and repair held. The reader hid other costs if an intact division worked. Pair every displayed conversion with its own later procedure.
 
 [Changing the two parts separately](../agenda/ada-as-a-whole/through-a-change.md) at 73c58a0. One 1.1a comparison. The distinction concerns a path of changes under continuing service. The rectangle supplies a sharp limit even up to renaming. Separate a temporary increase in names from the number of binary places.
+
+[Changing the two parts separately](../papers/through-a-change.md) at 54114cd. One 1.1a comparison. The bounds held. The 22-label repair and the age certificate have different destinations. Keep their routes separate. Retain a harmless continuation when a suspended duty would otherwise remove an entire observation.

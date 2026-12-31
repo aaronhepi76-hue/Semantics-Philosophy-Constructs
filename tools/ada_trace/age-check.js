@@ -285,14 +285,69 @@ const AgeCheck=(()=>{
     }
     yes(key(live)===key(tags),'same revised endpoint');
     verifyStep('Retire the old replies to 4.',next);
-    return {first,earlier,all,clashes,moves,drop,tags,next,count,ready,handover};
+    const ordinary=standardRoute(proof,all,earlier,tags);
+    return {first,earlier,all,clashes,moves,drop,tags,next,count,ready,handover,ordinary};
+  }
+  // The certificate of sufficiency for 22 uses another assignment.
+  // A slot is a physical channel value. A destination is a group in
+  // the certificate. They need not have the same numerical name.
+  function standardRoute(proof,old,earlier,repair){
+    const {records,messages}=proof;
+    const index=old.map(g=>unique(g.map(x=>records[x].output)));
+    const split=index.flatMap((g,i)=>g.length>1?[i]:[]);
+    const whole=index.flatMap((g,i)=>g.length===1?[i]:[]);
+    const here=old.map(g=>g.slice()),readers=earlier.slice(),address=Array(messages.length).fill(null);
+    const actions=[],rounds=[];
+    function check(op){
+      const visited=new Set();
+      let lines=0;
+      here.forEach((g,i)=>g.forEach(x=>{
+        yes(!visited.has(x),'standard route duplicates an early case');visited.add(x);
+        for(const row of records[x].table.flat()){
+          yes(readers[i][row.l-1]===String(row.value),'standard route changes an answer');
+          lines+=row.lines.length;
+        }
+      }));
+      yes(visited.size===records.length&&lines===proof.covered,'full intermediate comparison');
+      actions.push({...op,lines,labels:here.filter(g=>g.length).length});
+    }
+    function prepare(target,i){
+      yes(address[target]===null&&!address.includes(i),'assigning a live slot');
+      address[target]=i;readers[i]=messages[target];
+      check({kind:'reader',slot:i,target});
+    }
+    for(const i of whole.concat(split)){
+      const fresh=index[i].filter(k=>address[k]===null),reuse=fresh.shift();
+      // Keep the old reader at i until all cases not staying have left.
+      for(const target of fresh){
+        const j=here.findIndex((g,a)=>!g.length&&!address.includes(a));
+        yes(j>=0,'spare address required on standard route');prepare(target,j);
+      }
+      for(const x of old[i]){
+        const target=records[x].output;
+        if(target===reuse)continue;
+        const to=address[target];
+        yes(to!==null&&i!==to&&here[i].includes(x),'unprepared receiver');
+        here[i]=here[i].filter(k=>k!==x);here[to].push(x);
+        check({kind:'sender',x,from:i,to});
+      }
+      if(reuse!==undefined)prepare(reuse,i);
+      rounds.push({old:i,after:actions.length,labels:here.filter(g=>g.length).length});
+    }
+    yes(new Set(address).size===messages.length&&!address.includes(null)&&
+      here.every((g,i)=>g.every(x=>address[records[x].output]===i)),'ordinary destination');
+    const witness=[357,2752].map(t=>records.findIndex(r=>r.table.flat().some(row=>row.lines.includes(t))));
+    yes(witness.every(k=>old[7].includes(k)&&repair[7].includes(k))&&
+      key(witness.map(i=>records[i].output+1))==='[16,20]'&&
+      key(split.map(i=>i+1))==='[4,8,9,12,15,16]','two distinct endpoints');
+    return {split,address,witness,actions,rounds,target:records.map(r=>r.output)};
   }
   function summary(c){
     const a=verify(c);
     return {case:c.id,scope:'Examiner only. Complete retained-age grid. E age, kept set, L age. Opposite order by reflection.',
       key:'Grid entries are set, E age, L age, E changed, L changed, lines in later.csv. A first group is indexed from 0. A second message gives outcomes at L ages 1 to 6. E changed contributes 2 and L changed 1. A dot is unconstrained. Assign each (first group, set) the first compatible message. Each apart list gives equally many such contexts that cannot share.',
       allFirstDivisions:a.divisions,pairChecks:a.checks,lineChecks:a.totals,
-      repair:{note:'All array indices here count from zero. Contexts are listed in order. Each label names a list of context indices.',
+      repair:{note:'All array indices here count from zero. Contexts are listed in order. Each label names a list of context indices. tags and handover give the one-group repair. ordinary gives a separate route to the assignment used in the age proof. A reader step puts target replies into a slot. A sender step moves context x. address maps final target to slot.',
         contexts:a.revised.records.map(r=>[r.i,r.s,r.answers]),...a.revised.change},
       costs:a.choices.map(({size,least,solutions})=>({first:size,second:least,divisions:solutions.map(r=>
         ({first:r.first,second:r.messages.length}))})),proofs:c.ageOrders,grid:c.whole,source:c.ageEvidence};

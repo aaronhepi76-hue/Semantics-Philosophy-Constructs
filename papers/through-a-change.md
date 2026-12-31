@@ -115,7 +115,7 @@ For a smaller destination the number of extra labels can grow without bound, but
 
 ### Remove just one requirement
 
-In any of these full rectangles, put aside the reply at one end of just one pair mark, keeping the original column division as the destination. The least possible capacity during this change goes down by **exactly one**.
+In a full rectangle with at least two rows and at least two columns, put aside the reply at one end of just one pair mark, keeping the original column division as the destination. Keep every early observation in the sender's domain. For two rows and two columns the one released reply would otherwise be that observation's only record. One can supply that observation with a separate harmless mark as well, before and during the change. This imposes no restriction on sharing. If the observation disappears from the table altogether, Keep leaves the restoration question open. In the square example staying with the original two rows would already suffice if any smallest division were allowed. The specified destination matters here. The least possible capacity during this change goes down by **exactly one**.
 
 For sufficiency, use c minus two fresh labels for all columns except the two in the pair. What remains on the r original labels has just two columns. Call the pair A1 and B2. Transfer A1 to B, which is now permitted. Collect the whole second column on what is left of A, then gather the first on B. Reimpose the requirement after preparing the missing reply at the destination.
 
@@ -162,7 +162,7 @@ Return to the six cases. Removing the first requirement still leaves both observ
 
 ## 6. A change to our own tool
 
-We have an example at the other end of the scale. In the [previous paper](why-split-a-group.md), the old second instruction used 23 different messages. The new instruction needed 22. One old message, 4, contained two situations. One could go to 19 and the other to 23. Each other old group remained whole. Here the diagram alone promises no extra label will be necessary. First select the 22 rows that each meet only one column. No step adds to the count. The remaining row can then release its two cases to destinations already present.
+We have an example at the other end of the scale. In the [previous paper](why-split-a-group.md), the old second instruction used 23 different messages. One possible replacement needed 22. One old message, 4, contained two situations. One could go to 19 and the other to 23. Each other old group remained whole. Here the diagram alone promises no extra label will be necessary. First select the 22 rows that each meet only one column. No step adds to the count. The remaining row can then release its two cases to destinations already present.
 
 There is a distinction between writing the two final instructions down and making them work in succession. In the completed replacement, the replies to 4 have been retired. Sending the reader that replacement first would leave the sender with no assured reply for the two cases it still sends as 4. [Inspect the intermediate reader](../reports/ada-as-a-whole/Trace.html#regroup) under **Can one part change at a time?**
 
@@ -173,7 +173,15 @@ There is a distinction between writing the two final instructions down and makin
 | Move the second case out of 4. | 22 | 5,832 |
 | Retire the unused replies to 4. | 22 | 5,832 |
 
-[The checker](../tools/ada_trace/age-check.js) verifies each of these intermediate instructions on the source comparisons. As in the preceding study, the order of access and the messages belong to our reader of the records. We constructed these intermediate rules after the original work. The earlier Ada never received them.
+[The checker](../tools/ada_trace/age-check.js) verifies each of these intermediate instructions on the source comparisons.
+
+### Two destinations with 22 messages
+
+The four steps above lead to the repair with only one old group split. The ordinary working rule shown in [The order of access](../reports/ada-as-a-whole/Trace.html#ages) was reached by a different construction. Look at lines 357 and 2752 of [later.csv](../experiments/late-reading/evidence/pairs/later.csv). The first has E in the group 5 or 9 and retained ages 4 and 5. The second has E at 6 and retained ages 4 and 6. Both come from old group 8. Both still receive 8 in the single-split repair. The ordinary rule sends them to 16 and 20 respectively. Renaming the messages cannot change that difference.
+
+Does the same capacity suffice to reach the ordinary arrangement? Yes. First take the 17 old groups each wholly contained in one new group. Then take 4, 8, 9, 12, 15 and 16. After each of these six transfers, the occupied counts are 22, 22, 23, 23, 23 and 22. Trace now checks this second route separately. There are 22 preparations of a reader for a destination and 28 moves of individual early situations. At each of these 50 steps it checks the required replies on all 5,832 lines. Physical slot numbers are kept apart from the names used in the ordinary list. The two destinations have the same capacity and the same answers, yet different assignments.
+
+As in the preceding study, the order of access and the messages belong to our reader of the records. We constructed these intermediate rules after the original work. The earlier Ada never received them.
 
 ## 7. How to challenge the result
 

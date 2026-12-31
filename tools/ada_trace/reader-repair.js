@@ -64,9 +64,25 @@ function regroupAge(proof,subject,receipt,choose,outcome,set){
   passage.append(p('First change only the reader. Prepare 19 and 23 for the additional cases. Keep the original replies to 4 in place. Then let the sender move the two cases, one at a time.'));
   for(const step of r.handover)passage.append(p(step.label,'tight'),p(step.labels+' messages in use · all '+step.lines.toLocaleString('en')+' archived replies retained.','mini tight'));
   passage.append(p('A channel with 23 labels suffices throughout. Other arrangements can require an extra one while the change is in progress.','stageKey'),button('See a change that needs more room',()=>passageLab(),'link'));
-  box.append(p('The corrected assignments preserve all required replies. The proof for this first division has 22 situations that force different second messages. It is a different argument from the 253 pairwise checks on the old labels.'),
+  const alt=r.ordinary,compareRules=fold('Do both rules with 22 messages use the same groups?',box,'twoCodes');
+  compareRules.append(p('No. The repair here splits only 4. The separate working rule under The order of access splits old '+alt.split.map(j=>j+1).join(', ')+'.'),
+    p('These two cases still share 8 after the repair. The other working rule keeps them apart. Renaming messages cannot account for that.','stageKey'));
+  for(const [i,x] of alt.witness.entries()){
+    compareRules.append(p(label(x)+' → message '+(alt.target[x]+1)+' in the other rule.','tight'));
+    receipt(compareRules,records[x].table.flat().find(t=>t.lines.includes([357,2752][i])));
+  }
+  const route=fold('Can we reach this other rule with 23 labels too?',compareRules);
+  route.append(p('Yes. First take the 17 old groups which stay whole. Then transfer the other six in the order below. Every change to either the reader or sender is checked against all 5,832 replies.'));
+  for(const row of alt.rounds.slice(-6))
+    route.append(p('After old '+(row.old+1)+' · '+row.labels+' messages in use.','tight'));
+  const actions=fold('Inspect all '+alt.actions.length+' changes',route);
+  actions.append(p('A slot is one of the 23 existing channel values. A destination is a group in the other rule. Their numbers can differ. Each move of a case keeps the reader fixed.','mini'));
+  for(const [i,op] of alt.actions.entries())actions.append(p((i+1)+'. '+(op.kind==='reader'?
+    'Prepare slot '+(op.slot+1)+' for destination '+(op.target+1)+'.':
+    label(op.x)+' · slot '+(op.from+1)+' → '+(op.to+1)+'.'),'smallrecord'));
+  box.append(p('The corrected assignments preserve all required replies. The separate working rule in The order of access reaches 22 another way. The lower bound applies to both. The proof for this first division has 22 situations that force different second messages. It is a different argument from the 253 pairwise checks on the old labels.'),
     button('Check the two bounds for 22',()=>ages('repaired'),'primary'),
     button('Try the small editable example',()=>{close();hideDrawer();paste('repair')},'link'),
-    button('Download both instructions and the source records',()=>download('ages-repair.json',raw(AgeCheck.summary(subject))+'\n','application/json'),'link'));
+    button('Download the three rules and source records',()=>download('ages-repair.json',raw(AgeCheck.summary(subject))+'\n','application/json'),'link'));
   modal('Why did we need to split a group?',box);
 }

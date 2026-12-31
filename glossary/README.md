@@ -4,7 +4,17 @@
 
 These definitions tell us what to investigate. Some are proposed ways of using a word. The [comparison of the texts](../reports/semantics-audit.md) identifies what comes directly from Computational Semantics.
 
-[Current account with examples](../reports/what-can-ada-perceive/README.md) · [The machine](../machine/README.md)
+[What a recipient can perceive](../reports/what-can-ada-perceive/README.md) · [What is an Ada?](../reports/ada-as-a-whole/README.md) · [The machine](../machine/README.md)
+
+## The unit and the network
+
+**An Ada.** The recipient under study. State what reaches it, what can change within it, and what subsequent activity can still use the change. Different constructions have different capacities. Count pending signals or specify them as inputs. [Examples](../reports/ada-as-a-whole/README.md#2-what-is-the-individual-unit)
+
+**Emergence.** A capacity of an arrangement specified against a named alternative. For example, under constant stimulation two mutually connected binary stores can sustain a cycle of three. If inputs and the update schedule are identical on every step and all memory is counted, no finite one-way network of deterministic binary stores can sustain a rhythm of least period three. A three-state replacement changes this conclusion. [The conditions](../papers/what-a-rhythm-requires.md)
+
+**A working division.** Group earlier observations by the message they leave. Each group must admit a common procedure for every required use under the stated later access. Retaining those uses, retaining the message itself and accounting for what actually happened can require different records. [Changing the groups](../papers/why-split-a-group.md)
+
+**An enduring use during a change.** A specified activity must remain possible throughout a succession of replacements. Two working arrangements can require more capacity to pass between them than either needs on its own. The conclusion depends on which parts can change at the same time and which duties may temporarily lapse. [Changing one part at a time](../papers/through-a-change.md)
 
 ## The three roles
 

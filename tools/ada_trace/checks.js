@@ -695,3 +695,27 @@ assert.equal(rejoin(conflicting,[13]).replanned.state,'no start');
 const falseName=Tables.parse(Tables.sample.rectangle+'\n13|A1|X|B|0','rectangle');
 assert.equal(rejoin(falseName,[12]).state,'inconsistent');
 console.log('Distinguished testing a fixed destination from requiring restoration during planning.');
+// Verify the second route by mapping cases to physical labels, keeping
+// unassigned replies unconstrained. Message order need not be preserved.
+{
+  const a=proof.revised,z=fix.ordinary,prep=fix.earlier.slice();
+  const slot=a.records.map((r,i)=>fix.all.findIndex(g=>g.includes(i)));
+  assert.deepEqual(z.witness.map(i=>slot[i]),[7,7]);
+  assert.deepEqual(z.witness.map(i=>z.target[i]),[15,19]);
+  assert.deepEqual(z.rounds.slice(-6).map(r=>r.labels),[22,22,23,23,23,22]);
+  assert.equal(z.actions.length,50);
+  for(const event of z.actions){
+    if(event.kind==='reader')prep[event.slot]=a.messages[event.target];
+    else{
+      assert.equal(slot[event.x],event.from);
+      slot[event.x]=event.to;
+    }
+    assert.equal(new Set(slot).size,event.labels);
+    assert.ok(event.labels<=23&&event.lines===5832);
+    for(const [i,r] of a.records.entries())
+      r.answers.forEach((v,j)=>{if(v!==null)assert.equal(prep[slot[i]][j],String(v))});
+  }
+  assert.deepEqual(slot,a.records.map(r=>z.address[r.output]));
+  assert.equal(new Set(slot).size,22);
+  console.log('Distinguished the two 22-message rules and checked the complete path to each one.');
+}

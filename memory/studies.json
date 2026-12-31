@@ -4203,7 +4203,11 @@
       "first opportunity",
       "feedback",
       "activation function",
-      "what the explainer needs"
+      "what the explainer needs",
+      "revising a practice",
+      "the capacity of a partnership",
+      "changing the sender",
+      "an emergent constraint"
     ],
     "comparison": "Specify a recipient, a retained difference and a later activity. A connected pair can prepare a part in a way the isolated final bits cannot reconstruct. One-way deterministic binary stores cannot sustain a least period of three under constant input. A watched outlet can reveal differences retained elsewhere. The actual use, opportunity for reconstruction and grounds for later criticism require different evidence.",
     "depends": [
@@ -4220,7 +4224,10 @@
       "credit",
       "logic",
       "means-and-result",
-      "theory-first"
+      "theory-first",
+      "successive-access",
+      "repairing-a-rule",
+      "through-a-change"
     ],
     "refs": [
       "reports/ada-as-a-whole/README.md",
@@ -4253,7 +4260,15 @@
       "illustrated book",
       "examiner",
       "proof calculator",
-      "Where did the explanation come from"
+      "Where did the explanation come from",
+      "what can Trace do",
+      "late reply",
+      "revision",
+      "passage",
+      "rejoin",
+      "recode",
+      "change one part at a time",
+      "new reader"
     ],
     "comparison": "The reader keeps the investigator's questions, original data and attribution separate. Inspect a receipt, omitted row, missing entry or a procedure using later access. Reopening a file checks its rules. The book locates original passages and illustrates six contacts. Source indexing and the reader do not run an Ada.",
     "depends": [
@@ -4266,7 +4281,10 @@
       "video-arrivals",
       "refute",
       "credit",
-      "logic"
+      "logic",
+      "successive-access",
+      "repairing-a-rule",
+      "through-a-change"
     ],
     "refs": [
       "reports/ada-as-a-whole/Read.html",
@@ -4307,7 +4325,136 @@
       "tools/ada_trace/reader.js",
       "tools/ada_trace/reason.js",
       "tools/ada_trace/refine.js",
-      "tools/ada_trace/tables.js"
+      "tools/ada_trace/tables.js",
+      "tools/ada_trace/age-check.js",
+      "tools/ada_trace/age_proof.py",
+      "tools/ada_trace/reader-ages.js",
+      "tools/ada_trace/reader-repair.js",
+      "tools/ada_trace/reader-stages.js",
+      "tools/ada_trace/reader-transition.js",
+      "tools/ada_trace/stages.js",
+      "tools/ada_trace/transition-checks.js",
+      "tools/ada_trace/transition.js"
+    ]
+  },
+  "successive-access": {
+    "title": "Could the two adequate records belong to one continuing process?",
+    "aliases": [
+      "successive messages",
+      "age order",
+      "contact order",
+      "two handovers",
+      "37 and 11",
+      "37 22 16 11",
+      "record of both uses",
+      "earlier access",
+      "age of E",
+      "the two partners",
+      "one mark left",
+      "returning position",
+      "trace an edit",
+      "345 comparisons"
+    ],
+    "comparison": "Separate minima need not be achievable by one continuing process. With one mark left a bit suffices for a partnership although neither member privately has it. On all 5,832 old edits, three messages for the age of E before the retained set require 37 afterwards. With the full first record eleven suffice. The new order of consultation belongs to the examiner.",
+    "depends": [
+      "remaining-uses",
+      "two-adas",
+      "late-reading",
+      "automatic",
+      "credit",
+      "logic",
+      "means-and-result"
+    ],
+    "refs": [
+      "papers/one-process-two-records.md",
+      "papers/when-the-records-arrive.md",
+      "agenda/ada-as-a-whole/one-process.md",
+      "agenda/ada-as-a-whole/return-to-the-ages.md",
+      "experiments/late-reading/evidence/pairs/starts.csv",
+      "experiments/late-reading/evidence/pairs/later.csv",
+      "tools/ada_trace/age_proof.py",
+      "tools/ada_trace/age-check.js",
+      "tools/ada_trace/stages.js"
+    ]
+  },
+  "repairing-a-rule": {
+    "title": "Why split a group which has never given a wrong answer?",
+    "aliases": [
+      "repair",
+      "group 4",
+      "regroup",
+      "why split a group",
+      "which words split",
+      "two ways to change",
+      "old instruction",
+      "old message",
+      "combining messages",
+      "23 to 22",
+      "meaning of the label",
+      "incompatible groups",
+      "recoding"
+    ],
+    "comparison": "Every pair of 23 old messages has a decisive disagreement, yet 22 suffice for all the same duties. If only one group can split, group 4 must send one case to 19 and the other to 23. One additional early bit suffices with the old label. The number of groups split and the number of extra signal values have separate limits. The change belongs to the reader.",
+    "depends": [
+      "successive-access",
+      "remaining-uses",
+      "logic",
+      "credit",
+      "means-and-result"
+    ],
+    "refs": [
+      "papers/why-split-a-group.md",
+      "agenda/ada-as-a-whole/a-repair.md",
+      "tools/ada_trace/examples.js",
+      "tools/ada_trace/reader-repair.js",
+      "tools/ada_trace/stages.js",
+      "tools/ada_trace/reader-refine.js",
+      "tools/ada_trace/age-check.js"
+    ]
+  },
+  "through-a-change": {
+    "title": "Can one part change at a time while the whole keeps working?",
+    "aliases": [
+      "spare labels",
+      "suppression",
+      "setting a use aside",
+      "overlap",
+      "temporary release",
+      "old sender",
+      "reader and sender",
+      "temporary interruption",
+      "one part at a time",
+      "reconfiguration",
+      "recolouring",
+      "three to two",
+      "room for change",
+      "restoration",
+      "message capacity",
+      "what makes revision possible",
+      "six cases"
+    ],
+    "comparison": "Two components replaced separately can require r + c − 1 messages to go from r to c while maintaining every use. The overlaps alone give an exact worst case. Three to two can require four, or three if one specified reply can temporarily lapse. Testing one ending differs from finding any ending that allows restoration. Unknown readings confer no permission to omit a requirement. These are deductions about changing procedures, with no observation of autonomous revision or neural suppression.",
+    "depends": [
+      "repairing-a-rule",
+      "successive-access",
+      "sharing-and-loss",
+      "automatic-suppression",
+      "automatic",
+      "logic",
+      "credit",
+      "means-and-result"
+    ],
+    "refs": [
+      "papers/through-a-change.md",
+      "agenda/ada-as-a-whole/through-a-change.md",
+      "agenda/ada-as-a-whole/from-one-division.md",
+      "papers/where-a-reading-has-to-remain.md",
+      "papers/continuing-access.md",
+      "tools/ada_trace/transition.js",
+      "tools/ada_trace/transition-checks.js",
+      "tools/ada_trace/reader-transition.js",
+      "tools/ada_trace/carry.js",
+      "tools/ada_trace/age-check.js"
     ]
   }
 }

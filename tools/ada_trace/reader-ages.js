@@ -71,11 +71,13 @@ function ages(regroup=false){
       setFirst?'Every set of retained ages can be told apart by some later pair. Keep the whole set at first. The second process then has the set and the age of '+firstName+' together.':
       agesLast?'At the second step the two ages together can be reconstructed. Any two of the age pairs can be distinguished by some retained set. Different comparisons can require different sets. The second message must distinguish all 15 pairs.':
       'With '+first+' possible first messages, the second process needs at least '+second+'. With both earlier records available together it would need 11.');
+    const proofAt=opt.solutions[current];
     body.append(headline);
+    if(order==='eSl'&&proofAt===proof.revised)
+      body.append(p('This proof of sufficiency for 22 uses a rule that splits six of the 23 earlier groups. The separate one-group repair also uses 22 messages, with a different assignment.','stageKey'));
     if(!agesLast&&!setFirst&&opt.solutions.length>1)
       choose(body,'Choose a first division · alternatives separated by a slash',
         opt.solutions.map((r,i)=>[i,labelDivision(r)+' → '+r.messages.length]),current,k=>{current=+k;draw()});
-    const proofAt=opt.solutions[current];
     if(!setFirst)body.append(p('Group the '+firstName+' ages · '+labelDivision(proofAt)+'. Each group sends a different message.','tight'));
     if(!setFirst&&!agesLast&&proofAt.messages.length!==opt.least)body.append(p('Your selected division requires '+proofAt.messages.length+' at the next step. The limit above allows choosing the first division again.','alertAge'));
     const stepsFor=AgeCheck.reader(proof,order,proofAt);
