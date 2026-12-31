@@ -14,7 +14,7 @@ const info=(label,body)=>{const s=div('permission');s.append(h('h3','',label),p(
 const cap=t=>p(t,'cap');
 function fold(t,parent,c=''){const e=h('details',c);e.append(h('summary','',t));parent.append(e);return e}
 function press(b,state){b.setAttribute('aria-pressed',String(state));return b}
-const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',proof:'Trace',origin:'Sources'};
+const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',proof:'Trace',origin:'Sources'};
 let c=cases[0],q=Trace.blank(c),tab='compare',pairN=0,expanded=false,showIndex=false;
 const report=message=>{$('alert').textContent=message;$('alert').hidden=!message};
 const plus=(arr,k)=>arr.includes(k)?arr.filter(x=>x!==k):[...arr,k];
@@ -149,7 +149,7 @@ function answer(a){
       body=q.view.length?'These two rows agree on every selected input. They give different results for “'+c.columns[q.target]+'”. A rule using only these inputs could not give both answers.':'These rows call for different results. One constant answer cannot meet both requirements.';
     }else if(v==='fits')body='For every pair with different results, at least one selected input differs. The recipient might have used something else.';
     else if(v==='constant')body='A constant answer fits this selection. It cannot tell us which of these inputs mattered.';
-    else if(v==='open')body='At least one needed value is withheld. No fully visible pair settles the objection.';
+    else if(v==='open')body='At least one value is withheld. No fully visible pair settles this. Gaps checks what follows if we limit the possible replacements.';
     else body='Select at least two rows to compare their consequences.';
     parts=witness(a);
   }
@@ -160,6 +160,7 @@ function answer(a){
   $('answer').replaceChildren(shell);
   if(q.skip.length||q.hide.length||q.withhold.length){
     const b=button('Restore rows and values',()=>edit({skip:[],hide:[],withhold:[]},tab,false),'link');
+    if(Gaps.options(c,q).length)$('answer').append(button('Check assumptions about the gaps →',()=>tabGo('gaps'),'link'));
     $('answer').append(line(p(q.skip.length+' excluded · '+(q.hide.length+q.withhold.length)+' withheld','mini'),b));
   }
 }
@@ -201,6 +202,10 @@ function compare(a,box){
   if(c.sample){
     const b=div('call');b.append(sampleButton(),button('Try spacing alone',()=>edit({view:['spacing'],target:'possible'})));
     box.append(b,p('The extract includes all four cases at one pixel and only the immediate change at four pixels.','mini tight'));
+  }
+  if(c.id==='rail'&&q.view.length===1&&q.view[0]==='register'&&q.target==='given'&&!q.hide.length&&!q.skip.length){
+    box.append(info('What if the two empty references were missing from the archive?',
+        'Try allowing every position, then just three messages, then the supplied rule itself. Each asks something different.'),railTry());
   }
   const access=a.constraints;
   const limit=div('permission '+access.kind);
@@ -322,6 +327,7 @@ function origin(box){
   for(const path of refs)box.append(h('pre','',path+'\nSHA-256  '+ed.sources[path]));
   box.append(button('See related study paths',()=>study(c.study)));
 }
+/*GAP_VIEW*/
 function render(){
   query.set(c.id,q);
   const a=Trace.examine(c,q);
@@ -330,12 +336,14 @@ function render(){
   browse();header();answer(a);
   $('tabs').replaceChildren();
   for(const [k,title]of Object.entries(titles)){
+    if(k==='gaps'&&!c.domains)continue;
     const b=button(title,()=>tabGo(k),tab===k?'active':'');
     if(tab===k)b.setAttribute('aria-current','page');
     $('tabs').append(b);
   }
   const box=$('body');box.replaceChildren();
   if(tab==='compare')compare(a,box);if(tab==='rows')grid(a,box);
+  if(tab==='gaps')conditional(a,box);
   if(tab==='proof')trace(a,box);if(tab==='origin')origin(box);
   for(const d of box.querySelectorAll('details'))if(open.includes(d.firstChild.textContent))d.open=true;
   const now=box.querySelector('.matrix');if(now){now.scrollTop=pos[0];now.scrollLeft=pos[1]}

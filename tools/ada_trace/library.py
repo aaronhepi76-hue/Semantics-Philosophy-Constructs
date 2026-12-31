@@ -211,6 +211,7 @@ def catalogue():
                 for col in m['later']+m['outside']+m['permitted']:
                     assert col in c['columns']
         annotate(c)
+        alphabets(c)
     index=json.loads((ROOT/'memory/studies.json').read_bytes())
     for x in CASES:
         assert x['study'] in index
@@ -529,3 +530,35 @@ def annotate(c):
     if case=='switches':
         c['see']='movement'
 
+
+def alphabets(c):
+    """Explicit ranges admitted for gaps, never inferred from hidden values."""
+    texts=['0','1']
+    bit=[0,1]
+    yes=[False,True]
+    tags={
+        'partners':dict(apart=['00','01','10','11'],ab=['00','01','10','11'],
+                        ba=['00','01','10','11'],old=texts,back=texts,here=texts,act=['L','R']),
+        'return':dict(out=bit,old=texts,back=bit,after=texts,act=['L','R']),
+        'camera':dict(spacing=[1,4],arrived=yes,exposed=yes,fire=yes,end=yes,weight=yes,possible=yes,now=yes),
+        'arrival':dict(answer=['N','-']),
+        'write':dict(answer=bit),
+        'sender':dict(source=['E','L'],picked=['E','L']),
+        'movement':dict(ww=yes),
+        'waits':dict(effect=texts),
+        'family':dict(base=bit,edit=bit,rule=bit,other=yes,heir=yes),
+        'sample':dict(v1=texts,v2=texts),
+        'rail':dict(register=[None,*range(1,8)])}
+    if c['id'] not in tags:
+        return
+    c['domains']=tags[c['id']]
+    for name,values in c['domains'].items():
+        assert all(any(type(v) is type(row['cells'][name]['v']) and v==row['cells'][name]['v']
+                   for v in values) for row in c['rows'])
+    if c['id']=='rail':
+        c['gapsource']=textref('experiments/private-inlets/evidence/recipient.py',87,95)
+        c['gaprange']=textref('experiments/private-inlets/evidence/wider.py',86,92)
+        assert all(len(row['cells']['given']['v'])<=2 and
+                   set(row['cells']['given']['v']).issubset({4,7}) for row in c['rows'])
+        assert all(len(doc(row['cells']['register']['src'])[row['cells']['register']['ptr'].split('/')[1]]
+                            ['rail_receives'][0])==7 for row in c['rows'])

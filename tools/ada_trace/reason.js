@@ -1,6 +1,7 @@
 /* Finite reasoning over the supplied archive. No state transition of Ada runs. */
 'use strict';
 const Trace=(()=>{
+  const gapAnalysis=typeof module==='undefined'?Gaps:require('./gaps.js');
   const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   const equal=(a,b,key)=>same(a.cells[key].v,b.cells[key].v);
@@ -192,7 +193,7 @@ const Trace=(()=>{
               values:Object.fromEntries([...q.view,q.target].map(x=>[x,q.hide.includes(i+'.'+x)?
               {withheld:true}:c.rows[i].cells[x].v]))})):undefined,
             atPointOfUse:a.constraints,minimalOnTheseRows:a.minima}),
-          originalChecks:proof,limit:c.limit};
+          missingEntries:gapAnalysis.options(c,q),originalChecks:proof,limit:c.limit};
   }
   return {blank,validate,infer,minimal,access,policy,examine,locate,audit,save,open,summary};
 })();

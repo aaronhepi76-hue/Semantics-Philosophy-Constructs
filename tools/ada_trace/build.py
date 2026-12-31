@@ -27,15 +27,19 @@ def package():
         assert c['study'] in index
         c['fingerprint']=digest(encode(c,canonical=True))
     data=dict(format='ada-inquiry-2',cases=cases,sources=dict(sorted(FILES.items())),
-              logic=digest(part('reason.js')),index=index)
+              logic=digest(part('reason.js')+'\n'+part('gaps.js')),index=index)
     data['edition']=digest(encode(data,canonical=True))
     return data
 
 def html(src):
     template=part('reader.html')
-    for slot,name in [('STYLE','reader.css'),('ENGINE','reason.js'),('UI','reader.js')]:
+    for slot,name in [('STYLE','reader.css'),('GAPS','gaps.js'),('ENGINE','reason.js'),('UI','reader.js')]:
         assert template.count('/*APP_'+slot+'*/')==1
-        template=template.replace('/*APP_'+slot+'*/',part(name))
+        text=part(name)
+        if slot=='UI':
+            assert text.count('/*GAP_VIEW*/')==1
+            text=text.replace('/*GAP_VIEW*/',part('reader-gaps.js'))
+        template=template.replace('/*APP_'+slot+'*/',text)
     for c in ['<','>','&','\u2028','\u2029']:
         src=src.replace(c,'\\u%04x'%ord(c))
     assert template.count('/*APP_DATA*/')==1

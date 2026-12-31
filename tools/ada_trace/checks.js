@@ -91,3 +91,28 @@ for(const c of edition.cases){
   assert.throws(()=>T.open(c,{...saved,question:{...q,withhold:['constructor']}},edition.logic));
 }
 console.log('Saved questions recheck. Refused changes to versions, selections and imported verdicts.');
+
+const Gap=require('./gaps.js');
+const gaps=(id,param)=>Gap.options(find(id),edit(id,param));
+const railMissing={hide:['0.register','1.register']};
+let [broad,narrow,fixed]=gaps('rail',railMissing);
+assert.deepEqual([broad.count,broad.possible,broad.state],[64,30,'mixed']);
+assert.deepEqual([narrow.count,narrow.possible,narrow.state,narrow.unavoidables],[9,0,'none',[]]);
+assert.deepEqual([fixed.count,fixed.possible,fixed.unavoidables],[1,0,[[0,1]]]);
+assert.equal(Object.values(narrow.failures).reduce((x,y)=>x+y,0),9);
+for(const o of [broad,narrow,fixed]){
+  assert.equal(Object.values(o.failures).reduce((x,y)=>x+y,0)+o.possible,o.count);
+}
+const loose=gaps('rail',{hide:[...railMissing.hide,'1.given'],target:'out'});
+assert.equal(loose[2].state,'unknown');
+assert.equal(gaps('partners',{view:['here'],hide:['0.act']})[0].state,'varies');
+assert.equal(gaps('partners',{view:['here'],hide:['0.here']})[0].state,'mixed');
+assert.equal(gaps('partners',{view:['here','old'],hide:['0.old']})[0].state,'fixed');
+assert.equal(gaps('partners',{view:['here'],hide:['0.apart']}).length,0);
+assert.equal(gaps('camera',{hide:camera.rows.map((_,i)=>i+'.weight')})[0].state,'limit');
+assert.equal(gaps('arrival',{hide:['0.last']})[0].state,'unknown');
+// Changing the underlying masked entries does not alter any claimed fillings.
+const copy=JSON.parse(JSON.stringify(find('rail')));
+copy.rows[0].cells.register.v=5;copy.rows[1].cells.register.v=4;
+assert.deepEqual(Gap.options(copy,edit('rail',railMissing)),[broad,narrow,fixed]);
+console.log('Checked all three rail grants, fixed versus separately possible tables, gaps, scope and masking.');

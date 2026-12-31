@@ -142,3 +142,7 @@ code{font-size:.83em;font-family:ui-monospace,monospace;overflow-wrap:anywhere}
 @media(max-width:355px){.brand svg{display:none}.topbtn{padding:6px 7px}nav button{font-size:.78rem}.verdict .seal{display:none}}
 @media print{body{background:white}aside,header,nav,button#reset{display:none!important}.layout{display:block}.matrix,pre{max-height:none;overflow:visible}.result{break-inside:avoid}main{padding:0}}
 
+.hypothesis{margin:1rem 0;border:1px solid var(--line);border-radius:12px;padding:17px;background:var(--page)}
+.hypothesis h3{margin-top:.35rem}.hypothesis .count{font-weight:650;color:var(--teal)}
+@media(max-width:430px){nav{gap:5px}nav button{padding-inline:0;flex:none}}
+@media(max-width:358px){nav button{font-size:.74rem}}
