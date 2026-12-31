@@ -1,0 +1,51 @@
+{
+  "id": "colour-transfer",
+  "parents": [
+    "after-return"
+  ],
+  "action": "advance",
+  "note": "An earlier feature can depend on a changed route even before a site signalling the compulsory use ever acts. The network of possible movements retains structure beyond the visible group of lit positions.",
+  "focus": "shape-of-movement",
+  "returns": [],
+  "updates": {
+    "earlier-neighbour": {
+      "state": "done",
+      "last": "On the ring the location of one vacancy per earlier run determines the route. The changing field uses an unblocked route to pass a colour. An exchange at one destination changes dependence on an earlier property while leaving the other use fixed.",
+      "next": "Reopen the bounds if the motion law, information or target restriction changes. A separate study is needed for multiple neighbours and an open camera. The aggregate response of each destination need not give joint possibilities.",
+      "refs": [
+        "reports/which-neighbour/README.md",
+        "papers/earlier-colours.md",
+        "experiments/earlier-colour/README.md"
+      ]
+    },
+    "four-return-watch": {
+      "state": "done",
+      "last": "The stopped return and its earlier chain were checked. The separate run index holds the final cutoff and recovery files. The scalar replay covers the saved examples. Equal totals can hide very different cases.",
+      "next": "Use a later chain only upon a new or restarted run. Verify the private index and calculate differences relative to the proper cutoff. Do not add cumulative saves."
+    },
+    "shape-of-movement": {
+      "state": "active",
+      "title": "What is preserved by the topology of possible movements?",
+      "why": "A chain can be reduced on paper. When each site has several competitors a collective restriction may still block a route. Determine which features of a network suffice, what timing is lost and how an actual receiver could be affected.",
+      "last": "The existing reservation proof settles the general exclusion given a matching. Marking two positions may lose their adjacency upon reduction. The first review separated a step from a pair of points, and a joint possibility from individual colour responses.",
+      "next": "Derive which end roles and marks suffice to preserve joint movements, and when the distinction can influence a later colour. State the limits for entry, loss, direction and time. List tests before any new trial.",
+      "test": "Compare a chain extended by two links, marked adjacency, and an unbranched interval with the earlier and later ends exchanged. Try a closed square film where no end has one option and yet one movement is impossible.",
+      "depends": [
+        "earlier-colour",
+        "return-order",
+        "simultaneous-lights",
+        "field-of-view",
+        "automatic",
+        "credit",
+        "logic"
+      ],
+      "refs": [
+        "agenda/moving-square/question.md",
+        "agenda/moving-square/topology-question.md",
+        "reports/count-together/reservation.md",
+        "papers/earlier-colours.md"
+      ]
+    }
+  },
+  "told": []
+}

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-return](checkpoints/after-return.json)
+Latest recorded in this copy · [after-earlier-colour](checkpoints/after-earlier-colour.json)
 
-## earlier-neighbour
+## shape-of-movement
 
-**Which earlier neighbour can affect this arrival?** · active
+**What is preserved by the topology of possible movements?** · active
 
-A continuing sequence can result from setting just the first position and a readiness difference. To establish whether a relation across times matters, a more distant change has to alter which earlier position could have supplied a new arrival.
+A chain can be reduced on paper. When each site has several competitors a collective restriction may still block a route. Determine which features of a network suffice, what timing is lost and how an actual receiver could be affected.
 
-**Last decision** — A direction in a later activity leaves open which earlier light could have supplied a new arrival. Give priority to this distinction before the two-dimensional view.
+**Last decision** — The possibility of reducing chains and the failure of individual restrictions on a grid direct us to what a changing field might form and use.
 
-**Last checked** — The two papers and the comparison of ordered and interrupted returns have been checked. One old source can be forced even at a place with both neighbours previously bright.
+**Last checked** — Reviewed the question of which details matter. The closed ring result and its replays do not give a mechanism for all geometries.
 
-**Next** — Audit which earlier neighbour can affect the arrival. Include a common final picture and the possibility of different forced answers in one film. State assumptions, alternatives and refutations before any trials.
+**Next** — Specify the topological reduction, the marks it requires, counterexamples and a test of its physical use. Review the proposed theory and possible refutations before trials.
 
-**What would change this** — Check if the last picture, the first, a global heading or a late comparison over both would give exactly the same responses. Where histories with identical pictures disagree, no exact choice of the true source is possible from the pictures.
+**What would change this** — Compare a chain extended by two links, marked adjacency, and an unbranched interval with the earlier and later ends exchanged. Try a closed square film where no end has one option and yet one movement is impossible.
 
-Review if these change — [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [anonymous-reports](studies.md#anonymous-reports), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/which-neighbour/question.md) · [directed-return](../reports/directed-return/README.md) · [how-far-can-agreement-depend.md](../papers/how-far-can-agreement-depend.md) · [which-arrival](../reports/which-arrival/README.md)
+Review if these change — [earlier-colour](studies.md#earlier-colour), [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/moving-square/question.md) · [topology-question.md](../agenda/moving-square/topology-question.md) · [reservation.md](../reports/count-together/reservation.md) · [earlier-colours.md](../papers/earlier-colours.md)
 
 ## Before continuing
 
@@ -39,7 +39,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
-| [four-return-watch](README.md#four-return-watch) | waiting | Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files. |
 
 ## Return history
 
@@ -313,6 +312,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [return-checked](checkpoints/return-checked.json) → [earlier-neighbour](README.md#earlier-neighbour). Reviewed the application of earlier availability, duration and causal claims. Only the new field has the given accessibility bound. The glossary distinguishes time to affect a recipient. Existing findings and the independent waiting or deferred projects keep their own conditions.
 - [return-order-explained](checkpoints/return-order-explained.json) → [earlier-neighbour](README.md#earlier-neighbour). Reported the difference between any finite wait and a uniform deadline, the reversal, the pulse-only rival and the rounded endpoint qualification.
 - [after-return](checkpoints/after-return.json) → [earlier-neighbour](README.md#earlier-neighbour). A direction in a later activity leaves open which earlier light could have supplied a new arrival. Give priority to this distinction before the two-dimensional view.
+- [colour-transfer](checkpoints/colour-transfer.json) → [shape-of-movement](README.md#shape-of-movement). An earlier feature can depend on a changed route even before a site signalling the compulsory use ever acts. The network of possible movements retains structure beyond the visible group of lit positions.
+- [earlier-colour-checked](checkpoints/earlier-colour-checked.json) → [shape-of-movement](README.md#shape-of-movement). Earlier uses of the glossary concern the distinction between a late signal and an earlier effect. The ring result changes no earlier record. The previous survey has its own return conditions. Deferred work on colour and timing keeps its own grants.
+- [earlier-colour-explained](checkpoints/earlier-colour-explained.json) → [shape-of-movement](README.md#shape-of-movement). Reported the extra-round comparison, the two different interruptions and the difference between topological equivalence and adjacency.
+- [after-earlier-colour](checkpoints/after-earlier-colour.json) → [shape-of-movement](README.md#shape-of-movement). The possibility of reducing chains and the failure of individual restrictions on a grid direct us to what a changing field might form and use.
 
 ## survey
 
@@ -441,22 +444,6 @@ Two complete separate sequences fail. A recipient reached by both in succession 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
-
-## four-return-watch
-
-**Read a saved return from the evolving groups** · waiting
-
-The new survey concerns repeated groups, variation at birth and changes during a life. It has its own header, groups and hardware checks. The earlier contact survey is separate.
-
-**Last decision** — The first return arrived. Use its saved chain for all subsequent comparisons.
-
-**Last checked** — Checked the archive and scalar examples. The first report compares 29 to 35 and 35 to 41. Later continuity checks and the newest pin are in the private run index. The rotated placements and single receipts are CPU results.
-
-**Next** — Read the latest private index first. Use a newer full return with the same seed and code. Verify the archive up to the chosen cut and subtract only the last checked totals. Keep key ranges, the two founding histories and the two extra lines distinct. Never change the writer's files.
-
-**What would change this** — A mismatch of study identity, ancestry, key coverage, switched inputs, archive totals or scalar replay prevents use of that comparison. The reverse direction of the merger check needs its own replay.
-
-Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
 
 ## publish
 
@@ -710,6 +697,12 @@ Review if these change — [anonymous-reports](studies.md#anonymous-reports), [s
 
 Review if these change — [two-adas](studies.md#two-adas), [preserved-together](changes.md#preserved-together), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit). [four-adas.md](../agenda/four-adas.md) · [two-adas](../reports/two-adas/README.md) · [when-a-return-is-needed.md](../papers/when-a-return-is-needed.md)
 
+## four-return-watch
+
+**Completed** · Read a saved return from the evolving groups. The stopped return and its earlier chain were checked. The separate run index holds the final cutoff and recovery files. The scalar replay covers the saved examples. Equal totals can hide very different cases.
+
+Review if these change — [four-adas](studies.md#four-adas), [after-reunion](changes.md#after-reunion), [credit](clarifications.md#credit). [four-adas](../experiments/four-adas/README.md) · [read_return.py](../experiments/four-adas/evidence/read_return.py) · [four-adas](../reports/four-adas/README.md)
+
 ## coexisting-uses
 
 **Completed** · Can one use change while a second use of the same past remains available?. See sharing-and-loss. An old influence can be suppressed at a recipient, a joint increment can change what a route transmits, and the actual previous distinction can survive in pulses or a different connection. Recovery of a response, its current dependence and its persistence between exercises have different conditions. The fixed-test result requires ordinary reachable states.
@@ -811,5 +804,11 @@ Review if these change — [movement-field](studies.md#movement-field), [video](
 **Completed** · Which side can still be affected after the pictures have gone?. Indefinitely repeating activity concealed the side distinction. For every finite delay, uniform stimulation on the visual positions can recover one side. A pair involving a further place permits an ordered continuation even though the intervening pulses alone do not convey direction.
 
 Review if these change — [simultaneous-lights](studies.md#simultaneous-lights), [movement-field](studies.md#movement-field), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [directed-return](../reports/directed-return/README.md) · [why-the-other-place-fired.md](../papers/why-the-other-place-fired.md) · [an-effect-with-no-fixed-deadline.md](../papers/an-effect-with-no-fixed-deadline.md) · [return-order](../experiments/return-order/README.md)
+
+## earlier-neighbour
+
+**Completed** · Which earlier neighbour can affect this arrival?. On the ring the location of one vacancy per earlier run determines the route. The changing field uses an unblocked route to pass a colour. An exchange at one destination changes dependence on an earlier property while leaving the other use fixed.
+
+Review if these change — [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [anonymous-reports](studies.md#anonymous-reports), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [which-neighbour](../reports/which-neighbour/README.md) · [earlier-colours.md](../papers/earlier-colours.md) · [earlier-colour](../experiments/earlier-colour/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

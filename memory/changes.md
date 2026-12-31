@@ -85,6 +85,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [What can make the alternating response survive?](#timing-and-marking)
 - [Which side remains accessible after the same pulse pattern returns?](#repeating-pulses)
 - [How long can an earlier difference still direct later activity?](#later-access)
+- [Can an earlier property affect a place before the compulsory route fires?](#compulsory-and-permitted)
 
 ## level
 
@@ -1219,5 +1220,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The recurring response under steady stimulation, the boundary between two later positions and the limitations on inferring an individual still hold. The statement for every finite delay assumes unbounded strengths, exact arithmetic and the specified common stimulation. It supplies no absolute direction at an invariant helper.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [directed-return](README.md#directed-return), [duration-link](changes.md#duration-link), [earlier-neighbour](README.md#earlier-neighbour), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [return-order](studies.md#return-order), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [directed-return](../reports/directed-return/README.md) · [an-effect-with-no-fixed-deadline.md](../papers/an-effect-with-no-fixed-deadline.md) · [why-the-other-place-fired.md](../papers/why-the-other-place-fired.md) · [redirect.json](../experiments/return-order/evidence/redirect.json)
+
+## compulsory-and-permitted
+
+**Can an earlier property affect a place before the compulsory route fires?** · qualified
+
+**Earlier** — An ordered passage could be reproduced by marking two places directly. Earlier colours had not been tested under competition from both neighbours. A proposed rule assumed that the compulsory signals became stable at the time of the last required blockage.
+
+**Current reading** — A changed arrangement made an earlier feature affect a later site. The last compulsory signal can require an extra round. Altering the response of two blocking sites at a later read changes just one use, and omitting a prior influence can allow both colours. A single vacancy per incomplete run suffices mathematically to recover the full relation.
+
+**Why** — On a path, closing the competing options can remove the last alternatives before a separate site receives its opportunity to register compulsion. The delivery uses a negative condition. An additional pulse is unnecessary at that stage.
+
+**Keep** — This is a supplied geometry and rhythm. Inference about what could have happened is separate from the actual delivery. Equal pulses cannot identify a unique physical history. More than two potential neighbours, joint uses and signals arriving from outside require further treatment.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [earlier-colour](studies.md#earlier-colour), [earlier-neighbour](README.md#earlier-neighbour), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shape-of-movement](README.md#shape-of-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [which-neighbour](../reports/which-neighbour/README.md) · [earlier-colours.md](../papers/earlier-colours.md) · [use.json](../experiments/earlier-colour/evidence/use.json) · [extra.json](../experiments/earlier-colour/evidence/extra.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

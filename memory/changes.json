@@ -2558,5 +2558,38 @@
       "stage",
       "where-entered"
     ]
+  },
+  "compulsory-and-permitted": {
+    "title": "Can an earlier property affect a place before the compulsory route fires?",
+    "kind": "qualified",
+    "before": "An ordered passage could be reproduced by marking two places directly. Earlier colours had not been tested under competition from both neighbours. A proposed rule assumed that the compulsory signals became stable at the time of the last required blockage.",
+    "now": "A changed arrangement made an earlier feature affect a later site. The last compulsory signal can require an extra round. Altering the response of two blocking sites at a later read changes just one use, and omitting a prior influence can allow both colours. A single vacancy per incomplete run suffices mathematically to recover the full relation.",
+    "why": "On a path, closing the competing options can remove the last alternatives before a separate site receives its opportunity to register compulsion. The delivery uses a negative condition. An additional pulse is unnecessary at that stage.",
+    "survives": "This is a supplied geometry and rhythm. Inference about what could have happened is separate from the actual delivery. Equal pulses cannot identify a unique physical history. More than two potential neighbours, joint uses and signals arriving from outside require further treatment.",
+    "refs": [
+      "reports/which-neighbour/README.md",
+      "papers/earlier-colours.md",
+      "experiments/earlier-colour/evidence/use.json",
+      "experiments/earlier-colour/evidence/extra.json"
+    ],
+    "depends": [
+      "attachment",
+      "before-a-row",
+      "conditional-combinations",
+      "duration-link",
+      "earlier-colour",
+      "earlier-neighbour",
+      "missing-reading",
+      "next-candidate",
+      "one-middle",
+      "partners-and-origin",
+      "passage-and-use",
+      "priority",
+      "roles",
+      "shape-of-movement",
+      "shutter",
+      "stage",
+      "where-entered"
+    ]
   }
 }
