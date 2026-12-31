@@ -242,3 +242,6 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .replyView .line b{font-variant-numeric:tabular-nums;font-size:.9rem}
 .replyView .stageKey{line-height:1.5}
 .replyView .smallrecord{overflow-wrap:anywhere}
+.replyView .sourcePair{margin:.55rem 0;padding:.2rem .75rem;border-left:3px solid #b2bdb5}
+.replyView .sourcePair.currentAge{border-color:#a55224;background:#fbf6ed}
+.replyView .sourcePair .tight:first-child{font-weight:600}

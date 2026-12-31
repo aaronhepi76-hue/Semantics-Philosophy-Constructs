@@ -249,6 +249,9 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .replyView .line b{font-variant-numeric:tabular-nums;font-size:.9rem}
 .replyView .stageKey{line-height:1.5}
 .replyView .smallrecord{overflow-wrap:anywhere}
+.replyView .sourcePair{margin:.55rem 0;padding:.2rem .75rem;border-left:3px solid #b2bdb5}
+.replyView .sourcePair.currentAge{border-color:#a55224;background:#fbf6ed}
+.replyView .sourcePair .tight:first-child{font-weight:600}
 </style>
 </head>
 <body>
@@ -3399,7 +3402,7 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
   const position=h('b','');
   const move=line(prev,position,next);
   controls.append(move);
-  function jump(step){
+  function jump(step,requested=null){
     const v=routes[index];n=Math.max(0,Math.min(v.events.length,step));
     prev.disabled=n===0;next.disabled=n===v.events.length;
     position.textContent=n+' / '+v.events.length;
@@ -3412,7 +3415,8 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
       name(op.x)+' · move from '+(op.from+1)+' to '+(op.to+1)+'.';
     read.append(p(message,'stageKey'),p(now.filter(g=>g.length).length+' slots occupied · '+v.ever.filter(t=>t.first<=n).length+' different old combinations used differently so far.','mini tight'));
     for(const i of !op?[14]:reader?[op.slot]:[op.from,op.to]){
-      const focus=v.ever.find(t=>t.slot===i&&t.first===n);
+      const demands=v.ever.filter(t=>t.slot===i&&t.first===n);
+      const focus=demands.includes(requested)?requested:demands[0];
       read.append(p('Slot '+(i+1)+' · '+prior[i].length+' → '+now[i].length+' situations.','tight'));
       matrix(read,[['Before',need(prior[i])],['After',need(now[i])]],focus?.k);
       if(reader){
@@ -3426,17 +3430,22 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
         read.append(p('Above are the replies actually required. Below is the written instruction. A dash below means no reply is specified.','mini'));
         matrix(read,[['Written',before],['Revised',table]]);
       }
-      if(focus){
-        read.append(p('First new demand at '+numbered(focus)+' · '+mark(focus.was)+' → '+mark(focus.now)+'.','tight'));
-        const why=fold('Compare the two source records',read);
-        for(const x of [focus.x,focus.y])receipt(why,records[x].table[focus.k][0]);
+      if(demands.length>1)read.append(p('This move changes '+demands.length+' old replies together. The table highlights age '+(focus.k+1)+'. Both comparisons are below.','mini'));
+      for(const t of demands){
+        const section=div('sourcePair');
+        if(t===focus)section.classList.add('currentAge');
+        section.append(p('First new demand at '+numbered(t)+' · '+mark(t.was)+' → '+mark(t.now)+'.','tight'));
+        const why=fold('Compare both records at age '+(t.k+1),section);
+        for(const x of [t.x,t.y])receipt(why,records[x].table[t.k][0]);
+        if(t===requested)why.open=true;
+        read.append(section);
       }
     }
   }
   function draw(){
     const v=routes[index];
     routeInfo.replaceChildren(p('At the end · '+v.endpoint.length+' different replies. Anywhere along this route · '+v.ever.length+' in '+v.slots+' slots. Jump to a first different use.','mini'));
-    const steps=line(...v.ever.map(t=>button((t.slot+1)+' at age '+(t.k+1),()=>jump(t.first),'link')));
+    const steps=line(...v.ever.map(t=>button((t.slot+1)+' at age '+(t.k+1),()=>jump(t.first,t),'link')));
     routeInfo.append(steps);jump(n);
   }
   draw();

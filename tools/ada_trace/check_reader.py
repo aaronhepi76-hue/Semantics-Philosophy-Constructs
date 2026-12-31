@@ -386,10 +386,26 @@ def inspect(page,width,screens):
     assert 'Prepare slot 15' in view.inner_text()
     view.get_by_role('button',name='Next',exact=True).click()
     assert 'First new demand at Slot 15 · L age 4' in view.inner_text()
+    sources=[
+        [(4,4,1727,5817),(19,6,5833,55),(15,4,39,4107)],
+        [(4,4,1727,4456),(4,5,3780,4450),(4,6,3775,55),(15,4,39,4107)],
+        [(4,4,1727,39),(4,6,3775,55),(15,4,39,4107),(16,4,4107,4456)],
+        [(4,5,3780,54),(4,6,3775,49),(15,5,54,378),(16,5,378,54)]]
     for j,v in enumerate(['three slots','two slots','age 4','age 5']):
         view.get_by_label('Route',exact=True).select_option(str(j))
         assert v in view.get_by_label('Route',exact=True).locator('option:checked').inner_text()
         assert ('At the end · '+str([3,4,2,2][j])) in view.inner_text()
+        for slot,age,old,new in sources[j]:
+            view.get_by_role('button',name=f'{slot} at age {age}',exact=True).click()
+            item=view.locator('.sourcePair.currentAge')
+            assert f'First new demand at Slot {slot} · L age {age}' in item.inner_text()
+            visible=item.locator(':scope>details[open]').inner_text()
+            assert f'line {old}.' in visible and f'line {new}.' in visible
+            if (j,slot,age) in [(1,4,5),(2,4,6),(3,4,6)]:
+                assert view.locator('.sourcePair').count()==2
+            if (j,slot,age)==(1,4,5):
+                item.evaluate('e=>e.scrollIntoView({block:"center"})')
+                shot('two-relations')
     view.locator('.replyEnd>summary').click()
     assert 'Every old slot' in view.inner_text()
     view.get_by_label('Final group',exact=True).select_option('11')

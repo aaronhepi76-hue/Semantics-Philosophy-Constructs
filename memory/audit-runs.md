@@ -543,3 +543,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two separate 22-message destinations](../papers/through-a-change.md#two-destinations-with-22-messages) at 6ab0d69. One 1.1a comparison. Both paths and the restoration checks held. Count 50 checked steps. Of 22 reader preparations, 13 already had identical entries.
 
 [Changing a reply](../agenda/ada-as-a-whole/which-reply.md) at 2273fc7. One 1.1a comparison. Distinguish a specified final grouping from a fixed assignment to physical slots. A different order can keep each affected slot occupied.
+
+[Which reply had to change?](../papers/which-reply-changes.md) at 695c789. One 1.1a comparison. The four constructions and lower bounds stood. A step and a slot fail to identify a pair of source cases when two ages change together. Select by age as well and check all fifteen links.
