@@ -20,7 +20,7 @@ def rows(*names):
 # A missing filename means the study has a verifier of its own.
 JOBS = {
     'movement-field': rows('physical', 'around', 'cut', 'interrupt',
-                           'separate', 'drive_tests', 'start', 'registration'),
+                           'separate', 'drive_tests', 'start', 'registration', 'history', 'circuit'),
     'wait-placement': rows('physical', 'minima', 'clock', 'placement', 'exposure'),
     'joint-releases': rows('physical', 'geometry', 'local', 'all_small', 'class_controls', 'reader',
                             'families', 'alternate'),

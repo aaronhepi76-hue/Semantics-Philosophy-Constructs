@@ -1,0 +1,153 @@
+{
+  "boundaries": {
+    "four_cases": [
+      {
+        "r": 17,
+        "x": 1,
+        "drives_times_D": [
+          0,
+          -168
+        ],
+        "response": "-"
+      },
+      {
+        "r": 17,
+        "x": 2,
+        "drives_times_D": [
+          0,
+          36
+        ],
+        "response": "B"
+      },
+      {
+        "r": 18,
+        "x": 1,
+        "drives_times_D": [
+          1,
+          -178
+        ],
+        "response": "A"
+      },
+      {
+        "r": 18,
+        "x": 2,
+        "drives_times_D": [
+          1,
+          38
+        ],
+        "response": "AB"
+      }
+    ],
+    "only_B_repeats_at": 37,
+    "period_entry_loss": 3,
+    "delayed_B_tie": 12,
+    "wrong_single_period_misses": 3,
+    "dark_as_lit_misses": 5,
+    "missing_entry_misses": 3
+  },
+  "words": [
+    {
+      "n": 5,
+      "length": 6,
+      "signed_drives": 103224,
+      "finite_words": 111972,
+      "losses": 60360
+    },
+    {
+      "n": 6,
+      "length": 5,
+      "signed_drives": 49364,
+      "finite_words": 39214,
+      "losses": 14532
+    },
+    {
+      "n": 7,
+      "length": 5,
+      "signed_drives": 98496,
+      "finite_words": 74896,
+      "losses": 25648
+    }
+  ],
+  "periods": [
+    {
+      "n": 5,
+      "late_losses": {},
+      "repeating_words": 2720,
+      "predicted_forever": 632,
+      "observed_first_loss": 2088
+    },
+    {
+      "n": 9,
+      "late_losses": {
+        "-": 290
+      },
+      "repeating_words": 2720,
+      "predicted_forever": 814,
+      "observed_first_loss": 1906
+    },
+    {
+      "n": 13,
+      "late_losses": {
+        "-": 290
+      },
+      "repeating_words": 2720,
+      "predicted_forever": 814,
+      "observed_first_loss": 1906
+    }
+  ],
+  "sizes_5_through_102": {
+    "departures": 196,
+    "circuits": 98,
+    "predicted_forever": 54,
+    "finite_loss": 44
+  },
+  "shared_position": [
+    {
+      "n": 9,
+      "pairs": 4,
+      "dark": 0,
+      "period": 10,
+      "loss": [
+        12,
+        "-"
+      ]
+    },
+    {
+      "n": 25,
+      "pairs": 14,
+      "dark": 0,
+      "period": 30,
+      "loss": [
+        332,
+        "-"
+      ]
+    },
+    {
+      "n": 102,
+      "pairs": 53,
+      "dark": 0,
+      "period": 108,
+      "loss": [
+        10694,
+        "-"
+      ]
+    },
+    {
+      "n": 102,
+      "pairs": 53,
+      "dark": 2,
+      "period": 110,
+      "loss": [
+        10892,
+        "-"
+      ]
+    },
+    {
+      "n": 102,
+      "pairs": 54,
+      "dark": 0,
+      "period": 110,
+      "loss": null
+    }
+  ]
+}
