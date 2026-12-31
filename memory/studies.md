@@ -114,6 +114,12 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Can agreement survive the loss of every individual reading?](#agreement-without-values)
 - [Did two activities use one registration or two?](#shared-registration)
 - [When Trace finds a mistake, which conclusions need reconsideration?](#trace-review)
+- [What can remain after two uses of an observation?](#after-shared-use)
+- [What broke in Trace?](#testing-trace)
+- [Can one temporary group make a change possible?](#one-more-group)
+- [What can one spare message save a sense from having to distinguish?](#late-contact-and-change)
+- [What does Trace have to check again?](#group-certificates)
+- [Can a change in the way of sensing itself be observed?](#sensing-as-memory)
 
 ## sensor-limits
 
@@ -1164,5 +1170,65 @@ Trace and project memory · reopen affected uses · line selection at age five �
 Trace rechecks 15 fixed questions, 49 record comparisons and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.
 
 Review if these change — [trace-instrument](studies.md#trace-instrument), [finding-the-comparison](studies.md#finding-the-comparison), [changing-a-reply](studies.md#changing-a-reply), [credit](clarifications.md#credit). [ada_trace](../tools/ada_trace/README.md) · [review.js](../tools/ada_trace/review.js) · [reader-review.js](../tools/ada_trace/reader-review.js) · [reader-replies.js](../tools/ada_trace/reader-replies.js) · [check_reader.py](../tools/ada_trace/check_reader.py) · [cli.js](../tools/ada_trace/cli.js) · [trace_memory.py](../tools/trace_memory.py) · [memory.py](../tools/memory.py) · [test_trace_memory.py](../tools/test_trace_memory.py)
+
+## after-shared-use
+
+**What can remain after two uses of an observation?**
+
+shared heat · three states for four uses · supply after the addresses go · common earlier setting · two time courses
+
+With two drives from equal registrations, all four jobs can draw simultaneously. The total 12 never varies. The square response leaves 74 or 72. Independent delivery shifts up to 1/24 can erase the entire difference. A second construction needs three states during the work despite only two final answers. Supplying the schedule or decoupling work from result changes the claims.
+
+Review if these change — [shared-registration](studies.md#shared-registration), [memory-as-environment](studies.md#memory-as-environment), [successive-access](studies.md#successive-access), [incomplete-inlets](studies.md#incomplete-inlets). [after-shared-use.md](../papers/after-shared-use.md) · [after-shared-use.md](../agenda/after-shared-use.md)
+
+## testing-trace
+
+**What broke in Trace?**
+
+Gaps hidden copies · 67 checks · the same step twice · Trace failure · blocked fifth position · high responses must differ
+
+In the frozen reader Gaps misses a forced conflict despite one shared input. The supplied switch phrase is read literally. A derived effect can disagree with the two displayed sequences while all registered checks agree. Project status separately notices changed files. Ordinary counts and the usability of a particular route can diverge. No repairs were made to Trace.
+
+Review if these change — [failure-before-repair](clarifications.md#failure-before-repair), [trace-review](studies.md#trace-review), [one-machine](studies.md#one-machine), [wait-placement](studies.md#wait-placement), [ada-detail](studies.md#ada-detail), [video-arrivals](studies.md#video-arrivals), [after-shared-use](studies.md#after-shared-use). [breaking-trace](../reports/breaking-trace/README.md) · [what-would-break-trace.md](../agenda/what-would-break-trace.md) · [replay.md](../reports/breaking-trace/replay.md) · [frozen.json](../reports/breaking-trace/checks/frozen.json) · [verify.py](../reports/breaking-trace/checks/verify.py) · [requests.js](../reports/breaking-trace/checks/requests.js) · [results.json](../reports/breaking-trace/checks/results.json) · [sources.py](../reports/breaking-trace/checks/sources.py) · [source-results.json](../reports/breaking-trace/checks/source-results.json)
+
+## one-more-group
+
+**Can one temporary group make a change possible?**
+
+all pairs work · hidden triple · eight rows · interference before a reading · suppression of interference · groups of any fixed size
+
+Every pair and all four smallest complete divisions survive. One triple alone changes what can happen with three labels. Eight rows are minimal under the given restrictions. The effect can be invisible to all groups up to any fixed size if the apparatus may grow. Choosing one of m fields bounds a failure witness by 2m cases.
+
+Review if these change — [through-a-change](studies.md#through-a-change), [testing-trace](studies.md#testing-trace), [repairing-a-rule](studies.md#repairing-a-rule). [one-more-group.md](../papers/one-more-group.md) · [eight.txt](../reports/breaking-trace/checks/eight.txt) · [crosscheck.py](../reports/breaking-trace/checks/crosscheck.py) · [crosscheck.json](../reports/breaking-trace/checks/crosscheck.json)
+
+## late-contact-and-change
+
+**What can one spare message save a sense from having to distinguish?**
+
+five possible values · three or four messages · spare message · what protection costs · 203 codes · two jobs · two uses of a sense
+
+When both jobs are retained, W can be binary with one spare earlier message. Without the spare it needs five replies at an intermediate group. The general family needs 2k + 1 at W under the stated grants. The reader tested all 203 divisions in the small case. A fixed early message cannot encode a later independent pulse.
+
+Review if these change — [one-more-group](studies.md#one-more-group), [through-a-change](studies.md#through-a-change), [remaining-uses](studies.md#remaining-uses). [what-protection-costs.md](../papers/what-protection-costs.md) · [results.json](../reports/breaking-trace/checks/results.json) · [crosscheck.json](../reports/breaking-trace/checks/crosscheck.json) · [both-five.json](../reports/breaking-trace/questions/both-five.json)
+
+## group-certificates
+
+**What does Trace have to check again?**
+
+Aelyxune and Trace · combinatorial explosion · 195 or 30 or 3 · overlap breaks a certificate · minimal excluded groups
+
+One transfer concerns checking a known list under explicit restrictions on how it can change. On the 144 rows, constructing the one-use account takes 195 feasibility decisions before division. Checking a supplied account takes 30 group replies against unrestricted changes closed under subsets, or three after additions alone. Overlap defeats the short disjoint test. Listing all minimal remedies can be large.
+
+Review if these change — [testing-trace](studies.md#testing-trace), [one-more-group](studies.md#one-more-group), [contact-survey](studies.md#contact-survey), [remaining-uses](studies.md#remaining-uses). [aelyxune.md](../reports/breaking-trace/aelyxune.md) · [requests.js](../reports/breaking-trace/checks/requests.js) · [crosscheck.py](../reports/breaking-trace/checks/crosscheck.py) · [Ada-combinations.md](../experiments/contact-survey/evidence/theory/Ada-combinations.md)
+
+## sensing-as-memory
+
+**Can a change in the way of sensing itself be observed?**
+
+sense as memory · unknown shared pulse · calibration or earlier event · what supplied the 1 · 208 silent rows · constant bypass
+
+Two settings can permit all the same groupings but mislead a reader held fixed. A known relation between pulse conditions can disclose which setting applies. A later independent change breaks the connection to an earlier registration. The older copy variant delivered a saved result in 208 suspended rows across 384 comparisons. Its first deposits were always 1. A constant fits this archive. Even all four pairs of answers can be reproduced without reading the old result in the paper variation.
+
+Review if these change — [late-contact-and-change](studies.md#late-contact-and-change), [memory-as-environment](studies.md#memory-as-environment), [after-use](studies.md#after-use), [after-shared-use](studies.md#after-shared-use), [agreement-without-values](studies.md#agreement-without-values). [return.md](../reports/breaking-trace/return.md) · [one-answer.md](../reports/breaking-trace/one-answer.md) · [old_record.py](../reports/breaking-trace/checks/old_record.py) · [old-record.json](../reports/breaking-trace/checks/old-record.json) · [activity.py](../experiments/after-use/evidence/activity.py) · [edits.csv](../experiments/after-use/evidence/edits.csv)
 
 *Generated from the [working records](guide.md). Change the records first.*

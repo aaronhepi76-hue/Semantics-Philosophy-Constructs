@@ -4668,5 +4668,155 @@
       "tools/memory.py",
       "tools/test_trace_memory.py"
     ]
+  },
+  "after-shared-use": {
+    "title": "What can remain after two uses of an observation?",
+    "aliases": [
+      "shared heat",
+      "three states for four uses",
+      "supply after the addresses go",
+      "common earlier setting",
+      "two time courses"
+    ],
+    "comparison": "With two drives from equal registrations, all four jobs can draw simultaneously. The total 12 never varies. The square response leaves 74 or 72. Independent delivery shifts up to 1/24 can erase the entire difference. A second construction needs three states during the work despite only two final answers. Supplying the schedule or decoupling work from result changes the claims.",
+    "depends": [
+      "shared-registration",
+      "memory-as-environment",
+      "successive-access",
+      "incomplete-inlets"
+    ],
+    "refs": [
+      "papers/after-shared-use.md",
+      "agenda/after-shared-use.md"
+    ]
+  },
+  "testing-trace": {
+    "title": "What broke in Trace?",
+    "aliases": [
+      "Gaps hidden copies",
+      "67 checks",
+      "the same step twice",
+      "Trace failure",
+      "blocked fifth position",
+      "high responses must differ"
+    ],
+    "comparison": "In the frozen reader Gaps misses a forced conflict despite one shared input. The supplied switch phrase is read literally. A derived effect can disagree with the two displayed sequences while all registered checks agree. Project status separately notices changed files. Ordinary counts and the usability of a particular route can diverge. No repairs were made to Trace.",
+    "depends": [
+      "failure-before-repair",
+      "trace-review",
+      "one-machine",
+      "wait-placement",
+      "ada-detail",
+      "video-arrivals",
+      "after-shared-use"
+    ],
+    "refs": [
+      "reports/breaking-trace/README.md",
+      "agenda/what-would-break-trace.md",
+      "reports/breaking-trace/replay.md",
+      "reports/breaking-trace/checks/frozen.json",
+      "reports/breaking-trace/checks/verify.py",
+      "reports/breaking-trace/checks/requests.js",
+      "reports/breaking-trace/checks/results.json",
+      "reports/breaking-trace/checks/sources.py",
+      "reports/breaking-trace/checks/source-results.json"
+    ]
+  },
+  "one-more-group": {
+    "title": "Can one temporary group make a change possible?",
+    "aliases": [
+      "all pairs work",
+      "hidden triple",
+      "eight rows",
+      "interference before a reading",
+      "suppression of interference",
+      "groups of any fixed size"
+    ],
+    "comparison": "Every pair and all four smallest complete divisions survive. One triple alone changes what can happen with three labels. Eight rows are minimal under the given restrictions. The effect can be invisible to all groups up to any fixed size if the apparatus may grow. Choosing one of m fields bounds a failure witness by 2m cases.",
+    "depends": [
+      "through-a-change",
+      "testing-trace",
+      "repairing-a-rule"
+    ],
+    "refs": [
+      "papers/one-more-group.md",
+      "reports/breaking-trace/checks/eight.txt",
+      "reports/breaking-trace/checks/crosscheck.py",
+      "reports/breaking-trace/checks/crosscheck.json"
+    ]
+  },
+  "late-contact-and-change": {
+    "title": "What can one spare message save a sense from having to distinguish?",
+    "aliases": [
+      "five possible values",
+      "three or four messages",
+      "spare message",
+      "what protection costs",
+      "203 codes",
+      "two jobs",
+      "two uses of a sense"
+    ],
+    "comparison": "When both jobs are retained, W can be binary with one spare earlier message. Without the spare it needs five replies at an intermediate group. The general family needs 2k + 1 at W under the stated grants. The reader tested all 203 divisions in the small case. A fixed early message cannot encode a later independent pulse.",
+    "depends": [
+      "one-more-group",
+      "through-a-change",
+      "remaining-uses"
+    ],
+    "refs": [
+      "papers/what-protection-costs.md",
+      "reports/breaking-trace/checks/results.json",
+      "reports/breaking-trace/checks/crosscheck.json",
+      "reports/breaking-trace/questions/both-five.json"
+    ]
+  },
+  "group-certificates": {
+    "title": "What does Trace have to check again?",
+    "aliases": [
+      "Aelyxune and Trace",
+      "combinatorial explosion",
+      "195 or 30 or 3",
+      "overlap breaks a certificate",
+      "minimal excluded groups"
+    ],
+    "comparison": "One transfer concerns checking a known list under explicit restrictions on how it can change. On the 144 rows, constructing the one-use account takes 195 feasibility decisions before division. Checking a supplied account takes 30 group replies against unrestricted changes closed under subsets, or three after additions alone. Overlap defeats the short disjoint test. Listing all minimal remedies can be large.",
+    "depends": [
+      "testing-trace",
+      "one-more-group",
+      "contact-survey",
+      "remaining-uses"
+    ],
+    "refs": [
+      "reports/breaking-trace/aelyxune.md",
+      "reports/breaking-trace/checks/requests.js",
+      "reports/breaking-trace/checks/crosscheck.py",
+      "experiments/contact-survey/evidence/theory/Ada-combinations.md"
+    ]
+  },
+  "sensing-as-memory": {
+    "title": "Can a change in the way of sensing itself be observed?",
+    "aliases": [
+      "sense as memory",
+      "unknown shared pulse",
+      "calibration or earlier event",
+      "what supplied the 1",
+      "208 silent rows",
+      "constant bypass"
+    ],
+    "comparison": "Two settings can permit all the same groupings but mislead a reader held fixed. A known relation between pulse conditions can disclose which setting applies. A later independent change breaks the connection to an earlier registration. The older copy variant delivered a saved result in 208 suspended rows across 384 comparisons. Its first deposits were always 1. A constant fits this archive. Even all four pairs of answers can be reproduced without reading the old result in the paper variation.",
+    "depends": [
+      "late-contact-and-change",
+      "memory-as-environment",
+      "after-use",
+      "after-shared-use",
+      "agreement-without-values"
+    ],
+    "refs": [
+      "reports/breaking-trace/return.md",
+      "reports/breaking-trace/one-answer.md",
+      "reports/breaking-trace/checks/old_record.py",
+      "reports/breaking-trace/checks/old-record.json",
+      "experiments/after-use/evidence/activity.py",
+      "experiments/after-use/evidence/edits.csv"
+    ]
   }
 }

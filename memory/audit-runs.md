@@ -567,3 +567,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What broke in Trace?](../reports/breaking-trace/README.md) at a268e73. One 1.1a comparison. The alternative pair of checks catches AB as well as CD. Losing a known unique optimum can force the minimum up. Distinguished a reference already in the readings from prior knowledge of the pulse. These qualify the account. The programs were left in place.
 
 [What broke in Trace?](../reports/breaking-trace/one-answer.md) at 47bd7c0. One 1.1a follow-up comparison. The full returned record contains a route field. The 208 silent rows include 48 starts. Even all four pairs of replies allow an alternative that never reads the earlier answer. Scoped the order premise and endpoint comparison.
+
+[The saved reply](../reports/breaking-trace/one-answer.md) at 9b4d811. One 1.1a follow-up comparison. No change to the reported bounds. Made explicit that the alternative needs the operands. Three rows force dependence on both inputs for an operation receiving only the two replies. Their origin is a separate issue.

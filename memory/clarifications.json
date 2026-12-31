@@ -323,5 +323,28 @@
       "agenda/episode.md",
       "papers/which-switch-could-have-moved.md"
     ]
+  },
+  "failure-before-repair": {
+    "title": "Understand what failed before altering a reasoning tool",
+    "origin": "Project clarification",
+    "statement": "For the inquiry into Trace, keep the released program and the unsuccessful cases intact. Explore whether a failure belongs to the calculation, the information reaching it, the permissions, the particular procedure in use or an interpretation supplied afterwards. There can be other possibilities.",
+    "apply": "Keep both the missed deduction and apparent failures that turned out to be correct. Follow up implications for Ada separately. The present request leaves repairs out of scope. It gives no instruction to delay unrelated maintenance indefinitely.",
+    "aliases": [
+      "try breaking Trace",
+      "do not patch",
+      "failure before repair",
+      "what counts as a break",
+      "useful failure",
+      "valid procedure"
+    ],
+    "depends": [
+      "logic",
+      "credit",
+      "refute"
+    ],
+    "refs": [
+      "agenda/what-would-break-trace.md",
+      "reports/breaking-trace/README.md"
+    ]
   }
 }

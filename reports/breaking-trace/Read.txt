@@ -997,6 +997,20 @@ during the interruption. It can also indicate disagreement simply when the curre
 is zero. Both operations can ignore the saved result entirely. Varying what the two results
 are is different from varying which one actually reaches an operation.
 
+Where does that shortcut work? It needs the operands. The earlier procedure retains them.
+The shortcut is available there. Give a separate later operation only the two replies, with
+the same preparation in every case. Now three rows suffice to show something positive.
+
+-   For replies 0 then 1 the results differ. For 1 then 1 they agree. The first input
+    matters with the second held at 1.
+-   For 0 then 1 they differ. For 0 then 0 they agree. The second input matters with the
+    first held at 0.
+
+No exact operation under those restrictions can ignore either input. But the first input
+could itself have been supplied from the delayed bit. Establishing that a later operation
+has to use its first input leaves open what supplied that input. This is why locating the
+activity matters even in a proof concerning just two bits.
+
 This points to a stronger comparison. Locate a candidate later operation first. Could the
 stored earlier result arrive differently with every other input to that operation and its
 prior preparation held fixed? Could its present input then vary with that delivery fixed?

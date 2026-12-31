@@ -21,6 +21,7 @@ These are public paraphrases. A project clarification sets the scope of our work
 - [What part does Computational Semantics play?](#grounding)
 - [The intended scope of the sensing and perception work](#reach)
 - [Providing the means of acting can explain a particular result](#means-and-result)
+- [Understand what failed before altering a reasoning tool](#failure-before-repair)
 
 ## logic
 
@@ -191,5 +192,15 @@ Providing an automatic rule is part of constructing the receiver. It is a limita
 Specify the target. Vary a contact while keeping the procedure fixed. Check whether the particular connection could have differed and whether the recipient used it. A rule or list of histories can hide an answer even without an explicit label.
 
 Review if these change — [credit](clarifications.md#credit), [circularity](clarifications.md#circularity), [automatic](clarifications.md#automatic), [stage](clarifications.md#stage). [continuing-source](../reports/continuing-source/README.md) · [episode.md](../agenda/episode.md) · [which-switch-could-have-moved.md](../papers/which-switch-could-have-moved.md)
+
+## failure-before-repair
+
+**Understand what failed before altering a reasoning tool** · Project clarification
+
+For the inquiry into Trace, keep the released program and the unsuccessful cases intact. Explore whether a failure belongs to the calculation, the information reaching it, the permissions, the particular procedure in use or an interpretation supplied afterwards. There can be other possibilities.
+
+Keep both the missed deduction and apparent failures that turned out to be correct. Follow up implications for Ada separately. The present request leaves repairs out of scope. It gives no instruction to delay unrelated maintenance indefinitely.
+
+Review if these change — [logic](clarifications.md#logic), [credit](clarifications.md#credit), [refute](clarifications.md#refute). [what-would-break-trace.md](../agenda/what-would-break-trace.md) · [breaking-trace](../reports/breaking-trace/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

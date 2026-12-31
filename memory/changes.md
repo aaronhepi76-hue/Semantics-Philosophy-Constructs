@@ -95,6 +95,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which earlier use could a later process recover?](#old-instruction)
 - [A later contact can revisit the past while leaving the subject of the response unsettled](#memory-and-earlier-act)
 - [A failed check in Trace can now reopen named conclusions in project memory](#trace-reconsider)
+- [Which earlier result was actually needed?](#reading-a-difference)
 
 ## level
 
@@ -1369,5 +1370,19 @@ Review if these change — [agreement-without-values](studies.md#agreement-witho
 **Keep** — All previous Ada records and the distinction between selecting evidence and judging a claim. The counts survive the retrieval mistake. Only explicit dependencies are followed. The project does not infer missing dependencies or decide how a conclusion should be changed.
 
 Review if these change — [changing-a-reply](studies.md#changing-a-reply), [circularity](clarifications.md#circularity), [finding-the-comparison](studies.md#finding-the-comparison), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [trace-instrument](studies.md#trace-instrument), [trace-return](README.md#trace-return), [trace-review](studies.md#trace-review). [trace_memory.py](../tools/trace_memory.py) · [review.js](../tools/ada_trace/review.js) · [test_trace_memory.py](../tools/test_trace_memory.py) · [ada_trace](../tools/ada_trace/README.md)
+
+## reading-a-difference
+
+**Which earlier result was actually needed?** · qualified
+
+**Earlier** — We could follow a changed registered result into project memory and describe an earlier stored result arriving when a comparison stopped. Similar deposits or successful comparisons could be mistaken for evidence that the whole path was checked.
+
+**Current reading** — The unchanged Trace reader missed a conflict forced by a shared entry and a hypothetical inconsistency inside a reported effect. The inventory separately detected the file change. Earlier copy and keep routes have identical deposits in all 384 matched cycles. Even a varied pair of answers does not settle the origin of a needed input. The end of a change also need not reveal the distinctions needed in passing.
+
+**Why** — A reader can be correct on the table it received and never test how that table was produced. All the original copy results were 1. With access only to the two replies, the later operation must use both in the stated three rows. A producer with access to the operands could still supply the earlier reply differently.
+
+**Keep** — The checks still flag named comparisons, and the archived code still uses its saved result as described. The 15 cases, 67 checks and reader logic have not been altered. Six descriptions were added to the index. All claims about Ada in the additional constructions remain conditional. No repairs or new Ada trials.
+
+Review if these change — [after-shared-use](studies.md#after-shared-use), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [break-before-repair](README.md#break-before-repair), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [failure-before-repair](clarifications.md#failure-before-repair), [group-certificates](studies.md#group-certificates), [late-contact-and-change](studies.md#late-contact-and-change), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [one-more-group](studies.md#one-more-group), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [sensing-as-memory](studies.md#sensing-as-memory), [shutter](README.md#shutter), [source-of-needed-input](README.md#source-of-needed-input), [stage](clarifications.md#stage), [testing-trace](studies.md#testing-trace), [trace-instrument](studies.md#trace-instrument), [where-entered](README.md#where-entered). [breaking-trace](../reports/breaking-trace/README.md) · [one-answer.md](../reports/breaking-trace/one-answer.md) · [one-more-group.md](../papers/one-more-group.md) · [what-protection-costs.md](../papers/what-protection-costs.md) · [after-shared-use.md](../papers/after-shared-use.md) · [return.md](../reports/breaking-trace/return.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

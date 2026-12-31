@@ -4,23 +4,23 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [back-to-shared-origin](checkpoints/back-to-shared-origin.json)
+Latest recorded in this copy · [after-trace-limits](checkpoints/after-trace-limits.json)
 
-## shared-origin-without-link
+## source-of-needed-input
 
-**What could reveal that two uses drew on one earlier observation without a supplied link?** · proposed
+**What actually supplies an input the later activity has to use?** · proposed
 
-Equal reports, equal uses and the same number of earlier events can conceal which uses had a common origin. A shared spring keeps the very relation we would like to explain.
+The later operation can require both replies while a producer with other inputs could have supplied the first without a saved answer. Changed sensing can also indicate a present condition after it ceases to identify the past one.
 
-**Last decision** — Finished the theory of memory as a possible source. Work on Ada remains paused at theory. The next question concerns sharing a registration without supplying the connection.
+**Last decision** — The argument concerns which part has access to a retained distinction. Preserve the unmodified cases and begin with the question about the source of a necessary earlier input.
 
-**Last checked** — The rail read a cell afresh after a silent change. A historical job can fail even with an accurate present reading. A group can retain disagreement without any individual value. A selected pair of uses can reveal a common origin even though reading the entire grouping is impossible in that construction. The Fable and Trace index is shared at build time. Saved questions do not alter the handover.
+**Last checked** — The earlier recipient used a copy on 208 of 384 matched cycles. The first deposits were all 1. A constant substitute matches that bypass. Even with all four reply pairs, access to the operands permits a rival. With only two replies, sensitivity to both can be forced. The origin of the earlier input remains separate. No new Ada trial or repair of Trace.
 
-**Next** — Audit the shared-origin question first. Compare the four-place rival with existing unaddressed reports. Theory only. Keep the clock and all new Ada trials paused.
+**Next** — Audit the question of where the first input came from. Compare the original calculation, a retained reply, a delayed operand and a fresh calculation. Identify whose state could differ and what they actually received. Use the archive and conditional reasoning first. Leave Trace unchanged and all new trials of Ada paused.
 
-**What would change this** — An assignment or grouping already carried by a common catch, named origin or one-use condition cannot explain how it arose. Matched future observations for histories requiring different groupings defeat exact recovery on that scope. A distinction recovered only by changing which outlet we inspect does not count.
+**What would change this** — A constant, a fresh calculation or another operand that can substitute on every permitted history defeats identification from these outputs. If a later comparison is claimed, locate its particular access and show which of the two inputs can vary independently there.
 
-Review if these change — [shared-registration](studies.md#shared-registration), [surviving-effect](studies.md#surviving-effect), [agreement-without-values](studies.md#agreement-without-values), [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [anonymous-reports](studies.md#anonymous-reports), [subject-matter](studies.md#subject-matter), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [circularity](clarifications.md#circularity), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [memory-as-environment](../reports/memory-as-environment/README.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [which-arrival](../reports/which-arrival/README.md) · [rivals.md](../reports/one-selection/rivals.md) · [grounding.md](../reports/about-an-opening/grounding.md)
+Review if these change — [sensing-as-memory](studies.md#sensing-as-memory), [after-shared-use](studies.md#after-shared-use), [after-use](studies.md#after-use), [failure-before-repair](clarifications.md#failure-before-repair), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [circularity](clarifications.md#circularity). [one-answer.md](../reports/breaking-trace/one-answer.md) · [return.md](../reports/breaking-trace/return.md) · [activity.py](../experiments/after-use/evidence/activity.py) · [after-shared-use.md](../papers/after-shared-use.md)
 
 ## Before continuing
 
@@ -355,6 +355,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [trace-return-told](checkpoints/trace-return-told.json) → [trace-return](README.md#trace-return). Reported the registered coverage, historical selection mistake, surviving count, scope of offline notices and distinct permissions.
 - [trace-return-ready](checkpoints/trace-return-ready.json) → [trace-return](README.md#trace-return). Trace records discrepancies and follows specific uses. No Ada task was run.
 - [back-to-shared-origin](checkpoints/back-to-shared-origin.json) → [shared-origin-without-link](README.md#shared-origin-without-link). The project now records failed Trace comparisons and their named uses separately. Return to the common registration question under the no-trials restriction.
+- [reading-the-right-failure](checkpoints/reading-the-right-failure.json) → [source-of-needed-input](README.md#source-of-needed-input). A common supply or a prescribed order can retain a relation after the individual addresses disappear. Look for the difference between dependence at a later use and the source of an earlier input. These are paper proposals. Keep Trace as studied and Ada trials paused.
+- [trace-limits-reviewed](checkpoints/trace-limits-reviewed.json) → [source-of-needed-input](README.md#source-of-needed-input). The agenda links and six catalogue descriptions change navigation. The timing, colour, criticism, relative-contact and waiting survey work keeps its earlier status and limits. All earlier case contents and the registered comparisons agree with the frozen release. The new proposal is about access to one prior result, not a request for a new trial. The three comparison rounds left no current evidence error in the original records.
+- [trace-limits-told](checkpoints/trace-limits-told.json) → [source-of-needed-input](README.md#source-of-needed-input). Explained the missing range deduction, the different notices, the distinction between an earlier input and its source, and the extra distinctions needed during a change. Trace remains unpatched.
+- [after-trace-limits](checkpoints/after-trace-limits.json) → [source-of-needed-input](README.md#source-of-needed-input). The argument concerns which part has access to a retained distinction. Preserve the unmodified cases and begin with the question about the source of a necessary earlier input.
 
 ## survey
 
@@ -898,10 +902,22 @@ Review if these change — [ada-detail](studies.md#ada-detail), [video-arrivals]
 
 Review if these change — [ada-account](studies.md#ada-account), [remaining-uses](studies.md#remaining-uses), [trace-instrument](studies.md#trace-instrument), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [changing-a-reply](studies.md#changing-a-reply), [finding-the-comparison](studies.md#finding-the-comparison), [contact-basis](studies.md#contact-basis). [memory-as-environment](../reports/memory-as-environment/README.md) · [records.md](../reports/memory-as-environment/records.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [memory-as-environment.md](../agenda/memory-as-environment.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md)
 
+## shared-origin-without-link
+
+**Completed** · What could reveal that two uses drew on one earlier observation without a supplied link?. A common supply can retain the relation in the heat it accumulates. A fixed operation with three states can retain it under a scheduling restriction. The correspondence between the power route and the earlier setting is material.
+
+Review if these change — [shared-registration](studies.md#shared-registration), [surviving-effect](studies.md#surviving-effect), [agreement-without-values](studies.md#agreement-without-values), [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [anonymous-reports](studies.md#anonymous-reports), [subject-matter](studies.md#subject-matter), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [circularity](clarifications.md#circularity), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [memory-as-environment](../reports/memory-as-environment/README.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [which-arrival](../reports/which-arrival/README.md) · [rivals.md](../reports/one-selection/rivals.md) · [grounding.md](../reports/about-an-opening/grounding.md)
+
 ## trace-return
 
 **Completed** · How can a finding in Trace reopen the right project conclusions?. The project now records failed Trace comparisons and their named uses separately. Return to the common registration question under the no-trials restriction.
 
 Review if these change — [trace-instrument](studies.md#trace-instrument), [finding-the-comparison](studies.md#finding-the-comparison), [credit](clarifications.md#credit). [ada_trace](../tools/ada_trace/README.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md)
+
+## break-before-repair
+
+**Completed** · What can be learned from a failure before changing Trace?. The frozen study separates shared equality from numerical range, source drift from claim review, and a possible procedure from an installed one. A temporary group can force five readings at one contact where two suffice with a spare message. Three groups of independent review qualified the text. No tool repairs.
+
+Review if these change — [testing-trace](studies.md#testing-trace), [group-certificates](studies.md#group-certificates), [one-more-group](studies.md#one-more-group), [late-contact-and-change](studies.md#late-contact-and-change), [failure-before-repair](clarifications.md#failure-before-repair). [breaking-trace](../reports/breaking-trace/README.md) · [replay.md](../reports/breaking-trace/replay.md) · [what-protection-costs.md](../papers/what-protection-costs.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
