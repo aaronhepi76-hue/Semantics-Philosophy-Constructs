@@ -29,7 +29,7 @@ The earlier process knows \(F\) and nothing about \(v\). It sends one message de
 
 We may take \(1\le b\le n\) since the readings do not change. With zero inspections there is no solution, since the early message is independent of which value will have to be given, in the sense that every value is possible for every set \(F\).
 
-Let \(r=\lceil b/2\rceil\). The exact smallest number of possible earlier messages is
+Let \(r=\lceil b/2\rceil\), rounding upwards. The exact smallest number of possible earlier messages is
 
 \[
 \boxed{m=\max\!\left\{\left\lceil\frac{t+1}{r}\right\rceil,\;2(t+1)-n\right\}.}
@@ -45,7 +45,7 @@ One possible message means that nothing needs to vary. For a fixed-width binary 
 | 5 | 3 | 5 | 3 | Choose between one triple and two single sites |
 | 10 | 9 | 10 | 10 | Identify the only dependable site |
 
-**The construction needs no change of plan after an answer.** For this particular family, even allowing all such changes cannot reduce the required message range. The [rail example](../agenda/ada-as-a-whole/one-reader.md) has a different set of alternatives and behaves differently.
+**The construction needs no change of plan after an answer.** For this particular family, even allowing all such changes cannot reduce the required message range. The [limited rail example and its counterexample](../reports/ada-as-a-whole/building-the-tool.md) have a different set of alternatives and behaves differently.
 
 ## How to do it
 
@@ -90,7 +90,7 @@ The two limits and the construction prove the formula. The result here is the co
 
 This section gives the colouring argument, taking just the standard Borsuk–Ulam theorem as known. It is optional for following the construction. It also specifies exactly where topology enters.
 
-Suppose \(n\ge 2k\), \(k\ge1\), and a colouring uses \(M\) colours. Consider nonempty signed subsets of the \(n\) positions. A signed subset is a pair of disjoint sets \(P,N\), at least one nonempty. Its negative swaps the two. Order these pairs by inclusion of both parts. Give each a signed integer label.
+Suppose \(n\ge 2k\), \(k\ge1\), and a colouring uses \(M\) colours numbered from 1 through \(M\). Consider nonempty signed subsets of the \(n\) positions. A signed subset is a pair of disjoint sets \(P,N\), at least one nonempty. Its negative swaps the two. Order these pairs by inclusion of both parts. Give each a signed integer label.
 
 1. If both sizes are below \(k\), use magnitude \(|P|+|N|\) and the sign of the smallest occupied position.
 2. Otherwise, amongst all \(k\)-sets contained in either part, let \(c\) be the smallest colour. Give magnitude \(2k-2+c\), with the sign of the part containing a set of this colour. The sign is unambiguous because disjoint sets cannot have the same colour.

@@ -1,0 +1,109 @@
+# What changed when we built a reasoning tool?
+
+31 December 2026 · [Open Trace](Trace.html) · [The theory of Ada](README.md) · [How to check the tool](../../tools/ada_trace/README.md)
+
+Suppose somebody tells us that Ada acted differently because she made a comparison. Where would we look for the comparison?
+
+In one of our cases we can point to a number in the original record. It is calculated from the very state Ada was in. It distinguishes two rows that require different responses. I gave the recipient credit for that comparison in an early edition of this reader. **In both rows the procedure had skipped it.**
+
+That mistake matters more than a numerical slip. It shows how a tool for organising claims can help us put an explanation into the machine which only the investigator ever constructed.
+
+This note describes what the reader does, where it went wrong and what its development suggests we should look for in an account of reasoning. Nothing here depends on a new run of Ada.
+
+## What came from the other tool?
+
+The supplied Rayloom Fable Kit separates changing a requirement from changing the readings, keeps cases in an offline catalogue and lets missing evidence reopen a comparison. Its examples also distinguish checking all cases together from checking each separately. Those are useful ideas for this inquiry. We studied the supplied guide, its reasoning and memory descriptions, and the report about recall. We did not run its software. We wrote a separate reader for Fable, starting from the existing [receiver verifier](../../verifier/README.md).
+
+Trace works with a limited set of questions. What was available at a particular stage? Could one rule of the stated kind give every required result? Could the rules be distributed amongst parts in this way? Which readings are required by an assertion? Can one reader consult them before the opportunity disappears? The investigator supplies the questions, the coding of the records and the allowed changes.
+
+## 1. The direction of an explanation
+
+In [the rail](Trace.html#rail), choose First destination as the result. Give the proposed rule only Second destination. It works on the six cases. That answer survives every comparison between those rows. The rail has to make the first movement before the second destination becomes available.
+
+The earliest calculation, revision `192370a`, knew about equality and difference. It could make exactly this mistake about explanation. From `50b93f1` the reader distinguished the proposed inputs from what was available at the named stage. A rule may fit and be too late. A different question about reconstructing the earlier destination from a later one is perfectly legitimate.
+
+## 2. The range of an objection
+
+In [the camera comparison](Trace.html#camera) try spacing alone. Use the five-row extract. The only entry four pixels away in that extract shows a usable change. Now challenge that result with the excluded cases. Adding (506,457) already defeats it. The earlier positive case is (510,458). Across all 95 addresses, (504,455) and (506,457) also form a defeating pair. The latter two were omitted from the small extract.
+
+The underlying physical recordings have remained unchanged. We varied which records a proposed explanation had to cover. The flag for a usable change is itself calculated in the source. On this selection all four sites are available. A difference in the six strengths is usable after darkness under the stated future contacts exactly when the six changes are not all equal. Reconstructing the flag from these changes verifies that definition on the rows. The [proof relating the definition to future behaviour](../../papers/where-the-picture-can-matter.md) does different work.
+
+## 3. One rule for every occasion
+
+In the [private switches](Trace.html#switches), each part has to make the same setting whenever its own local reading recurs. The two settings are compared physically. The detector points right when they differ. From `b82610c` the tool can either construct settings or exhibit a collection of contradictory requirements. It combines instructions in pairs, cancelling a repeated binary setting because two identical contributions do not change whether the total is odd.
+
+When right is required for two high inputs, the four demands together contain each individual setting twice. The total number of highs must therefore be even across the four cases. The instructions demand an odd total. No assignment works. Remove any row and the contradiction disappears. When the second part can also receive the first mark there are four assignments on the four cases. One pooled reader has just one response table.
+
+The later challenge tool, `85b85db`, distinguishes two failures. In the same example, require right exactly for **unequal** readings. Begin with only the two unequal cases. Some settings satisfying them cannot extend to the other two cases. Yet two complete assignments work. A failed attempt does not refute the proposal that some rule of that kind exists. In the both-high case the separate contradiction refutes the whole proposed family.
+
+## 4. What depended on this measurement?
+
+The interactive edition `092208b` connected each step of an argument to the readings used. Take [the shuffled films](Trace.html#arrival). Select Trace. Withhold the recorded restoration. This removes a premise of the restoration comparison. The earlier receipt, response and exchange comparisons have their own premises.
+
+A distinction emerged in the audit. Suppose a comparison checks only that the restored value equals the original. The sequence `0,1,0` has those endpoints. So does `0,0,0`. To claim that a difference was **reversed**, we must also check that something changed in between. In [the return to the partner](Trace.html#return), withhold the return that followed the altered outward delivery. The corresponding step now reopens. Endpoint agreement can still be read in the other cells.
+
+These checks are conjunctions of explicitly listed relations. A green match establishes that the listed entries have the stated values or relationships. Even a true conjunction can be a poor test of the surrounding prose. The tool does not derive a causal interpretation of a change from equality signs.
+
+## 5. Three ways a blank can matter
+
+In `13e4da9` we gave missing entries explicit alternatives. In the [rail case](Trace.html#rail), hide both empty references. Keep the offered list as the result we are trying to reconstruct, using only the reference. The two blanks would have to distinguish the offers `[4,7]` and `[]` from each other and from the two singletons. Positions 4 and 7 are already needed for the singletons.
+
+| What we allow each missing entry to be | Fillings admitting a table | Why |
+| --- | ---: | --- |
+| Any of seven positions or no reference | 30 of 64 | Six spare codes for the first blank, then five for the second |
+| 4, 7 or no reference | 0 of 9 | Only three different arguments for four different answers |
+| Exactly what the supplied selector would faithfully deliver | 0 of 1 | The same empty reference must occur twice |
+
+These are counts of assignments to the two blanks. They have no probabilities attached. Under the middle assumption every pair of rows considered on its own can be accommodated. There is no common assignment for all rows.
+
+Change the requested result to the **first destination**. The figures become 36 of 64, 1 of 9 and 1 of 1. Now the two cases both require a hold. A reading sufficient for an act can fail to tell us why the act was appropriate. An earlier shortcut silently changed the target back to the offered list when hiding the two values. A recheck now preserves the target.
+
+There is also a distinction between the following statements.
+
+* A filling exists on which some rule works.
+* Whichever filling is correct, some rule works on it.
+* The same rule works whichever filling is correct.
+
+On [the partners](Trace.html#partners), open Gaps and try the example with A's final bit available and one act hidden. The two bits in the paired histories differ from each other. Either possible act fits a table. No one table gives two different answers at the same bit. We have deliberately set aside the known rule connecting that bit to the response in order to study the table alone. This is a change in grant. We have not discovered doubt in the original measurement.
+
+## 6. What was actually present?
+
+Revision `db9f56c` repaired several consequential errors. Four are worth retaining.
+
+**A calculated entry can describe an operation that never ran.** Consider only Shuffled B and Smooth A of [the arrival record](Trace.html#arrival). Try the examiner's value for South as the input, with Sites firing as result. The two values are 0 and 15. The firing patterns differ. In the first case an incoming pulse promoted intermediate light to high. In the second case light was already high. On the [scalar path](../../experiments/ada-detail/evidence/witness.py) a high value fires without reaching the comparison in [the firing rule](../../experiments/sensing-reorganised/evidence/field.py). The [archive preparation](../../experiments/ada-detail/evidence/one_place.py) calculated the number separately. This is a claim about that particular procedure. An implementation calculating every branch and discarding an unused result would have a different history.
+
+**One missing reading can have several copies.** Try the two-address question in [the camera records](Trace.html#camera). The two spacing cells both name the same entry `/four/spacing`. Let the two hidden entries vary independently between 1 and 4, and two of four assignments would separate the answers. Make them a single reading and neither assignment works. The independent hypothetical question is legitimate if explicitly granted. It is a mistake to read it as the range of possible completions of one common entry.
+
+**Removing an operation at one stage can be quite different from removing it throughout.** In [the writing case](Trace.html#write), select only SW strength. Include and exclude the final two rows. Preventing further writes after priming leaves the preparation intact. Preventing all writes gives a different result. A zero South–West strength can lead to a later response in the first case and to silence in the second.
+
+**A transmitted message can change in transit.** Compare [the six additional records](Trace.html#packet). Two transmissions of 4 can arrive as 4 and 7 after an intervention. The same receipt of 7 can also be obtained by editing the earlier offer. And the same reference to 4 can be used twice while the contents at 4 are altered between uses. The address, the value at that address and the history of getting there can vary separately.
+
+## 7. A reading which can wait until it is too late
+
+Open [Which reading can wait?](Trace.html#access) and choose Plan. Revision `5565b3b` asked whether a reader could distinguish the kind of intervention on the following earlier records. The reader is designed by an investigator who has the list of requirements. During use the reader is denied the identity and label of the row. It gets to inspect individual values in the selected columns.
+
+| Investigator's instruction | Entry sent | First value read | Second value read |
+| --- | ---: | ---: | ---: |
+| Ordinary, including the restoration | 4 | 12 | 12 |
+| Edit the message before receipt | 4 | 18 | 18 |
+| Edit the offer before sending | 7 | 18 | 18 |
+| Change slot 4 before either use | 4 | 11 | 11 |
+| Change slot 4 between uses | 4 | 12 | 11 |
+
+Dropping any column leaves a collision. In order, the critical pairs are the two message or offer changes, the two slot changes, and the ordinary case versus the change between uses. No fixed two columns suffice.
+
+First read the first value. If it is 11, the early slot change is settled. If it is 12, read the second value. If it is 18, look back at what was sent. The **same procedure** makes at most two consultations.
+
+Now suppose the sent reference will be lost if we do not consult it first. Starting with either of the releases, an answer of 18 leaves the two message or offer changes indistinguishable without the sent reference. Starting with that reference, an answer of 4 leaves two possible second choices. Reading the first value leaves the ordinary and between cases tied. Reading the second leaves the two slot edits tied. There is no two-consultation plan. Three in forward order work.
+
+**Then we found the limit in the archive itself.** The [fuller record](../../experiments/private-inlets/evidence/movement.json) has a second ordinary preparation. It gives `7,18,18`. An edit to slot 4 in that preparation also gives `7,18,18`, because the rail now uses slot 7. The earlier offer change gives this very triple. Conversely a change of offer in the other direction reproduces `4,12,12`. Restoring those cases breaks even a three-consultation plan. The order result holds on the original selection. It does not diagnose edit timing across the whole archive.
+
+What is required for the two-reading result? The earlier message has to be available after a release, in at least one branch. The rail does not have the investigator's log of what was sent. It cannot perform the same discrimination from its own received packet in the two cases where 7 arrived. Both the plan and the objection are about **our opportunity to reconstruct**.
+
+## 8. What the tool has taught us so far
+
+The aim was to keep track of evidence. A question about how to use it arose in the course of making the tool. **Could the information needed before a later value exists consist in determining how to get the value when it does exist?** That led to [an exact answer for one family with any number of senses](../../papers/which-reading-can-wait.md). In that family changing course after a reading cannot improve the bound. In the restricted rail case it makes all the difference.
+
+These two answers separate a possibility suggested by a mechanism from a necessity proved across a class. They also show why the event of consulting a record belongs inside some accounts of reasoning. Assuming simultaneous access can supply the very ability that wanted explaining.
+
+I supplied the alternatives, the tests of adequacy and the proposed readings. The reader worked out consequences, constructed private settings and conditional plans, located contradictions, and identified which observations those contradictions depend on. We then found which questions and assumptions to change. The tool's ability to find an objection to a specified proposal gives it a role in **our** criticism. The production of the proposal and the recognition that a different problem mattered have not been attributed to it.
