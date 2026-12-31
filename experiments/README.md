@@ -1,6 +1,6 @@
 # Experiments and finite checks
 
-[When can a difference between opposite shifts be used?](directed-return/README.md) · [Keep a response and prevent it continuing](../reports/directed-return/A-direction.html) · [Bounds and substitutions](../papers/why-the-other-place-fired.md)
+[When can a difference between opposite shifts be used?](return-order/README.md) · [Keep a response and prevent it continuing](../reports/directed-return/A-direction.html) · [Bounds and substitutions](../papers/why-the-other-place-fired.md)
 
 [What can one moving light change for its neighbour?](simultaneous-lights/README.md) · [Compare 603 and 623 ending at 012](../reports/simultaneous-lights/Lights.html) · [How long can a response continue?](../papers/what-kept-firing.md)
 

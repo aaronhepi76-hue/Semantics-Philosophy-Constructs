@@ -8,7 +8,7 @@ The geometry, helper a associated with the first picture, prepared connections, 
 
 ## Replay
 
-From the root run `python3 -ISB tools/replay.py directed-return` with Python 3.11 or later. Each program prints deterministic JSON to be compared with the records in a temporary copy. Run `python3 -ISB tools/check.py` to check the files and links. Only the standard library is needed.
+From the root run `python3 -ISB tools/replay.py return-order` with Python 3.11 or later. Each program prints deterministic JSON to be compared with the records in a temporary copy. Run `python3 -ISB tools/check.py` to check the files and links. Only the standard library is needed.
 
 [Ordinary field](evidence/field.py), [the preparation and visits](evidence/twelve.py) and [independent fractional reconstruction](evidence/twelve_reference.py) are copied unchanged from [the simultaneous study](../simultaneous-lights/evidence). The arithmetic is exact. The ideal and rounded starting tables are **separate** preparations. The latter has an ordinary preparation argument. We did not execute that long preparation. [Fixed contacts](evidence/shift.py) change nothing about the update. A history index k counts writes on the connection between o and u after 28. Reaching the cut directly takes 2k steady visits in the centre phase and 2k−1 in the side phase. The latter requires k≥1.
 

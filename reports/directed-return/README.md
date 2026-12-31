@@ -1,6 +1,6 @@
 # Which place came next?
 
-31 December 2026 · [Interactive reader](A-direction.html) · [First paper](../../papers/an-effect-with-no-fixed-deadline.md) · [Second paper](../../papers/why-the-other-place-fired.md) · [Plans, records and replay](../../experiments/directed-return/README.md)
+31 December 2026 · [Interactive reader](A-direction.html) · [First paper](../../papers/an-effect-with-no-fixed-deadline.md) · [Second paper](../../papers/why-the-other-place-fired.md) · [Plans, records and replay](../../experiments/return-order/README.md)
 
 Two lights occupy places 0 and 1. In the next picture they occupy 1 and 2. No more pictures arrive.
 

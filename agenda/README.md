@@ -1,5 +1,9 @@
 # What should we try next?
 
+## When both neighbours could have moved here
+
+[Which earlier neighbour can affect this arrival?](which-neighbour/question.md) · [The difference from following an order](../reports/directed-return/README.md)
+
 ## Can a later activity affect just the new side?
 
 [Which direction, where and when?](directed-return/question.md) · [Why the pulses alone leave the answer open](../papers/what-kept-firing.md)

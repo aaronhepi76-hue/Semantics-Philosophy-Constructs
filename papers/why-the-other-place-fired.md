@@ -1,6 +1,6 @@
 # Why did the other place have to fire?
 
-31 December 2026 · [Step through two films](../reports/directed-return/A-direction.html) · [First effect](an-effect-with-no-fixed-deadline.md) · [Proposed argument](../agenda/directed-return/order.md) · [Replay](../experiments/directed-return/README.md#follow-up-after-the-first-effect)
+31 December 2026 · [Step through two films](../reports/directed-return/A-direction.html) · [First effect](an-effect-with-no-fixed-deadline.md) · [Proposed argument](../agenda/directed-return/order.md) · [Replay](../experiments/return-order/README.md#follow-up-after-the-first-effect)
 
 A pulse occurs at 2. Then 1 and 3 fire together. It is possible for 3 to be next on its own, but only if something else fired with it earlier. The response at 1 can make this possible even though 1 itself does not continue. This property gives an ordered passage in a field where the initial visual connections have no preference for clockwise or anticlockwise.
 
@@ -39,7 +39,7 @@ A copy with just the increase removed has the same failure. Clearing the third p
 \[
  u,\ x_1,\ldots,x_{n-3},\quad\text{possibly }o,\quad\text{then visual silence}.
 \]
-Each listed solitary response is followed on the third visit by **both** its neighbours. The last optional position occurs exactly when \(k+6-d+\eta>-1\). On the ideal table this is \(k\ge d-6\). The rounded endpoint formula here extends the original prediction **after** seeing the three endpoint differences in the [sample](../experiments/directed-return/evidence/orders.json). It follows from the same argument.
+Each listed solitary response is followed on the third visit by **both** its neighbours. The last optional position occurs exactly when \(k+6-d+\eta>-1\). On the ideal table this is \(k\ge d-6\). The rounded endpoint formula here extends the original prediction **after** seeing the three endpoint differences in the [sample](../experiments/return-order/evidence/orders.json). It follows from the same argument.
 
 **Starting values.** The initial offset from a at every visual site was \((1+\eta)/d\). Before the repetitions the values at the outside positions, u, o and i are respectively \(5+\eta,\ k+5+\eta,\ k+6-d+\eta,\ 6-d+\eta\). While the outside positions respond, the decrease is less than one. If both o and the outside positions respond, o starts at least one lower. It therefore stops before the outside positions. After the solitary u its value at u is \(k-\delta-(d-1)\le-1\). The value at o either remains its initial nonpositive value or has crossed to the interval \((-1,0]\) in a large group. This proves the endpoint criterion once the pairs are established.
 
@@ -62,13 +62,13 @@ So precisely the two neighbours fire. A new outside place crosses zero on this p
 
 On sixteen places compare 01→12 with 34→23 at k=1. Both have the same solitary 2 and the same pair 1,3. After the pair, the two values \((z_1,z_3)\) are \((-20,3/7)\) and \((3/7,-20)\). The next solitary response goes in opposite directions.
 
-On another copy of the first shift, k=21, the same values occur. Decrease \(Q_{1a}\) and \(Q_{3p}\) by \(143/189\) and increase \(Q_{3a}\) and \(Q_{1p}\) by that amount, respecting symmetry. Every row total, all visual connections and the pulse set stay fixed. Since \(27(143/189)=20+3/7\), the two values exchange. The [continuation](../experiments/directed-return/evidence/redirect.json) changes from 2,3,…,15,0 to 2,1,0,15,…,4. This edit is made by the investigator. The field can arrive at the relevant contrast from two real input sequences without this edit.
+On another copy of the first shift, k=21, the same values occur. Decrease \(Q_{1a}\) and \(Q_{3p}\) by \(143/189\) and increase \(Q_{3a}\) and \(Q_{1p}\) by that amount, respecting symmetry. Every row total, all visual connections and the pulse set stay fixed. Since \(27(143/189)=20+3/7\), the two values exchange. The [continuation](../experiments/return-order/evidence/redirect.json) changes from 2,3,…,15,0 to 2,1,0,15,…,4. This edit is made by the investigator. The field can arrive at the relevant contrast from two real input sequences without this edit.
 
 ## How the claim can fail
 
 At k=25,26,27 on the same sixteen-place preparation the first two solitary middle responses are 2 and 3, followed respectively by pairs 1,3 and 2,4. Just before this latter pair changes anything, the three values at 2 are \(-13/7,-3/5,-121/10\). Adding one revives 2 only in the middle case. Thus the third middle responses at the three waits are 4, {2,4} and 4 respectively. A longer wait need not shorten an ordered passage.
 
-At k=414 the third response after the solitary 3 includes 0 as well as 2 and 4. Preventing the delivery from 3 to 2 leaves 0 and 4, so 4 continues. Preventing delivery to 0 as well leaves 4 alone, and it stops. At k=290 supplying p at every third visit changes earlier writes at i. The comparison with the single substitution therefore fails at an earlier time. [All three contrasts](../experiments/directed-return/evidence/later.json) concern the same rules. No general classification of all longer passages is assumed.
+At k=414 the third response after the solitary 3 includes 0 as well as 2 and 4. Preventing the delivery from 3 to 2 leaves 0 and 4, so 4 continues. Preventing delivery to 0 as well leaves 4 alone, and it stops. At k=290 supplying p at every third visit changes earlier writes at i. The comparison with the single substitution therefore fails at an earlier time. [All three contrasts](../experiments/return-order/evidence/later.json) concern the same rules. No general classification of all longer passages is assumed.
 
 ## What has been made effective?
 

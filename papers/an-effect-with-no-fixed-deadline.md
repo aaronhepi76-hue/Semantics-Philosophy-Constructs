@@ -1,6 +1,6 @@
 # An effect with no fixed deadline
 
-31 December 2026 · [Earlier activity](what-kept-firing.md) · [Question and scope](../agenda/directed-return/scope.md) · [Reproduction](../experiments/directed-return/README.md)
+31 December 2026 · [Earlier activity](what-kept-firing.md) · [Question and scope](../agenda/directed-return/scope.md) · [Reproduction](../experiments/return-order/README.md)
 
 A difference can remain in a physical arrangement indefinitely. At any finite delay it can still make a difference to a later pulse. Yet for every fixed number of further opportunities, a long enough delay can make it impossible for the difference to affect a pulse in that time. The same automatic sequence can eventually express the difference for **every** finite delay. The following is a construction and a lower bound for the same field.
 
@@ -63,11 +63,11 @@ For k≥d−1 the old side starts at least as high as the outside group. The fir
  J=\left\lceil(q+4t)/\delta_{n-1}\right\rceil,\qquad
  C=\max\{0,\left\lceil(q+(k+5)t-1-J\delta_{n-1})/\delta_2\right\rceil\}.
 \]
-Thus \(2(J+C+1)=4k/(d-2)+O_n(1)\). Smaller k at fixed n are a finite family. Together with the lower bound this proves the result. Adding d−2 to k adds exactly four visits to **this** procedure in the range of the formula. There is no claim of an exact minimum for each individual k. At n=16, k=10,000 and 10,025 yielded 1,612 and 1,616 visits respectively in [ordinary follow-up contacts](../experiments/directed-return/evidence/barrier.json).
+Thus \(2(J+C+1)=4k/(d-2)+O_n(1)\). Smaller k at fixed n are a finite family. Together with the lower bound this proves the result. Adding d−2 to k adds exactly four visits to **this** procedure in the range of the formula. There is no claim of an exact minimum for each individual k. At n=16, k=10,000 and 10,025 yielded 1,612 and 1,616 visits respectively in [ordinary follow-up contacts](../experiments/return-order/evidence/barrier.json).
 
 ### Timing can change under a previously satisfactory substitution
 
-The earlier rounded construction preserved the qualitative classifications in their specified use. On twenty places take k=25. In the ideal preparation o ties at the first joint response. In the rounded preparation the offset to a is slightly greater. One extra participant changes the size of the first decrease. Seven groups of eighteen give way to one group of nineteen and seven groups of eighteen. The solitary response occurs in block eight or nine respectively. Both constructions still select u. [Record of rounding differences](../experiments/directed-return/evidence/coverage.json)
+The earlier rounded construction preserved the qualitative classifications in their specified use. On twenty places take k=25. In the ideal preparation o ties at the first joint response. In the rounded preparation the offset to a is slightly greater. One extra participant changes the size of the first decrease. Seven groups of eighteen give way to one group of nineteen and seven groups of eighteen. The solitary response occurs in block eight or nine respectively. Both constructions still select u. [Record of rounding differences](../experiments/return-order/evidence/coverage.json)
 
 Clearing pulses also requires a precise time. Just before forcing a alone, clearing the pulses changes nothing about the procedure. Just **before** a further steady contact it can prevent the next increase on the link between the sides. At k=0 this can remove the distinction between u and the outside group. At k=26 and n=16 with i active it can move a response from block nine to block eight.
 
@@ -85,9 +85,9 @@ For example, take sixteen places with 01→12. At k=26 and 27 the eighth middle 
 | 2 | 3589/945 | Pulse |
 | a, 0 | −30529/1890 | Silence |
 
-The [omissions and restorations](../experiments/directed-return/evidence/contacts.json) distinguish necessity of the delivery from 2 at the event and the timing of release from 0's suppression. The table at 3 does not have to change for its response to change. At 27, the pulse from 2 was already present at the preceding opportunity.
+The [omissions and restorations](../experiments/return-order/evidence/contacts.json) distinguish necessity of the delivery from 2 at the event and the timing of release from 0's suppression. The table at 3 does not have to change for its response to change. At 27, the pulse from 2 was already present at the preceding opportunity.
 
-On an edited copy, move the k-unit gain between o and u to two links to the quiet L. Each visual row still has the same sum. The two-contact procedure uses only the entry to a at each position and therefore gives the same responses. The three-contact procedure allows the opposing arrival itself to get through. At k=235 the eighth third drive at u is 1/15 on the edited copy, 1/15−235 on the original. Only the edit lets u join i. The two-contact procedure can ignore **where the waiting gain went** as long as both the visual row totals and the connections to a remain fixed. The third contact can depend on its location. Totals on their own do not suffice. On sixteen places at k=1, exchange the marks from a at 0 and 2, compensating through p. All totals agree but [the solitary visual response changes from 2 to 0](../experiments/directed-return/evidence/contacts.py).
+On an edited copy, move the k-unit gain between o and u to two links to the quiet L. Each visual row still has the same sum. The two-contact procedure uses only the entry to a at each position and therefore gives the same responses. The three-contact procedure allows the opposing arrival itself to get through. At k=235 the eighth third drive at u is 1/15 on the edited copy, 1/15−235 on the original. Only the edit lets u join i. The two-contact procedure can ignore **where the waiting gain went** as long as both the visual row totals and the connections to a remain fixed. The third contact can depend on its location. Totals on their own do not suffice. On sixteen places at k=1, exchange the marks from a at 0 and 2, compensating through p. All totals agree but [the solitary visual response changes from 2 to 0](../experiments/return-order/evidence/contacts.py).
 
 ## What remains a claim of the investigator
 
