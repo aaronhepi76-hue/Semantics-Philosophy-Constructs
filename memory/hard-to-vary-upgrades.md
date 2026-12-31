@@ -644,3 +644,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Relative turn · a4802d3 | Missed | With either adjacent grouping, each class-to-class degree is one or two. Primitive connected class sizes are powers of two with at least one singleton. |
 | Relative turn · 5842bb1 | Caught | Mark both leaves on the fixed and north drawings. Equal local records on short and long loop starts, unequal cycle lengths within one film. |
 | Relative turn · 5842bb1 | Missed | Square with two-step arms at the early corners. Four classes of size two. Under a constant signal the square relation has two incidents at each end and neither movement is invariant. |
+| Relative turn · 93e0d96 | Caught | One turn latch per site. Distinct final contact transmissions are in the pairing calculation only. |
+| Relative turn · 93e0d96 | Caught | In the source calculation sign inversion was run. Independent reversal of the order of kinds was absent. |
