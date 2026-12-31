@@ -1,0 +1,9 @@
+# Does another source act through a different place?
+
+31 December 2026 · After the [first pulse comparison](../../experiments/local-permissions/evidence/physical.json). This is a new test prompted by criticism of the attribution at the earlier signal. [Original design](physical.md) · [Earlier comparison](earlier.md)
+
+On film A there were two Z responses. Besides R at (3,2), T at (0,2) was active. Withholding R at recall removed two later C responses. The crossing was opened. That does not isolate which of those two responses mattered, or whether another suppression could have the very same effect on every delivery.
+
+R should affect C at u=(2,2) and (3,3). Only u has L. T should affect C at v=(1,2) and (0,1). Only v has L. The B-to-B block needs **both** u and v. Removing either Z alone should therefore open the same crossing while losing different C responses. The change should be identical before and after pooling in every colouring. Withhold either one, both or neither. At C formation on copies, independently force any subset of the four original C responses high. In addition to those restorations, check the direct forced loss of each one by itself while both earlier sources remain present.
+
+Predictions before running the new tests on the same single-use board. Restoration at u alone should rescue the block when R alone was suppressed. Restoration at its other neighbour should not. Similarly at v for T. If both earlier sources were suppressed the block should require both relevant restorations. No restoration should create an additional block. A change outside the stated path to delivery or a different response to a restored one would count against the simple account. Test every earlier colouring at the read, including cases in which no red can show a restored block. Compare the underlying states as well as the delivered signals. These interventions on a copy do not establish that the unassisted field changes its own rule.

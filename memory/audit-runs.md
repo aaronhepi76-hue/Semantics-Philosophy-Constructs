@@ -479,3 +479,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Recognising a signal's starting point](../agenda/without-a-start/question.md) at 8c8ae43. One 1.1a comparison. Distinguish a multiset from a set and a marked joint pattern from individual supports. Separate local completion from a provision for time. Keep colour away from internal step permissions.
 
 [Individual permissions without a start](../agenda/without-a-start/tests.md) at baf5df2. One 1.1a comparison. Add a local substitute without Z, a two-by-four rectangle, a change upstream and the missing short-side meeting. Distinguish a late positive threshold from an initial permanent closure. See the [qualification](../agenda/without-a-start/earlier.md).
+
+[Which steps can take effect?](../reports/without-a-start/README.md) at 57260d4. One 1.1a comparison. Remove an examiner mask in the sign control. Distinguish corresponding places from fixed coordinates, and mixed use from using both marks. A different mark suffices. Test which response restores a crossing block after either of two earlier losses.

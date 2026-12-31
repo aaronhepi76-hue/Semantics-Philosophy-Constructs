@@ -636,3 +636,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Without a start · 8c8ae43 | Missed | One identically marked step per disjoint square versus two opposite marked steps on the eight-cycle. Same anonymous histories. Exactly one marked step can be used only in the former. |
 | Without a start · baf5df2 | Missed | A filled two-by-four has no Z and four adjacent middle L sites. The local substitutes block four possible steps. |
 | Without a start · baf5df2 | Missed | Force the two C responses into the exchanged values as they are written. After the solitary t the whole field agrees with the gain exchange. |
+| Without a start · 57260d4 | Missed | Withhold R in A, force C at (2,2) alone. The B-to-B block returns. Restoring C at (3,3) alone cannot restore it. |
+| Without a start · 57260d4 | Missed | Withhold Z at (0,2) in A in place of (3,2). Different C responses disappear. Both changes permit the same crossing. |
