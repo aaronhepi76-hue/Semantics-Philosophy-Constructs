@@ -4,6 +4,8 @@
 
 [Question and prior claims](simultaneous-lights/question.md) · [Revised scope](simultaneous-lights/scope.md) · [The proposed local rule](simultaneous-lights/range.md) · [Crowded pictures](simultaneous-lights/dense.md) · [Checks before a field](simultaneous-lights/range-tests.md) · [Two kinds of uncertainty](simultaneous-lights/range-controls.md)
 
+[One change per route](simultaneous-lights/pass.md) · [Predicted interventions](simultaneous-lights/pass-tests.md)
+
 ## Can a field use relative direction?
 
 [The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md) · [Proposed explanation](movement-field/around.md) · [Five helpers](movement-field/five.md) · [Lower bound](movement-field/cut.md) · [Possible defeats](movement-field/refute.md) · [Revised controls](movement-field/tighten.md)
