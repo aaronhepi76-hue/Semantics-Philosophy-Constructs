@@ -51,6 +51,11 @@ class LocalHandover(unittest.TestCase):
         self.path = self.base / "memory"
         self.log = self.path / "checkpoints"
         self.log.mkdir(parents=True)
+        # This synthetic book contains no Trace catalogue. Real integration
+        # and status checks run separately in test_trace_memory.py.
+        scanner = patch.object(m.trace_memory, "review", return_value={})
+        scanner.start()
+        self.addCleanup(scanner.stop)
         for module, key, value in [(m, "ROOT", self.base), (m, "MEM", self.path),
                                    (m.inventory, "ROOT", self.base)]:
             patcher = patch.object(module, key, value)

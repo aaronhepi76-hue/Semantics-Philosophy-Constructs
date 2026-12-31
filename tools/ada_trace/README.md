@@ -4,6 +4,14 @@
 
 Trace is an instrument for the investigator. Download `Trace.html` and open it in a full browser with JavaScript enabled. The file contains the interface, calculations, selected data, source excerpts and the study index. It requires no installation, server or account. On a small screen choose **Cases** to see the list. A file preview that disables scripts will only show the static parts.
 
+## Project memory
+
+Choose **Project memory** in the case list. The reader compares the edition with the recorded expectations for 15 starting questions, 49 record checks and three claims about finding evidence. Thirteen starting questions deliberately expose a conflict. Try changing the available fields. Only the original, named question affects these reviews.
+
+In the repository, `node tools/ada_trace/cli.js partners` and `python3 -ISB tools/memory.py status` both check the public claims and save warnings. The command line keeps its answer on standard output and reports open reviews separately. A warning names the claim, evidence and each registered use to reconsider. Review `memory/trace/README.md`. The project keeps a warning open until the comparison is restored and someone records a decision. The offline file has no access to a checkout. Download a notice there and use `python3 -ISB tools/memory.py trace import trace-notice.json` to recheck it in the project.
+
+For example, compare the two age buttons at step 23 of the two-slot route. A mistake in which lines open would put the use of those buttons in doubt even with the right number of changed replies. Independent claims need their own checks. Unregistered prose remains for the reader to judge.
+
 ## Eight ways in
 
 1. **Try to break a proposed explanation.** In [the partners](../../reports/ada-as-a-whole/Trace.html#partners), two rows agree on the two bits available after working apart and disagree on the private act after working together. Open **Records**. Withhold one of those readings. Restore it, then remove the field instead. These moves ask different questions.

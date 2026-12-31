@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-memory-return](checkpoints/after-memory-return.json)
+Latest recorded in this copy · [trace-return-start](checkpoints/trace-return-start.json)
 
-## shared-origin-without-link
+## trace-return
 
-**What could reveal that two uses drew on one earlier observation without a supplied link?** · proposed
+**How can a finding in Trace reopen the right project conclusions?** · active
 
-Equal reports, equal uses and the same number of earlier events can conceal which uses had a common origin. A shared spring keeps the very relation we would like to explain.
+Finish the return from a detected discrepancy to project memory before taking up shared origin.
 
-**Last decision** — Finished the theory of memory as a possible source. Work on Ada remains paused at theory. The next question concerns sharing a registration without supplying the connection.
+**Last checked** — Trace copied the study index in one direction. A missed age once yielded the wrong pair of lines even while the reply count was right.
 
-**Last checked** — The rail read a cell afresh after a silent change. A historical job can fail even with an accurate present reading. A group can retain disagreement without any individual value. A selected pair of uses can reveal a common origin even though reading the entire grouping is impossible in that construction. The Fable and Trace index is shared at build time. Saved questions do not alter the handover.
+**Next** — Check a named conclusion on the specified scope, retain the witness, identify dependent uses, and test duplicate, unrelated and stale cases before returning.
 
-**Next** — Audit the question first. Theory only. Compare the deferred four-place rival in agenda/whose-past.md and the earlier one-selection result with the unaddressed receiver in reports/which-arrival/README.md. Distinguish two activities using an earlier registration from a later recipient registering that they shared it. Remove the supplied association without giving a one-use rule that excludes sharing. Identify a surviving difference available to one fixed recipient, or show that the intended histories remain inseparable. No new trials or replays.
+**What would change this** — An expected collision, a changed exploratory question or a private note must not create a spurious correction. A concrete failed stated check must reach the next handover with the right uses and remain open until reviewed.
 
-**What would change this** — An assignment or grouping already carried by a common catch, named origin or one-use condition cannot explain how it arose. Matched future observations for histories requiring different groupings defeat exact recovery on that scope. A distinction recovered only by changing which outlet we inspect does not count.
+Review if these change — [trace-instrument](studies.md#trace-instrument), [finding-the-comparison](studies.md#finding-the-comparison), [credit](clarifications.md#credit). [ada_trace](../tools/ada_trace/README.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md)
 
-Review if these change — [shared-registration](studies.md#shared-registration), [surviving-effect](studies.md#surviving-effect), [agreement-without-values](studies.md#agreement-without-values), [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [anonymous-reports](studies.md#anonymous-reports), [subject-matter](studies.md#subject-matter), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [circularity](clarifications.md#circularity), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [memory-as-environment](../reports/memory-as-environment/README.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [which-arrival](../reports/which-arrival/README.md) · [rivals.md](../reports/one-selection/rivals.md) · [grounding.md](../reports/about-an-opening/grounding.md)
+**Return in this order** — [shared-origin-without-link](README.md#shared-origin-without-link)
 
 ## Before continuing
 
@@ -39,6 +39,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
+| [shared-origin-without-link](README.md#shared-origin-without-link) | paused | Audit the shared-origin question first. Compare the four-place rival with existing unaddressed reports. Theory only. Keep the clock and all new Ada trials paused. |
 
 ## Return history
 
@@ -348,6 +349,7 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [memory-reviewed](checkpoints/memory-reviewed.json) → [shared-origin-without-link](README.md#shared-origin-without-link). Checked the theory and earlier records. Additions to the agenda and glossary preserve the earlier comparisons. The old question about using one shared connection differs from giving a later recipient access to whether it was shared. The interval, four-place and later criticism proposals remain deferred. Keep the survey waiting and the relative-order question proposed. The Trace study index changed without changing any saved cases or calculation rules.
 - [memory-explained](checkpoints/memory-explained.json) → [shared-origin-without-link](README.md#shared-origin-without-link). Reported the role of the receiving part, the separate earlier act, the explicit empty reply, limits on disagreement and shared use, the fixed maker comparison, the shared study index and the next theoretical question.
 - [after-memory-return](checkpoints/after-memory-return.json) → [shared-origin-without-link](README.md#shared-origin-without-link). Finished the theory of memory as a possible source. Work on Ada remains paused at theory. The next question concerns sharing a registration without supplying the connection.
+- [trace-return-start](checkpoints/trace-return-start.json) → [trace-return](README.md#trace-return). Finish the return from a detected discrepancy to project memory before taking up shared origin.
 
 ## survey
 
@@ -476,6 +478,22 @@ Two complete separate sequences fail. A recipient reached by both in succession 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
+
+## shared-origin-without-link
+
+**What could reveal that two uses drew on one earlier observation without a supplied link?** · paused
+
+Equal reports, equal uses and the same number of earlier events can conceal which uses had a common origin. A shared spring keeps the very relation we would like to explain.
+
+**Last decision** — Finished the theory of memory as a possible source. Work on Ada remains paused at theory. The next question concerns sharing a registration without supplying the connection.
+
+**Last checked** — The rail read a cell afresh after a silent change. A historical job can fail even with an accurate present reading. A group can retain disagreement without any individual value. A selected pair of uses can reveal a common origin even though reading the entire grouping is impossible in that construction. The Fable and Trace index is shared at build time. Saved questions do not alter the handover.
+
+**Next** — Audit the shared-origin question first. Compare the four-place rival with existing unaddressed reports. Theory only. Keep the clock and all new Ada trials paused.
+
+**What would change this** — An assignment or grouping already carried by a common catch, named origin or one-use condition cannot explain how it arose. Matched future observations for histories requiring different groupings defeat exact recovery on that scope. A distinction recovered only by changing which outlet we inspect does not count.
+
+Review if these change — [shared-registration](studies.md#shared-registration), [surviving-effect](studies.md#surviving-effect), [agreement-without-values](studies.md#agreement-without-values), [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [anonymous-reports](studies.md#anonymous-reports), [subject-matter](studies.md#subject-matter), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [circularity](clarifications.md#circularity), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [memory-as-environment](../reports/memory-as-environment/README.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [which-arrival](../reports/which-arrival/README.md) · [rivals.md](../reports/one-selection/rivals.md) · [grounding.md](../reports/about-an-opening/grounding.md)
 
 ## publish
 

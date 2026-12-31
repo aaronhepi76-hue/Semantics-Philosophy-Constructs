@@ -249,3 +249,9 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .lookup .lookupSet{display:block;text-align:left}
 .lookup .follow b{display:block;line-height:1.5;margin:.45em 0 .15em;font-size:1.1rem}
 .lookup .line button{white-space:normal}
+#reviewWarning{background:var(--sand);padding:.75rem 4%;text-align:center}
+#reviewWarning button{color:var(--orange);font-weight:650}
+#reviewButton{color:var(--teal);font-weight:650;background:var(--light)}
+.reviewPanel .reviewCard{padding:.75rem 1rem;margin:.7rem 0;background:var(--sand);border-left:3px solid var(--orange)}
+.reviewPanel .reviewCard .mini{margin:.25rem 0 .7rem}
+.reviewPanel code{display:block;padding:.6rem;background:var(--light);margin-bottom:1rem}

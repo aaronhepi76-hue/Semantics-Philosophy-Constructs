@@ -18,6 +18,9 @@ ID = re.compile(r"[a-z0-9][a-z0-9-]{0,63}")
 INVENTORY = importlib.util.spec_from_file_location("inventory", ROOT / "tools/check.py")
 inventory = importlib.util.module_from_spec(INVENTORY)
 INVENTORY.loader.exec_module(inventory)
+TRACE = importlib.util.spec_from_file_location("trace_memory", ROOT / "tools/trace_memory.py")
+trace_memory = importlib.util.module_from_spec(TRACE)
+TRACE.loader.exec_module(trace_memory)
 
 
 def need(test, message):
@@ -470,6 +473,7 @@ def pages(b):
     focus = b.head["focus"]
     returns = b.head["returns"]
     now = ["# Where we stopped", nav,
+           "**Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)",
            "Latest recorded in this copy · [" + b.key + "](checkpoints/" + b.key + ".json)",
            *details(focus, b.tasks[focus])]
     if returns:
@@ -679,6 +683,13 @@ def parser():
     commands.add_parser("head", help="Print the current checkpoint name")
     commands.add_parser("check", help="Check sources, links, handovers and generated pages")
     commands.add_parser("build", help="Regenerate public pages without accepting changed inputs")
+    t = commands.add_parser("trace", help="Recheck Trace and inspect or close recorded warnings")
+    actions = t.add_subparsers(dest="action", required=True)
+    actions.add_parser("scan").add_argument("--quiet", action="store_true")
+    actions.add_parser("import").add_argument("notice", type=Path)
+    close = actions.add_parser("close")
+    close.add_argument("issue")
+    close.add_argument("--reason", required=True, help="Public decision and what survives")
     q = commands.add_parser("find", help="Search by topic, earlier wording or example")
     q.add_argument("query", nargs="+")
     q.add_argument("--limit", type=int, default=5)
@@ -716,7 +727,27 @@ def parser():
 def main():
     args = parser().parse_args()
     mode = args.command
+    # Run before the ordinary source-drift check. A changed premise is
+    # precisely when a record of its affected conclusions matters most.
+    opened = {}
+    if mode in ("trace", "status", "check", "impact"):
+        opened = trace_memory.review(ROOT, args)
+    if mode == "trace":
+        if args.action in ("scan", "import") and opened:
+            raise ValueError("Trace has unresolved reviews.")
+        return
     book = Book()
+    if mode in ("find", "resume") and (MEM / "trace/reviews.json").is_file():
+        opened = trace_memory.replay(read(MEM / "trace/reviews.json"))
+        if opened:
+            print("Outstanding Trace reviews", ", ".join(opened), "— see memory/trace/README.md")
+    if opened:
+        direct = {x["study"] for e in opened.values()
+                  for x in [e["finding"], *e["finding"]["affected"]]}
+        uses = downstream(book.nodes, direct) & book.tasks.keys()
+        relevant = sorted(k for k in uses if book.tasks[k]["state"] not in ("done", "superseded"))
+        if relevant:
+            print("Related work to inspect, by study reference only —", ", ".join(relevant))
     if mode == "head":
         print(book.key)
         return
@@ -755,6 +786,7 @@ def main():
                   f"{len(book.changes)} revisions, {len(book.tasks)} tasks. Head {book.key}.")
         if mode == "check":
             subprocess.run([sys.executable, "-ISB", str(ROOT / "tools/check.py")], check=True)
+            need(not opened, "Trace has unresolved reviews.")
     else:
         edit(book, args)
 

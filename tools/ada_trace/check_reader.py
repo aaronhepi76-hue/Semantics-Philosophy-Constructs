@@ -21,6 +21,19 @@ def inspect(page,width,screens):
     page.evaluate("document.fonts.ready")
     assert not errors,errors
     small=width<=800
+    # This is the public edition. The single-file reader never has direct
+    # access to a checkout, even if we paste a private note later.
+    assert page.locator('#reviewWarning').is_hidden()
+    if small:page.click('#browse')
+    page.click('#reviewButton')
+    panel=page.locator('.reviewPanel')
+    assert 'All registered checks agree' in panel.inner_text()
+    assert panel.evaluate('e=>e.scrollWidth<=e.clientWidth+1')
+    with page.expect_download() as file:
+        panel.get_by_text('Download a review notice').click()
+    assert json.loads(file.value.path().read_bytes())==dict(format='trace-notice-1',edition=DB['edition'],flags=[])
+    page.keyboard.press('Escape')
+    if small:page.click('#done')
     loc=page.locator
     click=page.click
     def shot(name):

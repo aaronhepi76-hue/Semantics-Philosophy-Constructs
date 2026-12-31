@@ -1,0 +1,724 @@
+{
+  "format": "trace-claims-1",
+  "cases": {
+    "partners": {
+      "study": "two-adas",
+      "title": "The two isolated bits together cannot determine A’s later private act on this pair.",
+      "rows": ["100110", "101010"],
+      "view": ["apart"],
+      "target": "act",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {"label": "Both isolated records agree", "tests": [["=", "0.apart", "1.apart"], ["=", "0.fresh", "1.fresh"]]},
+        {
+          "label": "A receives different returns in the same local condition",
+          "tests": [["=", "0.old", "1.old"], ["≠", "0.back", "1.back"]]
+        },
+        {"label": "The next private acts differ", "tests": [["≠", "0.here", "1.here"], ["≠", "0.act", "1.act"]]},
+        {
+          "label": "Neither original one-way preparation preserves this difference",
+          "tests": [["=", "0.ab", "1.ab"], ["=", "0.ba", "1.ba"]]
+        }
+      ],
+      "depends": ["partners-1", "partners-3"]
+    },
+    "return": {
+      "study": "two-adas",
+      "title": "The outward delivery alone does not determine A’s later side across these interventions.",
+      "rows": [
+        "100110 · Ordinary",
+        "100110 · Return flipped",
+        "100110 · Outward flipped",
+        "100110 · Return restored",
+        "101010 · Ordinary",
+        "101010 · Return flipped",
+        "101010 · Outward flipped",
+        "101010 · Return restored"
+      ],
+      "view": ["out"],
+      "target": "act",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "100110 · Reverse only the return",
+          "tests": [["=", "0.out", "1.out"], ["=", "0.old", "1.old"], ["≠", "0.back", "1.back"], ["≠", "0.act", "1.act"]]
+        },
+        {
+          "label": "100110 · Restore just the return after changing the outward delivery",
+          "tests": [
+            ["≠", "0.out", "2.out"],
+            ["≠", "0.act", "2.act"],
+            ["=", "2.out", "3.out"],
+            ["≠", "2.back", "3.back"],
+            ["=", "0.back", "3.back"],
+            ["=", "0.act", "3.act"]
+          ]
+        },
+        {
+          "label": "101010 · Reverse only the return",
+          "tests": [["=", "4.out", "5.out"], ["=", "4.old", "5.old"], ["≠", "4.back", "5.back"], ["≠", "4.act", "5.act"]]
+        },
+        {
+          "label": "101010 · Restore just the return after changing the outward delivery",
+          "tests": [
+            ["≠", "4.out", "6.out"],
+            ["≠", "4.act", "6.act"],
+            ["=", "6.out", "7.out"],
+            ["≠", "6.back", "7.back"],
+            ["=", "4.back", "7.back"],
+            ["=", "4.act", "7.act"]
+          ]
+        }
+      ],
+      "depends": []
+    },
+    "arrival": {
+      "study": "ada-detail",
+      "title": "Identical last pulses can precede different answers to North after South.",
+      "rows": ["Shuffled A", "Shuffled B", "Smooth A", "Smooth B"],
+      "view": ["last"],
+      "target": "answer",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "One changed delivery, equal local light",
+          "tests": [
+            ["is", "@shuffledlight", 132],
+            ["is", "@shuffledbit", 1],
+            ["≠", "0.incoming", "1.incoming"],
+            ["=", "0.light", "1.light"],
+            ["=", "0.drive", "1.drive"]
+          ]
+        },
+        {
+          "label": "The change survived the last identical pulses",
+          "tests": [
+            ["≠", "0.firing", "1.firing"],
+            ["≠", "0.write", "1.write"],
+            ["≠", "0.strength", "1.strength"],
+            ["=", "0.last", "1.last"],
+            ["≠", "0.answer", "1.answer"]
+          ]
+        },
+        {
+          "label": "Exchanging the one delivery exchanged the answers",
+          "tests": [["≠", "0.answer", "1.answer"], ["=", "0.answer", "@shuffledswap1"], ["=", "1.answer", "@shuffledswap0"]]
+        },
+        {
+          "label": "Cut and restoration agree with that route",
+          "tests": [
+            ["=", "@shuffledcut0", "0.answer"],
+            ["=", "@shuffledcut1", "0.answer"],
+            ["≠", "0.answer", "1.answer"],
+            ["is", "@shuffledok", true]
+          ]
+        },
+        {
+          "label": "In smooth playback a changed receipt leaves firing unchanged",
+          "tests": [
+            ["is", "@smoothlight", 132],
+            ["is", "@smoothbit", 1],
+            ["=", "2.light", "3.light"],
+            ["≠", "2.incoming", "3.incoming"],
+            ["=", "2.firing", "3.firing"],
+            ["=", "2.answer", "3.answer"]
+          ]
+        }
+      ],
+      "depends": []
+    },
+    "write": {
+      "study": "ada-detail",
+      "title": "The last visit alone does not settle the later West response.",
+      "rows": [
+        "Ordinary · A",
+        "Ordinary · B",
+        "Stop after priming · A",
+        "Stop after priming · B",
+        "Prime then last visit · A",
+        "Prime then last visit · B",
+        "Wire cut · A",
+        "Wire cut · B",
+        "No writes at all · A",
+        "No writes at all · B"
+      ],
+      "view": ["fired"],
+      "target": "answer",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "Which columns were recorded?",
+          "tests": [["is", "@distance1", 2], ["is", "@distance2", 3], ["is", "@distance5", 6], ["is", "@distance12", 13]]
+        },
+        {
+          "label": "The ordinary histories separate",
+          "tests": [["≠", "0.fired", "1.fired"], ["≠", "0.load", "1.load"], ["≠", "0.answer", "1.answer"]]
+        },
+        {
+          "label": "Prevent further writing after priming",
+          "tests": [
+            ["=", "0.fired", "2.fired"],
+            ["=", "1.fired", "3.fired"],
+            ["≠", "2.fired", "3.fired"],
+            ["≠", "0.load", "1.load"],
+            ["≠", "0.answer", "1.answer"],
+            ["=", "2.load", "3.load"],
+            ["=", "2.answer", "3.answer"]
+          ]
+        },
+        {
+          "label": "Allow the last write after the same priming",
+          "tests": [
+            ["=", "2.answer", "3.answer"],
+            ["=", "2.fired", "4.fired"],
+            ["=", "3.fired", "5.fired"],
+            ["=", "2.load", "3.load"],
+            ["≠", "4.load", "5.load"],
+            ["=", "4.answer", "0.answer"],
+            ["=", "5.answer", "1.answer"],
+            ["≠", "4.answer", "5.answer"]
+          ]
+        },
+        {
+          "label": "Break the route",
+          "tests": [["≠", "0.fired", "1.fired"], ["≠", "0.answer", "1.answer"], ["=", "6.fired", "7.fired"], ["=", "6.answer", "7.answer"]]
+        },
+        {
+          "label": "Drop even the priming writes",
+          "tests": [["is", "3.load", 0], ["=", "3.load", "9.load"], ["≠", "3.drive", "9.drive"], ["≠", "3.answer", "9.answer"]]
+        }
+      ],
+      "depends": []
+    },
+    "camera": {
+      "study": "video-arrivals",
+      "title": "Whether any strength changed does not settle whether a difference was usable after dark.",
+      "rows": [
+        "(381, 525)",
+        "(384, 525)",
+        "(525, 556)",
+        "(1882, 595)",
+        "(504, 455)",
+        "(504, 456)",
+        "(506, 457)",
+        "(507, 457)",
+        "(515, 457)",
+        "(504, 458)",
+        "(505, 458)",
+        "(510, 458)",
+        "(511, 458)",
+        "(512, 458)",
+        "(513, 459)",
+        "(514, 459)",
+        "(347, 522)",
+        "(351, 526)",
+        "(352, 527)",
+        "(351, 532)",
+        "(893, 540)",
+        "(352, 543)",
+        "(395, 561)",
+        "(396, 561)",
+        "(1175, 564)",
+        "(894, 573)",
+        "(894, 574)",
+        "(1762, 577)",
+        "(1763, 577)",
+        "(280, 639)",
+        "(281, 639)",
+        "(283, 642)",
+        "(762, 643)",
+        "(551, 657)",
+        "(1164, 663)",
+        "(1410, 669)",
+        "(1404, 675)",
+        "(1410, 675)",
+        "(966, 681)",
+        "(966, 682)",
+        "(1053, 690)",
+        "(1056, 692)",
+        "(1190, 713)",
+        "(1198, 720)",
+        "(1201, 723)",
+        "(1230, 729)",
+        "(1196, 730)",
+        "(1197, 734)",
+        "(1222, 735)",
+        "(1128, 738)",
+        "(1126, 739)",
+        "(1256, 746)",
+        "(1258, 748)",
+        "(1185, 750)",
+        "(1264, 752)",
+        "(1209, 754)",
+        "(1234, 754)",
+        "(1236, 758)",
+        "(1209, 759)",
+        "(1119, 765)",
+        "(1206, 765)",
+        "(1250, 766)",
+        "(1243, 767)",
+        "(1239, 771)",
+        "(1185, 775)",
+        "(1194, 783)",
+        "(1114, 785)",
+        "(1270, 786)",
+        "(703, 807)",
+        "(708, 807)",
+        "(902, 809)",
+        "(1209, 809)",
+        "(1318, 810)",
+        "(1202, 811)",
+        "(1156, 813)",
+        "(1010, 820)",
+        "(971, 826)",
+        "(1002, 828)",
+        "(1134, 833)",
+        "(1352, 838)",
+        "(1090, 840)",
+        "(1086, 843)",
+        "(889, 851)",
+        "(1023, 853)",
+        "(1230, 853)",
+        "(1019, 857)",
+        "(1519, 860)",
+        "(1004, 864)",
+        "(983, 867)",
+        "(1050, 868)",
+        "(1053, 871)",
+        "(984, 876)",
+        "(994, 877)",
+        "(984, 879)",
+        "(1262, 897)"
+      ],
+      "view": ["weight"],
+      "target": "possible",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "A uniform change can leave no usable difference",
+          "tests": [["is", "0.shift", [-24, -24, -24, -24, -24, -24]], ["is", "0.weight", true], ["is", "0.possible", false]]
+        },
+        {
+          "label": "The same spacing can admit opposite answers",
+          "tests": [["=", "4.spacing", "6.spacing"], ["≠", "4.possible", "6.possible"]]
+        },
+        {"label": "One short test can miss a usable change", "tests": [["is", "4.possible", true], ["is", "4.now", false]]}
+      ],
+      "depends": []
+    },
+    "rail": {
+      "study": "private-inlets",
+      "title": "The same reference can deliver different alternatives to the selector.",
+      "rows": ["Two alternatives", "None fit", "Ordinary, first", "Edited selection", "Ordinary, second", "Restored"],
+      "view": ["register"],
+      "target": "given",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "Different alternatives, same reference",
+          "tests": [["is", "0.given", [4, 7]], ["is", "1.given", []], ["is", "0.register", null], ["is", "1.register", null]]
+        },
+        {
+          "label": "Holding is possible in either case",
+          "tests": [["is", "0.out", null], ["is", "1.out", null], ["is", "0.back", null], ["is", "1.back", null]]
+        },
+        {
+          "label": "Changing only the offered list changes the destination",
+          "tests": [["=", "2.computed", "3.computed"], ["≠", "2.given", "3.given"], ["≠", "2.register", "3.register"], ["≠", "2.out", "3.out"]]
+        },
+        {
+          "label": "Restoration recovers the earlier use",
+          "tests": [
+            ["≠", "2.given", "3.given"],
+            ["≠", "2.out", "3.out"],
+            ["≠", "2.back", "3.back"],
+            ["=", "2.given", "5.given"],
+            ["=", "2.out", "5.out"],
+            ["=", "2.back", "5.back"]
+          ]
+        },
+        {
+          "label": "All six references arrived as sent",
+          "tests": [
+            ["=", "@sent0", "0.register"],
+            ["=", "@sent1", "1.register"],
+            ["=", "@sent2", "2.register"],
+            ["=", "@sent3", "3.register"],
+            ["=", "@sent4", "4.register"],
+            ["=", "@sent5", "5.register"]
+          ]
+        }
+      ],
+      "depends": ["rail-1"]
+    },
+    "packet": {
+      "study": "private-inlets",
+      "title": "A sent reference does not always determine the received reference.",
+      "rows": ["Unaltered", "Edit delivery", "Edit offer", "Edit slot before use", "Edit slot between uses", "Unaltered again"],
+      "view": ["sent"],
+      "target": "received",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "An edit between sending and receiving",
+          "tests": [["=", "0.given", "1.given"], ["=", "0.sent", "1.sent"], ["≠", "0.received", "1.received"], ["≠", "0.out", "1.out"]]
+        },
+        {
+          "label": "The same receipt reached by a different route",
+          "tests": [
+            ["≠", "1.given", "2.given"],
+            ["≠", "1.sent", "2.sent"],
+            ["=", "1.received", "2.received"],
+            ["=", "1.out", "2.out"],
+            ["=", "1.back", "2.back"]
+          ]
+        },
+        {
+          "label": "The same reference can reach a different value",
+          "tests": [
+            ["=", "0.received", "4.received"],
+            ["=", "0.first", "4.first"],
+            ["=", "0.out", "4.out"],
+            ["≠", "0.again", "4.again"],
+            ["≠", "0.back", "4.back"]
+          ]
+        },
+        {
+          "label": "An edit before the first use changes both reads",
+          "tests": [
+            ["is", "0.received", 4],
+            ["=", "0.received", "3.received"],
+            ["≠", "0.first", "3.first"],
+            ["≠", "0.again", "3.again"],
+            ["≠", "0.out", "3.out"],
+            ["≠", "0.back", "3.back"]
+          ]
+        }
+      ],
+      "depends": ["packet-1"]
+    },
+    "sample": {
+      "study": "sampling",
+      "title": "The two recorded replies do not settle what will be collected at 49.",
+      "rows": ["saved · saved", "saved · fresh", "fresh · saved", "fresh · fresh"],
+      "view": ["v1", "v2"],
+      "target": "took",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "The answers to both requests agree",
+          "tests": [["=", "0.v1", "1.v1"], ["=", "0.v2", "1.v2"], ["≠", "0.t2", "1.t2"]]
+        },
+        {
+          "label": "What is collected next differs",
+          "tests": [["≠", "0.strength", "1.strength"], ["≠", "0.took", "1.took"], ["≠", "0.reply", "1.reply"]]
+        },
+        {
+          "label": "The strength alone need not give the history",
+          "tests": [["≠", "1.t1", "2.t1"], ["≠", "1.t2", "2.t2"], ["=", "1.strength", "2.strength"], ["=", "1.took", "2.took"]]
+        }
+      ],
+      "depends": ["sample-1", "sample-2"]
+    },
+    "sender": {
+      "study": "late-reading",
+      "title": "The received record and duration leave the source unsettled.",
+      "rows": ["Opening record 0805", "Opening record 0811", "Opening record 0809"],
+      "view": ["first", "late", "duration"],
+      "target": "source",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {
+          "label": "Same received record, different source",
+          "tests": [
+            ["=", "0.first", "1.first"],
+            ["=", "0.late", "1.late"],
+            ["=", "0.duration", "1.duration"],
+            ["≠", "0.source", "1.source"],
+            ["=", "0.picked", "1.picked"],
+            ["=", "0.expr", "1.expr"]
+          ]
+        },
+        {
+          "label": "The timing change changes the use",
+          "tests": [["=", "0.source", "2.source"], ["≠", "0.duration", "2.duration"], ["≠", "0.picked", "2.picked"], ["≠", "0.expr", "2.expr"]]
+        }
+      ],
+      "depends": ["sender-1"]
+    },
+    "family": {
+      "study": "four-adas",
+      "title": "The specified sender and memory columns alone do not settle whether other receipts differed.",
+      "rows": ["Family P", "Family Q"],
+      "view": ["sender", "memory"],
+      "target": "other",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {"label": "A changed act in each family", "tests": [["≠", "0.base", "0.edit"], ["≠", "1.base", "1.edit"]]},
+        {
+          "label": "The later consequences differ",
+          "tests": [["is", "0.other", false], ["is", "1.other", true], ["is", "0.heir", false], ["is", "1.heir", true]]
+        }
+      ],
+      "depends": []
+    },
+    "movement": {
+      "study": "shared-motion",
+      "title": "The separate lists of directions do not settle whether both could move west.",
+      "rows": ["Extra at (3,0)", "Extra at (2,1)"],
+      "view": ["one", "two"],
+      "target": "ww",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {"label": "Both individual lists agree", "tests": [["=", "0.one", "1.one"], ["=", "0.two", "1.two"]]},
+        {"label": "The joint possibilities differ", "tests": [["≠", "0.pairs", "1.pairs"], ["≠", "0.ww", "1.ww"]]}
+      ],
+      "depends": ["movement-1", "movement-2"]
+    },
+    "waits": {
+      "study": "wait-placement",
+      "title": "An intact record need not settle the effect at round five.",
+      "rows": ["Order A", "Order B"],
+      "view": ["intact"],
+      "target": "effect",
+      "mode": "records",
+      "skip": [],
+      "expected": "conflict",
+      "checks": [
+        {"label": "The intact records match", "tests": [["≠", "0.retained", "1.retained"], ["=", "0.intact", "1.intact"]]},
+        {
+          "label": "An intervention separates the routes",
+          "tests": [["=", "0.intact", "1.intact"], ["≠", "0.blocked", "1.blocked"], ["is", "0.effect", "0"], ["is", "1.effect", "1"]]
+        },
+        {
+          "label": "A different continuation reverses the verdict",
+          "tests": [
+            ["=", "0.intact", "1.intact"],
+            ["≠", "0.blocked", "1.blocked"],
+            ["is", "0.effect", "0"],
+            ["is", "1.effect", "1"],
+            ["is", "0.normal", "1/420"],
+            ["is", "0.edit", "-1/210"],
+            ["is", "1.normal", "1/420"],
+            ["is", "1.edit", "22/105"]
+          ]
+        }
+      ],
+      "depends": ["waits-1", "waits-2"]
+    },
+    "switches": {
+      "study": "one-machine",
+      "title": "The two private switches cannot jointly give the specified reply for two highs under the split rule.",
+      "rows": ["Low · Low", "Low · High", "High · Low", "High · High"],
+      "view": ["mark", "word"],
+      "target": "both",
+      "mode": "split",
+      "skip": [],
+      "groups": [["mark"], ["word"]],
+      "expected": "conflict",
+      "checks": [],
+      "depends": []
+    },
+    "access": {
+      "study": "private-inlets",
+      "title": "On the original six rows, the message with both readings determines which operation changed.",
+      "rows": [
+        "Ordinary",
+        "Delivery edited",
+        "Offer edited",
+        "Slot edited early",
+        "Slot edited later",
+        "Ordinary again",
+        "Other preparation",
+        "Slot edited on other preparation",
+        "Offer edited on other preparation"
+      ],
+      "view": ["sent", "first", "again"],
+      "target": "kind",
+      "mode": "records",
+      "skip": [6, 7, 8],
+      "expected": "fits",
+      "checks": [
+        {
+          "label": "What can distinguish the two changed messages?",
+          "tests": [["=", "1.first", "2.first"], ["=", "1.again", "2.again"], ["≠", "1.sent", "2.sent"], ["≠", "1.kind", "2.kind"]]
+        },
+        {
+          "label": "The first read is needed for one pair",
+          "tests": [["=", "3.sent", "4.sent"], ["=", "3.again", "4.again"], ["≠", "3.first", "4.first"], ["≠", "3.kind", "4.kind"]]
+        },
+        {
+          "label": "The second read is needed for another pair",
+          "tests": [["=", "0.sent", "4.sent"], ["=", "0.first", "4.first"], ["≠", "0.again", "4.again"], ["≠", "0.kind", "4.kind"]]
+        },
+        {
+          "label": "Check the cases beyond the original six",
+          "tests": [
+            ["=", "2.sent", "6.sent"],
+            ["=", "2.first", "6.first"],
+            ["=", "2.again", "6.again"],
+            ["=", "2.sent", "7.sent"],
+            ["=", "2.first", "7.first"],
+            ["=", "2.again", "7.again"],
+            ["=", "0.sent", "8.sent"],
+            ["=", "0.first", "8.first"],
+            ["=", "0.again", "8.again"],
+            ["≠", "2.kind", "6.kind"],
+            ["≠", "2.kind", "7.kind"],
+            ["≠", "0.kind", "8.kind"]
+          ]
+        }
+      ],
+      "depends": []
+    },
+    "uses": {
+      "study": "late-reading",
+      "title": "On the sixteen selected rows the retained set and two ages determine whether E mattered.",
+      "rows": [
+        "Line 40",
+        "Line 688",
+        "Line 1012",
+        "Line 1660",
+        "Line 46",
+        "Line 694",
+        "Line 1018",
+        "Line 1666",
+        "Line 48",
+        "Line 696",
+        "Line 1020",
+        "Line 1668",
+        "Line 53",
+        "Line 701",
+        "Line 1025",
+        "Line 1673"
+      ],
+      "view": ["kept", "ageE", "ageL"],
+      "target": "usedE",
+      "mode": "records",
+      "skip": [],
+      "expected": "fits",
+      "checks": [
+        {
+          "label": "Four retained sets meet one pair of ages",
+          "tests": [
+            ["=", "0.ageE", "1.ageE"],
+            ["=", "0.ageE", "2.ageE"],
+            ["=", "0.ageE", "3.ageE"],
+            ["=", "0.ageL", "1.ageL"],
+            ["=", "0.ageL", "2.ageL"],
+            ["=", "0.ageL", "3.ageL"],
+            ["≠", "0.kept", "1.kept"],
+            ["≠", "0.kept", "2.kept"],
+            ["≠", "1.kept", "2.kept"],
+            ["≠", "0.kept", "3.kept"],
+            ["≠", "1.kept", "3.kept"],
+            ["≠", "2.kept", "3.kept"],
+            ["is", "0.usedE", false],
+            ["is", "0.usedL", false],
+            ["is", "1.usedE", true],
+            ["is", "1.usedL", true],
+            ["is", "2.usedE", false],
+            ["is", "2.usedL", true],
+            ["is", "3.usedE", true],
+            ["is", "3.usedL", false]
+          ]
+        },
+        {
+          "label": "The retained preparation does not by itself settle either use",
+          "tests": [
+            ["=", "1.kept", "5.kept"],
+            ["=", "1.ageE", "5.ageE"],
+            ["≠", "1.ageL", "5.ageL"],
+            ["≠", "1.usedL", "5.usedL"],
+            ["=", "1.kept", "9.kept"],
+            ["=", "1.ageL", "9.ageL"],
+            ["≠", "1.ageE", "9.ageE"],
+            ["≠", "1.usedE", "9.usedE"]
+          ]
+        }
+      ],
+      "depends": []
+    }
+  },
+  "conclusions": {
+    "connected-example": {
+      "study": "two-adas",
+      "title": "The connected pair supplies a particular example of a distinction missing from the two isolated bits.",
+      "depends": ["partners", "partners-2"]
+    },
+    "network-example": {
+      "study": "ada-account",
+      "title": "The account of a network uses the connected pair as its example of a part retaining the effect of a connection.",
+      "depends": ["connected-example"]
+    },
+    "joint-motion-example": {
+      "study": "shared-motion",
+      "title": "The two lists in this example cannot replace the joint alternatives when reading westward motion.",
+      "depends": ["movement"]
+    },
+    "reply-count": {
+      "study": "changing-a-reply",
+      "title": "The four recorded routes change 3, 4, 4 and 4 distinct old replies respectively.",
+      "depends": []
+    },
+    "line-table": {
+      "study": "finding-the-comparison",
+      "title": "Each of the fifteen named requests has the recorded pair of source lines in the comparison table.",
+      "depends": []
+    },
+    "line-choice": {
+      "study": "finding-the-comparison",
+      "title": "Each route control selects the source pair for the requested step, slot and age.",
+      "depends": []
+    },
+    "reader-repair": {
+      "study": "finding-the-comparison",
+      "title": "The repaired selection agrees with the source table on all fifteen requests.",
+      "depends": ["line-table", "line-choice"]
+    },
+    "guide-evidence": {
+      "study": "trace-instrument",
+      "title": "A reader can follow the route controls to check an individual changed reply against its selected lines.",
+      "depends": ["reader-repair"]
+    }
+  },
+  "requests": [
+    [0, 6, 4, 4, 1727, 5817],
+    [0, 17, 19, 6, 5833, 55],
+    [0, 33, 15, 4, 39, 4107],
+    [1, 23, 4, 4, 1727, 4456],
+    [1, 23, 4, 5, 3780, 4450],
+    [1, 32, 4, 6, 3775, 55],
+    [1, 46, 15, 4, 39, 4107],
+    [2, 12, 4, 4, 1727, 39],
+    [2, 12, 4, 6, 3775, 55],
+    [2, 25, 15, 4, 39, 4107],
+    [2, 31, 16, 4, 4107, 4456],
+    [3, 12, 4, 5, 3780, 54],
+    [3, 12, 4, 6, 3775, 49],
+    [3, 24, 15, 5, 54, 378],
+    [3, 33, 16, 5, 378, 54]
+  ]
+}

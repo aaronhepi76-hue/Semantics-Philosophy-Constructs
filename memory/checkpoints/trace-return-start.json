@@ -1,0 +1,37 @@
+{
+  "id": "trace-return-start",
+  "parents": [
+    "after-memory-return"
+  ],
+  "action": "pause",
+  "note": "Finish the return from a detected discrepancy to project memory before taking up shared origin.",
+  "focus": "trace-return",
+  "returns": [
+    "shared-origin-without-link"
+  ],
+  "updates": {
+    "shared-origin-without-link": {
+      "state": "paused",
+      "return_state": "proposed",
+      "next": "Audit the shared-origin question first. Compare the four-place rival with existing unaddressed reports. Theory only. Keep the clock and all new Ada trials paused."
+    },
+    "trace-return": {
+      "title": "How can a finding in Trace reopen the right project conclusions?",
+      "why": "Finish the return from a detected discrepancy to project memory before taking up shared origin.",
+      "state": "active",
+      "last": "Trace copied the study index in one direction. A missed age once yielded the wrong pair of lines even while the reply count was right.",
+      "next": "Check a named conclusion on the specified scope, retain the witness, identify dependent uses, and test duplicate, unrelated and stale cases before returning.",
+      "test": "An expected collision, a changed exploratory question or a private note must not create a spurious correction. A concrete failed stated check must reach the next handover with the right uses and remain open until reviewed.",
+      "depends": [
+        "trace-instrument",
+        "finding-the-comparison",
+        "credit"
+      ],
+      "refs": [
+        "tools/ada_trace/README.md",
+        "reports/ada-as-a-whole/building-the-tool.md"
+      ]
+    }
+  },
+  "told": []
+}

@@ -393,6 +393,7 @@ function origin(box){
   for(const path of refs)box.append(h('pre','',path+'\nSHA-256  '+ed.sources[path]));
   box.append(button('See related study paths',()=>study(c.study)));
 }
+/*REVIEW_VIEW*/
 /*TABLE_VIEW*/
 /*CARRY_VIEW*/
 /*GAP_VIEW*/
@@ -514,6 +515,7 @@ window.matchMedia('(max-width:800px)').addEventListener('change',hideDrawer);
 $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. Selected records and stated rules. No Ada runs here.';
 function route(){
   const dest=location.hash.slice(1);
+  if(dest==='memory'){if(!$('mast').firstChild)select(cases[0].id);reviewMemory();return}
   if(['twogroups','revision','seven','repeated','repair','words','changes','rectangle'].includes(dest)){
     if(!$('mast').firstChild)select(cases[0].id);
     paste(dest==='twogroups'?'pair':dest);
