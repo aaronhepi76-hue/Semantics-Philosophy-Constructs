@@ -27,10 +27,10 @@ The criterion holds even with only one fixed site observed. Thus **every pair of
 
 After an all-low contact, a single sequence fixed in advance can distinguish **all** the remaining different classes of a given finite family at any one specified site \(o\).
 
-Keep track, on paper, of the pairs of different original classes whose observed responses still agree. We will preserve a nonuniform table difference for every such pair until its recorded responses differ.
+Keep track, on paper, of the pairs of different classes **after clearing** whose observed responses still agree. We will preserve a nonuniform table difference for every such pair until its recorded responses differ.
 
 * Suppose some such pair has a nonconstant difference in row \(o\). Use the row construction from the earlier theorem. For each group in a generating history of the first table that wrote to \(o\), force all its other cyclic rotations about \(o\) among the other \(n-1\) sites. Each neighbour then receives the same total in that row. All copies receive the same additions. Force one neighbour alone, chosen where the second minus first difference is below its row mean. Then give only \(o\) intermediate and all others low. The first copy ties, the second fires. This last test writes no link in any copy.
-* Repeat until every still unresolved pair has a constant difference in the watched row. If a pair remains, some other row \(i\) is nonconstant in its difference. Otherwise symmetry would make every edge difference the same. Repeat the construction at \(i\), now forcing \(o\) high on the comparison, with everyone else low. Exactly one member of the chosen pair adds a unit to \(oi\).
+* Repeat until every still unresolved pair has a constant difference in the watched row. If a pair remains, some other row \(i\) is nonconstant in its difference. Otherwise symmetry would make every edge difference the same. Use the current generating histories including every added group. Retain repeats. Repeat the construction at \(i\). On the comparison keep \(i\) intermediate, force \(o\) high and all remaining sites low. Exactly one member of the chosen pair adds a unit to \(oi\).
 * For any still unresolved pair, equal additions leave its previous difference intact. Unequal additions now make its watched row nonconstant, since it was constant and \(o\) has at least two neighbours. This is why the order of the two operations matters. We may return to the first step and separate at least one more pair.
 
 There are finitely many pairs. All choices use the known alternatives and their calculated responses. There is no branch depending on which alternative is actually present. One common finite sequence suffices. Any differences confined to present activity before the clearing step have been deliberately surrendered.
@@ -64,7 +64,7 @@ Conversely give all intermediate and see the whole first pattern. Pairs with dif
 
 ## 3. Could we measure something cleverer on the first contact?
 
-Allow an arbitrarily designed code of the new pulse set, computed without further memory. It cannot inspect the old state or change the field. For \(n\ge4\), the worst case still needs at least **\(n\) binary answers** on that contact, even if they encode the entire pattern jointly and the code is designed after seeing the list of alternatives.
+Allow an arbitrarily designed code of the new pulse set, computed without further memory. Count binary answers of fixed width or a binary decision tree of bounded depth. There is no free extra length, timing or stopping signal. It cannot inspect the old state or change the field. For \(n\ge4\), the worst case still needs at least **\(n\) binary answers** on that contact, even if they encode the entire pattern jointly and the code is designed after seeing the list of alternatives.
 
 For every set \(A\) with \(2\le |A|<n\), construct a past ending in
 
@@ -90,7 +90,7 @@ possibilities **on that first contact**. For \(n=4\) this is eleven different re
 
 For three sites the preceding count requires four messages. In fact **two coded bits suffice**, though watching any two particular sites need not.
 
-A current intermediate response cannot be all three. If the last set has one member, that member sees nobody. If it has two, the remaining site sees its entire row. Empty or full last sets give ties. Use one message for the empty response. For each site \(i\) use one further message for either the singleton \(i\) or the pair of the other two, \(j,k\). For the empty report clear the field. For any other message, force \(i\) low and give **both** \(j\) and \(k\) intermediate. The same code now distinguishes all four possible responses, since \(i\) is known to be quiet.
+A current intermediate response cannot be all three. If the last set has one member, that member sees nobody. If it has two, the remaining site sees its entire row. Empty or full last sets give ties. Use one message for the empty response. For each site \(i\) use one further message for either the singleton \(i\) or the pair of the other two, \(j,k\). Assign the forced triple the empty code too. That report is unused on a forced triple later in the procedure. For the empty first report clear the field. For any other message, force \(i\) low and give **both** \(j\) and \(k\) intermediate. The same code now distinguishes all four possible responses, since \(i\) is known to be quiet.
 
 Consider two histories with the same first report. If their tables **after** the first contact still differ nonuniformly, equal second reports imply equal second writes. Their nonuniform difference therefore survives for section 1. If their tables after the first contact agree up to a uniform offset, identical first pulse sets would imply they had been equivalent at the outset. Only a singleton \(i\) versus the pair \(j,k\) needs checking.
 

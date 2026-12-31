@@ -667,3 +667,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One Ada and the whole · 08817e3 | Missed | An unchanged repeated output stops depending on the same pulse at exercise 17. |
 | One site and the field · 0aead0b | Missed | Spacing one, 3 by 2 screen, outward North at (1,0). Vary EW by simultaneous bright ends. Three available strengths but a constant watched output. |
 | One site and the field · 0aead0b | Missed | The lower count uses freely chosen past pictures. For positive exponents both unbounded sets are countably infinite. |
+| One chance · bc77752 | Missed | Three sites. A preceding forced triple can recur in the row rotations. Define its unused code. |
