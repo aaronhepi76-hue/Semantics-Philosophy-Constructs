@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Individual permission and joint use.** An individual step is possible if it belongs to some complete movement. Each of two steps can be possible, both can occur together and both can be left out, yet nothing may permit just one. A relation preserved by the pattern of connections need never reach a given site via its local reports. [Two connected pictures](../reports/without-a-start/README.md#something-the-whole-arrangement-contains-but-a-place-in-it-cannot-tell)
+
 **Possible movement and actual delivery.** A path in a diagram of possible movements can constrain which other steps can occur. A path inside an apparatus can change which signals affect a receiver. A colour can pass through one even when it is impossible in the other. A previous use can also change the receiver. [Full comparison](../reports/moving-square/README.md)
 
 **Earlier contribution.** A property varied at an earlier contact can make a difference at a particular later place, even if the later stimulus omits that property. Distinguish a fresh signal sent after formation from a property actually received before it. [A colour at an earlier position](../reports/which-neighbour/README.md)

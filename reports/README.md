@@ -1,5 +1,7 @@
 # Research reports
 
+[**Can Ada rule out a movement without recognising a return?**](without-a-start/README.md) · 31 December · [Try it](without-a-start/Routes.html) · [Why one number suffices](../papers/one-number.md) · [Proof for the negative step](../papers/negative-step.md)
+
 [**Where does a loop make a difference?**](moving-square/README.md) · 31 December · [Five arrangements](moving-square/Loops.html) · [What can be forgotten](../papers/going-round.md) · [Test the first failure](../experiments/motion-topology/README.md)
 
 [**Where did the red go?**](which-neighbour/README.md) · 31 December · [Interrupt one blockage](which-neighbour/Earlier-colours.html) · [Colour, radius and memory](../papers/earlier-colours.md)

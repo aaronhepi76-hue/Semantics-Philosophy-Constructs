@@ -1,5 +1,9 @@
 # What should we try next?
 
+## A step without an origin signal
+
+[Local records and combinations](without-a-start/local.md) · [Changes in one number](without-a-start/levels.md) · [Permanent exclusions](without-a-start/close.md) · [The need to wait](without-a-start/time.md) · [Pulse field](without-a-start/physical.md) · [Predictions](without-a-start/tests.md) · [Earlier signal](without-a-start/earlier.md) · [A negative difference](without-a-start/rounding.md)
+
 ## Before the next delivery
 
 [Exactly which information is withheld?](without-a-start/scope.md) · [What a different earlier input can reproduce](moving-square/rival.md)

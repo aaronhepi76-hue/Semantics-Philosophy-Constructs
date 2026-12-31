@@ -2,6 +2,7 @@
 import argparse
 import csv
 import hashlib
+from html.parser import HTMLParser
 import importlib.util
 import re
 import sys
@@ -98,9 +99,22 @@ def anchors(path):
     return seen
 
 
+class HtmlTargets(HTMLParser):
+    """Only actual target attributes count, including section IDs in offline readers."""
+    def __init__(self):
+        super().__init__()
+        self.targets = set()
+
+    def handle_starttag(self, tag, attrs):
+        for name, value in attrs:
+            if value and (name == 'id' or (tag == 'a' and name == 'name')):
+                self.targets.add(value)
+
+
 def navigation(files):
     docs = {p: anchors(p) for p in files if p.suffix == '.md'}
     local = 0
+    fragments = dict(docs)
     targets = set()
     for p in docs:
         body = p.read_text(encoding='utf8')
@@ -111,7 +125,12 @@ def navigation(files):
             source = (p.parent / unquote(url.path)).resolve() if url.path else p
             if url.scheme or url.netloc or not source.is_relative_to(ROOT) or not source.exists():
                 raise ValueError(f'Broken link in {relative(p)}: {path}')
-            if url.fragment and unquote(url.fragment) not in docs.get(source, set()):
+            if url.fragment and source.suffix == '.html' and source not in fragments:
+                parser = HtmlTargets()
+                parser.feed(source.read_text(encoding='utf8'))
+                parser.close()
+                fragments[source] = parser.targets
+            if url.fragment and unquote(url.fragment) not in fragments.get(source, set()):
                 raise ValueError(f'Broken heading in {relative(p)}: {path}')
             targets.add(source)
             local += 1

@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[Individual permissions without tracing a return](local-permissions/README.md) · [An earlier cause](local-permissions/evidence/physical.json) · [Two marks](local-permissions/evidence/projection.json) · [Try the five comparisons](../reports/without-a-start/Routes.html)
+
 [Which movements can go together?](motion-topology/README.md) · [First grid failure](../papers/first-grid-failure.md) · [Interrupt the returns](../reports/moving-square/Loops.html) · [Use the receiver again](motion-topology/evidence/second.json)
 
 [Which earlier colour could reach this place?](earlier-colour/README.md) · [Ordinary responses and changes on copies](../reports/which-neighbour/Earlier-colours.html) · [Joint variation on a ring](../papers/earlier-colours.md)

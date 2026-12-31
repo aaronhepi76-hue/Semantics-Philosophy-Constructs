@@ -1,5 +1,7 @@
 # Papers
 
+[**One number at a place and one closure at a step**](one-number.md) · [**A possible step that always ends with a negative difference**](negative-step.md) · [Local operations and actual delivery](../experiments/local-permissions/README.md)
+
 [**Which movements can go together?**](going-round.md) · [**When the first failure fits the grid**](first-grid-failure.md) · [See the actual colours](../reports/moving-square/Loops.html) · [Steps and assignments](../experiments/motion-topology/README.md)
 
 [**When the earlier colour gets through**](earlier-colours.md) · [How many simultaneous uses?](../agenda/which-neighbour/vacancies.md) · [Interventions](../experiments/earlier-colour/README.md)

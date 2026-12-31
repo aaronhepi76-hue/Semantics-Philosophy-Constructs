@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Can Ada rule out a movement without recognising a return?**](reports/without-a-start/README.md) · [Follow the crossing](reports/without-a-start/Routes.html) · [Individual steps and combinations](papers/one-number.md) · [Why a possible step stays negative](papers/negative-step.md) · [Checks](experiments/local-permissions/README.md)
+
 [**Where does a loop make a difference?**](reports/moving-square/README.md) · [Try the five arrangements](reports/moving-square/Loops.html) · [Which movements can go together?](papers/going-round.md) · [Smallest grid failure](papers/first-grid-failure.md) · [Evidence](experiments/motion-topology/README.md)
 
 [**Where did the red go?**](reports/which-neighbour/README.md) · [Change an earlier colour](reports/which-neighbour/Earlier-colours.html) · [What can be left out](papers/earlier-colours.md) · [Reproduce](experiments/earlier-colour/README.md)
