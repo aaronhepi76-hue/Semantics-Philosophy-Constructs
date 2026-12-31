@@ -1,0 +1,41 @@
+# Where the ordinary changing field enters
+
+31 December 2026 · Before execution. [Conditions](scope.md) · [Integer construction](levels.md) · [Earlier field](../moving-square/relay.md)
+
+## Three claims that require different checks
+
+1. The integer construction is an explicit possible architecture. Its main local record is one signed integer per point. The operation, finite capacities for a common bound, topology, two roles and schedule are supplied. The integer levels, the separation that results and the dependence of each gate on these levels are determined by activity.
+2. Any fixed finite number of the resulting local integer calculations can be realised by an ordinary field with sufficient **fresh** sites and a designed series of contacts. A proof of that claim does not constitute execution of this possibly immense field.
+3. A smaller uniform rule can be tested directly on the earlier two-rectangle failure and its variations using the ordinary pulse and load equations. It should work on a restricted class. It lacks the general integer construction's guarantee.
+
+## Why the finite implementation is possible
+
+Prepare every potential position at the two times and every potential step. Distinguish occupancy from colour. Make a live bit for a step by the conjunction of its endpoint occupancies. An inactive step always gives zero and is never opened. Keep the earlier colours isolated until the final read. Give all arithmetic a common bound. For example encode an integer y between −H and H by the bits \([y\ge i]\) and \([-y\ge i]\), for \(1\le i\le H\). The sum of the first bits minus the sum of the second is y. Fixed signed sums, thresholds, comparisons and addition therefore have finite threshold circuits. A threshold of k for an integer sum uses bias \(1-k\) with a strictly positive test. Maxima, selection and truncation towards zero follow by comparisons with the relevant integer multiples and ordinary logical conjunction and disjunction. Copy the same calculation by role. Every nonzero report in a sum is gated by the step's presence. Prevent empty points from updating. Every step gets its numbers only from its own ends. A stable bit for a nearby step is distinct from a wire identified by an arbitrary distant starting point.
+
+For each layer use fresh sites, preparatory integer offsets W from earlier sites and a forced bias source. Balance each active row at one never stimulated site. Set initial loads to \(K_0-W\), with common \(K_0\) greater than all absolute offsets after balancing. Active initial row means are \(K_0\). Thereafter the field operates by the [same equation](../../experiments/motion-topology/evidence/field.py) as before. Recall stored bits only via t which fires alone and has no initial offsets to them. A site that fired with a companion gains one on its row and nothing on its connection to t. Thus a positive recalled bit gives strictly positive drive from t under every size of this field. A zero bit has never fired. Give a helper on every ordinary response to assure such a companion. On input and recall visits all contacts outside specified roles are low, with t always alone. A fresh next layer has no gains anywhere. It sees only its designed offsets. This proves the sign conditions independently of other coactivity. Use the [prior three-visit procedure](../moving-square/relay.md#storing-and-using-a-condition).
+
+The result is a large finite implementation by time layers. It includes a count of opportunity, threshold machinery and copies for successive stages. A mathematical integer taking logarithmically many bits does **not** imply this particular field of sites has that small size. Nor is the entire raw state of a site local in the sense of the [question](scope.md). The complete row of gains can record coactivity with distant places. The proof is about the signs used on the stated single-use schedule. For example a site stimulated again after the read can behave [differently](../../reports/moving-square/README.md#a-second-reading-can-be-about-something-else). Computing a sign by a local procedure and having only local contents anywhere are separate claims.
+
+## A bounded construction to run directly
+
+Consider components consisting of a single filled two-by-three rectangle or two such rectangles joined at a single corner-to-corner step. Every axial contact between the two times is present. In each component choose one earlier parity. Each internal step is possible because either all rungs or the two end side steps and the opposite rung can be used. The crossing is impossible. Describe the rule without any position or first-step names.
+
+Call a point high H if at least three live steps reach it. Call a point L if it is high and at least two of its neighbours are high. Call a point Z if it has exactly two neighbours and both are high. Form C when at least one neighbour is Z. Form B at precisely the points with both L and C. Forbid a live step only if both ends are B. All the letters are names for the designer's roles. No point receives a report designating which shape is present. No walk is traced.
+
+On an isolated rectangle the two middle points are high with just one high neighbour each. On each rectangle of a joined pair the touching corner is now high as well. It and its adjacent middle point have two high neighbours each. Only the touching corner of these two sees a Z. The pair of B sites is therefore exactly the pair of endpoints of the crossing. Keeping L alone would incorrectly block an internal step. The claim is deliberately small. Search for failure on other shapes, including the previously resolved connection between two unit squares.
+
+Each local description is implemented via neutral broadcasts. A live step can report whether **both** endpoints are H and whether **at least one** is H. A high place can count its high neighbours by the first report. A low place can count them by the second. A low place with two high neighbours must have exactly two neighbours. A live step can similarly send a bit when either endpoint is Z. At a point with L this acts exactly as a message from the other endpoint. Use a separate gate if the value of C is required at the Z itself. In the proposed physical version supply Z as a count 0, 1 or 2 per step, encoded by the corresponding two threshold bits, and subtract the point's own contribution when computing C. Alternatively supply role-separated reports of endpoint Z and take the one at the opposite time. Neither version uses further identifiers. Inspect every completed permission before colours enter.
+
+## Interruption and a substitute
+
+Fix v=(1,2), u=(2,2), w=(1,1). Take even coordinate sum early. The three films below use inclusive ranges. The whole apparatus has the union of their **potential** locations.
+
+| Film | First rectangle | Second rectangle | Blocked step |
+| --- | --- | --- | --- |
+| A | [0,1] by [0,2] | [2,3] by [2,4] | u to v |
+| B | [1,3] by [2,3] | [0,1] by [−1,1] | w to v |
+| A′ | [0,1] by [0,2] | [2,4] by [2,3] | u to v |
+
+In A, C at u should be positive and at w negative in the sense of absence. In B the two states should reverse. A′ should agree with A. Interrupt after C has formed but before its recall. On a copy exchange all **gains** of those two sites by swapping both rows and columns of the gain matrix, leaving every initial load and the apparatus fixed. Preserve the pulse group used before the common clearing visit. No other row total changes. The two sites have no gain to t. Therefore on the next recall just their stored bits reverse. The gates of the two steps to v should exchange. Every other permission should remain fixed. Check all earlier colours held alike and then with one of u and w red. An evaluator reading the unchanged pictures would not change its output.
+
+A specific substitute for C on those two places takes the occupancy of (3,4) and its complement. It should imitate the two bits on A and B and reverse the read when those bits are exchanged. On A′, (3,4) is empty. Thus its prediction changes despite the preservation of both local dependencies. Compare this rival explicitly. It is not permitted information for the local circuit. The origin of the rule, an explicit gift of a special coordinate, and an operation that is possible by the allowed broadcasts must be kept distinct.
