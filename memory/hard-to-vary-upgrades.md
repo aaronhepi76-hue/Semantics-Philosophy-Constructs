@@ -595,3 +595,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which way together · 7ad2876 | Missed | B cue, eight places, first flash 0. A drives −6/5 normally, −4/15 with first gain removed, −1/5 redirected. |
 | Which way together · 7ad2876 | Missed | Invert the displayed positive Y drive or timing margin. The substring check accepts the wrong sign. |
 | Simultaneous lights · 524672d | Caught | End 012. Starts {−1,0,3} and {−1,2,3} give ++− and +−−. With only 1 as source the chosen neighbour is exactly the one previously lit. |
+| Simultaneous lights · 83ed384 | Missed | Exchange versus two outside arrivals. Both oppose. Reversing the predicted crossing counts 2 and 0 still passes agreement alone. |
