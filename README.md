@@ -8,6 +8,8 @@
 
 [**Can the parts change separately while the whole keeps working?**](papers/through-a-change.md) · [Change the diagram](reports/ada-as-a-whole/Trace.html#passage) · [Find a route through six cases](reports/ada-as-a-whole/Trace.html#rectangle)
 
+[**Can a message change its use while it is still in use?**](papers/which-reply-changes.md) · [Trace four routes and the cases that block a change](reports/ada-as-a-whole/Trace.html#replies)
+
 [**What changed when the reader was built?**](papers/why-split-a-group.md) · [Making two records in succession](papers/one-process-two-records.md) · [How the order matters](papers/when-the-records-arrive.md) · [Inspect a change to the rule](reports/ada-as-a-whole/Trace.html#regroup)
 
 [**What can millions of Adas sense in a movie?**](reports/detailed-video/README.md) · [Watch one arrival](reports/detailed-video/One-arrival.html) · [Two limits](papers/where-the-picture-can-matter.md) · [Single-cell GPU survey and CPU results](experiments/ada-detail/README.md)

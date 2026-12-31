@@ -6,6 +6,8 @@
 
 [**Can both messages be made by one process?**](ada-as-a-whole/one-process.md) · [The same question on existing records](ada-as-a-whole/return-to-the-ages.md) · [Changing a working rule](ada-as-a-whole/a-repair.md)
 
+[**Which reply in a working arrangement could change?**](ada-as-a-whole/which-reply.md) · [Why the ends can mislead](../papers/which-reply-changes.md)
+
 [**Can one part change at a time?**](ada-as-a-whole/through-a-change.md) · [What the two divisions alone can tell us](ada-as-a-whole/from-one-division.md) · [Restoration](../papers/through-a-change.md)
 
 [What could be revealed at one fixed site?](one-output/question.md) · [Answer for the specified screen](../papers/one-outlet-for-a-whole-screen.md)

@@ -25,7 +25,7 @@ def inspect(p,w,screens):
     p.evaluate('document.fonts.ready')
     shot('book')
     assert not errors,errors[:3]
-    assert loc('article').count()==12
+    assert loc('article').count()==13
     assert loc('math').count()>40
     assert loc('#tworows .machine').count()==4
     wide=p.evaluate("""[document.documentElement.scrollWidth,innerWidth,
@@ -123,6 +123,15 @@ def inspect(p,w,screens):
     assert 'Old message 4 arose' in frame.locator('.ages.revision').inner_text()
     frame.locator('.ages.revision').get_by_text('Check the two bounds for 22',exact=True).click()
     assert '4 first → 22 next' in frame.locator('.ages').inner_text()
+    p.click('#closeTrace')
+    loc('#replies a[href="#trace-replies"]').first.click()
+    view=frame.locator('.replyView')
+    assert 'still serves 2 situations' in view.inner_text()
+    view.locator('.replyReceipts>summary').click()
+    view.get_by_text('Read line 39 in the book',exact=True).click()
+    loc('#shelf[open]').wait_for()
+    assert 'later.csv' in loc('#dochead').inner_text()
+    p.click('#closeShelf')
     p.click('#closeTrace')
     loc('#change a[href="#trace-passage"]').first.click()
     assert '4 can be necessary' in frame.locator('.transitLab').inner_text()

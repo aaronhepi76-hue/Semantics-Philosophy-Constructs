@@ -541,3 +541,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Changing the two parts separately](../papers/through-a-change.md) at 54114cd. One 1.1a comparison. The bounds held. The 22-label repair and the age certificate have different destinations. Keep their routes separate. Retain a harmless continuation when a suspended duty would otherwise remove an entire observation.
 
 [Two separate 22-message destinations](../papers/through-a-change.md#two-destinations-with-22-messages) at 6ab0d69. One 1.1a comparison. Both paths and the restoration checks held. Count 50 checked steps. Of 22 reader preparations, 13 already had identical entries.
+
+[Changing a reply](../agenda/ada-as-a-whole/which-reply.md) at 2273fc7. One 1.1a comparison. Distinguish a specified final grouping from a fixed assignment to physical slots. A different order can keep each affected slot occupied.

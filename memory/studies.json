@@ -4227,7 +4227,8 @@
       "theory-first",
       "successive-access",
       "repairing-a-rule",
-      "through-a-change"
+      "through-a-change",
+      "changing-a-reply"
     ],
     "refs": [
       "reports/ada-as-a-whole/README.md",
@@ -4239,7 +4240,8 @@
       "agenda/one-output/question.md",
       "papers/what-one-site-can-reveal.md",
       "papers/where-the-picture-can-matter.md",
-      "papers/what-a-partner-can-preserve.md"
+      "papers/what-a-partner-can-preserve.md",
+      "papers/which-reply-changes.md"
     ]
   },
   "trace-instrument": {
@@ -4284,7 +4286,8 @@
       "logic",
       "successive-access",
       "repairing-a-rule",
-      "through-a-change"
+      "through-a-change",
+      "changing-a-reply"
     ],
     "refs": [
       "reports/ada-as-a-whole/Read.html",
@@ -4334,7 +4337,9 @@
       "tools/ada_trace/reader-transition.js",
       "tools/ada_trace/stages.js",
       "tools/ada_trace/transition-checks.js",
-      "tools/ada_trace/transition.js"
+      "tools/ada_trace/transition.js",
+      "tools/ada_trace/replies.js",
+      "tools/ada_trace/reader-replies.js"
     ]
   },
   "successive-access": {
@@ -4455,6 +4460,37 @@
       "tools/ada_trace/reader-transition.js",
       "tools/ada_trace/carry.js",
       "tools/ada_trace/age-check.js"
+    ]
+  },
+  "changing-a-reply": {
+    "title": "Can a message change its use while it is still in use?",
+    "aliases": [
+      "occupied slot",
+      "free to change",
+      "difference between the ends",
+      "what blocked the first move",
+      "temporary use",
+      "which reply",
+      "written instruction and actual demand"
+    ],
+    "comparison": "A required response under a fixed slot and a late input can change only if that combination goes out of use between separate sender and reader revisions preserving all services. The slot can remain active. For one particular final grouping of the age records two changed replies at the ends require four along the way if those slots are fixed. A different assignment of the same groups takes three. A different grouping takes none. These are instructions for an investigator.",
+    "depends": [
+      "through-a-change",
+      "repairing-a-rule",
+      "successive-access",
+      "credit",
+      "automatic",
+      "logic",
+      "means-and-result"
+    ],
+    "refs": [
+      "papers/which-reply-changes.md",
+      "agenda/ada-as-a-whole/which-reply.md",
+      "tools/ada_trace/replies.js",
+      "tools/ada_trace/reader-replies.js",
+      "tools/ada_trace/checks.js",
+      "tools/ada_trace/age-check.js",
+      "experiments/late-reading/evidence/pairs/later.csv"
     ]
   }
 }

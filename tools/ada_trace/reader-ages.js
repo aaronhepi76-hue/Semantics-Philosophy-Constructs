@@ -39,6 +39,7 @@ function ages(regroup=false){
       p('A dash in an expression list means no expression. These edits leave the selected references fixed.','mini'));
     if(row.lines.length>1)fold('All '+row.lines.length+' matching lines',root).append(p(row.lines.join(', '),'mini'));
   }
+  if(regroup==='replies'){replyAge(proof,subject,receipt,choose,outcome,set);return}
   if(regroup===true){regroupAge(proof,subject,receipt,choose,outcome,set);return}
   box.append(p('We have three entries from an earlier study. A set of ages was kept. Two new entries, E and L, had ages when the delayed reading arrived. Would editing E change the expression? Would editing L?'),
     p('Give an examiner one entry at a time. Only a message survives each handover. The final reader receives the second message, the last entry and which edit to report on. No label or line number reaches the reader.'),

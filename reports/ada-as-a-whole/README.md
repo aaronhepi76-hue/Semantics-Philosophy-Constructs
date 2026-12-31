@@ -355,6 +355,20 @@ The three old messages work. The two new ones work. Yet A1 cannot move to B whil
 
 This is another sense in which a property can belong to the partnership. The two completed arrangements can be understood and entirely available to the designer. A use that both can carry out may still obstruct every way of getting from one to the other with the available room. The obstruction disappears if a single operation can replace both roles. We have no grounds to infer that Ada undertook this revision or that actual neural suppression serves this function.
 
+### Can a message be put to a new use while still in use?
+
+There is a finer distinction. We can point to it in the changes we made to our own reader of Ada's records. The reader gets one message, then a later age. It has to be able to say what altering either of two earlier entries would change.
+
+At first, if the message is 15 and the age is 4, neither alteration would matter. After we reorganise the procedure, on 15 and 4 one particular alteration would matter. Can we keep every case working through that change?
+
+Think of changing the reader first. The same situations still send 15. Changing its answer at 4 would fail for one of them. Now think of changing the sender first. The reader still gives the old answer. A new situation needing a different answer would fail too.
+
+**Between those two uses of 15 and 4 there must be a stage at which 15 and 4 cannot occur together.** And yet 15 can still be in use. In [the actual instructions for our reader](Trace.html#replies), two earlier situations are still sending it at just this stage. Neither permits 4. Other messages continue to serve every case which permits 4.
+
+It is the particular combination that has to fall out of use. The entire message can remain active and the whole activity can continue. The result depends on changing one part at a time, keeping all demanded replies, and giving this reader exactly the stated access.
+
+[The argument and its limits](../../papers/which-reply-changes.md) show why even a comparison of **every reply at both ends** can miss a requirement for the change. The closest assignments differ in two places. To get to either one with those very assignments we have to allow four old combinations to answer differently along the way. Let the same final groups occupy different slots and three will do. These are conditions on carrying out a proposed revision. Discovering that a revision is called for is a further problem.
+
 ### What we have yet to explain
 
 A successful calculation under a given question can take place entirely within supplied rules. An explanation involves a further problem. **How does an activity that has been proceeding without question itself come to be examined?** What in the history singles out one dependency to vary? What enables a recipient to retain the practice, propose an alternative account of it and expose that account to possible refutation? Those are questions about the later work of conjecture and criticism. Their absence from a pulse experiment is expected.
@@ -375,4 +389,4 @@ That is a boundary between two activities. Automatic organisation can alter what
 
 ---
 
-**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the nine accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
+**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the ten accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).

@@ -2,7 +2,7 @@
 
 ## What is an Ada?
 
-[The account of the network](../reports/ada-as-a-whole/README.md) has nine accompanying papers. The first three concern the network. The others concern access to earlier records and the procedures available to a later recipient.
+[The account of the network](../reports/ada-as-a-whole/README.md) has ten accompanying papers. The first three concern the network. The others concern access to earlier records and the procedures available to a later recipient.
 
 1. [One outlet for a whole screen](one-outlet-for-a-whole-screen.md) · What survives a clearing contact?
 2. [One chance to tell](one-chance-to-tell.md) · What if the act of reading destroys the difference?
@@ -13,6 +13,7 @@
 7. [How the order of access matters](when-the-records-arrive.md) · Six orders for consulting 5,832 archived records.
 8. [Why split a group that has never given a wrong answer?](why-split-a-group.md) · Replacing an old organisation while preserving every required use.
 9. [Can one part change at a time?](through-a-change.md) · The room needed to replace a working arrangement without interrupting any of its uses.
+10. [Can a message change its use while it is still in use?](which-reply-changes.md) · Which reply is free to change, and why the ends alone do not tell us.
 
 ## Earlier papers
 

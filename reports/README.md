@@ -4,6 +4,8 @@
 
 [**How can the parts change separately while the whole keeps working?**](../papers/through-a-change.md) · [Change a diagram](ada-as-a-whole/Trace.html#passage) · [Follow six cases through a change](ada-as-a-whole/Trace.html#rectangle)
 
+[**What was free to change at the time?**](../papers/which-reply-changes.md) · [See the old reply, the change and the new demand](ada-as-a-whole/Trace.html#replies)
+
 [**Why would a working group have to be split?**](../papers/why-split-a-group.md) · [One continuing process](../papers/one-process-two-records.md) · [What the order of seeing the records changes](../papers/when-the-records-arrive.md) · [Compare rules](ada-as-a-whole/Trace.html#regroup)
 
 [**What reached Ada before the activation rule?**](detailed-video/arrivals.md) · [4K display](detailed-video/Screen-06.html) · [Matched camera addresses](../experiments/video-arrivals/evidence/matched_camera.json)

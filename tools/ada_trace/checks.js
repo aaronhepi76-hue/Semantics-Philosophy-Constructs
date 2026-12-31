@@ -719,3 +719,85 @@ console.log('Distinguished testing a fixed destination from requiring restoratio
   assert.equal(new Set(slot).size,22);
   console.log('Distinguished the two 22-message rules and checked the complete path to each one.');
 }
+
+// Check each policy independently, following the raw source indices through
+// sender moves. Count actual uses. Entries written but never read are free.
+{
+  const {records,messages}=proof.revised;
+  const u=fix.uses;
+  const initial=records.map((r,x)=>fix.all.findIndex(g=>g.includes(x)));
+  const old=fix.earlier.map(s=>[...s].map(v=>v==='.'?null:+v));
+  assert.deepEqual(u.initial.map(g=>g.map(t=>t?.value??null)),old);
+  const classOf=(g,k)=>records[g].table[k].map(t=>t.lines);
+  const weights=records.map((r,x)=>r.answers.map((_,k)=>classOf(x,k).flat().length));
+  assert.equal(weights.flat().reduce((s,t)=>s+t),5832);
+  const all=new Set(records.flatMap(r=>r.table.flatMap(g=>g.flatMap(t=>t.lines))));
+  assert.equal(all.size,5832);
+  for(const [v,deltas,ends,steps,edits] of [
+    [u.first,4,4,50,22],[u.second,3,3,37,9],
+    [u.fixedRoutes[0],4,2,37,8],[u.fixedRoutes[1],4,2,34,8]
+  ]){
+    const live=initial.slice(),prep=old.map(g=>g.slice()),changed=new Map();
+    assert.equal(v.events.length,steps);
+    assert.equal(v.events.filter(e=>e.kind==='reader').length,edits);
+    let batch;
+    for(let t=0;t<=steps;t++){
+      const e=v.events[t-1];
+      if(e?.kind==='sender'){
+        assert.equal(e.from,live[e.x]);live[e.x]=e.to;
+      }else if(e){
+        const i=e.slot;
+        if(e.edits)for(const d of e.edits){
+          assert.equal(d.before,prep[i][d.k]);prep[i][d.k]=d.after;
+        }else prep[i]=[...messages[e.target]].map(x=>x==='.'?null:+x);
+      }
+      batch=new Set();
+      let total=0;
+      for(const [x,i]of live.entries())for(const [k,list]of records[x].table.entries()){
+        for(const item of list){
+          total+=item.lines.length;
+          assert.equal(prep[i][k],item.value);
+          if(old[i][k]===null||old[i][k]===item.value)continue;
+          const key=i+'/'+k;
+          batch.add(key);
+          if(!changed.has(key))changed.set(key,t);
+        }
+      }
+      assert.equal(total,5832);
+      if(v===u.second)for(const slot of [3,14,18])assert.ok(live.includes(slot));
+    }
+    assert.deepEqual(live,records.map(r=>v.address[r.output]));
+    assert.equal(new Set(live).size,22);
+    assert.equal(changed.size,deltas);assert.equal(batch.size,ends);
+    assert.deepEqual(changed,new Map(v.ever.map(d=>[d.slot+'/'+d.k,d.first])));
+    assert.deepEqual(batch,new Set(v.endpoint.map(d=>d.slot+'/'+d.k)));
+  }
+  // Verify witnesses of the lower bounds using only the original profiles.
+  assert.equal(u.objections.length,88);
+  for(const {moving,to,x,k}of u.objections){
+    assert.equal(initial[x],to);assert.notEqual(initial[moving],to);
+    if([14,15].includes(to))assert.ok(u.xs.includes(x));
+    assert.ok(weights[x][k]&&weights[moving][k]);
+    assert.notEqual(records[x].answers[k],records[moving].answers[k]);
+  }
+  const blocked=new Map(u.blockers.map(({x,i})=>[i,x]));
+  assert.equal(blocked.size,7);
+  const disagree=(i,x)=>records[x].answers.flatMap((v,k)=>v===null||old[i][k]===null||v===old[i][k]?[]:[k]);
+  for(const [i,x]of blocked){
+    assert.equal(initial[x],i);
+    for(const j of old.keys())if(j!==i)assert.ok(disagree(j,x).some(k=>![14,15].includes(j)||![3,4].includes(k)));
+  }
+  for(const x of u.xs)for(const i of old.keys())if(![14,15].includes(i)){
+    const d=disagree(i,x);
+    assert.ok(d.length>1||(d.length===1&&weights[blocked.get(i)][d[0]]>0));
+  }
+  const P=require('./replies.js');
+  const pats=['0.0.','.0.0','1.0.','.1.0','..11','..11'].map(s=>[...s].map(x=>x==='.'?null:+x));
+  const mini=P.prepare(pats,[[0,1],[2,3],[4],[5]],[[2,1],[0,3],[4,5]]);
+  const move=(x,from,to)=>({kind:'sender',x,from,to});
+  const example=mini.route([0,1,3],[move(4,2,3),move(0,0,2),move(2,1,0),move(0,2,1)]);
+  assert.equal(example.ever.length,3);assert.equal(example.endpoint.length,2);
+  assert.throws(()=>mini.route([0,1,3],[move(0,0,1)]),/reader did not work/);
+  assert.throws(()=>mini.price([0,0,3]),/distinct slot/);
+  console.log('Checked four routes, including every intermediate obligation, each first new demand, the seven exit obstructions and the six-case deduction.');
+}

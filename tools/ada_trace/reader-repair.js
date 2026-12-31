@@ -75,12 +75,14 @@ function regroupAge(proof,subject,receipt,choose,outcome,set){
   route.append(p('Yes. First take the 17 old groups which stay whole. Then transfer the other six in the order below. Every change to either the reader or sender is checked against all 5,832 replies.'));
   for(const row of alt.rounds.slice(-6))
     route.append(p('After old '+(row.old+1)+' · '+row.labels+' messages in use.','tight'));
-  const actions=fold('Inspect all '+alt.actions.length+' changes',route);
+  const actions=fold('Inspect all '+alt.actions.length+' checked steps',route);
   actions.append(p('A slot is one of the 23 existing channel values. A destination is a group in the other rule. Their numbers can differ. Each move of a case keeps the reader fixed.','mini'));
-  for(const [i,op] of alt.actions.entries())actions.append(p((i+1)+'. '+(op.kind==='reader'?
-    'Prepare slot '+(op.slot+1)+' for destination '+(op.target+1)+'.':
+  actions.append(p('28 moves of an earlier case. Of the 22 reader preparations, 13 keep the table identical, 5 fill gaps, 2 remove entries and 2 replace at least one written reply.','tight'));
+  for(const [i,op] of r.uses.first.events.entries())actions.append(p((i+1)+'. '+(op.kind==='reader'?
+    'Prepare slot '+(op.slot+1)+' for destination '+(op.target+1)+' · '+({same:'identical',extend:'fill gaps',withdraw:'remove entries',replace:'replace replies'})[op.writing]+'.':
     label(op.x)+' · slot '+(op.from+1)+' → '+(op.to+1)+'.'),'smallrecord'));
   box.append(p('The corrected assignments preserve all required replies. The separate working rule in The order of access reaches 22 another way. The lower bound applies to both. The proof for this first division has 22 situations that force different second messages. It is a different argument from the 253 pairwise checks on the old labels.'),
+    button('Which replies have to change?',()=>ages('replies'),'primary'),
     button('Check the two bounds for 22',()=>ages('repaired'),'primary'),
     button('Try the small editable example',()=>{close();hideDrawer();paste('repair')},'link'),
     button('Download the three rules and source records',()=>download('ages-repair.json',raw(AgeCheck.summary(subject))+'\n','application/json'),'link'));

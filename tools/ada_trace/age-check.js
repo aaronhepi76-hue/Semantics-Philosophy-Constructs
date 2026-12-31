@@ -286,7 +286,9 @@ const AgeCheck=(()=>{
     yes(key(live)===key(tags),'same revised endpoint');
     verifyStep('Retire the old replies to 4.',next);
     const ordinary=standardRoute(proof,all,earlier,tags);
-    return {first,earlier,all,clashes,moves,drop,tags,next,count,ready,handover,ordinary};
+    const replyProof=typeof module==='undefined'?Replies:require('./replies.js');
+    const uses=replyProof.archive(records,all,earlier,messages,ordinary);
+    return {first,earlier,all,clashes,moves,drop,tags,next,count,ready,handover,ordinary,uses};
   }
   // The certificate of sufficiency for 22 uses another assignment.
   // A slot is a physical channel value. A destination is a group in
@@ -347,7 +349,7 @@ const AgeCheck=(()=>{
     return {case:c.id,scope:'Examiner only. Complete retained-age grid. E age, kept set, L age. Opposite order by reflection.',
       key:'Grid entries are set, E age, L age, E changed, L changed, lines in later.csv. A first group is indexed from 0. A second message gives outcomes at L ages 1 to 6. E changed contributes 2 and L changed 1. A dot is unconstrained. Assign each (first group, set) the first compatible message. Each apart list gives equally many such contexts that cannot share.',
       allFirstDivisions:a.divisions,pairChecks:a.checks,lineChecks:a.totals,
-      repair:{note:'All array indices here count from zero. Contexts are listed in order. Each label names a list of context indices. tags and handover give the one-group repair. ordinary gives a separate route to the assignment used in the age proof. A reader step puts target replies into a slot. A sender step moves context x. address maps final target to slot.',
+      repair:{note:'All array indices here count from zero. Contexts are listed in order. Each label names a list of context indices. tags and handover give the one-group repair. ordinary gives a separate route to the assignment used in the age proof. A reader step puts target replies into a slot. A sender step moves context x. address maps final target to slot. uses gives old and final requirements, exits, blockers and alternative passages. In uses, k is a zero-based L age, x and y are context indices, slot is a fixed physical code, and first counts completed steps from 1. A reader event either prepares the named target or edits only the listed ages. Each slot and age in ever is charged on its first actual different use.',
         contexts:a.revised.records.map(r=>[r.i,r.s,r.answers]),...a.revised.change},
       costs:a.choices.map(({size,least,solutions})=>({first:size,second:least,divisions:solutions.map(r=>
         ({first:r.first,second:r.messages.length}))})),proofs:c.ageOrders,grid:c.whole,source:c.ageEvidence};

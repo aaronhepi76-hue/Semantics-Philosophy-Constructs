@@ -496,6 +496,7 @@ function guide(){
 
 $('formula').onclick=bounds;
 $('accessOrder').onclick=()=>ages();$('rethink').onclick=()=>ages(true);
+$('repliesView').onclick=()=>ages('replies');
 $('between').onclick=()=>passageLab();
 $('guide').onclick=guide;$('save').onclick=write;$('open').onclick=()=>$('file').click();
 $('file').onchange=()=>{const f=$('file').files[0];$('file').value='';read(f)};
@@ -520,7 +521,7 @@ function route(){
   }
   if(dest==='keep'){select('uses');tab='keep';render();window.scrollTo(0,0);return}
   if(dest==='table'){if(!$('mast').firstChild)select(cases[0].id);paste();return}
-  if(dest==='regroup'){if(!$('mast').firstChild)select('uses');ages(true);return}
+  if(dest==='regroup'||dest==='replies'){if(!$('mast').firstChild)select('uses');ages(dest==='replies'?'replies':true);return}
   if(dest==='ages'){if(!$('mast').firstChild)select('uses');ages();return}
   if(dest==='passage'){if(!$('mast').firstChild)select(cases[0].id);passageLab();return}
   if(dest==='bounds'){if(!$('mast').firstChild)select(cases[0].id);bounds();return}

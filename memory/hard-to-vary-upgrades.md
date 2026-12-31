@@ -694,3 +694,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two records · 40f630f | Missed | Use Value A as a seventh late field in the two-group table. Nine early combinations meet the stated limit. Keep returns limit. |
 | Two records · 40f630f | Missed | For 15 age pairs a single retained set gives at most four answer pairs. Separating sets can differ. |
 | Changing separately · 73c58a0 | Caught | Rows A left 0, B right 1, C right 0. Keep B on AB and move A to C after adding Left 0. A disagreement on message 1 vanishes on renaming. |
+| Which reply · 2273fc7 | Caught | Fix either two-difference endpoint. The earliest possible departure is blocked at 9, 10, 11, 13, 17, 18 and 19. Four changes suffice using temporary slot 4. |
+| Which reply · 2273fc7 | Missed | Move case 50 from 9 to 19 first. Slots 4, 15 and 19 can all stay occupied while three old replies change. |

@@ -16,6 +16,8 @@ Trace is an instrument for the investigator. Download `Trace.html` and open it i
 
 6. **Follow a change between two working arrangements.** Accept [the six cases](../../reports/ada-as-a-whole/Trace.html#rectangle), then choose **Keep**. Open the prepared reader for one move. Try setting aside the first requirement, then check whether the two ends can handle its return.
 
+7. **Check what was free to change.** In [Which replies have to change?](../../reports/ada-as-a-whole/Trace.html#replies) follow the first route. At step 32 look at the demands on 15 and the written replies. Go to 33. Open the two source records. Compare the two routes labelled Fixed end. [Why four replies?](../../papers/which-reply-changes.md)
+
 The side list also opens [three interactive bounds](../../reports/ada-as-a-whole/Trace.html#bounds). They evaluate the formulas in [the early reporting proof](../../papers/which-reading-can-wait.md), [the first-contact proof](../../papers/one-chance-to-tell.md) and [the returning position](../../papers/one-process-two-records.md#3-how-large-can-the-discrepancy-become). They do not run the mechanisms.
 
 ## What can change?
@@ -99,6 +101,8 @@ Allowing a reply to lapse is a separate, deliberate change of task. After exclud
 
 The [intersection diagram](../../reports/ada-as-a-whole/Trace.html#passage) gives the exact worst case for reaching the particular displayed destination given just the overlaps. Each letter is an old message and each number a final one. A deleted square means no early observation connects these two messages. The diagram can show up to six rows and six columns. The calculation allows twelve of each. The full assignment search uses the regular Keep limits for late fields and combinations of early values. See [the proof](../../papers/through-a-change.md).
 
+The separate view of changing replies keeps 23 physical slots fixed. It distinguishes the replies demanded in each slot from unused instructions and follows four specified ways of reaching the same 22 groups. The original 5,832 comparisons stay in force. This proof is independent of any masked rows in Keep. The download, also available with `--ages` under `repair.uses`, records the assignments, changes and objections. In JSON, slots, contexts and age indices count from zero. Steps count from one. On screen, slot numbers and ages count from one. These constructions concern a new examiner of old records.
+
 ## Inspect from the command line
 
 From the repository root use Python 3.11 or later and a current Node.js installation. The reader and command-line checks use no extra packages. A fresh build reads project files and packages their saved values. It does not import an experiment.
@@ -138,6 +142,6 @@ The optional [browser checks](check_reader.py) require Python Playwright and a l
 
 ## Illustrated edition
 
-[Read the complete account offline](../../reports/ada-as-a-whole/Read.html). The larger file contains the account, the development note, nine papers and this guide. It includes selected public texts, all the original files directly used by Trace and a diagram of the six earlier contacts. Choose **Find** for a passage. In Trace, select a cell in Records and then **Read the original entry in the book**. The original file can show entries omitted or hidden in the current comparison. Tables are displayed with headings and line numbers. Source text is inert. No program in the source collection is run.
+[Read the complete account offline](../../reports/ada-as-a-whole/Read.html). The larger file contains the account, the development note, ten papers and this guide. It includes selected public texts, all the original files directly used by Trace and a diagram of the six earlier contacts. Choose **Find** for a passage. In Trace, select a cell in Records and then **Read the original entry in the book**. The original file can show entries omitted or hidden in the current comparison. Tables are displayed with headings and line numbers. Source text is inert. No program in the source collection is run.
 
 Build with `python3 -ISB tools/ada_trace/book.py --write` after building Trace. Recheck with `python3 -ISB tools/ada_trace/book.py --check`. This uses Pandoc 3.1.11.1 with MathML. Different Pandoc versions can format the same mathematics differently. The optional checks are `python3 -B tools/ada_trace/check_book.py`. The small standalone Trace file and the larger volume use the same calculations and saved questions.

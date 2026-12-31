@@ -191,3 +191,15 @@ Trace now keeps the particular two assignments fixed in one check. In another, i
 So the next time a piece of evidence appears to criticise an arrangement, I would record precisely what we are trying to preserve. What result, what way of obtaining it, what ability to recover that procedure, and which ongoing uses during any change? Even before considering who raised the difficulty, these four questions can give us different answers.
 
 A final check turned that caution back on the tool. The 22-message instruction we displayed to show that 22 would suffice was different from the 22-message repair we obtained by splitting only group 4. Lines 357 and 2752 stay together in one and come apart in the other. We had checked each endpoint, and a route only to the one-group repair. Now [both routes](../../papers/through-a-change.md#two-destinations-with-22-messages) are explicit. Both can use 23 slots throughout. Neither consists of the other with its messages renamed.
+
+## 14. What, exactly, changed?
+
+I called the fifty steps in that second route fifty changes. Thirteen of them prepared a reader which already said exactly what it was being prepared to say. Of the remaining nine reader preparations, five filled gaps, two removed entries and two replaced earlier replies. The other 28 steps moved earlier situations from one message to another.
+
+But even an accurate inventory of alterations to the written instructions would have left out the distinction we needed. Was the old reply ever called for? Was the new one? At what point could the old use have been allowed to end?
+
+This returned us to the earlier mistake of attributing a skipped comparison to Ada. Here we had to distinguish a printed instruction, a case that actually requires it under a specified arrangement, and what the historical mechanism actually did. The [new view](Trace.html#replies) puts the demanded replies beside the written ones. Follow 15 when the later age is 4. Look at steps 32 and 33 on the first route in that view.
+
+The point is surprisingly exact. If we revise two parts separately while keeping every service, a particular combination must sometimes fall out of use, even though every one of the messages whose replies change can remain in use. We had first found a way that let one of them go silent. A single earlier transfer from 9 to 19 made that silence unnecessary. [The proof](../../papers/which-reply-changes.md) distinguishes the two demands.
+
+I would now ask a further question of any proposed account of reasoning. When somebody says a new way of proceeding replaced an earlier one, **what was free to change at the time**? A good answer might locate an occasion at which a particular old demand had ceased, or a way of keeping two procedures apart while both were needed. A failed attempt might expose a missing condition on the account. The calculation cannot tell us who would have thought to look there. The idea of making that comparison is still ours.
