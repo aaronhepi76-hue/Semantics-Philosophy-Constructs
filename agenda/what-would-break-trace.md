@@ -15,3 +15,15 @@ Try to obtain an incorrect consequence on the stated assumptions. Independently 
 ## Limits on interpretation
 
 A program's response to a table cannot demonstrate that Ada formed that table, observed a historical relation, or judged an explanation. The attempt here is to find distinctions a theory of the receiving process would need. A failure to refute a claim in a small family is no general proof. Leave failures reproducible before considering any change.
+
+## A further comparison prompted by the eight rows
+
+The eight rows supplied a counterexample after the first search. An old group could take a third case only while one obligation was absent. We had already demonstrated temporary release of a demand with [a conflicting pair](../papers/through-a-change.md). Here no pair failed. The only new group was A1 with B1 and B2.
+
+What happens if **every demand stays in force**? Keep the seven ordinary rows (records 2 through 8 of the eight), give each an extra pulse which may be present or absent independently, and keep both possibilities for every row throughout. The reader can select one of P, R and W. The pulse forces W to zero before the reader sees it. Otherwise W carries the old value. Compare preventing the pulse from affecting W with simply denying the reader W. Give the reader neither the pulse nor the undisturbed value separately.
+
+I expect all 14 demands, every pair, the starting division and every smallest ending division to survive in all three tables. With the pulse able to interfere, every case can present W = 0, so losing that field should make no difference to which groups work. Preventing the interference should let the original three labels suffice through the change, with exactly one additional group available. A counterexample would be a valid first move with the interference possible, a further group changing, a changed smallest ending, or a failed intermediate reader with the interference excluded. As a control allow two reads. P with R already tells the case, so even the smallest final count should change.
+
+This is a comparison of formal requirements in the unmodified Trace reader. No physical experiment, trial of Ada or change to its records is proposed.
+
+Also check the relationship between the number of disjoint causes of a collision and the number of minimal ways to avoid all collisions. Use a baseline of nine zeros and three other rows that differ from it on disjoint triples of fields. Give the baseline alone the opposite reply. A minimal sufficient selection should consist of one member of each triple. Any smaller selection working, or any such selection failing, defeats that account.
