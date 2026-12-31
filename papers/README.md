@@ -1,5 +1,9 @@
 # Papers
 
+## What one part supplies to another
+
+[When the return stops](when-the-return-stops.md) · [Did we fire together?](did-we-fire-together.md) · [Which members returned?](which-members-returned.md) · [Which result reached the site?](which-result-reached-the-site.md) · [Report and cell studies](../reports/inside-one/README.md)
+
 ## The cost of changing a working arrangement
 
 [What can a spare message save a sense from having to distinguish?](what-protection-costs.md) Two later uses make different demands on one sense.

@@ -4,23 +4,21 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [after-trace-limits](checkpoints/after-trace-limits.json)
+Latest recorded in this copy · [branch-index-reviewed](checkpoints/branch-index-reviewed.json)
 
-## source-of-needed-input
+## trace-revision
 
-**What actually supplies an input the later activity has to use?** · proposed
+**Can Trace expose missing comparisons without overstating the evidence?** · active
 
-The later operation can require both replies while a producer with other inputs could have supplied the first without a saved answer. Changed sensing can also indicate a present condition after it ceases to identify the past one.
+The unchanged version missed a deduction from identical inputs and trusted two extractions more than their evidence allowed. This study can be improved after those limits have been understood and retained.
 
-**Last decision** — The argument concerns which part has access to a retained distinction. Preserve the unmodified cases and begin with the question about the source of a necessary earlier input.
+**Last checked** — The challenge at 75d2e59 and results through 224f611 identify the three cases. The subsequent field argument clarifies what the observed recipient could and could not distinguish.
 
-**Last checked** — The earlier recipient used a copy on 208 of 384 matched cycles. The first deposits were all 1. A constant substitute matches that bypass. Even with all four reply pairs, access to the operands permits a rival. With only two replies, sensitivity to both can be forced. The origin of the earlier input remains separate. No new Ada trial or repair of Trace.
+**Next** — Preserve the released reader, its sources and demonstrations. Specify which claims each repair affects. Try the altered and intact evidence, interface and memory consequences. No changes to Ada.
 
-**Next** — Audit the question of where the first input came from. Compare the original calculation, a retained reply, a delayed operand and a fresh calculation. Identify whose state could differ and what they actually received. Use the archive and conditional reasoning first. Leave Trace unchanged and all new trials of Ada paused.
+**What would change this** — A false conflict under independent readings, a misleading source that passes as verified, a missing dependent review, a fault in replaying the original comparison or an unwarranted attribution to the recipient would count against the new edition.
 
-**What would change this** — A constant, a fresh calculation or another operand that can substitute on every permitted history defeats identification from these outputs. If a later comparison is claimed, locate its particular access and show which of the two inputs can vary independently there.
-
-Review if these change — [sensing-as-memory](studies.md#sensing-as-memory), [after-shared-use](studies.md#after-shared-use), [after-use](studies.md#after-use), [failure-before-repair](clarifications.md#failure-before-repair), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [circularity](clarifications.md#circularity). [one-answer.md](../reports/breaking-trace/one-answer.md) · [return.md](../reports/breaking-trace/return.md) · [activity.py](../experiments/after-use/evidence/activity.py) · [after-shared-use.md](../papers/after-shared-use.md)
+Review if these change — [testing-trace](studies.md#testing-trace), [trace-review](studies.md#trace-review), [failure-before-repair](clarifications.md#failure-before-repair), [two-times](studies.md#two-times), [overlap](studies.md#overlap). [breaking-trace](../reports/breaking-trace/README.md) · [replay.md](../reports/breaking-trace/replay.md) · [inside-one](../reports/inside-one/README.md)
 
 ## Before continuing
 
@@ -28,7 +26,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 
 [Does the investigation assume what it aims to explain?](clarifications.md#circularity) Use the [check before and after a study](../agenda/episode.md#could-the-setup-already-settle-the-claim).
 
-**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers)
+**Changes to mention before relying on them** — [first-pair](changes.md#first-pair), [range](changes.md#range), [workers](changes.md#workers), [branch-index](changes.md#branch-index)
 
 | Line | Status | Reason or return condition |
 | --- | --- | --- |
@@ -359,6 +357,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [trace-limits-reviewed](checkpoints/trace-limits-reviewed.json) → [source-of-needed-input](README.md#source-of-needed-input). The agenda links and six catalogue descriptions change navigation. The timing, colour, criticism, relative-contact and waiting survey work keeps its earlier status and limits. All earlier case contents and the registered comparisons agree with the frozen release. The new proposal is about access to one prior result, not a request for a new trial. The three comparison rounds left no current evidence error in the original records.
 - [trace-limits-told](checkpoints/trace-limits-told.json) → [source-of-needed-input](README.md#source-of-needed-input). Explained the missing range deduction, the different notices, the distinction between an earlier input and its source, and the extra distinctions needed during a change. Trace remains unpatched.
 - [after-trace-limits](checkpoints/after-trace-limits.json) → [source-of-needed-input](README.md#source-of-needed-input). The argument concerns which part has access to a retained distinction. Preserve the unmodified cases and begin with the question about the source of a necessary earlier input.
+- [inside-one](checkpoints/inside-one.json) → [trace-revision](README.md#trace-revision). The neuron and prior-input study is complete. Preserve the original Trace challenge. Improving the instrument now follows the requested period of investigation without repairs. No permission to run Ada follows from this.
+- [inside-one-reviewed](checkpoints/inside-one-reviewed.json) → [trace-revision](README.md#trace-revision). Checked the new evidence and navigation. Earlier plans and sources are unchanged. The archive, measurement and waiting limits stand. The new proofs concern common versus separate contact and the particular holder of a distinction. Trace revision follows separately.
+- [inside-one-told](checkpoints/inside-one-told.json) → [trace-revision](README.md#trace-revision). Explained the effects of local access, how equal totals conceal a difference, the failure of disjointness and why the state count depends on the family of later uses. Shared both editions.
+- [branch-index-reviewed](checkpoints/branch-index-reviewed.json) → [trace-revision](README.md#trace-revision). Only study index and edition number differ in the reader catalogue. The branch interpretations and the labelled conclusions remained distinct. Preserved the tested edition before code changes.
 
 ## survey
 
@@ -919,5 +921,11 @@ Review if these change — [trace-instrument](studies.md#trace-instrument), [fin
 **Completed** · What can be learned from a failure before changing Trace?. The frozen study separates shared equality from numerical range, source drift from claim review, and a possible procedure from an installed one. A temporary group can force five readings at one contact where two suffice with a spare message. Three groups of independent review qualified the text. No tool repairs.
 
 Review if these change — [testing-trace](studies.md#testing-trace), [group-certificates](studies.md#group-certificates), [one-more-group](studies.md#one-more-group), [late-contact-and-change](studies.md#late-contact-and-change), [failure-before-repair](clarifications.md#failure-before-repair). [breaking-trace](../reports/breaking-trace/README.md) · [replay.md](../reports/breaking-trace/replay.md) · [what-protection-costs.md](../papers/what-protection-costs.md)
+
+## source-of-needed-input
+
+**Completed** · What actually supplies an input the later activity has to use?. Reversing contact can uncover a difference invisible to every common continuation. The overlap and two-time arguments separate what a later input must preserve from which calculation made it. Branch evidence in neurons does not identify the origin in Ada.
+
+Review if these change — [sensing-as-memory](studies.md#sensing-as-memory), [after-shared-use](studies.md#after-shared-use), [after-use](studies.md#after-use), [failure-before-repair](clarifications.md#failure-before-repair), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [circularity](clarifications.md#circularity). [one-answer.md](../reports/breaking-trace/one-answer.md) · [return.md](../reports/breaking-trace/return.md) · [activity.py](../experiments/after-use/evidence/activity.py) · [after-shared-use.md](../papers/after-shared-use.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

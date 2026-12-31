@@ -4818,5 +4818,95 @@
       "experiments/after-use/evidence/activity.py",
       "experiments/after-use/evidence/edits.csv"
     ]
+  },
+  "inside-one": {
+    "title": "What can one part of Ada remember about another?",
+    "aliases": [
+      "single neuron",
+      "networks within neurons",
+      "dendrite",
+      "retina",
+      "Beniaguev",
+      "dendritic computation",
+      "source of a needed input"
+    ],
+    "comparison": "A branch and its cell body can make different distinctions. Models that predict a cell do not identify its operating parts. The choice of boundary depends on the receiving activity, when it can be affected and the possible later contacts. Literature and deductions only.",
+    "depends": [
+      "sensing-reorganised",
+      "ada-account",
+      "sensing-as-memory",
+      "memory-as-environment"
+    ],
+    "refs": [
+      "reports/inside-one/README.md",
+      "reports/inside-one/cells.md",
+      "agenda/which-part-supplied-it.md"
+    ]
+  },
+  "return-stops": {
+    "title": "When the return stops, has the order been lost?",
+    "aliases": [
+      "one member",
+      "which end reads",
+      "two ways of using a memory",
+      "the silent pair",
+      "identical totals",
+      "meeting with C"
+    ],
+    "comparison": "For two equal groups, quiet and joint returns change the future supply in opposite directions. Exhaustion can erase order entirely or leave it hidden from every common future drive. Reversing contact can expose it. Matched totals and even the same unordered loads allow different internal consequences.",
+    "depends": [
+      "inside-one",
+      "two-uses",
+      "sharing-and-loss",
+      "ada-detail",
+      "motion-topology"
+    ],
+    "refs": [
+      "papers/when-the-return-stops.md",
+      "papers/did-we-fire-together.md",
+      "experiments/ada-detail/evidence/field.py",
+      "papers/what-the-recipients-retain.md"
+    ]
+  },
+  "overlap": {
+    "title": "Which members returned?",
+    "aliases": [
+      "two out of four",
+      "one out of three",
+      "proportion of earlier companions",
+      "returning group",
+      "overlap",
+      "one million groups"
+    ],
+    "comparison": "A supplied mean comparison distinguishes fractional overlap given two independent groups and repeated contacts. Disjointness fits all the four-member pairs and fails on six members. Allowing any later pair requires distinct states for every admitted earlier set. A bit at each fixed position suffices for the final response.",
+    "depends": [
+      "return-stops",
+      "sensing-as-memory"
+    ],
+    "refs": [
+      "papers/which-members-returned.md",
+      "experiments/ada-detail/evidence/field.py"
+    ]
+  },
+  "two-times": {
+    "title": "Which earlier result reached this site?",
+    "aliases": [
+      "straight and crossed routes",
+      "before and after transmission",
+      "substitute at storage",
+      "two interruptions together"
+    ],
+    "comparison": "Even all changes confined to either time may fail to distinguish swapped wiring. A jointly permitted change at both times can expose the route. A selector can match every delivered value and still use a different source on equal inputs. These deductions require a specified common observation and intervention set.",
+    "depends": [
+      "inside-one",
+      "after-use",
+      "shared-registration",
+      "after-shared-use"
+    ],
+    "refs": [
+      "papers/which-result-reached-the-site.md",
+      "reports/breaking-trace/one-answer.md",
+      "experiments/after-use/evidence/activity.py"
+    ]
   }
 }

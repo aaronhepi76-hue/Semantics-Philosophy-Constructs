@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**Which part supplied what was remembered?**](which-part-supplied-it.md) · [Two directions of use](../reports/inside-one/README.md)
+
 [**What would count as breaking Trace?**](what-would-break-trace.md) · Frozen reader, comparisons and their scope
 
 [**What survives a shared use?**](after-shared-use.md) · Revised question and reasons to reject a proposal

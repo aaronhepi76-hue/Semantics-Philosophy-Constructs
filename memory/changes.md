@@ -96,6 +96,8 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [A later contact can revisit the past while leaving the subject of the response unsettled](#memory-and-earlier-act)
 - [A failed check in Trace can now reopen named conclusions in project memory](#trace-reconsider)
 - [Which earlier result was actually needed?](#reading-a-difference)
+- [Which output of one unit tells us what its parts can still do?](#inside-a-unit)
+- [Where are the studies of branches indexed?](#branch-index)
 
 ## level
 
@@ -1384,5 +1386,33 @@ Review if these change — [changing-a-reply](studies.md#changing-a-reply), [cir
 **Keep** — The checks still flag named comparisons, and the archived code still uses its saved result as described. The 15 cases, 67 checks and reader logic have not been altered. Six descriptions were added to the index. All claims about Ada in the additional constructions remain conditional. No repairs or new Ada trials.
 
 Review if these change — [after-shared-use](studies.md#after-shared-use), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [break-before-repair](README.md#break-before-repair), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [failure-before-repair](clarifications.md#failure-before-repair), [group-certificates](studies.md#group-certificates), [late-contact-and-change](studies.md#late-contact-and-change), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [one-more-group](studies.md#one-more-group), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [sensing-as-memory](studies.md#sensing-as-memory), [shutter](README.md#shutter), [source-of-needed-input](README.md#source-of-needed-input), [stage](clarifications.md#stage), [testing-trace](studies.md#testing-trace), [trace-instrument](studies.md#trace-instrument), [where-entered](README.md#where-entered). [breaking-trace](../reports/breaking-trace/README.md) · [one-answer.md](../reports/breaking-trace/one-answer.md) · [one-more-group.md](../papers/one-more-group.md) · [what-protection-costs.md](../papers/what-protection-costs.md) · [after-shared-use.md](../papers/after-shared-use.md) · [return.md](../reports/breaking-trace/return.md)
+
+## inside-a-unit
+
+**Which output of one unit tells us what its parts can still do?** · qualified
+
+**Earlier** — A later operation can need a distinction without revealing the earlier supplier. There was a risk of treating a combined response as the only relevant report and of reading absence of a return as erasure.
+
+**Current reading** — A changed connection can preserve a distinction usable at the opposite end. Even matching all pulse counts, totals and the unordered loads can miss it. A common input can elicit a group that makes it consequential. On a larger family the disjointness interpretation fails. The earlier role of a unit is retained with an explicit recipient and future access.
+
+**Why** — The same two pairs give opposite readings at the other end. Exhausted fields can agree under every common continuation. The returned group need not have been made by an earlier comparison if a bypass is admitted. Neuron evidence motivates examining the part, with no anatomical identity assumed.
+
+**Keep** — Preserve earlier tables, laws, prior limits and the original failure study. The pause on model trials continues. The question about the source has a conditional answer. The separate question of which activity makes the earlier occasion matter is open.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [inside-one](studies.md#inside-one), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [overlap](studies.md#overlap), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [return-stops](studies.md#return-stops), [shutter](README.md#shutter), [stage](clarifications.md#stage), [trace-revision](README.md#trace-revision), [two-times](studies.md#two-times), [where-entered](README.md#where-entered). [inside-one](../reports/inside-one/README.md) · [when-the-return-stops.md](../papers/when-the-return-stops.md) · [which-members-returned.md](../papers/which-members-returned.md) · [did-we-fire-together.md](../papers/did-we-fire-together.md) · [which-result-reached-the-site.md](../papers/which-result-reached-the-site.md)
+
+## branch-index
+
+**Where are the studies of branches indexed?** · qualified
+
+**Earlier** — The earlier illustrated account listed 111 studies.
+
+**Current reading** — The same reader now points to 115 studies including local interactions and the two times of intervention.
+
+**Why** — The study index in the illustrated account was refreshed after the work inside one unit.
+
+**Keep** — All 15 cases, reader, procedures and registered claims are unchanged at this point. The earlier results and Trace challenges remain directly comparable.
+
+Review if these change — [memory-and-earlier-act](changes.md#memory-and-earlier-act), [trace-instrument](studies.md#trace-instrument), [inside-a-unit](changes.md#inside-a-unit). [inside-one](../reports/inside-one/README.md) · [cells.md](../reports/inside-one/cells.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

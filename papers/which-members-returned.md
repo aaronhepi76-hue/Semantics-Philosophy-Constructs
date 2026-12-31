@@ -20,7 +20,7 @@ Let the four neighbours of C be A, B, D and E. Suppose A and B previously fired 
 
 A mechanism that responds whenever the groups have nobody in common gives exactly these answers. For a different explanation, compare one out of two with two out of four. They are equal. Ties are quiet.
 
-Give C six neighbours. Let three of them be earlier companions. Let three return, including one of those companions. Now one out of three is less than three out of six. **C pulses even though somebody returned.** With two returning companions it stays quiet. This is a disagreement between two accounts of the device. Whether any reply is a mistake for the device depends on what has independently come to require that reply.
+Give C six neighbours. Let three of them be earlier companions. Let three return, including one of those companions. Now one out of three is less than three out of six. **C pulses even though somebody returned.** With two returning companions it stays quiet. The physical averages at C in the six-member example are 1/9 and 1/6. The two proportions describe their ordering. No separate computation of the proportions is assumed. This is a disagreement between two accounts of the device. Whether any reply is a mistake for the device depends on what has independently come to require that reply.
 
 ## 2. How can that comparison arise in this field?
 
@@ -96,7 +96,7 @@ A replacement that left the same state after two different H could be given the 
 
 different states at this point. We exclude the empty group, the full one, m singletons and their m complements. Keeping H is sufficient for the last yes-or-no answer when the later set becomes available. This counts distinguishable states, not a requirement to list them. One bit per labelled member suffices. It says nothing about the smallest circuit that also reproduces all intermediate pulses.
 
-If G is restricted the answer changes. If it is always one known pair, retaining the single reply for that pair suffices for that later output. Giving a later reader fresh access to the early history also changes the claim.
+Restricting G can change the answer. It need not do so. With four members, omitting one possible later pair still leaves six distinct early states. Five early groups have a different single successful pair each. The sixth alone has none among the five allowed pairs. If it is always one known pair, retaining the single reply for that pair suffices for that later output. Giving a later reader fresh access to the early history also changes the claim.
 
 ## 5. Why m−1 repetitions?
 

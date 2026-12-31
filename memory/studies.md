@@ -120,6 +120,10 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [What can one spare message save a sense from having to distinguish?](#late-contact-and-change)
 - [What does Trace have to check again?](#group-certificates)
 - [Can a change in the way of sensing itself be observed?](#sensing-as-memory)
+- [What can one part of Ada remember about another?](#inside-one)
+- [When the return stops, has the order been lost?](#return-stops)
+- [Which members returned?](#overlap)
+- [Which earlier result reached this site?](#two-times)
 
 ## sensor-limits
 
@@ -1230,5 +1234,45 @@ sense as memory · unknown shared pulse · calibration or earlier event · what 
 Two settings can permit all the same groupings but mislead a reader held fixed. A known relation between pulse conditions can disclose which setting applies. A later independent change breaks the connection to an earlier registration. The older copy variant delivered a saved result in 208 suspended rows across 384 comparisons. Its first deposits were always 1. A constant fits this archive. Even all four pairs of answers can be reproduced without reading the old result in the paper variation.
 
 Review if these change — [late-contact-and-change](studies.md#late-contact-and-change), [memory-as-environment](studies.md#memory-as-environment), [after-use](studies.md#after-use), [after-shared-use](studies.md#after-shared-use), [agreement-without-values](studies.md#agreement-without-values). [return.md](../reports/breaking-trace/return.md) · [one-answer.md](../reports/breaking-trace/one-answer.md) · [old_record.py](../reports/breaking-trace/checks/old_record.py) · [old-record.json](../reports/breaking-trace/checks/old-record.json) · [activity.py](../experiments/after-use/evidence/activity.py) · [edits.csv](../experiments/after-use/evidence/edits.csv)
+
+## inside-one
+
+**What can one part of Ada remember about another?**
+
+single neuron · networks within neurons · dendrite · retina · Beniaguev · dendritic computation · source of a needed input
+
+A branch and its cell body can make different distinctions. Models that predict a cell do not identify its operating parts. The choice of boundary depends on the receiving activity, when it can be affected and the possible later contacts. Literature and deductions only.
+
+Review if these change — [sensing-reorganised](studies.md#sensing-reorganised), [ada-account](studies.md#ada-account), [sensing-as-memory](studies.md#sensing-as-memory), [memory-as-environment](studies.md#memory-as-environment). [inside-one](../reports/inside-one/README.md) · [cells.md](../reports/inside-one/cells.md) · [which-part-supplied-it.md](../agenda/which-part-supplied-it.md)
+
+## return-stops
+
+**When the return stops, has the order been lost?**
+
+one member · which end reads · two ways of using a memory · the silent pair · identical totals · meeting with C
+
+For two equal groups, quiet and joint returns change the future supply in opposite directions. Exhaustion can erase order entirely or leave it hidden from every common future drive. Reversing contact can expose it. Matched totals and even the same unordered loads allow different internal consequences.
+
+Review if these change — [inside-one](studies.md#inside-one), [two-uses](studies.md#two-uses), [sharing-and-loss](studies.md#sharing-and-loss), [ada-detail](studies.md#ada-detail), [motion-topology](studies.md#motion-topology). [when-the-return-stops.md](../papers/when-the-return-stops.md) · [did-we-fire-together.md](../papers/did-we-fire-together.md) · [field.py](../experiments/ada-detail/evidence/field.py) · [what-the-recipients-retain.md](../papers/what-the-recipients-retain.md)
+
+## overlap
+
+**Which members returned?**
+
+two out of four · one out of three · proportion of earlier companions · returning group · overlap · one million groups
+
+A supplied mean comparison distinguishes fractional overlap given two independent groups and repeated contacts. Disjointness fits all the four-member pairs and fails on six members. Allowing any later pair requires distinct states for every admitted earlier set. A bit at each fixed position suffices for the final response.
+
+Review if these change — [return-stops](studies.md#return-stops), [sensing-as-memory](studies.md#sensing-as-memory). [which-members-returned.md](../papers/which-members-returned.md) · [field.py](../experiments/ada-detail/evidence/field.py)
+
+## two-times
+
+**Which earlier result reached this site?**
+
+straight and crossed routes · before and after transmission · substitute at storage · two interruptions together
+
+Even all changes confined to either time may fail to distinguish swapped wiring. A jointly permitted change at both times can expose the route. A selector can match every delivered value and still use a different source on equal inputs. These deductions require a specified common observation and intervention set.
+
+Review if these change — [inside-one](studies.md#inside-one), [after-use](studies.md#after-use), [shared-registration](studies.md#shared-registration), [after-shared-use](studies.md#after-shared-use). [which-result-reached-the-site.md](../papers/which-result-reached-the-site.md) · [one-answer.md](../reports/breaking-trace/one-answer.md) · [activity.py](../experiments/after-use/evidence/activity.py)
 
 *Generated from the [working records](guide.md). Change the records first.*
