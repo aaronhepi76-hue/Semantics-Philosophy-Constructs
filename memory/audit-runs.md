@@ -571,3 +571,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [The saved reply](../reports/breaking-trace/one-answer.md) at 9b4d811. One 1.1a follow-up comparison. No change to the reported bounds. Made explicit that the alternative needs the operands. Three rows force dependence on both inputs for an operation receiving only the two replies. Their origin is a separate issue.
 
 [Which part supplied it?](../agenda/which-part-supplied-it.md) at 9c8b962. One 1.1a comparison. An effect can persist after the earlier comparison was skipped. A separate calculation can make the surviving entry immediately. A rival must fit the whole record jointly obtainable under the stated access.
+
+[The two directions](../papers/when-the-return-stops.md) at 31ea6cf. One 1.1a comparison. The first test left C's total load as a rival. Exchanging only the chosen connections needs an external edit. Giving some members strong inputs changes the access. The stronger ordinary case now holds every total fixed.

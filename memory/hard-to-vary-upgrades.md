@@ -726,3 +726,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Breaking Trace follow-up · 47bd7c0 | Missed | Second setting, low range. Reading 1 at X=1 with a pulse and reading 2 at X=2 without a pulse require opposite branch replies. |
 | Which part supplied it · 9c8b962 | Caught | Each of two replies, 0 and 1, fits some constant. No fixed constant fits both in one obtainable record. |
 | Which part supplied it · 9c8b962 | Caught | A second equality at write time gives the same stored bit. Even intervening later on that bit and checking all delivered fields by value misses the substitution. |
+| Both directions · 31ea6cf | Missed | An earlier four-recipient test already matches all totals. AB then DE against AD then BE gives A drives −2 and ½ on B. |
+| Both directions · 31ea6cf | Missed | From d at Y equal to 2, the two pulse lists CY CX Y CX C Y and C CY X CY CX Y match all counts and totals. C responds to Y only in the first. |
+| Both directions · 31ea6cf | Missed | Raising CX meetings from one to two changes the two C replies from pulse and silence to two pulses, masking the contrast. |
