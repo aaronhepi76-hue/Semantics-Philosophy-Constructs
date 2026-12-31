@@ -438,3 +438,101 @@ for(const how of ['--plan','--trace']){
   assert.equal(report.question.reads,1);
 }
 console.log('Verified masked challenges and matching command-line permissions.');
+
+// Two-step records. Read the exhibited messages like an outsider who
+// receives only the stated inputs. Every row must get one permitted path.
+function stageProof(c,H={}){
+  const setup=T.blank(c);Object.assign(setup.carry,H);
+  const h=setup.carry,eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+  const a=message(c,H);
+  assert.equal(a.stages.state,'checked');
+  for(const o of a.stages.orders){
+    const counts=[1,1,2,5,15,52,203,877,4140,21147];
+    assert.equal(o.rows.reduce((s,x)=>s+x.tried,0),counts[o.xs.length]);
+    assert.equal(o.rows.at(-1).least,a.joint.count);
+    let prev=Infinity;
+    for(const s of o.rows){
+      if(!s.possible){assert.equal(s.least,null);assert.equal(prev,Infinity)}
+      else {assert.ok(s.least<=prev);prev=s.least}
+      if(s.trials){
+        assert.equal(s.trials.length,s.tried);
+        assert.equal(s.trials.filter(z=>!z.blocked).length,s.possible);
+      }
+      for(const e of s.trials||[s.example]){
+        if(!e)continue;
+        const groups=e.first.flat();
+        assert.equal(groups.length,o.xs.length);
+        assert.deepEqual(new Set(groups),new Set(o.xs.keys()));
+        assert.equal(e.first.length,s.firstCount);
+        const first=i=>e.first.findIndex(g=>g.some(x=>eq(o.xs[x],c.rows[i].cells[o.field].v)));
+        const middle=i=>o.later.map(k=>c.rows[i].cells[k].v);
+        if(e.blocked){
+          const rows=e.blocked.flatMap(t=>a.types[t].rows);
+          for(const i of rows){
+            assert.equal(first(i),first(rows[0]));
+            assert.deepEqual(middle(i),middle(rows[0]));
+          }
+          assert.ok(h.uses.some(k=>P.tree(c,k,rows,h.after,h.budget).state==='blocked'));
+          continue;
+        }
+        const sites=e.second.map(()=>[]);
+        for(let i=0;i<c.rows.length;i++){
+          const step=e.update.filter(g=>g.first===first(i)&&eq(g.y,middle(i)));
+          assert.equal(step.length,1);
+          const after=step[0].second;
+          assert.ok(e.second[after].some(t=>a.types[t].rows.includes(i)));
+          sites[after].push(i);
+        }
+        for(const [j,readers]of e.readers.entries()){
+          assert.ok(sites[j].length);
+          if(e.forced)assert.equal(new Set(sites[j].map(first)).size,1);
+          assert.deepEqual(readers.map(x=>x.use),h.uses);
+          for(const p of readers){
+            const ids=e.second[j].flatMap(t=>a.types[t].rows);
+            assert.deepEqual(new Set(ids),new Set(sites[j]));
+            walk(c,{target:p.use,early:[]},p.plan,ids,h.after,h.budget);
+          }
+        }
+      }
+    }
+  }
+  return a.stages.orders;
+}
+const price=o=>o.rows.map(x=>x.least);
+const jointRecords=Tables.parse(Tables.sample.seven,'seven');
+const repeatRecords=Tables.parse(Tables.sample.repeated,'repeated');
+for(const cap of [1,2,3])for(const o of stageProof(banks,{budget:cap})){
+  assert.deepEqual(price(o),cap<3?[null,4,3]:[1,1,1]);
+  if(cap<3)assert.equal(o.rows[1].forced,3);
+}
+const sevenOrders=stageProof(jointRecords);
+assert.deepEqual(price(sevenOrders[0]),[null,3,2]);
+assert.equal(sevenOrders[0].rows[1].possible,1);
+assert.deepEqual(price(sevenOrders[1]),[3,2]);
+assert.deepEqual(stageProof(repeatRecords).map(price),[[4,2],[null,null,null,2]]);
+const flags=Tables.parse(Tables.sample.later,'later');
+assert.deepEqual(stageProof(flags).map(price),[[null,4],[null,4]]);
+const Stages=require('./stages.js');
+assert.deepEqual(Stages.returning(9,3),{largest:3,second:'8'});
+assert.deepEqual(Stages.returning(9,1),{largest:9,second:'512'});
+assert.equal(Stages.returning(1000000,2).second,'2^500000');
+assert.equal(Stages.returning(3,4).second,'2');
+assert.throws(()=>Stages.returning(1,0));
+console.log('Verified that every displayed two-stage rule uses only its actual inputs, and supplies every required use.');
+
+const AgeCheck=require('./age-check.js');
+const proof=AgeCheck.verify(uses);
+assert.deepEqual(proof.choices.map(o=>[o.size,o.least,o.solutions.length]),[[3,37,1],[4,22,7],[5,16,6],[6,11,1]]);
+assert.deepEqual([proof.divisions,proof.checks,proof.totals],[203,4429,87480]);
+for(const mutate of [
+ c=>c.ageOrders.pop(),c=>c.ageOrders.push(c.ageOrders[0]),
+ c=>c.ageOrders[0].apart[0]=c.ageOrders[0].apart[1],
+ c=>c.ageOrders[0].messages[0]='......',
+ c=>c.whole[0][5].pop(),c=>c.whole[0][3]=!c.whole[0][3],
+ c=>c.ageOrders[0].first[0][1]=6
+]){
+  const altered=JSON.parse(JSON.stringify(uses));mutate(altered);
+  assert.throws(()=>AgeCheck.verify(altered));
+}
+assert.equal(cliResult(['--ages'],{}).pairChecks,4429);
+console.log('Separately checked all 203 first divisions, 4,429 forced differences, every working second code, all six access orders and all 5,832 line references.');

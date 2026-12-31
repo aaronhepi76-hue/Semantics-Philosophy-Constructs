@@ -1,4 +1,4 @@
-// Two exact results. Both are about grants made by the examiner.
+// Three exact results. Both are about grants made by the examiner.
 function bounds(){
   const box=div(),controls=div('numberbox'),live=div(),witness=div(),settings={};
   function input(parent,key,name,min,max,value,fn){
@@ -92,6 +92,22 @@ function bounds(){
   const settings2=div('numberbox');other.append(settings2);
   input(settings2,'sites','Sites in field',3,128,4,coded);
   other.append(out,h('pre','','papers/one-chance-to-tell.md'));
+  const repeat=fold('A position reported twice',box);
+  repeat.append(p('A position arrives, then an arbitrary row of bits, then the same position again. The last reader must report the bit that was there. Each step has only the previous message and its own input.'),
+    p('The first message can group positions. When the bits arrive we must keep the bits at every position still possible in that group. The largest group decides how many possibilities the second message must have.','mini'));
+  const sizes=div('numberbox'),price=div();repeat.append(sizes,price);
+  function cost(){
+    price.replaceChildren();
+    try{
+      const result=Stages.returning(read('places'),read('early'));
+      price.append(p('Smallest possible largest group · '+result.largest),
+        p('The second message needs '+result.second+' possible values. This takes '+result.largest+(result.largest===1?' bit.':' bits.')),
+        p('With the position known exactly when the bits arrive, two values suffice. Without any earlier clue, the whole row must survive. The repeated position is a condition imposed by the examiner.','mini'));
+    }catch(e){price.append(p(e.message))}
+  }
+  input(sizes,'places','Positions',1,1000000,9,cost);
+  input(sizes,'early','First messages',1,1000000,3,cost);
+  cost();
   box.append(p('These are deductions under specified permissions. The reader does not run Ada.','mini tight'));
   modal('What must be kept before the reading exists?',box);
   update();coded();

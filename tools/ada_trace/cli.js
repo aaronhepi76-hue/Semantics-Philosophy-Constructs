@@ -13,6 +13,10 @@ function check(argv,env){
     for(const c of d.cases)console.log(c.id,c.title);
     return;
   }
+  if(args[0]==='--ages'){
+    if(args.length!==1)throw Error('This proof uses the complete archive and fixed roles. Use --ages alone.');
+    return require('./age-check.js').summary(find('uses'));
+  }
   if(args[0]==='--find'){
     if(!args[1])throw Error('Include a word or phrase');
     const phrase=args.slice(1).join(' ').toLowerCase();

@@ -52,6 +52,8 @@ function carryCard(box){
     p('This is an examiner’s question about the same rows. Its field assignments are separate from Question and Plan. Every use is possible on every row. The table is fixed. A different use is never a second request in the same trial.','mini tight'));
   if(q.early.length)box.append(p('Plan has first-only settings for '+list(q.early)+'. Keep is a separate comparison. Its later fields remain available throughout inspection.','mini tight'));
   if(c.whole){
+    box.append(button('Compare orders on the complete archive',ages,'link'),
+      p('Separate proof. Uses all records, including any withheld here. Your present comparison will stay as it is.','mini'));
     const big=button(H.full?'Return to the 16 selected rows':'Check all 5,832 archived rows',()=>{
       if(H.full)change({full:false});
       else change({...c.defaults,legacy:'',full:true,budget:H.budget});
@@ -123,6 +125,7 @@ function carryCard(box){
     return d;
   }
   if(r.old)fixedMessage(box,r,cases,data);
+  stageCard(box,r,H,cases,carryTree);
   const strategies=fold('See one message rule that works',box);
   strategies.open=!H.full&&r.joint.count<=5;
   for(const [j,message]of r.messages.entries()){

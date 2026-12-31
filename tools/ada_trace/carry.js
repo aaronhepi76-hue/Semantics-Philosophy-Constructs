@@ -3,6 +3,7 @@
 'use strict';
 const Carry=(()=>{
   const P=typeof module==='undefined'?Plan:require('./plan.js');
+  const stages=typeof module==='undefined'?Stages:require('./stages.js');
   const refine=typeof module==='undefined'?Refine:require('./refine.js');
   const enc=JSON.stringify;
   const same=(x,y)=>enc(x)===enc(y);
@@ -19,6 +20,8 @@ const Carry=(()=>{
       return {before:['f1','f2'],after:['f3','f4','f5','f6','f7','f8'],uses:['f9','f10'],budget:1,full:false};
     if(is('later'))
       return {before:['f1','f2'],after:[],uses:['f3','f4'],budget:1,full:false};
+    if(is('seven')||is('repeated'))
+      return {before:['f1','f2'],after:['f3'],uses:['f4'],budget:1,full:false};
     if(is('three'))
       return {before:['f1'],after:['f2','f3','f4'],uses:['f5'],budget:1,full:false};
     return {before:c.view.slice(0,1),after:c.view.slice(1),uses:[c.target],budget:1,full:false};
@@ -152,6 +155,7 @@ const Carry=(()=>{
     const r=base(T,c,q);
     if(r.state==='fits'){
       r.refinement=refine.compare(r);
+      r.stages=stages.compare(r,q.carry,dataset(c,q),P);
       if(q.carry.legacy){
         const f=q.carry.legacy;
         const missing=r.types.some(t=>t.rows.some(i=>q.hide.includes(i+'.'+f)));

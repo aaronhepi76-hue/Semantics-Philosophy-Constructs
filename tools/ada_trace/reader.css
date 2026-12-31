@@ -180,3 +180,24 @@ nav{flex-wrap:wrap;row-gap:0}
 details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 @media(max-width:620px){nav{gap:4px 12px}nav:has(:nth-child(7)){display:grid;grid-template-columns:repeat(4,1fr);gap:3px 7px}}
 @media(max-width:360px){nav:has(:nth-child(7)){grid-template-columns:repeat(3,1fr)}}
+
+.stages{margin:1.1rem 0;border:1px solid #9bbdb4;border-radius:10px;padding:.8rem;background:#fbfdfb;overflow-wrap:anywhere}
+.stages>summary{font-weight:700;color:#17534c}
+.stages .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:.9rem 0}
+.stages .flow>div{border-top:3px solid #487468;padding:.5rem;background:#eef4f1}
+.stages .flow p{font-size:.88rem;line-height:1.4}
+.stages .flow .cap{font-size:.7rem}
+.stages .stageKey{font-weight:600;color:#853f14;margin:.6rem 0}
+.stages .smallrecord{padding:.55rem 0;margin:0;border-bottom:1px solid #deded3;font-variant-numeric:tabular-nums;font-size:.94rem}
+.stages .stageChoice{margin:.5rem 0}
+.stages .chips button{max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:545px){.stages .flow{grid-template-columns:1fr;gap:4px}.stages .flow>div{border-left:3px solid #487468;border-top:0}.stages .flow p{margin:.1rem 0}}
+.ages .picker{display:block;max-width:100%;font-size:.9rem;font-weight:650;margin:.7rem 0}
+.ages .picker select{display:block;width:100%;min-width:0;max-width:100%;font:inherit;font-weight:450;padding:.6rem .45rem;margin-top:.3rem;background:white;color:#143832;border:1px solid #94afa8;border-radius:.45rem}
+.ages pre{white-space:pre;overflow-x:auto;max-width:100%;font-size:.86rem;line-height:1.58}
+.ages .follow{display:flex;flex-wrap:wrap;gap:8px}
+.ages .follow>div{flex:1 1 144px;border-left:3px solid #508274;background:#edf5f1;padding:.55rem;min-width:0}
+.ages .alertAge,.ages .stageKey{color:#913f12;padding:.2rem 0;font-weight:600}
+.ages .permission{margin:1rem 0}
+.ages .lowerAge p,.ages .flowProof p{overflow-wrap:anywhere}
+@media(max-width:460px){.ages .picker select{font-size:1rem}.ages .follow>div{flex-basis:100%}}

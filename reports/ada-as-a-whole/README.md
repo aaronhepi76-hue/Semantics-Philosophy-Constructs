@@ -25,6 +25,8 @@ The [record of the last two deliveries](../two-adas/README.md) takes us further.
 
 This is also why I think the best starting point for a theory of Ada is **what a difference can still do, where, when, and in the course of which activity**. Our example has a use, a particular recipient and a demonstrable loss under separation. We can account for it without claiming that A knows there was a partner.
 
+There is a useful complication. With just one mark left, the examiner could summarise what the pair needs by a single bit saying whether two successive highs have already occurred. **Neither part has that bit on its own.** If there can be two more marks, that very summary fails. The difference between what the partnership can do and what each part retains depends on what can still happen to them. [The argument takes three rows](../../papers/one-process-two-records.md#6-going-back-to-two-adas).
+
 [Inspect the two histories](Trace.html#partners) · [Trace the changes on the wires](Trace.html#return) · [What if we redesign the parts?](../../papers/what-a-partner-can-preserve.md)
 
 ## 2. What is the individual unit?
@@ -300,6 +302,29 @@ Now suppose there was previously just one use and the original two-message instr
 
 Recovering an answer, recovering an instruction, and accounting for the history of its use are three different things. If a later explainer is to examine how an earlier practice worked, retaining the capacity to continue the practice can leave it short of what it needs.
 
+### Could one process ever have made the record we say would suffice?
+
+The calculation with three messages let one process consult both exemptions together. Suppose A’s exemption arrives first. A second process receives a message about A and learns B’s exemption. The first observation is gone. Only a new message goes forward to the eventual use.
+
+If the first message has just two possible values, one of those values has to put two of A's three possible exemptions together. For example, it could say “1 or 2” while the other says “3”. In the first case only position 3 is dependable. In the second case position 3 is precisely the one that could fail. A second message used in both cases would leave no position in A dependable. The second process must keep those two cases apart. Within **each** it needs two possibilities for B. Four are required.
+
+**Nothing asked the second process to keep the first message recoverable.** The demand followed from the form in which the first observation reached it. Preserve all three possibilities at the first step and the second process can again send the one position exempt in neither group. Having more to go on earlier lets it leave less behind later. [See the construction and the conditions under which this happens](../../papers/one-process-two-records.md).
+
+We went back to the same 5,832 archived comparisons. Give an examiner the age of E, then the set of ages retained, then the age of L. After each of the first two steps only one message survives. The last reader can be asked about the effect of either edit. Here is what the same body of records requires.
+
+| Possible first messages | Fewest possible second messages |
+| ---: | ---: |
+| 3 | 37 |
+| 4 | 22 |
+| 5 | 16 |
+| 6 | 11 |
+
+The first three messages are enough **if** the following process has plenty of room. Eleven second messages are enough **if** all six ages can reach the following process. No way of carrying the information through both stages can manage with three and then eleven. This is a restriction on reconstructing the old results under a new order of access. In the original apparatus the two ages were available together.
+
+The [reader](Trace.html#ages) lets you take any two cases from the list forcing 37. It finds a final reading on which they require different answers and takes you back to the original rows. The [proof](../../papers/when-the-records-arrive.md) gives a whole family in which each step considered independently needs only a fixed amount of memory but no fixed amount can serve both steps in one continuing process.
+
+For a theory of representation, that suggests a further possibility. **A distinction can matter because keeping it briefly allows a different process to discard something else safely.** It need never be named as a thing or reported as a separate result. If we exclude it because the present activity never asks about it, we can misdescribe the work the organisation is doing.
+
 ### What we have yet to explain
 
 A successful calculation under a given question can take place entirely within supplied rules. An explanation involves a further problem. **How does an activity that has been proceeding without question itself come to be examined?** What in the history singles out one dependency to vary? What enables a recipient to retain the practice, propose an alternative account of it and expose that account to possible refutation? Those are questions about the later work of conjecture and criticism. Their absence from a pulse experiment is expected.
@@ -320,4 +345,4 @@ That is a boundary between two activities. Automatic organisation can alter what
 
 ---
 
-**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the five accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
+**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the seven accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).

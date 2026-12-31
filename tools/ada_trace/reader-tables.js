@@ -19,8 +19,9 @@ function paste(e){
   const put=key=>{preset=key;area.value=Tables.sample[key];warn.textContent='';roleNote.textContent='Keep will use this example’s field roles by position. You can change them there.';area.focus()};
   examples.append(button('Example · three senses',()=>put('three')),button('Example · two uses',()=>put('later')));
   examples.append(button('Example · two groups of three',()=>put('pair')),button('Example · alternative earlier rules',()=>put('revision')));
+  examples.append(button('Example · seven rows',()=>put('seven')),button('Example · returning position',()=>put('repeated')));
   examples.append(button('Use my own roles',()=>{preset='manual';roleNote.textContent='Keep will start with the first field early and the last as the use. You can change them there.';warn.textContent=''}));
-  if(e==='pair'||e==='revision')put(e);
+  if(['pair','revision','seven','repeated'].includes(e))put(e);
   function use(){
     try{
       const subject=Tables.parse(area.value,preset==='manual'?'':preset);
