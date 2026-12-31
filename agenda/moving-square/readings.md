@@ -1,0 +1,7 @@
+# Physical cross-checks on the one apparatus
+
+31 December 2026 · Implementation detail before physical trials, extending [the corrected plan](corrections.md).
+
+At the two-square preparation it is feasible to vary which points are lit. Compare every legal subfilm and every first colour assignment under one full round on this same matrix, including the dark one. Compare the exact first blocks, singleton and turn tests, the round's blocks, the intermediate deliveries and the responses. A single round can leave spare possibilities. Report how often and distinguish colours that hide such links. Test extra rounds independently on examples. Counting distinct occupied subsets, recurring movements and colourings answers different questions.
+
+Use a precisely reversible change of a coefficient at use to test F, delivery and a contribution from the wrong origin. If the weight from a to b is increased by h for one response, decrease their load by h real units and increase the loads from both to L by h. L is always low. The sums of the two rows are unchanged. Apply the inverse temporary change just after the response so any learning remains. Choose the common initial level large enough to avoid negative temporary loads. The source remains silent on that response visit. Cutting a turn, in contrast, can use low contact there across the whole tracing stage. Record which of these interventions was made.
