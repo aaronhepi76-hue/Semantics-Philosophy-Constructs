@@ -16,6 +16,7 @@ def controls():
     assert all('example' not in event for event in sample.events.values())
     digest=detail_unpack(first,h)
     assert np.all(digest.sum(1)==w)
+    assert np.array_equal(run.rows,detail_rows(first,h))
     # Same-centre conjunction even when the difference of totals is negative.
     q=detail_piece(run,2,seed[2])
     lst=q['readings'][0]
@@ -25,6 +26,14 @@ def controls():
     d=detail_cases('First look',5,6)[0]
     p=detail_piece(clip_run,0,d)
     assert p['readings'][0]['same_last_changed_test'][0]>0
+    order_check=detail_random(18).integers(0,256,(6,3,2),dtype=np.uint8)
+    two=detail_piece(DetailRun(backend,3,2,order_check),0,d)
+    detail_validate(two,[d],3,2)
+    assert [item['totals'][0][6] for item in two['readings']]==[1,1]
+    assert two['aligned'][0]['both'][0][6]==0
+    full=detail_rows(q,h)
+    assert full[0,1,h//2-2]==5 and full[0,1,h//2+1]==15
+    assert full[0,47,h//2-2]==14 and full[0,47,h//2+1]==3
     orders=detail_cases('Extended',5,6)
     unique={tuple(detail_plan(k)[:,2,0,3].tolist()) for k in orders if k['s']==1 and k['half']==24}
     assert len(unique)==sum(k['s']==1 and k['half']==24 for k in orders)
@@ -67,7 +76,8 @@ def controls():
             store.snapshot(dict(status='complete',progress={'completed':888}))
             restored=detail_execute(tmp,backend,settings,cases,None)
             assert restored['progress']['completed']==1
-    return dict(exterior_last_changes=lst['exterior'][2],exterior_later_changes=lst['exterior'][6],
+    return dict(aligned_reversals=[1,1,0],retained_original_rows=[5,15,14,3],
+                exterior_last_changes=lst['exterior'][2],exterior_later_changes=lst['exterior'][6],
                 same_final_changed_test=lst['same_last_outside'][0],
                 six_frame_unique_scrambles=len(unique),second_baseline='matches reversed lanes',
                 zero_strength_dark_replacement='rejected',sealed_wrong_coverage='reconstructed',

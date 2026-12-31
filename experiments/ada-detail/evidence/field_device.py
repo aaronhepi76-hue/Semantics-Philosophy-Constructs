@@ -70,7 +70,7 @@ class DetailRun:
                            'Expected contiguous monochrome frames')
         # Per lane six short integers, two pulse arrays, optical codes, one
         # word of probe responses. Per group the history, flags and pattern.
-        self.needed=self.n*(l*31+g*17+4)+g*66*h*4+(clip.nbytes if self.clip else 0)
+        self.needed=self.n*(l*31+g*17+4+(g-1)*8)+(2*g-1)*66*h*4+(clip.nbytes if self.clip else 0)
         detail_require(self.needed+max(256*1024**2,3*self.n)<backend.free(),
                        f"Need {self.needed/2**30:.2f} GiB plus scratch. Use fewer frames or a smaller raster.")
         xp=backend.xp
@@ -88,6 +88,9 @@ class DetailRun:
         self.extra=xp.empty_like(self.flags)
         self.alt=xp.empty_like(self.hist)
         self.rows=xp.empty((g,66,h),np.int32)
+        self.pair_rows=xp.empty((g-1,66,h),np.int32)
+        self.pair_flags=xp.empty((g-1,h,w),np.uint32)
+        self.pair_extra=xp.empty_like(self.pair_flags)
 
     def run(self,d,keep=False,freeze=False):
         xp=self.backend.xp
@@ -125,6 +128,11 @@ class DetailRun:
         go('compare',g,self.weights,self.old,self.hist,self.alt,self.probes,self.flags,self.extra,self.pattern,
            w,h,n,s,half,self.clip,t,*detail_traits(d))
         go('rows',g,self.flags,self.extra,self.pattern,self.rows,w,h)
+        # Exact intersections between the same pixel in connected and
+        # each control. Only the flag columns carry intersection meanings.
+        xp.bitwise_and(self.flags[0],self.flags[1:],out=self.pair_flags)
+        xp.bitwise_and(self.extra[0],self.extra[1:],out=self.pair_extra)
+        go('rows',g-1,self.pair_flags,self.pair_extra,self.pattern,self.pair_rows,w,h)
         rows=self.backend.host(self.rows).copy()
         if rows[:,45].any():
             counts=self.backend.host(self.flags)>>28

@@ -39,8 +39,11 @@ def detail_legend(clip):
         'd = vertical steps to the nearest other strip row. d>s keeps every direct history fixed '
         'under far-strip reversal. exterior counts those centres alone. profile rows give d then '
         'the seven counts on connected copies for the far comparison, nonzero distances only.'),
-      patterns_by_y='Base64 of zlib-compressed little-endian uint32, shape (wiring variants,17,height). '
-                    'One histogram per wiring and exact row. See detail_unpack. Bin 16 unavailable.',
+      rows_by_y='Use detail_rows(piece,height). Shape (wiring,66,height), top to bottom. '
+                '0..27 first four contrasts, 28..44 seventeen bins, 45 fault count, '
+                '46..59 final two contrasts, 60..65 equal last pulses and changed N.',
+      aligned='Connected and the named control both change at the same centres. Subtract '
+              'from either total for the counts unique to that wiring. All six pairs in order.',
       clip_order='Clip indices in each part are relative to the first decoded frame. Only interior frames change order. The still repeats the last frame.',
       examples='Zero-based (x,y), y increases down. Weights in sixths NE NS NW ES EW SW. '
                'Pulse bits 1 2 4 8 = N E S W. A single response is distinct from the whole probe table.',
@@ -92,21 +95,28 @@ def detail_example(run,d,rows,negative=False):
                 own_contacts_match=not bool(k&16),first_pulse_change=(k>>8)-1,views=views)
 
 
-def detail_unpack(piece,h):
-    raw=base64.b64decode(piece['patterns_by_y'],validate=True)
-    size=len(piece['readings'])*17*h*4
+def detail_rows(piece,h):
+    raw=base64.b64decode(piece['rows_by_y'],validate=True)
+    size=len(piece['readings'])*66*h*4
     buf=zlib.decompressobj()
     data=buf.decompress(raw,size+1)
     detail_require(len(data)==size and buf.eof and not buf.unused_data,'Damaged row profile')
-    return np.frombuffer(data,dtype='<u4').reshape(len(piece['readings']),17,h)
+    return np.frombuffer(data,dtype='u1').reshape(4,-1).T.copy().view('<u4').reshape(-1,66,h)
+
+
+def detail_unpack(piece,h):
+    return detail_rows(piece,h)[:,28:45]
 
 
 def detail_piece(run,pid,d):
     rows=run.run(d)
     h,w=run.h,run.w
     counts=rows.sum(axis=2,dtype=np.int64)
-    pack=zlib.compress(rows[:,28:45].astype('<u4').tobytes(),2)
-    result=dict(id=pid,film=d,patterns_by_y=base64.b64encode(pack).decode('ascii'),
+    pack=zlib.compress(rows.astype('<u4').view('u1').reshape(-1,4).T.tobytes(),3)
+    pairs=run.backend.host(run.pair_rows).sum(axis=2,dtype=np.int64)
+    aligned=[dict(both=np.r_[r[:28],r[46:60]].reshape(6,7).tolist(),
+                  both_same_last_changed=r[60:66].tolist()) for r in pairs]
+    result=dict(id=pid,film=d,rows_by_y=base64.b64encode(pack).decode('ascii'),aligned=aligned,
                 readings=[dict(totals=np.r_[r[:28],r[46:60]].reshape(6,7).tolist(),
                                same_last_changed_test=r[60:66].tolist(),patterns=r[28:45].tolist())
                           for r in counts],
@@ -150,16 +160,28 @@ def detail_validate(piece,cases,h,w):
     n=h*w
     outside=max(0,h-2*s)*w
     fields={'shuffle_indices'} if clip else {'profile','minus_profile','minus_example'}
-    ok(set(piece)==({'id','film','readings','probed','example','patterns_by_y'}|fields))
+    ok(set(piece)==({'id','film','readings','probed','example','rows_by_y','aligned'}|fields))
     ok(piece['film']==d and len(piece['readings'])==g)
     ok(type(piece['probed']) is int and piece['probed']==g*4*outside)
     if clip:
         ok(piece['shuffle_indices']==detail_plan(d)[:,2,0,3].tolist())
-    packed=detail_unpack(piece,h)
+    full=detail_rows(piece,h)
+    ok(np.all(full<=w) and not full[:,45].any() and len(piece['aligned'])==g-1)
+    packed=full[:,28:45]
     ok(np.all(packed.sum(axis=1)==w))
     dist=detail_distance(h)
     for j,item in enumerate(piece['readings']):
         ok(len(item['totals'])==6 and len(item['same_last_changed_test'])==6)
+        all_counts=full[j].sum(axis=1,dtype=np.int64)
+        ok(np.r_[all_counts[:28],all_counts[46:60]].reshape(6,7).tolist()==item['totals'])
+        ok(all_counts[60:66].tolist()==item['same_last_changed_test'])
+        if j:
+            for tag,source in [('both','totals'),('both_same_last_changed','same_last_changed_test')]:
+                z=np.asarray(piece['aligned'][j-1][tag])
+                a=np.asarray(piece['readings'][0][source])
+                b=np.asarray(item[source])
+                ok(z.shape==a.shape and z.dtype.kind in 'iu')
+                ok(np.all((z>=0)&(z<=a)&(z<=b)&(a+b-z<=n)))
         for q,count in zip(item['totals'],item['same_last_changed_test']):
             row(q,n)
             same(q,count)

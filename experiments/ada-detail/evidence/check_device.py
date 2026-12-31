@@ -119,6 +119,15 @@ def detail_verify_small(run,d,clip=None):
         for j in range(17):
             ref[j+28]=(mark==j).sum(1)
         detail_match('row totals',rows[g],ref)
+        if g:
+            shared=host(run.pair_rows)[g-1]
+            for first_bit,left,right,number in [(0,base_flags,compare,28),
+                                                (46,base_more,contrast,20)]:
+                for j in range(number):
+                    matched=(((left>>j)&1)!=0) & (((right>>j)&1)!=0)
+                    detail_match('aligned centres',shared[first_bit+j],matched.sum(1))
+        else:
+            base_flags,base_more=compare,contrast
     run.actual_probe(d)
     return hashlib.sha256(rows.tobytes()+weights.tobytes()+probe.tobytes()+
                           pulses.tobytes()).hexdigest()

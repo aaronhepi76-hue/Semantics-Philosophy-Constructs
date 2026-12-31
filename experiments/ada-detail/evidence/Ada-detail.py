@@ -586,7 +586,7 @@ class DetailRun:
                            'Expected contiguous monochrome frames')
         # Per lane six short integers, two pulse arrays, optical codes, one
         # word of probe responses. Per group the history, flags and pattern.
-        self.needed=self.n*(l*31+g*17+4)+g*66*h*4+(clip.nbytes if self.clip else 0)
+        self.needed=self.n*(l*31+g*17+4+(g-1)*8)+(2*g-1)*66*h*4+(clip.nbytes if self.clip else 0)
         detail_require(self.needed+max(256*1024**2,3*self.n)<backend.free(),
                        f"Need {self.needed/2**30:.2f} GiB plus scratch. Use fewer frames or a smaller raster.")
         xp=backend.xp
@@ -604,6 +604,9 @@ class DetailRun:
         self.extra=xp.empty_like(self.flags)
         self.alt=xp.empty_like(self.hist)
         self.rows=xp.empty((g,66,h),np.int32)
+        self.pair_rows=xp.empty((g-1,66,h),np.int32)
+        self.pair_flags=xp.empty((g-1,h,w),np.uint32)
+        self.pair_extra=xp.empty_like(self.pair_flags)
 
     def run(self,d,keep=False,freeze=False):
         xp=self.backend.xp
@@ -641,6 +644,11 @@ class DetailRun:
         go('compare',g,self.weights,self.old,self.hist,self.alt,self.probes,self.flags,self.extra,self.pattern,
            w,h,n,s,half,self.clip,t,*detail_traits(d))
         go('rows',g,self.flags,self.extra,self.pattern,self.rows,w,h)
+        # Exact intersections between the same pixel in connected and
+        # each control. Only the flag columns carry intersection meanings.
+        xp.bitwise_and(self.flags[0],self.flags[1:],out=self.pair_flags)
+        xp.bitwise_and(self.extra[0],self.extra[1:],out=self.pair_extra)
+        go('rows',g-1,self.pair_flags,self.pair_extra,self.pattern,self.pair_rows,w,h)
         rows=self.backend.host(self.rows).copy()
         if rows[:,45].any():
             counts=self.backend.host(self.flags)>>28
@@ -800,6 +808,15 @@ def detail_verify_small(run,d,clip=None):
         for j in range(17):
             ref[j+28]=(mark==j).sum(1)
         detail_match('row totals',rows[g],ref)
+        if g:
+            shared=host(run.pair_rows)[g-1]
+            for first_bit,left,right,number in [(0,base_flags,compare,28),
+                                                (46,base_more,contrast,20)]:
+                for j in range(number):
+                    matched=(((left>>j)&1)!=0) & (((right>>j)&1)!=0)
+                    detail_match('aligned centres',shared[first_bit+j],matched.sum(1))
+        else:
+            base_flags,base_more=compare,contrast
     run.actual_probe(d)
     return hashlib.sha256(rows.tobytes()+weights.tobytes()+probe.tobytes()+
                           pulses.tobytes()).hexdigest()
@@ -866,8 +883,11 @@ def detail_legend(clip):
         'd = vertical steps to the nearest other strip row. d>s keeps every direct history fixed '
         'under far-strip reversal. exterior counts those centres alone. profile rows give d then '
         'the seven counts on connected copies for the far comparison, nonzero distances only.'),
-      patterns_by_y='Base64 of zlib-compressed little-endian uint32, shape (wiring variants,17,height). '
-                    'One histogram per wiring and exact row. See detail_unpack. Bin 16 unavailable.',
+      rows_by_y='Use detail_rows(piece,height). Shape (wiring,66,height), top to bottom. '
+                '0..27 first four contrasts, 28..44 seventeen bins, 45 fault count, '
+                '46..59 final two contrasts, 60..65 equal last pulses and changed N.',
+      aligned='Connected and the named control both change at the same centres. Subtract '
+              'from either total for the counts unique to that wiring. All six pairs in order.',
       clip_order='Clip indices in each part are relative to the first decoded frame. Only interior frames change order. The still repeats the last frame.',
       examples='Zero-based (x,y), y increases down. Weights in sixths NE NS NW ES EW SW. '
                'Pulse bits 1 2 4 8 = N E S W. A single response is distinct from the whole probe table.',
@@ -919,21 +939,28 @@ def detail_example(run,d,rows,negative=False):
                 own_contacts_match=not bool(k&16),first_pulse_change=(k>>8)-1,views=views)
 
 
-def detail_unpack(piece,h):
-    raw=base64.b64decode(piece['patterns_by_y'],validate=True)
-    size=len(piece['readings'])*17*h*4
+def detail_rows(piece,h):
+    raw=base64.b64decode(piece['rows_by_y'],validate=True)
+    size=len(piece['readings'])*66*h*4
     buf=zlib.decompressobj()
     data=buf.decompress(raw,size+1)
     detail_require(len(data)==size and buf.eof and not buf.unused_data,'Damaged row profile')
-    return np.frombuffer(data,dtype='<u4').reshape(len(piece['readings']),17,h)
+    return np.frombuffer(data,dtype='u1').reshape(4,-1).T.copy().view('<u4').reshape(-1,66,h)
+
+
+def detail_unpack(piece,h):
+    return detail_rows(piece,h)[:,28:45]
 
 
 def detail_piece(run,pid,d):
     rows=run.run(d)
     h,w=run.h,run.w
     counts=rows.sum(axis=2,dtype=np.int64)
-    pack=zlib.compress(rows[:,28:45].astype('<u4').tobytes(),2)
-    result=dict(id=pid,film=d,patterns_by_y=base64.b64encode(pack).decode('ascii'),
+    pack=zlib.compress(rows.astype('<u4').view('u1').reshape(-1,4).T.tobytes(),3)
+    pairs=run.backend.host(run.pair_rows).sum(axis=2,dtype=np.int64)
+    aligned=[dict(both=np.r_[r[:28],r[46:60]].reshape(6,7).tolist(),
+                  both_same_last_changed=r[60:66].tolist()) for r in pairs]
+    result=dict(id=pid,film=d,rows_by_y=base64.b64encode(pack).decode('ascii'),aligned=aligned,
                 readings=[dict(totals=np.r_[r[:28],r[46:60]].reshape(6,7).tolist(),
                                same_last_changed_test=r[60:66].tolist(),patterns=r[28:45].tolist())
                           for r in counts],
@@ -977,16 +1004,28 @@ def detail_validate(piece,cases,h,w):
     n=h*w
     outside=max(0,h-2*s)*w
     fields={'shuffle_indices'} if clip else {'profile','minus_profile','minus_example'}
-    ok(set(piece)==({'id','film','readings','probed','example','patterns_by_y'}|fields))
+    ok(set(piece)==({'id','film','readings','probed','example','rows_by_y','aligned'}|fields))
     ok(piece['film']==d and len(piece['readings'])==g)
     ok(type(piece['probed']) is int and piece['probed']==g*4*outside)
     if clip:
         ok(piece['shuffle_indices']==detail_plan(d)[:,2,0,3].tolist())
-    packed=detail_unpack(piece,h)
+    full=detail_rows(piece,h)
+    ok(np.all(full<=w) and not full[:,45].any() and len(piece['aligned'])==g-1)
+    packed=full[:,28:45]
     ok(np.all(packed.sum(axis=1)==w))
     dist=detail_distance(h)
     for j,item in enumerate(piece['readings']):
         ok(len(item['totals'])==6 and len(item['same_last_changed_test'])==6)
+        all_counts=full[j].sum(axis=1,dtype=np.int64)
+        ok(np.r_[all_counts[:28],all_counts[46:60]].reshape(6,7).tolist()==item['totals'])
+        ok(all_counts[60:66].tolist()==item['same_last_changed_test'])
+        if j:
+            for tag,source in [('both','totals'),('both_same_last_changed','same_last_changed_test')]:
+                z=np.asarray(piece['aligned'][j-1][tag])
+                a=np.asarray(piece['readings'][0][source])
+                b=np.asarray(item[source])
+                ok(z.shape==a.shape and z.dtype.kind in 'iu')
+                ok(np.all((z>=0)&(z<=a)&(z<=b)&(a+b-z<=n)))
         for q,count in zip(item['totals'],item['same_last_changed_test']):
             row(q,n)
             same(q,count)
@@ -1531,7 +1570,7 @@ extern "C" __global__ void guard_detail(const U8 *pulse,const U8 *contacts,
 }
 '''
 
-DETAIL_VERSION = '9e63bcacb874702f35f73c24b9d1ee8fa72f2e4cf68ea6036a7cf6c59acf7f64'
+DETAIL_VERSION = 'd5460f1248eda8178ad521165116fff12628e06b54d12c132e225158308904c0'
 
 if __name__ == "__main__":
     ADA_RESULTS = detail_colab(DETAIL_SOURCE,DETAIL_VERSION,RUN_NAME,RESOLUTION,LENGTH,
