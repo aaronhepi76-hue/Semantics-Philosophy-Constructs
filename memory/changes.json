@@ -2878,5 +2878,28 @@
       "when-use-closes",
       "where-entered"
     ]
+  },
+  "trace-reconsider": {
+    "title": "A failed check in Trace can now reopen named conclusions in project memory",
+    "kind": "qualified",
+    "before": "The reader used a copy of the study index. A discrepancy had to be followed back into project memory by hand.",
+    "now": "In the checkout, the public Trace command and project status recheck registered claims. A discrepancy records the comparison, the specific claim and paths to its declared uses. An offline copy can export a notice for independent checking. A later pass leaves earlier warnings open until a recorded decision.",
+    "why": "The age-blind selection could return the wrong two lines with every total still right. A reference to a whole study was too coarse. The project checks the recorded question, independent of a reader’s current selections.",
+    "survives": "All previous Ada records and the distinction between selecting evidence and judging a claim. The counts survive the retrieval mistake. Only explicit dependencies are followed. The project does not infer missing dependencies or decide how a conclusion should be changed.",
+    "refs": [
+      "tools/trace_memory.py",
+      "tools/ada_trace/review.js",
+      "tools/test_trace_memory.py",
+      "tools/ada_trace/README.md"
+    ],
+    "depends": [
+      "changing-a-reply",
+      "circularity",
+      "finding-the-comparison",
+      "memory-and-earlier-act",
+      "trace-instrument",
+      "trace-return",
+      "trace-review"
+    ]
   }
 }

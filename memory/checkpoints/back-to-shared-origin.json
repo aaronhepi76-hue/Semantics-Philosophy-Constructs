@@ -1,0 +1,20 @@
+{
+  "id": "back-to-shared-origin",
+  "parents": [
+    "trace-return-ready"
+  ],
+  "action": "resume",
+  "note": "The project now records failed Trace comparisons and their named uses separately. Return to the common registration question under the no-trials restriction.",
+  "focus": "shared-origin-without-link",
+  "returns": [],
+  "updates": {
+    "trace-return": {
+      "state": "done",
+      "last": "The project now records failed Trace comparisons and their named uses separately. Return to the common registration question under the no-trials restriction."
+    },
+    "shared-origin-without-link": {
+      "state": "proposed"
+    }
+  },
+  "told": []
+}

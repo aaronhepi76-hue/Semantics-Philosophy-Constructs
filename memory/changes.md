@@ -94,6 +94,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Does a changed strength count as a new distinction in a movie?](#after-darkness)
 - [Which earlier use could a later process recover?](#old-instruction)
 - [A later contact can revisit the past while leaving the subject of the response unsettled](#memory-and-earlier-act)
+- [A failed check in Trace can now reopen named conclusions in project memory](#trace-reconsider)
 
 ## level
 
@@ -1354,5 +1355,19 @@ Review if these change — [ada-account](studies.md#ada-account), [ada-whole](RE
 **Keep** — The earlier entries, calculations and stored experimental records stand. The new results are deductions. The integrated study index now contains four new entries. The 15 Trace cases, their sources and rules are unchanged. The chapter correction is separate from the preserved second edition. Changes to the agenda and glossary add navigation and distinguish a fresh source from a historical subject. They do not alter the pending survey, relative order question, four-place proposal, interval work or later programme on criticism.
 
 Review if these change — [agreement-without-values](studies.md#agreement-without-values), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [memory-as-environment](studies.md#memory-as-environment), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shared-origin-without-link](README.md#shared-origin-without-link), [shared-registration](studies.md#shared-registration), [shutter](README.md#shutter), [stage](clarifications.md#stage), [surviving-effect](studies.md#surviving-effect), [trace-instrument](studies.md#trace-instrument), [when-use-closes](README.md#when-use-closes), [where-entered](README.md#where-entered). [memory-as-environment](../reports/memory-as-environment/README.md) · [records.md](../reports/memory-as-environment/records.md) · [sensing-observing-perceiving](../reports/sensing-observing-perceiving/README.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [memory-as-environment.md](../agenda/memory-as-environment.md) · [Trace.html](../reports/ada-as-a-whole/Trace.html)
+
+## trace-reconsider
+
+**A failed check in Trace can now reopen named conclusions in project memory** · qualified
+
+**Earlier** — The reader used a copy of the study index. A discrepancy had to be followed back into project memory by hand.
+
+**Current reading** — In the checkout, the public Trace command and project status recheck registered claims. A discrepancy records the comparison, the specific claim and paths to its declared uses. An offline copy can export a notice for independent checking. A later pass leaves earlier warnings open until a recorded decision.
+
+**Why** — The age-blind selection could return the wrong two lines with every total still right. A reference to a whole study was too coarse. The project checks the recorded question, independent of a reader’s current selections.
+
+**Keep** — All previous Ada records and the distinction between selecting evidence and judging a claim. The counts survive the retrieval mistake. Only explicit dependencies are followed. The project does not infer missing dependencies or decide how a conclusion should be changed.
+
+Review if these change — [changing-a-reply](studies.md#changing-a-reply), [circularity](clarifications.md#circularity), [finding-the-comparison](studies.md#finding-the-comparison), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [trace-instrument](studies.md#trace-instrument), [trace-return](README.md#trace-return), [trace-review](studies.md#trace-review). [trace_memory.py](../tools/trace_memory.py) · [review.js](../tools/ada_trace/review.js) · [test_trace_memory.py](../tools/test_trace_memory.py) · [ada_trace](../tools/ada_trace/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

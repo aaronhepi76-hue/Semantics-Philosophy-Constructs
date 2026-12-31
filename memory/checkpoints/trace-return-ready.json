@@ -1,0 +1,21 @@
+{
+  "id": "trace-return-ready",
+  "parents": [
+    "trace-return-told"
+  ],
+  "action": "save",
+  "note": "Trace records discrepancies and follows specific uses. No Ada task was run.",
+  "focus": "trace-return",
+  "returns": [
+    "shared-origin-without-link"
+  ],
+  "updates": {
+    "trace-return": {
+      "last": "Two reviews and fifteen integration tests checked the registered return. The ordinary edition has no open flag. Revealing an error does not change a conclusion by itself.",
+      "next": "Resume the shared-origin question and check the proposed use of the attached research in Trace separately. Keep experiments paused.",
+      "reason": "Trace records discrepancies and follows specific uses. No Ada task was run.",
+      "hold": []
+    }
+  },
+  "told": []
+}

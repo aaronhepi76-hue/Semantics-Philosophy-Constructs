@@ -113,6 +113,7 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [How much has to survive to recognise that a registration occurred?](#surviving-effect)
 - [Can agreement survive the loss of every individual reading?](#agreement-without-values)
 - [Did two activities use one registration or two?](#shared-registration)
+- [When Trace finds a mistake, which conclusions need reconsideration?](#trace-review)
 
 ## sensor-limits
 
@@ -1153,5 +1154,15 @@ one registration with two uses · two uses of the same observation · two copies
 One catch per completed setting can let any chosen pair of later uses disclose whether they had a common source. With three or more handles and two groups, even adaptive irreversible pulls of subsets reporting exact totals cannot recover the entire grouping in one continuation. Access to a shared effect is supplied. The origin of that association remains open.
 
 Review if these change — [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [ada-account](studies.md#ada-account), [one-or-two](studies.md#one-or-two), [anonymous-reports](studies.md#anonymous-reports), [receipt-history](studies.md#receipt-history). [one-registration-or-two.md](../papers/one-registration-or-two.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md) · [memory-as-environment](../reports/memory-as-environment/README.md)
+
+## trace-review
+
+**When Trace finds a mistake, which conclusions need reconsideration?**
+
+Trace and project memory · reopen affected uses · line selection at age five · which conclusions depend on this reading · project memory warning
+
+Trace rechecks 15 fixed questions, 49 record comparisons and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.
+
+Review if these change — [trace-instrument](studies.md#trace-instrument), [finding-the-comparison](studies.md#finding-the-comparison), [changing-a-reply](studies.md#changing-a-reply), [credit](clarifications.md#credit). [ada_trace](../tools/ada_trace/README.md) · [review.js](../tools/ada_trace/review.js) · [reader-review.js](../tools/ada_trace/reader-review.js) · [reader-replies.js](../tools/ada_trace/reader-replies.js) · [check_reader.py](../tools/ada_trace/check_reader.py) · [cli.js](../tools/ada_trace/cli.js) · [trace_memory.py](../tools/trace_memory.py) · [memory.py](../tools/memory.py) · [test_trace_memory.py](../tools/test_trace_memory.py)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -1,0 +1,16 @@
+{
+  "id": "trace-return-told",
+  "parents": [
+    "trace-return-checked"
+  ],
+  "action": "tell",
+  "note": "Reported the registered coverage, historical selection mistake, surviving count, scope of offline notices and distinct permissions.",
+  "focus": "trace-return",
+  "returns": [
+    "shared-origin-without-link"
+  ],
+  "updates": {},
+  "told": [
+    "trace-reconsider"
+  ]
+}
