@@ -431,3 +431,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Alternating companions](../agenda/movement-field/alternation.md) at 10951fa. One 1.1a comparison. Separate zero from delivery, one pulse from a complete row, and the row total from a particular incoming strength. Extend the missed-delivery check through the size transition.
 
 [Can alternation continue?](../agenda/movement-field/stream.md) at c9ba44d. One 1.1a comparison. Check the incoming transition and each helper identity. Include first losses after an otherwise successful whole period.
+
+[Which way together?](../reports/movement-field/README.md) at 7ad2876. One 1.1a comparison. The six-site merger occurs after reading the four marks. The ordinary first suppression can survive without new writing. Distinguish substitutable transmissions, the starting cue, effective input and display controls.

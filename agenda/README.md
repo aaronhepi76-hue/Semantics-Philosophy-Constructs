@@ -8,7 +8,7 @@
 
 [The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md) · [Proposed explanation](movement-field/around.md) · [Five helpers](movement-field/five.md) · [Lower bound](movement-field/cut.md) · [Possible defeats](movement-field/refute.md) · [Revised controls](movement-field/tighten.md)
 
-[Identical treatment of pictures](movement-field/alternation.md) · [Two propagating responses](movement-field/two-waves.md) · [Second set of predictions](movement-field/alternation-tests.md) · [Further controls](movement-field/alternation-controls.md) · [Can alternation continue?](movement-field/stream.md) · [Predicted failures](movement-field/stream-tests.md)
+[Identical treatment of pictures](movement-field/alternation.md) · [Two propagating responses](movement-field/two-waves.md) · [Second set of predictions](movement-field/alternation-tests.md) · [Further controls](movement-field/alternation-controls.md) · [Can alternation continue?](movement-field/stream.md) · [Predicted failures](movement-field/stream-tests.md) · [Qualifications after the checks](movement-field/after-use.md)
 
 ## If every individual route agrees, can the group still differ?
 

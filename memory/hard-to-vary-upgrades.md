@@ -588,3 +588,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Alternating companions · 10951fa | Missed | Withhold one of two N inputs. Y still fires. Omitting the entire Y response prevents the YZ increment. |
 | Can alternation continue? · c9ba44d | Missed | Size 9, B cue, repeat 0021212121. First period and exit pass. Picture 12 loses B by a tie. |
 | Can alternation continue? · c9ba44d | Missed | Size 5, B cue, (01) repeated 17 or 18 times, then x3 with x=1 or 2. Final contact spans all four helper sets. |
+| Which way together · 7ad2876 | Caught | Six places, 0145 and 2143. Different tables after the film, same table on visit 3 and same whole state from visit 4. |
+| Which way together · 7ad2876 | Caught | Release site 4 on 0154. At eight places 4 and 5 alone give C drives 57/44 and 13/44. Either delivery suffices. |
+| Which way together · 7ad2876 | Caught | Cue A instead of B. At n=9, 0112 gives BABA. At n=102, 002 loses the intended B at picture 3. |
+| Which way together · 7ad2876 | Caught | Reversals and second-step shift replaced by common rotations. The change-only button check passes. |
+| Which way together · 7ad2876 | Missed | B cue, eight places, first flash 0. A drives −6/5 normally, −4/15 with first gain removed, −1/5 redirected. |
+| Which way together · 7ad2876 | Missed | Invert the displayed positive Y drive or timing margin. The substring check accepts the wrong sign. |
