@@ -658,3 +658,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Detailed video · 59783af | Caught | In a 2 by 3 field the lower left corner can write NE differently. S and W never receive light. Every legal disconnected continuation agrees. |
 | Detailed video · 59783af | Missed | Upper and lower periods 3 and 4 at speed one for 12 steps give identical joint frame collections for all four sign pairs. |
 | Detailed video · 59783af | Missed | AD BD CD ABC X dark versus AD BD ABC CD X dark. X forces D, others intermediate. Only the first adds ⅓ on all six pairs, with no later pulse difference. |
+| Detailed video · 456d669 | Missed | At zero strengths replace the final intermediate display by darkness. Pulse-only verification accepts it. The optical check rejects it. |
+| Detailed video · 456d669 | Missed | A sealed complete snapshot claims 888 panels with one committed. Reopening returned 888 until totals were checked against parts. |

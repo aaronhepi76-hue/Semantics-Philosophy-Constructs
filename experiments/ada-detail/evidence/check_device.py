@@ -82,25 +82,36 @@ def detail_verify_small(run,d,clip=None):
         # S or N needs an out-of-frame pixel at the upper or lower margin.
         mark[(y<s)|(y+s>=h)]=16
         detail_match('named responses',host(run.pattern)[g],mark)
-        ref=np.zeros((46,h),np.int32)
+        ref=np.zeros((66,h),np.int32)
         compare=np.zeros((h,w),np.uint32)
         code=np.zeros_like(compare)
-        for a,b in ((0,1),(0,2),(0,3),(1,2)):
+        contrast=np.zeros_like(compare)
+        code2=np.zeros_like(compare)
+        for a,b in ((0,1),(0,2),(0,3),(1,2),(3,2),(3,1)):
             i,j=first+a,first+b
             fire=pulses[:,i]!=pulses[:,j]
             cases=[(optical[:,a]!=optical[:,b]).any(0),fire.any(0),fire[-1],
                    (weights[i]!=weights[j]).any(0),(canon[a]!=canon[b]).any(0),
                    probe[i]!=probe[j],((probe[i]^probe[j])&2)>0]
-            if a==1:
+            if a==3:
+                key=np.where((y<h//2)|(clip is not None),2-b,b-1).astype(np.uint32)
+            elif a==1:
                 key=np.full((h,w),3,dtype=np.uint32)
             elif b==3:
                 key=np.full((h,w),2,dtype=np.uint32)
             else:
                 key=np.where((y<h//2)|(clip is not None),b-1,2-b).astype(np.uint32)
-            code|=(cases[1].astype(np.uint32)<<key)|(cases[0].astype(np.uint32)<<(key+4))
-            code|=np.where((key==0)&cases[1],(fire.argmax(0)+1)<<8,0).astype(np.uint32)
+            out=code2 if a==3 else code
+            out|=(cases[1].astype(np.uint32)<<key)|(cases[0].astype(np.uint32)<<(key+4))
+            out|=np.where((key==0)&cases[1],(fire.argmax(0)+1)<<8,0).astype(np.uint32)
+            out=contrast if a==3 else compare
             for bit,area in enumerate(cases):
-                compare|=area.astype(np.uint32)<<(7*key+bit)
+                out|=area.astype(np.uint32)<<(7*key+bit)
+            contrast|=(cases[6]&~cases[2]).astype(np.uint32)<<(key+(18 if a==3 else 14))
+        detail_match('second history',host(run.alt)[g],code2)
+        detail_match('second contrasts and joint events',host(run.extra)[g],contrast)
+        for j in range(20):
+            ref[j+46]=((contrast>>j)&1).sum(1)
         detail_match('history and first timing',hist[g],code)
         detail_match('causal and descriptive flags',flags[g],compare)
         for j in range(28):

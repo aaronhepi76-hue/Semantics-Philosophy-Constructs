@@ -23,6 +23,14 @@ def detail_show(report):
         v=q['contrasts']['connected'][name]
         print(f"  {q['film']['kind']}   {name}   firing changed at {v['firing']:,} centres, "
               f"last pulses at {v['last']:,}, later N response at {v['S_then_N']:,}",flush=True)
+        original=q['contrasts']['connected']
+        if 'far_from_minus_direct_fixed' in original:
+            minus=original['far_from_minus_direct_fixed']
+            print(f"  Other direction held fixed   firing changed at {minus['firing']:,}, "
+                  f"later N response at {minus['S_then_N']:,}",flush=True)
+        else:
+            print(f"  Same last pulses and changed N at {original['equal_last_changed_N']['reverse']:,}",
+                  flush=True)
     if report['latest_example_ids']:
         print('  New examples, by panel ID',report['latest_example_ids'],flush=True)
     if report['status']=='complete':
@@ -86,8 +94,11 @@ def detail_execute(folder,device,settings,cases,clip,interval=30,cap=32,limit=No
             from_snapshot=read_detail_snapshot(live,detail_digest(settings),total)
             if (from_snapshot.get('status')=='complete' and
                 from_snapshot['journal']['pieces']==total):
-                show(from_snapshot)
-                return from_snapshot
+                rebuilt=progress.report('complete',calibration={},pace=pace,total=total)
+                if all(from_snapshot.get(k)==rebuilt[k] for k in rebuilt if k not in
+                       ('latest_example_ids','pace','verified_before_survey')):
+                    show(from_snapshot)
+                    return from_snapshot
         report=log.snapshot(progress.report('complete',{'note':'Rebuilt from all parts.'},pace,total))
         show(report)
         return report
@@ -127,7 +138,7 @@ def detail_execute(folder,device,settings,cases,clip,interval=30,cap=32,limit=No
             publish('running')
 
 
-DETAIL_CPU_REFERENCE='989288b07caaa1ca7adc95d360176cc207b85ba2e7f52c16266a69110539848e'
+DETAIL_CPU_REFERENCE='bc4571db12a27a9287ad2bd837ebb9d12a3848eabc61be2807677ae9a0a33437'
 
 
 def detail_colab(source,code,label,resolution,level,video,first,count,interval):
@@ -148,8 +159,10 @@ def detail_colab(source,code,label,resolution,level,video,first,count,interval):
         w,h={'HD':(1920,1080),'4K':(3840,2160),'Small':(960,540)}[resolution]
     cases=detail_cases(level,w,None if clip is None else len(clip))
     settings=detail_describe(w,h,level,info,code,cases)
+    print(f"{len(cases):,} comparisons   {sum(c['ticks'] for c in cases)*w*h*(12 if clip is None else 8):,} "
+          "viewing updates planned. One writer per folder.",flush=True)
     path=Path('/content/drive/MyDrive/Fable-Ada-Detail')/(label+'-'+detail_digest(settings)[:12])
     saved=detail_execute(path,device,settings,cases,clip,interval)
     if saved['status']=='complete':
-        print('All panels are committed. You can disconnect the runtime.',flush=True)
+        print('All panels committed on the mount. Allow Drive to finish syncing before disconnecting.',flush=True)
     return saved

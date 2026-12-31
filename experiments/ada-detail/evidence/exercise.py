@@ -53,7 +53,7 @@ def verify(ns,backend,clip=None,info=None,folder=None):
             which.unlink()
             revised=go()
             assert checked()==revised and revised['journal']['head']==a['journal']['head']
-            for key in ('latest','totals_by_movie','progress','examples_to_replay','guide'):
+            for key in ('latest','totals_by_movie','progress','panels_to_replay','guide'):
                 assert a[key]==revised[key]
         clean=ns['DetailRun'](backend,h,w,clip,256)
         parts=restore()

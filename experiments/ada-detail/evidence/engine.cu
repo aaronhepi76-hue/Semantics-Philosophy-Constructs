@@ -83,7 +83,7 @@ DEV int four_pairs(const U8 *v,int n,int rem){
 
 // Each line is one row of the examiner's record. A video of unknown origin
 // always uses the fixed comparisons 01,02,03,12. No temporal input stored.
-extern "C" __global__ void history_detail(const U8 *p,const U8 *o,U32 *hist,
+extern "C" __global__ void history_detail(const U8 *p,const U8 *o,U32 *hist, U32 *alt,
     int w,int h,int n,int tick,int clip){
     EACH;
     int rem=(clip || (z/w<h/2)) ? 1 : 2;
@@ -92,6 +92,12 @@ extern "C" __global__ void history_detail(const U8 *p,const U8 *o,U32 *hist,
     U32 k=hist[l*n+z];
     if((diff&1) && !(k&1)) k|=((U32)(tick+1)<<8);
     hist[l*n+z]=k|diff|(direct<<4);
+    const U8 *v=p+4*l*n+z,*a=o+4*l*n+z;
+    int df=(v[3*n]!=v[(3-rem)*n])|((v[3*n]!=v[rem*n])<<1);
+    int dr=(a[3*n]!=a[(3-rem)*n])|((a[3*n]!=a[rem*n])<<1);
+    U32 q=alt[l*n+z];
+    if((df&1) && !(q&1)) q|=((U32)(tick+1)<<8);
+    alt[l*n+z]=q|df|(dr<<4);
 }
 
 DEV int mask_detail(int z,int w,int h,int s){
@@ -138,51 +144,59 @@ DEV U32 compare_pair(const U16 *a, const U16 *b, U32 pa, U32 pb,
 }
 
 extern "C" __global__ void compare_detail(const U16 *table, const U8 *old,
-    const U32 *hist, const U32 *probes, U32 *flags, U8 *pattern, int w, int h,
+    const U32 *hist, const U32 *alt, const U32 *probes, U32 *flags, U32 *extra, U8 *pattern, int w, int h,
     int n, int s, int half, int clip, int ticks, int joint, int identical){
     EACH;
     int y=z/w;
     int rem=(clip || y<h/2) ? 1 : 2;
     int d=y<h/2 ? h/2-y : y-h/2+1;
     int av=mask_detail(z,w,h,s);
-    U32 k=hist[l*n+z], v=0;
-    int mark=0, fault=0, when=k>>8;
+    U32 v=0, v2=0;
+    int mark=0, fault=0;
     const U16 *a=table+l*24*n+z;
     const U32 *u=probes+l*4*n+z;
     const U8 *p=old+l*4*n+z;
     #pragma unroll
-    for(int j=0;j<4;j++){
-        int ia=(j==3 ? 1 : 0), ib=(j==0 ? rem : j==1 ? 3-rem : j==2 ? 3 : 2);
+    for(int j=0;j<6;j++){
+        int ia=(j>=4 ? 3 : j==3 ? 1 : 0);
+        int ib=(j==0||j==5) ? rem : (j==1||j==4) ? 3-rem : (j==2 ? 3 : 2);
+        U32 k=j<4 ? hist[l*n+z] : alt[l*n+z];
+        int when=k>>8, jj=j%4;
         U32 r=compare_pair(a+ia*6*n,a+ib*6*n,u[ia*n],u[ib*n],n,av,
-                           (k>>j)&1,(k>>(4+j))&1,p[ia*n]!=p[ib*n]);
+                           (k>>jj)&1,(k>>(4+jj))&1,p[ia*n]!=p[ib*n]);
         if(((r&12) && !(r&2)) || ((r&32) && !(r&16)) ||
-           (u[j*n]&(u[j*n]>>12)&4095U)) fault|=1;
-        if(!clip && j==0 && d>s && ((r&1) || (l!=0 && r) ||
+           (u[ia*n]&(u[ia*n]>>12)&4095U)) fault|=1;
+        if(!clip && jj==0 && d>s && ((r&1) || (l!=0 && r) ||
                      (when && when<2+2*(d-s)))) fault|=2;
         if(!half && (r&8) &&
-           (clip ? (j!=2) : (j>=2 || joint || (j==0 && d>s)))) fault|=4;
+           (clip ? (j<2 || j==3) : (j==2 || j==3 || joint || (jj==0 && d>s)))) fault|=4;
         if((identical && r) || when>ticks || (!!when!=!!(k&1))) fault|=8;
-        v |= r<<(7*j);
-        mark |= ((u[j*n]>>1)&1)<<j;
+        if(j<4){
+            v |= r<<(7*j);
+            mark |= ((u[j*n]>>1)&1)<<j;
+        }else v2 |= r<<(7*jj);
+        v2 |= (U32)((r&68)==64)<<(14+j);
     }
     pattern[l*n+z]=((av&5)==5) ? (U8)mark : 16;
     flags[l*n+z]=v|((U32)fault<<28);
+    extra[l*n+z]=v2;
 }
 
 // A warp-independent population sum. No atomic changes to field states.
 // Exactly one block (128 or 256 threads) per group, feature and row.
 // Metric 45 is a count of validation failures and must always be zero.
-DEV int item_detail(U32 f, int mark,int j){
+DEV int item_detail(U32 f,U32 extra,int mark,int j){
+    if(j>=46) return (int)((extra>>(j-46))&1);
     return j<28 ? (int)((f>>j)&1) : (j<45 ? (mark==j-28) : (f>>28)!=0);
 }
 
 #ifndef ADA_HOST
-extern "C" __global__ void rows_detail(const U32 *flags,const U8 *pattern,
+extern "C" __global__ void rows_detail(const U32 *flags,const U32 *extra,const U8 *pattern,
     int *rows,int w,int h){
     int y=blockIdx.x, j=blockIdx.y, l=blockIdx.z, id=threadIdx.x;
     int off=(l*h+y)*w, sum=0;
     for(int x=id;x<w;x+=blockDim.x)
-        sum+=item_detail(flags[off+x],pattern[off+x],j);
+        sum+=item_detail(flags[off+x],extra[off+x],pattern[off+x],j);
     __shared__ int sub[256];
     sub[id]=sum;
     __syncthreads();
@@ -190,6 +204,26 @@ extern "C" __global__ void rows_detail(const U32 *flags,const U8 *pattern,
         if(id<b) sub[id]+=sub[id+b];
         __syncthreads();
     }
-    if(id==0) rows[(l*46+j)*h+y]=sub[0];
+    if(id==0) rows[(l*66+j)*h+y]=sub[0];
 }
 #endif
+
+
+extern "C" __global__ void guard_detail(const U8 *pulse,const U8 *contacts,
+    const U32 *probes,U32 *problem,int n,int w,int h,int s,int colour,int t){
+    EACH;
+    int y=z/w;
+    if(y>=s && y+s<h && (y/s)%3==colour){
+        int i=l*n+z;
+        int expected=t==0 ? 0 : t==1 ? 4 : (int)((probes[i]>>1)&1);
+        int optical=t==0 ? 0 : t==1 ? 64 : 1;
+        U32 err=(pulse[i]!=expected)|((contacts[i]!=optical)<<1);
+        if(err){
+#ifdef ADA_HOST
+            problem[3*colour+t] |= err;
+#else
+            atomicOr(problem+3*colour+t,err);
+#endif
+        }
+    }
+}

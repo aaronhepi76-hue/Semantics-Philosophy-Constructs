@@ -44,12 +44,15 @@ def detail_case(kind='continuous', s=1, half=24, period=32, speed=1, seed=0):
 def detail_cases(level, width=1920, clip_ticks=None):
     detail_require(level in ('First look','Study','Extended'), 'Unknown survey length')
     if clip_ticks is not None:
-        items = []
+        items,seen = [],set()
         for seed,s,half in itertools.product(range({'First look':1,'Study':3,'Extended':8}[level]),
                                              (1,2,4,8,16,32), (24,0,8,48,80)):
             if not (half==0 and seed):
-                items.append(dict(kind='clip',s=s,half=half,ticks=clip_ticks,
-                                  up=0,down=0,speed=0,seed=seed))
+                d=dict(kind='clip',s=s,half=half,ticks=clip_ticks,up=0,down=0,speed=0,seed=seed)
+                key=(s,half,detail_plan(d)[:,2,0,3].tobytes())
+                if key not in seen:
+                    items.append(d)
+                    seen.add(key)
         return items
     group = ('continuous','seam','phase','inverse','fine','smooth','independent',
              'reordered','masked','scrambled','flicker','alias','still')

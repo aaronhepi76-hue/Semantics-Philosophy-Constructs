@@ -34,10 +34,10 @@ class DetailGPU:
                              gpu_bytes=int(cap),initial_free=int(free))
         self.module=cp.RawModule(code=source,options=('--std=c++17',))
         self.functions={k:self.module.get_function(k+'_detail') for k in
-                        ('render','field','history','probe','compare','rows')}
+                        ('render','field','history','probe','compare','rows','guard')}
 
     def dispatch(self,k,lanes,n,args,threads):
-        grid=((n+threads-1)//threads,lanes) if k!='rows' else (args[-1],46,lanes)
+        grid=((n+threads-1)//threads,lanes) if k!='rows' else (args[-1],66,lanes)
         self.functions[k](grid,(threads,),tuple(np.int32(i) if type(i) is int else i for i in args))
 
     def host(self,x):
@@ -70,7 +70,7 @@ class DetailRun:
                            'Expected contiguous monochrome frames')
         # Per lane six short integers, two pulse arrays, optical codes, one
         # word of probe responses. Per group the history, flags and pattern.
-        self.needed=self.n*(l*31+g*9+4)+g*46*h*4+(clip.nbytes if self.clip else 0)
+        self.needed=self.n*(l*31+g*17+4)+g*66*h*4+(clip.nbytes if self.clip else 0)
         detail_require(self.needed+max(256*1024**2,3*self.n)<backend.free(),
                        f"Need {self.needed/2**30:.2f} GiB plus scratch. Use fewer frames or a smaller raster.")
         xp=backend.xp
@@ -85,7 +85,9 @@ class DetailRun:
         self.probes=xp.empty((l,h,w),np.uint32)
         self.flags=xp.empty((g,h,w),np.uint32)
         self.pattern=xp.empty((g,h,w),np.uint8)
-        self.rows=xp.empty((g,46,h),np.int32)
+        self.extra=xp.empty_like(self.flags)
+        self.alt=xp.empty_like(self.hist)
+        self.rows=xp.empty((g,66,h),np.int32)
 
     def run(self,d,keep=False,freeze=False):
         xp=self.backend.xp
@@ -104,6 +106,7 @@ class DetailRun:
         base=self.movie if self.clip else xp.asarray(detail_texture(h,d))
         plan=xp.asarray(detail_plan(d))
         self.hist.fill(0)
+        self.alt.fill(0)
         self.weights.fill(0)
         self.old.fill(0)
         if keep:
@@ -113,15 +116,15 @@ class DetailRun:
             go('field',l,self.image,self.weights,self.old,self.new,self.contacts,w,h,n,s,
                half,g,int(freeze),0)
             self.new,self.old=self.old,self.new
-            go('history',g,self.old,self.contacts,self.hist,w,h,n,tick,self.clip)
+            go('history',g,self.old,self.contacts,self.hist,self.alt,w,h,n,tick,self.clip)
             if keep:
                 frames.append(self.backend.host(self.image).copy())
                 pulses.append(self.backend.host(self.old).copy())
                 received.append(self.backend.host(self.contacts).copy())
         go('probe',l,self.weights,self.probes,w,h,n,s)
-        go('compare',g,self.weights,self.old,self.hist,self.probes,self.flags,self.pattern,
+        go('compare',g,self.weights,self.old,self.hist,self.alt,self.probes,self.flags,self.extra,self.pattern,
            w,h,n,s,half,self.clip,t,*detail_traits(d))
-        go('rows',g,self.flags,self.pattern,self.rows,w,h)
+        go('rows',g,self.flags,self.extra,self.pattern,self.rows,w,h)
         rows=self.backend.host(self.rows).copy()
         if rows[:,45].any():
             counts=self.backend.host(self.flags)>>28
@@ -140,11 +143,9 @@ class DetailRun:
         w,h,n,g,l,s=self.w,self.h,self.n,self.groups,self.lanes,d['s']
         y=xp.arange(h,dtype=xp.int32)
         band=(y//s)%3
-        valid=(y>=s)&(y+s<h)
-        trouble=xp.zeros((3,3),dtype=xp.int64)
+        trouble=xp.zeros((3,3),dtype=xp.uint32)
         for c in range(3):
             self.copy[:]=self.weights
-            eligible=(valid & (band==c))[None,:,None]
             for t in range(3):
                 if t==0:
                     self.image.fill(0)
@@ -155,8 +156,8 @@ class DetailRun:
                     (self.image,self.copy,self.old,self.new,self.contacts,w,h,n,s,24,g,0,1),
                     self.threads)
                 self.new,self.old=self.old,self.new
-                target=((self.probes>>1)&1) if t==2 else (4 if t==1 else 0)
-                trouble[c,t]=xp.count_nonzero(eligible & (self.old!=target))
+                self.backend.dispatch('guard',l,n,
+                    (self.old,self.contacts,self.probes,trouble,n,w,h,s,c,t),self.threads)
         mistakes=self.backend.host(trouble)
         detail_require(not mistakes.any(),f'Physical probe mismatch {mistakes.tolist()}')
         return max(0,h-2*s)*w*l
