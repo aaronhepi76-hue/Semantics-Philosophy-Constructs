@@ -173,3 +173,10 @@ code{font-size:.83em;font-family:ui-monospace,monospace;overflow-wrap:anywhere}
 nav{flex-wrap:wrap;row-gap:0}
 #matrixResults span{white-space:pre-wrap}.asideTop{align-items:center}
 #answer .v,#body td button,#body th,#body .chips button{white-space:pre-wrap}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));column-gap:1.5em;margin:1em 0}
+.role{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.role select{flex:0 0 127px}.role label{font-size:.91rem;font-weight:590}
+.tree>details{margin:6px 0}.tree summary{padding:7px}.tree .tree{font-size:.94rem}
+details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
+@media(max-width:620px){nav{gap:4px 12px}nav:has(:nth-child(7)){display:grid;grid-template-columns:repeat(4,1fr);gap:3px 7px}}
+@media(max-width:360px){nav:has(:nth-child(7)){grid-template-columns:repeat(3,1fr)}}

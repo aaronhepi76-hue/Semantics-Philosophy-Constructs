@@ -1,16 +1,18 @@
 /* Finite reasoning over the supplied archive. No state transition of Ada runs. */
 'use strict';
 const Trace=(()=>{
+  const keep=typeof module==='undefined'?Carry:require('./carry.js');
   const gapAnalysis=typeof module==='undefined'?Gaps:require('./gaps.js');
   const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   const equal=(a,b,key)=>same(a.cells[key].v,b.cells[key].v);
   const need=(ok,msg)=>{if(!ok)throw Error(msg)};
-  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[...(c.initialSkip||[])],withhold:[],reads:2,early:[],
+  const blank=c=>({case:c.id,carry:keep.initial(c),view:[...c.view],target:c.target,hide:[],skip:[...(c.initialSkip||[])],withhold:[],reads:2,early:[],
                       mode:c.modes?Object.keys(c.modes)[0]:'records'});
   function validate(c,q){
     need(c && q && c.id===q.case,'Unknown comparison');
     need(same(Object.keys(q).sort(),Object.keys(blank(c)).sort()),'Unexpected fields in question');
+    keep.validate(c,q.carry);
     need(typeof q.mode==='string','Invalid mode');
     const fields=Object.keys(c.columns);
     need(fields.length<=12 && c.rows.length<=128,'Table too large');

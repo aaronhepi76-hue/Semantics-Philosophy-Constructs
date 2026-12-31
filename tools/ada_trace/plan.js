@@ -15,11 +15,18 @@ const Plan=(()=>{
     if(fail)return {state:'conflict',pair:[fail.i,fail.j]};
     if(ids.some(i=>[q.target,...q.view].some(k=>q.hide.includes(i+'.'+k))))
       return {state:'open'};
-    const target=i=>raw(c,i,q.target);
     const early=k=>q.early.includes(k);
     const ways=T.minimal(c,q,q.view);
     const eligible=ways.filter(s=>s.filter(early).length<=1).map(a=>[...a].sort((x,y)=>Number(early(y))-Number(early(x))));
     const fixed=eligible.find(row=>row.length<=q.reads);
+    const plan=tree(c,q.target,ids,q.view,q.reads,q.early);
+    if(fixed&&plan.state==='blocked')throw Error('Fixed strategy was incorrectly ruled out');
+    return {state:fixed?'fixed':plan.state==='blocked'?'blocked':'adaptive',
+      separate:ways.length>0,fixed:fixed??null,plan,ways,eligible};
+  }
+  function tree(c,goal,ids,fields,budget,expires=[]){
+    const target=i=>raw(c,i,goal);
+    const early=k=>expires.includes(k);
     const response=(group,field)=>{
       const groups=new Map();
       for(const i of group){
@@ -38,7 +45,8 @@ const Plan=(()=>{
       for(const k of remaining){
         const next=remaining.filter(f=>f!==k&&!early(f));
         const answers=[];
-        for(const [code,branch] of response(group,k)){
+        const branches=response(group,k);
+        for(const [code,branch] of branches){
           const step=visit(branch,next,time-1);
           if(step.state==='blocked'){
             reasons.push({field:k,value:JSON.parse(code),step});
@@ -46,16 +54,13 @@ const Plan=(()=>{
           }
           answers.push({value:JSON.parse(code),step});
         }
-        if(answers.length===response(group,k).size)
+        if(answers.length===branches.size)
           return {state:'read',field:k,answers};
       }
       return {state:'blocked',reasons};
     }
-    const plan=visit(ids,q.view,q.reads);
-    if(fixed&&plan.state==='blocked')throw Error('Fixed strategy was incorrectly ruled out');
-    return {state:fixed?'fixed':plan.state==='blocked'?'blocked':'adaptive',
-      separate:ways.length>0,fixed:fixed??null,plan,ways,eligible};
+    return visit(ids,fields,budget);
   }
-  return {solve};
+  return {solve,tree};
 })();
 if(typeof module!=='undefined')module.exports=Plan;

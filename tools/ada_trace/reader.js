@@ -14,7 +14,7 @@ const info=(label,body)=>{const s=div('permission');s.append(h('h3','',label),p(
 const cap=t=>p(t,'cap');
 function fold(t,parent,c=''){const e=h('details',c);e.append(h('summary','',t));parent.append(e);return e}
 function press(b,state){b.setAttribute('aria-pressed',String(state));return b}
-const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',plan:'Plan',proof:'Trace',origin:'Sources'};
+const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',plan:'Plan',keep:'Keep',proof:'Trace',origin:'Sources'};
 let c=cases[0],q=Trace.blank(c),tab='compare',pairN=0,expanded=false,showIndex=false;
 const report=message=>{$('alert').textContent=message;$('alert').hidden=!message};
 const plus=(arr,k)=>arr.includes(k)?arr.filter(x=>x!==k):[...arr,k];
@@ -23,6 +23,7 @@ const list=ks=>csv(ks.map(k=>c.columns[k]));
 const raw=x=>JSON.stringify(x,null,2);
 function format(v,k){
   if(c.custom)return String(v);
+  if(c.id==='uses'&&k==='kept'&&v==='-')return 'None';
   if(v===null)return k==='register'?'No reference':'Held';
   if(typeof v==='boolean')return v?'Yes':'No';
   if((k==='act')&&v==='L')return 'Left';
@@ -51,7 +52,7 @@ function select(id){
   render();window.scrollTo(0,0);
 }
 function tabGo(t){
-  tab=t;render();$('tabs').scrollIntoView({block:'start'});
+  tab=t;render();$(t==='keep'?'answer':'tabs').scrollIntoView({block:'start'});
 }
 function edit(update,dest='',top=true){
   const s={...q,...update};
@@ -100,7 +101,7 @@ function header(){
   $('mast').replaceChildren(line(p('Fable Inquiry   /   '+(c.custom?'Supplied here':c.modes?'Deduction':'Archived evidence')+'   /   '+String(cases.indexOf(c)+1).padStart(2,'0'),'kicker'),
       button('Reset case',()=>{expanded=false;edit(Trace.blank(c),'compare',false);report('')},'link')),
       h('h1','',c.title),p(c.about,'lead'));
-  if(q.target!==c.target||raw(q.view)!==raw(c.view)||q.mode!==(c.modes?Object.keys(c.modes)[0]:'records'))
+  if(tab!=='keep'&&(q.target!==c.target||raw(q.view)!==raw(c.view)||q.mode!==(c.modes?Object.keys(c.modes)[0]:'records')))
     $('mast').append(info('Current question',c.modes?c.modes[q.mode].label+' · '+c.columns[q.target]:
       'Could '+(q.view.length?list(q.view):'one constant answer')+' determine '+c.columns[q.target]+' for this selection?'));
 }
@@ -179,6 +180,7 @@ function sampleButton(){
   return button(narrow?'Use all '+c.rows.length+' rows':'Use five-row extract',()=>edit({skip:narrow?[]:cut}));
 }
 function compare(a,box){
+  if(c.custom||c.id==='uses')box.append(button('What must be kept until later? →',()=>tabGo('keep'),'primary'));
   if(c.id==='access')box.append(line(button('Check a two-reading plan →',()=>tabGo('plan'),'primary'),button('Explore the proof for many senses',bounds,'link')));
   if(c.modes){
     box.append(h('h3','','How are the settings combined?'));
@@ -368,6 +370,7 @@ function origin(box){
   box.append(button('See related study paths',()=>study(c.study)));
 }
 /*TABLE_VIEW*/
+/*CARRY_VIEW*/
 /*GAP_VIEW*/
 /*PLAN_VIEW*/
 /*BOUNDS_VIEW*/
@@ -379,7 +382,7 @@ function render(){
   browse();header();answer(a);
   $('tabs').replaceChildren();
   for(const [k,title]of Object.entries(titles)){
-    if(k==='gaps'&&!c.domains||k==='plan'&&c.modes)continue;
+    if(k==='gaps'&&!c.domains||(k==='plan'||k==='keep')&&c.modes)continue;
     const b=button(title,()=>tabGo(k),tab===k?'active':'');
     if(tab===k)b.setAttribute('aria-current','page');
     $('tabs').append(b);
@@ -388,6 +391,7 @@ function render(){
   if(tab==='compare')compare(a,box);if(tab==='rows')grid(a,box);
   if(tab==='gaps')conditional(a,box);
   if(tab==='plan')planCard(box);
+  if(tab==='keep')carryCard(box);
   if(tab==='proof')trace(a,box);if(tab==='origin')origin(box);
   for(const d of box.querySelectorAll('details'))if(open.includes(d.firstChild.textContent))d.open=true;
   const now=box.querySelector('.matrix');if(now){now.scrollTop=pos[0];now.scrollLeft=pos[1]}
@@ -409,10 +413,12 @@ function write(){
     const packet=Trace.save(c,q,ed.logic,comment.value);
     download(c.id+'-question.json',raw(packet)+'\n','application/json');close();
   },'primary'),button('Download trace',()=>{
-    const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q)},text=[c.title,'',c.grant,'',
+    const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q),earlierMessage:Carry.solve(Trace,c,q),
+      ...(q.carry?.full?{grid:c.whole}:{})},text=[c.title,'',c.grant,'',
         'Rule under consideration',c.modes?c.modes[q.mode].label:list(q.view),'Requested result · '+c.columns[q.target],
         'Comparison · '+res.verdict+' on '+res.included+' of '+res.outOf+' rows',
         'A table that fits cannot establish how the recipient acted.',c.limit,'',
+        'Keep compares the roles in earlierMessage separately from the simultaneous verdict. Rows in a full grid refer to the grid list, numbered from zero.',
         'Personal notes',comment.value,'','Reader edition · '+ed.edition,
         'The original checks below concern the original claim. They do not change the question above.','',
         raw(res), '',...(c.custom?['Source · supplied table. See your saved question for its complete text.']:['Source files in this edition',raw(ed.sources)])].join('\n');
@@ -446,7 +452,8 @@ function guide(){
       info('4. Inspect the argument','Trace checks specific premises of the original explanation. Their interpretation is written by the investigator. Sources shows the relevant passage, who received what, assumptions and file references.'),
       info('5. Try the Plan tab','One reader may inspect selected columns from a fixed table. Which can wait until the reader knows which one would help? Try Which reading can wait?'),
       info('6. Change the kind of rule','Try the two switches. The same four rows can admit a common table for one reader and make it impossible for two privately instructed switches to do the job.'),
-      info('7. Bring your own table','Open Cases, then Add your own table. Paste a small set of requirements, or try one of the proofs. Trace now checks pairs for a new question too.'),
+      info('7. Keep the use open','In Keep assign columns to an earlier sender, a later inspection or a required use. Then see how many different earlier messages are necessary. Try What if we learn the use only later?'),
+      info('8. Bring your own table','Open Cases, then Add your own table. Paste a small set of requirements, or try one of the proofs. Trace now checks pairs for a new question too.'),
       p('No machine is being run. Numerical records are extracts from earlier work. The switches use requirements from a proof. The archive search covers case titles, row labels and the research index.','mini tight'),
       button('Start with the partners',()=>{close();select('partners')},'link'));
   modal('How to trace a claim',steps);
@@ -469,6 +476,7 @@ window.matchMedia('(max-width:800px)').addEventListener('change',hideDrawer);
 $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. Selected records and stated rules. No Ada runs here.';
 function route(){
   const dest=location.hash.slice(1);
+  if(dest==='keep'){select('uses');tab='keep';render();window.scrollTo(0,0);return}
   if(dest==='table'){if(!$('mast').firstChild)select(cases[0].id);paste();return}
   if(dest==='bounds'){if(!$('mast').firstChild)select(cases[0].id);bounds();return}
   select(cases.find(x=>x.id===dest)?.id||cases[0].id);

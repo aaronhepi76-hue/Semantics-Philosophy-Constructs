@@ -21,6 +21,8 @@ function check(){
       .join(' ').toLowerCase().includes(phrase));
     return put(Object.fromEntries(results));
   }
+  const keep=args[0]==='--keep';
+  if(keep)args.shift();
   const plan=args[0]==='--plan';
   if(plan)args.shift();
   const full=args[0]==='--trace';
@@ -47,6 +49,18 @@ function check(){
     }
     if(target)q.target=target;
   }
+  if(keep){
+    if(!q.carry)throw Error('No earlier message in this case.');
+    if(args[0]!=='--open'){
+      for(const [e,k] of [['BEFORE','before'],['LATER','after'],['USES','uses']]){
+        if(e in process.env)q.carry[k]=process.env[e]?process.env[e].split(','):[];
+      }
+      if('READ_LIMIT' in process.env)q.carry.budget=Number(process.env.READ_LIMIT);
+      q.carry.full=process.env.FULL_GRID==='1';
+    }
+    const result=require('./carry.js').solve(T,c,q);
+    return put({case:c.id,logic:d.logic,question:q.carry,result,...(q.carry.full?{grid:c.whole}:{})});
+  }
   if(plan||full){
     if(plan&&args[0]!=='--open'){
       q.reads=Number(process.env.READ_LIMIT||'2');
@@ -56,6 +70,10 @@ function check(){
     if(plan)return put({case:c.id,question:q,consultation:answer});
   }
   const result=T.summary(c,q);
+  if(full&&!c.modes){
+    result.earlierMessage=require('./carry.js').solve(T,c,q);
+    if(q.carry.full)result.grid=c.whole;
+  }
   if(full&&!c.modes)result.consultation=require('./plan.js').solve(T,c,q);
   result.version={case:c.custom?'supplied':c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;

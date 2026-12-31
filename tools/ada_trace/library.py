@@ -226,6 +226,7 @@ def catalogue():
     more()
     wires()
     timetable()
+    age_comparison()
     for c in CASES:
         if 'modes' not in c:
             context(c)
@@ -339,6 +340,8 @@ def context(c):
                 'The examiner calculated both flags. At these 95 fully available centres usable means exactly a nonuniform shift. The short test is also calculated from the completed films. A fit using the shift recovers a definition.'),
       'rail':('as the rail accepts a reference','register','computed','out back',
               'The selector’s list precedes the delivery. The rail does not receive that list. Neither destination has been visited yet.'),
+      'uses':('at the two later attachments','kept ageE ageL','','usedL',
+              'The receiver has its set and both ages. The edits are later comparisons. Keep asks a new question about hypothetical reports.'),
       'access':('in the examiner’s proposed order of reading','','sent first again','',
                 'These three entries occur at different stages. The reader is examining saved records. Keeping the sent entry past release requires a surviving copy. Try the Plan tab with and without this permission.'),
       'packet':('after the transmission but before release','','given sent','first out again back',
@@ -532,6 +535,18 @@ def annotate(c):
         step('All six references arrived as sent','Transfer is faithful in these six cases. An edited transmission belongs to the next case.',
              *(eq('@sent'+str(i),str(i)+'.register') for i in range(6)))
         c['see']='packet'
+    if case=='uses':
+        step('Four retained sets meet one pair of ages',
+             'The responses to changing the two entries exhibit all four combinations. A report of either use on demand would need four messages in these rows alone.',
+             *(eq('0.'+k,str(i)+'.'+k) for k in ['ageE','ageL'] for i in [1,2,3]),
+             *(ne(str(i)+'.kept',str(j)+'.kept') for j in range(4) for i in range(j)),
+             *(val(str(i)+'.used'+k,v) for i,pair in enumerate([(False,False),(True,True),(False,True),(True,False)])
+                         for k,v in zip('EL',pair)))
+        step('The retained preparation does not by itself settle either use',
+             'Changing the age of L can change its use with E’s age fixed. Changing the age of E can change its use with L’s age fixed.',
+             eq('1.kept','5.kept'),eq('1.ageE','5.ageE'),ne('1.ageL','5.ageL'),ne('1.usedL','5.usedL'),
+             eq('1.kept','9.kept'),eq('1.ageL','9.ageL'),ne('1.ageE','9.ageE'),ne('1.usedE','9.usedE'))
+        c['see']='sender'
     if case=='access':
         step('What can distinguish the two changed messages?',
              'The two reads agree between an edit to the delivery and an edit to the offer. What was sent distinguishes them.',
@@ -675,3 +690,53 @@ def timetable():
         'The two-reading result concerns just the original six records and requires continued access to what was sent. The larger set contains opposite demands for identical triples. The rail did not have the examiner’s information.',
         {'sent':'Entry sent','first':'First value read','again':'Second value read','kind':'Which operation was altered'},
         rows,['sent','first','again'],'kind',textref(path,63,88),initialSkip=[6,7,8])
+
+def age_comparison():
+    path='experiments/late-reading/evidence/pairs/later.csv'
+    data=doc(path)
+    assert data[0][6:13]==['immediate','received','sent','links','words','edit_E','edit_L']
+    def read(line):
+        row=data[line-1]
+        immediate,received,_,links,words,edit_e,edit_l=row[6:13]
+        ticks=lambda s:[i for i,x in enumerate(s) if x!='.']
+        e,l=ticks(immediate)
+        arrival,returned=ticks(received)
+        assert returned-arrival==4 and e<l<arrival
+        used=words!=edit_e,words!=edit_l
+        assert ('E' in links,'L' in links)==used
+        return row[2],arrival-e,arrival-l,*used
+    # Preserve the list of all matching lines, including duplicate traces.
+    groups={}
+    for line in range(2,len(data)+1):
+        groups.setdefault(read(line),[]).append(line)
+    assert len(data)-1==5832 and len(groups)==345
+    whole=[[*k,v] for k,v in groups.items()]
+    rows=[]
+    for off in (0,6,8,13):
+        for first in (40,688,1012,1660):
+            line=first+off
+            kept,a,b,e,l=read(line)
+            def projected(cols,feature,value):
+                raw=[data[line-1][i] for i in cols]
+                return dict(src=path,ptr=f'/{line-1}/'+','.join(str(x) for x in cols),
+                            raw=raw,op=feature,v=value)
+            prefix='Tick of first delayed reply minus tick of '
+            cells=[cell(path,f'/{line-1}/2'),
+                   projected((6,7),prefix+'first opening',a),
+                   projected((6,7),prefix+'second opening',b),
+                   projected((10,11),'Expression list changed on editing the first entry',e),
+                   projected((10,12),'Expression list changed on editing the second entry',l)]
+            assert cells[0]['v']==kept
+            rows.append((f'Line {line}',cells))
+    add('uses','late-reading','What if we learn the use only later?',
+        'A delayed value meets two entries. Editing each entry separately shows which affected the expression. In Keep, compare a known use with preserving the ability to report either one.',
+        'The recipient kept the ages shared across two earlier examples. Later it attached entries and formed expressions. The separate edits and the request for a report belong to the examiner.',
+        'E is the first opening and L the second in the later episode. Each age counts ticks until receipt. “–” in the retained set denotes no common age. All pulse journeys here take four ticks.',
+        'The report concerns use of an entry. Neither a retained age nor a change to an expression identifies the true outside source. Keep also offers the full restricted grid.',
+        {'kept':'Ages kept','ageE':'Age of E','ageL':'Age of L','usedE':'Did E matter?','usedL':'Did L matter?'},
+        rows,['kept','ageE','ageL'],'usedE',
+        textref('experiments/late-reading/README.md',67,81),
+        defaults=dict(before=['kept'],after=['ageE','ageL'],uses=['usedE','usedL'],budget=1,full=False),
+        whole=whole,derived=textref('experiments/late-reading/evidence/two_openings.py',45,57),
+        promotion=textref('experiments/late-reading/evidence/two_openings.py',89,111),
+        firingRule=textref('experiments/late-reading/evidence/receiver.py',30,46))

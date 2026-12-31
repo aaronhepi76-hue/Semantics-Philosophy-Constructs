@@ -254,3 +254,92 @@ for(const bad of [null,'','h|i|j\na|a|a\nb|b','h|i|i\na|1|x\nb|1|x','h|i|r\na|1|
     'h|i|r\na||x\nb|1|x','h|i|r\na|1|x\nb|1|\u202Ex','h|i|r\na|1|x\nb|1|'+('x'.repeat(121))])
   assert.throws(()=>Tables.parse(bad));
 console.log('Checked literal table entry, limits, row labels, exact text and round trips.');
+
+// Verify the earlier-message certificates against the fixed rows. This
+// check uses the independent tree checker above, not a model or simulation.
+const Carry=require('./carry.js');
+function message(c,update={},rest={}){
+  const q=T.blank(c);Object.assign(q,rest);Object.assign(q.carry,update);
+  const a=Carry.solve(T,c,q),data=Carry.dataset(c,q),H=q.carry;
+  if(!a.types)return a;
+  const rows=group=>group.flatMap(i=>a.types[i].rows);
+  const same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+  const read=(i,k)=>data.rows[i].cells[k].v;
+  const check=(t,goal,group)=>walk(data,{target:goal,early:[]},t,rows(group),H.after,H.budget);
+  if(a.state==='impossible'){check(a.failed,a.use,[a.type]);return a}
+  if(a.state!=='fits')return a;
+  const actual=a.messages.flatMap(m=>m.group).sort((x,y)=>x-y);
+  assert.deepEqual(actual,a.types.map((_,i)=>i));
+  const seen=new Set();
+  for(const t of a.types){
+    const name=JSON.stringify(t.values);
+    assert.ok(!seen.has(name));seen.add(name);
+    for(const i of t.rows)assert.deepEqual(t.values,H.before.map(k=>read(i,k)));
+  }
+  assert.deepEqual(rows(actual).sort((x,y)=>x-y),data.rows.map((_,i)=>i).filter(i=>!q.skip.includes(i)));
+  for(const m of a.messages){
+    assert.deepEqual(m.readers.map(r=>r.use),H.uses);
+    for(const r of m.readers)check(r.plan,r.use,m.group);
+  }
+  if(a.method==='common'){
+    for(const part of [a.joint,...a.separate]){
+      const seen=new Set();
+      for(const d of part.differences){
+        const [i,j]=d.pair;
+        assert.ok(H.after.every(k=>same(read(i,k),read(j,k))));
+        assert.ok(!same(read(i,d.use),read(j,d.use)));
+        if(part.use)assert.equal(d.use,part.use);
+        const p=d.types.map((k,l)=>{
+          assert.ok(a.types[k].rows.includes(d.pair[l]));
+          return part.parts.findIndex(g=>g[0]===k);
+        });
+        assert.ok(p[0]>p[1]&&p[1]>=0);seen.add(JSON.stringify(p));
+      }
+      assert.equal(seen.size,part.count*(part.count-1)/2);
+    }
+  }else{
+    for(const b of a.bad)check(b.failure,b.use,b.group);
+    // Enumerate partitions directly on the small examples. This bound
+    // uses only verified obstructions and no dynamic programming counts.
+    if(a.types.length<=7){
+      function possible(limit,i=0,groups=[]){
+        if(i===a.types.length)return true;
+        for(let j=0;j<=groups.length&&j<limit;j++){
+          const g=[...(groups[j]||[]),i];
+          if(a.bad.some(b=>b.group.every(k=>g.includes(k))))continue;
+          const next=groups.slice();next[j]=g;
+          if(possible(limit,i+1,next))return true;
+        }
+        return false;
+      }
+      assert.ok(!possible(a.joint.count-1));
+      assert.ok(possible(a.joint.count));
+    }
+  }
+  return a;
+}
+const uses=find('uses'),choices=Tables.parse(Tables.sample.three);
+for(const full of [false,true]){
+  assert.equal(message(uses,{full,budget:0}).state,'impossible');
+  for(const budget of [1,2,3]){
+    const a=message(uses,{full,budget});
+    assert.equal(a.joint.count,full?23:4);
+    assert.deepEqual(a.separate.map(s=>s.count),full?[15,15]:[2,2]);
+    assert.equal(a.contexts,full?15:4);
+  }
+}
+assert.equal(message(uses,{full:true},{skip:[4]}).state,'masked');
+assert.equal(message(uses,{},{hide:['0.kept']}).state,'open');
+assert.throws(()=>message(uses,{uses:[]}));
+assert.throws(()=>message(uses,{before:['kept','usedE']}));
+assert.throws(()=>message(uses,{full:true,after:[]}));
+assert.throws(()=>message(choices,{full:true}));
+for(const budget of [1,2,3]){
+  const a=message(choices,{budget});
+  assert.equal(a.joint.count,budget===3?1:2);
+  assert.deepEqual(a.bad.map(b=>b.group),budget===3?[]:[[0,1,2]]);
+}
+const numeric=uses.whole.flatMap(g=>g[5]).sort((a,b)=>a-b);
+assert.deepEqual(numeric,Array.from({length:5832},(_,i)=>i+2));
+for(const object of edition.cases)if(!object.modes)message(object);
+console.log('Verified early messages, later procedures, smaller-code obstructions and coverage of all 5,832 source lines.');
