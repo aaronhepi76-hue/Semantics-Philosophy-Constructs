@@ -27,3 +27,11 @@ I expect all 14 demands, every pair, the starting division and every smallest en
 This is a comparison of formal requirements in the unmodified Trace reader. No physical experiment, trial of Ada or change to its records is proposed.
 
 Also check the relationship between the number of disjoint causes of a collision and the number of minimal ways to avoid all collisions. Use a baseline of nine zeros and three other rows that differ from it on disjoint triples of fields. Give the baseline alone the opposite reply. A minimal sufficient selection should consist of one member of each triple. Any smaller selection working, or any such selection failing, defeats that account.
+
+## A cost that the first question did not include
+
+After seeing the interference comparison, add a second job. An unprotected branch operates just when the undisturbed input X is positive and the interfering pulse is absent. Hold its law fixed. The reader may be asked which early case occurred or whether that other branch operated. The earlier message cannot anticipate the later X, pulse or requested use. For either job the reader still gets one late reading.
+
+A simpler expectation would be that three late values suffice, since they distinguish three early cases. I think the new demand defeats it. Under ordinary mixing the branch can be read from W. Under protection, two B2 records with opposite answers agree on every permitted late contact. No number of messages about the early case could restore the distinction about the later pulse.
+
+Now allow W to be any deterministic function of X and the pulse. P and R stay fixed. A first move without a spare message has to serve a triple containing an original pair. Only A1 B1 B2 has disjoint possible X values and contains an original pair. Both jobs require W there. The number of different pairs of required answers is five. I expect no four-valued W to do and a five-valued reading to suffice. A different first move, a way to use different fields for the two jobs, a smaller coding that works, or a failure to maintain both jobs at some step with five readings would defeat this account. Keep all fourteen histories. Use separate question files and the frozen reader. No Ada trial or repair.
