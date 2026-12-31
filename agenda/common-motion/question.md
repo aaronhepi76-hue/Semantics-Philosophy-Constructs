@@ -1,0 +1,13 @@
+# Could the lights have moved together?
+
+31 December 2026 · Question for criticism before deciding what to investigate. No trial. [Which directions look alike?](../../reports/relative-turn/README.md)
+
+An apparatus can recover which steps connect earlier and later places. It can still fail to distinguish the actual movement. What would have to be available for it to respond differently according to whether **every light could have taken the same step in the same direction**? Is this the right comparison if the eventual concern is a boundary between moving things?
+
+Begin with two complete pictures of occupied grid positions. Every earlier place supplies exactly one later place by a unit axial step. Every later place is supplied once. There is a legal movement. Take one finite, connected group of contacts. All geometrically possible unit contacts between the two times are present, whether they can be used or not. No individual colour, pair of marks or starting place is given. Keep the common time roles, size bound and counted local reports of the [direction study](../../papers/one-direction-bit.md). No one sees a table of the original coordinates. Compare fixed groupings of the four headings and, separately, local relations between incident contacts.
+
+The proposed output is one common condition formed before any later activity. At first it need only give the distinction between existence and impossibility of such a movement, without saying what direction it has. Would it also separate a common motion being possible from being required? What changes if the desired effect concerns **two nearby arrivals** or a boundary at a specified place rather than every light in the connected group?
+
+The [earlier camera work](../../papers/what-must-travel-with-a-moving-light.md#2-a-common-motion-without-a-known-owner) allowed several paths to supply the same light and assumed known velocities. The [line and ring work](../../papers/how-far-can-agreement-depend.md) concerns two arrivals with two possible headings. The [recent result](../../papers/one-direction-bit.md) concerns incidence, relative roles and two supplied marks. None of these establishes that co-motion amounts to being part of one individual. Conversely a change of heading within a group could come from one turning thing.
+
+Challenge the value and scope of the comparison. Would it be enough to use a simpler condition the grants already supply? What difference would matter for a first step towards segmenting a moving image? Identify any reliance on a clock, endpoint, centre, neighbourhood or coordinate system already supplied. A geometric equality determined by the investigator is different from a signal available at a particular place in a recipient.
