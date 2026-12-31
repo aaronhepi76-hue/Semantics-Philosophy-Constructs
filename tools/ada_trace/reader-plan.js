@@ -2,7 +2,8 @@ function planCard(box){
   const record=k=>'“'+c.columns[k]+'”';
   const target=record(q.target);
   const P=Plan.solve(Trace,c,q);
-  const title={fixed:'One order can be fixed in advance',adaptive:'The next reading depends on the first answer',
+  planConclusion(P);
+  const title={fixed:'One order can be fixed in advance',adaptive:'Which field to read next depends on earlier replies',
     blocked:'No plan can settle every case in time',conflict:'Even all the selected inputs would fall short',
     empty:'Too few rows',open:'A proposed reading is missing'};
   box.append(h('h3','','What if we cannot read everything together?'),
@@ -22,6 +23,8 @@ function planCard(box){
     for(const k of q.view)fields.append(press(button(c.columns[k],()=>edit({early:plus(q.early,k)},'plan',false),''),q.early.includes(k)));
     box.append(fields,p('All selected fields are available at first. Any marked here disappear after that first consultation. Everything already read stays with the examiner.','mini'));
   }
+  const inactive=q.early.filter(k=>!q.view.includes(k));
+  if(inactive.length)box.append(p('First-only if selected again · '+list(inactive)+'.','mini'));
   const pane=div('hypothesis planResult');
   pane.append(cap('One procedure for every case'),h('h3','',title[P.state]));
   if(P.state==='empty')pane.append(p('Include at least two rows to compare answers.'));
@@ -68,4 +71,35 @@ function planCard(box){
   if(c.id==='access')box.append(info('What does the plan rely on?',
     'Try two readings with none expiring. Then let Entry sent expire. A comparison that uses the earlier message only after a release needs that message to have survived somewhere.'));
   else box.append(button('See the five kinds of change on the rail',()=>{select('access');tabGo('plan')},'link'));
+}
+
+function planConclusion(P){
+  const frame=div('result '+(['fixed','adaptive'].includes(P.state)?'fits':['blocked','conflict'].includes(P.state)?'conflict':'open'));
+  const banner=div('verdict'),result=div();
+  const t={fixed:'A fixed list suffices',adaptive:'Only a conditional plan works',open:'The complete table is unavailable',
+           empty:'Too few rows',blocked:'No plan meets this limit',conflict:'Even all the selected fields together fail'};
+  result.append(h('h2','',t[P.state]),p('Plan · '+q.reads+(q.reads===1?' consultation':' consultations')+' at most. The result required is “'+c.columns[q.target]+'”.'));
+  const selected=q.early.filter(k=>q.view.includes(k));
+  result.append(p('Selected · '+list(q.view)+'. '+(selected.length?'First consultation only · '+list(selected)+'.':'All remain available.'),'mini tight'));
+  banner.append(result);frame.append(banner);$('answer').replaceChildren(frame);
+  if(q.hide.length||q.skip.length)$('answer').append(line(p(q.skip.length+' excluded · '+q.hide.length+' withheld','mini'),
+    button('Restore rows and values',()=>edit({skip:[],hide:[],withhold:[]},'plan',true),'link')));
+  if(q.skip.length&&['fixed','adaptive'].includes(P.state))
+    $('answer').append(button('Challenge this plan with excluded rows',()=>planChallenge(),'link'));
+}
+function planChallenge(){
+  const a=Plan.extend(Trace,c,q),d=div();
+  d.append(p('Restore '+q.skip.length+' rows. Keep '+q.reads+(q.reads===1?' consultation':' consultations')+' at most. The same fields expire. All hidden cells stay hidden.'));
+  const text={conflict:'The selected fields can agree with incompatible results.',blocked:'Every plan fails under the same reading limit and expiry rules.',
+    open:'Some readings are unavailable. The extension remains open.',fixed:'A fixed order works on the larger set.',adaptive:'A conditional plan works. No one fixed list does.'};
+  d.append(info('Allowing a new plan',text[a.state]));
+  if(a.held){
+    const held={conflict:'The plan shown cannot keep all its previous choices and stopping points.',open:'The extension is open.',fits:'The decisions and stopping points shown can be kept.'};
+    d.append(info('Keeping earlier choices',held[a.held.state]));
+    if(a.held.pair)d.append(p('A previous stopping point gives the wrong answer for a restored row. Compare '+a.held.pair.map(i=>c.rows[i].name).join(' / ')+'.','tight'));
+    if(a.held.rows)d.append(p('An unfamiliar answer leaves too little access for '+a.held.rows.map(i=>c.rows[i].name).join(' / ')+'.','tight'));
+    d.append(p('New branches after a previously unseen reply may be filled in freely within the original permissions.','mini tight'));
+  }
+  d.append(button('Restore rows and inspect the result',()=>{close();edit({skip:[]},'plan')},'primary'));
+  modal('Will the plan still work?',d);
 }

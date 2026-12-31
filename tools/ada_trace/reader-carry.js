@@ -46,9 +46,11 @@ function carryCard(box){
   $('answer').replaceChildren(summary);
   if(q.skip.length||q.hide.length)$('answer').append(line(p(q.skip.length+' excluded · '+q.hide.length+' withheld','mini'),
       button('Restore rows and values',()=>edit({skip:[],hide:[]},'keep',false),'link')));
+  if(q.skip.length&&r.state==='fits'&&!H.full)$('answer').append(button('Challenge this message count with excluded rows',carryChallenge,'link'));
   box.append(h('h3','','What must survive until the use is known?'),
     p('One process sees only the earlier values and leaves one message. The next process gets that message and learns which one of the results it must give. It may then consult designated later entries, one at a time. It cannot use row names.','tight'),
     p('This is an examiner’s question about the same rows. Its field assignments are separate from Question and Plan. Every use is possible on every row. The table is fixed. A different use is never a second request in the same trial.','mini tight'));
+  if(q.early.length)box.append(p('Plan has first-only settings for '+list(q.early)+'. Keep is a separate comparison. Its later fields remain available throughout inspection.','mini tight'));
   if(c.whole){
     const big=button(H.full?'Return to the 16 selected rows':'Check all 5,832 archived rows',()=>{
       if(H.full)change({full:false});
@@ -87,7 +89,7 @@ function carryCard(box){
     }
     box.append(setup,p('An optional Old message column names the previous instruction for each earlier observation. It never supplies the proposed procedure with a new input.','mini'),p('Choose one to three uses. Add another before removing the last one. Assigning a column grants access at that stage, even if the recipient in the study did not have it.','mini'),
       line(button('Reset these roles',()=>change(Carry.initial(c)),'link'),
-      button('Start from Question',()=>change({before:[],after:[...q.view],uses:[q.target],budget:q.reads,full:false,legacy:''}),'link')));
+      button(q.early.length?'Copy inputs and limit without expiry':'Copy inputs and limit from Question',()=>change({before:[],after:[...q.view],uses:[q.target],budget:q.reads,full:false,legacy:''}),'link')));
   }
   if(r.state==='impossible'){
     const bad=fold('Why even full earlier access fails',box);
@@ -179,4 +181,19 @@ function carryCard(box){
   if(c.id==='uses')box.append(info('Which activity is this about?',
     'The actual recipient retained the common ages and prepared expressions. The two reports are the examiner’s reading of separate edits to E and L. Asking for a report and restricting later inspection are new assumptions.'));
   else box.append(button('Open the archived two-entry case',()=>{select('uses');tabGo('keep')},'link'));
+}
+
+function carryChallenge(){
+  const a=Carry.extend(Trace,c,q),d=div();
+  d.append(p('Restore '+q.skip.length+' rows without changing which fields are early, which are late or the permitted number of consultations. Withheld values stay withheld.'));
+  const answer={fits:'Before · '+a.previousCount+'. After · '+a.count+'.',open:'A required cell is hidden.',limit:'The enlarged irregular table exceeds the tool’s limit.',
+    impossible:'Even a full description of the earlier record no longer suffices.'};
+  d.append(info('Required messages with a fresh design',answer[a.state]));
+  if(a.oldMessage){
+    d.append(p(a.oldMessage.state==='checked'?'Preserving the supplied old message as well requires '+a.oldMessage.count+' different labels after restoration.':
+      'On the larger set, a single early record would give different old labels. The supplied label cannot be a deterministic message of these fields.','tight'));
+  }
+  d.append(p('These counts allow the grouping and later procedures to change. Equal counts alone do not show that a particular rule still works.','mini tight'),
+    button('Restore rows and inspect the result',()=>{close();edit({skip:[]},'keep')},'primary'));
+  modal('What would the whole set require?',d);
 }

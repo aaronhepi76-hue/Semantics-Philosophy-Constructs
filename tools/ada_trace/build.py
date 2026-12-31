@@ -20,6 +20,7 @@ def part(name):
 def package():
     book=json.loads((ROOT/'memory/studies.json').read_bytes())
     index={id:dict(title=r['title'],aliases=r['aliases'],comparison=r['comparison'],
+                   studies=[k for k in r['depends'] if k in book],
                    paths=[p for p in r['refs'] if not p.startswith('memory/')])
            for id,r in book.items()}
     cases=catalogue()

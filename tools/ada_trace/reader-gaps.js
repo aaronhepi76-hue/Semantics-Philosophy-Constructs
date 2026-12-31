@@ -73,7 +73,7 @@ function conditional(a,box){
 function challenge(){
   const a=Challenge.widen(Trace,c,q),holder=div();
   const names=ids=>ids.map(i=>c.rows[i].name).join('   /   ');
-  holder.append(cap('Same question · '+a.restored+' excluded rows considered'),
+  holder.append(cap((c.modes?'Same coupling':'Fields read together')+' · '+a.restored+' excluded rows considered'),
       p(c.modes?c.modes[q.mode].label:'Inputs · '+list(q.view)),
       p('Required result · '+c.columns[q.target],'mini tight'));
   if(a.witness){
@@ -88,7 +88,7 @@ function challenge(){
   }else if(a.state==='open'){
     holder.append(info('Still open','The returned rows include a missing reading needed by this check. Any previous masks remain in place. See Gaps where available for conditional comparisons.'));
   }else{
-    holder.append(info('Some rule still fits','The larger set of records can be accommodated under the same access assumptions. This does not demonstrate what was actually used.'));
+    holder.append(info('Some rule still fits',c.modes?'Some settings fit every row with the same coupling.':'One table fits when the fields are all present together. Plan and Keep have their own tests of the limits on access.'));
   }
   if(a.sameSettings){
     const detail={open:'Some requirements are still open.',limit:'Too many new switches to check here.',
@@ -108,7 +108,7 @@ function challengeControls(a){
   if(!q.skip.length||!['fits','constant'].includes(a.state))return;
   const bar=div('permission');
   bar.append(h('h3','','What about the cases left out?'),
-     p('Keep the same inputs and requirement. Check whether the excluded rows contradict the proposed explanation.'),
+     p(c.modes?'Keep the same inputs, coupling and requirement.':'Use the same inputs together with no reading limit. To check a limited procedure, challenge it on Plan or Keep.'),
      button('Challenge with excluded rows',challenge,'primary'));
   $('answer').append(bar);
 }

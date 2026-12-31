@@ -52,11 +52,10 @@ function select(id){
   render();window.scrollTo(0,0);
 }
 function tabGo(t){
-  tab=t;render();$(t==='keep'?'answer':'tabs').scrollIntoView({block:'start'});
+  tab=t;render();$((t==='keep'||t==='plan')?'answer':'tabs').scrollIntoView({block:'start'});
 }
 function edit(update,dest='',top=true){
   const s={...q,...update};
-  s.early=s.early.filter(x=>s.view.includes(x));
   Trace.validate(c,s);q=s;
   pairN=0;if(dest)tab=dest;
   render();
@@ -88,10 +87,33 @@ function browse(){
   }
   if(!records.length)idx.append(p('No matches in this index. Try a shorter term.','mini'));
 }
-function study(id){
+function study(id,trail=[]){
   const a=ed.index[id],data=div();
   data.append(cap(id),p(a.comparison,'tight'),p('Also indexed under '+a.aliases.join(', ')+'.','mini'));
   for(const x of cases.filter(x=>x.study===id))data.append(button('Open · '+x.title,()=>{close();select(x.id)},'link'));
+  if(trail.length)data.prepend(button('← '+ed.index[trail.at(-1)].title,()=>study(trail.at(-1),trail.slice(0,-1)),'link'));
+  const direct=Object.keys(ed.index).filter(k=>ed.index[k].studies.includes(id));
+  const chains=new Map([[id,[id]]]),queue=[id];
+  while(queue.length){
+    const next=queue.shift();
+    for(const [key,entry] of Object.entries(ed.index)){
+      if(!entry.studies.includes(next)||chains.has(key))continue;
+      chains.set(key,[...chains.get(next),key]);queue.push(key);
+    }
+  }
+  const further=[...chains.keys()].filter(k=>k!==id&&!direct.includes(k));
+  function related(keys,label,back=false){
+    if(!keys.length)return;
+    const group=fold(label+' · '+keys.length,data);
+    for(const key of keys){
+      group.append(button(ed.index[key].title,()=>study(key,[...trail.slice(-20),id]),'study'));
+      if(back)group.append(p(chains.get(key).join(' → '),'mini'));
+    }
+  }
+  related(a.studies,'Earlier work this entry draws on');
+  related(direct,'Direct uses to reconsider if this changes');
+  related(further,'Further studies connected through the index',true);
+  if(a.studies.length||direct.length)data.append(p('These are links recorded in the study index. They indicate where to look. A change to one claim need not invalidate the rest.','mini tight'));
   const refs=fold('Repository paths · '+a.paths.length,data);
   for(const f of a.paths)refs.append(h('pre','',f));
   data.append(p('The full archive contains the listed paths. The standalone reader includes the selected values and passages.','mini tight'));
@@ -163,7 +185,9 @@ function answer(a){
   $('answer').replaceChildren(shell);
   if(!c.modes&&v==='fits'&&a.constraints.kind!=='listed'){
     const b=button('Read access conditions',()=>{tabGo('compare');$('access-limit')?.scrollIntoView()},'link');
-    const msg={later:'This fit uses a later consequence.',elsewhere:'This fit needs access beyond the named recipient.',examiner:'This is an examiner’s fit.'};
+    const msg={later:'A selected field is available only later.',elsewhere:'A selected field is outside this recipient’s record.',examiner:'This is an examiner’s comparison.'};
+    if(a.constraints.kind!=='examiner'&&a.constraints.localSets.some(set=>set.every(k=>q.view.includes(k))))
+      msg[a.constraints.kind]+=' The selected local fields alone already suffice on these rows.';
     $('answer').append(line(p(msg[a.constraints.kind],'mini'),b));
   }
   if(q.skip.length||q.hide.length||q.withhold.length){
@@ -226,7 +250,7 @@ function compare(a,box){
   }
   const access=a.constraints;
   const limit=div('permission '+access.kind);limit.id='access-limit';
-  const name={examiner:'Examiner’s comparison',later:'Too late for this use',elsewhere:'The proposed reader needs other access',listed:'Within the listed access'}[access.kind];
+  const name={examiner:'Examiner’s comparison',later:'Selection includes later information',elsewhere:'Selection includes outside information',listed:'Within the listed access'}[access.kind];
   limit.append(h('h3','',name));
   if(access.at)limit.append(p('Point of use · '+access.at,'mini tight'));
   if(access.later?.length)limit.append(p('Available later · '+list(access.later)));
@@ -240,7 +264,7 @@ function compare(a,box){
   for(const set of a.minima){
     const w=Trace.access(c,{...q,view:set,early:q.early.filter(k=>set.includes(k))});
     const b=button(set.length?list(set):'Constant response',()=>edit({view:set}));
-    b.append(h('small','mini',({examiner:'Examiner only',later:'Includes later information',elsewhere:'Needs other access',listed:'Within listed access'})[w.kind]));
+    b.append(h('small','mini',({examiner:'Examiner only',later:'Includes later information',elsewhere:'Includes outside information',listed:'Within listed access'})[w.kind]));
     items.append(b);
   }
   if(!a.minima.length)items.append(p(a.missing.length?'A result is missing.':a.active.length<2?'Too few records.':'No set of the listed fields separates all the different answers in the visible data.'));
@@ -360,7 +384,7 @@ function origin(box){
   const source=fold('Show the original passage',box);
   source.append(h('pre','',meta.src+' · '+meta.ptr),p(meta.raw,'excerpt'));
   box.append(p('The quoted record here is independent of any hidden value in the working question. Search the full index for other readings.','mini tight'));
-  const rules=[c.gapsource,c.gaprange,c.numbering,c.derived,c.firingRule,c.promotion].filter(Boolean);
+  const rules=[c.gapsource,c.gaprange,c.numbering,c.derived,c.firingRule,c.promotion,c.motor].filter(Boolean);
   if(rules.length){
     const note=fold('Where the rule or derived value came from',box);
     for(const s of rules)note.append(p(s.src+' · '+s.ptr,'mini'),h('pre','',s.raw));
@@ -379,7 +403,7 @@ function render(){
   const a=Trace.examine(c,q);
   const open=[...document.querySelectorAll('#body details[open]')].map(e=>e.firstChild.textContent);
   const old=document.querySelector('.matrix'),pos=old?[old.scrollTop,old.scrollLeft]:[0,0];
-  browse();header();answer(a);
+  browse();header();if(tab!=='plan'&&tab!=='keep')answer(a);
   $('tabs').replaceChildren();
   for(const [k,title]of Object.entries(titles)){
     if(k==='gaps'&&!c.domains||(k==='plan'||k==='keep')&&c.modes)continue;
@@ -414,6 +438,7 @@ function write(){
     download(c.id+'-question.json',raw(packet)+'\n','application/json');close();
   },'primary'),button('Download trace',()=>{
     const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q),earlierMessage:Carry.solve(Trace,c,q),
+      ...(q.skip.length?{extensions:{joint:Challenge.widen(Trace,c,q),plan:Plan.extend(Trace,c,q),keep:Carry.extend(Trace,c,q)}}:{}),
       ...(q.carry?.full?{grid:c.whole}:{})},text=[c.title,'',c.grant,'',
         'Rule under consideration',c.modes?c.modes[q.mode].label:list(q.view),'Requested result · '+c.columns[q.target],
         'Comparison · '+res.verdict+' on '+res.included+' of '+res.outOf+' rows',

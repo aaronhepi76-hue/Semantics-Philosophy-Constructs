@@ -376,9 +376,14 @@ def context(c):
         c['permissions']['out']=dict(at='on the first release',permitted=['received','first'],
             outside=['given','sent'],later=['again','back'],
             note='The scalar value read on release is a result of following the reference. The original packet supplies the fixed offset.')
-        c['permissions']['back']=dict(at='on the second release',permitted=['received','again'],
-            outside=['given','sent','first','out'],later=[],
-            note='The reference can be the same while the value it reads changes. The first read is not copied into the slot on the second release.')
+        c['permissions']['back']=dict(at='across the rail on its second release',permitted=['received','again','out'],
+            outside=['given','sent','first'],later=[],
+            note='The reference and the current slot value reach different parts. The motor starts at the first destination and reads that position when it receives the next target. Its position can affect the route. The new target comes from the second read. The original read is not separately retained here.')
+        c['motor']=textref('experiments/private-inlets/evidence/wider.py',54,67)
+        for row in c['rows']:
+            x=row['cells']['out']
+            motor=cell(x['src'],'/'+x['ptr'].split('/')[1]+'/use/last/route/2')
+            assert motor['v']['part']=='motor' and int(motor['v']['symbol'])==x['v']
     if c['id']=='sender':
         c['permissions']['picked']=dict(at='while the timing rule selects an entry',permitted=['duration'],
               outside=['first','late','source'],later=['expr'],
@@ -507,12 +512,14 @@ def annotate(c):
              ne('0.fired','1.fired'),ne('0.load','1.load'),ne('0.answer','1.answer'))
         step('Prevent further writing after priming','The same difference in current firing no longer produces different later answers.',
              eq('0.fired','2.fired'),eq('1.fired','3.fired'),ne('2.fired','3.fired'),
+             ne('0.load','1.load'),ne('0.answer','1.answer'),
              eq('2.load','3.load'),eq('2.answer','3.answer'))
         step('Allow the last write after the same priming','The later distinction returns.',
              eq('2.answer','3.answer'),eq('2.fired','4.fired'),eq('3.fired','5.fired'),
              eq('2.load','3.load'),ne('4.load','5.load'),eq('4.answer','0.answer'),
              eq('5.answer','1.answer'),ne('4.answer','5.answer'))
         step('Break the route','This cut removes the last-visit distinction as well.',
+             ne('0.fired','1.fired'),ne('0.answer','1.answer'),
              eq('6.fired','7.fired'),eq('6.answer','7.answer'))
         step('Drop even the priming writes','The same zero strength can now lead to a different answer.',
              val('3.load',0),eq('3.load','9.load'),ne('3.drive','9.drive'),ne('3.answer','9.answer'))
@@ -609,8 +616,9 @@ def annotate(c):
         step('The intact records match','The order of retention differs, but the entire observed sequence agrees.',
              ne('0.retained','1.retained'),eq('0.intact','1.intact'))
         step('An intervention separates the routes','The fifth responses depend differently on the earlier delivery.',
-             ne('0.blocked','1.blocked'),val('0.effect','0'),val('1.effect','1'))
+             eq('0.intact','1.intact'),ne('0.blocked','1.blocked'),val('0.effect','0'),val('1.effect','1'))
         step('A different continuation reverses the verdict','Only the first order crosses zero on this second use.',
+             eq('0.intact','1.intact'),ne('0.blocked','1.blocked'),val('0.effect','0'),val('1.effect','1'),
              val('0.normal','1/420'),val('0.edit','-1/210'),val('1.normal','1/420'),val('1.edit','22/105'))
         c['see']='write'
     if case=='camera':

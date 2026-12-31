@@ -384,3 +384,30 @@ assert.throws(()=>message(otherRule,{legacy:'f1'}));
 assert.equal(message(uses,{legacy:'usedL',uses:['usedE']}).old.state,'invalid');
 assert.equal(message(uses,{before:['kept','ageE'],after:['ageL'],uses:['usedL'],legacy:'usedE'}).old.count,4);
 console.log('Verified old labels, including a label that cannot be made from the earlier data.');
+
+// Preserving the answer, the count and the procedure are distinct demands.
+const firstFour=edit('uses',{reads:1,skip:Array.from({length:12},(_,i)=>i+4)});
+assert.equal(C.widen(T,uses,firstFour).state,'fits');
+const restored=P.extend(T,uses,firstFour);
+assert.equal(restored.state,'blocked');
+assert.equal(restored.original,'fixed');
+assert.deepEqual(restored.held,{state:'conflict',pair:[1,9],cause:'settled'});
+const twoAllowed=P.extend(T,uses,{...firstFour,reads:2});
+assert.equal(twoAllowed.state,'fixed');
+assert.deepEqual(twoAllowed.held,restored.held);
+assert.equal(P.extend(T,uses,{...firstFour,hide:['9.ageE']}).held.state,'open');
+assert.equal(Carry.extend(T,uses,firstFour).count,4);
+const keepOne=Carry.extend(T,uses,{...firstFour,skip:[1,2,3,...firstFour.skip]});
+assert.deepEqual([keepOne.previousCount,keepOne.count],[1,4]);
+assert.equal(available('access',{early:['sent'],view:['first','again']}).state,'conflict');
+assert.equal(available('access',{early:['sent']}).state,'blocked');
+assert.equal(truth('write',{skip:[0,1,2,3,4,5,8,9]},4),'open');
+assert.equal(truth('waits',{hide:['0.effect','1.effect','0.blocked','1.blocked']},2),'open');
+const secondRelease=edit('packet',{skip:[4],view:['out'],target:'back'});
+assert.equal(T.infer(find('packet'),secondRelease).state,'fits');
+assert.equal(T.access(find('packet'),secondRelease).kind,'listed');
+const spacedCosts=Tables.parse(['r|early|late|old|new','A1|A|ab|0|0','B1|B|ab|1|1',
+ 'C1|C|cd|0|0','D1|D|cd|1|1','A2|A|ad|0|0','D2|D|ad|0|1',
+ 'B2|B|bc|0|0','C2|C|bc|0|1'].join('\n'),'revision');
+assert.deepEqual(options(message(spacedCosts))[0],[2,2,4]);
+console.log('Verified permissions, restoration with fixed stopping points, changed costs, route baselines and available inputs.');

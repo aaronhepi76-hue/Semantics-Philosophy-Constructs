@@ -20,7 +20,7 @@ const Trace=(()=>{
       need(own(c.modes,q.mode)&&c.jobs.includes(q.target)&&same(q.view,c.view),'Invalid switch job');
     }else need(q.mode==='records','Invalid view');
     for(const k of ['view','hide','skip','withhold','early'])need(Array.isArray(q[k])&&q[k].length===new Set(q[k]).size,'Invalid '+k);
-    need([1,2,3].includes(q.reads)&&q.early.every(k=>q.view.includes(k)),'Invalid consultation grant');
+    need([1,2,3].includes(q.reads)&&q.early.every(k=>fields.includes(k)),'Invalid consultation grant');
     if(c.modes)need(!q.early.length&&q.reads===2,'No consultation plan for switches');
     need(fields.includes(q.target)&&!q.view.includes(q.target),'A result cannot serve as its own input');
     for(const k of q.view)need(fields.includes(k),'Unknown field');

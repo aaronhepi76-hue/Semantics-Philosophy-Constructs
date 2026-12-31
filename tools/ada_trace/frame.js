@@ -1,5 +1,5 @@
 function showInBook(path,ptr=''){
-  if(!Object.prototype.hasOwnProperty.call(ed.sources,path))return;
+  if(!insideVolume.has(path))return;
   parent.postMessage({kind:'read-file',path,ptr},'*');
 }
 window.addEventListener('message',e=>{

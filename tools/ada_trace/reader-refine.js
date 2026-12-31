@@ -6,12 +6,12 @@ function refinementCard(box,r,cases){
   const word=n=>n+(n===1?' message':' messages');
   for(const s of r.refinement){
     const least=s.best.count,most=s.worst.count;
-    const msg=least===most?word(least):least+' to '+word(most);
+    const msg=least===most?word(least):'at least '+least+' and at most '+word(most);
     const part=div('permission');
     part.append(h('h3','','Original use · '+c.columns[s.use]),
       p('Originally '+word(s.oldCount)+'. With all uses open, '+word(r.joint.count)+'. To recover an old instruction as well, '+msg+'.'));
     if(least>r.joint.count)part.append(p('Every smallest original design requires more messages if the old instruction must stay recoverable.','tight'));
-    if(least!==most)part.append(p('The original rules can be equally small yet leave different amounts of work for a revision.'));
+    if(least!==most)part.append(p('Equally small old rules can differ here. The two limits do not imply every number between them occurs.'));
     const notice=least>s.oldCount?'No smallest old rule can serve all these uses if its message is all that remains of the early record.':
       most===s.oldCount?'Every smallest old division can serve all the specified uses. The later procedure may have to change.':
       'Some smallest old divisions are still adequate. Others have already lost a needed distinction.';

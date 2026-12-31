@@ -108,7 +108,7 @@ def shelf(docs,data):
         books[path]=file(path)
     return books
 
-def reader():
+def reader(books):
     # Allow a choice in this containing book to open an existing case.
     # Source requests name only public paths in the packaged edition.
     src=file(READER)
@@ -123,7 +123,10 @@ def reader():
     report="  box.append(button('See related study paths',()=>study(c.study)));"
     assert src.count(report)==1
     src=src.replace(report,"  box.append(button('Read the surrounding passage in the book',()=>showInBook(meta.src,meta.ptr),'link'));\n"+report)
-    return src.replace(point,point+'\n'+local('frame.js'))
+    refs="  for(const f of a.paths)refs.append(h('pre','',f));"
+    assert src.count(refs)==1
+    src=src.replace(refs,"  for(const f of a.paths)refs.append(insideVolume.has(f)?button(f,()=>showInBook(f),'study'):h('pre','',f));")
+    return src.replace(point,point+'\nconst insideVolume=new Set('+literal(sorted(books))+');\n'+local('frame.js'))
 
 def compose():
     data=json.loads(local('edition.json'))
@@ -151,7 +154,7 @@ def compose():
     pair['modes']={k:pair['modes'][k] for k in ['both','apart','AtoB','BtoA']}
     template=local('book.html')
     values={'STYLE':local('book.css'),'TEXT':chapters,'NAV':''.join(nav),
-            'SHELF':literal(books),'READER':literal(reader()),'PAIR':literal(pair),
+            'SHELF':literal(books),'READER':literal(reader(books)),'PAIR':literal(pair),
             'SCRIPT':local('book.js'),'COUNT':str(len(books)),
             'EDITION':data['edition'][:12],'DIRECT':str(len(data['sources']))}
     rendered=re.sub(r'@@([A-Z]+)@@',lambda m:values[m.group(1)],template)

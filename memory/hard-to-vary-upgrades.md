@@ -679,3 +679,10 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Keeping a use · 0567b38 | Caught | Two-use example. Rename first row A to Z. Default Keep moves from four messages to one. |
 | Keeping a use · 0567b38 | Caught | For k independent triples, retain just one fixed first instruction. Each label contains a full slice. Cost 2 M(k−1). |
 | Keeping a use · 0567b38 | Missed | two_openings.py creates a new register each time. Repeated.include keeps the intersection. |
+| Volume · 4c3f1a1 | Caught | Uses, rows 0–3. One consultation works. Restore 16. A common table fits but one consultation fails. |
+| Volume · 4c3f1a1 | Missed | First pulse after a uniform write ties. Forcing two together can break the next tie without distinguishing the pasts. |
+| Volume · 4c3f1a1 | Missed | The six packet returns read the first destination as the motor’s current position. |
+| Volume · 4c3f1a1 | Missed | Withhold both waits effects and blocked sequences. The reversal still displays as matched. |
+| Volume · 4c3f1a1 | Missed | Access. Deselect and reselect sent. The two-consultation limit survives, the expiry disappears. |
+| Volume · 4c3f1a1 | Missed | A first-only. Result A XOR (if B then D else C). Adaptive choice can start at step three. |
+| Volume · 4c3f1a1 | Missed | Old conflicts AB, CD. Add AD and BC. Smallest old divisions cost 2 or 4 after splitting. No 3. |

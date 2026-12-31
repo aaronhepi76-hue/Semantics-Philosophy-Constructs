@@ -21,12 +21,13 @@ function check(){
       .join(' ').toLowerCase().includes(phrase));
     return put(Object.fromEntries(results));
   }
-  const keep=args[0]==='--keep';
-  if(keep)args.shift();
-  const plan=args[0]==='--plan';
-  if(plan)args.shift();
-  const full=args[0]==='--trace';
-  if(full)args.shift();
+  const [keep,plan,full]=['--keep','--plan','--trace'].map(x=>x===args[0]);
+  if(keep||plan||full)args.shift();
+  if(['--keep','--plan','--trace'].includes(args[0]))throw Error('Select one of --plan, --keep or --trace.');
+  if(keep&&args[0]!=='--open'&&args.length>(args[0]==='--table'?2:1))
+    throw Error('Use BEFORE, LATER, USES and OLD_MESSAGE with --keep. Positional fields define a different comparison.');
+  if(keep&&'FULL_GRID' in process.env&&args[0]!=='--open'&&!['0','1'].includes(process.env.FULL_GRID))
+    throw Error('FULL_GRID must be 0 or 1.');
   let c,q;
   if(args[0]==='--open'){
     if(args.length!==2||fs.statSync(args[1]).size>250000)throw Error('Supply one saved question file');
@@ -60,15 +61,15 @@ function check(){
       q.carry.legacy=process.env.OLD_MESSAGE||'';
     }
     const result=require('./carry.js').solve(T,c,q);
-    return put({case:c.id,logic:d.logic,question:q.carry,result,...(q.carry.full?{grid:c.whole}:{})});
+    return put({case:c.id,logic:d.logic,question:q.carry,result,...(q.skip.length?{extension:require('./carry.js').extend(T,c,q)}:{}),...(q.carry.full?{grid:c.whole}:{})});
   }
-  if(plan||full){
-    if(plan&&args[0]!=='--open'){
+  if(plan){
+    if(args[0]!=='--open'){
       q.reads=Number(process.env.READ_LIMIT||'2');
-      q.early=process.env.FIRST_ONLY?.split(',')||[];
+      q.early=process.env.FIRST_ONLY?process.env.FIRST_ONLY.split(','):[];
     }
     const answer=require('./plan.js').solve(T,c,q);
-    if(plan)return put({case:c.id,question:q,consultation:answer});
+    return put({case:c.id,logic:d.logic,question:q,consultation:answer,...(q.skip.length?{extension:require('./plan.js').extend(T,c,q)}:{})});
   }
   const result=T.summary(c,q);
   if(full&&!c.modes){
@@ -78,7 +79,7 @@ function check(){
   if(full&&!c.modes)result.consultation=require('./plan.js').solve(T,c,q);
   result.version={case:c.custom?'supplied':c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;
-  if(full&&q.skip.length)result.extension=require('./challenge.js').widen(T,c,q);
+  if(full&&q.skip.length)result.extensions={joint:require('./challenge.js').widen(T,c,q),plan:require('./plan.js').extend(T,c,q),keep:require('./carry.js').extend(T,c,q)};
   put(result);
 }
 try{check()}catch(error){console.error(error.message);process.exitCode=1}

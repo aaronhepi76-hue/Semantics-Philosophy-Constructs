@@ -116,4 +116,23 @@ The [two-opening records](../../experiments/late-reading/README.md) supplied a s
 
 There was a further mistake available to the investigator. We could take one instruction that worked for E, find it failed for L and conclude the old message needed to grow. Select [alternative earlier rules](Trace.html#revision). On those four explicit requirements one earlier instruction does have to be divided. A different earlier instruction just as small already does both jobs with different later procedures. To find a case where the difference is unavoidable we had to require a failure of **every** smallest old rule. The [two groups of three](Trace.html#twogroups) supply just such a case. In each example accept the proposed table and choose Keep.
 
-The tool now compares the full range of costs for recovering any one of those old instructions, as well as what happens if a particular old instruction is supplied. This gives us a way of investigating the effects of *which* earlier organisation was retained, even when all the organisations gave the same original answers. The [proof](../../papers/keeping-the-use.md) explains the rule and what could defeat it.
+The tool now compares the smallest and largest costs for recovering any one of those old instructions, as well as what happens if a particular old instruction is supplied. This gives us a way of investigating the effects of *which* earlier organisation was retained, even when all the organisations gave the same original answers. The [proof](../../papers/keeping-the-use.md) explains the rule and what could defeat it.
+
+## 10. Which procedure did we just save?
+
+Take [the retained ages](Trace.html#uses). In Records leave just the first four lines selected. Ask whether changing E mattered to the expression. In all four E has age 6. Reading the set of ages kept suffices. If it contains 6, changing E mattered. The procedure can stop there.
+
+Restore the other twelve. Look at two lines in the [original table](../../experiments/late-reading/evidence/pairs/later.csv).
+
+| Line | Ages kept | Age of E | Age of L | Did changing E matter? |
+| --- | --- | --- | --- | --- |
+| 688 | 5 and 6 | 6 | 5 | Yes |
+| 696 | 5 and 6 | 7 | 5 | No |
+
+The old stopping point fails on line 696. **Even if a second reading was always permitted**, the procedure on the first four had already stopped. A new procedure can read the ages kept **and** the age of E before answering. With only one reading even a redesign fails. The two lines above defeat reading the ages kept alone. Lines 40 and 688 defeat either of the other readings alone. Their two later ages agree.
+
+The early reader asked only whether all the visible columns together would suffice after restoring the rows. It could answer yes through all these changes. We had changed the means by which the answer could be obtained while we were supposedly checking whether the original means still worked.
+
+Now **Plan** keeps the number of readings and the time each field disappears fixed. It distinguishes a new procedure from preserving every decision and stopping point already shown. Only a previously unseen reply can open a new branch of the latter procedure. **Keep** asks a separate question about the number of messages required if we may redesign the means of carrying the information. In this example that number stays at four for both possible uses with one later reading. The early discrimination was already necessary because the original four records demanded four different pairs of results under identical later ages.
+
+This suggests a requirement on our explanations of reasoning. If we say that an earlier procedure withstood an objection, we must be able to say **what continued unchanged**. The old answer may be reproducible, a new procedure may fit the old limits, or the actual sequence of earlier decisions may still work. Each claim admits a different objection. The tool can work out these differences once we specify what must continue. We had to notice why this mattered.

@@ -27,6 +27,12 @@ The side list also opens [two interactive bounds](../../reports/ada-as-a-whole/T
 
 In [the two-switch case](../../reports/ada-as-a-whole/Trace.html#switches), a single procedure for each switch must give the same setting each time the same private information occurs. An odd number of high settings gives “right”. The reader constructs working settings or lists rows whose requirements contradict one another. No single switch is credited with the joint comparison.
 
+**Restore rows under the same conditions.** Try [the ages](../../reports/ada-as-a-whole/Trace.html#uses). In Records keep only the first four. In Plan allow two readings, then choose **Challenge this plan with excluded rows**. A new procedure succeeds. The one shown fails. Try one reading. Now every plan fails. Compare **Keep** under its own permissions. The message count stays at four even though the plan had to change. A count on its own cannot certify a particular way of working. [Read the argument](../../reports/ada-as-a-whole/building-the-tool.md).
+
+A first-only mark in Plan survives temporarily deselecting its field. Choose **None** to clear all such marks. Keep gives its late fields continuing availability. In Plan a preserved procedure keeps every demonstrated choice and stopping point, with free continuations after previously unseen replies. In Keep a challenge recalculates the smallest count. If you give it an old message column, it also checks the cost of preserving that division. Only the displayed old labels are constrained by that extra check.
+
+Under **Cases**, search the study index. Open a study and follow an earlier dependency or a later use. These are declared dependencies in the research record. In the illustrated edition you can open the included sources directly from the study.
+
 ## Bring a table
 
 Open [Add your own table](../../reports/ada-as-a-whole/Trace.html#table). Paste literal text with one header and 2 to 144 data rows. Use tabs or vertical bars consistently. Do not put the chosen separator in a value. The first column contains distinct row labels. It is never an input. Give distinct column names. There must be 2 to 10 fields after the label. Each entry has 1 to 120 characters after trimming. The whole input can contain up to 30,000 characters. The size check counts JavaScript text units.
@@ -81,7 +87,7 @@ For a saved question use `node tools/ada_trace/cli.js --trace --open my-question
 BEFORE=f1 LATER=f2 USES=f3,f4 OLD_MESSAGE=f5 READ_LIMIT=1 node tools/ada_trace/cli.js --keep --table my-table.txt
 ```
 
-Keep uses separate field assignments. Use an empty value to remove all earlier or later fields. The full grid is available on `uses` only. Saved questions specify their own selections. There are no updates to the archive from these commands.
+Choose exactly one of `--keep`, `--plan` and `--trace` when requesting a special form of output. With omitted rows, the saved question's trace includes the separate challenges for each applicable mode. Keep uses separate field assignments. Use an empty value to remove all earlier or later fields. The full grid is available on `uses` only. Saved questions specify their own selections. There are no updates to the archive from these commands.
 
 ## Source and checks
 

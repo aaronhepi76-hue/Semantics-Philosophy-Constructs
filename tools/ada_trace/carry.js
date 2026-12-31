@@ -155,6 +155,13 @@ const Carry=(()=>{
     }
     return r;
   }
-  return {initial,validate,dataset,solve};
+  function extend(T,c,q){
+    T.validate(c,q);
+    if(c.modes||!q.skip.length||q.carry.full)return {state:'inapplicable'};
+    const old=solve(T,c,q),next=solve(T,c,{...q,skip:[]});
+    return {state:next.state,original:old.state,previousCount:old.joint?.count,
+      count:next.joint?.count,oldMessage:next.old};
+  }
+  return {initial,validate,dataset,solve,extend};
 })();
 if(typeof module!=='undefined')module.exports=Carry;
