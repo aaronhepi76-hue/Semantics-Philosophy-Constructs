@@ -599,3 +599,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Simultaneous lights · b48df54 | Caught | On 612→012, force E01 with S1 twice, then clear. The untouched route from S0 opens at 4/50−1/13=1/325. |
 | Simultaneous lights · b48df54 | Missed | Set E offset total to zero, reverse P and J signs, accompany E with H. Open E gains a row unit. Same responses without E to S increases. |
 | Simultaneous lights · b4ed144 | Missed | All adjacent increments plus h marks recover both pictures. Keep only adjacent pairs lit at the end. 012→013 and 014→013 can then merge. |
+| Simultaneous lights · c2e7079 | Missed | Final 012 gives sign counts 2,2,1,1 but agreement 3 to 3. Final 6012 on seven gives 2,4,1,2 and agreement 4 to 5. |

@@ -441,3 +441,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One prior change per route](../agenda/simultaneous-lights/pass.md) at b48df54. One 1.1a comparison. The film can change which sender matters without setting independent directions at a gap. Separate a change on the incoming link from an effect of a change of row total.
 
 [The same places send and receive](../agenda/simultaneous-lights/same-sites.md) at b4ed144. One 1.1a comparison. Distant changes can be removed while preserving the information needed to reconstruct them. Test an actual merger as well as a removal.
+
+[Forgetting order](../agenda/simultaneous-lights/forget.md), [direction counts](../agenda/simultaneous-lights/balance.md) and [unexpected response](../agenda/simultaneous-lights/pair-failure.md) at c2e7079. One 1.1a comparison. Distinguish the four signs from binary agreement and test the predicted change of recall at sixteen places.

@@ -8,7 +8,7 @@
 
 [Same visual places](simultaneous-lights/same-sites.md) · [Preparation from blank](simultaneous-lights/preparation.md) · [Tests](simultaneous-lights/same-tests.md) · [Removing a record](simultaneous-lights/same-controls.md)
 
-[When time order matters](simultaneous-lights/forget.md) · [Counting signed movements](simultaneous-lights/balance.md)
+[When time order matters](simultaneous-lights/forget.md) · [Counting signed movements](simultaneous-lights/balance.md) · [An unexpected response](simultaneous-lights/pair-failure.md) · [Revised checks](simultaneous-lights/after-pairs.md)
 
 ## Can a field use relative direction?
 
