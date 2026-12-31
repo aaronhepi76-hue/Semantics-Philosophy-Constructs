@@ -1,0 +1,24 @@
+# Could the fractional connections be reached from blank?
+
+31 December 2026 · Conditional preparation argument, before trying [the construction with twelve helpers](same-sites.md). The two fields with positions for every gap have already been tried. This proposal uses the same ordinary rule.
+
+It would be a hidden extra gift to put any rational number on any link and call the starting point ordinary. On N sites every pulse group of size r+1 gives a share 1/r to each of its internal links, and each participating row increases by one for r≥1. Put d=N−1 and \(L_*=\mathrm{lcm}(1,\ldots,N-3)\). Keep the helper L distinct from this number.
+
+## A sufficient grid
+
+**Any symmetric off-diagonal table on the grid \(1/L_*\), with integer row sums and integer total over unordered links, can be made from blank up to a uniform addition.** N≥4. The proof is constructive. It does not say that the preparation is short.
+
+1. Take a rectangle \(ab-ac-fb+fc\), meaning unit changes of the four indicated unordered edges on distinct sites. Choose r−1 sites F outside those four, \(1\le r\le N-3\). Take the signed sum of the effects of four groups Fab, Fac, Ffb, Ffc with coefficients +,−,−,+. The result is the rectangle divided by r. Integer combinations give the rectangle divided by \(L_*\), since the integers \(L_*/r\) have greatest common divisor one.
+2. With signed whole units on pairs, realise the required row totals. Give each site i other than a pivot h its prescribed total on ih. The remaining difference at h is even because the required sum of row totals is even. Add half that difference times \(ha+hb-ab\), with distinct a,b away from h.
+3. Multiply the remaining zero-row table by \(L_*\). It is integral. Keep two pivots and eliminate each edge outside them by a rectangle through both pivots. Only two stars and their joining edge can remain. At each nonpivot the two star entries are opposite. Adding the pivot row equations then forces the joining edge to zero. The entries on one star sum to zero, so differences between pairs of its entries with opposite changes on the other star finish the decomposition into rectangles.
+4. To replace any subtracted group, add every other group of that same size. The sum over all groups is uniform on edges by permutation symmetry. At the end force no pulses. Uniform additions change both the row mean and every compared entry by the same amount, so all ordinary future pulse sets agree. This permits a compressed certificate of a long schedule. The field need never be given signed physical additions.
+
+There is a restriction behind that grid. The contrast \(Q_{ab}-Q_{ac}-Q_{fb}+Q_{fc}\) cancels the effects of all groups missing at most one site. The other groups have denominators dividing \(L_*\). In particular, a fractional rectangle on four sites can be read by another rectangle sharing just one edge on N≥6 sites. A proposed finer general grid must respect that contrast.
+
+## An exactly reachable replacement
+
+For the 12-helper field let N=n+12, d=n+11. Round each offset W between non-L sites to the nearest multiple of \(1/L_*\), consistently at equal values. The one exception is the g,R entry. Neither g nor R is ever intermediate. Set its offset so the sum of all offsets on non-L edges is zero. Restore the intended means by links to L. Thus every ordinary site's row offset sum is zero except h at −2d. The L row also sums to −2d in offsets. A sufficiently large common integer strength makes all entries positive and gives integer row and unordered totals. L is always forced quiet **during operation**, and is allowed to take part in preparation.
+
+Let the rational and replacement fields have identical earlier pulses. Their actual increases are then identical. An ordinary intermediate drive can differ by at most \(d/(2L_*)\) because it cannot see L as an arrival, the row mean is unchanged and its g,R link is never tested. For d≥18 this is less than both \(t/2\) and \(w-t=14/[d(d-14)]\). For example \(L_*\ge(d-2)(d-3)(d-4)(d-5)/6\), by taking third differences of reciprocals of four consecutive integers and noting the nonzero result is an integer multiple of \(1/L_*\). This bound suffices even at d=18 and improves relative to d² and d³ as d grows.
+
+The proposed [site calculation](same-sites.md) has no smaller nonzero margin at a decisive step. In particular the small differences are t−w on recall, half a t at the final permitted place, and at least half a t in magnitude at M,N on the later contact. Visits with no effective arrivals still tie. The sums at 22 use only integer offsets on never active M and N rows, so their zero ties survive exactly. Check these statements against **every** intermediate drive and check the unchanged output at all n used. A smaller unprotected margin in the argument requires a fresh bound. The general timing claim is for this schedule alone.

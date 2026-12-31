@@ -6,6 +6,8 @@
 
 [One change per route](simultaneous-lights/pass.md) · [Predicted interventions](simultaneous-lights/pass-tests.md) · [Two different ways to change a response](simultaneous-lights/pass-controls.md)
 
+[Same visual places](simultaneous-lights/same-sites.md) · [Preparation from blank](simultaneous-lights/preparation.md) · [Tests](simultaneous-lights/same-tests.md)
+
 ## Can a field use relative direction?
 
 [The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md) · [Proposed explanation](movement-field/around.md) · [Five helpers](movement-field/five.md) · [Lower bound](movement-field/cut.md) · [Possible defeats](movement-field/refute.md) · [Revised controls](movement-field/tighten.md)
