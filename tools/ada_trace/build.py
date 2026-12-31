@@ -27,13 +27,16 @@ def package():
         assert c['study'] in index
         c['fingerprint']=digest(encode(c,canonical=True))
     data=dict(format='ada-inquiry-2',cases=cases,sources=dict(sorted(FILES.items())),
-              logic=digest(part('reason.js')+'\n'+part('gaps.js')),index=index)
+              logic=digest(part('reason.js')+'\n'+part('gaps.js')+'\n'+part('challenge.js')),index=index)
     data['edition']=digest(encode(data,canonical=True))
     return data
 
 def html(src):
     template=part('reader.html')
-    for slot,name in [('STYLE','reader.css'),('GAPS','gaps.js'),('ENGINE','reason.js'),('UI','reader.js')]:
+    labels=json.loads(src)['cases']
+    assert all(c['id'].isalnum() for c in labels)
+    template=template.replace('<!-- ROUTES -->',''.join('<span hidden id="'+c['id']+'"></span>' for c in labels))
+    for slot,name in [('STYLE','reader.css'),('GAPS','gaps.js'),('CHALLENGE','challenge.js'),('ENGINE','reason.js'),('UI','reader.js')]:
         assert template.count('/*APP_'+slot+'*/')==1
         text=part(name)
         if slot=='UI':

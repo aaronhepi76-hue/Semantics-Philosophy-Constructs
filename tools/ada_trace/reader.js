@@ -167,6 +167,7 @@ function answer(a){
     const b=button('Restore rows and values',()=>edit({skip:[],hide:[],withhold:[]},tab,false),'link');
     if(Gaps.options(c,q).length)$('answer').append(button('Check assumptions about the gaps →',()=>tabGo('gaps'),'link'));
     $('answer').append(line(p(q.skip.length+' excluded · '+(q.hide.length+q.withhold.length)+' withheld','mini'),b));
+    challengeControls(a);
   }
 }
 
@@ -186,6 +187,9 @@ function compare(a,box){
     const goals=div('chips');
     for(const j of c.jobs)goals.append(press(button(c.columns[j],()=>edit({target:j})),q.target===j));
     box.append(goals,p(c.grant),info('Try omitting one row','In Records remove any one of the four cases. A possible rule for the remaining cases may be impossible to extend to the fourth.'));
+    box.append(button('New question · can one set of private rules extend?',()=>{
+       edit({...Trace.blank(c),target:'differ',skip:[0,3]});challenge();
+    },'link'));
     return;
   }
   const target=h('select');target.id='outcome';target.setAttribute('aria-label','Outcome to explain');

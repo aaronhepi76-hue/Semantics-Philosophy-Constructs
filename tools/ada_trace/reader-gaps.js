@@ -68,3 +68,47 @@ function conditional(a,box){
   }
   box.append(button('Back to these rows',()=>tabGo('rows'),'link'));
 }
+
+// The comparison remains untouched until the reader elects to add rows.
+function challenge(){
+  const a=Challenge.widen(Trace,c,q),holder=div();
+  const names=ids=>ids.map(i=>c.rows[i].name).join('   /   ');
+  holder.append(cap('Same question · '+a.restored+' excluded rows considered'),
+      p(c.modes?c.modes[q.mode].label:'Inputs · '+list(q.view)),
+      p('Required result · '+c.columns[q.target],'mini tight'));
+  if(a.witness){
+    const b=a.witness;
+    holder.append(info('A contradiction remains even if we change the rule',
+        'The following rows together defeat every allowed rule of this kind. '+names(b.ids)+'.'));
+    holder.append(p('Fewest additions needed for a visible contradiction · '+b.added.length,'count'),
+        p('Add '+names(b.added)+'.','tight'));
+    holder.append(button('Include just these additional rows',()=>{
+      close();edit({skip:q.skip.filter(i=>!b.added.includes(i))},'rows');
+    },'primary'));
+  }else if(a.state==='open'){
+    holder.append(info('Still open','The returned rows include a missing reading needed by this check. Any previous masks remain in place. See Gaps where available for conditional comparisons.'));
+  }else{
+    holder.append(info('Some rule still fits','The larger set of records can be accommodated under the same access assumptions. This does not demonstrate what was actually used.'));
+  }
+  if(a.sameSettings){
+    const detail={open:'Some requirements are still open.',limit:'Too many new switches to check here.',
+       fits:'One assignment keeps all the private settings shown for your original rows.',
+       conflict:a.state==='fits'?'The particular settings on display cannot extend. The full set can be met by changing at least one of those settings.':
+                              'The settings on display cannot meet all the visible requirements.'};
+    holder.append(p(detail[a.sameSettings.state]));
+  }
+  if(a.sameConstant?.state==='conflict'){
+    holder.append(p('Keeping the same constant answer would fail on '+names(a.sameConstant.rows)+'.'));
+  }
+  holder.append(p('This check puts back rows. It neither restores hidden cells nor changes who can read which inputs. The current selection remains unchanged until you include rows.','mini tight'),
+     button('Include all rows',()=>{close();edit({skip:[]})},'link'));
+  modal('Will the rule extend?',holder);
+}
+function challengeControls(a){
+  if(!q.skip.length||!['fits','constant'].includes(a.state))return;
+  const bar=div('permission');
+  bar.append(h('h3','','What about the cases left out?'),
+     p('Keep the same inputs and requirement. Check whether the excluded rows contradict the proposed explanation.'),
+     button('Challenge with excluded rows',challenge,'primary'));
+  $('answer').append(bar);
+}

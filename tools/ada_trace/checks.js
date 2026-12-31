@@ -139,3 +139,26 @@ assert.equal(truth('rail',{skip:[3]},3),'open');
 assert.deepEqual(['split','shared','pooled'].map(mode=>sw({mode}).assignments??0),[0,4,1]);
 assert.deepEqual(['split','shared','pooled'].map(mode=>sw({mode,target:'differ'}).assignments),[2,4,1]);
 console.log('Verified shared readings, retained preparation, delivery, intervening changes and the number of switch assignments.');
+
+const C=require('./challenge.js');
+const expanded=(id,fields)=>C.widen(T,find(id),edit(id,fields));
+const selection=camera.rows.map((_,i)=>i).filter(i=>!camera.sample.includes(i));
+const photo=expanded('camera',{skip:selection,view:['spacing']});
+assert.deepEqual(photo.witness,{ids:[6,11],added:[6]});
+const unequal=expanded('switches',{target:'differ',skip:[0,3]});
+assert.equal(unequal.state,'fits');
+assert.equal(unequal.sameSettings.state,'conflict');
+assert.equal(expanded('switches',{skip:[0,3],hide:['3.both']}).state,'open');
+for(let mask=1;mask<15;mask++){
+  const skip=Array.from({length:4},(_,i)=>i).filter(i=>mask&(1<<i));
+  assert.deepEqual(expanded('switches',{skip}).witness.added,skip);
+}
+for(const c of edition.cases){
+  if(c.modes||c.rows.length<3)continue;
+  for(const [i,row] of c.rows.entries()){
+    const q=edit(c.id,{skip:[i]});
+    const w=C.widen(T,c,q);
+    if(w.state==='conflict')assert.deepEqual(w.witness.added,[i]);
+  }
+}
+console.log('A failed extension of one setting and impossibility of all settings give distinct answers.');

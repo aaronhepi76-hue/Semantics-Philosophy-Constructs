@@ -42,6 +42,7 @@ function check(){
   const result=T.summary(c,q);
   result.version={case:c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;
+  if(full&&q.skip.length)result.extension=require('./challenge.js').widen(T,c,q);
   put(result);
 }
 try{check()}catch(error){console.error(error.message);process.exitCode=1}
