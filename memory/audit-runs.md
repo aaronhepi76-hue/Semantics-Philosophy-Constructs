@@ -451,3 +451,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which neighbour, and what kept firing?](../reports/simultaneous-lights/README.md) at ddcae8c. One 1.1a comparison. Specify the threshold of sixteen, the extent of the reversal and whether an earlier unit or all subsequent changes were removed. Keep the two endpoint effects separate.
 
 [Can a continuing activity still affect one side differently?](../agenda/directed-return/question.md) at 634708b. One 1.1a comparison. A fixed number of further contacts can fail after a long enough delay. Separate how long it takes to use a difference from retaining it. A test of the source of an arrival must confront new illumination alone.
+
+[How long until the difference can affect a response?](../agenda/directed-return/access.md) and [the next place](../agenda/directed-return/beyond.md) at 6bf57e4. One 1.1a comparison. Separate clearing just before the fixed reset from clearing ahead of another opportunity for a change. Check the same row with and without an opposing delivery and preserve both totals while moving the delay increase.
