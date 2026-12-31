@@ -37,8 +37,16 @@ This table describes the response to the same later pulse in the nine drawings. 
 
 On the four by four board, take one assignment of earlier and later places to alternating squares. Of 3,130 connected placements admitting a movement, 152 could move together, 2,054 forced a difference at some fixed contact, and 924 could not move together despite no fixed contact forcing a difference. Interchanging the time roles gave the same counts.
 
+## A check that changed the evidence
+
+The initial examples had a weakness. Would it matter to either answer if we stopped settling possibilities as soon as all the obvious choices were made? On all 3,130 board cases and all 51 larger drawings per time order the two answers survived. Some possibilities were wrong, but neither requested bit exposed the difference.
+
+We then joined two little squares using four more points in two different ways. On both twelve-point drawings, no point starts with just one option. In one drawing one end of the tested contact must go horizontally. The other looks free to go either way until we rule out a step that cannot be used in any complete movement. It must go vertically. Without finishing the calculation a later pulse is blocked. Finish it and the pulse passes. [New controls](../../agenda/common-motion/shorter.md)
+
 ## What is still missing?
 
-A side of that little square is a relation we supplied across time. The calculation never had to form it from changing brightness. Two things moving together may have an edge between them. A single turning thing may have parts moving differently. Nor do two separate lists of possible arrivals usually tell us which arrivals can happen together. In a three by two rectangle two destinations can each receive an eastward step, but taking both steps would strand the last light. The [three comparisons](../../experiments/shared-motion/evidence/board_exam.json) make the difference exact.
+A side of that little square is a relation we supplied across time. The calculation never had to form it from changing brightness. Two things moving together may have an edge between them. A single turning thing may have parts moving differently. Two separate lists of possible arrivals need not tell us which arrivals can happen together. In a three by two rectangle two destinations can each receive an eastward step, but taking both steps would strand the last light. The [three comparisons](../../experiments/shared-motion/evidence/board_exam.json) make the difference exact.
 
-The [next question](../../agenda/detailed-video/question.md) starts with the brightness reaching each Ada. It removes the supplied list of possible movements. That changes what a positive result could mean.
+We can even keep both lists the same in two films. At the first destination the incoming step can go north or west. At the second it can go south or west. In one film the allowed pairs are north with west, and west with south. In the other, west with west is also possible. [Same lists, different pairs](../../experiments/shared-motion/evidence/bypass.json)
+
+The [next question](../../agenda/detailed-video/question.md) starts with the brightness reaching each Ada. It removes the network of candidate contacts we supplied across the frames. The examiner alone enumerated the complete movements. That changes what a positive result could mean.

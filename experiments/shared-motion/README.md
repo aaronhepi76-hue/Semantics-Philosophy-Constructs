@@ -4,7 +4,7 @@
 
 ## Replay
 
-Run `python3 -ISB tools/replay.py shared-motion` with Python 3.11 or newer, or in `evidence` run each of `board_exam.py`, `beyond.py`, `pictures.py`, `grid.py`, `headings.py` and `effect.py` with those flags. Compare standard output to the corresponding JSON. The last calculation repeats long integer updates on the pair of large square perimeters. Allow several minutes. [Checksums](SHA256SUMS) cover the files in this study.
+Run `python3 -ISB tools/replay.py shared-motion` with Python 3.11 or newer, or in `evidence` run each of `board_exam.py`, `beyond.py`, `pictures.py`, `grid.py`, `headings.py` `effect.py` and `bypass.py` with those flags. Compare standard output to the corresponding JSON. The effect calculation repeats long integer updates on the pair of large square perimeters. Allow several minutes. [Checksums](SHA256SUMS) cover the files in this study.
 
 ## Supplied
 
@@ -25,3 +25,7 @@ Two equal numbers of places and every original contact of unit length between th
 * [Actual uses](evidence/effect.json) via [effect.py](evidence/effect.py), K=4m. 102 films, 156 movements, 4,240 sites, 4,186 contacts. Recheck under shuffled indexing. Substitute one received copy at one contact before comparison, leaving all other copies alone. Among 756 checks including unchanged controls, 240 change the bit and 360 change the longer annotation. Restoration returns the original. The changed bit affects a subsequent present pulse, never an absent one. Separate direct flips and restorations at 204 site outputs and 204 contact outputs exercise the final operation. The old bit retained after a late change and a comparison from untouched copies agree by construction. The original input was also recalculated for the axis version. These controls illustrate alternatives to the chosen dependency. They do not discover which computation an unknown recipient uses.
 
 Uniform displacement, a difference at a fixed contact, a difference between two later neighbours, and a physical boundary are separate matters. Only the first two receive implementations in this study.
+
+## Added comparison after review
+
+[Plan](../../agenda/common-motion/shorter.md) · [Bypass](evidence/bypass.py) · [Results](evidence/bypass.json). On the original films compare the union of steps in enumerated movements with a mask made from just the forced pairs plus contacts between remaining sites. The earlier receiving runs already checked the completed mask. Here only the annotations change on 60 boards and three drawings per role order. Both endpoint reports and both target bits agree. The two additional 12-site constructions use the actual integer operation, a separate leaf calculation, both time roles and grants and a reindexing. The tested step has a required difference only after the extra closures. Substituting just its earlier pair of reports after computing the ordinary output changes a fresh comparison there alone. The held bit and the restored calculation agree. Separately, bijections on two four-light films give the same two marginal lists with different pairs.
