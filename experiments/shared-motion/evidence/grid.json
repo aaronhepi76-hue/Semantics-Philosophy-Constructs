@@ -1,0 +1,41 @@
+{
+  "even": {
+    "balanced": 3250,
+    "compulsory": 10028,
+    "connected": 11506,
+    "contacts": 30604,
+    "different": 4512,
+    "equal": 3500,
+    "forced_somewhere": 2054,
+    "last_full_gate_change_bound": 11073,
+    "legal": 3130,
+    "movements": 6512,
+    "no_fixed_difference_nonuniform": 924,
+    "optional": 2136,
+    "permissions_still_to_filter_after_leaves": 60,
+    "possible": 20456,
+    "required": 4512,
+    "uniform": 152,
+    "unique": 1698
+  },
+  "odd": {
+    "balanced": 3250,
+    "compulsory": 10028,
+    "connected": 11506,
+    "contacts": 30604,
+    "different": 4512,
+    "equal": 3500,
+    "forced_somewhere": 2054,
+    "last_full_gate_change_bound": 11073,
+    "legal": 3130,
+    "movements": 6512,
+    "no_fixed_difference_nonuniform": 924,
+    "optional": 2136,
+    "permissions_still_to_filter_after_leaves": 60,
+    "possible": 20456,
+    "required": 4512,
+    "uniform": 152,
+    "unique": 1698
+  },
+  "scope": "Positioned connected subsets of the four-by-four board. Separate role assignments with even earlier then odd earlier. K=8. No shuffles in this census. One calculation using axes and one using only straight/bent meetings for each legal film. Every calculation starts with the original contacts. The fixed suffix is omitted. Last full gate change bound is the latest unchanged integer visit actually seen."
+}

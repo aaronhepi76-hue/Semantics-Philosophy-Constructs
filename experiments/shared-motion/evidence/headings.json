@@ -1,0 +1,697 @@
+{
+  "key": "Names in NESW order. Blocks receive successive codes from zero. Axis 1 is horizontal, 2 vertical. Each negative pair has contact indices 0-2,1-2,1-3, with early sites first. Only the two outside steps can occur. The same supplied labels admit opposite answers.",
+  "cases": {
+    "N|E|S|W": {
+      "axis_codes": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "full_path_runs": 12
+    },
+    "NW|E|S": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            2,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              -2
+            ]
+          ],
+          "headings": "NSW",
+          "received": [
+            0,
+            2,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "N|EW|S": {
+      "axis_codes": [
+        2,
+        1,
+        2
+      ],
+      "full_path_runs": 12
+    },
+    "N|E|SW": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "headings": "SNS",
+          "received": [
+            2,
+            0,
+            2
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          "headings": "SNW",
+          "received": [
+            2,
+            0,
+            2
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NS|E|W": {
+      "axis_codes": [
+        2,
+        1,
+        1
+      ],
+      "full_path_runs": 12
+    },
+    "NSW|E": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            0,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              -2
+            ]
+          ],
+          "headings": "NSW",
+          "received": [
+            0,
+            0,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NS|EW": {
+      "axis_codes": [
+        2,
+        1
+      ],
+      "full_path_runs": 12
+    },
+    "N|ES|W": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "headings": "EWE",
+          "received": [
+            1,
+            2,
+            1
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "headings": "EWS",
+          "received": [
+            1,
+            2,
+            1
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NW|ES": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              -2
+            ]
+          ],
+          "headings": "NSW",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "N|ESW": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "headings": "EWE",
+          "received": [
+            1,
+            1,
+            1
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "headings": "EWS",
+          "received": [
+            1,
+            1,
+            1
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NE|S|W": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "headings": "NSE",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NEW|S": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "headings": "NSE",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NE|SW": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "headings": "NSE",
+          "received": [
+            0,
+            1,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NES|W": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            0,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "headings": "NSE",
+          "received": [
+            0,
+            0,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    },
+    "NESW": {
+      "counterexample": [
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -3
+            ]
+          ],
+          "headings": "NSN",
+          "received": [
+            0,
+            0,
+            0
+          ],
+          "whole": true,
+          "required_middle": false
+        },
+        {
+          "positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              1,
+              -2
+            ]
+          ],
+          "headings": "NSE",
+          "received": [
+            0,
+            0,
+            0
+          ],
+          "whole": false,
+          "required_middle": true
+        }
+      ]
+    }
+  }
+}

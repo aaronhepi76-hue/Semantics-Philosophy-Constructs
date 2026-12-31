@@ -1,0 +1,119 @@
+{
+  "board_4_by_4": {
+    "even_earlier": {
+      "balanced": 3250,
+      "compulsory": 10028,
+      "connected": 11506,
+      "contacts": 30604,
+      "distinct_pairs_summed_over_contacts": 51728,
+      "impossible": 10148,
+      "impossible_always_different": 4512,
+      "impossible_always_equal": 3500,
+      "impossible_optional": 2136,
+      "legal": 3130,
+      "movements": 6512,
+      "nonuniform_without_fixed_difference": 924,
+      "opposite_pair_occurrences": 15464,
+      "uniform": 152,
+      "unique": 1698,
+      "variable": 10428,
+      "with_fixed_difference": 2054
+    },
+    "odd_earlier": {
+      "balanced": 3250,
+      "compulsory": 10028,
+      "connected": 11506,
+      "contacts": 30604,
+      "distinct_pairs_summed_over_contacts": 51728,
+      "impossible": 10148,
+      "impossible_always_different": 4512,
+      "impossible_always_equal": 3500,
+      "impossible_optional": 2136,
+      "legal": 3130,
+      "movements": 6512,
+      "nonuniform_without_fixed_difference": 924,
+      "opposite_pair_occurrences": 15464,
+      "uniform": 152,
+      "unique": 1698,
+      "variable": 10428,
+      "with_fixed_difference": 2054
+    }
+  },
+  "middle_contact_even_earlier": {
+    "bent": {
+      "departure_then_arrival": "SE",
+      "last_site": [
+        2,
+        1
+      ]
+    },
+    "straight": {
+      "departure_then_arrival": "EE",
+      "last_site": [
+        3,
+        0
+      ]
+    }
+  },
+  "simultaneous_even_earlier": {
+    "diagonal_square": {
+      "common_in_separate_lists": [],
+      "fixed_difference_contacts": 0,
+      "headings_per_movement": [
+        "EW",
+        "NS"
+      ],
+      "later_sites_in_order": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "filled_three_by_two": {
+      "common_in_separate_lists": [
+        "E"
+      ],
+      "fixed_difference_contacts": 0,
+      "headings_per_movement": [
+        "ES",
+        "NS",
+        "WE"
+      ],
+      "later_sites_in_order": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "square_with_extension": {
+      "common_in_separate_lists": [
+        "E"
+      ],
+      "fixed_difference_contacts": 0,
+      "headings_per_movement": [
+        "EE",
+        "NE"
+      ],
+      "later_sites_in_order": [
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  }
+}

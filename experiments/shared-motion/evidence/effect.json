@@ -1,0 +1,1447 @@
+{
+  "key": "Bits H=1 and V=2. Sets use their sum. Retained conditions are read by a new absent and present pulse. Before-comparison interventions include unchanged controls, both kinds of access, and the first three earlier films. Each named case uses all contacts, local gates and a shuffled recheck. Numerical survey totals omit repeats. The crossing table applies to all scales, role orders and receivers. Each row gives the required bit after changing the report held at the step on the s or t side to the H, V or D report respectively.",
+  "crossings": {
+    "HH": {
+      "s": [
+        0,
+        1,
+        0
+      ],
+      "t": [
+        0,
+        1,
+        0
+      ]
+    },
+    "HV": {
+      "s": [
+        1,
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1,
+        0
+      ]
+    },
+    "HD": {
+      "s": [
+        0,
+        0,
+        0
+      ],
+      "t": [
+        0,
+        1,
+        0
+      ]
+    },
+    "VH": {
+      "s": [
+        0,
+        1,
+        0
+      ],
+      "t": [
+        1,
+        0,
+        0
+      ]
+    },
+    "VV": {
+      "s": [
+        1,
+        0,
+        0
+      ],
+      "t": [
+        1,
+        0,
+        0
+      ]
+    },
+    "VD": {
+      "s": [
+        0,
+        0,
+        0
+      ],
+      "t": [
+        1,
+        0,
+        0
+      ]
+    },
+    "DH": {
+      "s": [
+        0,
+        1,
+        0
+      ],
+      "t": [
+        0,
+        0,
+        0
+      ]
+    },
+    "DV": {
+      "s": [
+        1,
+        0,
+        0
+      ],
+      "t": [
+        0,
+        0,
+        0
+      ]
+    },
+    "DD": {
+      "s": [
+        0,
+        0,
+        0
+      ],
+      "t": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "groups": [
+    {
+      "scale": 3,
+      "earlier_parity": 0,
+      "K": 12,
+      "cases": {
+        "old1": {
+          "sites": 16,
+          "contacts": 15,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "old2": {
+          "sites": 16,
+          "contacts": 15,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "old3": {
+          "sites": 16,
+          "contacts": 16,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "old4": {
+          "sites": 16,
+          "contacts": 15,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "HH": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "HV": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "HD": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "VH": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "VV": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            2
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "VD": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DH": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DV": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            2
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DD": {
+          "sites": 24,
+          "contacts": 25,
+          "movements": 4,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "forced": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "variable": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "straight": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": true,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "bent": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        }
+      },
+      "totals": {
+        "contact_flip_and_restore": 34,
+        "site_flip_and_restore": 34,
+        "films": 17,
+        "checked_movements": 26,
+        "sites": 376,
+        "contacts": 367,
+        "before_comparison": 126,
+        "changed_binary": 40,
+        "changed_description": 60
+      }
+    },
+    {
+      "scale": 3,
+      "earlier_parity": 1,
+      "K": 12,
+      "cases": {
+        "old1": {
+          "sites": 16,
+          "contacts": 15,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "old2": {
+          "sites": 16,
+          "contacts": 15,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "old3": {
+          "sites": 16,
+          "contacts": 16,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "old4": {
+          "sites": 16,
+          "contacts": 15,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "HH": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "HV": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "HD": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "VH": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "VV": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            2
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "VD": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            2
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DH": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DV": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DD": {
+          "sites": 24,
+          "contacts": 25,
+          "movements": 4,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "forced": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "variable": {
+          "sites": 24,
+          "contacts": 24,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "straight": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": true,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "bent": {
+          "sites": 24,
+          "contacts": 23,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        }
+      },
+      "totals": {
+        "contact_flip_and_restore": 34,
+        "site_flip_and_restore": 34,
+        "films": 17,
+        "checked_movements": 26,
+        "sites": 376,
+        "contacts": 367,
+        "before_comparison": 126,
+        "changed_binary": 40,
+        "changed_description": 60
+      }
+    },
+    {
+      "scale": 5,
+      "earlier_parity": 0,
+      "K": 20,
+      "cases": {
+        "old1": {
+          "sites": 26,
+          "contacts": 25,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "old2": {
+          "sites": 26,
+          "contacts": 25,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "old3": {
+          "sites": 26,
+          "contacts": 26,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "old4": {
+          "sites": 26,
+          "contacts": 25,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "HH": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "HV": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "HD": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "VH": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "VV": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            2
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "VD": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DH": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DV": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            2
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DD": {
+          "sites": 40,
+          "contacts": 41,
+          "movements": 4,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "forced": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "variable": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "straight": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": true,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "bent": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        }
+      },
+      "totals": {
+        "contact_flip_and_restore": 34,
+        "site_flip_and_restore": 34,
+        "films": 17,
+        "checked_movements": 26,
+        "sites": 624,
+        "contacts": 615,
+        "before_comparison": 126,
+        "changed_binary": 40,
+        "changed_description": 60
+      }
+    },
+    {
+      "scale": 5,
+      "earlier_parity": 1,
+      "K": 20,
+      "cases": {
+        "old1": {
+          "sites": 26,
+          "contacts": 25,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "old2": {
+          "sites": 26,
+          "contacts": 25,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "old3": {
+          "sites": 26,
+          "contacts": 26,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "old4": {
+          "sites": 26,
+          "contacts": 25,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "HH": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "HV": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "HD": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "VH": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "VV": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            2
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "VD": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            2
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DH": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DV": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DD": {
+          "sites": 40,
+          "contacts": 41,
+          "movements": 4,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "forced": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "variable": {
+          "sites": 40,
+          "contacts": 40,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "straight": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": true,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "bent": {
+          "sites": 40,
+          "contacts": 39,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        }
+      },
+      "totals": {
+        "contact_flip_and_restore": 34,
+        "site_flip_and_restore": 34,
+        "films": 17,
+        "checked_movements": 26,
+        "sites": 624,
+        "contacts": 615,
+        "before_comparison": 126,
+        "changed_binary": 40,
+        "changed_description": 60
+      }
+    },
+    {
+      "scale": 9,
+      "earlier_parity": 0,
+      "K": 36,
+      "cases": {
+        "old1": {
+          "sites": 46,
+          "contacts": 45,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "old2": {
+          "sites": 46,
+          "contacts": 45,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "old3": {
+          "sites": 46,
+          "contacts": 46,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "old4": {
+          "sites": 46,
+          "contacts": 45,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "HH": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "HV": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "HD": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "VH": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "VV": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            2
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "VD": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DH": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DV": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            2
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DD": {
+          "sites": 72,
+          "contacts": 73,
+          "movements": 4,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "forced": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "variable": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "straight": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": true,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "bent": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        }
+      },
+      "totals": {
+        "contact_flip_and_restore": 34,
+        "site_flip_and_restore": 34,
+        "films": 17,
+        "checked_movements": 26,
+        "sites": 1120,
+        "contacts": 1111,
+        "before_comparison": 126,
+        "changed_binary": 40,
+        "changed_description": 60
+      }
+    },
+    {
+      "scale": 9,
+      "earlier_parity": 1,
+      "K": 36,
+      "cases": {
+        "old1": {
+          "sites": 46,
+          "contacts": 45,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "old2": {
+          "sites": 46,
+          "contacts": 45,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "old3": {
+          "sites": 46,
+          "contacts": 46,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "old4": {
+          "sites": 46,
+          "contacts": 45,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "HH": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "HV": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            1
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "HD": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            1
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "VH": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            2
+          ],
+          "required": true,
+          "annotation": "different"
+        },
+        "VV": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            2
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "VD": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            2
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DH": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DV": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            2,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "DD": {
+          "sites": 72,
+          "contacts": 73,
+          "movements": 4,
+          "whole": false,
+          "earlier_then_later": [
+            3,
+            3
+          ],
+          "required": false,
+          "annotation": "optional"
+        },
+        "forced": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "variable": {
+          "sites": 72,
+          "contacts": 72,
+          "movements": 2,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            3
+          ],
+          "required": false,
+          "annotation": "possible"
+        },
+        "straight": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": true,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        },
+        "bent": {
+          "sites": 72,
+          "contacts": 71,
+          "movements": 1,
+          "whole": false,
+          "earlier_then_later": [
+            1,
+            1
+          ],
+          "required": false,
+          "annotation": "equal"
+        }
+      },
+      "totals": {
+        "contact_flip_and_restore": 34,
+        "site_flip_and_restore": 34,
+        "films": 17,
+        "checked_movements": 26,
+        "sites": 1120,
+        "contacts": 1111,
+        "before_comparison": 126,
+        "changed_binary": 40,
+        "changed_description": 60
+      }
+    }
+  ]
+}

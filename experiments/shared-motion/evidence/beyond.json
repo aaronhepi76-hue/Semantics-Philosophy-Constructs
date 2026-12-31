@@ -1,0 +1,196 @@
+{
+  "scope": "Labelled balanced masks through four per side. The empty mask at size zero is separate. Count movements and contacts only on masks admitting a movement. Patches require connectedness too. Cartesian candidates use both parity assignments, triangular candidates use independent occupied sets at each time. Same, different and either classify impossible contacts only. Opposite pairs count distinct selections per contact.",
+  "masks": [
+    {
+      "per_time": 0,
+      "masks": 1,
+      "impossible": 0,
+      "both_ends_variable": 0,
+      "legal": 1,
+      "movements": 1,
+      "unique": 1,
+      "contacts": 0,
+      "split_possible_graph": 0
+    },
+    {
+      "per_time": 1,
+      "masks": 2,
+      "impossible": 0,
+      "both_ends_variable": 0,
+      "legal": 1,
+      "movements": 1,
+      "unique": 1,
+      "contacts": 1,
+      "split_possible_graph": 0
+    },
+    {
+      "per_time": 2,
+      "masks": 16,
+      "impossible": 4,
+      "both_ends_variable": 0,
+      "legal": 7,
+      "movements": 8,
+      "unique": 6,
+      "contacts": 20,
+      "split_possible_graph": 6
+    },
+    {
+      "per_time": 3,
+      "masks": 512,
+      "impossible": 360,
+      "both_ends_variable": 0,
+      "legal": 247,
+      "movements": 384,
+      "unique": 150,
+      "contacts": 1368,
+      "split_possible_graph": 213
+    },
+    {
+      "per_time": 4,
+      "masks": 65536,
+      "impossible": 89088,
+      "both_ends_variable": 1152,
+      "legal": 37823,
+      "movements": 98304,
+      "unique": 13032,
+      "contacts": 342016,
+      "split_possible_graph": 31038
+    }
+  ],
+  "patches": [
+    {
+      "shape": [
+        12
+      ],
+      "triangular": false,
+      "candidates": 1846,
+      "connected": 72,
+      "unequal_sets": 72,
+      "unequal_overlapping": 0,
+      "impossible": 110,
+      "both_ends_variable": 0,
+      "opposite_pairs": 0,
+      "same": 110,
+      "different": 0,
+      "either": 0,
+      "legal": 72,
+      "movements": 72,
+      "unique": 72,
+      "contacts": 292,
+      "split_possible_graph": 50,
+      "common": 72
+    },
+    {
+      "shape": [
+        3,
+        3,
+        2
+      ],
+      "triangular": false,
+      "candidates": 97238,
+      "connected": 46520,
+      "unequal_sets": 45220,
+      "unequal_overlapping": 0,
+      "impossible": 135312,
+      "both_ends_variable": 960,
+      "opposite_pairs": 278080,
+      "same": 21424,
+      "different": 94624,
+      "either": 19264,
+      "legal": 45220,
+      "movements": 156900,
+      "unique": 17466,
+      "contacts": 525078,
+      "split_possible_graph": 38580,
+      "common": 338
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "triangular": true,
+      "candidates": 48619,
+      "connected": 21325,
+      "unequal_sets": 19538,
+      "unequal_overlapping": 18550,
+      "impossible": 72204,
+      "both_ends_variable": 900,
+      "opposite_pairs": 78112,
+      "same": 6384,
+      "different": 54368,
+      "either": 11452,
+      "legal": 19699,
+      "movements": 51546,
+      "unique": 8928,
+      "contacts": 225684,
+      "split_possible_graph": 17735,
+      "common": 230
+    }
+  ],
+  "changed_grants": {
+    "disconnected": "0 to 1 and 4 to 3. One axis, opposite forced steps.",
+    "omitted": "Remove (1,1) to (1,0) on a square. Opposite forced steps on one axis differ across the remaining vertical contact.",
+    "ring": "0,2 to 1,3 modulo four. Two translations, one for each sign."
+  },
+  "bends": "Earlier 0,c-last. Later d,c. Middle c, first d. Compare last d with last f.",
+  "cubic": {
+    "middle": [
+      1,
+      0,
+      0
+    ],
+    "first": [
+      0,
+      1,
+      0
+    ],
+    "alternate_last": [
+      0,
+      0,
+      1
+    ],
+    "twice_cosines": [
+      0,
+      0
+    ],
+    "common_and_middle_difference": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ]
+  },
+  "triangular": {
+    "middle": [
+      1,
+      0
+    ],
+    "first": [
+      0,
+      -1
+    ],
+    "alternate_last": [
+      -1,
+      1
+    ],
+    "twice_cosines": [
+      -1,
+      -1
+    ],
+    "common_and_middle_difference": [
+      [
+        true,
+        false
+      ],
+      [
+        false,
+        true
+      ]
+    ]
+  }
+}

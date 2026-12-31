@@ -1,0 +1,27 @@
+# Could the lights have moved together?
+
+31 December 2026 · [Plain account](../../reports/common-motion/README.md) · [General argument](../../papers/when-motion-can-agree.md) · [Before checking](../../agenda/common-motion/checks.md) · [Additional controls](../../agenda/common-motion/two-ends.md)
+
+## Replay
+
+Run `python3 -ISB tools/replay.py shared-motion` with Python 3.11 or newer, or in `evidence` run each of `board_exam.py`, `beyond.py`, `pictures.py`, `grid.py`, `headings.py` and `effect.py` with those flags. Compare standard output to the corresponding JSON. The last calculation repeats long integer updates on the pair of large square perimeters. Allow several minutes. [Checksums](SHA256SUMS) cover the files in this study.
+
+## Supplied
+
+Two equal numbers of places and every original contact of unit length between the times. A movement must use each place once. The complete input must be connected and admit a movement. The receivers use time roles, a common bound K per time, synchronous local communication, counts of repeated reports, a prescribed way of settling the possible steps and either a fixed axis reading per contact or a straight versus bent relation per meeting. Site numbers and wire numbers connect operations and index copies. Points, displacements, origin names, enumerated movements and the choice of sites to inspect are confined to the examiner. There is no training or objective for the receiver.
+
+## Independent comparisons
+
+* [Square board](evidence/board_exam.py) and [record](evidence/board_exam.json). Enumerate positioned connected subsets of a four by four board with even places earlier, then with odd places earlier. Each gives 11,506 connected placements including the balanced and unbalanced cases, 3,250 balanced, 3,130 admitting a movement. Check the sums, exchange, components, choices at the two ends, leaf procedure and three separate simultaneous-arrival comparisons. This examiner tries bijections.
+* [Beyond the square board](evidence/beyond.py) and [record](evidence/beyond.json). All 66,066 labelled bipartite masks with one through four sites on each side, excluding the separate size-zero check. 38,078 admit a movement. At all 89,452 impossible contacts on these legal masks both endpoint choices combine independently. Separately check the 12-position line, 3 by 3 by 2 cubic patch and 3 by 3 triangular patch with six directions. Their legal connected placements number 72, 45,220 and 19,699. All contact tests on 751,054 contacts agree. The triangular test includes 19,538 unequal sets of occupied places, with 18,550 overlapping. The same file gives the changed grants where conclusions fail.
+* [Drawings](evidence/pictures.py) and [record](evidence/pictures.json). Reconstruct all unit contacts from the drawings and independently count movements. Compare the radius of identical local information, distinguishing incident wires from occupied points. The [first four](../../agenda/common-motion/distance.md), [nine preparations and four controls](../../agenda/common-motion/two-ends.md) give 17 films at each scale and in each time order. First differences in incident wires across members of the three groups can occur at m, m and 4m−2 respectively at m=3,5,9. The last pair varies one remote point.
+
+## Actual receiving
+
+[views.py](evidence/views.py) constructs the inputs and checks each response by separately searching movements. [motion.py](evidence/motion.py) receives the contacts without coordinates. [local.py](evidence/local.py) propagates forced closures then uses [gates.py](evidence/gates.py), the previous [integer operation](../../papers/one-number.md). The whole result is calculated a second way by leaf removal without waiting for those permissions. The examiner omits unchanged tails. Its report of the last visit is external. No permission is supplied by enumeration.
+
+* [All legal placements](evidence/grid.json) via [grid.py](evidence/grid.py), K=8. The axis and bend recipients agree with both examiners. On 60 legal films per time order the permission calculation has more to close after propagating the single choices. This does not prevent leaf removal alone settling the whole question.
+* [Fifteen heading partitions](evidence/headings.json) via [headings.py](evidence/headings.py). Eleven have an indistinguishable pair, four recover the axes. The latter run on twelve paths each. The argument for all inputs is [separate](../../papers/when-motion-can-agree.md).
+* [Actual uses](evidence/effect.json) via [effect.py](evidence/effect.py), K=4m. 102 films, 156 movements, 4,240 sites, 4,186 contacts. Recheck under shuffled indexing. Substitute one received copy at one contact before comparison, leaving all other copies alone. Among 756 checks including unchanged controls, 240 change the bit and 360 change the longer annotation. Restoration returns the original. The changed bit affects a subsequent present pulse, never an absent one. Separate direct flips and restorations at 204 site outputs and 204 contact outputs exercise the final operation. The old bit retained after a late change and a comparison from untouched copies agree by construction. The original input was also recalculated for the axis version. These controls illustrate alternatives to the chosen dependency. They do not discover which computation an unknown recipient uses.
+
+Uniform displacement, a difference at a fixed contact, a difference between two later neighbours, and a physical boundary are separate matters. Only the first two receive implementations in this study.
