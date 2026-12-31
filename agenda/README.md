@@ -1,5 +1,7 @@
 # What should we try next?
 
+[What could millions of Adas get from a video?](detailed-video/question.md) · [How far can one pixel matter?](detailed-video/reach.md) · [Motion and coincidence](detailed-video/motion.md) · [After darkness](detailed-video/probes.md)
+
 [Could the lights have moved together?](common-motion/question.md) · Distinguish an entire motion from an image boundary.
 
 [Direction signals and the first source difference](relative-turn/farther.md) · [Who can transmit a movement?](relative-turn/contact-output.md) · [Outcomes](../reports/relative-turn/README.md)

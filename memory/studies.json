@@ -3906,5 +3906,63 @@
       "reports/relative-turn/Directions.html",
       "reports/relative-turn/README.md"
     ]
+  },
+  "shared-motion": {
+    "title": "Could the lights have moved together?",
+    "aliases": [
+      "shared movement",
+      "common direction",
+      "comparing axes",
+      "two directions of movement",
+      "no single forced difference",
+      "which lights moved together",
+      "is a change of motion a boundary",
+      "when displacements agree",
+      "impossible contact",
+      "whole translation",
+      "horizontal or vertical",
+      "two arrival lists",
+      "twelve-point movement",
+      "a simpler permission procedure"
+    ],
+    "comparison": "Compare common displacement and a required difference across a candidate step. Identify exact direction groupings, independent possible step choices at impossible contacts, and the two retained reports that contribute to a later use. Bypass the final permission stage.",
+    "depends": [
+      "directions",
+      "local-permissions",
+      "motion-topology",
+      "video-grid"
+    ],
+    "refs": [
+      "experiments/shared-motion/README.md",
+      "papers/when-motion-can-agree.md",
+      "experiments/shared-motion/evidence/beyond.json",
+      "experiments/shared-motion/evidence/beyond.py",
+      "experiments/shared-motion/evidence/board_exam.json",
+      "experiments/shared-motion/evidence/board_exam.py",
+      "experiments/shared-motion/evidence/boards.py",
+      "experiments/shared-motion/evidence/bypass.json",
+      "experiments/shared-motion/evidence/bypass.py",
+      "experiments/shared-motion/evidence/effect.json",
+      "experiments/shared-motion/evidence/effect.py",
+      "experiments/shared-motion/evidence/gates.py",
+      "experiments/shared-motion/evidence/grid.json",
+      "experiments/shared-motion/evidence/grid.py",
+      "experiments/shared-motion/evidence/headings.json",
+      "experiments/shared-motion/evidence/headings.py",
+      "experiments/shared-motion/evidence/lattice.py",
+      "experiments/shared-motion/evidence/local.py",
+      "experiments/shared-motion/evidence/motion.py",
+      "experiments/shared-motion/evidence/pictures.json",
+      "experiments/shared-motion/evidence/pictures.py",
+      "experiments/shared-motion/evidence/views.py",
+      "agenda/common-motion/axes.md",
+      "agenda/common-motion/checks.md",
+      "agenda/common-motion/distance.md",
+      "agenda/common-motion/question.md",
+      "agenda/common-motion/scope.md",
+      "agenda/common-motion/shorter.md",
+      "agenda/common-motion/two-ends.md",
+      "reports/common-motion/README.md"
+    ]
   }
 }

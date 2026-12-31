@@ -4,7 +4,7 @@
 
 ## Replay
 
-Run `python3 -ISB tools/replay.py shared-motion` with Python 3.11 or newer, or in `evidence` run each of `board_exam.py`, `beyond.py`, `pictures.py`, `grid.py`, `headings.py` `effect.py` and `bypass.py` with those flags. Compare standard output to the corresponding JSON. The effect calculation repeats long integer updates on the pair of large square perimeters. Allow several minutes. [Checksums](SHA256SUMS) cover the files in this study.
+Run `python3 -ISB tools/replay.py shared-motion` with Python 3.11 or newer, or in `evidence` run each of `board_exam.py`, `beyond.py`, `pictures.py`, `grid.py`, `headings.py`, `effect.py` and `bypass.py` with those flags. Compare standard output to the corresponding JSON. The effect calculation repeats long integer updates on the pair of large square perimeters. Allow several minutes. [Checksums](SHA256SUMS) cover the files in this study.
 
 ## Supplied
 

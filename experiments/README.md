@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[Shared movement](shared-motion/README.md) · [The two ends](shared-motion/evidence/effect.json) · [What was needed on the tested films?](shared-motion/evidence/bypass.json)
+
 [Direction, structure and use](directions/README.md) · [A transmission on one movement](directions/evidence/action.json) · [Change only a distant contribution](directions/evidence/remote.json) · [Interactive guide](../reports/relative-turn/Directions.html)
 
 [Individual permissions without tracing a return](local-permissions/README.md) · [An earlier cause](local-permissions/evidence/physical.json) · [Two marks](local-permissions/evidence/projection.json) · [Try the five comparisons](../reports/without-a-start/Routes.html)

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-direction](checkpoints/after-direction.json)
+Latest recorded in this copy · [after-motion](checkpoints/after-motion.json)
 
-## move-in-common
+## seeing-detail
 
-**Could the lights have moved together?** · active
+**What could a large field of Adas sense in a detailed movie?** · active
 
-Recovering incidence does not by itself tell us which groupings of headings preserve real movement agreement. Moving together would still leave the boundary between things open.
+The earlier work gave candidate movements across time. Real brightness contacts do not contain that network. Test a specified four-site field with actual pixel inputs and facing communication.
 
-**Last decision** — Recovering the graph leaves open the use of agreement in direction for distinguishing a moving region.
+**Last decision** — With brightness alone the candidate contacts across times have not been supplied. A large field can expose what crosses an actual spatial separation.
 
-**Last checked** — The direction comparison, within-film roles, count-one operation and controls at remote bends are complete for their stated grants.
+**Last checked** — The displacement classification, isolated comparisons and shorter-calculation controls are recorded. The next theory covers a finite field receiving actual pixel values.
 
-**Next** — Review the question about a possible common step and its relation to a boundary before proceeding to another calculation.
+**Next** — Check the shared-screen account, test the field and prepare the single-cell video survey with live interpretable checkpoints.
 
-**What would change this** — Compare the same sensors on possible shared motion. A pair of films with identical local inputs and different answers refutes sufficiency. Show separately what would make one use available to later activity.
+**What would change this** — A difference outside the bound or surviving the matched cut would refute one of the claims. A phase change can reverse an apparent response to motion. Check shared full-frame collections and usable contacts on the border.
 
-Review if these change — [directions](studies.md#directions), [simultaneous-lights](studies.md#simultaneous-lights), [video](studies.md#video), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/common-motion/question.md) · [one-direction-bit.md](../papers/one-direction-bit.md) · [how-far-can-agreement-depend.md](../papers/how-far-can-agreement-depend.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md)
+Review if these change — [shared-motion](studies.md#shared-motion), [representation](studies.md#representation), [return-order](studies.md#return-order), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/detailed-video/question.md) · [reach.md](../agenda/detailed-video/reach.md) · [motion.md](../agenda/detailed-video/motion.md) · [raster.md](../agenda/detailed-video/raster.md)
 
 ## Before continuing
 
@@ -332,6 +332,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [turn-checked](checkpoints/turn-checked.json) → [move-in-common](README.md#move-in-common). This result requires fixed contacts, a common directional convention or signed turns and the specified automatic use. It does not alter the older timing and alignment studies, the origin of criticism, colour, the meaning of a received record or the earlier external survey.
 - [turn-explained](checkpoints/turn-explained.json) → [move-in-common](README.md#move-in-common). Reported the direction bit and role results, a tie in the square, the corrected remote test and the impossible internal copy.
 - [after-direction](checkpoints/after-direction.json) → [move-in-common](README.md#move-in-common). Recovering the graph leaves open the use of agreement in direction for distinguishing a moving region.
+- [motion-agreement](checkpoints/motion-agreement.json) → [seeing-detail](README.md#seeing-detail). The common direction question separates a difference somewhere from a difference required across a particular step. Two drawings distinguish completing the permission calculation from using only the forced pairs.
+- [common-reviewed](checkpoints/common-reviewed.json) → [seeing-detail](README.md#seeing-detail). The new criterion concerns only supplied geometric contacts and a specific occupation law. The earlier timing, alignment, colour, source and criticism work remains separate. Carry the warning about access into detailed video.
+- [common-explained](checkpoints/common-explained.json) → [seeing-detail](README.md#seeing-detail). Reported the distinction between disagreement somewhere and at a particular contact and the count of 924 square-board cases.
+- [after-motion](checkpoints/after-motion.json) → [seeing-detail](README.md#seeing-detail). With brightness alone the candidate contacts across times have not been supplied. A large field can expose what crosses an actual spatial separation.
 
 ## survey
 
@@ -844,5 +848,11 @@ Review if these change — [motion-topology](studies.md#motion-topology), [anony
 **Completed** · What could the direction of a contact add?. The fifteen fixed heading partitions divide into nine sufficient and six insufficient for incidence, roles and two-mark use. A signed turn procedure also calculates the mixed effect. Common comparisons can govern a later pulse. The 76-site case needed only incident signs. The 140- and 268-site controls demonstrate dependence on more distant signals in one recipient.
 
 Review if these change — [local-permissions](studies.md#local-permissions), [motion-topology](studies.md#motion-topology), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [one-direction-bit.md](../papers/one-direction-bit.md) · [a-turn-without-a-name.md](../papers/a-turn-without-a-name.md) · [relative-turn](../reports/relative-turn/README.md) · [directions](../experiments/directions/README.md)
+
+## move-in-common
+
+**Completed** · Could the lights have moved together?. A fixed grouping of headings suffices for either question exactly when it keeps axes separate, for the symmetric same-length step law with all candidate contacts present. Controlled copies established use of both reports. Completing the additional permission calculation mattered on two new twelve-point films.
+
+Review if these change — [directions](studies.md#directions), [simultaneous-lights](studies.md#simultaneous-lights), [video](studies.md#video), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [when-motion-can-agree.md](../papers/when-motion-can-agree.md) · [common-motion](../reports/common-motion/README.md) · [bypass.json](../experiments/shared-motion/evidence/bypass.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -90,6 +90,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Can a matching pulse history identify the route?](#one-more-film)
 - [Must a site recognise a signal coming back?](#which-way-to-count)
 - [Which differences can still hide behind a local tie?](#which-contacts-agree)
+- [Does finding motion differ mean finding a boundary?](#motion-is-local)
 
 ## level
 
@@ -1294,5 +1295,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Without this grant individual permissions remain exact and the mixed case can still fail. The turn procedure uses a separate sensory and routing convention. Neither the pulses nor these relationships identify the true material object or explain how a sense originated.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [direction-at-a-meeting](README.md#direction-at-a-meeting), [directions](studies.md#directions), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [move-in-common](README.md#move-in-common), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [one-direction-bit.md](../papers/one-direction-bit.md) · [a-turn-without-a-name.md](../papers/a-turn-without-a-name.md) · [farther.md](../agenda/relative-turn/farther.md) · [relative-turn](../reports/relative-turn/README.md) · [remote.json](../experiments/directions/evidence/remote.json)
+
+## motion-is-local
+
+**Does finding motion differ mean finding a boundary?** · qualified
+
+**Earlier** — A grouping recovering the contact arrangement seemed a candidate for recovering agreement of movement. The first examples also left open whether using the complete set of possibilities made a difference to the new responses.
+
+**Current reading** — A grouping that merges axes loses common displacement even on a four-point path. A difference somewhere can be certain while no particular original contact forces one. Both local sets can control the consequence. The original square films did not discriminate the last permission stage on these outputs. Two added twelve-place controls did.
+
+**Why** — Exchanging opposite steps needs the complete geometric contact network. A possible movement with a single displacement exhausts the sum in its direction. Two ends of an impossible contact are independent. The roles in a labelled arrangement can survive despite a lost distinction between movement axes.
+
+**Keep** — These conclusions require the two-time rule with complete unit contacts. The earlier work on motion under superposition, actual object identity, arrival order, interpretation and later criticism is distinct. A movement difference need not be an image boundary.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [move-in-common](README.md#move-in-common), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [seeing-detail](README.md#seeing-detail), [shared-motion](studies.md#shared-motion), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [when-motion-can-agree.md](../papers/when-motion-can-agree.md) · [shorter.md](../agenda/common-motion/shorter.md) · [bypass.json](../experiments/shared-motion/evidence/bypass.json) · [common-motion](../reports/common-motion/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

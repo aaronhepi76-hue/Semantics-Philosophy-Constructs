@@ -1,5 +1,7 @@
 # Papers
 
+[**When movement can agree**](when-motion-can-agree.md) · A criterion for any finite number of axes and the two uses of the same report.
+
 [**What can be recovered from one direction bit?**](one-direction-bit.md) · [**Two ways of retaining a joint possibility**](a-turn-without-a-name.md) · [Read the examples](../reports/relative-turn/README.md)
 
 [**One number at a place and one closure at a step**](one-number.md) · [**A possible step that always ends with a negative difference**](negative-step.md) · [Local operations and actual delivery](../experiments/local-permissions/README.md)

@@ -1,5 +1,7 @@
 # Research reports
 
+[**Can Ada tell that two movements must differ?**](common-motion/README.md) · 31 December · [The square and the two longer controls](../agenda/common-motion/shorter.md)
+
 [**Does it matter which directions look alike?**](relative-turn/README.md) · 31 December · [Try the arrangements](relative-turn/Directions.html) · [What reaches the sources?](../agenda/relative-turn/farther.md)
 
 [**Can Ada rule out a movement without recognising a return?**](without-a-start/README.md) · 31 December · [Try it](without-a-start/Routes.html) · [Why one number suffices](../papers/one-number.md) · [Proof for the negative step](../papers/negative-step.md)
