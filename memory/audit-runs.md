@@ -561,3 +561,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Trace and project memory](guide.md#trace) at 8a2a06e. One 1.1a comparison. Passing the requested age straight to a helper missed a faulty button. The check also needs the permission partition and an explicit distinction between a missing field and a recorded absence.
 
 [The question of a shared registration](../papers/one-registration-or-two.md) at 75d2e59. One 1.1a comparison. Earlier inlets can already settle shared events. Earlier draining vessels can settle persistence. Hold both earlier acts fixed and ask about their actual uses. Separating a busy route from use of a registration needs an independent premise.
+
+[After shared use](../papers/after-shared-use.md) at 263899b. One 1.1a comparison. Both conditional deductions held. A middle value can defeat a single threshold. Swapping the answer inputs alone preserves the stroke checks. Added these limits and the earlier failure of the original threshold.

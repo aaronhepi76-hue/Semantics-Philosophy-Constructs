@@ -61,7 +61,7 @@ Allow each branch to shift its own first fraction up or down by as much as δ, i
 
     final heat = I² + (12−I)² = 72 + 2(I−6)².
 
-For the separate case the distance from six is at most 12δ. For the shared case it is at least 1−12δ. Therefore a single threshold at **72.5** works for every δ strictly below **1/24**. This is a different threshold from the one chosen for the exact example.
+For the separate case the distance from six is at most 12δ. For the shared case it is at least 1−12δ. Therefore a single threshold at **72.5** works for every δ strictly below **1/24**. This is a different threshold from the one chosen for the exact example. A fixed response strictly above 73 first fails when 1−12δ equals 1/√2.
 
 At 1/24 let A and B share the earlier setting and reduce every first fraction by 1/24. In a second history let A and C share it and increase every first fraction by 1/24. Both histories now give exactly **6.5 then 5.5**. Both are admissible at any larger allowance.
 
@@ -81,7 +81,7 @@ The three divisions use x equal to a+b, a+c and a+d, or their complements. Subtr
 
 Hence an exact reading distinguishes AB together from both alternatives **precisely when no job size on the AB side also occurs on the CD side**. Equal demands across the two sides can be exchanged without changing either draw.
 
-Four different sizes are necessary and sufficient here for recovering the complete division in all cases. For 1, 2, 3 and 4 the three possible heats are 52, 50.5 and 50. A contact distinguishing these three values can preserve the division. One threshold alone cannot distinguish all three.
+Four different sizes are necessary and sufficient here for recovering the complete division in all cases. For 1, 2, 3 and 4 the three possible heats are 52, 50.5 and 50. A contact distinguishing these three values can preserve the division. One threshold alone cannot distinguish all three. Even one chosen pair can require more than a single threshold. Give A, B, C, D sizes 1, 3, 2, 4. The AB heat of 50.5 lies between the AC heat of 52 and the AD heat of 50.
 
 With more jobs and two drives the formula still gives just the unordered pair of total demands. Distinct individual sizes no longer suffice in general. Even with three activities on each drive, sizes 1 through 6 admit both 1+3+6 and 1+4+5 on one side. Each sum is 10, each other side sums to 11, and the relation between the jobs of sizes 1 and 3 changes. No assumption of unlimited precision repairs that loss.
 
@@ -108,6 +108,8 @@ The state during the work matters. In ABCD and ACBD the states immediately befor
 ## 5. Why this is still short of observing an earlier observation
 
 Let two settings be copied. Drive the energy demands of A and B from one path while the two jobs obtain their actual answers from different copies. The supply still warms to 74. Or use one earlier setting for both jobs while spreading the power demand evenly. The heat is 72.
+
+Even the separate interruption checks in section 1 may survive. Keep the power branches to AB and CD and interchange only the inputs that give B and C their answers. Give a missing data input a default low so it cannot prevent a powered stroke. Disabling either drive still prevents its two strokes. Cutting one stroke branch still prevents only that stroke. The answers stay high on ordinary histories. If possible, vary one setting’s value while holding power routing fixed and check which answers change. This proposed comparison goes beyond the all-high histories.
 
 The physical rule still works. What failed was the assumed correspondence between the cause of the work being measured and the cause of the results being used. In the order example, scheduling can take the place of that correspondence. Both deserve independent scrutiny.
 

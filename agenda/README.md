@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**What would count as breaking Trace?**](what-would-break-trace.md) · Frozen reader, comparisons and their scope
+
 [**What survives a shared use?**](after-shared-use.md) · Revised question and reasons to reject a proposal
 
 [**Can a process in Ada observe an earlier observation of her own?**](memory-as-environment.md) · [Theory](../reports/memory-as-environment/README.md) · [What an earlier registration supplied](../reports/memory-as-environment/records.md)

@@ -716,3 +716,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Trace and project memory · 8a2a06e | Missed | Erase the collected value on line 51 of steps.csv. The empty string differed from the recorded absence and permitted closure. |
 | Shared registration question · 75d2e59 | Missed | A overlaps C and C overlaps B. With just two exclusive channels A and B share one. A change of supplier can leave that result intact. |
 | Shared registration question · 75d2e59 | Missed | Loads 1, 1, 2, 2 on two pairs give sums of squared loads 20 or 18. Equal loads erase the contrast. |
+| After shared use · 263899b | Missed | With a response above 73, failure starts at (1−1/√2)/12. The 1/24 bound uses 72.5. |
