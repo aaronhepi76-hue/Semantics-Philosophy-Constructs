@@ -19,6 +19,9 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'simultaneous-lights': rows('histories', 'cover', 'compare', 'extend', 'balance', 'forget',
+                                'route_checks', 'influence', 'late', 'attainable', 'triple',
+                                'keep_links', 'patterns', 'pairs', 'hold', 'imposed'),
     'movement-field': rows('physical', 'around', 'cut', 'interrupt',
                            'separate', 'drive_tests', 'start', 'registration', 'history', 'circuit',
                            'without_writing', 'meeting'),
