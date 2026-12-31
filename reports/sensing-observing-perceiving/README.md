@@ -6,6 +6,8 @@
 
 **Read the subsequent correction.** [Does Ada have to know which one it was?](../whose-past/README.md) limits the claim about an individual's past. [A counterexample to our proposed test](../whose-past/criticism.md) explains why a pair of answers might change together. The supplement and the [source collection](../../sources/observation-archive/README.md) are separate from the second edition PDF.
 
+**Correction to chapter 3, 31 December 2026.** In the table about the entry at R, “Nothing” meant [an explicit empty reply](../memory-as-environment/records.md#1-a-wrong-registration-can-be-remembered-accurately). The worker received a completion and entered no value. Silence would have left the request pending. The second edition remains unchanged.
+
 **A later qualification to chapter 4.** [Which reports reached the reader?](../../verifier/Findings.md#a-qualification-to-chapter-4) The three files were complete. In some orders the reader had already stopped after taking only one. This distinction limits the sentence about receiving all three.
 
 **What changed in the second edition?** An earlier use can change what Ada senses before she has a new question. She can also lose the means to distinguish which earlier occasion made the difference. [Follow the two copies](02-sensing.md#can-using-a-reading-change-what-reaches-ada-next), [compare their remaining records](03-occasions.md#which-reply-came-from-a-saved-sample) or [go directly to the argument about the three roles](07-semantics.md#what-changes-when-a-habit-affects-sensing).

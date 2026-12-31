@@ -699,3 +699,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Retrieving a comparison · e7a24df | Missed | All 16 selections of four fields. Every selection sufficient for both situation and answers also suffices for the selected lines. |
 | Earlier observation · 7ecd342 | Caught | Four sites. Force NE, S, then S with N intermediate. A wire can bypass the comparison at N. Same pulses and strengths. Holding N low instead changes its later response. |
 | Earlier observation · 7ecd342 | Missed | R is zero. Copy a one into the waiting R entry. Reading that registration accurately and reporting the setting accurately come apart. |
+| An earlier observation · eea6388 | Caught | Keep maker A fixed. Move the recipient from A to B. Return to A stays right. Same maker changes. |
+| An earlier observation · eea6388 | Caught | Same two attachments in both histories. Which attached catch is loaded differs. |
+| An earlier observation · eea6388 | Missed | In the four displayed cases a one singles out P. In the full family settings 0 and 3 both supply one. |
+| An earlier observation · eea6388 | Missed | Admission followed by a failed setting separates admission from completed registration. |
+| An earlier observation · eea6388 | Missed | Two calls of recall in both histories. Only which call included R’s response is lost. |

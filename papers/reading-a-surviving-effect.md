@@ -79,7 +79,7 @@ For 1 and 3, alternate every level. For 2 and 6, alternate every two levels. For
 
 ## 3. If the other holdings can change
 
-These results change when the recipient cannot isolate one contribution. This section gives an exact bound for a particular disturbance. The selected amount is either zero or one fixed positive number h. Unrelated holdings can shift by any integer e from −r to r, independently. Assume r is a nonnegative integer. Permit every integer m at least r. The two levels are now
+These results change when the recipient cannot isolate one contribution. This section gives an exact bound for a particular disturbance. The selected amount is either zero or one fixed positive integer h. Unrelated holdings can shift by any integer e from −r to r, independently. Assume r is a nonnegative integer. Permit every integer m at least r. The two levels are now
 
     before = m + d
     after  = m + e.

@@ -13,9 +13,11 @@ In the [third piece](../sensing-observing-perceiving/03-occasions.md), P was one
 | R’s zero | Zero | No settled forecast |
 | Q’s zero | Zero | No settled forecast |
 | P’s one | One | One |
-| Nothing | Blank | One |
+| An explicit empty reply | Blank | One |
 
-The last two rows give the same forecast. They leave different entries. In the first two rows even the complete worker states agree. The examination record of the sending operation lies outside those states.
+A correction to the earlier table matters here. Its last row said “Nothing”. The experimenter supplied an empty reply by calling `hear(None)`. It completed the request without entering a value. Literal silence would leave the request pending. The [worker](../../experiments/subjects/evidence/earlier/candidate.py) then refuses the next `consider` operation. Thus there was a difference between the arrival of a reply and the arrival of a value.
+
+The last two rows give the same forecast. They leave different entries. In the first two rows even the complete worker states agree. The examination record of the sending operation lies outside those states. Within just this display, a one identifies P. The [third piece](../../experiments/subjects/evidence/earlier/case640.json) has ones at both settings 0 and 3. In the wider family the experimenter could use either. The worker got only the value and could not identify which of these sent it.
 
 The [procedure](../../experiments/subjects/evidence/reply.py) in `special` and `receive` and the [saved branches](../../experiments/subjects/evidence/reply.json) under `piece_three` distinguish the origin chosen by the examiner from the value delivered to the worker. The worker entered the value against its waiting place before the next use. Varying the waiting place with the delivered value fixed changes the entry. [Changing a particular earlier agreement](../../experiments/subjects/evidence/use.json) distinguishes which one was used.
 
@@ -49,13 +51,13 @@ In this field each of the two sites is being used in this role for the first tim
 
 Consequently a later operation confined to this field and matched future inputs cannot infallibly recover which of those responses took place. This holds on a range that includes the examiner’s interventions. It makes no claim that either alteration happens spontaneously. Reactivating the role now appropriate to W would be quite compatible with W having been silent.
 
-### A further deduction about observing a read
+### A further deduction about observing a response
 
 This extension is on paper. Start with a Z site at R = (3,2) that already gained strength in film A. Permit two isolated opportunities to read just that site with the existing recall operation. Enable R on exactly one opportunity. Suppress R on the other. Compare both orders.
 
-Each opportunity begins with the clearing site t alone. The original row at R is balanced for this purpose. Its earlier increases have not touched the connection to t. After t the positive total increase therefore suffices to excite R when permitted. The suppressed read leaves only the bias site active. The permitted read excites the bias site and R together and adds one unit to their connection. Neither change suppresses the later response to t. After one more t the two fields agree. Exactly one identical increment has occurred in either order.
+Each opportunity begins with the clearing site t alone. The original row at R is balanced for this purpose. Its earlier increases have not touched the connection to t. After t the positive total increase therefore suffices to excite R when permitted. The suppressed read leaves only the bias site active. The permitted read excites the bias site and R together and adds one unit to their connection. The examiner forces t high at each clearing step. The connection from R to t has no gain. From the [field rule](../../experiments/local-permissions/evidence/field.py), after t the drive at R in units of mean strength is the row gain divided by 283. Both histories keep this positive. After one more t the two fields agree. Exactly one identical increment has occurred in either order.
 
-The next such read can still respond in both. Even a perfect examination of the remaining field could not tell which of those two intervening opportunities included a response. Repeated access to one condition and access to the history of accessing it make different demands.
+Both histories include both calls. What differs is which call included R’s response. The next such call can still make R respond in both. Even a perfect examination of the remaining field could not tell which of those two intervening opportunities included a response. Repeated access to one condition and access to the history of accessing it make different demands.
 
 ## 4. Even the same recorded result can have been produced differently
 
@@ -74,7 +76,7 @@ Thus whether N fired at step 2 can matter later, even when whether it needed the
 
 In [one machine](../one-machine/README.md) A received its first mark before the program for B was installed. The subsequent machine could use a detector that returned low if the switches agreed and high if they differed. B combined its own mark with the detector return. For high at both, B received low and saved high. With the supplied convention this calculation recovers A’s mark. Reversing the two return sites without altering the calculation gives the opposite result. See [the recorded uses](../../experiments/one-machine/evidence/contacts.json) under `examples_x1_y1`.
 
-B used something about an earlier event it could never itself have performed. If adding B counts as a continuation of A, the larger machine used its own earlier mark. If the subject is B, it used a predecessor’s mark. Nothing in the calculation decides either the boundary or whether the user attributed the mark to a maker.
+B used something about an earlier event it could never itself have performed. If adding B counts as a continuation of A, the larger machine used its own earlier mark. If the subject is B, it used a predecessor’s mark. Nothing in the calculation decides either the boundary or whether B attributed the mark to a maker.
 
 ## 6. How long does a difference last?
 

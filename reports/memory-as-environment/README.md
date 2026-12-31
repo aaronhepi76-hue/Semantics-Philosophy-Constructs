@@ -4,7 +4,9 @@
 
 [Where the question changed](../../agenda/memory-as-environment.md) · [Earlier evidence](records.md) · [Seven deductions about access](../../papers/reading-a-surviving-effect.md) · [Previous account of Ada](../ada-as-a-whole/README.md)
 
-**Yes, in a limited and quite literal sense.** A change left by an earlier observation can become something a later activity senses. With the right connection, that activity can register something about the earlier observation. We have examples of the first in Ada. The second is a proposal on paper. I would stop short of saying an existing Ada recognised a previous observation as her own.
+**Memory can supply a fresh contact to a process inside Ada.** The earlier machines give us an example. We can also construct a later activity whose success depends on what Ada previously registered, even when that registration was mistaken. Whether the later activity itself takes the earlier observation as its subject is a harder question. I think that question is still open.
+
+A consequence I did not anticipate is that a later process could register **that two earlier observations disagreed** while being unable to recover either reading. There is a separate way it could tell **whether two uses drew on one observation**, even when all the earlier values agree. Both results are deductions on paper.
 
 The difference becomes clear if we let the first observation be wrong.
 
@@ -18,7 +20,7 @@ Now consider three possible observations made later.
 - One was entered against R.
 - The one came from P.
 
-All three can be true. Reinspect R and we may get the first. Inspect the entry before it changes and we may get the second. Neither contact by itself need reveal the third.
+All three can be true. Reinspect R and we may get the first. Inspect the entry before it changes and we may get the second. Neither contact by itself need reveal the third. In the wider family of earlier comparisons, for example, settings 0 and 3 could each supply a one.
 
 **Ada could be right about what she observed and wrong about the thing she observed.** This matters because any proposed explanation that always substitutes another inspection of the thing for access to the earlier observation will miss the difference.
 
@@ -69,7 +71,7 @@ Two pieces remain in separate holders. Each has a mark that can be low or high. 
 
 In a bypass the inlet can receive exactly the same signal. No setting is made. A preset sends the piece along a path. Changing the delivered value now has no effect. The visible route can agree with one taken after a registration. The apparatus can also make a setting even if the subsequent movement is obstructed.
 
-The earlier occurrence we are trying to recover is the setting being made for this piece. Its value can disagree with the external mark. Its occurrence can disagree with whether a movement succeeded.
+The earlier occurrence we are trying to recover is the setting being made for this piece. Its value can disagree with the external mark. Its occurrence can disagree with whether a movement succeeded. It also differs from admission. If a piece was admitted but the setting failed to form, we count no completed registration. This last separation is important whenever admission and completion happen to agree in all ordinary cases.
 
 ### Next, let a consequence survive
 
@@ -84,7 +86,7 @@ Take two high marks and arrange for both pieces to travel the same path. One was
 | Left only | 1 | 0 | Odd then even |
 | Right only | 1 | 1 | Odd then odd |
 
-The earlier totals, marks and visible journeys agree. Yet the later part can form a new distinction. It has no list of earlier acts. **The particular attachment of the catches is part of the memory.** Had everything been poured into one total with no selective release, we would have lost the distinction.
+The earlier totals, marks and visible journeys agree. Yet the later part can form a new distinction. It has no list of earlier acts. The attachments agree in both cases. **What differs is which attached catch is loaded.** A single total with no selective release would lose this distinction.
 
 The act of reading can destroy its source. Once both catches have been released, another inspection of the total cannot tell us which one contributed. Whether the new registration remains available depends on what happens to it.
 
@@ -115,7 +117,16 @@ In the proposed construction we install the second connection for an independent
 
 Suppose a catch silently loses tension after a genuine registration. The release sensor can be accurate. The service operation can be right to do nothing. The holder can nevertheless be prepared for an unnecessary second classification. A catch loaded independently during bypass gives the converse mistake. These cases preserve the earlier act and change what survives of it.
 
-This gives a **designed and fallible** historical use. If the only job we had installed was to respond to available tension, exactly the same readings would give us no reason to call a lost load a mistaken report about the past. A machine responding to the current state of the correctly routed catch still fits the ordinary cases. The table alone cannot choose a unique subject. The reason for the stronger interpretation comes from how and why that connection was established. It remains our contribution.
+We can now locate a **designed and fallible use** of a consequence of an earlier observation. We can say which job failed. We cannot yet say where the error lies.
+
+Keep even the designer’s historical purpose fixed. Let H be whether the earlier setting was completed, C whether its catch was loaded on release and V the new entry made for that holder. The rule writes V equal to C and enables another sample when V is zero. Two accounts survive.
+
+- V reports H. A leak makes that report false. The subsequent instruction acts correctly on the report.
+- V reports C. The report is true. A rule that repeats a classification whenever a catch is empty can result in an unnecessary repetition.
+
+Both accounts keep the **same mechanism**. They agree across all the proposed changes, including the faults, crossed paths and direct edits of readiness. More examples on those terms cannot decide between them. The test distinguishes two practical jobs, servicing a release and arranging a further sample. It cannot uniquely assign the subject of V.
+
+This is the distinction I would now preserve between **a use that depends on the history** and **a registration about that history**. A more demanding interpretation has to say what difference in the formation or use of V it would rule out.
 
 ### Could Ada register what the earlier observation said?
 
@@ -123,11 +134,36 @@ Make the distinction stronger. Let a low setting leave one unit and a high setti
 
 Send the result back to the corresponding holder. Allow the later part to reproduce the earlier setting for a second operation even if the external mark has since changed. On bypass it waits for a new setting. In this variant two real observations with different contents lead to different later uses. A misdelivered first reading can be reproduced accurately.
 
-There is a surprising restriction here. **Even if the later part needs only to know whether any registration occurred, it needs at least three different preparations after the first contact.** Suppose two of the levels zero, one and two leave it the same. From the higher one remove the difference between them. From the lower remove nothing. It now has the same preparation and the same final level. It cannot give opposite answers.
+There is a surprising restriction here. **Even if the later part needs only to know whether this holder had a completed registration, it needs at least three different preparations after the first contact.** This assumes it gets only the two total readings, every nonnegative background is possible independently, and the answer must always be exact. Suppose two of the levels zero, one and two leave it the same. From the higher one remove the difference between them. From the lower remove nothing. It now has the same preparation and the same final level. It cannot give opposite answers.
 
 The [proof](../../papers/reading-a-surviving-effect.md) extends this to any number of possible consecutive amounts. At the smallest size a fixed cyclic sensor gives enough information to recover the amount, even if the recipient registers only change. A direct contact with the release itself can escape this bound.
 
-## 5. What is supplied, what would happen, and what remains ours?
+## 5. Can something about the observations survive when neither reading can?
+
+Yes. Give one piece two earlier registrations. Allow all four combinations of low and high. Let low leave one unit and high leave two as above. This time the catches release **together**. The later process gets only even or odd before and after. It has no access to either catch separately.
+
+| Earlier settings | Amount removed | Effect on even or odd |
+| --- | --- | --- |
+| Low and low | 2 | Unchanged |
+| Low and high | 3 | Changes |
+| High and low | 3 | Changes |
+| High and high | 4 | Unchanged |
+
+The total includes an unknown background that holds steady during this release. Each pair of received indications leaves either earlier setting free to have been low or high. Yet a change singles out disagreement. It can automatically open another sampling opportunity for this piece. An unchanged reading can let it continue.
+
+This construction assumes **two completed registrations**. Change just that. If a missed registration leaves zero, a high and a miss now contribute two, exactly like two lows. Even perfect knowledge of the amount released cannot separate the two. A low and a miss can also produce the same change of parity as two different readings. A detector can be accurate about its input throughout.
+
+[The argument for any fixed group size](../../papers/agreement-without-the-readings.md) gives the exact requirement for the sensor. It also shows how changing the effect of each completed registration can make missing observations detectable. These are consequences of a particular organisation. We supplied which effects are released together. The recipient never recovers the two original values simply by being sensitive to their relation.
+
+### And if the values were identical?
+
+Suppose two activities each use a high. Did they draw on **one and the same earlier registration**, or on two that happened to agree? A new observation of the external mark could leave that entirely open.
+
+[One construction](../../papers/one-registration-or-two.md) gives each completed registration a catch that can be released once. The activities that took part in it can each release it. Take two activities together. If they shared a registration, they can discharge just one catch between them. If each used a different registration, two catches discharge. The pattern of even and odd now distinguishes a different relation. We gave the machine the connections formed at the earlier acceptance. We did not give it an additional signal reporting whether the two later uses shared an origin.
+
+This also limits what a successful observation would establish. A physical shared release and a shared earlier act can come apart. And it is possible to settle this relation for **any one pair chosen in advance of the release** while having no way of discovering all the relationships in one continuation.
+
+## 6. What is supplied, what would happen, and what remains ours?
 
 | Role | In this proposal |
 | --- | --- |
@@ -140,7 +176,7 @@ In the terms of our [working theory](../ada-as-a-whole/README.md#8-what-is-sense
 
 A literal example in a symbolic machine would be the difference between a grouping that a rule would give an expression now and the grouping that an earlier reader actually used. If an earlier reader misgrouped it, a fresh correct analysis of the same expression could miss the very occurrence of interest.
 
-## 6. Which part of “her own” has been established?
+## 7. Which part of “her own” has been established?
 
 An earlier registration could belong to Ada without Ada registering that it belonged to her.
 
@@ -148,11 +184,13 @@ In [one existing construction](records.md#5-which-process-has-a-past) A received
 
 Recognising a common maker can require less than naming either maker. Suppose two continuing processes have distinct return paths. Each completed observation leaves an effect on its maker’s path. A later process can compare the path of a receipt with the path it occupies now. With one stable assignment, equality identifies the same maker. Exchange both names throughout and the result survives. Secretly exchange the assignments **between** contacts and it reverses. If both histories can occur and nothing else distinguishes them, exact attribution is impossible from that pair of paths.
 
-This proposal supplies the relation between paths and makers. It would take a use sensitive to the actual maker, such as returning a correction to the activity that made the earlier entry, to make the stronger interpretation worth examining. Receiving a signal on an internal wire does not settle authorship.
+Even returning a correction to its maker does too little. Keep the maker A fixed and let the later reader be A in one case and B in the other. The correction goes to A both times. Whether the reader itself made the entry changes.
 
-Nor does a sequence of repeated reads give us a sequence of observations of observations. [An example derived from the field](records.md#3-accurately-repeating-a-response-can-conceal-what-happened) preserves what can be read while losing which of two opportunities included the preceding read. At each further level we owe another connection to the relevant earlier act. There is no need for an infinite series of observers to account for one such connection.
+A stronger comparison would require something different **at the reader**. For instance, let it reopen its own pending operation when it was the earlier maker and leave that operation alone when another made the entry. Hold the original maker fixed while changing the reader. Then hold the reader fixed while changing the maker. Exchange both together. A mechanism using only one of the two paths cannot implement all four cases. A fixed path comparison can, given the stability provision. This would establish an automatic use of sameness of source. It would still leave open whether the recipient represents itself as a thinker.
 
-## 7. What changes for a possible explainer?
+Nor does a sequence of repeated reads give us a sequence of observations of observations. [An example derived from the field](records.md#3-accurately-repeating-a-response-can-conceal-what-happened) preserves what can be read while losing which of two completed calls included the earlier response. At each further level we owe another connection to the relevant earlier act. There is no need for an infinite series of observers to account for one such connection.
+
+## 8. What changes for a possible explainer?
 
 A fresh observation can answer a question about what is there now. It can also be a return to the past when its source carries the relevant difference. A fresh encounter with the original thing can be enough for one use and hopeless for another. The relevant distinction might be what was present, what was taken to be present, which registration occurred, which one mattered or which process made it.
 
