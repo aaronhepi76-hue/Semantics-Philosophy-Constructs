@@ -1,0 +1,19 @@
+# Which repeating streams would refute the account?
+
+31 December 2026 · [Condition for the first failure](stream.md) · [Original field](alternation.md)
+
+Use only the film contacts until explicitly stated. Start with a B pulse. All results about indefinite continuation are mathematical predictions. Finite comparisons can defeat them. The four-picture evidence for 0112 and four dark frames is already known.
+
+* Darkness forever, 0101 repeating and 0 alternating with darkness should work indefinitely. By contrast an all-low interruption clears both companions and the next unassisted picture has neither.
+* A constant lit site first gives no companion on picture three for 5≤n≤8 or picture four thereafter. The first return of A as intended companion depends on \((5n-43)/3>0\). If that passes, B then faces −8.
+* In 0112 the fourth position receives neither helper. On picture five A now has drive \((2n-22)/(3D)\) and B has \(-4/D\). At n≤11 neither can resume on **any** singleton or dark continuation under the unchanged helper contacts. All visual links are at least their respective initial strengths while singleton and empty contacts update nothing. At n≥12 A resumes at the fifth opportunity and darkness thereafter sustains this recovered phase when picture five itself is dark. This is a separate calculation after failure.
+* Give r repetitions of the pair 01 followed by 2,3. This is a walk by one edge at every step. The response on 3 should have **both** companions exactly when \(r+1>(n+49)/3\). At n=5 compare r=17 and 18. The self drive should move from zero to 1/12. No finite number of successful passes on the original edge assures continuation on a different edge.
+* On a constant one-step circuit \(0,1,\ldots,n-1,0,\ldots\), predict survival forever precisely at even sizes 6 through 98 and odd sizes 11 through 23. At even n each site has just one role. The largest A self expression in one turn is \((n-98)/6\). B's largest is \(-n/2-12\). All other-helper tests are positive. Each new turn adds \(n/2-D<0\) to the self expressions. At odd n use two turns. The largest self expressions for A and B are \((2n-49)/3\) and −12, respectively. The first cross-visits give the smallest partner expressions among cross-visits, \((8n-46)/3\) at A and \(n-9\) at B. Two more turns add −7 to each self expression and n−7 to each partner expression. In particular at n=9 expect a tie leaving neither helper on picture 12. At n=25 expect both on picture 50.
+
+## Proposed tests
+
+Independently compare actual pulses and signed drives with the first-failure conditions. Include all short singleton-or-dark words on small rings with both starting phases. Check the examples and the full circuit classification on both sides of each bound, to at least size 102. Reconstruct the starting state by static coactivity, or document and compare its exact equivalent if larger runs retain just the affected rows. Never read a future sign to select a contact.
+
+Choose a collection of short repeating words. Find cases where the first complete period and its exit agree and a later one fails. Compare the first lost phase with the field, including failure by exact equality. Try examples in which one position is visited with both roles. For an infinite prediction, a single later failure at any phase defeats the proof. Passing a finite count cannot establish infinity. Inspect a deliberate wrong convention that counts darkness as a visit, ignores prelude contributions, counts the final picture as requiring a further transition, changes a tie, or uses an odd period once without checking parity. Preserve which challenge each check can actually detect.
+
+The limits concern the supplied construction. They do not constrain every changing field, or license an inference of perception or reasoning from a rhythm. The next question about motion in simultaneous pictures stays separate.
