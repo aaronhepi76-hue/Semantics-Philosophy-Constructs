@@ -547,3 +547,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which reply had to change?](../papers/which-reply-changes.md) at 695c789. One 1.1a comparison. The four constructions and lower bounds stood. A step and a slot fail to identify a pair of source cases when two ages change together. Select by age as well and check all fifteen links.
 
 [Retrieving a comparison](../reports/ada-as-a-whole/building-the-tool.md#16-turn-the-reader-on-itself) at e7a24df. One 1.1a comparison. The three results stood. In requests 2 and 6 even the incoming line and reported outcomes agree while every eligible earlier line differs. Allow inspection of alternatives without changing the question.
+
+[Memory as an environment](../agenda/memory-as-environment.md) at 7ecd342. One 1.1a comparison. Separate a source within the agent from the subject of an act. Reading a mark and registering something about the past can be the same operation. Distinguish an observation that is hers from identifying it as hers.

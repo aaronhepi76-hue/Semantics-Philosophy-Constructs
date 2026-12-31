@@ -697,3 +697,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which reply · 2273fc7 | Caught | Fix either two-difference endpoint. The earliest possible departure is blocked at 9, 10, 11, 13, 17, 18 and 19. Four changes suffice using temporary slot 4. |
 | Which reply · 2273fc7 | Missed | Move case 50 from 9 to 19 first. Slots 4, 15 and 19 can all stay occupied while three old replies change. |
 | Retrieving a comparison · e7a24df | Missed | All 16 selections of four fields. Every selection sufficient for both situation and answers also suffices for the selected lines. |
+| Earlier observation · 7ecd342 | Caught | Four sites. Force NE, S, then S with N intermediate. A wire can bypass the comparison at N. Same pulses and strengths. Holding N low instead changes its later response. |
+| Earlier observation · 7ecd342 | Missed | R is zero. Copy a one into the waiting R entry. Reading that registration accurately and reporting the setting accurately come apart. |
