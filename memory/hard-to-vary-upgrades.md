@@ -670,3 +670,9 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One chance · bc77752 | Missed | Three sites. A preceding forced triple can recur in the row rotations. Define its unused code. |
 | Bounds · aa930b0 | Caught | A constant bit has period three. Only a least eventual period divisible by three excludes the one-way binary design. |
 | Bounds · aa930b0 | Missed | The programmed source counter of modulus three explicitly stores phase. The inference from rhythm alone is at issue. |
+| Trace · 13e4da9 | Caught | Camera rows 4 and 6. Two hidden copies of /four/spacing. Independent replacements 2/4 feasible. One shared value 0/2. |
+| Trace · 13e4da9 | Caught | At all 95 camera addresses usable is calculated from availability and the shift. The short probe is a calculation on completed playbacks. |
+| Trace · 13e4da9 | Caught | Hide return 0.out with after and out selected. Two fillings give the same four-entry table. |
+| Trace · 13e4da9 | Missed | Rail first and sealed both send 4. Receipt changes from 4 to 7. |
+| Trace · 13e4da9 | Missed | Rail shortcut changed the target from outward destination to offered list. Under the three-message grant 1 of 9 became 0 of 9. |
+| Trace · 13e4da9 | Missed | Displayed 4 is one-based already. Internal entry 3 becomes 4 at both the offer display and the selector. |

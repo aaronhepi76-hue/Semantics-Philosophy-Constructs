@@ -519,3 +519,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One chance to tell](../papers/one-chance-to-tell.md) at bc77752. One 1.1a comparison. Clarify the comparison at the transfer, the scope after clearing, binary width with no separate length signal and the code on a forced triple. The exact message count beyond binary width is a further deduction requiring its own check.
 
 [First messages](../papers/one-chance-to-tell.md) and [rhythms](../papers/what-a-rhythm-requires.md) at aa930b0. One 1.1a comparison. The two exact constructions survive. State least eventual period, fix the preparation and distinguish a deliberately installed counter from attributing number representation from behaviour. The overview link awaits the synthesis.
+
+[Trace, first interactive comparison of gaps](../tools/ada_trace/README.md) at 13e4da9. One 1.1a comparison. Keep shared sources together. Separate emission and receipt, priming and later writes, and an examiner’s recorded value from an operation the recipient actually executed. Require each intermediate contrast in a restoration. Preserve the live question under shortcuts.
