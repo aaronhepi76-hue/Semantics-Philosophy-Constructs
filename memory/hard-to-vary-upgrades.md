@@ -687,3 +687,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Volume · 4c3f1a1 | Missed | A first-only. Result A XOR (if B then D else C). Adaptive choice can start at step three. |
 | Volume · 4c3f1a1 | Missed | Old conflicts AB, CD. Add AD and BC. Smallest old divisions cost 2 or 4 after splitting. No 3. |
 | Restored procedures · d759121 | Missed | Sender. Hide duration on 0811 as Old message. First and late signals already conflict on source. Free redesign still reports open. |
+| Two records · c772c3d | Caught | The old rise and new rise split in late-table.md admits the reduction H₀, H₁, L with late H/L. Separate 2 and 2, sequential 2 then 3. |
+| Two records · c772c3d | Missed | Complete coverage of every pair of fields can coexist with separate binary minima and a 2 then 3 requirement. Seven rows suffice. |
+| Two records · c772c3d | Missed | Common late possibilities within each middle reading suffice for composition even when they differ between middle readings. |

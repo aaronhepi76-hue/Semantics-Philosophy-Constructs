@@ -18,3 +18,11 @@ Ask how many first messages suffice if the second has unrestricted capacity. The
 * **Instrument.** Can the reader exhibit the two transmissions and their permitted uses? A message that changes when just the inaccessible past changes defeats the proposed construction. A smaller valid way of operating defeats any asserted lower bound. When the calculation exceeds its scope the reader must say so.
 
 Do not rerun a machine. State where these requirements come from and whether the machine would have any reason to impose them on itself.
+
+## Clarification after checking the question
+
+The [update condition](../../papers/what-must-survive.md#2-what-does-it-cost-to-forget) was already in the project. The [earlier investigation of rising counts](../receipt-history/late-table.md) also exploited the way two histories forced into one state must stay together on a common continuation even when a final reading may distinguish them later. The proposed claim concerns **all** pairs of separately minimal encodings.
+
+The restriction at the second step forbids access to X **by any other route**. It may recover X if the first message identifies it. Equal first messages and equal Y require equal second messages. Earlier and later here refer to the availability of particular inputs. They impose no claim about a shared clock or different physical parts.
+
+By a full continuation mean the **joint** list of remaining readings. Merely seeing every pair of values somewhere in the archive is weaker. Check whether it already suffices that for each fixed Y the possible later lists agree across the earlier values which admit that Y.
