@@ -1,0 +1,92 @@
+# Trace a claim
+
+[Open the offline reader](../../reports/ada-as-a-whole/Trace.html) · [What an Ada is](../../reports/ada-as-a-whole/README.md) · [What changed when we built the tool](../../reports/ada-as-a-whole/building-the-tool.md) · [How much must survive?](../../papers/keeping-the-use.md)
+
+Trace is an instrument for the investigator. Download `Trace.html` and open it in a full browser with JavaScript enabled. The file contains the interface, calculations, selected data, source excerpts and the study index. It requires no installation, server or account. On a small screen choose **Cases** to see the list. A file preview that disables scripts will only show the static parts.
+
+## Three ways in
+
+1. **Try to break a proposed explanation.** In [the partners](../../reports/ada-as-a-whole/Trace.html#partners), two rows agree on the two bits available after working apart and disagree on the private act after working together. Open **Records**. Withhold one of those readings. Restore it, then remove the field instead. These moves ask different questions.
+2. **Take time seriously.** Open [Which reading can wait?](../../reports/ada-as-a-whole/Trace.html#access) and choose **Plan**. Compare two inspections with an enduring sent message to the same limit when that message must be read first or lost. Bring back the three excluded cases. A procedure for one selection need not work on the larger one.
+3. **Compare possible later uses.** Open [Keep](../../reports/ada-as-a-whole/Trace.html#keep). Earlier, two episodes left a set of ages. Later, altering one of two entries could change a prepared expression. If which effect to report is learned *after* a message about the past must be made, the sixteen displayed rows need four messages. Knowing the use in advance requires two. Try the 5,832-row grid. Change the maximum later readings to zero. Follow the blocking cases.
+
+The side list also opens [two interactive bounds](../../reports/ada-as-a-whole/Trace.html#bounds). They evaluate the formulas in [the early reporting proof](../../papers/which-reading-can-wait.md) and [the first-contact proof](../../papers/one-chance-to-tell.md). They do not run the mechanisms.
+
+## What can change?
+
+| Control | Operation | Limit |
+| --- | --- | --- |
+| Question | Change the result or the fields a proposed rule can inspect together. List all sufficient field sets minimal under removal. | The apparatus may have used another rule. A later field may even be a consequence of the target. |
+| Records | Inspect the original location of a cell. Omit a requirement or hide a reading. | Hiding it does not remove another displayed field, even one derived from the same source. |
+| Challenge | Restore omitted rows while leaving hidden values hidden. | A failed assignment and the impossibility of *any* assignment differ. For the private switches both are tested. |
+| Gaps | On cases with declared replacement values, decide what follows under each stated assumption. | A hypothetical completion need never have been produced. The reader states a limit if it cannot exhaust the supplied combinations. |
+| Plan | Decide what a single reader can obtain in one to three consultations. Give a procedure or an objection to each first choice. | All selected fields are initially available. Marked fields expire after one consultation. The row stays fixed and earlier replies remain available. |
+| Keep | Compare earlier messages with the use known and with one of several uses specified afterwards. | These roles are separate from Question and Plan. Row exclusions and withheld cells still apply. |
+| Trace | For a table, follow the current comparison pair by pair. Check the separate original claim on its own premises. | A written interpretation is open to criticism even when all numerical checks pass. |
+| Sources | Read the grant, the division of labour and the original location of a passage or rule. | A source can remain visible even when the current question omits it. This is an analytic mask, not redaction. |
+
+In [the two-switch case](../../reports/ada-as-a-whole/Trace.html#switches), a single procedure for each switch must give the same setting each time the same private information occurs. An odd number of high settings gives “right”. The reader constructs working settings or lists rows whose requirements contradict one another. No single switch is credited with the joint comparison.
+
+## Bring a table
+
+Open [Add your own table](../../reports/ada-as-a-whole/Trace.html#table). Paste literal text with one header and 2 to 144 data rows. Use tabs or vertical bars consistently. Do not put the chosen separator in a value. The first column contains distinct row labels. It is never an input. Give distinct column names. There must be 2 to 10 fields after the label. Each entry has 1 to 120 characters after trimming. The whole input can contain up to 30,000 characters. The size check counts JavaScript text units.
+
+```text
+Case|Earlier|Later|First use|Next use|Instruction
+a|A|x|0|0|0
+b|B|x|1|0|1
+c|A|y|0|0|0
+d|C|y|0|1|0
+```
+
+Choose **Keep**. Mark First use and Next use as Use, then mark Instruction as Old message. Retain Earlier and Later in their named roles. One later inspection suffices if the earlier division can change. The old instructions grouped A with C and split off B. Now A and C require different answers on y. Recovering the old instruction and serving both uses costs three messages. If we may reorganise, two suffice. If only the old instruction remains, the new use is impossible.
+
+Leading zeroes matter. `?`, `-` and `none` are actual values. There is no formula or missing-value syntax. Use complete tables and hide cells through Records. Assumptions about missing values in specific curated cases are not carried into user tables. The example buttons load explicit field assignments. Edited tables with the same headings keep their existing assignments in Keep. For other tables check the displayed roles before drawing conclusions.
+
+Choose **Save** for a question that can be reopened or a text report for reading. Reopening recalculates the answer and checks the question format and rule version. It does not trust an imported verdict. A changed version may require the original reader. Keep a copy with your questions. A saved question for a supplied table contains the whole table including hidden or excluded cells. Opening a different supplied table replaces the previous one. Download any work you need first. There is no remote storage.
+
+## Reading a result
+
+A **fit** means that one table can assign a result to each visible combination on the included rows. No causal claim follows. A collision is two complete requirements that disagree despite equal accessible inputs. If a withheld reading could remove the apparent obstruction, the test remains open. The supplementary checks for gaps can rule out every permitted way of filling them even if no pair on its own is enough.
+
+**Keep** assigns every early record one message. A later reader learns the use, can read at most zero to three individual late columns, and has no access to the actual row number. A given group of early records may share a message if for each use some single procedure succeeds on every row for that group. It looks for a first reading such that every reply leaves a possible continuation. A constant answer requires no reading. Unknown values in assigned fields stop this calculation.
+
+For records facing the same possible late inputs, the reader compares their complete required answers after verifying individual procedures. For other tables it checks groups of at most nine distinct early records with up to six late columns. It finds all minimal failures, then the smallest partition avoiding them. It can also check the cost of keeping an old instruction as the uses expand. It compares every smallest division for each earlier use. The optional Old message field lets you check one particular earlier procedure, even one that used additional messages. This column is a constraint on the old division. Making it an additional Use instead would allow later inspection during recovery.
+
+For the full ages grid only, the comparison uses the original roles and groups duplicate archived rows with identical retained ages, later age pairs and changes of expression. Every constituent line is listed. Hiding or excluding an entry in the regular selection stops this shortcut until you explicitly restore the rows. The 16-row view and the full view draw on the same records.
+
+The [receiver verifier](../../verifier/README.md) also handles acceptable sets, a different informed recorder, and other fixed-view questions. This reader extends some of those comparisons to timing, changing use and the recovery of a particular instruction. Neither tool determines whether its question is the right one.
+
+## Inspect from the command line
+
+From the repository root use Python 3.11 or later and a current Node.js installation. The reader and command-line checks use no extra packages. A fresh build reads project files and packages their saved values. It does not import an experiment.
+
+```sh
+python3 -ISB tools/ada_trace/build.py --check
+node tools/ada_trace/checks.js
+node tools/ada_trace/cli.js
+node tools/ada_trace/cli.js --find motion
+node tools/ada_trace/cli.js partners
+node tools/ada_trace/cli.js rail back out
+node tools/ada_trace/cli.js switches split both
+node tools/ada_trace/cli.js --trace arrival
+node tools/ada_trace/cli.js --plan access
+FIRST_ONLY=sent READ_LIMIT=2 node tools/ada_trace/cli.js --plan access
+FULL_GRID=1 node tools/ada_trace/cli.js --keep uses
+```
+
+For a saved question use `node tools/ada_trace/cli.js --trace --open my-question.json`. An entered table can be read from a text file. After the label, fields are called `f1`, `f2` and so on. Here is the command for the example table above.
+
+```sh
+BEFORE=f1 LATER=f2 USES=f3,f4 OLD_MESSAGE=f5 READ_LIMIT=1 node tools/ada_trace/cli.js --keep --table my-table.txt
+```
+
+Keep uses separate field assignments. Use an empty value to remove all earlier or later fields. The full grid is available on `uses` only. Saved questions specify their own selections. There are no updates to the archive from these commands.
+
+## Source and checks
+
+[The catalogue](library.py) selects records and projections. [The builder](build.py) creates the [data edition](edition.json) and standalone reader. Only use `python3 -ISB tools/ada_trace/build.py --write` to renew those two files after checking a change to their inputs. A mismatch is a prompt to inspect the underlying change.
+
+[Ordinary comparisons and private switches](reason.js) · [Gaps](gaps.js) · [Restoring rows](challenge.js) · [Successive reading](plan.js) · [Earlier messages](carry.js) · [Recovering old instructions](refine.js) · [Proof calculations](bounds.js) · [Literal tables](tables.js) · [Logical examples](examples.js) · [Command line](cli.js) · [Reader checks](checks.js)
+
+The optional [browser checks](check_reader.py) require Python Playwright and a local Chromium executable. Run `python3 -B tools/ada_trace/check_reader.py`. They open the packaged reader with networking disabled, try the cases at desktop and phone widths, and check file export and reopening. No browser connection to the research archive is needed.

@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**What is an Ada, and what can emerge between Adas?**](reports/ada-as-a-whole/README.md) · [Trace a claim offline](reports/ada-as-a-whole/Trace.html) · [Why the tool changed the question](reports/ada-as-a-whole/building-the-tool.md) · [Can a use survive the loss of its old message?](papers/keeping-the-use.md) · [Tools and checks](tools/ada_trace/README.md)
+
 [**What can millions of Adas sense in a movie?**](reports/detailed-video/README.md) · [Watch one arrival](reports/detailed-video/One-arrival.html) · [Two limits](papers/where-the-picture-can-matter.md) · [Single-cell GPU survey and CPU results](experiments/ada-detail/README.md)
 
 [**Can Ada tell that two movements must differ?**](reports/common-motion/README.md) · [What the senses must supply](papers/when-motion-can-agree.md) · [Checking a shorter calculation](experiments/shared-motion/README.md)

@@ -318,7 +318,7 @@ function message(c,update={},rest={}){
   }
   return a;
 }
-const uses=find('uses'),choices=Tables.parse(Tables.sample.three);
+const uses=find('uses'),choices=Tables.parse(Tables.sample.three,'three');
 for(const full of [false,true]){
   assert.equal(message(uses,{full,budget:0}).state,'impossible');
   for(const budget of [1,2,3]){
@@ -343,3 +343,44 @@ const numeric=uses.whole.flatMap(g=>g[5]).sort((a,b)=>a-b);
 assert.deepEqual(numeric,Array.from({length:5832},(_,i)=>i+2));
 for(const object of edition.cases)if(!object.modes)message(object);
 console.log('Verified early messages, later procedures, smaller-code obstructions and coverage of all 5,832 source lines.');
+
+const otherRule=Tables.parse(Tables.sample.revision,'revision');
+const banks=Tables.parse(Tables.sample.pair,'pair');
+const options=r=>r.refinement.map(x=>[x.oldCount,x.best.count,x.worst.count]);
+const bothSizes=message(otherRule);
+assert.deepEqual(options(bothSizes),[[2,2,3],[2,2,3]]);
+assert.equal(bothSizes.joint.count,2);
+assert.equal(banks.rows.length,144);
+for(const budget of [1,2,3]){
+  const result=message(banks,{budget});
+  const values=budget===3?[1,1,1]:[2,4,4];
+  assert.deepEqual(options(result),[values,values]);
+  assert.equal(result.joint.count,budget===3?1:3);
+  assert.ok(result.bad.every(o=>o.group.length===3));
+}
+assert.deepEqual(options(message(uses,{full:true})),[[15,23,23],[15,23,23]]);
+console.log('Checked recoverability of the old instruction on the two proofs and the full set of retained ages.');
+for(const row of ['a|X\tY|Z','a|X|Y\tZ']){
+  assert.throws(()=>Tables.parse('r|x|z\n'+row+'\nb|X|Z'),/separator/);
+}
+for(const template of ['','later']){
+  const old=Tables.parse(Tables.sample.later,template);
+  const renamed=Tables.parse(Tables.sample.later.replace('\nA|','\nZ|'),template);
+  assert.deepEqual(T.blank(old),T.blank(renamed));
+  assert.deepEqual(message(old),message(renamed));
+}
+
+function named(labels){
+  const example=Tables.sample.revision.split('\n');
+  const c=Tables.parse(example.map((r,i)=>r+'|'+(i===0?'Instruction':labels[i-1])).join('\n'));
+  return message(c,{before:['f1'],after:['f2'],uses:['f3','f4'],legacy:'f5'});
+}
+const oldAC=named('0100'),oldBC=named('0101'),wrong=named('0111');
+assert.equal(oldAC.old.count,3);assert.equal(oldBC.old.count,2);
+assert.deepEqual(oldAC.old.lost,['f4']);assert.deepEqual(oldBC.old.lost,[]);
+assert.equal(wrong.old.state,'invalid');
+assert.equal(oldAC.joint.count,2);
+assert.throws(()=>message(otherRule,{legacy:'f1'}));
+assert.equal(message(uses,{legacy:'usedL',uses:['usedE']}).old.state,'invalid');
+assert.equal(message(uses,{before:['kept','ageE'],after:['ageL'],uses:['usedL'],legacy:'usedE'}).old.count,4);
+console.log('Verified old labels, including a label that cannot be made from the earlier data.');

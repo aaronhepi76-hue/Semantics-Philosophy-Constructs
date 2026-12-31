@@ -15,7 +15,7 @@ const Trace=(()=>{
     keep.validate(c,q.carry);
     need(typeof q.mode==='string','Invalid mode');
     const fields=Object.keys(c.columns);
-    need(fields.length<=12 && c.rows.length<=128,'Table too large');
+    need(fields.length<=12 && c.rows.length<=144,'Table too large');
     if(c.modes){
       need(own(c.modes,q.mode)&&c.jobs.includes(q.target)&&same(q.view,c.view),'Invalid switch job');
     }else need(q.mode==='records','Invalid view');
@@ -31,7 +31,8 @@ const Trace=(()=>{
   function infer(c,q){
     validate(c,q);
     const active=c.rows.map((r,i)=>i).filter(i=>!q.skip.includes(i));
-    const hidden=(i,f)=>q.hide.includes(i+'.'+f);
+    const unavailable=new Set(q.hide);
+    const hidden=(i,f)=>unavailable.has(i+'.'+f);
     const pairs=[],conflicts=[],gaps=[];
     let different=0;
     for(let u=0;u<active.length;u++)for(let w=u+1;w<active.length;w++){

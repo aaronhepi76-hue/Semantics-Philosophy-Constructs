@@ -476,6 +476,7 @@ window.matchMedia('(max-width:800px)').addEventListener('change',hideDrawer);
 $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. Selected records and stated rules. No Ada runs here.';
 function route(){
   const dest=location.hash.slice(1);
+  if(dest==='twogroups'||dest==='revision'){if(!$('mast').firstChild)select(cases[0].id);paste(dest==='twogroups'?'pair':'revision');return}
   if(dest==='keep'){select('uses');tab='keep';render();window.scrollTo(0,0);return}
   if(dest==='table'){if(!$('mast').firstChild)select(cases[0].id);paste();return}
   if(dest==='bounds'){if(!$('mast').firstChild)select(cases[0].id);bounds();return}

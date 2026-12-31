@@ -52,7 +52,7 @@ function carryCard(box){
   if(c.whole){
     const big=button(H.full?'Return to the 16 selected rows':'Check all 5,832 archived rows',()=>{
       if(H.full)change({full:false});
-      else change({...c.defaults,full:true,budget:H.budget});
+      else change({...c.defaults,legacy:'',full:true,budget:H.budget});
     },'primary');
     box.append(big,p(H.full?'The full grid fixes the early set, the two later ages and the two candidate uses. Change the reading limit or return to the 16-row extract to reassign columns.':'The full comparison reinstates the original roles and retains your reading limit. It summarises equal entries and lists their original lines.','mini tight'));
   }
@@ -64,10 +64,10 @@ function carryCard(box){
   if(!H.full){
     const setup=div('roles');
     function set(k,key){
-      const s={};
+      const s={legacy:H.legacy===k?'':H.legacy};
       for(const category of ['before','after','uses'])
         s[category]=H[category].filter(v=>v!==k);
-      if(key)s[key].push(k);
+      if(key==='legacy')s.legacy=k;else if(key)s[key].push(k);
       if(!s.uses.length||s.uses.length>3)return;
       change(s);
     }
@@ -75,18 +75,19 @@ function carryCard(box){
       const row=div('role');
       const label=h('label','',title);label.htmlFor='role-'+k;
       const sel=elem('select');sel.id=label.htmlFor;
-      for(const [key,name] of [['','Leave out'],['before','Earlier'],['after','Later'],['uses','Use']]){
+      for(const [key,name] of [['','Leave out'],['before','Earlier'],['after','Later'],['uses','Use'],['legacy','Old message']]){
         const o=h('option','',name);o.value=key;
-        o.selected=key&&H[key].includes(k);
+        o.selected=key==='legacy'?H.legacy===k:key&&H[key].includes(k);
+        if(key==='legacy'&&H.legacy&&H.legacy!==k)o.disabled=true;
         if(H.uses.length===1&&H.uses.includes(k)&&key!=='uses')o.disabled=true;
         if(key==='uses'&&H.uses.length>=3&&!H.uses.includes(k))o.disabled=true;
         sel.append(o);
       }
       sel.onchange=()=>set(k,sel.value);row.append(label,sel);setup.append(row);
     }
-    box.append(setup,p('Choose one to three uses. Add another before removing the last one. Assigning a column grants access at that stage, even if the recipient in the study did not have it.','mini'),
+    box.append(setup,p('An optional Old message column names the previous instruction for each earlier observation. It never supplies the proposed procedure with a new input.','mini'),p('Choose one to three uses. Add another before removing the last one. Assigning a column grants access at that stage, even if the recipient in the study did not have it.','mini'),
       line(button('Reset these roles',()=>change(Carry.initial(c)),'link'),
-      button('Start from Question',()=>change({before:[],after:[...q.view],uses:[q.target],budget:q.reads,full:false}),'link')));
+      button('Start from Question',()=>change({before:[],after:[...q.view],uses:[q.target],budget:q.reads,full:false,legacy:''}),'link')));
   }
   if(r.state==='impossible'){
     const bad=fold('Why even full earlier access fails',box);
@@ -119,6 +120,7 @@ function carryCard(box){
     }
     return d;
   }
+  if(r.old)fixedMessage(box,r,cases,data);
   const strategies=fold('See one message rule that works',box);
   strategies.open=!H.full&&r.joint.count<=5;
   for(const [j,message]of r.messages.entries()){
@@ -138,6 +140,7 @@ function carryCard(box){
       }
     }
   }
+  refinementCard(box,r,cases);
   const proof=fold('Why can’t a smaller message work?',box);
   if(r.method==='common'){
     proof.append(p('Each early record occurs with the same '+(r.contexts===1?'late possibility.':r.contexts+' possible late records.')+' Two different required answer tables must be given different messages. For each, we also check that the permitted later readings suffice.','tight'));

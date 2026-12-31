@@ -676,3 +676,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Trace · 13e4da9 | Missed | Rail first and sealed both send 4. Receipt changes from 4 to 7. |
 | Trace · 13e4da9 | Missed | Rail shortcut changed the target from outward destination to offered list. Under the three-message grant 1 of 9 became 0 of 9. |
 | Trace · 13e4da9 | Missed | Displayed 4 is one-based already. Internal entry 3 becomes 4 at both the offer display and the selector. |
+| Keeping a use · 0567b38 | Caught | Two-use example. Rename first row A to Z. Default Keep moves from four messages to one. |
+| Keeping a use · 0567b38 | Caught | For k independent triples, retain just one fixed first instruction. Each label contains a full slice. Cost 2 M(k−1). |
+| Keeping a use · 0567b38 | Missed | two_openings.py creates a new register each time. Repeated.include keeps the intersection. |

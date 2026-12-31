@@ -1,5 +1,9 @@
 # Check the repository
 
+## Trace a claim
+
+[Open the reader](../reports/ada-as-a-whole/Trace.html) or read [the guide to its calculations and checks](ada_trace/README.md). Use `python3 -ISB tools/ada_trace/build.py --check` and `node tools/ada_trace/checks.js`. These commands use the previously recorded evidence. They do not run Ada.
+
 ## What can millions of Adas sense in a movie?
 
 Run `python3 -ISB tools/replay.py ada-detail` for the small cases, restart checks and the saved large-array accounting. [Full CPU and GPU instructions](../experiments/ada-detail/README.md) · [Read a checkpoint](../experiments/ada-detail/evidence/read_live.py) · [Offline reader](../reports/detailed-video/One-arrival.html). With NumPy rebuild it with `python3 -B tools/read_detail.py`. With Playwright and Chromium use `python3 -B tools/check_detail.py` for six screen widths.

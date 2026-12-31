@@ -3,28 +3,36 @@
 'use strict';
 const Carry=(()=>{
   const P=typeof module==='undefined'?Plan:require('./plan.js');
+  const refine=typeof module==='undefined'?Refine:require('./refine.js');
   const enc=JSON.stringify;
   const same=(x,y)=>enc(x)===enc(y);
   function initial(c){
+    return c.modes?null:{...preset(c),legacy:''};
+  }
+  function preset(c){
     if(c.modes)return null;
-    if(c.defaults)return JSON.parse(enc(c.defaults));
-    if(c.custom&&c.fingerprint===TablesFor().parse(TablesFor().sample.later).fingerprint)
+    if(c.defaults)return {...JSON.parse(enc(c.defaults)),legacy:''};
+    const is=key=>c.custom&&key===c.template;
+    if(is('revision'))
+      return {before:['f1'],after:['f2'],uses:['f3','f4'],budget:1,full:false};
+    if(is('pair'))
+      return {before:['f1','f2'],after:['f3','f4','f5','f6','f7','f8'],uses:['f9','f10'],budget:1,full:false};
+    if(is('later'))
       return {before:['f1','f2'],after:[],uses:['f3','f4'],budget:1,full:false};
-    if(c.custom&&c.fingerprint===TablesFor().parse(TablesFor().sample.three).fingerprint)
+    if(is('three'))
       return {before:['f1'],after:['f2','f3','f4'],uses:['f5'],budget:1,full:false};
     return {before:c.view.slice(0,1),after:c.view.slice(1),uses:[c.target],budget:1,full:false};
   }
-  function TablesFor(){return typeof module==='undefined'?Tables:require('./tables.js')}
   function validate(c,h){
     if(c.modes){if(h!==null)throw Error('No earlier message in this comparison');return}
-    if(!h||!same(Object.keys(h).sort(),['after','before','budget','full','uses'])||
+    if(!h||!same(Object.keys(h).sort(),['after','before','budget','full','legacy','uses'])||typeof h.legacy!=='string'||
        ![0,1,2,3].includes(h.budget)||typeof h.full!=='boolean'||
        ![h.before,h.after,h.uses].every(Array.isArray)||!h.uses.length||h.uses.length>3)
       throw Error('Invalid message comparison');
-    const keys=[...h.before,...h.after,...h.uses];
+    const keys=[...h.before,...h.after,...h.uses,...(h.legacy?[h.legacy]:[])];
     if(keys.length!==new Set(keys).size||!keys.every(k=>Object.keys(c.columns).includes(k)))
       throw Error('Each field must have one role');
-    if(h.full&&(!c.whole||!same(h.before,c.defaults.before)||!same(h.after,c.defaults.after)||
+    if(h.full&&(h.legacy||!c.whole||!same(h.before,c.defaults.before)||!same(h.after,c.defaults.after)||
                  !h.uses.every(k=>c.defaults.uses.includes(k))))throw Error('Unexpected columns for the full grid');
   }
   function dataset(c,q){
@@ -35,7 +43,7 @@ const Carry=(()=>{
     }));
     return {rows,columns:c.columns,id:c.id};
   }
-  function solve(T,c,q){
+  function base(T,c,q){
     T.validate(c,q);
     if(!q.carry)return {state:'unavailable'};
     const {before,after,uses,budget,full}=q.carry;
@@ -43,7 +51,7 @@ const Carry=(()=>{
     const data=dataset(c,q);
     const active=data.rows.map((r,i)=>i).filter(i=>!q.skip.includes(i));
     if(!active.length)return {state:'empty'};
-    const keys=[...before,...after,...uses];
+    const keys=[...before,...after,...uses,...(q.carry.legacy?[q.carry.legacy]:[])];
     if(active.some(i=>keys.some(k=>q.hide.includes(i+'.'+k))))return {state:'open'};
     const value=(i,f)=>data.rows[i].cells[f].v;
     const record=(i,fields)=>fields.map(f=>value(i,f));
@@ -138,6 +146,14 @@ const Carry=(()=>{
     return {state:'fits',method:'groups',...output,bad,
       separate:uses.map(use=>({use,...divide([use])})),
       joint,messages:joint.parts.map(group=>pack(group,uses))};
+  }
+  function solve(T,c,q){
+    const r=base(T,c,q);
+    if(r.state==='fits'){
+      r.refinement=refine.compare(r);
+      if(q.carry.legacy)r.old=refine.fixed(r,dataset(c,q),q.carry);
+    }
+    return r;
   }
   return {initial,validate,dataset,solve};
 })();

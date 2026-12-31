@@ -57,6 +57,7 @@ function check(){
       }
       if('READ_LIMIT' in process.env)q.carry.budget=Number(process.env.READ_LIMIT);
       q.carry.full=process.env.FULL_GRID==='1';
+      q.carry.legacy=process.env.OLD_MESSAGE||'';
     }
     const result=require('./carry.js').solve(T,c,q);
     return put({case:c.id,logic:d.logic,question:q.carry,result,...(q.carry.full?{grid:c.whole}:{})});

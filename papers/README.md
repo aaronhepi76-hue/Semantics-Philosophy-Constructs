@@ -1,5 +1,17 @@
 # Papers
 
+## What is an Ada?
+
+[The account of the network](../reports/ada-as-a-whole/README.md) draws on five deductions from the earlier constructions.
+
+1. [One outlet for a whole screen](one-outlet-for-a-whole-screen.md) · What survives a clearing contact?
+2. [One chance to tell](one-chance-to-tell.md) · What if the act of reading destroys the difference?
+3. [What can a rhythm tell us?](what-a-rhythm-requires.md) · When can every one-way binary substitute be ruled out?
+4. [Which reading can wait?](which-reading-can-wait.md) · How much must be reported before the value exists?
+5. [Can the use survive the loss of the message?](keeping-the-use.md) · An earlier message, later uses and the cost of keeping an instruction.
+
+## Earlier papers
+
 [**Where can a pixel make a difference?**](where-the-picture-can-matter.md) · The limit on travel and the exact effect of missing contacts on a shared screen.
 
 [**When movement can agree**](when-motion-can-agree.md) · A criterion for any finite number of axes and the two uses of the same report.

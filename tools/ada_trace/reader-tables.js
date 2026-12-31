@@ -5,7 +5,7 @@ function installTable(subject){
   $('find').value='';
   $('customize').textContent='Edit your own table';
 }
-function paste(){
+function paste(e){
   const old=cases.find(x=>x.custom);
   const area=elem('textarea');area.id='tableData';area.spellcheck=false;area.autocomplete='off';
   area.wrap='off';area.setAttribute('aria-label','Table of requirements');
@@ -13,14 +13,26 @@ function paste(){
   area.placeholder='Case|Reading|Result\nFirst|Low|Wait\nSecond|High|Go';
   const warn=p('','tight');warn.id='table-error';warn.setAttribute('role','alert');
   area.oninput=()=>{warn.textContent=''};
+  let preset='';
+  const roleNote=p('If your field headings stay the same, Keep will retain your current roles. Otherwise assign roles in Keep.','mini tight');
   const examples=div('call');
-  const put=key=>{area.value=Tables.sample[key];warn.textContent='';area.focus()};
+  const put=key=>{preset=key;area.value=Tables.sample[key];warn.textContent='';roleNote.textContent='Keep will use this example’s field roles by position. You can change them there.';area.focus()};
   examples.append(button('Example · three senses',()=>put('three')),button('Example · two uses',()=>put('later')));
+  examples.append(button('Example · two groups of three',()=>put('pair')),button('Example · alternative earlier rules',()=>put('revision')));
+  examples.append(button('Use my own roles',()=>{preset='manual';roleNote.textContent='Keep will start with the first field early and the last as the use. You can change them there.';warn.textContent=''}));
+  if(e==='pair'||e==='revision')put(e);
   function use(){
     try{
-      const subject=Tables.parse(area.value);
-      const existing=subject.fingerprint===old?.fingerprint;
-      if(!existing)installTable(subject);
+      const subject=Tables.parse(area.value,preset==='manual'?'':preset);
+      const keepRoles=!preset&&old&&raw(old.columns)===raw(subject.columns);
+      const previous=query.get('custom');
+      const existing=subject.fingerprint===old?.fingerprint&&!preset;
+      if(!existing){
+        const next=Trace.blank(subject);
+        if(keepRoles&&previous)next.carry=previous.carry;
+        Trace.validate(subject,next);
+        installTable(subject);query.set(subject.id,next);
+      }
       close();select(subject.id);
       report(existing?'Reopened your comparison.':'These rows are your assumptions. Nothing has been added to the archive.');
     }catch(e){warn.textContent=e.message}
@@ -34,9 +46,9 @@ function paste(){
     report('The table and its note were removed from this tab. Any files you downloaded remain on your device.');
   },'link'));
   modal('Bring a comparison of your own',
-     p('Paste a heading and 2–64 complete rows. Separate fields with tabs or vertical bars. The first column labels the rows. It cannot be used as evidence. The last is the result to explain.'),
+     p('Paste a heading and 2–144 complete rows. Separate fields with tabs or vertical bars. The first column labels the rows. It cannot be used as evidence. The last is the result to explain.'),
      p('Use 2–10 fields after the label. Values are literal text, including “?” and “–”. Leading and trailing spaces are ignored. To hide a reading, withhold its cell later in Records. The examples are requirements from proofs.','mini tight'),
-     examples,area,warn,actions,
+     examples,roleNote,area,warn,actions,
      p('Only one supplied table is kept in this tab. A new table or opening a different saved table replaces it. Save first to keep your question and note. Saved files include the complete table, even rows or cells you exclude.','mini tight'));
 }
 $('customize').onclick=paste;

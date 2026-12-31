@@ -11,7 +11,7 @@ We can now separate three requirements. Recover what the old process would have 
 
 ## 1. What the old records tell us
 
-In [an earlier study](../experiments/late-reading/README.md) two entries were made, first E, then L. A delayed value reached the recipient. By then both entries had an age, the number of ticks since each had arrived. The recipient was already prepared by two earlier examples. It had kept the ages that occurred in both of them, for a particular return duration. A given rule used an entry if its age was among those retained. The procedure prepared an expression for each entry used.
+In [an earlier study](../experiments/late-reading/README.md) two entries were made, first E, then L. A delayed value reached the recipient. By then both entries had an age, the number of ticks since each had arrived. The recipient was already prepared by two earlier examples. It had kept the ages that occurred in both of them, for a particular return duration. Here the recipient is the **combined procedure**. Each episode began with a fresh register. A separate operation called `Repeated.include` intersected the two earlier sets. Later the continuing store supplied the surviving ages for attachment in a new register. A given rule used an entry if its age was among those retained. The procedure prepared an expression for each entry used.
 
 How could we tell whether an entry actually mattered to an expression? The earlier examiner changed each entry separately after the references had been formed and recorded the resulting expressions. Here are six lines from [the file of later activities](../experiments/late-reading/evidence/pairs/later.csv). Count the heading as line one.
 
@@ -28,7 +28,7 @@ Suppose we must leave a message about the ages kept. Afterwards we learn which e
 
 On these rows the answer about E can be obtained from whether 6 survived and whether E now has age 6. The answer about L needs only whether 5 survived and whether L now has age 5. If we know the use when we form the message, two messages suffice. With either use possible afterwards the first four rows require four different messages. Their later ages are identical and their two answers give every combination. Two bits recording the two memberships suffice. Lines 688, 694 and 696 show why no amount of early retention could replace the later encounter.
 
-If the target is **which opening sent the delayed value**, the argument fails. The two release manipulations on lines 2 and 15 of the [matched histories](../experiments/late-reading/evidence/pairs/witness.csv) reveal opposite sources under identical accessible histories. The same recorded use of L can be right or wrong about that external relation. Obtaining a better report of the use cannot repair this.
+What if the target is **which opening sent the delayed value**? In the fixed-item grid itself the delivered bit reveals the source to an examiner who knows the item assignment. Compare lines 3 and 5. The kept ages, later ages and references agree while the delayed bits differ. A stronger objection requires a separate family of histories. The two release manipulations on lines 2 and 15 of the [matched histories](../experiments/late-reading/evidence/pairs/witness.csv) reveal opposite sources under identical accessible histories. The same recorded use of L can be right or wrong about that external relation. Obtaining a better report of the use cannot repair this.
 
 ### Does the conclusion survive the other records?
 
@@ -48,7 +48,7 @@ The [preparation](../experiments/late-reading/evidence/two_openings.py) copies t
 
 ## 2. The rule for an arbitrary finite table
 
-The [earlier account of memory](what-must-survive.md) already provides the criterion for common replies. [Continuing access](continuing-access.md) gives the induction for successive inspections, even ones that change the arrangement. [Acting together](acting-together.md) compares the cost of sending before and after the use is known when the earlier participant can still contribute directly to the act. Here the early sender disappears after sending. The question is how to apply the criteria with restricted later access, then tell when **keeping an old use can cost less than keeping its message**.
+The [earlier account of memory](what-must-survive.md) already provides the criterion for common replies. [Continuing access](continuing-access.md) gives the induction for successive inspections, even ones that change the arrangement. [Acting together](acting-together.md) compares the cost of sending before and after the use is known when the earlier participant can still contribute directly to the act. The [earlier verifier](../verifier/README.md) can check whether a single available record permits any common acceptable answer. Its supplementary mark calculation grants an informed recorder access to the answer and the final view. Here the sender can see only the early observation and disappears after sending. The question is how to apply the criteria with restricted later access, then tell when **keeping an old use can cost less than keeping its message**.
 
 Write one row for each permitted case. It gives the early record \(x\), a finite list of late readings \(y\), and one specified answer for each use. The sender sees just \(x\) and leaves one message. The recipient learns one use and receives the message. It may then inspect up to \(b\) entries of \(y\), keeping what it has read and deciding what to consult next from what it has so far obtained. All uses are possible on every row. The readings stay fixed. Neither participant can see row labels, a result supplied to the designer, or any further signal. Both can be programmed freely in advance.
 
@@ -78,7 +78,20 @@ On the complete grid of ages the old answer table is simply part of the enlarged
 
 For incomplete combinations of early and late records, the second and third requirements can have different costs. Even *every* smallest old rule can make the cost greater.
 
+### A small case where the old division matters
+
+| Early observation | Later reading | Original use | Further use |
+| --- | --- | --- | --- |
+| A | x | 0 | 0 |
+| B | x | 1 | 0 |
+| A | y | 0 | 0 |
+| C | y | 0 | 1 |
+
+The original use separates A from B at x. It can work with A and C together, or with B and C together. Either division takes two messages. The further use separates A from C at y. If the old message already grouped B and C, the later reading can still distinguish them. Nothing has to change about the message. If it grouped A and C, the division has to change. Keeping that particular old instruction recoverable takes three messages. With only that old instruction and the permitted later reading the change is impossible. [Open the four requirements](../reports/ada-as-a-whole/Trace.html#revision), accept the table, then open Keep.
+
 ## 4. Three messages to keep both uses. Four to keep the old instruction too
+
+[Open all 144 requirements](../reports/ada-as-a-whole/Trace.html#twogroups) and select Keep after accepting the table. These are the possibilities stipulated in the proof. No measurements are involved.
 
 Take two independent copies of [the three-sense problem](which-reading-can-wait.md). Label the senses in each group 1, 2 and 3. In each group exactly one position is exempt and can report anything, including the common value. The other two will report that group's common bit. Both bits and both exceptional reports can vary independently. The earlier record is a pair \((i,j)\) of exempt positions, one in each group. All nine pairs are allowed. One later reading in total is permitted. The use will ask for the first group's bit or the second group's bit.
 
@@ -110,7 +123,11 @@ For \(k\) independent groups of three and one reading, a message may name a vect
 
 The lower bound counts the cases one message can cover. For the upper bound each remaining exception vector can use \(2^k\) of the \(3^k\) address vectors. By averaging, some address vector serves at least a fraction \((2/3)^k\) of those still uncovered. Remove those cases and repeat. After the indicated number of steps the number left is at most \(3^k\exp(-1-k\ln 3)<1\). Send a label of a covering vector. The number of fixed binary positions per group thus tends to \(\log_2(3/2)\), about 0.585.
 
-Requiring recovery of **all** the individually smallest old instructions has a different cost. In each group the two nominated positions force both possible recommendations when one or the other is exempt. Choosing those exceptions independently forces all \(2^k\) combinations of the old recommendations even if other cases are coded jointly. Hence \(k\) binary positions are required. This is a statement about what may be retained for specified services. It assigns no objective to the agents.
+Now **fix one smallest old instruction per group** and require recovery of those \(k\) particular messages together. This is an additional demand beyond protecting just one former instruction. In each group the two nominated positions force both possible recommendations when one or the other is exempt. Choosing those exceptions independently forces all \(2^k\) combinations of the old recommendations even if other cases are coded jointly. Hence \(k\) binary positions are required. This is a statement about what may be retained for specified services. It assigns no objective to the agents.
+
+If we required simultaneous recovery of the outputs of **every possible** smallest old rule, the answer would be \(3^k\). For each group the two valid partitions “position 1 exempt or not” and “position 2 exempt or not” jointly identify all three exceptions. The full tuple suffices and these particular rules already force it. The distinction matters as soon as there is even one group.
+
+If we keep **just one** fixed smallest first-group instruction recoverable while serving all \(k\) uses, the answer is \(2 M_{k-1}\), with \(M_0=1\). Each of its two messages contains a complete slice of the remaining \(k-1\) exception coordinates. On that slice serving the other uses needs at least \(M_{k-1}\) names. A requested bit in another group cannot be determined from the first group. The old message and a code for the remaining groups attain the sum.
 
 ## 5. Is there a fixed size of group we can check instead?
 
