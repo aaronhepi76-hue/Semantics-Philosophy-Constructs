@@ -31,7 +31,7 @@ Take any history under the first setting. Change to the second. Reverse pulse pr
 
 The claim is limited to that freedom in the pulse history, those accessible consequences and a common starting preparation. A known pulse, a later accessible effect of the independent branch or an additional relation between trials can all change it. We have not ruled out later discovery in a richer environment.
 
-## 3. Two contacts can expose it without the pulse being known
+## 3. Two contacts can expose it without prior knowledge of the pulse
 
 Allow two services to encounter the same pulse condition, whether quiet or disturbed. One has X = 1 and the other X = 2. Give the receiver W alone on each service. It need never discover which of the two cases came first. The pulse can be arbitrarily chosen for this pair. Both services must encounter the same choice.
 
@@ -43,6 +43,8 @@ Allow two services to encounter the same pulse condition, whether quiet or distu
 | Second | Pulse | 1 | 4 | No |
 
 Use the low range 1 or 2 and the high range 3 or 4. Each individual contact leaves both settings possible. Together the two range indications settle the setting. An automatic device can retain the first range and compare it with the second. One bit of preparation suffices between the two, given their order of arrival and an opportunity to compare. With no retained effect of the first contact and no way of returning to it, the second alone cannot do that job.
+
+This is a supplied reference. In the complete readings the 2 or 4 identifies the X = 2 service and also reveals the pulse condition. We could instead pass on just two successive range indications, in either order with neither service identified. The comparison still works. If both orders are possible in the second setting, the two unequal indications alone cannot tell which service was X = 2 or which pulse condition occurred. In the first setting the common range still identifies the pulse condition given the stated convention.
 
 The result survives a common reversal of the two range conventions. It fails if one convention can reverse separately. More generally the two range indications differ precisely when **one** of the following differences is present and the other is absent.
 
@@ -68,7 +70,7 @@ Now allow one independent reversal **after** the possible entry, before the comp
 | Made | No | Second | No |
 | Missed | Yes | Second | Yes |
 
-The same reading is still adequate to interpret the current sense. It has ceased to determine what happened to the holder. A rule which leaves sampling closed can be useful for calibration under one description and mistaken about an earlier act under another. To decide which consequence counts as a mistake we have to establish independently what activity is being carried out and what it relies on.
+The same reading is still adequate to interpret the current sense. It has ceased to determine what happened to the holder. Interpreting a current signal by the second setting is accurate in both histories. Leaving sampling closed in both would miss the earlier bypass in one of them. To decide which consequence counts as a mistake we have to establish independently what activity is being carried out and what it relies on.
 
 Suppose instead we compare **before** the reversal, keep the result, then compare again afterwards. The two results can now disagree. The first can still direct the holder's eligibility. The second can govern interpretation of a current signal. Exchanging which result supplies which activity would make no difference when no later reversal occurs. It would matter on the histories where they disagree. This is a proposed way of distinguishing two uses of a record. Demonstrating the routing would still matter even if the table were filled in perfectly.
 
@@ -84,4 +86,4 @@ There are still three different achievements.
 
 The proposed mechanism supplies an example of each role under its respective assumptions. It cannot establish that a particular Ada already performs them or that any part of it conjectures or refutes an explanation. The investigator introduced the variations and asked what the changes meant.
 
-**The next distinction I would look for** is whether two activities can use the earlier and current settings differently when each has to obtain its own access to them. If the designer labels one input “the past” and another “the present”, the most interesting part will already have been supplied. The first task is to look for a case in the existing records where the settings actually diverge and we can follow both routes.
+**The next distinction I would look for** is whether two activities can use the earlier and current settings differently when each has to obtain its own access to them. If the designer labels one input “the past” and another “the present”, the most interesting part will already have been supplied. I went back to the archive to look for that separation. [A previously recorded case](one-answer.md) lets us follow a saved answer and a later calculation on a changed entry. The earlier answer happened to be constant throughout the selected family. That changes what I think the comparison demonstrated.

@@ -36,6 +36,7 @@ def run():
     direct=compare(['node','requests.js',str(ROOT),'--check'],'results.json')
     assert direct['baseline']=={'checked':67,'flags':[]}
     independent=compare([sys.executable,'-ISB','crosscheck.py'],'crosscheck.json')
+    compare([sys.executable,'-ISB','old_record.py',str(ROOT)],'old-record.json')
     sources=compare([sys.executable,'-ISB','sources.py',str(ROOT)],'source-results.json')
     assert sources['original']['recorded']==sources['negated-row']['recorded']==sources['misattached']['recorded']==[]
     assert sources['paraphrase']['recorded']==['switches']

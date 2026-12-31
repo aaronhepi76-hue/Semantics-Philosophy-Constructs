@@ -717,3 +717,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Shared registration question · 75d2e59 | Missed | A overlaps C and C overlaps B. With just two exclusive channels A and B share one. A change of supplier can leave that result intact. |
 | Shared registration question · 75d2e59 | Missed | Loads 1, 1, 2, 2 on two pairs give sums of squared loads 20 or 18. Equal loads erase the contrast. |
 | After shared use · 263899b | Missed | With a response above 73, failure starts at (1−1/√2)/12. The 1/24 bound uses 72.5. |
+| Breaking Trace · a268e73 | Caught | W equal to 2 or 4 identifies X = 2 and also reveals the pulse. The pair comparison can ignore that identifier. |
+| Breaking Trace · a268e73 | Missed | Minimal failures AB and ACD. Checking only failures of shortest length and all old maximal successes misses the loss of ACD. |
