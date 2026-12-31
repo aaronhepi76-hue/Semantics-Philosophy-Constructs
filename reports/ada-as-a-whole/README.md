@@ -123,11 +123,11 @@ A difference may be gone from one place and remain elsewhere. A later encounter,
 
 The stronger impossibility has no fixed time limit. If everything available to the recipient agrees now, and every permissible common future action always leads to the same available response and equivalent next situation, no strategy based on those responses can separate the histories. The first action is the same. The next responses agree. Repeat. If a new sense can later find a surviving difference in the world, the premise about the futures was false. **Irrecoverable is a conclusion about the specified means and their future possibilities.** We should be slow to claim it of an open world.
 
-## 5. Can the network act on a distinction which no part makes?
+## 5. Can the network act on a relation which neither contributor registers?
 
 Yes. Consider [two private switches](../../papers/acting-together.md). One receives a high or low mark. The other receives a high or low word. A detector points right if their settings differ and left if they agree.
 
-Let each switch copy its private reading. The detector points right exactly when the readings differ. Neither switch receives both readings. Their contributions together determine an act responsive to a relation. The physical rule combining the two settings does much of the work. We cannot infer that a switch compared the two readings, or that someone acquired this coupling by learning.
+Let each switch copy its private reading. The detector points right exactly when the readings differ. Neither switch receives both readings. Their contributions together determine an act responsive to a relation. It is the detector itself that distinguishes agreement from disagreement. We supplied that rule. We cannot infer that a switch compared the two readings, or that someone acquired this coupling by learning.
 
 Now require right only when **both** readings are high. One reader given the two readings could do it. Could the two private switches do it with the original coupling?
 
@@ -215,6 +215,20 @@ There is a more general lesson here. Sometimes it is safe to leave out a distinc
 
 These are powers and limitations of an examiner controlling a field. They are not demonstrations of Ada performing the identification. In particular, the permissions on an isolated field differ from those on the shared screen.
 
+### What if the value we need does not even exist yet?
+
+The question arose while building [the reader](Trace.html#access). In six existing records the first value obtained tells us whether to inspect a second or to look back at a message that was sent earlier. Two fields suffice if we can choose the second this way. No two fixed fields suffice. Let the message expire unless it is consulted first and we need three. Restore the three further cases from the same archive and **even three fields can give the same readings for different histories**. The [worked example](building-the-tool.md) concerns an investigator trying to recover how an intervention was made.
+
+Now take a different, more general question. There are a thousand senses. In a moment they will all report the same value except for one which can report anything. The earlier process knows which one is exempt. It cannot know the value yet. The later process can inspect a single reading. How much must pass between them?
+
+One bit suffices. Direct the reader to the first sense unless it is exempt. In that case direct it to the second. Without any difference in the earlier message, whichever sense is consulted could be the exempt one. The value requires a later encounter. The one earlier distinction is enough to **organise that encounter**.
+
+Here is the part I would have missed if I had considered only pairs. For any two possible identities of the exception there is a sense dependable in both. Taken two at a time we never require a different message. Across all possibilities we do. The problem is to find **one arrangement that keeps working**.
+
+The [general result](../../papers/which-reading-can-wait.md) applies to any finite number of sites and any number of exceptions short of all of them. For example, suppose there are seven senses and three exceptions. If the reader can take three readings, one bit suffices again. Pick two disjoint triples. Each would need at least two exceptions to lose its dependable majority. There are only three exceptions in total. Direct the reader to a triple with a dependable majority. With five senses and three exceptions, even reading everything still requires at least **three** possible earlier messages.
+
+[Change the number of senses, exceptions and readings](Trace.html#bounds). The display shows which positions can be grouped together and why. What we gave the earlier process is decisive. It already knows which positions are exempt. This result cannot explain how it found out. It explains what can be passed on without requiring the later process to identify them.
+
 ## 8. What is sensed, what is observed, what is perceived?
 
 My best conjecture is that these describe **three roles in an activity**. We can look for them in one mechanism, separate them between parts or find only some of them. We do not get a criterion for all perception by naming every response a judgement.
@@ -292,4 +306,4 @@ That is a boundary between two activities. Automatic organisation can alter what
 
 ---
 
-**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the three papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
+**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the four accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).

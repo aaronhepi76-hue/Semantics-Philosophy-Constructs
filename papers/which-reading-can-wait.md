@@ -45,7 +45,7 @@ One possible message means that nothing needs to vary. For a fixed-width binary 
 | 5 | 3 | 5 | 3 | Choose between one triple and two single sites |
 | 10 | 9 | 10 | 10 | Identify the only dependable site |
 
-**The construction needs no change of plan after an answer.** For this particular family, even allowing all such changes cannot reduce the required message range. The [limited rail example and its counterexample](../reports/ada-as-a-whole/building-the-tool.md) have a different set of alternatives and behaves differently.
+**The construction needs no change of plan after an answer.** For this particular family, even allowing all such changes cannot reduce the required message range. The [limited rail example and its counterexample](../reports/ada-as-a-whole/building-the-tool.md) have a different set of alternatives and behave differently.
 
 ## How to do it
 
