@@ -513,3 +513,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What arrived?](../agenda/detailed-video/arrivals.md) at 1ccd7e6. One 1.1a comparison. The first changed pulse requires the changed delivery at the same site on intermediate light under fixed direct histories. Equal row totals can conceal different intersections on camera images. Retain the exact same-centre counts under fixed optical histories.
 
 [One Ada and the whole, question](../agenda/ada-as-a-whole/question.md) at 08817e3. One 1.1a comparison. Keep the allowed replacements explicit. A joint effect may need no joint reader. Preserve pending pulses at a cut. Require simultaneous and repeated uses in one actual arrangement. [Revised scope](../agenda/ada-as-a-whole/scope.md)
+
+[One site and the whole field](../papers/one-outlet-for-a-whole-screen.md) at 0aead0b. One 1.1a comparison. End the construction for an unavailable outlet. Choose a route per centre. State the past-input grant and exact length for the counting argument. Compare growth at bounded lengths.

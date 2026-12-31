@@ -25,7 +25,7 @@ Before the comparison give a common dark frame. This clears the pulses and pendi
 A site is available if its pixel exists. For this proof call a centre with at least three available sites **active**, irrespective of whether any of them is currently firing.
 
 1. Keep only active centres. Draw the arrow `q → p` when the actual facing wire runs that way and both its sending and receiving sites are available.
-2. If the watched site is unavailable, the answer is constant silence.
+2. If the watched site is unavailable, set `A` empty and stop. The answer is constant silence.
 3. If its centre is active, start there. If its centre has at most two available sites, start instead at the neighbour that can send to this particular site, provided the wire is present, its sending site is available and that neighbour is active. Otherwise there is no starting centre.
 4. Starting there, follow arrows backwards, including the start. Call the resulting set `A`. With no start this set is empty.
 
@@ -40,7 +40,7 @@ For each centre in `A` keep just the following description.
 
 **Claim 2.** Given any finite list of possible cleared histories, one fixed finite film separates at the watched site every pair on the list whose descriptions in `A` differ. No information from the run is needed to choose its later frames.
 
-**Claim 3.** Let `T` bound the length of the past before the clearing frame, and keep the apparatus fixed. Count different future behaviours at this site, allowing all such pasts. If `a₃` and `a₄` count members of `A` with three and four available sites, this count grows as
+**Claim 3.** Let `T` bound the length of the past before the clearing frame, and keep the apparatus fixed. For this count the past is also unrestricted. At every earlier step allow each pixel independently any one of the three categories. Count different future behaviours at this site over all such pasts. If `a₃` and `a₄` count members of `A` with three and four available sites, this count grows as
 
     Θ((T+1)ᴰ),    D = 3 a₃ + 5 a₄.
 
@@ -100,7 +100,7 @@ These arguments also cover a missing second centre or sender. They use the parti
 
 ## V. One film for a finite family
 
-Give each active centre in `A` its distance in arrows to the starting centre, along a shortest usable directed path. For each positive distance choose one outgoing wire that reduces the distance by one. The starting centre uses the actual observed site as its outlet, or its last wire into a watched site at a simple centre.
+Give each active centre in `A` its distance in arrows to the starting centre, along a shortest usable directed path. For each centre at positive distance choose one outgoing wire from it that reduces its distance by one. When A is empty there are no pairs to separate. The empty film suffices. The starting centre uses the actual observed site as its outlet, or its last wire into a watched site at a simple centre.
 
 We construct the film on paper, keeping the predicted **entire watched pulse sequence so far** for every candidate. Call a pair unresolved when these sequences still agree. Once separated, a pair stays separated in this record even if later activity erases all its differences. This record belongs to the examiner. We can insert darkness between completed operations.
 
@@ -133,7 +133,7 @@ For edge `ik` at centre `p` choose a third available `j`. If the number of elaps
 
 Give K two-frame opportunities. Each starts with the single bright pixel `j`. For the selected number of opportunities follow with `i` intermediate and `k` high. The positive comparison makes them both fire. Every such write increases the comparison by one. For the rest use only `k` high on the second frame. The argument in IV.3 excludes any joint write elsewhere during these opportunities. All frames not explicitly lit are dark at every other pixel. This is construction of pasts, so the selected histories may have different pictures.
 
-The length changes from `L` to `3L+1+2K` independently of the selection. For fixed D the final length is at most a constant times `K+1`. Pad with darkness as needed. First choose K proportional to T for sufficiently large T when D is positive. All the common additions agree across these histories. Subtraction of the unused reference edge at a four-site centre therefore leaves every chosen variation distinct. No subtraction is required at three sites. By Claim 1 these `(K+1)^D` possibilities are distinguishable at the **same watched site**. For D zero there is just one behaviour. This proves Claim 3.
+The length changes from `L` to `3L+1+2K` independently of the selection. Starting at zero the final length is `(2K+1)(3ᴰ−1)/2`. For fixed D this is at most a constant times `K+1`. Pad with darkness as needed. First choose K proportional to T for sufficiently large T when D is positive. All the common additions agree across these histories. Subtraction of the unused reference edge at a four-site centre therefore leaves every chosen variation distinct. No subtraction is required at three sites. By Claim 1 these `(K+1)^D` possibilities are distinguishable at the **same watched site**. For D zero there is just one behaviour. This proves Claim 3.
 
 This count concerns pasts of bounded length. No fixed-length binary output record separates the unbounded family when D is positive. Already `M` distinguishable possibilities require at least `ceil(log₂ M)` output instants to identify all of them on one preset test. The construction gives existence, not a practically short procedure.
 
@@ -143,7 +143,7 @@ At spacing one on a fully wired rectangle at least three by three, all noncorner
 
     5(W−2)(H−2) + 3[2(W−2)+2(H−2)].
 
-Remove all wires. One interior site has D of five, a noncorner edge site three and a corner site zero. Every site is still running the same internal rule. **Connection has changed the number of histories that can have different consequences here.** No new external contact is required for the original exposures.
+Remove all wires. One interior site has D of five, an available noncorner edge site three and an available corner site zero. Every site is still running the same internal rule. **Connection has changed how the number of distinguishable classes grows as the allowed past gets longer.** We have not increased the number of possible light inputs. Without a bound on past length both collections of classes are countably infinite whenever D is positive.
 
 Even a fully wired physical rectangle can fall apart for this purpose. At spacing two on a five by five screen the active centres form the central row and column. The active centre (2,0) cannot send down through the facing pair. Its would-be receiver at (2,1) has no available North. Its horizontal neighbours are simple. A changed strength at (2,0) can be invisible to the middle. Counting the wires would miss the restriction imposed by light.
 
