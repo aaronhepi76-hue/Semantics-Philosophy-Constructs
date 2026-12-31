@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[One Ada per pixel](ada-detail/README.md) · [GPU notebook](ada-detail/evidence/Ada-detail.ipynb) · [One delivery](ada-detail/evidence/one_place.json) · [HD and 4K comparisons](ada-detail/evidence/pixels.json)
+
 [Shared movement](shared-motion/README.md) · [The two ends](shared-motion/evidence/effect.json) · [What was needed on the tested films?](shared-motion/evidence/bypass.json)
 
 [Direction, structure and use](directions/README.md) · [A transmission on one movement](directions/evidence/action.json) · [Change only a distant contribution](directions/evidence/remote.json) · [Interactive guide](../reports/relative-turn/Directions.html)

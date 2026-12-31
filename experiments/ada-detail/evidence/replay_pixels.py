@@ -19,13 +19,8 @@ def pixel_panel(device,key,reference=None):
     run=DetailRun(device,h,w)
     result=detail_piece(run,index,d)
     detail_validate(result,cases,h,w)
-    # The local archive retains the original review format (7c98e63).
-    # The current Colab parts also keep every other count by row and the
-    # same-centre intersections. The row digest covers all 66 columns.
-    result.pop('aligned')
-    result.pop('rows_by_y')
-    result['patterns_by_y']=base64.b64encode(zlib.compress(run.rows[:,28:45].astype('<u4').tobytes(),2)).decode('ascii')
-    if reference:
+    # Keep all 66 counts by row and all corresponding wiring overlaps.
+    if reference is not None:
         # Compare with the earlier run made before adding the post-film images.
         with np.load(reference) as earlier:
             detail_match('all row counts',run.rows[:,:46],earlier['rows'])

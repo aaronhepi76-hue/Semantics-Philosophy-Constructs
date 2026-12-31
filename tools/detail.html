@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>One arrival · Computational Semantics</title>
+<style>
+:root{--paper:#f3f1e9;--ink:#172c2c;--soft:#536966;--line:#cdd4c8;--green:#026951;--jade:#c8e8d6;--honey:#ffd37f;--dark:#112f2d;--warm:#9d500d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+main{max-width:980px;margin:auto;padding:0 32px}header,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0;border-bottom:1px solid var(--line);font-size:.77rem;font-weight:bold;letter-spacing:.07em}header span,footer span{color:var(--green)}
+header b{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--green);margin-right:7px}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:400;font-family:Georgia,serif;letter-spacing:-.032em;line-height:1.08}h1{font-size:clamp(2.25rem,5.5vw,4.55rem);max-width:850px;margin:29px 0 14px}h2{font-size:clamp(1.65rem,4vw,2.4rem);margin-bottom:15px}
+.intro{font-size:1.1rem;color:var(--soft);max-width:760px;margin-bottom:20px}
+.controls,.mix,.line,.triggers,.step,.grid,.deck,.ends{display:flex;align-items:center;gap:10px}
+.controls{justify-content:space-between;flex-wrap:wrap;margin:24px 0 14px}
+button,label{font:inherit;font-size:.94rem;cursor:pointer;color:inherit;line-height:1.2}
+button{background:white;border:1px solid var(--line);border-radius:8px;padding:.71em .98em;font-weight:bold;min-height:44px}button:hover{border-color:var(--green)}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d2822e;outline-offset:4px}
+.mix{gap:0;border:1px solid var(--line);border-radius:10px;background:#e5e8dc;padding:3px}.mix button{border-color:transparent;background:transparent;color:var(--soft);min-height:38px}
+button[aria-pressed=true],button.primary{background:var(--green);color:white}button.check{display:inline-flex;align-items:center;gap:9px}
+.check i{background:#bac9be;width:32px;height:18px;border-radius:15px;position:relative}.check i:after{position:absolute;content:"";top:3px;left:3px;width:12px;height:12px;background:white;border-radius:9px}
+.check[aria-pressed=true] i{background:#f7c15d}.check[aria-pressed=true] i:after{left:17px;background:#674117}
+.scene{background:var(--dark);color:white;border-radius:18px;overflow:hidden;padding:22px 24px 18px}
+.grid{align-items:flex-start;gap:20px}.grid>section{min-width:0;flex:1}.grid h3{font-size:1.06rem;margin-bottom:10px;letter-spacing:-.01em}
+.badge{font-size:.78rem;display:inline-grid;place-items:center;background:var(--jade);color:var(--ink);height:24px;width:24px;border-radius:50%;margin-right:8px}
+section:last-child .badge{background:var(--honey)}
+svg{display:block;width:100%;height:auto;border-radius:7px}svg text{text-anchor:middle;font-family:Arial,sans-serif;font-weight:bold}
+.cell{color:#c0d8cd;display:flex;justify-content:space-between;gap:6px;padding:8px 0;border-bottom:1px solid #31524b;font-size:.93rem}
+.cell strong{color:#fff;font-size:.99rem;text-align:right;font-variant-numeric:tabular-nums}
+.cell strong.diff{color:var(--honey)}
+.foot{font-size:.875rem;color:#c6dcd4;margin:14px 0 5px}.foot b{color:#89e7cb}
+.step{justify-content:space-between;padding-top:10px}.step button{min-width:44px;background:#ffffff12;border-color:#ffffff30;line-height:1.15;padding:.45em .78em;font-size:1.05rem}
+input[type=range]{min-width:36px;flex:1;accent-color:#9bedd0;cursor:pointer;height:22px}
+.line{justify-content:space-between;font-size:.91rem;font-weight:bold}.line span{color:var(--honey)}
+.triggers{flex-wrap:wrap;margin:14px 0 22px}.triggers button{font-size:.89rem}.triggers .primary{margin-left:auto}
+.annotation{padding:19px 21px;background:#fffdf8;border:1px solid #dddcd0;border-left:5px solid var(--green);border-radius:8px;font-size:1.04rem}
+.annotation strong{display:block;margin-bottom:5px}article{padding-top:30px;margin-bottom:24px}article>p{max-width:750px;margin:11px 0}
+.deck{gap:14px;margin:18px 0}.end{border:1px solid #ccd5c5;border-radius:9px;flex:1;background:#fafaf4;padding:15px}.end>span{font-size:.88rem;font-weight:bold;color:var(--soft)}
+.end p{font-weight:bold;margin-top:8px;color:var(--green)}.end p.off{color:var(--warm)}
+.end strong{font:normal 1.1rem Georgia,serif;font-variant-numeric:tabular-nums}
+.ends{justify-content:space-between;margin:8px 0}
+details{border-top:1px solid var(--line);padding:17px 0}summary{cursor:pointer;color:var(--green);font-weight:bold}details p{margin-top:10px;max-width:780px}
+footer{border-top:1px solid var(--line);border-bottom:0;color:var(--soft);margin-top:24px;padding-bottom:28px;letter-spacing:0;font-weight:normal}
+@media(max-width:645px){main{padding:0 14px}.scene{padding:13px 11px}.grid{gap:10px}.grid h3{font-size:.83rem}.badge{height:19px;width:19px;margin-right:5px;font-size:.7rem}.cell{display:block;padding:6px 0;font-size:.75rem}.cell strong{display:block;font-size:.9rem;text-align:left}.intro{font-size:1rem}.mix button{font-size:.85rem}.triggers{display:grid;grid-template-columns:1fr 1fr;gap:6px}.triggers .primary{margin:0}.triggers button{padding:8px 4px;font-size:.79rem}.line,.foot{font-size:.8rem}.step{gap:6px}.step button{min-width:40px;padding:6px}.end{padding:9px}.ends{display:block}.ends strong{display:block}.end p,.end>span{font-size:.82rem}.deck{gap:7px}header{font-size:.65rem}h1{margin-top:20px}.annotation{padding:15px;font-size:.97rem}.check{width:100%;justify-content:center}.mix{width:100%}.mix button{flex:1}.grid h3{min-height:40px}footer{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<main>
+<header><div><b></b>FABLE INQUIRY</div><span>ONE PLACE IN A MOVIE</span></header>
+<h1>How could one extra pulse leave Ada silent?</h1>
+<p class="intro">One Ada saw exactly the same four brightness readings at every step in two films. Of the 132 possible arrivals from neighbours, just one differed. Watch what it changed, then try cutting that one delivery.</p>
+<div class="controls">
+<div class="mix" role="group" aria-label="Order of pictures">
+<button type="button" id="mixed" aria-pressed="true">Shuffled frames</button>
+<button type="button" id="regular" aria-pressed="false">Original order</button></div>
+<button type="button" class="check" id="cut" aria-pressed="false"><i aria-hidden="true"></i><span>Cut one delivery</span></button>
+</div>
+<div class="scene">
+<div class="grid" id="cards"></div>
+<p class="foot"><b>Green outlines</b> mark the four pixels Ada receives. The centre dot marks her position. <span id="legend">The lower strip begins at the gold line.</span></p>
+<div class="step"><button id="prev" aria-label="Previous step">←</button><input aria-label="Reading step" type="range" min="0" max="35" value="24" id="step"><button id="next" aria-label="Next step">→</button></div>
+<div class="line"><output id="where" for="step"></output><span id="phase"></span></div>
+</div>
+<div class="triggers">
+<button id="source">Neighbour fires</button><button id="delivery">Arrival</button>
+<button id="last">Last picture</button><button class="primary" id="probe">Test after dark →</button>
+</div>
+<div class="annotation" role="status"><strong id="what"></strong><p id="why"></p></div>
+<article>
+<h2>What the later light can reveal</h2>
+<p>After the movie we disconnect the wires and darken the display. South alone is then made to fire. The next light at North is intermediate. North fires only if its connection to South is weaker than the average of its three connections.</p>
+<div class="deck" id="ends"></div>
+<p id="endnote"></p>
+</article>
+<details><summary>Why these two films?</summary>
+<p>In the original order the upper and lower parts move right together in A. In B only the lower part moves left. In the shuffled version we play precisely the same frames as before in a common new order. A and B label the sources. Smooth motion no longer describes their shuffled playback.</p>
+<p>This is the neighbourhood of column 818, row 538 in a 1920 by 1080 experiment, counting from zero. We picked the address after seeing the result. Only the rows starting at 540 can differ between A and B. Each of this Ada’s four sites sees a pixel one step away. The Ada below her also sees one pixel farther south. The picture times are numbered 0 to 32. The test follows at 33 to 35.</p>
+</details>
+<details><summary>What did we give Ada?</summary>
+<p>Each of the four sites can fire or stay quiet. Bright light forces a pulse. Low light keeps the site quiet. An intermediate reading lets a site respond to a neighbour's previous pulse or to its own internal rule. Each pair that fires together gains strength. These rules and the directions of the wires are supplied. The six accumulated strengths depend on the events.</p>
+<p>The readings below the pictures give the actual pulses and the strength of the North–South pair at that moment. The integers are sixths of a unit. The later test compares that pair with the other two connections at North. The route and what the two displays mean are our descriptions. This does not establish recognition of a moving object.</p>
+</details>
+<footer><span>Computational Semantics</span>31 December 2026 · Local replay · No network required</footer>
+</main>
+<script>
+const film=@@MOVIE@@;
+const $=id=>document.getElementById(id);
+let shuffled=true,blocked=false;
+const sample=()=>shuffled?film.scrambled:film.continuous;
+function picture(pixels,name,t) {
+  const position=[27,39,49,37];
+  let image='<svg viewBox="0 0 330 240" role="img" aria-label="Film '+name+', eleven pixels by eight. Four readings in order North, East, South and West are '+position.map(i=>pixels[i]).join(', ')+'.">';
+  pixels.forEach((v,i)=>{
+    image+='<rect x="'+(i%11)*30+'" y="'+Math.floor(i/11)*30+'" width="30" height="30" fill="rgb('+v+','+v+','+v+')" shape-rendering="crispEdges"/>';
+  });
+  if(t<33)image+='<path d="M0 150H330" stroke="#2d1907" stroke-width="4"/><path d="M0 150H330" stroke="#ffd37f" stroke-width="2"/>';
+  position.forEach((i,k)=>{
+    const x=(i%11)*30,y=Math.floor(i/11)*30;
+    image+='<g transform="translate('+x+' '+y+')"><rect x="1" y="1" width="28" height="28" stroke="#092520" stroke-width="4" fill="none"/><rect x="1" y="1" width="28" height="28" stroke="#42ffb8" stroke-width="2.5" fill="none"/><text x="15" y="20" font-size="14" fill="'+(pixels[i]>127?'#020e0d':'white')+'">'+'NESW'[k]+'</text></g>';
+  });
+  return image+'<circle cx="165" cy="105" r="6" stroke="#092520" stroke-width="3" fill="#42ffb8"/></svg>';
+}
+function render() {
+  const clip=sample(),a=clip.tick,t=Number($('step').value),pair=clip.variants;
+  const which=blocked?'cut':'ordinary';
+  const now=pair.map(v=>v[which][t]),end=pair.map(v=>v[which][35]);
+  const letters=['A','B'];
+  const atSource=t===a-1;
+  function current(i) {
+    const state=now[i],v=pair[i];
+    return [
+      ['Light at South',['Low','Intermediate','High'][state.opt[2]+1]],
+      atSource?['Neighbour sends',v.origin[t]?'Pulse':'None']:
+        ['From below',t>32?'Off':t===a&&blocked?'Cut':state.inbound?'Pulse':'None'],
+      ['Ada fires',state.pulse==='-'?'Quiet':state.pulse.split('').join(' · ')],
+      ['N–S strength',String(state.ns)]
+    ];
+  }
+  const values=letters.map((_,i)=>current(i));
+  $('cards').innerHTML=pair.map((v,i)=>{
+    const name=letters[i];
+    const head=shuffled?(i?'Opposed, shuffled':'Together, shuffled'):(i?'Opposite ways':'Both right');
+    return '<section><h3><span class="badge">'+name+'</span>'+head+'</h3>'+picture(v.images[t],name,t)+values[i].map(([label,value],j)=>
+      '<div class="cell">'+label+'<strong class="'+(values[1-i][j][1]!==value?'diff':'')+'">'+value+'</strong></div>').join('')+'</section>';
+  }).join('');
+  $('prev').disabled=t===0;$('next').disabled=t===35;
+  $('mixed').setAttribute('aria-pressed',shuffled);
+  $('regular').setAttribute('aria-pressed',!shuffled);
+  $('cut').setAttribute('aria-pressed',blocked);
+  $('cut').querySelector('span').textContent=blocked?'Restore delivery '+a:'Cut delivery '+a;
+  $('legend').textContent=t<33?'The lower strip begins at the gold line.':'Both displays are now identical. The wires between Adas are off.';
+  $('where').textContent='Step '+t+' of 35';
+  $('phase').textContent=t<33?'Source frame '+clip.source[t]:['Dark • wires off','South only','Test at North'][t-33];
+  let title='The four readings at Ada match.',story='A picture can differ outside Ada’s four inputs. At this step she receives the same pulses from her neighbours in both films.';
+  if(atSource) {
+    title='The Ada immediately below sends a different pulse.';
+    story='Its north site fires only in B. The difference reaches this Ada’s south site one step later unless we block it.'+(blocked?' The cut is on.':' Choose Arrival to follow it.');
+  } else if(t===a){
+    if(blocked){title='The pulse cannot reach South.';story='Only the incoming wire from below is cut, and only for this step. The two films now produce the same pulses here.';}
+    else if(shuffled){title='In B the extra pulse makes South fire with North.';story='South receives the same intermediate light in both films. In A only North fires. In B the two fire together and their connection gains six sixths.';}
+    else {title='The extra pulse changes nothing here.';story='In the original order, South already receives bright light in both films. South fires either way, and North stays quiet.';}
+  } else if(t===35){
+    title=shuffled&&!blocked?'One more pulse earlier leaves North silent now.':shuffled?'North fires in both films.':'North stays silent in both films.';
+    story=shuffled&&!blocked?'In A the North–South strength is below the average at North. In B it exceeds the average. Try cutting the earlier delivery while keeping this test light fixed.':shuffled?'Cutting one delivery prevented the extra gain in B. Restore it and the later difference returns.':'Even with the wire intact, the differing arrival in the original sequence made no difference to this Ada’s firing.';
+  } else if(t>=33){
+    title=t===33?'Every site is silent.':'Only South fires.';
+    story=t===33?'Darkness removes the last pulses. The six strengths inside each Ada remain. The wires stay off for the rest of the test.':'The previous pulse will now be the same in both cases. Next, give the same intermediate light to North.';
+  } else if(t===32 || t>a) {
+    title=t===32?'East and South fire in both final pictures.':'The pulses match again.';
+    story=shuffled&&!blocked?'The strength between North and South is still six sixths greater in B. No other pair in this Ada differs.':'The strengths at this address match in the two films. The identical test follows the last picture.';
+  }
+  $('what').textContent=title;$('why').textContent=story;
+  $('ends').innerHTML=end.map((z,i)=>{
+    const mean=(z.drive+3*z.ns)/3,on=z.pulse==='N';
+    return '<div class="end"><span>Film '+letters[i]+' · sixths</span><div class="ends">N–S <strong>'+z.ns+'</strong></div><div class="ends">Average at N <strong>'+mean+'</strong></div><p class="'+(on?'':'off')+'">'+(on?'North fires':'North stays quiet')+'</p></div>';
+  }).join('');
+  $('endnote').textContent=shuffled?(blocked?'With delivery 24 blocked the two endings agree. Restore the wire to see the later difference.':'Only the North–South pair gained an extra unit. Its strength went up by six sixths. The average rose by just two sixths. That is enough to change the later response.'):'The same collection of pictures in its original order also gives a different arrival. Here it reaches a site that is firing anyway.';
+}
+function show(t){$('step').value=t;render();}
+$('step').oninput=render;
+$('prev').onclick=()=>show(Number($('step').value)-1);
+$('next').onclick=()=>show(Number($('step').value)+1);
+$('mixed').onclick=()=>{shuffled=true;show(sample().tick);};
+$('regular').onclick=()=>{shuffled=false;show(sample().tick);};
+$('cut').onclick=()=>{blocked=!blocked;render();};
+$('source').onclick=()=>show(sample().tick-1);
+$('delivery').onclick=()=>show(sample().tick);
+$('last').onclick=()=>show(32);
+$('probe').onclick=()=>show(35);
+render();
+</script>
+</body>
+</html>

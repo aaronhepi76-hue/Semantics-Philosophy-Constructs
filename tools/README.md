@@ -1,5 +1,9 @@
 # Check the repository
 
+## What can millions of Adas sense in a movie?
+
+Run `python3 -ISB tools/replay.py ada-detail` for the small cases, restart checks and the saved large-array accounting. [Full CPU and GPU instructions](../experiments/ada-detail/README.md) · [Read a checkpoint](../experiments/ada-detail/evidence/read_live.py) · [Offline reader](../reports/detailed-video/One-arrival.html). With NumPy rebuild it with `python3 -B tools/read_detail.py`. With Playwright and Chromium use `python3 -B tools/check_detail.py` for six screen widths.
+
 ## Which movements can go together?
 
 Run `python3 -ISB tools/replay.py motion-topology` to check the [marked steps, field and comparisons](../experiments/motion-topology/README.md). Rebuild the [offline reader](../reports/moving-square/Loops.html) with `python3 -ISB tools/read_loops.py`. Run `python3 -B tools/check_loops.py` with Playwright and Chromium for the optional browser checks.

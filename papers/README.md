@@ -1,5 +1,7 @@
 # Papers
 
+[**Where can a pixel make a difference?**](where-the-picture-can-matter.md) · The limit on travel and the exact effect of missing contacts on a shared screen.
+
 [**When movement can agree**](when-motion-can-agree.md) · A criterion for any finite number of axes and the two uses of the same report.
 
 [**What can be recovered from one direction bit?**](one-direction-bit.md) · [**Two ways of retaining a joint possibility**](a-turn-without-a-name.md) · [Read the examples](../reports/relative-turn/README.md)

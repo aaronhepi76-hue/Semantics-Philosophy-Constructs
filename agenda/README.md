@@ -1,5 +1,7 @@
 # What should we try next?
 
+[Which differences survive on a shared screen?](detailed-video/raster.md) · [Optical displays](detailed-video/three.md) · [A camera recording](detailed-video/camera.md) · [A selected address](detailed-video/one-recipient.md) · [Corrections](detailed-video/extra.md) · [Results](../reports/detailed-video/README.md)
+
 [What could millions of Adas get from a video?](detailed-video/question.md) · [How far can one pixel matter?](detailed-video/reach.md) · [Motion and coincidence](detailed-video/motion.md) · [After darkness](detailed-video/probes.md)
 
 [Could the lights have moved together?](common-motion/question.md) · Distinguish an entire motion from an image boundary.

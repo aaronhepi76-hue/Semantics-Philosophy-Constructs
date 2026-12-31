@@ -1,5 +1,7 @@
 # Research reports
 
+[**What can millions of Adas sense in a movie?**](detailed-video/README.md) · 31 December · [Film, wire and later response](detailed-video/One-arrival.html) · [Recorded video](../experiments/ada-detail/evidence/camera.json)
+
 [**Can Ada tell that two movements must differ?**](common-motion/README.md) · 31 December · [The square and the two longer controls](../agenda/common-motion/shorter.md)
 
 [**Does it matter which directions look alike?**](relative-turn/README.md) · 31 December · [Try the arrangements](relative-turn/Directions.html) · [What reaches the sources?](../agenda/relative-turn/farther.md)

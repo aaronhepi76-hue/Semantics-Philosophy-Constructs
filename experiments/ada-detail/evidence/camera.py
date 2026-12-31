@@ -25,9 +25,11 @@ def camera_case(path,case):
             a,b=(((run.flags if i<4 else run.extra)>>(7*(i%4)+j))&1)
             aligned[key+'_'+label]=[int(n) for n in np.bincount(
                 (a+2*b).ravel(),minlength=4)]
+            assert aligned[key+'_'+label][3]==data['aligned'][0]['both'][i][j]
             if j==0: assert not np.any(a!=b)
             if not half: assert not np.any(a!=b)
     return dict(case=case,file=SOURCE_SHA,decoded=info,spec=d,readings=data['readings'],
+                rows_by_y=data['rows_by_y'], rows_sha256=hashlib.sha256(run.rows.tobytes()).hexdigest(),
                 post_tests=data['probed'],one_example=data['example'],
                 frame_sequences=dict(recorded=[first,first+95], reversed_interior=[first+94,first+1],
                                      shuffled=[first+k for k in data['shuffle_indices']]),
