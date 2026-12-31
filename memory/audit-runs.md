@@ -493,3 +493,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Comparison at a distance](../agenda/relative-turn/farther.md) at 54c3829. One 1.1a comparison. The large copied B sequences would give ±32 around a closed path. Shared delivery leaves rank equality possible. The final ranks serve the comparison. An internal sign substitution leaves all contacts available and can change later transmissions.
 
 [Could the lights have moved together?](../agenda/common-motion/question.md) at a3c62c5. One 1.1a comparison. Possible whole translation already entails necessity. Axial neighbours in one picture fall in different components. Separate a comparison at each original step from a comparison of two simultaneous arrivals. [Revised scope](../agenda/common-motion/scope.md)
+
+[The axis and distance claims](../agenda/common-motion/axes.md) at d14c56a. One 1.1a comparison. Keep the local and whole targets separate. Vary each end and change a single contact copy before comparison. The initial four give only one high response. The relative sufficiency reverses only for balanced partitions. [Additional controls](../agenda/common-motion/two-ends.md)
