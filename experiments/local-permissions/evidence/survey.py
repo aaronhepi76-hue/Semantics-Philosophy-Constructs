@@ -40,6 +40,8 @@ def inspect(out, name, pairs, n, multiplicity, moves):
             if (allowed >> j) & 1:
                 records['negative_but_possible'] += int(y < 0)
                 records['zero_but_possible'] += int(y == 0)
+                if y < 0:
+                    records.setdefault('negative_case', [name, pairs[j], y])
         for t, _, reopened in result['changes']:
             if reopened:
                 records.setdefault('first_return', [name, t, reopened])
