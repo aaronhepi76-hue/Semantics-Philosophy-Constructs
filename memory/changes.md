@@ -84,6 +84,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [When does a delivery cease to matter?](#effect-after-waiting)
 - [What can make the alternating response survive?](#timing-and-marking)
 - [Which side remains accessible after the same pulse pattern returns?](#repeating-pulses)
+- [How long can an earlier difference still direct later activity?](#later-access)
 
 ## level
 
@@ -1204,5 +1205,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — For three lights the neighbour effects and the limits on what can follow from the pictures survive. For two, the late probe registers presence only. None of the fields has thereby identified an enduring individual, the cause of the pulses or a direction without a reference.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [directed-return](README.md#directed-return), [duration-link](changes.md#duration-link), [local-division](README.md#local-division), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [simultaneous-lights](studies.md#simultaneous-lights), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [simultaneous-lights](../reports/simultaneous-lights/README.md) · [what-kept-firing.md](../papers/what-kept-firing.md) · [hold.json](../experiments/simultaneous-lights/evidence/hold.json) · [imposed.json](../experiments/simultaneous-lights/evidence/imposed.json)
+
+## later-access
+
+**How long can an earlier difference still direct later activity?** · qualified
+
+**Earlier** — Opposite shifts across the same three positions gave identical recurring pulses. An earlier distinction remained in the connections, with no demonstrated later use.
+
+**Current reading** — One fixed sequence of common visual contacts eventually selects the new side after any finite wait in this family. No uniform bound on further visits will do so. A pair can then propagate in one order or the reverse depending on the earlier readiness. A copy without pictures can produce the same aligned pulse sequence.
+
+**Why** — Repetition adds to one connection, pushing the ability to use the remaining differences progressively farther away. A response together with others raises the average at a site while leaving its connection to an absent helper fixed. Only one member of the first pair is sufficiently near the threshold for that increase to carry it across.
+
+**Keep** — The recurring response under steady stimulation, the boundary between two later positions and the limitations on inferring an individual still hold. The statement for every finite delay assumes unbounded strengths, exact arithmetic and the specified common stimulation. It supplies no absolute direction at an invariant helper.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [directed-return](README.md#directed-return), [duration-link](changes.md#duration-link), [earlier-neighbour](README.md#earlier-neighbour), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [return-order](studies.md#return-order), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [directed-return](../reports/directed-return/README.md) · [an-effect-with-no-fixed-deadline.md](../papers/an-effect-with-no-fixed-deadline.md) · [why-the-other-place-fired.md](../papers/why-the-other-place-fired.md) · [redirect.json](../experiments/return-order/evidence/redirect.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-lights](checkpoints/after-lights.json)
+Latest recorded in this copy · [after-return](checkpoints/after-return.json)
 
-## directed-return
+## earlier-neighbour
 
-**Which side can still be affected after the pictures have gone?** · active
+**Which earlier neighbour can affect this arrival?** · active
 
-After opposite shifts over the same three positions the same visual pulses recur. The changed connections still differ. Only an actual use could establish what a particular part of the field does with that difference.
+A continuing sequence can result from setting just the first position and a readiness difference. To establish whether a relation across times matters, a more distant change has to alter which earlier position could have supplied a new arrival.
 
-**Last decision** — The same continuing pulses can leave different sides accessible in the table. Determine what the field itself can use about the difference.
+**Last decision** — A direction in a later activity leaves open which earlier light could have supplied a new arrival. Give priority to this distinction before the two-dimensional view.
 
-**Last checked** — The bounds, three receiving arrangements, timing comparison and indefinite alternation were reviewed. For shifts at sixteen the differing changes end on 12, although the table remains different.
+**Last checked** — The two papers and the comparison of ordered and interrupted returns have been checked. One old source can be forced even at a place with both neighbours previously bright.
 
-**Next** — Review the question of what a recipient could do with a side, and specify its rival mechanisms and possible refutations before further experiments.
+**Next** — Audit which earlier neighbour can affect the arrival. Include a common final picture and the possibility of different forced answers in one film. State assumptions, alternatives and refutations before any trials.
 
-**What would change this** — A response determined by a common pulse, a named side or the final picture alone would undermine claims that the receiver used a difference between the two pictures. Reconsider the proposed use if it amounts only to reporting a retained mark.
+**What would change this** — Check if the last picture, the first, a global heading or a late comparison over both would give exactly the same responses. Where histories with identical pictures disagree, no exact choice of the true source is possible from the pictures.
 
-Review if these change — [simultaneous-lights](studies.md#simultaneous-lights), [movement-field](studies.md#movement-field), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [question.md](../agenda/directed-return/question.md) · [what-kept-firing.md](../papers/what-kept-firing.md) · [simultaneous-lights](../reports/simultaneous-lights/README.md) · [a-direction-without-a-compass.md](../papers/a-direction-without-a-compass.md)
+Review if these change — [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [anonymous-reports](studies.md#anonymous-reports), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/which-neighbour/question.md) · [directed-return](../reports/directed-return/README.md) · [how-far-can-agreement-depend.md](../papers/how-far-can-agreement-depend.md) · [which-arrival](../reports/which-arrival/README.md)
 
 ## Before continuing
 
@@ -309,6 +309,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [lights-checked](checkpoints/lights-checked.json) → [directed-return](README.md#directed-return). Checked the earlier transmission, duration and availability claims. The added glossary entries specify boundary and recurrence in this field. Earlier mechanisms and their recorded tests are unchanged. Separate survey snapshots, colour, criticism, relative contacts and alignment retain their conditions. The next question addresses a different use of this field.
 - [lights-explained](checkpoints/lights-explained.json) → [directed-return](README.md#directed-return). Reported the two changes at the endpoints, equal pulses after reverse shifts, the measured scope of the late response and the correction to the two removals.
 - [after-lights](checkpoints/after-lights.json) → [directed-return](README.md#directed-return). The same continuing pulses can leave different sides accessible in the table. Determine what the field itself can use about the difference.
+- [return-compared](checkpoints/return-compared.json) → [earlier-neighbour](README.md#earlier-neighbour). The earlier readiness can direct which neighbour continues. Competition for the same possible predecessor would test a distinction that the sequence alone leaves open.
+- [return-checked](checkpoints/return-checked.json) → [earlier-neighbour](README.md#earlier-neighbour). Reviewed the application of earlier availability, duration and causal claims. Only the new field has the given accessibility bound. The glossary distinguishes time to affect a recipient. Existing findings and the independent waiting or deferred projects keep their own conditions.
+- [return-order-explained](checkpoints/return-order-explained.json) → [earlier-neighbour](README.md#earlier-neighbour). Reported the difference between any finite wait and a uniform deadline, the reversal, the pulse-only rival and the rounded endpoint qualification.
+- [after-return](checkpoints/after-return.json) → [earlier-neighbour](README.md#earlier-neighbour). A direction in a later activity leaves open which earlier light could have supplied a new arrival. Give priority to this distinction before the two-dimensional view.
 
 ## survey
 
@@ -801,5 +805,11 @@ Review if these change — [wait-placement](studies.md#wait-placement), [video](
 **Completed** · Can simultaneous movement change which neighbour is affected?. Relative movement limited which neighbour could affect a recipient in three prepared fields. A calculation after the sender was known gave the same replies. Unexpected activity with two lights can persist under steady input even as the table changes.
 
 Review if these change — [movement-field](studies.md#movement-field), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [sensing-reorganised](studies.md#sensing-reorganised). [simultaneous-lights](../reports/simultaneous-lights/README.md) · [what-kept-firing.md](../papers/what-kept-firing.md) · [how-far-can-agreement-depend.md](../papers/how-far-can-agreement-depend.md) · [simultaneous-lights](../experiments/simultaneous-lights/README.md)
+
+## directed-return
+
+**Completed** · Which side can still be affected after the pictures have gone?. Indefinitely repeating activity concealed the side distinction. For every finite delay, uniform stimulation on the visual positions can recover one side. A pair involving a further place permits an ordered continuation even though the intervening pulses alone do not convey direction.
+
+Review if these change — [simultaneous-lights](studies.md#simultaneous-lights), [movement-field](studies.md#movement-field), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [directed-return](../reports/directed-return/README.md) · [why-the-other-place-fired.md](../papers/why-the-other-place-fired.md) · [an-effect-with-no-fixed-deadline.md](../papers/an-effect-with-no-fixed-deadline.md) · [return-order](../experiments/return-order/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
