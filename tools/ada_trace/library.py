@@ -542,6 +542,10 @@ def annotate(c):
         step('The second read is needed for another pair',
              'An edit between uses can change just the second of the two readings.',
              eq('0.sent','4.sent'),eq('0.first','4.first'),ne('0.again','4.again'),ne('0.kind','4.kind'))
+        step('Check the cases beyond the original six',
+             'A different ordinary preparation and a change to its unused slot both give the same triple as the earlier altered offer. An opposite change to the offer recovers the first ordinary triple.',
+             *(eq(str(i)+'.'+k,str(j)+'.'+k) for i,j in [(2,6),(2,7),(0,8)] for k in ['sent','first','again']),
+             ne('2.kind','6.kind'),ne('2.kind','7.kind'),ne('0.kind','8.kind'))
         c['see']='packet'
     if case=='packet':
         step('An edit between sending and receiving',
@@ -651,11 +655,14 @@ def timetable():
     rows=[]
     for i,(name,line,label,where) in enumerate([
         ('first',65,'Ordinary','No change'),
-        ('sealed',74,'Delivery edited','After sending'),
-        ('selection',75,'Offer edited','Before sending'),
-        ('stored',71,'Slot edited early','Before either read'),
-        ('between',73,'Slot edited later','Between the reads'),
-        ('restored',87,'Ordinary again','No change')]):
+        ('sealed',74,'Delivery edited','Message edited before receipt'),
+        ('selection',75,'Offer edited','Offer edited before transmission'),
+        ('stored',71,'Slot edited early','Slot edited before first release'),
+        ('between',73,'Slot edited later','Slot edited between releases'),
+        ('restored',87,'Ordinary again','No change'),
+        ('second',66,'Other preparation','No change'),
+        ('stored_other',72,'Slot edited on other preparation','Slot edited before first release'),
+        ('reverse_selection',76,'Offer edited on other preparation','Offer edited before transmission')]):
         case=textref(path,line,line)
         assert '("'+name+'",' in case['raw']
         case.update(v=where,op='Investigator’s category of the supplied edit')
@@ -663,8 +670,8 @@ def timetable():
                      ['sent/3','use/first/value','use/last/value']]+[case]))
     add('access','private-inlets','Which reading can wait?',
         'Five kinds of preparation left three records each. A reader can inspect two of them. Could seeing the first answer change which other record it needs? Open Plan.',
-        'The three fields are recorded at different times. The examiner supplies the five categories from the earlier instructions. The labels do not enter the proposed rule.',
-        'The first case and the restoration count as the same kind. Read one field at a time. Keep what was read. No other report of the edited instruction is available.',
-        'A strategy for examining a saved table is a deduction about permitted access. It does not show that Ada asked for these records.',
-        {'sent':'Entry sent','first':'First value read','again':'Second value read','kind':'When the edit occurred'},
-        rows,['sent','first','again'],'kind',textref(path,63,88))
+        'The examiner uses the five instruction categories to design a reader. When consulted it cannot see which row it is in or the answer. The fields come from three stages.',
+        'The first case and the restoration count as one kind. The original six records leave out three alternative preparations shown under Records. Adding even one of them can defeat the original plan.',
+        'The two-reading result concerns just the original six records and requires continued access to what was sent. The larger set contains opposite demands for identical triples. The rail did not have the examiner’s information.',
+        {'sent':'Entry sent','first':'First value read','again':'Second value read','kind':'Which operation was altered'},
+        rows,['sent','first','again'],'kind',textref(path,63,88),initialSkip=[6,7,8])

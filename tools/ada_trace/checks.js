@@ -65,10 +65,10 @@ assert.throws(()=>sw({target:'word'}));
 console.log('Checked private switches, permission to share, the joint reader and the four-row contradiction.');
 
 for(const c of edition.cases){
-  const steps=T.audit(c,T.blank(c));
+  const steps=T.audit(c,{...T.blank(c),skip:[]});
   assert.ok(steps.every(s=>s.state==='fits'&&s.tests.length),c.id);
   for(const key of steps.flatMap(x=>x.tests.map(t=>t.left.key))){
-    const hidden=key.startsWith('@')?{withhold:[key.slice(1)]}:{hide:[key]};
+    const hidden=key.startsWith('@')?{withhold:[key.slice(1)],skip:[]}:{hide:[key],skip:[]};
     assert.ok(T.audit(c,edit(c.id,hidden)).some(s=>s.state==='open'),key);
   }
 }
@@ -215,8 +215,29 @@ for(const c of edition.cases.filter(c=>!c.modes)){
     const q={...T.blank(c),reads};
     for(const early of [[],q.view,...q.view.map(v=>[v])]){
       const r={...q,early},a=P.solve(T,c,r);
-      if(a.plan)walk(c,r,a.plan,c.rows.map((_,i)=>i),q.view,reads);
+      if(a.plan)walk(c,r,a.plan,c.rows.map((_,i)=>i).filter(i=>!r.skip.includes(i)),q.view,reads);
     }
   }
 }
 console.log('Checked plans and blocking answers with and without expiring records.');
+for(const extra of [6,7,8]){
+  const test=edit('access',{skip:[6,7,8].filter(x=>x!==extra)});
+  assert.equal(P.solve(T,find('access'),test).state,'conflict');
+}
+assert.equal(expanded('access',{}).witness.added.length,1);
+
+const B=require('./bounds.js');
+for(const [n,t,b,m] of [[1,0,1,1],[3,1,1,2],[3,1,2,2],[3,1,3,1],[7,3,4,2],[5,3,5,3],[10,9,10,10],[1000,1,1,2],[1000000,990000,22,980002]]){
+  const a=B.earlier(n,t,b);
+  assert.equal(a.m,m);
+  assert.equal(a.bits,Math.ceil(Math.log2(m)));
+  assert.ok(a.used<=n&&a.blocks.every(g=>g.width<=b&&g.width%2));
+  assert.equal(a.blocks.reduce((s,g)=>s+g.count*g.width,0),a.used);
+  assert.equal(a.blocks.reduce((s,g)=>s+g.count*(g.width+1)/2,0),t+1);
+}
+assert.equal(B.first(3).messages,'4');
+assert.equal(B.first(4).messages,'12');
+assert.equal(B.first(7).messages,'121');
+assert.throws(()=>B.earlier(1,1,1));
+assert.throws(()=>B.earlier(1,0,0));
+console.log('Checked the two arithmetic displays against the proofs and endpoint cases.');

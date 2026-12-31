@@ -6,7 +6,7 @@ const Trace=(()=>{
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   const equal=(a,b,key)=>same(a.cells[key].v,b.cells[key].v);
   const need=(ok,msg)=>{if(!ok)throw Error(msg)};
-  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[],withhold:[],reads:2,early:[],
+  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[...(c.initialSkip||[])],withhold:[],reads:2,early:[],
                       mode:c.modes?Object.keys(c.modes)[0]:'records'});
   function validate(c,q){
     need(c && q && c.id===q.case,'Unknown comparison');

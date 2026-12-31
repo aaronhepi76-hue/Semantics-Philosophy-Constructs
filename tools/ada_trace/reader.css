@@ -153,3 +153,15 @@ code{font-size:.83em;font-family:ui-monospace,monospace;overflow-wrap:anywhere}
 .planResult .cap{margin-top:0}.planResult p+h3{margin-bottom:.54rem}
 #body>p.cap{margin-top:1rem;margin-bottom:.28rem}
 @media(max-width:433px){nav:has(:nth-child(6)){display:grid;grid-template-columns:repeat(3,1fr);gap:2px 6px}nav:has(:nth-child(6)) button{min-height:40px;font-size:.84rem}}
+#formula{margin-top:16px;width:100%;background:var(--dark);color:white}#formula:hover{background:var(--teal)}
+.numberbox{display:flex;flex-wrap:wrap;gap:12px;margin:.7rem 0}
+.numberbox label{flex:1 1 75px;font-size:.86rem;font-weight:600;max-width:160px}
+.numberbox input{border-radius:6px;width:100%;padding:8px;margin-top:.5rem;background:white;border:1px solid #b1c7c0}
+#modal .numberbox input{font-size:1rem;min-height:42px}
+.blockdiagram{display:flex;gap:.6rem;flex-wrap:wrap;margin:.85rem 0}
+.block{border:1px solid var(--line);border-radius:10px;padding:11px}
+.block.chosen{border-color:#348272;background:#e5f0e8}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.dots button{color:#204f48;background:#fff;border-radius:50%;width:36px;height:36px;min-height:0;padding:0;font-size:.86rem}
+.dots button:disabled{cursor:default}.dots button[aria-pressed=true]{color:#822705;border-color:#c87444;background:#ffd4ad}
+#modal .tight+div>.cap{margin-top:1rem}

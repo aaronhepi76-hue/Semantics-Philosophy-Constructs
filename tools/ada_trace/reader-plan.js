@@ -61,6 +61,10 @@ function planCard(box){
     for(const k of choices)fixed.append(p(k,'tight'));
   }
   box.append(pane);
+  if(c.id==='access'){
+    const full=q.skip.length===0;
+    box.append(button(full?'Return to the first six records':'Bring back all nine records',()=>edit({skip:full?[...c.initialSkip]:[]},'plan',false),'primary'));
+  }
   if(c.id==='access')box.append(info('What does the plan rely on?',
     'Try two readings with none expiring. Then let Entry sent expire. A comparison that uses the earlier message only after a release needs that message to have survived somewhere.'));
   else box.append(button('See the five kinds of change on the rail',()=>{select('access');tabGo('plan')},'link'));

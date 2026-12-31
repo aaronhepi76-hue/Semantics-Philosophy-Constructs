@@ -35,8 +35,8 @@ def html(src):
     template=part('reader.html')
     labels=json.loads(src)['cases']
     assert all(c['id'].isalnum() for c in labels)
-    template=template.replace('<!-- ROUTES -->',''.join('<span hidden id="'+c['id']+'"></span>' for c in labels))
-    for slot,name in [('STYLE','reader.css'),('GAPS','gaps.js'),('CHALLENGE','challenge.js'),('PLAN','plan.js'),('ENGINE','reason.js'),('UI','reader.js')]:
+    template=template.replace('<!-- ROUTES -->',''.join('<span hidden id="'+c['id']+'"></span>' for c in labels) + '<span hidden id="bounds"></span>')
+    for slot,name in [('STYLE','reader.css'),('GAPS','gaps.js'),('CHALLENGE','challenge.js'),('PLAN','plan.js'),('BOUNDS','bounds.js'),('ENGINE','reason.js'),('UI','reader.js')]:
         assert template.count('/*APP_'+slot+'*/')==1
         text=part(name)
         if slot=='UI':
@@ -44,6 +44,7 @@ def html(src):
             text=text.replace('/*GAP_VIEW*/',part('reader-gaps.js'))
             assert text.count('/*PLAN_VIEW*/')==1
             text=text.replace('/*PLAN_VIEW*/',part('reader-plan.js'))
+            text=text.replace('/*BOUNDS_VIEW*/',part('reader-bounds.js'))
         template=template.replace('/*APP_'+slot+'*/',text)
     for c in ['<','>','&','\u2028','\u2029']:
         src=src.replace(c,'\\u%04x'%ord(c))

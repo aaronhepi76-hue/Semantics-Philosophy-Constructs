@@ -178,7 +178,7 @@ function sampleButton(){
   return button(narrow?'Use all '+c.rows.length+' rows':'Use five-row extract',()=>edit({skip:narrow?[]:cut}));
 }
 function compare(a,box){
-  if(c.id==='access')box.append(button('Check a two-reading plan →',()=>tabGo('plan'),'primary'));
+  if(c.id==='access')box.append(line(button('Check a two-reading plan →',()=>tabGo('plan'),'primary'),button('Explore the proof for many senses',bounds,'link')));
   if(c.modes){
     box.append(h('h3','','How are the settings combined?'));
     const b=div('chips');
@@ -361,6 +361,7 @@ function origin(box){
 }
 /*GAP_VIEW*/
 /*PLAN_VIEW*/
+/*BOUNDS_VIEW*/
 function render(){
   query.set(c.id,q);
   const a=Trace.examine(c,q);
@@ -440,6 +441,7 @@ function guide(){
   modal('How to trace a claim',steps);
 }
 
+$('formula').onclick=bounds;
 $('guide').onclick=guide;$('save').onclick=write;$('open').onclick=()=>$('file').click();
 $('file').onchange=()=>{const f=$('file').files[0];$('file').value='';read(f)};
 $('browse').onclick=()=>{
@@ -454,6 +456,11 @@ document.addEventListener('keydown',e=>{
 });
 window.matchMedia('(max-width:800px)').addEventListener('change',hideDrawer);
 $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. Selected records and stated rules. No Ada runs here.';
-window.addEventListener('hashchange',()=>select(location.hash.slice(1)));
-select(cases.find(x=>x.id===location.hash.slice(1))?.id||cases[0].id);
+function route(){
+  const dest=location.hash.slice(1);
+  if(dest==='bounds'){if(!$('mast').firstChild)select(cases[0].id);bounds();return}
+  select(cases.find(x=>x.id===dest)?.id||cases[0].id);
+}
+window.addEventListener('hashchange',route);
+route();
 })();
