@@ -104,7 +104,7 @@ def page(events, opened):
         rows += [f"### {key} · {plain(f['id'])}", f"**{why}** · {plain(f['title'])}",
                  f"Expected {plain(f['expected'])}. Observed {plain(f['actual'])}.",
                  *[plain(d) for d in f['details']],
-                 f"Recorded in edition `{e['edition'][:12]}`. See [{f['study']}](../studies.md#{f['study']})."]
+                 f"First found in the {e['source']} catalogue · edition `{e['edition'][:12]}` · file `{e['fingerprint'][:12]}`. See [{f['study']}](../studies.md#{f['study']})."]
         if f['affected']:
             rows.append("**Reconsider the following uses**")
             for use in f['affected']:
@@ -122,95 +122,112 @@ def page(events, opened):
     return "\n\n".join(rows) + "\n"
 
 
-def run_check(root):
-    """Rebuild from recorded sources in memory. No experiment is imported."""
-    home = root / 'tools/ada_trace'
-    src = subprocess.run([sys.executable, '-ISB', str(home / 'build.py')],
-                         check=True, stdout=subprocess.PIPE).stdout
-    # Check for duplicate keys before handing the register to Javascript.
-    require(parse((root / 'memory/trace/claims.json').read_bytes()) == parse(src)['review'],
-            'Claim register changed during review')
-    def scan(data):
-        result = subprocess.run(['node', str(home / 'review.js')], input=data, check=True,
-                                stdout=subprocess.PIPE)
-        return parse(result.stdout)
-    report = scan(src)
-    require(report['format'] == 'trace-review-1' and report['checked'] > 0,
-            'Trace did not check the project')
-    edition = home / 'edition.json'
-    report['live_ids'] = [f['id'] for f in report['findings']]
-    report['stale'] = not edition.exists() or edition.read_bytes() != src
-    if report['stale'] and edition.is_file():
-        # A saved catalogue can disagree even when the live sources are right.
-        # Apply the current register to both, without trusting embedded claims.
-        stored = parse(edition.read_bytes())
-        fresh = parse(src)
-        stored.update(review=fresh['review'], index=fresh['index'])
-        for f in scan(json.dumps(stored).encode())['findings']:
-            if f not in report['findings']:
-                f['details'].insert(0, 'Saved catalogue differs from current sources.')
-                report['findings'].append(f)
+def scan(home, data, register, source):
+    """A saved catalogue is tested under the current register and rules."""
+    catalogue = parse(data)
+    require(isinstance(catalogue, dict) and isinstance(catalogue.get('cases'), list),
+            "Invalid Trace catalogue")
+    if source == 'live':
+        require(catalogue['review'] == register, 'Claim register changed during review')
+    else:
+        catalogue['review'] = register
+    result = subprocess.run(['node', str(home / 'review.js')],
+                            input=json.dumps(catalogue).encode(), check=True, stdout=subprocess.PIPE)
+    report = parse(result.stdout)
+    require(report['format'] == 'trace-review-1' and report['checked'] > 0 and
+            report['checked'] == len(set(report['checkedIds'])), 'Trace did not check the project')
+    fingerprint = sha256(data).hexdigest()
+    edition = report.get('edition')
+    if not isinstance(edition, str) or not re.fullmatch('[0-9a-f]{64}', edition):
+        report['edition'] = fingerprint
+    report.update(source=source, fingerprint=fingerprint)
     return report
 
 
 def notice_matches(path, report):
     require(path.stat().st_size <= 65536, "Oversized review notice")
-    notice = parse(path.read_bytes())
     expected = dict(format='trace-notice-1', edition=report['edition'],
-                    flags=report['live_ids'])
-    require(notice == expected, "Stale or altered notice. Review the originating edition separately.")
+                    flags=[f['id'] for f in report['findings']])
+    require(parse(path.read_bytes()) == expected,
+            "Stale or altered notice. Review the originating edition separately.")
 
 
-def update(folder, report, *, issue=None, reason=None, notice=None):
-    """Same finding on a later scan stays open once. Never auto-close."""
-    log = folder / 'reviews.json'
-    events = parse(log.read_bytes())
-    before = len(events)
+def persist(folder, events):
     opened = replay(events)
-    current = {f['id'] for f in report['findings']}
-    for f in report['findings']:
-        if any(f == e['finding'] for e in opened.values()):
-            continue
-        append(events, report['edition'], 'flag', issue=f"TR-{len(events)+1:04d}", finding=f)
-    def persist():
-        opened = replay(events)
-        if len(events) != before:
-            replace(log, json.dumps(events, indent=2, ensure_ascii=False) + '\n')
-        replace(folder / 'README.md', page(events, opened))
-        return opened
-    opened = persist()
-    if notice is not None:
-        notice_matches(notice, report)
-    if issue is not None:
-        require(issue in opened, "No such open review")
-        target = opened[issue]['finding']['id']
-        require(target not in current, "The check still fails. Review the source or correct the claim first.")
-        require(target in report['claims'],
-                "The original check disappeared. Restore it before closing.")
-        require(reason and reason.strip() and len(reason) <= 1000, 'Give a short public decision')
-        append(events, report['edition'], 'close', issue=issue, reason=reason.strip())
-        opened = persist()
+    replace(folder / 'reviews.json', json.dumps(events, indent=2, ensure_ascii=False) + '\n')
+    replace(folder / 'README.md', page(events, opened))
     return opened
 
 
+def record(folder, events, report):
+    """Journal a completed scan before touching a second, possibly damaged input."""
+    opened = replay(events)
+    for f in report['findings']:
+        if any(f == e['finding'] for e in opened.values()):
+            continue
+        append(events, report['edition'], 'flag', issue=f"TR-{len(events)+1:04d}",
+               source=report['source'], fingerprint=report['fingerprint'], finding=f)
+    return persist(folder, events)
+
+
+def decide(folder, events, reports, issue, reason):
+    opened = replay(events)
+    require(issue in opened, "No such open review")
+    target = opened[issue]['finding']['id']
+    for report in reports:
+        require(all(f['id'] != target for f in report['findings']),
+                "The check still fails. Review the source or correct the claim first.")
+        require(target in report['checkedIds'], "The original check disappeared. Restore it before closing.")
+    require(reason and reason.strip() and len(reason) <= 1000, 'Give a short public decision')
+    append(events, reports[0]['edition'], 'close', issue=issue, reason=reason.strip())
+    return persist(folder, events)
+
+
 def review(root, args):
-    folder = root / 'memory/trace'
+    folder, home = root / 'memory/trace', root / 'tools/ada_trace'
     with exclusive(folder):
-        report = run_check(root)
-        opened = update(folder, report, issue=getattr(args, 'issue', None),
-                        reason=getattr(args, 'reason', None), notice=getattr(args, 'notice', None))
-    if report['stale']:
+        events = parse((folder / 'reviews.json').read_bytes())
+        opened = replay(events)
+        register = parse((folder / 'claims.json').read_bytes())
+        reports, errors = [], []
+        for source in ('live', 'saved'):
+            try:
+                if source == 'live':
+                    data = subprocess.run([sys.executable, '-ISB', str(home / 'build.py')],
+                                          check=True, stdout=subprocess.PIPE).stdout
+                else:
+                    data = (home / 'edition.json').read_bytes()
+                    if reports and sha256(data).hexdigest() == reports[0]['fingerprint']:
+                        continue
+                report = scan(home, data, register, source)
+            except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as e:
+                errors.append(f"{source} catalogue unavailable ({e})")
+                continue
+            reports.append(report)
+            opened = record(folder, events, report)
+        stale = len(reports) > 1
+        notice = getattr(args, 'notice', None)
+        issue = getattr(args, 'issue', None)
+        if not errors:
+            if notice is not None:
+                notice_matches(notice, reports[0])
+            if issue is not None:
+                opened = decide(folder, events, reports, issue, args.reason)
+
+    active = {f['id'] for report in reports for f in report['findings']}
+    if stale:
         print('Trace catalogue differs from the live sources. Inspect before rebuilding.')
-        require(args.command != 'check', 'Stale Trace catalogue')
-    active = {f['id'] for f in report['findings']}
-    if not getattr(args, 'quiet', False) or opened:
-        print(f"Trace checked {report['checked']} registered claims · {len(opened)} open reviews.")
+    if not getattr(args, 'quiet', False) or opened or errors:
+        if reports:
+            print(f"Trace checked {reports[0]['checked']} registered claims · {len(opened)} open reviews.")
         for key, e in opened.items():
             f = e['finding']
-            state = 'still flagged' if f['id'] in active else 'awaiting decision'
+            state = 'still flagged' if f['id'] in active else ('incomplete review' if errors else 'awaiting decision')
             print(f"{key} · {state} · {f['id']} — {f['title']}")
             for u in f['affected']:
                 print('  Reconsider', ' → '.join(u['path']), '—', u['title'])
         if opened:
             print('Evidence and related work in memory/trace/README.md')
+    require(not errors, 'Incomplete Trace review. ' + '. '.join(errors))
+    require(not stale or args.command != 'check', 'Stale Trace catalogue')
     return opened

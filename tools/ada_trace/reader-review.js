@@ -11,7 +11,7 @@ function reviewMemory(){
   box.append(cap('Edition '+ed.edition.slice(0,12)+' · '+r.checked+' checks'),
     p('A claim is checked with the inputs it originally allowed. A conflict can be precisely what we expected. Changing the question in this reader leaves the claim alone.'));
   if(!r.findings.length)box.append(p('All registered checks agree with this copy. An earlier warning stays open in the project until someone reviews it.','permission'));
-  for(const f of r.findings){
+  function card(f,parent){
     const section=div('reviewCard');
     section.append(cap((f.kind==='unavailable'?'Cannot check':'Disagreement')+' · '+f.id),h('h3','',f.title),
       p('Expected '+f.expected+'. Found '+f.actual+'.'));
@@ -21,7 +21,19 @@ function reviewMemory(){
     const id=Object.keys(ed.review.cases).find(k=>f.id===k||f.id.startsWith(k+'-'));
     if(id)section.append(button('Open original case',()=>{close();select(id)},'link'));
     else section.append(button('Inspect the route controls',()=>{close();ages('replies')},'link'));
-    box.append(section);
+    parent.append(section);
+  }
+  for(const f of r.findings)card(f,box);
+  if(!r.findings.length){
+    const demo=fold('What did the old reader get wrong?',box,'reviewDemo');
+    demo.append(p('The old rule went to the first change of the requested slot at that step. What if two ages changed together? Open this example to see which conclusions would need another look. The example stays out of the saved notice.'));
+    demo.ontoggle=()=>{
+      if(!demo.open||demo.querySelector('.reviewCard'))return;
+      const old=Review.previous(ed);
+      for(const f of old)card(f,demo);
+      if(old.length===1&&old[0].id==='line-choice')demo.append(
+        p('The four counts still agree. The separate table also has the right lines. The mistake comes when we ask to see them.','permission'));
+    };
   }
   box.append(h('h3','','What reaches project memory'),
     p('In the project, running Trace or checking project status repeats the checks and saves new warnings in memory/trace. A browser copy runs offline. It cannot write to the project by itself.','mini'));

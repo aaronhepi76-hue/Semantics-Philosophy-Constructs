@@ -14,6 +14,14 @@ const Review=(()=>{
   function pick(a,route,step,slot,age){
     return routes(a)[route].ever.find(t=>t.first===step&&t.slot+1===slot&&t.k+1===age);
   }
+  // Use one account of what is highlighted and opened in both places.
+  // A copied record with the same key still names the same first change.
+  function selection(a,index,step,slot,requested){
+    const demands=routes(a)[index].ever.filter(t=>t.first===step&&t.slot+1===slot);
+    const opened=requested&&demands.find(t=>t.k===requested.k&&
+        t.slot===requested.slot&&t.first===requested.first);
+    return {demands,opened,focus:opened||demands[0]};
+  }
   function pair(a,t){
     return [t.x,t.y].map(x=>a.records[x].table[t.k][0]);
   }
@@ -54,7 +62,7 @@ const Review=(()=>{
     reached.delete(start);
     return [...reached].map(([id,path])=>({id,...claims[id],path}));
   }
-  function scan(ed){
+  function inspect(ed,choose){
     const claims=registry(ed),r=ed.review,findings=[],seen=new Set();
     function check(id,expected,actual,details=[],unavailable=false){
       need(claims[id]&&!seen.has(id),'Unknown or repeated review '+id);seen.add(id);
@@ -62,10 +70,15 @@ const Review=(()=>{
       findings.push({id,...claims[id],kind:unavailable?'unavailable':'disagrees',
         expected,actual,details,affected:consequences(claims,id)});
     }
+    function present(x){
+      // null is a recorded absence in the rail example. An omitted value
+      // anywhere is different, and must never make an inequality pass.
+      return x!=null&&Object.hasOwn(x,'v')&&x.v!==undefined;
+    }
     const describe=x=>x.key?x.key+' = '+JSON.stringify(x.cell.v):JSON.stringify(x.cell.v);
     for(const [id,pin] of Object.entries(r.cases)){
       const matches=ed.cases.filter(c=>c.id===id&&!c.custom),c=matches[0];
-      const missing=matches.length!==1||pin.study!==c.study||!same(c.rows.map(x=>x.name),pin.rows);
+      const missing=matches.length!==1||pin.study!==c?.study||!Array.isArray(c?.rows)||!same(c.rows.map(x=>x?.name),pin.rows);
       if(missing){
         check(id,pin.expected,'Case, study or row identities changed',[],true);
         pin.checks.forEach((_,i)=>check(id+'-'+(i+1),'fits','Case or rows unavailable',[],true));
@@ -75,7 +88,11 @@ const Review=(()=>{
         const q=T.blank(c);
         const reset=['view','target','mode','skip'].some(k=>!same(q[k],pin[k]))||
           !same(c.modes?.[q.mode]?.groups,pin.groups)||q.hide.length||q.withhold.length;
+        const absent=[];
+        for(const [i,row] of c.rows.entries())if(!pin.skip.includes(i))
+          for(const key of [...pin.view,pin.target])if(!present(row.cells?.[key]))absent.push(i+'.'+key);
         if(reset)check(id,pin.expected,'The starting question changed',[],true);
+        else if(absent.length)check(id,pin.expected,'Missing recorded value',absent,true);
         else{
           const a=c.modes?T.policy(c,q):T.infer(c,q);
           const details=[q.mode+' · '+q.view.join(', ')+' → '+q.target+' · '+(c.rows.length-q.skip.length)+' rows'];
@@ -85,7 +102,7 @@ const Review=(()=>{
         }
       }catch(e){if(seen.has(id))throw e;check(id,pin.expected,'Question unavailable',[],true)}
       pin.checks.forEach((s,i)=>{
-        const code=id+'-'+(i+1),now=c.checks[i];
+        const code=id+'-'+(i+1),now=c.checks?.[i];
         if(now?.label!==s.label||!same(now.tests,s.tests)){
           check(code,'fits','Recorded comparison changed',[],true);return;
         }
@@ -93,6 +110,10 @@ const Review=(()=>{
           // The stated record checks cover the whole case, including the
           // three extensions deliberately left out of the first access question.
           const a=T.audit({...c,checks:[now]},{...T.blank(c),skip:[]})[0];
+          const absent=a.tests.flatMap(t=>[t.left,t.right]).filter(x=>!present(x.cell));
+          if(absent.length){
+            check(code,'fits','Missing recorded value',absent.map(x=>x.key),true);return;
+          }
           const details=a.tests.filter(t=>!t.value).map(t=>describe(t.left)+' '+t.op+' '+describe(t.right));
           check(code,'fits',a.state,details,a.state==='open');
         }catch(e){if(seen.has(code))throw e;check(code,'fits','Recorded evidence unavailable',[],true)}
@@ -118,24 +139,36 @@ const Review=(()=>{
         const table=ask.requests(a);
         compare('line-table',(_,key)=>{
           const row=table.find(q=>same(q.key,key));
-          return row&&[row.old.l,row.old.lines[0],row.now.lines[0]];
+          if(!row)return;
+          const displayed=row.lines.split(' → ').map(Number);
+          if(!same(displayed,[row.old.lines[0],row.now.lines[0]]))
+            return [row.old.l,'displayed '+row.lines,'different from records'];
+          return [row.old.l,...displayed];
         },'entries');
       }catch(e){if(seen.has('line-table'))throw e;check('line-table',labels['line-table'],'Cannot read comparison table',[],true)}
       compare('line-choice',(route,[,step,slot,k])=>{
-        const t=pick(a,route,step,slot,k);
-        if(!t)return;
-        return [t.k+1,...pair(a,t).map(x=>x.lines[0])];
+        const hit=choose(a,route,step,slot,k);
+        const {opened,focus}=selection(a,route,step,slot,hit);
+        if(!opened||opened!==focus)return;
+        return [opened.k+1,...pair(a,opened).map(x=>x.lines[0])];
       },'selections');
     }catch(e){
       for(const [id,label] of Object.entries(labels))if(!seen.has(id))check(id,label,'Route evidence unavailable',[],true);
     }
     for(const [id,c] of Object.entries(claims))need(seen.has(id)||c.depends.length,'Unchecked premise '+id);
-    return {format:'trace-review-1',edition:ed.edition,checked:seen.size,claims,findings};
+    return {format:'trace-review-1',edition:ed.edition,checked:seen.size,checkedIds:[...seen],claims,findings};
+  }
+  const scan=ed=>inspect(ed,pick);
+  // The previous reader chose the first match of step and slot. Keep this
+  // demonstration separate from the actual report and any saved notice.
+  function previous(ed){
+    return inspect(ed,(a,route,step,slot)=>routes(a)[route].ever
+      .find(t=>t.first===step&&t.slot+1===slot)).findings;
   }
   function receipt(report){
     return {format:'trace-notice-1',edition:report.edition,flags:report.findings.map(x=>x.id)};
   }
-  return {pick,pair,scan,receipt};
+  return {pick,pair,selection,scan,previous,receipt};
 })();
 if(typeof module!=='undefined'){
   module.exports=Review;

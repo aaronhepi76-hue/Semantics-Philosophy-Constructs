@@ -709,3 +709,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Agreement and common origin · 3b0627f | Caught | A and B use high, C low. A count of one high registration settles that A and B shared it. |
 | Agreement and common origin · 3b0627f | Missed | Background parity fixed by first bit. Final parity gives that bit, initial parity gives the second. |
 | Agreement and common origin · 3b0627f | Missed | Cycle of n + 1 distinguishes all low from all high. Individual ambiguity is specific to the n-cycle. |
+| Trace and project memory · 1135bce | Caught | An error confined to the saved catalogue acquired the live edition identifier. |
+| Trace and project memory · 1135bce | Missed | Reversed displayed line pair, correct underlying cells. All 67 checks agreed. |
+| Trace and project memory · 1135bce | Missed | Move switches into dependent conclusions. A failed direct check disappears while its identifier can still be closed. |

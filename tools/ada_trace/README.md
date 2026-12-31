@@ -6,7 +6,7 @@ Trace is an instrument for the investigator. Download `Trace.html` and open it i
 
 ## Project memory
 
-Choose **Project memory** in the case list. The reader compares the edition with the recorded expectations for 15 starting questions, 49 record checks and three claims about finding evidence. Thirteen starting questions deliberately expose a conflict. Try changing the available fields. Only the original, named question affects these reviews.
+Choose **Project memory** in the case list. Open **What did the old reader get wrong?** to repeat the earlier lookup rule separately. The demonstration has no effect on the saved notice. The reader compares the edition with the recorded expectations for 15 starting questions, 49 record checks and three claims about finding evidence. Thirteen starting questions deliberately expose a conflict. Try changing the available fields. Only the original, named question affects these reviews.
 
 In the repository, `node tools/ada_trace/cli.js partners` and `python3 -ISB tools/memory.py status` both check the public claims and save warnings. The command line keeps its answer on standard output and reports open reviews separately. A warning names the claim, evidence and each registered use to reconsider. Review `memory/trace/README.md`. The project keeps a warning open until the comparison is restored and someone records a decision. The offline file has no access to a checkout. Download a notice there and use `python3 -ISB tools/memory.py trace import trace-notice.json` to recheck it in the project.
 

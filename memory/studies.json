@@ -4640,5 +4640,33 @@
       "papers/one-chance-to-tell.md",
       "reports/memory-as-environment/README.md"
     ]
+  },
+  "trace-review": {
+    "title": "When Trace finds a mistake, which conclusions need reconsideration?",
+    "aliases": [
+      "Trace and project memory",
+      "reopen affected uses",
+      "line selection at age five",
+      "which conclusions depend on this reading",
+      "project memory warning"
+    ],
+    "comparison": "Trace rechecks 15 fixed questions, 49 record comparisons and three claims about its own source selection. It records discrepancies and the declared conclusions that use them. Restoring the former selection by step and slot exposed three wrong links. The separate table and reply counts still agreed. Only named comparisons have this automatic check. The investigator still has to judge what survives.",
+    "depends": [
+      "trace-instrument",
+      "finding-the-comparison",
+      "changing-a-reply",
+      "credit"
+    ],
+    "refs": [
+      "tools/ada_trace/README.md",
+      "tools/ada_trace/review.js",
+      "tools/ada_trace/reader-review.js",
+      "tools/ada_trace/reader-replies.js",
+      "tools/ada_trace/check_reader.py",
+      "tools/ada_trace/cli.js",
+      "tools/trace_memory.py",
+      "tools/memory.py",
+      "tools/test_trace_memory.py"
+    ]
   }
 }

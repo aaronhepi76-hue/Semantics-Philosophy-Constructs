@@ -1,6 +1,20 @@
 #!/usr/bin/env node
 'use strict';
 const T=require('./reason.js'),fs=require('node:fs'),path=require('node:path');
+if(require.main===module){
+  // In a project checkout the registered claims are checked independently
+  // of the question being asked. No arguments or notes go to the journal.
+  const memory=path.resolve(__dirname,'../memory.py');
+  if(fs.existsSync(memory)&&fs.existsSync(path.resolve(__dirname,'../../memory'))){
+    const s=require('node:child_process').spawnSync('python3',['-ISB',memory,'trace','scan','--quiet'],{encoding:'utf8'});
+    if(s.stdout)process.stderr.write(s.stdout);
+    if(s.stderr)process.stderr.write(s.stderr);
+    if(s.status!==0){
+      if(s.error)console.error('Project memory could not be checked.',s.error.message);
+      process.exitCode=2;
+    }
+  }
+}
 const d=JSON.parse(fs.readFileSync(path.join(__dirname,'edition.json'),'utf8'));
 const find=id=>{
   const c=d.cases.find(x=>x.id===id);
@@ -113,18 +127,6 @@ function check(argv,env){
 }
 module.exports=check;
 if(require.main===module){
-  // In a project checkout the registered claims are checked independently
-  // of the question being asked. No arguments or notes go to the journal.
-  const memory=path.resolve(__dirname,'../memory.py');
-  if(fs.existsSync(memory)&&fs.existsSync(path.resolve(__dirname,'../../memory'))){
-    const s=require('node:child_process').spawnSync('python3',['-ISB',memory,'trace','scan','--quiet'],{encoding:'utf8'});
-    if(s.stdout)process.stderr.write(s.stdout);
-    if(s.stderr)process.stderr.write(s.stderr);
-    if(s.status!==0){
-      if(s.error)console.error('Project memory could not be checked.',s.error.message);
-      process.exitCode=2;
-    }
-  }
   try{
     const result=check(process.argv.slice(2),process.env);
     if(result!==undefined)console.log(JSON.stringify(result,null,2));

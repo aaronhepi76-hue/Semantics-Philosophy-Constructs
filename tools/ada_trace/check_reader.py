@@ -28,6 +28,9 @@ def inspect(page,width,screens):
     page.click('#reviewButton')
     panel=page.locator('.reviewPanel')
     assert 'All registered checks agree' in panel.inner_text()
+    panel.locator('.reviewDemo>summary').click()
+    assert 'slot 4 · expected age 5 (3780 → 4450)' in panel.locator('.reviewCard').inner_text()
+    assert 'line-choice → reader-repair → guide-evidence' in panel.inner_text()
     assert panel.evaluate('e=>e.scrollWidth<=e.clientWidth+1')
     with page.expect_download() as file:
         panel.get_by_text('Download a review notice').click()

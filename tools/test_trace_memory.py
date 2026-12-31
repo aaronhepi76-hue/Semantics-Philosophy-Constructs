@@ -162,6 +162,78 @@ console.log(JSON.stringify(t.save(c,{...t.blank(c),skip:[1]},d.logic,'my private
         self.assertNotIn('Stale or altered notice', err)
         self.assertEqual(len(self.read()), 1)
 
+    def test_preserve_finding_before_second_scan_fails(self):
+        self.fail_age()
+        self.catalogue.write_bytes(b'{')
+        msg, err = self.memory('trace', 'scan', success=False)
+        self.assertIn('Incomplete Trace review', err)
+        self.assertIn('line-choice', msg)
+        [e] = self.read()
+        self.assertEqual(e['source'], 'live')
+        self.source.write_text(self.original)
+        self.memory('trace', 'close', e['issue'], '--reason', 'Premature closure', success=False)
+        self.assertEqual(self.read(), [e])
+
+    def test_saved_warning_survives_missing_source(self):
+        d = json.loads(self.copy)
+        d['cases'][0]['rows'][1]['cells']['act'].pop('v')
+        d['edition'] = '1'*64
+        self.catalogue.write_text(json.dumps(d))
+        bad = self.root / 'experiments/two-adas/evidence/histories.json'
+        original = bad.read_bytes()
+        try:
+            bad.write_bytes(b'{')
+            self.memory('trace', 'scan', success=False)
+        finally:
+            bad.write_bytes(original)
+        self.assertEqual({e['finding']['id'] for e in self.read()}, {'partners','partners-3'})
+        for event in self.read():
+            self.assertEqual(event['source'], 'saved')
+            self.assertEqual(event['edition'], '1'*64)
+            self.assertEqual(event['finding']['kind'], 'unavailable')
+            self.memory('trace', 'close', event['issue'], '--reason', 'Still absent', success=False)
+
+    def test_direct_check_cannot_be_closed_by_relabelling(self):
+        d = json.loads(self.copy)
+        next(c for c in d['cases'] if c['id']=='switches')['rows'][3]['cells']['both']['v'] = 0
+        self.catalogue.write_text(json.dumps(d))
+        self.memory('trace', 'scan', success=False)
+        [e] = self.read()
+        self.assertEqual(e['finding']['id'], 'switches')
+        path = self.folder / 'claims.json'
+        original = path.read_bytes()
+        try:
+            r = json.loads(original)
+            r['conclusions']['switches'] = dict(r['cases'].pop('switches'),depends=['return'])
+            path.write_text(json.dumps(r))
+            _, err = self.memory('trace','close',e['issue'],'--reason','Bad replacement',success=False)
+            self.assertIn('original check disappeared', err)
+            self.assertEqual(self.read(), [e])
+        finally:
+            path.write_bytes(original)
+
+    def test_actual_table_order_and_missing_comparison(self):
+        script = """
+const d=require('./tools/ada_trace/edition.json'),R=require('./tools/ada_trace/review');
+const ask=require('./tools/ada_trace/ask-reader'),original=ask.requests;
+ask.requests=a=>original(a).map(q=>({...q,lines:q.lines.split(' → ').reverse().join(' → ')}));
+delete d.cases.find(c=>c.id==='movement').checks;
+console.log(JSON.stringify(R.scan(d).findings.map(f=>f.id)));
+"""
+        data, _ = self.call('node', '-e', script)
+        self.assertEqual(set(json.loads(data)), {'movement-1','movement-2','line-table'})
+
+    def test_opened_selection_does_not_require_object_identity(self):
+        script = """
+const d=require('./tools/ada_trace/edition.json'),R=require('./tools/ada_trace/review');
+const a=require('./tools/ada_trace/age-check').verify(d.cases.find(c=>c.id==='uses')).revised;
+const request=structuredClone(R.pick(a,1,23,4,5));
+const {opened,focus}=R.selection(a,1,23,4,request);
+console.log(JSON.stringify([focus.k+1,...R.pair(a,opened).map(x=>x.lines[0])]));
+"""
+        data, _ = self.call('node', '-e', script)
+        self.assertEqual(json.loads(data), [5,3780,4450])
+
     def test_detect_log_edit(self):
         self.fail_age()
         self.memory('trace', 'scan', success=False)

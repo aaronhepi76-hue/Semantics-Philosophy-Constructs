@@ -78,8 +78,7 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
       name(op.x)+' · move from '+(op.from+1)+' to '+(op.to+1)+'.';
     read.append(p(message,'stageKey'),p(now.filter(g=>g.length).length+' slots occupied · '+v.ever.filter(t=>t.first<=n).length+' different old combinations used differently so far.','mini tight'));
     for(const i of !op?[14]:reader?[op.slot]:[op.from,op.to]){
-      const demands=v.ever.filter(t=>t.slot===i&&t.first===n);
-      const focus=demands.includes(requested)?requested:demands[0];
+      const {demands,focus,opened}=Review.selection(proof.revised,index,n,i+1,requested);
       read.append(p('Slot '+(i+1)+' · '+prior[i].length+' → '+now[i].length+' situations.','tight'));
       matrix(read,[['Before',need(prior[i])],['After',need(now[i])]],focus?.k);
       if(reader){
@@ -100,7 +99,7 @@ function replyAge(proof,subject,receipt,choose,outcome,set){
         section.append(p('First new demand at '+numbered(t)+' · '+mark(t.was)+' → '+mark(t.now)+'.','tight'));
         const why=fold('Compare both records at age '+(t.k+1),section);
         for(const record of Review.pair(proof.revised,t))receipt(why,record);
-        if(t===requested)why.open=true;
+        if(t===opened)why.open=true;
         read.append(section);
       }
     }

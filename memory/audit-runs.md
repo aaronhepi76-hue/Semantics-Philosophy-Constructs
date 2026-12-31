@@ -555,3 +555,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Agreement and common origin](../papers/agreement-without-the-readings.md) at 3b0627f. One 1.1a comparison. Keep every pattern possible at the same background. Fix one outlet for all maker comparisons. The earlier worker rebuilt its list of relations. The bounds and the three-handle obstruction stand under the stated access.
 
 [Observing an earlier observation](../reports/memory-as-environment/README.md) at b181565. One 1.1a comparison. The equal-background condition, common outlet, complete versus incomplete bounds and irreversible three-handle comparison held. Historical direction and ownership remain open. No new material objection.
+
+[Trace and project memory](guide.md#trace) at 1135bce. One 1.1a comparison. A second unreadable catalogue could prevent a completed finding reaching the journal. A missing field could count as a difference, and the selected record, visible pair and displayed line order could diverge. Review before closing a retired check.
