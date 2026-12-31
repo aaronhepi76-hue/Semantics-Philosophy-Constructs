@@ -619,3 +619,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Directed return · d9b10e3 | Missed | Hold all row totals at k=1. Exchange the a marks through p. The two-contact selection changes from 2 to 0. |
 | Directed return · d9b10e3 | Missed | 13→02 and 13→24. A rule choosing the side opposite the other final light needs no earlier picture. |
 | Earlier neighbour · 02169ae | Missed | Every forced assignment path has one heading. Opposite headings in the same film are on different paths. |
+| Earlier neighbour · 56c7965 | Caught | Two full pictures. Extra rounds pulse only isolated g and h. No strength changes. |

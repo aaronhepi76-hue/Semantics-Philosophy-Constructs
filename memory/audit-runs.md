@@ -461,3 +461,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which place came next?](../reports/directed-return/README.md) at d9b10e3. One 1.1a comparison. Restrict the bound on the gain to the receiving neighbour. Specify the unchanged links needed alongside totals. Vary the earlier picture with the whole final picture fixed.
 
 [Which earlier neighbour can affect this arrival?](../agenda/which-neighbour/question.md) at 02169ae. One 1.1a comparison. Preserve total visits in both films. Test the use of an independently variable earlier feature and a shared direction for each path.
+
+[Spatial range](../agenda/which-neighbour/radius.md), [pattern count](../agenda/which-neighbour/vacancies.md) and [earlier colours](../agenda/which-neighbour/field.md) at 56c7965. One 1.1a comparison. A compulsory effect need not have its own pulse by the last necessary block. Distinguish term omission from a change of the initial strength. Check extra rounds with two full pictures.
