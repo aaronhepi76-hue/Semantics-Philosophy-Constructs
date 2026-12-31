@@ -606,3 +606,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Simultaneous lights · ddcae8c | Caught | 01→12 at sixteen. Move the 9 gain to 0L alone, then 1L alone. At 14, 15, 28 get 012, 1, empty versus 12, 12, 12. |
 | Simultaneous lights · ddcae8c | Missed | Exchange at seven. Subtract the unit from 9 or restore visit 8. Drives at 28 are 1/36 and −2/9. |
 | Simultaneous lights · ddcae8c | Missed | Reverse 01→12 at sixteen. The last differing pulses and increments occur at 12. Later updates agree while earlier gains differ. |
+| Directed return · 634708b | Caught | After 01→12 only 2 has no gain on a and a positive gain on b. The table alone already singles it out. |
+| Directed return · 634708b | Missed | 13→02 and 13→24. Place 2 and both neighbours have identical pictures. Arrivals at 2 require 3 and 1 respectively. |

@@ -449,3 +449,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What could keep the activity going?](../agenda/simultaneous-lights/indefinite.md) at f3d105b. One 1.1a comparison. Distinguish a bare prepared field from one holding changes from the film. Include the size of each recalled group, a mistimed probe and one disrupted route.
 
 [Which neighbour, and what kept firing?](../reports/simultaneous-lights/README.md) at ddcae8c. One 1.1a comparison. Specify the threshold of sixteen, the extent of the reversal and whether an earlier unit or all subsequent changes were removed. Keep the two endpoint effects separate.
+
+[Can a continuing activity still affect one side differently?](../agenda/directed-return/question.md) at 634708b. One 1.1a comparison. A fixed number of further contacts can fail after a long enough delay. Separate how long it takes to use a difference from retaining it. A test of the source of an arrival must confront new illumination alone.
