@@ -630,3 +630,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving square · 22c66ca | Missed | Extend the right approach by two. A moves to (3,1). Red at (0,1) can reach (1,1), never the translated A. |
 | Moving square · 22c66ca | Missed | Fill x=0,1 and y=−1,0,1. Both paths reach the opposite branch. Neither returns. All horizontal steps can be used together. |
 | Moving square · 22c66ca | Missed | Reuse a delivery after a single omitted block. Restored inhibition and the same recalled inputs leave drive equal to group size divided by d, above zero. |
+| Moving square · f2be17c | Caught | Exchange the two read weights at the same final turn (0,1). With one return left and the other source silent, the full squares let red through. On P,Q,(−1,1),(0,1) red is instead stopped. |
+| Moving square · f2be17c | Missed | (1,0) to (0,0) alone is absent from the 278-site preparation. One parity gives 45 occupied pairs and 219 colourings. Both give 2,025 and 47,961. |

@@ -471,3 +471,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [When the earlier colour gets through](../papers/earlier-colours.md) at d8761b1. One 1.1a comparison. The correction preceded execution. Compare a second complete schedule with the extra round before the read. The earlier colours must be fixed or separately retained. Distinguish allowing one contribution from excluding the rest.
 
 [Marked steps and the return rule](../agenda/moving-square/return.md) at 22c66ca. One 1.1a comparison. Follow the fixed neighbour under extension. Isolate the four directed returns, single-end influence and wrong-origin control. Separate restoration on the same past from repetition on the changed field.
+
+[The topology of the movement and the physical read](../reports/moving-square/README.md) at f2be17c. One 1.1a comparison. Limit the initial 219 readings to a fixed parity component. Any active extra input can trip the original diversion. Compare an exchange at the very same last turn.
