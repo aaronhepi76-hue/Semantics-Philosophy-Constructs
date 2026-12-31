@@ -2,7 +2,7 @@
 
 ## What could a division between simultaneous lights change?
 
-[Question and prior claims](simultaneous-lights/question.md)
+[Question and prior claims](simultaneous-lights/question.md) · [Revised scope](simultaneous-lights/scope.md) · [The proposed local rule](simultaneous-lights/range.md) · [Crowded pictures](simultaneous-lights/dense.md) · [Checks before a field](simultaneous-lights/range-tests.md)
 
 ## Can a field use relative direction?
 
