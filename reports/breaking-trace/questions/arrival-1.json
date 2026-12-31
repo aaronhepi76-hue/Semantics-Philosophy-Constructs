@@ -1,0 +1,37 @@
+{
+  "format": "fable-question-1",
+  "case": "arrival",
+  "source": "84ca7cfa67ddec458a117c7093b801d8f49a1d32826e9d0b6e03760f7f2460ba",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "arrival",
+    "carry": {
+      "legacy": "",
+      "before": [
+        "last"
+      ],
+      "after": [],
+      "uses": [
+        "answer"
+      ],
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "tick"
+    ],
+    "target": "answer",
+    "hide": [
+      "0.tick"
+    ],
+    "skip": [
+      2,
+      3
+    ],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Gaps. Compare one common source with independently variable values."
+}

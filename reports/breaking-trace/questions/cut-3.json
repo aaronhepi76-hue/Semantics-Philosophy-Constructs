@@ -1,0 +1,35 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "Row\tBefore\tAfter\tTogether\n1\tPPQ\tQ\t1\n2\tPQP\tQ\t0\n3\tPQQ\tP\t0\n4\tQPP\tQ\t0\n5\tQPQ\tP\t0\n6\tQQP\tP\t1",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2"
+      ],
+      "uses": [
+        "f3"
+      ],
+      "legacy": "",
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2"
+    ],
+    "target": "f3",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Keep. This is just one boundary. The remainder is a single readable field."
+}

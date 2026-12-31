@@ -1,0 +1,42 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "id\tearly\tP\tR\tW\told\tanswer\n1\tA1\t1\tA\t0\tA\ta\n2\tA1\t1\tA\t2\tA\ta\n3\tA2\t2\tA\t0\tA\tb\n4\tA2\t2\tA\t2\tA\tb\n5\tB1\t1\tB\t0\tB\tc\n6\tB2\t2\tB\t1\tB\td\n7\tC1\t1\tC\t0\tC\te\n8\tC2\t2\tC\t0\tC\tf",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "uses": [
+        "f6"
+      ],
+      "legacy": "f5",
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ],
+    "target": "f6",
+    "hide": [],
+    "skip": [
+      0
+    ],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Keep and follow the change of assignments. The only difference between the questions is row 1."
+}

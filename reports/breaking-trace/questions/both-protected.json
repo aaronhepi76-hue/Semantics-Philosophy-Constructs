@@ -1,0 +1,42 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "id\tearly\tP\tR\tW\told\tanswer\tother branch\nrow2a\tA1\t1\tA\t2\tA\ta\t1\nrow2b\tA1\t1\tA\t2\tA\ta\t0\nrow3a\tA2\t2\tA\t0\tA\tb\t0\nrow3b\tA2\t2\tA\t0\tA\tb\t0\nrow4a\tA2\t2\tA\t2\tA\tb\t1\nrow4b\tA2\t2\tA\t2\tA\tb\t0\nrow5a\tB1\t1\tB\t0\tB\tc\t0\nrow5b\tB1\t1\tB\t0\tB\tc\t0\nrow6a\tB2\t2\tB\t1\tB\td\t1\nrow6b\tB2\t2\tB\t1\tB\td\t0\nrow7a\tC1\t1\tC\t0\tC\te\t0\nrow7b\tC1\t1\tC\t0\tC\te\t0\nrow8a\tC2\t2\tC\t0\tC\tf\t0\nrow8b\tC2\t2\tC\t0\tC\tf\t0",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "uses": [
+        "f6",
+        "f7"
+      ],
+      "legacy": "f5",
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6"
+    ],
+    "target": "f7",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Keep. The same message has to work for either use, with at most one late reading once the use is known."
+}

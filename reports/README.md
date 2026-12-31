@@ -1,5 +1,7 @@
 # Research reports
 
+[**What broke in Trace?**](breaking-trace/README.md) · 31 December · [Reopen the questions](breaking-trace/replay.md) · [Aelyxune and the size of the search](breaking-trace/aelyxune.md) · [When a change in sensing leaves a record](breaking-trace/return.md)
+
 [**Can Ada observe an earlier observation of her own?**](memory-as-environment/README.md) · 31 December · [Offline reader](memory-as-environment/Read.html) · [Plain text](memory-as-environment/Read.txt) · [Earlier evidence and corrections](memory-as-environment/records.md) · [Question](../agenda/memory-as-environment.md)
 
 [**What is an Ada, and what can emerge between Adas?**](ada-as-a-whole/README.md) · 31 December · [Illustrated edition](ada-as-a-whole/Read.html) · [Trace the records](ada-as-a-whole/Trace.html) · [What the reader changed](ada-as-a-whole/building-the-tool.md) · [What needs to survive for a later use?](../papers/keeping-the-use.md)

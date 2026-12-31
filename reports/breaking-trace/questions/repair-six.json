@@ -1,0 +1,36 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "Record\tEarly case\tLater reading\tOld message\tAnswer\n1\tA\tleft\tP\t0\n2\tB\tright\tP\t1\n3\tC\tright\tQ\t0\n4\tC\tcentre\tQ\t1\n5\tD\tleft\tR\t1\n6\tD\tcentre\tR\t0",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "legacy": "f3",
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2"
+      ],
+      "uses": [
+        "f4"
+      ],
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "target": "f4",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Keep. Compare the freely chosen rule with the end of the route from the old labels."
+}

@@ -1,0 +1,39 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "id\tearly\tP\tR\tW\told\tanswer\nrow2a\tA1\t1\tA\t2\tA\ta\nrow2b\tA1\t1\tA\t0\tA\ta\nrow3a\tA2\t2\tA\t0\tA\tb\nrow3b\tA2\t2\tA\t0\tA\tb\nrow4a\tA2\t2\tA\t2\tA\tb\nrow4b\tA2\t2\tA\t0\tA\tb\nrow5a\tB1\t1\tB\t0\tB\tc\nrow5b\tB1\t1\tB\t0\tB\tc\nrow6a\tB2\t2\tB\t1\tB\td\nrow6b\tB2\t2\tB\t0\tB\td\nrow7a\tC1\t1\tC\t0\tC\te\nrow7b\tC1\t1\tC\t0\tC\te\nrow8a\tC2\t2\tC\t0\tC\tf\nrow8b\tC2\t2\tC\t0\tC\tf",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2",
+        "f3"
+      ],
+      "uses": [
+        "f6"
+      ],
+      "legacy": "f5",
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ],
+    "target": "f6",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Keep. Every row remains required. Only the late fields listed in Keep are available to its reader."
+}

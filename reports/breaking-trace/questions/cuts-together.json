@@ -1,0 +1,37 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "Row\tFirst two\tThird\tFourth\tTogether\n1\tPP\tQ\tQ\t1\n2\tPQ\tP\tQ\t0\n3\tPQ\tQ\tP\t0\n4\tQP\tP\tQ\t0\n5\tQP\tQ\tP\t0\n6\tQQ\tP\tP\t1",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "before": [
+        "f1",
+        "f2"
+      ],
+      "after": [
+        "f3"
+      ],
+      "uses": [
+        "f4"
+      ],
+      "legacy": "",
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "target": "f4",
+    "hide": [],
+    "skip": [],
+    "withhold": [],
+    "reads": 2,
+    "early": [],
+    "mode": "records"
+  },
+  "note": "Open Keep. Choose First two as the first field. Compare the second message with the freely chosen example."
+}

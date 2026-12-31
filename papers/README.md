@@ -1,5 +1,11 @@
 # Papers
 
+## The cost of changing a working arrangement
+
+[What can a spare message save a sense from having to distinguish?](what-protection-costs.md) Two later uses make different demands on one sense.
+
+[Can the ability to change depend on just one group?](one-more-group.md) Every pair and every smallest final arrangement can stay the same.
+
 ## When memory supplies a new contact
 
 [What can remain after two uses of an observation?](after-shared-use.md) A common effect after the original connections disappear. Two different limits on what it could mean.

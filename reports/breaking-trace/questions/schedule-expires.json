@@ -1,0 +1,42 @@
+{
+  "format": "fable-question-1",
+  "case": "custom",
+  "source": "Row\tGate\tA\tB\tResult\n1\t0\t0\t0\t0\n2\t0\t1\t0\t1\n3\t1\t1\t0\t0\n4\t2\t1\t0\t0\n5\t2\t1\t1\t1",
+  "logic": "cdc6a01bebbd1b4b6e6813bacc6cd519982e85f859182b29cace1ed3e3ac3dcb",
+  "question": {
+    "case": "custom",
+    "carry": {
+      "legacy": "",
+      "before": [
+        "f1"
+      ],
+      "after": [
+        "f2",
+        "f3"
+      ],
+      "uses": [
+        "f4"
+      ],
+      "budget": 1,
+      "full": false
+    },
+    "view": [
+      "f1",
+      "f2",
+      "f3"
+    ],
+    "target": "f4",
+    "hide": [],
+    "skip": [
+      3,
+      4
+    ],
+    "withhold": [],
+    "reads": 2,
+    "early": [
+      "f3"
+    ],
+    "mode": "records"
+  },
+  "note": "Open Plan and challenge the displayed procedure by restoring the last two rows."
+}

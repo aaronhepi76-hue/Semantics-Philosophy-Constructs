@@ -1,0 +1,84 @@
+{
+  "original": {
+    "checked": 67,
+    "recorded": [],
+    "projectStatus": "no drift",
+    "directions": "0001",
+    "waits": [
+      {
+        "intact": "10101010101010",
+        "blocked": "00101010101010",
+        "effect": "0",
+        "differentAtFive": "0"
+      },
+      {
+        "intact": "10101010101010",
+        "blocked": "00010101010101",
+        "effect": "1",
+        "differentAtFive": "1"
+      }
+    ]
+  },
+  "paraphrase": {
+    "checked": 67,
+    "recorded": [
+      "switches"
+    ],
+    "projectStatus": "source drift",
+    "directions": "0000",
+    "waits": [
+      {
+        "intact": "10101010101010",
+        "blocked": "00101010101010",
+        "effect": "0",
+        "differentAtFive": "0"
+      },
+      {
+        "intact": "10101010101010",
+        "blocked": "00010101010101",
+        "effect": "1",
+        "differentAtFive": "1"
+      }
+    ]
+  },
+  "negated-row": {
+    "checked": 67,
+    "recorded": [],
+    "projectStatus": "source drift",
+    "directions": "0001",
+    "waits": [
+      {
+        "intact": "10101010101010",
+        "blocked": "00101010101010",
+        "effect": "0",
+        "differentAtFive": "0"
+      },
+      {
+        "intact": "10101010101010",
+        "blocked": "00010101010101",
+        "effect": "1",
+        "differentAtFive": "1"
+      }
+    ]
+  },
+  "misattached": {
+    "checked": 67,
+    "recorded": [],
+    "projectStatus": "changed study",
+    "directions": "0001",
+    "waits": [
+      {
+        "intact": "10101010101010",
+        "blocked": "00101010101010",
+        "effect": "0",
+        "differentAtFive": "0"
+      },
+      {
+        "intact": "10101010101010",
+        "blocked": "10101010101010",
+        "effect": "1",
+        "differentAtFive": "0"
+      }
+    ]
+  }
+}
