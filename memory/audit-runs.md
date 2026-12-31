@@ -489,3 +489,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Whose role, and which output?](../agenda/relative-turn/roles.md) at 5842bb1. One 1.1a comparison. Distinguish mixed use across two films from a role within one. Require a final operation at each contact. Check equal class sizes against actual counts at the two ends. [Revised tests](../agenda/relative-turn/contact-output.md)
 
 [Which directions look alike?](../reports/relative-turn/README.md) at 93e0d96. One 1.1a comparison. The small same-heading film gives the two sources different signs on their other incident contacts. The comparison was used but distance was overstated. Separate refinements from transmissions, site reads from contact gates and reversing order from reversing signals. [Follow-up](../agenda/relative-turn/farther.md)
+
+[Comparison at a distance](../agenda/relative-turn/farther.md) at 54c3829. One 1.1a comparison. The large copied B sequences would give ±32 around a closed path. Shared delivery leaves rank equality possible. The final ranks serve the comparison. An internal sign substitution leaves all contacts available and can change later transmissions.

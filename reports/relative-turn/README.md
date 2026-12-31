@@ -84,7 +84,7 @@ In the 76-place example we suppressed the common registration of the difference,
 
 ### Changing only a distant contribution
 
-We tried again with 140 and 268 places. In the larger arrangement the two marked sources agree even on the other contacts touching them. For four successive contacts the reports can be matched. At the next bend each receives a different report. A rule using only the immediately incident signs now fails on B.
+We tried again with 140 and 268 places. In the larger arrangement the two marked sources agree even on the other contacts touching them. For four successive contacts the reports can be matched. The first differing contacts are at the bends beyond them. A rule using only the immediately incident signs now fails on B.
 
 We kept the original movement problem, permissions and communication wires intact. At the bends we withheld the contributions of two contacts to the comparison alone. Every endpoint of a changed contact is at least four steps from either source in this example.
 
@@ -96,9 +96,11 @@ We kept the original movement problem, permissions and communication wires intac
 | Both | No | Passes | Passes |
 | Restored | Yes | Passes | Blocked |
 
-It matters whether a contribution arrives, but does its content matter? We kept all the transmissions. Giving one of the first differing contacts the other one's sign delayed the distinction by one refinement. The answer survived. Making the whole sequence of differing signs on one path agree with the other eliminated the distinction. B then let the pulse pass. Exchanging the two sequences instead reversed the order of the tests and preserved the correct final result.
+It matters whether a contribution arrives, but does its content matter? We left every contact available to the comparison. Giving one of the first differing contacts the other one's sign delayed the distinction by one refinement. The answer survived. Making the whole sequence of differing signs on one path agree with the other eliminated the distinction. B then let the pulse pass. Exchanging the two sequences instead reversed the order of the tests and preserved the correct final result.
 
-The change to the reported signs need not be a possible drawing. It is an interruption inside the calculation. We have now isolated dependence on remote directional content in this construction. We have not shown that all these contacts are individually necessary. [Plan and correction](../../agenda/relative-turn/farther.md) · [All six films](../../experiments/directions/evidence/remote.json)
+Here the copy cannot be a genuine second picture. Follow the two paths from the earlier marked sources in the 268-place case B. One ends 17 diagonals higher, the other 15 lower. The two marks taken backwards each subtract one. So the net change round the loop is zero, as it must be. Copying either sequence of direction reports onto the other gives a net change of 32 or −32. The test isolates dependence on the content of distant reports inside this construction. It does not show two real films could differ that way, or that all the changed contacts were individually necessary.
+
+Each site receives the same collection of records for assigning ranks. That alone cannot give different ranks to equal records. The apparatus uses the **final** source ranks. The first stage at which they differ is our reading of the saved sequence. It gives neither a time of first receipt nor a special detector in the apparatus. [Plan and correction](../../agenda/relative-turn/farther.md) · [All six films](../../experiments/directions/evidence/remote.json)
 
 ### What if she can only distinguish left and right at a turn?
 

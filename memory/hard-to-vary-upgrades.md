@@ -646,3 +646,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Relative turn · 5842bb1 | Missed | Square with two-step arms at the early corners. Four classes of size two. Under a constant signal the square relation has two incidents at each end and neither movement is invariant. |
 | Relative turn · 93e0d96 | Caught | One turn latch per site. Distinct final contact transmissions are in the pairing calculation only. |
 | Relative turn · 93e0d96 | Caught | In the source calculation sign inversion was run. Independent reversal of the order of kinds was absent. |
+| Relative turn · 54c3829 | Caught | Copy left on the 268-site B. All contacts remain, 26 refinements replace 27 and omission broadcasts are bypassed. |

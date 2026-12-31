@@ -170,7 +170,7 @@ tr:last-child td{border-bottom:none}footer{padding-top:15px;margin-top:25px;bord
 </section>
 <section id="distant">
 <span class="tag">A closer look &nbsp;·&nbsp; a larger version of B</span>
-<h2>Where does a difference reach Ada?</h2>
+<h2>Can a distant report change the comparison?</h2>
 <p>In the small example a direction signal already differs at the two starting places. Here each start has four steps above it before the first bend. We show those stretches of the 268-place arrangement side by side.</p>
 <div class="card grid">
 <figure><div id="cutDiagram" class="graph"></div><figcaption>The lower orange steps are the two marks. The upper contacts are the first to differ. A broken red line means the comparison no longer receives that contribution.</figcaption></figure>
@@ -181,9 +181,9 @@ tr:last-child td{border-bottom:none}footer{padding-top:15px;margin-top:25px;bord
 <button id="resetCut">Restore both</button></div>
 <div id="contrast"></div>
 <output id="cutResult" class="answer" aria-live="polite"></output>
-<p class="note">Every wire remains in place. Only the reports entering the comparison change. The later pulse is present in each test.</p>
+<p class="note">Every wire remains in place. The comparison gives equal records the same rank. Each refinement uses many messages. The later pulse is present in each test.</p>
 </div></div>
-<p>Making the two bend reports agree instead of withholding them delays the distinction. It returns one refinement later. Making the reports agree over both entire stretches, including all further steps along the paths, removes it. Exchanging the two sequences keeps the distinction.</p>
+<p>We also changed the direction signals inside the comparison. Making just the bend signals agree delays the distinction by one refinement. Making the reports agree over both entire paths removes it. Exchanging the two sequences keeps it. Copying a whole sequence introduces a contradiction around this loop. That intervention cannot be a second real picture.</p>
 </section>
 <section id="turn">
 <span class="tag">03 &nbsp;·&nbsp; A different sense</span>
@@ -330,7 +330,7 @@ function showRemote(){
    art+=label([x,260],i?"Second":"First",ink,15)
  })
  q("cutDiagram").innerHTML=svg(326,278,"Two vertical paths and the bends four steps away",art)
- q("contrast").textContent=z.first===null?"No difference reaches the two starting places in the comparison.":"The two starting places first differ after "+z.first+" refinements."
+ q("contrast").textContent=z.first===null?"The starting places keep the same rank.":"The starting places get different ranks after "+z.first+" refinements."
  state("cutResult",!z.lit,z.lit?"The pulse passes. This gives a false possibility.":"The pulse is blocked. Just one mark cannot be used.")
  q("cutResult").dataset.lit=String(z.lit)
 }
