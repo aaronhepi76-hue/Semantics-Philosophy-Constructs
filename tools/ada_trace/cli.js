@@ -20,5 +20,5 @@ else{
   console.log(JSON.stringify({subject:c.title,scope:c.grant,fields:c.columns,question:q,
       verdict:a.state,collisions:a.conflicts.length,first:witness&&[witness.i,witness.j].map(i=>
         ({row:c.rows[i].name,values:Object.fromEntries([...q.view,q.target].map(x=>[x,c.rows[i].cells[x].v]))})),
-      minimalOnTheseRows:T.minimal(c,q),limit:c.limit},null,2));
+      atPointOfUse:T.access(c,q),minimalOnTheseRows:T.minimal(c,q),limit:c.limit},null,2));
 }
