@@ -1,5 +1,7 @@
 # What should we try next?
 
+[What could be revealed at one fixed site?](one-output/question.md) · Keep the whole field and use the common screen alone.
+
 [Which differences survive on a shared screen?](detailed-video/raster.md) · [Optical displays](detailed-video/three.md) · [A camera recording](detailed-video/camera.md) · [A selected address](detailed-video/one-recipient.md) · [Corrections](detailed-video/extra.md) · [Results](../reports/detailed-video/README.md)
 
 [What could millions of Adas get from a video?](detailed-video/question.md) · [How far can one pixel matter?](detailed-video/reach.md) · [Motion and coincidence](detailed-video/motion.md) · [After darkness](detailed-video/probes.md)

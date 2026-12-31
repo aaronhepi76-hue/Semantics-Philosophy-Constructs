@@ -41,7 +41,9 @@ In the separate experiment there are four sites, each with a high, intermediate 
 
 High makes a site fire and low keeps it quiet. At an intermediate input, consider the other sites that just fired. If there are any, their connections to this site must average **less** than all its connections for it to respond. An equal average gives silence. This rule makes a large strength capable of suppressing a response.
 
-After the sites respond, every pair that fired together gains strength. With two sites each pair gains 1. With three it gains ½. With four it gains ⅓. If B responds to A's previous pulse while S fires alongside B, the gain is on B–S. This can make B more responsive to C later. The rule and set of possible connections stay fixed. The actual strengths are made in activity. In this study we have yet to connect several whole four-site networks to each other.
+After the sites respond, every pair that fired together gains strength. With two sites each pair gains 1. With three it gains ½. With four it gains ⅓. If B responds to A's previous pulse while S fires alongside B, the gain is on B–S. This can make B more responsive to C later. The rule and set of possible connections stay fixed. The actual strengths are made in activity. This study considered one whole four-site network at a time.
+
+**Update on 31 December 2026.** The [detailed movie study](../detailed-video/README.md) connects whole four-site Adas. Each site keeps its internal rule. When the light is intermediate, a pulse from the facing site of an adjacent Ada can also cause it to fire. The wires between Adas are fixed and carry the preceding pulse. [Follow one signal between two whole Adas](../detailed-video/One-arrival.html).
 
 [Field](../../experiments/returning-use/evidence/field.py) · [Actual inputs and responses](../../experiments/returning-use/evidence/same.json) · [Earlier signal and later use](../returning-use/README.md)
 

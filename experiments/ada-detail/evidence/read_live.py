@@ -8,6 +8,20 @@ from build import notebook
 from run_detail import *
 
 
+def recording_patterns(pieces):
+    """Count the two four-playback patterns under two explicit scopes."""
+    def counts(items):
+        return dict(panels=len(items),
+            bin_6=sum(p['readings'][0]['patterns'][6] for p in items),
+            bin_9=sum(p['readings'][0]['patterns'][9] for p in items))
+    first=[p for p in pieces if p['film']['seed']==0]
+    return dict(meaning='Connected. Bin 6 fires on reversal and shuffle only. '
+                        'Bin 9 fires on recorded and still only. Other responses stay quiet.',
+                seed_zero=counts(first),all_saved_shuffles=counts(pieces),
+                note='All-shuffle totals reuse the other three playbacks. '
+                     'These are centre-panel counts, not independent observations.')
+
+
 def inspect_result(source,panel=None,row=None):
     directory=source.is_dir()
     path=source/'Ada-detail-live.json' if directory else source
@@ -48,6 +62,9 @@ def inspect_result(source,panel=None,row=None):
                 stated_status=doc['status'],snapshot=doc['progress'],
                 study_id=j,version=version,latest_utc=meta['utc'],
                 latest_head=meta['head'])
+    if clip:
+        result['live_pattern_scope']='In the cell totals, bins 6 and 9 cover seed zero only. '
+        result['live_pattern_scope']+='Use the full folder for counts across all saved shuffles.'
     if directory:
         # This directory already exists. Opening the journal validates it.
         # No calls to commit, snapshot or the runner here.
@@ -64,6 +81,14 @@ def inspect_result(source,panel=None,row=None):
                       checked=current['progress'],head=log.head,
                       panels_to_replay=current['panels_to_replay'],
                       totals_scope=current['totals_scope'],totals_by_movie=current['totals_by_movie'])
+        if clip:
+            counted=recording_patterns(log.pieces)
+            if log.pieces:
+                for num in (6,9):
+                    detail_require(counted['seed_zero']['bin_'+str(num)]==
+                        current['totals_by_movie']['clip']['pattern_'+str(num)],
+                        'Recording pattern scope differs from the saved calculation')
+            result['recorded_patterns']=counted
         if log.pieces:
             if panel is None:
                 panel=len(log.pieces)-1

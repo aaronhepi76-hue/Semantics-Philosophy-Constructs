@@ -661,3 +661,4 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Detailed video · 456d669 | Missed | At zero strengths replace the final intermediate display by darkness. Pulse-only verification accepts it. The optical check rejects it. |
 | Detailed video · 456d669 | Missed | A sealed complete snapshot claims 888 panels with one committed. Reopening returned 888 until totals were checked against parts. |
 | Detailed video · 7c98e63 | Missed | Six 3 by 2 frames with seed 18. The connected and isolated reversals each change one named response, with zero overlap. |
+| Detailed video · 402a5b4 | Missed | 4K 06, (10,1078), tick 8. A differing arrival meets light 47. South stays quiet in both. |

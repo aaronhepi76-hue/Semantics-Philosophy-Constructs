@@ -51,18 +51,18 @@ The table counts centres beyond direct reach whose North response changed. We te
 | Controlled film | Start right | Start left |
 | --- | ---: | ---: |
 | 00 · A texture continued across the join | 0 | 0 |
-| 03 · Lower strip shifted and brightness inverted | 0 | 180 |
+| 03 · Lower strip shifted, both strips inverted | 0 | 180 |
 | 09 · Pictures of 00 shuffled | 60 | 59 |
 | 13 · Full-width texture moving eight pixels per frame | 63 | 16 |
 | 15 · Film 00 with optical spacing two | 60 | 0 |
 | 22 · Periods 15 and 16, spacing four | 0 | 0 |
 | 06 · Periods 8 and 9 at 4K | 0 | 0 |
 
-A zero in this table is specific to that response. For example, in 22 starting left there were 3,660 changes in firing during the movie, 1,989 centres with a surviving difference that some future input could expose and 994 with a changed immediate test. No changed response appeared in the particular test we actually displayed there. All four sign combinations give the same collection of complete pictures in 22. The two periods have no common factor above one. A full cycle visits every pair of positions once. Order mattered even after controlling for joint exposure.
+A zero in this table is specific to that response. For example, in 22 starting left 3,660 centres changed their firing at least once during the movie, 1,989 centres with a surviving difference that some future input could expose and 994 with a changed immediate test. No changed response appeared beyond direct reach in the particular test we actually displayed there. A centre counts once even if it differs repeatedly. At (4,535) the firing patterns differed at nine picture times. All four sign combinations give the same collection of complete pictures in 22. The two periods have no common factor above one. A full cycle visits every pair of positions once. Order mattered even after controlling for joint exposure.
 
 In 13 the Ada at (1045,543) changed its later response when we reversed the upper strip from the leftward starting case. Its four readings were confined to one pixel away. The changed strip was four grid steps away. The first firing difference there occurred at step 67. In this film 60 of the 63 and all 16 centres in the two columns had identical final pulses across the comparison. [All controlled results](../../experiments/ada-detail/evidence/pixels.json)
 
-Disconnect every Ada, or cut both lines enclosing all centres with direct sight of the join, and **all** remote effects disappear on these films. The separation control leaves other communication in place. A cut exactly on the join alone would still let a neighbour see across it.
+Disconnect every Ada, or cut both lines enclosing all centres with direct sight of the join, and all remote firing and strength differences disappear on these films. The separation control leaves other communication in place. A cut exactly on the join alone would still let a neighbour see across it.
 
 Two qualifications matter. The original accounting looked from the rightward start only. This missed the 180 in 03. Both directions are now recorded. And 60 occurrences of a response in a repeated 32-pixel texture at width 1920 need not be 60 different discoveries. The address in the reader is one example. At row 538 all 60 changed North responses from the rightward starting case occur in a strip repeating 60 times. These related locations and film variants are not independent trials.
 
@@ -99,7 +99,7 @@ Consider **all** centres with a changed later North response in that last interv
 | In both arrangements | 5,605 |
 | In neither | 1,949,223 |
 
-For some centres the wires enabled a distinction on this use. For others the wires removed it. No comparison of two population totals can tell us which was happening where. [Seven camera comparisons](../../experiments/ada-detail/evidence/camera.json)
+For some centres the wires enabled a distinction on this use. For others the wires removed it. The two population totals alone cannot tell us which was happening where. [Seven camera comparisons](../../experiments/ada-detail/evidence/camera.json)
 
 ## Which physical differences count?
 
@@ -129,7 +129,7 @@ The experiments establish automatic sensitivity to timing and to combined contac
 
 ## When the GPU helps
 
-The CPU ran all 26 initial HD comparisons, one 4K comparison and seven native HD recording comparisons. The full 4K picture was one setting with 8,294,400 Adas in each field. It produced no remote difference on either starting direction despite its size. We changed the film as well as the scale relative to other settings. This is no controlled demonstration that higher resolution helps or hurts.
+The CPU ran all 26 initial HD comparisons, one 4K comparison and seven native HD recording comparisons. The full 4K picture was one setting with 8,294,400 Adas in each field. No recipient beyond direct reach changed its own firing or later response in either far reversal. **Some of their incoming pulses did differ.** At (10,1078), on the rightward comparison, a pulse arrived from below on step 8 in the second film alone. At (28,1078), on the leftward comparison, the order was reversed. The respective lights were 47 and 77, both low. Neither difference could make South fire. [Why the original counts missed this](../../agenda/detailed-video/arrivals.md) We changed the film as well as the scale relative to other settings. This is no controlled demonstration that higher resolution helps or hurts.
 
 A GPU is useful for the much wider set of films and repetitions. The [single cell](../../experiments/ada-detail/evidence/Ada-detail.ipynb) starts with the controlled HD survey. It also accepts an optional video file. There is no GPU result in this report. The per-pixel operations ran on the CPU, and the GPU source compiled for four target devices. The cell checks the actual GPU against an independent small calculation before accepting any large run. [Run options, references and checkpoint reader](../../experiments/ada-detail/README.md)
 
