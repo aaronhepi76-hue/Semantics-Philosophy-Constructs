@@ -535,3 +535,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Two successive messages](../papers/one-process-two-records.md) and [the age records](../papers/when-the-records-arrive.md) at 40f630f. One 1.1a comparison. The counts, growth, and 23-to-22 correction hold. Separate verifying the supplied comparison from matching every reference to both CSVs. State the limit on late fields and that separate pairs can need different distinguishing sets.
 
 [Reconsidering a working group](../papers/why-split-a-group.md) at 36e7b5d. One 1.1a comparison. The mathematical bounds and repair held. The reader hid other costs if an intact division worked. Pair every displayed conversion with its own later procedure.
+
+[Changing the two parts separately](../agenda/ada-as-a-whole/through-a-change.md) at 73c58a0. One 1.1a comparison. The distinction concerns a path of changes under continuing service. The rectangle supplies a sharp limit even up to renaming. Separate a temporary increase in names from the number of binary places.
