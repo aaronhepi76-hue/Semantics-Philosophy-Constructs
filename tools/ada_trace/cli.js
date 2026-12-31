@@ -1,32 +1,47 @@
 #!/usr/bin/env node
 'use strict';
-const T=require('./reason.js');
-const fs=require('node:fs');
-const path=require('node:path');
-function data(){
-  return JSON.parse(fs.readFileSync(path.join(__dirname,'edition.json'),'utf8'));
-}
-const d=data();
-const [id,fields,target]=process.argv.slice(2);
-if(!id){for(const c of d.cases)console.log(c.id,c.title)}
-else{
+const T=require('./reason.js'),fs=require('node:fs'),path=require('node:path');
+const d=JSON.parse(fs.readFileSync(path.join(__dirname,'edition.json'),'utf8'));
+const args=process.argv.slice(2);
+const put=o=>console.log(JSON.stringify(o,null,2));
+const find=id=>{
   const c=d.cases.find(x=>x.id===id);
-  if(!c)throw Error('Comparison not found');
-  const q=T.blank(c);
-  if(fields){
-    if(c.modes)q.mode=fields;
-    else q.view=fields==='-'?[]:fields.split(',');
-  }
-  if(target)q.target=target;
-  if(c.modes){
-    console.log(JSON.stringify(T.examine(c,q),null,2));
-    process.exitCode=0;
+  if(!c)throw Error('No such case. Run without arguments to see the case IDs.');
+  return c;
+};
+function check(){
+  if(!args.length){
+    for(const c of d.cases)console.log(c.id,c.title);
     return;
   }
-  const a=T.infer(c,q);
-  const witness=a.conflicts[0];
-  console.log(JSON.stringify({subject:c.title,scope:c.grant,fields:c.columns,question:q,
-      verdict:a.state,collisions:a.conflicts.length,first:witness&&[witness.i,witness.j].map(i=>
-        ({row:c.rows[i].name,values:Object.fromEntries([...q.view,q.target].map(x=>[x,c.rows[i].cells[x].v]))})),
-      atPointOfUse:T.access(c,q),minimalOnTheseRows:T.minimal(c,q),limit:c.limit},null,2));
+  if(args[0]==='--find'){
+    if(!args[1])throw Error('Include a word or phrase');
+    const phrase=args.slice(1).join(' ').toLowerCase();
+    const results=Object.entries(d.index).filter(([id,r])=>[id,r.title,...r.aliases,r.comparison,...r.paths]
+      .join(' ').toLowerCase().includes(phrase));
+    return put(Object.fromEntries(results));
+  }
+  const full=args[0]==='--trace';
+  if(full)args.shift();
+  let c,q;
+  if(args[0]==='--open'){
+    if(args.length!==2||fs.statSync(args[1]).size>250000)throw Error('Supply one saved question file');
+    const p=JSON.parse(fs.readFileSync(args[1],'utf8'));
+    c=find(p.case);
+    q=T.open(c,p,d.logic).q;
+  }else{
+    const [id,fields,target]=args;
+    if(args.length>3)throw Error('Expected case, field list or switch mode, optional result');
+    c=find(id);q=T.blank(c);
+    if(fields){
+      if(c.modes)q.mode=fields;
+      else q.view=fields==='-'?[]:fields.split(',');
+    }
+    if(target)q.target=target;
+  }
+  const result=T.summary(c,q);
+  result.version={case:c.fingerprint,logic:d.logic,edition:d.edition};
+  if(!full)delete result.originalChecks;
+  put(result);
 }
+try{check()}catch(error){console.error(error.message);process.exitCode=1}

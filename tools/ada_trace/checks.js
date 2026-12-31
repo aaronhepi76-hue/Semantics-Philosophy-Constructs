@@ -63,3 +63,31 @@ assert.equal(sw({mode:'pooled'}).state,'fits');
 assert.throws(()=>sw({mode:'toString'}));
 assert.throws(()=>sw({target:'word'}));
 console.log('Checked private switches, permission to share, the joint reader and the four-row contradiction.');
+
+for(const c of edition.cases){
+  const steps=T.audit(c,T.blank(c));
+  assert.ok(steps.every(s=>s.state==='fits'&&s.tests.length),c.id);
+  for(const key of steps.flatMap(x=>x.tests.map(t=>t.left.key))){
+    const hidden=key.startsWith('@')?{withhold:[key.slice(1)]}:{hide:[key]};
+    assert.ok(T.audit(c,edit(c.id,hidden)).some(s=>s.state==='open'),key);
+  }
+}
+assert.equal(T.audit(find('arrival'),edit('arrival',{withhold:['shuffledok']}))[3].state,'open');
+assert.equal(T.audit(find('partners'),edit('partners',{hide:['0.back']}))[0].state,'fits');
+assert.equal(T.audit(find('partners'),edit('partners',{hide:['0.back']}))[1].state,'open');
+console.log('Every cited comparison matches its stated values. Removing a required cell reopens its exact step.');
+for(const c of edition.cases){
+  const q=T.blank(c),comment='Check this against a changed claim <em>first</em>';
+  const saved=T.save(c,q,edition.logic,comment);
+  const restored=T.open(c,JSON.parse(JSON.stringify(saved)),edition.logic);
+  assert.deepEqual(restored,{q,note:comment});
+  assert.equal(T.summary(c,q).verdict,T.examine(c,q).state);
+  assert.throws(()=>T.open(c,{...saved,verdict:'fits'},edition.logic));
+  assert.throws(()=>T.open(c,saved,edition.logic+'1'));
+  assert.throws(()=>T.open(c,{...saved,source:'unseen'},edition.logic));
+  assert.throws(()=>T.open(c,{...saved,question:{...q,skip:[0,0]}},edition.logic));
+  assert.throws(()=>T.open(c,{...saved,question:{...q,view:[q.target]}},edition.logic));
+  assert.throws(()=>T.open(c,{...saved,question:{...q,hide:[42]}},edition.logic));
+  assert.throws(()=>T.open(c,{...saved,question:{...q,withhold:['constructor']}},edition.logic));
+}
+console.log('Saved questions recheck. Refused changes to versions, selections and imported verdicts.');

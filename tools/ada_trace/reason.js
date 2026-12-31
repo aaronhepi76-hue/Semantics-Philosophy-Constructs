@@ -5,18 +5,21 @@ const Trace=(()=>{
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   const equal=(a,b,key)=>same(a.cells[key].v,b.cells[key].v);
   const need=(ok,msg)=>{if(!ok)throw Error(msg)};
-  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[],
+  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[],withhold:[],
                       mode:c.modes?Object.keys(c.modes)[0]:'records'});
   function validate(c,q){
-    need(c && c.id===q.case,'Unknown comparison');
+    need(c && q && c.id===q.case,'Unknown comparison');
+    need(same(Object.keys(q).sort(),Object.keys(blank(c)).sort()),'Unexpected fields in question');
+    need(typeof q.mode==='string','Invalid mode');
     const fields=Object.keys(c.columns);
     need(fields.length<=12 && c.rows.length<=128,'Table too large');
     if(c.modes){
       need(own(c.modes,q.mode)&&c.jobs.includes(q.target)&&same(q.view,c.view),'Invalid switch job');
     }else need(q.mode==='records','Invalid view');
-    for(const k of ['view','hide','skip'])need(Array.isArray(q[k])&&q[k].length===new Set(q[k]).size,'Invalid '+k);
+    for(const k of ['view','hide','skip','withhold'])need(Array.isArray(q[k])&&q[k].length===new Set(q[k]).size,'Invalid '+k);
     need(fields.includes(q.target)&&!q.view.includes(q.target),'A result cannot serve as its own input');
     for(const k of q.view)need(fields.includes(k),'Unknown field');
+    for(const k of q.withhold)need(typeof k==='string'&&own(c.extras,k),'Unknown extra reading');
     for(const k of q.skip)need(Number.isInteger(k)&&k>=0&&k<c.rows.length,'Unknown case row');
     for(const k of q.hide)need(typeof k==='string'&&c.rows.some((r,i)=>fields.some(f=>k===i+'.'+f)),'Unknown reading');
   }
@@ -133,7 +136,65 @@ const Trace=(()=>{
     if(c.modes)return policy(c,q);
     return {...infer(c,q),constraints:access(c,q),minima:minimal(c,q)};
   }
-  return {blank,validate,infer,minimal,access,policy,examine};
+  function locate(c,q,key){
+    if(key.startsWith('@')){
+      const label=key.slice(1),src=c.extras[label];
+      need(own(c.extras,label),'Missing additional source');
+      return {key,label:src.label,hidden:q.withhold.includes(label),cell:src.cell};
+    }
+    const [row,name]=key.split('.'),r=c.rows[Number(row)];
+    need(r&&own(r.cells,name),'Missing data cell');
+    return {key,label:r.name+' · '+c.columns[name],cell:r.cells[name],
+       hidden:q.hide.includes(key)||q.skip.includes(Number(row)),out:q.skip.includes(Number(row))};
+  }
+  function audit(c,q){
+    validate(c,q);
+    return c.checks.map(step=>{
+      const tests=step.tests.map(([op,l,r])=>{
+        const left=locate(c,q,l);
+        const right=op==='is'?{label:'Specified value',cell:{v:r}}:locate(c,q,r);
+        const visible=!left.hidden&&!right.hidden;
+        need(['=','≠','is'].includes(op),'Unknown relation');
+        const value=!visible?null:same(left.cell.v,right.cell.v)!==(op==='≠');
+        return {op,left,right,value};
+      });
+      const state=tests.some(t=>t.value===false)?'conflict':
+         tests.some(t=>t.value===null)?'open':'fits';
+      return {state,label:step.label,note:step.note,tests};
+    });
+  }
+  function save(c,q,logic,note=''){
+    validate(c,q);
+    need(typeof note==='string'&&note.length<=8000,'Notes must contain at most 8,000 characters');
+    need(c.fingerprint&&logic,'Missing comparison version');
+    return {format:'fable-question-1',case:c.id,source:c.fingerprint,logic,question:JSON.parse(JSON.stringify(q)),note};
+  }
+  function open(c,p,logic){
+    need(c&&p?.case===c.id&&p.format==='fable-question-1','Choose a saved question for this reader');
+    need(same(Object.keys(p).sort(),['case','format','logic','note','question','source']),'Unexpected fields in file');
+    need(c.fingerprint===p.source&&p.logic===logic,'The comparison or rules changed. Open this question with its original reader.');
+    need(typeof p.note==='string','Missing notes');
+    const packet=save(c,p.question,logic,p.note);
+    return {q:packet.question,note:packet.note};
+  }
+  function summary(c,q){
+    const a=examine(c,q);
+    const pair=!c.modes&&(a.conflicts[0]||a.gaps[0]||a.pairs.find(p=>p.req)||a.pairs[0]);
+    const proof=audit(c,q).map(s=>({status:s.state,claim:s.label,tests:s.tests.map(t=>{
+      const val=e=>!e.key?{required:e.cell.v}:e.hidden?{key:e.key,missing:true}:
+          {key:e.key,value:e.cell.v,source:e.cell.src,location:e.cell.ptr,reading:e.cell.op};
+      return {op:t.op,left:val(t.left),right:val(t.right),holds:t.value};
+    })}));
+    return {subject:c.title,grant:c.grant,fields:c.columns,question:q,
+          verdict:a.state,included:a.active.length,outOf:c.rows.length,
+          ...(c.modes?{policy:a}:{collisions:a.conflicts.length,unresolved:a.gaps.length,
+            first:pair?[pair.i,pair.j].map(i=>({row:c.rows[i].name,
+              values:Object.fromEntries([...q.view,q.target].map(x=>[x,q.hide.includes(i+'.'+x)?
+              {withheld:true}:c.rows[i].cells[x].v]))})):undefined,
+            atPointOfUse:a.constraints,minimalOnTheseRows:a.minima}),
+          originalChecks:proof,limit:c.limit};
+  }
+  return {blank,validate,infer,minimal,access,policy,examine,locate,audit,save,open,summary};
 })();
 if(typeof module!=='undefined')module.exports=Trace;
 

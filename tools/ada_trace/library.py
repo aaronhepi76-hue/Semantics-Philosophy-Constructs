@@ -90,7 +90,7 @@ def pair():
             part('both','cut','char 0'),part('both','fresh/levels'),
             part('both','fresh/fetched','char 0')]))
     add('partners','two-adas','What did the partner make possible?',
-        'A and B received the same marks as each other. Both wires were removed before a fresh act. Can the two memories kept in isolation determine which side A used after partnership?',
+        'A and B each received the same six marks. In one version they could signal to each other. In another they worked separately. After both wires were removed, could the two bits they kept separately tell us which side A used after working together?',
         'A acts from its own final bit. Only the examiner sees the other preparations.',
         'Both start low. Both fresh levels are fixed at 0 and 1. A low bit selects left, a high bit right. A missing peer supplies zero.',
         'A pair of histories can defeat one proposed replacement. A claim about every one-bit design needs the separate three-condition argument.',
@@ -210,6 +210,7 @@ def catalogue():
             for m in c['permissions'].values():
                 for col in m['later']+m['outside']+m['permitted']:
                     assert col in c['columns']
+        annotate(c)
     index=json.loads((ROOT/'memory/studies.json').read_bytes())
     for x in CASES:
         assert x['study'] in index
@@ -377,4 +378,154 @@ def wires():
                'shared':dict(label='Mark also reaches switch 2',groups=[['mark'],['word','mark']]),
                'pooled':dict(label='One reader gets both',groups=[['mark','word']])},
         jobs=['both','differ'])
+
+
+def annotate(c):
+    """A small declared argument comes with each question. We check only its
+    data premises. Narrative interpretations and scope are open to criticism.
+    """
+    case=c['id']
+    c['extras']={}
+    c['checks']=[]
+    def extra(k,label,evidence):
+        c['extras'][k]=dict(label=label,cell=evidence)
+    def step(label,explanation,*clauses):
+        # A clause compares two measured values or one value with a literal.
+        # A check is a conjunction of its clauses.
+        c['checks'].append(dict(label=label,note=explanation,tests=[list(x) for x in clauses]))
+    def compare(lhs,rhs,op='='):
+        return (op,lhs,rhs)
+    def eq(a,b):return compare(a,b)
+    def ne(a,b):return compare(a,b,'≠')
+    def val(a,b):return ('is',a,b)
+    if case=='partners':
+        step('Both isolated records agree','Even a reader given both of these surviving bits would get the same pair twice.',
+             eq('0.apart','1.apart'),eq('0.fresh','1.fresh'))
+        step('A receives different returns in the same local condition',
+             'The last mark is low in each word. Compare A before it arrives and then the bits sent by B.',
+             eq('0.old','1.old'),ne('0.back','1.back'))
+        step('The next private acts differ','By this time both links are gone. The earlier connection changed what A retained.',
+             ne('0.here','1.here'),ne('0.act','1.act'))
+        step('Neither original one-way preparation preserves this difference',
+             'This compares these rules on these two histories. A redesigned one-way arrangement has different permissions.',
+             eq('0.ab','1.ab'),eq('0.ba','1.ba'))
+        c['see']='return'
+    if case=='return':
+        for k,t in [(0,'100110'),(4,'101010')]:
+            def loc(j,f):return str(k+j)+'.'+f
+            step(t+' · Reverse only the return',
+                 'The earlier delivery and A’s old bit stay fixed. The private act changes.',
+                 eq(loc(0,'out'),loc(1,'out')),eq(loc(0,'old'),loc(1,'old')),
+                 ne(loc(0,'back'),loc(1,'back')),ne(loc(0,'act'),loc(1,'act')))
+            step(t+' · Restore just the return after changing the outward delivery',
+                 'The changed outward delivery remains. Restoring the return restores the act.',
+                 ne(loc(0,'out'),loc(2,'out')),ne(loc(0,'act'),loc(2,'act')),
+                 eq(loc(2,'out'),loc(3,'out')),eq(loc(0,'back'),loc(3,'back')),
+                 eq(loc(0,'act'),loc(3,'act')))
+        c['see']='partners'
+    if case=='arrival':
+        a=obs('ada-detail/one_place')
+        for t,key in [('scrambled','shuffled'),('continuous','smooth')]:
+            h='/'+t+'/'
+            extra(key+'light',key+' · Matching brightness values',a(h+'identical_direct_bytes'))
+            extra(key+'bit',key+' · Unequal incoming bits',a(h+'differing_arrival_bits'))
+            extra(key+'ok',key+' · Restored histories',a(h+'restored_both_histories'))
+            for j in ('0','1'):
+                for name,field in [('swap','single_incoming_bit_swapped'),('cut','live_incoming_cut_for_one_tick')]:
+                    extra(key+name+j,key+' · '+name+' · '+'AB'[int(j)],
+                          a(h+'individual/0/'+field+'/'+j+'/after/2'))
+        step('One changed delivery, equal local light',
+             'This address was chosen after viewing earlier results. There are four sites and 33 pictures in each movie.',
+             val('@shuffledlight',132),val('@shuffledbit',1),ne('0.incoming','1.incoming'),
+             eq('0.light','1.light'),eq('0.drive','1.drive'))
+        step('The change survived the last identical pulses',
+             'On the reordered pair the North–South link and the disconnected later response differ.',
+             ne('0.firing','1.firing'),ne('0.write','1.write'),ne('0.strength','1.strength'),
+             eq('0.last','1.last'),ne('0.answer','1.answer'))
+        step('Exchanging the one delivery exchanged the answers',
+             'The stored intervention exchanges the unequal incoming bit. A and B are compared with their opposite partners.',
+             ne('0.answer','1.answer'),eq('0.answer','@shuffledswap1'),eq('1.answer','@shuffledswap0'))
+        step('Cut and restoration agree with that route',
+             'On a single-tick cut both answers agree with A. After reopening the recorded histories return.',
+             eq('@shuffledcut0','0.answer'),eq('@shuffledcut1','0.answer'),
+             ne('0.answer','1.answer'),val('@shuffledok',True))
+        step('In smooth playback a changed receipt leaves firing unchanged',
+             'South was forced high. One arrival can matter under one set of conditions and have no effect under another.',
+             val('@smoothlight',132),val('@smoothbit',1),eq('2.light','3.light'),
+             ne('2.incoming','3.incoming'),eq('2.firing','3.firing'),eq('2.answer','3.answer'))
+        c['see']='write'
+    if case=='write':
+        step('The ordinary histories separate','The last visit writes different amounts and a later answer differs.',
+             ne('0.fired','1.fired'),ne('0.load','1.load'),ne('0.answer','1.answer'))
+        step('Prevent writing','The same difference in current firing no longer produces different later answers.',
+             eq('0.fired','2.fired'),eq('1.fired','3.fired'),ne('2.fired','3.fired'),
+             eq('2.load','3.load'),eq('2.answer','3.answer'))
+        step('Restore the last write alone','The later distinction returns.',eq('4.answer','0.answer'),
+             eq('5.answer','1.answer'),ne('4.answer','5.answer'))
+        step('Break the route','This cut removes the last-visit distinction as well.',
+             eq('6.fired','7.fired'),eq('6.answer','7.answer'))
+        c['see']='arrival'
+    if case=='rail':
+        step('Different alternatives, same reference',
+             'Two possible entries and no possible entry both lead to an empty reference.',
+             ne('0.given','1.given'),eq('0.register','1.register'))
+        step('Holding is possible in either case',
+             'The recorded absence of a destination is an outcome, not a missing data cell.',
+             val('0.out',None),val('1.out',None),val('0.back',None),val('1.back',None))
+        step('Changing only the offered list changes the destination',
+             'The comparison still returned the original list. The supplied replacement reached the selector.',
+             eq('2.computed','3.computed'),ne('2.given','3.given'),ne('2.register','3.register'),ne('2.out','3.out'))
+        step('Restoration recovers the earlier use','The original first and second destinations return.',
+             eq('2.given','5.given'),eq('2.out','5.out'),eq('2.back','5.back'))
+        c['see']='sender'
+    if case=='movement':
+        step('Both individual lists agree','The entries are the separate projections of each complete list of pairs.',
+             eq('0.one','1.one'),eq('0.two','1.two'))
+        step('The joint possibilities differ','One combination is allowed in only one drawing.',
+             ne('0.pairs','1.pairs'),ne('0.ww','1.ww'))
+        c['see']='switches'
+    if case=='sender':
+        step('Same received record, different source','The origin differs in the outside account while the selected entry and expression agree.',
+             eq('0.first','1.first'),eq('0.late','1.late'),eq('0.duration','1.duration'),
+             ne('0.source','1.source'),eq('0.picked','1.picked'),eq('0.expr','1.expr'))
+        step('The timing change changes the use','The sender remains fixed while the later duration changes.',
+             eq('0.source','2.source'),ne('0.duration','2.duration'),ne('0.picked','2.picked'),ne('0.expr','2.expr'))
+        c['see']='rail'
+    if case=='family':
+        step('A changed act in each family','The ordinary and edited acts differ in both pairs.',
+             ne('0.base','0.edit'),ne('1.base','1.edit'))
+        step('The later consequences differ','Only one family shows other changed deliveries and altered inheritance.',
+             val('0.other',False),val('1.other',True),val('0.heir',False),val('1.heir',True))
+        c['see']='partners'
+    if case=='sample':
+        step('The answers to both requests agree','The first two histories differ in when the second answer was collected.',
+             eq('0.v1','1.v1'),eq('0.v2','1.v2'),ne('0.t2','1.t2'))
+        step('What is collected next differs','The connection and the next act at 49 differ before the later reply.',
+             ne('0.strength','1.strength'),ne('0.took','1.took'),ne('0.reply','1.reply'))
+        step('The strength alone need not give the history','Two different histories agree on the retained value and subsequent sampling.',
+             ne('1.t1','2.t1'),ne('1.t2','2.t2'),eq('1.strength','2.strength'),eq('1.took','2.took'))
+        c['see']='arrival'
+    if case=='waits':
+        step('The intact records match','The order of retention differs, but the entire observed sequence agrees.',
+             ne('0.retained','1.retained'),eq('0.intact','1.intact'))
+        step('An intervention separates the routes','The fifth responses depend differently on the earlier delivery.',
+             ne('0.blocked','1.blocked'),val('0.effect','0'),val('1.effect','1'))
+        step('A different continuation reverses the verdict','Only the first order crosses zero on this second use.',
+             val('0.normal','1/420'),val('0.edit','-1/210'),val('1.normal','1/420'),val('1.edit','22/105'))
+        c['see']='write'
+    if case=='camera':
+        active=next(i for i,r in enumerate(c['rows']) if r['name']=='(504, 455)')
+        other=next(i for i,r in enumerate(c['rows']) if r['name']=='(506, 457)')
+        a,b=str(active)+'.',str(other)+'.'
+        step('A uniform change can leave no usable difference',
+             'At (381,525) the final change is the same on all six links.',
+             val('0.shift',[-24]*6),val('0.weight',True),val('0.possible',False))
+        step('The same spacing can admit opposite answers',
+             'Two records omitted from the five-row extract defeat the simple spacing rule.',
+             eq(a+'spacing',b+'spacing'),ne(a+'possible',b+'possible'))
+        step('One short test can miss a usable change','At (504,455), even the set of short tests missed the local difference.',
+             val(a+'possible',True),val(a+'now',False))
+        c['see']='arrival'
+    if case=='switches':
+        c['see']='movement'
 

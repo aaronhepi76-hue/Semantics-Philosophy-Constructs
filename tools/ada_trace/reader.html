@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>What made the difference? · Fable</title>
+<style>/*APP_STYLE*/</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+  <span class="brand"><svg width="29" height="34" viewBox="0 0 29 34" aria-hidden="true">
+  <path d="M4 30 V10 Q4 4 10 4 H25 M4 21 L16 15" fill="none" stroke="currentColor" stroke-width="2.8"/>
+  <circle cx="4" cy="30" r="3.1" fill="#ffb394"/><circle cx="17" cy="14.5" r="3.2" fill="currentColor"/>
+  <circle cx="25" cy="4" r="3" fill="currentColor"/></svg>Fable</span>
+  <span class="strap">Trace a claim</span>
+  <button class="topbtn browse" id="browse">Cases</button>
+  <button class="topbtn" id="guide">Guide</button>
+  <button class="topbtn" id="open">Open</button><input type="file" id="file" accept=".json,application/json" hidden>
+  <button class="topbtn save" id="save">Save</button>
+</div></header>
+<div id="alert" role="status" hidden></div>
+<div class="layout">
+  <aside id="aside" aria-label="Cases and research index">
+    <div class="asideTop"><h2>Explore</h2><button class="browse" id="done">Close</button></div>
+    <label class="finder"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="7" cy="7" r="5.4"/><path d="M11 11l6 6"/></svg>
+    <input type="search" id="find" placeholder="Search the archive" aria-label="Search the archive"></label>
+    <div id="cases"></div>
+    <button id="index">All studies</button>
+    <div id="indexList"></div>
+    <div class="sidenote" id="edition"></div>
+  </aside>
+  <main id="main">
+     <section class="mast" id="mast"></section>
+     <section id="answer" aria-live="polite"></section>
+     <nav id="tabs" aria-label="Question controls"></nav>
+     <section id="body"></section>
+     <section id="foot"></section>
+  </main>
+</div>
+<dialog id="dialog" aria-labelledby="dlgtitle"><div id="modal"></div><form method="dialog"><button class="primary">Close</button></form></dialog>
+<script type="application/json" id="dataset">/*APP_DATA*/</script>
+<script>/*APP_ENGINE*/</script>
+<script>/*APP_UI*/</script>
+</body></html>

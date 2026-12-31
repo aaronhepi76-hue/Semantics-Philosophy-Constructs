@@ -1,4 +1,4 @@
-"""Package the earlier records without importing, running or changing Ada."""
+"""Package earlier records. Never import an experiment or execute Ada."""
 import argparse
 import hashlib
 import json
@@ -6,22 +6,62 @@ from pathlib import Path
 import sys
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-from library import catalogue,FILES,doc,ROOT
+from library import catalogue,FILES,ROOT
+
+def encode(data, *, canonical=False):
+    return json.dumps(data,sort_keys=canonical,ensure_ascii=False,separators=(',',':'))
+
+def digest(s):
+    return hashlib.sha256(s.encode('utf-8')).hexdigest()
+
+def part(name):
+    return (HERE/name).read_text(encoding='utf-8')
 
 def package():
-    data=dict(format='ada-inquiry-1',cases=catalogue(),sources=dict(sorted(FILES.items())))
-    serial=json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':'))
-    data['edition']=hashlib.sha256(serial.encode()).hexdigest()
+    book=json.loads((ROOT/'memory/studies.json').read_bytes())
+    index={id:dict(title=r['title'],aliases=r['aliases'],comparison=r['comparison'],
+                   paths=[p for p in r['refs'] if not p.startswith('memory/')])
+           for id,r in book.items()}
+    cases=catalogue()
+    for c in cases:
+        assert c['study'] in index
+        c['fingerprint']=digest(encode(c,canonical=True))
+    data=dict(format='ada-inquiry-2',cases=cases,sources=dict(sorted(FILES.items())),
+              logic=digest(part('reason.js')),index=index)
+    data['edition']=digest(encode(data,canonical=True))
     return data
+
+def html(src):
+    template=part('reader.html')
+    for slot,name in [('STYLE','reader.css'),('ENGINE','reason.js'),('UI','reader.js')]:
+        assert template.count('/*APP_'+slot+'*/')==1
+        template=template.replace('/*APP_'+slot+'*/',part(name))
+    for c in ['<','>','&','\u2028','\u2029']:
+        src=src.replace(c,'\\u%04x'%ord(c))
+    assert template.count('/*APP_DATA*/')==1
+    return template.replace('/*APP_DATA*/',src)
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--data',type=Path)
+    outputs=p.add_mutually_exclusive_group()
+    outputs.add_argument('--data',type=Path,help='write only a comparison catalogue elsewhere')
+    outputs.add_argument('--write',action='store_true',help='build the two files in the repository')
+    outputs.add_argument('--check',action='store_true',help='check the two files without overwriting')
     opt=p.parse_args()
     data=package()
-    src=json.dumps(data,ensure_ascii=False,separators=(',',':'))
+    src=encode(data)
     if opt.data:
         opt.data.write_text(src+'\n',encoding='utf-8')
+    elif opt.check or opt.write:
+        for dest,text in [(HERE/'edition.json',src+'\n'),
+                          (ROOT/'reports/ada-as-a-whole/Trace.html',html(src))]:
+            if opt.write:
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_text(text,encoding='utf-8')
+            elif not dest.is_file() or dest.read_bytes()!=text.encode('utf-8'):
+                raise SystemExit(f'Stale file or changed sources for {dest.name}. Review before rebuilding.')
+        print('Edition',data['edition'][:12],len(data['cases']),'cases,',len(data['index']),'studies,',
+              len(data['sources']),'direct source files,',sum(len(x['checks']) for x in data['cases']),'record checks.')
     else:
         print(src)
 
