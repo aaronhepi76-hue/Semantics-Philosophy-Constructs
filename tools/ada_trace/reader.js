@@ -98,7 +98,7 @@ function header(){
   $('mast').replaceChildren(line(p('Fable Inquiry   /   '+(c.modes?'Deduction':'Archived evidence')+'   /   '+String(cases.indexOf(c)+1).padStart(2,'0'),'kicker'),
       button('Reset case',()=>{expanded=false;edit(Trace.blank(c),'compare',false);report('')},'link')),
       h('h1','',c.title),p(c.about,'lead'));
-  if(q.target!==c.target||q.mode!==(c.modes?Object.keys(c.modes)[0]:'records'))
+  if(q.target!==c.target||raw(q.view)!==raw(c.view)||q.mode!==(c.modes?Object.keys(c.modes)[0]:'records'))
     $('mast').append(info('Current question',c.modes?c.modes[q.mode].label+' · '+c.columns[q.target]:
       'Could '+(q.view.length?list(q.view):'one constant answer')+' determine '+c.columns[q.target]+' for this selection?'));
 }
@@ -134,8 +134,8 @@ function answer(a){
   if(c.modes){
     title={fits:'The settings can meet every requirement',conflict:'The requirements clash',open:'A requirement is missing',empty:'Include at least one case'}[v];
     if(v==='conflict')body='Every local setting in the listed cases occurs an even number of times. The detector would have to turn right an odd number of times. No fixed settings can do both.';
-    else if(v==='fits')body='The settings below work across every included case. Another rule could also work.';
-    else body='A missing reading keeps that requirement open. Excluding a row deliberately changes the job.';
+    else if(v==='fits')body='The settings below meet the included cases. '+(a.assignments===1?'For the local records used here, this is the only table.':a.assignments+' assignments to the local settings work.');
+    else body=v==='empty'?'Include a row to begin.':'A missing reading keeps that requirement open. Excluding a row deliberately changes the job.';
     const x=div('pad');
     if(a.certificate)x.append(p('Conflicting rows · '+a.certificate.map(i=>c.rows[i].name).join('   /   ')));
     if(a.settings){
@@ -158,6 +158,11 @@ function answer(a){
   head.append(txt(({conflict:'≠',fits:'=',constant:'=',open:'?',empty:'·'})[v],'seal'),main);
   shell.append(head,...parts);
   $('answer').replaceChildren(shell);
+  if(!c.modes&&v==='fits'&&a.constraints.kind!=='listed'){
+    const b=button('Read access conditions',()=>{tabGo('compare');$('access')?.scrollIntoView()},'link');
+    const msg={later:'This fit uses a later consequence.',elsewhere:'This fit needs access beyond the named recipient.',examiner:'This is an examiner’s fit.'};
+    $('answer').append(line(p(msg[a.constraints.kind],'mini'),b));
+  }
   if(q.skip.length||q.hide.length||q.withhold.length){
     const b=button('Restore rows and values',()=>edit({skip:[],hide:[],withhold:[]},tab,false),'link');
     if(Gaps.options(c,q).length)$('answer').append(button('Check assumptions about the gaps →',()=>tabGo('gaps'),'link'));
@@ -200,15 +205,17 @@ function compare(a,box){
   band.append(inputs,p('Select one or more fields. Removing a field limits the proposed rule. Withholding a reading in Records limits what we can check about it.','mini'));
   box.append(band);
   if(c.sample){
-    const b=div('call');b.append(sampleButton(),button('Try spacing alone',()=>edit({view:['spacing'],target:'possible'})));
+    const b=div('call');b.append(sampleButton());
+    if(q.target!=='spacing')b.append(button('Try spacing alone',()=>edit({view:['spacing']})));
     box.append(b,p('The extract includes all four cases at one pixel and only the immediate change at four pixels.','mini tight'));
+    box.append(button('New question · compare two copies of one hidden spacing',cameraTry,'link'));
   }
   if(c.id==='rail'&&q.view.length===1&&q.view[0]==='register'&&q.target==='given'&&!q.hide.length&&!q.skip.length){
     box.append(info('What if the two empty references were missing from the archive?',
         'Try allowing every position, then just three messages, then the supplied rule itself. Each asks something different.'),railTry());
   }
   const access=a.constraints;
-  const limit=div('permission '+access.kind);
+  const limit=div('permission '+access.kind);limit.id='access';
   const name={examiner:'Examiner’s comparison',later:'Too late for this use',elsewhere:'The proposed reader needs other access',listed:'Within the listed access'}[access.kind];
   limit.append(h('h3','',name));
   if(access.at)limit.append(p('Point of use · '+access.at,'mini tight'));
@@ -237,9 +244,23 @@ function inspect(key){
   box.append(p(s.out?'The row is excluded.':s.hidden?'This value is withheld from the calculation.':'Value used by the comparison','mini'));
   if(!s.hidden){
     box.append(h('pre','',raw(cell.v)));
+    const k=key.split('.')[1];
+    if(c.id==='arrival'&&k==='drive')box.append(p('This record uses the examiner’s calculation. A signal forcing South high can bypass the operation in the local procedure.'));
+    if(c.id==='camera'&&['possible','now','shift'].includes(k))box.append(p('This is a comparison calculated by the examiner. See Sources for the rule.'));
     if(cell.op!=='value'){
       box.append(cap('How this entry was read'),p(cell.op),h('pre','',raw(cell.raw)));
     }
+  }
+  const ids=[];
+  for(const [i,row] of c.rows.entries())for(const [name,t]of Object.entries(row.cells)){
+    if(t.src===cell.src&&t.ptr===cell.ptr&&t.op===cell.op)ids.push(i+'.'+name);
+  }
+  if(ids.length>1){
+    box.append(p('This exact reading is displayed in '+ids.length+' cells. The link below changes every display of this reading in this case.','mini tight'));
+    const all=ids.every(n=>q.hide.includes(n));
+    box.append(button(all?'Restore every copy':'Withhold every copy',()=>{
+      close();edit({hide:all?q.hide.filter(x=>!ids.includes(x)):[...new Set([...q.hide,...ids])]},tab,false);
+    },'link'));
   }
   const column=cell.src.endsWith('.csv')?' · table indices start at 0, including the heading':'';
   box.append(cap('Source in this edition'),h('pre','',cell.src+'\n'+cell.ptr+column),
@@ -323,7 +344,12 @@ function origin(box){
   const source=fold('Show the original passage',box);
   source.append(h('pre','',meta.src+' · '+meta.ptr),p(meta.raw,'excerpt'));
   box.append(p('The quoted record here is independent of any hidden value in the working question. Search the full index for other readings.','mini tight'));
-  const refs=new Set([meta.src,...c.rows.flatMap(r=>Object.values(r.cells).map(e=>e.src)),...Object.values(c.extras).map(e=>e.cell.src)]);
+  const rules=[c.gapsource,c.gaprange,c.numbering,c.derived,c.firingRule,c.promotion].filter(Boolean);
+  if(rules.length){
+    const note=fold('Where the rule or derived value came from',box);
+    for(const s of rules)note.append(p(s.src+' · '+s.ptr,'mini'),h('pre','',s.raw));
+  }
+  const refs=new Set([meta.src,...rules.map(s=>s.src),...c.rows.flatMap(r=>Object.values(r.cells).map(e=>e.src)),...Object.values(c.extras).map(e=>e.cell.src)]);
   for(const path of refs)box.append(h('pre','',path+'\nSHA-256  '+ed.sources[path]));
   box.append(button('See related study paths',()=>study(c.study)));
 }

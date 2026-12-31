@@ -21,10 +21,45 @@ const Gaps=(()=>{
           premise:'A sole entry must be sent. Every other offered list here sends no reference. Transfer is assumed faithful. This uses visible offers and the supplied rule.',
           mode:'selector'});
     }
+    // Only the same source entry under the very same projection is a copy.
+    // Reused displays must not silently create two independent observations.
+    const fields=[...q.view,q.target];
+    const address=(i,k)=>{
+      const x=c.rows[i].cells[k];
+      return encode([x.src,x.ptr,x.op]);
+    };
+    const sources=new Map();
+    for(const i of active)for(const k of fields){
+      const id=address(i,k);
+      if(!sources.has(id))sources.set(id,[]);
+      sources.get(id).push({i,k,key:i+'.'+k});
+    }
+    const repeated=[...sources.values()].filter(set=>set.length>1&&set.some(g=>q.hide.includes(g.key)));
+    if(repeated.length){
+      opts.unshift({mode:'shared',label:'Keep copies of one source together',
+          premise:'Several cells reproduce the same reading. Give them one common value. A visible copy fixes any hidden copies of that reading.'});
+      opts[1].premise='The same source can occur more than once here. For comparison only, let its copies disagree. The results allow fillings that contradict the archive.';
+      opts[1].label='Treat copies as independent entries';
+    }
+    if(c.id==='movement'&&gaps.every(g=>g.k==='ww')&&active.every(i=>!q.hide.includes(i+'.pairs'))){
+      opts.unshift({mode:'membership',label:'Respect the definition of the movement pair',
+        premise:'West together means WW is present in the saved combination list. This calculation grants the examiner that list.'});
+      opts[1].premise='Permit the west-together flag to disagree with the list defining it. These alternatives deliberately ignore its definition.';
+    }
+    if(c.id==='camera'&&gaps.every(g=>g.k==='possible')&&active.every(i=>!q.hide.includes(i+'.shift'))){
+      opts.unshift({mode:'shift',label:'Respect the definition of a usable change',
+        premise:'With four available sites a nonuniform change is usable after dark. This calculation grants the examiner each visible strength change.'});
+      opts[1].premise='Allow the usable flag to vary independently of the shifts that define it. This relaxes the original definition.';
+    }
     return opts.map(opt=>{
       let fail='';
-      const domains={};
-      if(opt.mode==='selector'){
+      const domains={},reuse={};
+      if(opt.mode==='membership'||opt.mode==='shift'){
+        for(const {i,key}of gaps){
+          const row=c.rows[i].cells;
+          domains[key]=[opt.mode==='membership'?row.pairs.v.includes('WW'):new Set(row.shift.v).size>1];
+        }
+      }else if(opt.mode==='selector'){
         for(const i of active){
           if(q.hide.includes(i+'.given'))return {...opt,state:'unknown',why:'The rule needs the visible offer for every included row.'};
           const given=c.rows[i].cells.given.v;
@@ -39,13 +74,24 @@ const Gaps=(()=>{
           if(!range)fail='No range is specified for “'+c.columns[g.k]+'”.';
           else domains[g.key]=range;
         }
+        if(opt.mode==='shared'){
+          for(const set of repeated){
+            const visible=set.find(g=>!q.hide.includes(g.key));
+            const group=set.filter(g=>q.hide.includes(g.key));
+            const id=group[0].key;
+            if(visible)domains[id]=[c.rows[visible.i].cells[visible.k].v];
+            for(const g of group.slice(1)){
+              reuse[g.key]=id;delete domains[g.key];
+            }
+          }
+        }
         if(opt.mode==='three'&&active.some(i=>!q.hide.includes(i+'.register')&&![null,4,7].includes(c.rows[i].cells.register.v)))
           return {...opt,state:'inconsistent',why:'A visible reference lies outside the stated range.'};
       }
       if(fail)return {...opt,state:'unknown',why:fail};
       const rows=active.map(i=>({i,cells:Object.fromEntries([...q.view,q.target].map(k=>
-        [k,q.hide.includes(i+'.'+k)?{gap:i+'.'+k}:{value:c.rows[i].cells[k].v}]))}));
-      return {...opt,domains,...solve(rows,q.view,q.target,domains)};
+        [k,q.hide.includes(i+'.'+k)?{gap:reuse[i+'.'+k]||i+'.'+k}:{value:c.rows[i].cells[k].v}]))}));
+      return {...opt,domains,reuse,...solve(rows,q.view,q.target,domains)};
     });
   }
   // Closed list of admissible values for each gap. A gap may appear repeatedly

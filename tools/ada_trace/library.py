@@ -137,23 +137,23 @@ def screen():
         'Only within a given order were all local light values matched across A and B. H, I and L mean high, intermediate and low. Strengths are in sixths.',
         'A later answer can differ at identical last pulses. The intervention record is needed to attribute an effect to a particular arrival.',
         {'tick':'Step of arrival','light':'Local light','incoming':'Incoming pulses',
-         'drive':'Comparison at S','firing':'Sites firing','write':'Added to NS',
+         'drive':'Examiner’s value for S','firing':'Sites firing','write':'Added to NS',
          'last':'Last pulses','strength':'Final NS','later':'Later comparison at N',
          'answer':'North after South'},rows,['last'],'answer',
         textref('reports/detailed-video/README.md',15,35))
     b=obs('ada-detail/witness')
     rows=[]
-    for name,title in [('normal','Ordinary'),('frozen','No writes'),
-                       ('last_only','Last write only'),('cut','Wire cut')]:
+    for name,title in [('normal','Ordinary'),('frozen','Stop after priming'),
+                       ('last_only','Prime then last visit'),('cut','Wire cut'),('zero','No writes at all')]:
         start='/propagation/outcomes_in_A_B_order_at_every_d/'+name+'/'
         for i in range(2):
             rows.append((title+' · '+'AB'[i],[b(start+k+'/'+str(i)) for k in
                                      ('final_visit','SW','W_drive','W_after_dark_S')]))
     add('write','ada-detail','Does a response leave a usable change?',
         'A disturbance can travel as a pulse. A stronger claim says the same event changes a response after the wires are removed and the pulses cleared.',
-        'The downstream Ada. A and B are histories. The controls alter permission to write or remove a route.',
-        'These rows give the shared outcomes for the selected distances 1, 2, 5 and 12. Strengths are in sixths.',
-        'A single number can separate these cases without being the only thing used. The last-write control concerns this preparation.',
+        'A and B are histories. One control prevents new writes after the initial preparation. A separate control prevents every write, including the preparation.',
+        'The recorded columns 1, 2, 5 and 12 lie 2, 3, 6 and 13 pixels from the changed pixel. Strengths are in sixths.',
+        'After priming, SW strength can separate the original answers. Without the primer the same SW value can accompany opposite answers. Try removing just the two unprimed rows.',
         {'fired':'Last visit','load':'SW strength','drive':'Comparison at W',
          'answer':'West after South'},rows,['fired'],'answer',
          textref('papers/where-the-picture-can-matter.md',34,40))
@@ -162,6 +162,7 @@ def screen():
     for kind,inds in [('one',range(4)),('four',range(91))]:
         for i in inds:
             d='/'+kind+'/addresses/'+str(i)+'/'
+            assert a(d+'available')['v']==4
             rows.append(('('+str(a(d+'x')['v'])+', '+str(a(d+'y')['v'])+')',[
                 a('/'+kind+'/spacing'),a(d+'changed_deliveries','positive'),
                 a(d+'exposed','positive'),a(d+'different_firing_times','positive'),
@@ -170,7 +171,7 @@ def screen():
                 a(d+'changed_immediate_bits','positive')]))
     add('camera','video-arrivals','Can a physical change be unusable?',
         'For the NASA clip and its reversal the four brightness categories agree at each chosen centre. The recorded numbers themselves can differ.',
-        'An examiner comparing two histories at the same address. Each row is a comparison. The two optical distances have different addresses.',
+        'An examiner comparing two histories at the same address. Each row is a comparison. The two optical distances have different addresses. Usable after dark is calculated from site availability and the six strength changes. All 95 have four available sites.',
         'All 95 locations with matching categories and a changed delivery in these two comparisons. The five-row extract deliberately keeps only the immediate difference at spacing four.',
         'A uniform change in all six strengths cancels from every local comparison once the pulses clear. These centres do not estimate how often this happens in other films.',
         {'spacing':'Pixel spacing','arrived':'Arrival differed','exposed':'On intermediate light',
@@ -190,11 +191,30 @@ def rail():
     add('rail','private-inlets','What did the rail lose?',
         'The comparator supplies a list to a selector. The rail receives at most one reference. Could its register recover the list actually put to the selector?',
         'The rail gets positions, sign, amount and the reference. Positions, sign and amount agree throughout these six records.',
-        'These include deliberate changes before selection. An empty list means no fit. A missing reference and a held destination are recorded values.',
+        'In these six records deliberate changes are made before selection. Transfer is faithful. The offer and reference are both displayed with positions numbered from one. An empty list means no fit. A missing reference and a held destination are recorded values.',
         'A null reference can be enough for holding movement. Explaining why it was held would require more. These fields belong to different stages.',
         {'computed':'Originally computed','given':'Given to selector','register':'Reference at rail',
          'out':'First destination','back':'Second destination'},rows,['register'],'given',
         textref('machine/README.md',12,19))
+
+
+def packet():
+    a=obs('private-inlets/movement')
+    rows=[]
+    for name,label in [('first','Unaltered'),('sealed','Edit delivery'),
+                       ('selection','Edit offer'),('stored','Edit slot before use'),
+                       ('between','Edit slot between uses'),('restored','Unaltered again')]:
+        p='/'+name+'/'
+        rows.append((label,[a(p+n) for n in ['supplied_to_selection','sent/3','rail_receives/3',
+                   'use/first/value','destinations/0','use/last/value','destinations/1']]))
+    add('packet','private-inlets','Is the received message the one that was sent?',
+        'The sender can always send the same entry and yet the receiver can get a different one. Even when the same entry is reused, what it contains can change.',
+        'The investigator can alter the offer, change a sealed transmission or replace the value held at a particular position. These are separate interventions.',
+        'All seven positions, sign and amount agree in the original packets. Position numbers begin at one. The motor uses an outward destination then a return destination.',
+        'The reference identifies a position. Holding that reference fixed does not freeze the value at that position.',
+        {'given':'List offered','sent':'Reference sent','received':'Reference received',
+         'first':'First value read','out':'First destination','again':'Second value read','back':'Second destination'},
+         rows,['sent'],'received',textref('experiments/private-inlets/evidence/movement.py',38,60))
 
 
 def catalogue():
@@ -202,6 +222,7 @@ def catalogue():
     pair()
     screen()
     rail()
+    packet()
     more()
     wires()
     for c in CASES:
@@ -313,10 +334,12 @@ def context(c):
                  'The strength is one term in the later comparison. The comparison itself is already a calculation inside North. Neither one represents an independent copy of the movie.'),
       'write':('when West responds after dark','load drive','fired','',
                'The earlier firing has cleared. Only the table contributes history to the test. The comparison is a derived quantity.'),
-      'camera':('at comparison of two completed playbacks','','spacing arrived exposed fire end weight shift','now',
-                'Relative changes between copies are available to the examiner alone. A short-test difference is a consequence of a usable difference.'),
+      'camera':('at comparison of two completed playbacks','','spacing arrived exposed fire end weight shift now','',
+                'The examiner calculated both flags. At these 95 fully available centres usable means exactly a nonuniform shift. The short test is also calculated from the completed films. A fit using the shift recovers a definition.'),
       'rail':('as the rail accepts a reference','register','computed','out back',
               'The selector’s list precedes the delivery. The rail does not receive that list. Neither destination has been visited yet.'),
+      'packet':('after the transmission but before release','','given sent','first out again back',
+                'The examiner compares the two ends of a delivery. The sender cannot consult a later intervention on the sealed message.'),
       'sample':('as the collector responds on step 49','strength input','v1 v2 t1 t2','reply',
                 'Earlier replies belong to the comparison worker. The dates come from the examiner. No later reply was available to the collector.'),
       'sender':('at the receiver after the reading','duration picked expr','first late','',
@@ -337,17 +360,27 @@ def context(c):
         c['permissions']['out']=dict(at='at the first rail release',permitted=['register'],
                 outside=['given','computed'],later=['back'],
                 note='The packet also carries a fixed set of positions, direction and amount. The return trip is later.')
-        c['permissions']['register']=dict(at='when a selector emits its reference',permitted=['given'],
+        c['permissions']['register']=dict(at='when the rail receives a faithfully transferred reference',permitted=['given'],
                 outside=['computed'],later=['out','back'],
-                note='In the edited cases the selector uses a substituted list. The original computation may survive only in the examiner’s record.')
+                note='The selector takes the offered list. These six entries assume an unchanged transfer. See the separate packet comparison for an edit after selection.')
+    if c['id']=='packet':
+        c['permissions']['sent']=dict(at='when the offer reaches the selector',permitted=['given'],
+            outside=[],later=['received','first','out','again','back'],
+            note='The selector sends the sole entry of the offered list in these rows.')
+        c['permissions']['out']=dict(at='on the first release',permitted=['received','first'],
+            outside=['given','sent'],later=['again','back'],
+            note='The scalar value read on release is a result of following the reference. The original packet supplies the fixed offset.')
+        c['permissions']['back']=dict(at='on the second release',permitted=['received','again'],
+            outside=['given','sent','first','out'],later=[],
+            note='The reference can be the same while the value it reads changes. The first read is not copied into the slot on the second release.')
     if c['id']=='sender':
         c['permissions']['picked']=dict(at='while the timing rule selects an entry',permitted=['duration'],
               outside=['first','late','source'],later=['expr'],
               note='The timing relation and two ages are held fixed here. Neither the true source nor a future expression is supplied to the rule.')
     if c['id']=='arrival':
-        c['permissions']['firing']=dict(at='in the step with a changed arrival',permitted=['light','incoming','drive'],
-              outside=['tick'],later=['write','last','strength','later','answer'],
-              note='These fields cover the light, deliveries and South’s internal comparison, not the other three internal comparisons.')
+        c['permissions']['firing']=dict(at='in the step with a changed arrival',permitted=['light','incoming'],
+              outside=['tick','drive'],later=['write','last','strength','later','answer'],
+              note='Direct light and incoming pulses are local. The archived value for South was calculated separately by the examiner. High light or an incoming pulse at intermediate light bypasses that comparison in the scalar procedure. The earlier internal state is omitted here.')
     if c['id']=='camera':
         c['sample']=[0,1,2,3,11]
         assert c['rows'][11]['name']=='(510, 458)'
@@ -421,10 +454,13 @@ def annotate(c):
             step(t+' · Restore just the return after changing the outward delivery',
                  'The changed outward delivery remains. Restoring the return restores the act.',
                  ne(loc(0,'out'),loc(2,'out')),ne(loc(0,'act'),loc(2,'act')),
-                 eq(loc(2,'out'),loc(3,'out')),eq(loc(0,'back'),loc(3,'back')),
+                 eq(loc(2,'out'),loc(3,'out')),ne(loc(2,'back'),loc(3,'back')),eq(loc(0,'back'),loc(3,'back')),
                  eq(loc(0,'act'),loc(3,'act')))
         c['see']='partners'
     if case=='arrival':
+        c['derived']=textref('experiments/ada-detail/evidence/one_place.py',103,107)
+        c['firingRule']=textref('experiments/sensing-reorganised/evidence/field.py',50,54)
+        c['promotion']=textref('experiments/ada-detail/evidence/witness.py',51,54)
         a=obs('ada-detail/one_place')
         for t,key in [('scrambled','shuffled'),('continuous','smooth')]:
             h='/'+t+'/'
@@ -456,20 +492,29 @@ def annotate(c):
              ne('2.incoming','3.incoming'),eq('2.firing','3.firing'),eq('2.answer','3.answer'))
         c['see']='write'
     if case=='write':
+        c['derived']=textref('experiments/ada-detail/evidence/witness.py',212,221)
+        for col in [1,2,5,12]:
+            extra('distance'+str(col),'Column '+str(col)+' · distance',obs('ada-detail/witness')('/propagation/normal/'+str(col)+'/distance'))
+        step('Which columns were recorded?','The altered pixel lies one step further away than the column number.',
+             *(val('@distance'+str(col),col+1) for col in [1,2,5,12]))
         step('The ordinary histories separate','The last visit writes different amounts and a later answer differs.',
              ne('0.fired','1.fired'),ne('0.load','1.load'),ne('0.answer','1.answer'))
-        step('Prevent writing','The same difference in current firing no longer produces different later answers.',
+        step('Prevent further writing after priming','The same difference in current firing no longer produces different later answers.',
              eq('0.fired','2.fired'),eq('1.fired','3.fired'),ne('2.fired','3.fired'),
              eq('2.load','3.load'),eq('2.answer','3.answer'))
-        step('Restore the last write alone','The later distinction returns.',eq('4.answer','0.answer'),
+        step('Allow the last write after the same priming','The later distinction returns.',
+             eq('2.answer','3.answer'),eq('2.fired','4.fired'),eq('3.fired','5.fired'),
+             eq('2.load','3.load'),ne('4.load','5.load'),eq('4.answer','0.answer'),
              eq('5.answer','1.answer'),ne('4.answer','5.answer'))
         step('Break the route','This cut removes the last-visit distinction as well.',
              eq('6.fired','7.fired'),eq('6.answer','7.answer'))
+        step('Drop even the priming writes','The same zero strength can now lead to a different answer.',
+             val('3.load',0),eq('3.load','9.load'),ne('3.drive','9.drive'),ne('3.answer','9.answer'))
         c['see']='arrival'
     if case=='rail':
         step('Different alternatives, same reference',
              'Two possible entries and no possible entry both lead to an empty reference.',
-             ne('0.given','1.given'),eq('0.register','1.register'))
+             val('0.given',[4,7]),val('1.given',[]),val('0.register',None),val('1.register',None))
         step('Holding is possible in either case',
              'The recorded absence of a destination is an outcome, not a missing data cell.',
              val('0.out',None),val('1.out',None),val('0.back',None),val('1.back',None))
@@ -477,8 +522,29 @@ def annotate(c):
              'The comparison still returned the original list. The supplied replacement reached the selector.',
              eq('2.computed','3.computed'),ne('2.given','3.given'),ne('2.register','3.register'),ne('2.out','3.out'))
         step('Restoration recovers the earlier use','The original first and second destinations return.',
+             ne('2.given','3.given'),ne('2.out','3.out'),ne('2.back','3.back'),
              eq('2.given','5.given'),eq('2.out','5.out'),eq('2.back','5.back'))
-        c['see']='sender'
+        for i,name in enumerate(['open','conflicting','first','selection','second','restored']):
+            extra('sent'+str(i),'Reference sent · '+c['rows'][i]['name'],obs('private-inlets/movement')('/'+name+'/sent/3'))
+        step('All six references arrived as sent','Transfer is faithful in these six cases. An edited transmission belongs to the next case.',
+             *(eq('@sent'+str(i),str(i)+'.register') for i in range(6)))
+        c['see']='packet'
+    if case=='packet':
+        step('An edit between sending and receiving',
+             'The same offer produced the same transmission. The two receipts differ, as do the first destinations.',
+             eq('0.given','1.given'),eq('0.sent','1.sent'),ne('0.received','1.received'),ne('0.out','1.out'))
+        step('The same receipt reached by a different route',
+             'The edited offer and the edited transmission lead to the same receipt. The two transmissions differ.',
+             ne('1.given','2.given'),ne('1.sent','2.sent'),eq('1.received','2.received'),eq('1.out','2.out'),eq('1.back','2.back'))
+        step('The same reference can reach a different value',
+             'With an edit between uses the first act agrees and the second differs.',
+             eq('0.received','4.received'),eq('0.first','4.first'),eq('0.out','4.out'),
+             ne('0.again','4.again'),ne('0.back','4.back'))
+        step('An edit before the first use changes both reads',
+             'Changing slot 4 before both uses changes both destinations at the same reference.',
+             val('0.received',4),eq('0.received','3.received'),ne('0.first','3.first'),
+             ne('0.again','3.again'),ne('0.out','3.out'),ne('0.back','3.back'))
+        c['see']='rail'
     if case=='movement':
         step('Both individual lists agree','The entries are the separate projections of each complete list of pairs.',
              eq('0.one','1.one'),eq('0.two','1.two'))
@@ -515,6 +581,7 @@ def annotate(c):
              val('0.normal','1/420'),val('0.edit','-1/210'),val('1.normal','1/420'),val('1.edit','22/105'))
         c['see']='write'
     if case=='camera':
+        c['derived']=textref('experiments/video-arrivals/evidence/matched_camera.py',87,92)
         active=next(i for i,r in enumerate(c['rows']) if r['name']=='(504, 455)')
         other=next(i for i,r in enumerate(c['rows']) if r['name']=='(506, 457)')
         a,b=str(active)+'.',str(other)+'.'
@@ -558,6 +625,7 @@ def alphabets(c):
     if c['id']=='rail':
         c['gapsource']=textref('experiments/private-inlets/evidence/recipient.py',87,95)
         c['gaprange']=textref('experiments/private-inlets/evidence/wider.py',86,92)
+        c['numbering']=textref('experiments/private-inlets/evidence/movement.py',10,11)
         assert all(len(row['cells']['given']['v'])<=2 and
                    set(row['cells']['given']['v']).issubset({4,7}) for row in c['rows'])
         assert all(len(doc(row['cells']['register']['src'])[row['cells']['register']['ptr'].split('/')[1]]

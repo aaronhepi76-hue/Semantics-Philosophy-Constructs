@@ -131,7 +131,8 @@ const Trace=(()=>{
       settings[key]=v;
     }
     for(const eq of equations)need(eq.bits.reduce((a,k)=>a^settings[k],0)===eq.result,'Bad assignment');
-    return {state:'fits',active,variables,settings,equations,unknown};
+    return {state:'fits',active,variables,settings,equations,unknown,
+      assignments:2**(variables.length-basis.size)};
   }
   function examine(c,q){
     if(c.modes)return policy(c,q);

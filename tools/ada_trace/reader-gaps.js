@@ -1,14 +1,23 @@
+function cameraTry(){
+  const keep=c.rows.map((row,i)=>i).filter(i=>['(504, 455)','(506, 457)'].includes(c.rows[i].name));
+  edit({...Trace.blank(c),view:['spacing'],hide:keep.map(i=>i+'.spacing'),skip:c.rows.map((r,i)=>i).filter(i=>!keep.includes(i))},'gaps',false);tabGo('gaps');
+}
 function railTry(){
-  return button('Hide both empty references',()=>edit({...Trace.blank(c),hide:['0.register','1.register']},'gaps',true),'primary');
+  const keys=['0.register','1.register'].filter(s=>!q.skip.includes(Number(s[0])));
+  if(!keys.length||(!q.view.includes('register')&&q.target!=='register')||q.skip.length>=c.rows.length-1)
+    return button('Inspect the rows',()=>tabGo('rows'));
+  return button(keys.length===2?'Hide both empty references':'Hide the included empty reference',
+       ()=>{edit({hide:[...new Set([...q.hide,...keys])]},'gaps',false);tabGo('gaps')},'primary');
 }
 function conditional(a,box){
   box.append(h('h3','','Could any way of filling the blanks work?'),
-    p('First leave the missing readings unknown. Then state what each could have been. A possible filling is a logical example. It does not restore a measurement. Counts describe different tables, with no probabilities attached.','tight'));
+    p('First leave the missing readings unknown. Then state what each could have been. A possible filling is a logical example. It does not restore a measurement. The counts are of fillings. Several can yield the same table. No probabilities are assigned.','tight'));
   const options=Gaps.options(c,q);
   if(!options.length){
     box.append(p('Withhold an input or the result in at least one of two included rows. Changing a field or excluding a row asks a different question.','tight'));
     if(c.id==='rail')box.append(railTry());
-    else if(c.id==='partners')box.append(button('Hide the first act but keep A’s two final bits',()=>edit({...Trace.blank(c),view:['here'],hide:['0.act']},'gaps',false),'primary'));
+    else if(c.id==='partners')box.append(button('New question · hide the first act and use A’s final bit',()=>edit({...Trace.blank(c),view:['here'],hide:['0.act']},'gaps',false),'primary'));
+    else if(c.id==='camera')box.append(button('New question · compare two copies of one hidden spacing',cameraTry,'primary'));
     else box.append(button('Inspect the rows',()=>tabGo('rows')));
     return;
   }
@@ -31,6 +40,8 @@ function conditional(a,box){
     if(o.state==='fixed')d.append(p('At every possible input the required answer is the same across all these fillings. This leaves room for other explanations of the mechanism.'));
     const show=fold('Check the possibilities',d);
     show.append(p('Allowed replacements','mini'),h('pre','',fillText(o.domains)));
+    for(const [key,id]of Object.entries(o.reuse||{}))
+      show.append(p(Trace.locate(c,q,key).label+' uses the same value as '+Trace.locate(c,q,id).label+'.','mini'));
     if(o.firstSuccess)show.append(p('One example that works','mini'),h('pre','',fillText(o.firstSuccess)));
     if(o.firstFailure)show.append(p('One example that fails','mini'),h('pre','',fillText(o.firstFailure.fill)),
            p('These two rows then clash · '+rowNames(o.firstFailure.pair),'mini'));
@@ -51,7 +62,8 @@ function conditional(a,box){
   box.append(p('Every assumption here belongs to the examiner. Ruling out a table even with extra freedom also rules it out when those choices are restricted. A table fitting a freer model may be impossible under the actual transfer rule.','mini'));
   if(c.id==='rail'){
     const more=fold('Read the selector and slot rules',box);
-    for(const src of [c.gapsource,c.gaprange])more.append(p(src.src+' · '+src.ptr,'mini'),h('pre','',src.raw));
+    more.append(p('The display and selector both add one to an internal index. A displayed entry of 4 already includes that conversion.','mini'));
+    for(const src of [c.numbering,c.gapsource,c.gaprange])more.append(p(src.src+' · '+src.ptr,'mini'),h('pre','',src.raw));
     more.append(p('The seven positions are the first part of each stored packet. Use Records to trace the given lists and references. The position entries themselves are fixed in these six rows.','mini'));
   }
   box.append(button('Back to these rows',()=>tabGo('rows'),'link'));

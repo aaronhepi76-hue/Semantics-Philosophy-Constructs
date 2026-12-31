@@ -112,6 +112,11 @@ def inspect(page,width,screens):
     shows('One table')
     page.get_by_text('Use all 95 rows',exact=True).click()
     shows('two answers')
+    page.get_by_text('New question · compare two copies',exact=False).click()
+    assert '0 of 2' in loc('#body').inner_text()
+    assert '2 of 4' in loc('#body').inner_text()
+    pick('packet')
+    shows('two answers')
     pick('rail')
     page.get_by_text('Hide both empty references',exact=True).click()
     assert loc('.hypothesis').count()==3
@@ -127,6 +132,17 @@ def inspect(page,width,screens):
     shows('One table')
     loc('.chips button').get_by_text('Second destination').click()
     assert loc('#body .permission.later').count()==1
+    loc('.chips button').get_by_text('Second destination').click()
+    tab('Gaps')
+    page.get_by_text('Hide both empty references',exact=True).click()
+    assert '36 of 64' in loc('#body').inner_text()
+    assert '1 of 9' in loc('#body').inner_text()
+    assert '1 of 1' in loc('#body').inner_text()
+    tab('Question')
+    assert loc('#outcome').input_value()=='out'
+    pick('return')
+    tab('Trace')
+    assert loc('.check .badge.open').count()==0
     pick('switches')
     shows('clash')
     shot('switches')
@@ -138,6 +154,7 @@ def inspect(page,width,screens):
     tab('Question')
     page.get_by_text('One reader gets both',exact=True).click()
     shows('meet every')
+    shows('only table')
     fits()
     assert not errors and not net,(errors,net)
     print(f'{width}px passed',flush=True)
