@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**Can a process in Ada observe an earlier observation of her own?**](memory-as-environment.md) · [Theory](../reports/memory-as-environment/README.md) · [What an earlier registration supplied](../reports/memory-as-environment/records.md)
+
 [**What is an Ada and what could emerge between them?**](ada-as-a-whole/question.md) · [Limits on the comparison](ada-as-a-whole/scope.md) · [Theory](../reports/ada-as-a-whole/README.md)
 
 [**Reasoning about earlier records**](ada-as-a-whole/tool.md) · [Missing entries](ada-as-a-whole/gaps.md) · [Excluded cases](ada-as-a-whole/challenge.md) · [One reader](ada-as-a-whole/one-reader.md) · [An earlier report](ada-as-a-whole/earlier-warning.md) · [Unsettled uses](ada-as-a-whole/keeping-a-choice.md) · [Recovering an old instruction](ada-as-a-whole/preserving-an-old-message.md)

@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-the-account](checkpoints/after-the-account.json)
+Latest recorded in this copy · [after-memory-return](checkpoints/after-memory-return.json)
 
-## when-use-closes
+## shared-origin-without-link
 
-**When can a fresh observation replace a return to a particular earlier use?** · proposed
+**What could reveal that two uses drew on one earlier observation without a supplied link?** · proposed
 
-An incoming situation and the resulting change can be recovered while the earlier use that was displaced is no longer identifiable from those results. Checking a general claim and locating the actual contribution to one earlier act are different tasks.
+Equal reports, equal uses and the same number of earlier events can conceal which uses had a common origin. A shared spring keeps the very relation we would like to explain.
 
-**Last decision** — The report and reader are complete. New Ada experiments and replays remain paused. No rearrangement of the development stack follows from the results.
+**Last decision** — Finished the theory of memory as a possible source. Work on Ada remains paused at theory. The next question concerns sharing a registration without supplying the connection.
 
-**Last checked** — In the actual reader, what came in and what changed could both be recovered without identifying the earlier use that was displaced. The exact limits depend on the permitted records and future access.
+**Last checked** — The rail read a cell afresh after a silent change. A historical job can fail even with an accurate present reading. A group can retain disagreement without any individual value. A selected pair of uses can reveal a common origin even though reading the entire grouping is impossible in that construction. The Fable and Trace index is shared at build time. Saved questions do not alter the handover.
 
-**Next** — Proposed theory only. Read the fifteen comparisons and the one-chance and recovery results. Separate a fresh test of a general claim from identifying the particular earlier contribution. State which future contacts are allowed and audit that question first.
+**Next** — Audit the question first. Theory only. Compare the deferred four-place rival in agenda/whose-past.md and the earlier one-selection result with the unaddressed receiver in reports/which-arrival/README.md. Distinguish two activities using an earlier registration from a later recipient registering that they shared it. Remove the supplied association without giving a one-use rule that excludes sharing. Identify a surviving difference available to one fixed recipient, or show that the intended histories remain inseparable. No new trials or replays.
 
-**What would change this** — An alternative retrieval from what the later process still has, including permitted new contacts, defeats a claim that a named record is indispensable. Two allowed pasts with identical available continuations that demand different accounts defeat a proposed way of recovering the particular contribution.
+**What would change this** — An assignment or grouping already carried by a common catch, named origin or one-use condition cannot explain how it arose. Matched future observations for histories requiring different groupings defeat exact recovery on that scope. A distinction recovered only by changing which outlet we inspect does not count.
 
-Review if these change — [ada-account](studies.md#ada-account), [remaining-uses](studies.md#remaining-uses), [trace-instrument](studies.md#trace-instrument), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [changing-a-reply](studies.md#changing-a-reply), [finding-the-comparison](studies.md#finding-the-comparison), [contact-basis](studies.md#contact-basis). [ada-as-a-whole](../reports/ada-as-a-whole/README.md) · [which-reply-changes.md](../papers/which-reply-changes.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md) · [asking-trace.md](../agenda/ada-as-a-whole/asking-trace.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md)
+Review if these change — [shared-registration](studies.md#shared-registration), [surviving-effect](studies.md#surviving-effect), [agreement-without-values](studies.md#agreement-without-values), [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [anonymous-reports](studies.md#anonymous-reports), [subject-matter](studies.md#subject-matter), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [circularity](clarifications.md#circularity), [theory-first](clarifications.md#theory-first), [means-and-result](clarifications.md#means-and-result). [memory-as-environment](../reports/memory-as-environment/README.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [which-arrival](../reports/which-arrival/README.md) · [rivals.md](../reports/one-selection/rivals.md) · [grounding.md](../reports/about-an-opening/grounding.md)
 
 ## Before continuing
 
@@ -344,6 +344,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [account-reviewed](checkpoints/account-reviewed.json) → [when-use-closes](README.md#when-use-closes). Reviewed the theory, ten companion arguments, the instrument, links from earlier topics and the completed one-outlet question. The changes about retrieval do not resolve the independent tasks on timing, attribution, new contacts, the survey or the origin of criticism. Keep those decisions and the proposed return.
 - [account-explained](checkpoints/account-explained.json) → [when-use-closes](README.md#when-use-closes). Reported the named comparisons for emergence, the local interruption condition, the difference between a current answer and an earlier comparison, the error that exposed it and the next proposal.
 - [after-the-account](checkpoints/after-the-account.json) → [when-use-closes](README.md#when-use-closes). The report and reader are complete. New Ada experiments and replays remain paused. No rearrangement of the development stack follows from the results.
+- [memory-ready](checkpoints/memory-ready.json) → [shared-origin-without-link](README.md#shared-origin-without-link). The fresh-observation question now separates source, earlier occurrence and maker. A new inquiry is proposed on shared origin without a supplied return connection. No experiments authorised by this proposal.
+- [memory-reviewed](checkpoints/memory-reviewed.json) → [shared-origin-without-link](README.md#shared-origin-without-link). Checked the theory and earlier records. Additions to the agenda and glossary preserve the earlier comparisons. The old question about using one shared connection differs from giving a later recipient access to whether it was shared. The interval, four-place and later criticism proposals remain deferred. Keep the survey waiting and the relative-order question proposed. The Trace study index changed without changing any saved cases or calculation rules.
+- [memory-explained](checkpoints/memory-explained.json) → [shared-origin-without-link](README.md#shared-origin-without-link). Reported the role of the receiving part, the separate earlier act, the explicit empty reply, limits on disagreement and shared use, the fixed maker comparison, the shared study index and the next theoretical question.
+- [after-memory-return](checkpoints/after-memory-return.json) → [shared-origin-without-link](README.md#shared-origin-without-link). Finished the theory of memory as a possible source. Work on Ada remains paused at theory. The next question concerns sharing a registration without supplying the connection.
 
 ## survey
 
@@ -880,5 +884,11 @@ Review if these change — [ada-detail](studies.md#ada-detail), [representation]
 **Completed** · What is an Ada, what can a network do and what actually emerged?. Separated the recipients and their routes, a loss under separation, a return-dependent rhythm and access from one outlet. Built Trace and applied it to its own failure to retrieve a particular comparison. The deductions about revising a reader concern the investigator.
 
 Review if these change — [ada-detail](studies.md#ada-detail), [video-arrivals](studies.md#video-arrivals), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [means-and-result](clarifications.md#means-and-result), [theory-first](clarifications.md#theory-first), [ada-account](studies.md#ada-account), [trace-instrument](studies.md#trace-instrument). [question.md](../agenda/ada-as-a-whole/question.md) · [scope.md](../agenda/ada-as-a-whole/scope.md) · [ada-as-a-whole](../reports/ada-as-a-whole/README.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md)
+
+## when-use-closes
+
+**Completed** · When can a fresh observation replace a return to a particular earlier use?. A fresh contact can concern an earlier event if the relevant difference survives within a permitted continuation. Having all the values can still leave their source open. A relation between earlier records can survive the loss of individual values under a different provision. Exactness alone never identifies actual use or a unique subject.
+
+Review if these change — [ada-account](studies.md#ada-account), [remaining-uses](studies.md#remaining-uses), [trace-instrument](studies.md#trace-instrument), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [changing-a-reply](studies.md#changing-a-reply), [finding-the-comparison](studies.md#finding-the-comparison), [contact-basis](studies.md#contact-basis). [memory-as-environment](../reports/memory-as-environment/README.md) · [records.md](../reports/memory-as-environment/records.md) · [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [one-registration-or-two.md](../papers/one-registration-or-two.md) · [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [memory-as-environment.md](../agenda/memory-as-environment.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

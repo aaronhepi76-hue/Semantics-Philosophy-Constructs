@@ -109,6 +109,10 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [Can one part change at a time while the whole keeps working?](#through-a-change)
 - [Can a message change its use while it is still in use?](#changing-a-reply)
 - [Can Trace find its own evidence?](#finding-the-comparison)
+- [Can Ada observe an earlier observation of her own?](#memory-as-environment)
+- [How much has to survive to recognise that a registration occurred?](#surviving-effect)
+- [Can agreement survive the loss of every individual reading?](#agreement-without-values)
+- [Did two activities use one registration or two?](#shared-registration)
 
 ## sensor-limits
 
@@ -1109,5 +1113,45 @@ turn Trace on itself · retrieving the wrong record · stored and inaccessible �
 Fifteen requests generated from the four routes separate recovering a move, a pair of replies and the lines used to compare them. One step can first change two replies. Removing just the route preserves the reply comparison but leaves two incoming situations inseparable. These are consequences of specified instructions, alongside a directly observed error in the earlier reader. The investigator proposed the comparison.
 
 Review if these change — [changing-a-reply](studies.md#changing-a-reply), [repairing-a-rule](studies.md#repairing-a-rule), [credit](clarifications.md#credit), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result). [asking-trace.md](../agenda/ada-as-a-whole/asking-trace.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md) · [ask-reader.js](../tools/ada_trace/ask-reader.js) · [reader-lookup.js](../tools/ada_trace/reader-lookup.js) · [reason.js](../tools/ada_trace/reason.js) · [checks.js](../tools/ada_trace/checks.js) · [cli.js](../tools/ada_trace/cli.js) · [check_reader.py](../tools/ada_trace/check_reader.py)
+
+## memory-as-environment
+
+**Can Ada observe an earlier observation of her own?**
+
+memory as part of the environment · observe an observation · fresh contact with a record · own previous observations · who made the entry · empty reply and silence · memory and Trace · on returning to the past
+
+Static re-reading and theory. A silent edit to the rail cell reaches the motor on its next read. One at R can be a true account of a mistaken entry. An explicit empty reply clears the request. The historical job and present catch can be distinguished, yet even faults need not decide which subject a response registers. Use one fixed outlet to compare maker and recipient. A common return connection remains supplied.
+
+Review if these change — [ada-account](studies.md#ada-account), [subjects](studies.md#subjects), [private-inlets](studies.md#private-inlets), [one-machine](studies.md#one-machine), [sampling](studies.md#sampling), [local-permissions](studies.md#local-permissions), [ada-detail](studies.md#ada-detail), [receipt-history](studies.md#receipt-history), [returning-use](studies.md#returning-use), [subject-matter](studies.md#subject-matter), [finding-the-comparison](studies.md#finding-the-comparison), [roles](clarifications.md#roles), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [theory-first](clarifications.md#theory-first). [memory-as-environment](../reports/memory-as-environment/README.md) · [memory-as-environment.md](../agenda/memory-as-environment.md) · [records.md](../reports/memory-as-environment/records.md) · [sensing-observing-perceiving](../reports/sensing-observing-perceiving/README.md) · [03-occasions.md](../reports/sensing-observing-perceiving/03-occasions.md) · [read_prior_observation.py](../tools/read_prior_observation.py)
+
+## surviving-effect
+
+**How much has to survive to recognise that a registration occurred?**
+
+load sensor · earlier completion · two contacts · disturbance at release · shared total · stable path · permutation of return paths
+
+A reader of totals before and after an isolated release of 0 through k units needs k + 1 first states even just to detect a drop under independent arbitrary backgrounds. A minimum fixed sensor also reveals the amount. A changing background can make exact recovery impossible. The individual status can sometimes survive several possible return assignments.
+
+Review if these change — [memory-as-environment](studies.md#memory-as-environment), [successive-access](studies.md#successive-access), [remaining-uses](studies.md#remaining-uses), [contact-basis](studies.md#contact-basis), [anonymous-reports](studies.md#anonymous-reports). [reading-a-surviving-effect.md](../papers/reading-a-surviving-effect.md) · [memory-as-environment](../reports/memory-as-environment/README.md)
+
+## agreement-without-values
+
+**Can agreement survive the loss of every individual reading?**
+
+disagreement without recall · memory of a relation · earlier readings · missed registration · steady background · parity of the load · aggregate of observations
+
+For n completed binary settings leaving one or two units, n first states are necessary and sufficient to detect unanimity from two totals with arbitrary common backgrounds. The n-cycle permits either value at every position. A miss can conceal incompleteness even in exact totals. With loads zero, n and n + 1, detecting completeness alone requires n² + n + 1 first states for this access.
+
+Review if these change — [surviving-effect](studies.md#surviving-effect), [unlabelled](studies.md#unlabelled), [joint-reports](studies.md#joint-reports). [agreement-without-the-readings.md](../papers/agreement-without-the-readings.md) · [memory-as-environment](../reports/memory-as-environment/README.md)
+
+## shared-registration
+
+**Did two activities use one registration or two?**
+
+one registration with two uses · two uses of the same observation · two copies of one reading · one or two observations · shared spring · common earlier act · three handles
+
+One catch per completed setting can let any chosen pair of later uses disclose whether they had a common source. With three or more handles and two groups, even adaptive irreversible pulls of subsets reporting exact totals cannot recover the entire grouping in one continuation. Access to a shared effect is supplied. The origin of that association remains open.
+
+Review if these change — [memory-as-environment](studies.md#memory-as-environment), [one-past](studies.md#one-past), [ada-account](studies.md#ada-account), [one-or-two](studies.md#one-or-two), [anonymous-reports](studies.md#anonymous-reports), [receipt-history](studies.md#receipt-history). [one-registration-or-two.md](../papers/one-registration-or-two.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md) · [memory-as-environment](../reports/memory-as-environment/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

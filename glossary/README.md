@@ -18,6 +18,10 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Fresh access to memory.** A current operation lets a surviving effect of a past contact supply a new difference to a specified recipient. A retained change can also alter how it responds without a separate inspection. [The cell read twice](../reports/memory-as-environment/records.md#2-a-surviving-internal-difference-can-supply-another-contact)
+
+**Earlier observation as subject.** Distinguish the earlier thing, what was registered about it, the occurrence of registering, and who made the registration. A later process can be right about one and wrong about another. Even a historical use can leave open which of these its present entry concerns. [The two interpretations](../reports/memory-as-environment/README.md#why-describe-this-as-being-about-the-earlier-registration)
+
 **Individual permission and joint use.** An individual step is possible if it belongs to some complete movement. Each of two steps can be possible, both can occur together and both can be left out, yet nothing may permit just one. A relation preserved by the pattern of connections need never reach a given site via its local reports. [Two connected pictures](../reports/without-a-start/README.md#something-the-whole-arrangement-contains-but-a-place-in-it-cannot-tell)
 
 **Possible movement and actual delivery.** A path in a diagram of possible movements can constrain which other steps can occur. A path inside an apparatus can change which signals affect a receiver. A colour can pass through one even when it is impossible in the other. A previous use can also change the receiver. [Full comparison](../reports/moving-square/README.md)

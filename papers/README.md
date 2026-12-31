@@ -1,5 +1,13 @@
 # Papers
 
+## When memory supplies a new contact
+
+[Main account](../reports/memory-as-environment/README.md) · [Earlier records](../reports/memory-as-environment/records.md)
+
+1. [Can agreement survive the loss of every individual reading?](agreement-without-the-readings.md) The change when a registration can be missed.
+2. [Did two activities use one registration or two?](one-registration-or-two.md) A limit on discovering a group by emptying it.
+3. [How much has to survive to recognise that a registration occurred?](reading-a-surviving-effect.md) Contact, disturbance and return to a particular passage.
+
 ## What is an Ada?
 
 [The account of the network](../reports/ada-as-a-whole/README.md) has ten accompanying papers. The first three concern the network. The others concern access to earlier records and the procedures available to a later recipient.

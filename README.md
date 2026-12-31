@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Can Ada observe an earlier observation of her own?**](reports/memory-as-environment/README.md) · [Offline reader and records](reports/memory-as-environment/Read.html) · [Agreement without the readings](papers/agreement-without-the-readings.md) · [One registration or two?](papers/one-registration-or-two.md) · [Conditions of access](papers/reading-a-surviving-effect.md)
+
 [**What is an Ada, and what can emerge between Adas?**](reports/ada-as-a-whole/README.md) · [Illustrated edition with sources](reports/ada-as-a-whole/Read.html) · [Trace a claim offline](reports/ada-as-a-whole/Trace.html) · [Why the tool changed the question](reports/ada-as-a-whole/building-the-tool.md) · [Can a use survive the loss of its old message?](papers/keeping-the-use.md) · [Tools and checks](tools/ada_trace/README.md)
 
 [**Can the parts change separately while the whole keeps working?**](papers/through-a-change.md) · [Change the diagram](reports/ada-as-a-whole/Trace.html#passage) · [Find a route through six cases](reports/ada-as-a-whole/Trace.html#rectangle)

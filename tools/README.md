@@ -1,5 +1,9 @@
 # Check the repository
 
+## Memory and an earlier observation
+
+Run `python3 -ISB tools/read_prior_observation.py` with Pandoc 3 to rebuild the [offline account](../reports/memory-as-environment/Read.html) and [text](../reports/memory-as-environment/Read.txt). Add `--check` to compare the copies without writing. This renders the chapters, arguments and cited public records. It never runs a study.
+
 ## Trace a claim
 
 [Open the reader](../reports/ada-as-a-whole/Trace.html) or read [the guide to its calculations and checks](ada_trace/README.md). Use `python3 -ISB tools/ada_trace/build.py --check` and `node tools/ada_trace/checks.js`. These commands use the previously recorded evidence. They do not run Ada.

@@ -553,3 +553,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [The earlier observation](../reports/memory-as-environment/README.md) at eea6388. One 1.1a comparison. A present reading and a policy can match the entire historical account, faults included. A missing value still came with a completion. Distinguish an earlier maker from the relation between maker and recipient. The seven deductions require the stated integral levels and access.
 
 [Agreement and common origin](../papers/agreement-without-the-readings.md) at 3b0627f. One 1.1a comparison. Keep every pattern possible at the same background. Fix one outlet for all maker comparisons. The earlier worker rebuilt its list of relations. The bounds and the three-handle obstruction stand under the stated access.
+
+[Observing an earlier observation](../reports/memory-as-environment/README.md) at b181565. One 1.1a comparison. The equal-background condition, common outlet, complete versus incomplete bounds and irreversible three-handle comparison held. Historical direction and ownership remain open. No new material objection.

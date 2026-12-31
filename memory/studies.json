@@ -4527,5 +4527,118 @@
       "tools/ada_trace/cli.js",
       "tools/ada_trace/check_reader.py"
     ]
+  },
+  "memory-as-environment": {
+    "title": "Can Ada observe an earlier observation of her own?",
+    "aliases": [
+      "memory as part of the environment",
+      "observe an observation",
+      "fresh contact with a record",
+      "own previous observations",
+      "who made the entry",
+      "empty reply and silence",
+      "memory and Trace",
+      "on returning to the past"
+    ],
+    "comparison": "Static re-reading and theory. A silent edit to the rail cell reaches the motor on its next read. One at R can be a true account of a mistaken entry. An explicit empty reply clears the request. The historical job and present catch can be distinguished, yet even faults need not decide which subject a response registers. Use one fixed outlet to compare maker and recipient. A common return connection remains supplied.",
+    "depends": [
+      "ada-account",
+      "subjects",
+      "private-inlets",
+      "one-machine",
+      "sampling",
+      "local-permissions",
+      "ada-detail",
+      "receipt-history",
+      "returning-use",
+      "subject-matter",
+      "finding-the-comparison",
+      "roles",
+      "automatic",
+      "credit",
+      "logic",
+      "means-and-result",
+      "theory-first"
+    ],
+    "refs": [
+      "reports/memory-as-environment/README.md",
+      "agenda/memory-as-environment.md",
+      "reports/memory-as-environment/records.md",
+      "reports/sensing-observing-perceiving/README.md",
+      "reports/sensing-observing-perceiving/03-occasions.md",
+      "tools/read_prior_observation.py"
+    ]
+  },
+  "surviving-effect": {
+    "title": "How much has to survive to recognise that a registration occurred?",
+    "aliases": [
+      "load sensor",
+      "earlier completion",
+      "two contacts",
+      "disturbance at release",
+      "shared total",
+      "stable path",
+      "permutation of return paths"
+    ],
+    "comparison": "A reader of totals before and after an isolated release of 0 through k units needs k + 1 first states even just to detect a drop under independent arbitrary backgrounds. A minimum fixed sensor also reveals the amount. A changing background can make exact recovery impossible. The individual status can sometimes survive several possible return assignments.",
+    "depends": [
+      "memory-as-environment",
+      "successive-access",
+      "remaining-uses",
+      "contact-basis",
+      "anonymous-reports"
+    ],
+    "refs": [
+      "papers/reading-a-surviving-effect.md",
+      "reports/memory-as-environment/README.md"
+    ]
+  },
+  "agreement-without-values": {
+    "title": "Can agreement survive the loss of every individual reading?",
+    "aliases": [
+      "disagreement without recall",
+      "memory of a relation",
+      "earlier readings",
+      "missed registration",
+      "steady background",
+      "parity of the load",
+      "aggregate of observations"
+    ],
+    "comparison": "For n completed binary settings leaving one or two units, n first states are necessary and sufficient to detect unanimity from two totals with arbitrary common backgrounds. The n-cycle permits either value at every position. A miss can conceal incompleteness even in exact totals. With loads zero, n and n + 1, detecting completeness alone requires n² + n + 1 first states for this access.",
+    "depends": [
+      "surviving-effect",
+      "unlabelled",
+      "joint-reports"
+    ],
+    "refs": [
+      "papers/agreement-without-the-readings.md",
+      "reports/memory-as-environment/README.md"
+    ]
+  },
+  "shared-registration": {
+    "title": "Did two activities use one registration or two?",
+    "aliases": [
+      "one registration with two uses",
+      "two uses of the same observation",
+      "two copies of one reading",
+      "one or two observations",
+      "shared spring",
+      "common earlier act",
+      "three handles"
+    ],
+    "comparison": "One catch per completed setting can let any chosen pair of later uses disclose whether they had a common source. With three or more handles and two groups, even adaptive irreversible pulls of subsets reporting exact totals cannot recover the entire grouping in one continuation. Access to a shared effect is supplied. The origin of that association remains open.",
+    "depends": [
+      "memory-as-environment",
+      "one-past",
+      "ada-account",
+      "one-or-two",
+      "anonymous-reports",
+      "receipt-history"
+    ],
+    "refs": [
+      "papers/one-registration-or-two.md",
+      "papers/one-chance-to-tell.md",
+      "reports/memory-as-environment/README.md"
+    ]
   }
 }
