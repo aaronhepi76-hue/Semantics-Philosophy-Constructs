@@ -13,11 +13,17 @@ def adjacent(a, b):
 
 
 def parts(points, early_parity=0):
-    # The examples occupy only one of the two parity components of the grid.
+    # None retains separate early and late roles at every location.
     vertices = tuple(sorted(set(points)))
-    early = tuple(x for x in vertices if sum(x) % 2 == early_parity)
-    late = tuple(x for x in vertices if x not in early)
-    edges = tuple((x, y) for x in early for y in late if adjacent(x, y))
+    if early_parity is None:
+        early = tuple((0, *p) for p in vertices)
+        late = tuple((1, *p) for p in vertices)
+        vertices = early + late
+        edges = tuple((x, y) for x in early for y in late if adjacent(x[1:], y[1:]))
+    else:
+        early = tuple(x for x in vertices if sum(x) % 2 == early_parity)
+        late = tuple(x for x in vertices if x not in early)
+        edges = tuple((x, y) for x in early for y in late if adjacent(x, y))
     incident = {x: tuple(e for e in edges if x in e) for x in vertices}
     return vertices, early, late, edges, incident
 
@@ -28,7 +34,9 @@ def ending(v, e, pair):
 
 
 class Board:
-    def __init__(self, points, rounds=1, parity=0, *, dense=True):
+    def __init__(self, points, rounds=1, parity=0, *, dense=True, separate=False):
+        assert not separate or parity is None
+        self.separate = separate
         self.rounds = rounds
         self.V, self.E, self.L, self.edges, self.inc = parts(points, parity)
         self.index = {}
@@ -107,7 +115,7 @@ class Board:
             for e in self.inc[v]:
                 by_step = defaultdict(list)
                 for _, _, x, pair in self.group['G', r]:
-                    if x == v:
+                    if x == v or (self.separate and (sum(v)-sum(x)) % 2):
                         continue
                     q = ('Q', r, v, e, x, pair)
                     self.site(q)

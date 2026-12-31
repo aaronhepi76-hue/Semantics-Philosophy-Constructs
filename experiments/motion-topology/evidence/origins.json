@@ -1,0 +1,197 @@
+{
+  "add": {
+    "inactive_matches_unaltered": true,
+    "red_ordinary": true,
+    "red_with_either_relay_or_bias_added": false,
+    "sites": 187,
+    "three_added_sources_identical": true
+  },
+  "different_lengths": [
+    {
+      "arrival_operations": [
+        3,
+        null
+      ],
+      "blue_at_Q_retained": true,
+      "earlier": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "later": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "matched_visits_before_block": 34,
+      "movies": 4,
+      "red_at_Q_ordinary": false,
+      "red_at_Q_select_a": false,
+      "red_at_Q_select_w": true,
+      "red_at_Q_swap_unrelated_returns_intact": false,
+      "sites": 278
+    },
+    {
+      "arrival_operations": [
+        null,
+        1
+      ],
+      "blue_at_Q_retained": false,
+      "earlier": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "later": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "matched_visits_before_block": 34,
+      "movies": 1,
+      "red_at_Q_ordinary": true,
+      "red_at_Q_select_a": true,
+      "red_at_Q_select_w": false,
+      "red_at_Q_swap_unrelated_returns_intact": false,
+      "sites": 278
+    }
+  ],
+  "equal_lengths": [
+    {
+      "arrival_operations": [
+        3,
+        null
+      ],
+      "blue_at_Q_retained": true,
+      "earlier": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "later": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "matched_visits_before_block": 40,
+      "movies": 4,
+      "red_at_Q_ordinary": false,
+      "red_at_Q_select_a": false,
+      "red_at_Q_select_w": true,
+      "red_at_Q_swap_unrelated_returns_intact": false,
+      "sites": 403
+    },
+    {
+      "arrival_operations": [
+        null,
+        3
+      ],
+      "blue_at_Q_retained": false,
+      "earlier": [
+        [
+          -2,
+          2
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "later": [
+        [
+          -2,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "matched_visits_before_block": 40,
+      "movies": 1,
+      "red_at_Q_ordinary": true,
+      "red_at_Q_select_a": true,
+      "red_at_Q_select_w": false,
+      "red_at_Q_swap_unrelated_returns_intact": false,
+      "sites": 403
+    }
+  ]
+}

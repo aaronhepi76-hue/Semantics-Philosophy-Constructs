@@ -32,7 +32,9 @@ That is a reason to distinguish a joint restriction from a list of answers. It d
 
 ## Which signal did Ada actually use?
 
-In the smaller, two-square arrangement each square has two ways for a signal to go round it. All four returns contributed to a block. Interrupting any three left enough to block red. Interrupting the fourth let red reach the other side. We checked every subset. Two signals arriving at a different branch did not have this effect. Diverting one to the wrong place in the reader did.
+In the smaller, two-square arrangement each square has two ways for a signal to go round it. All four returns contributed to a block. Interrupting any three left enough to block red. Interrupting the fourth let red reach the other side. We checked every subset. Two signals arriving at a different branch did not have this effect. Diverting one to the wrong place did stop red. There was a flaw in that test. Feeding in an unrelated active pulse produced **exactly the same** pulses and final connection strengths.
+
+We therefore [exchanged which of two signals the block could use](../../experiments/motion-topology/evidence/origins.json). The two passages started at different places. On separate films each reached the same last turn on the third operation. We left the other three return contributions out of the read on both films. Switching these two weights let red through in the first film and prevented it in the second. The pulse histories within each film were unchanged for the forty preceding visits. With the other returns left intact, the first film was again insensitive to the switch. That is evidence of a difference in what this particular circuit uses. It leaves open whether another circuit would need to distinguish the two starts.
 
 On another picture there was a square in the middle with a loop at either end. Only earlier positions near the ends changed between two films. Every later position stayed fixed. So did the red light and the neighbours of the central step.
 
@@ -65,12 +67,18 @@ A red delivery and firing at the site we call the red receiver can therefore com
 
 **We supplied** the division into pictures, locations, colours, possible unit steps, timing, capacity, separate routes for different starting points, tests for alternatives, and where a later response could occur. In particular, the possibility of recognising a return to a specific start was provided. No experiment here accounts for acquiring that ability. All operations are automatic.
 
-**The apparatus formed and used** particular active turns, returns, restrictions and changed connections in response to these pictures. The same 278-site preparation handled the 45 legal pairs of occupied pictures on the two unit squares, including the dark pair. All 219 early colourings were tested against direct enumeration. In the larger cases an exact calculation from earlier firing groups gave the drives. We separately compared every pulse and final connection with the full array on five small schedules. The larger arrays were not independently materialised.
+**The apparatus formed and used** particular active turns, returns, restrictions and changed connections in response to these pictures. The same 278-site preparation handled 45 pairs of occupied pictures and all 219 early colourings in **one part** of the two-square camera. The first count was too easy to misread. Only positions with an even coordinate sum could come first in that preparation.
+
+We [ran the larger comparison](../../experiments/motion-topology/evidence/camera.json) with both times available at every position. There are now 2,025 pairs of pictures and 47,961 colourings. The first read agreed with the individual movement possibilities on all of them, including simultaneous exchanges. Removing 432 unreachable sites left every group of pulses unchanged in this test. The larger comparison used exact signs for all cases and complete connection arrays on four selected films per preparation.
+
+For the three-circle films and the grid failures an exact calculation from earlier firing groups gave the drives. We separately compared every pulse and final connection with the full array on five small schedules. We did not build complete arrays for those three-circle and failure trials.
 
 **We inferred** which movements could have occurred, which combinations remained possible and where the supplied operations fell short. The apparatus made no judgment about its own failure. An outside interpretation of a route as a persistent individual can still be wrong. Even this assignment of lights to lights presupposes that a stationary field of lamps did not simply change its illumination.
 
 ## The next distinction
 
 Topology can tell us what matters in these arrangements. It remains to be seen when a mechanism must actually identify a return. The same reduction that let us omit long stretches of unbranched line suggests a different investigation. Can something shared among neighbours block the crossing between the two rectangles without the apparatus keeping a separate way back to every starting point? A further constraint comes from the second use. Any such construction must tell us when a response depends on a current delivery and when it can be left over from a previous one.
+
+[Next question for criticism](../../agenda/without-a-start/question.md)
 
 The exact results apply to closed pictures. A light entering or leaving a camera, missed light, rest, a change of allowed speeds or a spatial direction read directly from the line requires new information or a different comparison. No present result establishes a universal perceptual architecture or the emergence of criticism from a signal.
