@@ -1,0 +1,11 @@
+# Check the same addresses in the recorded material
+
+31 December 2026 · [What is being counted?](arrivals.md) · [Recording and intervals](camera.md) · [Third interval](extra.md)
+
+This is an independent calculation **after** the row results. The first check used the whole recorded interval from 240 to 335 and its reversed interior. It gave four recipients with unchanging direct categories across orders and changed wire input at spacing one. Three fired differently, with all six final strengths shifted equally at each. Their previous pulses have to be cleared before applying the result about future uses.
+
+The same row accounting at spacing four reports 91 such recipients. It says 19 changed firing, four retained usable differences, one would answer an immediate test differently and none answered the particular North after South test differently. Check these by the same independent full frame calculation. In this case separate the pixel four places away from the sender one place away. Inspect the actual values as well as the categories. Compare addresses between spacings before claiming a within-recipient change. Different lists need not constitute a change for the same recipient under the same conditions.
+
+Reconstruct receipts from the previous pulses without consulting the new counts. Prepare the two lists of eligible addresses independently from the input movie. Compare every counted recipient for the first changed firing and the relation of the final six strengths. A firing difference on a matched history without a differing delivery on intermediate light at that same first site would refute our account. A changed immediate response without a changed class after darkness, or a disagreement with the recorded rows, would require a repair. This calculation uses all sites. If any are at the edge, compare only genuinely available inputs.
+
+The activation function is supplied. At intermediate light, a delivered pulse suffices. With no such delivery it is the relation between the internal strengths and previous firing that can change the response. Unequal arrivals or even unequal firing do not establish recognition of a movement. The two lists are descriptive checks on one selected playback. No inference about the superiority of a spacing follows.
