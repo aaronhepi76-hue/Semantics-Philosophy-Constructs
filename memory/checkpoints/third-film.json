@@ -1,0 +1,24 @@
+{
+  "id": "third-film",
+  "parents": [
+    "after-loops"
+  ],
+  "action": "advance",
+  "note": "The third film separates two readings with identical pulse histories on each of the first two films. Four earlier points suffice for a one-round failure. Six are required at rest.",
+  "focus": "start-of-a-signal",
+  "returns": [],
+  "updates": {
+    "start-of-a-signal": {
+      "state": "active",
+      "last": "Criticised the question of whether knowing about a return is indispensable. Separated multiset access from ignoring repeated contacts. A marked joint comparison remains separate from individual permissions.",
+      "next": "Give the best explanation for individual permissions, opposing constructions and limits at any size. State timing, arithmetic and causal checks before trials.",
+      "refs": [
+        "agenda/without-a-start/question.md",
+        "agenda/without-a-start/scope.md",
+        "reports/moving-square/README.md",
+        "experiments/motion-topology/evidence/rival.json"
+      ]
+    }
+  },
+  "told": []
+}

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-loops](checkpoints/after-loops.json)
+Latest recorded in this copy · [after-rival](checkpoints/after-rival.json)
 
 ## start-of-a-signal
 
@@ -10,15 +10,15 @@ Latest recorded in this copy · [after-loops](checkpoints/after-loops.json)
 
 The return circuit was given different paths for distinct starts, yet some collective restrictions do not act. The role of considering an origin remains unsettled.
 
-**Last decision** — A control shows what the particular wire does. It cannot establish that recognising origins is indispensable for individual steps.
+**Last decision** — The separate timing qualification keeps the original standing result. Proceed with uniform rules on occupied contacts only.
 
-**Last checked** — The marked reduction, first failure, changing field and crossed controls are complete. No camera edges have been opened.
+**Last checked** — A return of a signal cannot always be distinguished by local reports, and losing multiplicity collapses the four-point path. The earlier camera and interruption checks are complete.
 
-**Next** — Audit the question about indispensable origin information before theory, attempted refutation and execution.
+**Next** — Give general conditions for permission at each step with no supplied start. Test the argument and its refutations independently before running any example.
 
 **What would change this** — Keep exactly the same contacts. Try to make the impossible crossing act differently without supplying any complete assignment, means of recognising returns or distinguished origin. Keep the colour independent.
 
-Review if these change — [motion-topology](studies.md#motion-topology), [anonymous-reports](studies.md#anonymous-reports), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/without-a-start/question.md) · [moving-square](../reports/moving-square/README.md) · [reservation.md](../reports/count-together/reservation.md)
+Review if these change — [motion-topology](studies.md#motion-topology), [anonymous-reports](studies.md#anonymous-reports), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/without-a-start/question.md) · [scope.md](../agenda/without-a-start/scope.md) · [moving-square](../reports/moving-square/README.md) · [rival.json](../experiments/motion-topology/evidence/rival.json)
 
 ## Before continuing
 
@@ -320,6 +320,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [loops-checked](checkpoints/loops-checked.json) → [start-of-a-signal](README.md#start-of-a-signal). No earlier ring or individual-contact calculation depended on repeated use of a receiving row in the square. The changed comparison extends the field study. Other active work keeps its stated input restrictions.
 - [loops-explained](checkpoints/loops-explained.json) → [start-of-a-signal](README.md#start-of-a-signal). Reported the minimum failure, extra colour on reuse, origin control and correction from one parity to both.
 - [after-loops](checkpoints/after-loops.json) → [start-of-a-signal](README.md#start-of-a-signal). A control shows what the particular wire does. It cannot establish that recognising origins is indispensable for individual steps.
+- [third-film](checkpoints/third-film.json) → [start-of-a-signal](README.md#start-of-a-signal). The third film separates two readings with identical pulse histories on each of the first two films. Four earlier points suffice for a one-round failure. Six are required at rest.
+- [rival-checked](checkpoints/rival-checked.json) → [start-of-a-signal](README.md#start-of-a-signal). Reopen the meaning of the equal-time comparison and of the minimum at an early read. The first camera count and exact closure proof still hold. Keep the question about counting reports at an unnamed step.
+- [rival-reported](checkpoints/rival-reported.json) → [start-of-a-signal](README.md#start-of-a-signal). Reported the third film, shorter duration and the split between individual permissions and origins.
+- [after-rival](checkpoints/after-rival.json) → [start-of-a-signal](README.md#start-of-a-signal). The separate timing qualification keeps the original standing result. Proceed with uniform rules on occupied contacts only.
 
 ## survey
 

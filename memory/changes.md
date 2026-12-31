@@ -87,6 +87,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [How long can an earlier difference still direct later activity?](#later-access)
 - [Can an earlier property affect a place before the compulsory route fires?](#compulsory-and-permitted)
 - [Does the shape of a movement determine what the receiver will do?](#loops-and-delivery)
+- [Can a matching pulse history identify the route?](#one-more-film)
 
 ## level
 
@@ -1249,5 +1250,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The ring result and the conditional movement argument hold. Neither chain compression nor a path dedicated to each possible start establishes that a recipient needs to recognise the origin. The first full camera test covers both parity parts with a single read. The 278-site trial covers one.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [motion-topology](studies.md#motion-topology), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shape-of-movement](README.md#shape-of-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [start-of-a-signal](README.md#start-of-a-signal), [where-entered](README.md#where-entered). [going-round.md](../papers/going-round.md) · [first-grid-failure.md](../papers/first-grid-failure.md) · [moving-square](../reports/moving-square/README.md) · [second.json](../experiments/motion-topology/evidence/second.json) · [camera.json](../experiments/motion-topology/evidence/camera.json)
+
+## one-more-film
+
+**Can a matching pulse history identify the route?** · qualified
+
+**Earlier** — A misdirected signal or an equal-time exchange could appear to identify origin recognition. The six-light minimum could be read as applying to every duration.
+
+**Current reading** — Some earlier blocks give exactly the same full pulse histories and final loads in the two exchange films. On the isolated endpoints these readings differ. The first lasting grid error takes six earlier lights. One round can fail at four.
+
+**Why** — The two chosen initial contacts already differed where the selected relay would differ. The third film keeps both of those relays silent. An unbranched line needs time to propagate its end conditions.
+
+**Keep** — Direct interventions still identify the contribution of a supplied path here. Necessity for other possible machines remains a different question. The law permits exchanges of two lights in one step.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [loops-and-delivery](changes.md#loops-and-delivery), [missing-reading](README.md#missing-reading), [motion-topology](studies.md#motion-topology), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shape-of-movement](README.md#shape-of-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [start-of-a-signal](README.md#start-of-a-signal), [where-entered](README.md#where-entered). [moving-square](../reports/moving-square/README.md) · [rival.md](../agenda/moving-square/rival.md) · [rival.json](../experiments/motion-topology/evidence/rival.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

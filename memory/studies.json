@@ -3683,7 +3683,7 @@
       "219 colourings",
       "47961 colourings"
     ],
-    "comparison": "Retain time roles at branches, ends and marked points. Reconstruct every marked pattern and its multiplicity. Trace returns in a changing field. The smallest grid failure needs six earlier lights. Interrupt four returns, exchange equal-time arrivals, compare the two time roles at every place and isolate reactivation after omitting one inhibition.",
+    "comparison": "Retain time roles at branches, ends and marked points. Reconstruct every marked pattern and its multiplicity. Trace returns in a changing field. The first lasting grid failure needs six earlier lights. One round can fail at four. Interrupt four returns, exchange equal-time arrivals, compare the two time roles at every place and isolate reactivation after omitting one inhibition.",
     "depends": [
       "earlier-colour",
       "return-order",
@@ -3724,6 +3724,8 @@
       "experiments/motion-topology/evidence/physical.py",
       "experiments/motion-topology/evidence/pictures.json",
       "experiments/motion-topology/evidence/pictures.py",
+      "experiments/motion-topology/evidence/rival.json",
+      "experiments/motion-topology/evidence/rival.py",
       "experiments/motion-topology/evidence/run_field.py",
       "experiments/motion-topology/evidence/second.json",
       "experiments/motion-topology/evidence/second.py",
@@ -3739,6 +3741,7 @@
       "agenda/moving-square/readings.md",
       "agenda/moving-square/relay.md",
       "agenda/moving-square/return.md",
+      "agenda/moving-square/rival.md",
       "agenda/moving-square/scope.md",
       "agenda/moving-square/second-use.md",
       "agenda/moving-square/small-grid.md",
