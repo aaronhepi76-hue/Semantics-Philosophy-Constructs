@@ -1,0 +1,267 @@
+{
+  "controls": {
+    "adjacent": {
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "ordinary": true,
+      "uses": [
+        0,
+        2,
+        0
+      ],
+      "without_fixed": true,
+      "without_role": false
+    },
+    "ladder": {
+      "alone_in_mark_order": [
+        1,
+        0
+      ],
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "ordinary": true,
+      "uses": [
+        1,
+        1,
+        1
+      ],
+      "without_fixed": true,
+      "without_role": true
+    },
+    "opposite": {
+      "flipped": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "inconsistent": true,
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "ordinary": false,
+      "uses": [
+        1,
+        0,
+        1
+      ],
+      "without_fixed": false,
+      "without_role": false
+    },
+    "path": {
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "ordinary": true,
+      "uses": [
+        0,
+        1,
+        0
+      ],
+      "without_fixed": false,
+      "without_role": true
+    }
+  },
+  "groups": {
+    "all_orientations": {
+      "both_and_neither": 220588,
+      "both_and_neither_and_mixed": 192824,
+      "branch_after_permissions": 2777,
+      "compulsory + compulsory": 4532,
+      "compulsory + impossible": 24060,
+      "compulsory + variable": 63404,
+      "different_routing_under_reflection": 2777,
+      "impossible + impossible": 14030,
+      "impossible + variable": 118320,
+      "legal": 4626,
+      "mixed": 506938,
+      "movements": 30714,
+      "pairs": 553264,
+      "separated_after_permissions": 3898,
+      "shapes": 4630,
+      "shared_end": 106252,
+      "variable + variable": 328918
+    },
+    "large_unmarked_layouts": {
+      "A": {
+        "both_and_neither": 1632,
+        "both_and_neither_and_mixed": 1280,
+        "branch_after_permissions": 0,
+        "compulsory + compulsory": 1,
+        "compulsory + impossible": 8,
+        "compulsory + variable": 128,
+        "different_routing_under_reflection": 0,
+        "impossible + impossible": 6,
+        "impossible + variable": 256,
+        "legal": 1,
+        "mixed": 2056,
+        "movements": 8,
+        "pairs": 2415,
+        "permission_runs": 1,
+        "separated_after_permissions": 1,
+        "shapes": 1,
+        "shared_end": 78,
+        "variable + variable": 2016
+      },
+      "east_A": {
+        "both_and_neither": 1270,
+        "both_and_neither_and_mixed": 800,
+        "branch_after_permissions": 0,
+        "different_routing_under_reflection": 0,
+        "impossible + variable": 60,
+        "legal": 1,
+        "mixed": 1360,
+        "movements": 4,
+        "pairs": 1830,
+        "permission_runs": 1,
+        "separated_after_permissions": 1,
+        "shapes": 1,
+        "shared_end": 64,
+        "variable + variable": 1770
+      }
+    },
+    "representatives": {
+      "both_and_neither": 30183,
+      "both_and_neither_and_mixed": 26235,
+      "branch_after_permissions": 376,
+      "compulsory + compulsory": 602,
+      "compulsory + impossible": 3182,
+      "compulsory + variable": 8306,
+      "different_routing_under_reflection": 376,
+      "impossible + impossible": 1860,
+      "impossible + variable": 15534,
+      "legal": 633,
+      "mixed": 68484,
+      "movements": 4186,
+      "pairs": 74894,
+      "permission_runs": 633,
+      "separated_after_permissions": 513,
+      "shapes": 634,
+      "shared_end": 14468,
+      "variable + variable": 45410
+    },
+    "reversed_representatives": {
+      "both_and_neither": 30183,
+      "both_and_neither_and_mixed": 26235,
+      "branch_after_permissions": 376,
+      "compulsory + compulsory": 602,
+      "compulsory + impossible": 3182,
+      "compulsory + variable": 8306,
+      "different_routing_under_reflection": 376,
+      "impossible + impossible": 1860,
+      "impossible + variable": 15534,
+      "legal": 633,
+      "mixed": 68484,
+      "movements": 4186,
+      "pairs": 74894,
+      "separated_after_permissions": 513,
+      "shapes": 634,
+      "shared_end": 14468,
+      "variable + variable": 45410
+    },
+    "subsets": {
+      "both_and_neither": 1263,
+      "both_and_neither_and_mixed": 933,
+      "branch_after_permissions": 58,
+      "compulsory + compulsory": 911,
+      "compulsory + impossible": 2328,
+      "compulsory + variable": 614,
+      "different_routing_under_reflection": 58,
+      "impossible + impossible": 735,
+      "impossible + variable": 710,
+      "legal": 363,
+      "mixed": 6208,
+      "movements": 604,
+      "pairs": 8184,
+      "permission_runs": 363,
+      "separated_after_permissions": 307,
+      "shapes": 1126,
+      "shared_end": 2970,
+      "variable + variable": 2886
+    }
+  },
+  "permission": "Local singleton and integer gates once per legal representative, board subset and large layout. Reuse the unmarked bits on relabelled wires under isometries or time reversal. Check each support again against direct enumeration. Omit fixed tails only.",
+  "scope": "K=7 on small films, K=34 on both large layouts. Connected board subsets retain position. All orientations include the representatives. Each pair checks both global conventions at every site. No mismatches."
+}

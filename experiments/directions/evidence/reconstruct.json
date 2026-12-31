@@ -1,0 +1,1254 @@
+{
+  "bound": 80,
+  "scope": "Original contacts. No legality or balance filter on the board subsets. The minimum-degree-two family has equal parity counts through seven of each.",
+  "projections": {
+    "diagonal": [
+      1,
+      1
+    ],
+    "reflected": [
+      1,
+      -1
+    ],
+    "reversed": [
+      -1,
+      -1
+    ],
+    "vertical": [
+      0,
+      1
+    ]
+  },
+  "method": "Examples use local minimum broadcasts for ranking and set union on the wires for delivery. Unchanging suffixes are skipped, including dummy sweeps. Every site rebuilds its table. Direct sorting of distinct tuples and union of rows on a connected input are cross-checked there and used for the surveys and pair census, rebuilding once per common table. Disconnected copies use only local broadcasts.",
+  "key": "Ranks start with initial labels and end with one unchanged refinement. A table row is [rank, label, repeated [kind, neighbour rank] pairs]. Labels begin with time role (0 earlier), kinds with signed change. Recovered triples use [class, ordinal] at each end, then the kind. Examiner order maps each input site to the corresponding abstract point.",
+  "units": "Surveys count each placement in both time assignments. Examples and surveys check a deterministic shuffle of points and wires as well. Totals exclude shuffles and repeated local calculations. Class sizes give numbers of classes of each size. Repeated counts inputs with a non-singleton class. Pair census uses even earlier, every unordered contact pair, with no shuffle and one orientation per representative.",
+  "examples": {
+    "singleton": {
+      "points": 1,
+      "contacts": 0,
+      "marks": [],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 1,
+          "sizes": {
+            "1": 1
+          },
+          "rounds": 1
+        },
+        "reflected unmarked": {
+          "classes": 1,
+          "sizes": {
+            "1": 1
+          },
+          "rounds": 1
+        },
+        "reversed unmarked": {
+          "classes": 1,
+          "sizes": {
+            "1": 1
+          },
+          "rounds": 1
+        },
+        "vertical unmarked": {
+          "classes": 1,
+          "sizes": {
+            "1": 1
+          },
+          "rounds": 1
+        }
+      }
+    },
+    "square": {
+      "points": 4,
+      "contacts": 4,
+      "marks": [],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 3,
+          "sizes": {
+            "1": 2,
+            "2": 1
+          },
+          "rounds": 2
+        },
+        "reflected unmarked": {
+          "classes": 3,
+          "sizes": {
+            "2": 1,
+            "1": 2
+          },
+          "rounds": 2
+        },
+        "reversed unmarked": {
+          "classes": 3,
+          "sizes": {
+            "1": 2,
+            "2": 1
+          },
+          "rounds": 2
+        },
+        "vertical unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 4
+          },
+          "rounds": 2
+        }
+      }
+    },
+    "fork": {
+      "points": 9,
+      "contacts": 8,
+      "marks": [],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 4,
+          "sizes": {
+            "2": 2,
+            "1": 1,
+            "4": 1
+          },
+          "rounds": 2
+        },
+        "reflected unmarked": {
+          "classes": 9,
+          "sizes": {
+            "1": 9
+          },
+          "rounds": 3
+        },
+        "reversed unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 1,
+            "2": 2,
+            "4": 1
+          },
+          "rounds": 2
+        },
+        "vertical unmarked": {
+          "classes": 9,
+          "sizes": {
+            "1": 9
+          },
+          "rounds": 3
+        }
+      }
+    },
+    "path": {
+      "points": 4,
+      "contacts": 3,
+      "marks": [],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 4
+          },
+          "rounds": 2
+        },
+        "reflected unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 4
+          },
+          "rounds": 2
+        },
+        "reversed unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 4
+          },
+          "rounds": 2
+        },
+        "vertical unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 4
+          },
+          "rounds": 2
+        }
+      }
+    },
+    "ladder": {
+      "points": 6,
+      "contacts": 7,
+      "marks": [],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 6,
+          "sizes": {
+            "1": 6
+          },
+          "rounds": 2
+        },
+        "reflected unmarked": {
+          "classes": 6,
+          "sizes": {
+            "1": 6
+          },
+          "rounds": 2
+        },
+        "reversed unmarked": {
+          "classes": 6,
+          "sizes": {
+            "1": 6
+          },
+          "rounds": 2
+        },
+        "vertical unmarked": {
+          "classes": 4,
+          "sizes": {
+            "1": 2,
+            "2": 2
+          },
+          "rounds": 2
+        }
+      }
+    },
+    "filled": {
+      "points": 16,
+      "contacts": 24,
+      "marks": [],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 10,
+          "sizes": {
+            "1": 4,
+            "2": 6
+          },
+          "rounds": 3
+        },
+        "reflected unmarked": {
+          "classes": 10,
+          "sizes": {
+            "2": 6,
+            "1": 4
+          },
+          "rounds": 3
+        },
+        "reversed unmarked": {
+          "classes": 10,
+          "sizes": {
+            "1": 4,
+            "2": 6
+          },
+          "rounds": 3
+        },
+        "vertical unmarked": {
+          "classes": 16,
+          "sizes": {
+            "1": 16
+          },
+          "rounds": 3
+        }
+      }
+    },
+    "A": {
+      "points": 68,
+      "contacts": 70,
+      "marks": [
+        10,
+        59
+      ],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 53,
+          "sizes": {
+            "1": 38,
+            "2": 15
+          },
+          "rounds": 10
+        },
+        "diagonal marked": {
+          "classes": 53,
+          "sizes": {
+            "1": 38,
+            "2": 15
+          },
+          "rounds": 9
+        },
+        "reflected unmarked": {
+          "classes": 54,
+          "sizes": {
+            "1": 40,
+            "2": 14
+          },
+          "rounds": 9
+        },
+        "reflected marked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 9
+        },
+        "reversed unmarked": {
+          "classes": 53,
+          "sizes": {
+            "1": 38,
+            "2": 15
+          },
+          "rounds": 10
+        },
+        "reversed marked": {
+          "classes": 53,
+          "sizes": {
+            "1": 38,
+            "2": 15
+          },
+          "rounds": 9
+        },
+        "vertical unmarked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 11
+        },
+        "vertical marked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 7
+        }
+      }
+    },
+    "B": {
+      "points": 68,
+      "contacts": 70,
+      "marks": [
+        20,
+        49
+      ],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 53,
+          "sizes": {
+            "1": 38,
+            "2": 15
+          },
+          "rounds": 10
+        },
+        "diagonal marked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 10
+        },
+        "reflected unmarked": {
+          "classes": 54,
+          "sizes": {
+            "1": 40,
+            "2": 14
+          },
+          "rounds": 9
+        },
+        "reflected marked": {
+          "classes": 54,
+          "sizes": {
+            "1": 40,
+            "2": 14
+          },
+          "rounds": 8
+        },
+        "reversed unmarked": {
+          "classes": 53,
+          "sizes": {
+            "1": 38,
+            "2": 15
+          },
+          "rounds": 10
+        },
+        "reversed marked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 10
+        },
+        "vertical unmarked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 11
+        },
+        "vertical marked": {
+          "classes": 68,
+          "sizes": {
+            "1": 68
+          },
+          "rounds": 7
+        }
+      }
+    },
+    "east_A": {
+      "points": 60,
+      "contacts": 61,
+      "marks": [
+        32,
+        9
+      ],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 13
+        },
+        "diagonal marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 13
+        },
+        "reflected unmarked": {
+          "classes": 51,
+          "sizes": {
+            "1": 42,
+            "2": 9
+          },
+          "rounds": 15
+        },
+        "reflected marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 11
+        },
+        "reversed unmarked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 13
+        },
+        "reversed marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 13
+        },
+        "vertical unmarked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 8
+        },
+        "vertical marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 8
+        }
+      }
+    },
+    "east_B": {
+      "points": 60,
+      "contacts": 61,
+      "marks": [
+        32,
+        46
+      ],
+      "runs": {
+        "diagonal unmarked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 13
+        },
+        "diagonal marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 10
+        },
+        "reflected unmarked": {
+          "classes": 51,
+          "sizes": {
+            "1": 42,
+            "2": 9
+          },
+          "rounds": 15
+        },
+        "reflected marked": {
+          "classes": 51,
+          "sizes": {
+            "1": 42,
+            "2": 9
+          },
+          "rounds": 11
+        },
+        "reversed unmarked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 13
+        },
+        "reversed marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 10
+        },
+        "vertical unmarked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 8
+        },
+        "vertical marked": {
+          "classes": 60,
+          "sizes": {
+            "1": 60
+          },
+          "rounds": 8
+        }
+      }
+    }
+  },
+  "worked": {
+    "square": {
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "inputs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "kinds": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ]
+      ],
+      "ranks": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "table": [
+        [
+          0,
+          [
+            0
+          ],
+          [
+            [
+              [
+                -1
+              ],
+              2
+            ],
+            [
+              [
+                -1
+              ],
+              2
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0
+          ],
+          [
+            [
+              [
+                1
+              ],
+              2
+            ],
+            [
+              [
+                1
+              ],
+              2
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ],
+          [
+            [
+              [
+                -1
+              ],
+              0
+            ],
+            [
+              [
+                1
+              ],
+              1
+            ]
+          ]
+        ]
+      ],
+      "counts": [
+        1,
+        1,
+        2
+      ],
+      "recovered": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      ],
+      "examiner_order": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "fork": {
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "inputs": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "kinds": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "ranks": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          3,
+          2,
+          3,
+          3,
+          3
+        ]
+      ],
+      "table": [
+        [
+          0,
+          [
+            0
+          ],
+          [
+            [
+              [
+                -1
+              ],
+              2
+            ],
+            [
+              [
+                1
+              ],
+              3
+            ],
+            [
+              [
+                1
+              ],
+              3
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0
+          ],
+          [
+            [
+              [
+                1
+              ],
+              2
+            ],
+            [
+              [
+                1
+              ],
+              2
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ],
+          [
+            [
+              [
+                -1
+              ],
+              0
+            ],
+            [
+              [
+                1
+              ],
+              1
+            ]
+          ]
+        ],
+        [
+          3,
+          [
+            1
+          ],
+          [
+            [
+              [
+                1
+              ],
+              0
+            ]
+          ]
+        ]
+      ],
+      "counts": [
+        2,
+        1,
+        2,
+        4
+      ],
+      "recovered": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            -1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      ],
+      "examiner_order": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    }
+  },
+  "disconnected": {
+    "actual_classes": [
+      2,
+      2,
+      4
+    ],
+    "received_classes": [
+      1,
+      1,
+      2
+    ],
+    "actual_contacts": 8,
+    "recovered_contacts": 4,
+    "equal_records_at_all_rounds": true,
+    "lost": "Multiplicity of disconnected components. Each site recovers one square."
+  },
+  "representatives": 634,
+  "oriented": 4630,
+  "board_subsets": 1126,
+  "surveys": {
+    "oriented": {
+      "diagonal": {
+        "inputs": 9260,
+        "contacts": 147276,
+        "repeated": 4764,
+        "max_rounds": 6,
+        "class_sizes": {
+          "1": 113040,
+          "2": 6860
+        }
+      },
+      "reflected": {
+        "inputs": 9260,
+        "contacts": 147276,
+        "repeated": 4764,
+        "max_rounds": 6,
+        "class_sizes": {
+          "1": 113040,
+          "2": 6860
+        }
+      },
+      "reversed": {
+        "inputs": 9260,
+        "contacts": 147276,
+        "repeated": 4764,
+        "max_rounds": 6,
+        "class_sizes": {
+          "1": 113040,
+          "2": 6860
+        }
+      },
+      "vertical": {
+        "inputs": 9260,
+        "contacts": 147276,
+        "repeated": 220,
+        "max_rounds": 6,
+        "class_sizes": {
+          "1": 125484,
+          "2": 638
+        }
+      },
+      "diagonal with three extra labels": {
+        "inputs": 9260,
+        "contacts": 147276,
+        "repeated": 44,
+        "max_rounds": 7,
+        "class_sizes": {
+          "1": 126672,
+          "2": 44
+        }
+      }
+    },
+    "board": {
+      "diagonal": {
+        "inputs": 2252,
+        "contacts": 15262,
+        "repeated": 454,
+        "max_rounds": 5,
+        "class_sizes": {
+          "1": 14280,
+          "2": 632
+        }
+      },
+      "reflected": {
+        "inputs": 2252,
+        "contacts": 15262,
+        "repeated": 454,
+        "max_rounds": 5,
+        "class_sizes": {
+          "1": 14280,
+          "2": 632
+        }
+      },
+      "reversed": {
+        "inputs": 2252,
+        "contacts": 15262,
+        "repeated": 454,
+        "max_rounds": 5,
+        "class_sizes": {
+          "1": 14280,
+          "2": 632
+        }
+      },
+      "vertical": {
+        "inputs": 2252,
+        "contacts": 15262,
+        "repeated": 160,
+        "max_rounds": 5,
+        "class_sizes": {
+          "1": 15024,
+          "2": 260
+        }
+      },
+      "diagonal with three extra labels": {
+        "inputs": 2252,
+        "contacts": 15262,
+        "repeated": 0,
+        "max_rounds": 4,
+        "class_sizes": {
+          "1": 15544
+        }
+      }
+    }
+  },
+  "pair_census": {
+    "representatives": {
+      "diagonal with two identical marks": {
+        "inputs": 75030,
+        "contacts": 1211181,
+        "repeated": 12993,
+        "max_rounds": 6,
+        "class_sizes": {
+          "1": 1002870,
+          "2": 13955
+        }
+      }
+    },
+    "board": {
+      "diagonal with two identical marks": {
+        "inputs": 26203,
+        "contacts": 231512,
+        "repeated": 1387,
+        "max_rounds": 5,
+        "class_sizes": {
+          "1": 212122,
+          "2": 1718
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "key": "First difference counts refinements. The start is zero. Null means equal through stability. Table masks are computed by a matching and cycle check. Only same-1 here also runs local gates, floods, omissions and the later read.",
+  "small": [
+    {
+      "earlier_parity": 1,
+      "marks": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            -2,
+            0
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "late_ends": "turn",
+      "uses": [
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "earlier_parity": 0,
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "late_ends": "straight",
+      "uses": [
+        4,
+        0,
+        4
+      ]
+    }
+  ],
+  "same": [
+    {
+      "drawing": "fixed",
+      "index": 0,
+      "film": "A",
+      "expected": true,
+      "points": 68,
+      "marks": [
+        [
+          [
+            -2,
+            0
+          ],
+          [
+            -3,
+            0
+          ]
+        ],
+        [
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          -1,
+          1
+        ],
+        "condition": true,
+        "difference": 0,
+        "omissions": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "drawing": "fixed",
+      "index": 0,
+      "film": "B",
+      "expected": false,
+      "points": 68,
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            8,
+            8
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          -1
+        ],
+        "condition": false,
+        "difference": 0,
+        "omissions": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "drawing": "north",
+      "index": 0,
+      "film": "A",
+      "expected": true,
+      "points": 172,
+      "marks": [
+        [
+          [
+            -32,
+            0
+          ],
+          [
+            -32,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "north",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": true,
+        "difference": 1,
+        "omissions": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "drawing": "north",
+      "index": 0,
+      "film": "B",
+      "expected": false,
+      "points": 172,
+      "marks": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            -26,
+            0
+          ],
+          [
+            -25,
+            0
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "north",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": false,
+        "difference": 3,
+        "omissions": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "drawing": "same-1",
+      "index": 4,
+      "film": "A",
+      "expected": true,
+      "points": 76,
+      "marks": [
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            -10,
+            1
+          ]
+        ],
+        [
+          [
+            18,
+            4
+          ],
+          [
+            18,
+            5
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null,
+        "local": {
+          "base": {
+            "initial": 302231454903657293676543,
+            "after_singles": 302228392455910676230143,
+            "permitted": 302228392455910676230143,
+            "settled": 38,
+            "allotted": 649094496256
+          },
+          "kind": "equal reports",
+          "omissions": [],
+          "first_difference": null,
+          "source_ranks": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              17,
+              17
+            ]
+          ]
+        }
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": true,
+        "difference": 1,
+        "omissions": [
+          true,
+          true
+        ],
+        "K": 38,
+        "local": {
+          "base": {
+            "initial": 302231454903657293676543,
+            "after_singles": 302228392455910676230143,
+            "permitted": 302228392455910676230143,
+            "settled": 38,
+            "allotted": 649094496256
+          },
+          "kind": "separate omissions",
+          "omissions": [
+            {
+              "initial": 264452523040700131966975,
+              "after_singles": 182296885860688026398719,
+              "permitted": 182296885860688026398719,
+              "settled": 38,
+              "allotted": 649094496256
+            },
+            {
+              "initial": 302231454903657293676542,
+              "after_singles": 302228392455910676154726,
+              "permitted": 302228392455910676154726,
+              "settled": 38,
+              "allotted": 649094496256
+            }
+          ],
+          "first_difference": 1,
+          "source_ranks": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              10,
+              9
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              30,
+              29
+            ],
+            [
+              30,
+              29
+            ],
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              32
+            ]
+          ]
+        },
+        "forced_equal": "equal reports",
+        "read": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            true
+          ]
+        ],
+        "high_probe": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "drawing": "same-1",
+      "index": 4,
+      "film": "B",
+      "expected": false,
+      "points": 76,
+      "marks": [
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null,
+        "local": {
+          "base": {
+            "initial": 302231454903657293676543,
+            "after_singles": 302228392455910676230143,
+            "permitted": 302228392455910676230143,
+            "settled": 38,
+            "allotted": 649094496256
+          },
+          "kind": "equal reports",
+          "omissions": [],
+          "first_difference": null,
+          "source_ranks": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              17,
+              17
+            ]
+          ]
+        }
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": false,
+        "difference": 1,
+        "omissions": [
+          false,
+          false
+        ],
+        "K": 38,
+        "local": {
+          "base": {
+            "initial": 302231454903657293676543,
+            "after_singles": 302228392455910676230143,
+            "permitted": 302228392455910676230143,
+            "settled": 38,
+            "allotted": 649094496256
+          },
+          "kind": "separate omissions",
+          "omissions": [
+            {
+              "initial": 302231454903588574199807,
+              "after_singles": 302228377587409096536063,
+              "permitted": 302228377587409096536063,
+              "settled": 38,
+              "allotted": 649094496256
+            },
+            {
+              "initial": 302231454903107537862655,
+              "after_singles": 302228377587409096536063,
+              "permitted": 302228377587409096536063,
+              "settled": 38,
+              "allotted": 649094496256
+            }
+          ],
+          "first_difference": 1,
+          "source_ranks": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              24,
+              25
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              26,
+              27
+            ],
+            [
+              26,
+              27
+            ]
+          ]
+        },
+        "forced_equal": "equal reports",
+        "read": [
+          [
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false
+          ]
+        ],
+        "high_probe": [
+          false,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "drawing": "same-2",
+      "index": 10,
+      "film": "A",
+      "expected": true,
+      "points": 140,
+      "marks": [
+        [
+          [
+            -14,
+            2
+          ],
+          [
+            -14,
+            3
+          ]
+        ],
+        [
+          [
+            30,
+            10
+          ],
+          [
+            30,
+            11
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": true,
+        "difference": 3,
+        "omissions": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "drawing": "same-2",
+      "index": 10,
+      "film": "B",
+      "expected": false,
+      "points": 140,
+      "marks": [
+        [
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": false,
+        "difference": 3,
+        "omissions": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "drawing": "same-4",
+      "index": 20,
+      "film": "A",
+      "expected": true,
+      "points": 268,
+      "marks": [
+        [
+          [
+            -22,
+            4
+          ],
+          [
+            -22,
+            5
+          ]
+        ],
+        [
+          [
+            54,
+            20
+          ],
+          [
+            54,
+            21
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": true,
+        "difference": 5,
+        "omissions": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "drawing": "same-4",
+      "index": 20,
+      "film": "B",
+      "expected": false,
+      "points": 268,
+      "marks": [
+        [
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            5
+          ]
+        ],
+        [
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            21
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "axis",
+        "marked_kinds": [
+          0,
+          0
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "condition": false,
+        "difference": 5,
+        "omissions": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "drawing": "north",
+      "index": 1,
+      "film": "A",
+      "expected": true,
+      "points": 172,
+      "marks": [
+        [
+          [
+            -32,
+            2
+          ],
+          [
+            -32,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "north",
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          -1,
+          -1
+        ],
+        "condition": true,
+        "difference": 2,
+        "omissions": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "drawing": "north",
+      "index": 1,
+      "film": "B",
+      "expected": false,
+      "points": 172,
+      "marks": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            -25,
+            1
+          ],
+          [
+            -25,
+            0
+          ]
+        ]
+      ],
+      "inadequate": {
+        "law": "north",
+        "marked_kinds": [
+          1,
+          1
+        ],
+        "branch": "equal reports",
+        "condition": true,
+        "difference": null
+      },
+      "diagonal": {
+        "marked_kinds": [
+          -1,
+          -1
+        ],
+        "condition": false,
+        "difference": 2,
+        "omissions": [
+          false,
+          false
+        ]
+      }
+    }
+  ]
+}

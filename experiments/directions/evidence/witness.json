@@ -1,0 +1,13 @@
+{
+  "coordinates": "(x,y), east +x, south +y, even sum earlier. Each step is [earlier,later].",
+  "order": "A left then right, B first then second half. Index starts at zero within each period.",
+  "counts": "uses by total 0,1,2. joint by mark indicators 00,01,10,11. Two copies per type.",
+  "correction": "In north, B step 38 points east. All four north signals are low.",
+  "cases": [
+    {"name": "fixed", "period": 16, "index": 0, "per_time": 34, "contacts": 70, "site_types": 34, "contact_types": 35, "grant": "axis and unsigned turn", "movements": 8, "forced": 2, "impossible": 4, "A": {"marks": [[[-2, 0], [-3, 0]], [[10, 8], [11, 8]]], "headings": "WE", "uses": [2, 4, 2], "joint": [2, 2, 2, 2]}, "B": {"marks": [[[0, 0], [1, 0]], [[8, 8], [7, 8]]], "headings": "EW", "uses": [4, 0, 4], "joint": [4, 0, 0, 4]}},
+    {"name": "north", "period": 38, "index": 0, "per_time": 86, "contacts": 174, "site_types": 86, "contact_types": 87, "grant": "north", "movements": 8, "forced": 10, "impossible": 12, "A": {"marks": [[[-32, 0], [-32, 1]], [[6, 0], [6, 1]]], "headings": "SS", "uses": [2, 4, 2], "joint": [2, 2, 2, 2]}, "B": {"marks": [[[0, 0], [0, 1]], [[-26, 0], [-25, 0]]], "headings": "SE", "uses": [4, 0, 4], "joint": [4, 0, 0, 4]}},
+    {"name": "same-1", "period": 16, "index": 4, "per_time": 38, "contacts": 78, "site_types": 38, "contact_types": 39, "grant": "axis and unsigned turn", "movements": 8, "forced": 6, "impossible": 8, "A": {"marks": [[[-10, 0], [-10, 1]], [[18, 4], [18, 5]]], "headings": "SS", "uses": [2, 4, 2], "joint": [2, 2, 2, 2]}, "B": {"marks": [[[4, 0], [4, 1]], [[4, 4], [4, 5]]], "headings": "SS", "uses": [4, 0, 4], "joint": [4, 0, 0, 4]}},
+    {"name": "same-2", "period": 32, "index": 10, "per_time": 70, "contacts": 142, "site_types": 70, "contact_types": 71, "grant": "axis and unsigned turn", "movements": 8, "forced": 6, "impossible": 8, "A": {"marks": [[[-14, 2], [-14, 3]], [[30, 10], [30, 11]]], "headings": "SS", "uses": [2, 4, 2], "joint": [2, 2, 2, 2]}, "B": {"marks": [[[8, 2], [8, 3]], [[8, 10], [8, 11]]], "headings": "SS", "uses": [4, 0, 4], "joint": [4, 0, 0, 4]}},
+    {"name": "same-4", "period": 64, "index": 20, "per_time": 134, "contacts": 270, "site_types": 134, "contact_types": 135, "grant": "axis and unsigned turn", "movements": 8, "forced": 6, "impossible": 8, "A": {"marks": [[[-22, 4], [-22, 5]], [[54, 20], [54, 21]]], "headings": "SS", "uses": [2, 4, 2], "joint": [2, 2, 2, 2]}, "B": {"marks": [[[16, 4], [16, 5]], [[16, 20], [16, 21]]], "headings": "SS", "uses": [4, 0, 4], "joint": [4, 0, 0, 4]}}
+  ]
+}

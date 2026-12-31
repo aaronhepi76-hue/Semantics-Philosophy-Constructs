@@ -1,0 +1,1532 @@
+{
+  "units": "K=34 per time, D=4. Wire 2i leaves early and 2i+1 leaves late. Snapshots after t transitions map current directed wires to starting role, turns modulo eight and first subsequent encounter (null until then, true if opposite role). Stops add the signal. Edits give t, wire, previous and donor sum. Subsets of size 0 to 4 number 1,4,6,4,1. The isolated probe is always the leaf (-1,-1).",
+  "comparison": "Relative transfers use matching projected contacts at the same elapsed time on different physical loops. No common active directed wire at any equal clock in A and B. At fixed routing and turn table a directed wire and elapsed time fix the sum. Same-wire transfers use a changed global turn convention on the same film. Both directions of this exchange gave the same outcomes.",
+  "wires": {
+    "0": [
+      [
+        -6,
+        0
+      ],
+      [
+        -6,
+        1
+      ]
+    ],
+    "1": [
+      [
+        -6,
+        1
+      ],
+      [
+        -6,
+        0
+      ]
+    ],
+    "5": [
+      [
+        -6,
+        1
+      ],
+      [
+        -6,
+        2
+      ]
+    ],
+    "6": [
+      [
+        -6,
+        2
+      ],
+      [
+        -5,
+        2
+      ]
+    ],
+    "10": [
+      [
+        -4,
+        0
+      ],
+      [
+        -3,
+        0
+      ]
+    ],
+    "19": [
+      [
+        -3,
+        4
+      ],
+      [
+        -4,
+        4
+      ]
+    ],
+    "20": [
+      [
+        -2,
+        0
+      ],
+      [
+        -3,
+        0
+      ]
+    ],
+    "21": [
+      [
+        -3,
+        0
+      ],
+      [
+        -2,
+        0
+      ]
+    ],
+    "23": [
+      [
+        -2,
+        1
+      ],
+      [
+        -2,
+        0
+      ]
+    ],
+    "30": [
+      [
+        -2,
+        4
+      ],
+      [
+        -3,
+        4
+      ]
+    ],
+    "32": [
+      [
+        -2,
+        4
+      ],
+      [
+        -2,
+        3
+      ]
+    ],
+    "33": [
+      [
+        -2,
+        3
+      ],
+      [
+        -2,
+        4
+      ]
+    ],
+    "39": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "40": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "41": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "46": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "47": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "48": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "50": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "55": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "64": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "65": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "67": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "68": [
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "70": [
+      [
+        4,
+        6
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "73": [
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "74": [
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "75": [
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ]
+    ],
+    "85": [
+      [
+        7,
+        4
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "88": [
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "90": [
+      [
+        8,
+        4
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "92": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ]
+    ],
+    "93": [
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "98": [
+      [
+        8,
+        8
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "99": [
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "101": [
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "106": [
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "107": [
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "108": [
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        4
+      ]
+    ],
+    "117": [
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "118": [
+      [
+        10,
+        8
+      ],
+      [
+        11,
+        8
+      ]
+    ],
+    "119": [
+      [
+        11,
+        8
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "121": [
+      [
+        11,
+        4
+      ],
+      [
+        12,
+        4
+      ]
+    ],
+    "128": [
+      [
+        12,
+        8
+      ],
+      [
+        11,
+        8
+      ]
+    ],
+    "132": [
+      [
+        14,
+        6
+      ],
+      [
+        13,
+        6
+      ]
+    ],
+    "135": [
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        6
+      ]
+    ],
+    "138": [
+      [
+        14,
+        8
+      ],
+      [
+        14,
+        7
+      ]
+    ],
+    "139": [
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ]
+    ]
+  },
+  "films": {
+    "A": {
+      "marks": [
+        10,
+        59
+      ],
+      "uses": [
+        2,
+        4,
+        2
+      ],
+      "permissions": {
+        "initial": 1180591620717411303423,
+        "after_singles": 1180445253729521496063,
+        "permitted": 1180445253729521496063,
+        "settled": 37,
+        "allotted": 372206993408
+      },
+      "stop_after": 32,
+      "stops": {
+        "20": [
+          0,
+          0,
+          false,
+          true
+        ],
+        "21": [
+          1,
+          0,
+          false,
+          true
+        ],
+        "118": [
+          0,
+          0,
+          false,
+          true
+        ],
+        "119": [
+          1,
+          0,
+          false,
+          true
+        ]
+      },
+      "measurements": {
+        "terminal_residues": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "raised": 4,
+        "held": true,
+        "pulse_absent": false,
+        "pulse_present": true
+      },
+      "read": [
+        {
+          "pulse": false,
+          "ordinary": false,
+          "cut": false,
+          "probe_inverted": false,
+          "restored": false,
+          "recalculation_ignoring_edit": false
+        },
+        {
+          "pulse": true,
+          "ordinary": true,
+          "cut": false,
+          "probe_inverted": false,
+          "restored": true,
+          "recalculation_ignoring_edit": true
+        }
+      ],
+      "snapshots": {
+        "0": {
+          "20": [
+            0,
+            0,
+            null
+          ],
+          "21": [
+            1,
+            0,
+            null
+          ],
+          "118": [
+            0,
+            0,
+            null
+          ],
+          "119": [
+            1,
+            0,
+            null
+          ]
+        },
+        "5": {
+          "5": [
+            0,
+            1,
+            null
+          ],
+          "30": [
+            1,
+            6,
+            null
+          ],
+          "135": [
+            0,
+            1,
+            null
+          ],
+          "108": [
+            1,
+            6,
+            null
+          ]
+        },
+        "6": {
+          "6": [
+            0,
+            2,
+            null
+          ],
+          "19": [
+            1,
+            6,
+            null
+          ],
+          "132": [
+            0,
+            2,
+            null
+          ],
+          "121": [
+            1,
+            6,
+            null
+          ]
+        },
+        "12": {
+          "32": [
+            0,
+            3,
+            null
+          ],
+          "1": [
+            1,
+            5,
+            null
+          ],
+          "106": [
+            0,
+            3,
+            null
+          ],
+          "139": [
+            1,
+            5,
+            null
+          ]
+        },
+        "15": {
+          "23": [
+            0,
+            3,
+            null
+          ],
+          "10": [
+            1,
+            4,
+            null
+          ],
+          "117": [
+            0,
+            3,
+            null
+          ],
+          "128": [
+            1,
+            4,
+            null
+          ]
+        },
+        "16": {
+          "20": [
+            0,
+            4,
+            false
+          ],
+          "21": [
+            1,
+            4,
+            false
+          ],
+          "118": [
+            0,
+            4,
+            false
+          ],
+          "119": [
+            1,
+            4,
+            false
+          ]
+        },
+        "20": {
+          "0": [
+            0,
+            5,
+            false
+          ],
+          "33": [
+            1,
+            3,
+            false
+          ],
+          "138": [
+            0,
+            5,
+            false
+          ],
+          "107": [
+            1,
+            3,
+            false
+          ]
+        },
+        "31": {
+          "23": [
+            0,
+            7,
+            false
+          ],
+          "10": [
+            1,
+            0,
+            false
+          ],
+          "117": [
+            0,
+            7,
+            false
+          ],
+          "128": [
+            1,
+            0,
+            false
+          ]
+        }
+      },
+      "true_reads_after_interrupting_n": [
+        1,
+        4,
+        6,
+        4,
+        0
+      ],
+      "relative_transfer": {
+        "edits": [
+          [
+            12,
+            32,
+            3,
+            7
+          ],
+          [
+            12,
+            106,
+            3,
+            7
+          ],
+          [
+            12,
+            1,
+            5,
+            1
+          ],
+          [
+            12,
+            139,
+            5,
+            1
+          ]
+        ],
+        "outcomes": [
+          {
+            "changed": 0,
+            "subsets": 1,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "raised": 4,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 1,
+            "subsets": 4,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "raised": 3,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 2,
+            "subsets": 6,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              0,
+              4,
+              4
+            ],
+            "raised": 2,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 3,
+            "subsets": 4,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              4,
+              4,
+              4
+            ],
+            "raised": 1,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 4,
+            "subsets": 1,
+            "restored_at_20": true,
+            "terminal_residues": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "raised": 0,
+            "held": false,
+            "pulse_absent": false,
+            "pulse_present": false
+          }
+        ],
+        "edits_at_other_clocks_with_same_outcomes": [
+          [
+            15,
+            23,
+            3,
+            7
+          ],
+          [
+            15,
+            117,
+            3,
+            7
+          ],
+          [
+            5,
+            30,
+            6,
+            2
+          ],
+          [
+            5,
+            108,
+            6,
+            2
+          ]
+        ]
+      },
+      "same_wire_opposite_convention": {
+        "edits": [
+          [
+            6,
+            6,
+            2,
+            6
+          ],
+          [
+            6,
+            132,
+            2,
+            6
+          ],
+          [
+            5,
+            30,
+            6,
+            2
+          ],
+          [
+            5,
+            108,
+            6,
+            2
+          ]
+        ],
+        "outcomes": [
+          {
+            "changed": 0,
+            "subsets": 1,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "raised": 4,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 1,
+            "subsets": 4,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "raised": 3,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 2,
+            "subsets": 6,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              0,
+              4,
+              4
+            ],
+            "raised": 2,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 3,
+            "subsets": 4,
+            "restored_at_20": true,
+            "terminal_residues": [
+              0,
+              4,
+              4,
+              4
+            ],
+            "raised": 1,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 4,
+            "subsets": 1,
+            "restored_at_20": true,
+            "terminal_residues": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "raised": 0,
+            "held": false,
+            "pulse_absent": false,
+            "pulse_present": false
+          }
+        ]
+      }
+    },
+    "B": {
+      "marks": [
+        20,
+        49
+      ],
+      "uses": [
+        4,
+        0,
+        4
+      ],
+      "permissions": {
+        "initial": 1180591620717411303423,
+        "after_singles": 1180445253729521496063,
+        "permitted": 1180445253729521496063,
+        "settled": 37,
+        "allotted": 372206993408
+      },
+      "stop_after": 32,
+      "stops": {
+        "40": [
+          0,
+          4,
+          false,
+          false
+        ],
+        "41": [
+          1,
+          4,
+          false,
+          false
+        ],
+        "98": [
+          0,
+          4,
+          false,
+          false
+        ],
+        "99": [
+          1,
+          4,
+          false,
+          false
+        ]
+      },
+      "measurements": {
+        "terminal_residues": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "raised": 0,
+        "held": false,
+        "pulse_absent": false,
+        "pulse_present": false
+      },
+      "read": [
+        {
+          "pulse": false,
+          "ordinary": false,
+          "cut": false,
+          "probe_inverted": false,
+          "restored": false,
+          "recalculation_ignoring_edit": false
+        },
+        {
+          "pulse": true,
+          "ordinary": false,
+          "cut": false,
+          "probe_inverted": true,
+          "restored": false,
+          "recalculation_ignoring_edit": false
+        }
+      ],
+      "snapshots": {
+        "0": {
+          "40": [
+            0,
+            0,
+            null
+          ],
+          "41": [
+            1,
+            0,
+            null
+          ],
+          "98": [
+            0,
+            0,
+            null
+          ],
+          "99": [
+            1,
+            0,
+            null
+          ]
+        },
+        "5": {
+          "67": [
+            0,
+            7,
+            null
+          ],
+          "48": [
+            1,
+            2,
+            null
+          ],
+          "73": [
+            0,
+            7,
+            null
+          ],
+          "90": [
+            1,
+            2,
+            null
+          ]
+        },
+        "6": {
+          "68": [
+            0,
+            0,
+            null
+          ],
+          "55": [
+            1,
+            2,
+            null
+          ],
+          "70": [
+            0,
+            0,
+            null
+          ],
+          "85": [
+            1,
+            2,
+            null
+          ]
+        },
+        "12": {
+          "92": [
+            0,
+            7,
+            null
+          ],
+          "75": [
+            1,
+            1,
+            null
+          ],
+          "46": [
+            0,
+            7,
+            null
+          ],
+          "65": [
+            1,
+            1,
+            null
+          ]
+        },
+        "15": {
+          "101": [
+            0,
+            7,
+            null
+          ],
+          "88": [
+            1,
+            2,
+            null
+          ],
+          "39": [
+            0,
+            7,
+            null
+          ],
+          "50": [
+            1,
+            2,
+            null
+          ]
+        },
+        "16": {
+          "98": [
+            0,
+            6,
+            false
+          ],
+          "99": [
+            1,
+            2,
+            false
+          ],
+          "40": [
+            0,
+            6,
+            false
+          ],
+          "41": [
+            1,
+            2,
+            false
+          ]
+        },
+        "20": {
+          "74": [
+            0,
+            5,
+            false
+          ],
+          "93": [
+            1,
+            3,
+            false
+          ],
+          "64": [
+            0,
+            5,
+            false
+          ],
+          "47": [
+            1,
+            3,
+            false
+          ]
+        },
+        "31": {
+          "39": [
+            0,
+            5,
+            false
+          ],
+          "50": [
+            1,
+            4,
+            false
+          ],
+          "101": [
+            0,
+            5,
+            false
+          ],
+          "88": [
+            1,
+            4,
+            false
+          ]
+        }
+      },
+      "true_reads_after_interrupting_n": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "relative_transfer": {
+        "edits": [
+          [
+            12,
+            46,
+            7,
+            3
+          ],
+          [
+            12,
+            92,
+            7,
+            3
+          ],
+          [
+            12,
+            65,
+            1,
+            5
+          ],
+          [
+            12,
+            75,
+            1,
+            5
+          ]
+        ],
+        "outcomes": [
+          {
+            "changed": 0,
+            "subsets": 1,
+            "restored_at_20": false,
+            "terminal_residues": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "raised": 0,
+            "held": false,
+            "pulse_absent": false,
+            "pulse_present": false
+          },
+          {
+            "changed": 1,
+            "subsets": 4,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              4,
+              4,
+              4
+            ],
+            "raised": 1,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 2,
+            "subsets": 6,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              0,
+              4,
+              4
+            ],
+            "raised": 2,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 3,
+            "subsets": 4,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "raised": 3,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 4,
+            "subsets": 1,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "raised": 4,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          }
+        ],
+        "edits_at_other_clocks_with_same_outcomes": [
+          [
+            15,
+            39,
+            7,
+            3
+          ],
+          [
+            15,
+            101,
+            7,
+            3
+          ],
+          [
+            5,
+            48,
+            2,
+            6
+          ],
+          [
+            5,
+            90,
+            2,
+            6
+          ]
+        ]
+      },
+      "same_wire_opposite_convention": {
+        "edits": [
+          [
+            16,
+            40,
+            6,
+            2
+          ],
+          [
+            16,
+            98,
+            6,
+            2
+          ],
+          [
+            5,
+            48,
+            2,
+            6
+          ],
+          [
+            5,
+            90,
+            2,
+            6
+          ]
+        ],
+        "outcomes": [
+          {
+            "changed": 0,
+            "subsets": 1,
+            "restored_at_20": false,
+            "terminal_residues": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "raised": 0,
+            "held": false,
+            "pulse_absent": false,
+            "pulse_present": false
+          },
+          {
+            "changed": 1,
+            "subsets": 4,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              4,
+              4,
+              4
+            ],
+            "raised": 1,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 2,
+            "subsets": 6,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              0,
+              4,
+              4
+            ],
+            "raised": 2,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 3,
+            "subsets": 4,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "raised": 3,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          },
+          {
+            "changed": 4,
+            "subsets": 1,
+            "restored_at_20": false,
+            "terminal_residues": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "raised": 4,
+            "held": true,
+            "pulse_absent": false,
+            "pulse_present": true
+          }
+        ]
+      }
+    }
+  },
+  "nonzero_control_B": {
+    "edits": [
+      [
+        15,
+        50,
+        2,
+        4
+      ],
+      [
+        15,
+        88,
+        2,
+        4
+      ]
+    ],
+    "first_only": {
+      "terminal_residues": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "raised": 0,
+      "held": false,
+      "pulse_absent": false,
+      "pulse_present": false
+    },
+    "result": {
+      "terminal_residues": [
+        4,
+        4,
+        6,
+        6
+      ],
+      "raised": 0,
+      "held": false,
+      "pulse_absent": false,
+      "pulse_present": false
+    },
+    "restored": {
+      "terminal_residues": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "raised": 0,
+      "held": false,
+      "pulse_absent": false,
+      "pulse_present": false
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "all_orientations": {
+    "counts": {
+      "both_and_neither": 220588,
+      "both_and_neither_and_mixed": 192824,
+      "legal": 4626,
+      "mixed": 506938,
+      "movements": 30714,
+      "omission_checks": 78196,
+      "pairs": 553264,
+      "shapes": 4630
+    },
+    "projections": {
+      "diagonal": {
+        "different reports": 245590,
+        "equal reports": 10728,
+        "finally_equal_both_neither": 9042,
+        "fixed": 42622,
+        "initially_equal_both_neither": 95730,
+        "later_difference_with_no_mixed_use": 3720,
+        "latest_first_difference": 5,
+        "one variable": 181724,
+        "shared end": 72600,
+        "started_equal_then_differed": 111452
+      },
+      "vertical": {
+        "different reports": 244036,
+        "equal reports": 12282,
+        "finally_equal_both_neither": 10535,
+        "fixed": 42622,
+        "initially_equal_both_neither": 80513,
+        "later_difference_with_no_mixed_use": 11380,
+        "latest_first_difference": 5,
+        "one variable": 181724,
+        "shared end": 72600,
+        "started_equal_then_differed": 88767
+      }
+    }
+  },
+  "operations": "K=7. Full records ranked centrally between visits. Individual and conditional masks from independent cycle calculation. All references checked by direct enumeration.",
+  "representatives": {
+    "counts": {
+      "both_and_neither": 30183,
+      "both_and_neither_and_mixed": 26235,
+      "legal": 633,
+      "mixed": 68484,
+      "movements": 4186,
+      "omission_checks": 10633,
+      "pairs": 74894,
+      "shapes": 634
+    },
+    "projections": {
+      "diagonal": {
+        "different reports": 33927,
+        "equal reports": 1457,
+        "finally_equal_both_neither": 1201,
+        "fixed": 5644,
+        "initially_equal_both_neither": 13097,
+        "later_difference_with_no_mixed_use": 595,
+        "latest_first_difference": 5,
+        "one variable": 23840,
+        "shared end": 10026,
+        "started_equal_then_differed": 15439
+      },
+      "vertical": {
+        "different reports": 33736,
+        "equal reports": 1648,
+        "finally_equal_both_neither": 1441,
+        "fixed": 5644,
+        "initially_equal_both_neither": 10726,
+        "later_difference_with_no_mixed_use": 1313,
+        "latest_first_difference": 5,
+        "one variable": 23840,
+        "shared end": 10026,
+        "started_equal_then_differed": 11955
+      }
+    }
+  },
+  "reversed_representatives": {
+    "counts": {
+      "both_and_neither": 30183,
+      "both_and_neither_and_mixed": 26235,
+      "legal": 633,
+      "mixed": 68484,
+      "movements": 4186,
+      "omission_checks": 10633,
+      "pairs": 74894,
+      "shapes": 634
+    },
+    "projections": {
+      "diagonal": {
+        "different reports": 33897,
+        "equal reports": 1487,
+        "finally_equal_both_neither": 1202,
+        "fixed": 5644,
+        "initially_equal_both_neither": 13097,
+        "later_difference_with_no_mixed_use": 595,
+        "latest_first_difference": 5,
+        "one variable": 23840,
+        "shared end": 10026,
+        "started_equal_then_differed": 15409
+      },
+      "vertical": {
+        "different reports": 33794,
+        "equal reports": 1590,
+        "finally_equal_both_neither": 1441,
+        "fixed": 5644,
+        "initially_equal_both_neither": 10726,
+        "later_difference_with_no_mixed_use": 1313,
+        "latest_first_difference": 5,
+        "one variable": 23840,
+        "shared end": 10026,
+        "started_equal_then_differed": 12013
+      }
+    }
+  },
+  "subsets": {
+    "counts": {
+      "both_and_neither": 1263,
+      "both_and_neither_and_mixed": 933,
+      "legal": 363,
+      "mixed": 6208,
+      "movements": 604,
+      "omission_checks": 2763,
+      "pairs": 8184,
+      "shapes": 1126
+    },
+    "projections": {
+      "diagonal": {
+        "different reports": 1711,
+        "equal reports": 33,
+        "finally_equal_both_neither": 0,
+        "fixed": 3974,
+        "initially_equal_both_neither": 407,
+        "later_difference_with_no_mixed_use": 28,
+        "latest_first_difference": 3,
+        "one variable": 1324,
+        "shared end": 1142,
+        "started_equal_then_differed": 763
+      },
+      "vertical": {
+        "different reports": 1708,
+        "equal reports": 36,
+        "finally_equal_both_neither": 8,
+        "fixed": 3974,
+        "initially_equal_both_neither": 435,
+        "later_difference_with_no_mixed_use": 150,
+        "latest_first_difference": 3,
+        "one variable": 1324,
+        "shared end": 1142,
+        "started_equal_then_differed": 712
+      }
+    }
+  },
+  "units": "One graph per input. All unordered pairs of distinct contacts. Tally counts include only legal films after the initial shape count. Largest first difference among pairs initially equal at two variable sources which differ later. Reversal uses the other time role on each point."
+}

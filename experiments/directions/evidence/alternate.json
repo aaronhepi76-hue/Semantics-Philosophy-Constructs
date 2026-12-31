@@ -1,0 +1,85 @@
+{
+  "name": "north",
+  "period": 38,
+  "index": 1,
+  "per_time": 86,
+  "contacts": 174,
+  "site_types": 86,
+  "contact_types": 87,
+  "grant": "north",
+  "movements": 8,
+  "forced": 10,
+  "impossible": 12,
+  "A": {
+    "marks": [
+      [
+        [
+          -32,
+          2
+        ],
+        [
+          -32,
+          1
+        ]
+      ],
+      [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    ],
+    "headings": "NN",
+    "uses": [
+      2,
+      4,
+      2
+    ],
+    "joint": [
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "B": {
+    "marks": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          -25,
+          1
+        ],
+        [
+          -25,
+          0
+        ]
+      ]
+    ],
+    "headings": "NN",
+    "uses": [
+      4,
+      0,
+      4
+    ],
+    "joint": [
+      4,
+      0,
+      0,
+      4
+    ]
+  }
+}
