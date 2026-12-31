@@ -1,5 +1,7 @@
 # What should we try next?
 
+[Which use would a direction change?](relative-turn/scope.md) · [Changing two earlier sources separately](without-a-start/two-sources.md)
+
 [Could a sense of direction make a joint difference available?](relative-turn/question.md) · [Two marked steps](../papers/one-number.md#how-much-of-a-combination-survives)
 
 ## A step without an origin signal

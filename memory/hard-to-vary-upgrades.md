@@ -638,3 +638,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Without a start · baf5df2 | Missed | Force the two C responses into the exchanged values as they are written. After the solitary t the whole field agrees with the gain exchange. |
 | Without a start · 57260d4 | Missed | Withhold R in A, force C at (2,2) alone. The B-to-B block returns. Restoring C at (3,3) alone cannot restore it. |
 | Without a start · 57260d4 | Missed | Withhold Z at (0,2) in A in place of (3,2). Different C responses disappear. Both changes permit the same crossing. |
+| Relative turn · 5396993 | Missed | Two loops at the ends and a double length loop in the middle. Even connectors with a compulsory central leaf preserve the earlier role at each attachment when the marks move. |
+| Relative turn · 5396993 | Missed | With both and neither feasible, a face of the allowed component meeting one mark permits a mixed use. Over two marked encounters one circuit gives 4 modulo 8, two give 0. |
