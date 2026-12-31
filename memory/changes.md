@@ -86,6 +86,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which side remains accessible after the same pulse pattern returns?](#repeating-pulses)
 - [How long can an earlier difference still direct later activity?](#later-access)
 - [Can an earlier property affect a place before the compulsory route fires?](#compulsory-and-permitted)
+- [Does the shape of a movement determine what the receiver will do?](#loops-and-delivery)
 
 ## level
 
@@ -1234,5 +1235,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — This is a supplied geometry and rhythm. Inference about what could have happened is separate from the actual delivery. Equal pulses cannot identify a unique physical history. More than two potential neighbours, joint uses and signals arriving from outside require further treatment.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [earlier-colour](studies.md#earlier-colour), [earlier-neighbour](README.md#earlier-neighbour), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shape-of-movement](README.md#shape-of-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [which-neighbour](../reports/which-neighbour/README.md) · [earlier-colours.md](../papers/earlier-colours.md) · [use.json](../experiments/earlier-colour/evidence/use.json) · [extra.json](../experiments/earlier-colour/evidence/extra.json)
+
+## loops-and-delivery
+
+**Does the shape of a movement determine what the receiver will do?** · qualified
+
+**Earlier** — The ring could exclude impossible steps using the sole available choice at an end. It was easy to carry this expectation to other spatial layouts and to identify the next firing of a receiver with a new delivery.
+
+**Current reading** — In a network where no edge is on two different cycles, an added return operation leaves independent loops and compulsory pairs. Two filled two-by-three rectangles are the first square-lattice failure. A second receiving pulse can be due to its prior participation without any new red delivery.
+
+**Why** — The movement graph and the circuit have different relations. Each rectangle requires all its own places. The field has no point with one option and no loop with one branch. Earlier coactivity alters which later pulses elicit a response.
+
+**Keep** — The ring result and the conditional movement argument hold. Neither chain compression nor a path dedicated to each possible start establishes that a recipient needs to recognise the origin. The first full camera test covers both parity parts with a single read. The 278-site trial covers one.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [motion-topology](studies.md#motion-topology), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shape-of-movement](README.md#shape-of-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [start-of-a-signal](README.md#start-of-a-signal), [where-entered](README.md#where-entered). [going-round.md](../papers/going-round.md) · [first-grid-failure.md](../papers/first-grid-failure.md) · [moving-square](../reports/moving-square/README.md) · [second.json](../experiments/motion-topology/evidence/second.json) · [camera.json](../experiments/motion-topology/evidence/camera.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

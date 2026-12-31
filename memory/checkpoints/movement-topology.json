@@ -1,0 +1,44 @@
+{
+  "id": "movement-topology",
+  "parents": [
+    "after-earlier-colour"
+  ],
+  "action": "advance",
+  "note": "The topology of possible contacts settles combinations that colour lists can lose. The two rules can pass a mathematically impossible colour. A receiver can also fire again without that colour reaching it.",
+  "focus": "start-of-a-signal",
+  "returns": [],
+  "updates": {
+    "shape-of-movement": {
+      "state": "done",
+      "last": "Time roles and the incidence of marked steps survive chain reduction. A circuit uses returns selectively. No movement can use a single crossing of two filled two-by-three rectangles, but the circuit passes it. The first and second uses of a receiver have different conditions.",
+      "next": "Reopen for the effect of silent sites on a repeat, an open camera, or continuous motion. Full first-use coverage across two time parts is distinct from the single parity test.",
+      "refs": [
+        "reports/moving-square/README.md",
+        "papers/first-grid-failure.md",
+        "experiments/motion-topology/README.md",
+        "papers/going-round.md"
+      ]
+    },
+    "start-of-a-signal": {
+      "title": "Is it necessary to tell where a signal started?",
+      "why": "The return circuit was given different paths for distinct starts, yet some collective restrictions do not act. The role of considering an origin remains unsettled.",
+      "state": "active",
+      "last": "We kept possible starts separate. Exchanging two weights at one final turn in opposite films changed both responses under controlled contributions. This does not show that all mechanisms must trace origins.",
+      "next": "Criticise the question before constructing an alternative. Separate individual availability, joint restrictions, timing and repeated use. State which neighbourhoods and signals a local site receives.",
+      "test": "Keep exactly the same contacts. Try to make the impossible crossing act differently without supplying any complete assignment, means of recognising returns or distinguished origin. Keep the colour independent.",
+      "depends": [
+        "motion-topology",
+        "anonymous-reports",
+        "automatic",
+        "credit",
+        "logic"
+      ],
+      "refs": [
+        "agenda/without-a-start/question.md",
+        "reports/moving-square/README.md",
+        "reports/count-together/reservation.md"
+      ]
+    }
+  },
+  "told": []
+}

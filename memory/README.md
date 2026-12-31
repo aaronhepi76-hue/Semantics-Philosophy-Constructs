@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-earlier-colour](checkpoints/after-earlier-colour.json)
+Latest recorded in this copy · [after-loops](checkpoints/after-loops.json)
 
-## shape-of-movement
+## start-of-a-signal
 
-**What is preserved by the topology of possible movements?** · active
+**Is it necessary to tell where a signal started?** · active
 
-A chain can be reduced on paper. When each site has several competitors a collective restriction may still block a route. Determine which features of a network suffice, what timing is lost and how an actual receiver could be affected.
+The return circuit was given different paths for distinct starts, yet some collective restrictions do not act. The role of considering an origin remains unsettled.
 
-**Last decision** — The possibility of reducing chains and the failure of individual restrictions on a grid direct us to what a changing field might form and use.
+**Last decision** — A control shows what the particular wire does. It cannot establish that recognising origins is indispensable for individual steps.
 
-**Last checked** — Reviewed the question of which details matter. The closed ring result and its replays do not give a mechanism for all geometries.
+**Last checked** — The marked reduction, first failure, changing field and crossed controls are complete. No camera edges have been opened.
 
-**Next** — Specify the topological reduction, the marks it requires, counterexamples and a test of its physical use. Review the proposed theory and possible refutations before trials.
+**Next** — Audit the question about indispensable origin information before theory, attempted refutation and execution.
 
-**What would change this** — Compare a chain extended by two links, marked adjacency, and an unbranched interval with the earlier and later ends exchanged. Try a closed square film where no end has one option and yet one movement is impossible.
+**What would change this** — Keep exactly the same contacts. Try to make the impossible crossing act differently without supplying any complete assignment, means of recognising returns or distinguished origin. Keep the colour independent.
 
-Review if these change — [earlier-colour](studies.md#earlier-colour), [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/moving-square/question.md) · [topology-question.md](../agenda/moving-square/topology-question.md) · [reservation.md](../reports/count-together/reservation.md) · [earlier-colours.md](../papers/earlier-colours.md)
+Review if these change — [motion-topology](studies.md#motion-topology), [anonymous-reports](studies.md#anonymous-reports), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/without-a-start/question.md) · [moving-square](../reports/moving-square/README.md) · [reservation.md](../reports/count-together/reservation.md)
 
 ## Before continuing
 
@@ -316,6 +316,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [earlier-colour-checked](checkpoints/earlier-colour-checked.json) → [shape-of-movement](README.md#shape-of-movement). Earlier uses of the glossary concern the distinction between a late signal and an earlier effect. The ring result changes no earlier record. The previous survey has its own return conditions. Deferred work on colour and timing keeps its own grants.
 - [earlier-colour-explained](checkpoints/earlier-colour-explained.json) → [shape-of-movement](README.md#shape-of-movement). Reported the extra-round comparison, the two different interruptions and the difference between topological equivalence and adjacency.
 - [after-earlier-colour](checkpoints/after-earlier-colour.json) → [shape-of-movement](README.md#shape-of-movement). The possibility of reducing chains and the failure of individual restrictions on a grid direct us to what a changing field might form and use.
+- [movement-topology](checkpoints/movement-topology.json) → [start-of-a-signal](README.md#start-of-a-signal). The topology of possible contacts settles combinations that colour lists can lose. The two rules can pass a mathematically impossible colour. A receiver can also fire again without that colour reaching it.
+- [loops-checked](checkpoints/loops-checked.json) → [start-of-a-signal](README.md#start-of-a-signal). No earlier ring or individual-contact calculation depended on repeated use of a receiving row in the square. The changed comparison extends the field study. Other active work keeps its stated input restrictions.
+- [loops-explained](checkpoints/loops-explained.json) → [start-of-a-signal](README.md#start-of-a-signal). Reported the minimum failure, extra colour on reuse, origin control and correction from one parity to both.
+- [after-loops](checkpoints/after-loops.json) → [start-of-a-signal](README.md#start-of-a-signal). A control shows what the particular wire does. It cannot establish that recognising origins is indispensable for individual steps.
 
 ## survey
 
@@ -810,5 +814,11 @@ Review if these change — [simultaneous-lights](studies.md#simultaneous-lights)
 **Completed** · Which earlier neighbour can affect this arrival?. On the ring the location of one vacancy per earlier run determines the route. The changing field uses an unblocked route to pass a colour. An exchange at one destination changes dependence on an earlier property while leaving the other use fixed.
 
 Review if these change — [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [anonymous-reports](studies.md#anonymous-reports), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [which-neighbour](../reports/which-neighbour/README.md) · [earlier-colours.md](../papers/earlier-colours.md) · [earlier-colour](../experiments/earlier-colour/README.md)
+
+## shape-of-movement
+
+**Completed** · What is preserved by the topology of possible movements?. Time roles and the incidence of marked steps survive chain reduction. A circuit uses returns selectively. No movement can use a single crossing of two filled two-by-three rectangles, but the circuit passes it. The first and second uses of a receiver have different conditions.
+
+Review if these change — [earlier-colour](studies.md#earlier-colour), [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [moving-square](../reports/moving-square/README.md) · [first-grid-failure.md](../papers/first-grid-failure.md) · [motion-topology](../experiments/motion-topology/README.md) · [going-round.md](../papers/going-round.md)
 
 *Generated from the [working records](guide.md). Change the records first.*
