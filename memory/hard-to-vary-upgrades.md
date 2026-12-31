@@ -668,3 +668,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | One site and the field · 0aead0b | Missed | Spacing one, 3 by 2 screen, outward North at (1,0). Vary EW by simultaneous bright ends. Three available strengths but a constant watched output. |
 | One site and the field · 0aead0b | Missed | The lower count uses freely chosen past pictures. For positive exponents both unbounded sets are countably infinite. |
 | One chance · bc77752 | Missed | Three sites. A preceding forced triple can recur in the row rotations. Define its unused code. |
+| Bounds · aa930b0 | Caught | A constant bit has period three. Only a least eventual period divisible by three excludes the one-way binary design. |
+| Bounds · aa930b0 | Missed | The programmed source counter of modulus three explicitly stores phase. The inference from rhythm alone is at issue. |

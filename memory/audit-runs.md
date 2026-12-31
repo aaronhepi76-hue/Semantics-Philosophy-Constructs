@@ -517,3 +517,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One site and the whole field](../papers/one-outlet-for-a-whole-screen.md) at 0aead0b. One 1.1a comparison. End the construction for an unavailable outlet. Choose a route per centre. State the past-input grant and exact length for the counting argument. Compare growth at bounded lengths.
 
 [One chance to tell](../papers/one-chance-to-tell.md) at bc77752. One 1.1a comparison. Clarify the comparison at the transfer, the scope after clearing, binary width with no separate length signal and the code on a forced triple. The exact message count beyond binary width is a further deduction requiring its own check.
+
+[First messages](../papers/one-chance-to-tell.md) and [rhythms](../papers/what-a-rhythm-requires.md) at aa930b0. One 1.1a comparison. The two exact constructions survive. State least eventual period, fix the preparation and distinguish a deliberately installed counter from attributing number representation from behaviour. The overview link awaits the synthesis.
