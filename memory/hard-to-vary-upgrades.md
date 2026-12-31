@@ -647,3 +647,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Relative turn · 93e0d96 | Caught | One turn latch per site. Distinct final contact transmissions are in the pairing calculation only. |
 | Relative turn · 93e0d96 | Caught | In the source calculation sign inversion was run. Independent reversal of the order of kinds was absent. |
 | Relative turn · 54c3829 | Caught | Copy left on the 268-site B. All contacts remain, 26 refinements replace 27 and omission broadcasts are bypassed. |
+| Common motion · a3c62c5 | Caught | All individually possible contacts sharing one axis suffices directly. An extra uniqueness computation is unnecessary. |
+| Common motion · a3c62c5 | Missed | Three by two. Arrivals (1,0) and (2,1) each allow east but cannot both arrive east. Square with forced arm to (3,0) allows optional agreement with (1,0). |
