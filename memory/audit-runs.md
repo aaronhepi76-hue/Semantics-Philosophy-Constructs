@@ -473,3 +473,7 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Marked steps and the return rule](../agenda/moving-square/return.md) at 22c66ca. One 1.1a comparison. Follow the fixed neighbour under extension. Isolate the four directed returns, single-end influence and wrong-origin control. Separate restoration on the same past from repetition on the changed field.
 
 [The topology of the movement and the physical read](../reports/moving-square/README.md) at f2be17c. One 1.1a comparison. Limit the initial 219 readings to a fixed parity component. Any active extra input can trip the original diversion. Compare an exchange at the very same last turn.
+
+[Both time roles and exchanging two read weights](../agenda/moving-square/coverage.md) at 059b2a0. One 1.1a comparison. State the time of the minimum failure, the permission to swap and the difference between a specific read path and an initial block that agrees on two films. [The separating case](../agenda/moving-square/rival.md) was subsequently checked.
+
+[Recognising a signal's starting point](../agenda/without-a-start/question.md) at 8c8ae43. One 1.1a comparison. Distinguish a multiset from a set and a marked joint pattern from individual supports. Separate local completion from a provision for time. Keep colour away from internal step permissions.

@@ -1,0 +1,79 @@
+{
+  "chain": [
+    {
+      "extra": [
+        [
+          "D",
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "r"
+        ]
+      ],
+      "rounds": 1,
+      "sites": 403
+    },
+    {
+      "extra": [],
+      "rounds": 2,
+      "sites": 742
+    }
+  ],
+  "other_contacts": [
+    {
+      "film": "squares",
+      "group_at_40": 27,
+      "red_at_Q": {
+        "a": false,
+        "left": true,
+        "middle": false,
+        "tip": false,
+        "w": true
+      },
+      "selection_and_substitute_identical": true
+    },
+    {
+      "film": "chain",
+      "group_at_40": 49,
+      "red_at_Q": {
+        "a": true,
+        "left": false,
+        "middle": true,
+        "tip": true,
+        "w": false
+      },
+      "selection_and_substitute_identical": true
+    },
+    {
+      "film": "only_P_Q",
+      "group_at_40": 13,
+      "red_at_Q": {
+        "a": true,
+        "left": false,
+        "middle": false,
+        "tip": false,
+        "w": true
+      },
+      "selection_and_substitute_identical": false
+    }
+  ],
+  "swaps": {
+    "allowed": {
+      "colourings": 47961,
+      "movements": 3364,
+      "occupied_pairs": 2025
+    },
+    "forbidden": {
+      "colourings": 36405,
+      "movements": 1803,
+      "occupied_pairs": 1536
+    }
+  }
+}

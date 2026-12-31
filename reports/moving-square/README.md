@@ -4,7 +4,7 @@
 
 **Yes, topological analysis helps here.** There are two different arrangements to examine. One tells us which movements of the lights are possible together. The other tells us which earlier signals inside Ada can affect a later response. A relation in one can be absent from the other. We can even show that happening in a specific field.
 
-## Start with the smallest failure
+## Start with the smallest lasting failure
 
 Imagine two groups of lights. On each side there are three earlier lights and three later places. The only step between the groups goes from an earlier light in one group to a later place in the other. If the light crosses, who can take the place it leaves unfilled on its own side? Nobody. There is no step going back.
 
@@ -12,7 +12,9 @@ The whole arrangement rules the step out. There are nine different ways for all 
 
 Why did this happen? She had two ways of blocking a route. One used the fact that some point had only one option. The other used a signal coming back to its starting point after passing through places with only two options. Neither occurred here. Every point had at least two choices. Every loop met at least two branches. The groups are simply two filled two-by-three rectangles touching by one step.
 
-The [argument for the minimum](../../papers/first-grid-failure.md) and a [separate search](../../experiments/motion-topology/evidence/lattice.json) agree. With every point required once, the first grid failure takes six earlier points and six later points. The first failure in which the offending step is itself on a loop takes seven of each. These statements depend on including every axial contact one unit away. A machine with another rule can behave differently on the same films.
+The [argument for the minimum](../../papers/first-grid-failure.md) and a [separate search](../../experiments/motion-topology/evidence/lattice.json) agree. With every point required once, the first grid failure **after no further change is possible under the two rules** takes six earlier points and six later points. The first failure in which the offending step is itself on a loop takes seven of each. These statements depend on including every axial contact one unit away. A machine with another rule can behave differently on the same films.
+
+If we read after just one round, the minimum changes to four lights per picture. On a line of eight points there are seven possible steps. The two ends rule out steps two and six. Step four is impossible as well, but the field still lets red through there. In the second round the new restrictions reach it. [Both readings](../../experiments/motion-topology/evidence/rival.json) are recorded.
 
 ## What can be left out?
 
@@ -35,6 +37,8 @@ That is a reason to distinguish a joint restriction from a list of answers. It d
 In the smaller, two-square arrangement each square has two ways for a signal to go round it. All four returns contributed to a block. Interrupting any three left enough to block red. Interrupting the fourth let red reach the other side. We checked every subset. Two signals arriving at a different branch did not have this effect. Diverting one to the wrong place did stop red. There was a flaw in that test. Feeding in an unrelated active pulse produced **exactly the same** pulses and final connection strengths.
 
 We therefore [exchanged which of two signals the block could use](../../experiments/motion-topology/evidence/origins.json). The two passages started at different places. On separate films each reached the same last turn on the third operation. We left the other three return contributions out of the read on both films. Switching these two weights let red through in the first film and prevented it in the second. The pulse histories within each film were unchanged for the forty preceding visits. With the other returns left intact, the first film was again insensitive to the switch. That is evidence of a difference in what this particular circuit uses. It leaves open whether another circuit would need to distinguish the two starts.
+
+We then found a [rival](../../experiments/motion-topology/evidence/rival.json) that used an earlier block caused by a missing endpoint. With the right choice of that earlier signal, the same two films reproduced **every pulse and final load** after restoring the connections. The forty earlier visits had been matched within each film. The two films themselves differed in many ways. We kept only the two endpoints of the test step lit in a third film. The original relay selections let red through. The substitute stopped it. That is why both the actual intervention and the separating example matter.
 
 On another picture there was a square in the middle with a loop at either end. Only earlier positions near the ends changed between two films. Every later position stayed fixed. So did the red light and the neighbours of the central step.
 
@@ -69,9 +73,9 @@ A red delivery and firing at the site we call the red receiver can therefore com
 
 **The apparatus formed and used** particular active turns, returns, restrictions and changed connections in response to these pictures. The same 278-site preparation handled 45 pairs of occupied pictures and all 219 early colourings in **one part** of the two-square camera. The first count was too easy to misread. Only positions with an even coordinate sum could come first in that preparation.
 
-We [ran the larger comparison](../../experiments/motion-topology/evidence/camera.json) with both times available at every position. There are now 2,025 pairs of pictures and 47,961 colourings. The first read agreed with the individual movement possibilities on all of them, including simultaneous exchanges. Removing 432 unreachable sites left every group of pulses unchanged in this test. The larger comparison used exact signs for all cases and complete connection arrays on four selected films per preparation.
+We [ran the larger comparison](../../experiments/motion-topology/evidence/camera.json) with both times available at every position. There are now 2,025 pairs of pictures and 47,961 colourings. The first read agreed with the individual movement possibilities on all of them, including simultaneous exchanges. A collision means two lights finishing in the same place. Forbidding swaps as well would reduce the number of coloured inputs to 36,405. Removing 432 unreachable sites left every group of pulses unchanged in this test. The larger comparison used exact signs for all cases and complete connection arrays on four selected films per preparation.
 
-For the three-circle films and the grid failures an exact calculation from earlier firing groups gave the drives. We separately compared every pulse and final connection with the full array on five small schedules. We did not build complete arrays for those three-circle and failure trials.
+For the three-circle films and the grid failures an exact calculation from earlier firing groups gave the drives. We separately compared every pulse and final connection with the full array on five small schedules. We did not build complete arrays for those three-circle and failure trials. Even a site that never fires can be relevant in other circumstances, because it is included in the [row average](../representation/pictures.md#a-single-site-outside-the-picture).
 
 **We inferred** which movements could have occurred, which combinations remained possible and where the supplied operations fell short. The apparatus made no judgment about its own failure. An outside interpretation of a route as a persistent individual can still be wrong. Even this assignment of lights to lights presupposes that a stationary field of lamps did not simply change its illumination.
 

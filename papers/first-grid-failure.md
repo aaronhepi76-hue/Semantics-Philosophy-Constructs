@@ -2,7 +2,7 @@
 
 31 December 2026 · [Return rule](../agenda/moving-square/return.md) · [Proposed minimum](../agenda/moving-square/minimum.md) · [Search](../agenda/moving-square/small-grid.md) · [Computation](../experiments/motion-topology/evidence/lattice.py) · [Record](../experiments/motion-topology/evidence/lattice.json)
 
-**The smallest failure has six earlier and six later lights.** Two filled two-by-three rectangles meet across just one contact. Up to translations, rotations, reflections and exchange of times there are three placements. On that contact the two local rules let a colour through that cannot actually get there under the stated law.
+**The smallest grid failure after the rules stop changing the graph has six earlier and six later lights.** Two filled two-by-three rectangles meet across just one contact. Up to translations, rotations, reflections and exchange of times there are three placements. On that contact the two local rules let a colour through that cannot actually get there under the stated law.
 
 The investigator supplies finite positions at each of two times, one
 point per occupied site at each time, with every point required exactly
@@ -14,6 +14,10 @@ union of complete assignments on the initial contacts. An empty family
 of assignments makes a film invalid. This is a mathematical check.
 The assignments and the argument below are unavailable to the two
 rules and no delivery mechanism is being run.
+
+## An earlier read gives a different minimum
+
+At most three earlier occupants imply that one of the two [complementary groups](../agenda/moving-square/cases.md) that exclude any impossible connection has size one. A singleton has one destination, so the first rule acts in the first round. On an induced chain with four early and four later points, number the seven links in order. One round blocks links two and six. The impossible link four is still live. The second round blocks it. See [the observed deliveries](../experiments/motion-topology/evidence/rival.json). The first minimum after **one** full round is therefore four. All the rest of this paper concerns the result after there are no more blocks.
 
 ## Why a smallest failure starts at rest
 

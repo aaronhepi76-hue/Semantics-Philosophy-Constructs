@@ -4,7 +4,7 @@
 
 ## First example
 
-Light two filled two-by-three rectangles meeting across a single step. Choose x = 0,1 and y = 0,1,2 in the first and x = 2,3 and y = 2,3,4 in the second. Even coordinate sum is earlier. Light only (2,2) red, the other earlier places blue. The later picture reports only occupied places. Every possible movement uses each occupant once, moves one unit across or up or down and stays in view. The only step between the rectangles, from (2,2) to (1,2), belongs to none of the nine complete movements. The field sends red there anyway. [Record](evidence/missed.json) · [Explanation](../../papers/first-grid-failure.md)
+Light two filled two-by-three rectangles meeting across a single step. Choose x = 0,1 and y = 0,1,2 in the first and x = 2,3 and y = 2,3,4 in the second. Even coordinate sum is earlier. Light only (2,2) red, the other earlier places blue. The later picture reports only occupied places. Every light moves one place horizontally or vertically and stays in view. Each destination is used exactly once. Opposite steps between the same two spatial positions are permitted. The only step between the rectangles, from (2,2) to (1,2), belongs to none of the nine complete movements. The field sends red there anyway. [Record](evidence/missed.json) · [Explanation](../../papers/first-grid-failure.md)
 
 ## How to repeat it
 
@@ -48,9 +48,11 @@ The three last trials in this table use the calculation from shared activity. No
 
 A **contact** is one whole visit. A **relay operation** contains three visits. A **round** includes new turn and singleton tests, all its relay operations and a block update. One time through the two-square schedule with eight relay operations takes 39 visits including the two pictures and the read. A second use of the same field repeats just the final four visits. These durations are provisions of a test apparatus.
 
-## Two follow-ups to the controls
+## Further controls
 
 * [Select one of two origins](evidence/origins.py) · [Results](evidence/origins.json). Compare adding the bias to adding a signal from a different branch. See why that misses the distinction. Then exchange two weights on opposite occasions, preserving the last turn. Compare the earlier 278-site case with unequal arrival operations and a second 403-site preparation with both arrivals at operation three. The latter keeps the first 40 visits unchanged within each film. The two films have different pictures.
 * [Both time roles everywhere](evidence/camera.py) · [Results](evidence/camera.json). Enumerate all movements directly and all 47,961 colourings of 2,025 picture pairs. One batch column per case is an investigator convenience. The sign calculation checks absence of past coactivity at the relevant read, tests the offset sign alone for fresh rows, and checks that every previously activated recipient outside recall already has positive offset drive. Recalled rows need only the presence of a gain. Compare every individual delivery, reception and last block with direct movement. Compare every firing group across the 550-site and 982-site preparations. Use complete arrays on four films per preparation as a separate check. Three-part coordinates in site names start with 0 for earlier and 1 for later, followed by x and y.
+
+* [One more film](evidence/rival.py) · [Results](evidence/rival.json) · [Follow-up plan](../../agenda/moving-square/rival.md). Replacing the read of a selected relay with that of an earlier unused edge can reproduce the first two exchanges after the temporary changes are reversed. The two-endpoint case separates them. The original chain exposes a different impossible step after only one round. Repeat it with two rounds. Count colourings separately for a different law prohibiting swaps.
 
 When a diagram says “Ada sends red”, a particular site fires. Red and blue reaching a single recipient need not correspond to two actual lights there. A route can fail the simultaneous requirements while remaining active, and a receiving site can fire again without a second delivery. No agent is credited with the investigator's comparison.

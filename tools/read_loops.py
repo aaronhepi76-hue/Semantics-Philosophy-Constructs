@@ -142,7 +142,7 @@ footer p{margin:7px 0}
 <section id="compare">
 <div class="k">01 · The pictures</div>
 <h2>Could red reach the square marked Q?</h2>
-<p>Every light moves one place horizontally or vertically. Each later place gets exactly one light. Nothing appears, disappears or stays put. These are the investigator’s rules for this example.</p>
+<p>Every light moves one place horizontally or vertically. Each later place gets exactly one light. Swapping places is allowed. Nothing appears, disappears or stays put. A lasting failure means the rules have stopped making changes and an impossible route is still open.</p>
 <div class="grid">
 <div class="canvas">
 <div class="legend"><span><i class="early"></i>Earlier red</span><span><i></i>Earlier blue</span><span><i class="late"></i>Later place</span></div>
@@ -152,7 +152,7 @@ footer p{margin:7px 0}
 </div>
 <div>
 <label for="film">Arrangement</label>
-<select id="film"><option>Two small squares</option><option selected>First grid failure</option><option>Two ways into one place</option><option>Both links point out</option><option>One link each way</option></select>
+<select id="film"><option>Two small squares</option><option selected>First lasting failure</option><option>Two ways into one place</option><option>Both links point out</option><option>One link each way</option></select>
 <div id="walk" class="controls"><button id="prev" aria-label="Previous movement">←</button><span id="which" aria-live="polite"></span><button id="next" aria-label="Next movement">→</button></div>
 <div class="stats" aria-live="polite"><div><span class="cue">Red can reach Q</span><strong id="possible"></strong></div>
 <div><span class="cue">Ada sends to Q</span><strong id="sent"></strong></div></div>

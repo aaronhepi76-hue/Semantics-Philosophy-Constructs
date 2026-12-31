@@ -21,7 +21,7 @@ def rows(*names):
 JOBS = {
     'motion-topology': rows('census', 'pictures', 'lattice', 'physical', 'interrupt',
                             'second', 'compare_groups', 'arms', 'later', 'missed',
-                            'origins', 'camera'),
+                            'origins', 'camera', 'rival'),
     'earlier-colour': rows('census', 'comparison', 'use', 'physical_reference', 'two_replays', 'extra'),
     'return-order': rows('selection', 'coverage', 'contacts', 'fractions_check',
                             'independent', 'barrier', 'orders', 'redirect', 'later',

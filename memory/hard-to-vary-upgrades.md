@@ -632,3 +632,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Moving square · 22c66ca | Missed | Reuse a delivery after a single omitted block. Restored inhibition and the same recalled inputs leave drive equal to group size divided by d, above zero. |
 | Moving square · f2be17c | Caught | Exchange the two read weights at the same final turn (0,1). With one return left and the other source silent, the full squares let red through. On P,Q,(−1,1),(0,1) red is instead stopped. |
 | Moving square · f2be17c | Missed | (1,0) to (0,0) alone is absent from the 278-site preparation. One parity gives 45 occupied pairs and 219 colourings. Both give 2,025 and 47,961. |
+| Without a start · 8c8ae43 | Caught | Four vertices in a path. A set removing duplicates with no degree input keeps every step alike. The middle step alone is impossible. |
+| Without a start · 8c8ae43 | Missed | One identically marked step per disjoint square versus two opposite marked steps on the eight-cycle. Same anonymous histories. Exactly one marked step can be used only in the former. |
