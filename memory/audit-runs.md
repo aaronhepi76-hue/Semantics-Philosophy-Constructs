@@ -439,3 +439,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [How far does agreement depend on the film?](../agenda/simultaneous-lights/range.md) at 83ed384. One 1.1a comparison. Compute allowed answers for each complete film before testing incomplete views. A complete second picture changes the range for stating ambiguity.
 
 [One prior change per route](../agenda/simultaneous-lights/pass.md) at b48df54. One 1.1a comparison. The film can change which sender matters without setting independent directions at a gap. Separate a change on the incoming link from an effect of a change of row total.
+
+[The same places send and receive](../agenda/simultaneous-lights/same-sites.md) at b4ed144. One 1.1a comparison. Distant changes can be removed while preserving the information needed to reconstruct them. Test an actual merger as well as a removal.

@@ -1,0 +1,11 @@
+# Removing a change need not lose its information
+
+31 December 2026 · Amendment to [the comparisons with twelve helpers](same-tests.md), following review and before these trials.
+
+There is a weakness in the planned reduction. With every adjacent increment still present a reader can recover **both pictures**. The h marks identify B. Subtract the B contribution, 2/3 if both were lit, 2w if both were dark, zero otherwise. The remainder has three distinct possibilities with the same meanings for A. Since n>6, three old lights leave a pair of adjacent dark places. Starting there, the equality or difference on each successive gap gives the entire first picture. Thus removing distant link changes does not discard all information about the pairs they concerned.
+
+Check that recovery on every tested triple. Then apply a more severe reduction, also before the sender. Retain only those adjacent increments joining two places lit in B, the h to V increments and the row gains of h,V,M,N. Use the links to L to restore the gains at those sites, discard the other new entries and clear pulses. We predict that the last responses still agree. Distant offsets remain strongly negative. Dark receivers may fire differently at 26, but are suppressed at 28. This time the complete reduced states for 012→013 and 014→013 on seven places should agree. Both use M and they agree on the status of 01. The histories outside the lit pair differ and the full fields before that edit must be checked for inequality.
+
+For both reductions distinguish equality for this use from equality of all ordinary futures. A merger of the complete state would imply the latter with identical future stimulation. Neither is a claim that the original field spontaneously carried out either reduction.
+
+At n=8 the ideal offset contrast on Va,Vc,ga,gc is 1/19. Since the largest denominator in the grid is built from 1 through 17, no uniform shift repairs this. Use as an exact control for the [preparation claim](preparation.md). As checks outside the film conditions use n=7 and two lights, 01→01 and 60→01, without a sender. The paired centres can now pulse together and change their rows. Look for a response to no signal at all. The prediction at 28 for the second film is that places 0 and 1 respond with drives 7t/2 and t/2 in the ideal field.

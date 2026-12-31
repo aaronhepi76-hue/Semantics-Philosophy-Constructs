@@ -6,7 +6,7 @@
 
 [One change per route](simultaneous-lights/pass.md) · [Predicted interventions](simultaneous-lights/pass-tests.md) · [Two different ways to change a response](simultaneous-lights/pass-controls.md)
 
-[Same visual places](simultaneous-lights/same-sites.md) · [Preparation from blank](simultaneous-lights/preparation.md) · [Tests](simultaneous-lights/same-tests.md)
+[Same visual places](simultaneous-lights/same-sites.md) · [Preparation from blank](simultaneous-lights/preparation.md) · [Tests](simultaneous-lights/same-tests.md) · [Removing a record](simultaneous-lights/same-controls.md)
 
 ## Can a field use relative direction?
 
