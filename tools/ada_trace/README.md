@@ -4,7 +4,7 @@
 
 Trace is an instrument for the investigator. Download `Trace.html` and open it in a full browser with JavaScript enabled. The file contains the interface, calculations, selected data, source excerpts and the study index. It requires no installation, server or account. On a small screen choose **Cases** to see the list. A file preview that disables scripts will only show the static parts.
 
-## Five ways in
+## Six ways in
 
 1. **Try to break a proposed explanation.** In [the partners](../../reports/ada-as-a-whole/Trace.html#partners), two rows agree on the two bits available after working apart and disagree on the private act after working together. Open **Records**. Withhold one of those readings. Restore it, then remove the field instead. These moves ask different questions.
 2. **Take time seriously.** Open [Which reading can wait?](../../reports/ada-as-a-whole/Trace.html#access) and choose **Plan**. Compare two inspections with an enduring sent message to the same limit when that message must be read first or lost. Bring back the three excluded cases. A procedure for one selection need not work on the larger one.
@@ -13,6 +13,8 @@ Trace is an instrument for the investigator. Download `Trace.html` and open it i
 4. **Ask whether the record could have been made in time.** In [The order of access](../../reports/ada-as-a-whole/Trace.html#ages) try Age of E → Ages kept → Age of L. Compare three first messages with six. Open **Why fewer than 37 cannot work** in the first case. Pick any two situations. The same last input calls for different answers. In the illustrated edition you can also open the original lines.
 
 5. **Try changing a successful rule.** Open [Why split a group?](../../reports/ada-as-a-whole/Trace.html#regroup). Choose any two old labels and see why they must stay distinct if you have only the labels. Find out why the earlier situations can nevertheless be regrouped. Open the original examples to inspect the differences.
+
+6. **Follow a change between two working arrangements.** Accept [the six cases](../../reports/ada-as-a-whole/Trace.html#rectangle), then choose **Keep**. Open the prepared reader for one move. Try setting aside the first requirement, then check whether the two ends can handle its return.
 
 The side list also opens [three interactive bounds](../../reports/ada-as-a-whole/Trace.html#bounds). They evaluate the formulas in [the early reporting proof](../../papers/which-reading-can-wait.md), [the first-contact proof](../../papers/one-chance-to-tell.md) and [the returning position](../../papers/one-process-two-records.md#3-how-large-can-the-discrepancy-become). They do not run the mechanisms.
 
@@ -89,6 +91,14 @@ Under **What if the old message is all we have?** the reader reports what a conv
 
 Try [Which words split?](../../reports/ada-as-a-whole/Trace.html#words) and [Two ways to change](../../reports/ada-as-a-whole/Trace.html#changes). Use the last example to compare two different converters. Each uses three new messages. The counts tell you whether the fewest groups split and the smallest extra signal occur in the same arrangement. [See the proofs](../../papers/why-split-a-group.md).
 
+## What can be changed one part at a time?
+
+Give **Keep** a working Old message. Under **Can the two parts change separately?**, follow the assignments in order. First prepare the destination reader. Then change the sender for one early case. Slots M1, M2 and so on keep their identity throughout this display. An unused slot can be brought back. If the procedure needs additional slots, inspect the closed list of divisions with one fewer. You can try moving a single case and inspect a blocking response. A route can use groups from neither of the two completed arrangements.
+
+Allowing a reply to lapse is a separate, deliberate change of task. After excluding records, the button **Can both ends still serve the excluded rows?** keeps the two displayed sender assignments fixed and allows new readers at the two ends. **What if we plan for restoration from the start?** asks about any destination serving the original full table with the fewest messages for that table. It allows the intervening steps to set the specified replies aside. If an entire early observation disappeared, it has no assignment in the reduced problem and this check remains open. Withholding a reply also leaves the check open.
+
+The [intersection diagram](../../reports/ada-as-a-whole/Trace.html#passage) gives the exact worst case for reaching the particular displayed destination given just the overlaps. Each letter is an old message and each number a final one. A deleted square means no early observation connects these two messages. The diagram can show up to six rows and six columns. The calculation allows twelve of each. The full assignment search uses the regular Keep limits for late fields and combinations of early values. See [the proof](../../papers/through-a-change.md).
+
 ## Inspect from the command line
 
 From the repository root use Python 3.11 or later and a current Node.js installation. The reader and command-line checks use no extra packages. A fresh build reads project files and packages their saved values. It does not import an experiment.
@@ -103,6 +113,8 @@ node tools/ada_trace/cli.js rail back out
 node tools/ada_trace/cli.js switches split both
 node tools/ada_trace/cli.js --trace arrival
 node tools/ada_trace/cli.js --ages
+node tools/ada_trace/cli.js --passage
+node tools/ada_trace/cli.js --overlap 111 111 111 111
 node tools/ada_trace/cli.js --plan access
 FIRST_ONLY=sent READ_LIMIT=2 node tools/ada_trace/cli.js --plan access
 FULL_GRID=1 node tools/ada_trace/cli.js --keep uses
@@ -120,12 +132,12 @@ Choose exactly one of `--keep`, `--plan` and `--trace` when requesting a special
 
 [The catalogue](library.py) selects records and projections. [The builder](build.py) creates the [data edition](edition.json) and standalone reader. Only use `python3 -ISB tools/ada_trace/build.py --write` to renew those two files after checking a change to their inputs. A mismatch is a prompt to inspect the underlying change.
 
-[Ordinary comparisons and private switches](reason.js) · [Gaps](gaps.js) · [Restoring rows](challenge.js) · [Successive reading](plan.js) · [Earlier messages](carry.js) · [Recovering old instructions](refine.js) · [Successive messages](stages.js) · [Generating the archive proof](age_proof.py) · [Verifying its two bounds](age-check.js) · [Proof calculations](bounds.js) · [Literal tables](tables.js) · [Logical examples](examples.js) · [Command line](cli.js) · [Reader checks](checks.js)
+[Ordinary comparisons and private switches](reason.js) · [Gaps](gaps.js) · [Restoring rows](challenge.js) · [Successive reading](plan.js) · [Earlier messages](carry.js) · [Recovering old instructions](refine.js) · [Successive messages](stages.js) · [Paths of changes](transition.js) · [Checks on each intermediate reader](transition-checks.js) · [Generating the archive proof](age_proof.py) · [Verifying its two bounds](age-check.js) · [Proof calculations](bounds.js) · [Literal tables](tables.js) · [Logical examples](examples.js) · [Command line](cli.js) · [Reader checks](checks.js)
 
 The optional [browser checks](check_reader.py) require Python Playwright and a local Chromium executable. Run `python3 -B tools/ada_trace/check_reader.py`. They open the packaged reader with networking disabled, try the cases at desktop and phone widths, and check file export and reopening. No browser connection to the research archive is needed.
 
 ## Illustrated edition
 
-[Read the complete account offline](../../reports/ada-as-a-whole/Read.html). The larger file contains the account, the development note, eight papers and this guide. It includes selected public texts, all the original files directly used by Trace and a diagram of the six earlier contacts. Choose **Find** for a passage. In Trace, select a cell in Records and then **Read the original entry in the book**. The original file can show entries omitted or hidden in the current comparison. Tables are displayed with headings and line numbers. Source text is inert. No program in the source collection is run.
+[Read the complete account offline](../../reports/ada-as-a-whole/Read.html). The larger file contains the account, the development note, nine papers and this guide. It includes selected public texts, all the original files directly used by Trace and a diagram of the six earlier contacts. Choose **Find** for a passage. In Trace, select a cell in Records and then **Read the original entry in the book**. The original file can show entries omitted or hidden in the current comparison. Tables are displayed with headings and line numbers. Source text is inert. No program in the source collection is run.
 
 Build with `python3 -ISB tools/ada_trace/book.py --write` after building Trace. Recheck with `python3 -ISB tools/ada_trace/book.py --check`. This uses Pandoc 3.1.11.1 with MathML. Different Pandoc versions can format the same mathematics differently. The optional checks are `python3 -B tools/ada_trace/check_book.py`. The small standalone Trace file and the larger volume use the same calculations and saved questions.

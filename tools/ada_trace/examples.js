@@ -32,6 +32,12 @@ const MessageExamples=(()=>{
   const old={X:'1',Y:'2',Z:'3',D:'2',U:'A',V:'A',W:'A'};
   for(const edge of edges)edge.split(' ').forEach((x,i)=>
     changes.push([changes.length,x,edge.replace(' ',''),old[x],i].join('|')));
-  return {revision,pair:pair.join('\n'),seven,repeated,repair,words:words.join('\n'),changes:changes.join('\n')};
+  // The six possible contrary pairs in three rows and two columns.
+  // The first requirement alone can be omitted in Records.
+  const rectangle=['Record|Early case|Pair mark|Old message|Answer'];
+  for(const pair of ['A1 B2','A2 B1','B1 C2','B2 C1','C1 A2','C2 A1'])
+    pair.split(' ').forEach((x,i)=>rectangle.push([rectangle.length,x,pair.replace(' ',' / '),x[0],i].join('|')));
+  return {revision,pair:pair.join('\n'),seven,repeated,repair,words:words.join('\n'),
+    changes:changes.join('\n'),rectangle:rectangle.join('\n')};
 })();
 if(typeof module!=='undefined')module.exports=MessageExamples;

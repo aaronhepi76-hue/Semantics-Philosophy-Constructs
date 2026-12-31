@@ -25,7 +25,7 @@ def inspect(p,w,screens):
     p.evaluate('document.fonts.ready')
     shot('book')
     assert not errors,errors[:3]
-    assert loc('article').count()==11
+    assert loc('article').count()==12
     assert loc('math').count()>40
     assert loc('#tworows .machine').count()==4
     wide=p.evaluate("""[document.documentElement.scrollWidth,innerWidth,
@@ -123,6 +123,16 @@ def inspect(p,w,screens):
     assert 'Old message 4 arose' in frame.locator('.ages.revision').inner_text()
     frame.locator('.ages.revision').get_by_text('Check the two bounds for 22',exact=True).click()
     assert '4 first → 22 next' in frame.locator('.ages').inner_text()
+    p.click('#closeTrace')
+    loc('#change a[href="#trace-passage"]').first.click()
+    assert '4 can be necessary' in frame.locator('.transitLab').inner_text()
+    frame.locator('.transitLab').get_by_text('4 × 3',exact=True).click()
+    assert '6 can be necessary' in frame.locator('.transitLab').inner_text()
+    p.click('#closeTrace')
+    loc('#change a[href="#trace-rectangle"]').first.click()
+    frame.locator('#modal').get_by_text('Use this table',exact=True).click()
+    frame.locator('#tabs').get_by_text('Keep',exact=True).click()
+    assert '4 needed during' in frame.locator('.passage').inner_text()
     p.click('#closeTrace')
     loc('#account a[href="#trace-partners"]').first.click()
     frame.locator('#answer').get_by_text('open',exact=False).first.wait_for()

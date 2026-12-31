@@ -283,6 +283,7 @@ function message(c,update={},rest={}){
     for(const r of m.readers)check(r.plan,r.use,m.group);
   }
   if(a.old?.redesign){
+    require('./transition-checks.js')(a,data,H);
     const z=a.old.redesign;
     function checkAssigned(parts,readers){
       assert.equal(parts.length,readers.length);
@@ -616,3 +617,81 @@ for(const skip of [[3],[2,3,5],[3,4,5]]){
   assert.deepEqual(z.costs,[[0,1,1],[1,2,1]]);
 }
 console.log('Verified the corresponding reader for every proposed conversion, even with an intact optimum.');
+const rectangle=Tables.parse(Tables.sample.rectangle,'rectangle');
+const activePath=message(rectangle).old.passage;
+assert.deepEqual([activePath.old,activePath.goal,activePath.capacity],[3,2,4]);
+assert.equal(activePath.closed.length,1);
+assert.equal(activePath.intersections.capacity,4);
+for(let i=0;i<rectangle.rows.length;i++){
+  const released=message(rectangle,{},{skip:[i]}).old.passage;
+  assert.deepEqual([released.old,released.goal,released.capacity],[3,2,3]);
+  assert.equal(released.intersections.capacity,4);
+}
+assert.equal(message(recast).old.passage.capacity,3);
+assert.equal(message(recast,{},{skip:[3,4,5]}).old.passage.capacity,2);
+console.log('Checked compatible readers before and after each change, closed sets and the two divisions alone.');
+assert.deepEqual(fix.handover.map(h=>h.labels),[23,23,22,22]);
+assert.ok(fix.handover.every(h=>h.lines===5832));
+assert.ok(fix.ready[3].some(v=>v!==null)&&fix.next[3].every(v=>v===null));
+const plusOne=Tables.parse(Tables.sample.rectangle+'\n13|X|alone|A|1','rectangle');
+const locked=message(plusOne).old.passage;
+assert.equal(locked.capacity,4);
+assert.equal(locked.closed.length,3);
+const demo=cliResult(['--passage'],{});
+assert.equal(demo.all.capacity,4);
+assert.equal(demo.withoutFirst.capacity,3);
+assert.equal(cliResult(['--overlap','111','111','111','111'],{}).capacity,6);
+assert.equal(cliResult(['--overlap','101','111','111','111'],{}).capacity,5);
+assert.throws(()=>cliResult(['--overlap','110','1?1'],{}));
+assert.ok(demo.reinstated.works);
+function rejoin(c,skip,extra={}){
+  const q={...T.blank(c),skip,...extra};
+  const v=Carry.rejoin(T,c,q),a=Carry.solve(T,c,q).old.passage;
+  if(v.state==='checked')for(const [parts,at] of [[a.initial,v.first],[a.end,v.last]]){
+    at.readers.forEach((trials,k)=>{
+      if(!parts[k].length)return;
+      for(const {use,plan} of trials)
+        walk(c,{target:use,early:[]},plan,parts[k].flatMap(i=>v.groups[i]),q.carry.after,q.carry.budget);
+    });
+    assert.deepEqual(v.groups.flat().sort((x,y)=>x-y),c.rows.map((_,i)=>i));
+  }
+  if(v.replanned?.state==='path'){
+    const reduced=Carry.solve(T,c,q),full=Carry.solve(T,c,{...q,skip:[]});
+    const path=v.replanned.path;
+    const substituted={...reduced,old:{...reduced.old,passage:path}};
+    require('./transition-checks.js')(substituted,c,q.carry,full);
+    v.replanned.end.readers.forEach((trials,k)=>{
+      if(!path.end[k].length)return;
+      for(const {use,plan}of trials)
+        walk(c,{target:use,early:[]},plan,path.end[k].flatMap(i=>v.groups[i]),q.carry.after,q.carry.budget);
+    });
+    assert.equal(v.replanned.fullCapacity,full.old.passage.capacity);
+  }
+  return v;
+}
+for(let i=0;i<12;i++)assert.equal(rejoin(rectangle,[i]).works,true);
+assert.equal(rejoin(rectangle,[0],{hide:['0.f2']}).state,'hidden');
+assert.equal(rejoin(rectangle,[0,11]).state,'unassigned');
+const declined=rejoin(recast,[3]);
+assert.equal(declined.first.works,true);
+assert.equal(declined.last.works,false);
+console.log('Verified each endpoint when excluded rows return, including a route whose final assignment would fail.');
+assert.equal(declined.replanned.end.works,true);
+assert.equal(declined.replanned.path.goal,2);
+const firstLoose=demo.reinstated.replanned;
+assert.equal(firstLoose.path.capacity,3);
+assert.equal(firstLoose.fullCapacity,4);
+const pairsRemoved=[1,3,5,7,9,11];
+assert.equal(message(rectangle,{},{skip:pairsRemoved}).joint.count,1);
+assert.equal(rejoin(rectangle,pairsRemoved).replanned.path.goal,2);
+const extraRows=['A1','A2','B1','B2','C1','C2'].map((k,i)=>[13+i,k,'all',k[0],0].join('|'));
+const shared=Tables.parse([Tables.sample.rectangle,...extraRows].join('\n'),'rectangle');
+const justNeutral=Array.from({length:12},(_,i)=>i);
+assert.equal(message(shared,{},{skip:justNeutral}).method,'common');
+assert.equal(rejoin(shared,justNeutral).replanned.path.capacity,3);
+assert.equal(rejoin(shared,[12]).replanned.path.capacity,4);
+const conflicting=Tables.parse(Tables.sample.rectangle+'\n13|A1|X|A|0\n14|A2|X|A|1','rectangle');
+assert.equal(rejoin(conflicting,[13]).replanned.state,'no start');
+const falseName=Tables.parse(Tables.sample.rectangle+'\n13|A1|X|B|0','rectangle');
+assert.equal(rejoin(falseName,[12]).state,'inconsistent');
+console.log('Distinguished testing a fixed destination from requiring restoration during planning.');

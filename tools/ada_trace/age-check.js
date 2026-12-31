@@ -257,7 +257,35 @@ const AgeCheck=(()=>{
         key(records[a.x].answers)==='[0,0,0,null,2,3]'&&
         key(records[b.x].answers)==='[null,null,null,2,2,3]'&&
         clashes[drop][18].z===3&&clashes[drop][22].z===2,'published split and witnesses');
-    return {first,earlier,all,clashes,moves,drop,tags,next,count};
+    // Prepare each destination while retaining the previous source.
+    // Every service still has to work between two changes of the rules.
+    const ready=next.map(row=>row.slice());
+    ready[drop]=Array.from(earlier[drop],v=>v==='.'?null:Number(v));
+    const live=all.map(g=>g.slice()),handover=[];
+    function verifyStep(label,reader){
+      let lines=0;
+      const seen=new Set();
+      live.forEach((g,i)=>{
+        for(const x of g){
+          yes(!seen.has(x),'one address for each earlier situation');
+          seen.add(x);
+          for(const row of records[x].table.flat()){
+            yes(reader[i][row.l-1]===row.value,'intermediate reply on original case');
+            lines+=row.lines.length;
+          }
+        }
+      });
+      yes(lines===count&&seen.size===records.length,'working intermediate rule');
+      handover.push({label,labels:live.filter(g=>g.length).length,lines});
+    }
+    verifyStep('Reader prepared. Both cases still use 4.',ready);
+    for(const {x,into} of moves[drop]){
+      live[drop]=live[drop].filter(t=>t!==x);live[into[0]].push(x);
+      verifyStep('Sender moved one case to '+(into[0]+1)+'.',ready);
+    }
+    yes(key(live)===key(tags),'same revised endpoint');
+    verifyStep('Retire the old replies to 4.',next);
+    return {first,earlier,all,clashes,moves,drop,tags,next,count,ready,handover};
   }
   function summary(c){
     const a=verify(c);

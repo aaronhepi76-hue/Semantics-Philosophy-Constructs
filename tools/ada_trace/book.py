@@ -24,6 +24,7 @@ CHAPTERS=[
     ('oneprocess','Can the two records coexist?','papers/one-process-two-records.md'),
     ('orders','How the order matters','papers/when-the-records-arrive.md'),
     ('regroup','Why split a working group?','papers/why-split-a-group.md'),
+    ('change','Can the parts change separately?','papers/through-a-change.md'),
     ('guide','Using the reader','tools/ada_trace/README.md')]
 ROUTES={file:key for key,label,file in CHAPTERS}
 LABELS=['1   The partnership','2   A single Ada','3   How a connection works','4   A difference in use',

@@ -210,3 +210,28 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .ageMatrix .active{color:#065347;background:#cfe8de;font-weight:650}
 .revision .smallrecord{border-bottom:1px solid #ccd8d3;margin:.45rem 0;padding:.35rem 0}
 @media(max-width:390px){.ageMatrix .pattern{font-size:.77rem;gap:2px}}
+
+.passage,.transitLab {font-variant-numeric:tabular-nums}
+.passage>summary {color:#16574d;font-weight:700}
+.passage .stageKey{font-weight:600;color:var(--orange)}
+.transitionCost{color:var(--dark);padding:.45rem 0;margin-top:.6rem}
+.passNav{display:flex;gap:.45rem;align-items:center;justify-content:space-between;margin:.6rem 0}
+.passNav .mini,.passNav .passTotal{text-align:center;margin:0;line-height:1.3}
+.passNav button{padding:.52rem .65rem;font-size:.86rem;flex-shrink:0}
+.passNav button:disabled{opacity:.45;cursor:default}
+.passDraw{max-width:430px;margin:.8rem auto}
+.crossGrid{display:grid;align-items:center;gap:.32rem;text-align:center;font-size:.85rem;color:var(--muted)}
+.crossGrid button{min-height:42px;border:1px solid transparent;min-width:0;padding:0;font-variant-numeric:tabular-nums;font-size:1rem}
+.crossGrid .byRow{background:#fbebdb;color:#883b18;border-color:#e0bb9a}
+.crossGrid .byColumn{background:#daf0e5;color:#144f45;border-color:#92bdab}
+.crossGrid .vacant{background:#faf8f2;color:#675b4a;border:1px dashed #a39c8c}
+.crossGrid button:hover{border-color:#115549}
+.passSlots{margin:1rem 0 .7rem}
+.passSlots>div{display:grid;grid-template-columns:2.4rem auto;gap:.3rem;margin-top:4px;border-bottom:1px solid var(--line);padding:.3rem 0;align-items:center}
+.passSlots>div>span>span{display:inline-block;font-size:.85rem;max-width:100%;margin:.08rem;padding:.27rem .45rem;border-radius:4px;background:#efeee7}
+.passSlots .gone{text-decoration:line-through;color:#7f3114;background:#fbebdb}
+.passSlots .coming{background:#d4eddf;color:#105448;font-weight:700}
+.passSlots .coming:before{content:"+ "}
+.passSlots .arriving b{color:#176654}
+.passSlots .leaving b{color:#8c320d}
+@media(max-width:390px){.passNav button{font-size:.79rem;padding:.45rem .35rem}.crossGrid{gap:.18rem}.passNav .passTotal{font-size:.81rem}}

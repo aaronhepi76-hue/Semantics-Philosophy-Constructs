@@ -4,6 +4,7 @@
 const Carry=(()=>{
   const P=typeof module==='undefined'?Plan:require('./plan.js');
   const stages=typeof module==='undefined'?Stages:require('./stages.js');
+  const transition=typeof module==='undefined'?Transition:require('./transition.js');
   const refine=typeof module==='undefined'?Refine:require('./refine.js');
   const enc=JSON.stringify;
   const same=(x,y)=>enc(x)===enc(y);
@@ -14,7 +15,7 @@ const Carry=(()=>{
     if(c.modes)return null;
     if(c.defaults)return {...JSON.parse(enc(c.defaults)),legacy:''};
     const is=key=>c.custom&&key===c.template;
-    if(is('repair')||is('words')||is('changes'))
+    if(is('repair')||is('words')||is('changes')||is('rectangle'))
       return {before:['f1'],after:['f2'],uses:['f4'],budget:1,full:false,legacy:'f3'};
     if(is('revision'))
       return {before:['f1'],after:['f2'],uses:['f3','f4'],budget:1,full:false};
@@ -174,18 +175,68 @@ const Carry=(()=>{
           }));
           z.readers=z.examples.map(v=>readers(v.parts));
           z.oldReaders=z.fromOld?readers(z.fromOld):null;
+          r.old.passage=transition.passage(r,r.old,g=>readers([g])[0]);
         }
       }
     }
     return r;
+  }
+  // Separate from the question on the selected rows. Check the original
+  // grouping and the actual endpoint of the path, without choosing a new
+  // endpoint after observing the omitted cases. The reader may change.
+  function rejoin(T,c,q){
+    T.validate(c,q);
+    if(!q.carry?.legacy||!q.skip.length||q.carry.full)return {state:'inapplicable'};
+    const r=solve(T,c,q),a=r.old?.passage;
+    if(a?.state!=='path')return {state:'inapplicable'};
+    const h=q.carry,fields=h.budget?h.after:[];
+    const needed=[...h.before,...fields,...h.uses,h.legacy];
+    if(q.skip.some(i=>needed.some(k=>q.hide.includes(i+'.'+k))))return {state:'hidden'};
+    const groups=r.types.map(t=>t.rows.slice());
+    const match=new Map(r.types.map((t,j)=>[enc(t.values),j]));
+    for(const i of q.skip){
+      const x=c.rows[i].cells,who=match.get(enc(h.before.map(k=>x[k].v)));
+      if(who===undefined)return {state:'unassigned',i};
+      const old=r.old.parts.find(p=>p.old.includes(who));
+      if(!same(old.label,x[h.legacy].v))return {state:'inconsistent',i,j:r.types[who].rows[0]};
+      groups[who].push(i);
+    }
+    const test=parts=>{
+      const readers=parts.map(g=>g.length?h.uses.map(use=>({
+        use,plan:P.tree(c,use,g.flatMap(k=>groups[k]),fields,h.budget)
+      })):[]);
+      return {works:readers.flat().every(t=>t.plan.state!=='blocked'),readers};
+    };
+    const first=test(a.initial),last=test(a.end);
+    const result={state:'checked',groups,first,last,works:first.works&&last.works};
+    if(!first.works)return {...result,replanned:{state:'no start'}};
+    const all=solve(T,c,{...q,skip:[]});
+    if(all.state==='limit')return {...result,replanned:{state:'limit'}};
+    if(all.old?.passage?.state!=='path')throw Error('Available old rule was lost on restoration');
+    // The first record for a type may have been excluded, changing type
+    // order. All returned slot numbers and moves refer to the selected order.
+    const renumber=all.types.map(t=>match.get(enc(t.values)));
+    if(new Set(renumber).size!==r.types.length||renumber.includes(undefined))
+      throw Error('No matching observation on restoration');
+    const intact=all.old.redesign.fromOld.map(g=>g.map(k=>renumber[k]));
+    const reader=g=>h.uses.map(use=>({use,plan:P.tree(c,use,g.flatMap(i=>r.types[i].rows),fields,h.budget)}));
+    function final(mask){
+      const big=renumber.reduce((m,x,i)=>(mask&(1<<x))?m|(1<<i):m,0);
+      return all.joint.counts[big]===1;
+    }
+    const path=transition.passage(r,r.old,reader,{goal:all.joint.count,intact,final});
+    const end=test(path.end);
+    if(!end.works||path.capacity>all.old.passage.capacity)throw Error('Unable to restore a route');
+    return {...result,replanned:{state:'path',path,fullCapacity:all.old.passage.capacity,end}};
   }
   function extend(T,c,q){
     T.validate(c,q);
     if(c.modes||!q.skip.length||q.carry.full)return {state:'inapplicable'};
     const old=solve(T,c,q),next=solve(T,c,{...q,skip:[]});
     return {state:next.state,original:old.state,previousCount:old.joint?.count,
-      count:next.joint?.count,oldMessage:next.old};
+      count:next.joint?.count,oldMessage:next.old,
+      ...(old.old?.passage?.state==='path'?{endpoints:rejoin(T,c,q)}:{})};
   }
-  return {initial,validate,dataset,solve,extend};
+  return {initial,validate,dataset,solve,extend,rejoin};
 })();
 if(typeof module!=='undefined')module.exports=Carry;

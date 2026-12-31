@@ -60,6 +60,10 @@ function regroupAge(proof,subject,receipt,choose,outcome,set){
     moved.append(p('The cases from a single old message agree wherever their last readings overlap. A case fits a destination if its replies agree with every case already there at each common last reading.','mini tight'));
   }
   split(r.drop);
+  const passage=fold('Can one part change at a time?',box,'agePassage');
+  passage.append(p('First change only the reader. Prepare 19 and 23 for the additional cases. Keep the original replies to 4 in place. Then let the sender move the two cases, one at a time.'));
+  for(const step of r.handover)passage.append(p(step.label,'tight'),p(step.labels+' messages in use · all '+step.lines.toLocaleString('en')+' archived replies retained.','mini tight'));
+  passage.append(p('A channel with 23 labels suffices throughout. Other arrangements can require an extra one while the change is in progress.','stageKey'),button('See a change that needs more room',()=>passageLab(),'link'));
   box.append(p('The corrected assignments preserve all required replies. The proof for this first division has 22 situations that force different second messages. It is a different argument from the 253 pairwise checks on the old labels.'),
     button('Check the two bounds for 22',()=>ages('repaired'),'primary'),
     button('Try the small editable example',()=>{close();hideDrawer();paste('repair')},'link'),

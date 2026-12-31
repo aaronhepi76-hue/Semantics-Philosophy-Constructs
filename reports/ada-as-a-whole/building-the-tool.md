@@ -177,3 +177,15 @@ One more mistake exposed a question about cooperation. [Keep the first three row
 * If A goes with C, their message can always give 0. It has no need to read the mark.
 
 In both cases we called the message containing A “1”. Giving the first sender the second reader would get B wrong. The tool now supplies the particular later procedure for every displayed conversion, checked against all its rows. Can a sender and a reader ever have to change together if they are to keep all their uses throughout a change? That question is distinct from whether each completed arrangement works.
+
+## 13. Can the change actually be carried out?
+
+That last mismatch of message 1 had a simple answer. Let B keep the label of AB. Prepare the other reader, which was answering for C, for A on Left as well. Now move A across. The old and new divisions can be reached with two labels. We would have been mistaken to treat the name “1” as indispensable.
+
+To ask the stronger question we had to let **all** the names vary and permit every intermediate group that could serve the activity. The [three rows and two columns](Trace.html#rectangle) then exposed a real obstruction. A spare message can be needed while the procedure changes. On the [archived comparisons](Trace.html#regroup), keeping the old replies to 4 in place while preparing 19 and 23 sufficed. The [general argument](../../papers/through-a-change.md) gives the upper limit and a matching example. You can also [change how the groups overlap](Trace.html#passage).
+
+Another problem turned up in allowing one reply to lapse. In [the first example](Trace.html#repair) without row 4, our reader found a working procedure with C and D together. Putting row 4 back now required opposite answers from them on Centre. If we allowed the reader to start the search again, a procedure with two messages still worked. That would quietly have replaced what we were trying to check.
+
+Trace now keeps the particular two assignments fixed in one check. In another, it plans the change under an obligation to return to the full activity. The difference is practical. A demonstration that the earlier use could have survived a change can say very little about whether the change actually made left the means to restore it.
+
+So the next time a piece of evidence appears to criticise an arrangement, I would record precisely what we are trying to preserve. What result, what way of obtaining it, what ability to recover that procedure, and which ongoing uses during any change? Even before considering who raised the difficulty, these four questions can give us different answers.

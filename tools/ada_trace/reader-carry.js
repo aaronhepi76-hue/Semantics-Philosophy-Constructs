@@ -125,6 +125,7 @@ function carryCard(box){
     return d;
   }
   if(r.old)fixedMessage(box,r,cases,data,carryTree);
+  passageCard(box,r,cases,carryTree);
   stageCard(box,r,H,cases,carryTree);
   const strategies=fold('See one message rule that works',box);
   strategies.open=!H.full&&r.joint.count<=5&&!r.old;

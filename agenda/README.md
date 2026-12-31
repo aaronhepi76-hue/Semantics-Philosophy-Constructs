@@ -6,6 +6,8 @@
 
 [**Can both messages be made by one process?**](ada-as-a-whole/one-process.md) · [The same question on existing records](ada-as-a-whole/return-to-the-ages.md) · [Changing a working rule](ada-as-a-whole/a-repair.md)
 
+[**Can one part change at a time?**](ada-as-a-whole/through-a-change.md) · [What the two divisions alone can tell us](ada-as-a-whole/from-one-division.md) · [Restoration](../papers/through-a-change.md)
+
 [What could be revealed at one fixed site?](one-output/question.md) · [Answer for the specified screen](../papers/one-outlet-for-a-whole-screen.md)
 
 [Which differences survive on a shared screen?](detailed-video/raster.md) · [Optical displays](detailed-video/three.md) · [A camera recording](detailed-video/camera.md) · [A selected address](detailed-video/one-recipient.md) · [Corrections](detailed-video/extra.md) · [Results](../reports/detailed-video/README.md)

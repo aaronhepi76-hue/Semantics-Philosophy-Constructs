@@ -15,3 +15,15 @@ The second claim concerns the **particular** table when we know more than the tw
 The motivating three rows have A on Left with 0, B on Right with 1, C on Right with 0. Leave B with its old label, extend C's reply to Left with 0 and move A over. This change works with two labels if the names can be chosen. Any necessity argument which treats the two uses of the name “1” as fixed would be misleading.
 
 The proposed software is for organising and checking deductions from finite records. No original experiment or model is to be run.
+
+## One required reply
+
+In a full rectangle with at least as many rows as columns and at least two columns, allow just one of the two replies to a single pair mark to go temporarily unrequired. For the three-by-two example, first move its first endpoint into the second endpoint's row. See whether that row, which could not absorb it before, now can. Preserve all other demands and reimpose the unused reply at the end. If the column division can then be reached with fewer labels, the case distinguishes not having to serve a reply from ignorance about it.
+
+For a larger rectangle use fresh labels to clear all columns except the two in question. A separate comparison gives a lower bound. If we could need two fewer labels after dropping just that requirement, try restoring it by carrying the one affected early case separately throughout the change. This presumes its early case is distinguishable at the sender and an extra label can have an independent reader. No need for any particular intermediate replies on the unused requirement. This is a mathematical comparison between two demands on an example. It supplies no evidence of a mechanism for suppressing activity in a living system.
+
+## Two questions about restoration
+
+Trace found two different replies when we put a removed row back. The twelve-record example survives. On the [six rows](../../papers/why-split-a-group.md) without 4, the reader can join C and D. Restoring 4 now gives two incompatible replies on Centre. A different arrangement still works. A check which tries another arrangement silently would answer a different question.
+
+Keep the two sender assignments fixed for one check. For a second, require a working old arrangement and a smallest final arrangement for the **full** task. Permit a change of reader before and after the period of reduced obligation. During that period the intermediate sender assignments need serve only the remaining rows. Determine the least number of available labels throughout. The set of early observations must stay the same. Hold the reader's permissions and the old labels fixed. If originally distinct early observations disappear entirely, the short table has not assigned them an address. Leave that check open. Challenge the two checks on rows that first appear in a different order and on a reduced table whose own minimum is smaller. If the supposedly restored route needs more capacity than the full one, something has gone wrong.

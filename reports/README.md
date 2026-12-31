@@ -2,6 +2,8 @@
 
 [**What is an Ada, and what can emerge between Adas?**](ada-as-a-whole/README.md) · 31 December · [Illustrated edition](ada-as-a-whole/Read.html) · [Trace the records](ada-as-a-whole/Trace.html) · [What the reader changed](ada-as-a-whole/building-the-tool.md) · [What needs to survive for a later use?](../papers/keeping-the-use.md)
 
+[**How can the parts change separately while the whole keeps working?**](../papers/through-a-change.md) · [Change a diagram](ada-as-a-whole/Trace.html#passage) · [Follow six cases through a change](ada-as-a-whole/Trace.html#rectangle)
+
 [**Why would a working group have to be split?**](../papers/why-split-a-group.md) · [One continuing process](../papers/one-process-two-records.md) · [What the order of seeing the records changes](../papers/when-the-records-arrive.md) · [Compare rules](ada-as-a-whole/Trace.html#regroup)
 
 [**What reached Ada before the activation rule?**](detailed-video/arrivals.md) · [4K display](detailed-video/Screen-06.html) · [Matched camera addresses](../experiments/video-arrivals/evidence/matched_camera.json)

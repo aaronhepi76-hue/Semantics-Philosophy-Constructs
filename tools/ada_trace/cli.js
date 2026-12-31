@@ -13,6 +13,21 @@ function check(argv,env){
     for(const c of d.cases)console.log(c.id,c.title);
     return;
   }
+  if(args[0]==='--passage'){
+    if(args.length!==1)throw Error('Use --passage alone to compare the fixed six-case requirements.');
+    const tables=require('./tables.js'),c=tables.parse(tables.sample.rectangle,'rectangle');
+    const path=skip=>require('./carry.js').solve(T,c,{...T.blank(c),skip}).old.passage;
+    return {case:'rectangle',logic:d.logic,requirements:c.fingerprint,roles:T.blank(c).carry,
+      scope:'One part at a time. Both endpoints use every record. Released path sets aside record 1 during the change.',
+      indexes:'Moves index types by their order of first appearance in the included rows. Message indices start at zero.',
+      all:path([]),withoutFirst:path([0]),
+      reinstated:require('./carry.js').rejoin(T,c,{...T.blank(c),skip:[0]})};
+  }
+  if(args[0]==='--overlap'){
+    if(args.length<2||args.slice(1).some(x=>!/^[01]{1,12}$/.test(x)))
+      throw Error('Give one string of zeros and ones per old message.');
+    return require('./transition.js').overlap(args.slice(1).map(x=>Array.from(x,Number)));
+  }
   if(args[0]==='--ages'){
     if(args.length!==1)throw Error('This proof uses the complete archive and fixed roles. Use --ages alone.');
     return require('./age-check.js').summary(find('uses'));

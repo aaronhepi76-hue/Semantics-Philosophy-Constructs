@@ -335,6 +335,26 @@ How could both be true? One message, number 4, occurred in two different situati
 
 We imposed the question about reducing the message count. There is no evidence that Ada wanted to economise or examined her own way of grouping things. The result concerns what another process could still do with the product of her earlier activity under specified restrictions.
 
+### Could the two parts change separately while the whole keeps working?
+
+Imagine a sender which receives one of six cases.
+
+| Message used at first | Cases intended for the first new message | Cases intended for the second new message |
+| --- | --- | --- |
+| A | A1 | A2 |
+| B | B1 | B2 |
+| C | C1 | C2 |
+
+A reader gets the message and a further mark. That mark gives a pair of possibilities from different rows and different columns. Every such pair can be offered. If the possibilities are A1 and B2, for instance, either the original row or the proposed column would tell the reader which occurred.
+
+The three old messages work. The two new ones work. Yet A1 cannot move to B while the reader must still answer for B2. A1 cannot move to C because of C2. This holds for all six cases. Moving several at once would still require the same reader to serve each one immediately before and after the sender changes.
+
+**Four messages can be required to get from three to two.** Use a spare message for the first column. Then the second column can come together on one of the original messages. Alternatively, put aside just the obligation to deal with A1 on the mark A1 / B2. A1 can now go to B. The second column can collect on A. The first column can collect on B. Prepare the missing reply and restore that obligation. Everything else has kept working throughout.
+
+[Try this change](Trace.html#rectangle). [The proof](../../papers/through-a-change.md) applies to a sender and reader that can be separately revised between uses, with no signal still in transit. If a design with r messages is to become a specified design with c, then r plus c minus one always suffice under these conditions. In some cases every one of them is necessary. [The diagram](Trace.html#passage) shows what follows from the way the two sets of groups overlap.
+
+This is another sense in which a property can belong to the partnership. The two completed arrangements can be understood and entirely available to the designer. A use that both can carry out may still obstruct every way of getting from one to the other with the available room. The obstruction disappears if a single operation can replace both roles. We have no grounds to infer that Ada undertook this revision or that actual neural suppression serves this function.
+
 ### What we have yet to explain
 
 A successful calculation under a given question can take place entirely within supplied rules. An explanation involves a further problem. **How does an activity that has been proceeding without question itself come to be examined?** What in the history singles out one dependency to vary? What enables a recipient to retain the practice, propose an alternative account of it and expose that account to possible refutation? Those are questions about the later work of conjecture and criticism. Their absence from a pulse experiment is expected.
@@ -355,4 +375,4 @@ That is a boundary between two activities. Automatic organisation can alter what
 
 ---
 
-**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the eight accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
+**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the nine accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
