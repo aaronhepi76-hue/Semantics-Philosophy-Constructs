@@ -1,0 +1,11 @@
+# Could a sense of direction make a joint difference available?
+
+31 December 2026 · Question for criticism. [Two marked steps](../../papers/one-number.md#how-much-of-a-combination-survives) · [Following a step on a ring](../../papers/a-direction-without-a-compass.md) · [A limit on two uses](../../reports/simultaneous-lights/README.md)
+
+We have two connected pairs of pictures with identical populations of local histories. Two steps are marked alike. Either marked step can occur, both can occur, and both can be absent. In one of the pairs a complete movement using exactly one is possible. In the other it is impossible. A place with only its time role and repeated, counted reports from steps of the same kinds cannot be guaranteed to register this difference.
+
+But we are investigating vision. We have restricted a sensory contact rather severely. Would a distinction which is local to the layout of a sense, for instance whether another contact lies straight ahead or off to the side, make a difference of this sort available to later activity? Would Ada have to distinguish the two sides? Can we do without compass headings, position numbers, a special place to start and a channel for every distant origin?
+
+Suppose we keep the two-time movement law, common size bound, connectedness, identically marked steps and a finite square grid of unit axial contacts with everything visible. Investigate what a part of a recipient can use about the joint condition before an individual movement is known. Keep the ability to distinguish directions at **one meeting**, the ability to relate them at **different meetings**, and a provision for telling that one has come back to the same place separate. Compare with a distinction supplied directly at the two marks. An investigator can always name them separately. The apparatus starts without those names.
+
+Which comparison would get us closer to an explanation of primitive video understanding? In particular, what would separate a change in the powers of the recipient from handing it the relation we wanted it to form? What exactly should be available to which site, when, and how could a subsequent effect establish use? The marks are an experimental contrast. A machine deciding which steps deserve marking is a separate problem. No new experiment yet.

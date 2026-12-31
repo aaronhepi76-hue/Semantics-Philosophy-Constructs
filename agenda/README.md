@@ -1,5 +1,7 @@
 # What should we try next?
 
+[Could a sense of direction make a joint difference available?](relative-turn/question.md) · [Two marked steps](../papers/one-number.md#how-much-of-a-combination-survives)
+
 ## A step without an origin signal
 
 [Local records and combinations](without-a-start/local.md) · [Changes in one number](without-a-start/levels.md) · [Permanent exclusions](without-a-start/close.md) · [The need to wait](without-a-start/time.md) · [Pulse field](without-a-start/physical.md) · [Predictions](without-a-start/tests.md) · [Earlier signal](without-a-start/earlier.md) · [A negative difference](without-a-start/rounding.md)
