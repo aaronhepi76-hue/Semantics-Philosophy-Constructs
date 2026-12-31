@@ -103,3 +103,68 @@ Clear activity and apply section 1. The same code remains sufficient because the
 A useful way to ask whether a difference is available is to name **when it can last be read**. For a family already cleared, an arbitrarily long preparation can help. In the constructed family an unlimited time thereafter cannot compensate for an inadequate first report. This is an exact difference between two regimes of the same rule.
 
 The argument establishes a limit on an examiner's access. It gives Ada no list of pasts, code, decision procedure or explanatory ability. A persistent record of earlier activity, another copy, direct inspection of stored values, or permissible recovery from outside the field changes the question. The proof applies to independent per-site intensities in one field. The shared-pixel screen has different permissions. Only its [cleared case](one-outlet-for-a-whole-screen.md) is covered by the separate screen theorem.
+
+## 5. How many different first messages are really necessary?
+
+The binary bound leaves a smaller question. Eleven different replies and sixteen both require four binary answers. With four sites **exactly twelve** different first replies are necessary and sufficient in the worst case. More generally, for \(n\ge4\) the answer is \(2^n-n\). For three sites it is four. Count the largest number required by any finite family of reachable alternatives, allowing a code tailored to the family. The encoder sees only the new set of pulses. After the first contact we allow the code to be read again and the next contact to depend on the report. No separate length or time signal is available.
+
+### Upper bound
+
+Pair each singleton with its complement, leaving every other pattern separate. This reduces the number of messages by \(n\). On a paired message \(\{i\}\) or \(B=V\setminus\{i\}\), force \(i\) low and give the rest intermediate. The code distinguishes all subsets of \(B\), since each merged pair contains exactly one set with \(i\) in it. Hence equal second reports entail equal writes.
+
+As in section 4, a nonuniform difference between the two tables just after the first response is safe. If the first pulse sets were identical, that would already suffice to protect all differences that matter. Consider the singleton and complementary outcomes when their new tables agree up to offset. Denote the singleton history's table by \(R\). Its first response did not alter it. Write \(\mu_a\) for its row means and
+
+\[
+D_a(P)=\sum_{b\in P,\ b\ne a}(\mu_a-R_{ab}).
+\]
+
+At each \(a\) in \(B\), the two second drives are opposites. Equal pulses therefore require both drives zero, so \(\mu_a=R_{ai}\). Could this happen at every such \(a\)?
+
+Let \(P\) be the previous pulse set in the singleton history at the outset and \(T=P\cap B\). Since every row in \(B\) was silent on the first intermediate contact, the left side below is nonpositive. Yet
+
+\[
+\sum_{a\in B}D_a(P)
+=|T|\sum_{a\in B}R_{ai}-(n-1)\sum_{b\in T}R_{bi}
+=(n-1)D_i(P)>0.
+\]
+
+For the first equality, the terms from \(i\) vanish, the missing diagonal subtracts one \(R_{bi}\) per \(b\) in \(T\), and the remaining column sums over \(B\) give \((n-2)R_{bi}\) per such \(b\), by symmetry. The strict inequality is the pulse of \(i\). This contradiction guarantees separation. After a message identifying a unique set we can clear directly. Complete the procedure by clearing and using section 1, where the only necessary readings distinguish a singleton from silence.
+
+### Why even one fewer cannot always work
+
+Section 3 already forces separate first messages for the empty set and all proper sets of size at least two. We must force a further distinct message for the full set \(V\). Include section 2's family as well, so that all intermediate is compulsory. Its empty and last rows use the same table and produce the empty and full sets. Both post-contact tables agree up to a uniform shift, and both new intermediate sets are empty.
+
+For each proper \(A\) of size at least two include a pair with the following properties. In one alternative, a table \(R\) and a last set \(L\) give a full response. In the other, \(R-W_A\) with last set \(A\) gives precisely \(A\). The response leaves the two tables equal up to a uniform shift. Require in addition \(S(R,A)=\varnothing\), which agrees with the full alternative's next signs. A first message confusing these two patterns would lose the distinction permanently.
+
+All tables below can be increased by a sufficiently large uniform amount. To realise a subtraction of one group, or reserve a particular group to go last, include enough complete families of that size as in section 3. Make identical uniform additions to both histories of the pair. These additions have no effect on drives.
+
+Choose two sites \(H\) in \(A\) and put \(L=V\setminus H\). Let
+
+\[
+R=\sum_{b\in L} W_{V\setminus\{b\}} .
+\]
+
+Up to a uniform shift its entry at distinct \(a,b\) is \((h_a+h_b)/(n-2)\), where \(h_a=1\) for membership in \(H\) and zero otherwise. At \(L\), each site compares at least one neighbour with \(h=0\) against a row also containing a neighbour with \(h=1\). All fire.
+
+Write \(s=n-|A|\). With \(P=A\) the drive in row \(a\) of \(R\) is
+
+\[
+\begin{cases}
+-s(2-h_a)/((n-1)(n-2)) & a\in A,\\
+-2(s-1)/((n-1)(n-2)) & a\notin A .
+\end{cases}
+\]
+
+Both are nonpositive. Subtracting \(W_A\) raises only the inside drives, by \(s/(n-1)\). This is strictly enough when \(n\ge5\), or when \(n=4\) and \(A=H\).
+
+For the remaining case relabel \(A=\{1,2,3\}\) on four sites. In edge order \(12,13,14,23,24,34\) take
+
+\[
+2R=(3,0,1,4,3,2),\qquad L=\{1,4\}.
+\]
+
+This is reachable after padding. The unpadded \(R\) is the sum of the group write on 124 and pair writes on 12, 23 twice, 24 and 34. At \(L\) the drives are \(1/6,1/3,1,1/2\). At \(A\) they are \(-1/6,-1/6,0,0\). Subtracting the 123 write raises just the first three by \(1/3\), as required.
+
+Take the finite union of all these pairs with the earlier families. Although different pairs use different tables, the first encoder has to use **one code on the same pulse patterns**. The full pattern must now have a message distinct from each of the \(2^n-n-1\) patterns of section 3. This meets the upper bound.
+
+The first reader can thus discard the distinction between a singleton and its complement if it retains the ability to elicit a suitable second response. It cannot in general afford to retain fewer first messages. This is a calculation of an examiner's minimum reporting capacity under the given operations. It is neither an identification rule already installed in Ada nor a lower bound on all possible forms of memory.
