@@ -586,3 +586,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Alternating companions · 10951fa | Missed | Film 0123 with B start. At the second propagation response, missing 3 to 4 changes 1/6 to −1/3. Missing 1 to 4 leaves 1/6. |
 | Alternating companions · 10951fa | Missed | Move the N unit from YZ to YC. Same final Y drive. Moving the G unit from YW to YC at (1,1) reverses its sign. |
 | Alternating companions · 10951fa | Missed | Withhold one of two N inputs. Y still fires. Omitting the entire Y response prevents the YZ increment. |
+| Can alternation continue? · c9ba44d | Missed | Size 9, B cue, repeat 0021212121. First period and exit pass. Picture 12 loses B by a tie. |
+| Can alternation continue? · c9ba44d | Missed | Size 5, B cue, (01) repeated 17 or 18 times, then x3 with x=1 or 2. Final contact spans all four helper sets. |
