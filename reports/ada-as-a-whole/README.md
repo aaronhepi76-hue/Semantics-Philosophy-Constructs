@@ -180,7 +180,7 @@ The proof establishes both that the named differences suffice and that each rele
 | Centre working alone | \((T+1)^5\) |
 | All available facing wires connected | \((T+1)^{5+4\times3}=(T+1)^{17}\) |
 
-The powers describe growth, **not bits at the watched site**. With more time and control, one outlet can disclose distinctions retained elsewhere. The examiner provides a finite list of possibilities, a following sequence of pictures and a record of the outlet over time. A single such sequence can serve every pair on the list. Nothing in this proof says that natural movies expose every distinction, that Ada identifies a past from the signal, or that the construction works with bounded, rounded strengths.
+The powers describe growth in the number of distinguishable histories. The watched site still gives just one bit at a time. With more time and control, one outlet can disclose distinctions retained elsewhere. The examiner provides a finite list of possibilities, a following sequence of pictures and a record of the outlet over time. A single such sequence can serve every pair on the list. Nothing in this proof says that natural movies expose every distinction, that Ada identifies a past from the signal, or that the construction works with bounded, rounded strengths.
 
 ### E. An acquired organisation for a later use
 
@@ -286,6 +286,20 @@ I think we have a provisional answer about what an explainer may need from its e
 
 This is a list of conditional requirements. It would be circular to install an explicit register for every item and then take the resulting machine as showing where those contents came from. Nor must every receiver preserve the entire history. In the [grouping study](../../papers/a-grouping-made-before-use.md), eight places are divided into two blocks of four, each with two copies of each of two values. With only one revelation to come, the entire grouping can be forgotten for the stated use. With two revelations every one of the 35 divisions has to remain distinguishable. The sufficient representation depends on which uses and future changes are allowed.
 
+### What has to be kept if we do not yet know what will matter?
+
+In one of our earlier constructions a delayed value arrived after two entries. The system could use either, both, or neither. The examiner changed the entries one by one and recorded which changes affected the prepared expressions. The [reader](Trace.html#keep) let us ask a different question of those records.
+
+Suppose we have to prepare now to say whether the first entry mattered. Or suppose we have to prepare now to say whether the second mattered. In the full set of 5,832 cases either job can be done with a choice of **15 earlier messages** and one later reading. Suppose instead that either job may be required, to be specified only after the message has been sent and the earlier observations are out of reach. Now the minimum is **23 messages**, even if we can take both later readings. The original procedure did not have to answer these questions. It constructed the links and used them together.
+
+Why 23? There were 23 different sets of ages the earlier examples could leave behind. The first entry in the later encounter could only be 4 to 9 ticks old. The second could only be 1 to 6 ticks old. When the use is known we can leave out the ages outside the relevant range. Each way of doing that leaves 15 different sets. Keeping both uses open leaves every age potentially relevant. For each pair of distinct retained sets there is a later encounter possible after either one for which at least one answer differs. [See the six-line example and the proof](../../papers/keeping-the-use.md).
+
+A further result surprised me. **Even if we can still do everything the old arrangement did, we may have lost the distinction that tells us how it did it.** Take two independent sets of three senses. In each set one sense is free to disagree with the other two. An earlier process knows the two exceptions. We will be allowed to read one sense, in whichever set becomes relevant. Leave the number of a position exempt in neither set. There must be one. Three possible messages suffice.
+
+Now suppose there was previously just one use and the original two-message instruction for it must remain recoverable. Each of those instructions can occur with any exception in the second set. Each therefore needs dividing into at least two if we want to use the second set as well. Four different messages are necessary. This holds whichever smallest old instruction we choose. [Compare all the cases](Trace.html#twogroups).
+
+Recovering an answer, recovering an instruction, and accounting for the history of its use are three different things. If a later explainer is to examine how an earlier practice worked, retaining the capacity to continue the practice can leave it short of what it needs.
+
 ### What we have yet to explain
 
 A successful calculation under a given question can take place entirely within supplied rules. An explanation involves a further problem. **How does an activity that has been proceeding without question itself come to be examined?** What in the history singles out one dependency to vary? What enables a recipient to retain the practice, propose an alternative account of it and expose that account to possible refutation? Those are questions about the later work of conjecture and criticism. Their absence from a pulse experiment is expected.
@@ -306,4 +320,4 @@ That is a boundary between two activities. Automatic organisation can alter what
 
 ---
 
-**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the four accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
+**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the five accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
