@@ -652,3 +652,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Common motion · d14c56a | Caught | Identical occupied sets on the triangular grid force zero total displacement, excluding every common step. |
 | Common motion · d14c56a | Missed | The four arm cases all forbid whole translation. On a straight even path bend the last forced step. Only the second film lacks a common direction. |
 | Common motion · d14c56a | Missed | At t of the first arm case, changing the shared horizontal report to vertical also changes the southern contact. |
+| Detailed video · 7b27776 | Caught | With range r per tick and initial state fixed, a T-tick response cannot require copies farther than rT. |
+| Detailed video · 7b27776 | Missed | AB,C,X,C versus C,AB,X,C. X is C high and B intermediate. Equal final pulses give different B responses to grey. Three frames from blank cannot do this. |
