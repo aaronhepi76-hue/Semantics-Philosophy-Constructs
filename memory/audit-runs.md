@@ -483,3 +483,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which steps can take effect?](../reports/without-a-start/README.md) at 57260d4. One 1.1a comparison. Remove an examiner mask in the sign control. Distinguish corresponding places from fixed coordinates, and mixed use from using both marks. A different mark suffices. Test which response restores a crossing block after either of two earlier losses.
 
 [The direction at a meeting](../agenda/relative-turn/question.md) at 5396993. One 1.1a comparison. A corner on the first example would disclose the answer locally. Hold both occupied pictures fixed. Separate an unoriented turn, consistent signs and access to a particular incident contact. Check the whole family after retaining the individually possible steps.
+
+[One direction bit and relative turns](../agenda/relative-turn/tests.md) at a4802d3. One 1.1a comparison. Separate a donor on a different physical contact from a donor with a reversed convention. Substitute a real change and compensation for a no-op. Add naturally equal ranks, repeat with identically directed marks and verify the remaining isolated-heading comparison.

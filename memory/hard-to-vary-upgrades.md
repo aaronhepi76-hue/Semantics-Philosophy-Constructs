@@ -640,3 +640,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Without a start · 57260d4 | Missed | Withhold Z at (0,2) in A in place of (3,2). Different C responses disappear. Both changes permit the same crossing. |
 | Relative turn · 5396993 | Missed | Two loops at the ends and a double length loop in the middle. Even connectors with a compulsory central leaf preserve the earlier role at each attachment when the marks move. |
 | Relative turn · 5396993 | Missed | With both and neither feasible, a face of the allowed component meeting one mark permits a mixed use. Over two marked encounters one circuit gives 4 modulo 8, two give 0. |
+| Relative turn · a4802d3 | Caught | When both and neither are feasible, a mixed use requires a face with one mark. A shared pair of faces with opposite signs forces the marked sum constant. |
+| Relative turn · a4802d3 | Missed | With either adjacent grouping, each class-to-class degree is one or two. Primitive connected class sizes are powers of two with at least one singleton. |
