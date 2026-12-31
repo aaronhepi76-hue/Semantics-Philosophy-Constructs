@@ -1,0 +1,12 @@
+{
+  "heights": {"N|E|S|W": ["x+y", "x-y", "x", "y"], "N|E|SW": ["x-y"], "N|ES|W": ["x+y"], "N|EW|S": ["y"], "NE|S|W": ["x-y"], "NE|SW": ["x-y"], "NS|E|W": ["x"], "NW|E|S": ["x+y"], "NW|ES": ["x+y"]},
+  "key": "Clockwise quarter turns. With both leaf steps marked, count stable site classes. The four starts tie, as do corresponding circuit steps. Each lies on exactly one cycle. A and B mark circuit steps instead. Counts by zero, one and two uses.",
+  "counterexamples": {
+    "N|ESW": {"drawing": "north", "clockwise": 0, "cycles": [38, 38, 76], "leaf_classes": 44, "circuit_index": 1, "A": [2, 4, 2], "B": [4, 0, 4]},
+    "NES|W": {"drawing": "north", "clockwise": 3, "cycles": [38, 38, 76], "leaf_classes": 44, "circuit_index": 1, "A": [2, 4, 2], "B": [4, 0, 4]},
+    "NESW": {"drawing": "fixed", "clockwise": 0, "cycles": [16, 16, 32], "leaf_classes": 11, "circuit_index": 0, "A": [2, 4, 2], "B": [4, 0, 4]},
+    "NEW|S": {"drawing": "north", "clockwise": 2, "cycles": [38, 38, 76], "leaf_classes": 44, "circuit_index": 1, "A": [2, 4, 2], "B": [4, 0, 4]},
+    "NS|EW": {"drawing": "fixed", "clockwise": 0, "cycles": [16, 16, 32], "leaf_classes": 18, "circuit_index": 0, "A": [2, 4, 2], "B": [4, 0, 4]},
+    "NSW|E": {"drawing": "north", "clockwise": 1, "cycles": [38, 38, 76], "leaf_classes": 44, "circuit_index": 1, "A": [2, 4, 2], "B": [4, 0, 4]}
+  }
+}

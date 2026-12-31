@@ -1,0 +1,773 @@
+{
+  "bound": 16,
+  "scope": "Even earlier. Unmarked legal films in each survey, counted separately. Oriented placements through seven per time have minimum degree two. Board subsets retain position on the four by three board.",
+  "method": "Literal counted broadcasts on examples, direct ranking and union for the surveys. Every site selects from its table before the pulse. Compare complete movements fixed by the simultaneous flips with unions of relations and with all class pairings. For plain arms exchange only the two later square corners and test the size shortcut.",
+  "key": "Indices start at zero. Earlier sites first. Screens read left to right in link order. Pulse 0 and 1 use the same prepared reports. Reverse the lexicographic order of supplied contact kinds, retaining the time order. Substitution puts the reversed choice into the original reports using their class and kind names. Changed choice counts films with different outputs. Zero, one and several count films by number of invariant movements.",
+  "examples": {
+    "path": {
+      "law": "diagonal",
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "links": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "marks": [
+        0,
+        1
+      ],
+      "classes": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "classes_reversed": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "movements": [
+        "101"
+      ],
+      "invariant": [
+        "101"
+      ],
+      "pulse_0_1": [
+        "000",
+        "101"
+      ],
+      "reversed_0_1": [
+        "000",
+        "101"
+      ],
+      "bypass_0_1": [
+        "000",
+        "111"
+      ],
+      "every_broadcast": [
+        "000",
+        "001",
+        "110",
+        "111"
+      ],
+      "restored_0_1": [
+        "000",
+        "101"
+      ]
+    },
+    "arms": {
+      "law": "plain",
+      "sites": [
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "links": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "signs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "marks": [
+        0,
+        7
+      ],
+      "classes": [
+        1,
+        0,
+        0,
+        1,
+        3,
+        2,
+        2,
+        3
+      ],
+      "classes_reversed": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        3,
+        3,
+        2
+      ],
+      "movements": [
+        "10011001",
+        "10100101"
+      ],
+      "invariant": [],
+      "pulse_0_1": [
+        "00000000",
+        "00000000"
+      ],
+      "reversed_0_1": [
+        "00000000",
+        "00000000"
+      ],
+      "size_only": [
+        "10111101"
+      ]
+    },
+    "square": {
+      "law": "diagonal",
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "links": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "marks": [],
+      "classes": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "classes_reversed": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "movements": [
+        "0110",
+        "1001"
+      ],
+      "invariant": [],
+      "pulse_0_1": [
+        "0000",
+        "0000"
+      ],
+      "reversed_0_1": [
+        "0000",
+        "0000"
+      ]
+    },
+    "marked_square": {
+      "law": "diagonal",
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "links": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "marks": [
+        1
+      ],
+      "classes": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "classes_reversed": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "movements": [
+        "0110",
+        "1001"
+      ],
+      "invariant": [
+        "0110",
+        "1001"
+      ],
+      "pulse_0_1": [
+        "0000",
+        "0110"
+      ],
+      "reversed_0_1": [
+        "0000",
+        "0110"
+      ]
+    },
+    "short_ladder": {
+      "law": "vertical",
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "links": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "signs": [
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "marks": [],
+      "classes": [
+        1,
+        0,
+        1,
+        3,
+        2,
+        3
+      ],
+      "classes_reversed": [
+        0,
+        1,
+        0,
+        2,
+        3,
+        2
+      ],
+      "movements": [
+        "1000110",
+        "0110001",
+        "1001001"
+      ],
+      "invariant": [
+        "1001001"
+      ],
+      "pulse_0_1": [
+        "0000000",
+        "1001001"
+      ],
+      "reversed_0_1": [
+        "0000000",
+        "1001001"
+      ]
+    },
+    "turned_ladder": {
+      "law": "vertical",
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "links": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "signs": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "marks": [],
+      "classes": [
+        2,
+        0,
+        1,
+        4,
+        3,
+        5
+      ],
+      "classes_reversed": [
+        0,
+        2,
+        1,
+        4,
+        5,
+        3
+      ],
+      "movements": [
+        "0101100",
+        "1001010",
+        "0110001"
+      ],
+      "invariant": [
+        "0101100",
+        "1001010",
+        "0110001"
+      ],
+      "pulse_0_1": [
+        "0000000",
+        "0110001"
+      ],
+      "reversed_0_1": [
+        "0000000",
+        "1001010"
+      ],
+      "substituted_0_1": [
+        "0000000",
+        "1001010"
+      ],
+      "restored_0_1": [
+        "0000000",
+        "0110001"
+      ]
+    },
+    "long_ladder": {
+      "law": "vertical",
+      "sites": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "links": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ]
+      ],
+      "signs": [
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "marks": [],
+      "classes": [
+        2,
+        0,
+        1,
+        0,
+        2,
+        5,
+        3,
+        4,
+        3,
+        5
+      ],
+      "classes_reversed": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        3,
+        5,
+        4,
+        5,
+        3
+      ],
+      "movements": [
+        "1000110000110",
+        "0110001000110",
+        "1001001000110",
+        "0110000110001",
+        "1001000110001",
+        "1000110001001",
+        "0110001001001",
+        "1001001001001"
+      ],
+      "invariant": [
+        "0110001000110",
+        "1001001001001"
+      ],
+      "pulse_0_1": [
+        "0000000000000",
+        "1001001001001"
+      ],
+      "reversed_0_1": [
+        "0000000000000",
+        "1001001001001"
+      ]
+    }
+  },
+  "oriented": {
+    "diagonal": {
+      "films": 4626,
+      "zero": 2380,
+      "one": 0,
+      "several": 2246,
+      "invariant": 16572,
+      "movements": 30714,
+      "changed_choice": 887
+    },
+    "vertical": {
+      "films": 4626,
+      "zero": 23,
+      "one": 3,
+      "several": 4600,
+      "invariant": 30186,
+      "movements": 30714,
+      "changed_choice": 1461
+    }
+  },
+  "board": {
+    "diagonal": {
+      "films": 363,
+      "zero": 36,
+      "one": 238,
+      "several": 89,
+      "invariant": 518,
+      "movements": 604,
+      "changed_choice": 26
+    },
+    "vertical": {
+      "films": 363,
+      "zero": 2,
+      "one": 242,
+      "several": 119,
+      "invariant": 592,
+      "movements": 604,
+      "changed_choice": 43
+    }
+  }
+}

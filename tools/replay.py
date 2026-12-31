@@ -20,7 +20,7 @@ def rows(*names):
 # A missing filename means the study has a verifier of its own.
 JOBS = {
     'directions': rows('witness', 'alternate', 'source_trials', 'distance', 'paired',
-                       'checks_faces', 'exchange', 'reconstruct'),
+                       'checks_faces', 'exchange', 'reconstruct', 'kinds', 'symmetry', 'action'),
     'local-permissions': rows('projection', 'waiting', 'cause', 'reference', 'physical',
                               'controls', 'sign', 'restore', 'survey'),
     'motion-topology': rows('census', 'pictures', 'lattice', 'physical', 'interrupt',

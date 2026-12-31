@@ -1,0 +1,219 @@
+{
+  "bound": 80,
+  "method": "Examples use local ranks and row delivery, skipping constant suffixes and checking against direct sorting and union. Surveys use the latter on connected inputs, rebuilding once. The examiner flips the same initial bits of the x-ordered indices in all classes. Every site and contact must reach its entire class, preserving labels. Permute every movement and compare fixed sets to unions of relations. A movement list can be reused across marks on the same input graph.",
+  "counts": "Unmarked inputs use both time assignments. The marked board uses every unordered pair of identical marks with even earlier. Class histograms count classes of each size. Legal counts and movement checks use even earlier only. Zero, one and several count legal inputs by number of fixed movements.",
+  "oriented": {
+    "diagonal": {
+      "inputs": 9260,
+      "site_classes": {"1": 113040, "2": 6860},
+      "contact_classes": {"1": 121396, "2": 12940},
+      "nonzero_masks": 4764,
+      "legal": 4626,
+      "movements": 30714,
+      "fixed": 16572,
+      "zero": 2380,
+      "one": 0,
+      "several": 2246
+    },
+    "vertical": {
+      "inputs": 9260,
+      "site_classes": {"1": 125484, "2": 638},
+      "contact_classes": {"1": 145468, "2": 904},
+      "nonzero_masks": 220,
+      "legal": 4626,
+      "movements": 30714,
+      "fixed": 30186,
+      "zero": 23,
+      "one": 3,
+      "several": 4600
+    }
+  },
+  "board": {
+    "diagonal": {
+      "inputs": 2252,
+      "site_classes": {"1": 14280, "2": 632},
+      "contact_classes": {"1": 13418, "2": 922},
+      "nonzero_masks": 454,
+      "legal": 363,
+      "movements": 604,
+      "fixed": 518,
+      "zero": 36,
+      "one": 238,
+      "several": 89
+    },
+    "vertical": {
+      "inputs": 2252,
+      "site_classes": {"1": 15024, "2": 260},
+      "contact_classes": {"1": 14670, "2": 296},
+      "nonzero_masks": 160,
+      "legal": 363,
+      "movements": 604,
+      "fixed": 592,
+      "zero": 2,
+      "one": 242,
+      "several": 119
+    }
+  },
+  "marked_board": {
+    "diagonal": {
+      "inputs": 26203,
+      "site_classes": {"1": 212122, "2": 1718},
+      "contact_classes": {"1": 226198, "2": 2657},
+      "nonzero_masks": 1387,
+      "legal": 8184,
+      "movements": 20079,
+      "fixed": 19605,
+      "zero": 185,
+      "one": 3652,
+      "several": 4347
+    },
+    "vertical": {
+      "inputs": 26203,
+      "site_classes": {"1": 214494, "2": 532},
+      "contact_classes": {"1": 230296, "2": 608},
+      "nonzero_masks": 366,
+      "legal": 8184,
+      "movements": 20079,
+      "fixed": 20039,
+      "zero": 8,
+      "one": 3664,
+      "several": 4512
+    }
+  },
+  "key": "Examples use zero-based indices, earlier sites first. Contacts list endpoints, movements list contacts. Masks are in increasing order. A site kind singles out (2,0) in one fork. The tail and ladder each have eight distinct grid images up to translation. A nonidentity flip there cannot be a symmetry of the drawing.",
+  "examples": {
+    "fork": {
+      "earlier": 3,
+      "later": 6,
+      "sites": [[0, 0], [0, 2], [2, 0], [0, 1], [0, 3], [1, 0], [1, 2], [2, 1], [3, 0]],
+      "contacts": [[0, 3], [0, 5], [1, 3], [1, 4], [1, 6], [2, 5], [2, 7], [2, 8]],
+      "marked": [],
+      "movements": [],
+      "diagonal": {
+        "site_classes": [[0], [1, 2], [3, 5], [4, 6, 7, 8]],
+        "contact_classes": [[0, 1], [2, 5], [3, 4, 6, 7]],
+        "sites_after_nonzero_masks": [[0, 1, 2, 3, 6, 5, 4, 8, 7], [0, 2, 1, 5, 7, 3, 8, 4, 6], [0, 2, 1, 5, 8, 3, 7, 6, 4]],
+        "contacts_after_nonzero_masks": [[0, 1, 2, 4, 3, 5, 7, 6], [1, 0, 5, 6, 7, 2, 3, 4], [1, 0, 5, 7, 6, 2, 4, 3]],
+        "fixed": [],
+        "extra_symmetry_outside_masks": [0, 1, 2, 3, 6, 5, 4, 7, 8]
+      },
+      "vertical": {
+        "site_classes": [[0], [1], [2], [3], [4], [5], [6], [7], [8]],
+        "contact_classes": [[0], [1], [2], [3], [4], [5], [6], [7]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": []
+      }
+    },
+    "fork with site kind": {
+      "earlier": 3,
+      "later": 6,
+      "sites": [[0, 0], [0, 2], [2, 0], [0, 1], [0, 3], [1, 0], [1, 2], [2, 1], [3, 0]],
+      "contacts": [[0, 3], [0, 5], [1, 3], [1, 4], [1, 6], [2, 5], [2, 7], [2, 8]],
+      "marked": [],
+      "movements": [],
+      "diagonal": {
+        "site_classes": [[0], [1], [2], [3], [4, 6], [5], [7, 8]],
+        "contact_classes": [[0], [1], [2], [3, 4], [5], [6, 7]],
+        "sites_after_nonzero_masks": [[0, 1, 2, 3, 6, 5, 4, 8, 7]],
+        "contacts_after_nonzero_masks": [[0, 1, 2, 4, 3, 5, 7, 6]],
+        "fixed": []
+      },
+      "vertical": {
+        "site_classes": [[0], [1], [2], [3], [4], [5], [6], [7], [8]],
+        "contact_classes": [[0], [1], [2], [3], [4], [5], [6], [7]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": []
+      }
+    },
+    "square": {
+      "earlier": 2,
+      "later": 2,
+      "sites": [[0, 0], [1, 1], [0, 1], [1, 0]],
+      "contacts": [[0, 2], [0, 3], [1, 2], [1, 3]],
+      "marked": [],
+      "movements": [[0, 3], [1, 2]],
+      "diagonal": {
+        "site_classes": [[0], [1], [2, 3]],
+        "contact_classes": [[0, 1], [2, 3]],
+        "sites_after_nonzero_masks": [[0, 1, 3, 2]],
+        "contacts_after_nonzero_masks": [[1, 0, 3, 2]],
+        "fixed": []
+      },
+      "vertical": {
+        "site_classes": [[0], [1], [2], [3]],
+        "contact_classes": [[0], [1], [2], [3]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": [[0, 3], [1, 2]]
+      }
+    },
+    "square with mark": {
+      "earlier": 2,
+      "later": 2,
+      "sites": [[0, 0], [1, 1], [0, 1], [1, 0]],
+      "contacts": [[0, 2], [0, 3], [1, 2], [1, 3]],
+      "marked": [0],
+      "movements": [[0, 3], [1, 2]],
+      "diagonal": {
+        "site_classes": [[0], [1], [2], [3]],
+        "contact_classes": [[0], [1], [2], [3]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": [[0, 3], [1, 2]]
+      },
+      "vertical": {
+        "site_classes": [[0], [1], [2], [3]],
+        "contact_classes": [[0], [1], [2], [3]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": [[0, 3], [1, 2]]
+      }
+    },
+    "tail": {
+      "earlier": 3,
+      "later": 3,
+      "sites": [[-2, 0], [0, 0], [1, 1], [-1, 0], [0, 1], [1, 0]],
+      "contacts": [[0, 3], [1, 3], [1, 4], [1, 5], [2, 4], [2, 5]],
+      "marked": [],
+      "movements": [[0, 2, 5], [0, 3, 4]],
+      "diagonal": {
+        "site_classes": [[0], [1], [2], [3], [4, 5]],
+        "contact_classes": [[0], [1], [2, 3], [4, 5]],
+        "sites_after_nonzero_masks": [[0, 1, 2, 3, 5, 4]],
+        "contacts_after_nonzero_masks": [[0, 1, 3, 2, 5, 4]],
+        "fixed": []
+      },
+      "vertical": {
+        "site_classes": [[0], [1], [2], [3], [4], [5]],
+        "contact_classes": [[0], [1], [2], [3], [4], [5]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": [[0, 2, 5], [0, 3, 4]]
+      }
+    },
+    "ladder": {
+      "earlier": 5,
+      "later": 5,
+      "sites": [[0, 0], [1, -1], [1, 1], [2, -2], [2, 0], [0, 1], [1, -2], [1, 0], [2, 1], [3, -2]],
+      "contacts": [[0, 5], [0, 7], [1, 6], [1, 7], [2, 5], [2, 7], [2, 8], [3, 6], [3, 9], [4, 7], [4, 8]],
+      "marked": [],
+      "movements": [[0, 2, 5, 8, 10], [0, 2, 6, 8, 9], [1, 2, 4, 8, 10]],
+      "diagonal": {
+        "site_classes": [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9]],
+        "contact_classes": [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10]],
+        "sites_after_nonzero_masks": [],
+        "contacts_after_nonzero_masks": [],
+        "fixed": [[0, 2, 5, 8, 10], [0, 2, 6, 8, 9], [1, 2, 4, 8, 10]]
+      },
+      "vertical": {
+        "site_classes": [[0, 4], [1], [2], [3], [5, 8], [6], [7], [9]],
+        "contact_classes": [[0, 10], [1, 9], [2], [3], [4, 6], [5], [7], [8]],
+        "sites_after_nonzero_masks": [[4, 1, 2, 3, 0, 8, 6, 7, 5, 9]],
+        "contacts_after_nonzero_masks": [[10, 9, 2, 3, 6, 5, 4, 7, 8, 1, 0]],
+        "fixed": [[0, 2, 5, 8, 10]]
+      }
+    }
+  }
+}
