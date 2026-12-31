@@ -1,6 +1,6 @@
 # Experiments and finite checks
 
-[Using relative movement in the changing field](movement-field/README.md) · [What has to be there before the second step](../agenda/movement-field/cut.md)
+[Which way together?](../reports/movement-field/README.md) · [Using relative movement in the changing field](movement-field/README.md) · [What has to be there before the second step](../agenda/movement-field/cut.md)
 
 [Home](../README.md) · [Synthesis](../reports/sensing-observing-perceiving/README.md) · [Papers](../papers/README.md) · [Replay instructions](../tools/README.md)
 

@@ -2,7 +2,7 @@
 
 ## Can a changing ring use a direction?
 
-Run `python3 -ISB tools/replay.py movement-field` for [the original field and independent reconstruction](../experiments/movement-field/README.md).
+Run `python3 -ISB tools/replay.py movement-field` for [the original field and independent reconstruction](../experiments/movement-field/README.md). Use `python3 -ISB tools/read_steps.py` to produce the [reader](../reports/movement-field/Steps.html) and text. `python3 -B tools/check_steps.py` uses Playwright and Chromium to check the displays on four widths.
 
 ## Does a signal still matter after the waits?
 

@@ -1,5 +1,7 @@
 # Research reports
 
+[**Which way together?**](movement-field/README.md) · 31 December · [Two steps and a timing limit](movement-field/Steps.html) · [Calculation](../papers/a-direction-without-a-compass.md)
+
 [**What did the early pulse change?**](return-after-time/README.md) · 30 December · [Four sites and one delivery](return-after-time/Waits.html) · [When waiting makes a difference](../papers/where-the-waits-fall.md)
 
 [**Can the same lights move together?**](visible-catalogues/README.md) · 30 December · [Interactive example](visible-catalogues/Together.html) · [What the individual list leaves out](../papers/when-all-the-single-answers-agree.md)
