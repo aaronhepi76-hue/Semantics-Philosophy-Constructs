@@ -433,3 +433,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Can alternation continue?](../agenda/movement-field/stream.md) at c9ba44d. One 1.1a comparison. Check the incoming transition and each helper identity. Include first losses after an otherwise successful whole period.
 
 [Which way together?](../reports/movement-field/README.md) at 7ad2876. One 1.1a comparison. The six-site merger occurs after reading the four marks. The ordinary first suppression can survive without new writing. Distinguish substitutable transmissions, the starting cue, effective input and display controls.
+
+[What a division could change](../agenda/simultaneous-lights/question.md) at 524672d. One 1.1a comparison. A final neighbouring pair reduces to an overlap count under unit steps. Distinguish selective dependence on one source from a recipient already prepared to respond to any source.
