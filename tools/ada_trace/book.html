@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src 'self' about:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>What can emerge between Adas? · Fable</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="jump" href="#account">Skip to the account</a>
+<header><div class="head">
+<a class="home" href="#account"><svg width="26" height="31" viewBox="0 0 30 34" aria-hidden="true"><path fill="none" stroke="#b9ddc7" stroke-width="3" d="M5 30V10Q5 4 11 4H26M5 21L17 15"/><circle r="3" cx="5" cy="30" fill="#ffb18a"/><circle r="3" cx="18" cy="15" fill="#fff"/><circle r="3" cx="26" cy="4" fill="#fff"/></svg>Fable</a>
+<span class="subtitle">Computational Semantics<span> &nbsp; / &nbsp; 31 December 2026</span></span>
+<button id="menuBtn" aria-expanded="false" aria-controls="toc">Contents</button>
+<button id="searchBtn"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="7" r="5.5"/><path d="M11 11L16 16"/></svg>Find</button>
+<button id="probes">Trace<span> a claim</span></button>
+</div><div id="progress"></div></header>
+<div class="outer">
+<nav id="toc" aria-label="Contents">
+@@NAV@@
+<div class="identify"><b>Offline edition</b>@@COUNT@@ source texts<br>@@DIRECT@@ files behind Trace<br><span>@@EDITION@@</span></div>
+</nav>
+<main>
+<noscript>The text is available below. Enable scripts in a full browser to consult sources, inspect the signals and use the interactive reader.</noscript>
+@@TEXT@@
+<footer>Fable Inquiry &nbsp; · &nbsp; 31 December 2026 &nbsp; · &nbsp; <a href="#account">Return to the beginning</a></footer>
+</main>
+</div>
+<dialog id="tracePane" aria-label="Trace a claim"><div class="capbar"><b>Reader</b><span>Your work stays in this tab.</span><button id="closeTrace">Back to book ×</button></div><div id="frame"></div></dialog>
+<dialog id="shelf" aria-label="Find a source"><div class="capbar"><b>Sources</b><span>@@COUNT@@ texts included</span><button id="backSearch">Results</button><button id="closeShelf">Close ×</button></div>
+<section id="searchPanel">
+<h2>Find a passage</h2><label for="query">Search by words or a file name</label>
+<input id="query" type="search" placeholder="Try “which entry” or “suppression”" autocomplete="off">
+<div id="presets"></div><div id="count" aria-live="polite"></div><div id="hits"></div>
+</section>
+<section id="sourcePanel" hidden>
+<div id="dochead"></div><div id="readout"></div>
+</section></dialog>
+<script type="application/json" id="shelfdata">@@SHELF@@</script>
+<script type="application/json" id="pairdata">@@PAIR@@</script>
+<script type="application/json" id="framedata">@@READER@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

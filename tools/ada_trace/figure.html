@@ -1,0 +1,13 @@
+<figure id="example">
+<div class="between"><div><small>01 &nbsp; / &nbsp; Six recorded contacts</small><strong>What changed on the wire?</strong></div>
+<a href="#trace-return" class="experiment">Inspect the cuts</a></div>
+<div class="modes" role="group" aria-label="Which wires were present">
+<button data-mode="both" aria-pressed="true">Both wires</button><button data-mode="apart">Neither</button><button data-mode="AtoB">A to B</button><button data-mode="BtoA">B to A</button></div>
+<div class="timesteps" role="group" aria-label="Choose a recorded contact">
+<button data-step="0">1</button><button data-step="1">2</button><button data-step="2">3</button>
+<button data-step="3">4</button><button data-step="4">5</button><button data-step="5" aria-pressed="true">6</button>
+<button data-step="6">After cut</button></div>
+<div id="tworows"></div>
+<p id="what" aria-live="polite"></p>
+<figcaption>The upper number in each box is the bit before this contact. The lower one is the bit left afterwards. A missing wire supplies zero. All four arrangements were recorded in the <a href="#file" class="doc" data-doc="experiments/two-adas/evidence/histories.json" data-ptr="/comparisons/adjacent">partner study</a>.</figcaption>
+</figure>

@@ -1,6 +1,6 @@
 # Research reports
 
-[**What is an Ada, and what can emerge between Adas?**](ada-as-a-whole/README.md) · 31 December · [Trace the records](ada-as-a-whole/Trace.html) · [What the reader changed](ada-as-a-whole/building-the-tool.md) · [What needs to survive for a later use?](../papers/keeping-the-use.md)
+[**What is an Ada, and what can emerge between Adas?**](ada-as-a-whole/README.md) · 31 December · [Illustrated edition](ada-as-a-whole/Read.html) · [Trace the records](ada-as-a-whole/Trace.html) · [What the reader changed](ada-as-a-whole/building-the-tool.md) · [What needs to survive for a later use?](../papers/keeping-the-use.md)
 
 [**What reached Ada before the activation rule?**](detailed-video/arrivals.md) · [4K display](detailed-video/Screen-06.html) · [Matched camera addresses](../experiments/video-arrivals/evidence/matched_camera.json)
 

@@ -2,7 +2,7 @@
 
 31 December 2026 · Computational Semantics and Fable Inquiry · A theory from existing records and new deductions
 
-[Trace a claim yourself](Trace.html) · [What building the reader changed](building-the-tool.md) · [The question](../../agenda/ada-as-a-whole/question.md) · [Earlier account of perception](../what-can-ada-perceive/README.md)
+[Read with the diagram and source files](Read.html) · [Trace a claim yourself](Trace.html) · [What building the reader changed](building-the-tool.md) · [The question](../../agenda/ada-as-a-whole/question.md) · [Earlier account of perception](../what-can-ada-perceive/README.md)
 
 ## 1. What did the partner leave behind?
 

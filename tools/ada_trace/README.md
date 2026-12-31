@@ -90,3 +90,9 @@ Keep uses separate field assignments. Use an empty value to remove all earlier o
 [Ordinary comparisons and private switches](reason.js) · [Gaps](gaps.js) · [Restoring rows](challenge.js) · [Successive reading](plan.js) · [Earlier messages](carry.js) · [Recovering old instructions](refine.js) · [Proof calculations](bounds.js) · [Literal tables](tables.js) · [Logical examples](examples.js) · [Command line](cli.js) · [Reader checks](checks.js)
 
 The optional [browser checks](check_reader.py) require Python Playwright and a local Chromium executable. Run `python3 -B tools/ada_trace/check_reader.py`. They open the packaged reader with networking disabled, try the cases at desktop and phone widths, and check file export and reopening. No browser connection to the research archive is needed.
+
+## Illustrated edition
+
+[Read the complete account offline](../../reports/ada-as-a-whole/Read.html). The larger file contains the account, the development note, five papers and this guide. It includes selected public texts, all the original files directly used by Trace and a diagram of the six earlier contacts. Choose **Find** for a passage. In Trace, select a cell in Records and then **Read the original entry in the book**. The original file can show entries omitted or hidden in the current comparison. Tables are displayed with headings and line numbers. Source text is inert. No program in the source collection is run.
+
+Build with `python3 -ISB tools/ada_trace/book.py --write` after building Trace. Recheck with `python3 -ISB tools/ada_trace/book.py --check`. This uses Pandoc 3.1.11.1 with MathML. Different Pandoc versions can format the same mathematics differently. The optional checks are `python3 -B tools/ada_trace/check_book.py`. The small standalone Trace file and the larger volume use the same calculations and saved questions.
