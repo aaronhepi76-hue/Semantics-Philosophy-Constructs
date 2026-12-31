@@ -1,0 +1,26 @@
+# What is being withheld?
+
+31 December 2026 · After criticism of the [question](question.md). The [previous comparison](../../reports/moving-square/README.md) tested a supplied path. A [different input](../../experiments/motion-topology/evidence/rival.json) could give identical behaviour on two films. Neither result answers the following question.
+
+## Individual permissions
+
+Suppose a finite, simple, bipartite graph of occupied contacts is already present. We grant the incidence of the steps, a distinction between the two pictures and the rule that every point must take part exactly once. The pictures are legal. A line has one early endpoint and one late endpoint. At least one simultaneous complete movement exists. Two opposite movements at distinct endpoints are allowed. In the grid cases every unit axial contact between times is present. Initially ask about a single use. Do not allow a hidden source entering the camera or a missed light.
+
+Require **all** individual permissions at once. An individual step must allow an earlier contribution if and only if some complete movement can use that step. No condition requires that all passing steps could be used together. Read the separate steps before pooling their effects at a later site. Withhold colour from the calculation entirely. A single earlier red among blue sites could become a distinguished start. Hold it aside for delivery, keeping that separate pathway explicit. Compare monochrome tests as well.
+
+## Restrictions on the mechanism
+
+There are no identifiers, position coordinates, headings, particular starting point, initial movement, independent starting marks, random distinctions between identical places, wires indexed by distant origins, or direct test that a passage returned. At the outset give all early points the same internal condition, all late points the same condition, and all steps the same condition. The two ends of a step are distinct by role. Local operation proceeds with a common rhythm. Every point broadcasts the same report to all its steps. Every step can combine its current record with reports at its two ends. Every point acts on its current record and **a multiset of incident reports**, retaining the number of occurrences of equal reports. Specify each passage of influence. No unreported contact, global field gain, visual dark space, coordinate table, timing choice by film or signal from a previous use may distinguish locally identical situations.
+
+There is a reason to state the provision of multiplicities. Suppress duplicates, give no degrees separately and take four points in a path. With constant starting data every point of one role sees the same nonempty set on every visit. The steps remain identical by induction. Yet the two outer steps are compulsory and the middle one impossible. This is a failure already on a line. Allowing a point to notice two separate contacts with the same report changes the comparison.
+
+Initially supply a common upper bound on the size and finite storage as a function of the bound. Arithmetic and digital comparisons have to be specified. A rooted pattern might uniquely identify a particular vertex in some films. The absence of supplied names is weaker than a prohibition on every difference constructed during activity. Ask whether a receiver can be correct even on cases where **the fact of return itself is inaccessible to this entire class of mechanisms**. Check separately how much an implementation actually retains.
+
+## Opposed cases
+
+* Two separate four-step squares and one eight-step perimeter, with the same total numbers. Each point has two neighbours at the other time. Four steps without reversing direction at a degree-two point come back only in the former. No uniform anonymous history can distinguish the two. All individual permissions ought to be the same. No visit count fixes that difference.
+* On the same pair, mark one step in each separate square, or two opposite steps on the long perimeter, with the **same** additional mark. Every marked neighbourhood repeats with the same period. Exactly one of the marked steps can be used in one movement of the two squares. It cannot be done on the perimeter. There the two marked steps are either both used or both absent. Do not conflate a joint answer at one place with what an examiner who sees the whole wiring can reconstruct.
+* Compare a finite decision on a two-regular circle with the same situation arbitrarily far inside a long even-vertex path. Distinguish guaranteed stopping, a correct response at a designer-given time and eventual constancy without recognition of completion.
+* Keep the [two rectangles](../../papers/first-grid-failure.md). If a new procedure blocks the crossing, can we interrupt a formed difference at use, without supplying the complete movement or the correct position of a loop? Also look for a step whose value would be lost by a premature read.
+
+This is a mathematical and causal question within given conditions. It does not yet require a mode of language, an optical scene or a criticism. The distinction between silent and absent sites was already observed in [pictures](../../reports/representation/pictures.md#a-single-site-outside-the-picture). Keep that limitation in mind before treating an arithmetic construction as a claim about an ordinary changing field.

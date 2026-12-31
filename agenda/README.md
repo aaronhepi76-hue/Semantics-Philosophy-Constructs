@@ -2,6 +2,8 @@
 
 ## Before the next delivery
 
+[Exactly which information is withheld?](without-a-start/scope.md) · [What a different earlier input can reproduce](moving-square/rival.md)
+
 [Is it necessary to tell where a signal started?](without-a-start/question.md) · [Why the two rectangles matter](../papers/first-grid-failure.md)
 
 ## From a line to a square
