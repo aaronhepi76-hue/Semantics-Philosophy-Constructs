@@ -551,3 +551,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Memory as an environment](../agenda/memory-as-environment.md) at 7ecd342. One 1.1a comparison. Separate a source within the agent from the subject of an act. Reading a mark and registering something about the past can be the same operation. Distinguish an observation that is hers from identifying it as hers.
 
 [The earlier observation](../reports/memory-as-environment/README.md) at eea6388. One 1.1a comparison. A present reading and a policy can match the entire historical account, faults included. A missing value still came with a completion. Distinguish an earlier maker from the relation between maker and recipient. The seven deductions require the stated integral levels and access.
+
+[Agreement and common origin](../papers/agreement-without-the-readings.md) at 3b0627f. One 1.1a comparison. Keep every pattern possible at the same background. Fix one outlet for all maker comparisons. The earlier worker rebuilt its list of relations. The bounds and the three-handle obstruction stand under the stated access.

@@ -2,7 +2,7 @@
 
 31 December 2026 · Computational Semantics and Fable Inquiry
 
-[Where the question changed](../../agenda/memory-as-environment.md) · [Earlier evidence](records.md) · [Seven deductions about access](../../papers/reading-a-surviving-effect.md) · [Previous account of Ada](../ada-as-a-whole/README.md)
+[Offline reader](Read.html) · [Plain text](Read.txt) · [Where the question changed](../../agenda/memory-as-environment.md) · [Earlier evidence](records.md) · [Seven deductions about access](../../papers/reading-a-surviving-effect.md) · [Previous account of Ada](../ada-as-a-whole/README.md)
 
 **Memory can supply a fresh contact to a process inside Ada.** The earlier machines give us an example. We can also construct a later activity whose success depends on what Ada previously registered, even when that registration was mistaken. Whether the later activity itself takes the earlier observation as its subject is a harder question. I think that question is still open.
 
@@ -12,7 +12,7 @@ The difference becomes clear if we let the first observation be wrong.
 
 ## 1. Which of these could be true together?
 
-In an [earlier machine](records.md#1-a-wrong-registration-can-be-remembered-accurately) the actual setting at R was zero. Ada was waiting for R. A copy of a one from P arrived. She entered one against R and used it.
+In an [earlier machine](records.md#1-a-wrong-registration-can-be-remembered-accurately) the actual setting at R was zero. Ada was waiting for R. A copy of a one from P arrived. She entered one against R. It contributed to her calculation, although she would have given the same forecast after an explicit empty reply.
 
 Now consider three possible observations made later.
 
@@ -149,9 +149,11 @@ Yes. Give one piece two earlier registrations. Allow all four combinations of lo
 | High and low | 3 | Changes |
 | High and high | 4 | Unchanged |
 
-The total includes an unknown background that holds steady during this release. Each pair of received indications leaves either earlier setting free to have been low or high. Yet a change singles out disagreement. It can automatically open another sampling opportunity for this piece. An unchanged reading can let it continue.
+The total includes an unknown background that holds steady during this release. Allow every combination of settings with every background. Give the later part no other clues. Each pair of received indications then leaves either earlier setting free to have been low or high. Yet a change singles out disagreement. It can automatically open another sampling opportunity for this piece. An unchanged reading can let it continue.
 
 This construction assumes **two completed registrations**. Change just that. If a missed registration leaves zero, a high and a miss now contribute two, exactly like two lows. Even perfect knowledge of the amount released cannot separate the two. A low and a miss can also produce the same change of parity as two different readings. A detector can be accurate about its input throughout.
+
+A steady background alone is insufficient for the claim that the readings are lost. Suppose its parity matches the first reading, with even for low. The last indication now reveals that reading. Knowing whether the two disagreed gives the second one too. The rule for detecting disagreement is unchanged. What the recipient *could recover in addition* has changed.
 
 [The argument for any fixed group size](../../papers/agreement-without-the-readings.md) gives the exact requirement for the sensor. It also shows how changing the effect of each completed registration can make missing observations detectable. These are consequences of a particular organisation. We supplied which effects are released together. The recipient never recovers the two original values simply by being sensitive to their relation.
 
@@ -186,7 +188,11 @@ Recognising a common maker can require less than naming either maker. Suppose tw
 
 Even returning a correction to its maker does too little. Keep the maker A fixed and let the later reader be A in one case and B in the other. The correction goes to A both times. Whether the reader itself made the entry changes.
 
-A stronger comparison would require something different **at the reader**. For instance, let it reopen its own pending operation when it was the earlier maker and leave that operation alone when another made the entry. Hold the original maker fixed while changing the reader. Then hold the reader fixed while changing the maker. Exchange both together. A mechanism using only one of the two paths cannot implement all four cases. A fixed path comparison can, given the stability provision. This would establish an automatic use of sameness of source. It would still leave open whether the recipient represents itself as a thinker.
+Even looking at the operation of the designated reader can mislead us. Suppose A and B each have a pending operation. The receipt reopens the maker’s operation unconditionally. If we inspect A when A is the reader and B when B is the reader, it will look as though a reader reopened its operation exactly when it was the maker. We changed which answer we inspected.
+
+For a stronger comparison fix **one receiving operation with one output**. Let it get the original path and the path of the currently engaged reader, independently. Before a subsequent activity, the same output must enable a local revision precisely for AA and BB, remaining inactive for AB and BA. Inspect both local effects as well. On a mismatch neither operation should reopen through this route. Holding either input alone fixed leaves opposite requirements. The operation therefore cannot meet them from just that input. Swapping both names throughout preserves the result.
+
+This is a proposed requirement. A comparison of paths can meet it given the stability provision. To claim actual use, trace both inputs to that output and the output to the later act. A direct return to the maker can otherwise bypass a comparison that happens to be present. Even success would leave open whether the recipient represents itself as a thinker.
 
 Nor does a sequence of repeated reads give us a sequence of observations of observations. [An example derived from the field](records.md#3-accurately-repeating-a-response-can-conceal-what-happened) preserves what can be read while losing which of two completed calls included the earlier response. At each further level we owe another connection to the relevant earlier act. There is no need for an infinite series of observers to account for one such connection.
 
@@ -196,6 +202,10 @@ A fresh observation can answer a question about what is there now. It can also b
 
 If a later activity is to criticise a particular past misreading, it needs a way to distinguish that misreading from alternatives that would call for a different criticism. A new calculation that silently gets the right answer can erase the very discrepancy needed for that purpose. Repeatedly consulting the old entry gives no independent witness to what originally stood at R. None of this requires keeping everything forever.
 
-I would next remove **one** provision. Keep the ability to sense the surviving effects. Remove the supplied return correspondence. What could make the assignment to an earlier observation matter in the actual formation of the later response? The [last two deductions](../../papers/reading-a-surviving-effect.md#4-which-earlier-passage-does-the-release-concern) say when a result about a particular passage is still recoverable despite uncertainty about that assignment. They leave open how the recipient comes to make and use it.
+I would next remove **one** provision, the supplied route back to an earlier registration. Keep some consequences available. Ask what could allow a later activity to register that two of its earlier uses drew on one particular observation when neither a return address nor a shared catch already marks the answer.
+
+There is a reason to start with the [earlier receiver that formed an address](../which-arrival/README.md). It used the order and limited number of possible sources of incoming reports. The new difficulty is that **two internal uses can share one source**. Applying a rule which uses that source up after its first contribution could exclude the very case we need to understand. First ask which facts survive when sharing is allowed and which, if any, affect the subsequent activity. The [last two deductions](../../papers/reading-a-surviving-effect.md#4-which-earlier-passage-does-the-release-concern) give a starting point for the one-to-one case.
+
+If every accessible effect remains the same when the earlier history is replaced, there is no exact solution on those terms. If the competing accounts differ only in where we attach the word “error”, no further output of the same mechanism will decide between them. Establish a difference the proposed accounts actually predict before considering a new trial.
 
 This is a proposed direction. The inquiry stops at theory. It gives no grounds for attributing explanation, deliberate self-examination or criticism to the machines described here.

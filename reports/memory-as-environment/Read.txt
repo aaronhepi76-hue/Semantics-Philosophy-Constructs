@@ -1,0 +1,1330 @@
+Computational Semantics and Fable Inquiry
+31 December 2026 · Theory and archival evidence
+
+
+1 / CAN ADA OBSERVE AN EARLIER OBSERVATION OF HER OWN?
+
+Memory can supply a fresh contact to a process inside Ada. The earlier machines give us an
+example. We can also construct a later activity whose success depends on what Ada previously
+registered, even when that registration was mistaken. Whether the later activity itself
+takes the earlier observation as its subject is a harder question. I think that question is
+still open.
+
+A consequence I did not anticipate is that a later process could register that two earlier
+observations disagreed while being unable to recover either reading. There is a separate way
+it could tell whether two uses drew on one observation, even when all the earlier values
+agree. Both results are deductions on paper.
+
+The difference becomes clear if we let the first observation be wrong.
+
+1. Which of these could be true together?
+
+In an earlier machine the actual setting at R was zero. Ada was waiting for R. A copy of a
+one from P arrived. She entered one against R. It contributed to her calculation, although
+she would have given the same forecast after an explicit empty reply.
+
+Now consider three possible observations made later.
+
+-   R is zero.
+-   One was entered against R.
+-   The one came from P.
+
+All three can be true. Reinspect R and we may get the first. Inspect the entry before it
+changes and we may get the second. Neither contact by itself need reveal the third. In the
+wider family of earlier comparisons, for example, settings 0 and 3 could each supply a one.
+
+Ada could be right about what she observed and wrong about the thing she observed. This
+matters because any proposed explanation that always substitutes another inspection of the
+thing for access to the earlier observation will miss the difference.
+
+Even the second claim asks more than “there is a one in this place now.” If the place was
+overwritten after the event, the present inscription can disagree with the original entry.
+We need to say what connects this reading to that earlier act. The existing machine made the
+entry. The three subsequent observations are ours to consider.
+
+2. In what sense can memory be an environment?
+
+Something that happened yesterday can alter what Ada does today in at least two ways.
+
+1.  It can change how a process responds when the next thing arrives.
+2.  It can change what reaches a process when it makes contact again.
+
+One physical change can do both. I use environment of an activity for sources that can
+supply it with contacts. At the boundary of the whole machine an internal cell remains
+internal. Relative to a process with limited access to that cell, its contents can form part
+of what there is to encounter.
+
+Take the rail. A cell held 12. On the outward movement the apparatus added ten and moved to
+22. On return it normally went to 12. The examiner changed the cell to 11 after departure.
+The motor received no message when the change was made. At the return the apparatus read the
+cell and went to 11.
+
+This gives us more than a changed destination. We can locate the source, the occasion of
+access and the receiving operation. We can inspect how the new value travelled. A different
+machine could update a prepared destination whenever the cell was changed. It could make all
+the same trips. Without the route we could not tell whether it consulted this cell again on
+return.
+
+Here is what I would look for before attributing a fresh contact.
+
+-   Identify the receiving activity by what it already does and how it takes inputs. Find
+    the particular access in question.
+-   Hold its prior preparation and other inputs fixed where possible. Vary what survives at
+    the proposed source. Does the delivery change?
+-   Hold the source fixed and interrupt or redirect that access. Follow where the difference
+    goes, including any other route that could supply it.
+
+These are strong ways to establish the distinction. Some devices couple their parts too
+closely for the changes to be made separately. In those cases the claim can remain
+undecided. We cannot establish it just by drawing a line through a description of one
+machine. Contact need not be deliberate, surprising, repeatable or accompanied by a report.
+
+3. At what point is an observation itself the subject?
+
+Consider a particular passage of a piece through Ada. Did its mark reach a detector? Did it
+get entered against this piece? What did that entry say? Did a subsequent action depend on
+it? Who made the entry? These are questions for the investigator. Their answers can differ.
+
+My conjecture is that a later automatic registration can concern an earlier observation when
+we can account for the following connections.
+
+1.  Locate the earlier observation independently. Show what difference came to hold for
+    which subject on that occasion. Show how that registration could enter the earlier
+    activity. Distinguish a signal arriving, a registration being made and an action
+    succeeding.
+2.  Find the new registration. What surviving difference reaches the later activity? What
+    does it register before the subsequent result? What connects it to this particular
+    earlier act or opportunity?
+3.  Explain why that connection concerns the earlier act. What in the preparation, history
+    and use of the operation made it matter whether the earlier registration occurred, or
+    what it contained? What would it get wrong if the original thing, the current record and
+    the earlier act diverged?
+
+The third step is the hard one. Every account of an earlier act must work through something
+available now. So “it only responds to a present condition” cannot by itself defeat the
+account. Equally, our ability to infer a past act from that condition establishes very
+little about what the recipient registers.
+
+A present inscription can itself be the means of observing a previous observation. An
+outside record of Ada’s earlier entry could do the same job. This is why the question about
+an internal environment and the question about a past subject have independent answers.
+
+4. A construction in which it would make a difference
+
+This is a deduction from a proposed arrangement. We have built no new device.
+
+First, locate the earlier act
+
+Two pieces remain in separate holders. Each has a mark that can be low or high. In an
+ordinary passage an inlet delivers a reading. A temporary setting registers it for the piece
+in that holder and controls which path the piece takes. Change the delivered value and the
+selected path changes. The paths later rejoin.
+
+In a bypass the inlet can receive exactly the same signal. No setting is made. A preset
+sends the piece along a path. Changing the delivered value now has no effect. The visible
+route can agree with one taken after a registration. The apparatus can also make a setting
+even if the subsequent movement is obstructed.
+
+The earlier occurrence we are trying to recover is the setting being made for this piece.
+Its value can disagree with the external mark. Its occurrence can disagree with whether a
+movement succeeded. It also differs from admission. If a piece was admitted but the setting
+failed to form, we count no completed registration. This last separation is important
+whenever admission and completion happen to agree in all ordinary cases.
+
+Next, let a consequence survive
+
+A completed setting tensions a catch on the holder. The setting itself clears. For now each
+tensioned catch contributes one unit to a shared load. Bypass contributes none. Other
+holders can contribute an unknown amount. Only one catch is released at a time.
+
+A later part can sense only whether the total is even or odd. It gets one reading
+immediately before a release and one immediately afterwards. The mechanism supplies both
+contacts even on an empty release. A change means that a catch was loaded. Agreement means
+it was empty.
+
+Take two high marks and arrange for both pieces to travel the same path. One was registered,
+the other bypassed. With no further load, the readings on releasing the left holder would be
+as follows.
+
+Earlier setting made for   Total before   Total after   What reaches the later part
+------------------------   ------------   -----------   ---------------------------
+Left only                  1              0             Odd then even
+Right only                 1              1             Odd then odd
+
+
+The earlier totals, marks and visible journeys agree. Yet the later part can form a new
+distinction. It has no list of earlier acts. The attachments agree in both cases. What
+differs is which attached catch is loaded. A single total with no selective release would
+lose this distinction.
+
+The act of reading can destroy its source. Once both catches have been released, another
+inspection of the total cannot tell us which one contributed. Whether the new registration
+remains available depends on what happens to it.
+
+Now separate a present use from a historical one
+
+Allow the two catches to reach the two release positions either straight through or crossed.
+A mechanical setting supplies which arrangement is in force. It says nothing about which
+earlier settings were made. Each release produces an indication of change or no change.
+
+Give the machine two activities.
+
+-   Service the release position that has just discharged a load.
+-   Arrange a further sampling opportunity for each original holder that missed its earlier
+    registration. Keep a separate readiness for each original holder before the next
+    sampling opportunity.
+
+For the second activity the machine sends each result back along the correspondence in
+force. A change closes further sampling for that holder. Agreement opens it. Here are three
+deductions. Each row has exactly one earlier registration to keep the example short. The
+rule also works for both and neither.
+
+Earlier setting made for   Route      Where a load drops   Service   Sample again
+------------------------   --------   ------------------   -------   ------------
+Left                       Straight   Left                 Left      Right
+Right                      Crossed    Left                 Left      Left
+Left                       Crossed    Right                Right     Right
+
+
+Compare the first two rows. Every indication of release can be identical. The service action
+stays put. The holder to sample again changes. Compare the first and last rows. The holder
+stays the same while the release and service change.
+
+There is now a specific way to challenge the proposed use. After the releases, change only
+one of the two preparations for further sampling. The proposed mechanism changes only that
+holder’s eligibility. A rule that merely sends a fresh sample to the empty release position
+fails in the crossed cases. A mechanism that recalculates everything later might still match
+the table. Inspecting when the preparations exist and which operations use them matters.
+
+Why describe this as being about the earlier registration?
+
+In the proposed construction we install the second connection for an independently specified
+job. Each original passage is to receive one completed classification. On a missed
+registration give that passage another opportunity. On an already completed one refrain,
+even if the motor jammed. There is a reason to connect completion of the setting to that
+holder’s subsequent eligibility. Servicing the apparatus has a different condition of
+success.
+
+Suppose a catch silently loses tension after a genuine registration. The release sensor can
+be accurate. The service operation can be right to do nothing. The holder can nevertheless
+be prepared for an unnecessary second classification. A catch loaded independently during
+bypass gives the converse mistake. These cases preserve the earlier act and change what
+survives of it.
+
+We can now locate a designed and fallible use of a consequence of an earlier observation. We
+can say which job failed. We cannot yet say where the error lies.
+
+Keep even the designer’s historical purpose fixed. Let H be whether the earlier setting was
+completed, C whether its catch was loaded on release and V the new entry made for that
+holder. The rule writes V equal to C and enables another sample when V is zero. Two accounts
+survive.
+
+-   V reports H. A leak makes that report false. The subsequent instruction acts correctly
+    on the report.
+-   V reports C. The report is true. A rule that repeats a classification whenever a catch
+    is empty can result in an unnecessary repetition.
+
+Both accounts keep the same mechanism. They agree across all the proposed changes, including
+the faults, crossed paths and direct edits of readiness. More examples on those terms cannot
+decide between them. The test distinguishes two practical jobs, servicing a release and
+arranging a further sample. It cannot uniquely assign the subject of V.
+
+This is the distinction I would now preserve between a use that depends on the history and a
+registration about that history. A more demanding interpretation has to say what difference
+in the formation or use of V it would rule out.
+
+Could Ada register what the earlier observation said?
+
+Make the distinction stronger. Let a low setting leave one unit and a high setting two. Keep
+zero for bypass. The even or odd instrument now misses a two-unit release. Use a contact
+with three indications cycling A, B, C as the total increases. Compare the indications
+before and after release. No change, one step back and two steps back distinguish the three
+histories.
+
+Send the result back to the corresponding holder. Allow the later part to reproduce the
+earlier setting for a second operation even if the external mark has since changed. On
+bypass it waits for a new setting. In this variant two real observations with different
+contents lead to different later uses. A misdelivered first reading can be reproduced
+accurately.
+
+There is a surprising restriction here. Even if the later part needs only to know whether
+this holder had a completed registration, it needs at least three different preparations
+after the first contact. This assumes it gets only the two total readings, every nonnegative
+background is possible independently, and the answer must always be exact. Suppose two of
+the levels zero, one and two leave it the same. From the higher one remove the difference
+between them. From the lower remove nothing. It now has the same preparation and the same
+final level. It cannot give opposite answers.
+
+The proof extends this to any number of possible consecutive amounts. At the smallest size a
+fixed cyclic sensor gives enough information to recover the amount, even if the recipient
+registers only change. A direct contact with the release itself can escape this bound.
+
+5. Can something about the observations survive when neither reading can?
+
+Yes. Give one piece two earlier registrations. Allow all four combinations of low and high.
+Let low leave one unit and high leave two as above. This time the catches release together.
+The later process gets only even or odd before and after. It has no access to either catch
+separately.
+
+Earlier settings   Amount removed   Effect on even or odd
+----------------   --------------   ---------------------
+Low and low        2                Unchanged
+Low and high       3                Changes
+High and low       3                Changes
+High and high      4                Unchanged
+
+
+The total includes an unknown background that holds steady during this release. Allow every
+combination of settings with every background. Give the later part no other clues. Each pair
+of received indications then leaves either earlier setting free to have been low or high.
+Yet a change singles out disagreement. It can automatically open another sampling
+opportunity for this piece. An unchanged reading can let it continue.
+
+This construction assumes two completed registrations. Change just that. If a missed
+registration leaves zero, a high and a miss now contribute two, exactly like two lows. Even
+perfect knowledge of the amount released cannot separate the two. A low and a miss can also
+produce the same change of parity as two different readings. A detector can be accurate
+about its input throughout.
+
+A steady background alone is insufficient for the claim that the readings are lost. Suppose
+its parity matches the first reading, with even for low. The last indication now reveals
+that reading. Knowing whether the two disagreed gives the second one too. The rule for
+detecting disagreement is unchanged. What the recipient could recover in addition has
+changed.
+
+The argument for any fixed group size gives the exact requirement for the sensor. It also
+shows how changing the effect of each completed registration can make missing observations
+detectable. These are consequences of a particular organisation. We supplied which effects
+are released together. The recipient never recovers the two original values simply by being
+sensitive to their relation.
+
+And if the values were identical?
+
+Suppose two activities each use a high. Did they draw on one and the same earlier
+registration, or on two that happened to agree? A new observation of the external mark could
+leave that entirely open.
+
+One construction gives each completed registration a catch that can be released once. The
+activities that took part in it can each release it. Take two activities together. If they
+shared a registration, they can discharge just one catch between them. If each used a
+different registration, two catches discharge. The pattern of even and odd now distinguishes
+a different relation. We gave the machine the connections formed at the earlier acceptance.
+We did not give it an additional signal reporting whether the two later uses shared an
+origin.
+
+This also limits what a successful observation would establish. A physical shared release
+and a shared earlier act can come apart. And it is possible to settle this relation for any
+one pair chosen in advance of the release while having no way of discovering all the
+relationships in one continuation.
+
+6. What is supplied, what would happen, and what remains ours?
+
+Role               In this proposal
+----------------   ---------------------------------------------------------------------------
+Designer           The two holders, independent earlier use, catches, controlled releases,
+                   contact boundaries, return routing and what counts as missing a
+                   registration.
+
+Earlier activity   On a particular passage it would form one setting or none, select a path
+                   and leave a particular distribution of loads.
+
+Later activity     Before any new sample it would compare two readings, apply the current
+                   correspondence and set a readiness for each holder. The richer variant
+                   would distinguish the earlier values as well.
+
+Investigator       We specify the alternatives, prove the limits, locate a possible error and
+                   propose what each registration concerns.
+
+
+In the terms of our working theory, sensing supplies the bounded effects of the total.
+Perceptual organisation determines which readings constrain which holder. Observation
+registers a difference for that holder on that passage. The organisation used here is
+supplied. The particular occurrence and value depend on what happens. No component asks a
+question or offers a reason.
+
+A literal example in a symbolic machine would be the difference between a grouping that a
+rule would give an expression now and the grouping that an earlier reader actually used. If
+an earlier reader misgrouped it, a fresh correct analysis of the same expression could miss
+the very occurrence of interest.
+
+7. Which part of “her own” has been established?
+
+An earlier registration could belong to Ada without Ada registering that it belonged to her.
+
+In one existing construction A received a mark before B was installed. B later recovered the
+mark and used it. Call the enlarged network a continuation of A and it has used part of its
+own past. B could never have received that mark before B existed. We have to settle whose
+continuity we mean independently of which answer we prefer.
+
+Recognising a common maker can require less than naming either maker. Suppose two continuing
+processes have distinct return paths. Each completed observation leaves an effect on its
+maker’s path. A later process can compare the path of a receipt with the path it occupies
+now. With one stable assignment, equality identifies the same maker. Exchange both names
+throughout and the result survives. Secretly exchange the assignments between contacts and
+it reverses. If both histories can occur and nothing else distinguishes them, exact
+attribution is impossible from that pair of paths.
+
+Even returning a correction to its maker does too little. Keep the maker A fixed and let the
+later reader be A in one case and B in the other. The correction goes to A both times.
+Whether the reader itself made the entry changes.
+
+Even looking at the operation of the designated reader can mislead us. Suppose A and B each
+have a pending operation. The receipt reopens the maker’s operation unconditionally. If we
+inspect A when A is the reader and B when B is the reader, it will look as though a reader
+reopened its operation exactly when it was the maker. We changed which answer we inspected.
+
+For a stronger comparison fix one receiving operation with one output. Let it get the
+original path and the path of the currently engaged reader, independently. Before a
+subsequent activity, the same output must enable a local revision precisely for AA and BB,
+remaining inactive for AB and BA. Inspect both local effects as well. On a mismatch neither
+operation should reopen through this route. Holding either input alone fixed leaves opposite
+requirements. The operation therefore cannot meet them from just that input. Swapping both
+names throughout preserves the result.
+
+This is a proposed requirement. A comparison of paths can meet it given the stability
+provision. To claim actual use, trace both inputs to that output and the output to the later
+act. A direct return to the maker can otherwise bypass a comparison that happens to be
+present. Even success would leave open whether the recipient represents itself as a thinker.
+
+Nor does a sequence of repeated reads give us a sequence of observations of observations. An
+example derived from the field preserves what can be read while losing which of two
+completed calls included the earlier response. At each further level we owe another
+connection to the relevant earlier act. There is no need for an infinite series of observers
+to account for one such connection.
+
+8. What changes for a possible explainer?
+
+A fresh observation can answer a question about what is there now. It can also be a return
+to the past when its source carries the relevant difference. A fresh encounter with the
+original thing can be enough for one use and hopeless for another. The relevant distinction
+might be what was present, what was taken to be present, which registration occurred, which
+one mattered or which process made it.
+
+If a later activity is to criticise a particular past misreading, it needs a way to
+distinguish that misreading from alternatives that would call for a different criticism. A
+new calculation that silently gets the right answer can erase the very discrepancy needed
+for that purpose. Repeatedly consulting the old entry gives no independent witness to what
+originally stood at R. None of this requires keeping everything forever.
+
+I would next remove one provision, the supplied route back to an earlier registration. Keep
+some consequences available. Ask what could allow a later activity to register that two of
+its earlier uses drew on one particular observation when neither a return address nor a
+shared catch already marks the answer.
+
+There is a reason to start with the earlier receiver that formed an address. It used the
+order and limited number of possible sources of incoming reports. The new difficulty is that
+two internal uses can share one source. Applying a rule which uses that source up after its
+first contribution could exclude the very case we need to understand. First ask which facts
+survive when sharing is allowed and which, if any, affect the subsequent activity. The last
+two deductions give a starting point for the one-to-one case.
+
+If every accessible effect remains the same when the earlier history is replaced, there is
+no exact solution on those terms. If the competing accounts differ only in where we attach
+the word “error”, no further output of the same mechanism will decide between them.
+Establish a difference the proposed accounts actually predict before considering a new
+trial.
+
+This is a proposed direction. The inquiry stops at theory. It gives no grounds for
+attributing explanation, deliberate self-examination or criticism to the machines described
+here.
+
+
+2 / WHAT THE EARLIER MACHINES ACTUALLY DID
+
+These are readings of earlier records and deductions from the published rules. No Ada
+program was run for this inquiry. The names A and B in different studies refer to different
+parts. An edit by the examiner is never an ability credited to the recipient.
+
+1. A wrong registration can be remembered accurately
+
+In the third piece, P was one, R and Q were zero. The worker already had P and was waiting
+for R. The experimenter could vary what arrived without changing what the worker was waiting
+for.
+
+What the examiner sent    What the worker entered at R   Forecast for setting 7
+-----------------------   ----------------------------   ----------------------
+R’s zero                  Zero                           No settled forecast
+Q’s zero                  Zero                           No settled forecast
+P’s one                   One                            One
+An explicit empty reply   Blank                          One
+
+
+A correction to the earlier table matters here. Its last row said “Nothing”. The
+experimenter supplied an empty reply by calling hear(None). It completed the request without
+entering a value. Literal silence would leave the request pending. The worker then refuses
+the next consider operation. Thus there was a difference between the arrival of a reply and
+the arrival of a value.
+
+The last two rows give the same forecast. They leave different entries. In the first two
+rows even the complete worker states agree. The examination record of the sending operation
+lies outside those states. Within just this display, a one identifies P. The third piece has
+ones at both settings 0 and 3. In the wider family the experimenter could use either. The
+worker got only the value and could not identify which of these sent it.
+
+The procedure in special and receive and the saved branches under piece_three distinguish
+the origin chosen by the examiner from the value delivered to the worker. The worker entered
+the value against its waiting place before the next use. Varying the waiting place with the
+delivered value fixed changes the entry. In the P case the list entering the forecast gains
+a contribution from R. Its presence is visible in the calculation even though the prediction
+agrees with the explicit empty reply.
+
+The separate test of use delivered zero. After the reply, suppressing R’s relation to
+setting 7 affected the forecast precisely when R was waiting. The converse held for Q. See
+the archived results. On receipt of a bit the worker’s put operation calls build, which
+discards and rebuilds the relations from the available facts. This test concerns use of the
+rebuilt relation. It cannot show that the earlier formation of the relation persisted as the
+same entry.
+
+Deduction. Another process that accurately registered that one had been entered against R in
+the third row would get the earlier registration right. Giving one as the setting of R would
+be wrong. Conversely a new accurate inspection of R could leave the contents of that earlier
+entry unknown. We have no second process in this record reporting the earlier registration
+as such.
+
+2. A surviving internal difference can supply another contact
+
+In the rail study, an earlier inlet registered seven positions. A selection supplied one
+reference to the movement process. For the first arrangement it was slot 4. A stored
+coordinate travelled through an offset operation on the way out. The selected slot supplied
+a coordinate directly to the motor on the way back.
+
+Earlier record                                            Out   Back
+-------------------------------------------------------   ---   ----
+Slot 4 holds 12. Add 10 on departure.                     22    12
+As above. After departure the examiner stores 11 there.   22    11
+
+
+See the intervening store under between, how the two calls were separated and the actual
+connections in _reference, _cell and the construction of the movement machine. The store
+changes the cell. It sends nothing to the motor. The next release goes to the selected cell
+and a read there sends the destination. In the comparison, the prior movement and motor
+position agree.
+
+This is a case of fresh access to an internal source relative to the movement activity. The
+motor takes a destination. The motor input carries no report saying which cell was
+inspected, whether the value changed or which encounter first supplied it. Other parts have
+other information.
+
+Why look at the connections? An alternative mechanism can keep a second set of destinations
+current at every store, including every edit. Initialise the copies equally. Each write
+preserves agreement. At either departure or return the copy therefore yields precisely the
+requested value. The two mechanisms agree on every trip under these rules. They differ in
+where the later delivery gets its value. The archived route identifies a read of the
+selected cell. The trip alone cannot. Cutting only the update of the copy would separate the
+alternatives if such an intervention were available.
+
+3. Accurately repeating a response can conceal what happened
+
+In the 284-site field, consider film A and two sites U at (2,2) and W at (1,1). Both have a
+role called C. In the ordinary calculation that role responds if a particular kind of
+neighbour is present. U responds and W does not. The activity leaves changes in connection
+strengths.
+
+The examiner made two different changes.
+
+1.  Let the ordinary responses occur. Exchange the gains associated with the two C sites,
+    leaving their original connections in place.
+2.  Suppress the C response at U and force it at W instead. Leave the resulting gains alone.
+
+In this field each of the two sites is being used in this role for the first time. The
+exchanged increases are the ones the alternative responding group produces. A clearing step
+activates just one other site and adds no joint gain. After that step the entire field
+agrees, even though which site responded differs. The two changes also give the same
+subsequent gates. The saved description and film A identify the changes. The equality check
+is in examine, including cleared == check. exchange and recall specify which changes travel
+and which remain in place.
+
+Consequently a later operation confined to this field and matched future inputs cannot
+infallibly recover which of those responses took place. This holds on a range that includes
+the examiner’s interventions. It makes no claim that either alteration happens
+spontaneously. Reactivating the role now appropriate to W would be quite compatible with W
+having been silent.
+
+A further deduction about observing a response
+
+This extension is on paper. Start with a Z site at R = (3,2) that already gained strength in
+film A. Permit two isolated opportunities to read just that site with the existing recall
+operation. Enable R on exactly one opportunity. Suppress R on the other. Compare both
+orders.
+
+Each opportunity begins with the clearing site t alone. The original row at R is balanced
+for this purpose. Its earlier increases have not touched the connection to t. After t the
+positive total increase therefore suffices to excite R when permitted. The suppressed read
+leaves only the bias site active. The permitted read excites the bias site and R together
+and adds one unit to their connection. The examiner forces t high at each clearing step. The
+connection from R to t has no gain. From the field rule, after t the drive at R in units of
+mean strength is the row gain divided by 283. Both histories keep this positive. After one
+more t the two fields agree. Exactly one identical increment has occurred in either order.
+
+Both histories include both calls. What differs is which call included R’s response. The
+next such call can still make R respond in both. Even a perfect examination of the remaining
+field could not tell which of those two intervening opportunities included a response.
+Repeated access to one condition and access to the history of accessing it make different
+demands.
+
+4. Even the same recorded result can have been produced differently
+
+This is a deduction under the scalar rule in field.step and the operation with_wire. It is
+independent of which sequences a camera or the particular wire network can supply.
+
+Call the four sites N, E, S and W. Begin with blank connections. High always fires. Low
+stays quiet. At an intermediate contact N fires when the mean strength of its three
+connections exceeds the mean strength towards the other sites that just fired. Two sites
+firing together add one unit between them. An isolated firing adds nothing. All unmentioned
+contacts are low.
+
+1.  Force N and E high together. Then force S alone. N’s only strength is one towards E.
+2.  Give S high and N intermediate. Without a wire signal, N’s mean of one third exceeds its
+    strength of zero towards S. N fires. Alternatively a delivered wire signal converts the
+    intermediate contact to high. The rule in this implementation can skip the comparison. N
+    fires either way. Both routes add one between N and S.
+3.  The pulse sets and all strengths now agree. Give S alone and then N intermediate without
+    a wire. The mean is two thirds and the strength towards S is one. N stays quiet.
+4.  Had N instead been held low at step 2, the last comparison would be one third against
+    zero. N would fire.
+
+Thus whether N fired at step 2 can matter later, even when whether it needed the comparison
+to fire cannot be recovered from the remaining field. The distinction between two paths of
+calculation is specified at the level of the given implementation. It would require separate
+inspection in a circuit that always computes both alternatives.
+
+5. Which process has a past?
+
+In one machine A received its first mark before the program for B was installed. The
+subsequent machine could use a detector that returned low if the switches agreed and high if
+they differed. B combined its own mark with the detector return. For high at both, B
+received low and saved high. With the supplied convention this calculation recovers A’s
+mark. Reversing the two return sites without altering the calculation gives the opposite
+result. See the recorded uses under examples_x1_y1.
+
+B used something about an earlier event it could never itself have performed. If adding B
+counts as a continuation of A, the larger machine used its own earlier mark. If the subject
+is B, it used a predecessor’s mark. Nothing in the calculation decides either the boundary
+or whether B attributed the mark to a maker.
+
+6. How long does a difference last?
+
+In sampling, B and C each used zero and one. In one history zero was the saved sample. In
+the other one was. The movement connections agree by step 38. At step 42 a temporary
+difference remains. At step 43 the retained states agree. A later common input gives equal
+next states, and the argument repeats. This conclusion excludes the examiner’s surviving
+record.
+
+Agreement on an output falls far short of that condition. A single delivered signal can have
+an effect that disappears from a response and returns repeatedly. And which delivery
+mattered can differ even when all the remaining connections and pulses agree. State exactly
+which history, access and future contacts a claim about loss concerns.
+
+7. What the investigator’s own reader did
+
+Trace once offered an incorrect comparison alongside the correct answer. The current answer
+can be identical whether the earlier reader showed the correct comparison or the wrong one.
+A copy of the earlier display can separate those histories. Reconstructing what one version
+would have returned also requires a connection to the version and inputs actually used if we
+are to infer what happened.
+
+Trace works on selected records. We identified the competing descriptions and the error.
+Nothing here establishes that the reader recognised a mistake or that Ada used Trace.
+
+Grounding in the manuscript
+
+The identified working text of Computational Semantics permits a record to concern an
+earlier act of the same thinker. See Part IV, lines 345–355 in that working text, for the
+distinction between a carrier, its subject and how the connection arose. Part IX, lines
+1013–1015, separates an event of observation, claims about it and a retrieval key. Part XII,
+lines 1355–1357, requires a boundary and a rule for continuity. Part XIII, lines 1424–1439,
+concerns the stronger conditions for scrutiny. These are proposals to examine.
+
+The earlier inquiry into what an operation concerns and its counterexample with two sources
+explain why finding a causal connection, even one that mattered in the preparation, does not
+by itself settle a unique subject. The new question is what this leaves possible when the
+earlier event is itself an observation.
+
+
+3 / CAN AGREEMENT SURVIVE THE LOSS OF EVERY INDIVIDUAL READING?
+
+A later process can register whether all of a particular set of earlier registrations
+agreed, even if it cannot recover the value of any one of them. This is a possibility in a
+specified construction. We can say exactly what its contact must be sensitive to. We can
+also say when no increase in sensitivity would rescue the construction.
+
+Two registrations
+
+A mark on a piece is read on two separate occasions. On each occasion the setting made for
+that piece controls an earlier operation. A low setting leaves one unit of tension on its
+catch. A high setting leaves two. For the moment grant that both settings were made. They
+need not be accurate. The two settings can take all four combinations. There is no
+continuing indication of the external mark available to the later reader.
+
+The reader can release the two catches together. It receives a signal for even or odd total
+load immediately before and immediately after release. Other holdings remain unchanged
+across the two contacts. Allow all four pairs of settings at either background parity. Give
+the reader the same preparation in all four cases. The reader receives no intermediate
+signals. In the table the background is even. With an odd background both indications
+reverse.
+
+Earlier settings   Contribution   First indication   Last indication   Difference
+----------------   ------------   ----------------   ---------------   ----------
+Low, low           2              Even               Even              No
+Low, high          3              Odd                Even              Yes
+High, low          3              Odd                Even              Yes
+High, high         4              Even               Even              No
+
+
+An automatic operation can use change to reopen sampling of this piece. If the indications
+agree, a gate can let the piece continue instead. This further use needs only the relation.
+The earlier values are unavailable to this later part. Once released, the catches are empty.
+We grant no other surviving route from the earlier settings.
+
+Pick either earlier position. Whichever indicated pair the reader obtained, a low there and
+a high there are both possible. Complement both earlier values in the table to see this. Yet
+no pair of indications can mean both agreement and disagreement. The observer can tell
+whether the two registrations disagreed even if it cannot tell which was first, which was
+high, whether the mark changed or whether either registration was in error.
+
+The restriction on background matters. Let low be zero and high one, and let the background
+parity be equal to the first bit. Final parity now gives the first bit. Initial parity gives
+the second since the first bit enters twice. The change still identifies disagreement. The
+individual readings are now recoverable too.
+
+The unlabelled-signal study already separated knowing one relation from knowing how earlier
+signals should be interpreted. In that study a contact directly compared marks. Here earlier
+registrations act separately. Each contributes a load in its own right. No operation at
+either earlier occasion requires the other reading. The later contact receives only totals.
+Pairing the occasions, making the loads comparable and interpreting the change are all
+provisions of the construction.
+
+A group of any fixed size
+
+Take n at least two. Grant a specified group of n completed registrations with the same load
+rule. Every sequence of lows and highs is allowed. Remove all n contributions in one
+release. Let j count the highs. The underlying levels at the two contacts are
+
+    m + n + j, then m,
+
+where m is any nonnegative integer independent of the group. There are no other contacts.
+Let the first indication leave any state in the reader. Count all its effects still
+available for the comparison, including how it prepares the next contact.
+
+Proposition A. The least number of possible first states for exact detection of unanimity is
+n. A fixed sensor with n indications suffices for both readings. In this construction the
+observed pair never determines the value at any particular position.
+
+Necessity. Consider n consecutive possible starting levels, beginning at any level at least
+n. Suppose two of them leave the same first state. Call the lower level m + n and the higher
+one m + n + j. The gap j lies between 1 and n − 1. The lower can be an all-low group. The
+higher can be a mixed group. Both finish at m. No subsequent inspection confined to m can
+distinguish them.
+
+Sufficiency. Let the sensor cycle through n indications as the level increases. The first
+and last indications coincide exactly for a drop of n or 2n in the allowed range. These are
+all low and all high. Any intermediate drop indicates disagreement.
+
+Individual loss. In the equal case all low and all high give identical readings at the same
+background. In a mixed case exchange the chosen position with one of the opposite value.
+Even the exact total is unchanged. This defeats recovery of each individual value even if
+the reader knows the position to ask about. The conclusion is relative to this access. For
+example, a cycle of length n + 1 distinguishes every possible count of highs. In the
+unanimous cases it then reveals every reading. An observer with the original catches or a
+separate record has other means.
+
+With more than two registrations the indications reveal the number of highs modulo n. The
+proposed gate may use only agreement. Nothing requires a recipient to compute everything an
+investigator can infer from what reached it.
+
+What if even one registration could be missing?
+
+Keep a group of n opportunities. A missed one now leaves zero. A completed low still leaves
+one, a completed high two. All possibilities are admitted.
+
+With two opportunities, a high and a miss leave the same total as two lows. Even an exact
+numerical sensor cannot decide whether both registrations occurred and agreed. A low and a
+miss also produce the same change of parity as two different completed settings. The
+consequences differ. In the first comparison the total itself is insufficient. In the second
+a better sensor could distinguish the totals.
+
+The ambiguity persists for every n at least two. Replace two of n low settings with a high
+and a miss. The total stays n. A classification into incomplete, complete and unanimous, and
+complete and mixed is impossible from those two totals. The contact did not become
+inaccurate. A condition on what could have produced the contact changed.
+
+Detecting definite disagreement can be easier than certifying a complete comparison
+
+For two opportunities the load three occurs exactly for low with high in either order, even
+with misses admitted. So the narrower claim “two registrations occurred and disagreed” is
+still exactly recoverable. It is the negative result that now combines agreement with
+absence.
+
+With unrestricted m the smallest number of first states for this narrower claim is four.
+Compare a drop of three with drops of zero, one and two at the same final level. The first
+state for three must differ from states one, two and three places below it, wherever that
+level is at least three. This separates each block of four sufficiently high levels. A
+sensor cycling through four indications suffices, because among possible drops zero to four
+only three gives that displacement. This rule never claims that a negative answer means the
+readings agreed.
+
+One way to retain the missing distinction
+
+How much of the difference follows from the particular coupling? Keep the same access to
+shared totals. Vary the contribution of each completed registration. Let low contribute a
+positive integer a and high contribute a + 1. A miss contributes zero. The designer supplies
+the amounts and the group boundary.
+
+Proposition B. Even with exact numerical totals, the three-way classification is possible
+for every pattern of n opportunities if and only if a is at least n.
+
+If a is smaller, compare all n low with one miss and exactly a high settings among the
+remaining n − 1. Both contribute na. If a is at least n, the largest incomplete contribution
+is (n − 1)(a + 1), smaller than the least complete contribution na. For a complete group the
+excess over na counts the highs. This proves both directions.
+
+Proposition C. Set a = n. Still allow every independent background m. Even just to detect
+whether the group is complete, the least number of possible first states is now n² + n + 1.
+The same number of fixed indications also suffices for the full three-way classification.
+
+Compare complete contributions n² through n² + n with incomplete contributions. Every
+positive gap from 1 through n² + n occurs between one complete and one incomplete
+contribution.
+
+-   For a gap s from 1 through n, compare all low with one miss and n − s high settings
+    amongst the remaining n − 1. The totals are n² and n² − s.
+-   For i from 1 through n, compare n − i completed lows and i misses with a complete group
+    containing j highs, where j runs from zero through n. The gaps in this comparison are in
+    the interval from i times n to i times n + n, including both ends. Together these
+    intervals cover n through n² + n.
+
+Translate either comparison by a common background. For any two sufficiently high initial
+levels separated by one of those gaps, the lower can be incomplete and the higher complete
+with the same final level. They must leave different states. Thus a block of n² + n + 1
+consecutive sufficiently high levels needs that many states. A fixed sensor cycling through
+this many indications reveals every possible drop from zero to n² + n exactly. Proposition B
+then applies.
+
+For n = 2 the altered contributions are zero, two and three. The incomplete totals are zero,
+two and three. Four and six mean complete agreement. Five means disagreement. Seven
+indications suffice. For this particular way of leaving a trace, seven distinct preparations
+are necessary even when the final demand is just complete or incomplete.
+
+Why the comparison matters
+
+With the same two earlier settings, changing only which histories are allowed can make an
+exact comparison impossible. Changing how an earlier act leaves a consequence can restore
+the distinction. Giving the reader a separate completion signal would change the problem
+again. These bounds concern the stated arrangements. They give no universal ranking of
+memory systems.
+
+No assembly of specific earlier observations into a group is explained here. The holder or
+the release operation supplies that group. The numerical rules do not establish that a later
+process treats the relation as one between its own past observations. They establish why
+recovering individual records need not be a prerequisite for an operation on a relation
+between them.
+
+
+4 / DID TWO ACTIVITIES USE ONE REGISTRATION OR TWO?
+
+Two activities can each have used a high reading. Perhaps one earlier registration served
+them both. Perhaps two earlier registrations happened to be high. A new high at the original
+source settles neither.
+
+The earlier study already gave us reason to separate a common contribution from independent
+calculations that give the same answers. Here the question changes. Could a later activity
+in the system be sensitive to that distinction even after the two values cease to differ in
+any informative way?
+
+A proposed mechanism
+
+Take four waiting activities A, B, C and D. Each takes part in one earlier registration. An
+inlet can make a low or a high setting for a piece on a particular passage. The setting
+operates once, before its consequences go to any number of waiting activities. Change the
+setting before distribution and all the associated uses change. Interrupt one branch after
+distribution and only that use changes. We specify the single setting in the mechanism.
+These effects alone would not identify it in an unknown machine.
+
+Whenever a setting is made, one spring is loaded. Each activity taking that setting acquires
+a handle connected to that spring. A different completion loads a different spring. The
+waiting activities can vary from one completion to the next. No spring names are delivered.
+The association is physical. Each spring can discharge once and remains empty afterwards.
+
+The designer has supplied a way of keeping exactly which uses shared an earlier completion.
+The history determines which particular handles end up connected. This is a deliberately
+supplied means of retention. It cannot explain how such a connection first becomes
+available. We can still ask what this provision lets a later contact expose.
+
+A result for one selected pair
+
+Let both earlier settings be high. Compare two histories.
+
+First registration   Second served   A got   B got   Loaded springs        Discharged by A and
+served                                               before                B together
+------------------   -------------   -----   -----   -------------------   -------------------
+A and B              C and D         High    High    2                     1
+A and C              B and D         High    High    2                     2
+
+
+The later activity can pull any two specified handles together, with every spring initially
+still loaded. The total includes any fixed background. A contact supplies just even or odd
+before and after the pull. The later process receives no detail about the strokes,
+resistance, intermediate timing or identity of a spring.
+
+If the two handles shared a setting, exactly one spring discharges and the indication
+changes. Otherwise two discharge and the indication stays the same. The recipient can
+accordingly set a gate for the two selected activities before further work. For example, a
+renewal may be initiated once for a common earlier registration and separately for two.
+
+This calculation applies to any pair from any number of activities divided into nonempty
+groups by their earlier uses. It works with identical readings and even with no remaining
+record of what those readings were. Only the shared access to a single effect is needed
+here. A particular name for either earlier event is unnecessary.
+
+A limit even with exact totals and free choice of contacts
+
+Give the later activity the stronger ability to select any subset of handles after each
+reply. Tell it exactly how many loaded springs each pull discharges. Even allow knowledge of
+the starting total. All discharges are irreversible. No one observes which individual handle
+took effect during a joint pull. No copy, timing clue, reset, other record or view of the
+mechanism is available.
+
+Claim. With three or more activities and exactly two unknown nonempty groups, any specified
+pair can be settled on an untouched preparation. No single procedure can be certain to
+discover the entire grouping on one preparation.
+
+Three activities. The possibilities are AB together with C apart, AC together with B apart,
+or BC together with A apart. Ignore empty pulls.
+
+1.  Pull all three first. Both springs discharge in every case. Nothing remains to
+    distinguish the histories.
+2.  Pull two first, say A and B. If two springs discharge, C could have shared either.
+    Nothing remains to distinguish those two possibilities.
+3.  Pull one first, say A. One spring discharges in every history. Further pulls on A have
+    no effect. The remaining loaded spring can be connected to B, C or both. Pull both
+    together and all three possibilities give one discharge. Pull just B and a discharge
+    leaves B alone and B with C indistinguishable. The argument for just C is the same.
+
+Every possible first step thus has an outcome that prevents exact recovery. Later choices
+can depend on all preceding replies. This reasoning already allowed that.
+
+More activities. Restrict to histories in which every additional handle shares A’s spring.
+Even disclose this fact in advance. Pulling a set containing any of those handles has
+exactly the effect of including A. Every permitted sequence reduces to a sequence on the
+three original handles. A universal procedure for the larger set would solve the impossible
+smaller problem.
+
+This is another instance of the difference between a separate test for each pair and one
+test for a whole family. The loss here is due specifically to using up access to the earlier
+registration. If one emptying flag could be inspected separately at each handle without
+affecting it, or independent copies were available, the restrictions would change.
+
+How much had to be kept?
+
+Suppose any grouping of n labelled activities into exactly two nonempty groups is allowed.
+Look at all the resources available just before the choice of pair, including the physical
+attachments. Exact access to the relation for any one subsequently selected pair requires at
+least
+
+    2^(n − 1) − 1
+
+different complete preparations. To count them, name the group containing A. Each other
+activity may be in that group or outside. Exclude the assignment putting everyone with A.
+Different groupings put at least one activity on different sides relative to A. Select that
+activity with A. Identical preparations with the same future resources could not give
+different results.
+
+For arbitrary numbers of groups the same argument requires at least as many preparations as
+there are partitions of the activities. Two different partitions disagree on whether some
+pair is together. This count applies to what remains physically available across the whole
+system. It does not require a small recipient to list the partitions or to carry their
+names. It also gives no guarantee that the whole arrangement can be read out before it
+changes.
+
+What could defeat the historical interpretation?
+
+Let one earlier setting load two separate springs for its two uses. Or let two completions
+share one spring. The same operation now tracks a relation between handles that can differ
+from the relation between earlier registrations. A previous discharge can also turn two
+distinct origins into an apparent common one. The two four-activity histories have the same
+number of high registrations, so that count does not separate them. Other histories are
+easier. If A and B each used high and there was just one high registration, they had to
+share it under the original rule.
+
+For an attribution to a real machine we would need independent grounds for locating the
+earlier registrations, showing that they formed the proposed associations and identifying
+which later activity actually used the resulting distinction. Even then a present
+description in terms of shared access can fit the same operations. The proof gives an exact
+limit on an available distinction, with a possible use. It does not establish that the
+recipient has identified an earlier observation as an individual, recognised it as its own,
+or judged the sources of two observations to be independent.
+
+
+5 / HOW MUCH HAS TO SURVIVE TO RECOGNISE THAT A REGISTRATION OCCURRED?
+
+These are deductions about access. No trial was conducted. Every ability to distinguish
+below means a rule exists that gives the required result for every admitted history. The
+existence of that rule does not establish which operation a machine performs or what its use
+concerns.
+
+1. The scope of a claim about loss
+
+At a specified time let a required distinction T depend on the history so far. An observer
+has a stated initial condition and certain permitted contacts. Fix one procedure for the
+observer. A record includes the information it actually receives, including any end signal.
+It excludes the examiner’s choice of history and any timing the observer does not receive.
+
+An unrestricted final reader of that record can give T exactly if and only if any two
+histories giving the same record require the same T. Necessity holds because the reader gets
+one input. For sufficiency assign that common answer to each attainable record. This is a
+statement about a mapping. For finite tables it is a finite construction. For arbitrary
+infinite domains it gives no general assurance of an effective procedure, feasible resources
+or an explanation.
+
+If the procedure must choose what to inspect, one permitted procedure must work across all
+histories, including its stopping rule. Distinct experiments that separate each pair need
+not compose on one actual occasion. A destructive inspection may remove another possibility.
+See one chance to tell.
+
+Suppose two pasts leave equal complete states and all remaining accessible sources react
+identically to every permitted sequence of operations. If the observer makes its next move
+from what it has received, it makes the same move in the two cases. The replies agree.
+Repeat. No exact procedure of this kind can report a difference between those pasts. For a
+guarantee with nondeterministic replies, a common complete course requiring opposite answers
+already defeats that procedure. This argument does not apply if the environment retains
+another difference that a permitted move can expose.
+
+2. How much can a fresh contact reveal?
+
+Consider a device that has admitted or bypassed a classification for each passing piece. In
+the admitted case the earlier setting moved that piece down one of several paths. A
+mechanical catch remained under load until handover. In bypass there is no contribution from
+this piece. A selected piece can be released without disturbing the others.
+
+Let d be the amount removed with that piece. Let m be the load held elsewhere, constant
+during this one release. The receiver gets only two bounded readings of the total, in order.
+Their underlying levels are
+
+    before = m + d
+    after  = m.
+
+A completed release with d = 0 is signalled just as a completed release with positive d is.
+There is no hidden indication of d. We allow every nonnegative integer m independently of
+d. For a fixed finite mechanism use the actual allowed pairs instead.
+
+For the first result, both readings use the same fixed sensor c. Each level gives one of
+finitely many distinct indications. This model bounds how many indications can be given. It
+does not require saturation at high input. A periodic contact is permitted.
+
+Proposition 1. Occurrence
+
+Let d be zero or a member of a nonempty set D of positive integer amounts. Exact detection
+of whether d was positive is possible precisely when
+
+    c(m + d) differs from c(m) for every allowed m and positive d.
+
+If the indications agree for one positive d, that pair of readings is identical to the pair
+from zero release at the same m. Conversely, unequal indications then mean there was a
+release of load. This proves both directions. It uses the availability of a zero release at
+each such m.
+
+Any number of simultaneous sensors with the same availability can be treated as one joint
+indication. Count attainable combinations, including any dependence between sensors.
+Separate unsynchronised contacts require their own access account.
+
+Proposition 2. A yes or no result can require many intermediate distinctions
+
+Suppose D consists of every amount from 1 through k. Assume k is positive. Every k + 1
+consecutive levels must have different indications. Any two of them differ by a possible
+release, so Proposition 1 applies at the lower of the two. This condition is also
+sufficient.
+
+At least k + 1 indications are required. With exactly that many, slide a window of k + 1
+levels forward by one. The new indication must be the one just dropped. Consequently c
+repeats every k + 1 levels, in some fixed order, and such a sensor works.
+
+At that minimum the full pair determines d, including zero. Number the indications in the
+order in which they occur starting at level zero. Count forward cyclically from the second
+indication to the first, using zero steps for equality. Exactly d steps are required. The
+receiver may nevertheless use only equality. The information available at its two contacts
+and the difference it actually registers can be unequal.
+
+With k = 2, the order A B C A B C gives the following readings.
+
+Other load   Nothing removed   One removed   Two removed
+----------   ---------------   -----------   -----------
+0            A then A          B then A      C then A
+1            B then B          C then B      A then B
+2            C then C          A then C      B then C
+
+
+With more indications and a different arrangement, occurrence need not give amount. Start
+with A B C and then repeat A D B C indefinitely. Each three successive indications differ.
+The readings B then A arise from m = 0 with d = 1 and from m = 3 with d = 2. This
+four-indication sensor is not a refinement of the three-indication one. The example does not
+imply that adding a reading while preserving the original sensor loses information.
+
+A bounded ordered sensor whose response can only increase with the load eventually gives the
+same indication to consecutive levels. It cannot do this exact job over unrestricted m. A
+finite field with a limited range of other holdings can be easier. If m is always zero, a
+single threshold at one suffices for every k. A detector of the change itself has been given
+another kind of input.
+
+Proposition 3. The first effect must persist somewhere
+
+Allow the first contact to leave any state r(n) for total n. Put all surviving effects of
+that contact that could affect the answer into this state. After release allow an
+arbitrarily capable inspection of m, even one that depends on r. Exclude other routes from
+the earlier load. The same k + 1 lower bound holds for the number of possible states r.
+
+If r(m) = r(m + d) for some allowed positive d, then both histories also present the same
+final m. Even an exact second inspection cannot restore the difference. Apply the
+consecutive-level argument to r. Thus a yes or no answer can require at least k + 1 distinct
+preparations before the second opportunity.
+
+This bound is attained. Keep the position in the repeating cycle of k + 1 indications. For
+the second contact it suffices to test whether the current position equals the one retained.
+This last test can be binary if its sensitivity changes with r. It does not have to deliver
+the position to a second register. With two fixed, separately encoded readings, the second
+reading by itself also needs at least k + 1 indications. Compare the same initial level m +
+d with final levels m and m + d.
+
+Here is the hidden resource in a tempting alternative. A device which sets a flag whenever a
+catch actually drops has access to the event of change. It bypasses the restriction to two
+total levels. The lower bound is a consequence of the specified access, never a lower bound
+on the complexity of every way of observing.
+
+Proposition 4. Exactly when a two-valued indication suffices
+
+There is a two-valued fixed sensor for occurrence precisely when the same number of halvings
+can turn every member of D into an odd integer. Halving zero times is allowed.
+
+For a working two-valued sensor, advancing by any allowed positive amount must reverse the
+indication wherever one starts. Suppose a and b in D take different numbers of halvings to
+become odd. Reach their least common multiple by advancing repeatedly by a or repeatedly by
+b from zero. One path has an odd number of advances, the other an even number. The final
+indications would disagree at one level. Impossible.
+
+Conversely let u be the common power of two removed by the halvings. Mark u levels with A,
+the next u with B, and repeat. Each permitted amount advances by an odd number of whole
+blocks and reverses the indication. This proves sufficiency even for an unbounded set D.
+
+For 1 and 3, alternate every level. For 2 and 6, alternate every two levels. For 1 and 2, no
+two-valued pattern works. The number of possible release sizes alone gives a poor account of
+the required sensitivity.
+
+3. If the other holdings can change
+
+These results change when the recipient cannot isolate one contribution. This section gives
+an exact bound for a particular disturbance. The selected amount is either zero or one fixed
+positive integer h. Unrelated holdings can shift by any integer e from −r to r,
+independently. Assume r is a nonnegative integer. Permit every integer m at least r. The two
+levels are now
+
+    before = m + d
+    after  = m + e.
+
+If h is at most 2r, even exact numerical readings can fail. Start both cases at N at least
+h + r. In the zero case take e = −r. In the positive case take m = N − h and e = h − r. Both
+end at N − r. If h exceeds 2r the ranges of possible drops, −r through r and h − r through
+h + r, are disjoint. Exact levels suffice.
+
+Proposition 5. How much must remain after the first contact?
+
+Assume h exceeds 2r. As in Proposition 3 allow arbitrary access to the final level after
+keeping a finite state from the first. Write
+
+    a = h − 2r,      b = h + 2r.
+
+Then the least number of distinct first states is
+
+    1 + ceil(b / a),
+
+where ceil means round up to the next integer if needed.
+
+Which first levels must be separated? Consider any two sufficiently high initial levels N
+and N + s with s positive. The smaller with no release and the larger with release h can end
+at the same level precisely when the two intervals of possible final levels overlap. This
+means a ≤ s ≤ b. With the larger as the zero case there is no overlap. So each pair at one
+of these distances must leave different states. Conversely, if these separations are
+respected at every level, one first state and one exact final level cannot fit both kinds of
+release. They suffice.
+
+Why so many? Take a + b consecutive sufficiently high levels. Regard their positions as
+running around a circle of length a + b. The distances a through b are unchanged as a set
+when one goes the other way around the circle. Fix one position of a particular state as
+position zero. The other possible positions of that state are 1 through a − 1 in either
+direction. For each positive i less than a, positions i and i − a cannot both have the
+state, since they are a apart. These pairs cover all the candidate positions. At most a
+positions can have any one state, counting zero. Covering a + b positions needs at least
+ceil((a + b)/a) states.
+
+Why enough? Divide the levels into consecutive blocks of length a. Give the blocks
+cyclically the stated number of states. Two levels in one block differ by less than a. At
+the next block of the same state, even the closest pair differs by at least b + 1. Thus all
+required separations hold. The final level and the first state decide which kind of drop was
+possible. The test can be implemented by examining the two finite ranges of compatible
+starting levels for that final level. No extra record of the starting level is used.
+
+At the first possible gap h = 2r + 1 the answer is 2h. Here even the same repeating
+2h-indication sensor suffices for both contacts. Count the drop around the cycle. The two
+possible ranges consist of h consecutive positions each and are disjoint on that cycle. For
+r = 1, a release of two can be hidden. A release of three can be recognised, and its first
+contact must leave at least six possibilities. This last statement concerns an exact
+guarantee, with no extra information about the disturbance.
+
+4. Which earlier passage does the release concern?
+
+The load calculation alone says nothing about how the right contribution was isolated. Let n
+be a positive number of pending passages. Their earlier classifications could each have
+occurred or been bypassed independently. Write H(i) for that fact about passage i. Each
+catch remains with one passage until release. Suppose that for each release position j the
+preceding calculation has recovered an exact occurrence bit Y(j). A one-to-one
+correspondence p connects the positions back to the passages, so
+
+    Y(j) = H(p(j)).
+
+Give the reader all of Y and some information limiting p to a nonempty family P of
+correspondences. Permit every pattern H for every member of P. There are no other clues.
+These are generous permissions for a bound. A real reader may lack time to get all of Y.
+
+Proposition 6. Some facts about an individual survive uncertainty about the connection
+
+For passage i the possible earlier results are exactly the Y values at positions that could
+have come from i. For each permitted p there is a matching history, obtained by assigning
+Y(j) to p(j) throughout. This proves both that every listed result is possible and that no
+other result is.
+
+Hence the result for i is determined if and only if those candidate positions agree. The
+number of registrations is always determined. Knowing which release belonged to i can remain
+impossible even when the result for i is certain. With unrestricted permutations and a
+mixture of zeros and ones, no particular passage is settled. If all entries are ones, every
+passage is settled without settling a single pairing when n exceeds one.
+
+For a guarantee for every pattern, any two possible correspondences that disagree on which
+position came from i defeat the guarantee. Put different values at those two positions. If
+every passage can be required, exact results for every pattern force a unique correspondence
+within each remaining family.
+
+Suppose a description of the routing must be made from p alone, before seeing the results,
+and no link remains except this description. With unrestricted permutations and all passages
+potentially required, every one of the n! correspondences must give a different description.
+Giving the permutation suffices. If only one passage i will matter and it is known in
+advance, n descriptions of its position suffice and are necessary. Neither statement charges
+a mechanism this many messages if the original physical connections remain available. Nor
+does it apply to a description made after seeing Y.
+
+Proposition 7. The total is not where all the memory lives
+
+If all n passage choices are independent and after preparation any one named passage can be
+selected for an exact answer, there must be at least 2ⁿ distinguishable complete
+preparations. Count everything the later procedure can use, including the catches and their
+attachments. Two different patterns differ somewhere. Select that same passage in both. If
+the preparations and remaining accessible resources were identical, Section 1 would forbid
+opposite answers.
+
+One catch per passage, with a stable means of selecting it, supplies exactly the 2ⁿ patterns
+for this purpose. A single instrument can then be reused to read a selected catch. With n =
+2 the patterns 10 and 01 have the same total. They differ in which release changes it. If
+the only resource left were the total, there would be no such selection. Releasing a catch
+is itself access to structure.
+
+What the argument leaves open
+
+These results separate a state that can still make a difference, a permitted observation
+that can expose it, a procedure capable of the required distinctions and the use actually
+made of them. None singles out an earlier observation as the subject of a later operation.
+That proposal also owes an account of the earlier activity, the connection and the use.
+
+
+6 / CAN A PROCESS IN ADA OBSERVE AN EARLIER OBSERVATION OF HER OWN?
+
+The starting question
+
+Could what we call memory be part of the environment available to Ada? If so, what would it
+take for her to observe her own previous observations?
+
+A fresh act of observing can concern an earlier event. Distinguish repeating the contact,
+inspecting a record and encountering an effect that survives. Keep this inquiry theoretical.
+The starting point is revision a2a4703. No new experiments, replays or measurements. The
+earlier partnership result concerned a particular later act after disconnection. No claim of
+permanent retention follows.
+
+What has to be open to objection
+
+Use “earlier observation” provisionally for a candidate instance of the automatic activity
+described in the earlier account. The thing that was present, the contact, the activity and
+its result may have differed. Ada can be a composite agent. Name the earlier and later
+recipients and what each is allowed to receive. Do not assume a written log, a separate
+organ, an indivisible self, a common clock or a further observer.
+
+Consider the proposal that an internal change can be available for observation in the way
+something outside can be. What would be lost by calling every dependency of the next
+operation an observation of memory? Could we redraw a boundary and get the proposed
+conclusion for free? Consider also the proposal that an observation itself can become a
+subject of an automatic observation. What would an alternative account in terms of ordinary
+persistence, repeating an action, consulting a present inscription or reconstructing the
+external condition leave unexplained?
+
+An adequate question should allow a case where the proposed attribution fails and say what
+would count as a difference for the recipient. A distinction found in our records may never
+have been made in Ada. If two ways of describing the same activity are inseparable under the
+stated permissions, report that limit. Separate the investigator’s conjecture from what a
+given process does and from any later criticism. A problem that was already resolved under
+these same conditions should be identified before treating it as new.
+
+Revised question after review
+
+Calling a part of Ada her environment could be a convention about where we draw a boundary.
+An outside witness might preserve her earlier registration. And inspecting a present record
+could be the very means of registering something about a past occurrence. The two questions
+therefore deserve independent answers.
+
+1.  Relative to a specified ongoing activity, what would it mean for something Ada retains
+    to supply a new contact? Would the account distinguish this from an earlier event
+    changing how the activity proceeds?
+2.  Under what conditions does a later registration concern an earlier registration? Keep
+    open whether it concerns a property of the earlier subject, the earlier result, the
+    occurrence of a particular act, its source or the fact that Ada herself made it. Locate
+    the first registration without relying on what the later one says.
+3.  When is a claim about doing so an exact possibility, a claim about a mechanism actually
+    in use, or an interpretation that the available differences cannot decide? A proposal
+    requiring perfect recovery must face the possibility of a misreading.
+
+For the rest of this inquiry, take “registered” to have its provisional sense in the earlier
+account. A difference comes to hold for a recipient of a particular subject on an occasion.
+What supplies that subject is open to dispute. “Memory” can mean any surviving effect of a
+past contact on later availability or activity. Do not assume all such effects are
+observations or that something has to be stored inside a dedicated part. No new experiments.
+
+
+Sources in the research edition
+
+experiments/ada-detail/evidence/field.py
+experiments/ada-detail/evidence/witness.py
+experiments/local-permissions/evidence/field.py
+experiments/local-permissions/evidence/panel.py
+experiments/local-permissions/evidence/physical.json
+experiments/local-permissions/evidence/physical.py
+experiments/one-machine/evidence/contacts.json
+experiments/private-inlets/evidence/movement.json
+experiments/private-inlets/evidence/movement.py
+experiments/private-inlets/evidence/wider.py
+experiments/sampling/README.md
+experiments/subjects/evidence/earlier/candidate.py
+experiments/subjects/evidence/earlier/case640.json
+experiments/subjects/evidence/reply.json
+experiments/subjects/evidence/reply.py
+experiments/subjects/evidence/use.json
+experiments/subjects/evidence/use.py
+papers/one-chance-to-tell.md
+papers/when-an-effect-returns.md
+reports/about-an-opening/grounding.md
+reports/about-an-opening/symmetry.md
+reports/ada-as-a-whole/README.md#8-what-is-sensed-what-is-observed-what-is-perceived
+reports/ada-as-a-whole/building-the-tool.md#16-turn-the-reader-on-itself
+reports/one-machine/README.md
+reports/one-selection/rivals.md
+reports/private-kinds/README.md
+reports/receipt-history/README.md
+reports/sensing-observing-perceiving/03-occasions.md
+reports/unlabelled/README.md
+reports/what-can-ada-perceive/README.md#1-three-roles-in-one-activity
+reports/which-arrival/README.md
+reports/without-a-start/README.md
+sources/README.md

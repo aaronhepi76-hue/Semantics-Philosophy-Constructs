@@ -8,7 +8,7 @@
 
 A mark on a piece is read on two separate occasions. On each occasion the setting made for that piece controls an earlier operation. A low setting leaves one unit of tension on its catch. A high setting leaves two. For the moment grant that both settings were made. They need not be accurate. The two settings can take all four combinations. There is no continuing indication of the external mark available to the later reader.
 
-The reader can release the two catches together. It receives a signal for even or odd total load immediately before and immediately after release. Other holdings remain unchanged across the two contacts. The reader receives no intermediate signals. In the table the background is even. With an odd background both indications reverse.
+The reader can release the two catches together. It receives a signal for even or odd total load immediately before and immediately after release. Other holdings remain unchanged across the two contacts. Allow all four pairs of settings at either background parity. Give the reader the same preparation in all four cases. The reader receives no intermediate signals. In the table the background is even. With an odd background both indications reverse.
 
 | Earlier settings | Contribution | First indication | Last indication | Difference |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,8 @@ The reader can release the two catches together. It receives a signal for even o
 An automatic operation can use change to reopen sampling of this piece. If the indications agree, a gate can let the piece continue instead. This further use needs only the relation. The earlier values are unavailable to this later part. Once released, the catches are empty. We grant no other surviving route from the earlier settings.
 
 Pick **either** earlier position. Whichever indicated pair the reader obtained, a low there and a high there are both possible. Complement both earlier values in the table to see this. Yet no pair of indications can mean both agreement and disagreement. The observer can tell whether the two registrations disagreed even if it cannot tell which was first, which was high, whether the mark changed or whether either registration was in error.
+
+The restriction on background matters. Let low be zero and high one, and let the background parity be equal to the first bit. Final parity now gives the first bit. Initial parity gives the second since the first bit enters twice. The change still identifies disagreement. The individual readings are now recoverable too.
 
 The [unlabelled-signal study](../reports/unlabelled/README.md) already separated knowing one relation from knowing how earlier signals should be interpreted. In that study a contact directly compared marks. Here earlier registrations act separately. Each contributes a load in its own right. No operation at either earlier occasion requires the other reading. The later contact receives only totals. Pairing the occasions, making the loads comparable and interpreting the change are all provisions of the construction.
 
@@ -37,7 +39,7 @@ where m is any nonnegative integer independent of the group. There are no other 
 
 **Sufficiency.** Let the sensor cycle through n indications as the level increases. The first and last indications coincide exactly for a drop of n or 2n in the allowed range. These are all low and all high. Any intermediate drop indicates disagreement.
 
-**Individual loss.** In the equal case all low and all high give identical readings at the same background. In a mixed case exchange the chosen position with one of the opposite value. Even the exact total is unchanged. This defeats recovery of each individual value even if the reader knows the position to ask about. The conclusion is relative to this access. An observer with the original catches or a separate record has other means.
+**Individual loss.** In the equal case all low and all high give identical readings at the same background. In a mixed case exchange the chosen position with one of the opposite value. Even the exact total is unchanged. This defeats recovery of each individual value even if the reader knows the position to ask about. The conclusion is relative to this access. For example, a cycle of length n + 1 distinguishes every possible count of highs. In the unanimous cases it then reveals every reading. An observer with the original catches or a separate record has other means.
 
 With more than two registrations the indications reveal the number of highs modulo n. The proposed gate may use only agreement. Nothing requires a recipient to compute everything an investigator can infer from what reached it.
 

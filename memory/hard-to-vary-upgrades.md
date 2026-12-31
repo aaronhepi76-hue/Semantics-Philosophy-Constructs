@@ -704,3 +704,8 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | An earlier observation · eea6388 | Missed | In the four displayed cases a one singles out P. In the full family settings 0 and 3 both supply one. |
 | An earlier observation · eea6388 | Missed | Admission followed by a failed setting separates admission from completed registration. |
 | An earlier observation · eea6388 | Missed | Two calls of recall in both histories. Only which call included R’s response is lost. |
+| Agreement and common origin · 3b0627f | Caught | Reopen only the maker’s local operation. Changing which local outlet is scored reproduces all four same-maker answers. |
+| Agreement and common origin · 3b0627f | Caught | After the zero reply, put rebuilds links from facts. Muting the recomputed relation leaves the fate of the old entry untested. |
+| Agreement and common origin · 3b0627f | Caught | A and B use high, C low. A count of one high registration settles that A and B shared it. |
+| Agreement and common origin · 3b0627f | Missed | Background parity fixed by first bit. Final parity gives that bit, initial parity gives the second. |
+| Agreement and common origin · 3b0627f | Missed | Cycle of n + 1 distinguishes all low from all high. Individual ambiguity is specific to the n-cycle. |
