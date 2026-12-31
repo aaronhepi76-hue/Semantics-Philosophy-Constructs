@@ -89,6 +89,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Does the shape of a movement determine what the receiver will do?](#loops-and-delivery)
 - [Can a matching pulse history identify the route?](#one-more-film)
 - [Must a site recognise a signal coming back?](#which-way-to-count)
+- [Which differences can still hide behind a local tie?](#which-contacts-agree)
 
 ## level
 
@@ -1279,5 +1280,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The earlier return circuit used its paths. Its first square-grid failure remains. The restricted pulse comparison has no general guarantee. Negative differences can belong to possible steps. The ability to use joint information, duration without a bound, opening the camera and reuse have separate conditions.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [direction-at-a-meeting](README.md#direction-at-a-meeting), [duration-link](changes.md#duration-link), [local-permissions](studies.md#local-permissions), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [start-of-a-signal](README.md#start-of-a-signal), [where-entered](README.md#where-entered). [one-number.md](../papers/one-number.md) · [negative-step.md](../papers/negative-step.md) · [without-a-start](../reports/without-a-start/README.md) · [physical.json](../experiments/local-permissions/evidence/physical.json) · [projection.json](../experiments/local-permissions/evidence/projection.json)
+
+## which-contacts-agree
+
+**Which differences can still hide behind a local tie?** · qualified
+
+**Earlier** — A distinction between a straight contact and a corner was a plausible way to make two identically marked steps usable together. Equal reports at a place might conceal different roles in a larger arrangement.
+
+**Current reading** — Unoriented turns and the two axes together can miss a mixed possibility. A common bit giving the change along a diagonal suffices to recover incidence and roles in every connected finite unit grid with the specified bound. Although the information is available, a symmetric transmission along a single movement can still be impossible. A dependence on distant reports required a stronger comparison than the small southward case.
+
+**Why** — The diagonal signal orders the classes without supplying a location. Multiplicities force the relative size and order of each relation. Common digit flips preserve those relations. Closing a walk prevents the copied direction sequence in the large B intervention from being a real report. It is a change within the calculation.
+
+**Keep** — Without this grant individual permissions remain exact and the mixed case can still fail. The turn procedure uses a separate sensory and routing convention. Neither the pulses nor these relationships identify the true material object or explain how a sense originated.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [direction-at-a-meeting](README.md#direction-at-a-meeting), [directions](studies.md#directions), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [move-in-common](README.md#move-in-common), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [one-direction-bit.md](../papers/one-direction-bit.md) · [a-turn-without-a-name.md](../papers/a-turn-without-a-name.md) · [farther.md](../agenda/relative-turn/farther.md) · [relative-turn](../reports/relative-turn/README.md) · [remote.json](../experiments/directions/evidence/remote.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

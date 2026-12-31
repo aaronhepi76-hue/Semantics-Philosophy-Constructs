@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-permissions](checkpoints/after-permissions.json)
+Latest recorded in this copy · [after-direction](checkpoints/after-direction.json)
 
-## direction-at-a-meeting
+## move-in-common
 
-**What could the direction of a contact add?** · active
+**Could the lights have moved together?** · active
 
-A local record can miss a mixed joint pattern. Distinguishing the two marks would suffice. A visual sense might distinguish ways in which contacts meet without naming the marks.
+Recovering incidence does not by itself tell us which groupings of headings preserve real movement agreement. Moving together would still leave the boundary between things open.
 
-**Last decision** — The mixed pattern differs although the histories agree. Distinguishing one mark is already sufficient. Check what a local direction could add without supplying those names.
+**Last decision** — Recovering the graph leaves open the use of agreement in direction for distinguishing a moving region.
 
-**Last checked** — Individual exclusions, the negative sign, waiting, two restorations and the connected comparison are complete for their stated conditions. The ordinary changing field executed the restricted example only.
+**Last checked** — The direction comparison, within-film roles, count-one operation and controls at remote bends are complete for their stated grants.
 
-**Next** — Examine the audited question on direction at a meeting. Keep contact order, role, the provision of a common heading and a return test separate.
+**Next** — Review the question about a possible common step and its relation to a boundary before proceeding to another calculation.
 
-**What would change this** — Use the same time and movement law and identical marks. Check whether corresponding local records can agree throughout even though exactly one marked use is possible only in one picture. Keep the mark comparison separate from actual compass directions.
+**What would change this** — Compare the same sensors on possible shared motion. A pair of films with identical local inputs and different answers refutes sufficiency. Show separately what would make one use available to later activity.
 
-Review if these change — [local-permissions](studies.md#local-permissions), [motion-topology](studies.md#motion-topology), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/relative-turn/question.md) · [one-number.md](../papers/one-number.md) · [without-a-start](../reports/without-a-start/README.md)
+Review if these change — [directions](studies.md#directions), [simultaneous-lights](studies.md#simultaneous-lights), [video](studies.md#video), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/common-motion/question.md) · [one-direction-bit.md](../papers/one-direction-bit.md) · [how-far-can-agreement-depend.md](../papers/how-far-can-agreement-depend.md) · [what-must-travel-with-a-moving-light.md](../papers/what-must-travel-with-a-moving-light.md)
 
 ## Before continuing
 
@@ -328,6 +328,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [permitted-checked](checkpoints/permitted-checked.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). The new comparison is about legal two-time movements and counted reports. It does not alter the earlier proofs on timing, how an outside reading is aligned, whether two inlets use the same connection, the older survey or where criticism arises.
 - [permitted-explained](checkpoints/permitted-explained.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). Reported the general local construction, a continuing exclusion after its trigger, joint inaccessibility and the response which restores each of two prior losses.
 - [after-permissions](checkpoints/after-permissions.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). The mixed pattern differs although the histories agree. Distinguishing one mark is already sufficient. Check what a local direction could add without supplying those names.
+- [bound-and-turn](checkpoints/bound-and-turn.json) → [move-in-common](README.md#move-in-common). A common direction bit grouping adjacent headings recovers every contact and structural role under a bounded square grid. Other groupings hide a difference in mixed use. The tests separate that calculation, controlled remote changes and whether one movement can be transmitted.
+- [turn-checked](checkpoints/turn-checked.json) → [move-in-common](README.md#move-in-common). This result requires fixed contacts, a common directional convention or signed turns and the specified automatic use. It does not alter the older timing and alignment studies, the origin of criticism, colour, the meaning of a received record or the earlier external survey.
+- [turn-explained](checkpoints/turn-explained.json) → [move-in-common](README.md#move-in-common). Reported the direction bit and role results, a tie in the square, the corrected remote test and the impossible internal copy.
+- [after-direction](checkpoints/after-direction.json) → [move-in-common](README.md#move-in-common). Recovering the graph leaves open the use of agreement in direction for distinguishing a moving region.
 
 ## survey
 
@@ -834,5 +838,11 @@ Review if these change — [earlier-colour](studies.md#earlier-colour), [return-
 **Completed** · Is it necessary to tell where a signal started?. A place can receive counted identical reports without identifying their distant origins. Retaining a closure can alter delivery after the triggering condition has gone. A common size bound suffices. At a corresponding recipient even unbounded waiting need not recover the joint mixed pattern.
 
 Review if these change — [motion-topology](studies.md#motion-topology), [anonymous-reports](studies.md#anonymous-reports), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [one-number.md](../papers/one-number.md) · [negative-step.md](../papers/negative-step.md) · [without-a-start](../reports/without-a-start/README.md) · [local-permissions](../experiments/local-permissions/README.md)
+
+## direction-at-a-meeting
+
+**Completed** · What could the direction of a contact add?. The fifteen fixed heading partitions divide into nine sufficient and six insufficient for incidence, roles and two-mark use. A signed turn procedure also calculates the mixed effect. Common comparisons can govern a later pulse. The 76-site case needed only incident signs. The 140- and 268-site controls demonstrate dependence on more distant signals in one recipient.
+
+Review if these change — [local-permissions](studies.md#local-permissions), [motion-topology](studies.md#motion-topology), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [one-direction-bit.md](../papers/one-direction-bit.md) · [a-turn-without-a-name.md](../papers/a-turn-without-a-name.md) · [relative-turn](../reports/relative-turn/README.md) · [directions](../experiments/directions/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

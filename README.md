@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Does it matter which directions look alike?**](reports/relative-turn/README.md) · [Interactive](reports/relative-turn/Directions.html) · [One direction bit](papers/one-direction-bit.md) · [Turns and distant contacts](papers/a-turn-without-a-name.md) · [Evidence](experiments/directions/README.md)
+
 [**Can Ada rule out a movement without recognising a return?**](reports/without-a-start/README.md) · [Follow the crossing](reports/without-a-start/Routes.html) · [Individual steps and combinations](papers/one-number.md) · [Why a possible step stays negative](papers/negative-step.md) · [Checks](experiments/local-permissions/README.md)
 
 [**Where does a loop make a difference?**](reports/moving-square/README.md) · [Try the five arrangements](reports/moving-square/Loops.html) · [Which movements can go together?](papers/going-round.md) · [Smallest grid failure](papers/first-grid-failure.md) · [Evidence](experiments/motion-topology/README.md)

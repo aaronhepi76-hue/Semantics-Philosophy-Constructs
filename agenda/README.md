@@ -1,5 +1,9 @@
 # What should we try next?
 
+[Could the lights have moved together?](common-motion/question.md) · Distinguish an entire motion from an image boundary.
+
+[Direction signals and the first source difference](relative-turn/farther.md) · [Who can transmit a movement?](relative-turn/contact-output.md) · [Outcomes](../reports/relative-turn/README.md)
+
 [Which use would a direction change?](relative-turn/scope.md) · [Changing two earlier sources separately](without-a-start/two-sources.md)
 
 [Could a sense of direction make a joint difference available?](relative-turn/question.md) · [Two marked steps](../papers/one-number.md#how-much-of-a-combination-survives)
