@@ -826,6 +826,17 @@ console.log('Distinguished testing a fixed destination from requiring restoratio
     const subject=Tables.parse(file.source),question=T.open(subject,file,edition.logic);
     assert.equal(T.infer(subject,question.q).conflicts.length,target==='effect'?0:1);
   }
+  const left=rows[1],right=rows[5];
+  for(const k of ['case','effect'])assert.equal(left[k],right[k]);
+  assert.equal(left.now.lines[0],right.now.lines[0]);
+  assert.equal(left.t.k,right.t.k);
+  assert.deepEqual(left.eligible[0],[5833]);
+  assert.deepEqual([...right.eligible[0]].sort((x,y)=>x-y),[1717,3775]);
+  for(const v of rows)for(const [k,refs]of v.eligible.entries())for(const n of refs){
+    const item=proof.source.grid[n-2];
+    assert.equal(item.l,v.t.k+1);
+    assert.equal(2*Number(item.u)+Number(item.v),k?v.t.now:v.t.was);
+  }
   const x=rows[8],y=rows[12];
   assert.deepEqual([x.lines,y.lines],['3775 → 55','3775 → 49']);
   assert.deepEqual([x.now.e,y.now.e],[9,8]);

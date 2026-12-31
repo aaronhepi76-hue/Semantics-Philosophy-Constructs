@@ -129,9 +129,20 @@ def inspect(p,w,screens):
     look.get_by_role('button',name='Leave out the route',exact=True).click()
     assert '3775 → 49' in look.inner_text()
     look.locator('.lookupDetail>summary').click()
-    look.get_by_text('Read line 49 in the book',exact=True).click()
+    for requested in ['55','49']:
+        look.locator('.lookupDetail').get_by_text(f'Read line {requested} in the book',exact=True).click()
+        loc('#shelf[open]').wait_for()
+        assert 'later.csv' in loc('#dochead').inner_text()
+        assert loc('.go-line input').input_value()==requested
+        p.click('#closeShelf')
+    alt=look.locator('.lookupAny')
+    alt.locator(':scope>summary').click()
+    alt.get_by_label('Request',exact=True).select_option('5')
+    alt.get_by_label('Eligible line',exact=True).select_option('1717')
+    alt.get_by_text('Read line 1717 in the book',exact=True).click()
     loc('#shelf[open]').wait_for()
     assert 'later.csv' in loc('#dochead').inner_text()
+    assert loc('.go-line input').input_value()=='1717'
     p.click('#closeShelf')
     p.click('#closeTrace')
     loc('#replies a[href="#trace-replies"]').first.click()

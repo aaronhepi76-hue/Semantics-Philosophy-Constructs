@@ -1,0 +1,73 @@
+{
+  "id": "account-ready",
+  "parents": [
+    "after-detail"
+  ],
+  "action": "advance",
+  "note": "The account and working reader are complete. Separate what a current answer preserves from what can be retrieved about a particular prior use. The next question is proposed only.",
+  "focus": "when-use-closes",
+  "returns": [],
+  "updates": {
+    "ada-whole": {
+      "state": "done",
+      "last": "Separated the recipients and their routes, a loss under separation, a return-dependent rhythm and access from one outlet. Built Trace and applied it to its own failure to retrieve a particular comparison. The deductions about revising a reader concern the investigator.",
+      "next": "Keep experiments paused. Return through the account, the worked records, the response to an interrupted use and the distinctions made by Trace.",
+      "refs": [
+        "agenda/ada-as-a-whole/question.md",
+        "agenda/ada-as-a-whole/scope.md",
+        "reports/ada-as-a-whole/README.md",
+        "reports/ada-as-a-whole/building-the-tool.md"
+      ],
+      "depends": [
+        "ada-detail",
+        "video-arrivals",
+        "representation",
+        "automatic",
+        "logic",
+        "credit",
+        "means-and-result",
+        "theory-first",
+        "ada-account",
+        "trace-instrument"
+      ]
+    },
+    "one-screen-output": {
+      "state": "done",
+      "last": "For the fixed field with independent control of light after clearing, the proof identifies which past differences can reach one specified outlet. One common continuation separates a known finite family of pairwise distinguishable pasts. That conclusion changes when reading can erase the distinction.",
+      "next": "See the companion case with one chance to report before clearing. Keep controllable future inputs distinct from an observation actually made.",
+      "refs": [
+        "agenda/one-output/question.md",
+        "papers/one-outlet-for-a-whole-screen.md",
+        "papers/one-chance-to-tell.md"
+      ]
+    },
+    "when-use-closes": {
+      "title": "When can a fresh observation replace a return to a particular earlier use?",
+      "why": "An incoming situation and the resulting change can be recovered while the earlier use that was displaced is no longer identifiable from those results. Checking a general claim and locating the actual contribution to one earlier act are different tasks.",
+      "state": "proposed",
+      "last": "Trace exposed a retrieval error in itself. The case and answer can agree on two occasions that require disjoint earlier records. The apparatus and our choice of what to test are given.",
+      "next": "Theory only. First consult the cases of joint access, recovery of a conflict, one chance to report and the reader’s fifteen requests. Specify which historical fact is at issue and which later contacts could differ before ruling out recovery. Keep experiments paused.",
+      "test": "An alternative retrieval from what the later process still has, including permitted new contacts, defeats a claim that a named record is indispensable. Two allowed pasts with identical available continuations that demand different accounts defeat a proposed way of recovering the particular contribution.",
+      "depends": [
+        "ada-account",
+        "remaining-uses",
+        "trace-instrument",
+        "automatic",
+        "credit",
+        "logic",
+        "means-and-result",
+        "changing-a-reply",
+        "finding-the-comparison",
+        "contact-basis"
+      ],
+      "refs": [
+        "reports/ada-as-a-whole/README.md",
+        "papers/which-reply-changes.md",
+        "reports/ada-as-a-whole/building-the-tool.md",
+        "agenda/ada-as-a-whole/asking-trace.md",
+        "papers/one-chance-to-tell.md"
+      ]
+    }
+  },
+  "told": []
+}

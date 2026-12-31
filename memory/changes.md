@@ -92,6 +92,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Which differences can still hide behind a local tie?](#which-contacts-agree)
 - [Does finding motion differ mean finding a boundary?](#motion-is-local)
 - [Does a changed strength count as a new distinction in a movie?](#after-darkness)
+- [Which earlier use could a later process recover?](#old-instruction)
 
 ## level
 
@@ -1324,5 +1325,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The small Colab members with a changing setting, the isolated four-site network, the complete movement calculation and the earlier conclusions about criticism all retain their own grants. A possible separating continuation is distinct from a pulse actually used. The GPU survey remains a separate unverified hardware run until a return is received.
 
 Review if these change — [ada-detail](studies.md#ada-detail), [ada-whole](README.md#ada-whole), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [examiner-access](changes.md#examiner-access), [four-adas](studies.md#four-adas), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [one-screen-output](README.md#one-screen-output), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [seeing-detail](README.md#seeing-detail), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video-arrivals](studies.md#video-arrivals), [where-entered](README.md#where-entered). [ada-parts](../reports/ada-parts/README.md) · [detailed-video](../reports/detailed-video/README.md) · [where-the-picture-can-matter.md](../papers/where-the-picture-can-matter.md) · [one_place.json](../experiments/ada-detail/evidence/one_place.json) · [extra.md](../agenda/detailed-video/extra.md) · [arrivals.md](../reports/detailed-video/arrivals.md)
+
+## old-instruction
+
+**Which earlier use could a later process recover?** · qualified
+
+**Earlier** — Identifying the change in an activity, the instruction that served it or the operation that modified it could seem enough to recover the particular grounds of comparison. Comparing completed procedures also leaves their possible replacement unclear.
+
+**Current reading** — An actual case in the reader separates retrieving the move, retrieving the response and finding the earlier material. A reader and sender replaced separately may need extra room. A changed demand on an old slot and a late reading requires a gap in that combination while the message itself can stay active.
+
+**Why** — At one step two old responses first change. Even complete agreement on an incoming situation, the changed answer and the incoming example can leave disjoint eligible earlier lines. The result belongs to the examiner and the stated task. It does not place an investigator inside the network.
+
+**Keep** — The earlier evidence about contact, timing, automatic organisation, the act after disconnection and visible differences is unchanged. The one-outlet question has a conditional answer. Other questions including timing, attribution and a learner’s own criticism keep their separate grants. No experiment is resumed.
+
+Review if these change — [ada-account](studies.md#ada-account), [ada-whole](README.md#ada-whole), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [changing-a-reply](studies.md#changing-a-reply), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [finding-the-comparison](studies.md#finding-the-comparison), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [one-screen-output](README.md#one-screen-output), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [remaining-uses](studies.md#remaining-uses), [repairing-a-rule](studies.md#repairing-a-rule), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [successive-access](studies.md#successive-access), [through-a-change](studies.md#through-a-change), [trace-instrument](studies.md#trace-instrument), [when-use-closes](README.md#when-use-closes), [where-entered](README.md#where-entered). [ada-as-a-whole](../reports/ada-as-a-whole/README.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md) · [which-reply-changes.md](../papers/which-reply-changes.md) · [through-a-change.md](../papers/through-a-change.md) · [asking-trace.md](../agenda/ada-as-a-whole/asking-trace.md) · [ask-reader.js](../tools/ada_trace/ask-reader.js)
 
 *Generated from the [working records](guide.md). Change the records first.*

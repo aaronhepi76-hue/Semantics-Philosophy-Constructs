@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-detail](checkpoints/after-detail.json)
+Latest recorded in this copy · [after-the-account](checkpoints/after-the-account.json)
 
-## ada-whole
+## when-use-closes
 
-**What is an Ada, what can a network do and what actually emerged?** · active
+**When can a fresh observation replace a return to a particular earlier use?** · proposed
 
-Separate the designs hidden behind the name Ada. A gain over isolation, a necessary form of cooperation and the acquisition of an explanatory practice require different comparisons.
+An incoming situation and the resulting change can be recovered while the earlier use that was displaced is no longer identifiable from those results. Checking a general claim and locating the actual contribution to one earlier act are different tasks.
 
-**Last decision** — A change of direction pauses experimental work. The outlet question now belongs inside the wider theory.
+**Last decision** — The report and reader are complete. New Ada experiments and replays remain paused. No rearrangement of the development stack follows from the results.
 
-**Last checked** — Both records and the correction are archived. The first activation rule was given. The comparison of linked and isolated acts needs a named replacement and use.
+**Last checked** — In the actual reader, what came in and what changed could both be recovered without identifying the earlier use that was displaced. The exact limits depend on the permitted records and future access.
 
-**Next** — Develop a theory of the recipients and networks with a working reasoning tool for the earlier data. Keep all experiments on hold.
+**Next** — Proposed theory only. Read the fifteen comparisons and the one-chance and recovery results. Separate a fresh test of a general claim from identifying the particular earlier contribution. State which future contacts are allowed and audit that question first.
 
-**What would change this** — A simpler allowed replacement defeats a claim of necessity. Incompatible required uses defeat a claim about one continuing receiver. A saved measurement must not decide a different question by silently changing its recipient.
+**What would change this** — An alternative retrieval from what the later process still has, including permitted new contacts, defeats a claim that a named record is indispensable. Two allowed pasts with identical available continuations that demand different accounts defeat a proposed way of recovering the particular contribution.
 
-Review if these change — [ada-detail](studies.md#ada-detail), [video-arrivals](studies.md#video-arrivals), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [means-and-result](clarifications.md#means-and-result), [theory-first](clarifications.md#theory-first). [question.md](../agenda/ada-as-a-whole/question.md) · [scope.md](../agenda/ada-as-a-whole/scope.md)
+Review if these change — [ada-account](studies.md#ada-account), [remaining-uses](studies.md#remaining-uses), [trace-instrument](studies.md#trace-instrument), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [means-and-result](clarifications.md#means-and-result), [changing-a-reply](studies.md#changing-a-reply), [finding-the-comparison](studies.md#finding-the-comparison), [contact-basis](studies.md#contact-basis). [ada-as-a-whole](../reports/ada-as-a-whole/README.md) · [which-reply-changes.md](../papers/which-reply-changes.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md) · [asking-trace.md](../agenda/ada-as-a-whole/asking-trace.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md)
 
 ## Before continuing
 
@@ -39,7 +39,6 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
-| [one-screen-output](README.md#one-screen-output) | deferred | Fold the theoretical part into the account of a network. No experimental follow-up while experiments are paused. |
 
 ## Return history
 
@@ -341,6 +340,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [movie-reviewed](checkpoints/movie-reviewed.json) → [ada-whole](README.md#ada-whole). The new screen account needs facing connections, a common input rule and specified observations after clearing pulses. The older groups remain a different construction. Prior timing and criticism studies and the held delivery questions use other access.
 - [movie-explained](checkpoints/movie-explained.json) → [ada-whole](README.md#ada-whole). Explained the distinction between arrival and subsequent firing, the supplied activation rule, the effect of equal connection changes, and different constructions sharing the name Ada.
 - [after-detail](checkpoints/after-detail.json) → [ada-whole](README.md#ada-whole). A change of direction pauses experimental work. The outlet question now belongs inside the wider theory.
+- [account-ready](checkpoints/account-ready.json) → [when-use-closes](README.md#when-use-closes). The account and working reader are complete. Separate what a current answer preserves from what can be retrieved about a particular prior use. The next question is proposed only.
+- [account-reviewed](checkpoints/account-reviewed.json) → [when-use-closes](README.md#when-use-closes). Reviewed the theory, ten companion arguments, the instrument, links from earlier topics and the completed one-outlet question. The changes about retrieval do not resolve the independent tasks on timing, attribution, new contacts, the survey or the origin of criticism. Keep those decisions and the proposed return.
+- [account-explained](checkpoints/account-explained.json) → [when-use-closes](README.md#when-use-closes). Reported the named comparisons for emergence, the local interruption condition, the difference between a current answer and an earlier comparison, the error that exposed it and the next proposal.
+- [after-the-account](checkpoints/after-the-account.json) → [when-use-closes](README.md#when-use-closes). The report and reader are complete. New Ada experiments and replays remain paused. No rearrangement of the development stack follows from the results.
 
 ## survey
 
@@ -469,20 +472,6 @@ Two complete separate sequences fail. A recipient reached by both in succession 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
-
-## one-screen-output
-
-**What could one predetermined site reveal about the rest of the picture?** · deferred
-
-Comparisons across millions of centres preserve no claim about access at a specified recipient. The earlier one-site result allowed contacts that a common picture may forbid.
-
-**Last checked** — Pairwise access for an isolated network and whole-field equivalence for a shared screen are different prior results. The new question fixes a single site before choosing the histories.
-
-**Next** — Fold the theoretical part into the account of a network. No experimental follow-up while experiments are paused.
-
-**What would change this** — A usable local difference that can never affect the specified site defeats unrestricted access. A single common film with differing pulses there defeats a claim of permanent agreement.
-
-Review if these change — [ada-detail](studies.md#ada-detail), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [video-arrivals](studies.md#video-arrivals). [question.md](../agenda/one-output/question.md) · [what-one-site-can-reveal.md](../papers/what-one-site-can-reveal.md) · [where-the-picture-can-matter.md](../papers/where-the-picture-can-matter.md)
 
 ## publish
 
@@ -879,5 +868,17 @@ Review if these change — [directions](studies.md#directions), [simultaneous-li
 **Completed** · What could a large field of Adas sense in a detailed movie?. Replayed the original field and the correction for receipts before activation on a CPU. The new instrument preserves every earlier row and distinguishes changed arrival, exposure and firing at matching centres. No hardware or cloud validation is inferred.
 
 Review if these change — [shared-motion](studies.md#shared-motion), [representation](studies.md#representation), [return-order](studies.md#return-order), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [detailed-video](../reports/detailed-video/README.md) · [where-the-picture-can-matter.md](../papers/where-the-picture-can-matter.md) · [ada-detail](../experiments/ada-detail/README.md) · [read_live.py](../experiments/ada-detail/evidence/read_live.py) · [arrivals.md](../reports/detailed-video/arrivals.md) · [video-arrivals](../experiments/video-arrivals/README.md)
+
+## one-screen-output
+
+**Completed** · What could one predetermined site reveal about the rest of the picture?. For the fixed field with independent control of light after clearing, the proof identifies which past differences can reach one specified outlet. One common continuation separates a known finite family of pairwise distinguishable pasts. That conclusion changes when reading can erase the distinction.
+
+Review if these change — [ada-detail](studies.md#ada-detail), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [video-arrivals](studies.md#video-arrivals). [question.md](../agenda/one-output/question.md) · [one-outlet-for-a-whole-screen.md](../papers/one-outlet-for-a-whole-screen.md) · [one-chance-to-tell.md](../papers/one-chance-to-tell.md)
+
+## ada-whole
+
+**Completed** · What is an Ada, what can a network do and what actually emerged?. Separated the recipients and their routes, a loss under separation, a return-dependent rhythm and access from one outlet. Built Trace and applied it to its own failure to retrieve a particular comparison. The deductions about revising a reader concern the investigator.
+
+Review if these change — [ada-detail](studies.md#ada-detail), [video-arrivals](studies.md#video-arrivals), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [means-and-result](clarifications.md#means-and-result), [theory-first](clarifications.md#theory-first), [ada-account](studies.md#ada-account), [trace-instrument](studies.md#trace-instrument). [question.md](../agenda/ada-as-a-whole/question.md) · [scope.md](../agenda/ada-as-a-whole/scope.md) · [ada-as-a-whole](../reports/ada-as-a-whole/README.md) · [building-the-tool.md](../reports/ada-as-a-whole/building-the-tool.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

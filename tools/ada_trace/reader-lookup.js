@@ -19,8 +19,35 @@ function lookupAge(proof,receipt,choose){
   notes.append(p('The routes are the four constructions in Which replies have to change? Each row is one first different demand on an old slot and age. The first question asks which of the 92 early situations arrived. The second asks which old reply gave way to which new one. The third asks for the original and incoming lines shown in Trace. The row number cannot be used.'),
     p('For the 105 pairs of requests we also allowed any line for the old slot at that age and any line for the arriving situation at that age. Whenever the displayed pairs differ, at least one of those two sets of possible lines is disjoint from its counterpart. Choosing different representatives cannot remove the obstruction.'),
     p('This is a test of the information on these 15 rows. A field that happens to suffice here may fail elsewhere. Each step is numbered within its own route and includes reader preparations. We have direct evidence of which fields the old display actually used from its implementation.','mini'));
+  const shared=fold('What if we kept the situation and the answers?',box,'lookupJoint');
+  const first=rows[1],other=rows[5];
+  shared.append(p('Keep the moved situation, L age and both replies. Now try to find the earlier comparison from those details alone.'),
+    p('These two moves agree even on the incoming line. Each displaced a different earlier use. The old lines have no overlap.','stageKey'));
+  for(const v of [first,other])shared.append(p(v.key[0]+' · step '+v.key[1]+' · slot '+v.key[2],'cap'),
+    p(v.case+' · age '+v.key[3]+' · '+v.effect+' · incoming line '+v.now.lines[0]+'.','tight'),
+    p('Eligible old lines · '+v.eligible[0].join(', '),'smallrecord'));
+  shared.append(p('A lookup given the original route, slot and age would identify the precise request here. Saving just the answers it returned can lose that ability. The alternative line viewer below keeps the original comparison fixed.','mini'));
+  const explore=fold('Inspect any matching line',box,'lookupAny');
+  const controls=div(),source=div();
+  let idx=1,which=0;
   const root=fold('Read all 15 demands',box,'lookupRows');
   const label=x=>x.key[0]+' · step '+x.key[1]+' · slot '+x.key[2]+' · age '+x.key[3];
+  choose(explore,'Request',rows.map((x,j)=>[j,(j+1)+'. '+label(x)]),idx,t=>{idx=+t;lines()});
+  choose(explore,'Which side?',[[0,'Old'],[1,'Incoming']],which,t=>{which=+t;lines()});
+  explore.append(controls,source);
+  function lines(){
+    const v=rows[idx],current=[v.old,v.now][which].lines[0];
+    controls.replaceChildren(p('The displayed comparison uses lines '+v.lines+'. Inspecting an alternative here leaves that comparison and the saved question unchanged.','mini tight'));
+    choose(controls,'Eligible line',v.eligible[which].slice().sort((a,b)=>a-b).map(n=>[n,'Line '+n+(n===current?' · displayed':'')]),current,n=>view(+n));
+    function view(n){
+      source.replaceChildren();
+      const row=proof.source.grid[n-2];
+      source.append(p('This line requires '+(row.u?(row.v?'both replies':'E alone'):(row.v?'L alone':'neither edit'))+'.','stageKey'));
+      receipt(source,{s:row.kept,e:row.e,l:row.l,lines:[n]});
+    }
+    view(current);
+  }
+  lines();
   for(const [n,x]of rows.entries()){
     const d=fold((n+1)+'. '+label(x),root);
     d.append(p(x.case+' · '+x.effect+' · lines '+x.lines,'tight'));
