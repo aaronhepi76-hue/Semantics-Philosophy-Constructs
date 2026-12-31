@@ -729,3 +729,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Both directions · 31ea6cf | Missed | An earlier four-recipient test already matches all totals. AB then DE against AD then BE gives A drives −2 and ½ on B. |
 | Both directions · 31ea6cf | Missed | From d at Y equal to 2, the two pulse lists CY CX Y CX C Y and C CY X CY CX Y match all counts and totals. C responds to Y only in the first. |
 | Both directions · 31ea6cf | Missed | Raising CX meetings from one to two changes the two C replies from pulse and silence to two pulses, masking the contrast. |
+| Inside one · 3758889 | Caught | Francioni reports asymmetric conditional associations of calcium events. Their origins in vivo remain open. |
+| Inside one · 3758889 | Missed | One quiet-C and one strong-C return before the comparison leave d at 2. C then sees (3,2)/k versus (2,3)/k at matching totals 4,7,5. |

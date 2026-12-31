@@ -1,0 +1,1363 @@
+Computational Semantics and Fable Inquiry
+31 December 2026 · Theory and literature
+
+01    The argument in brief
+02    The neuroscience
+03    Two ways of reading
+04    Did we fire together?
+05    Which members returned?
+06    Which route was used?
+07    The question and its critics
+
+
+01    WHAT CAN ONE PART OF ADA REMEMBER ABOUT ANOTHER?
+
+The evidence from neurons · What was already known · The field rule · The memory inquiry
+
+The same memory can cease to be usable from one end of a connection and become usable from
+the other. We can show this in a field with five parts. We can also show exactly when loss
+of a response means that the order of two earlier events really has disappeared.
+
+The suggestion about individual neurons changed where I looked. A cell can respond
+differently at different branches. In one type of retinal cell, activity towards a branch
+tip distinguishes motion directions that a measurement at the cell body does not. Another
+part of that same cell contributes to making the distinction. It would be easy to miss this
+by describing the whole cell by one response. The biological evidence and its limits
+
+There is a comparable question about Ada. Suppose she responds to an earlier event. What
+happens if we reverse which part supplies the next signal and which part responds to it?
+
+Five parts, one rule
+
+Call the parts A, B, C, D and E. A pair that pulses together changes its connection. A site
+responds to a moderate signal when its connections to the sites that just pulsed carry less
+load, on average, than its connections in general. When three or more pulse together, each
+divides its extra load among the others. The precise rule and every step are in the
+calculation.
+
+First A and B pulse together. Then D and E pulse together. Now give all four the same
+moderate signal and give C a strong signal. A and B respond with C. From that point their
+connections to C carry more load than those from D and E.
+
+Let C pulse alone. Then give all four members the same moderate signal again. Only D and E
+respond. Reverse the original order and A and B respond. Neither a list of the previous
+events nor a separate instruction to bring back the most recent pair is present. We supplied
+the occasions and the two pairs.
+
+An unexpected difference between two ways of reading
+
+When D and E respond, C can be quiet or it can pulse with them. The responding pair is
+identical this time. What it can do next is different.
+
+-   If C stays quiet, D and E increase the load between themselves. Their connections to C
+    stay unchanged. Another pulse from C can now elicit the pair again with a wider margin.
+-   If C fires with them, their connections to C increase too. One such return, straight
+    away, removes the original difference between the pairs. After C alone again, every
+    connection and every last pulse is identical for the two orders.
+
+Now use the quiet way once and the other way twice, with C alone between uses and again at
+the end. Neither pair responds to C. Is the order gone this time too?
+
+Let A pulse alone and give C the moderate signal. It responds. Try D instead. C stays quiet.
+Reverse the original order and these replies swap. A relation that the group has ceased to
+indicate to us can still affect C. This is why a theory of memory needs to specify the later
+activity that has access to it.
+
+How strong is this result?
+
+It holds for two equal groups of any size from two upwards and one further site. After the
+response is exhausted, present any sequence in which all group members get a common signal
+at each step. C may receive any signal of its own. Every site will give the same pulses in
+the two orders, for as long as that restriction is kept. A signal confined to one member can
+prepare a difference for the next contact to reveal.
+
+There is a further result. Two histories can produce identical responses to C for every
+subsequent sequence of the two kinds of reading, even while C’s response to an individual
+member is reversed. Why the two directions differ
+
+Does any of this matter inside Ada?
+
+The examiner selected A and D in the example above. We needed a stronger comparison where
+the field supplies its own group to the next activity.
+
+In the first comparison, C has the same external contacts and gives exactly the same pulses
+until the final comparison. Each other site has pulsed equally often across the two
+histories. The same returning group now reaches C. C pulses in one history and stays quiet
+in the other. This makes a difference to the next group response. If we allow exactly one
+opportunity when C and the returning group can have fired together after the preparation,
+C’s current response distinguishes whether they did.
+
+An objection changed the argument. The total load at C differed. A simpler substitute could
+use that alone. So the stronger comparison keeps every site’s pulse count and total load
+equal across histories. The final incoming group remains the same. The difference at C and
+its consequence remain. With only two histories that also identifies the meeting at step 4.
+The wider comparison shows why the same replies and totals need not identify that meeting. A
+further control preserves even the unordered collection of C’s connection loads. Their
+placement still matters.
+
+A record of the full earlier sequence would distinguish the histories. The field makes no
+such record available to C. At the relevant instant its ordinary comparison makes use of a
+change in its own connections.
+
+Was it recognising that someone had returned?
+
+Let the earlier and later groups vary independently. On four members, with pairs each time,
+C pulses only if neither of the later pair previously fired with it in the initial
+comparison. It is tempting to say that the device detects whether anyone returned.
+
+On six members, let three have fired with C. Let three reach it later, including one earlier
+companion. Now C pulses even though one did return. The device compares one third with one
+half. One third is smaller. In the general construction C pulses precisely when the
+proportion of earlier companions in the returning group is smaller than their proportion
+among the members as a whole.
+
+A further result surprised me. Suppose we have twenty members and permit earlier groups of
+sizes two through eighteen. Even if the later group is always a pair, any pair can arrive.
+To give just one correct yes-or-no answer later, an exact replacement with no further access
+to the earlier history must leave all 1,048,534 possible early groups distinguishable.
+Twenty bits suffice. It need never write a list of a million groups. Why every pair matters
+
+How close is that to observing an earlier observation?
+
+We have to answer three questions separately.
+
+Did the earlier operation matter? Yes, under the stated conditions. When the responding
+members fire together with C their activity changes what C receives through its connections
+on a later occasion. The result of C’s comparison can itself affect whether they respond
+again.
+
+Does the later response identify the earlier act? Only on restricted histories. Allow two
+opportunities and we can arrange a meeting at either, with the same entire final state.
+Permit one group to be driven directly and the very same pulses can occur without its
+earlier comparison. The later mechanism has no way to discriminate these alternatives from
+that state alone.
+
+Does C treat the earlier comparison as its subject? We have no demonstration of that. A
+present discrimination of the active group’s relation to its own connections suffices to
+account for everything C does. It can nevertheless be accurate about a past meeting under
+the narrower conditions. A mathematical implication available to us need never appear as a
+separate inference inside Ada.
+
+Our previous question concerned the actual source of an input that a later activity must
+use. Two changes at different times can sometimes distinguish crossed connections when every
+test confined to one time fails. The same argument shows a precise limit. Even complete
+agreement about transmitted values can leave open which of two calculations supplied the
+value on a particular occasion.
+
+What changes for the research
+
+The earlier work on a unit and a network survives. A proposed description of a unit should
+say which outside activity it is adequate for, what later contacts are permitted and how an
+output can alter the next occasion. A single outward response may be enough for one
+prediction while missing part of the process that produces later observations.
+
+The next theoretical problem is which later activity makes the earlier occasion matter. Can
+two histories agree on every present comparison that serves the current task, yet call for
+different automatic continuations because the earlier observation was made in one history
+and missed in the other? The earlier registration and later reversal already distinguish
+that possibility on paper with a supplied use. We still lack an independent account of how
+such a use comes to depend on that particular occasion.
+
+Status
+
+The designer supplied all mechanisms, initial contacts, opportunities and alternatives. The
+field’s predicted pulses and changes follow from its previous rule. The interpretation in
+terms of earlier and later observations is ours. No new Ada experiment was run. No
+anatomical correspondence is assumed. The neuronal studies are independent evidence about
+possible forms of local integration and change, with their own limitations.
+
+
+02    IN WHAT SENSE IS ONE NEURON LIKE A NETWORK?
+
+There are two reasons to take this suggestion seriously. One is that predicting how a single
+cell responds can be surprisingly difficult. The other is that different regions of a single
+cell can actually do different things. The second is the stronger reason for reconsidering
+what we call one Ada.
+
+A dendrite is a branching extension of a neuron. Many of the signals a neuron receives
+arrive there. The cell body is also called the soma. An electrical impulse travelling along
+an axon is one possible output. Some neurons also release signals to other cells from the
+branches themselves. A measurement at the cell body can therefore be a poor measure of what
+another cell receives.
+
+1. What is being counted when people count layers?
+
+Beniaguev, Segev and London, 2021 https://doi.org/10.1016/j.neuron.2021.07.002 is a likely
+source of the comparison. I do not know which publication prompted the suggestion. In their
+abstract https://pubmed.ncbi.nlm.nih.gov/34380016/ the authors report needing five to eight
+layers of a particular artificial network to reproduce, at millisecond resolution, the
+relation between inputs and firing in a detailed model of a cortical pyramidal cell. They
+also report generalisation to new inputs. Without NMDA receptors in the model, a network
+with one hidden layer sufficed. These receptors can make the effect of a signal depend
+strongly on the local electrical state.
+
+There are three distinct claims here.
+
+1.  Particular artificial networks approximated a particular model to a chosen precision.
+2.  A part of the model made this approximation harder.
+3.  A real neuron contains exactly that many stages, or every possible exact description
+    must use them.
+
+The reported comparison bears on the first two. No conclusion of the third kind follows. For
+instance, two operations running in parallel may have to be described in several successive
+steps by a machine that cannot do them together. A count of steps on the second machine does
+not tell us where the first machine performs them.
+
+Change what the predictor has to reproduce
+
+-   Poirazi, Brannon and Mel, 2003 https://pubmed.ncbi.nlm.nih.gov/12670427/, abstract. A
+    two-layer description of a model hippocampal pyramidal neuron captured average firing
+    rate under the stated conditions. Signals were combined locally along thin branches,
+    then the results were combined at a second stage. Agreement on a mean leaves the precise
+    order of spikes open.
+-   Ujfalussy and colleagues, 2018 https://pmc.ncbi.nlm.nih.gov/articles/PMC6226578/, Figs.
+    3–5 and 6A. In a detailed cortical cell model under patterns intended to resemble those
+    in an animal, a simple account already captured about 90% of the variation in voltage at
+    the cell body below firing threshold. Adding parallel channels improved prediction more
+    than increasing the number of subunits from one to 23 in their Fig. 6A comparison. Small
+    remaining differences could still determine whether a threshold is crossed. This was a
+    different cell model, measurement and input distribution from those in the 2021 study.
+-   Aizenbud and colleagues, 2026 https://pmc.ncbi.nlm.nih.gov/articles/PMC13367794/, Figs.
+    1–4 and methods. They held an artificial network architecture fixed and compared how
+    difficult it was to predict the firing of model cells based on human and rat
+    reconstructions. Branching and surface area predicted the measure across
+    reconstructions. The authors also varied properties assigned to the contacts directly.
+    The main comparisons used passive dendrites with nonlinear synapses. Applying the same
+    rat synapse assumptions narrowed the species difference. The authors examined
+    sensitivity to network depth. The result concerns a measure of model behaviour under
+    those assumptions. Inferring a cause of human understanding would require much more.
+
+One exact check using a published comparison
+
+In Cazé and colleagues, 2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC11303820/, Table 1,
+four places can receive a signal. Write 14 for a signal at 1 and 4 only.
+
+Should fire   Should stay quiet   Either response allowed
+-----------   -----------------   -----------------------
+14, 23        13, 24              12, 34
+
+
+With fewer than two signals the answer is quiet, and with more than two it is fire. Could a
+single fixed weighted sum followed by a threshold do this? Add the two sums required to
+fire. Now add the two required to stay quiet. The same four weights occur once each on both
+sides. One total would have to exceed the other. That is impossible.
+
+Now consider two proposed rules.
+
+-   Fire when at least one of 1 and 3 is active and at least one of 2 and 4 is active.
+-   Fire when both 1 and 4 are active or both 2 and 3 are active.
+
+They agree on all fourteen specified cases. They give opposite replies on 12 and 34. The
+authors presented all six pairs. The two unconstrained results do not count against the
+criterion. Figures 3 and 4 show responses from mouse cerebellar cells, including failures to
+match the ideal pattern. The investigators gave the inputs their meanings.
+
+This is a deduction about that table. Even completing the table would leave other
+implementations. Replace the first rule by four detectors of pairs 12, 14, 32 and 34, and
+let any one activate the output. The two descriptions then agree on all sixteen cases.
+Looking inside the cell is a different undertaking.
+
+2. What happens inside an actual cell?
+
+The location of an input can change how it is combined. Polsky, Mel and Schiller, 2004
+https://pubmed.ncbi.nlm.nih.gov/15156147/, abstract, compared nearby and distant inputs in
+rat cortical pyramidal cells. Nearby inputs on one thin branch combined according to a
+curved response with a steep middle region. Distant inputs even on the same branch, and
+inputs on different branches, added approximately linearly in that comparison. The visible
+fork of a branch need not mark the exact boundary of an operation.
+
+Order can matter even with the same inputs. Branco, Clark and Häusser, 2010
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6354899/, Figs. 1–3, reversed the order in which
+small sites along one dendrite were activated. Inward sequences gave a larger response in
+the cell body and larger local calcium signals. Blocking NMDA receptors greatly reduced the
+voltage difference. This is a distinction in the response to a sequence. It leaves open how
+long anything is retained after the response.
+
+A locally initiated event can contribute to the whole response. Smith and colleagues, 2013
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6319606/, Figs. 2–5, examined cells in mouse visual
+cortex. They distinguished locally generated events from impulses travelling back from the
+cell body. Manipulations that suppressed local events also reduced the selectivity of
+voltage at the cell body for the angle of a visual pattern. The manipulations also affect
+other aspects of the cell’s response. They do not isolate the origin of each impulse.
+
+Human tissue adds a genuine example. Gidon and colleagues, 2020
+https://pubmed.ncbi.nlm.nih.gov/31896716/, abstract, recorded a form of calcium-dependent
+dendritic impulse in human cortical tissue outside the body. The amplitude was greatest near
+threshold and smaller with stronger stimulation. I use this evidence for the response shape.
+Attributing a particular logical judgement to the donor or to the cell would go well beyond
+it.
+
+Two reasons against dividing a cell into independent little processors
+
+Cash and Yuste, 1999 https://pubmed.ncbi.nlm.nih.gov/10069343/, abstract, found
+approximately linear addition for most tested combinations in rat hippocampal cells. Active
+processes could produce the apparently simple response by balancing opposing influences.
+Simplicity of the result need not imply simplicity of its production.
+
+Francioni, Padamsey and Rochefort, 2019 https://pmc.ncbi.nlm.nih.gov/articles/PMC6974354/,
+Results on widespread calcium events and coupling, found strongly correlated activity across
+the upper branches of particular cells in awake mouse visual cortex. The association was
+asymmetric. Most large events seen in the upper branches were also seen at the body, while
+many events seen at the body had no corresponding event detected in those branches. The
+measurements alone do not identify where every signal started. Widespread events can
+dominate this kind of measurement. That does not exclude smaller electrical differences or
+settle what would occur in other cell types.
+
+3. A particularly relevant case for the earlier work on motion
+
+A starburst amacrine cell in the retina has branches extending in several directions. A bar
+moving across the cell will be moving towards the centre on one side and away from it on the
+other.
+
+-   Euler, Detwiler and Denk, 2002 https://pubmed.ncbi.nlm.nih.gov/12192402/, abstract,
+    found a preference for outward motion in dendritic calcium signals while voltage
+    measured at the body showed no corresponding direction selectivity. Those are different
+    measurements. This does not establish identical full electrical histories.
+-   Poleg-Polsky and colleagues, 2018 https://pubmed.ncbi.nlm.nih.gov/29539419/, abstract,
+    measured calcium at many individual output sites in mouse retina. Small sets of outputs
+    behaved as functional groups. Inhibition increased separation and directional
+    selectivity while reducing how cleanly the signal stood out from fluctuations. What
+    happened in the cells receiving many such outputs was also studied with simulations. The
+    measured calcium signals and predicted downstream behaviour have different status.
+-   Acarón Ledesma and colleagues, 2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC10901804/,
+    Figs. 3–5 and discussion, found a contribution from a slower electrical change spread
+    across the cell. Timing relative to more local input helped explain whether a strong
+    calcium response occurred towards a branch tip. Local timing was estimated from the
+    moving bar’s position. The common influence could participate in a directional response
+    despite carrying little directional selectivity itself.
+
+For Ada this suggests a precise change of question. Previously we asked whether a report
+from a centre could settle which way something moved. We should also ask which receiving
+activity has access to which part of that centre. A common signal can help a part make a
+distinction missing from the common signal. We have no demonstration that our camera
+construction uses this biological mechanism.
+
+4. Can one region change what another will respond to later?
+
+How strongly a local signal affects the whole can itself change. Losonczy, Makara and Magee,
+2008 https://pubmed.ncbi.nlm.nih.gov/18368112/, abstract, showed in rat hippocampal cells
+that the coupling between a local dendritic event and the cell body could change selectively
+for a branch. A later difference could reside in how an event travels.
+
+A broad influence can matter without specifying the place. Jain and colleagues, 2024
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11540904/, Figs. 1, 3 and 5, found changed
+subsequent responses at previously stimulated spines, small protrusions on dendrites, with
+little corresponding increase next door. Some delayed molecular activity spread much more
+widely and was also detected where the same increase in responsiveness failed to appear.
+Interfering with the delayed activity mattered. It could help make a change possible while
+leaving open what singled out the affected place. The 2025 correction
+https://doi.org/10.1038/s41586-025-09295-2 concerns the methods and states that the results
+and conclusions are unaffected.
+
+Comparing a current condition with an earlier one. Bittner and colleagues, 2017
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7289271/, Figs. 1–3, found that the spatial extent
+of a voltage change tracked running speed around the earlier event that produced it. They
+detected no comparable relation to speed on later laps. Some proposed local and widely
+shared signals are features of the model. The accompanying slice evidence concerns a
+separate preparation.
+
+Taking a branch away changes several things. Cichon and Gan, 2015
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4476301/, Figs. 2–4 and Extended Data 4, found
+changes in subsequent responses related to the timing of earlier local activity in motor
+cortex. Removing a branch affected activity in the main stem. As the authors point out, its
+removal also removed inputs. This makes a poor isolated test of whether a particular impulse
+from that branch was the cause.
+
+Different parts of similar neurons can depend on different conditions for change. Wright and
+colleagues, 2025 https://pmc.ncbi.nlm.nih.gov/articles/PMC12906676/, Figs. 2–4, compared
+upper and lower branches during motor learning in mice. Suppressing activity at the cell
+body altered the proportions of growing and shrinking spines on basal branches. A
+corresponding shift was not detected on apical branches. Changes in activity and spine size
+complicate the interpretation. The measurements do not jointly fix every other condition at
+a branch.
+
+The later activity matters. Hayashi-Takagi and colleagues, 2015
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4634641/, Fig. 4, found that changing a set of
+recently strengthened contacts after learning a balance task disrupted performance on that
+task while sparing another previously learned motor task in the comparison. This connects
+local change with an actual later use. The intervention involved a population of contacts.
+It cannot identify a single earlier calculation or establish that all information about the
+task vanished.
+
+The closest memory study I found
+
+Sehgal and colleagues, 2025 https://pmc.ncbi.nlm.nih.gov/articles/PMC11893454/, Figs. 3–7,
+studied whether experiences would become linked. In mice, reactivating dendritic regions
+tagged during the first experience between two separated experiences changed the pattern of
+later behaviour in a way consistent with linking them.
+
+Three limitations bear directly on our question.
+
+1.  The electrical check in Fig. 6c–e showed small voltage responses under branch-directed
+    activation. The methods restricted that comparison to 12 visibly responding cells from
+    more than 50 screened, five with the branch-directed intervention and seven with the
+    broader one. The later behaviour in Fig. 6f was a separate measurement. A small
+    immediate effect and a later difference cannot be joined into a single observed
+    trajectory with the entire cell-body response fixed.
+2.  The imaging of layer V cell bodies and upper branches used separate animals in the
+    relevant methods. The authors discuss the uncertainty of causal direction. Whole-cell
+    overlap remains a live issue.
+3.  The comparison forcing the two experiences onto disjoint branches in Fig. 7 was a
+    simulation. It is not direct evidence that a particular biological branch was necessary
+    for the link.
+
+This is good reason to investigate whether a local change influences how a later contact is
+integrated. It leaves open whether a recipient has access to what an earlier operation
+actually registered.
+
+What the computational models add
+
+Legenstein and Maass, 2011 https://pmc.ncbi.nlm.nih.gov/articles/PMC6623094/, Fig. 2 and
+Fig. 9B, distinguish the strength of individual inputs from the strength with which an
+entire branch contributes. In one comparison fixed and changing branch strengths were made
+to give similar firing at one input size. Their responses diverged at other sizes. The model
+provides the branch mechanism. A matched response at one setting does not tell us which
+mechanism maintains it.
+
+5. What I would change in our account
+
+I would keep the earlier definition of an Ada as a chosen boundary around an activity. I
+would require a statement of who receives each output whenever the argument treats that
+boundary as a single unit. A combined report may predict what one neighbour gets exactly and
+leave out the difference another neighbour uses.
+
+There is no basis here for equating a field site with a neuron, assigning a fixed number of
+layers to a neuron or inferring that it observes its own past. There is a reason to examine
+how the same surviving physical difference can be used from different positions. The two-way
+calculation does this in the original field.
+
+Reading scope
+
+This is a directed examination of primary studies and computational models. I searched
+Europe PMC by title, abstract terms and DOI for single-neuron models, integration by
+branches, local and widespread activity, order sensitivity, motion direction, local
+plasticity and memory linking. I checked article text at Europe PMC or PubMed Central where
+figures or methods are identified. The entries marked abstract are limited to the indexed
+abstracts. I did not reanalyse raw biological data. The earlier literature study
+concentrated on patterns, connections between cells, adaptation and persistent effects. This
+one asks where an effect occurs inside a candidate unit. No result in a cell licenses
+importing its mechanism into Ada.
+
+
+03    WHEN THE RETURN STOPS, HAS THE ORDER BEEN LOST?
+
+Five sites suffice. Let the first two pulse together, then the next two. The fifth site will
+give the same signal to all four. Can the four respond in a way that depends on which two
+went last?
+
+They can. The more interesting question is what happens because they responded. A change at
+the fifth site can alter what will be remembered without altering which of the four respond
+this time. We can even arrange for two apparently identical losses of memory. After one loss
+the order is gone. After the other, a different contact reveals it.
+
+These are deductions from the published rule. I have not run this sequence on Ada. The rule
+is one we supplied. So are the initial contacts and opportunities for further activity. The
+consequences below were not supplied as instructions.
+
+1. The five sites
+
+Call the pairs AB and DE. Call the remaining site C. The names are for us. The rule is the
+same at all five sites.
+
+-   A strong contact makes a site pulse. A low contact keeps it quiet.
+-   At an intermediate contact, the site compares its connection to the sites that just
+    pulsed with its connections in general. If the first average is lower, it pulses. It
+    excludes itself. With nobody to compare against, or on a tie, it stays quiet.
+-   After all have responded, every site in a group of two or more firing together adds one
+    to its total connection load. It divides that one equally among the other sites firing
+    with it. An isolated pulse changes no connection. The previous pulse set is replaced on
+    every step.
+
+Start with zero loads. When a group is forced below, use strong contacts at its members and
+low elsewhere.
+
+Contact                           Pulses   What follows
+-------------------------------   ------   ---------------------------------------------------
+Force AB                          AB       The AB connection now holds 1.
+Force DE                          DE       The DE connection now holds 1 too.
+All four intermediate, C strong   ABC      Each of A and B saw zero towards DE, below its mean
+                                           of ¼. Each of D and E saw 1 towards its partner.
+
+Force C alone                     C        The last pulse set now tells us nothing about the
+                                           order.
+
+All four intermediate, C low      DE       A and B each see ½ towards C, exactly their mean. D
+                                           and E each see zero, below their mean of ¼.
+
+
+Reverse the first two contacts. The first two connections are then exactly as before. Only
+the pulse set differs at this point. The next group is DEC. After C alone, the four sites
+respond with AB.
+
+The fourth contact is important. It replaced the last pulses, including those that followed
+from the order. Something else carried the difference into the fifth contact. We can locate
+it. Had C stayed quiet at the third contact, AB would still have pulsed in the first
+history, but nobody would have increased a connection to C. After C alone, all four would
+have responded. Having the right pulses in the pairs did not suffice.
+
+We supplied a sequence in which the two pairs were separate and exhaustive. Recovering the
+group that did not fire with C therefore recovers the group presented last. Take away that
+condition and the descriptions can disagree. The field does not receive the words “last” or
+“pair”.
+
+2. Two ways of using the same return
+
+After C alone, give all four the same intermediate contact. We can keep C quiet or have it
+pulse with the responding pair. In either case DE respond in the first history. Force C
+alone again.
+
+-   C kept quiet. D and E each add one on their mutual connection. Their connections to C
+    stay at zero. They are more disposed to respond to C again.
+-   C pulsed with them. D and E each add ½ to the other and ½ towards C. They now have the
+    same relation to C as A and B. Neither pair will respond on the next such contact.
+
+In this second case both the AB and DE connections are 1½. Every member’s connection to C is
+½. All other links between the pairs are zero. The previous pulse set is C. Reverse the
+original order and every part of this state is identical. No continuation from this state,
+given the same further contacts, can reveal which pair went first. An outside record or a
+future contact correlated with the order could still tell us. This statement is only about
+what survives here.
+
+Here is the surprise. Allow one return with C quiet, followed by two returns with C pulsing
+with the pair. Insert C alone after each. Once again neither pair responds. Yet C’s
+connections towards A and B are ½ each and towards D and E are 1 each. Its mean is ¾.
+
+Force A alone, then give C an intermediate contact with everyone else low. C pulses. Force D
+alone instead and C stays quiet. Reverse the original order and these results reverse.
+Neither inspection writes to the connections. We may use both in succession.
+
+The same four quiet sites gave us no way to tell these two kinds of loss apart by asking
+them to respond to C again. Reversing the direction of contact made the surviving difference
+consequential.
+
+3. The calculation for any two equal groups
+
+Take exactly 2k + 1 sites with k at least 2. Call the first group X, the second Y, each of
+size k. Their union is everyone except C. To compare orders hold the membership of both
+groups fixed and reverse which comes first. X and Y are roles in the calculation.
+
+Force X and then Y. Each member has total load 1, all within its own group. The row mean is
+1/(2k). On the next intermediate contact at all members with C strong, each X member sees
+zero towards Y. Each Y member sees 1/(k−1) towards the other Y members. Exactly X and C
+pulse. Every X member now has total 2 and a connection of 1/k to C. Force C alone.
+
+For a member i, put
+
+    d(i) = total load at i − 2k × load between i and C.
+
+When C alone has just fired the member responds at intermediate intensity precisely when
+d(i) is positive. X starts at zero. Y starts at one. The symbol d is our description of a
+comparison already in the rule. There is no extra counter.
+
+Call one opportunity the common intermediate contact followed by C alone. C can be low or
+strong on that intermediate contact. If Y responds, its members gain one in total. With C
+quiet the connection to C gains nothing. With C strong it gains 1/k. Therefore
+
+Before the opportunity   C during it   Responding members   Change of d at each Y member
+----------------------   -----------   ------------------   ----------------------------
+Positive                 Low           Y                    +1
+Positive                 Strong        Y                    −1
+Zero                     Either        None                 0
+
+
+X stays at zero. Once d reaches zero, neither further kind of opportunity can restore the
+response. Let b count successful returns with C quiet and j count successful returns with C
+pulsing. At every boundary immediately after C alone,
+
+    d at Y = 1 + b − j.
+    Load from C to each X member = 1/k.
+    Load from C to each Y member = j/k.
+
+In particular the number of further successful returns with C pulsing each time is exactly
+d. There is no fixed finite number of states that can reproduce this count for every length
+of history. After any number b of quiet-C returns, b + 1 such returns remain. Two different
+numbers b are separated by continuing with strong C until the smaller count is exhausted and
+trying once more. This requires the unbounded exact loads of the supplied rule. No claim
+about the capacity of a physical cell follows.
+
+For the two prescribed opportunities, d is a complete and smallest description of future
+counts at the members. Equal d gives identical future counts by the table. Unequal d can
+always be separated as above. For the identities of the responding members we also need Y
+when d is positive. At zero their identities are immaterial under these permissions.
+
+4. What the other end of a connection can still do
+
+C’s mean at a boundary is (1 + j)/(2k). Supply a single member’s pulse, then let only C
+respond at intermediate intensity. The differences between its mean and the selected
+connection are
+
+    member of X      (j − 1)/(2k)
+    member of Y      (1 − j)/(2k).
+
+Only positive differences produce a pulse. One site can therefore change its response to a
+member while that member’s response to the site stays the same.
+
+Earlier successful          d at Y   Next group responding to    C after one X   C after one Y
+returns, in order                    C
+-------------------------   ------   -------------------------   -------------   -------------
+None                        1        Y                           Quiet           Pulse
+Quiet, strong               1        Y                           Quiet           Quiet
+Quiet, strong, quiet,       1        Y                           Pulse           Quiet
+strong
+
+
+All three histories have identical future member responses for every succession of the two
+opportunities, including their positions. Yet from the other end we find a discrimination,
+its absence and its reversal. The two directions use the very same symmetric connections.
+Each end compares a connection with a different set of others.
+
+When the returns run out, j = 1 + b. For b = 0 the entire stored order is lost. Each group
+has gained exactly once with C and once alone in its original presentation. When b is
+positive, a single member at a time gives C a pulse precisely for X. Even if the examiner
+does not know the division, a succession of these contacts recovers the membership of the
+first group. We supplied the ability to contact individual members. Nothing here implies
+that the field goes looking for them.
+
+5. A stronger limit on further contact
+
+At exhaustion each member has d = 0. What happens if we permit any further contacts so long
+as all members receive the same intensity on each step? C can receive any intensity of its
+own. Start with C alone as the preceding pulse.
+
+Inductively all members have the same d and all or none have just pulsed. For a set P of
+previous pulses excluding the member itself, use the signed quantity |P| times the row total
+minus 2k times the sum of the loads towards P. Its sign is exactly the comparison in the
+rule. When C alone has just pulsed this quantity is d. With all members and no C it is −d,
+since all partners except C are included and the site excludes itself. With everybody or
+nobody it is zero. So every intermediate response agrees across the members. A common high
+or low is immediate. If C is intermediate, its neighbours previously all pulsed or none did.
+It is silent in either case.
+
+When all members pulse without C, every d increases by one. With C too the increase on each
+connection to C is 1/(2k) and d stays fixed. With no members, nothing changes. This proves
+the induction.
+
+Thus after exhaustion, every pulse at every site agrees for all common future member
+contacts across all the exhausted histories, even when b differs. The conclusion includes
+choices based on previous replies, provided the chooser starts at this boundary with the
+same information. With b positive a single nonuniform contact prepares a difference for C to
+detect on the following common probe. At exhaustion the immediate response to the nonuniform
+contact itself is just the forced set. The individual tests give the order, not the size of
+b. This is compatible with the earlier one-site result, which permits individual
+stimulation.
+
+Before exhaustion there is another limit. Reversing group order permutes the field after the
+first two contacts. Every operation commutes with that exchange if the drive on the members
+is common and we give the same contacts in both histories. A chooser restricted to the
+counts and C, with equal initial information, also meets this condition. One seeing member
+names could reveal the order by changing its later contacts. C’s responses and the number of
+members firing therefore agree throughout. This includes the first two counts. A recipient
+restricted to those reports cannot recover the order under this drive. A member can still
+respond differently. Giving the recipient the early labelled inputs would change this
+conclusion.
+
+6. What could defeat the explanation?
+
+The preparation matters. With one extra permanently quiet site present from the outset, the
+X mean after firing with C is 2/(2k + 1). It is still below 1/k. The first return still
+works. Yet the new scaled difference uses 2k + 1 in place of 2k, so a return with C strong
+now costs 1 + 1/k. After k quiet-C returns, k strong-C returns exhaust Y. The original field
+allows k + 1. Even a rule treating a tie as a pulse makes X join the first return in the
+original field.
+
+A less visible assumption is that adding the same total to a member tells us how it will
+respond. Both sorts of successful return add one. Their effects have opposite signs because
+of where that one went. Keeping only the number of times the member responded loses the
+distinction. Keeping d alone loses what C can do.
+
+The earlier receipt argument already gave exact counts under a schedule of offers and used
+single-member tests. The field with two uses already showed that timing and connection
+placement can matter. The earlier picture example already showed the influence of quiet
+sites. The new comparison is the loss, persistence or reversal at C with identical future
+returns in the other direction, and the exact difference between loss under all common
+contacts and erasure of the order from the state.
+
+Can the field use this difference at C without our choosing a particular member?
+
+
+04    CAN ONE PART REGISTER THAT IT FIRED WITH THE OTHERS?
+
+Give one part, C, exactly the same succession of external contacts twice. Require it to
+produce exactly the same sequence of pulses up to a particular instant. Also arrange for
+each of its neighbours to pulse the same number of times across the two histories. Then let
+the same neighbours send it the same pulses on the same occasion.
+
+Could C now respond differently because of something that happened earlier? Could that
+difference have a further effect without anyone outside the machine interpreting it?
+
+Yes. We can follow both consequences on paper in the existing field. A restriction on which
+histories are allowed is doing important work in the interpretation. The earlier equal
+totals case already separated responses to an individually selected site. The companion
+comparison already tested who returned with whom. Here every member receives the same
+contact as every other member from the end of preparation. The field itself supplies the
+group that reaches C. Section 5 shows why the first example needs strengthening.
+
+1. The calculation, with no individually selected member
+
+Use the preparation of the previous paper. For example AB went first, DE last. The first
+comparison made AB pulse with C. C was then forced alone. We call AB the first group X and
+DE the returning group Y. The labels do not enter the machine. The calculation holds for any
+k members in each group, k at least 2.
+
+At a normal opportunity every member gets the same intermediate contact. The returning group
+pulses if its current difference d is positive. A return without C raises d by one. A return
+with C reduces it by one. The first group stays at zero. Between opportunities force C
+alone. This gives the groups the very same incoming pulse each time.
+
+Start with one return without C in both histories. Now d at Y is 2. Here are the next
+contacts. A dash means no pulse. The strong contacts and the choice between low and
+intermediate are supplied. No entry in the last two columns is fed into a later rule as a
+label.
+
+Step   Contact at C   Contact at every    Contact at every    Pulses on left   Pulses on right
+                      member, left        member, right
+                      history             history
+----   ------------   -----------------   -----------------   --------------   ---------------
+1      Strong         Low                 Low                 C                C
+2      Low            Intermediate        Low                 Y                —
+3      Strong         Low                 Low                 C                C
+4      Strong         Low                 Intermediate        C                C and Y
+5      Strong         Low                 Low                 C                C
+6      Low            Intermediate        Intermediate        Y                Y
+7      Intermediate   Low                 Low                 C                —
+8      Low            Intermediate        Intermediate        Y                —
+
+
+The difference in timing of the earlier member contacts is given. Whether an intermediate
+contact produces a pulse depends on the field. In particular, nothing in the external input
+to C at step 7 identifies a group, a time, or the earlier joint firing. At step 6 every
+single site gives the same response on both histories.
+
+2. Why the last two rows follow
+
+On the left Y responded without C at step 2. On the right Y responded with C at step 4. Each
+Y member gained one in total either way. At step 6 d was 3 on the left and 1 on the right.
+Both are positive. Y responds, adding one on both sides. The members have identical total
+loads across the histories.
+
+At step 7, C receives the previous pulses of Y. On the left every C connection towards X has
+load 1/k and every one towards Y has zero. The mean across all 2k neighbours is 1/(2k). Zero
+is lower. C fires.
+
+On the right all these connections have load 1/k. The mean is also 1/k. The rule leaves C
+quiet. Thus the same pulses reach a differently responding C. This comparison, not a direct
+inspection of a list of firings, accounts for the difference.
+
+At step 8 the members receive C on the left and nothing on the right. The response on the
+left is Y. Without a previous pulse nobody responds on the right. The difference matters to
+another activity in the same field.
+
+The following are predictions of the stated equations, not interventions we have run.
+
+-   Prevent just the pulse from C at 7 reaching the members on the left. The last response
+    disappears.
+-   Supply that pulse to the members on the right. Their d at Y is now 2. The last response
+    returns even though their earlier history is unchanged.
+-   At the end of 6, exchange just the loads on C’s connections to Y between the two
+    records, in both directions on those connections. C’s response at 7 exchanges. No
+    individual receives the name of Y. This last change requires a direct edit unavailable
+    through any ordinary sequence. Every Y row total is 4 before the edit and would become 4
+    plus or minus 1/k. All reachable totals are integers because a step contributes either
+    zero or one. The first two changes above have ordinary counterparts. Give C low or
+    strong at 7 with members low. An isolated pulse leaves all connections unchanged.
+
+These cases separate a change operating through C from the other changes to Y. Even with
+identical total loads the two sets of connections within Y differ. Removing and supplying
+the pulse are important because the last response alone cannot tell us what was used.
+
+3. Was the earlier comparison the source?
+
+Within the original restricted histories, only an intermediate contact could have produced
+just Y among the members at 4. A strong contact common to all would have activated X too.
+Silence at 7 identifies the meeting and in this family implies the earlier comparison ran.
+Now allow selected members to receive different contacts. Consider the right history. At 4,
+before the loads change, Y has d equal to 2. Its members respond by the intermediate rule.
+Suppose instead they are made to pulse directly, as they can be by the strong contacts of
+this field. Keep X quiet, C high and every other event as before. The pulse set is
+identical. So is the entire state immediately afterwards, and every subsequent pulse under
+the same further inputs.
+
+Under the literal implementation, the strong contact can bypass the comparison. A common
+cause or a different circuit could also supply the pulses. The original distinction between
+contacts would have to be available separately to tell these apart. Preventing Y’s pulse
+would change C’s later response. That consequence does not tell us whether the comparison
+ran.
+
+We can go further without forcing any individual member. Replace step 2 on the right by the
+left contact as well. Y now pulses at both steps. C still meets Y once and gives the same
+silence at 7. Remove both permissions and Y meets C at neither. It still responds at 6
+because its starting d was 2. C pulses at 7. Across all four alternatives, the registration
+at 7 distinguishes whether Y fired with C at 4, independently of whether it returned alone
+at 2. This rules out simply counting Y’s responses. It leaves open what produced them.
+
+4. When that historical reading fails
+
+Extend the histories by an earlier extra opportunity with C strong, at a time when Y can
+still respond. Skip the meeting at step 4 instead. In both cases there has now been one
+joint response. For a direct comparison replace the span from steps 1 to 5 with two
+opportunities having C strong, each after C alone, then force C alone once more. Allow the
+members to respond in just one of these two slots, either the first or the second. Keep them
+low at the other. They start at d = 2. They meet C once and end at d = 1.
+
+The only change in either slot is the very same increment for the group C and Y. At the last
+reset the entire state agrees. Neither C nor anyone else confined to this state and the same
+further inputs can tell which slot saw the meeting. Every later calculation can be accurate
+about the remaining loads while being an unreliable indication of that specific occasion.
+
+Something else could mislead. The step 7 comparison is a relative one. A different earlier
+load towards X can mask the effect of a meeting with Y. For example add one more joint
+firing of C with X before the two possible slots, forcing that group and then C alone. This
+increases each CX load to 2/k. It lowers d at X by one, so X stays silent on the returns.
+With one meeting of C and Y, the Y links now fall below the mean and C fires. Within the
+initial family a pulse indicated no meeting. With the extra reference it occurs in both
+cases. Holding the reference fixed, increasing the load to Y cannot turn silence into a
+pulse. The earlier access analysis already contains both the lost-slot and bypass limits in
+other fields.
+
+5. Could a total explain the result?
+
+Yes. I missed this in the first comparison. C pulsed equally often, but pulsing alone adds
+nothing. C’s total load at 7 was 1 on the left and 2 on the right. A different rule could
+pulse just when that total was 1. The program tells us it compares loads. The first four
+histories alone do not establish the need for their distribution.
+
+Here is a stronger comparison. Use only ordinary contacts. Start after the one return with C
+quiet and then C alone, so that X has d = 0 and Y has d = 2. Keep the same C contacts across
+the two histories. Give the members intermediate contacts except at 5 on the left and 1 on
+the right, when all members get low. After step 6 let C alone be intermediate at 7, then
+only the members at 8. The rest get low.
+
+Step   Contact at C   Left pulses   Right pulses
+----   ------------   -----------   ------------
+1      Strong         C and Y       C
+2      Strong         C and X       C and Y
+3      Low            Y             X
+4      Strong         C and X       C and Y
+5      Strong         C             C and X
+6      Low            Y             Y
+7      Intermediate   C             —
+8      Low            Y             —
+
+
+Check the alternations. No links between X and Y have gained anything. After a group with or
+without C, intermediate stimulation makes the other group respond. For any member let T be
+its positive total and q its connection to C. Every increase on that connection is 1/k out
+of a total increase of 1. Thus q is at most T/k. The opposite group receives at most q
+across at least k previous neighbours. Its average is at most T/k², and with C included at
+most T/[k(k+1)], strictly below T/(2k) for k at least 2. Without C it receives zero. The
+group just active sees either all of T among k partners or T−q among k−1. Its previous
+partners therefore average at least T/k. It stays quiet. After C alone use d. On the left
+just before 6 the two differences are −2 for X and 2 for Y. On the right at 2 they are 0 and
+2. These facts give the table.
+
+Through step 6 each X member pulsed twice, each Y member three times and C four times on
+each side. C fired alone once on each side. Every X member has total 4, every Y member 5,
+and C has total 4 on both histories. C’s incoming group and external contact at step 7
+agree. C’s mean is 2/k. The individual loads towards X and Y are respectively 3/k and 1/k on
+the left, 2/k and 2/k on the right. Only the left comparison fires.
+
+The final effect still runs through C. At step 8 Y has d = 3 on the left and 1 on the right.
+X has d = −2 and 0. Giving C a low or strong contact at 7 instead makes the members all stay
+quiet or makes just Y respond on both histories. Thus a different distribution, missed by
+even all the totals together, enters the subsequent use.
+
+The earlier time course differs. A recorder of every pulse set, or just the counts at the
+first step, would see that. None is an extra input to C. This comparison concerns
+distribution across several meetings. If the two printed histories are the only ones
+allowed, of course a pulse at 7 identifies the left history and therefore CX at 4. That
+meeting need not be identified across a wider family.
+
+For example, give the members intermediate, intermediate, low, strong, low, intermediate
+contacts, keeping C’s entire schedule. The third set of pulses is then empty. The first six
+sets are CY, CX, nobody, everybody, C, Y. The whole-field pulse gives every link 1/(2k),
+changing neither difference d. The totals at 6 are again 4, 5, 4 for each X member, each Y
+member, and C. The C loads are now 2½/k towards X and 1½/k towards Y. C still fires at 7 and
+Y responds at 8. Now Y too was with C at 4. This additional case permits a common strong
+member contact. It matches the replies and totals, not the complete state.
+
+A stronger control on what was compared. In the original table, a substitute that simply
+tests whether the C loads are unequal would give the same two replies. Begin again at d = 2
+for Y. Before the six steps, insert a return with C quiet and then a return with C strong,
+each followed by C alone. The Y difference goes from 2 to 3 and back to 2. Now the loads
+from C towards X and Y are both 1/k before step 1. The same alternations and d values
+follow. Through 6 every total still agrees across histories, now 4, 7, 5. At C, the
+individual loads towards X and Y are 3/k and 2/k on the left, 2/k and 3/k on the right. The
+very same collection of loads! C’s mean is 5/(2k). The two replies and the subsequent effect
+are as before. A substitute seeing just the unordered loads and the current group now fails.
+A fixed choice of one particular connection could still suffice for these two records.
+Letting both groups vary challenges that explanation.
+
+6. What the example earns
+
+1.  The connection changes are available to C because C compares the incoming group with its
+    other connections. Some other part with only the pulse total would lack this access.
+2.  The registration at 7 has an effect within the device. This is stronger than a
+    difference that only an investigator can read from the table.
+3.  We supplied the earlier opportunities, the reference connections and the limits on what
+    else could have changed them. Under these restrictions the result separates two
+    histories of its own participation. The present comparison itself cannot identify the
+    person or mechanism responsible for a pulse, the act of comparing, or the date of an
+    earlier meeting.
+
+The most economical interpretation is that C registers a relation between the currently
+active group and its own altered responsiveness. The historical description is conditionally
+accurate. The field has no independent way here to establish the conditions that make it
+accurate.
+
+This matters for the earlier memory question. An altered part of the machine can serve as a
+source to an ongoing activity in that same machine. We have a specific route from an
+automatic comparison through changed connections to another comparison and another response.
+We have also found an exact limit on inferring the origin of the first comparison from the
+rest of the route.
+
+
+05    WHICH MEMBERS RETURNED?
+
+In a field of five sites I would have been tempted to say that one site, C, could detect
+whether anyone from an earlier group had returned. That explains all the replies in the
+small example. It fails as a general explanation of the mechanism.
+
+C responds when the proportion of its earlier companions in the arriving group is smaller
+than their proportion among all its neighbours.
+
+This is a conditional result about the specific histories below. The same rule, applied to a
+different set of loads, need not make this comparison. It contains a comparison with a mean
+from the outset. The question is what that mean comes to discriminate, whether any record of
+the earlier group survives intervening changes, and what can still use it.
+
+1. Try the smallest cases by hand
+
+Let the four neighbours of C be A, B, D and E. Suppose A and B previously fired with C. A
+later pair reaches C. Each of the six pairs is possible. No signal accompanying that later
+pair says who fired with C earlier.
+
+Later pair         Earlier companions in the pair   C responds
+----------------   ------------------------------   ----------
+DE                 0                                Yes
+AD, AE, BD or BE   1                                No
+AB                 2                                No
+
+
+A mechanism that responds whenever the groups have nobody in common gives exactly these
+answers. For a different explanation, compare one out of two with two out of four. They are
+equal. Ties are quiet.
+
+Give C six neighbours. Let three of them be earlier companions. Let three return, including
+one of those companions. Now one out of three is less than three out of six. C pulses even
+though somebody returned. With two returning companions it stays quiet. This is a
+disagreement between two accounts of the device. Whether any reply is a mistake for the
+device depends on what has independently come to require that reply.
+
+2. How can that comparison arise in this field?
+
+Take m members and one more site C, with m at least 4. Choose two groups H and G of members
+independently. Each group and its complement must have at least two members. They may be
+identical, disjoint or overlap. Put h = the size of H, and g = the size of G.
+
+For a forced group give it strong contacts and everyone else low contacts. A member with an
+intermediate contact pulses when the average load towards the other sites that just pulsed
+is less than its average load across all m neighbours. No earlier neighbour or a tie gives
+silence. A group firing together gives every participant one extra unit of total load
+divided equally among its active partners. No load changes on a lone pulse.
+
+Start from a blank field. Here is the entire argument in order. The column on the left is
+our provision. The column on the right gives the pulses implied by the rule.
+
+Contacts                                         Resulting pulses
+----------------------------------------------   ---------------------------------------------
+Force H, then its complement                     H, then its complement
+All members intermediate, C strong               H with C
+All members intermediate, C low                  The complement of H
+Force C alone                                    C
+Force the complement of G for m−1 steps, then    Those two sets, in their supplied order
+G for m−1 steps
+
+All members intermediate, C low, twice           The complement of G, then G
+C intermediate, all members low                  C if the overlap is below the stated fraction
+All members intermediate, C low                  Every member if C pulsed, otherwise none
+
+
+The several repetitions in the middle give a simple guarantee for every admitted
+combination. We are not trying to teach the rule. Below I show what goes wrong with fewer
+repetitions in this particular schedule.
+
+The earlier contrast
+
+After the first two forced groups every member has total 1 towards its own group. The mean
+is 1/m. H sees zero towards the previous pulses and responds. Each member of the other group
+sees the load 1 divided among fewer than m active neighbours, so stays quiet. C fires with
+H.
+
+At the next contact each H member sees its entire total 2 among h neighbours, including C.
+The others see zero and respond. Every member now has total 2. Force C alone. The last
+pulses are identical across all preparations. C has total 1, consisting of a load of 1/h
+towards each H member and zero towards the others.
+
+The two early groups and their order were supplied. Which members responded to the
+intermediate contact follows from their earlier activity. Delaying the strong contact at C
+by one step would give C the other group instead. The later use therefore depends on when C
+took part. If C had been kept low through both group responses and fired only by itself
+afterwards, every connection to it would still be zero and the final comparison at C would
+always give a tie.
+
+Let the field itself supply the later group
+
+Write r = m−1. The two later forced sets increase each member’s total by r. They leave all C
+links unchanged. Every member now has mean (r+2)/m, greater than 1.
+
+The members of the complement of G see at most two old units in total towards G. Those later
+repetitions were confined to their own group. The average they see towards G is therefore at
+most 2/g, at most 1. They fire. Each member of G sees at least r units towards the other
+members of G. Dividing by at most m−3 gives a number greater than (r+2)/m. They stay quiet.
+
+The complement of G gains one more unit within itself. On the next common intermediate
+contact its members see at least r+1 across at most m−3 neighbours, again above their new
+mean (r+3)/m. The members of G see at most 2 divided by the size of the complement and fire.
+The last two pulses of groups were automatic. No one selected the members separately on
+either step.
+
+This is a deliberate presentation of the later distinction. The field regenerated the two
+groups in order under common drive. We have not explained the origin of the original
+divisions. If an outside switch directly presented G at this point, C could perform the same
+last comparison.
+
+What enters C and what uses its answer?
+
+Let t count the members common to H and G. The incoming G gives C average load t/(gh). Its
+mean across all connections is 1/m. It therefore pulses exactly when
+
+    m × t < g × h,    equivalently    t/g < h/m.
+
+Only C could fire on that step. Each other member now has total r+3, and load towards C at
+most 1/h. Its overall mean exceeds 1. If C pulsed, every member responds. If C did not
+pulse, there are no incoming pulses and nobody responds. Holding C low eliminates the first
+outcome. Forcing C high produces it in either case. These are consequences of the rule, with
+no model runs.
+
+By the time G reaches C, each member has pulsed r+3 times and has total load r+3, whichever
+two sets were supplied. C has pulsed twice, once alone, and has total 1. For fixed h and g
+even the pulse count at every preceding step and the unordered list of C’s connection loads
+are fixed. A counter of any of these quantities misses cases that C separates.
+
+3. What did the preparation supply?
+
+Keep h and g fixed. Vary H while keeping G fixed. The same immediate input to C can produce
+different replies even with identical totals and the same unordered list of loads. Vary G
+while keeping H fixed. The entire row at C is unchanged and the reply can change. The hand
+example already gives both contrasts.
+
+In more detail, for two fixed complementary pairs AB and DE, either can play either role.
+Only the two crossed choices give a pulse. No fixed rule of the earlier row alone or the
+current set alone can do this. Even giving the two lists of loads and incoming bits
+separately, after losing the association to the same physical neighbours, fails. Their
+common association is part of the mechanism. A fixed wire to a member preserves a
+correspondence that we have supplied. The field does not discover which later inlet belongs
+to an earlier member.
+
+A further limitation is easy to miss. An examiner knowing the earlier contacts could
+calculate H again. We can follow the actual route because the field implementation has only
+its loads and last pulses at the comparison. It reads the C row at the active neighbours and
+compares their contribution with the total. It neither names H nor consults an earlier
+transcript. This is a use of the earlier result as a change in how C responds. It gives C no
+test of whether a pulse was produced by local calculation or imposed from outside.
+
+4. How much must survive to give one answer?
+
+The answer of C is one bit. Immediately after C alone the later set G is still free. Could a
+different exact mechanism discard which H it was and keep only some small summary?
+
+If every admitted H and G can occur independently, all the different H must still be
+distinguished somewhere across this interval. In fact just allowing the later group to be
+any pair suffices. To see why, imagine the table of replies for every possible pair,
+considered on separate continuations of the same early state.
+
+-   If h is at most half of m, only a pair entirely outside H gets a pulse. Every member
+    outside H occurs in a successful pair, because the outside has at least two members.
+    Those in H occur in none.
+-   If h exceeds half of m, every pair except a pair entirely in H gets a pulse. Now
+    everyone occurs in a successful pair. The members in H are exactly those occurring in a
+    failing pair.
+
+The two cases can themselves be distinguished by whether everyone occurs in a successful
+pair. So the table identifies H. This is a proof about possible responses. It does not
+require testing every pair on one preparation.
+
+A replacement that left the same state after two different H could be given the same
+continuation on a separating pair. It would have to give two different replies from the same
+state. Thus, counting all surviving influences and allowing no other information about H to
+arrive later, an exact deterministic replacement needs at least
+
+    2 to the power m, less 2m + 2
+
+different states at this point. We exclude the empty group, the full one, m singletons and
+their m complements. Keeping H is sufficient for the last yes-or-no answer when the later
+set becomes available. This counts distinguishable states, not a requirement to list them.
+One bit per labelled member suffices. It says nothing about the smallest circuit that also
+reproduces all intermediate pulses.
+
+If G is restricted the answer changes. If it is always one known pair, retaining the single
+reply for that pair suffices for that later output. Giving a later reader fresh access to
+the early history also changes the claim.
+
+5. Why m−1 repetitions?
+
+The guarantee concerned the field giving the whole complement of G first under the common
+intermediate signal, and G second. It required that this work even if G is a pair. Suppose r
+is positive and at most m−2. Pick a member i outside G. When m is at least 5, let the
+earlier complement of H consist of i and the two members of G. All two units at i after the
+early preparation point to G. For m = 4 let that complement be i and one member of G. Again
+both units point to G.
+
+At the first intermediate contact after the repeated groups, i sees average 1 towards G. Its
+mean is (r+2)/m, at most 1. The strict comparison fails. Thus no smaller positive common
+repetition count has this particular guarantee. This is neither a bound on all ways to
+elicit the answer nor a claim about how often a biological input must recur.
+
+6. What the small example concealed
+
+The earlier companion study already exhibits a response that depends on whether a previous
+companion is present. The receipt bound already shows why retaining responses to later uses
+can demand many possible states. Here both groups vary independently, the later cue returns
+under common stimulation, and one signed comparison explains the disjointness reading, its
+failure on larger groups and the amount an exact substitute must preserve.
+
+The architecture supplies averaging, a fixed connection to each neighbour, division of a
+change among current companions and a common step. These assumptions explain why the
+fractional comparison works. Removing their contribution and still claiming an autonomous
+origin for grouping would be circular. A better question is whether the resulting comparison
+can serve a further use in cases where mere disjointness and relative overlap disagree.
+
+
+06    WHICH EARLIER RESULT REACHED THIS SITE?
+
+A result can affect the future through one of two branches. A later activity can require a
+contribution from one of two sites. If we establish both claims, have we connected the
+branch to the site?
+
+No. Even every test restricted to one of the two times can give identical answers under the
+two different connections. Two changes made on the same history can succeed. For a specified
+class of mechanisms we can say precisely when they do.
+
+1. Interrupting one route and then another
+
+Suppose two calculations A and B each produce a 1. One may be a second calculation on the
+same inputs. Each result sets one later site, left or right. The connections are stable.
+They are either straight (A to left) or crossed (A to right). Suppose a local activity
+continues if either site is high. It cannot see names. An examiner can see whether the
+activity continues, and can prevent the contribution of an earlier result or clear a later
+site. The examiner cannot read the sites directly.
+
+Change before      Straight, sites    Crossed, sites     Activity,           Activity, crossed
+use                left and right     left and right     straight
+----------------   ----------------   ----------------   -----------------   -----------------
+None               11                 11                 Continues           Continues
+Suppress A         01                 10                 Continues           Continues
+before it
+travels
+
+Clear left after   01                 01                 Continues           Continues
+transmission
+
+First suppress     01                 00                 Continues           Stops
+A, then clear
+left
+
+
+In the last line the two interruptions affect the same route on one account. On the other
+they exhaust both routes. Each individual interruption appears ineffectual. Trying both on
+different occasions loses the comparison. The middle columns are our deductions, unavailable
+to the observer.
+
+Permit any substitutions of bits just before transmission. A swap of two inputs has no
+effect on a rule that accepts either. Permit any substitutions just after transmission
+instead. Both sites begin at 1 on either account. No number of separate trials of those two
+kinds on fresh preparations helps.
+
+If a third route independently keeps the whole machine active, an observer of only that
+whole response still sees no difference in the last line. The local consequence and the
+combined consequence answer different questions.
+
+2. Which changes have to be available?
+
+Let R(u,v) be the entire reply jointly obtainable by the observer after the permitted
+substitutions, given the two site values u and v. It can include several measurements
+together. The rule is common to the two accounts. Nothing else records what was replaced.
+Both ordinary sources start equal, a split such as A = 0, B = 1 can be produced, and the
+examiner can blindly set either later site to either value while leaving the other alone.
+
+There are exactly three cases.
+
+1.  If R(0,1) and R(1,0) differ, the early split alone separates the accounts.
+2.  If those replies agree but R is not constant, an early split and one later setting
+    together suffice. The rules are symmetric on a pair of bits. Some b must have R(b,0)
+    different from R(b,1). Otherwise symmetry and the two equalities make all four replies
+    equal. After the split, set the left site to b. The two records are now R(b,1) and
+    R(b,0). As above, neither time by itself suffices.
+3.  If R is constant, no changes of this kind distinguish the routes.
+
+In the middle case, allowing only clearing of sites makes R(0,0) different from R(0,1)
+necessary and sufficient, given the early split. Requiring both sites high defeats clearing.
+After a split one site is already low. For that rule, raising the left site instead supplies
+the missing comparison. Access to interventions is a physical assumption. An unrelated
+effect of clearing can defeat the argument.
+
+3. Any finite number of parts
+
+Consider two fixed accounts of how an allowed earlier condition e produces later binary
+sites. They give S(e) and T(e). The observer sees the same deterministic function R of the
+sites after changes. The only available effects of e on this record are through those sites.
+Fresh preparations allow any subset of sites to be set blindly to any specified values after
+e, leaving the rest unchanged. We assume no extra routing response to the fact of
+intervention.
+
+Call a site relevant to R if there is some setting of the other sites at which changing just
+this site changes R. All those backgrounds are available under the stipulated replacements.
+
+The two accounts can be separated exactly when some allowed e makes them differ at a
+relevant site.
+
+For sufficiency leave that one site alone. Set every other site to the background that
+exposes its effect. The two alternative values are necessarily 0 and 1. The record differs.
+Conversely, if only irrelevant sites differ then after any identical substitutions they
+still differ only at irrelevant sites. Change the remaining unequal coordinates one at a
+time. No step can change R. This last argument also appears in the earlier work on carrying
+a pair. What is added here is the separation of the two times at which a cause can be
+changed.
+
+If sites have more than two values, general relevance of the site no longer suffices. The
+two particular values supplied by S and T must differ in their effect in some common
+background, at at least one site. If they never do, the same one-coordinate argument
+applies. For instance a reader testing positive versus zero is sensitive to its site but
+does not distinguish 1 from 2.
+
+There is no claim that a necessary early change can be delivered in a given field, or that
+all the later settings are jointly attainable there. If no such settings can be made, the
+test is equality of the two records under the actual common changes. Keep one rival fixed
+across them all. A different rival for each row need not be a rival to the whole record.
+
+4. What remains unidentified even then?
+
+Suppose a selector gives the left site the second result B whenever A and B agree, and A
+otherwise. Every value it delivers is exactly A. A simple wire carrying A passes all the
+previous comparisons against that selector, including simultaneous changes of A, B and later
+site settings. On an ordinary equal pair, the selector takes B for its delivered value and
+uses A in deciding whether the pair agrees. Tracing control of a selection and tracing what
+travelled through it are different investigations. A further change confined to the selected
+input after the choice, or independent inspection of the route, would change the access.
+
+The earlier copy procedure actually stored the first comparison’s result. An alternative
+could have recomputed the equality immediately before storage, from the identical operands.
+Even a full examination of the later stored values and their subsequent effects would fail
+to separate those two ways of filling the entry. A comparison where the first result changes
+after computation and before storage while its operands stay fixed would separate these
+specified accounts. The ordinary deterministic equality rule cannot produce such a
+difference by varying nothing except its own final value. The extra access must be provided
+or found.
+
+Two distinctions survive. First, one may be able to identify a connection under a class of
+fixed copying rules. Second, one may be able to show that a result depends on an earlier
+change under certain conditions. Neither by itself establishes that the present recipient
+can tell which calculation supplied its input. That requires some contrast that reaches the
+recipient and matters to its activity. The examiner’s decision to disturb a route supplies
+no such capacity to it.
+
+
+07    WHICH PART SUPPLIED WHAT WAS REMEMBERED?
+
+A cell can have many interacting parts. How would we tell whether an earlier observation
+within a part supplied a later activity, when a new calculation in that part or elsewhere
+could supply the same reply?
+
+What is already at issue
+
+In the interrupted comparison, an earlier equality test deposited a 1. When that comparison
+stopped, one supplied procedure delivered the stored reply. All initial replies in those
+cases were 1. A constant would have reproduced the deposits. In a larger proposed family
+even all four pairs of earlier and present replies can be matched using a surviving input.
+The examiner can read the procedure. The later operation receives no such description.
+
+The returning rail already shows a later operation encountering a changed internal entry.
+The two uses show how information about sharing can survive in another quantity. Neither
+settles the source of the answer in a different machine.
+
+The question to criticise
+
+Fix a particular earlier operation, the result it actually produced, a later recipient and
+the occasion on which the result might matter. Which differences among possible histories or
+changes to a route would distinguish the following accounts, and to whom?
+
+1.  A difference in the earlier result reaches this recipient through a surviving change in
+    a part.
+2.  A new operation supplies the reply from the earlier inputs, or from a different
+    continuing cause.
+3.  Both contribute. Their contributions may be redundant, may meet before the recipient, or
+    may affect different subsequent activities.
+
+Allow an earlier result to be mistaken about its object. A part is a candidate site at which
+a change can occur. A source might mean the original operation, the intervening condition
+that survived, or the immediate supplier of the reply. Identify which. The examiner’s access
+to parts can exceed the recipient’s. A saved reply can be a change in responsiveness. No
+explicit label saying “earlier” is presumed.
+
+Reasons to change direction
+
+-   If every permitted comparison is compatible with two different suppliers, the comparison
+    does not settle the source. An additional measurement of the same output must earn its
+    place.
+-   A result about matching a single neuron’s behaviour with a network would leave open
+    which parts in that cell contribute. Look for evidence about locations, interventions,
+    persistence, actual outputs and competing explanations. No general claim about every
+    kind of neuron follows from one preparation.
+-   If a change to one putative source affects other inputs, the next activity or the
+    permission to act, an observed difference may have another explanation. If a second
+    route can take over, a missing effect may also mislead.
+-   If distinguishing a part requires handing the recipient the source label, the result
+    concerns use of that label. If the work merely repeats an existing result with new
+    names, identify the earlier result and stop that extension.
+
+Keep a result about what must reach a recipient separate from an account of what this
+mechanism used and from the much stronger attribution that the recipient discriminates its
+own earlier act. Start with conditional arguments, primary literature and archived material.
+No new trials of Ada. The examination of changes to Trace is a subsequent task.
+
+A narrower question after criticism
+
+The case of the wire already supplies a counterexample to the opening if we infer that an
+earlier comparison took place from a consequential pulse. The implementation can omit the
+comparison entirely. Treat the earlier operation as independently established or leave its
+occurrence in doubt.
+
+Two equal replies may already have been produced separately before either is stored. A
+second evaluation can write the same entry at the same time as the first. Even editing the
+stored entry later and finding a difference would not identify its maker. A mistake about an
+object does not eliminate this rival. Both evaluations can share the mistaken inputs.
+
+In the first stopping condition the rival must fit the whole record obtainable together by
+the stated observer under one set of rules. A different constant for each row is no such
+rival. Conversely two mutually destructive inspections are not one available record.
+
+So set aside the already answered question of which statement the archived procedure
+executed. When can changing how one branch responds tell us whether a later activity depends
+on an earlier operation there, if two branches may have received the same inputs and a third
+can replace either? In particular, what changes if the branch has a local consequence even
+when the whole cell’s reported output stays the same?
+
+
+Local project sources
+
+experiments/ada-detail/evidence/field.py
+experiments/after-use/evidence/activity.py
+papers/after-shared-use.md
+papers/one-signal-two-uses.md
+papers/what-a-pair-can-carry.md
+papers/what-one-site-can-reveal.md
+papers/what-the-recipients-retain.md
+reports/ada-as-a-whole/README.md
+reports/breaking-trace/one-answer.md
+reports/breaking-trace/return.md
+reports/detailed-video/README.md
+reports/memory-as-environment/README.md
+reports/memory-as-environment/records.md
+reports/moving-square/README.md
+reports/representation/pictures.md
+reports/sensing-reorganised/literature.md

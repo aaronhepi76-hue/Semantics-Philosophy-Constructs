@@ -573,3 +573,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Which part supplied it?](../agenda/which-part-supplied-it.md) at 9c8b962. One 1.1a comparison. An effect can persist after the earlier comparison was skipped. A separate calculation can make the surviving entry immediately. A rival must fit the whole record jointly obtainable under the stated access.
 
 [The two directions](../papers/when-the-return-stops.md) at 31ea6cf. One 1.1a comparison. The first test left C's total load as a rival. Exchanging only the chosen connections needs an external edit. Giving some members strong inputs changes the access. The stronger ordinary case now holds every total fixed.
+
+[What can one part remember?](../reports/inside-one/README.md) at 3758889. One 1.1a comparison. The original two histories do settle which meeting occurred within that pair. A wider comparison leaves it open. A substitute could check whether the loads are unequal. Another case now matches the entire unordered collection. Qualified the cell measurements.

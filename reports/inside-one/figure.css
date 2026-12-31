@@ -1,0 +1,26 @@
+#compare{font:1rem/1.5 system-ui,sans-serif;margin:2.2rem 0;border-block:2px solid #205d54;padding:1.35rem 0}
+#compare figcaption{font:1.65rem/1.2 Georgia,serif;color:#124740}
+#compare p{margin:.7em 0}
+#compare .hint{color:#455851;font-size:.88rem}
+fieldset{margin:1.15rem 0;border:0;padding:0;min-width:0}
+legend{font-size:.82rem;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:#19544c;margin-bottom:.45rem}
+fieldset input{position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%)}
+fieldset label{display:inline-block;cursor:pointer;border:1px solid #92afa4;border-radius:.38rem;padding:.54em .66em;margin:.2em .16em .2em 0;font-weight:570;font-size:.94rem;color:#154f46}
+fieldset input:checked+label{background:#164d46;color:#fff;border-color:#164d46}
+fieldset input:focus-visible+label{outline:3px solid #a14015;outline-offset:2px}
+.panel{display:none;margin-top:1em;background:#edf3ed;padding:clamp(.8rem,4vw,1.5rem);border-radius:.45rem}
+#show0:checked~#panel0,#show1:checked~#panel1,#show2:checked~#panel2,#show3:checked~#panel3,#show4:checked~#panel4{display:block}
+.pr{display:none}
+.loads{display:grid;grid-template-columns:auto minmax(2rem,1fr) auto minmax(2rem,1fr) auto;align-items:center;margin:.65rem auto 1rem}
+.loads div{display:grid;text-align:center;justify-items:center;line-height:1.35;font-size:.8rem}
+.loads b{background:#fff;color:#104d43;border:1px solid #2c675a;padding:.46em;border-radius:2rem;font-size:1.27rem;min-width:2.9rem}
+.loads span{display:block;margin-top:.35rem}
+.loads .c b{background:#184f47;color:white}
+.loads i{font:1.3rem Georgia,serif;display:flex;color:#843716;gap:.2em;align-items:center;margin:0 .2em 1.2rem}
+.loads i:before,.loads i:after{content:'';height:1px;flex:1;background:#7d998e}
+dl{display:grid;grid-template-columns:1fr auto;gap:.5rem;margin:1rem 0;border-block:1px solid #aec5b9;padding:1rem 0}
+dd{font-weight:700;color:#833714;margin:0;text-align:right}
+summary{cursor:pointer;color:#1e584e}
+nav ol{display:grid;grid-template-columns:1fr 1fr;gap:.1rem 1.45rem}
+@media(max-width:555px){nav ol{display:block}#compare{font-size:.96rem}fieldset label{font-size:.87rem}dd{text-align:left}dl{grid-template-columns:auto}#compare .hint{font-size:.82rem}.table table{min-width:22rem}.table:has(th:nth-child(4)) table{min-width:33rem}}
+@media print{.panel,.pr{display:block!important;break-inside:avoid}fieldset label,legend{display:none}table{font-size:8pt}}

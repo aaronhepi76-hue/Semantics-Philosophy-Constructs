@@ -1,0 +1,34 @@
+<figure id="compare">
+<figcaption>What changed at the other end?</figcaption>
+<p>AB went first, DE went last. Choose a history of returns. “Apart” means C stayed quiet during the return. “Together” means C pulsed with the returning pair.</p>
+<fieldset><legend>Returns already made</legend><input type="radio" name="return" id="show0" aria-controls="panel0" checked><label for="show0">None</label>
+<input type="radio" name="return" id="show1" aria-controls="panel1"><label for="show1">Together</label>
+<input type="radio" name="return" id="show2" aria-controls="panel2"><label for="show2">Apart, then twice together</label>
+<input type="radio" name="return" id="show3" aria-controls="panel3"><label for="show3">Apart, together</label>
+<input type="radio" name="return" id="show4" aria-controls="panel4"><label for="show4">Apart, together, apart, together</label>
+<div class="panel" id="panel0"><b class="pr">None</b><div class="loads">
+<div><b>AB</b><span>First</span></div><i>½</i><div class="c"><b>C</b><span>Mean ¼</span></div><i>0</i><div><b>DE</b><span>Last</span></div></div>
+<p class="hint">The load shown applies to each connection from the pair to C.</p>
+<dl><dt>Who responds to C?</dt><dd>D and E</dd>
+<dt>Which single member makes C respond?</dt><dd>D or E</dd></dl>
+<p>This is where we start. Each member of DE has a lighter connection to C than either member of AB.</p></div><div class="panel" id="panel1"><b class="pr">Together</b><div class="loads">
+<div><b>AB</b><span>First</span></div><i>½</i><div class="c"><b>C</b><span>Mean ½</span></div><i>½</i><div><b>DE</b><span>Last</span></div></div>
+<p class="hint">The load shown applies to each connection from the pair to C.</p>
+<dl><dt>Who responds to C?</dt><dd>Neither pair</dd>
+<dt>Which single member makes C respond?</dt><dd>None</dd></dl>
+<p>The order has gone. Every part is now the same even if DE originally went first.</p></div><div class="panel" id="panel2"><b class="pr">Apart, then twice together</b><div class="loads">
+<div><b>AB</b><span>First</span></div><i>½</i><div class="c"><b>C</b><span>Mean ¾</span></div><i>1</i><div><b>DE</b><span>Last</span></div></div>
+<p class="hint">The load shown applies to each connection from the pair to C.</p>
+<dl><dt>Who responds to C?</dt><dd>Neither pair</dd>
+<dt>Which single member makes C respond?</dt><dd>A or B</dd></dl>
+<p>The two pairs are quiet again. But a single earlier member can still make C respond. The order survives.</p></div><div class="panel" id="panel3"><b class="pr">Apart, together</b><div class="loads">
+<div><b>AB</b><span>First</span></div><i>½</i><div class="c"><b>C</b><span>Mean ½</span></div><i>½</i><div><b>DE</b><span>Last</span></div></div>
+<p class="hint">The load shown applies to each connection from the pair to C.</p>
+<dl><dt>Who responds to C?</dt><dd>D and E</dd>
+<dt>Which single member makes C respond?</dt><dd>None</dd></dl>
+<p>The group gives the original reply. Each connection to C now carries the same load, so no individual member brings out a pulse from C.</p></div><div class="panel" id="panel4"><b class="pr">Apart, together, apart, together</b><div class="loads">
+<div><b>AB</b><span>First</span></div><i>½</i><div class="c"><b>C</b><span>Mean ¾</span></div><i>1</i><div><b>DE</b><span>Last</span></div></div>
+<p class="hint">The load shown applies to each connection from the pair to C.</p>
+<dl><dt>Who responds to C?</dt><dd>D and E</dd>
+<dt>Which single member makes C respond?</dt><dd>A or B</dd></dl>
+<p>DE still responds to C. The membership that can elicit a pulse from C has reversed since the start.</p></div></fieldset><p class="hint">Five deductions from the same rule. The two directions are read separately from each indicated state. <a href="#return-4-what-the-other-end-of-a-connection-can-still-do">Check the arithmetic</a>.</p></figure>
