@@ -4,7 +4,7 @@
 
 [Question and prior claims](simultaneous-lights/question.md) · [Revised scope](simultaneous-lights/scope.md) · [The proposed local rule](simultaneous-lights/range.md) · [Crowded pictures](simultaneous-lights/dense.md) · [Checks before a field](simultaneous-lights/range-tests.md) · [Two kinds of uncertainty](simultaneous-lights/range-controls.md)
 
-[One change per route](simultaneous-lights/pass.md) · [Predicted interventions](simultaneous-lights/pass-tests.md)
+[One change per route](simultaneous-lights/pass.md) · [Predicted interventions](simultaneous-lights/pass-tests.md) · [Two different ways to change a response](simultaneous-lights/pass-controls.md)
 
 ## Can a field use relative direction?
 

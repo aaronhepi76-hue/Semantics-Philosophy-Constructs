@@ -596,3 +596,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Which way together · 7ad2876 | Missed | Invert the displayed positive Y drive or timing margin. The substring check accepts the wrong sign. |
 | Simultaneous lights · 524672d | Caught | End 012. Starts {−1,0,3} and {−1,2,3} give ++− and +−−. With only 1 as source the chosen neighbour is exactly the one previously lit. |
 | Simultaneous lights · 83ed384 | Missed | Exchange versus two outside arrivals. Both oppose. Reversing the predicted crossing counts 2 and 0 still passes agreement alone. |
+| Simultaneous lights · b48df54 | Caught | On 612→012, force E01 with S1 twice, then clear. The untouched route from S0 opens at 4/50−1/13=1/325. |
+| Simultaneous lights · b48df54 | Missed | Set E offset total to zero, reverse P and J signs, accompany E with H. Open E gains a row unit. Same responses without E to S increases. |

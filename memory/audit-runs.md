@@ -437,3 +437,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [What a division could change](../agenda/simultaneous-lights/question.md) at 524672d. One 1.1a comparison. A final neighbouring pair reduces to an overlap count under unit steps. Distinguish selective dependence on one source from a recipient already prepared to respond to any source.
 
 [How far does agreement depend on the film?](../agenda/simultaneous-lights/range.md) at 83ed384. One 1.1a comparison. Compute allowed answers for each complete film before testing incomplete views. A complete second picture changes the range for stating ambiguity.
+
+[One prior change per route](../agenda/simultaneous-lights/pass.md) at b48df54. One 1.1a comparison. The film can change which sender matters without setting independent directions at a gap. Separate a change on the incoming link from an effect of a change of row total.
