@@ -1,6 +1,17 @@
 COMPUTATIONAL SEMANTICS AND FABLE INQUIRY
 31 December 2026 · Theory and examination of Trace
 
+CONTENTS
+01    What broke in Trace?
+02    Can the ability to change depend on just one group?
+03    What can a spare message save a sense from having to distinguish?
+04    Can a change in the way of sensing itself be observed?
+05    What was supplying the 1?
+06    What does Trace have to check again?
+07    What can remain after two uses of an observation?
+08    What would count as breaking Trace?
+09    How to inspect the findings
+
 01    WHAT BROKE IN TRACE?
 
 Trace missed a conclusion that follows from its own stated assumption. It also accepted a
@@ -18,30 +29,26 @@ We kept the released reader at 75d2e59. We changed questions, supplied literal t
 changed inputs in disposable copies. There were no changes to the tool in response to these
 findings. No new Ada trial was conducted.
 
-Where to look                                   What we learned
----------------------------------------------   ----------------------------------------------
-[Can one group be                               All pairs can remain usable. One triple makes
-decisive?](../../papers/one-more-group.md)      a change possible. This can be hidden from
-                                                checks of any fixed group size as the
-                                                architecture grows.
+Where to look                           What we learned
+-------------------------------------   ------------------------------------------------------
+Can one group be decisive?              All pairs can remain usable. One triple makes a change
+                                        possible. This can be hidden from checks of any fixed
+                                        group size as the architecture grows.
 
-[What protection costs](../../papers/what-      Suppressing interference assists one activity
-protection-costs.md)                            and can make a second impossible. One spare
-                                                early message changes what the sense must
-                                                distinguish later.
+What protection costs                   Suppressing interference assists one activity and can
+                                        make a second impossible. One spare early message
+                                        changes what the sense must distinguish later.
 
-[What a change of sensing can                   A lasting change of response can be
-preserve](return.md)                            encountered without reading back an earlier
-                                                entry. Its present state and its history can
-                                                still come apart.
+What a change of sensing can preserve   A lasting change of response can be encountered
+                                        without reading back an earlier entry. Its present
+                                        state and its history can still come apart.
 
-[What was supplying the 1?](one-answer.md)      In 208 recorded cycles one comparison was
-                                                silent while a result still arrived. A
-                                                constant would have matched the whole bypass.
+What was supplying the 1?               In 208 recorded cycles one comparison was silent while
+                                        a result still arrived. A constant would have matched
+                                        the whole bypass.
 
-[Aelyxune and the size of the                   Checking a known account, finding an account
-search](aelyxune.md)                            and enumerating every substitute have
-                                                different demands.
+Aelyxune and the size of the search     Checking a known account, finding an account and
+                                        enumerating every substitute have different demands.
 
 
 1. A number that the argument did not need
@@ -162,10 +169,10 @@ destination problem
 
 Keeping a procedure need not preserve a fixed list of inspections
 
-In five rows, the reader has two inspections. The initial three require Gate and A. Restore
-the two cases with Gate = 2 and B is needed for that reply. No pair of fields now suffices
-on its own. Read Gate first, then A for 0 and B for 2. Gate = 1 requires only the fixed
-answer 0.
+In schedule-ordinary.json, the reader has two inspections. The initial three require Gate
+and A. Restore the two cases with Gate = 2 and B is needed for that reply. No pair of fields
+now suffices on its own. Read Gate first, then A for 0 and B for 2. Gate = 1 requires only
+the fixed answer 0.
 
 Trace says the old procedure can continue but a fixed pair no longer works. This is
 coherent. Plan preserves choices and stops on replies the old procedure encountered. The
@@ -1174,7 +1181,7 @@ failures by looking only at groups of at most that size. This is a bound on what
 ruled out. It neither makes the number of partitions small nor shows that listing the
 witnesses is always a good way to proceed.
 
-Even disjoint conflicts can have many different minimal remedies. In the nine-field question
+Even disjoint conflicts can have many different minimal remedies. In the three-triples.json
 a baseline of nine zeros requires 0. Three other rows require 1. The first changes only the
 first three fields, the next only the next three, the last only the last three. Any minimal
 sufficient selection takes exactly one field from each triple. Trace returned all 27. With k
@@ -1556,55 +1563,65 @@ In a browser
 
 Save and open reports/ada-as-a-whole/Trace.html in a full browser. Choose Open at the top.
 Select a JSON file from the questions folder. These are instructions for recalculating a
-question. They contain no accepted verdict. The second column below matters. The ordinary
-Question, Gaps, Plan and Keep examine different permissions even when the table is
+question. They contain no accepted verdict. Use the section named for each set of files. The
+ordinary Question, Gaps, Plan and Keep examine different permissions even when the table is
 identical.
 
-Files                                      Section    What to compare
-----------------------------------------   --------   ----------------------------------------
-[arrival-1](questions/arrival-1.json),     Gaps       Keep copies of one source together.
-[arrival-2](questions/arrival-2.json)                 Count how many different answers the
-                                                      common step would have to give.
+Gaps — Keep copies of one source together. Count how many different answers the common step
+would have to give.
 
-[camera-1](questions/camera-1.json),       Gaps       Same contrast with a listed range.
-[camera-2](questions/camera-2.json)
+    arrival-1.json
+    arrival-2.json
 
-[repair-four](questions/repair-            Keep       Freely chosen grouping, actual end of
-four.json), [repair-                                  the route and survival of that end on
-six](questions/repair-six.json)                       restoration.
+Gaps — Same contrast with a listed range.
 
-[schedule-ordinary](questions/schedule-    Plan       Try the omitted records. B expires if
-ordinary.json), [schedule-                            passed over in the second file.
-expires](questions/schedule-
-expires.json)
+    camera-1.json
+    camera-2.json
 
-[cut-2](questions/cut-2.json),             Keep       One boundary at a time and then two in
-[cut-3](questions/cut-3.json), [cuts-                 succession. Choose First two as the
-together](questions/cuts-together.json)               earlier input.
+Keep — Freely chosen grouping, actual end of the route and survival of that end on
+restoration.
 
-[eight-complete](questions/eight-          Keep       Follow the changes starting with the old
-complete.json), [eight-                               assignment. Only the first requirement
-released](questions/eight-released.json)              changes.
+    repair-four.json
+    repair-six.json
 
-[contact-mixed](questions/contact-         Keep       Keep all fourteen rows. Check available
-mixed.json), [unused](questions/contact-              fields and the number of inspections.
-unused.json),
-[protected](questions/contact-
-protected.json), [two
-readings](questions/contact-two.json)
+Plan — Try the omitted records. B expires if passed over in the second file.
 
-[both-one](questions/both-one.json),       Keep       Either use can be requested after
-[two](questions/both-two.json),                       sending. Compare the first move and the
-[ordinary](questions/both-                            capacity required.
-ordinary.json),
-[protected](questions/both-
-protected.json), [four](questions/both-
-four.json), [five](questions/both-
-five.json)
+    schedule-ordinary.json
+    schedule-expires.json
 
-[three-triples](questions/three-           Question   Minimal sufficient selections of the
-triples.json)                                         nine fields.
+Keep — One boundary at a time and then two in succession. Choose First two as the earlier
+input.
 
+    cut-2.json
+    cut-3.json
+    cuts-together.json
+
+Keep — Follow the changes starting with the old assignment. Only the first requirement
+changes.
+
+    eight-complete.json
+    eight-released.json
+
+Keep — Keep all fourteen rows. Check available fields and the number of inspections.
+
+    contact-mixed.json
+    contact-unused.json
+    contact-protected.json
+    contact-two.json
+
+Keep — Either use can be requested after sending. Compare the first move and the capacity
+required.
+
+    both-one.json
+    both-two.json
+    both-ordinary.json
+    both-protected.json
+    both-four.json
+    both-five.json
+
+Question — Minimal sufficient selections of the nine fields.
+
+    three-triples.json
 
 In the fourteen-row files a label ending in a denotes a quiet row and b a pulse row. Labels
 are for the investigator. Neither the label nor the old message column is a free late input

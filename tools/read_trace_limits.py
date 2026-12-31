@@ -77,6 +77,7 @@ def build(override):
     }
     content=[]
     text=['COMPUTATIONAL SEMANTICS AND FABLE INQUIRY\n31 December 2026 · Theory and examination of Trace']
+    text.append('CONTENTS\n'+'\n'.join(f'{j:02d}    {s.read_text().splitlines()[0][2:]}' for j,s in enumerate(PARTS,1)))
     def download(key):
         return '<a href="#downloads" data-file="'+key+'" download="'+{'trace':'Trace-75d2e59.html','batch':'Questions-for-Trace.zip'}.get(key,key+'.json')+'"'
     for order,(src,(tag,label)) in enumerate(PARTS.items(),1):
@@ -84,7 +85,18 @@ def build(override):
         md=re.sub(r'^31 December 2026 · .*\n','',md,flags=re.M)
         title=md.splitlines()[0].removeprefix('# ')
         body=md.split('\n',1)[1].strip()+'\n'
-        text.append(f'{order:02d}    {title.upper()}\n\n'+text_part(body,tag))
+        plain=re.sub(r'\[[^]\n]+\]\(questions/([a-z0-9-]+\.json)\)',r'\1',body)
+        plain=re.sub(r'\[([^]\n]+)\]\([^)]+\)',r'\1',plain)
+        if tag=='replay-text':
+            # Long filenames wrap inside a table and become hard to search.
+            def guide_line(match):
+                names,section,use=(x.strip() for x in match[0].strip('|').split('|'))
+                if names in ('Files','---'):
+                    return ''
+                return f'**{section}** — {use}\n\n'+'\n'.join('    '+n for n in names.split(', '))+'\n\n'
+            plain=plain.replace('The second column below matters.', 'Use the section named for each set of files.')
+            plain=re.sub(r'^\|.*\|$',guide_line,plain,flags=re.M)
+        text.append(f'{order:02d}    {title.upper()}\n\n'+text_part(plain,tag))
         frag=render(body,'html5',tag)
         def lookup(m):
             v=urlsplit(unescape(m[1]))
