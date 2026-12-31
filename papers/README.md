@@ -1,5 +1,7 @@
 # Papers
 
+[**Which movements can go together?**](going-round.md) · [**When the first failure fits the grid**](first-grid-failure.md) · [See the actual colours](../reports/moving-square/Loops.html) · [Steps and assignments](../experiments/motion-topology/README.md)
+
 [**When the earlier colour gets through**](earlier-colours.md) · [How many simultaneous uses?](../agenda/which-neighbour/vacancies.md) · [Interventions](../experiments/earlier-colour/README.md)
 
 [**An effect with no fixed deadline**](an-effect-with-no-fixed-deadline.md) · [**Why did the other place have to fire?**](why-the-other-place-fired.md) · [Step through it](../reports/directed-return/A-direction.html)

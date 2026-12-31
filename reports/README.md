@@ -1,5 +1,7 @@
 # Research reports
 
+[**Where does a loop make a difference?**](moving-square/README.md) · 31 December · [Five arrangements](moving-square/Loops.html) · [What can be forgotten](../papers/going-round.md) · [Test the first failure](../experiments/motion-topology/README.md)
+
 [**Where did the red go?**](which-neighbour/README.md) · 31 December · [Interrupt one blockage](which-neighbour/Earlier-colours.html) · [Colour, radius and memory](../papers/earlier-colours.md)
 
 [**Which place came next?**](directed-return/README.md) · 31 December · [Change one delivery](directed-return/A-direction.html) · [From a change in a pair to a direction](../papers/why-the-other-place-fired.md)

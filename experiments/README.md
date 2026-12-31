@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[Which movements can go together?](motion-topology/README.md) · [First grid failure](../papers/first-grid-failure.md) · [Interrupt the returns](../reports/moving-square/Loops.html) · [Use the receiver again](motion-topology/evidence/second.json)
+
 [Which earlier colour could reach this place?](earlier-colour/README.md) · [Ordinary responses and changes on copies](../reports/which-neighbour/Earlier-colours.html) · [Joint variation on a ring](../papers/earlier-colours.md)
 
 [When can a difference between opposite shifts be used?](return-order/README.md) · [Keep a response and prevent it continuing](../reports/directed-return/A-direction.html) · [Bounds and substitutions](../papers/why-the-other-place-fired.md)

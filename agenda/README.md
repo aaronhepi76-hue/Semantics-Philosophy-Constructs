@@ -2,6 +2,8 @@
 
 ## From a line to a square
 
+[Which steps can be forgotten?](moving-square/lines.md) · [When a return matters](moving-square/return.md) · [Predictions](moving-square/tests.md) · [Recovery or repetition?](moving-square/corrections.md) · [Final study](../experiments/motion-topology/README.md)
+
 [When no light has only one option](moving-square/question.md) · [Which details of the arrangement can be left out?](moving-square/topology-question.md)
 
 ## When both neighbours could have moved here

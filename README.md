@@ -4,6 +4,8 @@
 
 ## Start with the current account
 
+[**Where does a loop make a difference?**](reports/moving-square/README.md) · [Try the five arrangements](reports/moving-square/Loops.html) · [Which movements can go together?](papers/going-round.md) · [Smallest grid failure](papers/first-grid-failure.md) · [Evidence](experiments/motion-topology/README.md)
+
 [**Where did the red go?**](reports/which-neighbour/README.md) · [Change an earlier colour](reports/which-neighbour/Earlier-colours.html) · [What can be left out](papers/earlier-colours.md) · [Reproduce](experiments/earlier-colour/README.md)
 
 [**Which place came next?**](reports/directed-return/README.md) · [Interrupt or reverse a sequence](reports/directed-return/A-direction.html) · [An effect with no fixed deadline](papers/an-effect-with-no-fixed-deadline.md) · [Why the other place fired](papers/why-the-other-place-fired.md) · [Reproduce](experiments/return-order/README.md)

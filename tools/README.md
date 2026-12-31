@@ -1,5 +1,9 @@
 # Check the repository
 
+## Which movements can go together?
+
+Run `python3 -ISB tools/replay.py motion-topology` to check the [marked steps, field and comparisons](../experiments/motion-topology/README.md). Rebuild the [offline reader](../reports/moving-square/Loops.html) with `python3 -ISB tools/read_loops.py`. Run `python3 -B tools/check_loops.py` with Playwright and Chromium for the optional browser checks.
+
 ## Where did the red go?
 
 Run `python3 -ISB tools/replay.py earlier-colour` for the [ring study](../experiments/earlier-colour/README.md). Rebuild [the interactive reader](../reports/which-neighbour/Earlier-colours.html) with `python3 -ISB tools/read_colours.py`. The optional `python3 -B tools/check_colours.py` compares the displayed responses at six screen widths using Playwright and Chromium.

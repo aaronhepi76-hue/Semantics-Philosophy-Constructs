@@ -8,6 +8,8 @@ These definitions tell us what to investigate. Some are proposed ways of using a
 
 ## The three roles
 
+**Possible movement and actual delivery.** A path in a diagram of possible movements can constrain which other steps can occur. A path inside an apparatus can change which signals affect a receiver. A colour can pass through one even when it is impossible in the other. A previous use can also change the receiver. [Full comparison](../reports/moving-square/README.md)
+
 **Earlier contribution.** A property varied at an earlier contact can make a difference at a particular later place, even if the later stimulus omits that property. Distinguish a fresh signal sent after formation from a property actually received before it. [A colour at an earlier position](../reports/which-neighbour/README.md)
 
 **Time required for an effect.** An earlier difference may still be able to affect activity following every finite wait even when no fixed number of further contacts suffices for all waits. State the recipient, allowed stimulation and consequence. [An example with no fixed deadline](../papers/an-effect-with-no-fixed-deadline.md)
