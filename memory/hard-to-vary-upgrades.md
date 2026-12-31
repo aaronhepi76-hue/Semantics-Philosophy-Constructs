@@ -627,3 +627,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Topology · 3e0cac8 | Missed | On the four-by-four lattice fix late 10,01,12,21,23,32 and early 00,11,13,22,31. Add 33 or 02. The step 11→21 is excluded then possible with unchanged endpoint neighbourhoods. |
 | Earlier colour · d8761b1 | Caught | In 135→024 at zero rounds with 3 red, 2 already receives red as well as blue. Blocking changes selectivity. |
 | Earlier colour · d8761b1 | Missed | Keep vacancy 6 fixed and change red mask 8 to 0. Movement at 2 is unchanged but the colour differs. |
+| Moving square · 22c66ca | Missed | Extend the right approach by two. A moves to (3,1). Red at (0,1) can reach (1,1), never the translated A. |
+| Moving square · 22c66ca | Missed | Fill x=0,1 and y=−1,0,1. Both paths reach the opposite branch. Neither returns. All horizontal steps can be used together. |
+| Moving square · 22c66ca | Missed | Reuse a delivery after a single omitted block. Restored inhibition and the same recalled inputs leave drive equal to group size divided by d, above zero. |
