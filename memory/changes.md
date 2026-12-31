@@ -83,6 +83,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [When does the extra record change a joint operation?](#extra-information)
 - [When does a delivery cease to matter?](#effect-after-waiting)
 - [What can make the alternating response survive?](#timing-and-marking)
+- [Which side remains accessible after the same pulse pattern returns?](#repeating-pulses)
 
 ## level
 
@@ -1189,5 +1190,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — The two constructions use a relation between displacements with four distinct positions and the stated contacts. Earlier camera answers depend on their own supplied laws. No motion grouping between simultaneous lights or perception of enduring individuals follows.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [local-division](README.md#local-division), [missing-reading](README.md#missing-reading), [movement-field](studies.md#movement-field), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [relative-movement](README.md#relative-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [movement-field](../reports/movement-field/README.md) · [a-direction-without-a-compass.md](../papers/a-direction-without-a-compass.md) · [without_writing.json](../experiments/movement-field/evidence/without_writing.json)
+
+## repeating-pulses
+
+**Which side remains accessible after the same pulse pattern returns?** · qualified
+
+**Earlier** — The original three-light arrangement was intended to be quiet in the absence of the later sender. It might be tempting to read recurring pulses after two lights as a retained direction.
+
+**Current reading** — The absence of the sender is insufficient for silence when the number of lights changes. At sixteen or more positions a common shift gives indefinitely recurring pulses under steady input. Reversing it across the same three places leaves every one of those pulses and subsequent increments unchanged. The earlier changes of connections differ.
+
+**Why** — The number of places recalled at the second opportunity depends on a previous increase in a row. This can prevent a later increase. Once the centre fires alone, the changing shared strength between its neighbours maintains the signs needed for the next return.
+
+**Keep** — For three lights the neighbour effects and the limits on what can follow from the pictures survive. For two, the late probe registers presence only. None of the fields has thereby identified an enduring individual, the cause of the pulses or a direction without a reference.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [directed-return](README.md#directed-return), [duration-link](changes.md#duration-link), [local-division](README.md#local-division), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [simultaneous-lights](studies.md#simultaneous-lights), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [simultaneous-lights](../reports/simultaneous-lights/README.md) · [what-kept-firing.md](../papers/what-kept-firing.md) · [hold.json](../experiments/simultaneous-lights/evidence/hold.json) · [imposed.json](../experiments/simultaneous-lights/evidence/imposed.json)
 
 *Generated from the [working records](guide.md). Change the records first.*

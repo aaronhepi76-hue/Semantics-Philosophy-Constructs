@@ -2492,5 +2492,38 @@
       "stage",
       "where-entered"
     ]
+  },
+  "repeating-pulses": {
+    "title": "Which side remains accessible after the same pulse pattern returns?",
+    "kind": "qualified",
+    "before": "The original three-light arrangement was intended to be quiet in the absence of the later sender. It might be tempting to read recurring pulses after two lights as a retained direction.",
+    "now": "The absence of the sender is insufficient for silence when the number of lights changes. At sixteen or more positions a common shift gives indefinitely recurring pulses under steady input. Reversing it across the same three places leaves every one of those pulses and subsequent increments unchanged. The earlier changes of connections differ.",
+    "why": "The number of places recalled at the second opportunity depends on a previous increase in a row. This can prevent a later increase. Once the centre fires alone, the changing shared strength between its neighbours maintains the signs needed for the next return.",
+    "survives": "For three lights the neighbour effects and the limits on what can follow from the pictures survive. For two, the late probe registers presence only. None of the fields has thereby identified an enduring individual, the cause of the pulses or a direction without a reference.",
+    "refs": [
+      "reports/simultaneous-lights/README.md",
+      "papers/what-kept-firing.md",
+      "experiments/simultaneous-lights/evidence/hold.json",
+      "experiments/simultaneous-lights/evidence/imposed.json"
+    ],
+    "depends": [
+      "attachment",
+      "before-a-row",
+      "conditional-combinations",
+      "directed-return",
+      "duration-link",
+      "local-division",
+      "missing-reading",
+      "next-candidate",
+      "one-middle",
+      "partners-and-origin",
+      "passage-and-use",
+      "priority",
+      "roles",
+      "shutter",
+      "simultaneous-lights",
+      "stage",
+      "where-entered"
+    ]
   }
 }

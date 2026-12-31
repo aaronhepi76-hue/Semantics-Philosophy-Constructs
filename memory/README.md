@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-movement](checkpoints/after-movement.json)
+Latest recorded in this copy · [after-lights](checkpoints/after-lights.json)
 
-## local-division
+## directed-return
 
-**Can simultaneous movement change which neighbour is affected?** · active
+**Which side can still be affected after the pictures have gone?** · active
 
-A single pulse about two successive displacements can control everything at once. A locally usable division has to change the effect of a signal at particular places.
+After opposite shifts over the same three positions the same visual pulses recur. The changed connections still differ. Only an actual use could establish what a particular part of the field does with that difference.
 
-**Last decision** — Distinguish a change in a response from a change in which particular source affects a recipient.
+**Last decision** — The same continuing pulses can leave different sides accessible in the table. Determine what the field itself can use about the difference.
 
-**Last checked** — Four separate pictures yielded relative movement in two field constructions. Corrected intervention and display checks, the recorded trials and question about simultaneous lights have passed review.
+**Last checked** — The bounds, three receiving arrangements, timing comparison and indefinite alternation were reviewed. For shifts at sixteen the differing changes end on 12, although the table remains different.
 
-**Next** — Derive when simultaneous movement is available at two neighbours and how the rule could use it before any new pulse. Review the theory and possible refutations before trials.
+**Next** — Review the question of what a recipient could do with a side, and specify its rival mechanisms and possible refutations before further experiments.
 
-**What would change this** — If a common response or the final brightness pattern alone suffices for the operation, a local boundary has not been shown.
+**What would change this** — A response determined by a common pulse, a named side or the final picture alone would undermine claims that the receiver used a difference between the two pictures. Reconsider the proposed use if it amounts only to reporting a retained mark.
 
-Review if these change — [movement-field](studies.md#movement-field), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [sensing-reorganised](studies.md#sensing-reorganised). [question.md](../agenda/simultaneous-lights/question.md) · [scope.md](../agenda/simultaneous-lights/scope.md) · [video](../reports/video/README.md) · [next.md](../reports/sensing-reorganised/next.md) · [movement-field](../reports/movement-field/README.md)
+Review if these change — [simultaneous-lights](studies.md#simultaneous-lights), [movement-field](studies.md#movement-field), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [question.md](../agenda/directed-return/question.md) · [what-kept-firing.md](../papers/what-kept-firing.md) · [simultaneous-lights](../reports/simultaneous-lights/README.md) · [a-direction-without-a-compass.md](../papers/a-direction-without-a-compass.md)
 
 ## Before continuing
 
@@ -305,6 +305,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [movement-checked](checkpoints/movement-checked.json) → [local-division](README.md#local-division). A qualification about which connection was required for alternation changes the account of timing. It leaves the results about displacements and the earlier studies intact.
 - [movement-explained](checkpoints/movement-explained.json) → [local-division](README.md#local-division). Reported the difference between a reduction and actual suppression, how alternating contacts can survive without writing marks at small sizes and how two records merge in use.
 - [after-movement](checkpoints/after-movement.json) → [local-division](README.md#local-division). Distinguish a change in a response from a change in which particular source affects a recipient.
+- [lights-compared](checkpoints/lights-compared.json) → [directed-return](README.md#directed-return). The same later place can receive from either neighbour, both or neither. A two-light film can leave identical visual pulses for opposite shifts but different connections. Ask what becomes effective with further stimulation.
+- [lights-checked](checkpoints/lights-checked.json) → [directed-return](README.md#directed-return). Checked the earlier transmission, duration and availability claims. The added glossary entries specify boundary and recurrence in this field. Earlier mechanisms and their recorded tests are unchanged. Separate survey snapshots, colour, criticism, relative contacts and alignment retain their conditions. The next question addresses a different use of this field.
+- [lights-explained](checkpoints/lights-explained.json) → [directed-return](README.md#directed-return). Reported the two changes at the endpoints, equal pulses after reverse shifts, the measured scope of the late response and the correction to the two removals.
+- [after-lights](checkpoints/after-lights.json) → [directed-return](README.md#directed-return). The same continuing pulses can leave different sides accessible in the table. Determine what the field itself can use about the difference.
 
 ## survey
 
@@ -791,5 +795,11 @@ Review if these change — [field-of-view](studies.md#field-of-view), [open-came
 **Completed** · Can the changing field itself use relative direction?. One propagation path uses a third mark. Two helpers supply alternating marks and two paths after one starting pulse. Indefinite alternation is conditional. Freezing the links leaves finite timing intact through size fourteen, but the marks are lost.
 
 Review if these change — [wait-placement](studies.md#wait-placement), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [representation](studies.md#representation), [sensing-reorganised](studies.md#sensing-reorganised). [movement-field](../reports/movement-field/README.md) · [a-direction-without-a-compass.md](../papers/a-direction-without-a-compass.md) · [movement-field](../experiments/movement-field/README.md) · [stream.md](../agenda/movement-field/stream.md)
+
+## local-division
+
+**Completed** · Can simultaneous movement change which neighbour is affected?. Relative movement limited which neighbour could affect a recipient in three prepared fields. A calculation after the sender was known gave the same replies. Unexpected activity with two lights can persist under steady input even as the table changes.
+
+Review if these change — [movement-field](studies.md#movement-field), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [sensing-reorganised](studies.md#sensing-reorganised). [simultaneous-lights](../reports/simultaneous-lights/README.md) · [what-kept-firing.md](../papers/what-kept-firing.md) · [how-far-can-agreement-depend.md](../papers/how-far-can-agreement-depend.md) · [simultaneous-lights](../experiments/simultaneous-lights/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

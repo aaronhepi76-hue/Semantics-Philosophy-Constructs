@@ -1,0 +1,45 @@
+{
+  "id": "lights-compared",
+  "parents": [
+    "after-movement"
+  ],
+  "action": "advance",
+  "note": "The same later place can receive from either neighbour, both or neither. A two-light film can leave identical visual pulses for opposite shifts but different connections. Ask what becomes effective with further stimulation.",
+  "focus": "directed-return",
+  "returns": [],
+  "updates": {
+    "local-division": {
+      "state": "done",
+      "last": "Relative movement limited which neighbour could affect a recipient in three prepared fields. A calculation after the sender was known gave the same replies. Unexpected activity with two lights can persist under steady input even as the table changes.",
+      "next": "Use the sharp radius and time-loss criteria within the movement law. Keep individual identity, actual transmission, and timing of an intervention separate. Reopen the account if movement, stimulation, arithmetic or reachable preparation changes.",
+      "refs": [
+        "reports/simultaneous-lights/README.md",
+        "papers/what-kept-firing.md",
+        "papers/how-far-can-agreement-depend.md",
+        "experiments/simultaneous-lights/README.md"
+      ]
+    },
+    "directed-return": {
+      "state": "active",
+      "title": "Which side can still be affected after the pictures have gone?",
+      "why": "After opposite shifts over the same three positions the same visual pulses recur. The changed connections still differ. Only an actual use could establish what a particular part of the field does with that difference.",
+      "last": "On at least sixteen positions, after 01 to 12 or the reverse without a sender, the same centre alternates with its two neighbours. An unchanged fixed helper cannot name an absolute direction by reflection-symmetric means.",
+      "next": "Review the question, compare controls involving single pictures, and identify a use that varies with the earlier movement. Specify refutations and review them before trials.",
+      "test": "A response determined by a common pulse, a named side or the final picture alone would undermine claims that the receiver used a difference between the two pictures. Reconsider the proposed use if it amounts only to reporting a retained mark.",
+      "depends": [
+        "simultaneous-lights",
+        "movement-field",
+        "automatic",
+        "logic",
+        "credit"
+      ],
+      "refs": [
+        "agenda/directed-return/question.md",
+        "papers/what-kept-firing.md",
+        "reports/simultaneous-lights/README.md",
+        "papers/a-direction-without-a-compass.md"
+      ]
+    }
+  },
+  "told": []
+}
