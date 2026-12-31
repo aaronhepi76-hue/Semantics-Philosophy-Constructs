@@ -325,6 +325,16 @@ The [reader](Trace.html#ages) lets you take any two cases from the list forcing 
 
 For a theory of representation, that suggests a further possibility. **A distinction can matter because keeping it briefly allows a different process to discard something else safely.** It need never be named as a thing or reported as a separate result. If we exclude it because the present activity never asks about it, we can misdescribe the work the organisation is doing.
 
+### What if every reply so far is right?
+
+In constructing the reader we came across a rule with 23 possible second messages, every one of them working. Combining any two messages would make a particular reply wrong. We also had a working rule with 22.
+
+How could both be true? One message, number 4, occurred in two different situations. One of these made it impossible to combine 4 with 19. The other made it impossible to combine 4 with 23. **Put the situation that conflicts with 19 into 23 and the one that conflicts with 23 into 19.** Every reply survives. The previous message alone cannot tell the process which of the two moves to make. One extra distinction from the earlier set of ages suffices.
+
+[Examine these cases](Trace.html#regroup) or [work through six rows by hand](../../papers/why-split-a-group.md). We can put the matter more generally. Every possible objection to joining whole groups can be sound while leaving a different solution untouched. The limitation can lie in the kinds of change a process can make. A particular change might also be conceived but no longer possible at the point where it is needed. These are different obstacles.
+
+We imposed the question about reducing the message count. There is no evidence that Ada wanted to economise or examined her own way of grouping things. The result concerns what another process could still do with the product of her earlier activity under specified restrictions.
+
 ### What we have yet to explain
 
 A successful calculation under a given question can take place entirely within supplied rules. An explanation involves a further problem. **How does an activity that has been proceeding without question itself come to be examined?** What in the history singles out one dependency to vary? What enables a recipient to retain the practice, propose an alternative account of it and expose that account to possible refutation? Those are questions about the later work of conjecture and criticism. Their absence from a pulse experiment is expected.
@@ -345,4 +355,4 @@ That is a boundary between two activities. Automatic organisation can alter what
 
 ---
 
-**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the seven accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).
+**Scope.** This synthesis uses earlier experiments, studies of their procedures and mathematical deductions. No Ada experiment or replay was conducted for it. The offline reader checks statements about the archived records. It is in the hands of the investigator. See [the scope](../../agenda/ada-as-a-whole/scope.md), [the eight accompanying papers](../../papers/README.md), [the research index](../../memory/studies.md) and [the record of what the tool changed](building-the-tool.md).

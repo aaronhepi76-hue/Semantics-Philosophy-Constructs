@@ -1,0 +1,68 @@
+function regroupAge(proof,subject,receipt,choose,outcome,set){
+  const {change:r,records}=proof.revised;
+  const box=div('ages revision');
+  const names=r.all.map((_,i)=>[i,'Message '+(i+1)]);
+  const index=i=>r.first[i].join(' or ');
+  const label=x=>'E age '+index(records[x].i)+' · kept '+set(records[x].s);
+  const choices=r.moves[r.drop],n=names.length;
+  const first=choices[0].into[0],second=choices[1].into[0];
+  const marks=a=>a.map(t=>t===null?'–':['0','L','E','EL'][t]);
+  box.append(p('The original reader could give every required answer with 23 messages. No two whole messages could be merged. Could 22 still suffice?'),
+    p('This is an earlier design of Trace. Ada was never given this task. The proof uses all 5,832 archived rows, including any hidden in another view.'),
+    p('The examiner sees the age of E, then the ages kept, then the age of L. The first message groups E ages as 4 or 8, 5 or 9, 6 alone or 7 alone. We are changing only the second set of messages.','mini'),
+    info('One old group has to come apart if all others stay whole','Old message '+(r.drop+1)+' arose in two situations. We can send one situation to group '+(first+1)+' and the other to group '+(second+1)+'. All other situations keep their old groups.'));
+  const chart=div('ageMatrix');
+  function matrixRow(title,values){
+    const d=div('pattern');d.append(h('b','',title));
+    for(const t of values)d.append(h('span',t==='–'?'dim':t==='0'?'zero':'active',t));
+    chart.append(d);
+  }
+  matrixRow('L age',['1','2','3','4','5','6']);
+  choices.forEach(({x,into},i)=>matrixRow((r.drop+1)+(i?'b':'a')+' → '+(into[0]+1),marks(records[x].answers)));
+  function actual(g){
+    return [0,1,2,3,4,5].map(k=>g.map(x=>records[x].answers[k]).find(v=>v!==null)??null);
+  }
+  for(const j of [first,second])matrixRow('Old '+(j+1),marks(actual(r.all[j])));
+  for(const j of [first,second])matrixRow('New '+(j+1),marks(r.next[j]));
+  box.append(chart,p('E or L means that edit changed the expression. EL means both edits mattered separately. 0 means neither. A dash marks an age that never occurs in that situation.','mini'),
+    p((r.drop+1)+'a · '+label(choices[0].x)+'.','tight'),
+    p((r.drop+1)+'b · '+label(choices[1].x)+'.','tight'),
+    p('At ages 5 and 6 the two situations agree. These are the only ages they share. Yet combining both with the old '+(first+1)+' would fail at age 4, and combining both with '+(second+1)+' would fail at age 3.','stageKey'),
+    p('The old message alone can never tell the middle process which situation it is in. With the original inputs, or a single extra distinction there, it can make the change. The last reader still sees just one new message and the final age.','tight'));
+  const check=fold('Try any two old messages',box,'mergeOld'),both=div();
+  let a=r.drop,b=first;
+  check.append(p('We checked all '+n*(n-1)/2+' pairs. Compare what each requires of a reader receiving the same L age.','mini'));
+  choose(check,'Old message A',names,a,v=>{a=+v;compare()});
+  choose(check,'Old message B',names,b,v=>{b=+v;compare()});
+  check.append(both);
+  function compare(){
+    both.replaceChildren();
+    if(a===b){both.append(p('Choose two different old messages.'));return}
+    const {x,y,z}=r.clashes[a][b];
+    both.append(p('A shared message fails when the last reading is '+(z+1)+'.','stageKey'));
+    for(const [k,m] of [[x,a],[y,b]]){
+      const row=records[k].table[z][0];
+      both.append(p('Old '+(m+1)+' · '+label(k)+'. '+outcome(row.value)+'.','tight'));receipt(both,row);
+    }
+  }
+  compare();
+  const part=fold('Could we split a different group instead?',box,'splitOld');
+  const moved=div();
+  part.append(p('If all the other 22 groups stay whole, each must keep a distinct label. Every case from the remaining group must fit somewhere among them.','mini'));
+  choose(part,'Try dissolving',names,r.drop,t=>split(+t));part.append(moved);
+  function split(j){
+    moved.replaceChildren();
+    const can=r.moves[j].every(o=>o.into.length);
+    moved.append(p(can?'The 22 remaining groups can accept all these cases.':'At least one case fits nowhere.','stageKey'));
+    for(const {x,into}of r.moves[j]){
+      moved.append(p(label(x)+' → '+(into.length?'old '+into.map(i=>i+1).join(' or '):'no compatible destination'),'smallrecord'));
+    }
+    moved.append(p('The cases from a single old message agree wherever their last readings overlap. A case fits a destination if its replies agree with every case already there at each common last reading.','mini tight'));
+  }
+  split(r.drop);
+  box.append(p('The corrected assignments preserve all required replies. The proof for this first division has 22 situations that force different second messages. It is a different argument from the 253 pairwise checks on the old labels.'),
+    button('Check the two bounds for 22',()=>ages('repaired'),'primary'),
+    button('Try the small editable example',()=>{close();hideDrawer();paste('repair')},'link'),
+    button('Download both instructions and the source records',()=>download('ages-repair.json',raw(AgeCheck.summary(subject))+'\n','application/json'),'link'));
+  modal('Why did we need to split a group?',box);
+}

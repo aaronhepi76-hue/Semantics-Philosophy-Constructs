@@ -287,7 +287,7 @@ function message(c,update={},rest={}){
       const seen=new Set();
       for(const d of part.differences){
         const [i,j]=d.pair;
-        assert.ok(H.after.every(k=>same(read(i,k),read(j,k))));
+        assert.ok(!H.budget||H.after.every(k=>same(read(i,k),read(j,k))));
         assert.ok(!same(read(i,d.use),read(j,d.use)));
         if(part.use)assert.equal(d.use,part.use);
         const p=d.types.map((k,l)=>{
@@ -526,6 +526,16 @@ assert.deepEqual(proof.choices.map(o=>[o.size,o.least,o.solutions.length]),[[3,3
 assert.deepEqual([proof.divisions,proof.checks,proof.totals],[203,4429,87480]);
 for(const mutate of [
  c=>c.ageOrders.pop(),c=>c.ageOrders.push(c.ageOrders[0]),
+ c=>{
+   const places=n=>c.whole.find(x=>x[5].includes(n))[5],a=places(20),b=places(27);
+   [a[a.indexOf(20)],b[b.indexOf(27)]]=[27,20];
+ },
+ c=>{
+   for(const w of c.whole)if(w[0]==='-')w[0]='0 10';
+   for(const p of c.ageOrders)for(const w of p.apart)if(w[1]==='-')w[1]='0 10';
+ },
+ c=>c.ageEvidence.starts=c.ageEvidence.starts.replace('01.......','0.1......'),
+ c=>c.ageEvidence.later=c.ageEvidence.later.replace('eq(0,1)','eq(1,1)'),
  c=>c.ageOrders[0].apart[0]=c.ageOrders[0].apart[1],
  c=>c.ageOrders[0].messages[0]='......',
  c=>c.whole[0][5].pop(),c=>c.whole[0][3]=!c.whole[0][3],
@@ -536,3 +546,49 @@ for(const mutate of [
 }
 assert.equal(cliResult(['--ages'],{}).pairChecks,4429);
 console.log('Separately checked all 203 first divisions, 4,429 forced differences, every working second code, all six access orders and all 5,832 line references.');
+
+// A smaller arrangement may need to split a working group first.
+const recast=Tables.parse(Tables.sample.repair,'repair');
+const smallChange=message(recast).old;
+assert.deepEqual(smallChange.lost,[]);
+assert.equal(smallChange.count,3);
+assert.deepEqual(smallChange.redesign.fromOld,[[0,1],[2],[3]]);
+assert.equal(smallChange.redesign.smallest,2);
+assert.equal(smallChange.redesign.number,1);
+assert.deepEqual(smallChange.redesign.minimal.parts,[[0,2],[1,3]]);
+assert.deepEqual(smallChange.redesign.forced,[0]);
+assert.equal(smallChange.redesign.extra.labels,2);
+assert.equal(oldAC.old.redesign.fromOld,null);
+assert.equal(oldBC.old.redesign.fromOld.length,2);
+assert.equal(message(recast,{budget:0}).state,'impossible');
+const forward=message(recast,{budget:0},{skip:[3,5]}).old;
+assert.deepEqual(forward.lost,['f4']);
+assert.equal(forward.redesign.fromOld,null);
+const fix=proof.revised.change;
+assert.equal(fix.clashes.flat().filter(Boolean).length,2*253);
+assert.equal(fix.tags.flat().length,92);
+assert.equal(fix.moves.filter(g=>g.every(q=>q.into.length)).length,1);
+assert.equal(fix.drop+1,4);
+assert.deepEqual(fix.moves[3].map(a=>a.into[0]+1),[19,23]);
+assert.equal(fix.count,5832);
+assert.deepEqual(fix.next[18],[0,0,0,0,2,3]);
+assert.deepEqual(fix.next[22],[null,null,2,2,2,3]);
+console.log('Verified the change of grouping, all 253 original clashes, the two new destinations and every case after the repair.');
+const wordChoice=message(Tables.parse(Tables.sample.words,'words')).old.redesign;
+assert.equal(wordChoice.fromOld.length,4);
+assert.equal(wordChoice.smallest,2);
+assert.equal(wordChoice.number,2);
+assert.equal(wordChoice.minimal.split.length,2);
+assert.deepEqual(wordChoice.forced,[]);
+assert.equal(wordChoice.extra.labels,2);
+const alternative=message(Tables.parse(Tables.sample.changes,'changes')).old.redesign;
+assert.equal(alternative.fromOld.length,4);
+assert.equal(alternative.smallest,3);
+assert.equal(alternative.number,3);
+assert.deepEqual(alternative.costs,[[1,3,1],[2,2,1],[2,3,1]]);
+assert.equal(alternative.minimal.split.length,1);
+assert.equal(alternative.minimal.labels,3);
+assert.equal(alternative.extra.split.length,2);
+assert.equal(alternative.extra.labels,2);
+assert.equal(alternative.alternatives.length,2);
+console.log('Checked which groups must split, how much additional information is required, and when the two limits conflict.');

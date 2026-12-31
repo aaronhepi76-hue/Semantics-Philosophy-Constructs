@@ -20,8 +20,10 @@ function paste(e){
   examples.append(button('Example · three senses',()=>put('three')),button('Example · two uses',()=>put('later')));
   examples.append(button('Example · two groups of three',()=>put('pair')),button('Example · alternative earlier rules',()=>put('revision')));
   examples.append(button('Example · seven rows',()=>put('seven')),button('Example · returning position',()=>put('repeated')));
+  examples.append(button('Example · split before joining',()=>put('repair')),button('Example · which words split?',()=>put('words')));
+  examples.append(button('Example · two ways to change',()=>put('changes')));
   examples.append(button('Use my own roles',()=>{preset='manual';roleNote.textContent='Keep will start with the first field early and the last as the use. You can change them there.';warn.textContent=''}));
-  if(['pair','revision','seven','repeated'].includes(e))put(e);
+  if(['pair','revision','seven','repeated','repair','words','changes'].includes(e))put(e);
   function use(){
     try{
       const subject=Tables.parse(area.value,preset==='manual'?'':preset);

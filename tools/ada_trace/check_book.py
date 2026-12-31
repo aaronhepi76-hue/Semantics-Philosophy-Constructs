@@ -25,7 +25,7 @@ def inspect(p,w,screens):
     p.evaluate('document.fonts.ready')
     shot('book')
     assert not errors,errors[:3]
-    assert loc('article').count()==8
+    assert loc('article').count()==11
     assert loc('math').count()>40
     assert loc('#tworows .machine').count()==4
     wide=p.evaluate("""[document.documentElement.scrollWidth,innerWidth,
@@ -99,6 +99,30 @@ def inspect(p,w,screens):
     frame.get_by_text('Compare my rows',exact=True).click()
     frame.locator('#tabs').get_by_text('Keep',exact=True).click()
     assert '3 messages' in frame.locator('#answer').inner_text()
+    p.click('#closeTrace')
+    loc('#orders a[href="#trace-ages"]').first.click()
+    age=frame.locator('.ages')
+    assert '3 first → 37 next' in age.inner_text()
+    age.locator('.lowerAge summary').first.click()
+    row=age.locator('.lowerAge button').filter(has_text='Read line').first
+    n=row.inner_text().split()[2]
+    row.click()
+    loc('#shelf[open]').wait_for()
+    assert 'later.csv' in loc('#dochead').inner_text()
+    assert loc('.go-line input').input_value()==n
+    assert loc('.named dd.selected').count()==6
+    p.click('#closeShelf')
+    age.locator('.lowerAge .detailsAge summary').first.click()
+    age.locator('.lowerAge .detailsAge button').filter(has_text='See preparation line').first.click()
+    loc('#shelf[open]').wait_for()
+    assert 'starts.csv' in loc('#dochead').inner_text()
+    assert loc('.named dd.selected').count()==3
+    p.click('#closeShelf')
+    p.click('#closeTrace')
+    loc('#regroup a[href="#trace-regroup"]').first.click()
+    assert 'Old message 4 arose' in frame.locator('.ages.revision').inner_text()
+    frame.locator('.ages.revision').get_by_text('Check the two bounds for 22',exact=True).click()
+    assert '4 first → 22 next' in frame.locator('.ages').inner_text()
     p.click('#closeTrace')
     loc('#account a[href="#trace-partners"]').first.click()
     frame.locator('#answer').get_by_text('open',exact=False).first.wait_for()

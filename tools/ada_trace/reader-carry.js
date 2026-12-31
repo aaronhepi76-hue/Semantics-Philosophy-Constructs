@@ -148,14 +148,14 @@ function carryCard(box){
   refinementCard(box,r,cases);
   const proof=fold('Why can’t a smaller message work?',box);
   if(r.method==='common'){
-    proof.append(p('Each early record occurs with the same '+(r.contexts===1?'late possibility.':r.contexts+' possible late records.')+' Two different required answer tables must be given different messages. For each, we also check that the permitted later readings suffice.','tight'));
+    proof.append(p((H.budget?'Each early record occurs with the same '+(r.contexts===1?'late possibility.':r.contexts+' possible late records.'):'No late reading is permitted. All outcomes must follow from the message and the use alone.')+' Two different required answer tables must be given different messages. For each, we also check that the permitted later readings suffice.','tight'));
     const clauses=div('pairsteps');
     if(!r.joint.differences.length)clauses.append(p('One message already works. Nothing needs to differ.'));
     for(const e of r.joint.differences){
       const first=e.pair[0],second=e.pair[1];
       const part=fold(cases(e.types),clauses);
       part.append(p(c.columns[e.use]+'  ·  '+fmt(val(first,e.use),e.use)+' / '+fmt(val(second,e.use),e.use)),
-        p('Same later values · '+(record(first,H.after)||'no later fields'),'mini'),
+        p(H.budget?'Same later values · '+(record(first,H.after)||'no later fields'):'Neither later record can be read.','mini'),
         p('Compare '+data.rows[first].name+' with '+data.rows[second].name+'.','mini'));
     }
     proof.append(clauses);

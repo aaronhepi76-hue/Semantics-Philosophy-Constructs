@@ -1,9 +1,9 @@
 // A separate proof. Never inherits or changes a saved comparison's masks.
-function ages(){
+function ages(regroup=false){
   const subject=cases.find(d=>d.id==='uses');
   const proof=AgeCheck.verify(subject);
   const box=div('ages'),body=div(),name={e:'Age of E',l:'Age of L',S:'Ages kept'};
-  let order='eSl',capacity=3,current=0;
+  let order='eSl',capacity=regroup==='repaired'?4:3,current=0;
   const set=s=>s==='-'?'none':s.replaceAll(' ', ', ');
   const num=(n)=>n.toLocaleString('en');
   const outcome=word=>'E '+(word>=2?'yes':'no')+' · L '+(word%2?'yes':'no');
@@ -22,8 +22,24 @@ function ages(){
   function receipt(root,row){
     root.append(p('Source · later.csv, line '+row.lines[0]+'. Ages kept · '+set(row.s)+'. Age of E · '+row.e+'. Age of L · '+row.l+'.','mini tight'));
     if(typeof showInBook==='function')root.append(button('Read line '+row.lines[0]+' in the book',()=>showInBook(file,'/'+(row.lines[0]-1)+'/2,6,7,10,11,12'),'link'));
+    const input=proof.source.grid[row.lines[0]-2];
+    const show=fold('Inspect the earlier examples and both edits',root,'detailsAge');
+    for(const k of ['first','second']){
+      const i=Number(input[k]),r=proof.source.first[i];
+      show.append(p((k==='first'?'First':'Second')+' example · starts.csv, line '+(i+2)+'. Ages '+proof.source.all[i].join(' and ')+'.','mini tight'),
+        h('pre','',r.immediate+'\n'+r.received));
+      if(typeof showInBook==='function')show.append(button('See preparation line '+(i+2),()=>showInBook(file.replace('later.csv','starts.csv'),'/'+(i+1)+'/0,4,5'),'link'));
+    }
+    show.append(p('Keep ages present in both examples · '+set(row.s)+'. Each first line shows the two openings. The line under it shows the delayed reading and its return. A dot means no pulse.','mini'),
+      p('At the later encounter','cap'),h('pre','',input.immediate+'\n'+input.received),
+      p('Subtract each opening time from the first delayed receipt. The ages are '+row.e+' and '+row.l+'.','mini'),
+      p('Original · '+input.words,'smallrecord'),
+      p('Edit E · '+input.edit_E,'smallrecord'),
+      p('Edit L · '+input.edit_L,'smallrecord'),
+      p('A dash in an expression list means no expression. These edits leave the selected references fixed.','mini'));
     if(row.lines.length>1)fold('All '+row.lines.length+' matching lines',root).append(p(row.lines.join(', '),'mini'));
   }
+  if(regroup===true){regroupAge(proof,subject,receipt,choose,outcome,set);return}
   box.append(p('We have three entries from an earlier study. A set of ages was kept. Two new entries, E and L, had ages when the delayed reading arrived. Would editing E change the expression? Would editing L?'),
     p('Give an examiner one entry at a time. Only a message survives each handover. The final reader receives the second message, the last entry and which edit to report on. No label or line number reaches the reader.'),
     p('This proof uses all 5,832 saved rows, including any set aside in another view. It changes only the examiner’s access. In the original study the two ages became available together.','mini'));
@@ -53,7 +69,7 @@ function ages(){
     const first=setFirst?proof.sets.length:opt.size,second=agesLast?proof.positions.length:opt.least;
     const headline=info(first+' first → '+second+' next',
       setFirst?'Every set of retained ages can be told apart by some later pair. Keep the whole set at first. The second process then has the set and the age of '+firstName+' together.':
-      agesLast?'At the second step the two ages together can be reconstructed. The last set of retained ages can distinguish every pair of ages from every other pair. The second message must distinguish all 15 pairs.':
+      agesLast?'At the second step the two ages together can be reconstructed. Any two of the age pairs can be distinguished by some retained set. Different comparisons can require different sets. The second message must distinguish all 15 pairs.':
       'With '+first+' possible first messages, the second process needs at least '+second+'. With both earlier records available together it would need 11.');
     body.append(headline);
     if(!agesLast&&!setFirst&&opt.solutions.length>1)
@@ -121,13 +137,15 @@ function ages(){
         p('For each input the second process may send the first message that gives every required result for the possible last readings. The reader has checked that this works on all '+num(proofAt.covered)+' source lines for this division.','mini tight'));
     }
     const check=fold('How do the checks work?',body);
-    check.append(p('The reader checks all '+proof.divisions+' ways of grouping six possible ages, ignoring the names of messages. Only 15 survive. For each one there is a working code and an equally large list of situations that must be kept apart.'),
+    check.append(p('The two CSVs are included. The reader recalculates the retained sets from the earlier signals. It checks the later ages and both expression edits on each original line before counting messages. The files themselves are the premises.'),
+      p('The reader checks all '+proof.divisions+' ways of grouping six possible ages, ignoring the names of messages. Only 15 survive. For each one there is a working code and an equally large list of situations that must be kept apart.'),
       p('Across those divisions it checks '+num(proof.checks)+' pairwise disagreements and '+num(proof.totals)+' line assignments. Each uses the earlier table again. These counts are mathematical checks on one body of data.'),
       p('The same calculation works with the opposite age first. Replace each age in the record by 10 minus that age and exchange E and L. The reader checks that every required comparison has its counterpart.'));
     if(agesLast)check.append(p('For given first message and second age, only one first age in that group is possible. The second message names the pair. Every two possible age pairs have different answers for some retained set.'));
     if(setFirst)check.append(p('The 23 first messages are the 23 retained sets. Each can still be distinguished from every other by some admitted pair of ages. The 11 second messages are checked using all six possibilities for the next age.'));
   }
   draw();
+  box.append(button('How 23 working messages became 22',()=>ages(true),'primary'));
   box.append(p('A change under editing the immediate entry does not identify which earlier delivery caused the late reading. The original recipient had a different task.','mini tight'),
     button('Download the complete proof table',()=>download('ages-proof.json',raw(AgeCheck.summary(subject))+'\n','application/json'),'link'));
   modal('Does the order of access matter?',box);

@@ -8,12 +8,14 @@ const Carry=(()=>{
   const enc=JSON.stringify;
   const same=(x,y)=>enc(x)===enc(y);
   function initial(c){
-    return c.modes?null:{...preset(c),legacy:''};
+    return c.modes?null:{legacy:'',...preset(c)};
   }
   function preset(c){
     if(c.modes)return null;
     if(c.defaults)return {...JSON.parse(enc(c.defaults)),legacy:''};
     const is=key=>c.custom&&key===c.template;
+    if(is('repair')||is('words')||is('changes'))
+      return {before:['f1'],after:['f2'],uses:['f4'],budget:1,full:false,legacy:'f3'};
     if(is('revision'))
       return {before:['f1'],after:['f2'],uses:['f3','f4'],budget:1,full:false};
     if(is('pair'))
@@ -160,6 +162,7 @@ const Carry=(()=>{
         const f=q.carry.legacy;
         const missing=r.types.some(t=>t.rows.some(i=>q.hide.includes(i+'.'+f)));
         r.old=missing?{state:'open'}:refine.fixed(r,dataset(c,q),q.carry);
+        if(r.old.state==='checked')r.old.redesign=stages.redesign(r,r.old);
       }
     }
     return r;

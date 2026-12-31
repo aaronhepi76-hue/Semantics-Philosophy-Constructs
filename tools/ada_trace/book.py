@@ -21,6 +21,9 @@ CHAPTERS=[
     ('rhythm','What a rhythm requires','papers/what-a-rhythm-requires.md'),
     ('before','Before a value exists','papers/which-reading-can-wait.md'),
     ('preserve','Keep the use or the instruction?','papers/keeping-the-use.md'),
+    ('oneprocess','Can the two records coexist?','papers/one-process-two-records.md'),
+    ('orders','How the order matters','papers/when-the-records-arrive.md'),
+    ('regroup','Why split a working group?','papers/why-split-a-group.md'),
     ('guide','Using the reader','tools/ada_trace/README.md')]
 ROUTES={file:key for key,label,file in CHAPTERS}
 LABELS=['1   The partnership','2   A single Ada','3   How a connection works','4   A difference in use',
@@ -136,10 +139,11 @@ def compose():
     for i,(key,label,path) in enumerate(CHAPTERS):
         body=passage(path,key,docs)
         group={'account':'I · The theory','practice':'II · The instrument','guide':'IV · Reference'}.get(key,
-                'III · Deduction '+str(i-1)+' of 5')
+                'III · Deduction '+str(i-1)+' of '+str(len(CHAPTERS)-3))
         section='<article id="'+key+'" data-path="'+path+'"><div class="chapter-type">'+group+'</div>'+body+'</article>'
         htmlparts.append(section)
-        if i in (0,1,2,7):nav.append('<p class="menu-section">'+{0:'Account',1:'Development',2:'Five arguments',7:'Reference'}[i]+'</p>')
+        headings={0:'Account',1:'Development',2:'Mathematical arguments',len(CHAPTERS)-1:'Reference'}
+        if i in headings:nav.append('<p class="menu-section">'+headings[i]+'</p>')
         if i!=0:
             nav.append('<a href="#'+key+'">'+html.escape(label)+'</a>')
         else:

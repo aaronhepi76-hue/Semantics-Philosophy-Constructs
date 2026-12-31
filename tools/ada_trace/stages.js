@@ -135,6 +135,47 @@ const Stages=(()=>{
     const size=Math.ceil(n/m);
     return {largest:size,second:size<=40?String(2**size):'2^'+size};
   }
-  return {compare,returning};
+  // Which way can we recode? Preserving an old code asks for old(new).
+  // Using only what survived asks for new(old). Access to the original
+  // input opens a third comparison. Count old groups split by a redesign.
+  function redesign(r,old){
+    const n=r.types.length,groups=old.parts.map(g=>g.old);
+    let fromOld=null;
+    const mask=g=>g.reduce((m,i)=>m|(1<<i),0);
+    if(!old.lost.length){
+      if(r.method==='common')fromOld=r.joint.parts;
+      else fromOld=divide(groups.map(mask),permissions(r)).map(m=>bits(n,m));
+    }
+    let forced=groups.map((_,i)=>i),number=0;
+    // Keep a witness for every combination of costs among smallest rules.
+    // Minima taken separately need not belong to any single procedure.
+    const variants=new Map();
+    function assess(parts){
+      const ids=Array(n);parts.forEach((g,j)=>g.forEach(i=>{ids[i]=j}));
+      const counts=groups.map(g=>new Set(g.map(i=>ids[i])).size);
+      const changed=counts.flatMap((x,i)=>x>1?[i]:[]);
+      const side=Math.max(...counts);
+      forced=forced.filter(i=>counts[i]>1);number++;
+      const k=changed.length+','+side;
+      if(!variants.has(k))variants.set(k,{parts,split:changed,labels:side,ways:0});
+      ++variants.get(k).ways;
+    }
+    if(r.method==='common')assess(r.joint.parts);
+    else{
+      const cost=r.joint.counts;
+      function best(left,parts){
+        if(!left){assess(parts);return}
+        for(let g=left;g;g=(g-1)&left)
+          if((g&lowbit(left))&&cost[g]===1&&cost[left^g]+1===cost[left])
+            best(left^g,[...parts,bits(n,g)]);
+      }
+      best((1<<n)-1,[]);
+    }
+    const costs=[...variants.values()].sort((a,b)=>a.split.length-b.split.length||a.labels-b.labels);
+    const alternatives=costs.filter((v,i)=>!costs.slice(0,i).some(w=>w.labels<=v.labels));
+    return {fromOld,smallest:r.joint.count,number,minimal:alternatives[0],extra:alternatives.at(-1),
+      forced,alternatives,costs:costs.map(v=>[v.split.length,v.labels,v.ways])};
+  }
+  return {compare,returning,redesign};
 })();
 if(typeof module!=='undefined')module.exports=Stages;

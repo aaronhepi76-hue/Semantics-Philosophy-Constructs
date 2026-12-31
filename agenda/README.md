@@ -4,7 +4,9 @@
 
 [**Reasoning about earlier records**](ada-as-a-whole/tool.md) · [Missing entries](ada-as-a-whole/gaps.md) · [Excluded cases](ada-as-a-whole/challenge.md) · [One reader](ada-as-a-whole/one-reader.md) · [An earlier report](ada-as-a-whole/earlier-warning.md) · [Unsettled uses](ada-as-a-whole/keeping-a-choice.md) · [Recovering an old instruction](ada-as-a-whole/preserving-an-old-message.md)
 
-[What could be revealed at one fixed site?](one-output/question.md) · Keep the whole field and use the common screen alone.
+[**Can both messages be made by one process?**](ada-as-a-whole/one-process.md) · [The same question on existing records](ada-as-a-whole/return-to-the-ages.md) · [Changing a working rule](ada-as-a-whole/a-repair.md)
+
+[What could be revealed at one fixed site?](one-output/question.md) · [Answer for the specified screen](../papers/one-outlet-for-a-whole-screen.md)
 
 [Which differences survive on a shared screen?](detailed-video/raster.md) · [Optical displays](detailed-video/three.md) · [A camera recording](detailed-video/camera.md) · [A selected address](detailed-video/one-recipient.md) · [Corrections](detailed-video/extra.md) · [Results](../reports/detailed-video/README.md)
 

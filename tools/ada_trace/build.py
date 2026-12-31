@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-from library import catalogue,FILES,ROOT
+from library import catalogue,FILES,ROOT,source
 from age_proof import certify
 
 def encode(data, *, canonical=False):
@@ -27,7 +27,10 @@ def package():
     cases=catalogue()
     for c in cases:
         assert c['study'] in index
-        if c['id']=='uses':c['ageOrders']=certify(c['whole'])
+        if c['id']=='uses':
+            c['ageOrders']=certify(c['whole'])
+            c['ageEvidence']={k:source(f'experiments/late-reading/evidence/pairs/{k}.csv')
+                              for k in ['starts','later']}
         c['fingerprint']=digest(encode(c,canonical=True))
     data=dict(format='ada-inquiry-2',cases=cases,sources=dict(sorted(FILES.items())),
               logic=digest(part('reason.js')+'\n'+part('gaps.js')+'\n'+part('challenge.js')+'\n'+part('plan.js')+'\n'+part('tables.js')+'\n'+part('carry.js')+'\n'+part('examples.js')+'\n'+part('refine.js')+'\n'+part('stages.js')+'\n'+part('age-check.js')),index=index)
@@ -38,7 +41,7 @@ def html(src):
     template=part('reader.html')
     labels=json.loads(src)['cases']
     assert all(c['id'].isalnum() for c in labels)
-    template=template.replace('<!-- ROUTES -->',''.join('<span hidden id="'+c['id']+'"></span>' for c in labels) + '<span hidden id="ages"></span><span hidden id="seven"></span><span hidden id="repeated"></span><span hidden id="twogroups"></span><span hidden id="revision"></span><span hidden id="keep"></span><span hidden id="table"></span><span hidden id="bounds"></span>')
+    template=template.replace('<!-- ROUTES -->',''.join('<span hidden id="'+c['id']+'"></span>' for c in labels) + '<span hidden id="ages"></span><span hidden id="repair"></span><span hidden id="words"></span><span hidden id="changes"></span><span hidden id="regroup"></span><span hidden id="seven"></span><span hidden id="repeated"></span><span hidden id="twogroups"></span><span hidden id="revision"></span><span hidden id="keep"></span><span hidden id="table"></span><span hidden id="bounds"></span>')
     for slot,name in [('STYLE','reader.css'),('TABLES','tables.js'),('CARRY','carry.js'),('STAGES','stages.js'),('AGE_CHECK','age-check.js'),('EXAMPLES','examples.js'),('REFINE','refine.js'),('GAPS','gaps.js'),('CHALLENGE','challenge.js'),('PLAN','plan.js'),('BOUNDS','bounds.js'),('ENGINE','reason.js'),('UI','reader.js')]:
         assert template.count('/*APP_'+slot+'*/')==1
         text=part(name)
@@ -49,7 +52,7 @@ def html(src):
             text=text.replace('/*PLAN_VIEW*/',part('reader-plan.js'))
             text=text.replace('/*BOUNDS_VIEW*/',part('reader-bounds.js'))
             text=text.replace('/*TABLE_VIEW*/',part('reader-tables.js'))
-            text=text.replace('/*CARRY_VIEW*/',part('reader-carry.js')+'\n'+part('reader-refine.js')+'\n'+part('reader-stages.js')+'\n'+part('reader-ages.js'))
+            text=text.replace('/*CARRY_VIEW*/',part('reader-carry.js')+'\n'+part('reader-refine.js')+'\n'+part('reader-stages.js')+'\n'+part('reader-ages.js')+'\n'+part('reader-repair.js'))
         template=template.replace('/*APP_'+slot+'*/',text)
     for c in ['<','>','&','\u2028','\u2029']:
         src=src.replace(c,'\\u%04x'%ord(c))

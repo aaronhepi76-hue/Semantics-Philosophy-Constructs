@@ -201,3 +201,12 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .ages .permission{margin:1rem 0}
 .ages .lowerAge p,.ages .flowProof p{overflow-wrap:anywhere}
 @media(max-width:460px){.ages .picker select{font-size:1rem}.ages .follow>div{flex-basis:100%}}
+.ageMatrix{display:grid;gap:4px;margin:.8rem 0}
+.ageMatrix .pattern{display:grid;grid-template-columns:minmax(67px,1.8fr) repeat(6,1fr);gap:3px;align-items:center;font-variant-numeric:tabular-nums;font-size:.88rem}
+.ageMatrix span{text-align:center;padding:.34rem 0;border-radius:4px}
+.ageMatrix .pattern:first-child span{background:transparent;color:#33504b}
+.ageMatrix .dim{color:#667b78;background:#f5f5f1}
+.ageMatrix .zero{color:#344c48;background:#e6ebe6}
+.ageMatrix .active{color:#065347;background:#cfe8de;font-weight:650}
+.revision .smallrecord{border-bottom:1px solid #ccd8d3;margin:.45rem 0;padding:.35rem 0}
+@media(max-width:390px){.ageMatrix .pattern{font-size:.77rem;gap:2px}}

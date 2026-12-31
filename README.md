@@ -6,6 +6,8 @@
 
 [**What is an Ada, and what can emerge between Adas?**](reports/ada-as-a-whole/README.md) · [Illustrated edition with sources](reports/ada-as-a-whole/Read.html) · [Trace a claim offline](reports/ada-as-a-whole/Trace.html) · [Why the tool changed the question](reports/ada-as-a-whole/building-the-tool.md) · [Can a use survive the loss of its old message?](papers/keeping-the-use.md) · [Tools and checks](tools/ada_trace/README.md)
 
+[**What changed when the reader was built?**](papers/why-split-a-group.md) · [Making two records in succession](papers/one-process-two-records.md) · [How the order matters](papers/when-the-records-arrive.md) · [Inspect a change to the rule](reports/ada-as-a-whole/Trace.html#regroup)
+
 [**What can millions of Adas sense in a movie?**](reports/detailed-video/README.md) · [Watch one arrival](reports/detailed-video/One-arrival.html) · [Two limits](papers/where-the-picture-can-matter.md) · [Single-cell GPU survey and CPU results](experiments/ada-detail/README.md)
 
 [**Can Ada tell that two movements must differ?**](reports/common-motion/README.md) · [What the senses must supply](papers/when-motion-can-agree.md) · [Checking a shorter calculation](experiments/shared-motion/README.md)

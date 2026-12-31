@@ -485,7 +485,7 @@ function guide(){
 }
 
 $('formula').onclick=bounds;
-$('accessOrder').onclick=ages;
+$('accessOrder').onclick=()=>ages();$('rethink').onclick=()=>ages(true);
 $('guide').onclick=guide;$('save').onclick=write;$('open').onclick=()=>$('file').click();
 $('file').onchange=()=>{const f=$('file').files[0];$('file').value='';read(f)};
 $('browse').onclick=()=>{
@@ -502,13 +502,14 @@ window.matchMedia('(max-width:800px)').addEventListener('change',hideDrawer);
 $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. Selected records and stated rules. No Ada runs here.';
 function route(){
   const dest=location.hash.slice(1);
-  if(['twogroups','revision','seven','repeated'].includes(dest)){
+  if(['twogroups','revision','seven','repeated','repair','words','changes'].includes(dest)){
     if(!$('mast').firstChild)select(cases[0].id);
     paste(dest==='twogroups'?'pair':dest);
     return;
   }
   if(dest==='keep'){select('uses');tab='keep';render();window.scrollTo(0,0);return}
   if(dest==='table'){if(!$('mast').firstChild)select(cases[0].id);paste();return}
+  if(dest==='regroup'){if(!$('mast').firstChild)select('uses');ages(true);return}
   if(dest==='ages'){if(!$('mast').firstChild)select('uses');ages();return}
   if(dest==='bounds'){if(!$('mast').firstChild)select(cases[0].id);bounds();return}
   select(cases.find(x=>x.id===dest)?.id||cases[0].id);

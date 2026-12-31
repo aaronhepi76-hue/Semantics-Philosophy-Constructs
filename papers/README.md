@@ -2,13 +2,16 @@
 
 ## What is an Ada?
 
-[The account of the network](../reports/ada-as-a-whole/README.md) draws on five deductions from the earlier constructions.
+[The account of the network](../reports/ada-as-a-whole/README.md) has eight accompanying papers. The first three concern the network. The others concern access to earlier records and the procedures available to a later recipient.
 
 1. [One outlet for a whole screen](one-outlet-for-a-whole-screen.md) · What survives a clearing contact?
 2. [One chance to tell](one-chance-to-tell.md) · What if the act of reading destroys the difference?
 3. [What can a rhythm tell us?](what-a-rhythm-requires.md) · When can every one-way binary substitute be ruled out?
 4. [Which reading can wait?](which-reading-can-wait.md) · How much must be reported before the value exists?
 5. [Can the use survive the loss of the message?](keeping-the-use.md) · An earlier message, later uses and the cost of keeping an instruction.
+6. [Can the two records belong to one process?](one-process-two-records.md) · When separately adequate messages cannot follow one another.
+7. [How the order of access matters](when-the-records-arrive.md) · Six orders for consulting 5,832 archived records.
+8. [Why split a group that has never given a wrong answer?](why-split-a-group.md) · Replacing an old organisation while preserving every required use.
 
 ## Earlier papers
 

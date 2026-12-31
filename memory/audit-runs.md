@@ -531,3 +531,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Preserving a procedure](../reports/ada-as-a-whole/building-the-tool.md) at d759121. One 1.1a comparison. The two age procedures separate as claimed. Recheck challenges against visible countercases even with unrelated cells hidden. Keep the optional old instruction outside the redesign and apply the same permissions to a full command-line trace.
 
 [One process, two records](../agenda/ada-as-a-whole/one-process.md) at c772c3d. One 1.1a comparison. The update condition was already known. Test whether all individually minimal choices fail together. Specify independent access and simultaneous possibilities for the entire continuation. Recovery may be forced.
+
+[Two successive messages](../papers/one-process-two-records.md) and [the age records](../papers/when-the-records-arrive.md) at 40f630f. One 1.1a comparison. The counts, growth, and 23-to-22 correction hold. Separate verifying the supplied comparison from matching every reference to both CSVs. State the limit on late fields and that separate pairs can need different distinguishing sets.

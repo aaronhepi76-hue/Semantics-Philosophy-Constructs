@@ -11,9 +11,60 @@ const AgeCheck=(()=>{
   const unique=a=>[...new Set(a)];
   const dis=(a,b)=>a.findIndex((v,i)=>v!==null&&b[i]!==null&&v!==b[i]);
   const code=(groups)=>groups.map(g=>g.slice().sort().join('')).sort().join('/');
+  // The supplied CSVs have no multiline fields. Read them separately from
+  // the Python projection that generated the 345 groups and line lists.
+  function archive({starts,later}){
+    function rows(text,header,number){
+      const raw=text.replace(/\r\n/g,'\n').replace(/\n$/,'').split('\n');
+      yes(raw[0]===header&&raw.length===number+1,'CSV heading and row count');
+      const fields=header.split(',');
+      return raw.slice(1).map((line,i)=>{
+        const out=[];
+        for(let k=0;k<line.length;){
+          let value='';
+          if(line[k]==='"'){
+            k++;
+            while(k<line.length&&line[k]!=='"')value+=line[k++];
+            yes(line[k++]==='"','closing quote');
+          }else while(k<line.length&&line[k]!==',')value+=line[k++];
+          out.push(value);
+          if(k<line.length)yes(line[k++]===',','comma after field');
+        }
+        yes(out.length===fields.length,'CSV width at '+(i+2));
+        return Object.fromEntries(fields.map((name,j)=>[name,out[j]]));
+      });
+    }
+    const first=rows(starts,'episode,gap,source,d,immediate,received,sent',18);
+    const grid=rows(later,'first,second,kept,gap,source,d,immediate,received,sent,links,words,edit_E,edit_L,change_B_E,change_B_L',5832);
+    function ages(r){
+      const ts=t=>Array.from(t.matchAll(/[01]/g),m=>m.index);
+      const incoming=ts(r.immediate),replies=ts(r.received);
+      yes(incoming.length===2&&replies.length===2&&incoming[1]<replies[0]&&replies[1]-replies[0]===4,
+        'two openings and fixed return duration');
+      return incoming.map(t=>replies[0]-t);
+    }
+    const all=first.map((item,i)=>{
+      yes(item.episode===String(i),'preparation reference');
+      return ages(item);
+    });
+    const uniqueRows=new Set();
+    for(const r of grid){
+      const a=all[Number(r.first)],b=all[Number(r.second)];
+      yes(!!a&&!!b,'known preparations');
+      const shared=a.filter(t=>b.includes(t)).sort((x,y)=>x-y);
+      yes((shared.join(' ')||'-')===r.kept,'intersection in preparation');
+      const [e,l]=ages(r);
+      r.e=e;r.l=l;
+      r.u=r.words!==r.edit_E;r.v=r.words!==r.edit_L;
+      yes(r.u===r.links.includes('E')&&r.v===r.links.includes('L'),'fixed references and edited expressions');
+      uniqueRows.add(key([r.first,r.second,r.gap,r.source,r.d]));
+    }
+    yes(uniqueRows.size===5832,'distinct original cases');
+    return {first,grid,all};
+  }
   function verify(c){
     yes(c.id==='uses'&&c.whole.length===345,'case');
-    const data=new Map(),lines=new Set();
+    const data=new Map(),lines=new Set(),source=archive(c.ageEvidence);
     const sets=unique(c.whole.map(r=>r[0])).sort();
     yes(sets.length===23,'retained sets');
     const get=(s,e,l)=>data.get(key([s,e,l]));
@@ -23,6 +74,8 @@ const AgeCheck=(()=>{
       yes(a===s.split(' ').includes(String(e))&&b===s.split(' ').includes(String(l)),'recorded membership');
       for(const t of refs){
         yes(Number.isInteger(t)&&t>=2&&t<=5833&&!lines.has(t),'archive line');
+        const row=source.grid[t-2];
+        yes(row.kept===s&&row.e===e&&row.l===l&&row.u===a&&row.v===b,'source comparison on line '+t);
         lines.add(t);
       }
       data.set(key([s,e,l]),{s,e,l,value:2*Number(a)+Number(b),lines:refs});
@@ -78,9 +131,11 @@ const AgeCheck=(()=>{
         });
         const output=messages.findIndex(word=>answers.every((v,i)=>v===null||word[i]===String(v)));
         yes(output>=0,'no second message for a block');
-        for(const r of table.flat()){
-          yes(messages[output][r.l-1]===String(r.value),'decoder gave a wrong answer');
-          covered+=r.lines.length;
+        for(const r of table.flat())for(const t of r.lines){
+          const row=source.grid[t-2];
+          yes(group.includes(row.e)&&row.kept===s&&messages[output][row.l-1]===String(2*Number(row.u)+Number(row.v)),
+              'decoder disagrees with original edits on line '+t);
+          covered++;
         }
         records.push({i,s,answers,output,table});
       }
@@ -92,7 +147,9 @@ const AgeCheck=(()=>{
         yes(dis(a.answers,b.answers)>=0,'a pair in the lower witness can actually share');
         checks++;
       }
-      proofs.push({first,messages,records,separate,covered});
+      const item={first,messages,records,separate,covered};
+      if(certificate.earlier)item.change=repair(item,certificate.earlier);
+      proofs.push(item);
     }
     yes(!admissible.size,'missing first division');
     proofs.sort((a,b)=>a.first.length-b.first.length||a.messages.length-b.messages.length);
@@ -100,7 +157,9 @@ const AgeCheck=(()=>{
       const a=proofs.filter(r=>r.first.length===n);
       return {size:n,least:a[0].messages.length,solutions:a};
     });
-    const checked={sets,positions,get,choices,divisions,checks,totals};
+    const revisions=proofs.filter(p=>p.change);
+    yes(revisions.length===1&&code(revisions[0].first)==='48/59/6/7','earlier attempt on 48 and 59');
+    const checked={sets,positions,get,choices,divisions,checks,totals,source,revised:revisions[0]};
     // Check all access orders separately. The functions below receive
     // only the value or message available at the relevant handover.
     for(const order of ['eSl','lSe','Sel','Sle','elS','leS']){
@@ -143,13 +202,72 @@ const AgeCheck=(()=>{
       }
     };
   }
+  // One specific, adequate coding of the information at the second
+  // boundary. The old assignment is fixed by the first covering word.
+  function repair(proof,earlier){
+    const {first,records,messages}=proof;
+    yes(earlier.length===messages.length+1&&earlier.every(m=>/^[.0123]{6}$/.test(m)),'older code');
+    const all=earlier.map(()=>[]);
+    for(const [k,r]of records.entries()){
+      const before=earlier.findIndex(w=>r.answers.every((v,j)=>v===null||w[j]===String(v)));
+      yes(before>=0,'old instruction omitted a case');
+      all[before].push(k);
+    }
+    yes(all.every(g=>g.length),'every earlier label is actually assigned');
+    // Exact conflict witnesses use the rows, not unneeded replies
+    // supplied for a branch the earlier record could never reach.
+    function objection(a,b){
+      for(const x of a)for(const y of b){
+        const z=dis(records[x].answers,records[y].answers);
+        if(z>=0)return {x,y,z};
+      }
+      return null;
+    }
+    const clashes=all.map((a,i)=>all.map((b,j)=>i===j?null:objection(a,b)));
+    yes(clashes.every((row,i)=>row.every((v,j)=>i===j||v)),'two old messages can be combined');
+    // If only one old group may split, all other groups must be kept
+    // distinct. Each freed case can join any compatible group because
+    // all members of the split group already agree on common replies.
+    const moves=all.map((a,i)=>a.map(x=>({x,into:all.flatMap((b,j)=>
+      i!==j&&!objection([x],b)?[j]:[])})));
+    const options=moves.flatMap((row,i)=>row.every(r=>r.into.length)?[i]:[]);
+    yes(options.length===1,'which old group has a one-group repair');
+    const drop=options[0],tags=all.map(g=>g.slice());
+    tags[drop]=[];
+    for(const {x,into}of moves[drop]){
+      yes(into.length===1,'unique destinations');
+      tags[into[0]].push(x);
+    }
+    const next=tags.map(g=>ls.map((_,z)=>{
+      const answers=unique(g.map(x=>records[x].answers[z]).filter(v=>v!==null));
+      yes(answers.length<=1,'repair changes a required response');
+      return answers[0]??null;
+    }));
+    let count=0;
+    for(const [i,g]of tags.entries())for(const x of g)for(const t of records[x].table.flat()){
+      yes(next[i][t.l-1]===t.value,'repaired instruction on original row');
+      count+=t.lines.length;
+    }
+    yes(count===proof.covered&&tags.filter(g=>g.length).length===messages.length,'complete repair');
+    // Guards for the specific worked explanation, including the two
+    // overlap ages and the two particular incompatible destinations.
+    yes(all.length===23&&drop===3&&all[drop].length===2,'published old label');
+    const [a,b]=moves[drop];
+    yes(key([a.into,b.into])==='[[18],[22]]'&&
+        key(records[a.x].answers)==='[0,0,0,null,2,3]'&&
+        key(records[b.x].answers)==='[null,null,null,2,2,3]'&&
+        clashes[drop][18].z===3&&clashes[drop][22].z===2,'published split and witnesses');
+    return {first,earlier,all,clashes,moves,drop,tags,next,count};
+  }
   function summary(c){
     const a=verify(c);
     return {case:c.id,scope:'Examiner only. Complete retained-age grid. E age, kept set, L age. Opposite order by reflection.',
       key:'Grid entries are set, E age, L age, E changed, L changed, lines in later.csv. A first group is indexed from 0. A second message gives outcomes at L ages 1 to 6. E changed contributes 2 and L changed 1. A dot is unconstrained. Assign each (first group, set) the first compatible message. Each apart list gives equally many such contexts that cannot share.',
       allFirstDivisions:a.divisions,pairChecks:a.checks,lineChecks:a.totals,
+      repair:{note:'All array indices here count from zero. Contexts are listed in order. Each label names a list of context indices.',
+        contexts:a.revised.records.map(r=>[r.i,r.s,r.answers]),...a.revised.change},
       costs:a.choices.map(({size,least,solutions})=>({first:size,second:least,divisions:solutions.map(r=>
-        ({first:r.first,second:r.messages.length}))})),proofs:c.ageOrders,grid:c.whole};
+        ({first:r.first,second:r.messages.length}))})),proofs:c.ageOrders,grid:c.whole,source:c.ageEvidence};
   }
   return {verify,reader,summary,reflect,reverse,dis};
 })();

@@ -125,21 +125,26 @@ def proof(rows, kept, division):
     # A restriction can always reuse a message serving the full profile.
     profiles = sorted(a for a in contexts if not any(a != b and covers(b, a) for b in contexts))
     graph = [sum(1 << j for j, b in enumerate(profiles) if conflict(a, b)) for a in profiles]
-    batches = assign(graph)
+    earlier = batches = assign(graph)
     apart = separated(graph, len(batches))
     if apart is None:
         apart = next(w for k in range(len(batches)-1, 0, -1) if (w := separated(graph, k)))
         batches = extend(graph, apart)
-    code = []
-    for batch in batches:
-        record = tuple(max(profiles[i][j] for i in batch) for j in range(len(LATE)))
-        if not all(covers(record, profiles[i]) for i in batch):
-            raise ValueError('Combined messages change an answer.')
-        code.append(''.join('.' if value < 0 else str(value) for value in record))
-    if not all(any(covers(tuple(-1 if t == '.' else int(t) for t in w), a)
-                   for w in code) for a in contexts):
-        raise ValueError('Uncovered early context.')
-    return dict(first=division, messages=code, apart=[contexts[profiles[i]] for i in apart])
+    def words(parts):
+        code = []
+        for batch in parts:
+            record = tuple(max(profiles[i][j] for i in batch) for j in range(len(LATE)))
+            if not all(covers(record, profiles[i]) for i in batch):
+                raise ValueError('Combined messages change an answer.')
+            code.append(''.join('.' if value < 0 else str(value) for value in record))
+        if not all(any(covers(tuple(-1 if t == '.' else int(t) for t in w), a)
+                       for w in code) for a in contexts):
+            raise ValueError('Uncovered early context.')
+        return code
+    result = dict(first=division, messages=words(batches), apart=[contexts[profiles[i]] for i in apart])
+    if earlier is not batches:
+        result["earlier"] = words(earlier)
+    return result
 
 
 def certify(grid):

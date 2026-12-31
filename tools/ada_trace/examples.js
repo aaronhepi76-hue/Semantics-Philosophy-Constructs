@@ -19,6 +19,19 @@ const MessageExamples=(()=>{
   const repeated=['Record|Position|Two bits|Position again|Bit there',
     '1|1|00|1|0','2|1|01|1|0','3|1|10|1|1','4|1|11|1|1',
     '5|2|00|2|0','6|2|01|2|1','7|2|10|2|0','8|2|11|2|1'].join('\n');
-  return {revision,pair:pair.join('\n'),seven,repeated};
+  const repair=['Record|Early case|Later reading|Old message|Answer',
+    '1|A|left|P|0','2|B|right|P|1','3|C|right|Q|0','4|C|centre|Q|1',
+    '5|D|left|R|1','6|D|centre|R|0'].join('\n');
+  // At two positions, the two intact words depend on the new meanings.
+  const words=['Record|Word and position|Returning position and bit|Old word|Answer'];
+  for(const word of ['00','01','10','11'])for(const i of [0,1])for(const b of [0,1])
+    words.push([words.length,word+' at '+(i+1), (i+1)+' with '+b,word,Number(word[i])^b].join('|'));
+  // A late mark for each forbidden pair. Its two cases give opposite replies.
+  const changes=['Record|Early case|Late mark|Old message|Answer'];
+  const edges=['X Y','X Z','Y Z','U Y','U Z','V X','V Z','W X','W D','D Z'];
+  const old={X:'1',Y:'2',Z:'3',D:'2',U:'A',V:'A',W:'A'};
+  for(const edge of edges)edge.split(' ').forEach((x,i)=>
+    changes.push([changes.length,x,edge.replace(' ',''),old[x],i].join('|')));
+  return {revision,pair:pair.join('\n'),seven,repeated,repair,words:words.join('\n'),changes:changes.join('\n')};
 })();
 if(typeof module!=='undefined')module.exports=MessageExamples;

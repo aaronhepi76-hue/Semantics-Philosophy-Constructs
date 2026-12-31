@@ -690,3 +690,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Two records · c772c3d | Caught | The old rise and new rise split in late-table.md admits the reduction H₀, H₁, L with late H/L. Separate 2 and 2, sequential 2 then 3. |
 | Two records · c772c3d | Missed | Complete coverage of every pair of fields can coexist with separate binary minima and a 2 then 3 requirement. Seven rows suffice. |
 | Two records · c772c3d | Missed | Common late possibilities within each middle reading suffice for composition even when they differ between middle readings. |
+| Two records · 40f630f | Missed | Replace every empty retained set and matching witness label with 0 10. The grid passes the checker. |
+| Two records · 40f630f | Missed | Use Value A as a seventh late field in the two-group table. Nine early combinations meet the stated limit. Keep returns limit. |
+| Two records · 40f630f | Missed | For 15 age pairs a single retained set gives at most four answer pairs. Separating sets can differ. |
