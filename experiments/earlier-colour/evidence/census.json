@@ -1,0 +1,824 @@
+{
+  "key": {
+    "factors": "Nonempty stretches per incomplete run after deleting the targets.",
+    "full_cycles": "Count occupied earlier step-two cycles, including both on even rings.",
+    "groups": "Fixed earlier mask and target subset, including the empty subset.",
+    "masks": "Integers, place zero in the low bit.",
+    "one_short": "Selected exact counts. Each film is [earlier, later, sources at 0].",
+    "radii": "eligible and exact use k lights. range pools 2 through k."
+  },
+  "rings": [
+    {
+      "by_full_cycle_count": {
+        "0": {
+          "earlier": 127,
+          "films": 841,
+          "groups": 288,
+          "groups_testing_full_cycle": 0,
+          "movements": 841
+        },
+        "1": {
+          "earlier": 1,
+          "films": 1,
+          "groups": 1,
+          "groups_testing_full_cycle": 0,
+          "movements": 2
+        }
+      },
+      "films": 842,
+      "groups_by_patterns": {
+        "1": 128,
+        "2": 147,
+        "3": 14
+      },
+      "maximum_example": {
+        "earlier": 106,
+        "factors": [
+          3
+        ],
+        "films": 3,
+        "patterns": 3,
+        "red": 34,
+        "targets": 17
+      },
+      "movements": 843,
+      "n": 7,
+      "one_short": [
+        {
+          "k": 2,
+          "pair": [
+            [
+              66,
+              33,
+              2
+            ],
+            [
+              66,
+              5,
+              64
+            ]
+          ],
+          "radius": 1,
+          "view": "local"
+        },
+        {
+          "k": 5,
+          "pair": [
+            [
+              110,
+              109,
+              2
+            ],
+            [
+              118,
+              109,
+              64
+            ]
+          ],
+          "radius": 2,
+          "view": "local"
+        },
+        {
+          "k": 6,
+          "pair": [
+            [
+              126,
+              111,
+              2
+            ],
+            [
+              126,
+              119,
+              64
+            ]
+          ],
+          "radius": 2,
+          "view": "local"
+        },
+        {
+          "k": 5,
+          "pair": [
+            [
+              110,
+              109,
+              2
+            ],
+            [
+              118,
+              109,
+              64
+            ]
+          ],
+          "radius": 2,
+          "view": "whole_B"
+        }
+      ],
+      "radii": [
+        {
+          "eligible": 2,
+          "exact_local": 2,
+          "exact_whole_B": 0,
+          "k": 2,
+          "range_local": 2,
+          "range_whole_B": 0
+        },
+        {
+          "eligible": 14,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 3,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 32,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 4,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 26,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 5,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 6,
+          "exact_local": 3,
+          "exact_whole_B": 0,
+          "k": 6,
+          "range_local": 3,
+          "range_whole_B": 3
+        }
+      ]
+    },
+    {
+      "by_full_cycle_count": {
+        "0": {
+          "earlier": 225,
+          "films": 2025,
+          "groups": 489,
+          "groups_testing_full_cycle": 0,
+          "movements": 2025
+        },
+        "1": {
+          "earlier": 30,
+          "films": 90,
+          "groups": 160,
+          "groups_testing_full_cycle": 130,
+          "movements": 180
+        },
+        "2": {
+          "earlier": 1,
+          "films": 1,
+          "groups": 1,
+          "groups_testing_full_cycle": 0,
+          "movements": 4
+        }
+      },
+      "films": 2116,
+      "groups_by_patterns": {
+        "1": 386,
+        "2": 224,
+        "4": 40
+      },
+      "maximum_example": {
+        "earlier": 180,
+        "factors": [
+          2,
+          2
+        ],
+        "films": 4,
+        "patterns": 4,
+        "red": 144,
+        "targets": 72
+      },
+      "movements": 2209,
+      "n": 8,
+      "one_short": [
+        {
+          "k": 2,
+          "pair": [
+            [
+              130,
+              65,
+              2
+            ],
+            [
+              130,
+              5,
+              128
+            ]
+          ],
+          "radius": 1,
+          "view": "local"
+        },
+        {
+          "k": 6,
+          "pair": [
+            [
+              238,
+              221,
+              130
+            ],
+            [
+              246,
+              237,
+              128
+            ]
+          ],
+          "radius": 2,
+          "view": "local"
+        },
+        {
+          "k": 6,
+          "pair": [
+            [
+              222,
+              237,
+              2
+            ],
+            [
+              246,
+              237,
+              128
+            ]
+          ],
+          "radius": 2,
+          "view": "whole_B"
+        }
+      ],
+      "radii": [
+        {
+          "eligible": 2,
+          "exact_local": 2,
+          "exact_whole_B": 0,
+          "k": 2,
+          "range_local": 2,
+          "range_whole_B": 0
+        },
+        {
+          "eligible": 18,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 3,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 57,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 4,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 74,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 5,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 34,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 6,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 4,
+          "exact_local": 0,
+          "exact_whole_B": 0,
+          "k": 7,
+          "range_local": 3,
+          "range_whole_B": 3
+        }
+      ]
+    },
+    {
+      "by_full_cycle_count": {
+        "0": {
+          "earlier": 511,
+          "films": 5776,
+          "groups": 1459,
+          "groups_testing_full_cycle": 0,
+          "movements": 5776
+        },
+        "1": {
+          "earlier": 1,
+          "films": 1,
+          "groups": 1,
+          "groups_testing_full_cycle": 0,
+          "movements": 2
+        }
+      },
+      "films": 5777,
+      "groups_by_patterns": {
+        "1": 512,
+        "2": 765,
+        "3": 144,
+        "4": 36,
+        "8": 3
+      },
+      "maximum_example": {
+        "earlier": 438,
+        "factors": [
+          2,
+          2,
+          2
+        ],
+        "films": 8,
+        "patterns": 8,
+        "red": 146,
+        "targets": 73
+      },
+      "movements": 5778,
+      "n": 9,
+      "one_short": [
+        {
+          "k": 2,
+          "pair": [
+            [
+              258,
+              129,
+              2
+            ],
+            [
+              258,
+              5,
+              256
+            ]
+          ],
+          "radius": 1,
+          "view": "local"
+        },
+        {
+          "k": 7,
+          "pair": [
+            [
+              494,
+              445,
+              2
+            ],
+            [
+              478,
+              445,
+              256
+            ]
+          ],
+          "radius": 3,
+          "view": "local"
+        },
+        {
+          "k": 8,
+          "pair": [
+            [
+              510,
+              495,
+              2
+            ],
+            [
+              510,
+              479,
+              256
+            ]
+          ],
+          "radius": 3,
+          "view": "local"
+        },
+        {
+          "k": 7,
+          "pair": [
+            [
+              494,
+              445,
+              2
+            ],
+            [
+              478,
+              445,
+              256
+            ]
+          ],
+          "radius": 3,
+          "view": "whole_B"
+        }
+      ],
+      "radii": [
+        {
+          "eligible": 2,
+          "exact_local": 2,
+          "exact_whole_B": 0,
+          "k": 2,
+          "range_local": 2,
+          "range_whole_B": 0
+        },
+        {
+          "eligible": 22,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 3,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 92,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 4,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 182,
+          "exact_local": 4,
+          "exact_whole_B": 4,
+          "k": 5,
+          "range_local": 4,
+          "range_whole_B": 4
+        },
+        {
+          "eligible": 172,
+          "exact_local": 4,
+          "exact_whole_B": 4,
+          "k": 6,
+          "range_local": 4,
+          "range_whole_B": 4
+        },
+        {
+          "eligible": 68,
+          "exact_local": 4,
+          "exact_whole_B": 4,
+          "k": 7,
+          "range_local": 4,
+          "range_whole_B": 4
+        },
+        {
+          "eligible": 8,
+          "exact_local": 4,
+          "exact_whole_B": 0,
+          "k": 8,
+          "range_local": 4,
+          "range_whole_B": 4
+        }
+      ]
+    },
+    {
+      "by_full_cycle_count": {
+        "0": {
+          "earlier": 961,
+          "films": 14641,
+          "groups": 2796,
+          "groups_testing_full_cycle": 0,
+          "movements": 14641
+        },
+        "1": {
+          "earlier": 62,
+          "films": 242,
+          "groups": 484,
+          "groups_testing_full_cycle": 422,
+          "movements": 484
+        },
+        "2": {
+          "earlier": 1,
+          "films": 1,
+          "groups": 1,
+          "groups_testing_full_cycle": 0,
+          "movements": 4
+        }
+      },
+      "films": 14884,
+      "groups_by_patterns": {
+        "1": 1446,
+        "2": 1400,
+        "3": 80,
+        "4": 335,
+        "6": 20
+      },
+      "maximum_example": {
+        "earlier": 874,
+        "factors": [
+          2,
+          3
+        ],
+        "films": 6,
+        "patterns": 6,
+        "red": 290,
+        "targets": 145
+      },
+      "movements": 15129,
+      "n": 10,
+      "one_short": [
+        {
+          "k": 2,
+          "pair": [
+            [
+              514,
+              257,
+              2
+            ],
+            [
+              514,
+              5,
+              512
+            ]
+          ],
+          "radius": 1,
+          "view": "local"
+        },
+        {
+          "k": 8,
+          "pair": [
+            [
+              1006,
+              989,
+              514
+            ],
+            [
+              990,
+              957,
+              512
+            ]
+          ],
+          "radius": 3,
+          "view": "local"
+        },
+        {
+          "k": 8,
+          "pair": [
+            [
+              894,
+              957,
+              2
+            ],
+            [
+              990,
+              957,
+              512
+            ]
+          ],
+          "radius": 2,
+          "view": "whole_B"
+        }
+      ],
+      "radii": [
+        {
+          "eligible": 2,
+          "exact_local": 2,
+          "exact_whole_B": 0,
+          "k": 2,
+          "range_local": 2,
+          "range_whole_B": 0
+        },
+        {
+          "eligible": 26,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 3,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 134,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 4,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 347,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 5,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 470,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 6,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 311,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 7,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 80,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 8,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 5,
+          "exact_local": 0,
+          "exact_whole_B": 0,
+          "k": 9,
+          "range_local": 4,
+          "range_whole_B": 3
+        }
+      ]
+    },
+    {
+      "by_full_cycle_count": {
+        "0": {
+          "earlier": 2047,
+          "films": 39601,
+          "groups": 7371,
+          "groups_testing_full_cycle": 0,
+          "movements": 39601
+        },
+        "1": {
+          "earlier": 1,
+          "films": 1,
+          "groups": 1,
+          "groups_testing_full_cycle": 0,
+          "movements": 2
+        }
+      },
+      "films": 39602,
+      "groups_by_patterns": {
+        "1": 2048,
+        "2": 3751,
+        "3": 946,
+        "4": 572,
+        "8": 55
+      },
+      "maximum_example": {
+        "earlier": 1460,
+        "factors": [
+          2,
+          2,
+          2
+        ],
+        "films": 8,
+        "patterns": 8,
+        "red": 1168,
+        "targets": 584
+      },
+      "movements": 39603,
+      "n": 11,
+      "one_short": [
+        {
+          "k": 2,
+          "pair": [
+            [
+              1026,
+              513,
+              2
+            ],
+            [
+              1026,
+              5,
+              1024
+            ]
+          ],
+          "radius": 1,
+          "view": "local"
+        },
+        {
+          "k": 9,
+          "pair": [
+            [
+              1982,
+              1981,
+              2
+            ],
+            [
+              2014,
+              1981,
+              1024
+            ]
+          ],
+          "radius": 4,
+          "view": "local"
+        },
+        {
+          "k": 10,
+          "pair": [
+            [
+              2046,
+              1983,
+              2
+            ],
+            [
+              2046,
+              2015,
+              1024
+            ]
+          ],
+          "radius": 4,
+          "view": "local"
+        },
+        {
+          "k": 9,
+          "pair": [
+            [
+              1982,
+              1981,
+              2
+            ],
+            [
+              2014,
+              1981,
+              1024
+            ]
+          ],
+          "radius": 4,
+          "view": "whole_B"
+        }
+      ],
+      "radii": [
+        {
+          "eligible": 2,
+          "exact_local": 2,
+          "exact_whole_B": 0,
+          "k": 2,
+          "range_local": 2,
+          "range_whole_B": 0
+        },
+        {
+          "eligible": 30,
+          "exact_local": 3,
+          "exact_whole_B": 3,
+          "k": 3,
+          "range_local": 3,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 184,
+          "exact_local": 4,
+          "exact_whole_B": 3,
+          "k": 4,
+          "range_local": 4,
+          "range_whole_B": 3
+        },
+        {
+          "eligible": 594,
+          "exact_local": 5,
+          "exact_whole_B": 5,
+          "k": 5,
+          "range_local": 5,
+          "range_whole_B": 5
+        },
+        {
+          "eligible": 1082,
+          "exact_local": 5,
+          "exact_whole_B": 5,
+          "k": 6,
+          "range_local": 5,
+          "range_whole_B": 5
+        },
+        {
+          "eligible": 1106,
+          "exact_local": 5,
+          "exact_whole_B": 5,
+          "k": 7,
+          "range_local": 5,
+          "range_whole_B": 5
+        },
+        {
+          "eligible": 592,
+          "exact_local": 5,
+          "exact_whole_B": 5,
+          "k": 8,
+          "range_local": 5,
+          "range_whole_B": 5
+        },
+        {
+          "eligible": 140,
+          "exact_local": 5,
+          "exact_whole_B": 5,
+          "k": 9,
+          "range_local": 5,
+          "range_whole_B": 5
+        },
+        {
+          "eligible": 10,
+          "exact_local": 5,
+          "exact_whole_B": 0,
+          "k": 10,
+          "range_local": 5,
+          "range_whole_B": 5
+        }
+      ]
+    }
+  ]
+}

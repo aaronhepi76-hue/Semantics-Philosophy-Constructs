@@ -19,6 +19,7 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'earlier-colour': rows('census', 'comparison', 'use', 'physical_reference', 'two_replays'),
     'return-order': rows('selection', 'coverage', 'contacts', 'fractions_check',
                             'independent', 'barrier', 'orders', 'redirect', 'later',
                             'passage_reference', 'compare_order'),

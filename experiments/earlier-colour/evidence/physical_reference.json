@@ -1,0 +1,594 @@
+{
+  "checked_rounds": [
+    "R",
+    "R+2"
+  ],
+  "colourings": 999,
+  "eight": {
+    "first_B12_drive": "1",
+    "hidden_change_1357_0246": [
+      [
+        "D1-0r",
+        "D1-2r",
+        "D3-2b",
+        "D3-4b",
+        "D5-4r",
+        "D5-6r",
+        "D7-0b",
+        "D7-6b"
+      ],
+      [
+        "D1-0b",
+        "D1-2b",
+        "D3-2r",
+        "D3-4r",
+        "D5-4b",
+        "D5-6b",
+        "D7-0r",
+        "D7-6r"
+      ]
+    ],
+    "read_B12_drive": "1/108",
+    "red_3_Y_by_round": [
+      [
+        "Y0b",
+        "Y2b",
+        "Y2r",
+        "Y4b",
+        "Y4r"
+      ],
+      [
+        "Y0b",
+        "Y2r",
+        "Y4b"
+      ],
+      [
+        "Y0b",
+        "Y2r",
+        "Y4b"
+      ]
+    ],
+    "second_F32_drive": "2",
+    "shared_receipt": [
+      "Y0b",
+      "Y0r",
+      "Y2b",
+      "Y2r",
+      "Y4b",
+      "Y4r",
+      "Y6b",
+      "Y6r"
+    ]
+  },
+  "films": [
+    {
+      "F_added_next": [
+        "F1-0"
+      ],
+      "blue_deliveries": [
+        "D1-0b"
+      ],
+      "colours": 2,
+      "first_complete_B": 0,
+      "first_complete_F": 1,
+      "later": [
+        0
+      ],
+      "n": 4,
+      "old": [
+        1
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 0
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [],
+      "colours": 1,
+      "first_complete_B": 0,
+      "first_complete_F": 0,
+      "later": [],
+      "n": 8,
+      "old": [],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-0b",
+        "D3-2b"
+      ],
+      "colours": 4,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        0,
+        2
+      ],
+      "n": 8,
+      "old": [
+        1,
+        3
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-2b",
+        "D3-4b"
+      ],
+      "colours": 4,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        2,
+        4
+      ],
+      "n": 8,
+      "old": [
+        1,
+        3
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [
+        "F1-2"
+      ],
+      "blue_deliveries": [
+        "D1-2b",
+        "D3-4b",
+        "D7-0b"
+      ],
+      "colours": 8,
+      "first_complete_B": 1,
+      "first_complete_F": 2,
+      "later": [
+        0,
+        2,
+        4
+      ],
+      "n": 8,
+      "old": [
+        1,
+        3,
+        7
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [
+        "F3-2"
+      ],
+      "blue_deliveries": [
+        "D1-0b",
+        "D3-2b",
+        "D5-4b"
+      ],
+      "colours": 8,
+      "first_complete_B": 1,
+      "first_complete_F": 2,
+      "later": [
+        0,
+        2,
+        4
+      ],
+      "n": 8,
+      "old": [
+        1,
+        3,
+        5
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [
+        "F3-4"
+      ],
+      "blue_deliveries": [
+        "D1-2b",
+        "D3-4b",
+        "D5-6b"
+      ],
+      "colours": 8,
+      "first_complete_B": 1,
+      "first_complete_F": 2,
+      "later": [
+        2,
+        4,
+        6
+      ],
+      "n": 8,
+      "old": [
+        1,
+        3,
+        5
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-0b",
+        "D1-2b",
+        "D3-2b",
+        "D3-4b",
+        "D5-4b",
+        "D5-6b",
+        "D7-0b",
+        "D7-6b"
+      ],
+      "colours": 16,
+      "first_complete_B": 0,
+      "first_complete_F": 0,
+      "later": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "n": 8,
+      "old": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D0-1b",
+        "D0-7b",
+        "D1-0b",
+        "D1-2b",
+        "D2-1b",
+        "D2-3b",
+        "D3-2b",
+        "D3-4b",
+        "D4-3b",
+        "D4-5b",
+        "D5-4b",
+        "D5-6b",
+        "D6-5b",
+        "D6-7b",
+        "D7-0b",
+        "D7-6b"
+      ],
+      "colours": 256,
+      "first_complete_B": 0,
+      "first_complete_F": 0,
+      "later": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "n": 8,
+      "old": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pairs_changed_after_extra": false,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [
+        "F5-4"
+      ],
+      "blue_deliveries": [
+        "D1-0b",
+        "D3-2b",
+        "D5-4b",
+        "D7-6b",
+        "D9-8b"
+      ],
+      "colours": 32,
+      "first_complete_B": 2,
+      "first_complete_F": 3,
+      "later": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "n": 12,
+      "old": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 2
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-0b",
+        "D10-11b",
+        "D12-13b",
+        "D15-14b",
+        "D3-2b",
+        "D5-4b",
+        "D6-7b",
+        "D8-9b"
+      ],
+      "colours": 256,
+      "first_complete_B": 2,
+      "first_complete_F": 2,
+      "later": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        11,
+        13,
+        14
+      ],
+      "n": 16,
+      "old": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 3
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-2b",
+        "D10-9b",
+        "D12-11b",
+        "D14-13b",
+        "D15-0b",
+        "D3-4b",
+        "D5-6b",
+        "D8-7b"
+      ],
+      "colours": 256,
+      "first_complete_B": 2,
+      "first_complete_F": 2,
+      "later": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11,
+        13
+      ],
+      "n": 16,
+      "old": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        12,
+        14,
+        15
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 3
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D0-1b",
+        "D2-0b"
+      ],
+      "colours": 4,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        0,
+        1
+      ],
+      "n": 3,
+      "old": [
+        0,
+        2
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 1
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D0-1b",
+        "D1-2b",
+        "D2-3b",
+        "D4-0b"
+      ],
+      "colours": 16,
+      "first_complete_B": 2,
+      "first_complete_F": 2,
+      "later": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n": 5,
+      "old": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 2
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D0-1b",
+        "D1-2b",
+        "D2-3b",
+        "D3-4b",
+        "D4-5b",
+        "D6-0b"
+      ],
+      "colours": 64,
+      "first_complete_B": 3,
+      "first_complete_F": 3,
+      "later": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "n": 7,
+      "old": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 3
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-0b",
+        "D3-2b",
+        "D6-5b",
+        "D8-7b"
+      ],
+      "colours": 16,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        0,
+        2,
+        5,
+        7
+      ],
+      "n": 10,
+      "old": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 2
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-0b",
+        "D3-2b",
+        "D6-7b",
+        "D8-9b"
+      ],
+      "colours": 16,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        0,
+        2,
+        7,
+        9
+      ],
+      "n": 10,
+      "old": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 2
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-2b",
+        "D3-4b",
+        "D6-5b",
+        "D8-7b"
+      ],
+      "colours": 16,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "n": 10,
+      "old": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 2
+    },
+    {
+      "F_added_next": [],
+      "blue_deliveries": [
+        "D1-2b",
+        "D3-4b",
+        "D6-7b",
+        "D8-9b"
+      ],
+      "colours": 16,
+      "first_complete_B": 1,
+      "first_complete_F": 1,
+      "later": [
+        2,
+        4,
+        7,
+        9
+      ],
+      "n": 10,
+      "old": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "pairs_changed_after_extra": true,
+      "rounds": 2
+    }
+  ]
+}
