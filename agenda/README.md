@@ -1,5 +1,9 @@
 # What should we try next?
 
+## What could a division between simultaneous lights change?
+
+[Question and prior claims](simultaneous-lights/question.md)
+
 ## Can a field use relative direction?
 
 [The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md) · [Proposed explanation](movement-field/around.md) · [Five helpers](movement-field/five.md) · [Lower bound](movement-field/cut.md) · [Possible defeats](movement-field/refute.md) · [Revised controls](movement-field/tighten.md)

@@ -1,0 +1,19 @@
+# What could a division between two lights actually change?
+
+31 December 2026 · Question for review. [Boundary in the camera](../../reports/video/README.md) · [Successive contacts in the changing field](../../reports/movement-field/README.md) · [Earlier assignment problem](../../reports/sensing-reorganised/next.md) · [A pair relation that can disappear](../../reports/representation/pictures.md)
+
+The earlier camera could use a division to change which two brightness values it compared. It had a supplied rule linking rows to a common movement. The changing field has now used a relation between steps in successive pictures of single places. Four pictures were already separated in time. On the ordinary rule, simultaneous pulses share the same unit of change. Combining two lit positions into one picture is a different input.
+
+**Can the changing field use the relative movement of simultaneous lights to determine whether a later effect at one place also affects an equally bright neighbour? What would count as a boundary for such a field?**
+
+## Three questions to keep apart
+
+1. What information is available? Start from two successive simultaneous binary pictures. A place is lit or dark. Can a difference between how two lights move already be recovered, given an explicit set of permitted histories? Is the claim about image change, physical movement, or persistence of the same individuals? Could exactly the same pictures be produced with a different division? What changes on allowing replacements, overlap, missed pictures or a stationary light?
+2. Which differences can the field itself make effective? Consider the existing rule and a prepared layout, with no labels for the moving lights, directions, grouping, answer, or which neighbour should be affected. Distinguish two lights in one row from one in each of two rows. In one row, no pairing of the two simultaneous flashes is given. With two rows, a rule forbidding changes of row can already do considerable work. Test which spatial and temporal distinctions each construction supplies. Does it even matter which picture came first for the proposed use? A side-specific or time-directed result requires a reference.
+3. What does the result contribute? A fixed response at a helper could distinguish whole films. That alone does not separate two neighbouring places in use. Seek an effect on subsequent activity which varies with **which** places were together. Could it change a relation of two equal neighbours even with the same final picture and the same later contact? What can distinguish a local division from a single signal enabling or suppressing every connection at once? With only two selected lights such accounts may be indistinguishable. A third place or simultaneous second comparison may matter.
+
+## Conditions worth retaining
+
+No answers, movement examples, goals or feedback are to be sent to the sites. Give the same contacts at each relevant stage across films except for actual readings or a separately identified later input. If the examiner supplies the two places to compare, the action of a test signal, a division into rows or a trusted movement law, state exactly which claim that precludes. Allow symmetric shifts and reflections. Require a confrontation with the forced-contact order loss and at least one ambiguous or contrary case. Keep any result about what an examiner could calculate apart from the pulses and later uses of the receiver.
+
+This asks whether automatic organisation can make a difference to other activity. There is no presumption that a boundary is an object, a line of contrast, a unique explanation or a necessary first stage in every agent. A later investigation may ask whether a provisionally formed division changes how a subsequent displacement is registered. Do not treat the use of a boundary and its origin as interchangeable.
