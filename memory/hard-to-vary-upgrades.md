@@ -611,3 +611,7 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Directed return · 6bf57e4 | Caught | At sixteen after 26 or 27 side returns, compare block eight on two unedited histories. The x row is identical. Only 27 also sends o and suppresses x. |
 | Directed return · 6bf57e4 | Missed | At twenty-five after 35 returns, o and the outside entries tie at zero after ten groups of 24. The next single response leaves u at zero. |
 | Directed return · 6bf57e4 | Missed | At the first effect on x, excluding a alone always preserves the response. Excluding u alone removes it. |
+| Directed return · aa99783 | Missed | At sixteen, 25 and 26 both first select 2 on block eight. The two later middles are 3 then 4 versus 3 then {2,4}. |
+| Directed return · aa8348a | Missed | After 290 returns, use p at every third contact. The centre gains 22 earlier units. Block 30 gives {1,2} in place of 2. |
+| Directed return · aa8348a | Missed | At 414 returns, 0 also receives from 3. Withhold 3 to 2, and 0 and 4 continue. Also withhold 3 to 0, and 4 alone cannot continue. |
+| Directed return · aa8348a | Caught | At sixteen, one return, after 15 the intact successor at 0 is already quiet. Earlier interruptions test necessity only while a successor is live. |
