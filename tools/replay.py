@@ -20,6 +20,7 @@ def rows(*names):
 # A missing filename means the study has a verifier of its own.
 JOBS = {
     'ada-detail': rows('witness', 'test_journal', 'sanity'),
+    'video-arrivals': rows('contacts', 'test_journal', 'paired_rows', 'check_release'),
     'shared-motion': rows('board_exam', 'beyond', 'pictures', 'grid', 'headings', 'effect', 'bypass'),
     'directions': rows('witness', 'alternate', 'source_trials', 'distance', 'paired',
                        'checks_faces', 'exchange', 'reconstruct', 'kinds', 'symmetry', 'action',
@@ -224,6 +225,12 @@ def repeat(name, verbose=False):
                 needed.append('memory_cases.py')
             for filename in needed:
                 source = Path('new-switch/evidence') / filename
+                target = directory.parent / source
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(STUDIES / source, target)
+        if name == 'video-arrivals':
+            for filename in ('pixels.json', 'camera.json'):
+                source = Path('ada-detail/evidence') / filename
                 target = directory.parent / source
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(STUDIES / source, target)

@@ -1,0 +1,3957 @@
+{
+  "source": "c08ce210793f6b3d9b3706abc2ad1b9fbb59df1ca0a69738955a3edb177459fa",
+  "grey": "4297ea2a2d86f0f95b13c07c0e2d15c7d4489d9dbff7b3439f3d610ac64bfec2",
+  "one": {
+    "spacing": 1,
+    "matched": 562664,
+    "addresses": [
+      {
+        "x": 381,
+        "y": 525,
+        "different_raw_contacts": 350,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 42,
+          "site": "N",
+          "light": [
+            150,
+            127
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 42,
+          "site": "N",
+          "light": [
+            150,
+            127
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 42,
+        "different_firing_times": 12,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          -24,
+          -24,
+          -24,
+          -24,
+          -24,
+          -24
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 384,
+        "y": 525,
+        "different_raw_contacts": 356,
+        "changed_deliveries": 192,
+        "exposed": 192,
+        "first_delivery": {
+          "t": 42,
+          "site": "N",
+          "light": [
+            150,
+            129
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 42,
+          "site": "N",
+          "light": [
+            150,
+            129
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 42,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          -12,
+          -12,
+          -12,
+          -12,
+          -12,
+          -12
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 525,
+        "y": 556,
+        "different_raw_contacts": 354,
+        "changed_deliveries": 192,
+        "exposed": 192,
+        "first_delivery": {
+          "t": 15,
+          "site": "N",
+          "light": [
+            132,
+            135
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            1
+          ]
+        },
+        "first_exposure": {
+          "t": 15,
+          "site": "N",
+          "light": [
+            132,
+            135
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            1
+          ]
+        },
+        "first_firing_difference": 15,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          68,
+          68,
+          68,
+          68,
+          68,
+          68
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 1882,
+        "y": 595,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "N",
+          "light": [
+            158,
+            164
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            1,
+            1
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      }
+    ]
+  },
+  "four": {
+    "spacing": 4,
+    "matched": 509604,
+    "addresses": [
+      {
+        "x": 504,
+        "y": 455,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 46,
+        "exposed": 46,
+        "first_delivery": {
+          "t": 2,
+          "site": "W",
+          "light": [
+            148,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 2,
+          "site": "W",
+          "light": [
+            148,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 2,
+        "different_firing_times": 46,
+        "available": 4,
+        "usable": true,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          -276,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 504,
+        "y": 456,
+        "different_raw_contacts": 374,
+        "changed_deliveries": 46,
+        "exposed": 46,
+        "first_delivery": {
+          "t": 2,
+          "site": "W",
+          "light": [
+            148,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 2,
+          "site": "W",
+          "light": [
+            148,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 2,
+        "different_firing_times": 46,
+        "available": 4,
+        "usable": true,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          -276,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 506,
+        "y": 457,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 4,
+          "site": "S",
+          "light": [
+            143,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 4,
+          "site": "S",
+          "light": [
+            143,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 4,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 507,
+        "y": 457,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 90,
+        "exposed": 90,
+        "first_delivery": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            142,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            142,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 3,
+        "different_firing_times": 90,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 515,
+        "y": 457,
+        "different_raw_contacts": 354,
+        "changed_deliveries": 139,
+        "exposed": 139,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            145,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            145,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 2,
+        "different_firing_times": 94,
+        "available": 4,
+        "usable": true,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          -264,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 504,
+        "y": 458,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 90,
+        "exposed": 90,
+        "first_delivery": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            143,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            143,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 3,
+        "different_firing_times": 90,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 505,
+        "y": 458,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 90,
+        "exposed": 90,
+        "first_delivery": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            143,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            143,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 3,
+        "different_firing_times": 90,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 510,
+        "y": 458,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 4,
+          "site": "S",
+          "light": [
+            142,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 4,
+          "site": "S",
+          "light": [
+            142,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 4,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": true,
+        "changed_immediate_bits": 270725,
+        "final_change_sixths": [
+          0,
+          -276,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 511,
+        "y": 458,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 90,
+        "exposed": 90,
+        "first_delivery": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            145,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 3,
+          "site": "S",
+          "light": [
+            145,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 3,
+        "different_firing_times": 90,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 512,
+        "y": 458,
+        "different_raw_contacts": 358,
+        "changed_deliveries": 92,
+        "exposed": 92,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            145,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            145,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 2,
+        "different_firing_times": 92,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 513,
+        "y": 459,
+        "different_raw_contacts": 350,
+        "changed_deliveries": 91,
+        "exposed": 91,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            144,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            144,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 2,
+        "different_firing_times": 91,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 514,
+        "y": 459,
+        "different_raw_contacts": 358,
+        "changed_deliveries": 91,
+        "exposed": 91,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            144,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            144,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 2,
+        "different_firing_times": 91,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 347,
+        "y": 522,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 44,
+          "site": "S",
+          "light": [
+            148,
+            132
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 44,
+          "site": "S",
+          "light": [
+            148,
+            132
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 44,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 351,
+        "y": 526,
+        "different_raw_contacts": 358,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 44,
+          "site": "N",
+          "light": [
+            149,
+            131
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 44,
+          "site": "N",
+          "light": [
+            149,
+            131
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 44,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 352,
+        "y": 527,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 11,
+        "exposed": 11,
+        "first_delivery": {
+          "t": 42,
+          "site": "N",
+          "light": [
+            150,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 42,
+          "site": "N",
+          "light": [
+            150,
+            130
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 42,
+        "different_firing_times": 11,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 351,
+        "y": 532,
+        "different_raw_contacts": 358,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 44,
+          "site": "S",
+          "light": [
+            148,
+            131
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 44,
+          "site": "S",
+          "light": [
+            148,
+            131
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 44,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 893,
+        "y": 540,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 8,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            50,
+            74
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 352,
+        "y": 543,
+        "different_raw_contacts": 356,
+        "changed_deliveries": 48,
+        "exposed": 48,
+        "first_delivery": {
+          "t": 42,
+          "site": "E",
+          "light": [
+            151,
+            128
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 42,
+          "site": "E",
+          "light": [
+            151,
+            128
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 42,
+        "different_firing_times": 48,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": true
+      },
+      {
+        "x": 395,
+        "y": 561,
+        "different_raw_contacts": 360,
+        "changed_deliveries": 79,
+        "exposed": 79,
+        "first_delivery": {
+          "t": 8,
+          "site": "N",
+          "light": [
+            122,
+            123
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 8,
+          "site": "N",
+          "light": [
+            122,
+            123
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 8,
+        "different_firing_times": 79,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 396,
+        "y": 561,
+        "different_raw_contacts": 356,
+        "changed_deliveries": 81,
+        "exposed": 81,
+        "first_delivery": {
+          "t": 7,
+          "site": "N",
+          "light": [
+            124,
+            123
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_exposure": {
+          "t": 7,
+          "site": "N",
+          "light": [
+            124,
+            123
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            1,
+            0
+          ]
+        },
+        "first_firing_difference": 7,
+        "different_firing_times": 81,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1175,
+        "y": 564,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 1,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "N",
+          "light": [
+            163,
+            204
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            1,
+            1
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 894,
+        "y": 573,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 6,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "W",
+          "light": [
+            85,
+            54
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 894,
+        "y": 574,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 4,
+          "site": "W",
+          "light": [
+            57,
+            50
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1762,
+        "y": 577,
+        "different_raw_contacts": 374,
+        "changed_deliveries": 1,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            164,
+            169
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            1,
+            1
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1763,
+        "y": 577,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 1,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "S",
+          "light": [
+            165,
+            169
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            1,
+            1
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 280,
+        "y": 639,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 12,
+          "site": "N",
+          "light": [
+            46,
+            23
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 281,
+        "y": 639,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 12,
+          "site": "N",
+          "light": [
+            47,
+            25
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 283,
+        "y": 642,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 12,
+          "site": "E",
+          "light": [
+            37,
+            17
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 762,
+        "y": 643,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 44,
+          "site": "W",
+          "light": [
+            38,
+            29
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 551,
+        "y": 657,
+        "different_raw_contacts": 360,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 4,
+          "site": "E",
+          "light": [
+            24,
+            67
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1164,
+        "y": 663,
+        "different_raw_contacts": 356,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "E",
+          "light": [
+            44,
+            53
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1410,
+        "y": 669,
+        "different_raw_contacts": 374,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 24,
+          "site": "N",
+          "light": [
+            44,
+            38
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1404,
+        "y": 675,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 24,
+          "site": "S",
+          "light": [
+            68,
+            56
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1410,
+        "y": 675,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 24,
+          "site": "S",
+          "light": [
+            59,
+            61
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 966,
+        "y": 681,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 6,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "E",
+          "light": [
+            63,
+            53
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 966,
+        "y": 682,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 2,
+          "site": "E",
+          "light": [
+            53,
+            63
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1053,
+        "y": 690,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 30,
+          "site": "N",
+          "light": [
+            44,
+            57
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1056,
+        "y": 692,
+        "different_raw_contacts": 374,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 30,
+          "site": "E",
+          "light": [
+            47,
+            56
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1190,
+        "y": 713,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 47,
+          "site": "N",
+          "light": [
+            44,
+            46
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1198,
+        "y": 720,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 23,
+          "site": "N",
+          "light": [
+            32,
+            31
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1201,
+        "y": 723,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 23,
+          "site": "E",
+          "light": [
+            29,
+            49
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1230,
+        "y": 729,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 30,
+          "site": "S",
+          "light": [
+            26,
+            31
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1196,
+        "y": 730,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 6,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 11,
+          "site": "S",
+          "light": [
+            33,
+            22
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1197,
+        "y": 734,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 32,
+          "site": "S",
+          "light": [
+            24,
+            26
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1222,
+        "y": 735,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 22,
+          "site": "S",
+          "light": [
+            28,
+            22
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1128,
+        "y": 738,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 16,
+          "site": "E",
+          "light": [
+            34,
+            56
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1126,
+        "y": 739,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 22,
+          "site": "S",
+          "light": [
+            37,
+            52
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1256,
+        "y": 746,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 10,
+          "site": "W",
+          "light": [
+            31,
+            43
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1258,
+        "y": 748,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 8,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 10,
+          "site": "S",
+          "light": [
+            60,
+            26
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1185,
+        "y": 750,
+        "different_raw_contacts": 350,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 23,
+          "site": "N",
+          "light": [
+            29,
+            37
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1264,
+        "y": 752,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 37,
+          "site": "W",
+          "light": [
+            31,
+            37
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1209,
+        "y": 754,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 44,
+          "site": "N",
+          "light": [
+            53,
+            33
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1234,
+        "y": 754,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 30,
+          "site": "S",
+          "light": [
+            38,
+            33
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1236,
+        "y": 758,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 46,
+          "site": "W",
+          "light": [
+            15,
+            31
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1209,
+        "y": 759,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 45,
+          "site": "S",
+          "light": [
+            23,
+            15
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1119,
+        "y": 765,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 44,
+          "site": "N",
+          "light": [
+            37,
+            57
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1206,
+        "y": 765,
+        "different_raw_contacts": 350,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 44,
+          "site": "N",
+          "light": [
+            33,
+            17
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1250,
+        "y": 766,
+        "different_raw_contacts": 360,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 14,
+          "site": "E",
+          "light": [
+            49,
+            49
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1243,
+        "y": 767,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 38,
+          "site": "N",
+          "light": [
+            37,
+            30
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1239,
+        "y": 771,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 39,
+          "site": "W",
+          "light": [
+            31,
+            38
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1185,
+        "y": 775,
+        "different_raw_contacts": 356,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 38,
+          "site": "S",
+          "light": [
+            29,
+            40
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1194,
+        "y": 783,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 9,
+          "site": "S",
+          "light": [
+            26,
+            49
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1114,
+        "y": 785,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 25,
+          "site": "E",
+          "light": [
+            40,
+            38
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1270,
+        "y": 786,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 10,
+          "site": "N",
+          "light": [
+            24,
+            32
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 703,
+        "y": 807,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 6,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 8,
+          "site": "N",
+          "light": [
+            32,
+            75
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 708,
+        "y": 807,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 16,
+          "site": "N",
+          "light": [
+            36,
+            40
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 902,
+        "y": 809,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 10,
+          "site": "W",
+          "light": [
+            33,
+            74
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1209,
+        "y": 809,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 39,
+          "site": "W",
+          "light": [
+            61,
+            36
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1318,
+        "y": 810,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 48,
+          "site": "W",
+          "light": [
+            35,
+            53
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1202,
+        "y": 811,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 9,
+          "site": "E",
+          "light": [
+            34,
+            37
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1156,
+        "y": 813,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 8,
+          "site": "W",
+          "light": [
+            27,
+            87
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1010,
+        "y": 820,
+        "different_raw_contacts": 374,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 9,
+          "site": "E",
+          "light": [
+            28,
+            40
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 971,
+        "y": 826,
+        "different_raw_contacts": 372,
+        "changed_deliveries": 6,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 44,
+          "site": "E",
+          "light": [
+            43,
+            68
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1002,
+        "y": 828,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 14,
+          "site": "E",
+          "light": [
+            48,
+            38
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1134,
+        "y": 833,
+        "different_raw_contacts": 374,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 9,
+          "site": "W",
+          "light": [
+            35,
+            64
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1352,
+        "y": 838,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 13,
+          "site": "S",
+          "light": [
+            20,
+            17
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1090,
+        "y": 840,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 4,
+          "site": "E",
+          "light": [
+            30,
+            35
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1086,
+        "y": 843,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 16,
+          "site": "E",
+          "light": [
+            43,
+            85
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 889,
+        "y": 851,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 12,
+          "site": "W",
+          "light": [
+            43,
+            43
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1023,
+        "y": 853,
+        "different_raw_contacts": 364,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 47,
+          "site": "W",
+          "light": [
+            50,
+            42
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1230,
+        "y": 853,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 4,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 40,
+          "site": "N",
+          "light": [
+            28,
+            39
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1019,
+        "y": 857,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 8,
+          "site": "E",
+          "light": [
+            9,
+            47
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1519,
+        "y": 860,
+        "different_raw_contacts": 370,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 31,
+          "site": "N",
+          "light": [
+            51,
+            43
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1004,
+        "y": 864,
+        "different_raw_contacts": 360,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 9,
+          "site": "E",
+          "light": [
+            17,
+            24
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 983,
+        "y": 867,
+        "different_raw_contacts": 362,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 47,
+          "site": "W",
+          "light": [
+            47,
+            53
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1050,
+        "y": 868,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 47,
+          "site": "W",
+          "light": [
+            50,
+            52
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1053,
+        "y": 871,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 47,
+          "site": "S",
+          "light": [
+            31,
+            31
+          ],
+          "received": [
+            1,
+            0
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 984,
+        "y": 876,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 24,
+          "site": "W",
+          "light": [
+            33,
+            47
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 994,
+        "y": 877,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 3,
+          "site": "W",
+          "light": [
+            40,
+            51
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 984,
+        "y": 879,
+        "different_raw_contacts": 366,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 23,
+          "site": "W",
+          "light": [
+            52,
+            64
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      },
+      {
+        "x": 1262,
+        "y": 897,
+        "different_raw_contacts": 368,
+        "changed_deliveries": 2,
+        "exposed": 0,
+        "first_delivery": {
+          "t": 34,
+          "site": "N",
+          "light": [
+            9,
+            12
+          ],
+          "received": [
+            0,
+            1
+          ],
+          "fired": [
+            0,
+            0
+          ]
+        },
+        "first_exposure": null,
+        "first_firing_difference": null,
+        "different_firing_times": 0,
+        "available": 4,
+        "usable": false,
+        "changed_immediate_bits": 0,
+        "final_change_sixths": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_last": false
+      }
+    ]
+  },
+  "in_both": []
+}

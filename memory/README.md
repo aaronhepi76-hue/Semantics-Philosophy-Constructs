@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-motion](checkpoints/after-motion.json)
+Latest recorded in this copy · [after-detail](checkpoints/after-detail.json)
 
-## seeing-detail
+## ada-whole
 
-**What could a large field of Adas sense in a detailed movie?** · active
+**What is an Ada, what can a network do and what actually emerged?** · active
 
-The earlier work gave candidate movements across time. Real brightness contacts do not contain that network. Test a specified four-site field with actual pixel inputs and facing communication.
+Separate the designs hidden behind the name Ada. A gain over isolation, a necessary form of cooperation and the acquisition of an explanatory practice require different comparisons.
 
-**Last decision** — With brightness alone the candidate contacts across times have not been supplied. A large field can expose what crosses an actual spatial separation.
+**Last decision** — A change of direction pauses experimental work. The outlet question now belongs inside the wider theory.
 
-**Last checked** — The displacement classification, isolated comparisons and shorter-calculation controls are recorded. The next theory covers a finite field receiving actual pixel values.
+**Last checked** — Both records and the correction are archived. The first activation rule was given. The comparison of linked and isolated acts needs a named replacement and use.
 
-**Next** — Check the shared-screen account, test the field and prepare the single-cell video survey with live interpretable checkpoints.
+**Next** — Develop a theory of the recipients and networks with a working reasoning tool for the earlier data. Keep all experiments on hold.
 
-**What would change this** — A difference outside the bound or surviving the matched cut would refute one of the claims. A phase change can reverse an apparent response to motion. Check shared full-frame collections and usable contacts on the border.
+**What would change this** — A simpler allowed replacement defeats a claim of necessity. Incompatible required uses defeat a claim about one continuing receiver. A saved measurement must not decide a different question by silently changing its recipient.
 
-Review if these change — [shared-motion](studies.md#shared-motion), [representation](studies.md#representation), [return-order](studies.md#return-order), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/detailed-video/question.md) · [reach.md](../agenda/detailed-video/reach.md) · [motion.md](../agenda/detailed-video/motion.md) · [raster.md](../agenda/detailed-video/raster.md)
+Review if these change — [ada-detail](studies.md#ada-detail), [video-arrivals](studies.md#video-arrivals), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [credit](clarifications.md#credit), [means-and-result](clarifications.md#means-and-result), [theory-first](clarifications.md#theory-first). [question.md](../agenda/ada-as-a-whole/question.md) · [scope.md](../agenda/ada-as-a-whole/scope.md)
 
 ## Before continuing
 
@@ -39,6 +39,7 @@ Check the [distinction between deduction and criticism](clarifications.md#logic)
 | [alignment](README.md#alignment) | deferred | Reopen the clock proposal only if a named unresolved use requires comparison of intervals across occasions and a changed reference could distinguish the surviving accounts. Recover the original contrasts in timing-reported and clock-act. |
 | [next-candidate](README.md#next-candidate) | superseded | Use [which-transmission](README.md#which-transmission). The switch and private inlet studies supplied examples of forming a particular connection during activity. A later question would need to distinguish the histories available at actual recipients. |
 | [relative-contact](README.md#relative-contact) | proposed | Audit relative order at the point of use. Compare UX11YZ with U1XYZ1 before 0XY11, then UXY111ZW with UX11YZW1 before 0YZ11. Relate this to P and Q in reports/sensing-reorganised/order.md. Distinguish an intermediate trace that changes what is later received from a final reconstruction using the original marks. Additive adjacent pair counts alone are ruled out. Extend four-return-watch only from the most recent private pin. |
+| [one-screen-output](README.md#one-screen-output) | deferred | Fold the theoretical part into the account of a network. No experimental follow-up while experiments are paused. |
 
 ## Return history
 
@@ -336,6 +337,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [common-reviewed](checkpoints/common-reviewed.json) → [seeing-detail](README.md#seeing-detail). The new criterion concerns only supplied geometric contacts and a specific occupation law. The earlier timing, alignment, colour, source and criticism work remains separate. Carry the warning about access into detailed video.
 - [common-explained](checkpoints/common-explained.json) → [seeing-detail](README.md#seeing-detail). Reported the distinction between disagreement somewhere and at a particular contact and the count of 924 square-board cases.
 - [after-motion](checkpoints/after-motion.json) → [seeing-detail](README.md#seeing-detail). With brightness alone the candidate contacts across times have not been supplied. A large field can expose what crosses an actual spatial separation.
+- [after-the-film](checkpoints/after-the-film.json) → [ada-whole](README.md#ada-whole). New experiments and replays are paused. Use the existing records and deductions for an account of one Ada and of the whole. Keep the earlier outlet question within that theory.
+- [movie-reviewed](checkpoints/movie-reviewed.json) → [ada-whole](README.md#ada-whole). The new screen account needs facing connections, a common input rule and specified observations after clearing pulses. The older groups remain a different construction. Prior timing and criticism studies and the held delivery questions use other access.
+- [movie-explained](checkpoints/movie-explained.json) → [ada-whole](README.md#ada-whole). Explained the distinction between arrival and subsequent firing, the supplied activation rule, the effect of equal connection changes, and different constructions sharing the name Ada.
+- [after-detail](checkpoints/after-detail.json) → [ada-whole](README.md#ada-whole). A change of direction pauses experimental work. The outlet question now belongs inside the wider theory.
 
 ## survey
 
@@ -464,6 +469,20 @@ Two complete separate sequences fail. A recipient reached by both in succession 
 **What would change this** — If all accessible effects of the past coincide before an identical continuation and no other difference can arrive later, the required different reads cannot follow. A supply of the full common sequence would obscure the minimum needed.
 
 Review if these change — [anonymous-reports](studies.md#anonymous-reports), [private-inlets](studies.md#private-inlets), [incomplete-inlets](studies.md#incomplete-inlets), [count-together](studies.md#count-together). [which-arrival](../reports/which-arrival/README.md) · [a-place-without-a-clock.md](../papers/a-place-without-a-clock.md) · [readout.json](../experiments/anonymous-reports/evidence/readout.json) · [private-inlets](../experiments/private-inlets/README.md)
+
+## one-screen-output
+
+**What could one predetermined site reveal about the rest of the picture?** · deferred
+
+Comparisons across millions of centres preserve no claim about access at a specified recipient. The earlier one-site result allowed contacts that a common picture may forbid.
+
+**Last checked** — Pairwise access for an isolated network and whole-field equivalence for a shared screen are different prior results. The new question fixes a single site before choosing the histories.
+
+**Next** — Fold the theoretical part into the account of a network. No experimental follow-up while experiments are paused.
+
+**What would change this** — A usable local difference that can never affect the specified site defeats unrestricted access. A single common film with differing pulses there defeats a claim of permanent agreement.
+
+Review if these change — [ada-detail](studies.md#ada-detail), [representation](studies.md#representation), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic), [video-arrivals](studies.md#video-arrivals). [question.md](../agenda/one-output/question.md) · [what-one-site-can-reveal.md](../papers/what-one-site-can-reveal.md) · [where-the-picture-can-matter.md](../papers/where-the-picture-can-matter.md)
 
 ## publish
 
@@ -854,5 +873,11 @@ Review if these change — [local-permissions](studies.md#local-permissions), [m
 **Completed** · Could the lights have moved together?. A fixed grouping of headings suffices for either question exactly when it keeps axes separate, for the symmetric same-length step law with all candidate contacts present. Controlled copies established use of both reports. Completing the additional permission calculation mattered on two new twelve-point films.
 
 Review if these change — [directions](studies.md#directions), [simultaneous-lights](studies.md#simultaneous-lights), [video](studies.md#video), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [when-motion-can-agree.md](../papers/when-motion-can-agree.md) · [common-motion](../reports/common-motion/README.md) · [bypass.json](../experiments/shared-motion/evidence/bypass.json)
+
+## seeing-detail
+
+**Completed** · What could a large field of Adas sense in a detailed movie?. Replayed the original field and the correction for receipts before activation on a CPU. The new instrument preserves every earlier row and distinguishes changed arrival, exposure and firing at matching centres. No hardware or cloud validation is inferred.
+
+Review if these change — [shared-motion](studies.md#shared-motion), [representation](studies.md#representation), [return-order](studies.md#return-order), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [detailed-video](../reports/detailed-video/README.md) · [where-the-picture-can-matter.md](../papers/where-the-picture-can-matter.md) · [ada-detail](../experiments/ada-detail/README.md) · [read_live.py](../experiments/ada-detail/evidence/read_live.py) · [arrivals.md](../reports/detailed-video/arrivals.md) · [video-arrivals](../experiments/video-arrivals/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

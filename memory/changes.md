@@ -91,6 +91,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Must a site recognise a signal coming back?](#which-way-to-count)
 - [Which differences can still hide behind a local tie?](#which-contacts-agree)
 - [Does finding motion differ mean finding a boundary?](#motion-is-local)
+- [Does a changed strength count as a new distinction in a movie?](#after-darkness)
 
 ## level
 
@@ -1309,5 +1310,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — These conclusions require the two-time rule with complete unit contacts. The earlier work on motion under superposition, actual object identity, arrival order, interpretation and later criticism is distinct. A movement difference need not be an image boundary.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [missing-reading](README.md#missing-reading), [move-in-common](README.md#move-in-common), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [seeing-detail](README.md#seeing-detail), [shared-motion](studies.md#shared-motion), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [when-motion-can-agree.md](../papers/when-motion-can-agree.md) · [shorter.md](../agenda/common-motion/shorter.md) · [bypass.json](../experiments/shared-motion/evidence/bypass.json) · [common-motion](../reports/common-motion/README.md)
+
+## after-darkness
+
+**Does a changed strength count as a new distinction in a movie?** · qualified
+
+**Earlier** — Earlier, one four-site network was studied in isolation and one outlet could expose every ordinary distinction with independent contacts. Candidate steps in the small motion study were supplied. Counting changed tables seemed one way to read a much larger video field.
+
+**Current reading** — The new construction connects whole four-site Adas and supplies brightness, facing wires and a clock. Some changes reach beyond optical access. Many survive physically without ever becoming locally usable after darkness. An extra pulse can prevent a later pulse. A particular motion response can reverse when a mark is moved without changing its velocity. The original counters missed pulses delivered to forced contacts. The added counts separate receipt, opportunity and consequence without changing a receiver.
+
+**Why** — The comparison with the average cancels an equal addition to all six strengths. Missing pixels impose a different equivalence at the edges. Interception at one address separates an actual change from an unneeded arrival. Starting the far reversal from the other direction recovers outcomes the first comparison omitted.
+
+**Keep** — The small Colab members with a changing setting, the isolated four-site network, the complete movement calculation and the earlier conclusions about criticism all retain their own grants. A possible separating continuation is distinct from a pulse actually used. The GPU survey remains a separate unverified hardware run until a return is received.
+
+Review if these change — [ada-detail](studies.md#ada-detail), [ada-whole](README.md#ada-whole), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [examiner-access](changes.md#examiner-access), [four-adas](studies.md#four-adas), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [one-screen-output](README.md#one-screen-output), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [seeing-detail](README.md#seeing-detail), [shutter](README.md#shutter), [stage](clarifications.md#stage), [video-arrivals](studies.md#video-arrivals), [where-entered](README.md#where-entered). [ada-parts](../reports/ada-parts/README.md) · [detailed-video](../reports/detailed-video/README.md) · [where-the-picture-can-matter.md](../papers/where-the-picture-can-matter.md) · [one_place.json](../experiments/ada-detail/evidence/one_place.json) · [extra.md](../agenda/detailed-video/extra.md) · [arrivals.md](../reports/detailed-video/arrivals.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

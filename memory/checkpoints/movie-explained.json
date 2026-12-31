@@ -1,0 +1,14 @@
+{
+  "id": "movie-explained",
+  "parents": [
+    "movie-reviewed"
+  ],
+  "action": "tell",
+  "note": "Explained the distinction between arrival and subsequent firing, the supplied activation rule, the effect of equal connection changes, and different constructions sharing the name Ada.",
+  "focus": "ada-whole",
+  "returns": [],
+  "updates": {},
+  "told": [
+    "after-darkness"
+  ]
+}

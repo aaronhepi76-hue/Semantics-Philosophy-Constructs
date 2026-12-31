@@ -1,0 +1,143 @@
+{
+  "tag": "uhd-06",
+  "film": {
+    "kind": "independent",
+    "s": 1,
+    "half": 24,
+    "ticks": 73,
+    "up": 8,
+    "down": 9,
+    "speed": 1,
+    "seed": 0
+  },
+  "connected": true,
+  "width": 3840,
+  "height": 2160,
+  "replay_rows_inclusive": [
+    934,
+    1225
+  ],
+  "compared_exterior_distances": [
+    2,
+    73
+  ],
+  "checks": {
+    "exterior": {
+      "above": {
+        "pair": [
+          "++",
+          "+-"
+        ],
+        "rows_with_arrivals": [
+          1078
+        ],
+        "first_arrival_tick": 8,
+        "arrivals": 3466,
+        "intermediate": 0,
+        "changed_firing": 0
+      },
+      "below": {
+        "pair": [
+          "++",
+          "-+"
+        ],
+        "rows_with_arrivals": [
+          1081
+        ],
+        "first_arrival_tick": 7,
+        "arrivals": 1010,
+        "intermediate": 0,
+        "changed_firing": 0
+      },
+      "totals": {
+        "arrivals": 4476,
+        "intermediate": 0,
+        "changed_firing": 0
+      }
+    },
+    "minus_exterior": {
+      "above": {
+        "pair": [
+          "--",
+          "-+"
+        ],
+        "rows_with_arrivals": [
+          1078
+        ],
+        "first_arrival_tick": 8,
+        "arrivals": 3413,
+        "intermediate": 0,
+        "changed_firing": 0
+      },
+      "below": {
+        "pair": [
+          "--",
+          "+-"
+        ],
+        "rows_with_arrivals": [
+          1081
+        ],
+        "first_arrival_tick": 7,
+        "arrivals": 53,
+        "intermediate": 0,
+        "changed_firing": 0
+      },
+      "totals": {
+        "arrivals": 3466,
+        "intermediate": 0,
+        "changed_firing": 0
+      }
+    }
+  },
+  "examples": [
+    {
+      "x": 10,
+      "y": 1078,
+      "pair": [
+        "++",
+        "+-"
+      ],
+      "sender_tick_7": [
+        "S",
+        "NS"
+      ],
+      "south_delivery_tick_8": [
+        0,
+        1
+      ],
+      "south_byte_tick_8": [
+        47,
+        47
+      ],
+      "firing_tick_8": [
+        "NE",
+        "NE"
+      ]
+    },
+    {
+      "x": 28,
+      "y": 1078,
+      "pair": [
+        "--",
+        "-+"
+      ],
+      "sender_tick_7": [
+        "NS",
+        "S"
+      ],
+      "south_delivery_tick_8": [
+        1,
+        0
+      ],
+      "south_byte_tick_8": [
+        77,
+        77
+      ],
+      "firing_tick_8": [
+        "E",
+        "E"
+      ]
+    }
+  ],
+  "saved_connected_exterior_zeros_confirmed": true
+}

@@ -1,0 +1,130 @@
+{
+  "sha256": {
+    "witness": "a6d724d82d32bc62f7ce50d95d6e4cb90c7ef7252757859b69dea8f0548a4a06",
+    "field": "4c9d3f4a820e2920faa4c6844801444b610be995d02dfc2907a813b0866204ee"
+  },
+  "top_reversals": {
+    "0,1": {
+      "top_row_columns": {
+        "direct": [
+          0,
+          1,
+          2
+        ],
+        "arrived": [
+          0,
+          1
+        ],
+        "exposed": [],
+        "fired": [
+          0,
+          1,
+          2
+        ]
+      },
+      "arrived_on_fixed_direct": []
+    },
+    "0,3": {
+      "top_row_columns": {
+        "direct": [
+          1,
+          2,
+          4
+        ],
+        "arrived": [
+          0,
+          3
+        ],
+        "exposed": [],
+        "fired": [
+          1,
+          2,
+          4
+        ]
+      },
+      "arrived_on_fixed_direct": [
+        0,
+        3
+      ]
+    }
+  },
+  "target_record": [
+    "light NESW",
+    "in A",
+    "in B",
+    "south drive",
+    "fired A",
+    "fired B"
+  ],
+  "ticks_from_2": {
+    "displaced": [
+      [
+        "LIHL",
+        "S",
+        "-",
+        0,
+        "S",
+        "S"
+      ],
+      [
+        "LLIL",
+        "-",
+        "-",
+        0,
+        "-",
+        "-"
+      ]
+    ],
+    "positive": [
+      [
+        "LLIL",
+        "S",
+        "-",
+        6,
+        "S",
+        "S"
+      ]
+    ],
+    "effective": [
+      [
+        "LLIL",
+        "S",
+        "-",
+        -12,
+        "S",
+        "-"
+      ]
+    ],
+    "cut": [
+      [
+        "LLIL",
+        "-",
+        "-",
+        -12,
+        "-",
+        "-"
+      ]
+    ],
+    "absent": [
+      [
+        "LLIL",
+        "-",
+        "-",
+        -12,
+        "-",
+        "-"
+      ]
+    ],
+    "last_send": [],
+    "missing_south_pixel": [
+      [
+        "LLLL",
+        "S",
+        "-",
+        0,
+        "-",
+        "-"
+      ]
+    ]
+  }
+}

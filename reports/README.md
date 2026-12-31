@@ -1,5 +1,7 @@
 # Research reports
 
+[**What reached Ada before the activation rule?**](detailed-video/arrivals.md) · [4K display](detailed-video/Screen-06.html) · [Matched camera addresses](../experiments/video-arrivals/evidence/matched_camera.json)
+
 [**What can millions of Adas sense in a movie?**](detailed-video/README.md) · 31 December · [Film, wire and later response](detailed-video/One-arrival.html) · [Recorded video](../experiments/ada-detail/evidence/camera.json)
 
 [**Can Ada tell that two movements must differ?**](common-motion/README.md) · 31 December · [The square and the two longer controls](../agenda/common-motion/shorter.md)

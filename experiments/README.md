@@ -1,5 +1,7 @@
 # Experiments and finite checks
 
+[Incoming pulses at the same centres](video-arrivals/README.md) · [Which changed firing?](../reports/detailed-video/arrivals.md) · [Row comparison](video-arrivals/evidence/paired_rows.json)
+
 [One Ada per pixel](ada-detail/README.md) · [GPU notebook](ada-detail/evidence/Ada-detail.ipynb) · [One delivery](ada-detail/evidence/one_place.json) · [HD and 4K comparisons](ada-detail/evidence/pixels.json)
 
 [Shared movement](shared-motion/README.md) · [The two ends](shared-motion/evidence/effect.json) · [What was needed on the tested films?](shared-motion/evidence/bypass.json)

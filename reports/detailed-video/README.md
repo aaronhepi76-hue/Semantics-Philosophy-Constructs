@@ -2,6 +2,8 @@
 
 31 December 2026 · Computational Semantics and Fable Inquiry
 
+**Correction and extension.** [A changed arrival can leave firing unchanged](arrivals.md) · [See the 4K input](Screen-06.html) · [Extended record](../../experiments/video-arrivals/README.md)
+
 [Try the two films](One-arrival.html) · [Two mathematical limits](../../papers/where-the-picture-can-matter.md) · [One-cell Colab notebook](../../experiments/ada-detail/evidence/Ada-detail.ipynb) · [How to check the results](../../experiments/ada-detail/README.md)
 
 **One Ada can be affected by light she never received directly. That effect can survive an interval of complete silence and prevent a later pulse.** Whether this happens depends on when the signal reaches her and what else is happening then. Enlarging the screen does not ensure it will happen. A convincing response to movement can also be produced with stationary lights.
