@@ -642,3 +642,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Relative turn · 5396993 | Missed | With both and neither feasible, a face of the allowed component meeting one mark permits a mixed use. Over two marked encounters one circuit gives 4 modulo 8, two give 0. |
 | Relative turn · a4802d3 | Caught | When both and neither are feasible, a mixed use requires a face with one mark. A shared pair of faces with opposite signs forces the marked sum constant. |
 | Relative turn · a4802d3 | Missed | With either adjacent grouping, each class-to-class degree is one or two. Primitive connected class sizes are powers of two with at least one singleton. |
+| Relative turn · 5842bb1 | Caught | Mark both leaves on the fixed and north drawings. Equal local records on short and long loop starts, unequal cycle lengths within one film. |
+| Relative turn · 5842bb1 | Missed | Square with two-step arms at the early corners. Four classes of size two. Under a constant signal the square relation has two incidents at each end and neither movement is invariant. |

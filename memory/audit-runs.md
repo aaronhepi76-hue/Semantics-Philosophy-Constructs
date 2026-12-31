@@ -485,3 +485,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [The direction at a meeting](../agenda/relative-turn/question.md) at 5396993. One 1.1a comparison. A corner on the first example would disclose the answer locally. Hold both occupied pictures fixed. Separate an unoriented turn, consistent signs and access to a particular incident contact. Check the whole family after retaining the individually possible steps.
 
 [One direction bit and relative turns](../agenda/relative-turn/tests.md) at a4802d3. One 1.1a comparison. Separate a donor on a different physical contact from a donor with a reversed convention. Substitute a real change and compensation for a no-op. Add naturally equal ranks, repeat with identically directed marks and verify the remaining isolated-heading comparison.
+
+[Whose role, and which output?](../agenda/relative-turn/roles.md) at 5842bb1. One 1.1a comparison. Distinguish mixed use across two films from a role within one. Require a final operation at each contact. Check equal class sizes against actual counts at the two ends. [Revised tests](../agenda/relative-turn/contact-output.md)
