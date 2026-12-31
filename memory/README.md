@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-waits](checkpoints/after-waits.json)
+Latest recorded in this copy · [after-movement](checkpoints/after-movement.json)
 
-## relative-movement
+## local-division
 
-**Can the changing field itself use relative direction?** · active
+**Can simultaneous movement change which neighbour is affected?** · active
 
-Reversing a picture pair may change a response without any spatial generality. A common rotation with fixed helpers already rules out a fixed absolute answer in the symmetric preparation.
+A single pulse about two successive displacements can control everything at once. A locally usable division has to change the effect of a signal at particular places.
 
-**Last decision** — Compare movement within the changing field itself under an explicit spatial symmetry.
+**Last decision** — Distinguish a change in a response from a change in which particular source affects a recipient.
 
-**Last checked** — The interval result, its alternative use and the independent physical construction have passed. The refined movement problem separates a relative direction from return to an earlier place.
+**Last checked** — Four separate pictures yielded relative movement in two field constructions. Corrected intervention and display checks, the recorded trials and question about simultaneous lights have passed review.
 
-**Next** — Use the reviewed disjoint-step scope. Verify static preparation, dihedral symmetry, reliance on a temporal signal and an actual effect after clearing. Keep joint rows and boundaries in view.
+**Next** — Derive when simultaneous movement is available at two neighbours and how the rule could use it before any new pulse. Review the theory and possible refutations before trials.
 
-**What would change this** — A single failure on disjoint unit steps refutes a uniform claim for that construction. If exchanging an alleged carrier or interrupting its only transmission has no effect, its role needs revision.
+**What would change this** — If a common response or the final brightness pattern alone suffices for the operation, a local boundary has not been shown.
 
-Review if these change — [wait-placement](studies.md#wait-placement), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [representation](studies.md#representation), [sensing-reorganised](studies.md#sensing-reorganised). [question.md](../agenda/movement-field/question.md) · [scope.md](../agenda/movement-field/scope.md) · [two-pictures.md](../reports/representation/two-pictures.md) · [next.md](../reports/sensing-reorganised/next.md)
+Review if these change — [movement-field](studies.md#movement-field), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [sensing-reorganised](studies.md#sensing-reorganised). [question.md](../agenda/simultaneous-lights/question.md) · [scope.md](../agenda/simultaneous-lights/scope.md) · [video](../reports/video/README.md) · [next.md](../reports/sensing-reorganised/next.md) · [movement-field](../reports/movement-field/README.md)
 
 ## Before continuing
 
@@ -301,6 +301,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [waiting-checked](checkpoints/waiting-checked.json) → [relative-movement](README.md#relative-movement). The timing comparison changes how causal dependence is read. It leaves the earlier task-specific results, analytic limits and held operations in force.
 - [waiting-explained](checkpoints/waiting-explained.json) → [relative-movement](README.md#relative-movement). Reported the intact equality, both directions of the reversal of influence, the difference between retaining and exposing information, timing caveats, and the corrected independent integer check.
 - [after-waits](checkpoints/after-waits.json) → [relative-movement](README.md#relative-movement). Compare movement within the changing field itself under an explicit spatial symmetry.
+- [movement-compared](checkpoints/movement-compared.json) → [local-division](README.md#local-division). A field used relative displacement after four single pictures. The prepared alternation can survive without writing marks at small sizes. Distinguish a local division from a common effect in simultaneous pictures.
+- [movement-checked](checkpoints/movement-checked.json) → [local-division](README.md#local-division). A qualification about which connection was required for alternation changes the account of timing. It leaves the results about displacements and the earlier studies intact.
+- [movement-explained](checkpoints/movement-explained.json) → [local-division](README.md#local-division). Reported the difference between a reduction and actual suppression, how alternating contacts can survive without writing marks at small sizes and how two records merge in use.
+- [after-movement](checkpoints/after-movement.json) → [local-division](README.md#local-division). Distinguish a change in a response from a change in which particular source affects a recipient.
 
 ## survey
 
@@ -781,5 +785,11 @@ Review if these change — [open-camera](studies.md#open-camera), [video](studie
 **Completed** · What if every earlier source gives the same list?. The order and storage bounds are proved. At an unchanged list the receiver used the extra information. On another list all 47 words were interchangeable.
 
 Review if these change — [field-of-view](studies.md#field-of-view), [open-camera](studies.md#open-camera), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic). [visible-catalogues](../reports/visible-catalogues/README.md) · [when-all-the-single-answers-agree.md](../papers/when-all-the-single-answers-agree.md) · [joint-releases](../experiments/joint-releases/README.md) · [extension.md](../agenda/visible-catalogues/extension.md)
+
+## relative-movement
+
+**Completed** · Can the changing field itself use relative direction?. One propagation path uses a third mark. Two helpers supply alternating marks and two paths after one starting pulse. Indefinite alternation is conditional. Freezing the links leaves finite timing intact through size fourteen, but the marks are lost.
+
+Review if these change — [wait-placement](studies.md#wait-placement), [video](studies.md#video), [automatic](clarifications.md#automatic), [logic](clarifications.md#logic), [representation](studies.md#representation), [sensing-reorganised](studies.md#sensing-reorganised). [movement-field](../reports/movement-field/README.md) · [a-direction-without-a-compass.md](../papers/a-direction-without-a-compass.md) · [movement-field](../experiments/movement-field/README.md) · [stream.md](../agenda/movement-field/stream.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

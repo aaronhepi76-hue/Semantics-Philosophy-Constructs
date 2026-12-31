@@ -1,0 +1,46 @@
+{
+  "id": "movement-compared",
+  "parents": [
+    "after-waits"
+  ],
+  "action": "advance",
+  "note": "A field used relative displacement after four single pictures. The prepared alternation can survive without writing marks at small sizes. Distinguish a local division from a common effect in simultaneous pictures.",
+  "focus": "local-division",
+  "returns": [],
+  "updates": {
+    "relative-movement": {
+      "state": "done",
+      "last": "One propagation path uses a third mark. Two helpers supply alternating marks and two paths after one starting pulse. Indefinite alternation is conditional. Freezing the links leaves finite timing intact through size fourteen, but the marks are lost.",
+      "next": "Do not generalise the four-picture input to simultaneous motion, tracking or indefinite alternating use. Reopen timing from the first lost response when its recovery is needed.",
+      "refs": [
+        "reports/movement-field/README.md",
+        "papers/a-direction-without-a-compass.md",
+        "experiments/movement-field/README.md",
+        "agenda/movement-field/stream.md"
+      ]
+    },
+    "local-division": {
+      "title": "Can simultaneous movement change which neighbour is affected?",
+      "state": "active",
+      "why": "A single pulse about two successive displacements can control everything at once. A locally usable division has to change the effect of a signal at particular places.",
+      "last": "Question reviewed. Two lights ending side by side allow a count of overlaps. A previously lit neighbour can respond to a fixed sender without any relation specific to that source.",
+      "next": "Use the reviewed scope to develop the theory, including a contrary case and dependence on which source is active before trials.",
+      "test": "If a common response or the final brightness pattern alone suffices for the operation, a local boundary has not been shown.",
+      "depends": [
+        "movement-field",
+        "video",
+        "automatic",
+        "logic",
+        "sensing-reorganised"
+      ],
+      "refs": [
+        "agenda/simultaneous-lights/question.md",
+        "agenda/simultaneous-lights/scope.md",
+        "reports/video/README.md",
+        "reports/sensing-reorganised/next.md",
+        "reports/movement-field/README.md"
+      ]
+    }
+  },
+  "told": []
+}

@@ -82,6 +82,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Can one further reading settle an actual direction?](#using-a-direction)
 - [When does the extra record change a joint operation?](#extra-information)
 - [When does a delivery cease to matter?](#effect-after-waiting)
+- [What can make the alternating response survive?](#timing-and-marking)
 
 ## level
 
@@ -1174,5 +1175,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Identical whole states still agree on every common continuation from that point. The earlier dependence studies and the separate camera law survive. No intact site recovered the order of the waits at the reunion.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [interval-influence](README.md#interval-influence), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [relative-movement](README.md#relative-movement), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [wait-placement](studies.md#wait-placement), [where-entered](README.md#where-entered). [where-the-waits-fall.md](../papers/where-the-waits-fall.md) · [return-after-time](../reports/return-after-time/README.md) · [wait-placement](../experiments/wait-placement/README.md)
+
+## timing-and-marking
+
+**What can make the alternating response survive?** · qualified
+
+**Earlier** — A new mark on the first illuminated position was initially described as making A quiet on the next picture. A later fixed pulse could be mistaken for the whole content of the final site.
+
+**Current reading** — At eight places A stays quiet even when the mark is undone. On the four-picture family the prepared contacts alone let both helpers alternate through size fourteen. Without new connections the marks required for later use disappear. Changing the initial phase preserves the conclusion while changing every final labelled Y row.
+
+**Why** — A negative change in input need not cross the threshold. The timing effect, the information laid down in the field, the receipt of one signal and the resulting action can all vary separately.
+
+**Keep** — The two constructions use a relation between displacements with four distinct positions and the stated contacts. Earlier camera answers depend on their own supplied laws. No motion grouping between simultaneous lights or perception of enduring individuals follows.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [local-division](README.md#local-division), [missing-reading](README.md#missing-reading), [movement-field](studies.md#movement-field), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [relative-movement](README.md#relative-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [where-entered](README.md#where-entered). [movement-field](../reports/movement-field/README.md) · [a-direction-without-a-compass.md](../papers/a-direction-without-a-compass.md) · [without_writing.json](../experiments/movement-field/evidence/without_writing.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
