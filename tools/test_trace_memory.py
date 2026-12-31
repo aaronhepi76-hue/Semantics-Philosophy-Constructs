@@ -58,7 +58,7 @@ class TraceReview(unittest.TestCase):
 
     def test_expected_collisions_and_private_questions(self):
         stdout, _ = self.memory('trace', 'scan')
-        self.assertIn('67 registered claims · 0 open reviews', stdout)
+        self.assertIn('68 registered claims · 0 open reviews', stdout)
         self.assertEqual(self.read(), [])
         command = ('node', 'tools/ada_trace/cli.js', 'partners')
         value, error = self.call(*command)

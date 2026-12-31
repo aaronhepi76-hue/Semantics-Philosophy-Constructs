@@ -14,3 +14,12 @@ A specific comparison may require only that two inputs be equal. A different com
 4. **Continuity.** A new computation must carry its own version. Preserve the old questions, masks and notes, label any recalculation, refuse a changed comparison or an unknown version, and keep the historical outputs recoverable. Verify the command line, standalone reader, source catalogue, saved questions, persistent review journal and clean release. Keep changes to source files in disposable copies.
 
 The source, addresses, threshold for a search and extraction conventions are supplied. Trace can form equality consequences, recompute the local comparison and follow registered dependencies. Judging the relevance of a premise and what a mechanism itself had access to remains our job.
+## A further question after the first checks
+
+The equality argument can fail to reject an impossible finite table. We already have the exact count for small closed ranges. Retain it. Now test whether a *particular* difference is required.
+
+Supply the same deterministic rule on four rows. Let a give x and b give y. Let x give 0 and y give 1. No reading is named by a number in the first two rows. If a and b were equal, x and y would be equal. That would require 0 to equal 1. Changing the last answer to 0 should defeat this argument. Giving the second step another rule still leaves the contradiction if each step is internally consistent. Giving the two cases different rules at the same step can destroy it.
+
+Repeat this comparison with uncertain ranges. Ask whether equating the selected names permits any filling, while preserving all their prior restrictions. Do not announce a necessary distinction in an impossible table. Exhibit a successful filling first or state only that equality fails and that feasibility remains open. An omitted range supplies no new values. Separately permit arbitrary fresh text labels and show a witness if one exists. Refute the result with one compliant equal filling, a supposedly successful witness that fails a row, a forced difference claimed from an empty set of successes, or a statement treating an investigator's supplied correspondence as Ada's own observation.
+
+Also check a remaining weakness in counting. Add an unrelated unknown to the two-value obstruction. The other rows still suffice to defeat every value. A useful improvement would permit cases on the finite ranges to close the argument without filling any remaining blanks. If a finite branch survives, keep the unspecified ranges open unless new permissions were given.

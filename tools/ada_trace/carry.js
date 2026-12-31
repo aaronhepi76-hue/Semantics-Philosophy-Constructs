@@ -59,7 +59,7 @@ const Carry=(()=>{
     const active=data.rows.map((r,i)=>i).filter(i=>!q.skip.includes(i));
     if(!active.length)return {state:'empty'};
     const keys=[...before,...after,...uses];
-    if(active.some(i=>keys.some(k=>q.hide.includes(i+'.'+k))))return {state:'open'};
+    if(active.some(i=>keys.some(k=>q.hide.includes(i+'.'+k)||data.rows[i].cells[k].issue)))return {state:'open'};
     const value=(i,f)=>data.rows[i].cells[f].v;
     const record=(i,fields)=>fields.map(f=>value(i,f));
     const early=new Map(),types=[];
@@ -161,7 +161,7 @@ const Carry=(()=>{
       r.stages=stages.compare(r,q.carry,dataset(c,q),P);
       if(q.carry.legacy){
         const f=q.carry.legacy;
-        const missing=r.types.some(t=>t.rows.some(i=>q.hide.includes(i+'.'+f)));
+        const missing=r.types.some(t=>t.rows.some(i=>q.hide.includes(i+'.'+f)||c.rows[i]?.cells[f]?.issue));
         r.old=missing?{state:'open'}:refine.fixed(r,dataset(c,q),q.carry);
         if(r.old.state==='checked'){
           const z=r.old.redesign=stages.redesign(r,r.old);
@@ -191,7 +191,7 @@ const Carry=(()=>{
     if(a?.state!=='path')return {state:'inapplicable'};
     const h=q.carry,fields=h.budget?h.after:[];
     const needed=[...h.before,...fields,...h.uses,h.legacy];
-    if(q.skip.some(i=>needed.some(k=>q.hide.includes(i+'.'+k))))return {state:'hidden'};
+    if(q.skip.some(i=>needed.some(k=>q.hide.includes(i+'.'+k)||c.rows[i].cells[k].issue)))return {state:'hidden'};
     const groups=r.types.map(t=>t.rows.slice());
     const match=new Map(r.types.map((t,j)=>[enc(t.values),j]));
     for(const i of q.skip){

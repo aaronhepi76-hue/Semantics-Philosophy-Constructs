@@ -13,7 +13,7 @@ const Plan=(()=>{
     if(ids.length<2)return {state:'empty'};
     const fail=initial.conflicts[0];
     if(fail)return {state:'conflict',pair:[fail.i,fail.j]};
-    const hidden=new Set(q.hide),missing=(i,k)=>hidden.has(i+'.'+k);
+    const hidden=new Set(q.hide),missing=(i,k)=>hidden.has(i+'.'+k)||!!c.rows[i].cells[k].issue;
     const complete=q.view.filter(k=>!ids.some(i=>missing(i,k)));
     const masked=complete.length!==q.view.length||ids.some(i=>missing(i,q.target));
     const early=k=>q.early.includes(k);
@@ -89,7 +89,7 @@ const Plan=(()=>{
     const current=solve(T,c,q),full=solve(T,c,{...q,skip:[]});
     const result={state:full.state,original:current.state,masked:!!full.masked};
     if(!['adaptive','fixed'].includes(current.state))return result;
-    const hidden=new Set(q.hide),missing=(i,k)=>hidden.has(i+'.'+k);
+    const hidden=new Set(q.hide),missing=(i,k)=>hidden.has(i+'.'+k)||!!c.rows[i].cells[k].issue;
     function reuse(step,group,fields,time){
       if(step.state==='settled'){
         const bad=group.find(i=>!missing(i,q.target)&&!same(raw(c,i,q.target),step.result));

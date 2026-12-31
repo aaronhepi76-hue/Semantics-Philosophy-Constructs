@@ -23,6 +23,10 @@ const find=id=>{
 };
 function check(argv,env){
   const args=argv.slice();
+  if(['--blanks','--unrestricted'].includes(args[0])){
+    if(args.length!==2||fs.statSync(args[1]).size>120000)throw Error('Supply one worksheet of up to 30,000 characters.');
+    return {logic:d.logic,...require('./blanks.js').examine(fs.readFileSync(args[1],'utf8'),args[0]==='--unrestricted')};
+  }
   if(!args.length){
     for(const c of d.cases)console.log(c.id,c.title);
     return;
@@ -64,16 +68,17 @@ function check(argv,env){
   const [keep,plan,full]=['--keep','--plan','--trace'].map(x=>x===args[0]);
   if(keep||plan||full)args.shift();
   if(['--keep','--plan','--trace'].includes(args[0]))throw Error('Select one of --plan, --keep or --trace.');
-  if(keep&&args[0]!=='--open'&&args.length>(args[0]==='--table'?2:1))
+  const saved=['--open','--recalculate'].includes(args[0]);
+  if(keep&&!saved&&args.length>(args[0]==='--table'?2:1))
     throw Error('Use BEFORE, LATER, USES and OLD_MESSAGE with --keep. Positional fields define a different comparison.');
-  if((keep||full)&&'FULL_GRID' in env&&args[0]!=='--open'&&!['0','1'].includes(env.FULL_GRID))
+  if((keep||full)&&'FULL_GRID' in env&&!saved&&!['0','1'].includes(env.FULL_GRID))
     throw Error('FULL_GRID must be 0 or 1.');
-  let c,q;
-  if(args[0]==='--open'){
+  let c,q,recalculation;
+  if(saved){
     if(args.length!==2||fs.statSync(args[1]).size>250000)throw Error('Supply one saved question file');
     const p=JSON.parse(fs.readFileSync(args[1],'utf8'));
-    c=p.case==='custom'?require('./tables.js').parse(p.source):find(p.case);
-    q=T.open(c,p,d.logic).q;
+    c=p?.case==='custom'?require('./tables.js').parse(p.source):find(p?.case);
+    ({q,recalculation}=args[0]==='--recalculate'?require('./recalculate.js').question(T,c,p,d.logic):T.open(c,p,d.logic));
   }else if(args[0]==='--table'){
     if(!args[1]||args.length>4||fs.statSync(args[1]).size>120000)throw Error('Supply a small text table and optional fields, then a target');
     c=require('./tables.js').parse(fs.readFileSync(args[1],'utf8'));
@@ -90,7 +95,7 @@ function check(argv,env){
     }
     if(target)q.target=target;
   }
-  if(args[0]!=='--open'&&!c.modes){
+  if(!saved&&!c.modes){
     if(plan||full){
       if('READ_LIMIT' in env)q.reads=Number(env.READ_LIMIT);
       if('FIRST_ONLY' in env)q.early=env.FIRST_ONLY?env.FIRST_ONLY.split(','):[];
@@ -105,14 +110,15 @@ function check(argv,env){
       q.carry.legacy=env.OLD_MESSAGE||'';
     }
   }
+  const label=result=>recalculation?{recalculation,...result}:result;
   if(keep){
     if(!q.carry)throw Error('No earlier message in this case.');
     const result=require('./carry.js').solve(T,c,q);
-    return ({case:c.id,logic:d.logic,question:q.carry,result,...(q.skip.length?{extension:require('./carry.js').extend(T,c,q)}:{}),...(q.carry.full?{grid:c.whole}:{})});
+    return label({case:c.id,logic:d.logic,question:q.carry,result,...(q.skip.length?{extension:require('./carry.js').extend(T,c,q)}:{}),...(q.carry.full?{grid:c.whole}:{})});
   }
   if(plan){
     const answer=require('./plan.js').solve(T,c,q);
-    return ({case:c.id,logic:d.logic,question:q,consultation:answer,...(q.skip.length?{extension:require('./plan.js').extend(T,c,q)}:{})});
+    return label({case:c.id,logic:d.logic,question:q,consultation:answer,...(q.skip.length?{extension:require('./plan.js').extend(T,c,q)}:{})});
   }
   const result=T.summary(c,q);
   if(full&&!c.modes){
@@ -123,7 +129,7 @@ function check(argv,env){
   result.version={case:c.custom?'supplied':c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;
   if(full&&q.skip.length)result.extensions={joint:require('./challenge.js').widen(T,c,q),plan:require('./plan.js').extend(T,c,q),keep:require('./carry.js').extend(T,c,q)};
-  return result;
+  return label(result);
 }
 module.exports=check;
 if(require.main===module){

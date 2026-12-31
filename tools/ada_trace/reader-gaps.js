@@ -1,3 +1,8 @@
+function arrivalTry(n){
+  const hide=Array.from({length:n},(_,i)=>i+'.tick');
+  edit({...Trace.blank(c),view:['tick'],hide,skip:c.rows.map((_,i)=>i).slice(2)},'gaps',false);
+  tabGo('gaps');
+}
 function cameraTry(){
   const keep=c.rows.map((row,i)=>i).filter(i=>['(504, 455)','(506, 457)'].includes(c.rows[i].name));
   edit({...Trace.blank(c),view:['spacing'],hide:keep.map(i=>i+'.spacing'),skip:c.rows.map((r,i)=>i).filter(i=>!keep.includes(i))},'gaps',false);tabGo('gaps');
@@ -12,6 +17,10 @@ function railTry(){
 function conditional(a,box){
   box.append(h('h3','','Could any way of filling the blanks work?'),
     p('First leave the missing readings unknown. Then state what each could have been. A possible filling is a logical example. It does not restore a measurement. The counts are of fillings. Several can yield the same table. No probabilities are assigned.','tight'));
+  if(c.id==='arrival'){
+    box.append(p('Try the two shuffled cases with just the arrival time as input. Each button starts that comparison afresh.','mini tight'),
+      line(button('Both times visible',()=>arrivalTry(0)),button('Hide one time',()=>arrivalTry(1)),button('Hide both times',()=>arrivalTry(2),'primary')));
+  }
   const options=Gaps.options(c,q);
   if(!options.length){
     box.append(p('Withhold an input or the result in at least one of two included rows. Changing a field or excluding a row asks a different question.','tight'));
@@ -28,6 +37,18 @@ function conditional(a,box){
     const status={none:'No filling works',mixed:'Some fillings work',fixed:'One rule works for every filling',
        varies:'Each filling works on its own',limit:'Left open',unknown:'Range missing',inconsistent:'Assumption contradicted'};
     d.append(cap(o.label),h('h3','',status[o.state]),p(o.premise,'mini tight'));
+    for(const group of o.copies||[]){
+      const label=key=>Trace.locate(c,q,key).label;
+      const labels=group.keys.map(label).join(' and ');
+      const known=group.visible.length?'The visible copy fixes their value at '+raw(o.domains[group.id][0])+'.':
+        'The value can be unknown while the two inputs are known to agree.';
+      d.append(p(labels+' share one source under this assumption. '+known));
+      const evidence=fold('Check the source of these copies',d);
+      evidence.append(h('pre','',group.source.join('\n')));
+    }
+    if(o.proof)showEqualities(o.proof,d,i=>c.rows[i].name,
+      term=>Object.hasOwn(term,'gap')?'blank for '+Trace.locate(c,q,term.gap).label:
+        term.value==='-'&&c.id==='arrival'?'silence (–)':raw(term.value));
     if(o.why){d.append(p(o.why));box.append(d);continue}
     d.append(p(o.possible+' of '+o.count+' '+(o.count===1?'filling admits':'fillings admit')+' a table on these rows.','count'));
     if(o.state==='varies')d.append(p('Every completed record admits some table. The same input would have to give a different answer in two of the completions. One fixed table cannot cover them all.'));
@@ -111,4 +132,24 @@ function challengeControls(a){
      p(c.modes?'Keep the same inputs, coupling and requirement.':'Use the same inputs together with no reading limit. To check a limited procedure, challenge it on Plan or Keep.'),
      button('Challenge with excluded rows',challenge,'primary'));
   $('answer').append(bar);
+}
+// Use the same ordered derivation in the archive and in the blank exercise.
+function showEqualities(proof,d,name,term){
+  const box=div('forcedSteps');
+  box.append(cap(proof.refuted?'Why a single rule fails':'What a single rule would require'));
+  const lineFor=values=>values.length?values.map(term).join(' · '):'no inputs';
+  for(const [j,s]of proof.steps.entries()){
+    const [a,b]=s.pair.map(name);
+    const [left,right]=s.inputs.map(lineFor);
+    const [u,v]=s.outputs.map(term);
+    const text=left===right?'Both have '+left+'.':left+' and '+right+' must agree under the stated conditions so far.';
+    const choices=x=>x.map(v=>term({value:v})).join(' or ');
+    let outcome;
+    if(s.common===null)outcome='The two blanks would have to take one value.';
+    else if(!s.common.length)outcome='That is impossible. One requires '+choices(s.before[0])+' and the other '+choices(s.before[1])+'.';
+    else outcome='They would have to take '+choices(s.common)+'.';
+    box.append(h('h4','',String(j+1)+'  /  '+a+' and '+b),
+      p(text+' Equal inputs require equal replies, so '+u+' and '+v+' must agree. '+outcome,'tight'));
+  }
+  d.append(box);
 }

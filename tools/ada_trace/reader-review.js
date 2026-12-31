@@ -52,3 +52,34 @@ if(!savedReview||savedReview.findings.length){
   banner.hidden=false;
   banner.append(button(savedReview?'Review '+savedReview.findings.length+' flagged claims in project memory':'Project checks unavailable',reviewMemory));
 }
+// Keep examination of the evidence distinct from solving the printed table.
+function showRoundFive(){
+  const rows=Trace.roundFive(c,q);
+  if(!rows.length)return;
+  const failed=rows.some(r=>['unavailable','disagrees'].includes(r.state));
+  const d=div('permission evidenceCheck');
+  d.append(h('h3','',failed?'Check the reported change':'Did the fifth bit change?'));
+  for(const r of rows){
+    const text=r.invalid?'Cannot verify '+r.invalid.join(', ')+'.':
+      r.state==='withheld'?'The comparison needs a withheld reading.':
+      'Intact '+r.intact+' · Interrupted '+r.blocked+' · Calculated change '+r.calculated+' · Reported '+r.reported+
+        (r.state==='agrees'?' · Match':' · Disagreement');
+    d.append(p(r.name+'   /   '+text,'mini tight'));
+  }
+  const sentence=failed?'Keep the claim about round five open. The table still uses the reported change. The comparison on the other continuation is separate.':
+    'The examiner compares two sequences in each order. The table uses the reported change. The comparison itself is separate from the recipient’s activity.';
+  d.append(p(sentence,'mini'));
+  if(failed)d.append(button('See conclusions to reconsider',reviewMemory,'link'));
+  $('answer').prepend(d);
+}
+function showRequirements(){
+  const pin=ed.review.cases.switches;
+  if(q.target!==pin.target)return;
+  const out=c.rows.some((r,i)=>!q.skip.includes(i)&&!q.hide.includes(i+'.'+q.target)&&
+    r.cells[q.target].v!==pin.requirements[i]);
+  if(!out)return;
+  const message=info('Check the switch requirements',
+    'At least one included sentence changed the original requirement or could not be read. The calculation below uses the rows that could be read. Inspect the source before applying the original conclusion.');
+  message.append(button('See project memory',reviewMemory,'link'));
+  $('answer').prepend(message);
+}

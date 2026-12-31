@@ -41,7 +41,7 @@ const Review=(()=>{
     for(const [id,c] of Object.entries(r.cases)){
       need(['fits','conflict'].includes(c.expected),'Unspecified expectation for '+id);
       add(id,c);
-      c.checks.forEach((s,i)=>add(id+'-'+(i+1),{title:s.label,study:c.study,depends:[]}));
+      c.checks.forEach((s,i)=>add(id+'-'+(i+1),{title:s.label,study:c.study,depends:s.depends||[]}));
     }
     for(const [id,c] of Object.entries(r.conclusions))add(id,c);
     const checked=new Set(),here=new Set();
@@ -75,7 +75,7 @@ const Review=(()=>{
         expected,actual,details,affected:consequences(claims,id)});
     }
     function present(c,pin,key,x){
-      if(!x||!Object.hasOwn(x,'v'))return false;
+      if(!x||x.issue||!Object.hasOwn(x,'v'))return false;
       const v=x.v,field=key.split('.').at(-1);
       if(v===undefined||(typeof v==='string'&&!v.trim()))return false;
       if(v===null&&!(c.id==='rail'&&(['register','out','back'].includes(field)||/^@sent\d+$/.test(key))))return false;
@@ -88,6 +88,15 @@ const Review=(()=>{
     for(const [id,pin] of Object.entries(r.cases)){
       const matches=ed.cases.filter(c=>c.id===id&&!c.custom),c=matches[0];
       const missing=matches.length!==1||pin.study!==c?.study||!Array.isArray(c?.rows)||!same(c.rows.map(x=>x?.name),pin.rows);
+      if(id==='waits'){
+        const rows=missing?[]:T.roundFive(c,{skip:[],hide:[]});
+        const failures=rows.filter(row=>row.state!=='agrees');
+        const absent=missing||failures.some(row=>row.state==='unavailable');
+        const details=failures.map(r=>r.name+(r.invalid?' · check '+r.invalid.join(', '):
+          ' · intact '+r.intact+', interrupted '+r.blocked+', so change = '+r.calculated+', reported '+r.reported));
+        check('waits-effect','Both orders agree',absent?'Cannot verify the fifth positions':
+          failures.length?'Reported change disagrees':'Both orders agree',details,absent);
+      }
       if(missing){
         check(id,pin.expected,'Case, study or row identities changed',[],true);
         pin.checks.forEach((_,i)=>check(id+'-'+(i+1),'fits','Case or rows unavailable',[],true));
@@ -106,6 +115,10 @@ const Review=(()=>{
         if(reset)check(id,pin.expected,'The starting question changed',[],true);
         else if(changedAccess)check(id,pin.expected,'The recipient or its permitted inputs changed',[],true);
         else if(absent.length)check(id,pin.expected,'Missing or invalid recorded value',absent,true);
+        else if(pin.requirements&&!same(c.rows.map(row=>row.cells[pin.target].v),pin.requirements)){
+          const values=c.rows.map(row=>row.cells[pin.target].v);
+          check(id,pin.requirements.join(''),values.join(''),['The requirement row changed. Reconsider the original switch argument.']);
+        }
         else{
           const a=c.modes?T.policy(c,q):T.infer(c,q);
           const details=[q.mode+' · '+q.view.join(', ')+' → '+q.target+' · '+(c.rows.length-q.skip.length)+' rows'];

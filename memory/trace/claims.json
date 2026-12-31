@@ -535,10 +535,12 @@
         {"label": "The intact records match", "tests": [["≠", "0.retained", "1.retained"], ["=", "0.intact", "1.intact"]]},
         {
           "label": "An intervention separates the routes",
+          "depends": ["waits-effect"],
           "tests": [["=", "0.intact", "1.intact"], ["≠", "0.blocked", "1.blocked"], ["is", "0.effect", "0"], ["is", "1.effect", "1"]]
         },
         {
           "label": "A different continuation reverses the verdict",
+          "depends": ["waits-2"],
           "tests": [
             ["=", "0.intact", "1.intact"],
             ["≠", "0.blocked", "1.blocked"],
@@ -557,6 +559,7 @@
       "types": {"mark":"number","word":"number","both":"number","differ":"number"},
       "study": "one-machine",
       "title": "The two private switches cannot jointly give the specified reply for two highs under the split rule.",
+      "requirements": [0, 0, 0, 1],
       "rows": ["Low · Low", "Low · High", "High · Low", "High · High"],
       "view": ["mark", "word"],
       "target": "both",
@@ -693,6 +696,11 @@
     }
   },
   "conclusions": {
+    "waits-effect": {
+      "study": "wait-placement",
+      "title": "In each order the reported effect at round five agrees with the fifth intact and interrupted bits.",
+      "depends": []
+    },
     "connected-example": {
       "study": "two-adas",
       "title": "The connected pair supplies a particular example of a distinction missing from the two isolated bits.",

@@ -33,12 +33,12 @@ def package():
                               for k in ['starts','later']}
         c['fingerprint']=digest(encode(c,canonical=True))
     data=dict(format='ada-inquiry-2',cases=cases,sources=dict(sorted(FILES.items())),
-              logic=digest(part('reason.js')+'\n'+part('gaps.js')+'\n'+part('challenge.js')+'\n'+part('plan.js')+'\n'+part('tables.js')+'\n'+part('carry.js')+'\n'+part('examples.js')+'\n'+part('refine.js')+'\n'+part('stages.js')+'\n'+part('transition.js')+'\n'+part('ask-reader.js')+'\n'+part('replies.js')+'\n'+part('age-check.js')),index=index)
+              logic=digest(part('reason.js')+'\n'+part('equality.js')+'\n'+part('blanks.js')+'\n'+part('gaps.js')+'\n'+part('challenge.js')+'\n'+part('plan.js')+'\n'+part('tables.js')+'\n'+part('carry.js')+'\n'+part('examples.js')+'\n'+part('refine.js')+'\n'+part('stages.js')+'\n'+part('transition.js')+'\n'+part('ask-reader.js')+'\n'+part('replies.js')+'\n'+part('age-check.js')),index=index)
     data['review']=json.loads((ROOT/'memory/trace/claims.json').read_bytes())
     # Saved questions keep their original comparison logic. A review notice
     # also identifies the selector and the actual reader packaged with it.
     data['reader']=digest(encode({p.name:part(p.name) for p in
-                            [HERE/'review.js',HERE/'reader.html',*HERE.glob('reader*.js')]},canonical=True))
+                            [HERE/'review.js',HERE/'recalculate.js',HERE/'reader.html',*HERE.glob('reader*.js')]},canonical=True))
     data['edition']=digest(encode(data,canonical=True))
     return data
 
@@ -47,12 +47,13 @@ def html(src):
     labels=json.loads(src)['cases']
     assert all(c['id'].isalnum() for c in labels)
     template=template.replace('<!-- ROUTES -->',''.join('<span hidden id="'+c['id']+'"></span>' for c in labels) + '<span hidden id="ages"></span><span hidden id="repair"></span><span hidden id="words"></span><span hidden id="changes"></span><span hidden id="passage"></span><span hidden id="rectangle"></span><span hidden id="lookup"></span><span hidden id="replies"></span><span hidden id="regroup"></span><span hidden id="seven"></span><span hidden id="repeated"></span><span hidden id="twogroups"></span><span hidden id="revision"></span><span hidden id="keep"></span><span hidden id="table"></span><span hidden id="bounds"></span>')
-    for slot,name in [('STYLE','reader.css'),('TABLES','tables.js'),('CARRY','carry.js'),('STAGES','stages.js'),('TRANSITION','transition.js'),('ASK','ask-reader.js'),('REPLIES','replies.js'),('AGE_CHECK','age-check.js'),('EXAMPLES','examples.js'),('REFINE','refine.js'),('GAPS','gaps.js'),('CHALLENGE','challenge.js'),('PLAN','plan.js'),('BOUNDS','bounds.js'),('ENGINE','reason.js'),('REVIEW','review.js'),('UI','reader.js')]:
+    for slot,name in [('STYLE','reader.css'),('TABLES','tables.js'),('CARRY','carry.js'),('STAGES','stages.js'),('TRANSITION','transition.js'),('ASK','ask-reader.js'),('REPLIES','replies.js'),('AGE_CHECK','age-check.js'),('EXAMPLES','examples.js'),('REFINE','refine.js'),('EQUALITY','equality.js'),('GAPS','gaps.js'),('BLANKS','blanks.js'),('CHALLENGE','challenge.js'),('PLAN','plan.js'),('BOUNDS','bounds.js'),('ENGINE','reason.js'),('REVIEW','review.js'),('RECALCULATE','recalculate.js'),('UI','reader.js')]:
         assert template.count('/*APP_'+slot+'*/')==1
         text=part(name)
         if slot=='UI':
             assert text.count('/*GAP_VIEW*/')==1
             text=text.replace('/*GAP_VIEW*/',part('reader-gaps.js'))
+            text=text.replace('/*BLANKS_VIEW*/',part('reader-blanks.js'))
             assert text.count('/*PLAN_VIEW*/')==1
             text=text.replace('/*PLAN_VIEW*/',part('reader-plan.js'))
             text=text.replace('/*BOUNDS_VIEW*/',part('reader-bounds.js'))

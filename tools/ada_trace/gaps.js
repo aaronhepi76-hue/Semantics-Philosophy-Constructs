@@ -1,6 +1,7 @@
 /* Missing entries in an examiner's table. No transitions of Ada. */
 'use strict';
 const Gaps=(()=>{
+  const E=typeof module==='undefined'?Equality:require('./equality.js');
   const encode=JSON.stringify;
   const equal=(a,b)=>encode(a)===encode(b);
   const own=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
@@ -24,13 +25,18 @@ const Gaps=(()=>{
     // Only the same source entry under the very same projection is a copy.
     // Reused displays must not silently create two independent observations.
     const fields=[...q.view,q.target];
+    if(active.some(i=>fields.some(k=>!q.hide.includes(i+'.'+k)&&c.rows[i].cells[k].issue)))
+      return [{mode:'unavailable',label:'Check the source',premise:'A selected reading could not be extracted.',
+        state:'unknown',why:'Withhold it explicitly to consider hypothetical replacements.'}];
     const address=(i,k)=>{
       const x=c.rows[i].cells[k];
-      return encode([x.src,x.ptr,x.op]);
+      const tuple=[x.src,x.ptr,x.op];
+      return tuple.every(v=>typeof v==='string'&&v.trim())?encode(tuple):null;
     };
     const sources=new Map();
     for(const i of active)for(const k of fields){
       const id=address(i,k);
+      if(id===null)continue;
       if(!sources.has(id))sources.set(id,[]);
       sources.get(id).push({i,k,key:i+'.'+k});
     }
@@ -44,16 +50,15 @@ const Gaps=(()=>{
     if(c.id==='movement'&&gaps.every(g=>g.k==='ww')&&active.every(i=>!q.hide.includes(i+'.pairs'))){
       opts.unshift({mode:'membership',label:'Respect the definition of the movement pair',
         premise:'West together means WW is present in the saved combination list. This calculation grants the examiner that list.'});
-      opts[1].premise='Permit the west-together flag to disagree with the list defining it. These alternatives deliberately ignore its definition.';
+      opts.find(o=>o.mode==='free').premise='Permit the west-together flag to disagree with the list defining it. These alternatives deliberately ignore its definition.';
     }
     if(c.id==='camera'&&gaps.every(g=>g.k==='possible')&&active.every(i=>!q.hide.includes(i+'.shift'))){
       opts.unshift({mode:'shift',label:'Respect the definition of a usable change',
         premise:'With four available sites a nonuniform change is usable after dark. This calculation grants the examiner each visible strength change.'});
-      opts[1].premise='Allow the usable flag to vary independently of the shifts that define it. This relaxes the original definition.';
+      opts.find(o=>o.mode==='free').premise='Allow the usable flag to vary independently of the shifts that define it. This relaxes the original definition.';
     }
     return opts.map(opt=>{
-      let fail='';
-      const domains={},reuse={};
+      const domains={},reuse={},copies=[];
       if(opt.mode==='membership'||opt.mode==='shift'){
         for(const {i,key}of gaps){
           const row=c.rows[i].cells;
@@ -71,15 +76,22 @@ const Gaps=(()=>{
       }else{
         for(const g of gaps){
           const range=opt.mode==='three'?[null,4,7]:c.domains[g.k];
-          if(!range)fail='No range is specified for “'+c.columns[g.k]+'”.';
-          else domains[g.key]=range;
+          if(range)domains[g.key]=range;
         }
         if(opt.mode==='shared'){
-          for(const set of repeated){
-            const visible=set.find(g=>!q.hide.includes(g.key));
+          for(const [source,set] of sources){
+            if(set.length<2)continue;
+            const visible=set.filter(g=>!q.hide.includes(g.key));
             const group=set.filter(g=>q.hide.includes(g.key));
+            let allowed=null;
+            for(const g of set)allowed=E.meet(allowed,c.domains[g.k]??null);
+            for(const g of visible)allowed=E.meet(allowed,[c.rows[g.i].cells[g.k].v]);
+            if(allowed?.length===0)return {...opt,state:'inconsistent',why:'The copies at '+
+              set.map(g=>g.key).join(', ')+' have no value in common. Check their visible readings and declared ranges.'};
+            if(!group.length)continue;
             const id=group[0].key;
-            if(visible)domains[id]=[c.rows[visible.i].cells[visible.k].v];
+            if(allowed!==null)domains[id]=allowed;
+            copies.push({id,keys:set.map(g=>g.key),visible:visible.map(g=>g.key),source:JSON.parse(source)});
             for(const g of group.slice(1)){
               reuse[g.key]=id;delete domains[g.key];
             }
@@ -88,11 +100,26 @@ const Gaps=(()=>{
         if(opt.mode==='three'&&active.some(i=>!q.hide.includes(i+'.register')&&![null,4,7].includes(c.rows[i].cells.register.v)))
           return {...opt,state:'inconsistent',why:'A visible reference lies outside the stated range.'};
       }
-      if(fail)return {...opt,state:'unknown',why:fail};
       const rows=active.map(i=>({i,cells:Object.fromEntries([...q.view,q.target].map(k=>
         [k,q.hide.includes(i+'.'+k)?{gap:reuse[i+'.'+k]||i+'.'+k}:{value:c.rows[i].cells[k].v}]))}));
-      return {...opt,domains,reuse,...solve(rows,q.view,q.target,domains)};
+      return {...opt,domains,reuse,copies,...reason(rows,q.view,q.target,domains)};
     });
+  }
+  // Check forced equalities even when a range is missing or the search is
+  // too large. Keep finite counts separate from conditional deductions.
+  function reason(rows,view,target,domains={}){
+    const proof=E.force(rows,view,target,domains);
+    const missing=proof.unspecified;
+    const result=missing.length?{state:'unknown',why:'No range was supplied for '+missing.join(', ')+'.'}:
+      solve(rows,view,target,domains);
+    if(proof.refuted){
+      if(result.state==='unknown'||result.state==='limit')
+        return {state:'none',possible:0,count:null,method:'equality',proof,
+          why:missing.length?'The number of possible fillings is unknown. Every filling fails.':
+            'The comparison exceeds the search limit. Every filling fails.'};
+      if(result.state!=='none')throw Error('Equality proof disagrees with enumeration');
+    }
+    return proof.steps.length?{...result,proof}:result;
   }
   // Closed list of admissible values for each gap. A gap may appear repeatedly
   // in the table. Equal IDs then require the same value across those cells.
@@ -148,6 +175,6 @@ const Gaps=(()=>{
       prescribedOutputs:sureTargets.size,differentOutputs:targets.size,
       unavoidables:[...commonPairs].map(s=>s.split(',').map(Number)),failures:Object.fromEntries(failure)};
   }
-  return {solve,options};
+  return {solve,reason,options};
 })();
 if(typeof module!=='undefined')module.exports=Gaps;

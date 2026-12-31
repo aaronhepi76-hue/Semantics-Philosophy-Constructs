@@ -255,3 +255,12 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .reviewPanel .reviewCard{padding:.75rem 1rem;margin:.7rem 0;background:var(--sand);border-left:3px solid var(--orange)}
 .reviewPanel .reviewCard .mini{margin:.25rem 0 .7rem}
 .reviewPanel code{display:block;padding:.6rem;background:var(--light);margin-bottom:1rem}
+.forcedSteps{border-left:3px solid var(--teal);padding:5px 0 5px 15px;margin:1em 0}
+.forcedSteps h4{margin:.8em 0 .25em}
+.blankSheet .chips{margin:1em 0}
+.blankSheet label{font-weight:650;font-size:.93em}
+.blankSheet textarea{display:block;line-height:1.4;font-family:ui-monospace,monospace}
+.blankResult{border-radius:9px;background:var(--light);padding:18px;margin:1em 0}
+.blankResult h3,.blankResult .cap{margin:.4em 0}
+.blankResult .warn{color:var(--orange);font-weight:650}
+.evidenceCheck{margin:0 0 1em}

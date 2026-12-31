@@ -308,7 +308,25 @@ def more():
         'A summary sufficient for one local use need not be sufficient for a joint use. This does not show Ada extracting object boundaries from raw light.',
         {'one':'First list','two':'Second list','extra':'Extra location','pairs':'Allowed pairs',
          'ww':'Both west possible'},rows,['one','two'],'ww',textref('reports/common-motion/README.md',48,52))
-    a=obs('wait-placement/placement')
+    trace_file='experiments/wait-placement/evidence/placement.json'
+    def a(ptr,feature=None):
+        # A missing projection is neither a zero nor an observed null. Keep
+        # the row and its address available for the named project review.
+        try:
+            item=cell(trace_file,ptr)
+        except (KeyError,IndexError,TypeError,ValueError):
+            item=dict(v=None,raw=None,src=trace_file,ptr=ptr,op='value',
+                      issue='Missing record at the stated location')
+        if feature or '/received/' in ptr:
+            raw=item['raw']
+            item['op']=feature or 'value'
+            if not isinstance(raw,str) or not re.fullmatch('[01]{5,}',raw):
+                item['v']=None
+                item['issue']=item.get('issue','Expected a binary sequence through round five')
+            elif feature:
+                assert feature=='char 4'
+                item['v']=raw[4]
+        return item
     rows=[]
     for i in range(2):
         head='/comparisons/0/sides/'+str(i)+'/'
@@ -397,6 +415,18 @@ def context(c):
         assert c['rows'][11]['name']=='(510, 458)'
 
 
+# Exact assertions from one four-row table, indexed by their position.
+# An unfamiliar sentence leaves the reading open.
+SWITCH_ASSERTIONS=(
+    {'The low response of the first part equals the low response of the second':0},
+    {'That same first response equals the high response of the second':0},
+    {'The high response of the first equals the low response of the second':0},
+    {'The two high responses must differ':1,
+     'The two high responses must be unequal':1,
+     'The two high responses must agree':0,
+     'The two high responses must be equal':0,
+     'It is false that the two high responses must differ. They must agree.':0})
+
 def wires():
     # These are logical premises from the printed task, not measurements.
     path='papers/acting-together.md'
@@ -404,13 +434,21 @@ def wires():
     rows=[]
     for i in range(4):
         line=15+i
-        low,high,job=[x.strip() for x in raw[line-1].strip('|').split('|')]
-        assert (low,high)==(('Low','High')[i//2],('Low','High')[i%2])
+        low,high=('Low','High')[i//2],('Low','High')[i%2]
+        text=raw[line-1] if line<=len(raw) else ''
+        parts=[x.strip() for x in text.strip().split('|')]
+        located=len(parts)==5 and parts[0]==parts[-1]=='' and parts[1:3]==[low,high]
         def item(val,op):
-            return dict(v=val,src=path,ptr='L'+str(line),op=op,raw=raw[line-1])
+            entry=dict(v=val,src=path,ptr='L'+str(line),op=op,raw=text)
+            if not located:
+                entry.update(v=None,issue='Could not identify the expected switch row')
+            elif val is None:
+                entry['issue']='Unrecognised requirement in this row'
+            return entry
         x,y=int(low=='High'),int(high=='High')
+        setting=SWITCH_ASSERTIONS[i].get(parts[3]) if located else None
         rows.append((low+' · '+high,[item(x,'Mark, high = 1'),item(y,'Word, high = 1'),
-                     item(int('must differ' in job),'Required setting difference'),
+                     item(setting,'Required setting difference'),
                      item(int(x!=y),'Inequality of the inputs per line 9')]))
     add('switches','one-machine','Can two parts do what one reader can?',
         'One switch sees a mark. Another hears a word. A detector points right when their settings differ. Can it go right exactly when both readings are high?',
@@ -418,7 +456,7 @@ def wires():
         '0 means low or left. 1 means high or right. Each part must use one fixed table of its private inputs. One part cannot hear the other unless the wiring explicitly permits it.',
         'A possible rule is an examiner’s construction. The earlier impossibility concerns independent commitments and the stated physical way the settings combine.',
         {'mark':'Mark','word':'Word','both':'Right for two highs','differ':'Right for unequal'},
-        rows,['mark','word'],'both',textref(path,7,20),permissions={},
+        rows,['mark','word'],'both',dict(src=path,ptr='L7–20',raw='\n'.join(raw[6:20])),permissions={},
         modes={'split':dict(label='Two private switches',groups=[['mark'],['word']]),
                'shared':dict(label='Mark also reaches switch 2',groups=[['mark'],['word','mark']]),
                'pooled':dict(label='One reader gets both',groups=[['mark','word']])},
@@ -661,7 +699,7 @@ def alphabets(c):
         return
     c['domains']=tags[c['id']]
     for name,values in c['domains'].items():
-        assert all(any(type(v) is type(row['cells'][name]['v']) and v==row['cells'][name]['v']
+        assert all('issue' in row['cells'][name] or any(type(v) is type(row['cells'][name]['v']) and v==row['cells'][name]['v']
                    for v in values) for row in c['rows'])
     if c['id']=='rail':
         c['gapsource']=textref('experiments/private-inlets/evidence/recipient.py',87,95)

@@ -23,6 +23,7 @@ const list=ks=>csv(ks.map(k=>c.columns[k]));
 const raw=x=>JSON.stringify(x,null,2);
 function format(v,k){
   if(c.custom)return String(v);
+  if(v===null&&['waits','switches'].includes(c.id))return 'Unavailable';
   if(c.id==='uses'&&k==='kept'&&v==='-')return 'None';
   if(v===null)return k==='register'?'No reference':'Held';
   if(typeof v==='boolean')return v?'Yes':'No';
@@ -183,6 +184,7 @@ function answer(a){
   head.append(txt(({conflict:'≠',fits:'=',constant:'=',open:'?',empty:'·'})[v],'seal'),main);
   shell.append(head,...parts);
   $('answer').replaceChildren(shell);
+  if(c.id==='arrival'&&tab==='compare')$('answer').append(button('Try two copies of a hidden arrival time',()=>arrivalTry(2),'link'));
   if(!c.modes&&v==='fits'&&a.constraints.kind!=='listed'){
     const b=button('Read access conditions',()=>{tabGo('compare');$('access-limit')?.scrollIntoView()},'link');
     const msg={later:'A selected field is available only later.',elsewhere:'A selected field is outside this recipient’s record.',examiner:'This is an examiner’s comparison.'};
@@ -275,6 +277,11 @@ function compare(a,box){
 function inspect(key){
   const s=Trace.locate(c,q,key),cell=s.cell,extra=key[0]==='@';
   const box=div();
+  if(cell.issue&&!s.out&&!q.hide.includes(key)){
+    box.append(p(cell.issue),p('This entry stays unavailable until the source has been reviewed.'),
+      h('pre','',cell.src+' · '+cell.ptr),h('pre','',raw(cell.raw)));
+    return modal(s.label,box);
+  }
   box.append(p(s.out?'The row is excluded.':s.hidden?'This value is withheld from the calculation.':'Value used by the comparison','mini'));
   if(!s.hidden){
     box.append(h('pre','',raw(cell.v)));
@@ -326,7 +333,8 @@ function grid(a,box){
     for(const k of [...keys,q.target]){
       const key=i+'.'+k,f=Trace.locate(c,q,key);
       const td=h('td',k===q.target?'target':'');
-      const b=press(button(f.hidden&&!f.out?'Withheld':f.out?'—':format(f.cell.v,k),()=>inspect(key)),f.hidden&&!f.out);
+      const b=press(button(f.out?'—':q.hide.includes(key)?'Withheld':f.cell.issue?'Unavailable':
+        format(f.cell.v,k),()=>inspect(key)),f.hidden&&!f.out);
       b.setAttribute('aria-label',row.name+' · '+c.columns[k]+' · '+b.textContent);
       td.append(b);tr.append(td);
     }
@@ -337,6 +345,7 @@ function grid(a,box){
 function trace(a,box){
   if(c.modes){
     box.append(h('h3','','Why the settings must agree or differ'),p('Each local record always calls for one setting. For the private switches the detector goes right only when an odd number of settings are high. A single reader controls the direction directly.','tight'));
+    box.append(p('For the second use this reader accepts a short list of complete statements at the specified rows. An unfamiliar requirement stays open. Check the sentences in Records.','mini'));
     const rows=div('ways');
     for(const line of a.equations){
       const selected=a.certificate?.includes(line.row);
@@ -356,11 +365,14 @@ function trace(a,box){
   box.append(h('h3','','What the earlier calculation checked'));
   box.append(p('These checks follow the original claim. Changing the question above does not turn them into checks of the new claim. Excluded rows and withheld readings apply here too.','mini tight'));
   const audited=Trace.audit(c,q);
+  const unchecked=Trace.roundFive(c,q).some(r=>r.state!=='agrees');
   for(const [idx,step]of audited.entries()){
     const d=fold('',box,'check');
-    d.firstChild.append(txt(step.state==='open'?'Open':step.state==='conflict'?'Disagrees':'Matches','badge '+step.state),txt(step.label));
+    const literal=unchecked&&idx>0&&step.state==='fits';
+    d.firstChild.append(txt(step.state==='open'?'Open':step.state==='conflict'?'Disagrees':literal?'Reported values only':'Matches','badge '+(literal?'open':step.state)),txt(step.label));
     d.open=step.state!=='fits'||idx===0;
-    if(step.state==='fits')d.append(p(step.note));
+    if(literal)d.append(p('The stored statements match these tests. The effect reported at round five still needs checking.'));
+    else if(step.state==='fits')d.append(p(step.note));
     else d.append(p(step.state==='open'?'This comparison needs at least one excluded or withheld reading.':'The checked values disagree with the stated comparison.'));
     for(const t of step.tests){
       const relation=div('rung');
@@ -397,6 +409,7 @@ function origin(box){
 /*TABLE_VIEW*/
 /*CARRY_VIEW*/
 /*GAP_VIEW*/
+/*BLANKS_VIEW*/
 /*PLAN_VIEW*/
 /*BOUNDS_VIEW*/
 function render(){
@@ -418,6 +431,8 @@ function render(){
   if(tab==='plan')planCard(box);
   if(tab==='keep')carryCard(box);
   if(tab==='proof')trace(a,box);if(tab==='origin')origin(box);
+  if(c.id==='waits')showRoundFive();
+  if(c.id==='switches')showRequirements();
   for(const d of box.querySelectorAll('details'))if(open.includes(d.firstChild.textContent))d.open=true;
   const now=box.querySelector('.matrix');if(now){now.scrollTop=pos[0];now.scrollLeft=pos[1]}
   $('foot').replaceChildren(cap('Limit of this case'),p(c.limit,'mini'),button('Read sources',()=>tabGo('origin'),'link'));
@@ -429,14 +444,16 @@ function download(name,src,type){
   link.href=url;link.download=name;document.body.append(link);link.click();
   link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
 }
+const recalculated=new WeakMap();
 function write(){
-  const comment=elem('textarea');comment.maxLength=8000;comment.id='comment';comment.value=notes.get(c.id)||'';
+  const prior=recalculated.get(q),note=()=>notes.get(c.id)||'';
+  const comment=elem('textarea');comment.maxLength=8000;comment.id='comment';comment.value=note();
   comment.oninput=()=>notes.set(c.id,comment.value);
   const label=h('label','','What might change your conclusion?');label.htmlFor='comment';
   const buttons=div('call');
   buttons.append(button('Save question',()=>{
-    const packet=Trace.save(c,q,ed.logic,comment.value);
-    download(c.id+'-question.json',raw(packet)+'\n','application/json');close();
+    const packet=Trace.save(c,q,ed.logic,note());
+    download(c.id+(prior?'-recalculated':'')+'-question.json',raw(packet)+'\n','application/json');close();
   },'primary'),button('Download trace',()=>{
     const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q),earlierMessage:Carry.solve(Trace,c,q),
       ...(q.skip.length?{extensions:{joint:Challenge.widen(Trace,c,q),plan:Plan.extend(Trace,c,q),keep:Carry.extend(Trace,c,q)}}:{}),
@@ -445,21 +462,22 @@ function write(){
         'Comparison · '+res.verdict+' on '+res.included+' of '+res.outOf+' rows',
         'A table that fits cannot establish how the recipient acted.',c.limit,'',
         'Keep compares the roles in earlierMessage separately from the simultaneous verdict. Rows in a full grid refer to the grid list, numbered from zero.',
-        'Personal notes',comment.value,'','Reader edition · '+ed.edition,
+        'Personal notes',note(),'','Reader edition · '+ed.edition,'Current rules · '+ed.logic,
+        ...(prior?['Recalculated from rules · '+prior.from,prior.change]:[]),
         'The original checks below concern the original claim. They do not change the question above.','',
         raw(res), '',...(c.custom?['Source · supplied table. See your saved question for its complete text.']:['Source files in this edition',raw(ed.sources)])].join('\n');
     download(c.id+'-trace.txt',text,'text/plain;charset=utf-8');close();
   }));
-  modal('Keep this question',p('The question file keeps your selections and note. Open it here to calculate the result again. The text file is a reading copy.','mini'),label,comment,buttons,
+  modal('Keep this question',p((prior?'Save a new copy under the current rules. Keep the original file to reproduce the earlier reading. ':'')+'The question file keeps your selections and note. Open it here to calculate the result again. The text file is a reading copy.','mini'),label,comment,buttons,
     p((c.custom?'Your saved question includes the entire supplied table. ':'')+'Your edits live in this tab. Save each case you want to keep. No file is sent anywhere.','mini tight'));
 }
 
-async function read(file){
-  if(!file)return;
+function refused(e){
+  report('The question was left unchanged. '+(e instanceof SyntaxError?'Select a saved question in JSON format.':e.message));
+  window.scrollTo(0,0);
+}
+function restoreQuestion(subject,accepted){
   try{
-    if(file.size>250000)throw Error('Select the small saved question file.');
-    const packet=JSON.parse(await file.text()),subject=packet?.case==='custom'?Tables.parse(packet.source):cases.find(x=>x.id===packet?.case);
-    const accepted=Trace.open(subject,packet,ed.logic);
     Trace.examine(subject,accepted.q);
     if(subject.custom){
       // Recover only the display for an exact worked example with its
@@ -472,12 +490,27 @@ async function read(file){
       }
       installTable(subject);
     }
+    const prior=accepted.recalculation;
+    if(prior)recalculated.set(accepted.q,prior);
     query.set(subject.id,accepted.q);notes.set(subject.id,accepted.note);select(subject.id);
-    report(subject.custom?'Rechecked the table in your file. These are supplied assumptions.':'Rechecked this question against the recorded comparison. Your note is under Save.');
-  }catch(e){
-    report('The question was left unchanged. '+(e instanceof SyntaxError?'Select a saved question in JSON format.':e.message));
-    window.scrollTo(0,0);
-  }
+    report(prior?'Recalculated from rules '+prior.from.slice(0,12)+' with rules '+prior.to.slice(0,12)+'. Your note is under Save.':
+      subject.custom?'Rechecked the table in your file. These are supplied assumptions.':'Rechecked this question against the recorded comparison. Your note is under Save.');
+  }catch(e){refused(e)}
+}
+async function read(file){
+  if(!file)return;
+  try{
+    if(file.size>250000)throw Error('Select the small saved question file.');
+    const packet=JSON.parse(await file.text()),subject=packet?.case==='custom'?Tables.parse(packet.source):cases.find(x=>x.id===packet?.case);
+    if(packet?.logic===ed.logic||packet?.logic!==Recalculate.previous)
+      return restoreQuestion(subject,Trace.open(subject,packet,ed.logic));
+    const accepted=Recalculate.question(Trace,subject,packet,ed.logic);
+    modal('Recalculate this question?',p(accepted.recalculation.change),
+      p('This keeps your selections and note. Keep the original file and reader (75d2e59) for the earlier answer.'+
+        (subject.custom?' The rows are supplied assumptions and will replace your current table.':'')),
+      h('pre','','Saved rules · '+packet.logic+'\nCurrent rules · '+ed.logic),
+      button('Recalculate',()=>{close();restoreQuestion(subject,accepted)},'primary'));
+  }catch(e){refused(e)}
 }
 function guide(){
   const steps=div();
@@ -490,6 +523,7 @@ function guide(){
       info('6. Change the kind of rule','Try the two switches. The same four rows can admit a common table for one reader and make it impossible for two privately instructed switches to do the job.'),
       info('7. Keep the use open','In Keep assign columns to an earlier sender, a later inspection or a required use. Then see how many different earlier messages are necessary. Try What if we learn the use only later?'),
       info('8. Bring your own table','Open Cases, then Add your own table. Paste a small set of requirements, or try one of the proofs. Trace now checks pairs for a new question too.'),
+      info('9. Work with named blanks','Try What can a blank tell us? Change which cells share a missing value. Switch between two permitted values, three values and an unspecified range.'),
       p('No machine is being run. Numerical records are extracts from earlier work. The switches use requirements from a proof. The archive search covers case titles, row labels and the research index.','mini tight'),
       button('Start with the partners',()=>{close();select('partners')},'link'));
   modal('How to trace a claim',steps);
@@ -516,6 +550,8 @@ $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. S
 function route(){
   const dest=location.hash.slice(1);
   if(dest==='memory'){if(!$('mast').firstChild)select(cases[0].id);reviewMemory();return}
+  if(dest==='blanks'){if(!$('mast').firstChild)select(cases[0].id);blankSheet();return}
+  if(dest==='copies'){select('arrival');arrivalTry(2);return}
   if(['twogroups','revision','seven','repeated','repair','words','changes','rectangle'].includes(dest)){
     if(!$('mast').firstChild)select(cases[0].id);
     paste(dest==='twogroups'?'pair':dest);
