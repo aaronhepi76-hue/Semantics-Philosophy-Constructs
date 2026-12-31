@@ -20,7 +20,7 @@ FAMILIES = [('Together right',(0,1),(1,2)),('Together left',(1,2),(0,1)),
             ('Separate',(0,1),(-1,2)),('No film · one imposed pulse',(),()),
             ('No film · two imposed pulses',(),())]
 ACTIONS = ['Leave all changes in place','Prevent the change at 9',
-           'Remove that change just before 28','Freeze changes after 28',
+           'Subtract only that increase before 28','Freeze changes after 28',
            'Keep place 0 quiet at 29 only','Clear the pulses after 28']
 SIZES = (7,15,16,21)
 TITLES = ['Both neighbours','Place 0 only','Place 2 only','Neither neighbour']
@@ -160,7 +160,7 @@ PAGE=r"""<!DOCTYPE html>
 </div>
 </section>
 <section><div class="eyebrow">04 &nbsp; The distinction</div><h2>What has been supplied?</h2>
-<div class="twocol"><div><p>Each site receives forced light, forced silence or a chance to fire. In the third case it fires when its connections to the places that just fired are, on average, weaker than its connections to all other places. A tie stays quiet.</p><p>When two or more sites fire together, each of them gains one unit in total. It divides that unit equally among the connections to the others that fired. A single site firing alone adds nothing.</p></div>
+<div class="twocol"><div><p>Each site receives forced light, forced silence or a chance to fire. In the third case it fires when its connections to the other sites that just fired are, on average, weaker than its connections to all other places. A tie stays quiet.</p><p>When two or more sites fire together, each of them gains one unit in total. It divides that unit equally among the connections to the others that fired. A single site firing alone adds nothing.</p></div>
 <div><p>We supplied those rules, the ring, the starting connections, two distinct picture times and the later opportunities for activity. The field changed its connections and used them. We supplied the interpretation in terms of motion.</p><p>Two neighbouring lights can move the same way without belonging to the same object. With only two lights, a simple check for one repeated place can explain the response to common movement. These cases leave tracking an individual open.</p></div></div>
 </section></main>
 <footer><span>Computational Semantics &amp; Fable Inquiry · 31 December 2026</span><span>Offline reader · <a href="#continue">Start again ↑</a></span></footer>
@@ -198,7 +198,7 @@ function explain(d){
  }else if(f===2)line='Both lights came from outside. The two neighbours fire together at 28.'
  else if(f===3)line='The lights exchanged places. By 28, the same two places have already fired together several times.'
  else line='Both lights moved outward. There is no final neighbouring pair.'
- let effect=['',((d.rows[9]||[]).length?'The pulses at 9 still occur. Their connection change has been withheld.':'No visual pair fired at 9. There was no change between visual sites to prevent.'),((d.rows[9]||[]).length?'The change at 9 was there during recall at 14. Removing it later cannot redo that visit.':'No visual pair fired at 9. There was no change between visual sites to remove.'),'Every connection keeps its value from 28. Each pulse can affect the next visit without changing the connections.','On 29 only, place 0 cannot respond. This can start a different pattern.','One all-quiet visit leaves the connections in place and removes the last pulses.'][c]
+ let effect=['',((d.rows[9]||[]).length?'The pulses at 9 still occur. Their connection change has been withheld.':'No visual pair fired at 9. There was no change between visual sites to prevent.'),((d.rows[9]||[]).length?'The unit added at 9 was there during recall at 14. Removing it later cannot redo that visit.':'No visual pair fired at 9. There was no change between visual sites to remove.'),'Every connection keeps its value from 28. Each pulse can affect the next visit without changing the connections.','On 29 only, place 0 cannot respond. This can start a different pattern.','One all-quiet visit leaves the connections in place and removes the last pulses.'][c]
  if(c===0){
   if(imposed)effect=f===5?'One imposed pulse is enough to start the alternation.':'Here p fires on 32, yet the activity stops one visit later. A positive response cannot establish persistence.'
   else if(early)effect=size>=16?'The single pulse on 28 is followed by its two neighbours. Then the centre fires again.':'On this size the two places still fire together at 28. They subsequently fall quiet.'

@@ -603,3 +603,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Simultaneous lights · 048c0ff | Missed | Fix a single recipient. Four possible incoming-neighbour sets suffice. The 2n+1 count concerns the collective replies. |
 | Simultaneous lights · f3d105b | Caught | n=21, 01→{−1,2}, then impose {−1,0}. After four pair writes the drives are 0 and 1/32. The response can settle into 1 alternating with {0,2}. |
 | Simultaneous lights · f3d105b | Missed | Exterior arrival at 01. Hold only 0 low on 29. Activity becomes 1, {0,2}, 1. The late site responds despite opposition. |
+| Simultaneous lights · ddcae8c | Caught | 01→12 at sixteen. Move the 9 gain to 0L alone, then 1L alone. At 14, 15, 28 get 012, 1, empty versus 12, 12, 12. |
+| Simultaneous lights · ddcae8c | Missed | Exchange at seven. Subtract the unit from 9 or restore visit 8. Drives at 28 are 1/36 and −2/9. |
+| Simultaneous lights · ddcae8c | Missed | Reverse 01→12 at sixteen. The last differing pulses and increments occur at 12. Later updates agree while earlier gains differ. |

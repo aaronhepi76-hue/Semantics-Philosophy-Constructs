@@ -6,7 +6,7 @@ Show Ada two lights side by side. Move them one step together. Leave the picture
 
 On a ring of fifteen positions the activity stops. On a ring of sixteen it can continue indefinitely.
 
-Now move the lights the opposite way, across the same three places. **The continuing pulses are identical.** The changes in the connections are different.
+Now move the lights the opposite way, across the same three places. **The continuing pulses are identical.** So are the increases made on each return. Different earlier changes remain in the connections.
 
 I think that last distinction matters most. Watching a pattern persist does not tell us which aspects of the original movement are still available. To find out we have to say who could use them and how.
 
@@ -105,13 +105,15 @@ At 9, places 0 and 1 fired together. Place 0's average rose. On 14 a signal repr
 | Allow the pulses at 9 but prevent their increase | 1 and 2 |
 | Allow that increase, then remove it just before 28 | Nobody |
 
-In the last case the opportunity for the pair to write together on 15 has already passed. Removing the change that prevented them doing so cannot restore that opportunity.
+In the last case the opportunity for the pair to write together on 15 has already passed. Removing the change that prevented them doing so cannot restore that opportunity. We subtracted the single unit added at 9. Returning the whole connection to an earlier strength would also erase later changes and can give a different result.
+
+[Keeping the two gains separately](../../experiments/simultaneous-lights/evidence/row_effects.json) reveals another distinction. Move the increase onto a connection between 0 and an always quiet place. The extra response at 14 still happens, but nobody fires at 28. Keep the increase only at 1 instead, using a connection to the same quiet place. Now both 1 and 2 fire at 28. Keep both separate gains and every pulse through 34 agrees with the original film. In these conditions it matters which two rows changed. The particular connection between 0 and 1 did not have to carry the increase.
 
 ## Why the pulses can go on indefinitely
 
 When just 1 fires on 28 it can excite both its neighbours. Those neighbours fire together. They are too far from one another to respond to one another, but both can excite 1.
 
-Each time this happens only the strength between 0 and 2 increases. This makes their response to one another even less likely in the precise sense that the input moves farther below the firing threshold. It raises each one's response to 1. The connections used by 1 stay the same. Every repetition preserves all the signs needed for the next repetition. That gives an argument for any number of returns, beyond the number we could run.
+Each time this happens only the strength between 0 and 2 increases. This moves their input from one another farther below the firing threshold. It raises each one's response to 1. The connections used by 1 stay the same. Every repetition preserves all the signs needed for the next repetition. That gives an argument for any number of returns, beyond the number we could run.
 
 By contrast, when two neighbours keep firing together their shared connection grows faster than their averages. The very activity that keeps the pair going soon stops it.
 
@@ -121,14 +123,14 @@ The [derivation](../../papers/what-kept-firing.md) gives the full conditions. Se
 
 Yes, in a restricted sense. On a copy we gave one existing site, p, an opportunity to respond at 32. If any visual pulse from 31 reached it, it fired. Either of the two pulses was enough. Clearing the pulses can prevent that response with the table still present. Restoring p's own initial connections leaves the ordinary result intact.
 
-On the specified films this late response separates a common shift of neighbours from every other outcome. The following checks explain why I would stop there.
+On the specified films with at least sixteen places this late response separates a common shift of neighbours from every other outcome. The following checks explain why I would stop there.
 
 * Give p an earlier opportunity on 29. It responds to any adjacent ending, including an exchange.
 * With no film at all, impose a single pulse and the alternation can start. Impose two neighbouring pulses instead. Then p can respond on 32 although the uninterrupted activity stops on 33.
 * After the lights came in from outside, keep one position quiet on 29 only. A later response can now be present. Freezing the connections after 28 can also keep a pair going that should have stopped.
 * For the two lights ending next to each other, the common shift is exactly the case in which one place was lit twice. A comparison of overlap would give the same category without working out two individual directions.
 
-The visual sites use the changed connections. The late site uses a pulse. We are the ones who relate the response to a movement in the world. A judgement about why the activity occurred, how long it will last or what individual moved would require further evidence.
+On smaller rings that same late response is always absent under the original conditions. The visual sites use the changed connections. The late site uses a pulse. We are the ones who relate the response to a movement in the world. A judgement about why the activity occurred, how long it will last or what individual moved would require further evidence.
 
 ## What follows for a primitive visual system?
 
@@ -136,7 +138,7 @@ The most general result here concerns the pictures before we decide how to build
 
 There is also a difference between information absent from the pictures and information lost by the receiver. On eight positions, for example, two particular films each have only one possible assignment. Yet they have identical totals of visits at every position. In one the two arrivals agree and in the other they are opposed. We can say [exactly when adding the visits can do this](../../papers/how-far-can-agreement-depend.md), and how many of their times might have to be recovered.
 
-We have an example of a boundary in the operations of the field. We also have an example of a continuing activity whose separate connection changes still differ after its pulses have become identical. Neither requires Ada to have a question about the film. The question of an object's identity remains ours.
+We have an example of a boundary in the operations of the field. We also have an example of a continuing activity whose pulses and new changes agree even though earlier changes still differ. Neither requires Ada to have a question about the film. The question of an object's identity remains ours.
 
 **Next.** In 01→12 and 12→01 on sixteen positions, can an ordinary subsequent process affect the newly reached place in each case, without our naming that place for it? A recipient need not call either direction “right” or “left” to act differently at the two locations. The first thing to check is whether a record of the final picture alone, or of the starting picture alone, would already do the work attributed to movement.
 

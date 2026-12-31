@@ -54,7 +54,7 @@ Consequently every member of B fires. An extra place fires if and only if it bel
  2t-v=\frac{n-15}{(n+11)(n-2)}>0.
 \]
 
-For 01→12 the drive at 0 is zero at n=15 and 1/378 at n=16. In the first film size the two places in B can respond to each other at 15. In the second size they have company.
+For 01→12 the drive at 0 is zero at n=15 and 1/378 at n=16. At the first size the two places in B can respond to each other at 15. In the second size they have company.
 
 **Effects of the extra places.** If only B returned at 14, an adjacent B gives two responses at 15. Even an exchange, with three units on their common link and one unit on the b link, leaves a positive drive from the row mean and offset to b. For separated B at most one site responds. With extras there are just two cases. A shifting pair gives three consecutive places and the centre alone responds. If the old neighbours moved apart, four consecutive places respond at 14 and none at 15. In each case anyone seeing a distant arrival is inhibited. At the centre of the triple the two offsets of four easily cover the earlier costs. No pair is written at 15.
 
@@ -94,9 +94,13 @@ Take 01→12 on sixteen places. The three outcomes at 28 are the actual visual p
 | --- | --- | --- | --- |
 | Keep it throughout | 012 | 1 | 1 |
 | Prevent the increase, keeping the pulses | 12 | 12 | 12 |
-| Restore that connection just before 28 | 012 | 1 | Empty |
+| Subtract only the unit added at 9 just before 28 | 012 | 1 | Empty |
 
-Restoring the connection does not restore the missed opportunity for another pair to form. The table at the later visit records consequences of its own earlier use. The comparison isolating only the increase is an investigator intervention. A separate comparison permits just one of the pair to fire at 9, which also prevents the increase.
+Subtracting the unit does not restore the missed opportunity for another pair to form. It leaves the subsequent increase at 14 intact. The remaining gain on 01 is 4/3. On an exchange at seven positions this distinction changes the result. At 27 the gain is four. Subtract one and both sites still fire at 28 with drive 1/36. Instead restore the visit-8 gain of 3/2 and the drive becomes −2/9. Both stay quiet.
+
+On the sixteen-position shift, replace the unit on 01 at visit 9 by a unit each on 0L and 1L. The intervening pulses through 34 are unchanged. Keep just 0L and the extra place fires at 14, the pair cannot write at 15, and nothing fires at 28. Keep just 1L and both later places fire at 15 and 28. Thus the change in 0’s total can prevent a pair, and that in 1’s total enables the surviving response when it does. The original choice of partner is dispensable for these pulses under these [particular edits](../experiments/simultaneous-lights/evidence/row_effects.json).
+
+The table at the later visit records consequences of its own earlier use. The comparison isolating only the increase is an investigator intervention. A separate comparison permits just one of the pair to fire at 9, which also prevents the increase.
 
 Give helper p an opportunity on 32 on a separate copy. Its offset to every visual site is one. It has never fired with a visual site during the film, so a single delivery suffices. Under the original conditions, a pulse reaches p at this time exactly after a shift of neighbours at n≥16. Restoring the prepared p row does not remove the effect. The late site's own learning is unnecessary.
 
