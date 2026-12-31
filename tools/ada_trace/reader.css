@@ -165,3 +165,11 @@ code{font-size:.83em;font-family:ui-monospace,monospace;overflow-wrap:anywhere}
 .dots button{color:#204f48;background:#fff;border-radius:50%;width:36px;height:36px;min-height:0;padding:0;font-size:.86rem}
 .dots button:disabled{cursor:default}.dots button[aria-pressed=true]{color:#822705;border-color:#c87444;background:#ffd4ad}
 #modal .tight+div>.cap{margin-top:1rem}
+.tools{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}.tools #formula{margin-top:0}
+#tableData{font:15px/1.5 ui-monospace,monospace;tab-size:4;height:198px;white-space:pre;overflow:auto}
+#table-error{color:var(--orange);font-weight:620}#table-error:empty{display:none}
+#body .tableNotes{max-width:100%;overflow:auto;max-height:45dvh;white-space:pre}
+.pairsteps{max-height:56vh;overflow-y:auto}.pairsteps .rung{margin-top:0}.pairsteps button{overflow-wrap:anywhere}
+nav{flex-wrap:wrap;row-gap:0}
+#matrixResults span{white-space:pre-wrap}.asideTop{align-items:center}
+#answer .v,#body td button,#body th,#body .chips button{white-space:pre-wrap}

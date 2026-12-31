@@ -29,8 +29,14 @@ function check(){
   if(args[0]==='--open'){
     if(args.length!==2||fs.statSync(args[1]).size>250000)throw Error('Supply one saved question file');
     const p=JSON.parse(fs.readFileSync(args[1],'utf8'));
-    c=find(p.case);
+    c=p.case==='custom'?require('./tables.js').parse(p.source):find(p.case);
     q=T.open(c,p,d.logic).q;
+  }else if(args[0]==='--table'){
+    if(!args[1]||args.length>4||fs.statSync(args[1]).size>120000)throw Error('Supply a small text table and optional fields, then a target');
+    c=require('./tables.js').parse(fs.readFileSync(args[1],'utf8'));
+    q=T.blank(c);
+    if(args[2])q.view=args[2]==='-'?[]:args[2].split(',');
+    if(args[3])q.target=args[3];
   }else{
     const [id,fields,target]=args;
     if(args.length>3)throw Error('Expected case, field list or switch mode, optional result');
@@ -51,7 +57,7 @@ function check(){
   }
   const result=T.summary(c,q);
   if(full&&!c.modes)result.consultation=require('./plan.js').solve(T,c,q);
-  result.version={case:c.fingerprint,logic:d.logic,edition:d.edition};
+  result.version={case:c.custom?'supplied':c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;
   if(full&&q.skip.length)result.extension=require('./challenge.js').widen(T,c,q);
   put(result);

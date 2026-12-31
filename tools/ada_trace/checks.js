@@ -241,3 +241,16 @@ assert.equal(B.first(7).messages,'121');
 assert.throws(()=>B.earlier(1,1,1));
 assert.throws(()=>B.earlier(1,0,0));
 console.log('Checked the two arithmetic displays against the proofs and endpoint cases.');
+
+const Tables=require('./tables.js');
+const custom=Tables.parse('\uFEFFLabel|Value|Outcome\r\nL | 01|<b>first</b>\r\nR|1|Other\n');
+assert.equal(T.examine(custom,T.blank(custom)).state,'fits');
+assert.equal(T.infer(custom,{...T.blank(custom),view:[]}).state,'conflict');
+assert.equal(custom.rows[0].cells.f2.v,'<b>first</b>');
+const file=T.save(custom,T.blank(custom),edition.logic,'Withhold?');
+assert.deepEqual(T.open(Tables.parse(file.source),file,edition.logic).q,T.blank(custom));
+assert.equal(Tables.parse(Tables.sample.three).rows.length,12);
+for(const bad of [null,'','h|i|j\na|a|a\nb|b','h|i|i\na|1|x\nb|1|x','h|i|r\na|1|x\na|1|y',
+    'h|i|r\na||x\nb|1|x','h|i|r\na|1|x\nb|1|\u202Ex','h|i|r\na|1|x\nb|1|'+('x'.repeat(121))])
+  assert.throws(()=>Tables.parse(bad));
+console.log('Checked literal table entry, limits, row labels, exact text and round trips.');

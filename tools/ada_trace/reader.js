@@ -22,6 +22,7 @@ const csv=(words)=>words.length===0?'no fields':words.length===1?words[0]:words.
 const list=ks=>csv(ks.map(k=>c.columns[k]));
 const raw=x=>JSON.stringify(x,null,2);
 function format(v,k){
+  if(c.custom)return String(v);
   if(v===null)return k==='register'?'No reference':'Held';
   if(typeof v==='boolean')return v?'Yes':'No';
   if((k==='act')&&v==='L')return 'Left';
@@ -67,7 +68,7 @@ function browse(){
   const key=$('find').value.trim(),tokens=pattern(key);
   const hit=arr=>{const all=pattern(arr.join(' ')).join(' ');return tokens.every(x=>all.includes(x))};
   const box=$('cases');box.replaceChildren();
-  const visible=cases.filter(x=>hit([x.id,x.study,x.title,x.about,...Object.values(x.columns),...x.rows.map(r=>r.name),...ed.index[x.study].aliases]));
+  const visible=cases.filter(x=>hit([x.id,x.study,x.title,x.about,...Object.values(x.columns),...x.rows.map(r=>r.name),...(ed.index[x.study]?.aliases||[])]));
   box.append(cap(visible.length+' interactive cases'));
   for(const a of visible){
     const e=button('',()=>select(a.id));
@@ -96,7 +97,7 @@ function study(id){
   modal(a.title,data);
 }
 function header(){
-  $('mast').replaceChildren(line(p('Fable Inquiry   /   '+(c.modes?'Deduction':'Archived evidence')+'   /   '+String(cases.indexOf(c)+1).padStart(2,'0'),'kicker'),
+  $('mast').replaceChildren(line(p('Fable Inquiry   /   '+(c.custom?'Supplied here':c.modes?'Deduction':'Archived evidence')+'   /   '+String(cases.indexOf(c)+1).padStart(2,'0'),'kicker'),
       button('Reset case',()=>{expanded=false;edit(Trace.blank(c),'compare',false);report('')},'link')),
       h('h1','',c.title),p(c.about,'lead'));
   if(q.target!==c.target||raw(q.view)!==raw(c.view)||q.mode!==(c.modes?Object.keys(c.modes)[0]:'records'))
@@ -150,7 +151,7 @@ function answer(a){
       body=q.view.length?'These two rows agree on every selected input. They give different results for “'+c.columns[q.target]+'”. A rule using only these inputs could not give both answers.':'These rows call for different results. One constant answer cannot meet both requirements.';
     }else if(v==='fits')body='For every pair with different results, at least one selected input differs. The recipient might have used something else.';
     else if(v==='constant')body='A constant answer fits this selection. It cannot tell us which of these inputs mattered.';
-    else if(v==='open')body='At least one value is withheld. No fully visible pair settles this. Gaps checks what follows if we limit the possible replacements.';
+    else if(v==='open')body='At least one value is withheld. No fully visible pair settles this.'+(c.domains?' Gaps checks what follows if we limit the possible replacements.':'');
     else body='Select at least two rows to compare their consequences.';
     parts=witness(a);
   }
@@ -201,6 +202,7 @@ function compare(a,box){
   target.onchange=()=>edit({target:target.value,view:q.view.filter(k=>k!==target.value)});
   const lead=h('label','cap','What needs explaining?');lead.htmlFor='outcome';
   box.append(line(lead,target));
+  if(c.custom)box.append(button('Edit supplied table',paste,'link'));
   const band=div('fieldset');band.append(cap('Which records could we use?'));
   const inputs=div('chips');
   for(const [k,name] of Object.entries(c.columns))if(k!==q.target){
@@ -242,7 +244,7 @@ function compare(a,box){
   if(!a.minima.length)items.append(p(a.missing.length?'A result is missing.':a.active.length<2?'Too few records.':'No set of the listed fields separates all the different answers in the visible data.'));
   ways.append(items);
   const use=div('call');
-  use.append(button('Compare records',()=>tabGo('rows')),button('Trace the earlier work →',()=>tabGo('proof'),'primary'));box.append(use);
+  use.append(button('Compare records',()=>tabGo('rows')),button(c.custom?'Trace this question →':'Trace the earlier work →',()=>tabGo('proof'),'primary'));box.append(use);
 }
 function inspect(key){
   const s=Trace.locate(c,q,key),cell=s.cell,extra=key[0]==='@';
@@ -269,8 +271,8 @@ function inspect(key){
     },'link'));
   }
   const column=cell.src.endsWith('.csv')?' · table indices start at 0, including the heading':'';
-  box.append(cap('Source in this edition'),h('pre','',cell.src+'\n'+cell.ptr+column),
-             p('File SHA-256','mini'),h('code','',ed.sources[cell.src]));
+  box.append(cap('Source in this edition'),h('pre','',cell.src+'\n'+cell.ptr+column));
+  if(!c.custom)box.append(p('File SHA-256','mini'),h('code','',ed.sources[cell.src]));
   const op=s.out?'Include row':s.hidden?'Restore reading':'Withhold reading';
   box.append(div('tight'),button(op,()=>{
     close();const x=s.out?{skip:plus(q.skip,Number(key.split('.')[0]))}:extra?{withhold:plus(q.withhold,key.slice(1))}:{hide:plus(q.hide,key)};
@@ -323,6 +325,8 @@ function trace(a,box){
     else box.append(p('No complete set of rules has been claimed for the missing requirements.'));
     return;
   }
+  currentTrace(a,box);
+  if(c.custom)return;
   box.append(h('h3','','What the earlier calculation checked'));
   box.append(p('These checks follow the original claim. Changing the question above does not turn them into checks of the new claim. Excluded rows and withheld readings apply here too.','mini tight'));
   const audited=Trace.audit(c,q);
@@ -346,6 +350,10 @@ function trace(a,box){
 }
 function origin(box){
   box.append(h('h3','','Who had which information?'),p(c.who,'tight'),p(c.grant),p(c.limit));
+  if(c.custom){
+    const table=fold('Original supplied table, including any withheld values',box);
+    table.append(h('pre','tableNotes',c.fingerprint));box.append(button('Edit table',paste,'link'));return;
+  }
   const meta=c.ref;
   const source=fold('Show the original passage',box);
   source.append(h('pre','',meta.src+' · '+meta.ptr),p(meta.raw,'excerpt'));
@@ -359,6 +367,7 @@ function origin(box){
   for(const path of refs)box.append(h('pre','',path+'\nSHA-256  '+ed.sources[path]));
   box.append(button('See related study paths',()=>study(c.study)));
 }
+/*TABLE_VIEW*/
 /*GAP_VIEW*/
 /*PLAN_VIEW*/
 /*BOUNDS_VIEW*/
@@ -406,22 +415,23 @@ function write(){
         'A table that fits cannot establish how the recipient acted.',c.limit,'',
         'Personal notes',comment.value,'','Reader edition · '+ed.edition,
         'The original checks below concern the original claim. They do not change the question above.','',
-        raw(res), '','Source files in this edition',raw(ed.sources)].join('\n');
+        raw(res), '',...(c.custom?['Source · supplied table. See your saved question for its complete text.']:['Source files in this edition',raw(ed.sources)])].join('\n');
     download(c.id+'-trace.txt',text,'text/plain;charset=utf-8');close();
   }));
   modal('Keep this question',p('The question file keeps your selections and note. Open it here to calculate the result again. The text file is a reading copy.','mini'),label,comment,buttons,
-    p('Your edits live in this tab. Save each case you want to keep. No file is sent anywhere.','mini tight'));
+    p((c.custom?'Your saved question includes the entire supplied table. ':'')+'Your edits live in this tab. Save each case you want to keep. No file is sent anywhere.','mini tight'));
 }
 
 async function read(file){
   if(!file)return;
   try{
     if(file.size>250000)throw Error('Select the small saved question file.');
-    const packet=JSON.parse(await file.text()),subject=cases.find(x=>x.id===packet?.case);
+    const packet=JSON.parse(await file.text()),subject=packet?.case==='custom'?Tables.parse(packet.source):cases.find(x=>x.id===packet?.case);
     const accepted=Trace.open(subject,packet,ed.logic);
     Trace.examine(subject,accepted.q);
+    if(subject.custom)installTable(subject);
     query.set(subject.id,accepted.q);notes.set(subject.id,accepted.note);select(subject.id);
-    report('Rechecked this question against the recorded comparison. Your note is under Save.');
+    report(subject.custom?'Rechecked the table in your file. These are supplied assumptions.':'Rechecked this question against the recorded comparison. Your note is under Save.');
   }catch(e){
     report('The question was left unchanged. '+(e instanceof SyntaxError?'Select a saved question in JSON format.':e.message));
     window.scrollTo(0,0);
@@ -436,6 +446,7 @@ function guide(){
       info('4. Inspect the argument','Trace checks specific premises of the original explanation. Their interpretation is written by the investigator. Sources shows the relevant passage, who received what, assumptions and file references.'),
       info('5. Try the Plan tab','One reader may inspect selected columns from a fixed table. Which can wait until the reader knows which one would help? Try Which reading can wait?'),
       info('6. Change the kind of rule','Try the two switches. The same four rows can admit a common table for one reader and make it impossible for two privately instructed switches to do the job.'),
+      info('7. Bring your own table','Open Cases, then Add your own table. Paste a small set of requirements, or try one of the proofs. Trace now checks pairs for a new question too.'),
       p('No machine is being run. Numerical records are extracts from earlier work. The switches use requirements from a proof. The archive search covers case titles, row labels and the research index.','mini tight'),
       button('Start with the partners',()=>{close();select('partners')},'link'));
   modal('How to trace a claim',steps);
@@ -458,6 +469,7 @@ window.matchMedia('(max-width:800px)').addEventListener('change',hideDrawer);
 $('edition').textContent='Edition '+ed.edition.slice(0,10)+' · Works offline. Selected records and stated rules. No Ada runs here.';
 function route(){
   const dest=location.hash.slice(1);
+  if(dest==='table'){if(!$('mast').firstChild)select(cases[0].id);paste();return}
   if(dest==='bounds'){if(!$('mast').firstChild)select(cases[0].id);bounds();return}
   select(cases.find(x=>x.id===dest)?.id||cases[0].id);
 }
