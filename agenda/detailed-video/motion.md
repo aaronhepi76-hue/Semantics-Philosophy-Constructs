@@ -1,0 +1,30 @@
+# What would count as a response to movement?
+
+31 December 2026 · After [the first question](question.md), [its revision](scope.md) and [the proposed field](reach.md). Predictions before trial.
+
+## A local example which could be mistaken for much more
+
+Set s=2. For this drawing let y grow **north**. Row 0 is the bottom of an upper strip, and row −1 is the top of the lower strip. Each strip translates one pixel per frame horizontally without changing the row it occupies. The upper speed a and lower speed b can independently be +1 or −1. At frames t=1,2,3,4 the displacements are a(t−3) above and b(t−2) below. A displaced picture reads the undisturbed texture at x minus that displacement.
+
+Inspect only the Ada centred at (0,0). In undisturbed columns −4 to 4 of rows 2, 0, −1 and −2 set all light low apart from these locations.
+
+* The upper texture has a high at (1,0) and intermediate at (−1,2) and (1,2).
+* The lower texture has a high at (1,−1).
+
+Other positions may have detailed texture. The recipient sees all low at frames 1 and 3. At 2 and 4 it sees N intermediate, W and S low. E is high once, at 2 if a=−1, at 4 if a=+1. The northern neighbour's S sees (0,−1) and at frames 1 and 3 is forced high then low if b=+1, low then high otherwise. The input and outgoing pulses here are independent of unmentioned texture. The only NE write occurs if E and the delayed N pulse coincide. This happens if and only if a and b differ.
+
+Disconnect, show dark, force S alone then ask what fires on an intermediate contact at N. S alone makes no write. N's drive is positive exactly when NE was written. Reversing b leaves **the entire direct optical record** of this Ada unchanged. Cut its north link and predict no difference. Fix all strengths at zero and the coincidence remains during the film, with no subsequent effect after dark.
+
+**Refutation of a tempting interpretation.** Move just the lower bright mark from x=1 to x=−1, leaving both speeds unchanged. The prediction reverses. Play stationary lights with the same timing and the recipient gives the same response. Cover the upper strip on odd frames and the lower on even frames. With common darkness at the end, the four sign combinations now have the same collection of frames and the same predicted responses. The cover removes simultaneous visibility. Test both versions separately. These preparations test delayed coincidence, not general recognition of a motion boundary.
+
+## A stronger comparison with millions of recipients
+
+One Ada centres on each pixel in an ordinary rectangular raster. In the program row numbers increase **south**, with row split the first lower row. Translate the texture horizontally in the two strips. At frame t from 0 through P, read texture column (x − sign × speed × t) modulo P. Only the texture repeats. There is no wire between the borders. Use the four sign combinations (++,+−,−+,−−) with equal speed magnitude. Both frames 0 and P agree in all copies. Reversing both signs reads the same collection of full pictures in reverse. Changing one sign alone preserves the collection seen in each strip separately. It can change the collection of joint pictures.
+
+Use coupled, separated and disconnected fields on these four inputs. For separation, cut the horizontal interfaces at rows split−s and split+s before reception. The upper region strictly above split−s has no optical access to the lower strip. Similarly the lower region starting at split+s has no optical access to the upper strip. A cut on the centre line alone would leak light across the purported boundary.
+
+Let d count pixel steps to the nearest row in the *other* strip, starting at one on either side. At d>s, vary only the other strip's direction with this strip fixed. Each recipient's own four direct histories must agree. For each position compare the actual firing during the movie, the last pulses, the six final strengths and the responses after dark. Predict no remote effect at all in the separated and unconnected fields. In the coupled field no such effect can reach beyond s + floor((P−1)/2), since frame 0 agrees. An effect at d>s which disappears under separation proves dependence on the exterior under the supplied rule. It does not prove a unique route. With a hard binary threshold, no intermediate sites, the additive rule predicts equality of strengths under a reversal of both signs everywhere and under a change of the remote strip alone at d>s. Any failure on these controls challenges the implementation or the argument.
+
+For the specific S-then-N response in the small example, record all sixteen possible patterns across the four sign combinations at each distance. A pulse only for opposite signs and one only for equal signs are both possible outcomes of a timing comparison. Count them separately. Examine the same comparisons far from the join. Contrast the other-strip effect, changing only the near direction, and reversing both. Separate motion from texture by changing texture phase and contrast, keeping a texture seam under equal movement, and allowing two differently moving parts of a common texture. Include a static display, a temporally scrambled playback with the same frames, changing brightness without displacement and a texture for which opposite translations produce identical input. The ordered runs use one and several pixels per frame. Sign or direction of movement stays an examiner variable. No calculation in an Ada is told which film, sign or distance it has.
+
+A prediction about a fixed response held across preparations is stronger than selecting whichever of many responses differs after viewing. If the named response follows both signs in a fixed arrangement but reverses with phase, a universal direction or boundary interpretation of that response is false. If identical direct histories leave no remote consequences on these films, report that even if a custom construction succeeds. The field size permits long dependencies and many distinct neighbourhoods. Repeated horizontal texture periods are not independent replications.
