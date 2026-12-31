@@ -102,5 +102,5 @@ def prepare(size, links, turns, K):
 
 
 def read(retained, pulse):
-    """Each wire is read separately before any pooling. All earlier inputs are gone."""
+    """Read each site separately. All earlier inputs are disconnected."""
     return tuple(gate and pulse for gate in retained)

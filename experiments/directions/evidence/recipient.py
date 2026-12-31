@@ -18,7 +18,7 @@ def variation(size, links, opened, marks):
     return flags
 
 
-def compare(size, links, kinds, marks, opened, bound, *, literal=True, equalise=False):
+def compare(size, links, kinds, marks, opened, bound, *, literal=True, equalise=False, settings=None):
     """Local operation up to the first latch or to the two distinct signals.
     Only the examiner ever applies equalise. Fast mode is a table check only.
     """
@@ -42,7 +42,8 @@ def compare(size, links, kinds, marks, opened, bound, *, literal=True, equalise=
         return True, 'one variable', {}
     if extreme([int(sum(i in flags for _, i in row) == 2) for row in graph]):
         return True, 'shared end', {}
-    stages = refine(size, n, links, kinds, bound, allowed=opened, omit=marks, literal=literal)
+    stages = refine(size, n, links, kinds, bound, allowed=opened, omit=marks, literal=literal,
+                    **(settings or {}))
     values = stages[-1]
     marked = [x < n and any(i in flags for _, i in row) for x, row in enumerate(graph)]
     least = extreme([v if yes else bound for v, yes in zip(values, marked)], False)
@@ -58,11 +59,11 @@ def compare(size, links, kinds, marks, opened, bound, *, literal=True, equalise=
     return None, (roles[least], roles[most]), diagnostics
 
 
-def receiver(size, links, kinds, marks, K, *, equalise=False, settle=permissions):
+def receiver(size, links, kinds, marks, K, *, equalise=False, settle=permissions, settings=None):
     """No coordinates, actual movement list or restriction mask is an input."""
     opened, first = settle(size, links, K)
     answer, case, audit = compare(size, links, kinds, marks, opened, 2*K,
-                                  equalise=equalise)
+                                  equalise=equalise, settings=settings)
     reports = []
     if answer is None:
         low, high = case

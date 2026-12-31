@@ -74,11 +74,31 @@ We can make a straight run around each mark as long as we please. A fixed inspec
 
 The device first worked out which steps are possible individually, as in [the preceding investigation](../without-a-start/README.md). It temporarily left both marked steps out of the comparisons that followed. The places at their earlier ends received reports from what remained.
 
-In the three southward examples, the two earlier ends began alike and first differed after one, three and five exchanges respectively. They differed in **both** A and B. That difference alone could not be the answer.
+The two contacts marked south began with identical signals. Including their surroundings in the comparison first separated the earlier ends after one, three and five successive refinements in the three examples. Each refinement can involve many transmissions. The two ends differed in **both** A and B. That difference alone could not be the answer.
 
 It did let Ada keep the marks apart for a further calculation. Temporarily leave one out and see whether the other is still possible. Then do it the other way round. Each was still possible in A. Neither was still possible in B. For two disjoint marks each of which can be used or omitted, we also proved that if the reports remain alike long enough, a movement with just one **must** exist.
 
-In the 76-place example we suppressed the common registration of the difference, preserving the reports themselves. A still passed the later pulse. B, which normally blocked it, now passed it too. Restoring the calculation restored the block. Here a difference first formed elsewhere changed the handling of two identical initial signals.
+In the 76-place example we suppressed the common registration of the difference, preserving the reports themselves. A still passed the later pulse. B, which normally blocked it, now passed it too. Restoring the calculation restored the block.
+
+**Correction.** I initially said that example established an effect from elsewhere. But the other contact at each marked source already gave a different sign. A rule using just the signs at those sources reproduced the effect. The example shows that the comparison was used. It leaves the need for distant reports unanswered.
+
+### Changing only a distant contribution
+
+We tried again with 140 and 268 places. In the larger arrangement the two marked sources agree even on the other contacts touching them. For four successive contacts the reports can be matched. At the next bend each receives a different report. A rule using only the immediately incident signs now fails on B.
+
+We kept the original movement problem, permissions and communication wires intact. At the bends we withheld the contributions of two contacts to the comparison alone. Every endpoint of a changed contact is at least four steps from either source in this example.
+
+| Which contributions were withheld? | Can the sources be told apart? | Later pulse in A | Later pulse in B |
+| --- | --- | --- | --- |
+| Neither | Yes | Passes | Blocked |
+| First only | Yes | Passes | Blocked |
+| Second only | Yes | Passes | Blocked |
+| Both | No | Passes | Passes |
+| Restored | Yes | Passes | Blocked |
+
+It matters whether a contribution arrives, but does its content matter? We kept all the transmissions. Giving one of the first differing contacts the other one's sign delayed the distinction by one refinement. The answer survived. Making the whole sequence of differing signs on one path agree with the other eliminated the distinction. B then let the pulse pass. Exchanging the two sequences instead reversed the order of the tests and preserved the correct final result.
+
+The change to the reported signs need not be a possible drawing. It is an interruption inside the calculation. We have now isolated dependence on remote directional content in this construction. We have not shown that all these contacts are individually necessary. [Plan and correction](../../agenda/relative-turn/farther.md) · [All six films](../../experiments/directions/evidence/remote.json)
 
 ### What if she can only distinguish left and right at a turn?
 

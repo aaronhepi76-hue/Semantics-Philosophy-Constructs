@@ -57,7 +57,22 @@ def canonical(keys):
     return [ranks[x] for x in keys]
 
 
-def refine(size, early, links, kinds, bound, *, allowed=None, omit=(), literal=True):
+def together(keys, graph, bound):
+    """Local alternative. Flood sets of complete keys, keeping multiplicity
+    inside each key. Return the rank in the agreed order at each place.
+    """
+    seen = [frozenset((x,)) for x in keys]
+    for _ in range(bound):
+        new = [seen[i].union(*(seen[u] for u, _ in row)) for i, row in enumerate(graph)]
+        if new == seen:
+            break
+        seen = new
+    # Each point can count keys below its own directly.
+    return [sum(j < x for j in table) for x, table in zip(keys, seen)]
+
+
+def refine(size, early, links, kinds, bound, *, allowed=None, omit=(), literal=True,
+           ranker=number, withheld=(), reverse_order=False, immediate=False):
     """Return the ranks after each refinement. Stage zero includes initial kinds.
     On omission calls assume disjoint variable marks. Retain original communication.
     """
@@ -65,16 +80,24 @@ def refine(size, early, links, kinds, bound, *, allowed=None, omit=(), literal=T
     absent = set(omit)
     def assign(keys):
         if literal:
-            return number(keys, original, bound)
+            return ranker(keys, original, bound)
         return canonical(keys)
 
     graph = incidence(size, links, allowed)
-    labels = [(int(x >= early), tuple(sorted(kinds[i] for _, i in row if i in absent)))
+    hidden = set(withheld)
+    # Assign priorities at comparison only. Supplied readings stay unchanged.
+    priorities = [(-k if reverse_order else k) for k in kinds]
+    labels = [(int(x >= early), tuple(sorted(priorities[i] for _, i in row if i in absent)))
               for x, row in enumerate(graph)]
     ranks = assign(labels)
     stages = [ranks]
+    if immediate:
+        # Examiner's rival on the south films. Test signs on original wires only.
+        return [[int(any(kinds[i] > 0 and i not in absent for _, i in row))
+                 for row in original]]
     for _ in range(bound):
-        keys = [(ranks[x], tuple(sorted((kinds[i], ranks[v]) for v, i in row if i not in absent)))
+        keys = [(ranks[x], tuple(sorted((priorities[i], ranks[v]) for v, i in row
+                                       if i not in absent and i not in hidden)))
                 for x, row in enumerate(graph)]
         output = assign(keys)
         stages.append(output)

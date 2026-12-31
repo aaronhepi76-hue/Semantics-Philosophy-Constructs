@@ -1,0 +1,1367 @@
+{
+  "key": "Unmodified gates at K sites per time, local set floods over the original wires for ranks. First counts comparison refinements, not ticks. Order gives indices of omitted marks in sequence. Totals are the two final ranks. Dark and lit use an absent or present fresh pulse. Withheld lists neither, first, second, both first transverse contributions removed from refinement alone. Left means overwrite the first path, right the second. Both exchanges them. Edits affect comparison only. Distances count original contacts to either source. Copying signs need not describe a legal changed drawing.",
+  "results": [
+    {
+      "scale": 1,
+      "film": "A",
+      "size": 76,
+      "K": 38,
+      "marks": [
+        [
+          [
+            -10,
+            0
+          ],
+          [
+            -10,
+            1
+          ]
+        ],
+        [
+          [
+            18,
+            4
+          ],
+          [
+            18,
+            5
+          ]
+        ]
+      ],
+      "marked_neighbourhoods": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "first_unequal_offset": 0,
+      "original": {
+        "first": 1,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          33,
+          32
+        ],
+        "refinements": 9,
+        "dark": false,
+        "lit": true
+      },
+      "priority_reversed": {
+        "first": 1,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          32,
+          33
+        ],
+        "refinements": 9,
+        "dark": false,
+        "lit": true
+      },
+      "all_signs_reversed": {
+        "first": 1,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          32,
+          33
+        ],
+        "refinements": 9,
+        "dark": false,
+        "lit": true
+      },
+      "incident_only": {
+        "first": 0,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          1,
+          0
+        ],
+        "refinements": 0,
+        "dark": false,
+        "lit": true
+      }
+    },
+    {
+      "scale": 1,
+      "film": "B",
+      "size": 76,
+      "K": 38,
+      "marks": [
+        [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "marked_neighbourhoods": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "first_unequal_offset": 0,
+      "original": {
+        "first": 1,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          26,
+          27
+        ],
+        "refinements": 8,
+        "dark": false,
+        "lit": false
+      },
+      "priority_reversed": {
+        "first": 1,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          27,
+          26
+        ],
+        "refinements": 8,
+        "dark": false,
+        "lit": false
+      },
+      "all_signs_reversed": {
+        "first": 1,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          27,
+          26
+        ],
+        "refinements": 8,
+        "dark": false,
+        "lit": false
+      },
+      "incident_only": {
+        "first": 0,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          0,
+          1
+        ],
+        "refinements": 0,
+        "dark": false,
+        "lit": false
+      }
+    },
+    {
+      "scale": 2,
+      "film": "A",
+      "size": 140,
+      "K": 70,
+      "marks": [
+        [
+          [
+            -14,
+            2
+          ],
+          [
+            -14,
+            3
+          ]
+        ],
+        [
+          [
+            30,
+            10
+          ],
+          [
+            30,
+            11
+          ]
+        ]
+      ],
+      "marked_neighbourhoods": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "first_unequal_offset": 2,
+      "original": {
+        "first": 3,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          65,
+          64
+        ],
+        "refinements": 17,
+        "dark": false,
+        "lit": true
+      },
+      "priority_reversed": {
+        "first": 3,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          64,
+          65
+        ],
+        "refinements": 17,
+        "dark": false,
+        "lit": true
+      },
+      "all_signs_reversed": {
+        "first": 3,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          64,
+          65
+        ],
+        "refinements": 17,
+        "dark": false,
+        "lit": true
+      },
+      "incident_only": {
+        "first": null,
+        "order": [],
+        "totals": [
+          0,
+          0
+        ],
+        "refinements": 0,
+        "dark": false,
+        "lit": true
+      },
+      "first_contact": [
+        {
+          "points": [
+            [
+              -14,
+              0
+            ],
+            [
+              -13,
+              0
+            ]
+          ],
+          "sign": 1,
+          "nearest": 2
+        },
+        {
+          "points": [
+            [
+              30,
+              8
+            ],
+            [
+              29,
+              8
+            ]
+          ],
+          "sign": -1,
+          "nearest": 2
+        }
+      ],
+      "withheld": [
+        {
+          "first": 3,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            65,
+            64
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        {
+          "first": 3,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            65,
+            64
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        {
+          "first": 3,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            65,
+            64
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        {
+          "first": null,
+          "order": [],
+          "totals": [
+            63,
+            63
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        }
+      ],
+      "bend_only": {
+        "left": {
+          "first": 4,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            64,
+            65
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        "right": {
+          "first": 4,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            64,
+            65
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        "both": {
+          "first": 3,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            64,
+            65
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        }
+      },
+      "whole_path": {
+        "left": {
+          "first": null,
+          "order": [],
+          "totals": [
+            49,
+            49
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        "right": {
+          "first": null,
+          "order": [],
+          "totals": [
+            49,
+            49
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        },
+        "both": {
+          "first": 3,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            64,
+            65
+          ],
+          "refinements": 17,
+          "dark": false,
+          "lit": true
+        }
+      },
+      "edits_per_path": 16,
+      "min_distance": 2,
+      "restored": {
+        "first": 3,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          65,
+          64
+        ],
+        "refinements": 17,
+        "dark": false,
+        "lit": true
+      }
+    },
+    {
+      "scale": 2,
+      "film": "B",
+      "size": 140,
+      "K": 70,
+      "marks": [
+        [
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      ],
+      "marked_neighbourhoods": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "first_unequal_offset": 2,
+      "original": {
+        "first": 3,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          50,
+          51
+        ],
+        "refinements": 14,
+        "dark": false,
+        "lit": false
+      },
+      "priority_reversed": {
+        "first": 3,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          51,
+          50
+        ],
+        "refinements": 14,
+        "dark": false,
+        "lit": false
+      },
+      "all_signs_reversed": {
+        "first": 3,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          51,
+          50
+        ],
+        "refinements": 14,
+        "dark": false,
+        "lit": false
+      },
+      "incident_only": {
+        "first": null,
+        "order": [],
+        "totals": [
+          0,
+          0
+        ],
+        "refinements": 0,
+        "dark": false,
+        "lit": true
+      },
+      "first_contact": [
+        {
+          "points": [
+            [
+              8,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "sign": -1,
+          "nearest": 2
+        },
+        {
+          "points": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              8
+            ]
+          ],
+          "sign": 1,
+          "nearest": 2
+        }
+      ],
+      "withheld": [
+        {
+          "first": 3,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            50,
+            51
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        },
+        {
+          "first": 3,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            50,
+            51
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        },
+        {
+          "first": 3,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            50,
+            51
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        },
+        {
+          "first": null,
+          "order": [],
+          "totals": [
+            49,
+            49
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": true
+        }
+      ],
+      "bend_only": {
+        "left": {
+          "first": 4,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            51,
+            50
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        },
+        "right": {
+          "first": 4,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            51,
+            50
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        },
+        "both": {
+          "first": 3,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            51,
+            50
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        }
+      },
+      "whole_path": {
+        "left": {
+          "first": null,
+          "order": [],
+          "totals": [
+            35,
+            35
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": true
+        },
+        "right": {
+          "first": null,
+          "order": [],
+          "totals": [
+            35,
+            35
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": true
+        },
+        "both": {
+          "first": 3,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            51,
+            50
+          ],
+          "refinements": 14,
+          "dark": false,
+          "lit": false
+        }
+      },
+      "edits_per_path": 24,
+      "min_distance": 2,
+      "restored": {
+        "first": 3,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          50,
+          51
+        ],
+        "refinements": 14,
+        "dark": false,
+        "lit": false
+      }
+    },
+    {
+      "scale": 4,
+      "film": "A",
+      "size": 268,
+      "K": 134,
+      "marks": [
+        [
+          [
+            -22,
+            4
+          ],
+          [
+            -22,
+            5
+          ]
+        ],
+        [
+          [
+            54,
+            20
+          ],
+          [
+            54,
+            21
+          ]
+        ]
+      ],
+      "marked_neighbourhoods": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "first_unequal_offset": 4,
+      "original": {
+        "first": 5,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          129,
+          128
+        ],
+        "refinements": 33,
+        "dark": false,
+        "lit": true
+      },
+      "priority_reversed": {
+        "first": 5,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          128,
+          129
+        ],
+        "refinements": 33,
+        "dark": false,
+        "lit": true
+      },
+      "all_signs_reversed": {
+        "first": 5,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          128,
+          129
+        ],
+        "refinements": 33,
+        "dark": false,
+        "lit": true
+      },
+      "incident_only": {
+        "first": null,
+        "order": [],
+        "totals": [
+          0,
+          0
+        ],
+        "refinements": 0,
+        "dark": false,
+        "lit": true
+      },
+      "first_contact": [
+        {
+          "points": [
+            [
+              -22,
+              0
+            ],
+            [
+              -21,
+              0
+            ]
+          ],
+          "sign": 1,
+          "nearest": 4
+        },
+        {
+          "points": [
+            [
+              54,
+              16
+            ],
+            [
+              53,
+              16
+            ]
+          ],
+          "sign": -1,
+          "nearest": 4
+        }
+      ],
+      "withheld": [
+        {
+          "first": 5,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            129,
+            128
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        {
+          "first": 5,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            129,
+            128
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        {
+          "first": 5,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            129,
+            128
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        {
+          "first": null,
+          "order": [],
+          "totals": [
+            126,
+            126
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        }
+      ],
+      "bend_only": {
+        "left": {
+          "first": 6,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            128,
+            129
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        "right": {
+          "first": 6,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            128,
+            129
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        "both": {
+          "first": 5,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            128,
+            129
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        }
+      },
+      "whole_path": {
+        "left": {
+          "first": null,
+          "order": [],
+          "totals": [
+            97,
+            97
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        "right": {
+          "first": null,
+          "order": [],
+          "totals": [
+            97,
+            97
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        },
+        "both": {
+          "first": 5,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            128,
+            129
+          ],
+          "refinements": 33,
+          "dark": false,
+          "lit": true
+        }
+      },
+      "edits_per_path": 32,
+      "min_distance": 4,
+      "restored": {
+        "first": 5,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          129,
+          128
+        ],
+        "refinements": 33,
+        "dark": false,
+        "lit": true
+      }
+    },
+    {
+      "scale": 4,
+      "film": "B",
+      "size": 268,
+      "K": 134,
+      "marks": [
+        [
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            5
+          ]
+        ],
+        [
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            21
+          ]
+        ]
+      ],
+      "marked_neighbourhoods": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      ],
+      "first_unequal_offset": 4,
+      "original": {
+        "first": 5,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          98,
+          99
+        ],
+        "refinements": 27,
+        "dark": false,
+        "lit": false
+      },
+      "priority_reversed": {
+        "first": 5,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          99,
+          98
+        ],
+        "refinements": 27,
+        "dark": false,
+        "lit": false
+      },
+      "all_signs_reversed": {
+        "first": 5,
+        "order": [
+          1,
+          0
+        ],
+        "totals": [
+          99,
+          98
+        ],
+        "refinements": 27,
+        "dark": false,
+        "lit": false
+      },
+      "incident_only": {
+        "first": null,
+        "order": [],
+        "totals": [
+          0,
+          0
+        ],
+        "refinements": 0,
+        "dark": false,
+        "lit": true
+      },
+      "first_contact": [
+        {
+          "points": [
+            [
+              16,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "sign": -1,
+          "nearest": 4
+        },
+        {
+          "points": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              16
+            ]
+          ],
+          "sign": 1,
+          "nearest": 4
+        }
+      ],
+      "withheld": [
+        {
+          "first": 5,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            98,
+            99
+          ],
+          "refinements": 27,
+          "dark": false,
+          "lit": false
+        },
+        {
+          "first": 5,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            98,
+            99
+          ],
+          "refinements": 26,
+          "dark": false,
+          "lit": false
+        },
+        {
+          "first": 5,
+          "order": [
+            0,
+            1
+          ],
+          "totals": [
+            98,
+            99
+          ],
+          "refinements": 27,
+          "dark": false,
+          "lit": false
+        },
+        {
+          "first": null,
+          "order": [],
+          "totals": [
+            96,
+            96
+          ],
+          "refinements": 26,
+          "dark": false,
+          "lit": true
+        }
+      ],
+      "bend_only": {
+        "left": {
+          "first": 6,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            99,
+            98
+          ],
+          "refinements": 26,
+          "dark": false,
+          "lit": false
+        },
+        "right": {
+          "first": 6,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            99,
+            98
+          ],
+          "refinements": 27,
+          "dark": false,
+          "lit": false
+        },
+        "both": {
+          "first": 5,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            99,
+            98
+          ],
+          "refinements": 26,
+          "dark": false,
+          "lit": false
+        }
+      },
+      "whole_path": {
+        "left": {
+          "first": null,
+          "order": [],
+          "totals": [
+            67,
+            67
+          ],
+          "refinements": 26,
+          "dark": false,
+          "lit": true
+        },
+        "right": {
+          "first": null,
+          "order": [],
+          "totals": [
+            67,
+            67
+          ],
+          "refinements": 27,
+          "dark": false,
+          "lit": true
+        },
+        "both": {
+          "first": 5,
+          "order": [
+            1,
+            0
+          ],
+          "totals": [
+            99,
+            98
+          ],
+          "refinements": 27,
+          "dark": false,
+          "lit": false
+        }
+      },
+      "edits_per_path": 48,
+      "min_distance": 4,
+      "restored": {
+        "first": 5,
+        "order": [
+          0,
+          1
+        ],
+        "totals": [
+          98,
+          99
+        ],
+        "refinements": 27,
+        "dark": false,
+        "lit": false
+      }
+    }
+  ]
+}
