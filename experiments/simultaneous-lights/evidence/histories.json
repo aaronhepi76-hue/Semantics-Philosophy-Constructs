@@ -1,0 +1,656 @@
+{
+  "cases": {
+    "01256/01347": [
+      1,
+      1
+    ],
+    "01347/01256": [
+      1,
+      1
+    ],
+    "01357/01246": [
+      2,
+      3
+    ],
+    "01367/01245": [
+      1,
+      2
+    ],
+    "01457/01256": [
+      1,
+      2
+    ]
+  },
+  "contrary": {
+    "beyond_cap": {
+      "T": 4,
+      "cap": 2,
+      "film": [
+        "###....",
+        "##....#"
+      ],
+      "guessed": 2,
+      "k": 3,
+      "n": 7,
+      "needed": 1
+    }
+  },
+  "counts": {
+    "all_histories": 63562,
+    "all_legal_pictures": 63221,
+    "eligible_histories": 19423,
+    "eligible_pictures": 19234,
+    "local_crossings_0": 2725,
+    "local_crossings_1": 5450,
+    "local_crossings_2": 2725,
+    "local_tests": 10900,
+    "over_capacity_conflicts": 17734,
+    "two_colour_films": 14120
+  },
+  "limits": {
+    "7": {
+      "per_k": [
+        {
+          "ambiguous": 0,
+          "eligible": 4,
+          "lights": 2,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 4,
+          "unique_only": [
+            0,
+            0
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 32,
+          "lights": 3,
+          "physical": 1,
+          "possible_sets": [
+            1,
+            1
+          ],
+          "unique": 32,
+          "unique_only": [
+            1,
+            1
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 88,
+          "lights": 4,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 88,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 96,
+          "lights": 5,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 96,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 35,
+          "lights": 6,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 35,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 1,
+          "lights": 7,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        }
+      ],
+      "unknown_k_exact_sets": 3
+    },
+    "8": {
+      "per_k": [
+        {
+          "ambiguous": 0,
+          "eligible": 4,
+          "lights": 2,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 4,
+          "unique_only": [
+            0,
+            0
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 40,
+          "lights": 3,
+          "physical": 1,
+          "possible_sets": [
+            1,
+            1
+          ],
+          "unique": 40,
+          "unique_only": [
+            1,
+            1
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 148,
+          "lights": 4,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 148,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 4,
+          "eligible": 244,
+          "lights": 5,
+          "physical": null,
+          "possible_sets": [
+            3,
+            2
+          ],
+          "unique": 240,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 20,
+          "eligible": 164,
+          "lights": 6,
+          "physical": null,
+          "possible_sets": [
+            3,
+            2
+          ],
+          "unique": 144,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 24,
+          "eligible": 24,
+          "lights": 7,
+          "physical": null,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        },
+        {
+          "ambiguous": 1,
+          "eligible": 1,
+          "lights": 8,
+          "physical": null,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        }
+      ],
+      "unknown_k_exact_sets": 3
+    },
+    "9": {
+      "per_k": [
+        {
+          "ambiguous": 0,
+          "eligible": 4,
+          "lights": 2,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 4,
+          "unique_only": [
+            0,
+            0
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 48,
+          "lights": 3,
+          "physical": 1,
+          "possible_sets": [
+            1,
+            1
+          ],
+          "unique": 48,
+          "unique_only": [
+            1,
+            1
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 224,
+          "lights": 4,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 224,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 512,
+          "lights": 5,
+          "physical": 3,
+          "possible_sets": [
+            3,
+            3
+          ],
+          "unique": 512,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 592,
+          "lights": 6,
+          "physical": 3,
+          "possible_sets": [
+            3,
+            3
+          ],
+          "unique": 592,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 320,
+          "lights": 7,
+          "physical": 3,
+          "possible_sets": [
+            3,
+            3
+          ],
+          "unique": 320,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 63,
+          "lights": 8,
+          "physical": 3,
+          "possible_sets": [
+            3,
+            3
+          ],
+          "unique": 63,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 1,
+          "lights": 9,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        }
+      ],
+      "unknown_k_exact_sets": 4
+    },
+    "10": {
+      "per_k": [
+        {
+          "ambiguous": 0,
+          "eligible": 4,
+          "lights": 2,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 4,
+          "unique_only": [
+            0,
+            0
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 56,
+          "lights": 3,
+          "physical": 1,
+          "possible_sets": [
+            1,
+            1
+          ],
+          "unique": 56,
+          "unique_only": [
+            1,
+            1
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 316,
+          "lights": 4,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 316,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 920,
+          "lights": 5,
+          "physical": 3,
+          "possible_sets": [
+            3,
+            3
+          ],
+          "unique": 920,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 4,
+          "eligible": 1464,
+          "lights": 6,
+          "physical": null,
+          "possible_sets": [
+            4,
+            3
+          ],
+          "unique": 1460,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 28,
+          "eligible": 1228,
+          "lights": 7,
+          "physical": null,
+          "possible_sets": [
+            4,
+            3
+          ],
+          "unique": 1200,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 60,
+          "eligible": 460,
+          "lights": 8,
+          "physical": null,
+          "possible_sets": [
+            4,
+            3
+          ],
+          "unique": 400,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 40,
+          "eligible": 40,
+          "lights": 9,
+          "physical": null,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        },
+        {
+          "ambiguous": 1,
+          "eligible": 1,
+          "lights": 10,
+          "physical": null,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        }
+      ],
+      "unknown_k_exact_sets": 4
+    },
+    "11": {
+      "per_k": [
+        {
+          "ambiguous": 0,
+          "eligible": 4,
+          "lights": 2,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 4,
+          "unique_only": [
+            0,
+            0
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 64,
+          "lights": 3,
+          "physical": 1,
+          "possible_sets": [
+            1,
+            1
+          ],
+          "unique": 64,
+          "unique_only": [
+            1,
+            1
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 424,
+          "lights": 4,
+          "physical": 2,
+          "possible_sets": [
+            2,
+            2
+          ],
+          "unique": 424,
+          "unique_only": [
+            2,
+            2
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 1504,
+          "lights": 5,
+          "physical": 3,
+          "possible_sets": [
+            3,
+            3
+          ],
+          "unique": 1504,
+          "unique_only": [
+            3,
+            3
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 3084,
+          "lights": 6,
+          "physical": 4,
+          "possible_sets": [
+            4,
+            4
+          ],
+          "unique": 3084,
+          "unique_only": [
+            4,
+            4
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 3680,
+          "lights": 7,
+          "physical": 4,
+          "possible_sets": [
+            4,
+            4
+          ],
+          "unique": 3680,
+          "unique_only": [
+            4,
+            4
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 2440,
+          "lights": 8,
+          "physical": 4,
+          "possible_sets": [
+            4,
+            4
+          ],
+          "unique": 2440,
+          "unique_only": [
+            4,
+            4
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 800,
+          "lights": 9,
+          "physical": 4,
+          "possible_sets": [
+            4,
+            4
+          ],
+          "unique": 800,
+          "unique_only": [
+            4,
+            4
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 99,
+          "lights": 10,
+          "physical": 4,
+          "possible_sets": [
+            4,
+            4
+          ],
+          "unique": 99,
+          "unique_only": [
+            4,
+            4
+          ]
+        },
+        {
+          "ambiguous": 0,
+          "eligible": 1,
+          "lights": 11,
+          "physical": 0,
+          "possible_sets": [
+            0,
+            0
+          ],
+          "unique": 0,
+          "unique_only": null
+        }
+      ],
+      "unknown_k_exact_sets": 5
+    }
+  }
+}
