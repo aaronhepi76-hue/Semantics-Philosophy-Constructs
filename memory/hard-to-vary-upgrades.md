@@ -620,3 +620,6 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Directed return · d9b10e3 | Missed | 13→02 and 13→24. A rule choosing the side opposite the other final light needs no earlier picture. |
 | Earlier neighbour · 02169ae | Missed | Every forced assignment path has one heading. Opposite headings in the same film are on different paths. |
 | Earlier neighbour · 56c7965 | Caught | Two full pictures. Extra rounds pulse only isolated g and h. No strength changes. |
+| Moving square · 02617e6 | Caught | On a two-by-four ladder RBRB and RBBR by early column let both colours reach every column. Only RBRB permits red in both first columns together. |
+| Moving square · 02617e6 | Missed | Fill rows 0,1,3,4 in columns 0…9 with odd sums early. Move (3,4),(7,4) to (3,2),(7,2). Forcing (3,2) to (3,1) leaves minimum degree two and no completion. |
+| Moving square · 02617e6 | Missed | A three-row strip split by two missing middle positions can remain connected after any one deletion. In columns −6…5 with even sums early, omissions −4 and 3 versus −4 and −3 reverse availability of (1,1) to (0,1). |
