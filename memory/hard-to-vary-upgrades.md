@@ -714,3 +714,5 @@ Study names refer to folders under `reports/`. The source for the 1.1a entries b
 | Trace and project memory · 1135bce | Missed | Move switches into dependent conclusions. A failed direct check disappears while its identifier can still be closed. |
 | Trace and project memory · 8a2a06e | Missed | Move ageE outside the receiver’s permitted inputs. The same examiner question still fits. |
 | Trace and project memory · 8a2a06e | Missed | Erase the collected value on line 51 of steps.csv. The empty string differed from the recorded absence and permitted closure. |
+| Shared registration question · 75d2e59 | Missed | A overlaps C and C overlaps B. With just two exclusive channels A and B share one. A change of supplier can leave that result intact. |
+| Shared registration question · 75d2e59 | Missed | Loads 1, 1, 2, 2 on two pairs give sums of squared loads 20 or 18. Equal loads erase the contrast. |

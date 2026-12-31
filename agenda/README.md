@@ -1,5 +1,7 @@
 # What should we try next?
 
+[**What survives a shared use?**](after-shared-use.md) · Revised question and reasons to reject a proposal
+
 [**Can a process in Ada observe an earlier observation of her own?**](memory-as-environment.md) · [Theory](../reports/memory-as-environment/README.md) · [What an earlier registration supplied](../reports/memory-as-environment/records.md)
 
 [**What is an Ada and what could emerge between them?**](ada-as-a-whole/question.md) · [Limits on the comparison](ada-as-a-whole/scope.md) · [Theory](../reports/ada-as-a-whole/README.md)

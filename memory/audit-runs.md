@@ -559,3 +559,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Trace and project memory](guide.md#trace) at 1135bce. One 1.1a comparison. A second unreadable catalogue could prevent a completed finding reaching the journal. A missing field could count as a difference, and the selected record, visible pair and displayed line order could diverge. Review before closing a retired check.
 
 [Trace and project memory](guide.md#trace) at 8a2a06e. One 1.1a comparison. Passing the requested age straight to a helper missed a faulty button. The check also needs the permission partition and an explicit distinction between a missing field and a recorded absence.
+
+[The question of a shared registration](../papers/one-registration-or-two.md) at 75d2e59. One 1.1a comparison. Earlier inlets can already settle shared events. Earlier draining vessels can settle persistence. Hold both earlier acts fixed and ask about their actual uses. Separating a busy route from use of a registration needs an independent premise.

@@ -2,6 +2,8 @@
 
 ## When memory supplies a new contact
 
+[What can remain after two uses of an observation?](after-shared-use.md) A common effect after the original connections disappear. Two different limits on what it could mean.
+
 [Main account](../reports/memory-as-environment/README.md) · [Earlier records](../reports/memory-as-environment/records.md)
 
 1. [Can agreement survive the loss of every individual reading?](agreement-without-the-readings.md) The change when a registration can be missed.
