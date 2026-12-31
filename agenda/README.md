@@ -8,6 +8,8 @@
 
 [Same visual places](simultaneous-lights/same-sites.md) · [Preparation from blank](simultaneous-lights/preparation.md) · [Tests](simultaneous-lights/same-tests.md) · [Removing a record](simultaneous-lights/same-controls.md)
 
+[When time order matters](simultaneous-lights/forget.md) · [Counting signed movements](simultaneous-lights/balance.md)
+
 ## Can a field use relative direction?
 
 [The question](movement-field/question.md) · [The narrower comparison](movement-field/scope.md) · [Proposed explanation](movement-field/around.md) · [Five helpers](movement-field/five.md) · [Lower bound](movement-field/cut.md) · [Possible defeats](movement-field/refute.md) · [Revised controls](movement-field/tighten.md)
