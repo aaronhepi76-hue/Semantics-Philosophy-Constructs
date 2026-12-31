@@ -2,23 +2,23 @@
 
 [Home](../README.md) · [Resume](README.md) · [Clarifications](clarifications.md) · [Prior work](studies.md) · [What changed](changes.md) · [How to maintain this](guide.md)
 
-Latest recorded in this copy · [after-rival](checkpoints/after-rival.json)
+Latest recorded in this copy · [after-permissions](checkpoints/after-permissions.json)
 
-## start-of-a-signal
+## direction-at-a-meeting
 
-**Is it necessary to tell where a signal started?** · active
+**What could the direction of a contact add?** · active
 
-The return circuit was given different paths for distinct starts, yet some collective restrictions do not act. The role of considering an origin remains unsettled.
+A local record can miss a mixed joint pattern. Distinguishing the two marks would suffice. A visual sense might distinguish ways in which contacts meet without naming the marks.
 
-**Last decision** — The separate timing qualification keeps the original standing result. Proceed with uniform rules on occupied contacts only.
+**Last decision** — The mixed pattern differs although the histories agree. Distinguishing one mark is already sufficient. Check what a local direction could add without supplying those names.
 
-**Last checked** — A return of a signal cannot always be distinguished by local reports, and losing multiplicity collapses the four-point path. The earlier camera and interruption checks are complete.
+**Last checked** — Individual exclusions, the negative sign, waiting, two restorations and the connected comparison are complete for their stated conditions. The ordinary changing field executed the restricted example only.
 
-**Next** — Give general conditions for permission at each step with no supplied start. Test the argument and its refutations independently before running any example.
+**Next** — Examine the audited question on direction at a meeting. Keep contact order, role, the provision of a common heading and a return test separate.
 
-**What would change this** — Keep exactly the same contacts. Try to make the impossible crossing act differently without supplying any complete assignment, means of recognising returns or distinguished origin. Keep the colour independent.
+**What would change this** — Use the same time and movement law and identical marks. Check whether corresponding local records can agree throughout even though exactly one marked use is possible only in one picture. Keep the mark comparison separate from actual compass directions.
 
-Review if these change — [motion-topology](studies.md#motion-topology), [anonymous-reports](studies.md#anonymous-reports), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/without-a-start/question.md) · [scope.md](../agenda/without-a-start/scope.md) · [moving-square](../reports/moving-square/README.md) · [rival.json](../experiments/motion-topology/evidence/rival.json)
+Review if these change — [local-permissions](studies.md#local-permissions), [motion-topology](studies.md#motion-topology), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [question.md](../agenda/relative-turn/question.md) · [one-number.md](../papers/one-number.md) · [without-a-start](../reports/without-a-start/README.md)
 
 ## Before continuing
 
@@ -324,6 +324,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [rival-checked](checkpoints/rival-checked.json) → [start-of-a-signal](README.md#start-of-a-signal). Reopen the meaning of the equal-time comparison and of the minimum at an early read. The first camera count and exact closure proof still hold. Keep the question about counting reports at an unnamed step.
 - [rival-reported](checkpoints/rival-reported.json) → [start-of-a-signal](README.md#start-of-a-signal). Reported the third film, shorter duration and the split between individual permissions and origins.
 - [after-rival](checkpoints/after-rival.json) → [start-of-a-signal](README.md#start-of-a-signal). The separate timing qualification keeps the original standing result. Proceed with uniform rules on occupied contacts only.
+- [independent-steps](checkpoints/independent-steps.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). A local arithmetic construction settles every individual step on a bounded legal pair. It can give identical local histories in two connected films which disagree over exactly one use of two identical marks. The separate field interventions test actual use.
+- [permitted-checked](checkpoints/permitted-checked.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). The new comparison is about legal two-time movements and counted reports. It does not alter the earlier proofs on timing, how an outside reading is aligned, whether two inlets use the same connection, the older survey or where criticism arises.
+- [permitted-explained](checkpoints/permitted-explained.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). Reported the general local construction, a continuing exclusion after its trigger, joint inaccessibility and the response which restores each of two prior losses.
+- [after-permissions](checkpoints/after-permissions.json) → [direction-at-a-meeting](README.md#direction-at-a-meeting). The mixed pattern differs although the histories agree. Distinguishing one mark is already sufficient. Check what a local direction could add without supplying those names.
 
 ## survey
 
@@ -824,5 +828,11 @@ Review if these change — [return-order](studies.md#return-order), [simultaneou
 **Completed** · What is preserved by the topology of possible movements?. Time roles and the incidence of marked steps survive chain reduction. A circuit uses returns selectively. No movement can use a single crossing of two filled two-by-three rectangles, but the circuit passes it. The first and second uses of a receiver have different conditions.
 
 Review if these change — [earlier-colour](studies.md#earlier-colour), [return-order](studies.md#return-order), [simultaneous-lights](studies.md#simultaneous-lights), [field-of-view](studies.md#field-of-view), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [moving-square](../reports/moving-square/README.md) · [first-grid-failure.md](../papers/first-grid-failure.md) · [motion-topology](../experiments/motion-topology/README.md) · [going-round.md](../papers/going-round.md)
+
+## start-of-a-signal
+
+**Completed** · Is it necessary to tell where a signal started?. A place can receive counted identical reports without identifying their distant origins. Retaining a closure can alter delivery after the triggering condition has gone. A common size bound suffices. At a corresponding recipient even unbounded waiting need not recover the joint mixed pattern.
+
+Review if these change — [motion-topology](studies.md#motion-topology), [anonymous-reports](studies.md#anonymous-reports), [automatic](clarifications.md#automatic), [credit](clarifications.md#credit), [logic](clarifications.md#logic). [one-number.md](../papers/one-number.md) · [negative-step.md](../papers/negative-step.md) · [without-a-start](../reports/without-a-start/README.md) · [local-permissions](../experiments/local-permissions/README.md)
 
 *Generated from the [working records](guide.md). Change the records first.*

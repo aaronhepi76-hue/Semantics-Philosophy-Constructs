@@ -88,6 +88,7 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Can an earlier property affect a place before the compulsory route fires?](#compulsory-and-permitted)
 - [Does the shape of a movement determine what the receiver will do?](#loops-and-delivery)
 - [Can a matching pulse history identify the route?](#one-more-film)
+- [Must a site recognise a signal coming back?](#which-way-to-count)
 
 ## level
 
@@ -1264,5 +1265,19 @@ Review if these change — [attachment](README.md#attachment), [before-a-row](RE
 **Keep** — Direct interventions still identify the contribution of a supplied path here. Necessity for other possible machines remains a different question. The law permits exchanges of two lights in one step.
 
 Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [loops-and-delivery](changes.md#loops-and-delivery), [missing-reading](README.md#missing-reading), [motion-topology](studies.md#motion-topology), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [shape-of-movement](README.md#shape-of-movement), [shutter](README.md#shutter), [stage](clarifications.md#stage), [start-of-a-signal](README.md#start-of-a-signal), [where-entered](README.md#where-entered). [moving-square](../reports/moving-square/README.md) · [rival.md](../agenda/moving-square/rival.md) · [rival.json](../experiments/motion-topology/evidence/rival.json)
+
+## which-way-to-count
+
+**Must a site recognise a signal coming back?** · qualified
+
+**Earlier** — A return along unbranched paths affected a step in the changing field. It remained possible that all exact ways of acting on the restrictions would have to know where a signal started.
+
+**Current reading** — On legal two-time graphs under compulsory occupation, counted contacts, supplied arithmetic and a size bound suffice to settle every individual step. A retained exclusion can act when its trigger has gone. Identically marked steps can still hide an intermediate joint possibility.
+
+**Why** — A group that requires all its destinations leaves no room for the positive contribution of an impossible crossing. Two connected films have the same local histories yet only one allows exactly one mark. Their arrangements remain different to a reader of the wiring.
+
+**Keep** — The earlier return circuit used its paths. Its first square-grid failure remains. The restricted pulse comparison has no general guarantee. Negative differences can belong to possible steps. The ability to use joint information, duration without a bound, opening the camera and reuse have separate conditions.
+
+Review if these change — [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [direction-at-a-meeting](README.md#direction-at-a-meeting), [duration-link](changes.md#duration-link), [local-permissions](studies.md#local-permissions), [missing-reading](README.md#missing-reading), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [roles](clarifications.md#roles), [shutter](README.md#shutter), [stage](clarifications.md#stage), [start-of-a-signal](README.md#start-of-a-signal), [where-entered](README.md#where-entered). [one-number.md](../papers/one-number.md) · [negative-step.md](../papers/negative-step.md) · [without-a-start](../reports/without-a-start/README.md) · [physical.json](../experiments/local-permissions/evidence/physical.json) · [projection.json](../experiments/local-permissions/evidence/projection.json)
 
 *Generated from the [working records](guide.md). Change the records first.*
