@@ -111,6 +111,12 @@ Swap the earlier and later roles between the two films. Place the two marks as s
 
 This is a limit on extracting a joint distinction by these operations. It does not say that the arrangement has lost the relation. The positions of the open gates in the actual network still distinguish the films for an examiner given the wiring. Indeed the complete movements of any legal graph are exactly the complete movements of the graph of individually possible steps. Keeping that **incidence** and giving a local recipient the capacity to use the relation are different provisions.
 
+## When the marks can be told apart
+
+If two marked steps are given different kinds, the class equations already decide each prescribed pattern by fixing their two weights separately. There is also a more direct way of using the arithmetic construction. To test that one step can be used with the other absent, first compute individual permissions. At an endpoint of the step to omit, test whether another possible incident step remains. If none does, omission is impossible. If one does, some complete movement uses that other step, so deleting the marked step leaves a legal graph. On fresh state apply the individual procedure with the indicated step absent. Read the other marked step. Both possible orders give the two mixed patterns.
+
+A signal reporting a failed omission can be relayed in the original connected network for the given bound. Keep those communication links available while masking a step from the calculation. This is a construction under the extra provision of distinct marks. It need not be available to a system receiving two identical marks. On the two connected pictures omission alone leaves four movements each. Two use the remaining mark on separate squares, none on the shared perimeter. This is a deduction from the [movement lists](../experiments/local-permissions/evidence/projection.json), independently of whether a field treats the two marks differently.
+
 ## Relation to the broader investigation
 
 The result uses topology in a specific sense. Incidence, the two roles at the ends of a step, and the way in which unbranched paths join matter. A simple count of loops does not settle the case. In the last example even the entire unmarked spatial drawing is the same. The [earlier reduction](going-round.md) gives the relevant information to a global reader. This calculation establishes a means of acting on some of it locally and a limit on which further distinctions follow by the same means.

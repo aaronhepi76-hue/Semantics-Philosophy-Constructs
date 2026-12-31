@@ -93,7 +93,8 @@ def main():
                 back = actual['p'][n:] + actual['p'][:n]
                 assert opposite == {**actual, 'p': [-p for p in back]}
                 positive = sum(1 << j for j, y in enumerate(actual['differences'])
-                               if y > 0 and possible >> j & 1)
+                               if y > 0)
+                assert positive & ~actual['live'] == 0
                 row = dict(rule='permanent' if permanent else 'first', K=k, D=bound,
                            changes=actual['changes'], settled=actual['settled'],
                            positive_at_read=positive, final_y=actual['differences'])

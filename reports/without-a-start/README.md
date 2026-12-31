@@ -4,7 +4,7 @@
 
 **Yes, under a definite condition.** Suppose each light in the earlier picture has to fill one position in the later picture, every position has to be filled once, and there is at least one way of doing it. Give Ada the contacts between possible neighbours in the two pictures. She can rule out every individual step that could not have occurred, without being given the name of any starting point or the ability to recognise that a signal came back to it.
 
-There is a further difficulty. Even when all those exclusions are correct, a place inside Ada can remain unable to make a distinction about **which steps could have occurred together**. We can exhibit two pictures of the same shape where this happens. It matters who can use the arrangement and how.
+There is a further difficulty. Even when all those exclusions are correct, a local recipient can be unable to distinguish **using exactly one of two alike steps**. It can determine whether both together are possible, and whether both can be omitted. The intermediate case can escape it. We can exhibit two pictures of the same shape where this happens. It matters who can use the arrangement and how.
 
 ## Start with the problem we already had
 
@@ -45,6 +45,8 @@ Use the two groups of three again. Here are the actual numbers on the crossing f
 | 4,563 | −7,767 | 7,767 | −15,534 | Closed |
 | 4,573 | −7,748 | 7,748 | −15,496 | Closed |
 
+At round 4,562 either end changing on its own would have brought the difference exactly to the threshold. We checked by restoring each earlier number separately at that same round. Only restoring both prevented the exclusion there.
+
 The two ends have now stopped receiving the small contribution from that step. This changes both numbers. **The very next time, the condition that closed the crossing no longer holds.**
 
 Does the remembered closure actually affect the next use? At the colour read we left the pictures and the final numbers unchanged and erased just that closure on a copy. Red went through. Restoring the original state stopped it. If we instead prevented the closure for only the first round when it would have happened, it occurred a round later.
@@ -76,6 +78,14 @@ We let earlier places be red or unmarked in every combination, after the routes 
 | Exchanged the later responses at U and W | 48 | 16 |
 
 Those last two changes had the same effect on the routes. They left different conditions inside. The first exchange changed four of the later responses at the point of storage. The second changed two. Conversely when we directly produced the two changed responses as they were being written, the entire state after the next clearing pulse agreed with the exchange of their gains. A different past need not leave a detectable difference everywhere.
+
+We then tried the earlier response on the opposite side of the same crossing. Call that place T. Withholding T alone gave exactly the same deliveries as withholding R alone, in all 64 colourings. Yet it removed a different pair of later responses. Could we put back the one response that mattered?
+
+* After withholding R, restoring the response at U blocked the crossing again. Restoring only the other affected response did nothing to the crossing.
+* After withholding T, it took a response at V to restore the block.
+* After withholding both, we had to restore both U and V. Restoring the lost use need never restore the entire earlier state of the connections.
+
+[The new checks](../../experiments/local-permissions/evidence/restore.json) include every subset of the four responses restored, and losing one response directly. The same change in the signal delivered can have different causes and require different corrections.
 
 [The full record](../../experiments/local-permissions/evidence/physical.json) covers the three geometrically distinct ways the rectangles can meet. But the small rule fails on a simpler arrangement of two joined unit squares. The earlier field which followed returns could deal with those. The integer rules cover both. We cannot transfer an ability from one of these constructions to the others by calling all three Ada.
 
@@ -113,8 +123,10 @@ We can now separate at least four things.
 1. Which differences the contacts can convey. One example is whether a place can be affected twice when identical reports arrive. If it can receive only the set of different reports, with no other way to know how many contacts it has, a four-point path already defeats the task.
 2. Which differences are made in the process. One earlier threshold crossing creates a lasting condition. It need not still be occurring when its effect matters.
 3. Which relations are preserved by the arrangement of those conditions. Even after impossible steps have been removed, every permissible complete movement can be reconstructed by a reader that retains their incidence.
-4. Which of those relations another part can actually use. The two identically marked steps give a case in which a particular joint difference never reaches any one of the local recipients. And the red signal gives a case in which an actual change of use leaves the final response alone.
+4. Which of those relations another part can actually use. For the two identically marked steps, every local recipient has a counterpart with the same history in the other film. No uniform local read can therefore be relied upon to indicate the difference. Looking up a fixed coordinate would be a different provision. And the red signal gives a case in which an actual change of use leaves the final response alone.
 
 These differences matter for the relation between sensing, observation and perception. None of the local mechanisms needs to ask whether a movement is justified. We supplied the rules, a way of distinguishing times, and a way of preserving a meeting at the same place. Under those provisions an automatic restriction about several places can arise and change a later contribution. Giving a name to what happened comes afterwards. We have no reason to assign every such restriction to a separate organ or to say that the full work of perception has appeared.
 
-The next issue for movement is what would let the joint difference reach a recipient. The two identified marks in our example are alike to every place. One particular earlier arrival could break this agreement, as could a distinction among directions. We need to know **how little of such a distinction has to be given**, what can be built from it, and what remains inaccessible. That is a question about the contents available to an ongoing activity. Whether an unseen object really persisted, and whether Ada could criticise her way of identifying it, are further issues.
+We already have a sufficient extra provision in the marked example. Give one of the two marks a different kind. Omit that mark's step and examine the second. Four movements remain in each film. Two use the second mark in the first film, none in the other. This follows from the recorded movements. It is not a new pulse trial. [The general reason](../../papers/one-number.md#when-the-marks-can-be-told-apart) also covers cases where deleting a step would have made a movement impossible.
+
+We had restricted the senses even further by denying them a way of telling a straight continuation from a turn. [Could a local distinction of direction](../../agenda/relative-turn/question.md) make the joint difference available without giving the two marks different names? That is a question about the contents available to an ongoing activity. Whether an unseen object really persisted, and whether Ada could criticise her way of identifying it, are further issues.
