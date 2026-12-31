@@ -465,3 +465,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [Spatial range](../agenda/which-neighbour/radius.md), [pattern count](../agenda/which-neighbour/vacancies.md) and [earlier colours](../agenda/which-neighbour/field.md) at 56c7965. One 1.1a comparison. A compulsory effect need not have its own pulse by the last necessary block. Distinguish term omission from a change of the initial strength. Check extra rounds with two full pictures.
 
 [When no source or destination has one option](../agenda/moving-square/question.md) at 02617e6. One 1.1a comparison. The earlier closure already gives a least reserving group. Separate the use of a retained restriction from a fresh calculation. A list of all permitted sources retains more than the separate colour lists.
+
+[The topology of possible movements](../agenda/moving-square/topology-question.md) at 3e0cac8. One 1.1a comparison. Retaining time roles already fixes path parity. Specify marked steps separately from marked places. Compare colours whose distinct possible sources still need incompatible movements.
