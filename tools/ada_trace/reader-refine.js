@@ -32,7 +32,7 @@ function refinementCard(box,r,cases){
     p(r.method==='common'?'Every earlier record has the same possibilities for permitted later readings here. The smallest old division is fixed, up to the names of the messages.':'For any set remaining, consider each feasible old group containing the first record that leaves a remainder needing exactly one fewer old message. Combine its count with the smallest and largest sums for that remainder.','mini'));
 }
 
-function fixedMessage(box,r,cases,data){
+function fixedMessage(box,r,cases,data,carryTree){
   const part=div('permission');
   part.append(h('h3','','Check the old message you supplied'));
   if(r.old.state==='open'){
@@ -57,32 +57,40 @@ function fixedMessage(box,r,cases,data){
         p('With the old message we could also supply a further signal based on the original early inputs. To reach '+z.smallest+' new messages that signal needs at least '+z.extra.labels+' possible values.','mini'),
         p(z.alternatives.length>1?'These two limits cannot be reached together. Changing more groups can reduce what has to travel with the old message.':'One division reaches both limits together.','stageKey'));
     }
-    function groups(label,list){
-      const view=fold(label,panel);
-      for(const [j,g] of list.entries())view.append(p('New '+(j+1)+' · '+cases(g),'tight'));
-    }
-    if(z.fromOld)groups('Using only the old message',z.fromOld);
-    if(z.extra.labels>1){
-      for(const v of z.alternatives){
-        const title=v.split.length+(v.split.length===1?' group split':' groups split')+' · '+v.labels+' signal values';
-        const detail=fold(title,panel);
-        detail.append(p('Groups split · '+text(v.split)+'. This plan uses '+z.smallest+' new messages.','tight'));
-        const address=Array(r.types.length);
-        for(const [j,g] of v.parts.entries()){
-          g.forEach(i=>address[i]=j+1);
-          detail.append(p('New '+(j+1)+' · '+cases(g),'tight'));
-        }
-        const recode=fold('How to convert the old message',detail);
-        for(const old of parts){
-          const ids=[...new Set(old.old.map(i=>address[i]))].sort((a,b)=>a-b);
-          recode.append(p('Old '+raw(old.label),'mini tight'));
-          ids.forEach((k,j)=>recode.append(p('Signal '+(j+1)+' → new '+k+' · '+cases(old.old.filter(i=>address[i]===k)),'tight')));
-        }
+    function plan(title,list,readers,values,extra){
+      const part=fold(title,panel,'changeRule');
+      if(extra)part.append(p(extra,'mini tight'));
+      const address=Array(r.types.length);
+      for(const [j,g] of list.entries()){
+        g.forEach(i=>address[i]=j+1);
+        const reply=fold('New '+(j+1)+' · '+cases(g),part,'changeReply');
+        for(const {use,plan} of readers[j])
+          reply.append(cap(c.columns[use]),carryTree(plan,use));
       }
+      const recode=fold('How to convert the old message',part);
+      for(const old of parts){
+        const ids=[...new Set(old.old.map(i=>address[i]))].sort((a,b)=>a-b);
+        if(!values||values===1){
+          recode.append(p('Old '+raw(old.label)+' → new '+ids[0],'tight'));
+          continue;
+        }
+        recode.append(p('Old '+raw(old.label),'mini tight'));
+        ids.forEach((k,j)=>recode.append(p('Signal '+(j+1)+' → new '+k+' · '+cases(old.old.filter(i=>address[i]===k)),'tight')));
+      }
+    }
+    panel.append(p('Open any arrangement and then a new message to see its reader. The same number can mean something different in another arrangement.','mini tight'));
+    if(z.fromOld&&z.fromOld.length>z.smallest)
+      plan('Using only the old message',z.fromOld,z.oldReaders,1);
+    const label=(n,k)=>n+(n===1?' group split':' groups split')+' · '+k+(k===1?' signal value':' signal values');
+    for(const [i,v] of z.examples.entries()){
+      const extra=v.split.length?'Groups split · '+text(v.split)+'.':'The old message alone suffices. No further signal is needed.';
+      plan(label(v.split.length,v.labels),v.parts,z.readers[i],v.labels,extra);
+    }
+    if(z.examples.some(v=>v.labels>1))
       panel.append(p('Within each old label, list the new messages used by its rows. The further signal tells us which position in this list to take. We count the longest list. A sender must still be able to see the earlier differences when it makes that signal.','mini tight'));
-      const totals=fold('All '+z.number+' smallest divisions, grouped by what they require',panel);
-      for(const [n,k,w] of z.costs)totals.append(p(n+(n===1?' group split':' groups split')+' · '+k+' signal values · '+w+(w===1?' division':' divisions'),'tight'));
-    }else groups('With access to the earlier inputs',z.minimal.parts);
+    const totals=fold(z.number===1?'One smallest division':'All '+z.number+' smallest divisions, grouped by what they require',panel,'changeCosts');
+    for(const [n,k,w] of z.costs)totals.append(p(label(n,k)+' · '+w+(w===1?' division':' divisions'),'tight'));
+    totals.append(p('The examples give one working arrangement for each pair of counts. Renaming messages does not count as a new division. One signal value carries no further information.','mini'));
     for(const {label,old,sub} of parts){
       const detail=fold('Old message '+raw(label)+'  ·  '+sub.length+(sub.length===1?' group':' groups'),part);
       detail.append(p('Earlier records · '+cases(old)));

@@ -124,10 +124,11 @@ function carryCard(box){
     }
     return d;
   }
-  if(r.old)fixedMessage(box,r,cases,data);
+  if(r.old)fixedMessage(box,r,cases,data,carryTree);
   stageCard(box,r,H,cases,carryTree);
   const strategies=fold('See one message rule that works',box);
-  strategies.open=!H.full&&r.joint.count<=5;
+  strategies.open=!H.full&&r.joint.count<=5&&!r.old;
+  if(r.old)strategies.append(p('A separate freely chosen rule. Use the message numbers and replies inside this rule together.','mini'));
   for(const [j,message]of r.messages.entries()){
     const card=fold('Message '+(j+1)+'  ·  '+cases(message.group),strategies);
     for(const {use,plan} of message.readers){

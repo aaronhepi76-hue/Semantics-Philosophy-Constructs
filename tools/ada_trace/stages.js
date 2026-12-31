@@ -174,7 +174,7 @@ const Stages=(()=>{
     const costs=[...variants.values()].sort((a,b)=>a.split.length-b.split.length||a.labels-b.labels);
     const alternatives=costs.filter((v,i)=>!costs.slice(0,i).some(w=>w.labels<=v.labels));
     return {fromOld,smallest:r.joint.count,number,minimal:alternatives[0],extra:alternatives.at(-1),
-      forced,alternatives,costs:costs.map(v=>[v.split.length,v.labels,v.ways])};
+      forced,alternatives,examples:costs,costs:costs.map(v=>[v.split.length,v.labels,v.ways])};
   }
   return {compare,returning,redesign};
 })();

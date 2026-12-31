@@ -282,6 +282,25 @@ function message(c,update={},rest={}){
     assert.deepEqual(m.readers.map(r=>r.use),H.uses);
     for(const r of m.readers)check(r.plan,r.use,m.group);
   }
+  if(a.old?.redesign){
+    const z=a.old.redesign;
+    function checkAssigned(parts,readers){
+      assert.equal(parts.length,readers.length);
+      assert.deepEqual(parts.flat().sort((x,y)=>x-y),actual);
+      for(const [j,plans] of readers.entries()){
+        assert.deepEqual(plans.map(r=>r.use),H.uses);
+        for(const r of plans)check(r.plan,r.use,parts[j]);
+      }
+    }
+    if(z.fromOld)checkAssigned(z.fromOld,z.oldReaders);
+    for(const [i,v] of z.examples.entries()){
+      checkAssigned(v.parts,z.readers[i]);
+      const size=a.old.parts.map(g=>v.parts.filter(y=>y.some(k=>g.old.includes(k))).length);
+      assert.equal(v.labels,Math.max(...size));
+      assert.deepEqual(v.split,size.flatMap((x,j)=>x>1?[j]:[]));
+    }
+    assert.equal(z.number,z.costs.reduce((a,v)=>a+v[2],0));
+  }
   if(a.method==='common'){
     for(const part of [a.joint,...a.separate]){
       const seen=new Set();
@@ -592,3 +611,8 @@ assert.equal(alternative.extra.split.length,2);
 assert.equal(alternative.extra.labels,2);
 assert.equal(alternative.alternatives.length,2);
 console.log('Checked which groups must split, how much additional information is required, and when the two limits conflict.');
+for(const skip of [[3],[2,3,5],[3,4,5]]){
+  const z=message(recast,{},{skip}).old.redesign;
+  assert.deepEqual(z.costs,[[0,1,1],[1,2,1]]);
+}
+console.log('Verified the corresponding reader for every proposed conversion, even with an intact optimum.');

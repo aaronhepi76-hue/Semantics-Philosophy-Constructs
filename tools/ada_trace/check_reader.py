@@ -377,6 +377,27 @@ def inspect(page,width,screens):
     loc('.fromOld').scroll_into_view_if_needed()
     shot('recode')
     fits()
+    tab('Records')
+    for i in (3,4,5):
+        loc('.matrix input[type=checkbox]').nth(i).uncheck()
+    tab('Keep')
+    loc('.changeCosts > summary').click()
+    assert '0 groups split · 1 signal value · 1 division' in loc('.changeCosts').inner_text()
+    assert '1 group split · 2 signal values · 1 division' in loc('.changeCosts').inner_text()
+    # No numeric label can be read using a different conversion's replies.
+    for j,answer in [(0,'1'),(1,'0')]:
+        block=loc('.fromOld .changeRule').nth(j)
+        block.locator(':scope > summary').click()
+        reply=block.locator('.changeReply').first
+        reply.locator('summary').first.click()
+        if j==0:
+            right=reply.locator('.branch').filter(has_text='Right')
+            right.locator('summary').first.click()
+            assert 'Give '+answer in right.inner_text()
+        else:
+            assert not reply.locator('.branch').count()
+            assert 'Give '+answer in reply.inner_text()
+    fits()
     if small:click('#browse')
     click('#customize')
     page.get_by_text('Example · which words split?',exact=True).click()
@@ -392,7 +413,7 @@ def inspect(page,width,screens):
     tab('Keep')
     assert 'cannot be reached together' in loc('.fromOld').inner_text()
     page.get_by_text('1 group split · 3 signal values',exact=True).click()
-    loc('.fromOld').get_by_text('How to convert the old message',exact=True).first.click()
+    loc('.fromOld .changeRule[open]').get_by_text('How to convert the old message',exact=True).click()
     assert 'Signal 3' in loc('.fromOld').inner_text()
     page.get_by_text('2 groups split · 2 signal values',exact=True).click()
     assert 'Groups split' in loc('.fromOld').inner_text()

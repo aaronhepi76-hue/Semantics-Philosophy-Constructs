@@ -170,3 +170,10 @@ We now have [a case](Trace.html#words) where every smallest revision has to spli
 In checking the original record we also found that we had been trusting the association between a comparison and the lines said to supply it. Getting all the counts right would not by itself detect two misplaced references. The reader now checks every reference against the original lines. You can inspect both preparations, the arrivals, the delay and the two edits that make a particular objection possible.
 
 The direction of the change is worth recording. We began by asking the tool to find reasons why two things needed to be kept apart. The most informative occasion came when it could give us every one of those reasons and the conclusion we might have drawn from them was false. **An objection has a range of application. A record of what it defeats needs to preserve that range.** In this instance the difference is between making any change to an old grouping and being allowed only to join whole old groups. The idea of reconsidering that restriction came from outside the tool.
+
+One more mistake exposed a question about cooperation. [Keep the first three rows of the six](Trace.html#repair). The calculation gave two working divisions. The display hid a possibility whenever one of them could leave every old group intact. We corrected the display. Now look at what the reader has to do in each division.
+
+* If A goes with B, their message requires a late reading. On Right the answer is 1.
+* If A goes with C, their message can always give 0. It has no need to read the mark.
+
+In both cases we called the message containing A “1”. Giving the first sender the second reader would get B wrong. The tool now supplies the particular later procedure for every displayed conversion, checked against all its rows. Can a sender and a reader ever have to change together if they are to keep all their uses throughout a change? That question is distinct from whether each completed arrangement works.

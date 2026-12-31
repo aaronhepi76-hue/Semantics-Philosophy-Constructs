@@ -533,3 +533,5 @@ Unlabelled activity at 4965292. The revised withdrawal rule, matched inlets and 
 [One process, two records](../agenda/ada-as-a-whole/one-process.md) at c772c3d. One 1.1a comparison. The update condition was already known. Test whether all individually minimal choices fail together. Specify independent access and simultaneous possibilities for the entire continuation. Recovery may be forced.
 
 [Two successive messages](../papers/one-process-two-records.md) and [the age records](../papers/when-the-records-arrive.md) at 40f630f. One 1.1a comparison. The counts, growth, and 23-to-22 correction hold. Separate verifying the supplied comparison from matching every reference to both CSVs. State the limit on late fields and that separate pairs can need different distinguishing sets.
+
+[Reconsidering a working group](../papers/why-split-a-group.md) at 36e7b5d. One 1.1a comparison. The mathematical bounds and repair held. The reader hid other costs if an intact division worked. Pair every displayed conversion with its own later procedure.

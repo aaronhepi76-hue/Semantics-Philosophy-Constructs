@@ -162,7 +162,19 @@ const Carry=(()=>{
         const f=q.carry.legacy;
         const missing=r.types.some(t=>t.rows.some(i=>q.hide.includes(i+'.'+f)));
         r.old=missing?{state:'open'}:refine.fixed(r,dataset(c,q),q.carry);
-        if(r.old.state==='checked')r.old.redesign=stages.redesign(r,r.old);
+        if(r.old.state==='checked'){
+          const z=r.old.redesign=stages.redesign(r,r.old);
+          // A label is only meaningful with its own late procedure. Generate
+          // one for every displayed division, including recoding from old alone.
+          const data=dataset(c,q),{after,budget,uses}=q.carry;
+          const readers=parts=>parts.map(g=>uses.map(use=>{
+            const plan=P.tree(data,use,g.flatMap(i=>r.types[i].rows),after,budget);
+            if(plan.state==='blocked')throw Error('The proposed new label has no compatible reader');
+            return {use,plan};
+          }));
+          z.readers=z.examples.map(v=>readers(v.parts));
+          z.oldReaders=z.fromOld?readers(z.fromOld):null;
+        }
       }
     }
     return r;
