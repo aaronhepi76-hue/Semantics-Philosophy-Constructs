@@ -5,7 +5,7 @@ import json
 from collections import Counter
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from alternate import helpers, after, run, advance
-from ring import on, signal, load, change, F as Q
+from ring import on, signal, load, change, State, F as Q
 
 
 def resume(n,h,start,mods=None,replace=None):
@@ -18,7 +18,10 @@ def resume(n,h,start,mods=None,replace=None):
 def last(n,s,miss=False):
     A,B,C,R,F,Y,W,Z = helpers(n)
     t = resume(n,{},'W',{'last':('miss',W,Y)} if miss else None,s)
-    return int(Y in on(t['last'])), signal(t['W'],Y)
+    arrival = t['W']
+    if miss:
+        arrival = State(arrival.pulses & ~(1<<W),arrival.loads)
+    return int(Y in on(t['last'])), signal(arrival,Y)
 
 
 def probes(n,h,counts):
@@ -28,7 +31,7 @@ def probes(n,h,counts):
     N,G = natural
     bit,margin = last(n,p)
     assert bit == int(N and not G)
-    assert last(n,p,True)[0] == 0
+    assert last(n,p,True) == (0,0)
     assert on(h['N']) in ((Z,),(Y,Z)) and on(h['G']) in ((W,),(Y,W))
     for name,tag,phase,x,can_flip in [('N',Z,'apart',N,not G),('G',W,'gap',G,N)]:
         mod = (Y,tag,1-2*x)

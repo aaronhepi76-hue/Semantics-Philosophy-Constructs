@@ -145,6 +145,7 @@ table{font-size:14px}th,td{padding:8px 4px} .legend{font-size:13px}
 <details><summary>What lets the final site respond?</summary>
 <p>The four flashes leave their marks. Two sites marked by A block propagation. Both sites marked by B start it. Any other position can respond to a neighbour once. Check whether any unblocked part was missed.</p>
 <p>There is a catch. If the blocked sites are neighbours, there is just one open path. It will be filled even though the two steps oppose one another. So a separate response registers whether the blocked positions are apart. The final site Y fires only if the barriers are apart and no gap remains.</p>
+<p>At this size the two helpers would also alternate without updates to their connections. Those updates leave the actual marks that the subsequent activity needs.</p>
 <p>The field gets a prepared ring, an initial pulse and a fixed sequence of later contacts. The numbers, arrows and interpretation of the steps belong to us. Nothing here distinguishes moving objects from four independently switched lamps.</p></details></section>
 <section id="study1" hidden>
 <h2>A place that was never lit</h2>
@@ -251,7 +252,7 @@ function draw(){
  put('relation',aligned?'Same direction':'Opposite directions');
  const gap=h.gap.length?'During propagation the response missed '+h.gap.join(', ')+'.':'Every unblocked place responded.';
  put('why',(h.apart.length?'The blocked places are apart. ':'The blocked places are neighbours. ')+gap);
- put('effect','Last input at Y is '+h.drive+'. '+(h.pulse?'Y fires and strengthens its connection to site F.':'Y stays quiet. Its connection to site F stays the same.'));
+ put('effect','Last input at Y is '+h.drive+'. '+(h.pulse?'Y fires and strengthens its connection to site F.':'Y stays quiet. Its connection to F gains nothing further on this last contact.'));
 }
 function one(){
  const c=+el('third').value, test=el('miss').value;
@@ -262,7 +263,7 @@ function one(){
  put('late',h.stored?'Y first fires with L. Their link gains one.':'Y stays quiet when L fires. Their link is unchanged.');
  put('outline',h.last?'After a pause, Y fires with H.':'After a pause, Y stays quiet.');
  put('explain',test==='ok'?'Compare both films. The path stays fixed. Where the third flash left a mark changes what happens later.':
-  test==='path'?'Position 2 still fires. Position 3 misses just that delivery. Even though nobody lit 2, its activity can decide whether the mark at 3 matters.':
+  test==='path'?(c===3?'Position 2 still fires. Position 3 misses just that delivery. The mark at 3 now has no effect on the later visual response.':'Position 2 still fires. The path is shorter. Neither path reaches the mark at 5, so the later response stays the same.'):
   test==='later'?'Position 4 still has its mark, but misses the inhibiting pulse from H. It now fires alongside H and lets the activity pass. The square shows where the original barrier was marked.':
   h.read.length?'The visual activity is intact. C fires, but Y misses that transmission.':'C was already quiet. There is no transmission to withhold.');
 }

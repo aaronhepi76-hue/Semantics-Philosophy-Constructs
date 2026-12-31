@@ -59,10 +59,15 @@ with sync_playwright() as pw:
         snap(0)
         page.click('#back')
         need(page.text_content('#pos')=='6 of 7',width)
-        for text in ('Reverse first step','Reverse second','Rotate all','Move second step','Reset'):
-            before=page.text_content('#film')
+        for text,word in [('Reverse first step','1034'),('Reverse second','1043'),
+                          ('Rotate all','2154'),('Move second step','2165'),('Reset','0134'),
+                          ('Move second step','0145'),('Move second step','0156'),
+                          ('Move second step','0167'),('Move second step','0123')]:
             page.get_by_role('button',name=text,exact=True).click()
-            assert page.text_content('#film') != before
+            actual=page.locator('#film b').all_text_contents()
+            assert actual==[i+tag for i,tag in zip(word,'ABAB')], (text,word,actual)
+        page.select_option('#starter','A')
+        assert page.locator('#film b').all_text_contents()==['0B','1A','2B','3A']
         checked=page.evaluate("""refs=>{
           const bad=(t)=>{throw new Error(JSON.stringify(t))};
           let n=0;
@@ -85,10 +90,12 @@ with sync_playwright() as pw:
               }
               if(agree!==el('relation').textContent.startsWith('Same')||
                  r.pulse!==el('effect').textContent.includes('Y fires')||
-                 !el('effect').textContent.includes(r.drive+'.'))bad([r,'pulse']);
+                 !el('effect').textContent.startsWith('Last input at Y is '+r.drive+'. '))bad([r,'pulse']);
               if(Boolean(r.apart.length)!==el('why').textContent.includes('apart')||
                  Boolean(r.gap.length)!==el('why').textContent.includes('missed'))bad([r,'conditions']);
-              if(r.gap.length&&!el('why').textContent.includes(r.gap.join(', ')))bad('gap');
+              if(r.gap.length&&!el('why').textContent.endsWith('missed '+r.gap.join(', ')+'.'))bad('gap');
+              const reach=r.waves.slice(0,j).flat();
+              if(j&&!el('reach').textContent.endsWith('— '+reach.join(', ')+'.'))bad('reach');
               const marks=Array.from(el('film').querySelectorAll('b'),b=>b.textContent);
               if(marks.join()!==f.map((v,i)=>v+r.tags[i]).join())bad('film');
               n++;
@@ -106,12 +113,18 @@ with sync_playwright() as pw:
                 if k=='ok':
                     t=list(stages(8,(0,1,c,4)))
                     path=[i for r in t[7:14] for i in r[0] if i<8]
+                    returning=sorted(t[-6][0])
                     stored=12 in t[-4][0]
                     last=12 in t[-1][0]
                 else:
                     path={'later':[1,2,3,4,5,6,7],'path':[1,2],'relay':[1,2,3]}[k]
+                    returning=sorted([4,c]) if k=='later' else [3] if k=='relay' and c==3 else []
                     stored=k=='later'
                     last=not stored
+                assert page.text_content('#signal')==('Positions responding later — '+
+                        ', '.join(map(str,returning)) if returning else 'No visual position responds later')
+                if k=='path':
+                    assert f'mark at {c}' in page.text_content('#explain')
                 assert page.text_content('#path').endswith(' → '.join(map(str,path))+'.')
                 assert page.text_content('#late').startswith('Y first fires')==stored
                 assert page.text_content('#outline').startswith('After a pause, Y fires')==last
@@ -121,7 +134,15 @@ with sync_playwright() as pw:
                     assert (g.get_attribute('data-active')=='true')==(i==c)
         page.click('#tab2')
         snap(2)
-        assert page.locator('#four tr td:last-child').all_text_contents()==['Neither','B','A','Both']
+        actual=page.locator('#four tr td').all_text_contents()
+        expected=[]
+        for r in (17,18):
+            for x in (1,2):
+                a,b=r-17,2+2*r-12*r*(x==1)
+                name={(False,False):'Neither',(True,False):'A',
+                      (False,True):'B',(True,True):'Both'}[a>0,b>0]
+                expected.extend(map(str,(r,x,a,b,name)))
+        assert actual==expected,(actual,expected)
         assert page.evaluate("""()=>{
             let count=0;
             for(let k=0;k<3;k++){
@@ -130,7 +151,7 @@ with sync_playwright() as pw:
                 jump(j);
                 let time=(k?110:108)*j+2, m=k===2?99+j:99-j;
                 if(el('when').textContent.replace(/\\D/g,'')!==String(time))throw Error('picture');
-                if(!el('margin').textContent.includes(m===0?'zero':m+'/109'))throw Error('margin');
+                if(el('margin').textContent!=='Input at B is '+(m===0?'zero':m+'/109')+'.')throw Error('margin');
                 if(el('next').textContent.includes('tie')!==(m===0))throw Error('tie');
                 count++;
               }

@@ -1,0 +1,148 @@
+{
+  "rows": [
+    {
+      "n": 5,
+      "opposed_with_substitutable_deliveries": 20,
+      "cleared": 40,
+      "rest": 40,
+      "use": 40
+    },
+    {
+      "n": 6,
+      "opposed_with_substitutable_deliveries": 36,
+      "cleared": 72,
+      "rest": 66,
+      "use": 66
+    },
+    {
+      "n": 7,
+      "opposed_with_substitutable_deliveries": 56,
+      "cleared": 112,
+      "rest": 112,
+      "use": 112
+    },
+    {
+      "n": 8,
+      "opposed_with_substitutable_deliveries": 80,
+      "cleared": 160,
+      "rest": 160,
+      "use": 160
+    },
+    {
+      "n": 9,
+      "opposed_with_substitutable_deliveries": 108,
+      "cleared": 216,
+      "rest": 216,
+      "use": 216
+    },
+    {
+      "n": 10,
+      "opposed_with_substitutable_deliveries": 140,
+      "cleared": 280,
+      "rest": 280,
+      "use": 280
+    },
+    {
+      "n": 11,
+      "opposed_with_substitutable_deliveries": 176,
+      "cleared": 352,
+      "rest": 352,
+      "use": 352
+    },
+    {
+      "n": 12,
+      "opposed_with_substitutable_deliveries": 216,
+      "cleared": 432,
+      "rest": 432,
+      "use": 432
+    }
+  ],
+  "merger": {
+    "films": [
+      "0145",
+      "2143"
+    ],
+    "paths": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        5,
+        4
+      ]
+    ],
+    "rotations": 6,
+    "table": 3,
+    "state": 4
+  },
+  "cues": {
+    "repeat_at_1_n_A_B": [
+      [
+        5,
+        "BAB-",
+        "ABA-"
+      ],
+      [
+        6,
+        "BAB-",
+        "ABA-"
+      ],
+      [
+        7,
+        "BAB-",
+        "ABA-"
+      ],
+      [
+        8,
+        "BAB-",
+        "ABA-"
+      ],
+      [
+        9,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        10,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        11,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        12,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        13,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        14,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        15,
+        "BABA",
+        "ABA-"
+      ],
+      [
+        16,
+        "BABA",
+        "ABA-"
+      ]
+    ],
+    "cue_A_size102_first_loss": 3
+  }
+}
