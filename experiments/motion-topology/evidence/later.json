@@ -1,0 +1,492 @@
+[
+  {
+    "cases": [
+      {
+        "checks": 862753,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 5,
+        "quiet": "right",
+        "right": "E",
+        "rounds": 5,
+        "sites": 25295,
+        "when_P_Q": 3,
+        "when_P_to_0_2": 4,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 862753,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 5,
+        "quiet": "left",
+        "right": "E",
+        "rounds": 5,
+        "sites": 25295,
+        "when_P_Q": 2,
+        "when_P_to_0_2": 2,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 848353,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 5,
+        "quiet": "right and centre",
+        "right": "E",
+        "rounds": 5,
+        "sites": 25295,
+        "when_P_Q": 3,
+        "when_P_to_0_2": 4,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 862753,
+        "extra": [],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "last_new_block": 4,
+        "quiet": "right",
+        "right": "FG",
+        "rounds": 5,
+        "sites": 25295,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": 3
+      },
+      {
+        "checks": 862753,
+        "extra": [],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "last_new_block": 4,
+        "quiet": "left",
+        "right": "FG",
+        "rounds": 5,
+        "sites": 25295,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": 2
+      },
+      {
+        "checks": 848353,
+        "extra": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 2,
+        "quiet": "right and centre",
+        "right": "FG",
+        "rounds": 5,
+        "sites": 25295,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": null
+      }
+    ],
+    "extra": 0
+  },
+  {
+    "cases": [
+      {
+        "checks": 1575409,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 7,
+        "quiet": "right",
+        "right": "E",
+        "rounds": 7,
+        "sites": 41341,
+        "when_P_Q": 4,
+        "when_P_to_0_2": 5,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 1575409,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 7,
+        "quiet": "left",
+        "right": "E",
+        "rounds": 7,
+        "sites": 41341,
+        "when_P_Q": 3,
+        "when_P_to_0_2": 3,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 1550769,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 7,
+        "quiet": "right and centre",
+        "right": "E",
+        "rounds": 7,
+        "sites": 41341,
+        "when_P_Q": 4,
+        "when_P_to_0_2": 5,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 1575409,
+        "extra": [],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "last_new_block": 6,
+        "quiet": "right",
+        "right": "FG",
+        "rounds": 7,
+        "sites": 41341,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": 4
+      },
+      {
+        "checks": 1575409,
+        "extra": [],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "last_new_block": 6,
+        "quiet": "left",
+        "right": "FG",
+        "rounds": 7,
+        "sites": 41341,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": 3
+      },
+      {
+        "checks": 1550769,
+        "extra": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 3,
+        "quiet": "right and centre",
+        "right": "FG",
+        "rounds": 7,
+        "sites": 41341,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": null
+      }
+    ],
+    "extra": 2
+  },
+  {
+    "cases": [
+      {
+        "checks": 3952513,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 11,
+        "quiet": "right",
+        "right": "E",
+        "rounds": 11,
+        "sites": 85817,
+        "when_P_Q": 6,
+        "when_P_to_0_2": 7,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 3952513,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 11,
+        "quiet": "left",
+        "right": "E",
+        "rounds": 11,
+        "sites": 85817,
+        "when_P_Q": 5,
+        "when_P_to_0_2": 5,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 3897601,
+        "extra": [],
+        "final_red": [
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 11,
+        "quiet": "right and centre",
+        "right": "E",
+        "rounds": 11,
+        "sites": 85817,
+        "when_P_Q": 6,
+        "when_P_to_0_2": 7,
+        "when_P_to_1_1": null
+      },
+      {
+        "checks": 3952513,
+        "extra": [],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "last_new_block": 10,
+        "quiet": "right",
+        "right": "FG",
+        "rounds": 11,
+        "sites": 85817,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": 6
+      },
+      {
+        "checks": 3952513,
+        "extra": [],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "last_new_block": 10,
+        "quiet": "left",
+        "right": "FG",
+        "rounds": 11,
+        "sites": 85817,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": 5
+      },
+      {
+        "checks": 3897601,
+        "extra": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        ],
+        "final_red": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "last_new_block": 5,
+        "quiet": "right and centre",
+        "right": "FG",
+        "rounds": 11,
+        "sites": 85817,
+        "when_P_Q": null,
+        "when_P_to_0_2": null,
+        "when_P_to_1_1": null
+      }
+    ],
+    "extra": 6
+  }
+]

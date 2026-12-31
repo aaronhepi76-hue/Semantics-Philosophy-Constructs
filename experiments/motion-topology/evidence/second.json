@@ -1,0 +1,218 @@
+{
+  "d": 277,
+  "from_one_pre_delivery_state": {
+    "original": {
+      "D": false,
+      "D_drive": "0",
+      "Y": false,
+      "Y_drive": "0",
+      "arriving": 9,
+      "recalled": 6
+    },
+    "restored_full_state_matches": true,
+    "term_omitted": {
+      "D": true,
+      "D_drive": "1",
+      "Y": true,
+      "Y_drive": "1",
+      "arriving": 10,
+      "recalled": 6
+    },
+    "term_restored": {
+      "D": false,
+      "D_drive": "0",
+      "Y": false,
+      "Y_drive": "0",
+      "arriving": 9,
+      "recalled": 6
+    }
+  },
+  "helper_comparison": [
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": false,
+      "red_again": false,
+      "second": "helper"
+    },
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": false,
+      "red_again": false,
+      "second": "early"
+    },
+    {
+      "drive": "-214/1939",
+      "first": "helper",
+      "omitted_at_first": true,
+      "red_again": false,
+      "second": "helper"
+    },
+    {
+      "drive": "9/277",
+      "first": "helper",
+      "omitted_at_first": true,
+      "red_again": true,
+      "second": "early"
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": false,
+      "red_again": false,
+      "second": "helper"
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": false,
+      "red_again": false,
+      "second": "early"
+    },
+    {
+      "drive": "9/277",
+      "first": "early",
+      "omitted_at_first": true,
+      "red_again": true,
+      "second": "helper"
+    },
+    {
+      "drive": "-214/1939",
+      "first": "early",
+      "omitted_at_first": true,
+      "red_again": false,
+      "second": "early"
+    }
+  ],
+  "isolated": [
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": "helper"
+    },
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": "early"
+    },
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": "alone"
+    },
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": null
+    },
+    {
+      "drive": "-270/1939",
+      "first": "helper",
+      "omitted_at_first": true,
+      "red": false,
+      "single_pulse": "helper"
+    },
+    {
+      "drive": "1/277",
+      "first": "helper",
+      "omitted_at_first": true,
+      "red": true,
+      "single_pulse": "early"
+    },
+    {
+      "drive": "1/277",
+      "first": "helper",
+      "omitted_at_first": true,
+      "red": true,
+      "single_pulse": "alone"
+    },
+    {
+      "drive": "0",
+      "first": "helper",
+      "omitted_at_first": true,
+      "red": false,
+      "single_pulse": null
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": "helper"
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": "early"
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": "alone"
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": false,
+      "red": false,
+      "single_pulse": null
+    },
+    {
+      "drive": "1/277",
+      "first": "early",
+      "omitted_at_first": true,
+      "red": true,
+      "single_pulse": "helper"
+    },
+    {
+      "drive": "-270/1939",
+      "first": "early",
+      "omitted_at_first": true,
+      "red": false,
+      "single_pulse": "early"
+    },
+    {
+      "drive": "1/277",
+      "first": "early",
+      "omitted_at_first": true,
+      "red": true,
+      "single_pulse": "alone"
+    },
+    {
+      "drive": "0",
+      "first": "early",
+      "omitted_at_first": true,
+      "red": false,
+      "single_pulse": null
+    }
+  ],
+  "read_again_after_omission": {
+    "D": true,
+    "D_drive": "6/277",
+    "Y": true,
+    "Y_drive": "287/277",
+    "arriving": 10,
+    "recalled": 6
+  },
+  "read_again_but_silence_D": {
+    "D": false,
+    "D_drive": null,
+    "Y": true,
+    "Y_drive": "9/277",
+    "arriving": 9,
+    "recalled": 6
+  }
+}

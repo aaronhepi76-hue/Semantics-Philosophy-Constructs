@@ -19,6 +19,8 @@ def rows(*names):
 
 # A missing filename means the study has a verifier of its own.
 JOBS = {
+    'motion-topology': rows('census', 'pictures', 'lattice', 'physical', 'interrupt',
+                            'second', 'compare_groups', 'arms', 'later', 'missed'),
     'earlier-colour': rows('census', 'comparison', 'use', 'physical_reference', 'two_replays', 'extra'),
     'return-order': rows('selection', 'coverage', 'contacts', 'fractions_check',
                             'independent', 'barrier', 'orders', 'redirect', 'later',

@@ -1,0 +1,220 @@
+{
+  "scope": "Connected induced square lattice shapes of minimum degree two with equal parity counts. Every site required once. Even sum earlier.",
+  "units": "Fixed counts translations once. Free and all subsequent counts also identify rotations and reflections. Reversal of time is implicit.",
+  "key": "Rows use # for occupied, . for empty. Coordinates (x, y) start at zero, increasing to the right and down. Steps go from early to late.",
+  "counts": [
+    {
+      "earlier": 1,
+      "fixed": 0,
+      "free": 0,
+      "legal": 0,
+      "legal_at_rest_initially": 0,
+      "failures_after_rules": 0,
+      "failures_at_rest_initially": 0,
+      "failures_with_impossible_step_on_live_cycle": 0
+    },
+    {
+      "earlier": 2,
+      "fixed": 1,
+      "free": 1,
+      "legal": 1,
+      "legal_at_rest_initially": 1,
+      "failures_after_rules": 0,
+      "failures_at_rest_initially": 0,
+      "failures_with_impossible_step_on_live_cycle": 0
+    },
+    {
+      "earlier": 3,
+      "fixed": 2,
+      "free": 1,
+      "legal": 1,
+      "legal_at_rest_initially": 1,
+      "failures_after_rules": 0,
+      "failures_at_rest_initially": 0,
+      "failures_with_impossible_step_on_live_cycle": 0
+    },
+    {
+      "earlier": 4,
+      "fixed": 11,
+      "free": 4,
+      "legal": 4,
+      "legal_at_rest_initially": 3,
+      "failures_after_rules": 0,
+      "failures_at_rest_initially": 0,
+      "failures_with_impossible_step_on_live_cycle": 0
+    },
+    {
+      "earlier": 5,
+      "fixed": 72,
+      "free": 13,
+      "legal": 13,
+      "legal_at_rest_initially": 6,
+      "failures_after_rules": 0,
+      "failures_at_rest_initially": 0,
+      "failures_with_impossible_step_on_live_cycle": 0
+    },
+    {
+      "earlier": 6,
+      "fixed": 530,
+      "free": 83,
+      "legal": 83,
+      "legal_at_rest_initially": 28,
+      "failures_after_rules": 3,
+      "failures_at_rest_initially": 3,
+      "failures_with_impossible_step_on_live_cycle": 0
+    },
+    {
+      "earlier": 7,
+      "fixed": 4014,
+      "free": 532,
+      "legal": 531,
+      "legal_at_rest_initially": 119,
+      "failures_after_rules": 35,
+      "failures_at_rest_initially": 35,
+      "failures_with_impossible_step_on_live_cycle": 1
+    }
+  ],
+  "first_failure": 6,
+  "smallest": [
+    {
+      "contacting_side_lengths": [
+        2,
+        2
+      ],
+      "rows": [
+        "###...",
+        "######",
+        "...###"
+      ],
+      "initial_links": 15,
+      "live_links": 15,
+      "movements": 9,
+      "impossible_survivors": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "impossible_on_live_cycles": []
+    },
+    {
+      "contacting_side_lengths": [
+        2,
+        3
+      ],
+      "rows": [
+        "###..",
+        "#####",
+        "...##",
+        "...##"
+      ],
+      "initial_links": 15,
+      "live_links": 15,
+      "movements": 9,
+      "impossible_survivors": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "impossible_on_live_cycles": []
+    },
+    {
+      "contacting_side_lengths": [
+        3,
+        3
+      ],
+      "rows": [
+        "##..",
+        "##..",
+        "####",
+        "..##",
+        "..##"
+      ],
+      "initial_links": 15,
+      "live_links": 15,
+      "movements": 9,
+      "impossible_survivors": [
+        [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "impossible_on_live_cycles": []
+    }
+  ],
+  "first_failure_on_a_live_cycle": {
+    "rows": [
+      ".###",
+      ".###",
+      "####",
+      "##..",
+      "##.."
+    ],
+    "initial_links": 19,
+    "live_links": 19,
+    "movements": 12,
+    "impossible_survivors": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ],
+    "impossible_on_live_cycles": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    ]
+  }
+}

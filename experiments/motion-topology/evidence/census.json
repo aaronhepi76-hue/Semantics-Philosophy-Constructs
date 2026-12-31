@@ -1,0 +1,292 @@
+{
+  "closure": [
+    {
+      "cactus_films_by_remaining_cycles": {
+        "0": 1
+      },
+      "first_error": null,
+      "n": 1,
+      "other_false_survivor_films_by_steps": {},
+      "smallest_false_survivor": null,
+      "totals": {
+        "cactus_failure_films": 0,
+        "cactus_false_survivor_films": 0,
+        "cactus_graphs": 2,
+        "cactus_movements": 1,
+        "films_losing_valid_edges": 0,
+        "graphs": 2,
+        "legal": 1,
+        "legal_cactus": 1,
+        "legal_non_cactus": 0,
+        "movements": 1,
+        "other_false_surviving_edges": 0,
+        "other_false_survivor_films": 0
+      }
+    },
+    {
+      "cactus_films_by_remaining_cycles": {
+        "0": 6,
+        "1": 1
+      },
+      "first_error": null,
+      "n": 2,
+      "other_false_survivor_films_by_steps": {},
+      "smallest_false_survivor": null,
+      "totals": {
+        "cactus_failure_films": 0,
+        "cactus_false_survivor_films": 0,
+        "cactus_graphs": 16,
+        "cactus_movements": 8,
+        "films_losing_valid_edges": 0,
+        "graphs": 16,
+        "legal": 7,
+        "legal_cactus": 7,
+        "legal_non_cactus": 0,
+        "movements": 8,
+        "other_false_surviving_edges": 0,
+        "other_false_survivor_films": 0
+      }
+    },
+    {
+      "cactus_films_by_remaining_cycles": {
+        "0": 150,
+        "1": 51
+      },
+      "first_error": null,
+      "n": 3,
+      "other_false_survivor_films_by_steps": {},
+      "smallest_false_survivor": null,
+      "totals": {
+        "cactus_failure_films": 0,
+        "cactus_false_survivor_films": 0,
+        "cactus_graphs": 460,
+        "cactus_movements": 252,
+        "films_losing_valid_edges": 0,
+        "graphs": 512,
+        "legal": 247,
+        "legal_cactus": 201,
+        "legal_non_cactus": 46,
+        "movements": 384,
+        "other_false_surviving_edges": 0,
+        "other_false_survivor_films": 0
+      }
+    },
+    {
+      "cactus_films_by_remaining_cycles": {
+        "0": 9864,
+        "1": 4416,
+        "2": 162
+      },
+      "first_error": null,
+      "n": 4,
+      "other_false_survivor_films_by_steps": {
+        "10": 72,
+        "11": 144,
+        "12": 36
+      },
+      "smallest_false_survivor": {
+        "blocked": [],
+        "false_survivors": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "films": 72,
+        "graph": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "movements": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            0,
+            3,
+            2
+          ]
+        ],
+        "points": 8,
+        "steps": 10,
+        "two_squares_with_disjoint_crossings": 72,
+        "unchanged": 72
+      },
+      "totals": {
+        "cactus_failure_films": 0,
+        "cactus_false_survivor_films": 0,
+        "cactus_graphs": 34823,
+        "cactus_movements": 19344,
+        "films_losing_valid_edges": 0,
+        "graphs": 65536,
+        "legal": 37823,
+        "legal_cactus": 14442,
+        "legal_non_cactus": 23381,
+        "movements": 98304,
+        "other_false_surviving_edges": 720,
+        "other_false_survivor_films": 252
+      }
+    }
+  ],
+  "examples": {
+    "early_3_and_late_position": {
+      "4": {
+        "adjacent": true,
+        "shape": {
+          "circles": 0,
+          "lines": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "pins": [
+            1,
+            2
+          ],
+          "roles": "EELL"
+        }
+      },
+      "6": {
+        "adjacent": false,
+        "shape": {
+          "circles": 0,
+          "lines": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "pins": [
+            1,
+            2
+          ],
+          "roles": "EELL"
+        }
+      }
+    },
+    "red_destination_pairs": {
+      "ladder_BRRB": {
+        "02": 1,
+        "03": 1,
+        "12": 2,
+        "13": 1
+      },
+      "ladder_RBRB": {
+        "01": 1,
+        "02": 1,
+        "03": 1,
+        "12": 1,
+        "13": 1
+      },
+      "ring_15": {
+        "04": 1,
+        "26": 1
+      }
+    },
+    "step_3_to_4": {
+      "0246": {
+        "absent": 1,
+        "present": 0
+      },
+      "2468": {
+        "absent": 0,
+        "present": 1
+      }
+    }
+  },
+  "labels": "Census pairs [early, late] use zero-based indices on each side. Movements list late indices in early order. Ladder columns start at 0.",
+  "marked": {
+    "first_mismatch": null,
+    "pairs_with_feature": {
+      "free_circle": 33,
+      "isolated": 3619,
+      "parallel_unmarked": 636,
+      "returning": 216
+    },
+    "totals": {
+      "completions": 34992,
+      "distribution_mismatches": 0,
+      "graph_mark_pairs": 19683,
+      "graphs": 512,
+      "legal_graphs": 247,
+      "legal_pairs": 15632,
+      "patterns_including_zeros": 262144,
+      "patterns_present": 33508
+    }
+  }
+}
