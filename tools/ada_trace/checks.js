@@ -801,3 +801,40 @@ console.log('Distinguished testing a fixed destination from requiring restoratio
   assert.throws(()=>mini.price([0,0,3]),/distinct slot/);
   console.log('Checked four routes, including every intermediate obligation, each first new demand, the seven exit obstructions and the six-case deduction.');
 }
+
+// Compare the reader with a direct test of every field subset.
+// Do not give the requested answer or the row label to the lookup.
+{
+  const A=require('./ask-reader.js'),rows=A.requests(proof.revised);
+  const subsets=Array.from({length:16},(_,n)=>[0,1,2,3].filter(j=>n&(1<<j)));
+  const cases={case:['12','134'],effect:['24','134'],lines:['124','134']};
+  const digits=keys=>keys.map(j=>j+1).join('');
+  for(const [target,sets] of Object.entries(cases)){
+    for(const input of subsets){
+      const {a,c,q,note}=A.question(T,Tables,rows,target,input);
+      const clashes=[];
+      for(let i=0;i<15;i++)for(let j=i+1;j<15;j++){
+        if(input.every(k=>rows[i].key[k]===rows[j].key[k])&&rows[i][target]!==rows[j][target])clashes.push([i,j]);
+      }
+      assert.deepEqual(a.conflicts.map(x=>[x.i,x.j]),clashes);
+      assert.deepEqual(a.minima.map(v=>v.map(k=>k.slice(1)).join('')).sort(),sets.slice().sort());
+      assert.equal(!clashes.length,sets.some(s=>[...s].every(k=>digits(input).includes(k))));
+      const packet=T.save(c,q,edition.logic,note);
+      assert.deepEqual(T.open(Tables.parse(packet.source),packet,edition.logic).q,q);
+    }
+    const file=cliResult(['--lookup',target,'234'],{});
+    const subject=Tables.parse(file.source),question=T.open(subject,file,edition.logic);
+    assert.equal(T.infer(subject,question.q).conflicts.length,target==='effect'?0:1);
+  }
+  const x=rows[8],y=rows[12];
+  assert.deepEqual([x.lines,y.lines],['3775 → 55','3775 → 49']);
+  assert.deepEqual([x.now.e,y.now.e],[9,8]);
+  assert.equal(x.effect,y.effect);
+  assert.deepEqual(x.key.slice(1),y.key.slice(1));
+  assert.equal(x.eligible[1].length,128);assert.equal(y.eligible[1].length,128);
+  assert.ok(x.eligible[1].every(t=>!y.eligible[1].includes(t)));
+  assert.throws(()=>cliResult(['--lookup','lines','112'],{}),/task or fields/);
+  assert.throws(()=>cliResult(['--lookup','lines','5'],{}),/1234/);
+  assert.throws(()=>cliResult(['--lookup','effectively'],{}),/task or fields/);
+  console.log('Verified all 48 lookup questions, their sufficient field sets, the 105 pairs of source requests and the disjoint line sets.');
+}

@@ -4,7 +4,7 @@
 
 Trace is an instrument for the investigator. Download `Trace.html` and open it in a full browser with JavaScript enabled. The file contains the interface, calculations, selected data, source excerpts and the study index. It requires no installation, server or account. On a small screen choose **Cases** to see the list. A file preview that disables scripts will only show the static parts.
 
-## Six ways in
+## Eight ways in
 
 1. **Try to break a proposed explanation.** In [the partners](../../reports/ada-as-a-whole/Trace.html#partners), two rows agree on the two bits available after working apart and disagree on the private act after working together. Open **Records**. Withhold one of those readings. Restore it, then remove the field instead. These moves ask different questions.
 2. **Take time seriously.** Open [Which reading can wait?](../../reports/ada-as-a-whole/Trace.html#access) and choose **Plan**. Compare two inspections with an enduring sent message to the same limit when that message must be read first or lost. Bring back the three excluded cases. A procedure for one selection need not work on the larger one.
@@ -17,6 +17,8 @@ Trace is an instrument for the investigator. Download `Trace.html` and open it i
 6. **Follow a change between two working arrangements.** Accept [the six cases](../../reports/ada-as-a-whole/Trace.html#rectangle), then choose **Keep**. Open the prepared reader for one move. Try setting aside the first requirement, then check whether the two ends can handle its return.
 
 7. **Check what was free to change.** In [Which replies have to change?](../../reports/ada-as-a-whole/Trace.html#replies) follow the first route. At step 32 look at the demands on 15 and the written replies. Go to 33. Open the two source records. Compare the two routes labelled Fixed end. [Why four replies?](../../papers/which-reply-changes.md)
+
+8. **Turn Trace on itself.** In [Can Trace find its own evidence?](../../reports/ada-as-a-whole/Trace.html#lookup) leave out the route. Switch between the two replies and the two lines. Inspect the two requests. Save the generated question and open it in this same edition to use Question, Records and the other comparisons. Opening it replaces the current pasted table. [Why these details matter](../../reports/ada-as-a-whole/building-the-tool.md#16-turn-the-reader-on-itself).
 
 The side list also opens [three interactive bounds](../../reports/ada-as-a-whole/Trace.html#bounds). They evaluate the formulas in [the early reporting proof](../../papers/which-reading-can-wait.md), [the first-contact proof](../../papers/one-chance-to-tell.md) and [the returning position](../../papers/one-process-two-records.md#3-how-large-can-the-discrepancy-become). They do not run the mechanisms.
 
@@ -103,7 +105,16 @@ The [intersection diagram](../../reports/ada-as-a-whole/Trace.html#passage) give
 
 The separate view of changing replies keeps 23 physical slots fixed. It distinguishes the replies demanded in each slot from unused instructions and follows four specified ways of reaching the same 22 groups. The original 5,832 comparisons stay in force. This proof is independent of any masked rows in Keep. The download, also available with `--ages` under `repair.uses`, records the assignments, changes and objections. In JSON, slots, contexts and age indices count from zero. Steps count from one. On screen, slot numbers and ages count from one. These constructions concern a new examiner of old records.
 
+The self-check uses the same Question calculation as the archive. It draws fifteen requests from the four routes and gives the lookup only the highlighted details. These are mathematical cases in the reader's own work. The two line numbers are selected representatives. The reader also compares all possible representatives on both sides. When opening the exported question, the first column is just a label, and the last column is the requested result.
+
 ## Inspect from the command line
+
+To export the question about lines with the route withheld, use the following from the repository root. The three requests are `case`, `effect` and `lines`. Select details by number. 1 is route, 2 is step, 3 is slot and 4 is L age. A dash means no details. Redirect to a new file of your choice.
+
+```sh
+node tools/ada_trace/cli.js --lookup lines 234 > lookup.json
+node tools/ada_trace/cli.js --open lookup.json
+```
 
 From the repository root use Python 3.11 or later and a current Node.js installation. The reader and command-line checks use no extra packages. A fresh build reads project files and packages their saved values. It does not import an experiment.
 
@@ -136,7 +147,7 @@ Choose exactly one of `--keep`, `--plan` and `--trace` when requesting a special
 
 [The catalogue](library.py) selects records and projections. [The builder](build.py) creates the [data edition](edition.json) and standalone reader. Only use `python3 -ISB tools/ada_trace/build.py --write` to renew those two files after checking a change to their inputs. A mismatch is a prompt to inspect the underlying change.
 
-[Ordinary comparisons and private switches](reason.js) · [Gaps](gaps.js) · [Restoring rows](challenge.js) · [Successive reading](plan.js) · [Earlier messages](carry.js) · [Recovering old instructions](refine.js) · [Successive messages](stages.js) · [Paths of changes](transition.js) · [Checks on each intermediate reader](transition-checks.js) · [Generating the archive proof](age_proof.py) · [Verifying its two bounds](age-check.js) · [Proof calculations](bounds.js) · [Literal tables](tables.js) · [Logical examples](examples.js) · [Command line](cli.js) · [Reader checks](checks.js)
+[Ordinary comparisons and private switches](reason.js) · [Gaps](gaps.js) · [Restoring rows](challenge.js) · [Successive reading](plan.js) · [Earlier messages](carry.js) · [Recovering old instructions](refine.js) · [Successive messages](stages.js) · [Paths of changes](transition.js) · [Checks on each intermediate reader](transition-checks.js) · [Generating the archive proof](age_proof.py) · [Verifying its two bounds](age-check.js) · [Which old replies change](replies.js) · [Examining the reader](ask-reader.js) · [Proof calculations](bounds.js) · [Literal tables](tables.js) · [Logical examples](examples.js) · [Command line](cli.js) · [Reader checks](checks.js)
 
 The optional [browser checks](check_reader.py) require Python Playwright and a local Chromium executable. Run `python3 -B tools/ada_trace/check_reader.py`. They open the packaged reader with networking disabled, try the cases at desktop and phone widths, and check file export and reopening. No browser connection to the research archive is needed.
 

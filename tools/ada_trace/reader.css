@@ -245,3 +245,7 @@ details details{margin-left:.5rem}.pairsteps details details{margin-left:.3rem}
 .replyView .sourcePair{margin:.55rem 0;padding:.2rem .75rem;border-left:3px solid #b2bdb5}
 .replyView .sourcePair.currentAge{border-color:#a55224;background:#fbf6ed}
 .replyView .sourcePair .tight:first-child{font-weight:600}
+.lookup .chips{justify-content:flex-start}
+.lookup .lookupSet{display:block;text-align:left}
+.lookup .follow b{display:block;line-height:1.5;margin:.45em 0 .15em;font-size:1.1rem}
+.lookup .line button{white-space:normal}

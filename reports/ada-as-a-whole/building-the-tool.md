@@ -211,3 +211,44 @@ Select slot 4 at age 5 in the route that changes four replies in two slots. In a
 We had used the step and the slot to recover a comparison. That pair is enough to find the operation. It fails to identify the comparison whenever the same operation first changes two replies. In the calculations the distinction was there. At the point of calling it back the reader had lost it. Three links were affected. [The revised view](Trace.html#replies) shows both comparisons together, highlights the requested age and opens its two records. We now check the lines behind all fifteen choices.
 
 This tells me what to look for in the next explanation. A record can be preserved in full and remain usable in one activity while a different activity consistently fetches the wrong one. To describe which distinction has survived we must follow the later act of retrieving it. Here there is a decisive check. Keep the operation and the slot fixed, change only the requested age and follow which two lines are recovered. It is our error in building the reader. It is no observation of Ada making a similar mistake.
+
+## 16. Turn the reader on itself
+
+[Try this lookup](Trace.html#lookup). We used the same comparison that helped us distinguish what two linked Adas could do. This time its subject is the tool we just built. It asks which earlier records a subsequent operation can recover. The [question](../../agenda/ada-as-a-whole/asking-trace.md) states what we already knew.
+
+There are four proposed routes in the chapter on [changing a reply](../../papers/which-reply-changes.md). Each time a formerly used slot and age first need a different reply, make one entry. This gives fifteen. The first route contributes three and each other route contributes four. Give the reader any selection of four details. Which route? Which step? Which physical slot? Which later age? Keep the intended result and the original line numbers out of those four details.
+
+Now ask three things separately.
+
+1. Which earlier situation did the sender move? An earlier situation consists of a group of E ages and a set of retained ages.
+2. What were the original and the newly required replies? Each says which of the two edits matters.
+3. Which pair of lines did we select to exhibit the two demands?
+
+The rows, the permissions and the three requests are ours. Trace compares all 105 pairs of entries. It points to any two that look the same under the selected details but require different results. It can also tell us every set of details that works and would cease to work if we removed any member.
+
+| Request | Sets that work with nothing removable on these fifteen entries |
+| --- | --- |
+| Which situation moved? | Route and step. Or route, slot and age. |
+| Which replies? | Step and age. Or route, slot and age. |
+| Which two lines? | Route, step and age. Or route, slot and age. |
+
+To see the difference, leave out just **the age**. We can still identify the situation moved on every one of the fifteen entries. Some refer to the same move. Three pairs of requests for lines now fail. The number of the step is enough within a route to name the situation moved, since a sender step on these routes moves only one situation. That is precisely why my old test was too weak.
+
+Next leave out just **the route**. The reply comparison now succeeds throughout. Yet the reader cannot always tell which early situation was moved.
+
+| What we have left out | Step | Slot | L age | Original → new | E age in the incoming example | Lines |
+| --- | --- | --- | --- | --- | --- | --- |
+| First fixed assignment | 12 | 4 | 6 | Both → neither | 9 | 3775 → 55 |
+| Second fixed assignment | 12 | 4 | 6 | Both → neither | 8 | 3775 → 49 |
+
+At this age the first arriving situation uses the initial E group 5 or 9, the second uses 4 or 8. Both kept sets are empty. E age 9 and E age 8 are what the selected **examples** show. The sender has the corresponding groups. Even if we allowed any of the 128 matching incoming lines for each situation, the two sets have none in common.
+
+Why should the result depend on our choice of which line to display? In this example it does not. For each request take all the lines for any original case requiring the reply at the stated slot and age. Separately take all lines for the incoming situation at that age. At first different use it is the sole case to require the new reply there. The previous occupants still there have no demand at that age. For every pair of requests whose selected comparisons differ, the earlier sets or the incoming sets are disjoint. This was checked for all pairs. Even choosing the representatives afresh cannot give such a pair a common correct comparison.
+
+The result that step and age happen to suffice for the two replies is specific to this numbering and these routes. In contrast, a route, slot and age identify a first different demand by construction. Neither observation says that every reasoning process needs such a numbering scheme.
+
+**What did we learn from an actual mistake?** We could retrieve the action we had asked about. We could calculate the correct number of changed replies. The very same program could then present the wrong grounds for a particular comparison. We had failed to preserve a distinction in the procedure for calling it back. Merely adding more examples to the archive would not have repaired that procedure.
+
+For a future account of reasoning I would therefore separate the continuing ability to do something, the ability to distinguish its result, and the ability to return to the particular earlier material that a criticism concerns. A subsequent process may be excellent at one and unable to perform another. A machine might also reconstruct what it needs by some other route, or make a fresh observation. Nothing here establishes a general need for a log.
+
+The tool has no conjecture about its failure. We noticed the discrepancy, proposed the three requests and interpreted the comparisons. It checked the consequences of the requests, including a distinction we had missed when designing the earlier check. This is the present division of labour.

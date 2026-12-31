@@ -4228,7 +4228,8 @@
       "successive-access",
       "repairing-a-rule",
       "through-a-change",
-      "changing-a-reply"
+      "changing-a-reply",
+      "finding-the-comparison"
     ],
     "refs": [
       "reports/ada-as-a-whole/README.md",
@@ -4287,7 +4288,8 @@
       "successive-access",
       "repairing-a-rule",
       "through-a-change",
-      "changing-a-reply"
+      "changing-a-reply",
+      "finding-the-comparison"
     ],
     "refs": [
       "reports/ada-as-a-whole/Read.html",
@@ -4339,7 +4341,9 @@
       "tools/ada_trace/transition-checks.js",
       "tools/ada_trace/transition.js",
       "tools/ada_trace/replies.js",
-      "tools/ada_trace/reader-replies.js"
+      "tools/ada_trace/reader-replies.js",
+      "tools/ada_trace/ask-reader.js",
+      "tools/ada_trace/reader-lookup.js"
     ]
   },
   "successive-access": {
@@ -4491,6 +4495,37 @@
       "tools/ada_trace/checks.js",
       "tools/ada_trace/age-check.js",
       "experiments/late-reading/evidence/pairs/later.csv"
+    ]
+  },
+  "finding-the-comparison": {
+    "title": "Can Trace find its own evidence?",
+    "aliases": [
+      "turn Trace on itself",
+      "retrieving the wrong record",
+      "stored and inaccessible",
+      "change of reply versus source",
+      "which comparison",
+      "trace the trace",
+      "correct count wrong comparison"
+    ],
+    "comparison": "Fifteen requests generated from the four routes separate recovering a move, a pair of replies and the lines used to compare them. One step can first change two replies. Removing just the route preserves the reply comparison but leaves two incoming situations inseparable. These are consequences of specified instructions, alongside a directly observed error in the earlier reader. The investigator proposed the comparison.",
+    "depends": [
+      "changing-a-reply",
+      "repairing-a-rule",
+      "credit",
+      "automatic",
+      "logic",
+      "means-and-result"
+    ],
+    "refs": [
+      "agenda/ada-as-a-whole/asking-trace.md",
+      "reports/ada-as-a-whole/building-the-tool.md",
+      "tools/ada_trace/ask-reader.js",
+      "tools/ada_trace/reader-lookup.js",
+      "tools/ada_trace/reason.js",
+      "tools/ada_trace/checks.js",
+      "tools/ada_trace/cli.js",
+      "tools/ada_trace/check_reader.py"
     ]
   }
 }

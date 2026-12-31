@@ -28,6 +28,14 @@ function check(argv,env){
       throw Error('Give one string of zeros and ones per old message.');
     return require('./transition.js').overlap(args.slice(1).map(x=>Array.from(x,Number)));
   }
+  if(args[0]==='--lookup'){
+    if(args.length>3||!/^(?:[1234]{1,4}|-)$/.test(args[2]??'123'))
+      throw Error('Use --lookup followed by case, effect or lines and a selection of 1234 (route, step, slot, age) or - for none.');
+    const A=require('./ask-reader.js'),proof=require('./age-check.js').verify(find('uses'));
+    const rows=A.requests(proof.revised),visible=Array.from(args[2]==='-'?'':args[2]??'123',k=>+k-1);
+    const {c,q,note}=A.question(T,require('./tables.js'),rows,args[1]??'lines',visible);
+    return T.save(c,q,d.logic,note);
+  }
   if(args[0]==='--ages'){
     if(args.length!==1)throw Error('This proof uses the complete archive and fixed roles. Use --ages alone.');
     return require('./age-check.js').summary(find('uses'));

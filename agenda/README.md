@@ -6,6 +6,8 @@
 
 [**Can both messages be made by one process?**](ada-as-a-whole/one-process.md) · [The same question on existing records](ada-as-a-whole/return-to-the-ages.md) · [Changing a working rule](ada-as-a-whole/a-repair.md)
 
+[**What did Trace itself need to recover?**](ada-as-a-whole/asking-trace.md) · [Inspect its fifteen comparisons](../reports/ada-as-a-whole/Trace.html#lookup)
+
 [**Which reply in a working arrangement could change?**](ada-as-a-whole/which-reply.md) · [Why the ends can mislead](../papers/which-reply-changes.md)
 
 [**Can one part change at a time?**](ada-as-a-whole/through-a-change.md) · [What the two divisions alone can tell us](ada-as-a-whole/from-one-division.md) · [Restoration](../papers/through-a-change.md)

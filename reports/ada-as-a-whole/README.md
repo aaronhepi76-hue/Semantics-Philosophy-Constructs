@@ -369,6 +369,14 @@ It is the particular combination that has to fall out of use. The entire message
 
 [The argument and its limits](../../papers/which-reply-changes.md) show why even a comparison of **every reply at both ends** can miss a requirement for the change. The closest assignments differ in two places. To get to either one with those very assignments we have to allow four old combinations to answer differently along the way. Let the same final groups occupy different slots and three will do. These are conditions on carrying out a proposed revision. Discovering that a revision is called for is a further problem.
 
+### A case we can locate in our own reasoning
+
+In our reader we could identify a move and give the right total, yet follow the link to the wrong comparison. I had used the number of the step to help find the earlier records. One step could change two replies at once. It could tell me which situation had moved without telling me which use I was examining.
+
+[Turn the reader on itself](Trace.html#lookup). Remove the route from the available information. Now it can recover **all** the changes of reply in the fifteen entries, yet two of them lead back to different earlier situations that it can no longer tell apart. [The explanation and the lines](building-the-tool.md#16-turn-the-reader-on-itself) distinguish what the records allow from how the old procedure actually failed.
+
+A process capable of criticism might need to return to the particular occasion on which an earlier use arose. Knowing what answer would be given can fall short of that. The earlier information can even be stored in full and serve one activity perfectly while another has no way of retrieving the required part of it.
+
 ### What we have yet to explain
 
 A successful calculation under a given question can take place entirely within supplied rules. An explanation involves a further problem. **How does an activity that has been proceeding without question itself come to be examined?** What in the history singles out one dependency to vary? What enables a recipient to retain the practice, propose an alternative account of it and expose that account to possible refutation? Those are questions about the later work of conjecture and criticism. Their absence from a pulse experiment is expected.
