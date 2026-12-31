@@ -225,6 +225,7 @@ def catalogue():
     packet()
     more()
     wires()
+    timetable()
     for c in CASES:
         if 'modes' not in c:
             context(c)
@@ -338,6 +339,8 @@ def context(c):
                 'The examiner calculated both flags. At these 95 fully available centres usable means exactly a nonuniform shift. The short test is also calculated from the completed films. A fit using the shift recovers a definition.'),
       'rail':('as the rail accepts a reference','register','computed','out back',
               'The selector’s list precedes the delivery. The rail does not receive that list. Neither destination has been visited yet.'),
+      'access':('in the examiner’s proposed order of reading','','sent first again','',
+                'These three entries occur at different stages. The reader is examining saved records. Keeping the sent entry past release requires a surviving copy. Try the Plan tab with and without this permission.'),
       'packet':('after the transmission but before release','','given sent','first out again back',
                 'The examiner compares the two ends of a delivery. The sender cannot consult a later intervention on the sealed message.'),
       'sample':('as the collector responds on step 49','strength input','v1 v2 t1 t2','reply',
@@ -529,6 +532,17 @@ def annotate(c):
         step('All six references arrived as sent','Transfer is faithful in these six cases. An edited transmission belongs to the next case.',
              *(eq('@sent'+str(i),str(i)+'.register') for i in range(6)))
         c['see']='packet'
+    if case=='access':
+        step('What can distinguish the two changed messages?',
+             'The two reads agree between an edit to the delivery and an edit to the offer. What was sent distinguishes them.',
+             eq('1.first','2.first'),eq('1.again','2.again'),ne('1.sent','2.sent'),ne('1.kind','2.kind'))
+        step('The first read is needed for one pair',
+             'Changing the slot before or between uses produces a different first value.',
+             eq('3.sent','4.sent'),eq('3.again','4.again'),ne('3.first','4.first'),ne('3.kind','4.kind'))
+        step('The second read is needed for another pair',
+             'An edit between uses can change just the second of the two readings.',
+             eq('0.sent','4.sent'),eq('0.first','4.first'),ne('0.again','4.again'),ne('0.kind','4.kind'))
+        c['see']='packet'
     if case=='packet':
         step('An edit between sending and receiving',
              'The same offer produced the same transmission. The two receipts differ, as do the first destinations.',
@@ -630,3 +644,27 @@ def alphabets(c):
                    set(row['cells']['given']['v']).issubset({4,7}) for row in c['rows'])
         assert all(len(doc(row['cells']['register']['src'])[row['cells']['register']['ptr'].split('/')[1]]
                             ['rail_receives'][0])==7 for row in c['rows'])
+
+def timetable():
+    a=obs('private-inlets/movement')
+    path='experiments/private-inlets/evidence/movement.py'
+    rows=[]
+    for i,(name,line,label,where) in enumerate([
+        ('first',65,'Ordinary','No change'),
+        ('sealed',74,'Delivery edited','After sending'),
+        ('selection',75,'Offer edited','Before sending'),
+        ('stored',71,'Slot edited early','Before either read'),
+        ('between',73,'Slot edited later','Between the reads'),
+        ('restored',87,'Ordinary again','No change')]):
+        case=textref(path,line,line)
+        assert '("'+name+'",' in case['raw']
+        case.update(v=where,op='Investigator’s category of the supplied edit')
+        rows.append((label,[a('/'+name+'/'+key) for key in
+                     ['sent/3','use/first/value','use/last/value']]+[case]))
+    add('access','private-inlets','Which reading can wait?',
+        'Five kinds of preparation left three records each. A reader can inspect two of them. Could seeing the first answer change which other record it needs? Open Plan.',
+        'The three fields are recorded at different times. The examiner supplies the five categories from the earlier instructions. The labels do not enter the proposed rule.',
+        'The first case and the restoration count as the same kind. Read one field at a time. Keep what was read. No other report of the edited instruction is available.',
+        'A strategy for examining a saved table is a deduction about permitted access. It does not show that Ada asked for these records.',
+        {'sent':'Entry sent','first':'First value read','again':'Second value read','kind':'When the edit occurred'},
+        rows,['sent','first','again'],'kind',textref(path,63,88))

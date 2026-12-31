@@ -21,6 +21,8 @@ function check(){
       .join(' ').toLowerCase().includes(phrase));
     return put(Object.fromEntries(results));
   }
+  const plan=args[0]==='--plan';
+  if(plan)args.shift();
   const full=args[0]==='--trace';
   if(full)args.shift();
   let c,q;
@@ -39,7 +41,16 @@ function check(){
     }
     if(target)q.target=target;
   }
+  if(plan||full){
+    if(plan&&args[0]!=='--open'){
+      q.reads=Number(process.env.READ_LIMIT||'2');
+      q.early=process.env.FIRST_ONLY?.split(',')||[];
+    }
+    const answer=require('./plan.js').solve(T,c,q);
+    if(plan)return put({case:c.id,question:q,consultation:answer});
+  }
   const result=T.summary(c,q);
+  if(full&&!c.modes)result.consultation=require('./plan.js').solve(T,c,q);
   result.version={case:c.fingerprint,logic:d.logic,edition:d.edition};
   if(!full)delete result.originalChecks;
   if(full&&q.skip.length)result.extension=require('./challenge.js').widen(T,c,q);

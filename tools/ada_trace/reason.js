@@ -6,7 +6,7 @@ const Trace=(()=>{
   const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
   const equal=(a,b,key)=>same(a.cells[key].v,b.cells[key].v);
   const need=(ok,msg)=>{if(!ok)throw Error(msg)};
-  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[],withhold:[],
+  const blank=c=>({case:c.id,view:[...c.view],target:c.target,hide:[],skip:[],withhold:[],reads:2,early:[],
                       mode:c.modes?Object.keys(c.modes)[0]:'records'});
   function validate(c,q){
     need(c && q && c.id===q.case,'Unknown comparison');
@@ -17,7 +17,9 @@ const Trace=(()=>{
     if(c.modes){
       need(own(c.modes,q.mode)&&c.jobs.includes(q.target)&&same(q.view,c.view),'Invalid switch job');
     }else need(q.mode==='records','Invalid view');
-    for(const k of ['view','hide','skip','withhold'])need(Array.isArray(q[k])&&q[k].length===new Set(q[k]).size,'Invalid '+k);
+    for(const k of ['view','hide','skip','withhold','early'])need(Array.isArray(q[k])&&q[k].length===new Set(q[k]).size,'Invalid '+k);
+    need([1,2,3].includes(q.reads)&&q.early.every(k=>q.view.includes(k)),'Invalid consultation grant');
+    if(c.modes)need(!q.early.length&&q.reads===2,'No consultation plan for switches');
     need(fields.includes(q.target)&&!q.view.includes(q.target),'A result cannot serve as its own input');
     for(const k of q.view)need(fields.includes(k),'Unknown field');
     for(const k of q.withhold)need(typeof k==='string'&&own(c.extras,k),'Unknown extra reading');
@@ -59,7 +61,7 @@ const Trace=(()=>{
     // as differences. Obtain the inclusion-minimal sets by successive joins.
     validate(c,q);
     const keys=allowed.filter(k=>k!==q.target);
-    const a=infer(c,{...q,view:keys});
+    const a=infer(c,{...q,view:keys,early:q.early.filter(k=>keys.includes(k))});
     if(!a.pairs.length||a.missing.length)return [];
     const constraints=[...new Set(a.pairs.filter(p=>p.req).map(
        p=>p.keys.reduce((s,k)=>s|(1<<keys.indexOf(k)),0)))];

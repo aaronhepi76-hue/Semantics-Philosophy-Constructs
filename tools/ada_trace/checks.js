@@ -162,3 +162,61 @@ for(const c of edition.cases){
   }
 }
 console.log('A failed extension of one setting and impossibility of all settings give distinct answers.');
+
+const P=require('./plan.js');
+const available=(id,opt={})=>P.solve(T,find(id),edit(id,opt));
+assert.equal(available('access').state,'adaptive');
+assert.equal(available('access',{reads:1}).state,'blocked');
+assert.equal(available('access',{early:['sent']}).state,'blocked');
+assert.equal(available('access',{reads:3,early:['sent']}).state,'fixed');
+assert.equal(available('access',{reads:3,early:['sent','first']}).state,'blocked');
+assert.equal(available('access',{hide:['1.first']}).state,'open');
+assert.throws(()=>available('access',{early:['absent']}));
+assert.throws(()=>available('access',{reads:4}));
+// Verify every leaf of an exhibited plan on the actual records. In a
+// refutation, every next field has its own possible defeating response.
+function walk(c,q,node,ids,fields,reads){
+  const value=(i,k)=>c.rows[i].cells[k].v;
+  const keep=(k,r)=>ids.filter(i=>JSON.stringify(value(i,k))===JSON.stringify(r));
+  assert.ok(ids.length);
+  if(node.state==='settled'){
+    assert.deepEqual(node.rows,ids);
+    ids.forEach(i=>assert.deepEqual(value(i,q.target),node.result));
+    return;
+  }
+  if(node.pair){
+    assert.ok(!fields.length||reads===0);
+    node.pair.forEach(i=>assert.ok(ids.includes(i)));
+    const [i,j]=node.pair;
+    assert.notDeepEqual(value(i,q.target),value(j,q.target));
+    return;
+  }
+  assert.ok(reads&&fields.length);
+  const drop=k=>fields.filter(x=>x!==k&&!q.early.includes(x));
+  if(node.reasons){
+    assert.deepEqual(node.reasons.map(t=>t.field).sort(),[...fields].sort());
+    node.reasons.forEach(t=>{
+      assert.equal(t.step.state,'blocked');
+      walk(c,q,t.step,keep(t.field,t.value),drop(t.field),reads-1);
+    });
+  }else{
+    assert.ok(fields.includes(node.field));
+    const used=[];
+    for(const a of node.answers){
+      assert.notEqual(a.step.state,'blocked');
+      const members=keep(node.field,a.value);used.push(...members);
+      walk(c,q,a.step,members,drop(node.field),reads-1);
+    }
+    assert.deepEqual(used.sort(),[...ids].sort());
+  }
+}
+for(const c of edition.cases.filter(c=>!c.modes)){
+  for(const reads of [1,2,3]){
+    const q={...T.blank(c),reads};
+    for(const early of [[],q.view,...q.view.map(v=>[v])]){
+      const r={...q,early},a=P.solve(T,c,r);
+      if(a.plan)walk(c,r,a.plan,c.rows.map((_,i)=>i),q.view,reads);
+    }
+  }
+}
+console.log('Checked plans and blocking answers with and without expiring records.');

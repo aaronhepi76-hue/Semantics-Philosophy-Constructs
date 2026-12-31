@@ -14,7 +14,7 @@ const info=(label,body)=>{const s=div('permission');s.append(h('h3','',label),p(
 const cap=t=>p(t,'cap');
 function fold(t,parent,c=''){const e=h('details',c);e.append(h('summary','',t));parent.append(e);return e}
 function press(b,state){b.setAttribute('aria-pressed',String(state));return b}
-const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',proof:'Trace',origin:'Sources'};
+const query=new Map(),notes=new Map(),titles={compare:'Question',rows:'Records',gaps:'Gaps',plan:'Plan',proof:'Trace',origin:'Sources'};
 let c=cases[0],q=Trace.blank(c),tab='compare',pairN=0,expanded=false,showIndex=false;
 const report=message=>{$('alert').textContent=message;$('alert').hidden=!message};
 const plus=(arr,k)=>arr.includes(k)?arr.filter(x=>x!==k):[...arr,k];
@@ -54,6 +54,7 @@ function tabGo(t){
 }
 function edit(update,dest='',top=true){
   const s={...q,...update};
+  s.early=s.early.filter(x=>s.view.includes(x));
   Trace.validate(c,s);q=s;
   pairN=0;if(dest)tab=dest;
   render();
@@ -159,7 +160,7 @@ function answer(a){
   shell.append(head,...parts);
   $('answer').replaceChildren(shell);
   if(!c.modes&&v==='fits'&&a.constraints.kind!=='listed'){
-    const b=button('Read access conditions',()=>{tabGo('compare');$('access')?.scrollIntoView()},'link');
+    const b=button('Read access conditions',()=>{tabGo('compare');$('access-limit')?.scrollIntoView()},'link');
     const msg={later:'This fit uses a later consequence.',elsewhere:'This fit needs access beyond the named recipient.',examiner:'This is an examiner’s fit.'};
     $('answer').append(line(p(msg[a.constraints.kind],'mini'),b));
   }
@@ -177,6 +178,7 @@ function sampleButton(){
   return button(narrow?'Use all '+c.rows.length+' rows':'Use five-row extract',()=>edit({skip:narrow?[]:cut}));
 }
 function compare(a,box){
+  if(c.id==='access')box.append(button('Check a two-reading plan →',()=>tabGo('plan'),'primary'));
   if(c.modes){
     box.append(h('h3','','How are the settings combined?'));
     const b=div('chips');
@@ -219,7 +221,7 @@ function compare(a,box){
         'Try allowing every position, then just three messages, then the supplied rule itself. Each asks something different.'),railTry());
   }
   const access=a.constraints;
-  const limit=div('permission '+access.kind);limit.id='access';
+  const limit=div('permission '+access.kind);limit.id='access-limit';
   const name={examiner:'Examiner’s comparison',later:'Too late for this use',elsewhere:'The proposed reader needs other access',listed:'Within the listed access'}[access.kind];
   limit.append(h('h3','',name));
   if(access.at)limit.append(p('Point of use · '+access.at,'mini tight'));
@@ -232,7 +234,7 @@ function compare(a,box){
   ways.append(p('These are the smallest sets under removal of a field. Some are later consequences or belong to another part. Select one to check its access.','mini'));
   const items=div('ways');
   for(const set of a.minima){
-    const w=Trace.access(c,{...q,view:set});
+    const w=Trace.access(c,{...q,view:set,early:q.early.filter(k=>set.includes(k))});
     const b=button(set.length?list(set):'Constant response',()=>edit({view:set}));
     b.append(h('small','mini',({examiner:'Examiner only',later:'Includes later information',elsewhere:'Needs other access',listed:'Within listed access'})[w.kind]));
     items.append(b);
@@ -358,6 +360,7 @@ function origin(box){
   box.append(button('See related study paths',()=>study(c.study)));
 }
 /*GAP_VIEW*/
+/*PLAN_VIEW*/
 function render(){
   query.set(c.id,q);
   const a=Trace.examine(c,q);
@@ -366,7 +369,7 @@ function render(){
   browse();header();answer(a);
   $('tabs').replaceChildren();
   for(const [k,title]of Object.entries(titles)){
-    if(k==='gaps'&&!c.domains)continue;
+    if(k==='gaps'&&!c.domains||k==='plan'&&c.modes)continue;
     const b=button(title,()=>tabGo(k),tab===k?'active':'');
     if(tab===k)b.setAttribute('aria-current','page');
     $('tabs').append(b);
@@ -374,6 +377,7 @@ function render(){
   const box=$('body');box.replaceChildren();
   if(tab==='compare')compare(a,box);if(tab==='rows')grid(a,box);
   if(tab==='gaps')conditional(a,box);
+  if(tab==='plan')planCard(box);
   if(tab==='proof')trace(a,box);if(tab==='origin')origin(box);
   for(const d of box.querySelectorAll('details'))if(open.includes(d.firstChild.textContent))d.open=true;
   const now=box.querySelector('.matrix');if(now){now.scrollTop=pos[0];now.scrollLeft=pos[1]}
@@ -395,7 +399,7 @@ function write(){
     const packet=Trace.save(c,q,ed.logic,comment.value);
     download(c.id+'-question.json',raw(packet)+'\n','application/json');close();
   },'primary'),button('Download trace',()=>{
-    const res=Trace.summary(c,q),text=[c.title,'',c.grant,'',
+    const res={...Trace.summary(c,q),consultation:Plan.solve(Trace,c,q)},text=[c.title,'',c.grant,'',
         'Rule under consideration',c.modes?c.modes[q.mode].label:list(q.view),'Requested result · '+c.columns[q.target],
         'Comparison · '+res.verdict+' on '+res.included+' of '+res.outOf+' rows',
         'A table that fits cannot establish how the recipient acted.',c.limit,'',
@@ -429,7 +433,8 @@ function guide(){
       info('2. Check who could use it','A later consequence or a value held elsewhere can separate rows for you. The actual recipient may have no such access. Each case states the permission used.'),
       info('3. Follow a result','Select Records to see where a value came from. Exclude a whole row to change the cases under consideration. Withhold a cell to check what can still be inferred without relying on that entry. Other fields, even those derived from the same source, remain available.'),
       info('4. Inspect the argument','Trace checks specific premises of the original explanation. Their interpretation is written by the investigator. Sources shows the relevant passage, who received what, assumptions and file references.'),
-      info('5. Change the kind of rule','Try the two switches. The same four rows can admit a common table for one reader and make it impossible for two privately instructed switches to do the job.'),
+      info('5. Try the Plan tab','One reader may inspect selected columns from a fixed table. Which can wait until the reader knows which one would help? Try Which reading can wait?'),
+      info('6. Change the kind of rule','Try the two switches. The same four rows can admit a common table for one reader and make it impossible for two privately instructed switches to do the job.'),
       p('No machine is being run. Numerical records are extracts from earlier work. The switches use requirements from a proof. The archive search covers case titles, row labels and the research index.','mini tight'),
       button('Start with the partners',()=>{close();select('partners')},'link'));
   modal('How to trace a claim',steps);
