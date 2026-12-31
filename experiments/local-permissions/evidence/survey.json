@@ -1,0 +1,1212 @@
+{
+  "meaning": "Graphs and legal count labelled graphs or shapes up to translation. All other totals count the executed representatives only. Possible on one movement counts steps used by exactly one complete movement.",
+  "indexing": "Integer identifier uses bit n*u+v. Grids use coordinates with even sum early. No relabelling reduction below 4 per side on abstract graphs. At 4 reduce by independent permutations. Square grid reduces rotations and reflections.",
+  "timing": "Ticks count completed changing updates. A globally unchanged update extends to the common duration by proof. Negative one for last gate change means none.",
+  "abstract": {
+    "0": {
+      "K": 1,
+      "D": 1,
+      "graphs": 1,
+      "legal": 1,
+      "representatives": 1,
+      "legal_representatives": 1,
+      "possible": 0,
+      "impossible": 0,
+      "possible_on_one_movement": 0,
+      "rules": {
+        "first": {
+          "allotted": 512,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 0,
+          "longest": 0,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 0
+        },
+        "permanent": {
+          "allotted": 128,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 0,
+          "longest": 0,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 0
+        }
+      }
+    },
+    "1": {
+      "K": 1,
+      "D": 1,
+      "graphs": 2,
+      "legal": 1,
+      "representatives": 2,
+      "legal_representatives": 1,
+      "possible": 1,
+      "impossible": 0,
+      "possible_on_one_movement": 1,
+      "rules": {
+        "first": {
+          "allotted": 512,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 3,
+          "longest": 3,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 1
+        },
+        "permanent": {
+          "allotted": 128,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 2,
+          "longest": 2,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 1
+        }
+      }
+    },
+    "2": {
+      "K": 2,
+      "D": 2,
+      "graphs": 16,
+      "legal": 7,
+      "representatives": 16,
+      "legal_representatives": 7,
+      "possible": 16,
+      "impossible": 4,
+      "possible_on_one_movement": 16,
+      "rules": {
+        "first": {
+          "allotted": 131072,
+          "calls": 7,
+          "reopens": 0,
+          "total_changing_rounds": 2182,
+          "longest": 541,
+          "last_gate_change": 162,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 7,
+          "latest_gate_case": 7
+        },
+        "permanent": {
+          "allotted": 32768,
+          "calls": 7,
+          "reopens": 0,
+          "total_changing_rounds": 352,
+          "longest": 84,
+          "last_gate_change": 82,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 7,
+          "latest_gate_case": 7
+        }
+      }
+    },
+    "3": {
+      "K": 3,
+      "D": 3,
+      "graphs": 512,
+      "legal": 247,
+      "representatives": 512,
+      "legal_representatives": 247,
+      "possible": 1008,
+      "impossible": 360,
+      "possible_on_one_movement": 864,
+      "rules": {
+        "first": {
+          "allotted": 3359232,
+          "calls": 247,
+          "reopens": 0,
+          "total_changing_rounds": 902162,
+          "longest": 6329,
+          "last_gate_change": 1434,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 94,
+          "latest_gate_case": 94
+        },
+        "permanent": {
+          "allotted": 839808,
+          "calls": 247,
+          "reopens": 0,
+          "total_changing_rounds": 93482,
+          "longest": 723,
+          "last_gate_change": 716,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": 94,
+          "latest_gate_case": 94
+        }
+      }
+    },
+    "4": {
+      "K": 4,
+      "D": 4,
+      "graphs": 65536,
+      "legal": 37823,
+      "representatives": 317,
+      "legal_representatives": 149,
+      "possible": 1132,
+      "impossible": 297,
+      "possible_on_one_movement": 520,
+      "rules": {
+        "first": {
+          "allotted": 33554432,
+          "calls": 149,
+          "reopens": 0,
+          "total_changing_rounds": 1840044,
+          "longest": 34449,
+          "last_gate_change": 12047,
+          "negative_but_possible": 1,
+          "zero_but_possible": 0,
+          "longest_case": 4972,
+          "latest_gate_case": 4972
+        },
+        "permanent": {
+          "allotted": 8388608,
+          "calls": 149,
+          "reopens": 0,
+          "total_changing_rounds": 156923,
+          "longest": 3265,
+          "last_gate_change": 3258,
+          "negative_but_possible": 1,
+          "zero_but_possible": 0,
+          "longest_case": 4972,
+          "latest_gate_case": 4972
+        }
+      }
+    }
+  },
+  "grid": {
+    "2": {
+      "K": 7,
+      "D": 4,
+      "graphs": 1,
+      "legal": 1,
+      "representatives": 1,
+      "legal_representatives": 1,
+      "possible": 4,
+      "impossible": 0,
+      "possible_on_one_movement": 4,
+      "rules": {
+        "first": {
+          "allotted": 550731776,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 12,
+          "longest": 12,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "permanent": {
+          "allotted": 137682944,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 11,
+          "longest": 11,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "3": {
+      "K": 7,
+      "D": 4,
+      "graphs": 2,
+      "legal": 2,
+      "representatives": 1,
+      "legal_representatives": 1,
+      "possible": 7,
+      "impossible": 0,
+      "possible_on_one_movement": 5,
+      "rules": {
+        "first": {
+          "allotted": 550731776,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 26,
+          "longest": 26,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        "permanent": {
+          "allotted": 137682944,
+          "calls": 1,
+          "reopens": 0,
+          "total_changing_rounds": 24,
+          "longest": 24,
+          "last_gate_change": -1,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "4": {
+      "K": 7,
+      "D": 4,
+      "graphs": 11,
+      "legal": 11,
+      "representatives": 4,
+      "legal_representatives": 4,
+      "possible": 36,
+      "impossible": 1,
+      "possible_on_one_movement": 16,
+      "rules": {
+        "first": {
+          "allotted": 550731776,
+          "calls": 4,
+          "reopens": 0,
+          "total_changing_rounds": 66251,
+          "longest": 66178,
+          "last_gate_change": 13036,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -2
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              -2
+            ],
+            [
+              2,
+              -1
+            ]
+          ],
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -2
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              -2
+            ],
+            [
+              2,
+              -1
+            ]
+          ]
+        },
+        "permanent": {
+          "allotted": 137682944,
+          "calls": 4,
+          "reopens": 0,
+          "total_changing_rounds": 7493,
+          "longest": 7427,
+          "last_gate_change": 7417,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -2
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              -2
+            ],
+            [
+              2,
+              -1
+            ]
+          ],
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              -2
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              -2
+            ],
+            [
+              2,
+              -1
+            ]
+          ]
+        }
+      }
+    },
+    "5": {
+      "K": 7,
+      "D": 4,
+      "graphs": 72,
+      "legal": 72,
+      "representatives": 13,
+      "legal_representatives": 13,
+      "possible": 140,
+      "impossible": 12,
+      "possible_on_one_movement": 29,
+      "rules": {
+        "first": {
+          "allotted": 550731776,
+          "calls": 13,
+          "reopens": 0,
+          "total_changing_rounds": 846405,
+          "longest": 132394,
+          "last_gate_change": 26108,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        "permanent": {
+          "allotted": 137682944,
+          "calls": 13,
+          "reopens": 0,
+          "total_changing_rounds": 92520,
+          "longest": 14880,
+          "last_gate_change": 14868,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      }
+    },
+    "6": {
+      "K": 7,
+      "D": 4,
+      "graphs": 530,
+      "legal": 530,
+      "representatives": 83,
+      "legal_representatives": 83,
+      "possible": 1024,
+      "impossible": 138,
+      "possible_on_one_movement": 127,
+      "rules": {
+        "first": {
+          "allotted": 550731776,
+          "calls": 83,
+          "reopens": 0,
+          "total_changing_rounds": 9172405,
+          "longest": 202011,
+          "last_gate_change": 56682,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        "permanent": {
+          "allotted": 137682944,
+          "calls": 83,
+          "reopens": 0,
+          "total_changing_rounds": 904326,
+          "longest": 18160,
+          "last_gate_change": 18151,
+          "negative_but_possible": 0,
+          "zero_but_possible": 0,
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ]
+        }
+      }
+    },
+    "7": {
+      "K": 7,
+      "D": 4,
+      "graphs": 4014,
+      "legal": 4010,
+      "representatives": 532,
+      "legal_representatives": 531,
+      "possible": 7262,
+      "impossible": 1376,
+      "possible_on_one_movement": 398,
+      "rules": {
+        "first": {
+          "allotted": 550731776,
+          "calls": 531,
+          "reopens": 0,
+          "total_changing_rounds": 99389808,
+          "longest": 283854,
+          "last_gate_change": 75725,
+          "negative_but_possible": 1,
+          "zero_but_possible": 0,
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        "permanent": {
+          "allotted": 137682944,
+          "calls": 531,
+          "reopens": 0,
+          "total_changing_rounds": 8571005,
+          "longest": 23436,
+          "last_gate_change": 23424,
+          "negative_but_possible": 1,
+          "zero_but_possible": 0,
+          "latest_gate_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "longest_case": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

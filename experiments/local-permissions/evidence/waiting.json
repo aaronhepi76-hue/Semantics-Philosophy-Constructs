@@ -1,0 +1,110 @@
+{
+  "read": "Depth zero gives the two time roles. Each round retains the old site record and the multiset of neighbouring records. Read both ends in time order after the indicated number of rounds.",
+  "check": "All axial contacts checked. Projections preserve the incident multisets except at rail or path ends. All complete movements enumerated separately. Counts using the specified step are for the square edge, path centre, sole crossing or middle rung.",
+  "square": {
+    "sites": 4,
+    "steps": 4,
+    "movements": 2,
+    "using_middle": 1
+  },
+  "paths": [
+    {
+      "k": 1,
+      "sites": 4,
+      "steps": 3,
+      "movements": 1,
+      "using_middle": 0,
+      "equal_through": 1,
+      "first_difference": 2
+    },
+    {
+      "k": 2,
+      "sites": 8,
+      "steps": 7,
+      "movements": 1,
+      "using_middle": 0,
+      "equal_through": 3,
+      "first_difference": 4
+    },
+    {
+      "k": 4,
+      "sites": 16,
+      "steps": 15,
+      "movements": 1,
+      "using_middle": 0,
+      "equal_through": 7,
+      "first_difference": 8
+    },
+    {
+      "k": 8,
+      "sites": 32,
+      "steps": 31,
+      "movements": 1,
+      "using_middle": 0,
+      "equal_through": 15,
+      "first_difference": 16
+    },
+    {
+      "k": 16,
+      "sites": 64,
+      "steps": 63,
+      "movements": 1,
+      "using_middle": 0,
+      "equal_through": 31,
+      "first_difference": 32
+    }
+  ],
+  "joined_perimeters": {
+    "sites": 16,
+    "steps": 17,
+    "movements": 4,
+    "using_middle": 0
+  },
+  "ladders": [
+    {
+      "m": 1,
+      "sites": 34,
+      "steps": 35,
+      "movements": 3,
+      "using_middle": 1,
+      "equal_through": 8,
+      "first_difference": 9
+    },
+    {
+      "m": 2,
+      "sites": 66,
+      "steps": 69,
+      "movements": 5,
+      "using_middle": 1,
+      "equal_through": 16,
+      "first_difference": 17
+    },
+    {
+      "m": 4,
+      "sites": 130,
+      "steps": 137,
+      "movements": 9,
+      "using_middle": 1,
+      "equal_through": 32,
+      "first_difference": 33
+    },
+    {
+      "m": 8,
+      "sites": 258,
+      "steps": 273,
+      "movements": 17,
+      "using_middle": 1,
+      "equal_through": 64,
+      "first_difference": 65
+    },
+    {
+      "m": 16,
+      "sites": 514,
+      "steps": 545,
+      "movements": 33,
+      "using_middle": 1,
+      "equal_through": 128,
+      "first_difference": 129
+    }
+  ]
+}

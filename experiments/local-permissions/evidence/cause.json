@@ -1,0 +1,373 @@
+{
+  "picture": "A, even first. u=(2,2) to v=(1,2), with a second input w=(1,1)",
+  "times": "Completed updates, earlier and later numbers, difference, report, permission",
+  "delivery": "Each pair shows the normal read and opening the crossing just before delivery. The alternative gate is formed afresh at the final numbers.",
+  "checks": [
+    {
+      "rule": "first",
+      "K": 6,
+      "D": 3,
+      "unit": 5184,
+      "close_if_difference_at_most": -46656,
+      "times": [
+        [
+          0,
+          [
+            0,
+            0
+          ],
+          0,
+          124416,
+          true
+        ],
+        [
+          8882,
+          [
+            -23327,
+            23327
+          ],
+          -46654,
+          77762,
+          true
+        ],
+        [
+          8883,
+          [
+            -23329,
+            23329
+          ],
+          -46658,
+          77758,
+          false
+        ],
+        [
+          8884,
+          [
+            -23331,
+            23331
+          ],
+          -46662,
+          77754,
+          false
+        ],
+        [
+          8885,
+          [
+            -23333,
+            23333
+          ],
+          -46666,
+          77750,
+          false
+        ],
+        [
+          34613,
+          [
+            -49681,
+            49681
+          ],
+          -99362,
+          25054,
+          false
+        ]
+      ],
+      "same_tick": 8883,
+      "replacing_numbers": [
+        {
+          "use_earlier_numbers": [
+            false,
+            false
+          ],
+          "endpoints": [
+            -23329,
+            23329
+          ],
+          "difference": -46658,
+          "report": 77758,
+          "passes": false
+        },
+        {
+          "use_earlier_numbers": [
+            false,
+            true
+          ],
+          "endpoints": [
+            -23329,
+            23327
+          ],
+          "difference": -46656,
+          "report": 77760,
+          "passes": false
+        },
+        {
+          "use_earlier_numbers": [
+            true,
+            false
+          ],
+          "endpoints": [
+            -23327,
+            23329
+          ],
+          "difference": -46656,
+          "report": 77760,
+          "passes": false
+        },
+        {
+          "use_earlier_numbers": [
+            true,
+            true
+          ],
+          "endpoints": [
+            -23327,
+            23327
+          ],
+          "difference": -46654,
+          "report": 77762,
+          "passes": true
+        }
+      ],
+      "hold_once": null,
+      "read_retested_from_final_numbers": false,
+      "read_from_unaltered_rule": false,
+      "delivery": [
+        {
+          "source": false,
+          "companion": false,
+          "at_step": [
+            false,
+            false
+          ],
+          "at_destination": [
+            false,
+            false
+          ],
+          "gate_from_final_numbers_only": false
+        },
+        {
+          "source": false,
+          "companion": true,
+          "at_step": [
+            false,
+            false
+          ],
+          "at_destination": [
+            true,
+            true
+          ],
+          "gate_from_final_numbers_only": false
+        },
+        {
+          "source": true,
+          "companion": false,
+          "at_step": [
+            false,
+            true
+          ],
+          "at_destination": [
+            false,
+            true
+          ],
+          "gate_from_final_numbers_only": false
+        },
+        {
+          "source": true,
+          "companion": true,
+          "at_step": [
+            false,
+            true
+          ],
+          "at_destination": [
+            true,
+            true
+          ],
+          "gate_from_final_numbers_only": false
+        }
+      ]
+    },
+    {
+      "rule": "permanent",
+      "K": 6,
+      "D": 3,
+      "unit": 2592,
+      "close_if_difference_at_most": -15552,
+      "times": [
+        [
+          0,
+          [
+            0,
+            0
+          ],
+          0,
+          72,
+          true
+        ],
+        [
+          4561,
+          [
+            -7775,
+            7775
+          ],
+          -15550,
+          72,
+          true
+        ],
+        [
+          4562,
+          [
+            -7777,
+            7777
+          ],
+          -15554,
+          0,
+          false
+        ],
+        [
+          4563,
+          [
+            -7767,
+            7767
+          ],
+          -15534,
+          0,
+          false
+        ],
+        [
+          4564,
+          [
+            -7761,
+            7761
+          ],
+          -15522,
+          0,
+          false
+        ],
+        [
+          4573,
+          [
+            -7748,
+            7748
+          ],
+          -15496,
+          0,
+          false
+        ]
+      ],
+      "same_tick": 4562,
+      "replacing_numbers": [
+        {
+          "use_earlier_numbers": [
+            false,
+            false
+          ],
+          "endpoints": [
+            -7777,
+            7777
+          ],
+          "difference": -15554,
+          "report": 0,
+          "passes": false
+        },
+        {
+          "use_earlier_numbers": [
+            false,
+            true
+          ],
+          "endpoints": [
+            -7777,
+            7775
+          ],
+          "difference": -15552,
+          "report": 0,
+          "passes": false
+        },
+        {
+          "use_earlier_numbers": [
+            true,
+            false
+          ],
+          "endpoints": [
+            -7775,
+            7777
+          ],
+          "difference": -15552,
+          "report": 0,
+          "passes": false
+        },
+        {
+          "use_earlier_numbers": [
+            true,
+            true
+          ],
+          "endpoints": [
+            -7775,
+            7775
+          ],
+          "difference": -15550,
+          "report": 72,
+          "passes": true
+        }
+      ],
+      "hold_once": {
+        "held_at": 4562,
+        "closed_at": 4563,
+        "final": false
+      },
+      "read_retested_from_final_numbers": true,
+      "read_from_unaltered_rule": false,
+      "delivery": [
+        {
+          "source": false,
+          "companion": false,
+          "at_step": [
+            false,
+            false
+          ],
+          "at_destination": [
+            false,
+            false
+          ],
+          "gate_from_final_numbers_only": false
+        },
+        {
+          "source": false,
+          "companion": true,
+          "at_step": [
+            false,
+            false
+          ],
+          "at_destination": [
+            true,
+            true
+          ],
+          "gate_from_final_numbers_only": false
+        },
+        {
+          "source": true,
+          "companion": false,
+          "at_step": [
+            false,
+            true
+          ],
+          "at_destination": [
+            false,
+            true
+          ],
+          "gate_from_final_numbers_only": true
+        },
+        {
+          "source": true,
+          "companion": true,
+          "at_step": [
+            false,
+            true
+          ],
+          "at_destination": [
+            true,
+            true
+          ],
+          "gate_from_final_numbers_only": true
+        }
+      ]
+    }
+  ]
+}

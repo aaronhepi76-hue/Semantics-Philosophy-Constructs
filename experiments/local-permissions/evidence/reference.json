@@ -1,0 +1,252 @@
+{
+  "compared_visits": 50182,
+  "cases": {
+    "A": {
+      "levels": {
+        "K": 6,
+        "D": 3,
+        "T": 107495424,
+        "visits": 34614,
+        "changes": [
+          {
+            "t": 8883,
+            "edge": [
+              3,
+              2
+            ],
+            "open": false,
+            "y": -46658,
+            "X": 77758
+          }
+        ],
+        "final_p": [
+          52772,
+          52781,
+          51742,
+          -49681,
+          -49663,
+          -50702,
+          50702,
+          49663,
+          49681,
+          -51742,
+          -52781,
+          -52772
+        ],
+        "focus": [
+          3,
+          2
+        ],
+        "cutoff": -46656,
+        "first_above_while_closed": null,
+        "final_y": -99362,
+        "final_X": 25054,
+        "final_open": false,
+        "movements": 9,
+        "possible": 14
+      },
+      "close": {
+        "K": 6,
+        "D": 3,
+        "T": 26873856,
+        "visits": 4574,
+        "changes": [
+          {
+            "t": 4562,
+            "edge": [
+              3,
+              2
+            ],
+            "open": false,
+            "y": -15554,
+            "X": 0
+          }
+        ],
+        "final_p": [
+          9293,
+          9302,
+          8781,
+          -7748,
+          -7739,
+          -8260,
+          8260,
+          7739,
+          7748,
+          -8781,
+          -9302,
+          -9293
+        ],
+        "focus": [
+          3,
+          2
+        ],
+        "cutoff": -15552,
+        "first_above_while_closed": {
+          "t": 4563,
+          "y": -15534,
+          "X": 0
+        },
+        "final_y": -15496,
+        "final_X": 0,
+        "final_open": false,
+        "movements": 9,
+        "possible": 14
+      }
+    },
+    "squares": {
+      "levels": {
+        "K": 4,
+        "D": 3,
+        "T": 14155776,
+        "visits": 9692,
+        "changes": [
+          {
+            "t": 2633,
+            "edge": [
+              1,
+              2
+            ],
+            "open": false,
+            "y": -13824,
+            "X": 23040
+          }
+        ],
+        "final_p": [
+          -14584,
+          -14593,
+          15738,
+          15738,
+          -15738,
+          -15738,
+          14593,
+          14584
+        ],
+        "focus": [
+          1,
+          2
+        ],
+        "cutoff": -13824,
+        "first_above_while_closed": null,
+        "final_y": -29186,
+        "final_X": 7678,
+        "final_open": false,
+        "movements": 4,
+        "possible": 8
+      },
+      "close": {
+        "K": 4,
+        "D": 3,
+        "T": 3538944,
+        "visits": 1217,
+        "changes": [
+          {
+            "t": 1210,
+            "edge": [
+              1,
+              2
+            ],
+            "open": false,
+            "y": -4608,
+            "X": 0
+          }
+        ],
+        "final_p": [
+          -2286,
+          -2290,
+          2864,
+          2864,
+          -2864,
+          -2864,
+          2290,
+          2286
+        ],
+        "focus": [
+          1,
+          2
+        ],
+        "cutoff": -4608,
+        "first_above_while_closed": {
+          "t": 1211,
+          "y": -4596,
+          "X": 0
+        },
+        "final_y": -4580,
+        "final_X": 0,
+        "final_open": false,
+        "movements": 4,
+        "possible": 8
+      }
+    },
+    "fan": {
+      "levels": {
+        "K": 5,
+        "D": 5,
+        "T": 200000000,
+        "visits": 45,
+        "changes": [],
+        "final_p": [
+          -1316,
+          3769,
+          3769,
+          3769,
+          3769,
+          1316,
+          -3769,
+          -3769,
+          -3769,
+          -3769
+        ],
+        "focus": [
+          0,
+          0
+        ],
+        "cutoff": -75000,
+        "first_above_while_closed": null,
+        "final_y": -2632,
+        "final_X": 197368,
+        "final_open": true,
+        "movements": 5,
+        "possible": 13
+      },
+      "close": {
+        "K": 5,
+        "D": 5,
+        "T": 50000000,
+        "visits": 40,
+        "changes": [],
+        "final_p": [
+          -655,
+          1882,
+          1882,
+          1882,
+          1882,
+          655,
+          -1882,
+          -1882,
+          -1882,
+          -1882
+        ],
+        "focus": [
+          0,
+          0
+        ],
+        "cutoff": -25000,
+        "first_above_while_closed": null,
+        "final_y": -1310,
+        "final_X": 100,
+        "final_open": true,
+        "movements": 5,
+        "possible": 13
+      }
+    }
+  },
+  "fields": [
+    "tick",
+    "p",
+    "y",
+    "open",
+    "X",
+    "totals",
+    "delta"
+  ]
+}
