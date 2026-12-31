@@ -1,0 +1,47 @@
+# How much of a direction has to survive?
+
+31 December 2026 · Proposed argument before checks. [Question](question.md) · [What counts as a change](scope.md)
+
+## A claim in any finite dimension
+
+Let the permitted displacements consist of k pairs of opposite vectors in a Euclidean space. Each vector is nonzero, all have the same length, and the 2k directions are distinct. Call one opposite pair an axis. Take two finite nonempty sets of earlier and later positions. The two sets may overlap. A vertex records a position at one time. Include **every** contact whose displacement from earlier to later is permitted. Assume this bipartite graph is connected and admits a complete movement, using each position at each time once. No wraparound, labels of individuals, coordinates or distinguished choices. A later position and an earlier one with the same coordinates get no extra relation. The unit axial square grid is one instance.
+
+Supply a fixed grouping of the directions, read in earlier-to-later order. Initially give only the time roles, the incidences, the kind of each contact and a common bound on size, with counted local operations and a common schedule as in [the preceding study](../../papers/one-direction-bit.md). Require an identical condition at all sites for whether there is a movement consisting entirely of steps in one direction. At every contact also require a local condition for whether **every** movement has different displacements at its two ends. For the latter, the two steps compared are the one departing the earlier end and the one entering the later end. The two conditions are separate targets. A high condition can affect a later signal by a final operation at the required place.
+
+**Conjecture.** For either target on every such input, a grouping of headings suffices if and only if it never identifies two different axes. Thus k categories suffice and fewer cannot do so, for direction-only grants. Of all partitions of the 2k headings up to naming the readings, exactly \(2^k\) suffice, since each opposite pair may be split or retained. The common case on the square has four sufficient partitions. In particular the one-bit classification is reversed from that for incidence. On the square distinguish this heading-only condition from the provision of straight versus bent comparisons at each site. The latter should suffice too, without alignment by names.
+
+## A failure already on a path
+
+Suppose two distinct nonopposite headings \(d,f\) give one signal. Take earlier places at 0 and \(2d\). Later places are d and either \(3d\) or \(2d+f\). In both cases the entire graph is a four-point path. Its contacts have displacements d, −d and d or f in earlier-to-later order. There is no fourth contact because \(2d+f\) has length strictly greater than the permitted length. This follows from the strict triangle inequality for the noncollinear d and f, or directly by squaring. All supplied readings agree between the two pictures under the path correspondence. The two outer contacts are compulsory and the middle impossible. The two steps are equal only in the first preparation. Both questions have opposite answers, including at the middle contact. No amount of uniform repeated communication can distinguish identical labelled paths. One light alone cannot give a failure.
+
+## Why absolute signs need not survive
+
+A movement with n equal displacements d gives total displacement nd. Every movement gives the same total by subtracting the sum of earlier positions from that of later positions. Project onto d. Each of the n projections is at most the common length, with equality only at d. Therefore the existence of that movement forces the same displacement in every movement and a unique partner at every site. No knowledge of these coordinates or sums reaches the recipient.
+
+A simple geometric fact then suffices for the converse under the axis grant. Suppose two distinct used steps \(s\longrightarrow v=s+a\) and \(r\longrightarrow t=r-a\) are opposite. If \(s\longrightarrow t\) is a contact of displacement c, then \(r\longrightarrow v\) has displacement −c. This is a contact by symmetry and completeness. The two can be substituted together for the used steps. Neither c=a nor c=−a is possible, since one would identify the two destinations or the two origins. The new movement uses a different axis. No square or right-angle assumption is needed for this implication.
+
+First determine all the individually possible contacts by the earlier [local operation](../../papers/one-number.md). Suppose all of them lie on one axis. Contract the pairs of any movement in the original graph. The resulting network is still connected. Two distinct pairs joined by an original contact cannot take opposite directions by the preceding substitution, since the substituted contacts would also be individually possible. Adjacent pairs therefore have the same direction, and connectedness propagates this agreement. Conversely if a common direction is possible, every possible contact has it by the fixed-sum argument.
+
+Hence a common direction is possible exactly when all individually possible steps have the same axis. It suffices to spread the set of axes of possible steps along the original network. The [earlier calculation of individual permissions](../../papers/one-number.md) needs the ordinary bound and contact multiplicities. A cheaper test specific to this use is possible. Repeatedly pair a site having just one remaining contact, removing the two paired ends from movement consideration. If a nonempty graph of minimum degree at least two remains, a complete movement there admits an alternating cycle. From an earlier site follow a step outside the movement and return on the selected step from its destination. Repetition yields a directed cycle after contraction, so flipping around it gives another movement. Uniqueness fails. Conversely an exhausted graph has exactly the forced movement. Check axis agreement on the forced steps in that case. The full permission calculation offers a further use for the local question.
+
+## At a contact which is never used
+
+A contact that is individually possible cannot have different steps forced at its two ends. In a movement using that contact there is just one step there. To ask about distinct movements, first recognise contacts which are individually impossible. Keep those contacts for communication. They have a remarkable property which needs **no geometry**.
+
+In any finite bipartite graph with a complete movement, the ends of an impossible contact lie in different connected components of the graph of individually possible contacts. Suppose instead that a simple path of possible contacts joined those ends. Add the impossible contact to close an even cycle. Average all complete movements, giving a positive weight to each possible contact. Increase the weight of the missing contact a little and alter the weights alternately around the cycle, preserving the incident totals of one. Choose the increase rational and small enough to keep everything nonnegative. By [decomposition into movements](../../papers/a-turn-without-a-name.md#exactly-one) some movement now uses the supposedly impossible contact. This is a contradiction.
+
+Therefore **any** possible step at one end can be combined with **any** possible step at the other. Take movements witnessing the two choices and combine their restrictions on different connected components, filling the other components from any movement. This independence is not a general law for arbitrary pairs of places in the same component.
+
+At an impossible original contact the selected steps consequently cannot be opposites. If they were, the substitution with the opposite cross contact would give a movement using this one. At such a contact agreement of displacements is exactly agreement of axes. Write S and T for the nonempty sets of possible axes at the two ends.
+
+| Condition | Result conditional on impossibility of the contact |
+| --- | --- |
+| S and T disjoint | Always different directions |
+| S and T the same singleton | Always the same direction |
+| Otherwise | Both agreement and difference possible |
+
+These sets are available at the ends once individual permissions are known. A final comparison there requires no global list of movements. On the square with only two axes the sets can be expressed as straight relative to this original contact or at a right angle to it. The two ends have the same reference contact. Thus even the names horizontal and vertical are unnecessary. For the whole-case test with unsigned turns use the leaf procedure and compare the forced steps relative to the intervening contact at each end of **every** unused contact. Equal bend status gives equal axes on this two-axis grid. Spread any failure over the original graph.
+
+A unit square with opposite early corners is a simple warning about quantifiers. Every movement has opposite steps, so somewhere there must be a contact comparing different displacements. But every contact is used in some movement. No fixed contact requires that difference. The two simultaneous later sites, by contrast, always have opposite displacements. Thus the first and third conditions in the revised scope hold. The second fails.
+
+These results concern an agreement of the supplied unit displacements, not shared material identity. An impossible contact is a neighbour relation crossing time. It need not be an edge in a single observed image.
