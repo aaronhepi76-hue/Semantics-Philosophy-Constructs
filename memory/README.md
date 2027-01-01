@@ -4,21 +4,21 @@
 
 **Before reusing a result** · [Conclusions flagged by Trace](trace/README.md)
 
-Latest recorded in this copy · [reading-links-communicated](checkpoints/reading-links-communicated.json)
+Latest recorded in this copy · [comparison-and-sources-communicated](checkpoints/comparison-and-sources-communicated.json)
 
-## fresh-uptake
+## affected-activity
 
-**Can a part use a repeated value on its arrival while leaving no later difference in the store?** · proposed
+**Which earlier activity should be interrupted when a discrepancy occurs?** · proposed
 
-The archive distinguishes a fresh receipt from silence by a counter in one device. A second consumes a message without sending a receipt. Reproducing the stored value leaves the operation and the occasion open.
+The present proofs give the inspector access to consequences of one earlier act. Repeating the setting leaves open which ongoing activity a later result concerns. Even a correct interruption could bypass recovery of the comparison.
 
-**Last checked** — The interrupted comparison separates permission, write and later activity. Substitution before a comparison cannot identify writing again on equality. Renewed availability is a possible consequence if a previous use really consumed it. No Ada run.
+**Last checked** — What did Ada register the first time, section 7. Two Same acts on first readings of 0 have second readings 0 and 1 in either assignment. The unpaired records agree. The required interruption reverses. A recipient with a direct route from a local 1 could still ignore the earlier setting.
 
-**Next** — Review the question on paper. Start at section 4 of When another write leaves the value unchanged and inspect what reaches the recorder and the slot. Hold the content fixed. Separate the arrival of a copy, another source reading, a use of the value and a change of the store. Do not assume that a named write or the examiner's record is a fresh observation.
+**Next** — Review the question on paper. Locate two ongoing consequences independently of the desired response. Hold the unpaired readings fixed and exchange which activity needs interruption. Reverse the earlier settings with identical later readings to separate the direct route. Inspect prior work on a shared use and the earlier plate before proposing a new comparison. No new experiment.
 
-**What would change this** — A continuation using only the shared content cannot answer differently. If a proposed effect can be supplied by the request, a copied delivery or a permission alone, it cannot identify a completed registration. Locate an earlier act independently and state which later use can actually encounter its effect.
+**What would change this** — For each permitted way of making contact, look for a pair giving the same accessible replies and requiring different interruptions. Do not supply a matching order, address, unique setting or feedback from successful service. If one procedure can work, identify the part actually using the difference before service.
 
-Review if these change — [trace-revision](README.md#trace-revision), [registered-change](studies.md#registered-change), [repeated-writing](studies.md#repeated-writing), [memory-as-environment](studies.md#memory-as-environment), [two-times](studies.md#two-times). [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [trace-revised](../reports/trace-revised/README.md) · [occasions](../experiments/occasions/README.md) · [wider.py](../experiments/private-inlets/evidence/wider.py)
+Review if these change — [actual-comparison](studies.md#actual-comparison), [moving-memory](studies.md#moving-memory), [source-repetition](studies.md#source-repetition), [qualifying-ages](studies.md#qualifying-ages), [fresh-uptake](README.md#fresh-uptake), [shared-registration](studies.md#shared-registration), [after-shared-use](studies.md#after-shared-use), [roles](clarifications.md#roles), [circularity](clarifications.md#circularity). [using-a-repeat](../reports/using-a-repeat/README.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [observing-moving-memory.md](../papers/observing-moving-memory.md) · [records.md](../reports/using-a-repeat/records.md)
 
 ## Before continuing
 
@@ -367,6 +367,10 @@ The opening sequence reconstructs the publication and two interruptions. Each ha
 - [registration-communicated](checkpoints/registration-communicated.json) → [fresh-uptake](README.md#fresh-uptake). Explained the corrected binary order, the difference between a final answer and issuing every write, permission versus success, hidden repeated writes, the counter and why to distinguish fresh use.
 - [reading-links-checked](checkpoints/reading-links-checked.json) → [fresh-uptake](README.md#fresh-uptake). Checked both HTML targets against the guide and the current routes. No change to the proof, grants or operation required in the proposed question.
 - [reading-links-communicated](checkpoints/reading-links-communicated.json) → [fresh-uptake](README.md#fresh-uptake). Reported the direct-link repairs and the complete navigation check.
+- [earlier-comparison-read](checkpoints/earlier-comparison-read.json) → [affected-activity](README.md#affected-activity). A second contact can matter while the previous value is retained. The old examples settle immediate use. A later part can recover a mistaken setting from a consequence of that particular comparison. Which activity to interrupt among several requires a separate relation. Paper work only.
+- [comparison-and-access-reviewed](checkpoints/comparison-and-access-reviewed.json) → [affected-activity](README.md#affected-activity). Compared the delivered, retained and consulted contents. The click and plate evidence supports separate claims. The three-site proof permits all positions and gaps, and the proposed two-activity comparison still has a direct rival. The public index gained five studies. Original cases, earlier index entries, matching rules, archive sources and review definitions are identical. The navigation edits change no earlier question. No new result on relative order, intervals, colour, explanation or the waiting survey.
+- [earlier-sources-checked](checkpoints/earlier-sources-checked.json) → [affected-activity](README.md#affected-activity). Inspected the previous-value read and the immediately following assignment. Checked the eleven printed ranges and their source files. All recorded results and the proposed two-activity distinction continue unchanged.
+- [comparison-and-sources-communicated](checkpoints/comparison-and-sources-communicated.json) → [affected-activity](README.md#affected-activity). Reported the older plate result, the separation of service from accuracy, the role of the permitted moves, the limits on the proposed next step and the citation repair.
 
 ## survey
 
@@ -939,5 +943,11 @@ Review if these change — [sensing-as-memory](studies.md#sensing-as-memory), [a
 **Completed** · Can Trace expose missing comparisons without overstating the evidence?. The old failures remain reproducible. Reworked deductions with missing ranges and order identity. Checked the exact state counts, concealed writes and earlier examples. The illustrated report contains the reader.
 
 Review if these change — [testing-trace](studies.md#testing-trace), [trace-review](studies.md#trace-review), [failure-before-repair](clarifications.md#failure-before-repair), [two-times](studies.md#two-times), [overlap](studies.md#overlap). [breaking-trace](../reports/breaking-trace/README.md) · [replay.md](../reports/breaking-trace/replay.md) · [inside-one](../reports/inside-one/README.md)
+
+## fresh-uptake
+
+**Completed** · Can a part use a repeated value on its arrival while leaving no later difference in the store?. Revisited the click, plate, copy and inlet examples. Distinguished temporary use from retaining the result, counted the preparations for clash detection and derived the contact bounds for inspecting a moving memory. The archive records are unchanged.
+
+Review if these change — [trace-revision](README.md#trace-revision), [registered-change](studies.md#registered-change), [repeated-writing](studies.md#repeated-writing), [memory-as-environment](studies.md#memory-as-environment), [two-times](studies.md#two-times). [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [trace-revised](../reports/trace-revised/README.md) · [occasions](../experiments/occasions/README.md) · [wider.py](../experiments/private-inlets/evidence/wider.py)
 
 *Generated from the [working records](guide.md). Change the records first.*

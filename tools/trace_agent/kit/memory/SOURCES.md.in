@@ -13,7 +13,7 @@ M2 examines only the setting afterwards. M3 uses different access. A sender sees
 M6–M9 use [the four edited copies](../examples/clicks.txt) from the January 1 public research checkout at 6db32fc. The paths below are relative to Semantics-Philosophy-Constructs. Only the selected comparison travels with this memory.
 
 - In `experiments/what-changed/evidence/records/use.json`, take `short.examples.A`, then `saved.cross` and `replay.cross`. Keep either `keep` or `clear` for both `earlier_indications` and `recording`. The right-hand entry of `now` contains 35, 1, 2 and the comparison reported. All four restored right-hand responses are level.
-- `experiments/what-changed/evidence/use.py` lines 43–78 describes the interventions on both sides. `listener.py` lines 92–121 reads an earlier value before overwriting it. The later setting of 2 is a deduction from that assignment. It is not an independent measurement.
+- `experiments/what-changed/evidence/use.py` lines 43–78 describes the interventions on both sides. `listener.py` lines 92–119 reads an earlier value before overwriting it. The later setting of 2 is a deduction from that assignment. It is not an independent measurement.
 - With the indications present the saved receiver reports level. With them cleared it reports first, regardless of the recording edit. For the reconstructing receiver reversing which source is cleared reverses the dependence. The edit names belong to the examiner. They are never offered as inputs to Ada.
 - M10 also refers to `experiments/occasions/evidence/messages.csv`, rows 9–15 including the header. Fresh and Copy each give 0, 0, 1. The previous low count at the rise is 2 in both. A sample taken and lost gives 0, 1 with a count of 1.
 

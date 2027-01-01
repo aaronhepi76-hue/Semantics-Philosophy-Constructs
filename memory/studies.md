@@ -129,6 +129,11 @@ Compare the recipient, time, available inputs, possible histories, intervention 
 - [When can a later delivery settle an earlier starting value?](#complete-deliveries)
 - [Which change was entered?](#registered-change)
 - [Can another write leave the content unchanged?](#repeated-writing)
+- [Can a repeated value have a new use without entering a new value?](#repeat-use)
+- [Which earlier contacts count as repeats?](#qualifying-ages)
+- [Was another delivery a copy of the previous reading?](#source-repetition)
+- [Can Ada remember a mistaken comparison?](#actual-comparison)
+- [How can Ada observe a memory while its parts move?](#moving-memory)
 
 ## sensor-limits
 
@@ -1329,5 +1334,55 @@ same value written again · 0101 · hidden occurrences · write over zero · red
 With the specified permitted offers, even the full content record can hide independently optional writes. Each hidden opportunity doubles the available histories. Identifying only the last act needs fewer messages in long records. Omitting all redundant writes gives the same contents even under substitutions before comparison. A later substitution needs access between decision and effect.
 
 Review if these change — [registered-change](studies.md#registered-change), [occasions](studies.md#occasions), [one-machine](studies.md#one-machine), [shared-registration](studies.md#shared-registration). [can-a-write-leave-no-change.md](../agenda/can-a-write-leave-no-change.md) · [when-writing-changes-nothing.md](../papers/when-writing-changes-nothing.md) · [check_writes.py](../tools/ada_trace/check_writes.py) · [occasion.js](../tools/ada_trace/occasion.js) · [messages.csv](../experiments/occasions/evidence/messages.csv) · [renewal.json](../experiments/occasions/evidence/renewal.json) · [host.py](../experiments/one-machine/evidence/host.py) · [wider.py](../experiments/private-inlets/evidence/wider.py) · [movement.json](../experiments/private-inlets/evidence/movement.json)
+
+## repeat-use
+
+**Can a repeated value have a new use without entering a new value?**
+
+fresh uptake · first and level · s r r s · immediate repeats · the plate changed · three or five states · entry and response
+
+A saved click comparison can issue different responses and leave the same retained state. Separately, a repeated pair can alter an internal plate while adding no member to the common set. In an ungated stream the last local value cannot account for s after s r r. For q possible next values and all continuations, immediate repetition takes q + 1 states, or 2q + 1 if its last result also has to remain available.
+
+Review if these change — [repeated-writing](studies.md#repeated-writing), [what-changed](studies.md#what-changed), [second-use](studies.md#second-use), [memory-as-environment](studies.md#memory-as-environment). [using-a-repeat](../reports/using-a-repeat/README.md) · [records.md](../reports/using-a-repeat/records.md) · [using-a-repeat.md](../agenda/using-a-repeat.md) · [acting-on-a-repeat.md](../papers/acting-on-a-repeat.md) · [use.json](../experiments/what-changed/evidence/records/use.json) · [listener.py](../experiments/what-changed/evidence/listener.py) · [three.json](../experiments/second-use/evidence/records/three.json) · [uses.py](../experiments/second-use/evidence/uses.py) · [read_repeat.py](../tools/read_repeat.py)
+
+## qualifying-ages
+
+**Which earlier contacts count as repeats?**
+
+memory and time · expiry · distance between admissions · latent rhythm · last two or ever · qualifying distances
+
+For two or more values a finite detector for the permitted distances exists exactly for an eventually periodic set of distances. The future distances that earlier contacts can still affect specify the necessary distinctions. An eventual constant output can conceal a continuing rhythm available to a later contact.
+
+Review if these change — [repeat-use](studies.md#repeat-use). [which-repetitions-count.md](../papers/which-repetitions-count.md) · [what-a-rhythm-requires.md](../papers/what-a-rhythm-requires.md)
+
+## source-repetition
+
+**Was another delivery a copy of the previous reading?**
+
+source or delivery · left and right exit · copy versus repeat · another setting at the source
+
+A repeated delivery can increase the earlier counter even if it copied one setting. Alternating exits plus preserved routing, no loss and the stated order can make a fresh repeat available. A different use needs separate states for copies. The detector is given the relation between an exit and a source act.
+
+Review if these change — [repeat-use](studies.md#repeat-use), [occasions](studies.md#occasions). [a-copy-or-a-repeat.md](../papers/a-copy-or-a-repeat.md) · [messages.csv](../experiments/occasions/evidence/messages.csv) · [sense.py](../experiments/occasions/evidence/original/sense.py)
+
+## actual-comparison
+
+**Can Ada remember a mistaken comparison?**
+
+recovered mistake · service spring · one open path · third possible return · Different on two zeros · correctness and setting
+
+The part is prepared by the first reading and the actual setting only. A faithful return of the second reading must interrupt exactly on conflict. With two values it needs only two preparations. From three values it needs twice as many preparations as values. A part that recovers the setting through its effects can still lack the means to detect a mistake. The present pattern remains a rival account.
+
+Review if these change — [repeat-use](studies.md#repeat-use), [shared-registration](studies.md#shared-registration), [registered-change](studies.md#registered-change), [logic](clarifications.md#logic), [credit](clarifications.md#credit). [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [using-a-repeat](../reports/using-a-repeat/README.md) · [using-a-repeat.md](../agenda/using-a-repeat.md)
+
+## moving-memory
+
+**How can Ada observe a memory while its parts move?**
+
+moving exception · suppression and access · revisable service · three sites · which earlier act · one opening moves · 2m + 3 · 4m + 3
+
+At least three sites. Every sequence with at most m moves of the exceptional path is allowed under either setting. A later part can settle the setting in exactly 2m + 3 contacts in the worst case with feedback. A fixed order on three sites requires 4m + 3. It matches the shorter count from m + 3 sites. Eventual rest alone leaves commitment open. This supplies continuity of one setting, leaving which operation to interrupt among several an open question.
+
+Review if these change — [actual-comparison](studies.md#actual-comparison), [shared-motion](studies.md#shared-motion), [automatic](clarifications.md#automatic), [means-and-result](clarifications.md#means-and-result). [observing-moving-memory.md](../papers/observing-moving-memory.md) · [moving-memory.md](../agenda/moving-memory.md) · [using-a-repeat](../reports/using-a-repeat/README.md) · [Read.html](../reports/using-a-repeat/Read.html) · [Read.txt](../reports/using-a-repeat/Read.txt)
 
 *Generated from the [working records](guide.md). Change the records first.*

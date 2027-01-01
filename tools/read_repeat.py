@@ -26,6 +26,8 @@ ITEMS = {
 CSP = "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
 CSS = """
 nav{padding:.9rem 1.05rem}
+.src .line:before{content:attr(data-n);color:#59716d;padding-right:.9em;
+ display:inline-block;min-width:3.6em;text-align:right;user-select:none}
 summary{cursor:pointer;font-weight:650;font-family:system-ui}
 .plate{margin:1.6rem 0;padding:1.1rem 1.2rem;border:1px solid #bccfc9;border-radius:.5rem;
  font:1rem/1.5 system-ui;background:#fffefa;color:#123e37}
@@ -118,6 +120,10 @@ def build():
         clean = re.sub(r'^\[[^\]\n]+\]\([^\n]+?\)\s*$', '', md, flags=re.M)
         plain.append(f'{n:02}    {title.upper()}\n\n'+text_part(
             re.sub(r'\[([^\]\n]+)\]\(([^)]+)\)', r'\1', clean),key))
+        for link, name, start, stop in re.findall(
+                r'\]\(([^()]+\.py)\) \(([^(),]+), lines (\d+)–(\d+)\)', md):
+            file = src.parent/link
+            assert file.name == name and 1 <= int(start) <= int(stop) <= len(file.read_text().splitlines())
         frag = render(md, 'html5', key)
 
         def jump(m):
@@ -152,9 +158,13 @@ def build():
     catalog, items = [], []
     for name, (anchor, note, raw) in sorted(refs.items()):
         catalog.append(f'<li><a href="#{anchor}">{escape(name)}</a></li>')
+        content = escape(raw)
+        if name.endswith('.py'):
+            content = ''.join(f'<span class="line" data-n="{n}">{escape(line)}</span>'
+                              for n, line in enumerate(raw.splitlines(keepends=True), 1))
         items.append(f'<article id="{anchor}" class="src"><h3>{escape(name)}</h3>'
                      '<p class="date">'+escape(note)+' · Use Back to return to your place.</p>'
-                     '<pre tabindex="0">'+escape(raw)+'</pre><a href="#sources">Source index ↑</a></article>')
+                     '<pre tabindex="0">'+content+'</pre><a href="#sources">Source index ↑</a></article>')
     page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta http-equiv="Content-Security-Policy" content="'+CSP+'">'
             '<title>What did Ada register the first time? · Fable</title><style>'

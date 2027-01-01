@@ -101,6 +101,8 @@ Use the change that affects the claim at hand. A new reading can leave the old r
 - [Can an accurate answer establish that an earlier registration occurred?](#receiving-or-keeping)
 - [What can distinguish another use of the same value?](#uptake-and-writing)
 - [Which comparisons can be opened directly?](#reader-links)
+- [The earlier setting, the fact of a mistake and the activity affected can separate](#setting-and-correctness)
+- [Where do the two click receivers diverge?](#comparison-citations)
 
 ## level
 
@@ -1459,5 +1461,33 @@ Review if these change — [fresh-uptake](README.md#fresh-uptake), [receiving-or
 **Keep** — Only the route targets and the edition identity changed. The 120-study index, the calculation rules, the case records, the access restrictions and the proposed question remain those just reviewed.
 
 Review if these change — [trace-instrument](studies.md#trace-instrument), [memory-and-earlier-act](changes.md#memory-and-earlier-act). [reader.html](../tools/ada_trace/reader.html) · [Trace.html](../reports/ada-as-a-whole/Trace.html)
+
+## setting-and-correctness
+
+**The earlier setting, the fact of a mistake and the activity affected can separate** · qualified
+
+**Earlier** — The question of whether a repeated delivery could have a consequence without altering the retained value was still proposed. Repeating an earlier comparison correctly might appear to recover what happened.
+
+**Current reading** — The old records already separate the immediate use from the stored value. Under the stated preparations, a clash can be detected while losing which earlier comparison occurred. A third possible return can force the earlier setting to survive. A part can recover the setting accurately without detecting a mistake. Even a perfectly preserved arrangement can be inaccessible to sequential inspection under unrestricted motion.
+
+**Why** — The older plate changes without a new member of the common set. A Same setting admits just one return. A Different setting admits all but one. The two possibilities separate from three values. Three sites with at most one freely timed relocation require five contacts with feedback or seven in fixed order. The single earlier act is supplied throughout. Several continuing activities reopen the question of common origin.
+
+**Keep** — The earlier calculations and claims about access keep their specified conditions. Neither the service proposal nor the paper arguments demonstrate self-recognition. The named evidence, 15 examples and 68 registered checks are unchanged. The index now contains 125 studies. The portable agent package has its own editable project and does not update this journal.
+
+Review if these change — [actual-comparison](studies.md#actual-comparison), [affected-activity](README.md#affected-activity), [attachment](README.md#attachment), [before-a-row](README.md#before-a-row), [conditional-combinations](changes.md#conditional-combinations), [duration-link](changes.md#duration-link), [memory-and-earlier-act](changes.md#memory-and-earlier-act), [missing-reading](README.md#missing-reading), [moving-memory](studies.md#moving-memory), [next-candidate](README.md#next-candidate), [one-middle](README.md#one-middle), [partners-and-origin](changes.md#partners-and-origin), [passage-and-use](changes.md#passage-and-use), [priority](changes.md#priority), [qualifying-ages](studies.md#qualifying-ages), [reader-links](changes.md#reader-links), [repeat-use](studies.md#repeat-use), [shutter](README.md#shutter), [source-repetition](studies.md#source-repetition), [stage](clarifications.md#stage), [trace-instrument](studies.md#trace-instrument), [where-entered](README.md#where-entered). [using-a-repeat](../reports/using-a-repeat/README.md) · [records.md](../reports/using-a-repeat/records.md) · [remembering-a-mistake.md](../papers/remembering-a-mistake.md) · [observing-moving-memory.md](../papers/observing-moving-memory.md) · [trace_agent](../tools/trace_agent/README.md) · [pack.py](../tools/trace_agent/pack.py) · [test_pack.py](../tools/trace_agent/test_pack.py)
+
+## comparison-citations
+
+**Where do the two click receivers diverge?** · qualified
+
+**Earlier** — The study used page fragments for source lines. The link to the click receiver extended to line 121 of a 119-line file.
+
+**Current reading** — The click receiver reads the previous value on line 108 and sets the next value on line 109. The complete operation and stored state occupy lines 92 to 119. All eleven ranges are now printed beside the source names, checked against file lengths and readable in the offline edition.
+
+**Why** — The navigation check flagged source line numbers as absent headings. Checking the cited spans also exposed the endpoint beyond the receiver file.
+
+**Keep** — Only references and line presentation changed. The two recorded comparisons, the model assumptions and the bounds on sequential inspection remain as stated.
+
+Review if these change — [affected-activity](README.md#affected-activity), [setting-and-correctness](changes.md#setting-and-correctness), [repeat-use](studies.md#repeat-use), [moving-memory](studies.md#moving-memory). [records.md](../reports/using-a-repeat/records.md) · [read_repeat.py](../tools/read_repeat.py) · [SOURCES.md.in](../tools/trace_agent/kit/memory/SOURCES.md.in) · [listener.py](../experiments/what-changed/evidence/listener.py)
 
 *Generated from the [working records](guide.md). Change the records first.*

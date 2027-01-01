@@ -1,0 +1,35 @@
+{
+  "id": "earlier-sources-checked",
+  "parents": [
+    "comparison-and-access-reviewed"
+  ],
+  "action": "review",
+  "note": "Inspected the previous-value read and the immediately following assignment. Checked the eleven printed ranges and their source files. All recorded results and the proposed two-activity distinction continue unchanged.",
+  "focus": "affected-activity",
+  "returns": [],
+  "updates": {},
+  "told": [],
+  "review": {
+    "change": "comparison-citations",
+    "checked": [
+      "affected-activity",
+      "comparison-citations",
+      "moving-memory",
+      "repeat-use",
+      "setting-and-correctness"
+    ],
+    "retained": [
+      "affected-activity"
+    ],
+    "affected": [
+      "actual-comparison",
+      "affected-activity",
+      "comparison-citations",
+      "moving-memory",
+      "qualifying-ages",
+      "repeat-use",
+      "setting-and-correctness",
+      "source-repetition"
+    ]
+  }
+}

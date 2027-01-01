@@ -332,30 +332,30 @@ it. Neither this count nor these input values determine whether a new source sam
 taken. The column called mark_after_8 concerns the detector. The count age_after_8 belongs
 to the recorder.
 
-Each level starts at zero with age zero. The first zero already agrees with the level. The
-age could separate a never-used recorder from one with a delivered zero. The level
-comparison alone cannot. The routine increments the age on either zero. This does not show
-that it classifies one as first and the other as a repeat. See the original plan and prior
-analysis.
+Each level (sense.py, lines 109–132) starts at zero with age zero. The first zero already
+agrees with the level. The age could separate a never-used recorder from one with a
+delivered zero. The level comparison alone cannot. The routine increments the age on either
+zero. This does not show that it classifies one as first and the other as a repeat. See the
+original plan and prior analysis.
 
 2. The same zero can do different work because it arrives elsewhere
 
-Read the four-inlet circuit with the sequence 0011. Initially the four bits are 0000. The
-first zero agrees with the initial first bit. The first inlet selects storing that zero,
-leaving 0000. The next zero also meets 0000. This time the second inlet selects storing the
-agreement between positions 1 and 2. The resulting comparison survives. In circuit.json,
-records.0011.links is 100.
+Read the four-inlet circuit (circuit.py, lines 44–50) with the sequence 0011. Initially the
+four bits are 0000. The first zero agrees with the initial first bit. The first inlet
+selects storing that zero, leaving 0000. The next zero also meets 0000. This time the second
+inlet selects storing the agreement between positions 1 and 2. The resulting comparison
+survives. In circuit.json, records.0011.links is 100.
 
 The intermediate steps are deductions from the wiring. The record gives the final links. The
 inlet activated on each step was supplied by the apparatus. These four bits alone did not
 distinguish receiving a first zero from the beginning. A rule with the same old bits and a
 genuinely identical contact could not do both jobs.
 
-A slot consumes a store instruction and can return to ready with exactly its old value and
-no outgoing message. The host consumes the message from the inbox. This is an example read
-from a table. It does not establish a comparison in the slot. The slot is initially set to
-zero and then populated during installation. Do not infer that a particular published
-journey started by storing zero.
+A slot (wider.py, lines 18–37) consumes a store instruction and can return to ready with
+exactly its old value and no outgoing message. The host (host.py, lines 92–114) consumes the
+message from the inbox. This is an example read from a table. It does not establish a
+comparison in the slot. The slot is initially set to zero and then populated during
+installation. Do not infer that a particular published journey started by storing zero.
 
 3. A current comparison can vanish from the comparing part
 
@@ -379,16 +379,17 @@ Cleared               Cleared             First                      First
 
 Restoration gives Level on the right throughout. See saved.cross and replay.cross, fields
 now and restored, or the compact transcription. Clearing affected both sides. Isolation of
-the right argument follows from the operation at each side. The examiner preserved the
-length of the recording by replacing its contents with quiet pairs when clearing it.
+the right argument follows from the operation at each side (listener.py, lines 92–119). The
+examiner (use.py, lines 43–78) preserved the length of the recording by replacing its
+contents with quiet pairs when clearing it.
 
 What follows from the operation. Compare the first two rows in the saved version. The
 earlier raw record and the preparation that separates the signals are identical. The
-comparison reads the old indication before replacing it. The arriving pair is 2, 2. Both
-sides therefore finish with 2, 2 in the two copies. Both append the same input to the same
-recording. The receiving part’s entire retained state now agrees, although the responses
-just issued differ. This equality after the step is a deduction from the code. The saved
-table reports the responses.
+comparison (turning.py, lines 12–15) reads the old indication before replacing it. The
+arriving pair is 2, 2. Both sides therefore finish with 2, 2 in the two copies. Both append
+the same input to the same recording. The receiving part’s entire retained state now agrees,
+although the responses just issued differ. This equality after the step is a deduction from
+the code. The saved table reports the responses.
 
 What reached the investigator here was a different response. No further user of that
 response inside this recipient is demonstrated. In particular, a historically earlier 2
@@ -398,17 +399,18 @@ that case.
 
 There is also an ordinary pair with no edits. In the compressed table, the first line gives
 three quiet pairs and the second ends with a right 1. In both, take the second probe, a
-quiet left with a right 1. The responses are First and Level. The probe order and generation
-of earlier readings matter. The two earlier recordings differ in this ordinary pair, so it
-cannot establish equality of the whole retained state.
+quiet left with a right 1. The responses are First and Level. The probe order (use.py, lines
+81–125) and generation of earlier readings (apparatus.py, lines 82–85) matter. The two
+earlier recordings differ in this ordinary pair, so it cannot establish equality of the
+whole retained state.
 
 4. An internal recipient can use the result
 
 In A second use a later mechanism admits certain pairs of a place and a signal. One check
 follows a moving continuation and can refuse another visit to a place on it. A different
 check tests whether this pair has already been admitted anywhere in the common record. The
-operation tests membership before inserting the pair. A duplicate can mark a plate. Both the
-tests and their order are supplied. See the plan.
+operation (uses.py, lines 178–232) tests membership before inserting the pair. A duplicate
+can mark a plate. Both the tests and their order are supplied. See the plan.
 
 In three.json, examples.++.normal.log, places are numbered from 0.
 
@@ -425,7 +427,8 @@ identical. In the corresponding no_delivery row, step 4 still reports both dupli
 the plate remains blank. In the first entry of edits, replacing r with s at place 1 on step
 1 changes the ultimate plate from .r..s. to ....s.. The second edit gives the same loss and
 restoration by altering the arrival at step 4 instead. Restoring r restores the original
-plate. The procedure puts that change after the earlier producer and before this recipient.
+plate. The procedure (late.py, lines 39–112) puts that change after the earlier producer and
+before this recipient.
 
 Here the earlier registration of a particular pair matters, the current pair matters and the
 transfer to a further operation matters. The common record need acquire no new member. The
